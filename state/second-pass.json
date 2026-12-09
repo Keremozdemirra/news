@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T16:25:01+00:00",
-   "checked": 8,
-   "held": 7,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T16:25:20+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T17:06:03+00:00",
    "checked": 17,
    "held": 7,
@@ -1199,59 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T06:04:49+00:00",
+   "checked": 9,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T06:06:10+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
-   "headline": "Tata Sons explores stake sales by group firms before a possible IPO",
-   "claim": "H",
-   "text": "Tata Sons explores stake sales by group firms before a possible IPO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/american-football/videos/cjkgkrxnv254o?at_medium=RSS&at_campaign=rss",
-   "headline": "Carnell Tate and Reggie Virgil score touchdowns in NFL week 13",
-   "claim": "H",
-   "text": "Carnell Tate and Reggie Virgil score touchdowns in NFL week 13",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:42:24+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cklyldgne02po?at_medium=RSS&at_campaign=rss",
-   "headline": "George Liddard fights Michel Soro for IBO middleweight title",
-   "claim": "H",
-   "text": "George Liddard fights Michel Soro for IBO middleweight title",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:42:24+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p38#a261207p38",
-   "headline": "DoorDash expands Wing drone delivery to seven new cities in 2027",
-   "claim": "C",
-   "text": "DoorDash adds Wing drone delivery in seven new cities",
-   "why": "drops 2027 timing from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T14:14:54+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p38#a261207p38",
-   "headline": "DoorDash expands Wing drone delivery to seven new cities in 2027",
-   "claim": "H",
-   "text": "The Alphabet unit and DoorDash will cover 50 communities across 10 major cities next year, adding to existing service in Dallas-Fort Worth and Atlanta.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T14:14:54+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
-   "headline": "Tata Sons explores stake sales by group firms ahead of IPO",
-   "claim": "H",
-   "text": "Tata Sons explores stake sales by group firms ahead of IPO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T14:14:54+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/american-football/videos/cjkgkrxnv254o?at_medium=RSS&at_campaign=rss",
    "headline": "NFL week 13 best plays include touchdowns by receivers Tate and Virgil",
@@ -3755,6 +3705,55 @@
    "text": "GIC, LIC set to lead anchor round in PRISM IPO, sources say",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T05:29:06+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf",
+   "headline": "Houthi strike damages Kingdom Tower in Riyadh, 13 injured",
+   "claim": "W",
+   "text": "Residents and workers in Riyadh face repeated strikes on major buildings in the capital.",
+   "why": "Sources don't say residents or workers are affected.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T06:04:49+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Bessent says Iran's economic collapse is in an acceleration phase",
+   "claim": "H",
+   "text": "Bessent says Iran's economic collapse is in an acceleration phase",
+   "why": "Sources attribute the 'acceleration phase' claim to the US, not Bessent.",
+   "at": "2026-12-09T06:04:49+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
+   "headline": "GIC and LIC set to lead anchor investment in Oyo parent PRISM's IPO",
+   "claim": "H",
+   "text": "GIC and LIC set to lead anchor investment in Oyo parent PRISM's IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T06:04:49+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/south-koreas-ruling-party-moves-to-impeach-chief-justice",
+   "headline": "South Korea's ruling party moves to impeach Chief Justice Jo Hee-de",
+   "claim": "H",
+   "text": "South Korea's ruling party moves to impeach Chief Justice Jo Hee-de",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T06:04:49+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p1#a261209p1",
+   "headline": "Polymarket's $1 billion fundraising is held up, sources say",
+   "claim": "H",
+   "text": "Polymarket's $1 billion fundraising is held up, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T06:04:49+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/2027-icpc-moves-to-tackle-vote-buying-illegal-campaign-financing/",
+   "headline": "Nigeria's ICPC plans drive on vote buying and illegal campaign funding",
+   "claim": "H",
+   "text": "Nigeria's ICPC plans drive on vote buying and illegal campaign funding",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T06:04:49+00:00"
   }
  ]
 }

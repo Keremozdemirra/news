@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-09-0605-1",
+ "batch": "2026-12-09-0605",
+ "n": 1,
+ "created": "2026-12-09T06:05:45+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "2026 construction Eccles Federal Reserve Building Washington DC 2026-06-08 13-38-48 1.jpg",
+   "credit": "Photo: G. Edward Johnson, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "G. Edward Johnson",
+    "licence": "CC BY 4.0",
+    "file": "2026 construction Eccles Federal Reserve Building Washington DC 2026-06-08 13-38-48 1.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2026_construction_Eccles_Federal_Reserve_Building_Washington_DC_2026-06-08_13-38-48_1.jpg",
+    "title": "2026 construction Eccles Federal Reserve Building Washington DC 2026-06-08 13-38-48 1",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump aide Natalie Harp emails Fed governors to demand rate cuts\n\nNatalie Harp · Economy\n\nTrump aide Natalie Harp wrote to Fed board members, conveying President Trump's demand for interest-rate cuts. The attempt is set to reignite concerns about the Fed's independence from the White House.\n\nOfficial figure: The Fed's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026. Source: Federal Reserve Board via FRED.\n\nReported by Financial Times; CNBC.\nFull article and sources: boardread.news/s/2026-12-09-0605-1\n\nSend this on if you follow Fed rate decisions.\n\n#natalieharp #interestrates #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+  "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Trump aide Natalie Harp emails Fed governors to demand rate cuts"
+ ],
+ "cover": "Trump aide emails Fed governors to demand rate cuts",
+ "share_for": "if you follow Fed rate decisions",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Economy",
+ "photo_file": "2026 construction Eccles Federal Reserve Building Washington DC 2026-06-08 13-38-48 1.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "2026 construction Eccles Federal Reserve Building Washington DC 2026-06-08 13-38-48 1.jpg",
+ "score": 9.484,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Natalie Harp",
+ "person_role": "American aide to President Trump, White House",
+ "image_query": "",
+ "orgs": [
+  "White House"
+ ],
+ "venue": "Federal Reserve",
+ "logo_names": [],
+ "dek": "Trump aide Natalie Harp wrote to Fed board members, conveying President Trump's demand for interest-rate cuts.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The attempt is set to reignite concerns about the Fed's independence from the White House.",
+ "supported": "8ae8057723b2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-09T03:01:08+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-09T04:51:58+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Fed's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-08 3.75; DFEDTARU 2026-12-08 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-08"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026, the same as in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-08 3.75; DFEDTARU 2026-12-08 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Fed's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "source_urls": [
+  "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+  "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+ ],
+ "credit": "Photo: G. Edward Johnson, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "2026 construction Eccles Federal Reserve Building Washington DC 2026-06-08 13-38-48 1.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "G. Edward Johnson",
+  "licence": "CC BY 4.0",
+  "file": "2026 construction Eccles Federal Reserve Building Washington DC 2026-06-08 13-38-48 1.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:2026_construction_Eccles_Federal_Reserve_Building_Washington_DC_2026-06-08_13-38-48_1.jpg",
+  "title": "2026 construction Eccles Federal Reserve Building Washington DC 2026-06-08 13-38-48 1",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T06:05:45+00:00",
+ "story": "",
+ "qa": {
+  "key": "7b8cb9773bdfe721c7b60ed5",
+  "verdict": "error",
+  "reasons": [],
+  "at": "2026-12-09T06:06:11+00:00",
+  "error": "ModuleNotFoundError: No module named 'PIL'",
+  "attempts": 0,
+  "dry": true
+ }
+}
