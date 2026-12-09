@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T15:50:38+00:00",
-   "checked": 13,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T15:51:57+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T16:25:01+00:00",
    "checked": 8,
    "held": 7,
@@ -1199,36 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T05:29:06+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T05:31:45+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-brief-12-07-2026-video",
-   "headline": "US stock futures waver",
-   "claim": "H",
-   "text": "US equity futures waver as Nvidia's Huang faces more House questioning, while cybersecurity and quantum-computing stocks rise.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html",
-   "headline": "JPMorgan downgrades GE Vernova",
-   "claim": "H",
-   "text": "JPMorgan cut its rating on GE Vernova, expecting AI buildout spending to peak and then slow, which could weigh on the shares.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/iranian-attacks-on-ship-transfer-hub-fujairah-are-a-new-hurdle-for-oil-flows",
-   "headline": "Iran attacks Fujairah ship-transfer hub over the weekend",
-   "claim": "H",
-   "text": "Weekend Iranian strikes on Fujairah may unnerve ship owners, though the industry has found wartime workarounds before.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
    "headline": "Tata Sons explores stake sales by group firms before a possible IPO",
@@ -3757,6 +3730,31 @@
    "text": "Slavia Prague beat injury-hit Bayern Munich 5-3 in Champions League",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T04:56:17+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Bessent says Iran's economic collapse is in acceleration phase",
+   "claim": "C",
+   "text": "Bessent says Iran's economic collapse is accelerating",
+   "why": "Drops source's 'acceleration phase'; same Bessent attribution gap.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T05:29:06+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Bessent says Iran's economic collapse is in acceleration phase",
+   "claim": "H",
+   "text": "Bessent says Iran's economic collapse is in acceleration phase",
+   "why": "Source attributes 'acceleration phase' to 'US', not Bessent.",
+   "at": "2026-12-09T05:29:06+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
+   "headline": "GIC, LIC set to lead anchor round in PRISM IPO, sources say",
+   "claim": "H",
+   "text": "GIC, LIC set to lead anchor round in PRISM IPO, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T05:29:06+00:00"
   }
  ]
 }
