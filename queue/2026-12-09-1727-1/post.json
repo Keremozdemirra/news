@@ -122,5 +122,22 @@
  "held": [
   "photo 'Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg' does not show athletics",
   "photo could not be dropped: its card was not redrawn (visual gate on card: ink within 72 px of the left edge: 67 px at x 66 to 69, y 900 to 919)"
- ]
+ ],
+ "photo_truth": {
+  "at": "2026-12-09T20:43:02+00:00",
+  "files": {
+   "Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg": {
+    "file": "Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Harrison Keely",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "b73942ea529a0ea87233855a6ddb0bc1cd3cdfae",
+    "checked_at": "2026-12-09T20:43:02+00:00"
+   }
+  },
+  "drawn_sha256": "f39d4d87940743e0bea856e4cb81e5d0a612bdf63012c69e37325f03edef3076"
+ },
+ "reaudits": 1
 }

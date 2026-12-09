@@ -3,28 +3,14 @@
  "batch": "2026-12-08-1103",
  "n": 3,
  "created": "2026-12-08T11:03:53+00:00",
- "layout": "photo",
- "photos": [
-  {
-   "file": "Capitol Carillonneur (14115208616).jpg",
-   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "USCapitol",
-    "licence": "Public domain",
-    "file": "Capitol Carillonneur (14115208616).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Carillonneur_%2814115208616%29.jpg",
-    "title": "Capitol Carillonneur (14115208616)",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "layout": "type",
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 9,
- "render_version": 5,
+ "render_version": 6,
  "tier": "web",
- "visual": "photo+",
+ "visual": "none",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -45,10 +31,10 @@
   "policy"
  ],
  "topic": "Politics",
- "photo_file": "Capitol Carillonneur (14115208616).jpg",
- "photo_kind": "place",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "Capitol Carillonneur (14115208616).jpg",
+ "photo_alt_file": "",
  "score": 8.428,
  "figure": "",
  "company": "",
@@ -81,21 +67,37 @@
  "source_urls": [
   "https://www.axios.com/2026/12/08/abdul-el-sayed-president-aoc-2028"
  ],
- "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
- "credit_file": "Capitol Carillonneur (14115208616).jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "USCapitol",
-  "licence": "Public domain",
-  "file": "Capitol Carillonneur (14115208616).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Carillonneur_%2814115208616%29.jpg",
-  "title": "Capitol Carillonneur (14115208616)",
-  "source": "wikimedia-commons"
- },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "photo 'Capitol Carillonneur (14115208616).jpg' shows nothing the headline or dek names",
-  "photo could not be dropped: its card was not redrawn (visual gate on detail: empty band 18% of the canvas deep)"
- ]
+ "photo_truth": {
+  "at": "2026-12-09T20:42:30+00:00",
+  "files": {
+   "Capitol Carillonneur (14115208616).jpg": {
+    "file": "Capitol Carillonneur (14115208616).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+    "sha1": "3b51e6884cfca32f3a182b37c889701a023f8485",
+    "checked_at": "2026-12-09T20:42:30+00:00"
+   }
+  },
+  "drawn_sha256": "b1058ddb8677127f85f89e507e135967fba6c62b606d262e21e6fc2c3ff5ce37"
+ },
+ "photo_dropped": {
+  "file": "Capitol Carillonneur (14115208616).jpg",
+  "kind": "place",
+  "why": [
+   "photo 'Capitol Carillonneur (14115208616).jpg' shows nothing the headline or dek names"
+  ],
+  "at": "2026-12-09T20:42:42+00:00"
+ },
+ "reaudits": 1,
+ "reaudited": "2026-12-09T20:42:30+00:00",
+ "released_late": true,
+ "published": "2026-12-08T11:03:53+00:00"
 }

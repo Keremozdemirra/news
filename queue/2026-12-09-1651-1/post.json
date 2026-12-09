@@ -136,5 +136,22 @@
   "photo file names Georgia, which the story does not name",
   "photo 'The Judicial building which housed the Supreme Court of Georgia.jpg' does not name the company the story is about",
   "photo could not be dropped: its card was not redrawn (visual gate on card: empty band 21% of the canvas deep)"
- ]
+ ],
+ "photo_truth": {
+  "at": "2026-12-09T20:42:56+00:00",
+  "files": {
+   "The Judicial building which housed the Supreme Court of Georgia.jpg": {
+    "file": "The Judicial building which housed the Supreme Court of Georgia.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Harrison Keely",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "a55478943fed8a786cf9b6d18589a7ecd0799496",
+    "checked_at": "2026-12-09T20:42:56+00:00"
+   }
+  },
+  "drawn_sha256": "6e4a2177fae29a2d161a07e6645e2258c449a888915d06895a8df8189a1a3c73"
+ },
+ "reaudits": 1
 }

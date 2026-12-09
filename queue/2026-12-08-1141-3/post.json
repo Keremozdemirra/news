@@ -3,28 +3,14 @@
  "batch": "2026-12-08-1141",
  "n": 3,
  "created": "2026-12-08T11:41:51+00:00",
- "layout": "photo",
- "photos": [
-  {
-   "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
-   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "USCapitol",
-    "licence": "Public domain",
-    "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Old_Senate_Chamber.jpg",
-    "title": "Flickr - USCapitol - Old Senate Chamber",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "layout": "type",
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 9,
- "render_version": 5,
+ "render_version": 6,
  "tier": "web",
- "visual": "photo+",
+ "visual": "none",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -45,10 +31,10 @@
   "policy"
  ],
  "topic": "Politics",
- "photo_file": "Flickr - USCapitol - Old Senate Chamber.jpg",
- "photo_kind": "place",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "Flickr - USCapitol - Old Senate Chamber.jpg",
+ "photo_alt_file": "",
  "score": 8.402,
  "figure": "",
  "company": "",
@@ -84,21 +70,37 @@
  "source_urls": [
   "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges"
  ],
- "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
- "credit_file": "Flickr - USCapitol - Old Senate Chamber.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "USCapitol",
-  "licence": "Public domain",
-  "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Old_Senate_Chamber.jpg",
-  "title": "Flickr - USCapitol - Old Senate Chamber",
-  "source": "wikimedia-commons"
- },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "photo 'Flickr - USCapitol - Old Senate Chamber.jpg' shows nothing the headline or dek names",
-  "photo could not be dropped: its card was not redrawn (visual gate on detail: empty band 18% of the canvas deep)"
- ]
+ "photo_truth": {
+  "at": "2026-12-09T20:42:42+00:00",
+  "files": {
+   "Flickr - USCapitol - Old Senate Chamber.jpg": {
+    "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+    "sha1": "413ff40e27656ce3c987ee6a9f56d0584f558eb1",
+    "checked_at": "2026-12-09T20:42:42+00:00"
+   }
+  },
+  "drawn_sha256": "361c3d938b10cf64078dfb70a870d9a338fa4714d81f4e871acbd98ac918abea"
+ },
+ "photo_dropped": {
+  "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
+  "kind": "place",
+  "why": [
+   "photo 'Flickr - USCapitol - Old Senate Chamber.jpg' shows nothing the headline or dek names"
+  ],
+  "at": "2026-12-09T20:42:52+00:00"
+ },
+ "reaudits": 1,
+ "reaudited": "2026-12-09T20:42:30+00:00",
+ "released_late": true,
+ "published": "2026-12-08T11:41:51+00:00"
 }
