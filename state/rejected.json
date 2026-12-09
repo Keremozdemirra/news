@@ -4,16 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R48"
  },
- "https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms": {
-  "at": "2026-12-08T22:53:51+00:00",
-  "n": 4,
-  "why": "repeats recent headline R52"
- },
- "https://www.cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html": {
-  "at": "2026-12-08T22:53:51+00:00",
-  "n": 3,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1": {
   "at": "2026-12-09T00:08:15+00:00",
   "n": 2,
@@ -428,5 +418,25 @@
   "at": "2026-12-09T22:52:22+00:00",
   "n": 1,
   "why": "repeats recent headline R52"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-surveillance-the-fed-decides-12-9-2026-video": {
+  "at": "2026-12-09T23:52:11+00:00",
+  "n": 3,
+  "why": "repeats recent headline R13"
+ },
+ "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html": {
+  "at": "2026-12-09T23:52:11+00:00",
+  "n": 3,
+  "why": "same event as story 4"
+ },
+ "https://www.straitstimes.com/business/companies-markets/sp-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes": {
+  "at": "2026-12-09T23:52:11+00:00",
+  "n": 1,
+  "why": "repeats recent headline R27"
+ },
+ "https://fortune.com/2026/12/09/democrats-dont-want-to-vote-for-republican-stock-trading-ban-trump-corruption-nvidia/": {
+  "at": "2026-12-09T23:52:11+00:00",
+  "n": 1,
+  "why": "same event as story 11"
  }
 }

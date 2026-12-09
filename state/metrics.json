@@ -1331,18 +1331,18 @@
    "alarms": []
   },
   "2026-12-09": {
-   "attempted": 554,
-   "rejected": 353,
+   "attempted": 567,
+   "rejected": 362,
    "voice_rejected": 60,
-   "copied_cut": 289,
+   "copied_cut": 296,
    "rejected_by": {
-    "other": 259,
+    "other": 268,
     "fact_mismatch": 29,
     "voice_tells": 60,
     "headline_copy": 6
    },
    "models": {
-    "claude-sonnet-5-5": 554
+    "claude-sonnet-5-5": 567
    }
   }
  },

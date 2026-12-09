@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T09:39:27+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T09:39:50+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T10:02:50+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,94 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T23:51:46+00:00",
+   "checked": 11,
+   "held": 8,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T23:53:22+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-seeks-to-end-navarro-contempt-case-avoid-supreme-court-showdown",
-   "headline": "US moves to drop Peter Navarro contempt of Congress prosecution",
-   "claim": "H",
-   "text": "The Trump administration will not back the White House trade adviser's Supreme Court appeal, which could have made it harder to prosecute others who defy subpoenas.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T21:08:36+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
-   "headline": "Hezbollah calls for nationwide strike in Lebanon",
-   "claim": "H",
-   "text": "The group urges protests Wednesday over an explosives case, after President Joseph Aoun said there is no going back on the court decision.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T21:08:36+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout",
-   "headline": "Argentina's Milei floats buyback of sovereign bonds",
-   "claim": "H",
-   "text": "Argentina's Milei floats buyback of sovereign bonds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T21:08:36+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
-   "headline": "McLaren view Dries van Langendonck, 16",
-   "claim": "C",
-   "text": "McLaren see Van Langendonck, 16, as likely F1 candidate",
-   "why": "Adds 'F1 candidate', which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T21:12:05+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
-   "headline": "McLaren view Dries van Langendonck, 16",
-   "claim": "H",
-   "text": "McLaren view Dries van Langendonck, 16",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T21:12:05+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/08/kevin-warsh-raise-rates-fed-models-hikes-inflation/",
-   "headline": "St. Louis and San Francisco Feds split on inflation's cause",
-   "claim": "C",
-   "text": "St. Louis and San Francisco Feds split on inflation",
-   "why": "drops 'cause', implying dispute over inflation itself",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T21:45:02+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
-   "headline": "Wells Fargo Investment Institute sees earnings driving 2027 stock gains",
-   "claim": "C",
-   "text": "Wells Fargo sees earnings driving 2027 stock gains",
-   "why": "Broadens attribution from the institute to all of Wells Fargo",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T21:45:02+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
-   "headline": "Wells Fargo Investment Institute sees earnings driving 2027 stock gains",
-   "claim": "H",
-   "text": "Wells Fargo Investment Institute sees earnings driving 2027 stock gains",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T21:45:02+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-   "headline": "S&P reviews Nvidia's AA credit rating",
-   "claim": "H",
-   "text": "S&P reviews Nvidia's AA credit rating",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T21:45:02+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2748",
-   "headline": "EU's Roswall welcomes Water for Prosperity dialogue in Abu Dhabi",
-   "claim": "H",
-   "text": "EU's Roswall welcomes Water for Prosperity dialogue in Abu Dhabi",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T21:45:02+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nfl/news/bill-belichick-nfl-north-carolina-bowl/",
    "headline": "Belichick brushes off NFL speculation before Mayo Bowl",
@@ -3740,6 +3655,88 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-09T22:55:37+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+   "headline": "Colombia's president says a drone attack targeted his helicopter",
+   "claim": "S3",
+   "text": "The drone was and that the person died several blocks from the landing pad.",
+   "why": "Sentence is garbled; drone predicate missing, not a stated fact.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T23:51:46+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+   "headline": "UK's CMA investigates Meta",
+   "claim": "C",
+   "text": "UK's CMA investigates Meta over blocking AI agents",
+   "why": "Cover adds 'over blocking AI agents', absent from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T23:51:46+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/bid-to-restrict-trump-lawmakers-stock-trades-fails-in-house",
+   "headline": "House bars president and lawmakers from buying stocks",
+   "claim": "H",
+   "text": "House bars president and lawmakers from buying stocks",
+   "why": "Source says House passed a bill; headline says it bars them.",
+   "at": "2026-12-09T23:51:46+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p46#a261209p46",
+   "headline": "Broadcom revenue rises 97% year on year to $35.4B",
+   "claim": "H",
+   "text": "Broadcom revenue rises 97% year on year to $35.4B",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T23:51:46+00:00"
+  },
+  {
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "headline": "Bank of Canada raises its rate a quarter point to 2.75%",
+   "claim": "H",
+   "text": "Bank of Canada raises its rate a quarter point to 2.75%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T23:51:46+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations",
+   "headline": "House passes ban on Chinese-linked connected vehicles",
+   "claim": "H",
+   "text": "House passes ban on Chinese-linked connected vehicles",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T23:51:46+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
+   "headline": "Rubio calls Zelenskyy ungrateful, doubts quick Ukraine peace",
+   "claim": "H",
+   "text": "Rubio calls Zelenskyy ungrateful, doubts quick Ukraine peace",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T23:51:46+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+   "headline": "UK's CMA investigates Meta",
+   "claim": "H",
+   "text": "UK's CMA investigates Meta",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T23:51:46+00:00"
+  },
+  {
+   "url": "https://www.bangkokpost.com/business/general/3369579/ieat-jittery-over-land-sales-after-new-data-centre-rules",
+   "headline": "Thailand's IEAT says new data center rules could cut land sales",
+   "claim": "H",
+   "text": "Thailand's IEAT says new data center rules could cut land sales",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T23:51:46+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176",
+   "headline": "Reuters poll expects BOJ rate to reach 2% next year",
+   "claim": "H",
+   "text": "Reuters poll expects BOJ rate to reach 2% next year",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T23:51:46+00:00"
   }
  ]
 }

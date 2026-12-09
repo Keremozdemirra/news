@@ -53,5 +53,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack": {
+  "at": "2026-12-09T23:52:11+00:00",
+  "first": "2026-12-09T23:52:11+00:00",
+  "headline": "Colombia's president says a drone attack targeted his helicopter",
+  "why": "skip topic",
+  "newsrooms": 5,
+  "score": 11.12,
+  "dek": "Colombian President Abelardo de la Espriella says the attack in Pasto killed one woman and seriously injured another person.",
+  "person": "Abelardo de la Espriella",
+  "company": ""
  }
 }

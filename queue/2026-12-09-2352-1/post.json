@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-09-2352-1",
+ "batch": "2026-12-09-2352",
+ "n": 1,
+ "created": "2026-12-09T23:52:24+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia says penalties make Meta and Google comply with under-16 ban\n\nMeta · Politics\n\nAn Australian minister says tougher penalties forced both companies to follow the law that bars people under 16 from social media.\n\nReported by The Globe and Mail; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-09-2352-1\n\nSend this on if you work at Meta or Google.\n\n#meta #google #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/world/article-strong-arming-social-media-firms-is-working-australia-says-clone/"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
+  "https://www.theglobeandmail.com/world/article-social-media-ban-meta-google-australia/",
+  "https://www.theglobeandmail.com/world/article-strong-arming-social-media-firms-is-working-australia-says-clone/"
+ ],
+ "headlines": [
+  "Australia says penalties make Meta and Google comply with under-16 ban"
+ ],
+ "cover": "Australia says penalties make Meta and Google comply",
+ "share_for": "if you work at Meta or Google",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.043,
+ "figure": "",
+ "company": "Meta",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "smartphone social media",
+ "orgs": [
+  "Meta",
+  "Google"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Meta"
+ ],
+ "dek": "An Australian minister says tougher penalties forced both companies to follow the law that bars people under 16 from social media.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "6270a6081c33",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "The Globe and Mail",
+   "2026-12-09T01:46:57+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-09T22:59:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 109,
+    "s": "16",
+    "quote": "… comply with law barring people under 16 from social media, minister says",
+    "outlet": "The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/world/article-strong-arming-social-media-firms-is-working-australia-says-clone/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theglobeandmail.com/world/article-strong-arming-social-media-firms-is-working-australia-says-clone/",
+  "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
+  "https://www.theglobeandmail.com/world/article-social-media-ban-meta-google-australia/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Meta",
+   "file": "Meta Platforms Inc. logo.svg",
+   "licence": "Public domain",
+   "creator": "Meta Platforms",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg",
+   "retrieved": "2026-12-09"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-09T23:52:24+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Google Store.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'Google Store.jpg' does not name the company the story is about"
+  ],
+  "at": "2026-12-09T23:52:39+00:00"
+ },
+ "web_reason": "copy check: no report under the dek"
+}
