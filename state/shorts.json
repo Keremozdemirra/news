@@ -117,11 +117,15 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "story: text overlaps: 'Archive photo, not from this event. Phot' and \"First appearance in each newsroom's feed\"",
+ "build_error": "story: title gate: title has 21 characters, not 31-50",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
- "failures": {},
+ "failures": {
+  "2026-12-09": {
+   "story": 1
+  }
+ },
  "gate_skipped": {
   "2026-11-30-1830-1": "text in the app's zone (0, 0, 119, 1920): '$96.22 billion'; text in the app's zone (881, 0, 1080, 1920): '$46.74 billion'"
  }

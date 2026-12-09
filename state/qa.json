@@ -12,14 +12,14 @@
    "dry": 0
   },
   "2026-12-09": {
-   "calls": 6,
-   "pass": 6,
-   "fail": 0,
+   "calls": 8,
+   "pass": 7,
+   "fail": 1,
    "error": 7,
    "cached": 0,
    "deterministic": 0,
-   "cost_usd": 0.1119,
-   "seconds": 26.6,
+   "cost_usd": 0.1492,
+   "seconds": 37.6,
    "dry": 0
   }
  },
@@ -89,6 +89,34 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0153,
    "seconds": 4.6
+  },
+  "ece3a35000ed93ebf8512697": {
+   "key": "ece3a35000ed93ebf8512697",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-09T09:04:07+00:00",
+   "version": "1",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0147,
+   "seconds": 4.5
+  },
+  "7a50cb6b7e973a3c045d1ceb": {
+   "key": "7a50cb6b7e973a3c045d1ceb",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "short frame1",
+     "detail": "The cover photo is a water glass on a restaurant table, yet it is labelled 'Trump · File photo, 2022' and credited to Elbert Hampton, while the Commons file is a Gage Skidmore photo of Donald Trump, so the picture and credit do not match th"
+    }
+   ],
+   "at": "2026-12-09T09:14:12+00:00",
+   "version": "1",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0226,
+   "seconds": 6.5
   }
  }
 }
