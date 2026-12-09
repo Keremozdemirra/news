@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T11:41:14+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T12:18:07+00:00",
-   "checked": 11,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T12:51:41+00:00",
    "checked": 10,
    "held": 6,
@@ -1199,54 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T03:39:02+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T03:39:35+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
-   "headline": "Supreme Court hears parents' challenge to Washington State's notification rules",
-   "claim": "H",
-   "text": "The parents object to the state's policies on notifying them when runaway children seek gender-transition treatments.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/watch/video/13621139/ref-watch-premier-league-crackdown-on-kicking-ball-off-cones-analysed",
-   "headline": "Sandro Tonali is booked for kicking a ball off a cone in north London derby",
-   "claim": "C",
-   "text": "Tonali booked for kicking ball off cone in derby",
-   "why": "drops 'north London' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T12:28:31+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/watch/video/13621139/ref-watch-premier-league-crackdown-on-kicking-ball-off-cones-analysed",
-   "headline": "Sandro Tonali is booked for kicking a ball off a cone in north London derby",
-   "claim": "H",
-   "text": "The yellow card came during celebrations of Spurs' opener, and Sky's Ref Watch looks at the Premier League's clampdown on the offence.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T12:28:31+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/07/south-africas-transnet-begins-restoring-port-operations-after-cyberattack/",
-   "headline": "Transnet begins phased restart of port terminals after cyberattack",
-   "claim": "C",
-   "text": "Transnet begins port restoration after cyberattack",
-   "why": "drops 'phased' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/accenture-fires-us-ceo-for-undisclosed-relationship-with-colleague-2026-12",
-   "headline": "Accenture fires John Walsh",
-   "claim": "C",
-   "text": "Accenture fires Walsh over undisclosed relationship",
-   "why": "adds cause not in headline: 'over undisclosed relationship'",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
   {
    "url": "https://businessday.ng/politics/article/inec-trains-political-party-officials-ahead-of-2027-elections/",
    "headline": "Nigeria's electoral commission begins training party officials for 2027 vote",
@@ -3763,6 +3718,50 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-09T03:04:42+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans use of Claude for research into cracking encryption",
+   "claim": "C",
+   "text": "Anthropic bans Claude use for cracking encryption",
+   "why": "Drops 'research' qualifier; widens ban to cracking itself.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T03:39:02+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate fails to advance bid to block Trump's Saudi nuclear deal",
+   "claim": "C",
+   "text": "Senate fails to block Trump's Saudi nuclear deal",
+   "why": "Drops 'advance bid' qualifier; implies the block itself failed.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T03:39:02+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/indonesia-s-first-ipo-since-msci-threat-pops-25-in-rare-debut",
+   "headline": "Bumi Atsiri Prima shares jump 25% in Indonesia IPO debut",
+   "claim": "S1",
+   "text": "Debuts have been rare in Indonesia since the MSCI warning.",
+   "why": "Source says first IPO since warning; 'rare' is not stated.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T03:39:02+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate fails to advance bid to block Trump's Saudi nuclear deal",
+   "claim": "H",
+   "text": "US Senate fails to advance bid to block Trump's Saudi nuclear deal",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T03:39:02+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/malaysia-presses-on-with-long-running-corporate-mafia-probe",
+   "headline": "Malaysia presses on with probe of alleged plot to oust executives",
+   "claim": "H",
+   "text": "A minister says the inquiry into businessmen and anti-graft officials allegedly working together continues after running for a long time.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T03:39:02+00:00"
   }
  ]
 }
