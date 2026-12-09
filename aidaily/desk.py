@@ -2439,6 +2439,47 @@ def _name_in(name, text):
     return bool(last) and last in flat
 
 
+def _ascii(s):
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+
+
+# words that may stand before a surname in a portrait's file name without naming someone else
+PORTRAIT_TITLES = set("president presidente prime minister senator sen secretary governor mayor chancellor king queen prince "
+                      "princess pope general gen admiral judge justice chief ceo chair chairman chairwoman director dr mr mrs ms "
+                      "sir dame lord lady official portrait photo of the a by and at in on mp mep rep representative ambassador "
+                      "commissioner premier sheikh emir crown deputy vice speaker leader candidate administrator former new "
+                      "hon".split())
+# someone else named first, then one of these: the person named after it is not the photo's subject
+PORTRAIT_LINK = (r"(?:staring|looking|gazing|pointing)\s+at|with|and|meets?|meeting|greets?|greeting|beside|behind|next\s+to|"
+                 r"hugs?|shakes\s+hands\s+with|alongside")
+
+
+def _portrait_of(name, file):
+    """True when the file name is a picture of `name`: their surname as a word (not "un" inside "unies"), not as another
+    person's surname (Judd Trump for Donald Trump), not in a possessive (Loren Legarda's portrait), not after someone else
+    doing something with them (Barack Obama with Joe Biden)."""
+    parts = _ascii(name).replace("-", " ").split()
+    if not parts:
+        return False
+    text = re.sub(r"([a-z])([A-Z])", r"\1 \2", re.sub(r"\.[a-z]{3,4}$", "", file, flags=re.I))  # FrankMillerSanDiego
+    text = _ascii(text).replace("_", " ").replace("-", " ")
+    first = " ".join(parts[:-1])
+    for m in re.finditer(rf"\b{re.escape(parts[-1])}\b", text):
+        if re.match(r"\s*'s\b", text[m.end():]):
+            continue
+        before = text[:m.start()].rstrip()
+        if first and before.endswith(first):
+            before = before[:-len(first)]
+        else:
+            prev = re.findall(r"([a-z][a-z.]*)$", before)
+            if first and prev and len(prev[0].rstrip(".")) > 1 and prev[0].rstrip(".") not in PORTRAIT_TITLES:
+                continue  # someone else with this surname
+        if re.search(rf"[a-z]{{3}}.*\b(?:{PORTRAIT_LINK})\s+(?:\S+\s+){{0,3}}$", before + " "):
+            continue
+        return True
+    return False
+
+
 def _quiz_pair(day, slot, question, answer, title, **extra):
     """The question now, the answer a minute later: it is the very next story. The answer carries "after", the
     question's id, and the publish step sends it only once that question is out, the same day."""
@@ -2648,8 +2689,9 @@ def _s_bigger(day, label):
 
 
 def _people(pool, has_photo=lambda p: _photo(p)[0]):
-    """Posts about a person we hold a licensed portrait of; the portrait's file name must carry the name."""
-    return [p for p in pool if p.get("person") and has_photo(p) and _name_in(p["person"], p.get("photo_file", ""))]
+    """Posts about a person we hold a licensed portrait of; the portrait's file name must name them as its subject (a surname
+    alone let "Leandro Legarda Leviste staring at Loren Legarda's portrait" run for Loren Legarda, 9 Dec 2026)."""
+    return [p for p in pool if p.get("person") and has_photo(p) and _portrait_of(p["person"], p.get("photo_file", ""))]
 
 
 def pick_whois(day, week, recent, has_photo=lambda p: _photo(p, fresh=True)[0]):

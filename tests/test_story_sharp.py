@@ -59,7 +59,7 @@ class SharpPhoto(unittest.TestCase):
             top = float(re.search(r"top:(-?[\d.]+)px", html.split("data-photo")[1]).group(1))
             head = top + (0.2 * 1664 - 0.65 * 0.16 * 1252) * 1080 / 1252
             self.assertGreaterEqual(head, storycover.WORDMARK_TOP + 79)
-            # a company file sets its name high on the photo, so there the portrait stays small
+            # without roomy the old small setting stands (the company file now draws its own band)
             self.assertIn("width:713px", layer((1252, 1664), kind="person", top=330, scale=0.66))
 
     def test_a_head_running_off_the_photo_top_does_not_set_a_covering_portrait_small(self):
@@ -69,9 +69,32 @@ class SharpPhoto(unittest.TestCase):
             html = layer((1638, 2048), kind="person", top=330, scale=0.86, roomy=True)
             self.assertIn("width:1535.6px", html)  # covers 1080 x 1920
             self.assertIn("left:-227.8px", html)  # no measured head to centre on: the photo's middle
-        # a real tight head cut by the top edge has its chin below the rows: still set smaller
+        # elsewhere (no roomy) a tight head whose chin falls below the rows is still set smaller
         with mock.patch.object(storycover.focus, "detect_face", return_value=(0.5, 0.3, 0.55)):
-            self.assertIn("width:929px", layer((1638, 2048), kind="person", top=330, scale=0.86, roomy=True))
+            self.assertIn("width:929px", layer((1638, 2048), kind="person", top=330, scale=0.86))
+
+    def test_a_list_or_person_story_never_sets_a_portrait_small(self):
+        # 35 of 78 recent portraits were set at 0.86 or 0.66 width on 9 Dec 2026 ("the photo is small", three times): any head, no
+        # head, any portrait shape with at least 720 px across runs the frame's width
+        from unittest import mock
+        faces = [None, (0.5, 0.2, 0.16), (0.5, 0.35, 0.55), (0.6, 0.17, 0.375), (0.5, 0.4, 1.0), (0.3, 0.6, 0.25)]
+        for dims in [(720, 960), (747, 1014), (930, 1140), (1054, 1411), (1500, 2001), (1638, 2048), (1920, 2560), (1920, 3292)]:
+            for face in faces:
+                with self.subTest(dims=dims, face=face), mock.patch.object(storycover.focus, "detect_face", return_value=face):
+                    for scale in (0.66, 0.86):
+                        html = layer(dims, kind="person", top=330, scale=scale, roomy=True)
+                        width = float(re.search(r"data-photo[^>]*?width:([\d.]+)px", html).group(1))
+                        self.assertGreaterEqual(width, 1079.9)
+
+    def test_a_company_file_portrait_runs_the_top_half_at_the_frame_width(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "p.jpg"
+            Image.new("RGB", (1500, 2000), (120, 90, 60)).save(f)
+            html = storycover.band_layer(f.as_uri(), 820)
+            self.assertIn("width:1080px", html)
+            self.assertIn("transparent 820px", html)
+            Image.new("RGB", (600, 800), (120, 90, 60)).save(f)  # 1.8x to the frame's width: too soft
+            self.assertIsNone(storycover.band_layer(f.as_uri(), 820))
 
     def test_a_cached_copy_narrower_than_the_offered_one_is_fetched_again(self):
         from aidaily import entities

@@ -184,10 +184,18 @@ def story_company(logo_uri, name, rows, label, photo="", credit="", logo_credit=
     logo = _logo_white(logo_uri, 130)
     mark = logo or _head(t(name), 120, lh=1.0)
     credits = [c for c in (credit, logo_credit if logo else "") if c]
+    band = storycover.band_layer(photo, 820) if small else None
+    if band:
+        # a portrait across the top half, the kicker, logo and rows below it: full bleed the rows lay on the face, and set at 0.56
+        # width high above them it read as a small framed picture (the owner: "the photo is small", 9 Dec 2026)
+        body = _kicker("Company file") + f'<div style="margin-bottom:12px">{mark}</div>{items}'
+        band += ('<div style="position:absolute;left:0;right:0;top:0;height:560px;background:linear-gradient(to bottom,rgba(0,0,0,.7),'
+                 'rgba(0,0,0,0))"></div>')  # the wordmark and date read on any portrait
+        return stage(body, label=label, foot=T.CTA_ARTICLES, credit=credits, extra=band)
     if photo:
         extra = f'<div style="position:absolute;left:{SIDE}px;top:{TOP}px">{_kicker("Company file")}{mark}</div>'
-        return stage(items, label=label, foot=T.CTA_ARTICLES, photo=photo, credit=credits, extra=extra, top=330 if small else 120,
-                     scale=0.56 if small else 1.0, kind="person" if photo_kind == "person" else None)
+        return stage(items, label=label, foot=T.CTA_ARTICLES, photo=photo, credit=credits, extra=extra, top=120,
+                     kind="person" if photo_kind == "person" else None)
     body = (_kicker("Company file", False) + f'<div style="margin-bottom:34px">{mark}</div><div style="flex:1;display:flex;flex-direction:column">{items}</div>')
     return stage(body, label=label, foot=T.CTA_ARTICLES, credit=credits, align="flex-start")
 

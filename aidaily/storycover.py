@@ -58,6 +58,9 @@ def scene_crop(uri):
 
 CHIN_LIMIT = 900  # y the chin of a portrait run full width may reach: the list's kicker and rows start lower
 MAX_UPSCALE = 1.15  # a photo is never drawn more than this many times its own pixels: beyond it the frame reads as soft
+# a portrait at the frame's width on a list or the person of the day: a little soft reads better than a small framed picture
+# (the owner, three times on 9 Dec 2026: "the photo is small"; Kevin Warsh's portrait is 747 px wide)
+ROOMY_UPSCALE = 1.5
 FRAME_W, FRAME_H = 1080, 1920
 # the ground under a photo that does not reach every edge. It is the photo's own colour at 10% brightness, so it reads as black
 # and no soft enlargement shows (the owner called the old one, at 55%, "very blurry", 8 Dec 2026).
@@ -103,7 +106,8 @@ def _portrait_cover(uri, dims, top, scale, kind, roomy=False):
     """A tall portrait that is set smaller so its face ends above the rows can run full bleed instead, when its pixels cover the
     frame within MAX_UPSCALE and the head, drawn that large, still lies between the wordmark and where the old, smaller setting
     ended its chin. The head is the one the gate measures: the face's centre, 0.65 of its width above and below. None when it does not fit
-    (a tight head-and-shoulders portrait, whose head would be larger than the room), and the caller sets it smaller."""
+    (a tight head-and-shoulders portrait, whose head would be larger than the room), and the caller sets it smaller. roomy (a
+    list, the person of the day): never set smaller for the head; None only when the pixels allow neither cover nor width."""
     if not dims or not uri.startswith("file:"):
         return None
     w, h = dims
@@ -115,12 +119,12 @@ def _portrait_cover(uri, dims, top, scale, kind, roomy=False):
         # too few pixels to cover 1920 px: the frame's width instead, its foot melting into black. Set at 0.66 width with black
         # sides, a portrait read as a small framed picture (the owner: "the photo is small", Zelensky, 9 Dec 2026)
         k = FRAME_W / w
-        if k > MAX_UPSCALE:
+        if k > ROOMY_UPSCALE:
             return None
     face = focus.detect_face(unquote(urlparse(uri).path), dims, widest=1.0)
-    if not face:
+    if not face and not roomy:
         return None
-    fx, fy, hw = face
+    fx, fy, hw = face or (0.5, 0.3, 0.3)
     half = 0.65 * hw * w  # half the head's height in source pixels
     old = FRAME_W * scale / w
     chin_max = top + (fy * h + half) * old
@@ -137,8 +141,13 @@ def _portrait_cover(uri, dims, top, scale, kind, roomy=False):
     # behind Leandro Leviste set the Legarda story small, 9 Dec 2026). The chin still decides: a real head cut there is a tight
     # portrait, whose chin falls below the rows.
     crownless = covers and fy * h - half < 0
-    if chin > chin_max or (head < head_min - 0.5 and not crownless):
+    # A story whose type starts low (a list, the person of the day) always runs the photo big: the skin detector's head is often
+    # the face plus a warm backdrop or the shoulders, so its "chin below the rows" set 35 of 78 recent portraits small, while
+    # drawn full bleed none had type over the eyes or mouth (sweep of 9 Dec 2026; the owner: "the photo is small", three times).
+    if not roomy and (chin > chin_max or (head < head_min - 0.5 and not crownless)):
         return None
+    if roomy and not covers:  # at the frame's width: from the top edge at most down to where its foot meets the frame's
+        oy = max(0, min(FRAME_H - drawn_h, oy))
     ox = (FRAME_W - w * k) / 2 if crownless else max(FRAME_W - w * k, min(0, FRAME_W / 2 - fx * w * k))
     img = (f'<img data-bleed data-photo data-kind="{kind}" src="{uri}" style="position:absolute;left:{ox:.1f}px;top:{oy:.1f}px;'
            f'width:{w * k:.1f}px;height:{drawn_h:.1f}px')
@@ -147,6 +156,20 @@ def _portrait_cover(uri, dims, top, scale, kind, roomy=False):
     fade_top = "transparent 0,#000 220px" if oy > 0 else "#000 0"
     mask = f"linear-gradient(to bottom,{fade_top},#000 calc(100% - 320px),transparent 100%)"
     return GROUND.format(uri=uri, pos="50% 30%") + img + f';-webkit-mask-image:{mask}">'
+
+
+def band_layer(photo_uri, until, kind="person"):
+    """A portrait across the frame's width from the top edge, melting into black before `until`, where type starts: for a story
+    whose rows fill the lower half (the company file). Set at 0.56 width it read as a small framed picture (the owner, 9 Dec
+    2026). None when the photo has too few pixels for the frame's width."""
+    dims = _dims(photo_uri)
+    if not dims or FRAME_W / dims[0] > ROOMY_UPSCALE:
+        return None
+    h = dims[1] * FRAME_W / dims[0]
+    end = min(h, until)
+    mask = f"linear-gradient(to bottom,#000 0,#000 {max(0, end - 360):.0f}px,transparent {end:.0f}px)"
+    return (f'<img data-bleed data-photo data-kind="{kind}" src="{photo_uri}" style="position:absolute;left:0;top:0;width:{FRAME_W}px;'
+            f'height:{h:.1f}px;-webkit-mask-image:{mask}">')
 
 
 def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None, scale=1.0, roomy=False):

@@ -1236,7 +1236,7 @@ class Formats(Tmp):
             self.assertIn('data-kind="scene"', SF.story_list("T", heads, "7 Dec", lead_photo=uri, lead_credit="Photo: A, CC0"))
             small = SF.story_list("T", heads, "7 Dec", lead_photo=uri, lead_credit="Photo: A, CC0", lead_kind="person")
             self.assertIn('data-kind="person"', small)
-            self.assertIn("width:713px", small)  # a portrait is set smaller (0.66 of the frame) so its face ends above the rows
+            self.assertIn("width:1080.0px", small)  # a portrait runs the frame's width, never set small (owner, 9 Dec 2026)
             self.assertNotIn("data-photo", SF.story_number("$1B", "Chief says", "7 Dec", photo=uri, credit="Photo: A", photo_kind="person"))
 
     def test_person_story_needs_a_portrait_named_after_the_person(self):
