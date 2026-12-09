@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-09-today",
+ "kind": "story",
+ "created": "2026-12-09T16:12:14+00:00",
+ "publish_after": "2026-12-09T16:12:14+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 6,
+ "urls": [],
+ "headlines": [
+  "Today on BoardRead: US Senate rejects bid to block Trump's nuclear deal with Saudi Arabia; South Korea's ruling party seeks to impeach chief justice; Trump aide Natalie Harp emails Fed governors to demand rate cuts; China secretly tries US seismologist ahead of Trump-Xi meeting"
+ ],
+ "refs": [
+  "2026-12-09-0531-2",
+  "2026-12-09-0640-1",
+  "2026-12-09-0605-1",
+  "2026-12-09-0305-2"
+ ],
+ "qa": {
+  "key": "63fdffd3ef5cfc6c39fbdff1",
+  "verdict": "error",
+  "reasons": [],
+  "at": "2026-12-09T16:17:43+00:00",
+  "error": "ModuleNotFoundError: No module named 'PIL'",
+  "attempts": 0,
+  "dry": true
+ }
+}

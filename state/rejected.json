@@ -4,11 +4,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-center-honors.html": {
-  "at": "2026-12-08T15:49:38+00:00",
-  "n": 2,
-  "why": "headline honours or remembers someone and never says what happened, not relevant to the audience"
- },
  "https://businessday.ng/news/article/icpc-gets-court-order-to-declare-ex-katsina-lawmaker-wanted-over-n29-7m-contract-probe/": {
   "at": "2026-12-08T16:25:11+00:00",
   "n": 1,
@@ -358,5 +353,10 @@
   "at": "2026-12-09T15:35:33+00:00",
   "n": 3,
   "why": "repeats recent headline R2"
+ },
+ "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-09T16:17:03+00:00",
+  "n": 2,
+  "why": "repeats recent headline R67"
  }
 }
