@@ -110,6 +110,13 @@
    "url": "https://t.me/boardread/165",
    "at": "2026-12-09T09:06:46+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4a47zak3424",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4a47zak3424",
+   "at": "2026-12-09T10:01:46+00:00",
+   "format": "image",
+   "alt": "Ferrari CEO says Luce EV launched in the wrong color"
   }
  }
 }

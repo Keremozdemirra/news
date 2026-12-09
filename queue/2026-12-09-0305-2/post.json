@@ -23,7 +23,7 @@
  "gate_version": 4,
  "audit_version": 9,
  "render_version": 6,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
@@ -105,8 +105,8 @@
   "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4)",
   "source": "wikimedia-commons"
  },
- "status": "web",
- "published": "2026-12-09T03:06:04+00:00",
+ "status": "published",
+ "published": "2026-12-09T10:01:29+00:00",
  "story": "",
  "qa": {
   "key": "61c6fa9233697109d9fd6910",
@@ -118,5 +118,26 @@
   "cost_usd": 0.0188,
   "attempts": 1,
   "dry": true
- }
+ },
+ "publish_after": "2026-12-09T10:01:09+00:00",
+ "slot_fill": true,
+ "photo_truth": {
+  "at": "2026-12-09T10:01:10+00:00",
+  "files": {
+   "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg": {
+    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Daniel Torok",
+    "licence": "Public domain",
+    "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+    "sha1": "e8d2e29788dedeb65c1936baade8e4d93d7805c2",
+    "checked_at": "2026-12-09T10:01:10+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-09T10:01:11+00:00",
+ "media_id": "18122141606169267",
+ "permalink": "https://www.instagram.com/p/DguUQPDl_1a/"
 }
