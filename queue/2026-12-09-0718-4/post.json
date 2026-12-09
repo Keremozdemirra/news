@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-09-0718-4",
+ "batch": "2026-12-09-0718",
+ "n": 4,
+ "created": "2026-12-09T07:19:18+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "HK 赤鱲角 Chek Lap Kok 香港國際機場 Hong Kong International Airport January2026 N13P 208.jpg",
+   "credit": "Photo: NORTLAUKAU 26088 JP, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "NORTLAUKAU 26088 JP",
+    "licence": "CC0",
+    "file": "HK 赤鱲角 Chek Lap Kok 香港國際機場 Hong Kong International Airport January2026 N13P 208.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:HK_%E8%B5%A4%E9%B1%B2%E8%A7%92_Chek_Lap_Kok_%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4_Hong_Kong_International_Airport_January2026_N13P_208.jpg",
+    "title": "HK 赤鱲角 Chek Lap Kok 香港國際機場 Hong Kong International Airport January2026 N13P 208",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Technical glitches disrupt Cathay Pacific check-in in Hong Kong, Narita\n\nCathay Pacific (HKEX: 0293) · Business\n\nSelf-service kiosks showed error prompts sending Cathay Pacific passengers to staffed counters on Wednesday. Travelers in Hong Kong and at overseas hubs reported widespread problems with check-in and baggage drop, according to Threads posts from around midday.\n\nReported by South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-09-0718-4\n\nSend this on if you fly Cathay Pacific through Hong Kong or Narita.\n\n#cathaypacific #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377394/cathay-pacific-self-check-system-fails-hong-kong-and-narita-airports"
+ ],
+ "links": [
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377394/cathay-pacific-self-check-system-fails-hong-kong-and-narita-airports",
+  "https://www.straitstimes.com/asia/east-asia/check-in-other-system-disruptions-reported-at-haneda-other-airports-in-japan"
+ ],
+ "headlines": [
+  "Technical glitches disrupt Cathay Pacific check-in in Hong Kong, Narita"
+ ],
+ "cover": "Cathay Pacific check-in glitches hit Hong Kong, Narita",
+ "share_for": "if you fly Cathay Pacific through Hong Kong or Narita",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "HK 赤鱲角 Chek Lap Kok 香港國際機場 Hong Kong International Airport January2026 N13P 208.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "HK 赤鱲角 Chek Lap Kok 香港國際機場 Hong Kong International Airport January2026 N13P 208.jpg",
+ "score": 8.057,
+ "figure": "",
+ "company": "Cathay Pacific",
+ "ticker": {
+  "exchange": "HKEX",
+  "symbol": "0293"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Cathay Pacific aircraft",
+ "orgs": [
+  "Cathay Pacific",
+  "Japan Airlines",
+  "Hong Kong International Airport"
+ ],
+ "venue": "Hong Kong International Airport",
+ "logo_names": [
+  "Cathay Pacific"
+ ],
+ "dek": "Self-service kiosks showed error prompts sending Cathay Pacific passengers to staffed counters on Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Travelers in Hong Kong and at overseas hubs reported widespread problems with check-in and baggage drop, according to Threads posts from around midday. Glitches forced passengers into long queues for manual processing.",
+ "supported": "b965503419a8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-09T06:21:58+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-09T06:30:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377394/cathay-pacific-self-check-system-fails-hong-kong-and-narita-airports",
+  "https://www.straitstimes.com/asia/east-asia/check-in-other-system-disruptions-reported-at-haneda-other-airports-in-japan"
+ ],
+ "credit": "Photo: NORTLAUKAU 26088 JP, CC0, via Wikimedia Commons",
+ "credit_file": "HK 赤鱲角 Chek Lap Kok 香港國際機場 Hong Kong International Airport January2026 N13P 208.jpg",
+ "logo_meta": [
+  {
+   "name": "Cathay Pacific",
+   "file": "Cathay Pacific Ltd. logo.svg",
+   "licence": "Public domain",
+   "creator": "Cathay Pacific",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cathay_Pacific_Ltd._logo.svg",
+   "retrieved": "2026-12-09"
+  }
+ ],
+ "photo_meta": {
+  "creator": "NORTLAUKAU 26088 JP",
+  "licence": "CC0",
+  "file": "HK 赤鱲角 Chek Lap Kok 香港國際機場 Hong Kong International Airport January2026 N13P 208.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:HK_%E8%B5%A4%E9%B1%B2%E8%A7%92_Chek_Lap_Kok_%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4_Hong_Kong_International_Airport_January2026_N13P_208.jpg",
+  "title": "HK 赤鱲角 Chek Lap Kok 香港國際機場 Hong Kong International Airport January2026 N13P 208",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T07:19:18+00:00",
+ "story": ""
+}

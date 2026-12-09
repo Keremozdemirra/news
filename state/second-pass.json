@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T17:40:33+00:00",
-   "checked": 8,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T17:41:52+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T18:14:01+00:00",
    "checked": 6,
    "held": 4,
@@ -1199,43 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T07:17:28+00:00",
+   "checked": 11,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T07:19:53+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261207/p42#a261207p42",
-   "headline": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
-   "claim": "S1",
-   "text": "Fidium Holdings is owned by private equity, and the deal is a move that will expand Verizon's broadband business.",
-   "why": "source cuts off before naming what the move expands",
-   "verdict": "line dropped",
-   "at": "2026-12-07T15:23:01+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/us-supreme-court-rejects-intel-google-challenge-us-agencys-patent-review-policy-6618061",
-   "headline": "Supreme Court rejects Intel and Google challenge to patent-review policy",
-   "claim": "C",
-   "text": "Supreme Court rejects Intel and Google patent challenge",
-   "why": "'patent challenge' suggests attacking patents, not the review policy",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T15:23:01+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p42#a261207p42",
-   "headline": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
-   "claim": "H",
-   "text": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T15:23:01+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/us-supreme-court-rejects-intel-google-challenge-us-agencys-patent-review-policy-6618061",
-   "headline": "Supreme Court rejects Intel and Google challenge to patent-review policy",
-   "claim": "H",
-   "text": "Supreme Court rejects Intel and Google challenge to patent-review policy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T15:23:01+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss",
    "headline": "Man slaps Vincent Bollore",
@@ -3750,6 +3716,38 @@
    "text": "Nigeria's ICPC to step up campaigns against 2027 vote buying",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T06:39:50+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p1#a261209p1",
+   "headline": "Polymarket's $1 billion raise is held up, sources say",
+   "claim": "H",
+   "text": "Polymarket's $1 billion raise is held up, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T07:17:28+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p4#a261209p4",
+   "headline": "Crypto slump triggers margin calls on Trump Media's $2.5 billion bitcoin bet",
+   "claim": "H",
+   "text": "Crypto slump triggers margin calls on Trump Media's $2.5 billion bitcoin bet",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T07:17:28+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-6647451",
+   "headline": "Half of euro zone workers say AI is useful, ECB poll finds",
+   "claim": "H",
+   "text": "Half of euro zone workers say AI is useful, ECB poll finds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T07:17:28+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "headline": "Microsoft's Brad Smith warns time is short on AI safety",
+   "claim": "H",
+   "text": "Microsoft's Brad Smith warns time is short on AI safety",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T07:17:28+00:00"
   }
  ]
 }

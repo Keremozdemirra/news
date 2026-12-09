@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-09-0718-5",
+ "batch": "2026-12-09-0718",
+ "n": 5,
+ "created": "2026-12-09T07:19:27+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "House committee says CIA downplayed Havana syndrome findings\n\nCIA · Politics\n\nThe Republican-led panel said Tuesday that officials dismissed medical experts' findings on brain injuries and mocked victims. The report leaves unanswered what causes it, The Guardian reported.\n\nReported by NPR; The Guardian.\nFull article and sources: boardread.news/s/2026-12-09-0718-5\n\nSend this on if you follow US intelligence oversight.\n\n#cia #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome"
+ ],
+ "links": [
+  "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+  "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia"
+ ],
+ "headlines": [
+  "House committee says CIA downplayed Havana syndrome findings"
+ ],
+ "cover": "House panel says CIA downplayed Havana syndrome",
+ "share_for": "if you follow US intelligence oversight",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.109,
+ "figure": "",
+ "company": "CIA",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "CIA headquarters",
+ "orgs": [
+  "House Intelligence Committee",
+  "CIA"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Republican-led panel said Tuesday that officials dismissed medical experts' findings on brain injuries and mocked victims.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The committee's declassified report says the CIA told medical experts to avoid the term brain injury. Hundreds of US government employees overseas have reported the unexplained neurological condition. The report leaves unanswered what causes it, The Guardian reported.",
+ "supported": "7f9dfd02bd31",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "NPR",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-09T05:03:03+00:00"
+  ],
+  [
+   "NPR",
+   "2026-12-09T06:49:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+  "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T07:19:27+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "OHB Cornerstone - Flickr - The Central Intelligence Agency.jpg",
+  "kind": "place",
+  "why": [
+   "photo 'OHB Cornerstone - Flickr - The Central Intelligence Agency.jpg' shows nothing the headline or dek names"
+  ],
+  "at": "2026-12-09T07:19:32+00:00"
+ }
+}
