@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T01:24:15+00:00",
-   "checked": 12,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T01:26:02+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T01:53:49+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,79 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T15:34:41+00:00",
+   "checked": 10,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T15:36:14+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/08/matildas-australia-womens-world-cup-group-stage-draw-pots",
-   "headline": "Australia placed in pot 2 for Women's World Cup draw",
-   "claim": "H",
-   "text": "The Matildas could meet champions Spain, rivals England or hosts Brazil in the group stage, though Japan cannot be drawn against them.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T09:50:20+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-   "headline": "UK says under-16 social media ban starts May 26, 2027",
-   "claim": "H",
-   "text": "Platforms including YouTube, TikTok and Instagram are covered, and those that don't comply risk fines of up to 10% of global revenue.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T10:27:46+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-   "headline": "Germany's far-right AfD fails in first vote for Saxony-Anhalt premier",
-   "claim": "H",
-   "text": "Germany's far-right AfD fails in first vote for Saxony-Anhalt premier",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T10:27:46+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
-   "headline": "Wall Street futures point to modest tech rebound",
-   "claim": "H",
-   "text": "Wall Street futures point to modest tech rebound",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T10:27:46+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-seeks-to-build-up-corporate-bond-market-to-spur-investment",
-   "headline": "Japan wants a stronger corporate bond market",
-   "claim": "H",
-   "text": "Prime Minister Takaichi wants deeper debt markets to draw private capital into growth areas as part of her ambitious agenda.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T10:27:46+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10963099",
-   "headline": "Hyundai Card probes possible leak of 800,000 merchant records",
-   "claim": "C",
-   "text": "Hyundai Card probes possible leak of 800,000 records",
-   "why": "Drops 'merchant'; records' type no longer stated.",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T11:01:56+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/europe/article/3377311/far-right-afd-loses-first-round-vote-premier-east-german-state",
-   "headline": "Germany's far-right AfD misses premier by one vote in first round",
-   "claim": "S2",
-   "text": "The Alternative for Germany won the Saxony-Anhalt state election three months ago but remains three seats short of a majority.",
-   "why": "'three seats' figure not in provided sources.",
-   "verdict": "line dropped",
-   "at": "2026-12-08T11:01:56+00:00"
-  },
-  {
-   "url": "https://www.axios.com/2026/12/08/abdul-el-sayed-president-aoc-2028",
-   "headline": "Democratic donors discuss a White House run for El-Sayed, Axios says",
-   "claim": "C",
-   "text": "Donors discuss El-Sayed White House bid, Axios says",
-   "why": "Drops 'Democratic'; donors now unidentified as Democrats.",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T11:01:56+00:00"
-  },
   {
    "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
    "headline": "US tech futures point to modest rebound",
@@ -3757,6 +3687,73 @@
    "text": "Banks sweeten terms on $6.25 billion debt sale for Thrive's ADT buyout",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T15:00:16+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+   "headline": "Nasdaq rebounds from early decline",
+   "claim": "C",
+   "text": "Nasdaq rebounds from early decline before Fed decision",
+   "why": "adds 'before Fed decision', not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T15:34:41+00:00"
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+   "headline": "Bank of England holds first Systemic Resilience Council meeting",
+   "claim": "C",
+   "text": "Bank of England holds first resilience council meeting",
+   "why": "drops 'Systemic' from the council's name",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T15:34:41+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/megaspeed-says-it-never-authorized-sam-shao-to-act-on-its-behalf",
+   "headline": "Megaspeed says it never authorized Shuwei Shao to work for it",
+   "claim": "C",
+   "text": "Megaspeed says it never authorized Shuwei Shao",
+   "why": "drops 'to work for it', broadening the authorization claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T15:34:41+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
+   "headline": "European Commission proposes kill switch to restrict EU market access",
+   "claim": "H",
+   "text": "European Commission proposes kill switch to restrict EU market access",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T15:34:41+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-and-this-beaten-down-neocloud-stock-are-buys-canaccord-says.html",
+   "headline": "Canaccord starts Nvidia and CoreWeave at buy, citing durable AI demand",
+   "claim": "H",
+   "text": "Canaccord starts Nvidia and CoreWeave at buy, citing durable AI demand",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T15:34:41+00:00"
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+   "headline": "Bank of England holds first Systemic Resilience Council meeting",
+   "claim": "H",
+   "text": "Bank of England holds first Systemic Resilience Council meeting",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T15:34:41+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/banks-sweeten-terms-on-6-25-billion-of-debt-to-fund-adt-buyout",
+   "headline": "Banks sweeten terms on $6.25 billion debt for Thrive Holdings' ADT buyout",
+   "claim": "H",
+   "text": "Banks sweeten terms on $6.25 billion debt for Thrive Holdings' ADT buyout",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T15:34:41+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/megaspeed-says-it-never-authorized-sam-shao-to-act-on-its-behalf",
+   "headline": "Megaspeed says it never authorized Shuwei Shao to work for it",
+   "claim": "H",
+   "text": "Megaspeed says it never authorized Shuwei Shao to work for it",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T15:34:41+00:00"
   }
  ]
 }

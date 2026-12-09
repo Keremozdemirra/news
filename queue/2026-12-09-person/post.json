@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-09-person",
+ "kind": "story",
+ "created": "2026-12-09T15:31:43+00:00",
+ "publish_after": "2026-12-09T15:31:43+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 6,
+ "urls": [],
+ "headlines": [
+  "In the news: Loren Legarda"
+ ],
+ "refs": [
+  "2026-12-09-1501-2"
+ ],
+ "photo_of": "2026-12-09-1501-2",
+ "qa": {
+  "key": "65c0e90234b71d3b05b9d303",
+  "verdict": "error",
+  "reasons": [],
+  "at": "2026-12-09T15:36:15+00:00",
+  "error": "ModuleNotFoundError: No module named 'PIL'",
+  "attempts": 0,
+  "dry": true
+ }
+}

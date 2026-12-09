@@ -1,26 +1,6 @@
 {
- "https://www.japantimes.co.jp/news/2026/12/08/japan/tokyo-rainfall-record/": {
-  "at": "2026-12-08T15:13:59+00:00",
-  "n": 3,
-  "why": "not relevant to the audience"
- },
  "https://www.skysports.com/nfl/news/12040/13621317/san-francisco-49ers-are-team-on-a-mission-as-nfls-best-target-super-bowl-lxi-in-los-angeles": {
   "at": "2026-12-08T17:32:37+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2748": {
-  "at": "2026-12-08T15:13:59+00:00",
-  "n": 1,
-  "why": "linkedin_post: numbers not in source ['8'], not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/nfl-playoff-picture-ranking-nfc-wild-card-contenders-packers-rams-seahawks/": {
-  "at": "2026-12-08T15:14:37+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/soccer/news/serie-a-hot-takes-massimiliano-allegri-done-at-napoli-ac-milan-can-win-scudetto/": {
-  "at": "2026-12-08T15:14:37+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -240,7 +220,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-09T09:03:01+00:00",
+  "at": "2026-12-09T15:36:14+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -368,5 +348,15 @@
   "at": "2026-12-09T15:03:17+00:00",
   "n": 1,
   "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-09/megaspeed-says-shuwei-shao-never-worked-for-company-video": {
+  "at": "2026-12-09T15:35:33+00:00",
+  "n": 2,
+  "why": "repeats recent headline R29"
+ },
+ "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html": {
+  "at": "2026-12-09T15:35:33+00:00",
+  "n": 3,
+  "why": "repeats recent headline R2"
  }
 }

@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-09-1535-1",
+ "batch": "2026-12-09-1535",
+ "n": 1,
+ "created": "2026-12-09T15:35:43+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Nasdaq - panoramio.jpg",
+   "credit": "Photo: Gabriele Giuseppini, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Gabriele Giuseppini",
+    "licence": "CC BY 3.0",
+    "file": "Nasdaq - panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nasdaq_-_panoramio.jpg",
+    "title": "Nasdaq - panoramio",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nasdaq rebounds from early decline\n\nNasdaq · Markets\n\nThe Nasdaq recovered from an early loss while investors waited for the deadline on Nvidia's delayed quarterly report. Nvidia Corp. climbed as Wall Street traders drove stocks higher.\n\nOfficial figure: The Fed's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. Source: Federal Reserve Board via FRED.\n\nReported by Financial Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-09-1535-1\n\nSend this on if you hold US tech stocks or Nvidia.\n\n#nasdaq #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
+  "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Nasdaq rebounds from early decline"
+ ],
+ "share_for": "if you hold US tech stocks or Nvidia",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "Nasdaq - panoramio.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Nasdaq - panoramio.jpg",
+ "score": 8.421,
+ "figure": "",
+ "company": "Nasdaq",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Nasdaq MarketSite",
+ "orgs": [
+  "Nasdaq",
+  "Nvidia",
+  "Federal Reserve"
+ ],
+ "venue": "Nasdaq",
+ "logo_names": [
+  "Nasdaq"
+ ],
+ "dek": "The Nasdaq recovered from an early loss while investors waited for the deadline on Nvidia's delayed quarterly report.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nvidia Corp. climbed as Wall Street traders drove stocks higher.",
+ "supported": "f028a8376a8b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-08T22:08:46+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-09T15:13:39+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Fed's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-08 3.75; DFEDTARU 2026-12-08 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-08"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-08 3.75; DFEDTARU 2026-12-08 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Fed's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "source_urls": [
+  "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+  "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates"
+ ],
+ "credit": "Photo: Gabriele Giuseppini, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Nasdaq - panoramio.jpg",
+ "logo_meta": [
+  {
+   "name": "Nasdaq",
+   "file": "NASDAQ Logo.svg",
+   "licence": "Public domain",
+   "creator": "Nasdaq",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NASDAQ_Logo.svg",
+   "retrieved": "2026-12-09"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Gabriele Giuseppini",
+  "licence": "CC BY 3.0",
+  "file": "Nasdaq - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Nasdaq_-_panoramio.jpg",
+  "title": "Nasdaq - panoramio",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T15:35:43+00:00",
+ "story": ""
+}
