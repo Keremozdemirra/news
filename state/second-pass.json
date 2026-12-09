@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T09:16:26+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T09:49:06+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T09:50:02+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,77 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T01:17:18+00:00",
+   "checked": 7,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T01:18:29+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/china-property-stocks-jump-as-politburo-pledges-support-for-housing-capital-markets",
-   "headline": "Hong Kong developer index rises 1.75% Monday after Politburo housing pledge",
-   "claim": "C",
-   "text": "China developer index rises 1.75% on Politburo pledge",
-   "why": "Source: Hong Kong index tracking mainland developers, not China",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T10:39:32+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-   "headline": "Fed prepares another rate increase while debate",
-   "claim": "H",
-   "text": "Fed prepares another rate increase while debate",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T10:39:32+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/supreme-court-jsw-steel-plea-iron-ore-valuation-jsw-karnataka-iron-ore-mines-11796636310808.html",
-   "headline": "India's Supreme Court to hear JSW Steel challenge on iron ore valuation",
-   "claim": "H",
-   "text": "JSW Steel is seeking relief after the Karnataka High Court rejected its challenge in November over iron ore from two state mines.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T10:39:32+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
-   "headline": "Canada's Competition Bureau can question GFL CEO under oath after court order",
-   "claim": "H",
-   "text": "The court order lets the bureau compel documents and text messages in its probe of GFL's $5.4-billion Secure Waste takeover.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T10:39:32+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-   "headline": "Fed Chairman Kevin Warsh has not shared policy preferences, NYT says",
-   "claim": "H",
-   "text": "Fed Chairman Kevin Warsh has not shared policy preferences, NYT says",
-   "why": "source says averse to sharing, not that he has not shared",
-   "at": "2026-12-07T11:13:44+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
-   "headline": "Competition Bureau gets order to question GFL CEO Patrick Dovigi under oath",
-   "claim": "C",
-   "text": "Competition Bureau gets order to question GFL CEO",
-   "why": "drops 'under oath' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:13:44+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710",
-   "headline": "European Commission adopts new merger guidelines",
-   "claim": "H",
-   "text": "European Commission adopts new merger guidelines",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:13:44+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-   "headline": "Zelenskyy says Russia wants to destroy Britain's financial markets",
-   "claim": "H",
-   "text": "Zelenskyy says Russia wants to destroy Britain's financial markets",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:13:44+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
    "headline": "Competition Bureau gets order to question GFL CEO Patrick Dovigi under oath",
@@ -3767,6 +3699,76 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-09T00:40:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3377356/afghanistan-says-it-hit-targets-pakistans-balochistan-row-over-mine-attack-deepens",
+   "headline": "Afghanistan says air strikes killed or wounded 24 Pakistani personnel",
+   "claim": "S1",
+   "text": "The ministry said the strikes came at about 10.30pm and hit a facility linked to Pakistan's Inter-Services Intelligence agency.",
+   "why": "source says strikes targeted a facility; copy says hit",
+   "verdict": "line dropped",
+   "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing",
+   "headline": "Congress moves to pass new export controls on AI chips to China",
+   "claim": "C",
+   "text": "Congress moves to pass new AI chip export controls",
+   "why": "drops 'to China', broadening the controls' scope",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/politics/us-seismologist-trump-xi-meeting/",
+   "headline": "China secretly tries US seismologist, two US officials and his wife say",
+   "claim": "C",
+   "text": "China secretly tries US seismologist, officials say",
+   "why": "drops 'two' and the wife as a source",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+   "headline": "Supreme Court hears case that could ease voter roll purges near Election Day",
+   "claim": "C",
+   "text": "Supreme Court hears case that could ease voter purges",
+   "why": "drops 'near Election Day', broadening the purge timing",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate rejects bid to block Trump nuclear technology deal with Saudi Arabia",
+   "claim": "H",
+   "text": "US Senate rejects bid to block Trump nuclear technology deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/politics/us-seismologist-trump-xi-meeting/",
+   "headline": "China secretly tries US seismologist, two US officials and his wife say",
+   "claim": "H",
+   "text": "China secretly tries US seismologist, two US officials and his wife say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-zealand-resumes-raising-rates-to-combat-inflation-pressures",
+   "headline": "New Zealand's central bank raises key rate for a third time this year",
+   "claim": "H",
+   "text": "Policymakers are moving to less stimulatory settings to rein in accelerating inflation.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+   "headline": "Supreme Court hears case that could ease voter roll purges near Election Day",
+   "claim": "H",
+   "text": "A ruling for the states could make registering to vote harder, in a case that targets another federal voting law.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T01:17:18+00:00"
   }
  ]
 }

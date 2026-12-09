@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T01:05:49+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-07/oxford-economics-loo-sees-quarter-point-fed-rate-hike-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-07/oxford-economics-loo-sees-quarter-point-fed-rate-hike-video"
-   ],
-   "facts": 3
-  },
-  {
    "at": "2026-12-07T02:15:52+00:00",
    "url": "https://www.straitstimes.com/business/asia-shares-edge-down-with-wary-eye-on-nvidia",
    "urls": [
