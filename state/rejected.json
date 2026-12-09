@@ -1,9 +1,4 @@
 {
- "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-08T11:03:31+00:00",
-  "n": 8,
-  "why": "repeats recent headline R18"
- },
  "https://www.japantimes.co.jp/news/2026/12/08/japan/tokyo-rainfall-record/": {
   "at": "2026-12-08T15:13:59+00:00",
   "n": 3,
@@ -13,26 +8,6 @@
   "at": "2026-12-08T17:32:37+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704": {
-  "at": "2026-12-08T11:03:31+00:00",
-  "n": 2,
-  "why": "repeats recent headline R8"
- },
- "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-08T11:03:31+00:00",
-  "n": 3,
-  "why": "headline: copies a source headline ('uk enforce under 16 social media ban may 2027'), does not fit its slot, not relevan"
- },
- "https://www.japantimes.co.jp/news/2026/12/08/world/politics/german-far-right-state-power/": {
-  "at": "2026-12-08T11:03:31+00:00",
-  "n": 3,
-  "why": "same event as story 4"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2723": {
-  "at": "2026-12-08T11:03:31+00:00",
-  "n": 1,
-  "why": "x_post: numbers not in source ['8'], not relevant to the audience"
  },
  "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates": {
   "at": "2026-12-08T11:41:34+00:00",
@@ -383,5 +358,25 @@
   "at": "2026-12-09T10:50:17+00:00",
   "n": 1,
   "why": "same event as story 8"
+ },
+ "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp": {
+  "at": "2026-12-09T11:26:11+00:00",
+  "n": 2,
+  "why": "repeats recent headline R14"
+ },
+ "https://www.straitstimes.com/asia/east-asia/elephants-join-hunt-for-escaped-tiger-in-india": {
+  "at": "2026-12-09T11:26:11+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2781": {
+  "at": "2026-12-09T11:26:11+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2780": {
+  "at": "2026-12-09T11:26:11+00:00",
+  "n": 1,
+  "why": "linkedin_post: numbers not in source ['9'], not relevant to the audience"
  }
 }

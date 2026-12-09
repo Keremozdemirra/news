@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-09-1126-1",
+ "batch": "2026-12-09-1126",
+ "n": 1,
+ "created": "2026-12-09T11:26:21+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Presidency of Ukraine",
+    "licence": "CC BY 4.0",
+    "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29_%28b%29.jpg",
+    "title": "Donald Trump in the Oval Office, June 2017 (cropped) (b)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump administration recruits engineers to build AI cyber defenses\n\nThe Office of Personnel Management is hiring cybersecurity software engineers through its U.S. Tech Force to protect federal systems. Axios, which received the announcement first, says AI-fueled cyberattacks on critical infrastructure are increasing.\n\nReported by CNA; Axios.\nFull article and sources: boardread.news/s/2026-12-09-1126-1\n\nSend this on if you work in cybersecurity or sell to federal agencies.\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/trump-administration-seeks-ai-cybersecurity-engineers-protect-federal-systems-axios-reports-6652996"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers",
+  "https://www.channelnewsasia.com/business/trump-administration-seeks-ai-cybersecurity-engineers-protect-federal-systems-axios-reports-6652996"
+ ],
+ "headlines": [
+  "Trump administration recruits engineers to build AI cyber defenses"
+ ],
+ "cover": "Trump administration recruits AI cyber engineers",
+ "share_for": "if you work in cybersecurity or sell to federal agencies",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "score": 8.141,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Office of Personnel Management",
+  "U.S. Tech Force",
+  "Axios"
+ ],
+ "venue": "Office of Personnel Management",
+ "logo_names": [],
+ "dek": "The Office of Personnel Management is hiring cybersecurity software engineers through its U.S. Tech Force to protect federal systems.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Axios, which received the announcement first, says AI-fueled cyberattacks on critical infrastructure are increasing.",
+ "supported": "bdc660fc5694",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-09T10:00:06+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-09T11:10:36+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/trump-administration-seeks-ai-cybersecurity-engineers-protect-federal-systems-axios-reports-6652996",
+  "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers"
+ ],
+ "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Presidency of Ukraine",
+  "licence": "CC BY 4.0",
+  "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29_%28b%29.jpg",
+  "title": "Donald Trump in the Oval Office, June 2017 (cropped) (b)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T11:26:21+00:00",
+ "story": ""
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T21:15:06+00:00",
-   "checked": 7,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T21:16:23+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T21:49:35+00:00",
    "checked": 6,
    "held": 4,
@@ -1199,78 +1187,21 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T11:25:20+00:00",
+   "checked": 7,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T11:26:58+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-   "headline": "Kalshi asks Supreme Court to delay sports prediction markets case",
-   "claim": "C",
-   "text": "Kalshi asks Supreme Court to delay sports markets case",
-   "why": "drops 'prediction', so 'sports markets' misdescribes the case",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T19:05:31+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/nvidia-board-sued-by-investor-for-rehiring-jensen-huang-after-affairs",
-   "headline": "Nvidia investor sues board over Jensen Huang's return as CEO",
-   "claim": "H",
-   "text": "Nvidia investor sues board over Jensen Huang's return as CEO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T19:05:31+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-   "headline": "Wing and DoorDash plan drone delivery in 50 communities across 10 metro areas",
-   "claim": "H",
-   "text": "The Alphabet unit's expansion with DoorDash in 2027 adds Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix and Philadelphia to current operations.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T19:05:31+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p42#a261207p42",
-   "headline": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
-   "claim": "H",
-   "text": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T19:05:31+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/doordash-linked-to-breach-involving-274-million-email-addresses-notification-service-says.html",
-   "headline": "Service links DoorDash to breach involving 274 million email addresses",
-   "claim": "C",
-   "text": "Service links DoorDash to breach of 274 million emails",
-   "why": "Says breach 'of' 274M emails; headline says breach 'involving' them",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T20:41:52+00:00"
-  },
-  {
-   "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
-   "headline": "Trump says shutdown would force US troop withdrawals overseas",
-   "claim": "C",
-   "text": "Trump says shutdown would force US troop withdrawals",
-   "why": "Drops 'overseas' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T20:41:52+00:00"
-  },
-  {
-   "url": "https://businessday.ng/business-economy/article/non-crude-exports-lose-momentum-as-crude-oil-reclaims-majority-share-of-earnings/",
-   "headline": "Crude oil retakes majority of Nigeria's export earnings in third quarter of 2026",
-   "claim": "C",
-   "text": "Crude oil retakes majority of Nigeria's export earnings",
-   "why": "Drops 'in third quarter of 2026' time qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T20:41:52+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/doordash-linked-to-breach-involving-274-million-email-addresses-notification-service-says.html",
-   "headline": "Service links DoorDash to breach involving 274 million email addresses",
-   "claim": "H",
-   "text": "Service links DoorDash to breach involving 274 million email addresses",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T20:41:52+00:00"
-  },
   {
    "url": "https://www.scmp.com/news/world/europe/article/3377194/icc-willing-talk-us-about-sanctions-will-not-concede-independence",
    "headline": "ICC resolution says court is open to talks with US",
@@ -3760,6 +3691,75 @@
    "text": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T10:51:44+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
+   "headline": "Supreme Court weighs Trump deportations to countries with no ties",
+   "claim": "C",
+   "text": "Supreme Court weighs Trump deportation policy",
+   "why": "drops 'to countries with no ties' qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T11:25:20+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
+   "headline": "Houthi strike damages Kingdom Tower in Riyadh, injuring 13",
+   "claim": "H",
+   "text": "The overnight projectile hit the Saudi capital's skyscraper, the third strike on a major tower there in a week, and seven Saudis were among the hurt.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T11:25:20+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-loses-eu-court-fight-over-facebook-instagram-ad-data",
+   "headline": "EU court rejects Meta's challenge to privacy order on ad targeting",
+   "claim": "H",
+   "text": "EU court rejects Meta's challenge to privacy order on ad targeting",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T11:25:20+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/hong-kong-passes-tax-break-bill-in-major-boost-for-hedge-funds",
+   "headline": "Hong Kong passes tax-break Bill for hedge funds",
+   "claim": "H",
+   "text": "Hong Kong passes tax-break Bill for hedge funds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T11:25:20+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
+   "headline": "Advent and Bain approach Melrose over £8.8bn takeover",
+   "claim": "H",
+   "text": "The FTSE 100 aerospace company's shares jumped more than 20% after the private equity firms made their approach.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T11:25:20+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
+   "headline": "Supreme Court weighs Trump deportations to countries with no ties",
+   "claim": "H",
+   "text": "The court will rule on the policy of sending migrants to countries they have no past link to, as advocates warn of torture and abuse.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T11:25:20+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno?at_medium=RSS&at_campaign=rss",
+   "headline": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
+   "claim": "C",
+   "text": "Uganda beat Jersey by 32 runs in qualifier",
+   "why": "drops 'Cricket World Cup' and 'Play-off' qualifiers from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T11:26:58+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno?at_medium=RSS&at_campaign=rss",
+   "headline": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
+   "claim": "H",
+   "text": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T11:26:58+00:00"
   }
  ]
 }

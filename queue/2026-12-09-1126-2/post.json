@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-09-1126-2",
+ "batch": "2026-12-09-1126",
+ "n": 2,
+ "created": "2026-12-09T11:26:25+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Crypto slide squeezes Trump Media's $2.5bn bitcoin bet\n\nTrump Media & Technology Group (NASDAQ: DJT) · Business\n\nTrump Media & Technology Group's shares are down more than 90% from their all-time high. Crypto prices have dropped to multiyear lows, and the Financial Times says the $2.5bn bet is unraveling.\n\nReported by Financial Times.\nFull article and sources: boardread.news/s/2026-12-09-1126-2\n\nSend this on if you hold Trump Media shares or crypto.\n\n#trumpmedia #crypto #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
+  "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
+  "https://www.techmeme.com/261209/p4#a261209p4"
+ ],
+ "headlines": [
+  "Crypto slide squeezes Trump Media's $2.5bn bitcoin bet"
+ ],
+ "share_for": "if you hold Trump Media shares or crypto",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.095,
+ "figure": "$2.5B",
+ "company": "Trump Media & Technology Group",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "DJT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "bitcoin coin",
+ "orgs": [
+  "Trump Media & Technology Group",
+  "Financial Times"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Trump Media & Technology Group"
+ ],
+ "dek": "Trump Media & Technology Group's shares are down more than 90% from their all-time high.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Crypto prices have dropped to multiyear lows, and the Financial Times says the $2.5bn bet is unraveling. The decline has triggered multiple margin calls and is squeezing Trump Media's balance sheet.",
+ "supported": "fb277240a0b4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-09T05:00:13+00:00"
+  ],
+  [
+   "Financial Times",
+   "2026-12-09T06:35:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 36,
+    "s": "$2.5bn",
+    "quote": "FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 59,
+    "s": "90%",
+    "quote": "… TMTG shares are down 90%+ from their all-time high …",
+    "outlet": "Financial Times",
+    "url": "https://www.techmeme.com/261209/p4#a261209p4",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 79,
+    "s": "$2.5bn",
+    "quote": "FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
+  "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Trump Media & Technology Group",
+   "file": "Trump Media & Technology Group logo.svg",
+   "licence": "Public domain",
+   "creator": "Trump Media & Technology Group",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Trump_Media_%26_Technology_Group_logo.svg",
+   "retrieved": "2026-12-09"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-09T11:26:25+00:00",
+ "story": ""
+}
