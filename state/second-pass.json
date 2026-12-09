@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T08:39:29+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T09:15:27+00:00",
-   "checked": 7,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T09:16:26+00:00",
    "checked": 2,
    "held": 2,
@@ -1199,53 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T00:40:39+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T00:42:31+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/07/us-says-downed-f-16-incorrectly-targeted-by-own-side_6797089_4.html",
-   "headline": "US says its own aircraft incorrectly targeted F-16 near Hormuz",
-   "claim": "H",
-   "text": "Central Command said the Friday downing followed Iranian drone and missile threats, the pilot is in good condition, and the Pentagon is dropping the term friendly fire.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T10:05:07+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2673",
-   "headline": "European Commission ends merger rules review with new guidelines",
-   "claim": "H",
-   "text": "European Commission ends merger rules review with new guidelines",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T10:05:07+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
-   "headline": "CIA's Ratcliffe says Putin unlikely to consider peace before spring",
-   "claim": "H",
-   "text": "Ratcliffe expects Ukraine to hold through the winter, and says Putin may be pushed to negotiate as Ukrainian long-range strikes hit Moscow and St Petersburg.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T10:05:07+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/social-media-panel-outline/",
-   "headline": "Japan proposes social media age checks instead of a ban for children",
-   "claim": "H",
-   "text": "The plan aims to shield children from addiction, harmful content and cybercrime by checking users' ages rather than imposing a blanket prohibition.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T10:05:07+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/netball/news/12040/13621081/netball-world-cup-2027-england-drawn-against-northern-ireland-in-group-stages-scotland-to-play-defending-champions-australia",
-   "headline": "England face Northern Ireland, Tonga and Namibia in Netball World Cup pool",
-   "claim": "H",
-   "text": "The draw for the 2027 tournament in Australia puts two-time runners-up England in a group stage that includes Northern Ireland.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T10:06:51+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/china-property-stocks-jump-as-politburo-pledges-support-for-housing-capital-markets",
    "headline": "Hong Kong developer index rises 1.75% Monday after Politburo housing pledge",
@@ -3768,6 +3724,49 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-09T00:06:48+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans use of Claude for research into cracking encryption",
+   "claim": "C",
+   "text": "Anthropic bans Claude use for cracking encryption",
+   "why": "drops 'research' qualifier, broadening the ban",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T00:40:39+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans use of Claude for research into cracking encryption",
+   "claim": "S3",
+   "text": "Anthropic mathematician Levent Alpöge announced more AI-assisted proofs and called the result of his work with Claude \"quite sci-fi to actually have in hand.\"",
+   "why": "about Alpöge's proofs, a different event than the ban",
+   "verdict": "line dropped",
+   "at": "2026-12-09T00:40:39+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "Senate rejects bid to block Trump's nuclear technology deal with Saudi Arabia",
+   "claim": "H",
+   "text": "Senate rejects bid to block Trump's nuclear technology deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T00:40:39+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "headline": "S&P 500 loses 1% on Monday, its second decline in a row",
+   "claim": "H",
+   "text": "S&P 500 loses 1% on Monday, its second decline in a row",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T00:40:39+00:00"
+  },
+  {
+   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-34.html",
+   "headline": "Reserve Bank of Australia sets priorities for payments regulation review",
+   "claim": "H",
+   "text": "The priorities follow a public consultation that began with an Issues Paper released in June 2026.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T00:40:39+00:00"
   }
  ]
 }

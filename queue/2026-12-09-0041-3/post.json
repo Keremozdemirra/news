@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-09-0041-3",
+ "batch": "2026-12-09-0041",
+ "n": 3,
+ "created": "2026-12-09T00:41:56+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Toomey says Nvidia export-control controversy needs more investigation\n\nNvidia (NASDAQ: NVDA), Pat Toomey · Politics\n\nFormer Republican Senator Pat Toomey of Pennsylvania says more thorough work is needed before anyone is held responsible. He opposes proposed restrictions on defense contractors' stock buybacks.\n\nEarlier on BoardRead: BoardRead's 11th report on Nvidia in seven days. On 30 Nov: Nvidia CEO Jensen Huang is due to testify before Congress this week.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-09-0041-3\n\nSend this on if you follow Nvidia or defense stocks.\n\n#nvidia #pattoomey #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-09/toomey-says-nvidia-probe-has-a-long-way-to-go-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-09/toomey-says-nvidia-probe-has-a-long-way-to-go-video"
+ ],
+ "headlines": [
+  "Toomey says Nvidia export-control controversy needs more investigation"
+ ],
+ "cover": "Toomey says Nvidia export case needs more investigation",
+ "share_for": "if you follow Nvidia or defense stocks",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Nvidia sign.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Nvidia sign.jpg",
+ "score": 8.41,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "Pat Toomey",
+ "person_role": "American politician, former Republican senator from Pennsylvania",
+ "image_query": "",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "Former Republican Senator Pat Toomey of Pennsylvania says more thorough work is needed before anyone is held responsible.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Toomey discussed the possibility of a brief government shutdown. He opposes proposed restrictions on defense contractors' stock buybacks.",
+ "supported": "fc521db1f1dd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-09T00:03:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-11-30-0007-1/",
+  "ref": "2026-11-30-0007-1",
+  "text": "BoardRead's 11th report on Nvidia in seven days. On 30 Nov: Nvidia CEO Jensen Huang is due to testify before Congress this week."
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-09/toomey-says-nvidia-probe-has-a-long-way-to-go-video"
+ ],
+ "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Nvidia sign.jpg",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-09"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Will Buckner",
+  "licence": "CC BY 2.0",
+  "file": "Nvidia sign.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+  "title": "Nvidia sign",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T00:41:56+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "NVIDIATorontoOffice.jpg",
+  "now": "Nvidia sign.jpg",
+  "at": "2026-12-09T00:42:03+00:00"
+ }
+}
