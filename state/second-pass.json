@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T03:05:48+00:00",
-   "checked": 7,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T03:07:25+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T03:39:33+00:00",
    "checked": 7,
    "held": 3,
@@ -1199,69 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T17:25:53+00:00",
+   "checked": 9,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T17:28:39+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/article-groupe-dynamite-third-quarter-results-special-dividend-december-2026/",
-   "headline": "Groupe Dynamite plans $2.05 special dividend",
-   "claim": "H",
-   "text": "The payout goes to holders of both subordinate and multiple voting shares, as the company's third-quarter profit rose.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T12:50:48+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
-   "headline": "McLaren sees Dries van Langendonck, 16",
-   "claim": "H",
-   "text": "The 16-year-old is viewed as the team's likely next candidate for a Formula 1 seat as it shifts toward younger drivers.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T12:52:02+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
-   "headline": "Broncos and Chiefs move closer to the AFC's No. 1 seed",
-   "claim": "H",
-   "text": "Broncos and Chiefs move closer to the AFC's No. 1 seed",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T12:52:02+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae",
-   "headline": "Ocasio-Cortez to seek US Senate seat in 2028",
-   "claim": "H",
-   "text": "The leftwing Democrat's decision to go for the Senate effectively rules out a run for the presidency.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T13:23:37+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-   "headline": "Britain's Conservatives would end share stamp duty for most companies",
-   "claim": "H",
-   "text": "Britain's Conservatives would end share stamp duty for most companies",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T13:23:37+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/exxonmobil-to-divest-from-indonesias-cepu-oil-and-gas-block-upstream-regulator-says",
-   "headline": "ExxonMobil to leave Indonesia's Cepu oil and gas block, regulator says",
-   "claim": "H",
-   "text": "State-owned Pertamina has said it is interested in taking over ExxonMobil's participating interest in the block.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T13:23:37+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-   "headline": "Ofcom says parcel firms may face stricter delivery rules",
-   "claim": "H",
-   "text": "Ofcom says parcel firms may face stricter delivery rules",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T13:23:37+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
    "headline": "NFL playoff picture: Broncos, Chiefs gain ground on AFC's top seed",
@@ -3751,6 +3691,63 @@
    "text": "Rute Cardoso lays wreath at Anfield for Diogo Jota and André Silva",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T16:52:56+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
+   "headline": "US counts on economic pressure on Iran",
+   "claim": "C",
+   "text": "US counts on economic pressure as Iran talks stall",
+   "why": "adds 'as Iran talks stall', which H lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T17:25:53+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "headline": "Broadcom is set to report earnings in an extended AI selloff",
+   "claim": "H",
+   "text": "Broadcom is set to report earnings in an extended AI selloff",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T17:25:53+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
+   "headline": "Falling stocks complicate Fed's rate plan, NYT says",
+   "claim": "H",
+   "text": "Falling stocks complicate Fed's rate plan, NYT says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T17:25:53+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/09/dan-chungs-ai-stock-picks-anthropic-tsmc-and-more.html",
+   "headline": "Alger CEO Dan Chung stays bullish on AI after the selloff",
+   "claim": "H",
+   "text": "Alger CEO Dan Chung stays bullish on AI after the selloff",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T17:25:53+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/apollo-s-rowan-sees-the-collapse-of-a-whole-wave-of-insurers",
+   "headline": "Apollo's Marc Rowan expects a wave of insurer collapses in 2027",
+   "claim": "H",
+   "text": "Apollo's Marc Rowan expects a wave of insurer collapses in 2027",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T17:25:53+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
+   "headline": "US counts on economic pressure on Iran",
+   "claim": "H",
+   "text": "US counts on economic pressure on Iran",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T17:25:53+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
+   "headline": "Panel says Arsenal's late equaliser against Man City should have been ruled out",
+   "claim": "H",
+   "text": "Panel says Arsenal's late equaliser against Man City should have been ruled out",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T17:28:39+00:00"
   }
  ]
 }

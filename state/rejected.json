@@ -4,16 +4,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-celtics-hawks-spurs-grizzlies-nba-cup-tuesday/": {
-  "at": "2026-12-08T17:00:24+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/nfl-pretenders-contenders-week-13-playoff-picture-vikings-giants-steelers/": {
-  "at": "2026-12-08T17:00:24+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://businessday.ng/news/article/kano-ndc-candidate-seeks-judges-withdrawal-over-alleged-bias-in-governorship-case/": {
   "at": "2026-12-08T17:31:00+00:00",
   "n": 1,
@@ -353,5 +343,15 @@
   "at": "2026-12-09T16:52:56+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html": {
+  "at": "2026-12-09T17:26:49+00:00",
+  "n": 2,
+  "why": "repeats recent headline R26"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2793": {
+  "at": "2026-12-09T17:26:49+00:00",
+  "n": 1,
+  "why": "dek: numbers not in source ['9'], x_post: numbers not in source ['9'], not relevant to the audience"
  }
 }

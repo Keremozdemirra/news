@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-09-1727-2",
+ "batch": "2026-12-09-1727",
+ "n": 2,
+ "created": "2026-12-09T17:27:20+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "AgentPhone raises $4.5M for AI agent phone numbers\n\nAgentPhone · AI\n\nAgentPhone Inc., a San Francisco startup backed by YC, raised $4.5M to let AI agents sign up for their own phone numbers. AgentPhone's service lets the agents communicate across multiple messaging platforms.\n\nReported by SiliconANGLE; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-09-1727-2\n\nSend this on if you build AI agents or invest in them.\n\n#agentphone #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/"
+ ],
+ "links": [
+  "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
+  "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+ ],
+ "headlines": [
+  "AgentPhone raises $4.5M for AI agent phone numbers"
+ ],
+ "share_for": "if you build AI agents or invest in them",
+ "categories": [
+  "funding"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.453,
+ "figure": "$4.5M",
+ "company": "AgentPhone",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "smartphone",
+ "orgs": [
+  "AgentPhone",
+  "YC"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "AgentPhone Inc., a San Francisco startup backed by YC, raised $4.5M to let AI agents sign up for their own phone numbers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Calls are where they fail, because the agents have no number to call from. AgentPhone's service lets the agents communicate across multiple messaging platforms.",
+ "supported": "3991fc01179d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "SiliconANGLE",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-09T15:25:26+00:00"
+  ],
+  [
+   "SiliconANGLE",
+   "2026-12-09T16:00:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 18,
+    "s": "$4.5M",
+    "quote": "Startup AgentPhone raises $4.5M to fix up AI agents with their own …",
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 62,
+    "s": "$4.5M",
+    "quote": "Startup AgentPhone raises $4.5M to fix up AI agents with their own …",
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "AgentPhone raises $4.5M for AI agent phone numbers",
+  "figure": "$4.5M",
+  "rows": [
+   {
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
+    "span": "which […] The post Startup AgentPhone raises $4.5M to fix up AI",
+    "figure": "$4.5M",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "span": "AgentPhone raises $4.5M to give AI agents their own phone numbers.",
+    "figure": "$4.5M",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
+  "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T17:27:20+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}
