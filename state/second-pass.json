@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T15:15:16+00:00",
-   "checked": 11,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T15:17:07+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T15:50:38+00:00",
    "checked": 13,
    "held": 6,
@@ -1199,70 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T04:55:16+00:00",
+   "checked": 8,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T04:56:17+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-brief-12-07-2026-video",
-   "headline": "US stock futures waver",
-   "claim": "C",
-   "text": "US stock futures waver as Huang prepares for hearings",
-   "why": "adds Huang hearings, which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html",
-   "headline": "JPMorgan downgrades GE Vernova",
-   "claim": "C",
-   "text": "JPMorgan downgrades GE Vernova, sees AI spending peak",
-   "why": "adds AI spending-peak rationale absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
-   "headline": "Tata Sons explores stake sales by group firms before a possible IPO",
-   "claim": "C",
-   "text": "Tata Sons explores stake sales before possible IPO",
-   "why": "drops 'by group firms', leaving whose stakes unclear",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-ai-market-selloff-healthy-development-bank-for-international/",
-   "headline": "Bank for International Settlements says AI selloff is healthy",
-   "claim": "H",
-   "text": "The central bank body says investors have grown more discerning after a stretch of exuberance in AI markets.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b",
-   "headline": "Federal Reserve expected to raise rates to 4.0% to 4.25% in December",
-   "claim": "H",
-   "text": "Federal Reserve expected to raise rates to 4.0% to 4.25% in December",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
-   "headline": "Vietnam says it plans $919 million Trump Tower in Hanoi",
-   "claim": "H",
-   "text": "Vietnam says it plans $919 million Trump Tower in Hanoi",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/military/article/3377170/agile-and-stealthy-china-displays-confidence-and-strength-zhuhai-air-show",
-   "headline": "China shows stealth fighters and drones at Zhuhai air show",
-   "claim": "H",
-   "text": "China displayed stealth fighters and drones at Zhuhai, where a top US Air Force officer attended in a sign of warming military ties.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-brief-12-07-2026-video",
    "headline": "US stock futures waver",
@@ -3761,6 +3700,63 @@
    "text": "US Senate rejects motion to block Trump's nuclear deal with Saudi Arabia",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T04:19:38+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Bessent says Iran's economic collapse has entered an acceleration phase",
+   "claim": "C",
+   "text": "Bessent says Iran's economic collapse is accelerating",
+   "why": "Sources attribute the quote to 'US', not Bessent",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T04:55:16+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Bessent says Iran's economic collapse has entered an acceleration phase",
+   "claim": "H",
+   "text": "Bessent says Iran's economic collapse has entered an acceleration phase",
+   "why": "Sources attribute the quote to 'US', not Bessent",
+   "at": "2026-12-09T04:55:16+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate rejects bid to block nuclear technology deal with Saudi Arabia",
+   "claim": "H",
+   "text": "US Senate rejects bid to block nuclear technology deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:55:16+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
+   "headline": "GIC, LIC set to lead anchor investment in Oyo parent PRISM's IPO, sources say",
+   "claim": "H",
+   "text": "GIC, LIC set to lead anchor investment in Oyo parent PRISM's IPO, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:55:16+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/south-koreas-ruling-party-moves-to-impeach-chief-justice",
+   "headline": "South Korea's ruling party seeks to impeach Chief Justice Jo Hee-de",
+   "claim": "H",
+   "text": "South Korea's ruling party seeks to impeach Chief Justice Jo Hee-de",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:55:16+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/japan-submarines-vertical-launch-systems/",
+   "headline": "Japan plans to build submarines with vertical launch systems",
+   "claim": "H",
+   "text": "Japan plans to build submarines with vertical launch systems",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:55:16+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/",
+   "headline": "Slavia Prague beat injury-hit Bayern Munich 5-3 in Champions League",
+   "claim": "H",
+   "text": "Slavia Prague beat injury-hit Bayern Munich 5-3 in Champions League",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:56:17+00:00"
   }
  ]
 }
