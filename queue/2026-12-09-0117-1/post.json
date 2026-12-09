@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-09-0117-1",
+ "batch": "2026-12-09-0117",
+ "n": 1,
+ "created": "2026-12-09T01:18:04+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "NVIDIATorontoOffice.jpg",
+   "credit": "Photo: Raysonho @ Open Grid Scheduler / Grid Engine, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Raysonho @ Open Grid Scheduler / Grid Engine",
+    "licence": "CC0",
+    "file": "NVIDIATorontoOffice.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:NVIDIATorontoOffice.jpg",
+    "title": "NVIDIATorontoOffice",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Congress moves to pass new export controls on AI chips to China\n\nNvidia · Politics\n\nCongress is on track to pass the controls in the coming days, with both parties seeking to stop sales by companies like Nvidia and ASML. Vance says the hearing with Jensen Huang shows Congress should strengthen export controls.\n\nEarlier on BoardRead: BoardRead's 12th report on Nvidia in seven days. On 2 Dec: Nvidia CEO Jensen Huang says under oath AI chips were diverted to China.\n\nReported by Bloomberg; CNBC.\nFull article and sources: boardread.news/s/2026-12-09-0117-1\n\nSend this on if you sell chips or equipment to China.\n\n#nvidia #congress #semiconductors\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing",
+  "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+ ],
+ "headlines": [
+  "Congress moves to pass new export controls on AI chips to China"
+ ],
+ "share_for": "if you sell chips or equipment to China",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "NVIDIATorontoOffice.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "NVIDIATorontoOffice.jpg",
+ "score": 8.51,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "semiconductor wafer",
+ "orgs": [
+  "Nvidia Corp.",
+  "ASML Holding NV",
+  "Congress"
+ ],
+ "venue": "United States Congress",
+ "logo_names": [],
+ "dek": "Congress is on track to pass the controls in the coming days, with both parties seeking to stop sales by companies like Nvidia and ASML.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Vance says the hearing with Jensen Huang shows Congress should strengthen export controls.",
+ "supported": "40042dbe3384",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-07T23:29:43+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-09T00:12:17+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-02-0455-1/",
+  "ref": "2026-12-02-0455-1",
+  "text": "BoardRead's 12th report on Nvidia in seven days. On 2 Dec: Nvidia CEO Jensen Huang says under oath AI chips were diverted to China."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing",
+  "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+ ],
+ "credit": "Photo: Raysonho @ Open Grid Scheduler / Grid Engine, CC0, via Wikimedia Commons",
+ "credit_file": "NVIDIATorontoOffice.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Raysonho @ Open Grid Scheduler / Grid Engine",
+  "licence": "CC0",
+  "file": "NVIDIATorontoOffice.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:NVIDIATorontoOffice.jpg",
+  "title": "NVIDIATorontoOffice",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'NVIDIATorontoOffice.jpg' shows nothing the headline or dek names",
+  "photo 'NVIDIATorontoOffice.jpg' does not name the company the story is about",
+  "photo could not be dropped: its card was not redrawn (visual gate on card: empty band 21% of the canvas deep)"
+ ]
+}

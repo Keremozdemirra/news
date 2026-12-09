@@ -1,55 +1,33 @@
 {
- "https://www.theglobeandmail.com/world/article-barrick-mine-pakistan-reko-diq/": {
-  "at": "2026-12-07T04:41:11+00:00",
-  "first": "2026-12-06T20:35:50+00:00",
-  "headline": "Barrick halts operations at mine in Pakistan after eight employees killed in attack",
-  "why": "select: skip topic 'killed'",
-  "newsrooms": 4,
-  "score": 9.45,
+ "https://www.japantimes.co.jp/news/2026/12/09/world/politics/houthis-saudi-landmark-warning/": {
+  "at": "2026-12-09T04:17:48+00:00",
+  "first": "2026-12-09T04:11:32+00:00",
+  "headline": "Saudi Kingdom Tower damaged and 13 injured in latest Houthi attack on a Riyadh landmark",
+  "why": "select: skip topic 'injured'",
+  "newsrooms": 6,
+  "score": 10.56,
   "dek": "",
   "person": "",
   "company": ""
  },
- "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss": {
-  "at": "2026-12-07T02:15:52+00:00",
-  "first": "2026-12-07T01:05:49+00:00",
-  "headline": "US military launches another boat strike in Caribbean Sea, killing two",
-  "why": "select: skip topic 'killing two'",
-  "newsrooms": 3,
-  "score": 10.05,
-  "dek": "",
+ "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf": {
+  "at": "2026-12-09T07:18:44+00:00",
+  "first": "2026-12-09T05:30:53+00:00",
+  "headline": "Houthi attack damages Kingdom Tower in Riyadh, 13 injured",
+  "why": "skip topic",
+  "newsrooms": 7,
+  "score": 10.56,
+  "dek": "Thirteen people were hurt, seven Saudi citizens and six residents, Saudi Arabia's civil defense authority said early Wednesday.",
   "person": "",
   "company": ""
  },
- "https://www.lemonde.fr/en/international/article/2026/12/07/us-military-strike-on-a-boat-in-caribbean-kills-two-people-described-as-drug-traffickers_6797056_4.html": {
-  "at": "2026-12-07T08:51:57+00:00",
-  "first": "2026-12-07T07:41:06+00:00",
-  "headline": "US military strike on a boat in Caribbean kills two people, described as 'narco-terrorists'",
-  "why": "select: skip topic 'kills two'",
+ "https://www.bloomberg.com/news/articles/2026-12-09/afghanistan-pakistan-trade-strikes-after-deadly-mine-attack": {
+  "at": "2026-12-09T07:11:47+00:00",
+  "first": "2026-12-09T06:01:25+00:00",
+  "headline": "Afghanistan, Pakistan Trade Strikes After Deadly Mine Attack",
+  "why": "select: skip topic 'Deadly'",
   "newsrooms": 4,
-  "score": 10.43,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.businessinsider.com/accenture-fires-us-ceo-for-undisclosed-relationship-with-colleague-2026-12": {
-  "at": "2026-12-07T18:21:04+00:00",
-  "first": "2026-12-07T18:21:04+00:00",
-  "headline": "Accenture fires its US CEO over an undisclosed relationship with an employee. Read the memo.",
-  "why": "select: format 'Read the'",
-  "newsrooms": 4,
-  "score": 9.6,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss": {
-  "at": "2026-12-07T20:37:18+00:00",
-  "first": "2026-12-07T20:37:18+00:00",
-  "headline": "Murderer swaps places with daughter to escape Belgian prison",
-  "why": "select: skip topic 'Murderer'",
-  "newsrooms": 4,
-  "score": 9.53,
+  "score": 10.66,
   "dek": "",
   "person": "",
   "company": ""

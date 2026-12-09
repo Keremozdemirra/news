@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-09-0305-1",
+ "batch": "2026-12-09-0305",
+ "n": 1,
+ "created": "2026-12-09T03:05:55+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US charges three over diverting Nvidia servers to China\n\nNvidia (NASDAQ: NVDA) · Business\n\nThe Justice Department accuses Chinese CEO Shuwei \"Sam\" Shao of working for Megaspeed to divert servers with Nvidia chips to China. Megaspeed is a Singapore-based company caught up in an affair involving Nvidia CEO Jensen Huang and a suspected Chinese spy.\n\nEarlier on BoardRead: BoardRead's 12th report on Nvidia in seven days. On 1 Dec: Nvidia sticks with 75% revenue growth projection, CFO Kress says.\n\nReported by The Japan Times; The Guardian; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-09-0305-1\n\nSend this on if you hold Nvidia or sell servers to China.\n\n#nvidia #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/09/tech/chinese-ceo-ai-chips-megaspeed-us/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-08/chinese-ceo-diverted-ai-chips-on-megaspeed-s-behalf-video",
+  "https://www.japantimes.co.jp/business/2026/12/09/tech/chinese-ceo-ai-chips-megaspeed-us/",
+  "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+ ],
+ "headlines": [
+  "US charges three over diverting Nvidia servers to China"
+ ],
+ "share_for": "if you hold Nvidia or sell servers to China",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.616,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "",
+ "person_role": "Chinese CEO charged by US Justice Department",
+ "image_query": "Nvidia GPU server",
+ "orgs": [
+  "Megaspeed",
+  "Nvidia",
+  "Justice Department"
+ ],
+ "venue": "United States Department of Justice",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "The Justice Department accuses Chinese CEO Shuwei \"Sam\" Shao of working for Megaspeed to divert servers with Nvidia chips to China.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Megaspeed is a Singapore-based company caught up in an affair involving Nvidia CEO Jensen Huang and a suspected Chinese spy.",
+ "supported": "2ac5d58e5d83",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Guardian",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-08T20:05:39+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-08T22:15:46+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-09T00:33:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-01-2339-1/",
+  "ref": "2026-12-01-2339-1",
+  "text": "BoardRead's 12th report on Nvidia in seven days. On 1 Dec: Nvidia sticks with 75% revenue growth projection, CFO Kress says."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/09/tech/chinese-ceo-ai-chips-megaspeed-us/",
+  "https://www.bloomberg.com/news/videos/2026-12-08/chinese-ceo-diverted-ai-chips-on-megaspeed-s-behalf-video",
+  "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-09"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-09T03:05:55+00:00",
+ "story": ""
+}

@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-09-0414-2",
+ "batch": "2026-12-09-0414",
+ "n": 2,
+ "created": "2026-12-09T04:14:53+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "New South Wales to ban smart glasses in public schools\n\nNew South Wales · Politics\n\nThe state government announced the ban on Wednesday, calling the technology insidious and a risk to staff and students.\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-09-0414-2\n\nSend this on if you make wearables or run schools.\n\n#newsouthwales #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/australias-most-populous-state-bans-smart-glasses-in-public-schools"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/australias-most-populous-state-bans-smart-glasses-in-public-schools-6643571",
+  "https://www.straitstimes.com/asia/australias-most-populous-state-bans-smart-glasses-in-public-schools"
+ ],
+ "headlines": [
+  "New South Wales to ban smart glasses in public schools"
+ ],
+ "share_for": "if you make wearables or run schools",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.638,
+ "figure": "",
+ "company": "New South Wales",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "smart glasses",
+ "orgs": [
+  "New South Wales"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The state government announced the ban on Wednesday, calling the technology insidious and a risk to staff and students.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "762b54552763",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-09T03:52:19+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-09T03:59:19+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/australias-most-populous-state-bans-smart-glasses-in-public-schools",
+  "https://www.channelnewsasia.com/business/australias-most-populous-state-bans-smart-glasses-in-public-schools-6643571"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T04:14:53+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

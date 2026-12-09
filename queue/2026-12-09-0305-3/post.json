@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-09-0305-3",
+ "batch": "2026-12-09-0305",
+ "n": 3,
+ "created": "2026-12-09T03:06:11+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia says almost 20 billion ringgit of 1MDB losses may fall on taxpayers\n\n1Malaysia Development Bhd · Politics\n\nThe finance ministry warned that taxpayers could bear the amount. Of that total, 32 billion ringgit has been recovered and put toward various government needs.\n\nReported by South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-09-0305-3\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3377365/malaysia-says-nearly-us48-billion-1mdb-losses-may-fall-taxpayers"
+ ],
+ "links": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3377365/malaysia-says-nearly-us48-billion-1mdb-losses-may-fall-taxpayers",
+  "https://www.straitstimes.com/asia/se-asia/nearly-6-21-billion-in-1mdb-losses-may-be-borne-by-malaysian-taxpayers"
+ ],
+ "headlines": [
+  "Malaysia says almost 20 billion ringgit of 1MDB losses may fall on taxpayers"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.044,
+ "figure": "",
+ "company": "1Malaysia Development Bhd",
+ "ticker": null,
+ "person": "",
+ "person_role": "Malaysian Deputy Finance Minister",
+ "image_query": "Malaysian Parliament building",
+ "orgs": [
+  "1Malaysia Development Bhd"
+ ],
+ "venue": "Parliament of Malaysia",
+ "logo_names": [],
+ "dek": "The finance ministry warned that taxpayers could bear the amount.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Of that total, 32 billion ringgit has been recovered and put toward various government needs.",
+ "supported": "22051061e5c2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-08T06:59:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-09T02:14:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 21,
+    "s": "20 billion",
+    "quote": "The government is still negotiating the recovery of almost 20 billion ringgit …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377365/malaysia-says-nearly-us48-billion-1mdb-losses-may-fall-taxpayers",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 15,
+    "s": "32 billion",
+    "quote": "… country 51.4 billion ringgit, of which 32 billion ringgit had been recovered …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377365/malaysia-says-nearly-us48-billion-1mdb-losses-may-fall-taxpayers",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3377365/malaysia-says-nearly-us48-billion-1mdb-losses-may-fall-taxpayers",
+  "https://www.straitstimes.com/asia/se-asia/nearly-6-21-billion-in-1mdb-losses-may-be-borne-by-malaysian-taxpayers"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T03:06:11+00:00",
+ "story": ""
+}

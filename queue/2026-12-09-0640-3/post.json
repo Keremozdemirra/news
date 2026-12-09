@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-09-0640-3",
+ "batch": "2026-12-09-0640",
+ "n": 3,
+ "created": "2026-12-09T06:40:27+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 21% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysian court lets deforestation case go ahead\n\nThe court allowed the case to proceed although Malaysia's government argues forestry is public policy beyond its jurisdiction. A case management proceeding is scheduled online for Dec 28 to set trial dates and arrange the exchange of documents.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-09-0640-3\n\nSend this on if you follow Malaysian forestry or its courts.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/malaysian-court-landmark-deforestation-case-proceed-6645636"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/malaysian-court-landmark-deforestation-case-proceed-6645636",
+  "https://www.straitstimes.com/asia/se-asia/malaysian-court-allows-landmark-deforestation-case-to-proceed"
+ ],
+ "headlines": [
+  "Malaysian court lets deforestation case go ahead"
+ ],
+ "share_for": "if you follow Malaysian forestry or its courts",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.655,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "deforestation Malaysia",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The court allowed the case to proceed although Malaysia's government argues forestry is public policy beyond its jurisdiction.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A case management proceeding is scheduled online for Dec 28 to set trial dates and arrange the exchange of documents.",
+ "supported": "c1643bf87dd9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-09T05:07:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-09T06:30:27+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/malaysian-court-landmark-deforestation-case-proceed-6645636",
+  "https://www.straitstimes.com/asia/se-asia/malaysian-court-allows-landmark-deforestation-case-to-proceed"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: empty band 21% of the canvas deep"
+ ],
+ "reaudits": 3
+}

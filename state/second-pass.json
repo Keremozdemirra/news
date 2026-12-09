@@ -1,174 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T08:05:27+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T08:38:22+00:00",
-   "checked": 7,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T08:39:29+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T09:15:27+00:00",
-   "checked": 7,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T09:16:26+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T09:49:06+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T09:50:02+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T10:23:26+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T10:24:03+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T11:06:02+00:00",
-   "checked": 7,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T11:06:51+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T11:40:36+00:00",
-   "checked": 7,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T11:41:14+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T12:18:07+00:00",
-   "checked": 11,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T12:51:41+00:00",
-   "checked": 10,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T13:24:45+00:00",
-   "checked": 11,
-   "held": 10,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T14:05:26+00:00",
-   "checked": 10,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T14:39:20+00:00",
-   "checked": 11,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T15:15:16+00:00",
-   "checked": 11,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T15:17:07+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T15:50:38+00:00",
-   "checked": 13,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T15:51:57+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T16:25:01+00:00",
-   "checked": 8,
-   "held": 7,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T16:25:20+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T17:06:03+00:00",
-   "checked": 17,
-   "held": 7,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T17:07:39+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T17:40:33+00:00",
-   "checked": 8,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T17:41:52+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T18:14:01+00:00",
    "checked": 6,
    "held": 4,
@@ -1199,725 +1031,177 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T00:06:48+00:00",
+   "checked": 7,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T00:08:51+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T00:40:39+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T00:42:31+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T01:17:18+00:00",
+   "checked": 7,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T01:18:29+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T01:55:28+00:00",
+   "checked": 9,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T01:56:54+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T02:32:39+00:00",
+   "checked": 12,
+   "held": 8,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T02:34:08+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T03:04:42+00:00",
+   "checked": 10,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T03:06:31+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T03:39:02+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T03:39:35+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T04:13:58+00:00",
+   "checked": 8,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T04:15:17+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T04:19:38+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T04:20:11+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T04:55:16+00:00",
+   "checked": 8,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T04:56:17+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T05:29:06+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T05:31:45+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T06:04:49+00:00",
+   "checked": 9,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T06:06:10+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T06:39:50+00:00",
+   "checked": 7,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T06:40:45+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T07:17:28+00:00",
+   "checked": 11,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T07:19:53+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
-   "headline": "Malaysia starts second repatriation round of Myanmar nationals",
-   "claim": "H",
-   "text": "The operation covers only Myanmar nationals who finished sentences for immigration offenses and were held at depots, coming weeks after a UN court genocide ruling.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T09:28:30+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans",
-   "headline": "Asian companies in finance, entertainment and factories report cyberattacks",
-   "claim": "H",
-   "text": "Asian companies in finance, entertainment and factories report cyberattacks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T09:28:30+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p20#a261207p20",
-   "headline": "Asset managers hire specialists to revamp sites for AI tools",
-   "claim": "H",
-   "text": "Fund groups such as BlackRock and Vanguard want to draw traffic as consumers increasingly turn to new technology for financial advice.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T09:28:30+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/ntt-data-overseas-data-center-financing/",
-   "headline": "NTT seeks investors for overseas data centers, targets 3 gigawatts",
-   "claim": "H",
-   "text": "Japan's biggest data center operator wants equity and debt backers to compete in AI infrastructure and plans a project-financed U.S. facility.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T09:28:30+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/social-media-panel-outline/",
-   "headline": "Japan plans age checks for children on social media",
-   "claim": "H",
-   "text": "Japan plans age checks for children on social media",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T09:28:30+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/07/us-says-downed-f-16-incorrectly-targeted-by-own-side_6797089_4.html",
-   "headline": "US says its own aircraft incorrectly targeted F-16 near Hormuz",
-   "claim": "H",
-   "text": "Central Command said the Friday downing followed Iranian drone and missile threats, the pilot is in good condition, and the Pentagon is dropping the term friendly fire.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T10:05:07+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2673",
-   "headline": "European Commission ends merger rules review with new guidelines",
-   "claim": "H",
-   "text": "European Commission ends merger rules review with new guidelines",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T10:05:07+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
-   "headline": "CIA's Ratcliffe says Putin unlikely to consider peace before spring",
-   "claim": "H",
-   "text": "Ratcliffe expects Ukraine to hold through the winter, and says Putin may be pushed to negotiate as Ukrainian long-range strikes hit Moscow and St Petersburg.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T10:05:07+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/social-media-panel-outline/",
-   "headline": "Japan proposes social media age checks instead of a ban for children",
-   "claim": "H",
-   "text": "The plan aims to shield children from addiction, harmful content and cybercrime by checking users' ages rather than imposing a blanket prohibition.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T10:05:07+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/netball/news/12040/13621081/netball-world-cup-2027-england-drawn-against-northern-ireland-in-group-stages-scotland-to-play-defending-champions-australia",
-   "headline": "England face Northern Ireland, Tonga and Namibia in Netball World Cup pool",
-   "claim": "H",
-   "text": "The draw for the 2027 tournament in Australia puts two-time runners-up England in a group stage that includes Northern Ireland.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T10:06:51+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/china-property-stocks-jump-as-politburo-pledges-support-for-housing-capital-markets",
-   "headline": "Hong Kong developer index rises 1.75% Monday after Politburo housing pledge",
-   "claim": "C",
-   "text": "China developer index rises 1.75% on Politburo pledge",
-   "why": "Source: Hong Kong index tracking mainland developers, not China",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T10:39:32+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-   "headline": "Fed prepares another rate increase while debate",
-   "claim": "H",
-   "text": "Fed prepares another rate increase while debate",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T10:39:32+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/supreme-court-jsw-steel-plea-iron-ore-valuation-jsw-karnataka-iron-ore-mines-11796636310808.html",
-   "headline": "India's Supreme Court to hear JSW Steel challenge on iron ore valuation",
-   "claim": "H",
-   "text": "JSW Steel is seeking relief after the Karnataka High Court rejected its challenge in November over iron ore from two state mines.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T10:39:32+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
-   "headline": "Canada's Competition Bureau can question GFL CEO under oath after court order",
-   "claim": "H",
-   "text": "The court order lets the bureau compel documents and text messages in its probe of GFL's $5.4-billion Secure Waste takeover.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T10:39:32+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-   "headline": "Fed Chairman Kevin Warsh has not shared policy preferences, NYT says",
-   "claim": "H",
-   "text": "Fed Chairman Kevin Warsh has not shared policy preferences, NYT says",
-   "why": "source says averse to sharing, not that he has not shared",
-   "at": "2026-12-07T11:13:44+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
-   "headline": "Competition Bureau gets order to question GFL CEO Patrick Dovigi under oath",
-   "claim": "C",
-   "text": "Competition Bureau gets order to question GFL CEO",
-   "why": "drops 'under oath' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:13:44+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710",
-   "headline": "European Commission adopts new merger guidelines",
-   "claim": "H",
-   "text": "European Commission adopts new merger guidelines",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:13:44+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-   "headline": "Zelenskyy says Russia wants to destroy Britain's financial markets",
-   "claim": "H",
-   "text": "Zelenskyy says Russia wants to destroy Britain's financial markets",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:13:44+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
-   "headline": "Competition Bureau gets order to question GFL CEO Patrick Dovigi under oath",
-   "claim": "H",
-   "text": "Competition Bureau gets order to question GFL CEO Patrick Dovigi under oath",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:13:44+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/ckzd97jglry2o?at_medium=RSS&at_campaign=rss",
-   "headline": "Jersey beat Kuwait by six wickets for first World Cup Qualifier win",
-   "claim": "H",
-   "text": "Jersey beat Kuwait by six wickets for first World Cup Qualifier win",
-   "why": "source says first win in play-offs, not first qualifier win",
-   "at": "2026-12-07T11:14:30+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/golf/videos/crn4k30e9ge9o?at_medium=RSS&at_campaign=rss",
-   "headline": "Scottie Scheffler wins Hero World Challenge by two shots",
-   "claim": "H",
-   "text": "Scottie Scheffler wins Hero World Challenge by two shots",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:14:30+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-   "headline": "Fed prepares another rate rise",
-   "claim": "C",
-   "text": "Fed prepares rate rise as Warsh keeps views private",
-   "why": "adds 'Warsh keeps views private', absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-   "headline": "Zelensky says Russia will step up hybrid attacks on UK markets",
-   "claim": "C",
-   "text": "Zelensky says Russia will increase hybrid attacks",
-   "why": "drops 'on UK markets' scope, broadening the claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-   "headline": "China tests space weapon that can intercept missiles, US official says",
-   "claim": "C",
-   "text": "US says China tests space missile interceptor",
-   "why": "drops 'official' from attribution, broadening the source",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/south-east-water-is-speaking-to-investors-for-sterling-bond-sale",
-   "headline": "South East Water speaks to investors ahead of sterling bond sale",
-   "claim": "C",
-   "text": "South East Water speaks to investors on sterling bond",
-   "why": "drops 'ahead of' timing; sale not framed as upcoming",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p27#a261207p27",
-   "headline": "Koc agrees to buy 75% of data center cooling maker Güntner",
-   "claim": "C",
-   "text": "Koc agrees to buy 75% of cooling maker Güntner",
-   "why": "drops 'data center' qualifier from maker description",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
-   "headline": "US Supreme Court hears parents' case against Washington State policy",
-   "claim": "C",
-   "text": "Supreme Court hears parents' case on Washington policy",
-   "why": "drops 'against' direction; 'on' is neutral",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
-   "headline": "Competition Bureau gets court order to question GFL's CEO under oath",
-   "claim": "C",
-   "text": "Competition Bureau can question GFL's CEO under oath",
-   "why": "drops 'court order' basis; says bureau 'can' question",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-   "headline": "Fed prepares another rate rise",
-   "claim": "H",
-   "text": "Fed prepares another rate rise",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-   "headline": "Zelensky says Russia will step up hybrid attacks on UK markets",
-   "claim": "H",
-   "text": "Zelensky says Russia will step up hybrid attacks on UK markets",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-   "headline": "China tests space weapon that can intercept missiles, US official says",
-   "claim": "H",
-   "text": "China tests space weapon that can intercept missiles, US official says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/south-east-water-is-speaking-to-investors-for-sterling-bond-sale",
-   "headline": "South East Water speaks to investors ahead of sterling bond sale",
-   "claim": "H",
-   "text": "South East Water speaks to investors ahead of sterling bond sale",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
-   "headline": "US Supreme Court hears parents' case against Washington State policy",
-   "claim": "H",
-   "text": "US Supreme Court hears parents' case against Washington State policy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
-   "headline": "Competition Bureau gets court order to question GFL's CEO under oath",
-   "claim": "H",
-   "text": "Competition Bureau gets court order to question GFL's CEO under oath",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too",
-   "headline": "Anthropic's Amodei says US should pause AI only if China does",
-   "claim": "H",
-   "text": "Anthropic's Amodei says US should pause AI only if China does",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/ckzd97jglry2o?at_medium=RSS&at_campaign=rss",
-   "headline": "Jersey beat Kuwait by six wickets for first qualifier win",
-   "claim": "C",
-   "text": "Jersey beat Kuwait by six wickets for first win",
-   "why": "drops 'qualifier'; 'first win' is broader than sources.",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:50:52+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12",
-   "headline": "Tesla ends merger talks with SpaceX",
-   "claim": "W",
-   "text": "Investors in Tesla and SpaceX keep two separate companies after the talks end.",
-   "why": "investors and their consequence not stated in sources",
-   "verdict": "line dropped",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12",
-   "headline": "Tesla ends merger talks with SpaceX",
-   "claim": "C",
-   "text": "Tesla ends SpaceX merger talks, no agreement on terms",
-   "why": "adds 'no agreement on terms', not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/standard-chartered-suffers-extended-online-bank-outage-after-cyberattacks",
-   "headline": "Standard Chartered suspends online retail banking across Asia and Africa",
-   "claim": "C",
-   "text": "StanChart suspends online banking in Asia, Africa",
-   "why": "drops 'retail', widening scope beyond online retail banking",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html",
-   "headline": "Bernstein cuts Micron to market-perform from outperform",
-   "claim": "S1",
-   "text": "Bernstein expects DRAM chip pricing to peak, according to the analyst note.",
-   "why": "source says some memory prices soften, copy says all DRAM",
-   "verdict": "line dropped",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-   "headline": "Fed Chair Kevin Warsh avoids sharing policy views",
-   "claim": "C",
-   "text": "Warsh avoids sharing policy views as debate grows",
-   "why": "adds causal 'as debate grows' link not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12",
-   "headline": "Tesla ends merger talks with SpaceX",
-   "claim": "H",
-   "text": "The Elon Musk-led companies could not agree on terms of a combination, with how to value each business a key sticking point, Tesla said in a filing.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss",
-   "headline": "North Korean state TV shows citizens donating by app to build warships",
-   "claim": "H",
-   "text": "North Korean state TV shows citizens donating by app to build warships",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
-   "headline": "Supreme Court hears parents' challenge to Washington State's notification rules",
-   "claim": "H",
-   "text": "The parents object to the state's policies on notifying them when runaway children seek gender-transition treatments.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/watch/video/13621139/ref-watch-premier-league-crackdown-on-kicking-ball-off-cones-analysed",
-   "headline": "Sandro Tonali is booked for kicking a ball off a cone in north London derby",
-   "claim": "C",
-   "text": "Tonali booked for kicking ball off cone in derby",
-   "why": "drops 'north London' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T12:28:31+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/watch/video/13621139/ref-watch-premier-league-crackdown-on-kicking-ball-off-cones-analysed",
-   "headline": "Sandro Tonali is booked for kicking a ball off a cone in north London derby",
-   "claim": "H",
-   "text": "The yellow card came during celebrations of Spurs' opener, and Sky's Ref Watch looks at the Premier League's clampdown on the offence.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T12:28:31+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/07/south-africas-transnet-begins-restoring-port-operations-after-cyberattack/",
-   "headline": "Transnet begins phased restart of port terminals after cyberattack",
-   "claim": "C",
-   "text": "Transnet begins port restoration after cyberattack",
-   "why": "drops 'phased' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/accenture-fires-us-ceo-for-undisclosed-relationship-with-colleague-2026-12",
-   "headline": "Accenture fires John Walsh",
-   "claim": "C",
-   "text": "Accenture fires Walsh over undisclosed relationship",
-   "why": "adds cause not in headline: 'over undisclosed relationship'",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://businessday.ng/politics/article/inec-trains-political-party-officials-ahead-of-2027-elections/",
-   "headline": "Nigeria's electoral commission begins training party officials for 2027 vote",
-   "claim": "C",
-   "text": "Nigeria's electoral commission trains party officials",
-   "why": "drops 'begins' and '2027' qualifiers",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/iranian-attacks-on-ship-transfer-hub-fujairah-are-a-new-hurdle-for-oil-flows",
-   "headline": "Iranian attacks target Fujairah ship-transfer hub over the weekend",
-   "claim": "C",
-   "text": "Iranian attacks target Fujairah ship-transfer hub",
-   "why": "drops 'over the weekend' timing qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
-   "headline": "Tata Sons explores stake sales by group firms before a possible IPO",
-   "claim": "C",
-   "text": "Tata Sons explores stake sales before possible IPO",
-   "why": "drops 'by group firms', implying Tata Sons sells its own stake",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
-   "headline": "Canada's Competition Bureau gets court order to question GFL CEO under oath",
-   "claim": "C",
-   "text": "Competition Bureau gets order to question GFL CEO",
-   "why": "drops 'under oath' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-ai-market-selloff-healthy-development-bank-for-international/",
-   "headline": "Bank for International Settlements says AI market selloff is healthy",
-   "claim": "H",
-   "text": "Bank for International Settlements says AI market selloff is healthy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/spicejet-auditor-resigns-after-flagging-going-concern-uncertainty-and-gaps-in-financial-information-for-fy26-11796636498075.html",
-   "headline": "SpiceJet auditor resigns after going-concern warning",
-   "claim": "H",
-   "text": "SpiceJet auditor resigns after going-concern warning",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/iranian-attacks-on-ship-transfer-hub-fujairah-are-a-new-hurdle-for-oil-flows",
-   "headline": "Iranian attacks target Fujairah ship-transfer hub over the weekend",
-   "claim": "H",
-   "text": "Iranian attacks target Fujairah ship-transfer hub over the weekend",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
-   "headline": "Vietnam favors a $919 million Trump Tower project in Hanoi",
-   "claim": "H",
-   "text": "Vietnam favors a $919 million Trump Tower project in Hanoi",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
-   "headline": "Tata Sons explores stake sales by group firms before a possible IPO",
-   "claim": "H",
-   "text": "Tata Sons explores stake sales by group firms before a possible IPO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-brief-12-07-2026-video",
-   "headline": "US stock futures waver",
-   "claim": "C",
-   "text": "US stock futures waver as Huang prepares for hearings",
-   "why": "adds Huang hearings, which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html",
-   "headline": "JPMorgan downgrades GE Vernova",
-   "claim": "C",
-   "text": "JPMorgan downgrades GE Vernova, sees AI spending peak",
-   "why": "adds AI spending-peak rationale absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
-   "headline": "Tata Sons explores stake sales by group firms before a possible IPO",
-   "claim": "C",
-   "text": "Tata Sons explores stake sales before possible IPO",
-   "why": "drops 'by group firms', leaving whose stakes unclear",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-ai-market-selloff-healthy-development-bank-for-international/",
-   "headline": "Bank for International Settlements says AI selloff is healthy",
-   "claim": "H",
-   "text": "The central bank body says investors have grown more discerning after a stretch of exuberance in AI markets.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b",
-   "headline": "Federal Reserve expected to raise rates to 4.0% to 4.25% in December",
-   "claim": "H",
-   "text": "Federal Reserve expected to raise rates to 4.0% to 4.25% in December",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
-   "headline": "Vietnam says it plans $919 million Trump Tower in Hanoi",
-   "claim": "H",
-   "text": "Vietnam says it plans $919 million Trump Tower in Hanoi",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/military/article/3377170/agile-and-stealthy-china-displays-confidence-and-strength-zhuhai-air-show",
-   "headline": "China shows stealth fighters and drones at Zhuhai air show",
-   "claim": "H",
-   "text": "China displayed stealth fighters and drones at Zhuhai, where a top US Air Force officer attended in a sign of warming military ties.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-brief-12-07-2026-video",
-   "headline": "US stock futures waver",
-   "claim": "H",
-   "text": "US equity futures waver as Nvidia's Huang faces more House questioning, while cybersecurity and quantum-computing stocks rise.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html",
-   "headline": "JPMorgan downgrades GE Vernova",
-   "claim": "H",
-   "text": "JPMorgan cut its rating on GE Vernova, expecting AI buildout spending to peak and then slow, which could weigh on the shares.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/iranian-attacks-on-ship-transfer-hub-fujairah-are-a-new-hurdle-for-oil-flows",
-   "headline": "Iran attacks Fujairah ship-transfer hub over the weekend",
-   "claim": "H",
-   "text": "Weekend Iranian strikes on Fujairah may unnerve ship owners, though the industry has found wartime workarounds before.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
-   "headline": "Tata Sons explores stake sales by group firms before a possible IPO",
-   "claim": "H",
-   "text": "Tata Sons explores stake sales by group firms before a possible IPO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:40:34+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/american-football/videos/cjkgkrxnv254o?at_medium=RSS&at_campaign=rss",
-   "headline": "Carnell Tate and Reggie Virgil score touchdowns in NFL week 13",
-   "claim": "H",
-   "text": "Carnell Tate and Reggie Virgil score touchdowns in NFL week 13",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:42:24+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cklyldgne02po?at_medium=RSS&at_campaign=rss",
-   "headline": "George Liddard fights Michel Soro for IBO middleweight title",
-   "claim": "H",
-   "text": "George Liddard fights Michel Soro for IBO middleweight title",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:42:24+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p38#a261207p38",
-   "headline": "DoorDash expands Wing drone delivery to seven new cities in 2027",
-   "claim": "C",
-   "text": "DoorDash adds Wing drone delivery in seven new cities",
-   "why": "drops 2027 timing from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T14:14:54+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p38#a261207p38",
-   "headline": "DoorDash expands Wing drone delivery to seven new cities in 2027",
-   "claim": "H",
-   "text": "The Alphabet unit and DoorDash will cover 50 communities across 10 major cities next year, adding to existing service in Dallas-Fort Worth and Atlanta.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T14:14:54+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
-   "headline": "Tata Sons explores stake sales by group firms ahead of IPO",
-   "claim": "H",
-   "text": "Tata Sons explores stake sales by group firms ahead of IPO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T14:14:54+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/american-football/videos/cjkgkrxnv254o?at_medium=RSS&at_campaign=rss",
-   "headline": "NFL week 13 best plays include touchdowns by receivers Tate and Virgil",
-   "claim": "H",
-   "text": "Wide receivers Carnell Tate and Reggie Virgil made big touchdown catches that stood out among the week 13 highlights.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T14:16:42+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/07/supreme-court-trans-youth-washington",
-   "headline": "Supreme Court hears challenge to Washington youth shelter law",
-   "claim": "C",
-   "text": "Supreme Court hears challenge to Washington shelter law",
-   "why": "drops 'youth' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T14:48:12+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646",
-   "headline": "EU approves €490 million Greek aid for Hellenic Post service",
-   "claim": "S1",
-   "text": "ELTA's designation as universal postal service provider runs until the end of 2028.",
-   "why": "source gives compensation period 2021–2028, not designation end date",
-   "verdict": "line dropped",
-   "at": "2026-12-07T14:48:12+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/economy/policy/article/3377108/us-suppliers-land-bigger-roles-chinas-c929-widebody-project-despite-tech-ban-risks",
-   "headline": "More US suppliers set to join China's C929 widebody jet project",
-   "claim": "H",
-   "text": "New York-based Moog is expected to partner with a Chinese state-owned firm's subsidiary, though the ties could expose future airliners to US export controls.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T14:48:12+00:00"
-  },
-  {
-   "url": "https://www.espn.com/espn/betting/story/_/id/50711112/jontay-porter-says-wagered-500-million-nba-knew-gambling-prior-raptors-signing",
-   "headline": "Jontay Porter says he bet roughly $500 million",
-   "claim": "H",
-   "text": "The former Raptors player told 60 Minutes the league knew of his gambling before he signed; he was banned for life and awaits sentencing.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T14:49:38+00:00"
-  },
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50713322/leny-yoro-man-united-injury",
-   "headline": "Manchester United believe shorter warm-up contributed to Leny Yoro injury",
-   "claim": "H",
-   "text": "The club is upset the league turned down its request for extra time before the delayed Coventry game, and Yoro suffered a muscle injury.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T14:49:38+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p42#a261207p42",
-   "headline": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
-   "claim": "S1",
-   "text": "Fidium Holdings is owned by private equity, and the deal is a move that will expand Verizon's broadband business.",
-   "why": "source cuts off before naming what the move expands",
-   "verdict": "line dropped",
-   "at": "2026-12-07T15:23:01+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/us-supreme-court-rejects-intel-google-challenge-us-agencys-patent-review-policy-6618061",
-   "headline": "Supreme Court rejects Intel and Google challenge to patent-review policy",
-   "claim": "C",
-   "text": "Supreme Court rejects Intel and Google patent challenge",
-   "why": "'patent challenge' suggests attacking patents, not the review policy",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T15:23:01+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p42#a261207p42",
-   "headline": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
-   "claim": "H",
-   "text": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T15:23:01+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/us-supreme-court-rejects-intel-google-challenge-us-agencys-patent-review-policy-6618061",
-   "headline": "Supreme Court rejects Intel and Google challenge to patent-review policy",
-   "claim": "H",
-   "text": "Supreme Court rejects Intel and Google challenge to patent-review policy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T15:23:01+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss",
    "headline": "Man slaps Vincent Bollore",
@@ -3769,6 +3053,701 @@
    "text": "S&P 500 falls 1% Monday for a second straight decline",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T23:28:56+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/us-senate-blocks-bid-to-stop-trumps-saudi-nuclear-deal",
+   "headline": "US Senate rejects bid to block Saudi nuclear deal",
+   "claim": "S1",
+   "text": "Democrats warned that the agreement could set a dangerous precedent and weaken decades of work to stop nuclear weapons from spreading.",
+   "why": "source says would set, copy says could set",
+   "verdict": "line dropped",
+   "at": "2026-12-09T00:06:48+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/us-senate-blocks-bid-to-stop-trumps-saudi-nuclear-deal",
+   "headline": "US Senate rejects bid to block Saudi nuclear deal",
+   "claim": "H",
+   "text": "US Senate rejects bid to block Saudi nuclear deal",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T00:06:48+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/08/ex-anthropic-mirendil-behnam-neyshabur-recursive-self-improvement-science/",
+   "headline": "Mirendil CEO Neyshabur says one researcher built the lab's first model",
+   "claim": "H",
+   "text": "Mirendil CEO Neyshabur says one researcher built the lab's first model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T00:06:48+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "headline": "S&P 500 falls 1% on Monday, second straight drop",
+   "claim": "H",
+   "text": "S&P 500 falls 1% on Monday, second straight drop",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T00:06:48+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/markets/asx-set-to-decline-wall-street-wobbles-ahead-of-fed-decision-20261209-p61kvz.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "ASX falls as Woolworths shares drop",
+   "claim": "H",
+   "text": "Woolworths shares slumped after a cyber breach, while big tech stocks weighed on Wall Street and kept trading uncertain.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T00:06:48+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans use of Claude for research into cracking encryption",
+   "claim": "C",
+   "text": "Anthropic bans Claude use for cracking encryption",
+   "why": "drops 'research' qualifier, broadening the ban",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T00:40:39+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans use of Claude for research into cracking encryption",
+   "claim": "S3",
+   "text": "Anthropic mathematician Levent Alpöge announced more AI-assisted proofs and called the result of his work with Claude \"quite sci-fi to actually have in hand.\"",
+   "why": "about Alpöge's proofs, a different event than the ban",
+   "verdict": "line dropped",
+   "at": "2026-12-09T00:40:39+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "Senate rejects bid to block Trump's nuclear technology deal with Saudi Arabia",
+   "claim": "H",
+   "text": "Senate rejects bid to block Trump's nuclear technology deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T00:40:39+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "headline": "S&P 500 loses 1% on Monday, its second decline in a row",
+   "claim": "H",
+   "text": "S&P 500 loses 1% on Monday, its second decline in a row",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T00:40:39+00:00"
+  },
+  {
+   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-34.html",
+   "headline": "Reserve Bank of Australia sets priorities for payments regulation review",
+   "claim": "H",
+   "text": "The priorities follow a public consultation that began with an Issues Paper released in June 2026.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T00:40:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3377356/afghanistan-says-it-hit-targets-pakistans-balochistan-row-over-mine-attack-deepens",
+   "headline": "Afghanistan says air strikes killed or wounded 24 Pakistani personnel",
+   "claim": "S1",
+   "text": "The ministry said the strikes came at about 10.30pm and hit a facility linked to Pakistan's Inter-Services Intelligence agency.",
+   "why": "source says strikes targeted a facility; copy says hit",
+   "verdict": "line dropped",
+   "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing",
+   "headline": "Congress moves to pass new export controls on AI chips to China",
+   "claim": "C",
+   "text": "Congress moves to pass new AI chip export controls",
+   "why": "drops 'to China', broadening the controls' scope",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/politics/us-seismologist-trump-xi-meeting/",
+   "headline": "China secretly tries US seismologist, two US officials and his wife say",
+   "claim": "C",
+   "text": "China secretly tries US seismologist, officials say",
+   "why": "drops 'two' and the wife as a source",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+   "headline": "Supreme Court hears case that could ease voter roll purges near Election Day",
+   "claim": "C",
+   "text": "Supreme Court hears case that could ease voter purges",
+   "why": "drops 'near Election Day', broadening the purge timing",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate rejects bid to block Trump nuclear technology deal with Saudi Arabia",
+   "claim": "H",
+   "text": "US Senate rejects bid to block Trump nuclear technology deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/politics/us-seismologist-trump-xi-meeting/",
+   "headline": "China secretly tries US seismologist, two US officials and his wife say",
+   "claim": "H",
+   "text": "China secretly tries US seismologist, two US officials and his wife say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-zealand-resumes-raising-rates-to-combat-inflation-pressures",
+   "headline": "New Zealand's central bank raises key rate for a third time this year",
+   "claim": "H",
+   "text": "Policymakers are moving to less stimulatory settings to rein in accelerating inflation.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+   "headline": "Supreme Court hears case that could ease voter roll purges near Election Day",
+   "claim": "H",
+   "text": "A ruling for the states could make registering to vote harder, in a case that targets another federal voting law.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans Claude use for cracking encryption",
+   "claim": "W",
+   "text": "Claude users who research cryptography lose access to the chatbot for that work.",
+   "why": "Sources limit ban to cracking encryption, not all cryptography.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/world/article-strong-arming-social-media-firms-is-working-australia-says-clone/",
+   "headline": "Australia says tougher penalties get Meta and Google to follow under-16 ban",
+   "claim": "C",
+   "text": "Australia says penalties get Meta, Google to comply",
+   "why": "Drops 'tougher', the qualifier on penalties.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/",
+   "headline": "Japan spends a record ¥27 trillion this year defending the yen",
+   "claim": "C",
+   "text": "Japan spends record ¥27 trillion defending the yen",
+   "why": "Drops 'this year' period qualifier from the record claim.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate rejects bid to block Trump nuclear deal with Saudi Arabia",
+   "claim": "H",
+   "text": "US Senate rejects bid to block Trump nuclear deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/china-submarine-aircraft-carriers/",
+   "headline": "China shows new Z-20F anti-submarine helicopter",
+   "claim": "H",
+   "text": "China shows new Z-20F anti-submarine helicopter",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2340346/crypto-casino-stake-may-end-us-operations-after-legal-troubles/",
+   "headline": "Crypto casino Stake stops registering users in the US",
+   "claim": "H",
+   "text": "Crypto casino Stake stops registering users in the US",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/world/article-strong-arming-social-media-firms-is-working-australia-says-clone/",
+   "headline": "Australia says tougher penalties get Meta and Google to follow under-16 ban",
+   "claim": "H",
+   "text": "Australia says tougher penalties get Meta and Google to follow under-16 ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/australia-becomes-latest-victim-in-global-wave-ai-cyberattacks-6642171",
+   "headline": "Australia is the latest country hit by AI cyberattacks",
+   "claim": "H",
+   "text": "Australia is the latest country hit by AI cyberattacks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans Claude research into cracking encryption",
+   "claim": "S5",
+   "text": "Anthropic mathematician Levent Alpöge announced more AI-assisted proofs and called his work with Claude \"quite sci-fi to actually have in hand.\"",
+   "why": "Alpöge's proofs are a different event from the encryption ban.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Scott Bessent says Iran's economic collapse is in an acceleration phase",
+   "claim": "H",
+   "text": "Scott Bessent says Iran's economic collapse is in an acceleration phase",
+   "why": "Source attributes 'acceleration phase' to the US, not Bessent.",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377365/malaysia-says-nearly-us48-billion-1mdb-losses-may-fall-taxpayers",
+   "headline": "Malaysia says taxpayers may bear almost 20 billion ringgit of 1MDB losses",
+   "claim": "C",
+   "text": "Malaysian taxpayers may bear almost 20 billion ringgit",
+   "why": "Drops the 'Malaysia says' attribution the headline has.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377365/malaysia-says-nearly-us48-billion-1mdb-losses-may-fall-taxpayers",
+   "headline": "Malaysia says taxpayers may bear almost 20 billion ringgit of 1MDB losses",
+   "claim": "S1",
+   "text": "Of that, 32 billion ringgit has been recovered and channeled toward various government needs.",
+   "why": "Source: 32bn recovered of 51.4bn total, not of remaining 20bn.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans Claude research into cracking encryption",
+   "claim": "H",
+   "text": "Anthropic bans Claude research into cracking encryption",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate rejects motion to block Trump nuclear deal with Saudi Arabia",
+   "claim": "H",
+   "text": "US Senate rejects motion to block Trump nuclear deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/japan-submarines-vertical-launch-systems/",
+   "headline": "Japan to start building submarines with vertical launch systems",
+   "claim": "H",
+   "text": "Japan to start building submarines with vertical launch systems",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10963480",
+   "headline": "Seoul shares open lower ahead of Nvidia earnings, Fed rate decision",
+   "claim": "H",
+   "text": "Seoul shares open lower ahead of Nvidia earnings, Fed rate decision",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/china-submarine-aircraft-carriers/",
+   "headline": "China shows new shipborne anti-submarine helicopter, the Z-20F",
+   "claim": "H",
+   "text": "China shows new shipborne anti-submarine helicopter, the Z-20F",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377365/malaysia-says-nearly-us48-billion-1mdb-losses-may-fall-taxpayers",
+   "headline": "Malaysia says taxpayers may bear almost 20 billion ringgit of 1MDB losses",
+   "claim": "H",
+   "text": "Malaysia says taxpayers may bear almost 20 billion ringgit of 1MDB losses",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/world/article-strong-arming-social-media-firms-is-working-australia-says-clone/",
+   "headline": "Australia says higher fines make Meta, Google obey ban",
+   "claim": "H",
+   "text": "Australia says higher fines make Meta, Google obey ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans Claude use for research into breaking encryption",
+   "claim": "C",
+   "text": "Anthropic bans Claude use for cracking encryption",
+   "why": "Drops 'research' qualifier; sources say ban on research into cracking.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T03:04:42+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Bessent says Iran's economic collapse is accelerating",
+   "claim": "H",
+   "text": "Bessent says Iran's economic collapse is accelerating",
+   "why": "Sources attribute 'acceleration phase' to the US, not Bessent.",
+   "at": "2026-12-09T03:04:42+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate rejects motion to block Trump nuclear deal with Saudi Arabia",
+   "claim": "H",
+   "text": "US Senate rejects motion to block Trump nuclear deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T03:04:42+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/japan-submarines-vertical-launch-systems/",
+   "headline": "Japan plans submarines with vertical launch systems",
+   "claim": "H",
+   "text": "Japan plans submarines with vertical launch systems",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T03:04:42+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10963769",
+   "headline": "LG Energy Solution expects all 15 battery plants back online Wednesday",
+   "claim": "H",
+   "text": "LG Energy Solution expects all 15 battery plants back online Wednesday",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T03:04:42+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/china-submarine-aircraft-carriers/",
+   "headline": "China shows Z-20F anti-submarine helicopter",
+   "claim": "H",
+   "text": "The helicopter can fly from a variety of ships and carries submarine-tracking and sonar gear, helping carriers operate far from land-based air cover.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T03:04:42+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans use of Claude for research into cracking encryption",
+   "claim": "C",
+   "text": "Anthropic bans Claude use for cracking encryption",
+   "why": "Drops 'research' qualifier; widens ban to cracking itself.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T03:39:02+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate fails to advance bid to block Trump's Saudi nuclear deal",
+   "claim": "C",
+   "text": "Senate fails to block Trump's Saudi nuclear deal",
+   "why": "Drops 'advance bid' qualifier; implies the block itself failed.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T03:39:02+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/indonesia-s-first-ipo-since-msci-threat-pops-25-in-rare-debut",
+   "headline": "Bumi Atsiri Prima shares jump 25% in Indonesia IPO debut",
+   "claim": "S1",
+   "text": "Debuts have been rare in Indonesia since the MSCI warning.",
+   "why": "Source says first IPO since warning; 'rare' is not stated.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T03:39:02+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate fails to advance bid to block Trump's Saudi nuclear deal",
+   "claim": "H",
+   "text": "US Senate fails to advance bid to block Trump's Saudi nuclear deal",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T03:39:02+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/malaysia-presses-on-with-long-running-corporate-mafia-probe",
+   "headline": "Malaysia presses on with probe of alleged plot to oust executives",
+   "claim": "H",
+   "text": "A minister says the inquiry into businessmen and anti-graft officials allegedly working together continues after running for a long time.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T03:39:02+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans use of Claude for cracking encryption",
+   "claim": "W",
+   "text": "Claude users researching encryption algorithms lose access to the chatbot for that work.",
+   "why": "Ban covers cracking research only, not all encryption research",
+   "verdict": "line dropped",
+   "at": "2026-12-09T04:13:58+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "US Treasury chief Bessent says Iran's economic collapse is accelerating",
+   "claim": "H",
+   "text": "US Treasury chief Bessent says Iran's economic collapse is accelerating",
+   "why": "Source says 'US', not Bessent, made the collapse claim",
+   "at": "2026-12-09T04:13:58+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate rejects motion to block Trump's nuclear deal with Saudi Arabia",
+   "claim": "H",
+   "text": "US Senate rejects motion to block Trump's nuclear deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:13:58+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
+   "headline": "GIC, LIC set to lead anchor round in IPO of Oyo parent PRISM, sources say",
+   "claim": "H",
+   "text": "GIC, LIC set to lead anchor round in IPO of Oyo parent PRISM, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:13:58+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks",
+   "headline": "Australia's cyber and intelligence agencies investigate AI-fuelled hacks",
+   "claim": "H",
+   "text": "Australia's cyber and intelligence agencies investigate AI-fuelled hacks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:13:58+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/russia-chinese-deep-sea-robots/",
+   "headline": "Russia buys deep-sea robots from Chinese maker with device patents",
+   "claim": "H",
+   "text": "The purchase widens Moscow's dual-use imports from China past drone parts and electronics, and the maker has patented underwater designs.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T04:13:58+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans use of Claude for research into cracking encryption",
+   "claim": "S3",
+   "text": "Anthropic mathematician Levent Alpöge announced more AI-assisted proofs and called his work with Claude “quite sci-fi to actually have in hand.”",
+   "why": "Different event from the headline's ban; not about the policy.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T04:19:38+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Bessent says Iran's economic collapse is accelerating",
+   "claim": "H",
+   "text": "Bessent says Iran's economic collapse is accelerating",
+   "why": "Source attributes 'acceleration phase' to the US, not Bessent.",
+   "at": "2026-12-09T04:19:38+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate rejects motion to block Trump's nuclear deal with Saudi Arabia",
+   "claim": "H",
+   "text": "US Senate rejects motion to block Trump's nuclear deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:19:38+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Bessent says Iran's economic collapse has entered an acceleration phase",
+   "claim": "C",
+   "text": "Bessent says Iran's economic collapse is accelerating",
+   "why": "Sources attribute the quote to 'US', not Bessent",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T04:55:16+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Bessent says Iran's economic collapse has entered an acceleration phase",
+   "claim": "H",
+   "text": "Bessent says Iran's economic collapse has entered an acceleration phase",
+   "why": "Sources attribute the quote to 'US', not Bessent",
+   "at": "2026-12-09T04:55:16+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate rejects bid to block nuclear technology deal with Saudi Arabia",
+   "claim": "H",
+   "text": "US Senate rejects bid to block nuclear technology deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:55:16+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
+   "headline": "GIC, LIC set to lead anchor investment in Oyo parent PRISM's IPO, sources say",
+   "claim": "H",
+   "text": "GIC, LIC set to lead anchor investment in Oyo parent PRISM's IPO, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:55:16+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/south-koreas-ruling-party-moves-to-impeach-chief-justice",
+   "headline": "South Korea's ruling party seeks to impeach Chief Justice Jo Hee-de",
+   "claim": "H",
+   "text": "South Korea's ruling party seeks to impeach Chief Justice Jo Hee-de",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:55:16+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/japan-submarines-vertical-launch-systems/",
+   "headline": "Japan plans to build submarines with vertical launch systems",
+   "claim": "H",
+   "text": "Japan plans to build submarines with vertical launch systems",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:55:16+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/",
+   "headline": "Slavia Prague beat injury-hit Bayern Munich 5-3 in Champions League",
+   "claim": "H",
+   "text": "Slavia Prague beat injury-hit Bayern Munich 5-3 in Champions League",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:56:17+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Bessent says Iran's economic collapse is in acceleration phase",
+   "claim": "C",
+   "text": "Bessent says Iran's economic collapse is accelerating",
+   "why": "Drops source's 'acceleration phase'; same Bessent attribution gap.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T05:29:06+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Bessent says Iran's economic collapse is in acceleration phase",
+   "claim": "H",
+   "text": "Bessent says Iran's economic collapse is in acceleration phase",
+   "why": "Source attributes 'acceleration phase' to 'US', not Bessent.",
+   "at": "2026-12-09T05:29:06+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
+   "headline": "GIC, LIC set to lead anchor round in PRISM IPO, sources say",
+   "claim": "H",
+   "text": "GIC, LIC set to lead anchor round in PRISM IPO, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T05:29:06+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf",
+   "headline": "Houthi strike damages Kingdom Tower in Riyadh, 13 injured",
+   "claim": "W",
+   "text": "Residents and workers in Riyadh face repeated strikes on major buildings in the capital.",
+   "why": "Sources don't say residents or workers are affected.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T06:04:49+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Bessent says Iran's economic collapse is in an acceleration phase",
+   "claim": "H",
+   "text": "Bessent says Iran's economic collapse is in an acceleration phase",
+   "why": "Sources attribute the 'acceleration phase' claim to the US, not Bessent.",
+   "at": "2026-12-09T06:04:49+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
+   "headline": "GIC and LIC set to lead anchor investment in Oyo parent PRISM's IPO",
+   "claim": "H",
+   "text": "GIC and LIC set to lead anchor investment in Oyo parent PRISM's IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T06:04:49+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/south-koreas-ruling-party-moves-to-impeach-chief-justice",
+   "headline": "South Korea's ruling party moves to impeach Chief Justice Jo Hee-de",
+   "claim": "H",
+   "text": "South Korea's ruling party moves to impeach Chief Justice Jo Hee-de",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T06:04:49+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p1#a261209p1",
+   "headline": "Polymarket's $1 billion fundraising is held up, sources say",
+   "claim": "H",
+   "text": "Polymarket's $1 billion fundraising is held up, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T06:04:49+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/2027-icpc-moves-to-tackle-vote-buying-illegal-campaign-financing/",
+   "headline": "Nigeria's ICPC plans drive on vote buying and illegal campaign funding",
+   "claim": "H",
+   "text": "Nigeria's ICPC plans drive on vote buying and illegal campaign funding",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T06:04:49+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/south-korea-ruling-party-impeach-top-judge-martial-law-6644551",
+   "headline": "South Korea's ruling party seeks to impeach chief justice",
+   "claim": "C",
+   "text": "Korea's ruling party seeks to impeach chief justice",
+   "why": "Drops 'South' from 'South Korea', leaving 'Korea' ambiguous",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T06:39:50+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Bessent says Iran's economic collapse is accelerating",
+   "claim": "H",
+   "text": "Bessent says Iran's economic collapse is accelerating",
+   "why": "Source attributes 'acceleration phase' to 'US', not Bessent",
+   "at": "2026-12-09T06:39:50+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/2027-icpc-moves-to-tackle-vote-buying-illegal-campaign-financing/",
+   "headline": "Nigeria's ICPC to step up campaigns against 2027 vote buying",
+   "claim": "C",
+   "text": "Nigeria's ICPC to step up campaigns against vote buying",
+   "why": "Drops '2027' qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T06:39:50+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
+   "headline": "GIC and LIC set to lead PRISM's anchor round, sources say",
+   "claim": "H",
+   "text": "GIC and LIC set to lead PRISM's anchor round, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T06:39:50+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p1#a261209p1",
+   "headline": "Polymarket's $1 billion raise is held up, sources say",
+   "claim": "H",
+   "text": "Polymarket's $1 billion raise is held up, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T06:39:50+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/2027-icpc-moves-to-tackle-vote-buying-illegal-campaign-financing/",
+   "headline": "Nigeria's ICPC to step up campaigns against 2027 vote buying",
+   "claim": "H",
+   "text": "Nigeria's ICPC to step up campaigns against 2027 vote buying",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T06:39:50+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p1#a261209p1",
+   "headline": "Polymarket's $1 billion raise is held up, sources say",
+   "claim": "H",
+   "text": "Polymarket's $1 billion raise is held up, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T07:17:28+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p4#a261209p4",
+   "headline": "Crypto slump triggers margin calls on Trump Media's $2.5 billion bitcoin bet",
+   "claim": "H",
+   "text": "Crypto slump triggers margin calls on Trump Media's $2.5 billion bitcoin bet",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T07:17:28+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-6647451",
+   "headline": "Half of euro zone workers say AI is useful, ECB poll finds",
+   "claim": "H",
+   "text": "Half of euro zone workers say AI is useful, ECB poll finds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T07:17:28+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "headline": "Microsoft's Brad Smith warns time is short on AI safety",
+   "claim": "H",
+   "text": "Microsoft's Brad Smith warns time is short on AI safety",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T07:17:28+00:00"
   }
  ]
 }

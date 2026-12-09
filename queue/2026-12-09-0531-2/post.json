@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-09-0531-2",
+ "batch": "2026-12-09-0531",
+ "n": 2,
+ "created": "2026-12-09T05:31:22+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+    "licence": "CC BY 2.5",
+    "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped_%28trimmed%29.jpg",
+    "title": "Donald Trump (29273256122) - Cropped (trimmed)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US Senate rejects bid to block Trump's nuclear deal with Saudi Arabia\n\nRepublican senators Susan Collins, John Kennedy and Rand Paul joined Democrats in backing the motion on Tuesday. Democrats warned that the 30-year agreement sets a dangerous precedent and weakens decades of work to stop nuclear weapons from spreading.\n\nReported by The Guardian; The New York Times; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-09-0531-2\n\n#ussenate #dealmaking #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html",
+  "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia"
+ ],
+ "headlines": [
+  "US Senate rejects bid to block Trump's nuclear deal with Saudi Arabia"
+ ],
+ "cover": "US Senate rejects bid to block Saudi nuclear deal",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "score": 9.733,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "US Senate"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "Republican senators Susan Collins, John Kennedy and Rand Paul joined Democrats in backing the motion on Tuesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Saudi de facto ruler Mohammed bin Salman has said the kingdom would match any Iranian bomb. Democrats warned that the 30-year agreement sets a dangerous precedent and weakens decades of work to stop nuclear weapons from spreading.",
+ "supported": "64cad2ee3bbd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The New York Times",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-08T23:47:22+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-08T23:49:34+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-09T00:07:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+  "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html"
+ ],
+ "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+ "credit_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+  "licence": "CC BY 2.5",
+  "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped_%28trimmed%29.jpg",
+  "title": "Donald Trump (29273256122) - Cropped (trimmed)",
+  "source": "wikimedia-commons"
+ },
+ "status": "queued",
+ "published": "2026-12-09T05:31:22+00:00",
+ "story": "",
+ "qa": {
+  "key": "0415a00f0598cd08008b36b8",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-09T05:32:31+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0196,
+  "attempts": 1,
+  "dry": true
+ },
+ "publish_after": "2026-12-09T07:00:54+00:00",
+ "slot_fill": true,
+ "issue": 77
+}

@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-09-0718-2",
+ "batch": "2026-12-09-0718",
+ "n": 2,
+ "created": "2026-12-09T07:18:54+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea's Kospi falls 1.27% ahead of Fed decision, Nvidia earnings\n\nNvidia (NASDAQ: NVDA) · Markets\n\nThe Korea Composite Stock Price Index closed down 67.53 points at 5,260.88 on Wednesday, after opening 1.63% lower. US stocks ended higher overnight, with the Dow Jones Industrial Average up 0.63% and the Nasdaq composite up 0.84%.\n\nOfficial figure: The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026. Source: Federal Reserve Board via FRED.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-09-0718-2\n\nSend this on if you trade Korean stocks or hold Nvidia.\n\n#nvidia #earnings #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10964438"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10963480",
+  "https://www.koreaherald.com/article/10964438"
+ ],
+ "headlines": [
+  "South Korea's Kospi falls 1.27% ahead of Fed decision, Nvidia earnings"
+ ],
+ "cover": "Kospi falls 1.27% before Fed decision, Nvidia earnings",
+ "share_for": "if you trade Korean stocks or hold Nvidia",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.3,
+ "figure": "1.27%",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Nvidia",
+  "Nvidia Corp.",
+  "Federal Reserve"
+ ],
+ "venue": "Korea Exchange",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "The Korea Composite Stock Price Index closed down 67.53 points at 5,260.88 on Wednesday, after opening 1.63% lower.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Investors stayed wary of Nvidia's delayed quarterly earnings report, while the Korean won traded higher against the US dollar. US stocks ended higher overnight, with the Dow Jones Industrial Average up 0.63% and the Nasdaq composite up 0.84%.",
+ "supported": "24c61a0b2c5e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-09T09:34:17+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-08 3.75; DFEDTARU 2026-12-08 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88 Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier. SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000 Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001045810 10-Q ",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-08"
+  },
+  {
+   "text": "The range was 3.50% to 3.75% before that date.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-08 3.75; DFEDTARU 2026-12-08 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88 Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier. SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000 Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001045810 10-Q ",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-08"
+  },
+  {
+   "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, against $46.74 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-08 3.75; DFEDTARU 2026-12-08 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88 Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier. SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000 Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001045810 10-Q ",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 50,
+    "s": "67.53",
+    "quote": "… the benchmark Korea Composite Stock Price Index fell 67.53 points …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10964438",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 103,
+    "s": "1.63%",
+    "quote": "After opening 1.63 percent lower …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10964438",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 202,
+    "s": "0.63%",
+    "quote": "The Dow Jones Industrial Average rose 0.63 percent …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10964438",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 236,
+    "s": "0.84%",
+    "quote": "… and the tech-heavy Nasdaq composite climbed 0.84 percent.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10964438",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10964438",
+  "https://www.koreaherald.com/article/10963480"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-09"
+  }
+ ],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: headline: headline figure 1.27 contradicts the 0.63 and 0.84 and 1.63 the dek and report state"
+ ]
+}
