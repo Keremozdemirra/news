@@ -13,11 +13,13 @@
  "only": "facebook",
  "qa": {
   "key": "f6ffa33938eebe7135f8c52d",
-  "verdict": "error",
+  "verdict": "pass",
   "reasons": [],
-  "at": "2026-12-09T09:38:47+00:00",
-  "error": "ModuleNotFoundError: No module named 'PIL'",
-  "attempts": 0,
+  "at": "2026-12-09T09:40:29+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0109,
+  "attempts": 1,
   "dry": true
  }
 }

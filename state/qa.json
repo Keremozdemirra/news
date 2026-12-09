@@ -12,14 +12,14 @@
    "dry": 0
   },
   "2026-12-09": {
-   "calls": 8,
-   "pass": 7,
-   "fail": 1,
+   "calls": 10,
+   "pass": 8,
+   "fail": 2,
    "error": 9,
    "cached": 0,
    "deterministic": 0,
-   "cost_usd": 0.1492,
-   "seconds": 37.6,
+   "cost_usd": 0.1839,
+   "seconds": 46.6,
    "dry": 0
   }
  },
@@ -117,6 +117,39 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0226,
    "seconds": 6.5
+  },
+  "f6ffa33938eebe7135f8c52d": {
+   "key": "f6ffa33938eebe7135f8c52d",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-09T09:40:29+00:00",
+   "version": "1",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0109,
+   "seconds": 2.2
+  },
+  "b970821f7940ecc78ce0cd0a": {
+   "key": "b970821f7940ecc78ce0cd0a",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "short frame1",
+     "detail": "The photo is a wine glass on a restaurant table but the credit calls it a 'Trump · File photo, 2022' by Elbert Hampton, while the Commons file is a Gage Skidmore portrait of Trump."
+    },
+    {
+     "code": "wrong_subject",
+     "frame": "short frame2",
+     "detail": "The picture shows a man in front of a tower, labelled 'United States Senate' while the on-screen text names Mohammed bin Salman, so photo, label and text do not match."
+    }
+   ],
+   "at": "2026-12-09T09:50:32+00:00",
+   "version": "1",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0238,
+   "seconds": 6.8
   }
  }
 }
