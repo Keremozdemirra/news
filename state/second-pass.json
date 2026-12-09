@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T11:06:51+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T11:40:36+00:00",
-   "checked": 7,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T11:41:14+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,62 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T03:04:42+00:00",
+   "checked": 10,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T03:06:31+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12",
-   "headline": "Tesla ends merger talks with SpaceX",
-   "claim": "C",
-   "text": "Tesla ends SpaceX merger talks, no agreement on terms",
-   "why": "adds 'no agreement on terms', not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/standard-chartered-suffers-extended-online-bank-outage-after-cyberattacks",
-   "headline": "Standard Chartered suspends online retail banking across Asia and Africa",
-   "claim": "C",
-   "text": "StanChart suspends online banking in Asia, Africa",
-   "why": "drops 'retail', widening scope beyond online retail banking",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html",
-   "headline": "Bernstein cuts Micron to market-perform from outperform",
-   "claim": "S1",
-   "text": "Bernstein expects DRAM chip pricing to peak, according to the analyst note.",
-   "why": "source says some memory prices soften, copy says all DRAM",
-   "verdict": "line dropped",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-   "headline": "Fed Chair Kevin Warsh avoids sharing policy views",
-   "claim": "C",
-   "text": "Warsh avoids sharing policy views as debate grows",
-   "why": "adds causal 'as debate grows' link not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12",
-   "headline": "Tesla ends merger talks with SpaceX",
-   "claim": "H",
-   "text": "The Elon Musk-led companies could not agree on terms of a combination, with how to value each business a key sticking point, Tesla said in a filing.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss",
-   "headline": "North Korean state TV shows citizens donating by app to build warships",
-   "claim": "H",
-   "text": "North Korean state TV shows citizens donating by app to build warships",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
    "headline": "Supreme Court hears parents' challenge to Washington State's notification rules",
@@ -3766,6 +3713,56 @@
    "text": "Australia says higher fines make Meta, Google obey ban",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans Claude use for research into breaking encryption",
+   "claim": "C",
+   "text": "Anthropic bans Claude use for cracking encryption",
+   "why": "Drops 'research' qualifier; sources say ban on research into cracking.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T03:04:42+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Bessent says Iran's economic collapse is accelerating",
+   "claim": "H",
+   "text": "Bessent says Iran's economic collapse is accelerating",
+   "why": "Sources attribute 'acceleration phase' to the US, not Bessent.",
+   "at": "2026-12-09T03:04:42+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate rejects motion to block Trump nuclear deal with Saudi Arabia",
+   "claim": "H",
+   "text": "US Senate rejects motion to block Trump nuclear deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T03:04:42+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/japan-submarines-vertical-launch-systems/",
+   "headline": "Japan plans submarines with vertical launch systems",
+   "claim": "H",
+   "text": "Japan plans submarines with vertical launch systems",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T03:04:42+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10963769",
+   "headline": "LG Energy Solution expects all 15 battery plants back online Wednesday",
+   "claim": "H",
+   "text": "LG Energy Solution expects all 15 battery plants back online Wednesday",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T03:04:42+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/china-submarine-aircraft-carriers/",
+   "headline": "China shows Z-20F anti-submarine helicopter",
+   "claim": "H",
+   "text": "The helicopter can fly from a variety of ships and carries submarine-tracking and sonar gear, helping carriers operate far from land-based air cover.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T03:04:42+00:00"
   }
  ]
 }

@@ -15,7 +15,7 @@
    "calls": 1,
    "pass": 1,
    "fail": 0,
-   "error": 1,
+   "error": 2,
    "cached": 0,
    "deterministic": 0,
    "cost_usd": 0.0203,
