@@ -42,5 +42,16 @@
   "dek": "Saudi civil defense says 13 people, seven Saudis and six residents, were hurt when a Houthi projectile struck a tower early Wednesday.",
   "person": "",
   "company": ""
+ },
+ "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss": {
+  "at": "2026-12-09T22:46:26+00:00",
+  "first": "2026-12-09T22:46:26+00:00",
+  "headline": "One killed in drone attack that Colombian president says targeted him",
+  "why": "select: skip topic 'killed'",
+  "newsrooms": 4,
+  "score": 10.59,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }

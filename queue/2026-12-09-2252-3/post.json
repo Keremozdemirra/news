@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-09-2252-3",
+ "batch": "2026-12-09-2252",
+ "n": 3,
+ "created": "2026-12-09T22:53:13+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia cuts Jensen Huang's salary to $1 through fiscal 2028\n\nNvidia (NASDAQ: NVDA), Jensen Huang · Business\n\nNvidia CEO Jensen Huang's pay drops to $1 through fiscal 2028, and four executives get $15 million each in stock, an 8-K says. Colette Kress, who held the interim CEO role, receives $20 million more for that stint.\n\nReported by TechCrunch; Fortune.\nFull article and sources: boardread.news/s/2026-12-09-2252-3\n\nSend this on if you hold Nvidia shares.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261209/p49#a261209p49"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation/",
+  "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+  "https://www.techmeme.com/261209/p49#a261209p49"
+ ],
+ "headlines": [
+  "Nvidia cuts Jensen Huang's salary to $1 through fiscal 2028"
+ ],
+ "cover": "Nvidia cuts Huang's salary to $1 through fiscal 2028",
+ "share_for": "if you hold Nvidia shares",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+ "score": 8.426,
+ "figure": "$1",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "Jensen Huang",
+ "person_role": "Taiwanese-American businessman, Nvidia CEO",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "Nvidia CEO Jensen Huang's pay drops to $1 through fiscal 2028, and four executives get $15 million each in stock, an 8-K says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Colette Kress, who held the interim CEO role, receives $20 million more for that stint. In the report, Nvidia admits management failed to set \"an appropriate tone at the top.\" The pay changes appear in an 8-K filing made while the earnings report was still delayed.",
+ "supported": "8c5beb6f200f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "TechCrunch",
+  "Fortune"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-09T21:48:56+00:00"
+  ],
+  [
+   "Fortune",
+   "2026-12-09T22:25:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 37,
+    "s": "$1",
+    "quote": "… Jensen Huang's salary is cut to $1 through FY 2028 and four …",
+    "outlet": "TechCrunch",
+    "url": "https://www.techmeme.com/261209/p49#a261209p49",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 39,
+    "s": "$1",
+    "quote": "… Jensen Huang's salary is cut to $1 through FY 2028 and four …",
+    "outlet": "TechCrunch",
+    "url": "https://www.techmeme.com/261209/p49#a261209p49",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Nvidia cuts Jensen Huang's salary to $1 through fiscal 2028",
+  "figure": "$1",
+  "rows": [
+   {
+    "outlet": "TechCrunch",
+    "url": "https://www.techmeme.com/261209/p49#a261209p49",
+    "span": "Jensen Huang's salary is cut to $1 through FY 2028 and four",
+    "figure": "$1",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation/",
+    "span": "Nvidia’s delayed filing shows he’s back at a $1 salary.",
+    "figure": "$1",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation/",
+  "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+ ],
+ "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-09"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Anders Eidesvik",
+  "licence": "CC BY 4.0",
+  "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_008_%28cropped%29.jpg",
+  "title": "Jensen huang stanford 2026-04-30 008 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T22:53:13+00:00",
+ "story": ""
+}

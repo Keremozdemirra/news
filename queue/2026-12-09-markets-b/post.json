@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-09-markets-b",
+ "kind": "story",
+ "created": "2026-12-09T22:46:26+00:00",
+ "publish_after": "2026-12-09T22:47:26+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 6,
+ "urls": [],
+ "headlines": [
+  "Markets close: rates and energy"
+ ],
+ "after": "2026-12-09-markets",
+ "qa": {
+  "key": "29492479592ab4dc456b5984",
+  "verdict": "error",
+  "reasons": [],
+  "at": "2026-12-09T22:56:16+00:00",
+  "error": "ModuleNotFoundError: No module named 'PIL'",
+  "attempts": 0,
+  "dry": true
+ }
+}

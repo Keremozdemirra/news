@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-09-markets",
+ "kind": "story",
+ "created": "2026-12-09T22:46:23+00:00",
+ "publish_after": "2026-12-09T22:46:23+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 6,
+ "urls": [],
+ "headlines": [
+  "Markets close: currencies"
+ ],
+ "qa": {
+  "key": "08c668d3d9918a7a5031d2c7",
+  "verdict": "error",
+  "reasons": [],
+  "at": "2026-12-09T22:56:16+00:00",
+  "error": "ModuleNotFoundError: No module named 'PIL'",
+  "attempts": 0,
+  "dry": true
+ }
+}

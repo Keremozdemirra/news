@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-09-2256-1",
+ "batch": "2026-12-09-2256",
+ "n": 1,
+ "created": "2026-12-09T22:56:10+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Charlotte Caslick says she is 100% open to switching to England\n\nRugby Australia, Charlotte Caslick · Sport\n\nCaslick, from Queensland, won sevens Olympic gold for Australia in 2016 and is a two-time Sevens player of the year. She says the Rugby Australia offer was minimum wage, and she is now seeking a return to rugby after her stint in the NRLW.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-09-2256-1\n\nSend this on if you follow women's rugby in Australia or England.\n\n#rugbyaustralia #caslick #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/10/charlotte-caslick-australia-rugby-star-open-to-england-switch"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/rugby-union/articles/c60qj22k0980o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/10/charlotte-caslick-australia-rugby-star-open-to-england-switch"
+ ],
+ "headlines": [
+  "Charlotte Caslick says she is 100% open to switching to England"
+ ],
+ "share_for": "if you follow women's rugby in Australia or England",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.122,
+ "figure": "",
+ "company": "Rugby Australia",
+ "ticker": null,
+ "person": "Charlotte Caslick",
+ "person_role": "Australian rugby sevens player, Olympic gold medallist",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The sevens Olympic champion left rugby union for the Roosters after a minimum-wage three-month trial offer from Rugby Australia, and her mother was born in England.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Caslick, from Queensland, won sevens Olympic gold for Australia in 2016 and is a two-time Sevens player of the year. She says the Rugby Australia offer was minimum wage, and she is now seeking a return to rugby after her stint in the NRLW.",
+ "supported": "2469abe1a75b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-09T13:18:52+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-09T22:29:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 30,
+    "s": "100%",
+    "quote": "Australian rugby star Charlotte Caslick ‘100% open’ to England switch.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/10/charlotte-caslick-australia-rugby-star-open-to-england-switch",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Charlotte Caslick says she is 100% open to switching to England",
+  "figure": "100%",
+  "rows": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/10/charlotte-caslick-australia-rugby-star-open-to-england-switch",
+    "span": "Australian rugby star Charlotte Caslick ‘100% open’ to England switch.",
+    "figure": "100%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c60qj22k0980o?at_medium=RSS&at_campaign=rss",
+    "span": "Aussie star Caslick '100% open' to Red Roses switch.",
+    "figure": "100%",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/10/charlotte-caslick-australia-rugby-star-open-to-england-switch",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/c60qj22k0980o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T22:56:10+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

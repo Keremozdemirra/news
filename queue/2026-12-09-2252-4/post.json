@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-09-2252-4",
+ "batch": "2026-12-09-2252",
+ "n": 4,
+ "created": "2026-12-09T22:54:43+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Official Portrait of FBI Director Kash Patel.jpg",
+   "credit": "Photo: Federal Bureau of Investigation, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Federal Bureau of Investigation",
+    "licence": "Public domain",
+    "file": "Official Portrait of FBI Director Kash Patel.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_FBI_Director_Kash_Patel.jpg",
+    "title": "Official Portrait of FBI Director Kash Patel",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "FBI Director Kash Patel meets Russian officials in Moscow, sources say\n\nFBI, Kash Patel · Politics\n\nFBI Director Kash Patel made an unannounced visit on Sunday, the first by an FBI director since Robert Mueller in 2013. Several people familiar with the matter confirmed the visit on Wednesday.\n\nReported by The Guardian; Axios; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-09-2252-4\n\nSend this on if you follow US and Russian diplomacy.\n\n#fbi #kashpatel #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow",
+  "https://www.scmp.com/news/world/united-states-canada/article/3377494/fbi-director-kash-patel-made-unannounced-visit-russia-insiders-say",
+  "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow"
+ ],
+ "headlines": [
+  "FBI Director Kash Patel meets Russian officials in Moscow, sources say"
+ ],
+ "cover": "Patel meets Russian officials in Moscow, sources say",
+ "share_for": "if you follow US and Russian diplomacy",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Official Portrait of FBI Director Kash Patel.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Official Portrait of FBI Director Kash Patel.jpg",
+ "score": 8.978,
+ "figure": "",
+ "company": "FBI",
+ "ticker": null,
+ "person": "Kash Patel",
+ "person_role": "American lawyer, FBI director",
+ "image_query": "J. Edgar Hoover Building",
+ "orgs": [
+  "FBI",
+  "Federal Security Service",
+  "Justice Department"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "FBI Director Kash Patel made an unannounced visit on Sunday, the first by an FBI director since Robert Mueller in 2013.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Axios, citing four sources, reported that Patel met Alexander Bortnikov, director of Russia's Federal Security Service. Neither the FBI nor the Justice Department announced the visit. The purpose of the trip is not known. Several people familiar with the matter confirmed the visit on Wednesday.",
+ "supported": "a65d09bf68f9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Axios",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-09T18:58:47+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-09T21:38:48+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-09T22:38:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+  "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow",
+  "https://www.scmp.com/news/world/united-states-canada/article/3377494/fbi-director-kash-patel-made-unannounced-visit-russia-insiders-say"
+ ],
+ "credit": "Photo: Federal Bureau of Investigation, Public domain, via Wikimedia Commons",
+ "credit_file": "Official Portrait of FBI Director Kash Patel.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Federal Bureau of Investigation",
+  "licence": "Public domain",
+  "file": "Official Portrait of FBI Director Kash Patel.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_FBI_Director_Kash_Patel.jpg",
+  "title": "Official Portrait of FBI Director Kash Patel",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "FBI Director Kash Patel meets Russian officials in Moscow, sources say",
+  "photo_file": "Official Portrait of FBI Director Kash Patel.jpg",
+  "credit": "Photo: Federal Bureau of Investigation, Public domain, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-12-09T23:02:35+00:00",
+ "story": "",
+ "qa": {
+  "key": "6f7a43b523934b2f596f6f75",
+  "verdict": "error",
+  "reasons": [],
+  "at": "2026-12-09T22:56:15+00:00",
+  "error": "ModuleNotFoundError: No module named 'PIL'",
+  "attempts": 0,
+  "dry": true
+ }
+}

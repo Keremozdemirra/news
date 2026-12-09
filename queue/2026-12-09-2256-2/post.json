@@ -1,0 +1,143 @@
+{
+ "id": "2026-12-09-2256-2",
+ "batch": "2026-12-09-2256",
+ "n": 2,
+ "created": "2026-12-09T22:56:15+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "England bowl CSA Invitation XI out for 52 in Durban warm-up\n\nEngland · Sport\n\nThe CSA Invitation XI was dismissed for 52, and England replied with 232 for six at stumps on day one in Durban. England had hoped to give their bowlers three spells and about 15 overs, a plan undone by the inexperienced opponents' collapse.\n\nReported by The Guardian; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-09-2256-2\n\nSend this on if you follow England's cricket tour of South Africa.\n\n#england #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket"
+ ],
+ "links": [
+  "https://www.skysports.com/cricket/news/12040/13621975/england-make-strong-start-to-south-africa-tour-as-csa-invitation-xi-bowled-out-for-52-with-gus-atkinson-starring",
+  "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket"
+ ],
+ "headlines": [
+  "England bowl CSA Invitation XI out for 52 in Durban warm-up"
+ ],
+ "share_for": "if you follow England's cricket tour of South Africa",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.493,
+ "figure": "52",
+ "company": "England",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The CSA Invitation XI was dismissed for 52, and England replied with 232 for six at stumps on day one in Durban.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "England led by 180 at stumps. There was no toss, as the CSA Invitation XI agreed to let the tourists field. England had hoped to give their bowlers three spells and about 15 overs, a plan undone by the inexperienced opponents' collapse.",
+ "supported": "838dd9f4a983",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-09T17:00:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-09T18:10:02+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 39,
+    "s": "52",
+    "quote": "… 52 all out …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 40,
+    "s": "52",
+    "quote": "… 52 all out …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 69,
+    "s": "232",
+    "quote": "… England 232-6 Emilio Gay out first over …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 15,
+    "s": "180",
+    "quote": "… a lead of precisely 180.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 171,
+    "s": "15",
+    "quote": "… and around 15 overs …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket",
+  "https://www.skysports.com/cricket/news/12040/13621975/england-make-strong-start-to-south-africa-tour-as-csa-invitation-xi-bowled-out-for-52-with-gus-atkinson-starring"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T22:56:15+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

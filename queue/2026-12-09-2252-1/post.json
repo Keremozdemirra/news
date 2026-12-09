@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-09-2252-1",
+ "batch": "2026-12-09-2252",
+ "n": 1,
+ "created": "2026-12-09T22:52:44+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Nvidia sign.jpg",
+   "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Will Buckner",
+    "licence": "CC BY 2.0",
+    "file": "Nvidia sign.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+    "title": "Nvidia sign",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia's delayed 10-Q confirms government probes into Megaspeed dealings\n\nNvidia (NASDAQ: NVDA) · Business\n\nThe filing says the SEC and the Departments of Justice and Commerce are investigating Nvidia, Megaspeed and CEO Jensen Huang. Nvidia filed the Form 10-Q on Wednesday, within the extended deadline, and disclosed new details about its business.\n\nEarlier on BoardRead: BoardRead's 9th report on Nvidia in seven days. On 9 Dec: US charges three over diverting Nvidia servers to China.\n\nReported by Business Insider.\nFull article and sources: boardread.news/s/2026-12-09-2252-1\n\nSend this on if you hold Nvidia shares.\n\n#nvidia #megaspeed #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/nvidia-files-delayed-10q-quarterly-report-2026-12"
+ ],
+ "links": [
+  "https://www.businessinsider.com/nvidia-files-delayed-10q-quarterly-report-2026-12"
+ ],
+ "headlines": [
+  "Nvidia's delayed 10-Q confirms government probes into Megaspeed dealings"
+ ],
+ "cover": "Nvidia 10-Q confirms probes into Megaspeed dealings",
+ "share_for": "if you hold Nvidia shares",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "Nvidia sign.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Nvidia sign.jpg",
+ "score": 8.492,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "",
+ "person_role": "Taiwanese-American businessman, Nvidia CEO",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia",
+  "SEC",
+  "Megaspeed"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "The filing says the SEC and the Departments of Justice and Commerce are investigating Nvidia, Megaspeed and CEO Jensen Huang.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nvidia filed the Form 10-Q on Wednesday, within the extended deadline, and disclosed new details about its business.",
+ "supported": "d5e398381f44",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider"
+ ],
+ "coverage": [
+  [
+   "Business Insider",
+   "2026-12-09T22:42:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-09-0305-1/",
+  "ref": "2026-12-09-0305-1",
+  "text": "BoardRead's 9th report on Nvidia in seven days. On 9 Dec: US charges three over diverting Nvidia servers to China."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.businessinsider.com/nvidia-files-delayed-10q-quarterly-report-2026-12"
+ ],
+ "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Nvidia sign.jpg",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-09"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Will Buckner",
+  "licence": "CC BY 2.0",
+  "file": "Nvidia sign.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+  "title": "Nvidia sign",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T22:52:44+00:00",
+ "story": ""
+}

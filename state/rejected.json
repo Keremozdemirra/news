@@ -4,16 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R48"
  },
- "https://www.businessinsider.com/aoc-senate-bid-offers-career-lesson-2026-12": {
-  "at": "2026-12-08T22:19:42+00:00",
-  "n": 2,
-  "why": "repeats recent headline R24"
- },
- "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/": {
-  "at": "2026-12-08T22:19:42+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms": {
   "at": "2026-12-08T22:53:51+00:00",
   "n": 4,
@@ -408,5 +398,35 @@
   "at": "2026-12-09T21:56:36+00:00",
   "n": 1,
   "why": "same event as story 6"
+ },
+ "https://www.axios.com/2026/12/09/fed-rates-warsh-trump": {
+  "at": "2026-12-09T22:52:22+00:00",
+  "n": 2,
+  "why": "repeats recent headline R7"
+ },
+ "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html": {
+  "at": "2026-12-09T22:52:22+00:00",
+  "n": 3,
+  "why": "same event as story 7"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-09/trump-accuses-fed-of-trying-to-kill-us-economy-with-rate-hike": {
+  "at": "2026-12-09T22:52:22+00:00",
+  "n": 1,
+  "why": "repeats recent headline R7"
+ },
+ "https://www.thenationalnews.com/future/technology/2026/12/09/us-fed-on-alert-for-ai-cyber-criminals-kevin-warsh-says/": {
+  "at": "2026-12-09T22:52:22+00:00",
+  "n": 2,
+  "why": "repeats recent headline R7"
+ },
+ "https://www.theverge.com/entertainment/1052942/dune-part-three-review": {
+  "at": "2026-12-09T22:52:22+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/business/trump-meets-ai-advisers-corporate-executives-about-ai-powered-hacks-6660226": {
+  "at": "2026-12-09T22:52:22+00:00",
+  "n": 1,
+  "why": "repeats recent headline R52"
  }
 }

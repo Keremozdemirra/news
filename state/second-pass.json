@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T09:02:38+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T09:03:13+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T09:39:27+00:00",
    "checked": 5,
    "held": 2,
@@ -1199,104 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T22:51:54+00:00",
+   "checked": 11,
+   "held": 7,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T22:55:37+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
-   "headline": "House of Commons approves £3bn plan for first phase of Westminster restoration",
-   "claim": "S1",
-   "text": "Work on the crumbling buildings had been held up for years by worry over a backlash from voters.",
-   "why": "source says 'potential backlash'; copy drops hedge",
-   "verdict": "line dropped",
-   "at": "2026-12-08T20:34:47+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/mamdani-s-nyc-tax-plan-pushes-muni-yields-to-11-for-city-s-rich",
-   "headline": "Mamdani's tax plan pushes New York muni yields to 11% for top earners",
-   "claim": "C",
-   "text": "Mamdani tax plan pushes NYC muni yields to 11%",
-   "why": "drops 'for top earners' qualifier; implies all NYC munis",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T20:34:47+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/mamdani-s-nyc-tax-plan-pushes-muni-yields-to-11-for-city-s-rich",
-   "headline": "Mamdani's tax plan pushes New York muni yields to 11% for top earners",
-   "claim": "H",
-   "text": "Mamdani's tax plan pushes New York muni yields to 11% for top earners",
-   "why": "source: yields on a subset of munis, not all NY munis",
-   "at": "2026-12-08T20:34:47+00:00"
-  },
-  {
-   "url": "https://www.axios.com/2026/12/08/steven-cheung-leaving-trump-white-house",
-   "headline": "Steven Cheung to leave White House communications job",
-   "claim": "H",
-   "text": "Cheung, who has been with Trump since 2016, says he will take up private sector work, leaving another gap in the press team after the Waltz pick.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T20:34:47+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
-   "headline": "Syrians mark two years since Assad's ouster",
-   "claim": "H",
-   "text": "Two years on, Syrians face poverty as promised foreign investment has not arrived, and the new parliament lacks the powers to reform old laws.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T20:34:47+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout",
-   "headline": "Argentina's Milei raises prospect of sovereign bond buyback after selloff",
-   "claim": "H",
-   "text": "Argentina's Milei raises prospect of sovereign bond buyback after selloff",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T20:34:47+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/bill-belichick-nfl-north-carolina-bowl/",
-   "headline": "Belichick brushes off NFL speculation before North Carolina meets Illinois",
-   "claim": "H",
-   "text": "Belichick brushes off NFL speculation before North Carolina meets Illinois",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T20:36:39+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-nobel-laureates-dmitry-muratov-ai-lab-employees-red-lines/",
-   "headline": "Nobel laureates urge AI lab staff to define red lines for development",
-   "claim": "C",
-   "text": "Nobel laureates urge AI staff to define red lines",
-   "why": "Drops 'lab', broadening who is urged",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T21:08:36+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
-   "headline": "Wells Fargo Investment Institute expects earnings to drive 2027 stock gains",
-   "claim": "C",
-   "text": "Wells Fargo Institute sees earnings driving 2027 gains",
-   "why": "Drops 'Investment' from the firm's name",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T21:08:36+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-nobel-laureates-dmitry-muratov-ai-lab-employees-red-lines/",
-   "headline": "Nobel laureates urge AI lab staff to define red lines for development",
-   "claim": "H",
-   "text": "An open letter asks researchers and engineers to speak out, or quit their companies, if development crosses those limits.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T21:08:36+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
-   "headline": "Wells Fargo Investment Institute expects earnings to drive 2027 stock gains",
-   "claim": "H",
-   "text": "Wells Fargo Investment Institute expects earnings to drive 2027 stock gains",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T21:08:36+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-seeks-to-end-navarro-contempt-case-avoid-supreme-court-showdown",
    "headline": "US moves to drop Peter Navarro contempt of Congress prosecution",
@@ -3743,6 +3648,98 @@
    "text": "Rubio does not explicitly commit to staying at State through Trump's term",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T21:56:19+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p46#a261209p46",
+   "headline": "Broadcom fiscal fourth-quarter revenue rises 97% year on year to $35.4 billion",
+   "claim": "C",
+   "text": "Broadcom quarterly revenue rises 97% to $35.4 billion",
+   "why": "drops 'year on year'; 97% could read as sequential growth",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T22:51:54+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+   "headline": "House approves bill banning Chinese car sales, which still needs the Senate",
+   "claim": "C",
+   "text": "House approves bill banning Chinese car sales",
+   "why": "drops 'still needs the Senate' qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T22:51:54+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
+   "headline": "EU Commission says poultry proposal would end chick killing",
+   "claim": "H",
+   "text": "EU Commission says poultry proposal would end chick killing",
+   "why": "Source excerpt is truncated; nothing on chick killing.",
+   "at": "2026-12-09T22:51:54+00:00"
+  },
+  {
+   "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
+   "headline": "Rubio does not commit to staying at State through Trump's term",
+   "claim": "C",
+   "text": "Rubio does not commit to staying through Trump's term",
+   "why": "drops 'at State'; now reads as any government post",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T22:51:54+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p46#a261209p46",
+   "headline": "Broadcom fiscal fourth-quarter revenue rises 97% year on year to $35.4 billion",
+   "claim": "H",
+   "text": "Broadcom fiscal fourth-quarter revenue rises 97% year on year to $35.4 billion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T22:51:54+00:00"
+  },
+  {
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "headline": "Bank of Canada raises its overnight rate by 25 basis points to 2.75%",
+   "claim": "H",
+   "text": "Bank of Canada raises its overnight rate by 25 basis points to 2.75%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T22:51:54+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
+   "headline": "Rubio says Zelenskyy is ungrateful, doubts quick end to Ukraine war",
+   "claim": "H",
+   "text": "Rubio says Zelenskyy is ungrateful, doubts quick end to Ukraine war",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T22:51:54+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+   "headline": "House approves bill banning Chinese car sales, which still needs the Senate",
+   "claim": "H",
+   "text": "House approves bill banning Chinese car sales, which still needs the Senate",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T22:51:54+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176",
+   "headline": "Reuters poll expects Bank of Japan to raise rates in December",
+   "claim": "H",
+   "text": "Reuters poll expects Bank of Japan to raise rates in December",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T22:51:54+00:00"
+  },
+  {
+   "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
+   "headline": "Rubio does not commit to staying at State through Trump's term",
+   "claim": "H",
+   "text": "Rubio does not commit to staying at State through Trump's term",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T22:51:54+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/10/charlotte-caslick-australia-rugby-star-open-to-england-switch",
+   "headline": "Charlotte Caslick says she is 100% open to switching to England",
+   "claim": "H",
+   "text": "The sevens Olympic champion left rugby union for the Roosters after a minimum-wage three-month trial offer from Rugby Australia, and her mother was born in England.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T22:55:37+00:00"
   }
  ]
 }

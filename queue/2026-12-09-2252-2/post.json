@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-09-2252-2",
+ "batch": "2026-12-09-2252",
+ "n": 2,
+ "created": "2026-12-09T22:52:49+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Exa raises $500 million at a $7 billion valuation for AI search\n\nExa · AI\n\nTCV, Tiger Global, Evantic Capital and Sapphire Ventures took part in the round, Fortune reported. Exa has raised $750 million in seven months, and the new valuation is a threefold rise in that time.\n\nReported by SiliconANGLE; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-09-2252-2\n\nSend this on if you invest in AI startups.\n\n#exa #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/"
+ ],
+ "links": [
+  "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+  "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+ ],
+ "headlines": [
+  "Exa raises $500 million at a $7 billion valuation for AI search"
+ ],
+ "cover": "Exa raises $500 million at $7 billion valuation",
+ "share_for": "if you invest in AI startups",
+ "categories": [
+  "funding"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.444,
+ "figure": "$500M",
+ "company": "Exa",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Exa",
+  "Menlo Ventures",
+  "TCV"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Exa Labs, which builds search tools for AI applications, raised $500 million at a $7 billion valuation in a round led by Menlo Ventures.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "TCV, Tiger Global, Evantic Capital and Sapphire Ventures took part in the round, Fortune reported. Exa has raised $750 million in seven months, and the new valuation is a threefold rise in that time. The startup describes itself as a search engine for AI agents. Exa now describes its mission as organizing all the world's information, much as Google did in its early days.",
+ "supported": "577d50243ba5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "SiliconANGLE",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-09T19:11:23+00:00"
+  ],
+  [
+   "SiliconANGLE",
+   "2026-12-09T21:21:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 11,
+    "s": "$500 million",
+    "quote": "… has raised $500 million in funding at a $7 billion valuation.",
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 29,
+    "s": "$7 billion",
+    "quote": "… has raised $500 million in funding at a $7 billion valuation.",
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 64,
+    "s": "$500 million",
+    "quote": "… has raised $500 million in funding at a $7 billion valuation.",
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 82,
+    "s": "$7 billion",
+    "quote": "… has raised $500 million in funding at a $7 billion valuation.",
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 114,
+    "s": "$750 million",
+    "quote": "After raising $750 million in seven months …",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Exa raises $500 million at a $7 billion valuation for AI search",
+  "figure": "$500 million",
+  "rows": [
+   {
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+    "span": "has raised $500 million in funding at a $7 billion valuation.",
+    "figure": "$500 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "span": "AI search startup Exa raises $500M at $7B valuation",
+    "figure": "$500 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+  "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T22:52:49+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}
