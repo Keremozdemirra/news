@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-09-2040-1",
+ "batch": "2026-12-09-2040",
+ "n": 1,
+ "created": "2026-12-09T20:40:58+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "New Zealand's High Court rules government emissions plan unlawful\n\nThe court called the plan too weak and vague in a first-of-its-kind case, and its judgment drew on rulings from the UK and Ireland. The judgment cites cases in the UK and Ireland.\n\nReported by Financial Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-09-2040-1\n\n#highcourt #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/d8547e40-3b1e-4354-93e3-ac672772afcb?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/d8547e40-3b1e-4354-93e3-ac672772afcb?syn-25a6b1a6=1",
+  "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz"
+ ],
+ "headlines": [
+  "New Zealand's High Court rules government emissions plan unlawful"
+ ],
+ "cover": "New Zealand court rules emissions plan unlawful",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.746,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "High Court"
+ ],
+ "venue": "High Court of New Zealand",
+ "logo_names": [],
+ "dek": "The court called the plan too weak and vague in a first-of-its-kind case, and its judgment drew on rulings from the UK and Ireland.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Judges faulted its promises on climate action as vague. The judgment cites cases in the UK and Ireland.",
+ "supported": "d7ebad399c2a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-09T04:31:29+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-09T13:58:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.ft.com/content/d8547e40-3b1e-4354-93e3-ac672772afcb?syn-25a6b1a6=1",
+  "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T20:40:58+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "The interior of the High Court 05.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'The interior of the High Court 05.jpg' does not name the company the story is about"
+  ],
+  "at": "2026-12-09T20:41:02+00:00"
+ }
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T06:38:50+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T07:13:48+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T07:14:25+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,72 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T20:40:10+00:00",
+   "checked": 8,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T20:41:14+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/nato-allies-at-odds-as-over-ukraine-drone-strikes-in-baltic-sea",
-   "headline": "Estonia and Finland diverge on Ukrainian drone strikes in Baltic Sea",
-   "claim": "H",
-   "text": "The two NATO members signaled differing views on Kyiv hitting Russian vessels in neutral Baltic waters as tensions with the Kremlin climb.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T16:58:35+00:00"
-  },
-  {
-   "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-   "headline": "Google launches Nano Banana 3 image model with layer support",
-   "claim": "H",
-   "text": "The model can split a picture into separate layers for editing piece by piece, and Google is adding custom styles to the Gemini app.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T17:30:13+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-   "headline": "Comic book writer Frank Miller dies at 69",
-   "claim": "H",
-   "text": "The Sin City and 300 creator, who wrote Batman and Daredevil, died Dec. 6 of atherosclerotic cardiovascular disease, his family said.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T17:30:13+00:00"
-  },
-  {
-   "url": "https://www.euronews.com/2026/12/08/japans-revised-gdp-shows-economy-contracted-in-third-quarter",
-   "headline": "Japan's third-quarter contraction is deeper in revised GDP data",
-   "claim": "S1",
-   "text": "Prime Minister Sanae Takaichi has an economic agenda under way, and the Bank of Japan has a policy decision upcoming.",
-   "why": "source says agenda 'in focus', not 'under way'",
-   "verdict": "line dropped",
-   "at": "2026-12-08T18:05:08+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/sheinbaum-seeks-to-calm-business-fears-over-supreme-court-tax-ruling",
-   "headline": "Mexico's Sheinbaum seeks to calm business",
-   "claim": "C",
-   "text": "Sheinbaum seeks to calm business over court tax ruling",
-   "why": "adds 'over court tax ruling', which H lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T18:05:08+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
-   "headline": "China and Russia pledge closer security coordination at Beijing talks",
-   "claim": "H",
-   "text": "Beijing says the two sides oppose Japan's military build-up, while Moscow wants tighter coordination at the United Nations.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T18:05:08+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-   "headline": "Canva launches Cora AI assistant after growth slows",
-   "claim": "H",
-   "text": "Canva hopes the new assistant will draw more users, after layoffs and a slowdown in growth at the design company.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T18:05:08+00:00"
-  },
   {
    "url": "https://www.skysports.com/football/news/12040/13621616/man-city-charges-premier-league-club-set-to-argue-they-should-be-cleared-of-all-financial-charges",
    "headline": "Man City appeal against charges will be heard before Christmas",
@@ -3747,6 +3684,65 @@
    "text": "Rubio does not rule out a White House bid",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T20:03:47+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
+   "headline": "Supreme Court unanimously clears path for subscriber's privacy suit",
+   "claim": "C",
+   "text": "Supreme Court clears path for subscriber's privacy suit",
+   "why": "drops 'unanimously' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T20:40:10+00:00"
+  },
+  {
+   "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
+   "headline": "Rubio says he loves his job but does not commit to staying at State",
+   "claim": "H",
+   "text": "Rubio says he loves his job but does not commit to staying at State",
+   "why": "source says not explicitly committed through term's end, not at all",
+   "at": "2026-12-09T20:40:10+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p42#a261209p42",
+   "headline": "UK CMA opens probe into Meta over blocking rival AI agents on WhatsApp",
+   "claim": "H",
+   "text": "UK CMA opens probe into Meta over blocking rival AI agents on WhatsApp",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T20:40:10+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
+   "headline": "Woolworths shuts online operations for two days after cyberattack",
+   "claim": "H",
+   "text": "The outage at Australia's biggest grocer led the government to call emergency meetings with supermarkets.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T20:40:10+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/d8547e40-3b1e-4354-93e3-ac672772afcb?syn-25a6b1a6=1",
+   "headline": "New Zealand's High Court rules government emissions plan unlawful",
+   "claim": "H",
+   "text": "The court called the plan too weak and vague in a first-of-its-kind case, and its judgment drew on rulings from the UK and Ireland.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T20:40:10+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
+   "headline": "Supreme Court unanimously clears path for subscriber's privacy suit",
+   "claim": "H",
+   "text": "Supreme Court unanimously clears path for subscriber's privacy suit",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T20:40:10+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/look-past-us-blue-wave-to-corporate-earnings-ai-demand-dbs",
+   "headline": "DBS tells investors to look past US blue wave to earnings and AI demand",
+   "claim": "H",
+   "text": "DBS tells investors to look past US blue wave to earnings and AI demand",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T20:40:10+00:00"
   }
  ]
 }

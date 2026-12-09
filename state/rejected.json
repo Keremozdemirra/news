@@ -4,16 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R48"
  },
- "https://www.channelnewsasia.com/business/australias-woolworths-says-online-services-remain-offline-after-cyberattack-6641831": {
-  "at": "2026-12-08T20:35:28+00:00",
-  "n": 2,
-  "why": "repeats recent headline R46"
- },
- "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/": {
-  "at": "2026-12-08T20:35:28+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-progressive-scramble-01199440": {
   "at": "2026-12-08T21:46:31+00:00",
   "n": 1,
@@ -330,9 +320,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates": {
-  "at": "2026-12-09T19:34:30+00:00",
-  "n": 2,
-  "why": "repeats recent headline R2"
+  "at": "2026-12-09T20:40:44+00:00",
+  "n": 3,
+  "why": "repeats recent headline R7"
  },
  "https://www.cnbc.com/2026/12/09/tax-loss-selling-stocks-evercore-says-could-rebound-.html": {
   "at": "2026-12-09T19:34:30+00:00",
@@ -383,5 +373,15 @@
   "at": "2026-12-09T20:04:27+00:00",
   "n": 1,
   "why": "repeats recent headline R3"
+ },
+ "https://www.straitstimes.com/business/economy/us-fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027": {
+  "at": "2026-12-09T20:40:44+00:00",
+  "n": 3,
+  "why": "repeats recent headline R5"
+ },
+ "https://www.scmp.com/news/world/united-states-canada/article/3377493/us-house-votes-avert-shutdown-senate-struggles-align-strategy": {
+  "at": "2026-12-09T20:40:44+00:00",
+  "n": 1,
+  "why": "repeats recent headline R7"
  }
 }
