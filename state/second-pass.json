@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T09:50:02+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T10:23:26+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T10:24:03+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,78 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T01:55:28+00:00",
+   "checked": 9,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T01:56:54+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
-   "headline": "Competition Bureau gets order to question GFL CEO Patrick Dovigi under oath",
-   "claim": "H",
-   "text": "Competition Bureau gets order to question GFL CEO Patrick Dovigi under oath",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:13:44+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/ckzd97jglry2o?at_medium=RSS&at_campaign=rss",
-   "headline": "Jersey beat Kuwait by six wickets for first World Cup Qualifier win",
-   "claim": "H",
-   "text": "Jersey beat Kuwait by six wickets for first World Cup Qualifier win",
-   "why": "source says first win in play-offs, not first qualifier win",
-   "at": "2026-12-07T11:14:30+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/golf/videos/crn4k30e9ge9o?at_medium=RSS&at_campaign=rss",
-   "headline": "Scottie Scheffler wins Hero World Challenge by two shots",
-   "claim": "H",
-   "text": "Scottie Scheffler wins Hero World Challenge by two shots",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:14:30+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-   "headline": "Fed prepares another rate rise",
-   "claim": "C",
-   "text": "Fed prepares rate rise as Warsh keeps views private",
-   "why": "adds 'Warsh keeps views private', absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-   "headline": "Zelensky says Russia will step up hybrid attacks on UK markets",
-   "claim": "C",
-   "text": "Zelensky says Russia will increase hybrid attacks",
-   "why": "drops 'on UK markets' scope, broadening the claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-   "headline": "China tests space weapon that can intercept missiles, US official says",
-   "claim": "C",
-   "text": "US says China tests space missile interceptor",
-   "why": "drops 'official' from attribution, broadening the source",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/south-east-water-is-speaking-to-investors-for-sterling-bond-sale",
-   "headline": "South East Water speaks to investors ahead of sterling bond sale",
-   "claim": "C",
-   "text": "South East Water speaks to investors on sterling bond",
-   "why": "drops 'ahead of' timing; sale not framed as upcoming",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p27#a261207p27",
-   "headline": "Koc agrees to buy 75% of data center cooling maker Güntner",
-   "claim": "C",
-   "text": "Koc agrees to buy 75% of cooling maker Güntner",
-   "why": "drops 'data center' qualifier from maker description",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
    "headline": "US Supreme Court hears parents' case against Washington State policy",
@@ -3769,6 +3700,73 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-09T01:17:18+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans Claude use for cracking encryption",
+   "claim": "W",
+   "text": "Claude users who research cryptography lose access to the chatbot for that work.",
+   "why": "Sources limit ban to cracking encryption, not all cryptography.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/world/article-strong-arming-social-media-firms-is-working-australia-says-clone/",
+   "headline": "Australia says tougher penalties get Meta and Google to follow under-16 ban",
+   "claim": "C",
+   "text": "Australia says penalties get Meta, Google to comply",
+   "why": "Drops 'tougher', the qualifier on penalties.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/",
+   "headline": "Japan spends a record ¥27 trillion this year defending the yen",
+   "claim": "C",
+   "text": "Japan spends record ¥27 trillion defending the yen",
+   "why": "Drops 'this year' period qualifier from the record claim.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate rejects bid to block Trump nuclear deal with Saudi Arabia",
+   "claim": "H",
+   "text": "US Senate rejects bid to block Trump nuclear deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/china-submarine-aircraft-carriers/",
+   "headline": "China shows new Z-20F anti-submarine helicopter",
+   "claim": "H",
+   "text": "China shows new Z-20F anti-submarine helicopter",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2340346/crypto-casino-stake-may-end-us-operations-after-legal-troubles/",
+   "headline": "Crypto casino Stake stops registering users in the US",
+   "claim": "H",
+   "text": "Crypto casino Stake stops registering users in the US",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/world/article-strong-arming-social-media-firms-is-working-australia-says-clone/",
+   "headline": "Australia says tougher penalties get Meta and Google to follow under-16 ban",
+   "claim": "H",
+   "text": "Australia says tougher penalties get Meta and Google to follow under-16 ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/australia-becomes-latest-victim-in-global-wave-ai-cyberattacks-6642171",
+   "headline": "Australia is the latest country hit by AI cyberattacks",
+   "claim": "H",
+   "text": "Australia is the latest country hit by AI cyberattacks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T01:55:28+00:00"
   }
  ]
 }

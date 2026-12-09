@@ -1127,6 +1127,87 @@
      "period": "2026-07-26"
     }
    ]
+  },
+  {
+   "at": "2026-12-09T01:51:12+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike"
+   ],
+   "facts": 4,
+   "kept": [
+    {
+     "text": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-10"
+    },
+    {
+     "text": "The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-09"
+    },
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-08 3.75; DFEDTARU 2026-12-08 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-08"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-09T01:51:12+00:00",
+   "url": "https://www.engadget.com/2340346/crypto-casino-stake-may-end-us-operations-after-legal-troubles/",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny",
+    "https://www.engadget.com/2340346/crypto-casino-stake-may-end-us-operations-after-legal-troubles/"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Crypto reported revenue of $2,955 for the quarter ended Sep 30, 2026, in its 10-Q filed Nov 16, 2026, against $7,123 a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1688126/000149315226052361/0001493152-26-052361-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001688126 10-Q filed 2026-11-16: 2026-07-01 to 2026-09-30 val 2955; year earlier 2025-07-01 to 2025-09-30 val 7123",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001688126/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Crypto reported net loss of $1.2 million for the quarter ended Sep 30, 2026, in its 10-Q filed Nov 16, 2026, against a net loss of $1.6 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1688126/000149315226052361/0001493152-26-052361-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001688126 10-Q filed 2026-11-16: 2026-07-01 to 2026-09-30 val -1213048; year earlier 2025-07-01 to 2025-09-30 val -1631017",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001688126/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }

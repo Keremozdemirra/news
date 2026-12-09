@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-09-0156-2",
+ "batch": "2026-12-09-0156",
+ "n": 2,
+ "created": "2026-12-09T01:56:32+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 18% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI names former LG Electronics executive Jung Ki-hyun Korea head\n\nOpenAI, Jung Ki-hyun · Business\n\nJung Ki-hyun, a former vice president of LG Electronics, replaces Kim Kyoung-hoon, who was general manager of OpenAI Korea. OpenAI said on Wednesday that it seeks to expand cooperation with South Korea's domestic artificial intelligence ecosystem.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-09-0156-2\n\nSend this on if you work with OpenAI in South Korea.\n\n#openai #jungkihyun #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10963615"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10963615"
+ ],
+ "headlines": [
+  "OpenAI names former LG Electronics executive Jung Ki-hyun Korea head"
+ ],
+ "cover": "OpenAI names ex-LG executive Jung Ki-hyun Korea head",
+ "share_for": "if you work with OpenAI in South Korea",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.0,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "Jung Ki-hyun",
+ "person_role": "South Korean executive, OpenAI Korea head, ex-LG Electronics",
+ "image_query": "LG Twin Towers",
+ "orgs": [
+  "OpenAI",
+  "LG Electronics"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Jung Ki-hyun, a former vice president of LG Electronics, replaces Kim Kyoung-hoon, who was general manager of OpenAI Korea.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "OpenAI said on Wednesday that it seeks to expand cooperation with South Korea's domestic artificial intelligence ecosystem.",
+ "supported": "93abb2efe4ff",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-09T10:15:58+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.koreaherald.com/article/10963615"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: empty band 18% of the canvas deep"
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-09-0156-1",
+ "batch": "2026-12-09-0156",
+ "n": 1,
+ "created": "2026-12-09T01:56:26+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Wall Street (55314253740).jpg",
+   "credit": "Photo: Ajay Suresh, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ajay Suresh",
+    "licence": "CC BY 4.0",
+    "file": "Wall Street (55314253740).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wall_Street_%2855314253740%29.jpg",
+    "title": "Wall Street (55314253740)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Citigroup cuts its 2027 Kospi target by 25%\n\nCitigroup (NYSE: C) · Markets\n\nCitigroup set a 2027 Kospi target 25% below its previous one, joining other Wall Street banks that have dialed back bullishness on Korean stocks. Citigroup cites doubts over the artificial intelligence trade and uncertainty about earnings.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-09-0156-1\n\nSend this on if you invest in South Korean stocks.\n\n#citigroup #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty"
+ ],
+ "headlines": [
+  "Citigroup cuts its 2027 Kospi target by 25%"
+ ],
+ "share_for": "if you invest in South Korean stocks",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "Wall Street (55314253740).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Wall Street (55314253740).jpg",
+ "score": 8.224,
+ "figure": "25%",
+ "company": "Citigroup",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "C"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Korea Exchange building",
+ "orgs": [
+  "Citigroup"
+ ],
+ "venue": "Korea Exchange",
+ "logo_names": [
+  "Citigroup"
+ ],
+ "dek": "Citigroup set a 2027 Kospi target 25% below its previous one, joining other Wall Street banks that have dialed back bullishness on Korean stocks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Citigroup cites doubts over the artificial intelligence trade and uncertainty about earnings.",
+ "supported": "40a334dab7db",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-09T01:23:06+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 40,
+    "s": "25%",
+    "quote": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 34,
+    "s": "25%",
+    "quote": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty"
+ ],
+ "credit": "Photo: Ajay Suresh, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Wall Street (55314253740).jpg",
+ "logo_meta": [
+  {
+   "name": "Citigroup",
+   "file": "Citi logo March 2023.svg",
+   "licence": "Public domain",
+   "creator": "Citigroup",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Citi_logo_March_2023.svg",
+   "retrieved": "2026-12-09"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Ajay Suresh",
+  "licence": "CC BY 4.0",
+  "file": "Wall Street (55314253740).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Wall_Street_%2855314253740%29.jpg",
+  "title": "Wall Street (55314253740)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T01:56:26+00:00",
+ "story": ""
+}
