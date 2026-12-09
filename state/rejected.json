@@ -383,5 +383,25 @@
   "at": "2026-12-09T20:40:44+00:00",
   "n": 1,
   "why": "repeats recent headline R7"
+ },
+ "https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts": {
+  "at": "2026-12-09T21:15:54+00:00",
+  "n": 3,
+  "why": "repeats recent headline R6"
+ },
+ "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates": {
+  "at": "2026-12-09T21:15:54+00:00",
+  "n": 3,
+  "why": "repeats recent headline R6"
+ },
+ "https://www.channelnewsasia.com/business/us-stocks-and-yields-fall-fed-hikes-signals-more-rate-increases-6642396": {
+  "at": "2026-12-09T21:15:54+00:00",
+  "n": 1,
+  "why": "repeats recent headline R6"
+ },
+ "https://www.straitstimes.com/business/look-past-us-blue-wave-to-corporate-earnings-ai-demand-dbs": {
+  "at": "2026-12-09T21:15:54+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

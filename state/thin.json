@@ -1,20 +1,4 @@
 {
- "https://www.theglobeandmail.com/business/article-nobel-laureates-dmitry-muratov-ai-lab-employees-red-lines/": {
-  "at": "2026-12-08T21:09:40+00:00",
-  "n": 2
- },
- "https://www.livemint.com/companies/richemont-is-reviewing-its-involvement-in-de-beers-acquisition-source-says-11796763638941.html": {
-  "at": "2026-12-08T21:09:40+00:00",
-  "n": 1
- },
- "https://www.bloomberg.com/news/articles/2026-12-08/us-seeks-to-end-navarro-contempt-case-avoid-supreme-court-showdown": {
-  "at": "2026-12-08T21:09:40+00:00",
-  "n": 1
- },
- "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss": {
-  "at": "2026-12-08T21:09:40+00:00",
-  "n": 1
- },
  "https://www.bloomberg.com/news/articles/2026-12-08/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight": {
   "at": "2026-12-08T21:46:31+00:00",
   "n": 1
@@ -224,7 +208,7 @@
   "n": 2
  },
  "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html": {
-  "at": "2026-12-09T15:01:16+00:00",
+  "at": "2026-12-09T21:15:55+00:00",
   "n": 2
  },
  "https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html": {
@@ -317,6 +301,10 @@
  },
  "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/": {
   "at": "2026-12-09T20:41:15+00:00",
+  "n": 1
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-09/jbs-national-beef-targeted-by-usda-in-new-meatpacker-probe": {
+  "at": "2026-12-09T21:15:55+00:00",
   "n": 1
  }
 }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T07:14:25+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T07:47:38+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T08:23:28+00:00",
    "checked": 5,
    "held": 3,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T21:15:17+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T21:16:08+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.skysports.com/football/news/12040/13621616/man-city-charges-premier-league-club-set-to-argue-they-should-be-cleared-of-all-financial-charges",
-   "headline": "Man City appeal against charges will be heard before Christmas",
-   "claim": "H",
-   "text": "City's lawyers will argue at the hearing that the club should be cleared of every charge, according to Sky Sports' account of their plan.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T18:07:14+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-   "headline": "Kalshi tells Supreme Court lower courts must revisit sports contracts rulings",
-   "claim": "H",
-   "text": "In a Monday brief, the event contract platform argues that new regulator rules mean earlier lower-court decisions need fresh review.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T18:45:33+00:00"
-  },
   {
    "url": "https://www.skysports.com/golf/news/12040/13621625/ryder-cup-stars-named-in-2027-team-cup-squad-as-shane-lowry-and-francesco-molinari-captain-europe-vs-gbi-warm-up-event",
    "headline": "Shane Lowry and Francesco Molinari name 2027 Team Cup squads",
@@ -3743,6 +3725,23 @@
    "text": "DBS tells investors to look past US blue wave to earnings and AI demand",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T20:40:10+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
+   "headline": "Woolworths shuts online shopping for two days after cyberattack",
+   "claim": "H",
+   "text": "The cyberattack hit Australia's largest grocer, and the government called emergency meetings with supermarkets in response.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T21:15:17+00:00"
+  },
+  {
+   "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
+   "headline": "Rubio does not commit to staying at State through Trump's term",
+   "claim": "H",
+   "text": "Rubio does not commit to staying at State through Trump's term",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T21:15:17+00:00"
   }
  ]
 }
