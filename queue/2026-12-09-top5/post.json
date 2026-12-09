@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-09-top5",
+ "kind": "story",
+ "created": "2026-12-09T19:30:23+00:00",
+ "publish_after": "2026-12-09T19:30:23+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 6,
+ "urls": [],
+ "headlines": [
+  "Today's top 5"
+ ],
+ "refs": [
+  "2026-12-09-0233-2",
+  "2026-12-09-0937-3",
+  "2026-12-09-1427-2",
+  "2026-12-09-0414-1",
+  "2026-12-09-1501-1"
+ ],
+ "photo_of": "2026-12-09-0233-2",
+ "qa": {
+  "key": "e0a5f5c43a0ea436638581b5",
+  "verdict": "error",
+  "reasons": [],
+  "at": "2026-12-09T19:36:29+00:00",
+  "error": "ModuleNotFoundError: No module named 'PIL'",
+  "attempts": 0,
+  "dry": true
+ }
+}

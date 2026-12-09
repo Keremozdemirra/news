@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T05:23:32+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T06:04:09+00:00",
-   "checked": 6,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T06:05:28+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,77 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T19:34:02+00:00",
+   "checked": 9,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T19:35:46+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c3grep0z8y7wo?at_medium=RSS&at_campaign=rss",
-   "headline": "Billy Loughnane sets record with 270 Flat wins in a calendar year",
-   "claim": "C",
-   "text": "Billy Loughnane sets Flat record with 270 wins",
-   "why": "Drops 'in a calendar year', broadening the record claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T15:50:46+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game",
-   "headline": "Manchester United fan group says no Carrington protest before Leipzig game",
-   "claim": "C",
-   "text": "Manchester United fan group says no Carrington protest",
-   "why": "Drops 'before Leipzig game', broadening the no-protest claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T15:50:46+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/f1/news/12040/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
-   "headline": "Red Bull's Isack Hadjar is fastest in F1 post-season Test in Abu Dhabi",
-   "claim": "C",
-   "text": "Hadjar is fastest in F1 post-season Test",
-   "why": "Drops 'Abu Dhabi', broadening to any post-season Test",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T15:50:46+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-   "headline": "SEC charges 26 individuals and 8 entities in cross-border fraud cases",
-   "claim": "H",
-   "text": "SEC charges 26 individuals and 8 entities in cross-border fraud cases",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T16:24:38+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
-   "headline": "Amazon tests four-legged delivery robots in Austin",
-   "claim": "H",
-   "text": "The robot carries parcels from a vehicle at the curb to the front steps, working alongside drivers so they can spend time on other tasks.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T16:24:38+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2745",
-   "headline": "Commissioner Dombrovskis opens first meeting of Simplification Panel",
-   "claim": "H",
-   "text": "Commissioner Dombrovskis opens first meeting of Simplification Panel",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T16:24:38+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-lays-out-next-phase-of-iran-sanctions-campaign-video",
-   "headline": "Bessent details next stage of US sanctions on Iran",
-   "claim": "H",
-   "text": "Bessent details next stage of US sanctions on Iran",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T16:24:38+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/nato-allies-at-odds-as-over-ukraine-drone-strikes-in-baltic-sea",
-   "headline": "Estonia and Finland differ on Ukraine drone strikes on Russian ships in Baltic",
-   "claim": "H",
-   "text": "Estonia and Finland differ on Ukraine drone strikes on Russian ships in Baltic",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T16:24:38+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/brazil-proposes-5-tax-big-tech-revenue-in-fiscal-package-6641376",
    "headline": "Brazil proposes a 5% tax on revenue of big tech firms",
@@ -3747,6 +3679,74 @@
    "text": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T18:57:02+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-rejects-trump-and-raises-benchmark-rate-by-25-bps-video",
+   "headline": "Fed votes 12-0 to raise its benchmark interest rate",
+   "claim": "W",
+   "text": "Borrowers face higher interest costs as policymakers plan another 50 basis points of increases in 2027.",
+   "why": "Adds borrower-cost consequence; says 'plan' where source says 'expect'.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T19:34:02+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
+   "headline": "EU poultry proposal would end killing of day-old chicks",
+   "claim": "H",
+   "text": "EU poultry proposal would end killing of day-old chicks",
+   "why": "Source excerpt mentions poultry welfare proposal, not day-old chick killing.",
+   "at": "2026-12-09T19:34:02+00:00"
+  },
+  {
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "headline": "Federal Reserve sets out its rate decision in FOMC statement",
+   "claim": "H",
+   "text": "Federal Reserve sets out its rate decision in FOMC statement",
+   "why": "Source only says an FOMC statement was issued; no decision stated.",
+   "at": "2026-12-09T19:34:02+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p41#a261209p41",
+   "headline": "Anduril reportedly selected to build wingman drones for Apaches",
+   "claim": "C",
+   "text": "Anduril reportedly picked for British Apache drones",
+   "why": "Says 'British' and drops 'wingman'; H does not say British.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T19:34:02+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p41#a261209p41",
+   "headline": "Anduril reportedly selected to build wingman drones for Apaches",
+   "claim": "S1",
+   "text": "The selection of a US start-up could attract scrutiny, since the UK has promised to prioritize domestic defense suppliers.",
+   "why": "Source says 'at a time when', not causal 'since'.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T19:34:02+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
+   "headline": "Federal hemp restrictions leave THC drink makers and farmers uncertain",
+   "claim": "H",
+   "text": "Federal hemp restrictions leave THC drink makers and farmers uncertain",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T19:34:02+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live",
+   "headline": "Arsenal leave William Saliba out of Real Madrid Champions League match",
+   "claim": "H",
+   "text": "Mikel Arteta called it a tough decision, saying Saliba has been out for so long, as Arsenal chase a repeat of last year's 3-0 win over Real.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T19:35:46+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno?at_medium=RSS&at_campaign=rss",
+   "headline": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
+   "claim": "H",
+   "text": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T19:35:46+00:00"
   }
  ]
 }

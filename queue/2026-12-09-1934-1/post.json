@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-09-1934-1",
+ "batch": "2026-12-09-1934",
+ "n": 1,
+ "created": "2026-12-09T19:34:49+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Fed votes 12-0 to raise its benchmark interest rate\n\nThe Fed raised the rate by 25 basis points, and policymakers expect 50 more basis points of increases in 2027. President Donald Trump has been pressing the Fed to lower rates.\n\nOfficial figure: The consumer price index stood at 337.511 in October 2026, 0.2% above its September level of 336.940. Source: U.S. Bureau of Labor Statistics.\n\nReported by Bloomberg; BBC.\nFull article and sources: boardread.news/s/2026-12-09-1934-1\n\nSend this on if you borrow money or hold bonds.\n\n#interestrates #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-09/fed-rejects-trump-and-raises-benchmark-rate-by-25-bps-video"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike",
+  "https://www.bloomberg.com/news/videos/2026-12-09/fed-rejects-trump-and-raises-benchmark-rate-by-25-bps-video",
+  "https://www.bloomberg.com/news/videos/2026-12-09/trump-demands-fed-rate-cut-ahead-of-expected-hike-video"
+ ],
+ "headlines": [
+  "Fed votes 12-0 to raise its benchmark interest rate"
+ ],
+ "share_for": "if you borrow money or hold bonds",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.666,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Eccles Building Washington",
+ "orgs": [
+  "Federal Reserve"
+ ],
+ "venue": "Federal Reserve",
+ "logo_names": [],
+ "dek": "The Fed raised the rate by 25 basis points, and policymakers expect 50 more basis points of increases in 2027.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "President Donald Trump has been pressing the Fed to lower rates.",
+ "supported": "c40a492e7718",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-09T01:09:50+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-09T19:28:25+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [
+  {
+   "text": "The consumer price index stood at 337.511 in October 2026, 0.2% above its September level of 336.940.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2% The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-08 3.75; DFEDTARU 2026-12-08 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-10"
+  },
+  {
+   "text": "In September 2026 the consumer price index was 3.7% above its level a year earlier.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2% The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-08 3.75; DFEDTARU 2026-12-08 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-09"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The consumer price index stood at 337.511 in October 2026, 0.2% above its September level of 336.940.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://data.bls.gov/timeseries/CUUR0000SA0"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 10,
+    "s": "12",
+    "quote": "The Federal Reserve votes 12-0 to raise the benchmark federal funds rate …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-rejects-trump-and-raises-benchmark-rate-by-25-bps-video",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 27,
+    "s": "25",
+    "quote": "Fed Rejects Trump and Raises Interest Rates by 25 Bps.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-rejects-trump-and-raises-benchmark-rate-by-25-bps-video",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 68,
+    "s": "50",
+    "quote": "… expect to raise rates by an additional 50 basis points in 2027.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-rejects-trump-and-raises-benchmark-rate-by-25-bps-video",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-09/fed-rejects-trump-and-raises-benchmark-rate-by-25-bps-video",
+  "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike",
+  "https://www.bloomberg.com/news/videos/2026-12-09/trump-demands-fed-rate-cut-ahead-of-expected-hike-video"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: empty band 16% of the canvas deep"
+ ]
+}

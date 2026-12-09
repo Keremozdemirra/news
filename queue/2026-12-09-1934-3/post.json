@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-09-1934-3",
+ "batch": "2026-12-09-1934",
+ "n": 3,
+ "created": "2026-12-09T19:34:59+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Princess Diana's revenge dress sells for $5.8 million at Sotheby's\n\nDiana, Princess of Wales · Business\n\nThe $5.8 million is the high bid; the South China Morning Post puts the total with auction fees at nearly $7.2 million. The late Princess of Wales wore the black dress on the day her estranged husband, then-Prince Charles, publicly admitted adultery in 1994.\n\nReported by BBC; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-09-1934-3\n\n#wales #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+  "https://www.scmp.com/news/world/europe/article/3377487/princess-dianas-iconic-revenge-dress-sells-us72-million-auction"
+ ],
+ "headlines": [
+  "Princess Diana's revenge dress sells for $5.8 million at Sotheby's"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.168,
+ "figure": "$5.8M",
+ "company": "",
+ "ticker": null,
+ "person": "Diana, Princess of Wales",
+ "person_role": "British royal, Princess of Wales",
+ "image_query": "Little black dress",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The $5.8 million is the high bid; the South China Morning Post puts the total with auction fees at nearly $7.2 million.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The late Princess of Wales wore the black dress on the day her estranged husband, then-Prince Charles, publicly admitted adultery in 1994. The auction took place Wednesday in New York and broke a record, the BBC said. The dress has drawn global fascination for nearly 30 years after her death.",
+ "supported": "e3c925551f78",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-09T16:55:04+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-09T17:42:46+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 41,
+    "s": "$5.8 million",
+    "quote": "The dress sold for a US$5.8 million high bid …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/europe/article/3377487/princess-dianas-iconic-revenge-dress-sells-us72-million-auction",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "$5.8 million",
+    "quote": "The dress sold for a US$5.8 million high bid …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/europe/article/3377487/princess-dianas-iconic-revenge-dress-sells-us72-million-auction",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 106,
+    "s": "$7.2 million",
+    "quote": "Princess Diana’s iconic ‘revenge dress’ sells for US$7.2 million at auction.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/europe/article/3377487/princess-dianas-iconic-revenge-dress-sells-us72-million-auction",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 268,
+    "s": "30",
+    "quote": "… even nearly 30 years after her death.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/europe/article/3377487/princess-dianas-iconic-revenge-dress-sells-us72-million-auction",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Princess Diana's revenge dress sells for $5.8 million at Sotheby's",
+  "figure": "$5.8 million",
+  "rows": [
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+    "span": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction.",
+    "figure": "$5.8 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/europe/article/3377487/princess-dianas-iconic-revenge-dress-sells-us72-million-auction",
+    "span": "The dress sold for a US$5.8 million high bid",
+    "figure": "$5.8 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+  "https://www.scmp.com/news/world/europe/article/3377487/princess-dianas-iconic-revenge-dress-sells-us72-million-auction"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T19:34:59+00:00",
+ "story": ""
+}
