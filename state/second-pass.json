@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T18:49:08+00:00",
-   "checked": 7,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T18:51:00+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T19:25:17+00:00",
    "checked": 5,
    "held": 2,
@@ -1199,35 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T08:23:27+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T08:24:38+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/us-supreme-court-rejects-intel-google-challenge-us-agencys-patent-review-policy-6618061",
-   "headline": "US Supreme Court rejects Intel and Google patent-review policy challenge",
-   "claim": "H",
-   "text": "US Supreme Court rejects Intel and Google patent-review policy challenge",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T16:05:11+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
-   "headline": "Hernández de Cos says ECB would act decisively in bond market turmoil",
-   "claim": "C",
-   "text": "Hernández de Cos says ECB would act decisively",
-   "why": "drops 'in bond market turmoil' condition from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T16:40:26+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-   "headline": "UK to give Ukraine more Storm Shadow missiles during Zelenskyy visit",
-   "claim": "C",
-   "text": "UK to give Ukraine more Storm Shadow missiles",
-   "why": "drops 'during Zelenskyy visit' timing qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T16:40:26+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
    "headline": "Nigeria says it is free of Ebola",
@@ -3749,6 +3723,33 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-09T07:51:02+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/south-korea-approves-abortion-pill-landmark-ruling-6647036",
+   "headline": "South Korea approves abortion pill seven years after ruling",
+   "claim": "C",
+   "text": "South Korea approves abortion pill after ruling",
+   "why": "drops 'seven years' timing qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T08:23:27+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice",
+   "headline": "Westminster commission says joint enterprise law is too broad",
+   "claim": "H",
+   "text": "The parliamentary group found people get long sentences for little or no part in serious crimes, and says the law amplifies racial prejudice.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T08:23:27+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p1#a261209p1",
+   "headline": "Polymarket's $1 billion raise is held up, sources say",
+   "claim": "H",
+   "text": "Investors worry about rival Kalshi and a political backlash, as Polymarket seeks a valuation above $20 billion and Democrats promise a crackdown.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T08:23:27+00:00"
   }
  ]
 }

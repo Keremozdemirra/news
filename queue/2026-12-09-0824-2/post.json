@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-09-0824-2",
+ "batch": "2026-12-09-0824",
+ "n": 2,
+ "created": "2026-12-09T08:24:17+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea approves abortion pill seven years after ruling\n\nUntil 2019, South Korea was among a handful of industrialized nations that broadly criminalized abortion. Exceptions covered rape, incest and risk to the mother's health.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-09-0824-2\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/south-korea-approves-abortion-pill-landmark-ruling-6647036"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/south-korea-approves-abortion-pill-landmark-ruling-6647036",
+  "https://www.straitstimes.com/asia/east-asia/south-korea-approves-abortion-pill-seven-years-after-landmark-ruling-against-ban"
+ ],
+ "headlines": [
+  "South Korea approves abortion pill seven years after ruling"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.43,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Mifepristone tablet",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "South Korea approved the pill after political deadlock stopped successive governments from passing new laws on abortion.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Until 2019, South Korea was among a handful of industrialized nations that broadly criminalized abortion. Exceptions covered rape, incest and risk to the mother's health.",
+ "supported": "46100353bd90",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-09T04:19:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-09T06:51:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/south-korea-approves-abortion-pill-landmark-ruling-6647036",
+  "https://www.straitstimes.com/asia/east-asia/south-korea-approves-abortion-pill-seven-years-after-landmark-ruling-against-ban"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T08:24:17+00:00",
+ "story": ""
+}

@@ -1,9 +1,4 @@
 {
- "https://www.koreaherald.com/article/10962763": {
-  "at": "2026-12-08T08:07:07+00:00",
-  "n": 1,
-  "why": "same event as story 4"
- },
  "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-08T11:03:31+00:00",
   "n": 8,
@@ -348,5 +343,15 @@
   "at": "2026-12-09T07:52:08+00:00",
   "n": 1,
   "why": "repeats recent headline R7"
+ },
+ "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html": {
+  "at": "2026-12-09T08:24:00+00:00",
+  "n": 2,
+  "why": "repeats recent headline R75"
+ },
+ "https://www.livemint.com/companies/people/tata-sons-ipo-listing-who-are-saurabh-agrawal-and-ankur-verma-meet-key-men-leading-the-highly-awaited-issue-process-11796801921502.html": {
+  "at": "2026-12-09T08:24:00+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
