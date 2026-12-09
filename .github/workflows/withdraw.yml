@@ -12,6 +12,10 @@ on:
         description: "only the correction replies with this key (state/corrections-push.json); empty = the post's copies"
         required: false
         default: ""
+      only:
+        description: "comma-separated platforms to touch, e.g. telegram; empty = every copy"
+        required: false
+        default: ""
       delete:
         description: "delete (false lists only)"
         type: boolean
@@ -46,10 +50,12 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           POST: ${{ inputs.post }}
           CORR: ${{ inputs.correction }}
+          ONLY: ${{ inputs.only }}
         run: |
           case "$POST" in 20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]-*) ;; *) echo "bad post id"; exit 1;; esac
           case "$CORR" in "") ;; *[!0-9a-f]*) echo "bad correction key"; exit 1;; esac
-          ARGS="$POST"; [ -n "$CORR" ] && ARGS="$ARGS --correction $CORR"
+          case "$ONLY" in *[!a-z,]*) echo "bad platform list"; exit 1;; esac
+          ARGS="$POST"; [ -n "$CORR" ] && ARGS="$ARGS --correction $CORR"; [ -n "$ONLY" ] && ARGS="$ARGS --only $ONLY"
           if [ "${{ inputs.delete }}" = "true" ]; then python3 -m aidaily withdraw $ARGS --delete; else python3 -m aidaily withdraw $ARGS; fi
       - name: Record
         if: ${{ inputs.delete && !cancelled() }}

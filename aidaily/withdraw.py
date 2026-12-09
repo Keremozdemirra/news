@@ -148,14 +148,17 @@ def instagram_takedown(post, client, confirmed=False, now=None, status=None):
     return "manual", lines + [f"{post['id']}: the API cannot delete this post. " + instagram_step(post)]
 
 
-def run(post_id, delete=False, factories=None, status=None):
-    """Returns [(platform, id, url, outcome)] and records each removal on the post."""
+def run(post_id, delete=False, factories=None, status=None, only=None):
+    """Returns [(platform, id, url, outcome)] and records each removal on the post. `only` (platform names) limits it to those copies:
+    the owner may want one copy gone and the rest kept (2026-12-09: Telegram 159 only)."""
     path = desk.QUEUE / post_id / "post.json"
     post = desk._load(path, {})
     if not post:
         raise SystemExit(f"{post_id}: no such post")
     rows = []
     for name, pid, url in copies(post):
+        if only and name not in only:
+            continue
         if not delete:
             rows.append((name, pid, url, "would delete"))
             continue
@@ -176,7 +179,7 @@ def run(post_id, delete=False, factories=None, status=None):
         except Exception as e:  # noqa: BLE001  one platform's refusal never stops the others
             post["platforms"][name]["remove_error"] = str(e)[:300]
             rows.append((name, pid, url, f"NOT deleted: {str(e)[:200]}"))
-    if post.get("permalink") and (post.get("takedown") or {}).get("state") != "done":
+    if post.get("permalink") and (post.get("takedown") or {}).get("state") != "done" and (not only or "instagram" in only):
         if delete:
             post["takedown"] = {**(post.get("takedown") or {}), "state": "manual",
                                 "requested": (post.get("takedown") or {}).get("requested") or desk.now().isoformat(timespec="seconds"),
@@ -186,7 +189,8 @@ def run(post_id, delete=False, factories=None, status=None):
     if delete:
         desk._save(path, post)
     yt = short_of(post_id)
-    rows.append(("youtube", "", yt, "NOT deleted: the token is upload-only; delete it in YouTube Studio" if yt else "no Short made"))
+    if not only or "youtube" in only:
+        rows.append(("youtube", "", yt, "NOT deleted: the token is upload-only; delete it in YouTube Studio" if yt else "no Short made"))
     for r in rows:
         print(" | ".join(r))
     return rows
