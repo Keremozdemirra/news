@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-09-0902-2",
+ "batch": "2026-12-09-0902",
+ "n": 2,
+ "created": "2026-12-09T09:02:24+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "20250926New York, Estados Unidos- Reunión bilateral con el candidato a la Alcaldía de Nueva York, Zohran Mamdani - Juan Cano09371 (cropped).jpg",
+   "credit": "Photo: Fotografía oficial de la Presidencia de Colombia, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Fotografía oficial de la Presidencia de Colombia",
+    "licence": "Public domain",
+    "file": "20250926New York, Estados Unidos- Reunión bilateral con el candidato a la Alcaldía de Nueva York, Zohran Mamdani - Juan Cano09371 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:20250926New_York%2C_Estados_Unidos-_Reuni%C3%B3n_bilateral_con_el_candidato_a_la_Alcald%C3%ADa_de_Nueva_York%2C_Zohran_Mamdani_-_Juan_Cano09371_%28cropped%29.jpg",
+    "title": "20250926New York, Estados Unidos- Reunión bilateral con el candidato a la Alcaldía de Nueva York, Zohran Mamdani - Juan Cano09371 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mamdani releases $8 billion tax plan aimed at the rich\n\nZohran Mamdani · Politics\n\nNew York City Mayor Zohran Mamdani, who campaigned on taxing the rich, presented the $8 billion plan on Tuesday. Mamdani made the case for the plan at a Tax the Rich rally at Brooklyn's Kings Theatre on Tuesday night.\n\nReported by Al Jazeera; Business Insider.\nFull article and sources: boardread.news/s/2026-12-09-0902-2\n\nSend this on if you are wealthy or work in New York City.\n\n#mamdani #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss",
+  "https://www.businessinsider.com/zohran-mamdani-nyc-tax-the-rich-rally-2026-12"
+ ],
+ "headlines": [
+  "Mamdani releases $8 billion tax plan aimed at the rich"
+ ],
+ "share_for": "if you are wealthy or work in New York City",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "20250926New York, Estados Unidos- Reunión bilateral con el candidato a la Alcaldía de Nueva York, Zohran Mamdani - Juan Cano09371 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "20250926New York, Estados Unidos- Reunión bilateral con el candidato a la Alcaldía de Nueva York, Zohran Mamdani - Juan Cano09371 (cropped).jpg",
+ "score": 8.255,
+ "figure": "$8B",
+ "company": "",
+ "ticker": null,
+ "person": "Zohran Mamdani",
+ "person_role": "American politician, mayor of New York City",
+ "image_query": "Kings Theatre Brooklyn",
+ "orgs": [
+  "Kings Theatre"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "New York City Mayor Zohran Mamdani, who campaigned on taxing the rich, presented the $8 billion plan on Tuesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mamdani made the case for the plan at a Tax the Rich rally at Brooklyn's Kings Theatre on Tuesday night. Wealthy people spoke out against the proposal, and one billionaire called the mayor a buffoon, Business Insider reported.",
+ "supported": "8f7b93999ead",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "Business Insider"
+ ],
+ "coverage": [
+  [
+   "Business Insider",
+   "2026-12-09T05:57:13+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-09T07:36:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 17,
+    "s": "$8 billion",
+    "quote": "… NYC's mayor Zohran Mamdani released his $8 billion tax plan on Tuesday.",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/zohran-mamdani-nyc-tax-the-rich-rally-2026-12",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 85,
+    "s": "$8 billion",
+    "quote": "… NYC's mayor Zohran Mamdani released his $8 billion tax plan on Tuesday.",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/zohran-mamdani-nyc-tax-the-rich-rally-2026-12",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss",
+  "https://www.businessinsider.com/zohran-mamdani-nyc-tax-the-rich-rally-2026-12"
+ ],
+ "credit": "Photo: Fotografía oficial de la Presidencia de Colombia, Public domain, via Wikimedia Commons",
+ "credit_file": "20250926New York, Estados Unidos- Reunión bilateral con el candidato a la Alcaldía de Nueva York, Zohran Mamdani - Juan Cano09371 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Fotografía oficial de la Presidencia de Colombia",
+  "licence": "Public domain",
+  "file": "20250926New York, Estados Unidos- Reunión bilateral con el candidato a la Alcaldía de Nueva York, Zohran Mamdani - Juan Cano09371 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:20250926New_York%2C_Estados_Unidos-_Reuni%C3%B3n_bilateral_con_el_candidato_a_la_Alcald%C3%ADa_de_Nueva_York%2C_Zohran_Mamdani_-_Juan_Cano09371_%28cropped%29.jpg",
+  "title": "20250926New York, Estados Unidos- Reunión bilateral con el candidato a la Alcaldía de Nueva York, Zohran Mamdani - Juan Cano09371 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T09:02:24+00:00",
+ "story": ""
+}

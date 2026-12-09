@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-09-0902-1",
+ "batch": "2026-12-09-0902",
+ "n": 1,
+ "created": "2026-12-09T09:02:16+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Spotify cuts about 400 jobs, some 5% of its workforce\n\nSpotify · Business\n\nSpotify is reorganizing to concentrate its offices in fewer locations, and Bloomberg says more reductions are possible next year. Spotify said on Wednesday it is reducing its workforce by around 400 employees, or 5%, as part of a broader reorganization.\n\nReported by Bloomberg; Reuters.\nFull article and sources: boardread.news/s/2026-12-09-0902-1\n\nSend this on if you work at Spotify.\n\n#spotify #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization",
+  "https://www.techmeme.com/261209/p10#a261209p10"
+ ],
+ "headlines": [
+  "Spotify cuts about 400 jobs, some 5% of its workforce"
+ ],
+ "share_for": "if you work at Spotify",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.103,
+ "figure": "",
+ "company": "Spotify",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Spotify office",
+ "orgs": [
+  "Spotify",
+  "Spotify Technology SA"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Spotify"
+ ],
+ "dek": "Spotify is reorganizing to concentrate its offices in fewer locations, and Bloomberg says more reductions are possible next year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Spotify said on Wednesday it is reducing its workforce by around 400 employees, or 5%, as part of a broader reorganization. Spotify Technology SA is the world's biggest music streaming company.",
+ "supported": "b0d48ff2581c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Reuters"
+ ],
+ "coverage": [
+  [
+   "Reuters",
+   "2026-12-09T07:45:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-09T08:31:51+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 19,
+    "s": "400",
+    "quote": "Spotify Technology SA will cut about 400 jobs …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 34,
+    "s": "5%",
+    "quote": "Spotify to Cut at Least 5% of Workforce in Reorganization.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 65,
+    "s": "400",
+    "quote": "Spotify Technology SA will cut about 400 jobs …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 83,
+    "s": "5%",
+    "quote": "Spotify to Cut at Least 5% of Workforce in Reorganization.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Spotify cuts about 400 jobs, some 5% of its workforce",
+  "figure": "5%",
+  "rows": [
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization",
+    "span": "or some 5% of its workforce",
+    "figure": "5%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261209/p10#a261209p10",
+    "span": "Spotify says it is laying off 5% of its workforce",
+    "figure": "5%",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Spotify",
+   "file": "Spotify logo with text.svg",
+   "licence": "Public domain",
+   "creator": "Spotify",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Spotify_logo_with_text.svg",
+   "retrieved": "2026-12-09"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-09T09:02:16+00:00",
+ "story": ""
+}

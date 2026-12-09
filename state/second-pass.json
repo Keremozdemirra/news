@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T19:25:17+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T19:26:00+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T19:29:28+00:00",
    "checked": 5,
    "held": 2,
@@ -1199,74 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T09:01:09+00:00",
+   "checked": 9,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T09:02:59+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
-   "headline": "Nigeria says it is free of Ebola",
-   "claim": "C",
-   "text": "Nigeria says it is Ebola-free after 42 days",
-   "why": "adds 'after 42 days', not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T16:40:26+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
-   "headline": "Hernández de Cos says ECB would act decisively in bond market turmoil",
-   "claim": "H",
-   "text": "Hernández de Cos says ECB would act decisively in bond market turmoil",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T16:40:26+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/ibm-bucks-tech-sell-off-as-quantum-security-bets-pick-up-on-wall-street.html",
-   "headline": "IBM stock beats a weak market on quantum security bets",
-   "claim": "H",
-   "text": "IBM stock beats a weak market on quantum security bets",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T16:40:26+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p42#a261207p42",
-   "headline": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
-   "claim": "H",
-   "text": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T16:40:26+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-07/crossmark-s-doll-expects-fed-rate-hike-year-end-rally-video",
-   "headline": "Crossmark's Bob Doll expects Fed rate hike and year-end rally",
-   "claim": "H",
-   "text": "Crossmark's Bob Doll expects Fed rate hike and year-end rally",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T16:40:26+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-07/trump-wants-warsh-to-deliver-giant-rate-cut-video",
-   "headline": "Trump presses the Fed for a giant rate cut",
-   "claim": "H",
-   "text": "Trump presses the Fed for a giant rate cut",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T16:40:26+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/consumers-inflation-expectations-dip-new-york-fed-survey-finds",
-   "headline": "New York Fed survey finds Americans' inflation expectations eased",
-   "claim": "H",
-   "text": "New York Fed survey finds Americans' inflation expectations eased",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T16:40:26+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/meta-launches-ai-assistent-muse-in-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "Meta releases AI assistant Muse in the European Union",
-   "claim": "H",
-   "text": "Meta releases AI assistant Muse in the European Union",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T16:40:26+00:00"
-  },
   {
    "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
    "headline": "UK to give Ukraine more Storm Shadow missiles during Zelenskyy visit",
@@ -3750,6 +3685,75 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-09T08:23:27+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+   "headline": "Nasdaq futures fall before Nvidia's delayed report, Fed decision",
+   "claim": "C",
+   "text": "Nasdaq futures fall before Nvidia filing, Fed decision",
+   "why": "drops 'delayed' qualifier from Nvidia report",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T09:01:09+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/north-korea-fires-multiple-ballistic-missiles-towards-sea-south-korea-says",
+   "headline": "North Korea fires multiple ballistic missiles, South Korea says",
+   "claim": "C",
+   "text": "North Korea fires ballistic missiles, South Korea says",
+   "why": "drops 'multiple' from missile count",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T09:01:09+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
+   "headline": "GIC, LIC set to lead PRISM's $211 million anchor round",
+   "claim": "H",
+   "text": "GIC, LIC set to lead PRISM's $211 million anchor round",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T09:01:09+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+   "headline": "Nasdaq futures fall before Nvidia's delayed report, Fed decision",
+   "claim": "H",
+   "text": "Nasdaq futures fall before Nvidia's delayed report, Fed decision",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T09:01:09+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10964347",
+   "headline": "Musinsa sends Olive Young notice",
+   "claim": "H",
+   "text": "The fashion platform says the retailer blocked its effort to sign cosmetics brands for new stores, which Olive Young calls one-sided.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T09:01:09+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1",
+   "headline": "British-Iranian man charged with spying on Foreign Office staff for Iran",
+   "claim": "H",
+   "text": "British-Iranian man charged with spying on Foreign Office staff for Iran",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T09:01:09+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/09/cricket-australia-sandpapergate-apology-bancroft-warner-smith",
+   "headline": "Cricket Australia open to apologizing to banned sandpaper trio",
+   "claim": "C",
+   "text": "Cricket Australia open to apologizing to sandpaper trio",
+   "why": "drops 'banned' from the H headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T09:02:59+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/09/cricket-australia-sandpapergate-apology-bancroft-warner-smith",
+   "headline": "Cricket Australia open to apologizing to banned sandpaper trio",
+   "claim": "H",
+   "text": "A six-week independent forum will let anyone involved in the 2018 South Africa tour tell their story without fear of sanctions.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T09:02:59+00:00"
   }
  ]
 }
