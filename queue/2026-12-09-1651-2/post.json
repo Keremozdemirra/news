@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-09-1651-2",
+ "batch": "2026-12-09-1651",
+ "n": 2,
+ "created": "2026-12-09T16:52:13+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Kodak castle - sign by Rock of Cashel.jpg",
+   "credit": "Photo: lesanimaux_, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "lesanimaux_",
+    "licence": "CC BY 2.0",
+    "file": "Kodak castle - sign by Rock of Cashel.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kodak_castle_-_sign_by_Rock_of_Cashel.jpg",
+    "title": "Kodak castle - sign by Rock of Cashel",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kodak will revive its microfilm line for records preservation\n\nKodak (NYSE: KODK) · Business\n\nKodak cites data loss from cyberattacks as a key reason for bringing back the product. Concern over cyberattacks and data loss has prompted renewed interest in analog records.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-09-1651-2\n\nSend this on if you manage records or data security.\n\n#kodak #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261209/p33#a261209p33"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html",
+  "https://www.techmeme.com/261209/p33#a261209p33"
+ ],
+ "headlines": [
+  "Kodak will revive its microfilm line for records preservation"
+ ],
+ "cover": "Kodak to revive microfilm line for records preservation",
+ "share_for": "if you manage records or data security",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "Kodak castle - sign by Rock of Cashel.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Kodak castle - sign by Rock of Cashel.jpg",
+ "score": 8.124,
+ "figure": "",
+ "company": "Kodak",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "KODK"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "microfilm reel",
+ "orgs": [
+  "Kodak"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Kodak"
+ ],
+ "dek": "Kodak cites data loss from cyberattacks as a key reason for bringing back the product.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Concern over cyberattacks and data loss has prompted renewed interest in analog records.",
+ "supported": "6719dd246cc3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-09T16:08:11+00:00"
+  ],
+  [
+   "New York Times",
+   "2026-12-09T16:30:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html"
+ ],
+ "credit": "Photo: lesanimaux_, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Kodak castle - sign by Rock of Cashel.jpg",
+ "logo_meta": [
+  {
+   "name": "Kodak",
+   "file": "Eastman Kodak Company logo (2016).svg",
+   "licence": "Public domain",
+   "creator": "Work-Order Studio",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Eastman_Kodak_Company_logo_%282016%29.svg",
+   "retrieved": "2026-12-09"
+  }
+ ],
+ "photo_meta": {
+  "creator": "lesanimaux_",
+  "licence": "CC BY 2.0",
+  "file": "Kodak castle - sign by Rock of Cashel.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kodak_castle_-_sign_by_Rock_of_Cashel.jpg",
+  "title": "Kodak castle - sign by Rock of Cashel",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T16:52:13+00:00",
+ "story": ""
+}

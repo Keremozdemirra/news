@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T02:29:49+00:00",
-   "checked": 6,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T02:30:37+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T03:05:48+00:00",
    "checked": 7,
    "held": 2,
@@ -1199,61 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T16:49:16+00:00",
+   "checked": 8,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T16:52:56+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/congress-pushes-to-ban-chinese-cars-over-automaker-national-security-concerns",
-   "headline": "Congress pushes to ban Chinese cars",
-   "claim": "H",
-   "text": "Congress pushes to ban Chinese cars",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T12:15:48+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/congress-pushes-to-ban-chinese-cars-over-automaker-national-security-concerns",
-   "headline": "Congress pushes to ban Chinese cars",
-   "claim": "C",
-   "text": "Congress pushes to ban Chinese cars, citing security",
-   "why": "adds 'citing security', which the headline doesn't state",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T12:50:48+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-groupe-dynamite-third-quarter-results-special-dividend-december-2026/",
-   "headline": "Groupe Dynamite plans $2.05 special dividend",
-   "claim": "C",
-   "text": "Groupe Dynamite plans $2.05 special dividend per share",
-   "why": "adds 'per share', which the headline doesn't state",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T12:50:48+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities",
-   "headline": "Microsoft asks governments to ban AI that could break encryption",
-   "claim": "H",
-   "text": "Microsoft says governments should control development of frontier AI models, joining a growing chorus calling for stronger regulation.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T12:50:48+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-us-talks-with-glencore-first-quantum-to-build-copper-smelter/",
-   "headline": "US reportedly in talks with Glencore and First Quantum on copper smelter",
-   "claim": "H",
-   "text": "The project would be the country's third smelter and could draw Commerce Department funding, as Washington aims to curb China's metals dominance.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T12:50:48+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/congress-pushes-to-ban-chinese-cars-over-automaker-national-security-concerns",
-   "headline": "Congress pushes to ban Chinese cars",
-   "claim": "H",
-   "text": "Congress pushes to ban Chinese cars",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T12:50:48+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/article-groupe-dynamite-third-quarter-results-special-dividend-december-2026/",
    "headline": "Groupe Dynamite plans $2.05 special dividend",
@@ -3753,6 +3701,56 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-09T16:17:40+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
+   "headline": "US bets economic pressure will push Iran to restore Hormuz shipping",
+   "claim": "C",
+   "text": "US bets economic pressure will restore Hormuz shipping",
+   "why": "Drops Iran as the party pressured to restore shipping.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T16:49:16+00:00"
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+   "headline": "Bank of England holds first Systemic Resilience Council meeting",
+   "claim": "C",
+   "text": "Bank of England holds first resilience council meeting",
+   "why": "Drops 'Systemic' from the council's official name.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T16:49:16+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
+   "headline": "European Commission proposes kill switch among new trade war tools",
+   "claim": "H",
+   "text": "European Commission proposes kill switch among new trade war tools",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T16:49:16+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
+   "headline": "US bets economic pressure will push Iran to restore Hormuz shipping",
+   "claim": "H",
+   "text": "US bets economic pressure will push Iran to restore Hormuz shipping",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T16:49:16+00:00"
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+   "headline": "Bank of England holds first Systemic Resilience Council meeting",
+   "claim": "H",
+   "text": "Bank of England holds first Systemic Resilience Council meeting",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T16:49:16+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cme87pwy2py7o?at_medium=RSS&at_campaign=rss",
+   "headline": "Rute Cardoso lays wreath at Anfield for Diogo Jota and André Silva",
+   "claim": "H",
+   "text": "Rute Cardoso lays wreath at Anfield for Diogo Jota and André Silva",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T16:52:56+00:00"
   }
  ]
 }

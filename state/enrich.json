@@ -1,40 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T16:36:15+00:00",
-   "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-07/de-cos-says-he-s-ready-to-act-decisively-on-inflation-at-ecb",
-    "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-07T16:36:15+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-07/crossmark-s-doll-expects-fed-rate-hike-year-end-rally-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-07/crossmark-s-doll-expects-fed-rate-hike-year-end-rally-video"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-07T16:36:15+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/consumers-inflation-expectations-dip-new-york-fed-survey-finds",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-07/consumers-inflation-expectations-dip-new-york-fed-survey-finds"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-07T16:36:15+00:00",
-   "url": "https://www.politico.eu/article/meta-launches-ai-assistent-muse-in-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "urls": [
-    "https://www.channelnewsasia.com/business/meta-launches-muse-ai-agent-in-eu-6618021",
-    "https://www.politico.eu/article/meta-launches-ai-assistent-muse-in-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-07T17:11:47+00:00",
    "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
    "urls": [
@@ -262,29 +228,7 @@
     "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
     "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Amazon Com reported revenue of $201.94 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $180.17 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
-     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001018724 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 201944000000; year earlier 2025-07-01 to 2025-09-30 val 180169000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Amazon Com reported net income of $134.78 billion for the year ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $76.48 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001018724 10-Q filed 2026-10-30: 2025-10-01 to 2026-09-30 val 134779000000; year earlier 2024-10-01 to 2025-09-30 val 76482000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-08T17:27:52+00:00",

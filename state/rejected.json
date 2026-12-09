@@ -4,21 +4,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://businessday.ng/news/article/icpc-gets-court-order-to-declare-ex-katsina-lawmaker-wanted-over-n29-7m-contract-probe/": {
-  "at": "2026-12-08T16:25:11+00:00",
-  "n": 1,
-  "why": "an allegation with no response from the accused in any source: held, not relevant to the audience"
- },
- "https://www.cbssports.com/soccer/news/2026-uefa-champions-league-schedule-results/": {
-  "at": "2026-12-08T16:25:54+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-celtics-hawks-alabama-houston-nba-college-basketball/": {
-  "at": "2026-12-08T16:25:54+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-celtics-hawks-spurs-grizzlies-nba-cup-tuesday/": {
   "at": "2026-12-08T17:00:24+00:00",
   "n": 1,
@@ -358,5 +343,15 @@
   "at": "2026-12-09T16:17:03+00:00",
   "n": 2,
   "why": "repeats recent headline R67"
+ },
+ "https://www.engadget.com/2340941/the-first-sonic-the-hedgehog-4-trailer-is-filled-with-time-travel-shenanigans/": {
+  "at": "2026-12-09T16:50:53+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cbssports.com/nfl/news/bengals-vs-chiefs-nfl-joe-burrow-patrick-mahomes-2026/": {
+  "at": "2026-12-09T16:52:56+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
