@@ -147,7 +147,14 @@ def build(out_dir=None):
     try:
         with tempfile.TemporaryDirectory() as tmp:
             pngs = frames(posts, tmp)
-            assemble(pngs, Path(out_dir) if out_dir else desk.MEDIA / rid / "reel.mp4", cfg("reel_seconds", 3))
+            dest = Path(out_dir) if out_dir else desk.MEDIA / rid / "reel.mp4"
+            hold = cfg("reel_seconds", 3)
+            assemble(pngs, dest, hold)
+            holds = [2] + [hold] * (len(pngs) - 2) + [2]  # assemble's own cover and end holds
+            starts = [sum(holds[:i]) for i in range(len(holds))]
+            from . import videogate  # the recap is silent stills by design: the gate checks its length, holds, empty frames and overlay rows
+            videogate.guard("reel", rid, dest, {"layout": "recap", "narrated": False, "beats": [(a, a + h, i) for i, (a, h) in enumerate(zip(starts, holds))],
+                                                "beat_keys": [p.name for p in pngs]}, record=not out_dir)
     except Exception as e:  # noqa: BLE001  a failed render is counted, never fatal to the publish run
         failures = (st.get("build_failures", 0) if st.get("build_date") == today() else 0) + 1
         _save({**st, "build_date": today(), "build_failures": failures, "build_error": str(e)[-300:]})

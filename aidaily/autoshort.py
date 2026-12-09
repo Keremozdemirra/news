@@ -76,17 +76,52 @@ def voice_wanted():
 
 # ---- one video for both lanes ---------------------------------------------------------------------------------------------------
 
-# Raise this whenever the video's look changes. A file built under another design is never posted again by the other lane: on 2026-12-09 a
-# Short rendered before the beats and silent-design fixes went out a second time as an Instagram Reel, one photo for 20 seconds, silent.
-VIDEO_DESIGN = "beats4"
+# The design stamp of a built video: a hash of the source files that decide how it looks. A file built under another stamp is never posted
+# again by the other lane: on 2026-12-09 a Short rendered before the beats and silent-design fixes went out a second time as an Instagram
+# Reel, one photo for 20 seconds, silent. The stamp used to be a string raised by hand; nobody raised it when the look changed. These are
+# the modules the build draws with: newsshort (layout, beats, captions), this file (the plan), briefmotion (camera, canvas, screenshots),
+# cardvideo (layer rendering), focus and cutout (head finding, mattes). Raw bytes, so any edit to them (a comment too) makes the old files
+# stale: a rebuild costs one render, a stale file costs a post. templates and video are left out: the build uses only their escape and CSS helpers.
+DESIGN_FILES = ("newsshort.py", "autoshort.py", "briefmotion.py", "cardvideo.py", "focus.py", "cutout.py")
+
+
+def design_stamp(root=None, files=DESIGN_FILES):
+    """"d-" and ten hex digits of the SHA-256 over the named source files (name and bytes, in order). A missing file counts as its own name only."""
+    import hashlib
+    root = Path(root) if root else Path(__file__).resolve().parent
+    h = hashlib.sha256()
+    for name in files:
+        h.update(name.encode() + b"\0")
+        try:
+            h.update((root / name).read_bytes())
+        except OSError:
+            h.update(b"missing")
+    return "d-" + h.hexdigest()[:10]
+
+
+VIDEO_DESIGN = design_stamp()  # once, at import: one process never changes its mind about its own look
+
+
+# what the video gate (videogate.py) needs to judge a shared file again: the beat plan, what each beat shows, and how it was built
+REGISTER_KEYS = ("structure", "layout", "seconds", "narrated", "voice", "voice_plan", "credits", "credit", "beats", "beat_keys", "silent_build")
+
 
 def register(post_id, relpath, info, lane="trial"):
     """Record a built video of a story (a path under media/) so the other lane posts it instead of rendering again."""
     reg = desk._load(desk.STATE / "built-videos.json", {})
     reg[post_id] = {"file": relpath, "lane": lane, "at": desk.now().isoformat(timespec="seconds"), "design": VIDEO_DESIGN,
-                    "info": {k: info.get(k) for k in ("structure", "layout", "seconds", "narrated", "voice", "voice_plan", "credits", "credit") if info.get(k) is not None}}
+                    "info": {k: info.get(k) for k in REGISTER_KEYS if info.get(k) is not None}}
     cutoff = (desk.now() - timedelta(days=3)).isoformat(timespec="seconds")
     desk._save(desk.STATE / "built-videos.json", {k: v for k, v in reg.items() if v.get("at", "") >= cutoff})
+
+
+def unregister(post_id):
+    """Forget a built video: the gate refused it, so neither lane posts that file again."""
+    reg = desk._load(desk.STATE / "built-videos.json", {})
+    if reg.pop(post_id, None) is not None:
+        desk._save(desk.STATE / "built-videos.json", reg)
+        return True
+    return False
 
 
 def uploaded_shorts(max_age_hours=36):
@@ -684,7 +719,8 @@ def silent_beats(post, pics, sentences, tmp):
     hero = next((i for i in real if anchors[i] == 0), real[0])
     used.add(hero)
     beats = [dict(kind="headline", pic=hero)]
-    facts = [(i, t) for i, t in enumerate(sentences) if i > 0 and "reported the story" not in t and len(t.split()) >= 4][:5]
+    facts = [(i, t) for i, t in enumerate(sentences) if i > 0 and "reported the story" not in t and len(t.split()) >= 4]
+    facts = sorted(sorted(facts, key=lambda f: len(f[1].split()) > 20)[:5])  # a fact of 20 words or fewer is read at the owner's pace in 5 s: those first
     if len(facts) < 3:  # a short script: the dek's and the report's other sentences make up the reading beats (never the same fact twice)
         from . import spoken
         have = [t for _, t in facts] + [sentences[0]]
@@ -717,6 +753,23 @@ def silent_beats(post, pics, sentences, tmp):
     return beats
 
 
+def beat_keys(pics, beats, silent=None):
+    """What each beat shows, one string a beat: the picture's file, or the words of a code-drawn card. Two neighbours with one key are one picture
+    shown twice (videogate). `silent` is the silent design's beat list (its text beats carry their own words), in the order of `beats`."""
+    out = []
+    for i, (_, _, idx) in enumerate(beats):
+        pic = pics[idx]
+        sb = silent[i] if silent and i < len(silent) else {}
+        if sb.get("kind") == "end":
+            out.append("card:end")
+        elif pic.get("card"):
+            what = pic.get("figure") or pic.get("bars") or pic.get("map") or pic.get("type_text") or sb.get("text") or ""
+            out.append("card:" + (what if isinstance(what, str) else repr(what)))
+        else:
+            out.append("photo:" + Path(str(pic.get("path", idx))).name)
+    return out
+
+
 def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, info=None, narrate=None, voice_id_=None, script=None,
           speak_fn=None, write=None):
     """Render a queued post as a newsshort Short. Returns (path, credit) like shorts.build; raises shorts.PostRefused when the post has
@@ -735,7 +788,7 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
         pics = gather(post, tmp, fetch, texts=sentences)
         if not pics:
             raise shorts.PostRefused("no picture of the story's subject under CC0, CC BY or public domain")
-        plan = {}
+        plan, silent_path, silent_spec = {}, False, None
         if speak_fn is not None:
             voiced = False
         elif narrate is not None:
@@ -750,6 +803,7 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
             spec["voiced"] = False
             spec["beats"] = silent_beats(post, spec["pics"], sentences, tmp)
             built = N.build_silent(spec, out_mp4, tmp / "silent")
+            silent_path, silent_spec = True, spec["beats"]
         else:
             shots, card_list = plan_beats(sentences, post, pics)
             for j, (kind, big, small) in enumerate(card_list):
@@ -767,10 +821,12 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
                 spec["voiced"] = False
                 spec["beats"] = silent_beats(post, spec["pics"], sentences, tmp)
                 built = N.build_silent(spec, out_mp4, tmp / "silent")
+                silent_path, silent_spec = True, spec["beats"]
+        keys = beat_keys(spec["pics"], built["beats"], silent_spec)  # while the temp files still exist
     used = [spec["pics"][b[2]] for b in built["beats"]]
     credits = list(dict.fromkeys(N.credit_with_edit(p["credit"], p.get("edited")) for p in used if p.get("credit")))
     if info is not None:
         info.update(structure=structure, layout="newsshort", seconds=built["seconds"], narrated=voiced, **({"voice": N.VOICE_ID} if voiced else {}),
-                    pictures=len({b[2] for b in built["beats"]}), voice_plan=plan, beats=built["beats"], sentences=sentences, credits=credits,
+                    pictures=len({b[2] for b in built["beats"]}), voice_plan=plan, beats=built["beats"], beat_keys=keys, silent_build=silent_path, sentences=sentences, credits=credits,
                     files=[{"file": p.get("name", ""), "kind": p.get("kind", ""), "solo": bool(p.get("solo")), "group": bool(p.get("group"))} for p in used])
     return out_mp4, " | ".join(credits)

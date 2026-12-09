@@ -25,6 +25,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import desk
+from . import videogate
 
 STRATEGY = "SS_PERFORMANCE"
 MONTH_CAP = 240  # the monthly cap checked here (no official Meta source found for it; the ramp below is the real brake)
@@ -228,6 +229,7 @@ def build(now=None, out=None, post=None, narrate=None):
             cap = caption_for(p)
             have = autoshort.shared(p["id"])
             dest.parent.mkdir(parents=True, exist_ok=True)
+            fresh = not have
             if have:
                 shutil.copy(have[0], dest)
                 info = dict(have[1])
@@ -236,8 +238,17 @@ def build(now=None, out=None, post=None, narrate=None):
                 info = {}
                 _, credit = autoshort.build(p, dest, info=info, narrate=narrate)
                 info["credit"] = credit
-                if not out:
-                    autoshort.register(p["id"], f"{rid}/reel.mp4", info)
+
+            def rebuild(p=p, dest=dest):
+                info2 = {}
+                _, credit2 = autoshort.build(p, dest, info=info2, narrate=narrate)
+                return dest, dict(info2, credit=credit2)
+            # the file is looked at before it can be posted; a refused one is rebuilt once, then the story is set aside (the except below)
+            _, checked = videogate.guard("trial", p["id"], dest, info, rebuild, record=not out and post is None)
+            if checked is not info:
+                info, fresh = checked, True
+            if fresh and not out:
+                autoshort.register(p["id"], f"{rid}/reel.mp4", info)
         except Exception as e:  # noqa: BLE001  one story failing never stops the lane: set aside, the next is tried
             if post is not None:
                 raise
@@ -245,7 +256,7 @@ def build(now=None, out=None, post=None, narrate=None):
             print(f"trial: {p['id']} set aside: {str(e)[-200:]}")
             continue
         rec = {"id": rid, "post": p["id"], "built": now.isoformat(timespec="seconds"), "narrated": bool(info.get("narrated")), "voice_plan": info.get("voice_plan"), "caption": cap,
-               "seconds": info.get("seconds")}
+               "seconds": info.get("seconds"), "gate_info": {k: info[k] for k in videogate.INFO_KEYS if info.get(k) is not None}}
         if post is not None:  # a local sample leaves no state
             return rec
         st["pending"] = rec
@@ -282,6 +293,15 @@ def send(client=None, now=None):
     if desk.cooldown_until():
         print("trial: Instagram cooldown, not sent")
         return None
+    local = desk.MEDIA / rec["id"] / "reel.mp4"
+    if local.exists() and rec.get("gate_info"):  # the file as it stands now, just before it goes up
+        why = videogate.check(local, rec["gate_info"])
+        if why:
+            print(f"videogate: trial {rec['post']}: refused at send, not posted: {'; '.join(why)[:300]}")
+            st.setdefault("set_aside", {})[rec["post"]] = now.isoformat(timespec="seconds")
+            st["pending"] = None
+            _save(st)
+            return None
     client = client or Client()
     rec["attempted"] = now.isoformat(timespec="seconds")
     st["reels"].append(rec)

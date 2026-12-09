@@ -282,6 +282,11 @@ def problems(snap, live_site=None):
         out += trialreel.health(t)
     except Exception as e:  # noqa: BLE001  a missing state file is no problem
         print(f"health: trial lane not read: {str(e)[:100]}")
+    try:  # the video gate set a story aside (state/videogate.json)
+        from . import videogate
+        out += videogate.health(t)
+    except Exception as e:  # noqa: BLE001
+        print(f"health: video gate not read: {str(e)[:100]}")
     for name, w in snap["workflows"].items():
         # two in a row: a workflow runs every five or ten minutes, so two reds in a row is already ten minutes of nothing
         # a run older than two days is history for the jobs the tick starts (benchmark runs once a week)

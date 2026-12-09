@@ -7,6 +7,7 @@ from unittest import mock
 from aidaily import desk
 from aidaily import instagram as IG
 from aidaily import trialreel as TR
+from aidaily import videogate
 
 UTC = timezone.utc
 
@@ -25,7 +26,8 @@ class Env(unittest.TestCase):
         from aidaily import metaguard
         self.patches = [mock.patch.object(metaguard, "blocked_until", return_value=None), mock.patch.object(metaguard, "ig_over_cap", return_value=False),
                         mock.patch.object(desk, "STATE", Path(self.tmp)), mock.patch.object(desk, "growth", return_value=True),
-                        mock.patch.object(desk, "paused", return_value=False), mock.patch.object(desk, "cooldown_until", return_value=None)]
+                        mock.patch.object(desk, "paused", return_value=False), mock.patch.object(desk, "cooldown_until", return_value=None),
+                        mock.patch.object(videogate, "check", return_value=[])]  # the fake mp4s here are not videos: the gate has its own tests (test_videogate.py)
         for p in self.patches:
             p.start()
         self.addCleanup(lambda: [p.stop() for p in self.patches])
@@ -265,6 +267,30 @@ class Building(Env):
                 mock.patch.object(TR, "caption_for", side_effect=lambda p: "cap"), mock.patch.object(desk, "MEDIA", Path(self.tmp) / "m"):
             self.assertIsNone(TR.build(at(8, 30)))
         self.assertEqual(TR._state()["failed_ticks"]["n"], 1)
+
+    def test_a_video_the_gate_refuses_is_forgotten_rebuilt_once_and_then_the_story_is_set_aside(self):
+        self.state()
+        from aidaily import autoshort
+        built = []
+
+        def fake_build(p, dest, info=None, **kw):
+            built.append(p["id"])
+            Path(dest).write_bytes(p["id"].encode())
+            info.update(narrated=True, seconds=20.0)
+            return Path(dest), "Photo: X"
+        refuse = lambda path, info=None: ["one picture holds 20.0 s"] if Path(path).read_bytes() == b"bad" else []  # noqa: E731  only the first story's file
+        with self._posts(post("bad", score=9), post("good", score=5)), mock.patch.object(desk, "social_allowed", return_value=True), \
+                mock.patch.object(desk, "MEDIA", Path(self.tmp) / "media"), mock.patch.object(autoshort, "build", fake_build), \
+                mock.patch.object(autoshort, "shared", return_value=None), mock.patch.object(autoshort, "register") as reg, \
+                mock.patch.object(autoshort, "unregister") as unreg, mock.patch.object(videogate, "check", side_effect=refuse), \
+                mock.patch.object(TR, "caption_for", side_effect=lambda p: "cap"):
+            rec = TR.build(at(8, 30))
+        self.assertEqual(built[:2], ["bad", "bad"])           # built, refused, built once more
+        unreg.assert_called_with("bad")
+        self.assertEqual(rec["post"], "good")                  # the lane went on to the next story
+        self.assertIn("bad", TR._state()["set_aside"])
+        self.assertEqual([c.args[0] for c in reg.call_args_list], ["good"])  # the refused story was never registered for the other lane
+        self.assertEqual(videogate.health(at(9))[0][0], "videogate")
 
     def test_the_video_already_built_for_the_short_is_posted_not_rendered_again(self):
         self.state()

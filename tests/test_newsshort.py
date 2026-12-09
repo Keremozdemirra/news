@@ -107,7 +107,8 @@ class SilentDesign(unittest.TestCase):
     def test_a_text_beat_is_held_one_second_per_four_words_and_never_under_two_and_a_half(self):
         self.assertEqual(N.read_seconds(" ".join(["w"] * 16)), 4.0)
         self.assertEqual(N.read_seconds("Three short words"), N.MIN_READ)
-        self.assertEqual(N.read_seconds(" ".join(["w"] * 24)), 6.0)
+        self.assertEqual(N.read_seconds(" ".join(["w"] * 20)), 5.0)
+        self.assertEqual(N.read_seconds(" ".join(["w"] * 24)), N.MAX_READ)          # no picture is held longer than the video gate allows (5 s)
 
     def test_the_wordmark_sits_below_the_players_own_header(self):
         html = N.base_layer("Photo: X")
