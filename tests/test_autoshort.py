@@ -319,6 +319,22 @@ class SharedAndCounted(unittest.TestCase):
                 self.assertTrue(info["narrated"])
                 self.assertIsNone(A.shared("other"))
 
+    def test_a_video_built_under_an_older_design_is_never_posted_again(self):
+        from aidaily import desk
+        with tempfile.TemporaryDirectory() as t:
+            media, state = Path(t) / "media", Path(t) / "state"
+            (media / "x").mkdir(parents=True)
+            state.mkdir()
+            (media / "x" / "short.mp4").write_bytes(b"v")
+            with mock.patch.object(desk, "MEDIA", media), mock.patch.object(desk, "STATE", state):
+                A.register("p1", "x/short.mp4", {"narrated": False}, lane="short")
+                with mock.patch.object(A, "VIDEO_DESIGN", "next"):
+                    self.assertIsNone(A.shared("p1"))
+                    self.assertEqual(A.uploaded_shorts(), [])
+                desk._save(state / "built-videos.json", {"p2": {"file": "x/short.mp4", "lane": "short", "at": desk.now().isoformat(timespec="seconds")}})
+                self.assertIsNone(A.shared("p2"))            # a record from before designs were stamped
+                self.assertEqual(A.uploaded_shorts(), [])
+
     def test_credits_that_run_out_are_written_for_the_health_check_and_the_video_goes_silent(self):
         from aidaily import desk, voice
         with tempfile.TemporaryDirectory() as t:

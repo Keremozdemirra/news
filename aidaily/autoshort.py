@@ -76,10 +76,14 @@ def voice_wanted():
 
 # ---- one video for both lanes ---------------------------------------------------------------------------------------------------
 
+# Raise this whenever the video's look changes. A file built under another design is never posted again by the other lane: on 2026-12-09 a
+# Short rendered before the beats and silent-design fixes went out a second time as an Instagram Reel, one photo for 20 seconds, silent.
+VIDEO_DESIGN = "beats4"
+
 def register(post_id, relpath, info, lane="trial"):
     """Record a built video of a story (a path under media/) so the other lane posts it instead of rendering again."""
     reg = desk._load(desk.STATE / "built-videos.json", {})
-    reg[post_id] = {"file": relpath, "lane": lane, "at": desk.now().isoformat(timespec="seconds"),
+    reg[post_id] = {"file": relpath, "lane": lane, "at": desk.now().isoformat(timespec="seconds"), "design": VIDEO_DESIGN,
                     "info": {k: info.get(k) for k in ("structure", "layout", "seconds", "narrated", "voice", "voice_plan", "credits", "credit") if info.get(k) is not None}}
     cutoff = (desk.now() - timedelta(days=3)).isoformat(timespec="seconds")
     desk._save(desk.STATE / "built-videos.json", {k: v for k, v in reg.items() if v.get("at", "") >= cutoff})
@@ -89,15 +93,15 @@ def uploaded_shorts(max_age_hours=36):
     """[post id] of the stories whose video went to YouTube as a Short (newest first) and whose file is still on disk: the trial lane posts
     each of these as a trial Reel first, the same mp4, with no second render or voice."""
     reg = desk._load(desk.STATE / "built-videos.json", {})
-    rows = [(r["at"], pid) for pid, r in reg.items() if r.get("lane") == "short" and (desk.MEDIA / r["file"]).exists()
+    rows = [(r["at"], pid) for pid, r in reg.items() if r.get("lane") == "short" and r.get("design") == VIDEO_DESIGN and (desk.MEDIA / r["file"]).exists()
             and desk.now() - datetime.fromisoformat(r["at"]) <= timedelta(hours=max_age_hours)]
     return [pid for _, pid in sorted(rows, reverse=True)]
 
 
 def shared(post_id, max_age_hours=36):
-    """(path, info) of a video already built for this story that is still on disk and recent, or None."""
+    """(path, info) of a video already built for this story under the current design that is still on disk and recent, or None."""
     rec = desk._load(desk.STATE / "built-videos.json", {}).get(post_id)
-    if not rec:
+    if not rec or rec.get("design") != VIDEO_DESIGN:
         return None
     path = desk.MEDIA / rec["file"]
     if not path.exists() or desk.now() - datetime.fromisoformat(rec["at"]) > timedelta(hours=max_age_hours):
