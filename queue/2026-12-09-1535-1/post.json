@@ -156,5 +156,18 @@
    "format": "image",
    "alt": "Nasdaq rebounds from early decline"
   }
+ },
+ "metrics": {
+  "bluesky": {
+   "likes": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-09T23:01:33+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-09T23:01:35+00:00"
+  }
  }
 }

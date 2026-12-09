@@ -120,5 +120,18 @@
    "format": "image",
    "alt": "Google Cloud takes its Gemini business agent global on Wednesday"
   }
+ },
+ "metrics": {
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-09T23:01:33+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-09T23:01:35+00:00"
+  }
  }
 }
