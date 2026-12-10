@@ -29,9 +29,9 @@
   "statement"
  ],
  "topic": "World",
- "photo_file": "Cranes at the Port of Halifax (Nova Scotia).jpg",
- "photo_kind": "scene",
- "photo_alt": "Red container cranes at a busy port",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 9.939,
  "figure": "",
  "company": "",
@@ -74,18 +74,12 @@
   "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
   "https://www.politico.eu/article/friedrich-merz-warns-ukraine-not-to-widen-war-with-strikes-on-russian-ships/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
  ],
- "credit": "Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Cranes at the Port of Halifax (Nova Scotia).jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "Quintin Soloviev",
-  "licence": "CC BY 4.0",
-  "file": "Cranes at the Port of Halifax (Nova Scotia).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Cranes_at_the_Port_of_Halifax_%28Nova_Scotia%29.jpg",
-  "title": "Cranes at the Port of Halifax (Nova Scotia)",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-11-30T22:05:56+00:00",
- "story": ""
+ "story": "",
+ "photo_alt_file": ""
 }

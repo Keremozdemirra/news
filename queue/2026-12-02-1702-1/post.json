@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-12-02T17:02:12+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Google Head Office Kondapur Hyderabad.jpg",
-   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Kavali Chandrakanth KCK",
-    "licence": "CC0",
-    "file": "Google Head Office Kondapur Hyderabad.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad.jpg",
-    "title": "Google Head Office Kondapur Hyderabad",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "gate_version": 3,
  "audit_version": 5,
@@ -46,10 +32,10 @@
   "funding"
  ],
  "topic": "Business",
- "photo_file": "Google Head Office Kondapur Hyderabad.jpg",
- "photo_kind": "company",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "Google Head Office Kondapur Hyderabad.jpg",
+ "photo_alt_file": "",
  "score": 8.627,
  "figure": "$17B",
  "company": "Google",
@@ -107,17 +93,10 @@
   "https://www.bloomberg.com/news/articles/2026-12-02/google-plans-17-billion-investment-in-new-georgia-data-center",
   "https://www.channelnewsasia.com/business/google-invest-17-billion-in-new-georgia-data-center-campus-6599841"
  ],
- "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
- "credit_file": "Google Head Office Kondapur Hyderabad.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "Kavali Chandrakanth KCK",
-  "licence": "CC0",
-  "file": "Google Head Office Kondapur Hyderabad.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad.jpg",
-  "title": "Google Head Office Kondapur Hyderabad",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-12-02T17:02:12+00:00",
  "story": "",

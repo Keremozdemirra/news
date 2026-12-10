@@ -27,9 +27,9 @@
   "business"
  ],
  "topic": "Economy",
- "photo_file": "Caja registradora - Cash Register (17012506459).jpg",
- "photo_kind": "scene",
- "photo_alt": "The keys of a shop cash register",
+ "photo_file": "Central Bank of Nigeria, Gombe 01.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
  "score": 8.215,
  "figure": "",
  "company": "",
@@ -52,8 +52,8 @@
  "source_urls": [
   "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets"
  ],
- "credit": "Photo: Microsiervos, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Caja registradora - Cash Register (17012506459).jpg",
+ "credit": "Photo: Najaatu, CC0, via Wikimedia Commons",
+ "credit_file": "Central Bank of Nigeria, Gombe 01.jpg",
  "status": "published",
  "publish_after": "2026-11-28T16:32:35+00:00",
  "story": "",
@@ -108,11 +108,13 @@
   }
  },
  "photo_meta": {
-  "creator": "Microsiervos",
-  "licence": "CC BY 2.0",
-  "file": "Caja registradora - Cash Register (17012506459).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Caja_registradora_-_Cash_Register_%2817012506459%29.jpg",
-  "title": "Caja registradora - Cash Register (17012506459)",
+  "creator": "Najaatu",
+  "licence": "CC0",
+  "file": "Central Bank of Nigeria, Gombe 01.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Central_Bank_of_Nigeria%2C_Gombe_01.jpg",
+  "title": "Central Bank of Nigeria, Gombe 01",
   "source": "wikimedia-commons"
- }
+ },
+ "photo_alt_file": "Central Bank of Nigeria, Gombe 01.jpg",
+ "logo_meta": []
 }

@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-12-01T01:35:23+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Staeubli Robots line.jpg",
-   "credit": "Photo: Clemenspool, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Clemenspool",
-    "licence": "CC0",
-    "file": "Staeubli Robots line.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Staeubli_Robots_line.jpg",
-    "title": "Staeubli Robots line",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "photo+",
@@ -42,9 +28,9 @@
   "statement"
  ],
  "topic": "Business",
- "photo_file": "Staeubli Robots line.jpg",
- "photo_kind": "place",
- "photo_alt": "Electric car charging points in a car park",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.083,
  "figure": "",
  "company": "Xpeng",
@@ -89,8 +75,8 @@
   "https://www.straitstimes.com/business/chinese-ev-maker-xpeng-says-robots-could-overtake-cars-in-profits-by-decades-end",
   "https://www.bloomberg.com/news/articles/2026-11-30/xpeng-says-robots-could-overtake-cars-in-profits-by-decade-s-end"
  ],
- "credit": "Photo: Clemenspool, CC0, via Wikimedia Commons",
- "credit_file": "Staeubli Robots line.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [
   {
    "name": "Xpeng",
@@ -99,18 +85,12 @@
    "creator": "XPeng Motor",
    "source": "public-domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:XPeng_logo.svg",
-   "retrieved": "2026-12-01"
+   "retrieved": "2026-12-10"
   }
  ],
- "photo_meta": {
-  "creator": "Clemenspool",
-  "licence": "CC0",
-  "file": "Staeubli Robots line.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Staeubli_Robots_line.jpg",
-  "title": "Staeubli Robots line",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-12-01T01:35:23+00:00",
- "story": ""
+ "story": "",
+ "photo_alt_file": ""
 }

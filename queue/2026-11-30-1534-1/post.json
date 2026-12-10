@@ -29,9 +29,9 @@
   "news"
  ],
  "topic": "AI",
- "photo_file": "GPU blade with glycol cooling (54685994424).jpg",
- "photo_kind": "scene",
- "photo_alt": "A liquid-cooled GPU server blade laid out in parts",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 9.954,
  "figure": "",
  "company": "Apple",
@@ -49,7 +49,6 @@
  ],
  "venue": "",
  "logo_names": [
-  "Apple",
   "Condé Nast"
  ],
  "dek": "The publishers include the Associated Press, The Atlantic, Axios and the Australian Broadcasting Corporation, Apple said Monday.",
@@ -84,18 +83,9 @@
   "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
   "https://variety.com/2026/digital/news/apple-siri-ai-news-outlets-deals-cnn-conde-nast-la-times-1236960843/"
  ],
- "credit": "Photo: Steve Jurvetson, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "GPU blade with glycol cooling (54685994424).jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [
-  {
-   "name": "Apple",
-   "file": "Apple logo black.svg",
-   "licence": "Public domain",
-   "creator": "Original:  Rob Janoff",
-   "source": "public-domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg",
-   "retrieved": "2026-11-30"
-  },
   {
    "name": "Condé Nast",
    "file": "Condé Nast logo.svg",
@@ -103,18 +93,12 @@
    "creator": "Condé Nast",
    "source": "public-domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:Cond%C3%A9_Nast_logo.svg",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-12-10"
   }
  ],
- "photo_meta": {
-  "creator": "Steve Jurvetson",
-  "licence": "CC BY 4.0",
-  "file": "GPU blade with glycol cooling (54685994424).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:GPU_blade_with_glycol_cooling_%2854685994424%29.jpg",
-  "title": "GPU blade with glycol cooling (54685994424)",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-11-30T15:34:34+00:00",
- "story": ""
+ "story": "",
+ "photo_alt_file": ""
 }

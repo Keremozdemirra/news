@@ -4,21 +4,7 @@
  "n": 4,
  "created": "2026-11-30T18:30:55+00:00",
  "layout": "type",
- "photos": [
-  {
-   "file": "NYC New York City's financial district.JPG",
-   "credit": "Photo: Benoît Prieur, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Benoît Prieur",
-    "licence": "CC0",
-    "file": "NYC New York City's financial district.JPG",
-    "file_page": "https://commons.wikimedia.org/wiki/File:NYC_New_York_City%27s_financial_district.JPG",
-    "title": "NYC New York City's financial district",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "photo+",
@@ -42,9 +28,9 @@
   "markets"
  ],
  "topic": "Business",
- "photo_file": "NYC New York City's financial district.JPG",
- "photo_kind": "place",
- "photo_alt": "Pills in blister pack",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.297,
  "figure": "",
  "company": "Summit Therapeutics",
@@ -86,22 +72,16 @@
   "https://www.bloomberg.com/news/videos/2026-11-30/summit-s-cancer-drug-tops-keytruda-in-late-trial-video",
   "https://www.cnbc.com/2026/11/30/summits-lung-cancer-drug-cuts-risk-of-disease-progression.html"
  ],
- "credit": "Photo: Benoît Prieur, CC0, via Wikimedia Commons",
- "credit_file": "NYC New York City's financial district.JPG",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "Benoît Prieur",
-  "licence": "CC0",
-  "file": "NYC New York City's financial district.JPG",
-  "file_page": "https://commons.wikimedia.org/wiki/File:NYC_New_York_City%27s_financial_district.JPG",
-  "title": "NYC New York City's financial district",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "story": "",
  "reaudits": 1,
  "reaudit_gate": 6,
  "gate_version": 3,
  "reaudited": "2026-12-02T17:53:02+00:00",
- "published": "2026-12-02T17:53:02+00:00"
+ "published": "2026-12-02T17:53:02+00:00",
+ "photo_alt_file": ""
 }

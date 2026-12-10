@@ -4,21 +4,7 @@
  "n": 3,
  "created": "2026-12-01T12:52:07+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Wafer – Unknown 41-661 – John McMaster.jpg",
-   "credit": "Photo: John McMaster, CC BY 4.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "John McMaster",
-    "licence": "CC BY 4.0",
-    "file": "Wafer – Unknown 41-661 – John McMaster.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Wafer_%E2%80%93_Unknown_41-661_%E2%80%93_John_McMaster.jpg",
-    "title": "Wafer – Unknown 41-661 – John McMaster",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "photo+",
@@ -42,9 +28,9 @@
   "launch"
  ],
  "topic": "Tech",
- "photo_file": "Wafer – Unknown 41-661 – John McMaster.jpg",
- "photo_kind": "place",
- "photo_alt": "A wafer of micro-chips in gold and blue",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.43,
  "figure": "72",
  "company": "Nvidia",
@@ -130,18 +116,12 @@
   "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
   "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/"
  ],
- "credit": "Photo: John McMaster, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Wafer – Unknown 41-661 – John McMaster.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "John McMaster",
-  "licence": "CC BY 4.0",
-  "file": "Wafer – Unknown 41-661 – John McMaster.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Wafer_%E2%80%93_Unknown_41-661_%E2%80%93_John_McMaster.jpg",
-  "title": "Wafer – Unknown 41-661 – John McMaster",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-12-01T12:52:07+00:00",
- "story": ""
+ "story": "",
+ "photo_alt_file": ""
 }

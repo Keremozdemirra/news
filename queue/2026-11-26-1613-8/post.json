@@ -25,7 +25,7 @@
   "news"
  ],
  "topic": "Business",
- "photo_file": "Glass office tower seen from below, São Paulo.jpg",
+ "photo_file": "",
  "score": 4.593,
  "figure": "",
  "company": "OpenAI",
@@ -44,10 +44,10 @@
   "https://www.techmeme.com/261126/p10#a261126p10",
   "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/"
  ],
- "credit": "Photo: Wilfredor, CC0, via Wikimedia Commons",
+ "credit": "",
  "issue": 5,
- "photo_kind": "scene",
- "photo_alt": "A glass office tower seen from below",
+ "photo_kind": "",
+ "photo_alt": "",
  "tier": "web",
  "published": "2026-11-26T16:13:56+00:00",
  "score_before": 8.438,
@@ -58,15 +58,8 @@
   "body": "Thariq Shihipar has joined OpenAI after leaving Anthropic in October. He says he felt he could 'personally contribute the most' to bringing AI to the world at OpenAI. He added that he is proud of his time at Anthropic and will keep rooting for his former colleagues."
  },
  "web_at": "2026-11-27T04:30:14+00:00",
- "credit_file": "Glass office tower seen from below, São Paulo.jpg",
- "photo_meta": {
-  "creator": "Wilfredor",
-  "licence": "CC0",
-  "file": "Glass office tower seen from below, São Paulo.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Glass_office_tower_seen_from_below%2C_S%C3%A3o_Paulo.jpg",
-  "title": "Glass office tower seen from below, São Paulo",
-  "source": "wikimedia-commons"
- },
+ "credit_file": "",
+ "photo_meta": {},
  "logo_meta": [
   {
    "name": "Anthropic",
@@ -75,7 +68,8 @@
    "creator": "Anthropic",
    "source": "public-domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-12-10"
   }
- ]
+ ],
+ "photo_alt_file": ""
 }

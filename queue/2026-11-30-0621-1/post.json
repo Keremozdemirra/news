@@ -31,9 +31,9 @@
   "news"
  ],
  "topic": "Politics",
- "photo_file": "Glass office tower seen from below, São Paulo.jpg",
- "photo_kind": "scene",
- "photo_alt": "A glass office tower seen from below",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 10.123,
  "figure": "",
  "company": "",
@@ -66,19 +66,12 @@
   "https://www.scmp.com/news/asia/southeast-asia/article/3376229/indonesias-prabowo-says-ex-police-chief-listyo-wanted-kill-him-treason-plot",
   "https://www.straitstimes.com/asia/se-asia/indonesias-prabowo-alleges-former-police-chief-tried-to-remove-him-from-office-and-kill-him"
  ],
- "credit": "Photo: Wilfredor, CC0, via Wikimedia Commons",
- "credit_file": "Glass office tower seen from below, São Paulo.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-30T06:21:56+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Wilfredor",
-  "licence": "CC0",
-  "file": "Glass office tower seen from below, São Paulo.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Glass_office_tower_seen_from_below%2C_S%C3%A3o_Paulo.jpg",
-  "title": "Glass office tower seen from below, São Paulo",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "source_diffs": {
   "v": 1,
   "status": "none",
@@ -101,5 +94,7 @@
    }
   ],
   "differences": []
- }
+ },
+ "photo_alt_file": "",
+ "logo_meta": []
 }

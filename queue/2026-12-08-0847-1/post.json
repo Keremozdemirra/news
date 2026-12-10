@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "Madison Square Garden (6279248505).jpg",
-   "credit": "Photo: Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "file": "NYC - W 33rd Street - Pennsylvania Plaza - One Penn Plaza - Empire State Building – Two Penn Plaza - Madison Square Garden - panoramio.jpg",
+   "credit": "Photo: giggel, CC BY 3.0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "Erik Drost",
-    "licence": "CC BY 2.0",
-    "file": "Madison Square Garden (6279248505).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Madison_Square_Garden_%286279248505%29.jpg",
-    "title": "Madison Square Garden (6279248505)",
+    "creator": "giggel",
+    "licence": "CC BY 3.0",
+    "file": "NYC - W 33rd Street - Pennsylvania Plaza - One Penn Plaza - Empire State Building – Two Penn Plaza - Madison Square Garden - panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:NYC_-_W_33rd_Street_-_Pennsylvania_Plaza_-_One_Penn_Plaza_-_Empire_State_Building_%E2%80%93_Two_Penn_Plaza_-_Madison_Square_Garden_-_panoramio.jpg",
+    "title": "NYC - W 33rd Street - Pennsylvania Plaza - One Penn Plaza - Empire State Building – Two Penn Plaza - Madison Square Garden - panoramio",
     "source": "wikimedia-commons"
    }
   }
@@ -47,10 +47,10 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "Madison Square Garden (6279248505).jpg",
+ "photo_file": "NYC - W 33rd Street - Pennsylvania Plaza - One Penn Plaza - Empire State Building – Two Penn Plaza - Madison Square Garden - panoramio.jpg",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "Madison Square Garden (6279248505).jpg",
+ "photo_alt_file": "NYC - W 33rd Street - Pennsylvania Plaza - One Penn Plaza - Empire State Building – Two Penn Plaza - Madison Square Garden - panoramio.jpg",
  "score": 9.556,
  "figure": "",
  "company": "New York Knicks",
@@ -96,15 +96,15 @@
   "https://www.bbc.co.uk/sport/basketball/articles/cm4gn0qwzj71o?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/sport/2026/dec/07/donald-trump-new-york-knicks-championship-ring-james-dolan"
  ],
- "credit": "Photo: Erik Drost, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Madison Square Garden (6279248505).jpg",
+ "credit": "Photo: giggel, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "NYC - W 33rd Street - Pennsylvania Plaza - One Penn Plaza - Empire State Building – Two Penn Plaza - Madison Square Garden - panoramio.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Erik Drost",
-  "licence": "CC BY 2.0",
-  "file": "Madison Square Garden (6279248505).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Madison_Square_Garden_%286279248505%29.jpg",
-  "title": "Madison Square Garden (6279248505)",
+  "creator": "giggel",
+  "licence": "CC BY 3.0",
+  "file": "NYC - W 33rd Street - Pennsylvania Plaza - One Penn Plaza - Empire State Building – Two Penn Plaza - Madison Square Garden - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:NYC_-_W_33rd_Street_-_Pennsylvania_Plaza_-_One_Penn_Plaza_-_Empire_State_Building_%E2%80%93_Two_Penn_Plaza_-_Madison_Square_Garden_-_panoramio.jpg",
+  "title": "NYC - W 33rd Street - Pennsylvania Plaza - One Penn Plaza - Empire State Building – Two Penn Plaza - Madison Square Garden - panoramio",
   "source": "wikimedia-commons"
  },
  "status": "web",

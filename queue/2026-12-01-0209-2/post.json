@@ -4,21 +4,7 @@
  "n": 2,
  "created": "2026-12-01T02:09:19+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Coworking space 2026-09-27.jpg",
-   "credit": "Photo: JustWritingHere, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "JustWritingHere",
-    "licence": "CC0",
-    "file": "Coworking space 2026-09-27.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Coworking_space_2026-09-27.jpg",
-    "title": "Coworking space 2026-09-27",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "scene",
@@ -42,9 +28,9 @@
   "news"
  ],
  "topic": "Politics",
- "photo_file": "Coworking space 2026-09-27.jpg",
- "photo_kind": "scene",
- "photo_alt": "Quiet work booths in a coworking space",
+ "photo_file": "Beehive and Parliament House - Wellington - New Zealand - DSC00165.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
  "score": 8.127,
  "figure": "",
  "company": "New Zealand First",
@@ -85,15 +71,15 @@
   "https://www.straitstimes.com/asia/australianz/new-zealand-centre-left-parties-urged-to-assess-alternative-path-to-power",
   "https://www.bloomberg.com/news/articles/2026-11-30/nz-center-left-parties-urged-to-assess-alternative-path-to-power"
  ],
- "credit": "Photo: JustWritingHere, CC0, via Wikimedia Commons",
- "credit_file": "Coworking space 2026-09-27.jpg",
+ "credit": "Photo: Daderot, CC0, via Wikimedia Commons",
+ "credit_file": "Beehive and Parliament House - Wellington - New Zealand - DSC00165.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "JustWritingHere",
+  "creator": "Daderot",
   "licence": "CC0",
-  "file": "Coworking space 2026-09-27.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Coworking_space_2026-09-27.jpg",
-  "title": "Coworking space 2026-09-27",
+  "file": "Beehive and Parliament House - Wellington - New Zealand - DSC00165.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Beehive_and_Parliament_House_-_Wellington_-_New_Zealand_-_DSC00165.jpg",
+  "title": "Beehive and Parliament House - Wellington - New Zealand - DSC00165",
   "source": "wikimedia-commons"
  },
  "status": "web",
@@ -102,5 +88,6 @@
  "reaudit_gate": 6,
  "gate_version": 3,
  "reaudited": "2026-12-02T17:53:02+00:00",
- "published": "2026-12-02T17:53:02+00:00"
+ "published": "2026-12-02T17:53:02+00:00",
+ "photo_alt_file": "Beehive and Parliament House - Wellington - New Zealand - DSC00165.jpg"
 }

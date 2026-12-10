@@ -24,7 +24,7 @@
   "funding"
  ],
  "topic": "Markets",
- "photo_file": "Stockmarket.jpg",
+ "photo_file": "",
  "score": 4.603,
  "dek": "Pension funds and endowments are dropping legacy stakes at knockdown prices to free up cash for next-generation tech start-ups.",
  "body": "Institutional investors are selling stakes in older VC funds from the 2021 investment boom peak at steep discounts. They are rushing to back new AI funds.",
@@ -36,7 +36,7 @@
   "https://www.techmeme.com/261126/p14#a261126p14",
   "https://www.ft.com/content/0278cbea-a0b6-4a30-80f2-f31ac6657f11?syn-25a6b1a6=1"
  ],
- "credit": "Photo: AhmadArdity, CC0, via Wikimedia Commons",
+ "credit": "",
  "issue": 2,
  "story": "story.jpg",
  "published": "2026-11-26T15:34:11+00:00",
@@ -59,8 +59,8 @@
    "at": "2026-11-26T17:41:41+00:00"
   }
  },
- "photo_kind": "scene",
- "photo_alt": "A wall of stock prices in green and red",
+ "photo_kind": "",
+ "photo_alt": "",
  "score_before": 10.103,
  "rewritten": {
   "at": "2026-11-27T10:24:03.412535+00:00",
@@ -68,7 +68,7 @@
   "dek": "Pension funds and endowments are dropping legacy stakes at knockdown prices to free up cash for next-generation tech start-ups.",
   "body": "Institutional investors are selling stakes in older VC funds from the 2021 investment boom peak at steep discounts. They are rushing to back new AI funds. Pension funds and endowments are dropping legacy stakes at knockdown prices to free up cash for next-generation tech start-ups."
  },
- "credit_file": "Stockmarket.jpg",
+ "credit_file": "",
  "metrics": {
   "bluesky": {
    "likes": 0,
@@ -86,12 +86,8 @@
    "at": "2026-11-30T20:47:19+00:00"
   }
  },
- "photo_meta": {
-  "creator": "AhmadArdity",
-  "licence": "CC0",
-  "file": "Stockmarket.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Stockmarket.jpg",
-  "title": "Stockmarket",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "photo_alt_file": "",
+ "logo_names": [],
+ "logo_meta": []
 }

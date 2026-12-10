@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-11-27T18:52:48+00:00",
  "layout": "type",
- "photos": [
-  {
-   "file": "Katrin Radio Tower.jpg",
-   "credit": "Photo: AVDLCZ, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "AVDLCZ",
-    "licence": "CC0",
-    "file": "Katrin Radio Tower.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Katrin_Radio_Tower.jpg",
-    "title": "Katrin Radio Tower",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "tier": "instagram",
  "cards": [
   "card.jpg",
@@ -44,9 +30,9 @@
   "policy"
  ],
  "topic": "Tech",
- "photo_file": "Katrin Radio Tower.jpg",
- "photo_kind": "scene",
- "photo_alt": "A radio tower on a mountain ridge",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 9.605,
  "figure": "",
  "company": "Nvidia",
@@ -77,8 +63,8 @@
   "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-video",
   "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-chips-turn-up-at-china-site-linked-to-alice-huang-video"
  ],
- "credit": "Photo: AVDLCZ, CC0, via Wikimedia Commons",
- "credit_file": "Katrin Radio Tower.jpg",
+ "credit": "",
+ "credit_file": "",
  "video": {
   "shape": "card",
   "file": "video.mp4",
@@ -149,12 +135,7 @@
    "at": "2026-11-30T20:47:29+00:00"
   }
  },
- "photo_meta": {
-  "creator": "AVDLCZ",
-  "licence": "CC0",
-  "file": "Katrin Radio Tower.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Katrin_Radio_Tower.jpg",
-  "title": "Katrin Radio Tower",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "photo_alt_file": "",
+ "logo_meta": []
 }

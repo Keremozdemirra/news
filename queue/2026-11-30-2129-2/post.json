@@ -4,21 +4,7 @@
  "n": 2,
  "created": "2026-11-30T21:29:37+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Pertamina Patra Niaga Refinery Unit Balikpapan - 1.jpg",
-   "credit": "Photo: Annidafattiya, CC BY 4.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Annidafattiya",
-    "licence": "CC BY 4.0",
-    "file": "Pertamina Patra Niaga Refinery Unit Balikpapan - 1.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Pertamina_Patra_Niaga_Refinery_Unit_Balikpapan_-_1.jpg",
-    "title": "Pertamina Patra Niaga Refinery Unit Balikpapan - 1",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "photo+",
@@ -43,9 +29,9 @@
   "business"
  ],
  "topic": "Economy",
- "photo_file": "Pertamina Patra Niaga Refinery Unit Balikpapan - 1.jpg",
- "photo_kind": "place",
- "photo_alt": "An oil refinery with smoking stacks",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 9.049,
  "figure": "",
  "company": "OPEC",
@@ -91,17 +77,10 @@
   "https://www.cnbc.com/2026/11/30/iraq-reportedly-considers-suspending-opec-membership-amid-capacity-clash.html",
   "https://www.theglobeandmail.com/business/article-iraq-weighs-suspending-opec-membership-over-capacity-clash/"
  ],
- "credit": "Photo: Annidafattiya, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Pertamina Patra Niaga Refinery Unit Balikpapan - 1.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "Annidafattiya",
-  "licence": "CC BY 4.0",
-  "file": "Pertamina Patra Niaga Refinery Unit Balikpapan - 1.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Pertamina_Patra_Niaga_Refinery_Unit_Balikpapan_-_1.jpg",
-  "title": "Pertamina Patra Niaga Refinery Unit Balikpapan - 1",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "story": "",
  "reaudits": 1,
@@ -144,5 +123,6 @@
    "replies": 0,
    "at": "2026-12-07T06:03:07+00:00"
   }
- }
+ },
+ "photo_alt_file": ""
 }

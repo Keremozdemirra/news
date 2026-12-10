@@ -4,21 +4,7 @@
  "n": 3,
  "created": "2026-12-01T07:05:29+00:00",
  "layout": "type",
- "photos": [
-  {
-   "file": "Inland Empire CA 20230909 204403616.jpg",
-   "credit": "Photo: Sony 1992, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Sony 1992",
-    "licence": "CC0",
-    "file": "Inland Empire CA 20230909 204403616.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Inland_Empire_CA_20230909_204403616.jpg",
-    "title": "Inland Empire CA 20230909 204403616",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "photo+",
@@ -41,9 +27,9 @@
   "business"
  ],
  "topic": "Business",
- "photo_file": "Inland Empire CA 20230909 204403616.jpg",
- "photo_kind": "place",
- "photo_alt": "Shops on the floors of a mall atrium",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.5,
  "figure": "",
  "company": "Simmons-K",
@@ -78,18 +64,12 @@
  "source_urls": [
   "https://www.koreaherald.com/article/10955553"
  ],
- "credit": "Photo: Sony 1992, CC0, via Wikimedia Commons",
- "credit_file": "Inland Empire CA 20230909 204403616.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "Sony 1992",
-  "licence": "CC0",
-  "file": "Inland Empire CA 20230909 204403616.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Inland_Empire_CA_20230909_204403616.jpg",
-  "title": "Inland Empire CA 20230909 204403616",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-12-01T07:05:29+00:00",
- "story": ""
+ "story": "",
+ "photo_alt_file": ""
 }

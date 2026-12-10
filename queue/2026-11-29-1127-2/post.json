@@ -28,9 +28,9 @@
   "statement"
  ],
  "topic": "World",
- "photo_file": "Alley of flags UNO Geneva.jpg",
- "photo_kind": "scene",
- "photo_alt": "National flags along the approach to the UN in Geneva",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.106,
  "figure": "",
  "company": "",
@@ -56,19 +56,12 @@
   "https://www.channelnewsasia.com/east-asia/south-korea-lee-jae-myung-north-korea-china-summit-6590556",
   "https://www.straitstimes.com/asia/east-asia/south-koreas-lee-says-north-korea-china-summit-hard-to-predict-though-desirable"
  ],
- "credit": "Photo: Tinux, CC0, via Wikimedia Commons",
- "credit_file": "Alley of flags UNO Geneva.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-29T11:27:09+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Tinux",
-  "licence": "CC0",
-  "file": "Alley of flags UNO Geneva.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Alley_of_flags_UNO_Geneva.jpg",
-  "title": "Alley of flags UNO Geneva",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "source_diffs": {
   "v": 1,
   "status": "none",
@@ -83,5 +76,7 @@
    }
   ],
   "differences": []
- }
+ },
+ "photo_alt_file": "",
+ "logo_meta": []
 }

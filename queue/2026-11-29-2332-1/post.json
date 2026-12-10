@@ -29,9 +29,9 @@
   "statement"
  ],
  "topic": "World",
- "photo_file": "PROANTAR - Missão Programa Antártico XXXVII à estação Antartica Comandante Ferraz 11 03 2019 (46645107704).jpg",
- "photo_kind": "scene",
- "photo_alt": "An airport apron and control tower on a clear day",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 9.962,
  "figure": "",
  "company": "",
@@ -61,8 +61,8 @@
   "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
   "https://www.lemonde.fr/en/international/article/2026/11/29/israel-approves-initial-pilot-deployment-of-gaza-stabilization-force_6791545_4.html"
  ],
- "credit": "Photo: Ministério da Ciência, Tecnologia, Inovações e Comunicações, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "PROANTAR - Missão Programa Antártico XXXVII à estação Antartica Comandante Ferraz 11 03 2019 (46645107704).jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-29T23:32:10+00:00",
  "story": "",
@@ -101,14 +101,7 @@
    "at": "2026-12-01T23:10:40+00:00"
   }
  },
- "photo_meta": {
-  "creator": "Ministério da Ciência, Tecnologia, Inovações e Comunicações",
-  "licence": "CC BY 2.0",
-  "file": "PROANTAR - Missão Programa Antártico XXXVII à estação Antartica Comandante Ferraz 11 03 2019 (46645107704).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:PROANTAR_-_Miss%C3%A3o_Programa_Ant%C3%A1rtico_XXXVII_%C3%A0_esta%C3%A7%C3%A3o_Antartica_Comandante_Ferraz_11_03_2019_%2846645107704%29.jpg",
-  "title": "PROANTAR - Missão Programa Antártico XXXVII à estação Antartica Comandante Ferraz 11 03 2019 (46645107704)",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "source_diffs": {
   "v": 1,
   "status": "none",
@@ -127,5 +120,7 @@
    }
   ],
   "differences": []
- }
+ },
+ "photo_alt_file": "",
+ "logo_meta": []
 }

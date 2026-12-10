@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-11-30T12:44:45+00:00",
  "layout": "type",
- "photos": [
-  {
-   "file": "US Dollar banknotes I.jpg",
-   "credit": "Photo: Milad Mosapoor, Public domain, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Milad Mosapoor",
-    "licence": "Public domain",
-    "file": "US Dollar banknotes I.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:US_Dollar_banknotes_I.jpg",
-    "title": "US Dollar banknotes I",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "scene",
@@ -43,9 +29,9 @@
   "markets"
  ],
  "topic": "Markets",
- "photo_file": "US Dollar banknotes I.jpg",
- "photo_kind": "scene",
- "photo_alt": "A fan of US dollar banknotes on a table",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.426,
  "figure": "",
  "company": "",
@@ -75,17 +61,12 @@
   "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
   "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas"
  ],
- "credit": "Photo: Milad Mosapoor, Public domain, via Wikimedia Commons",
- "credit_file": "US Dollar banknotes I.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-30T12:44:45+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Milad Mosapoor",
-  "licence": "Public domain",
-  "file": "US Dollar banknotes I.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:US_Dollar_banknotes_I.jpg",
-  "title": "US Dollar banknotes I",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "photo_alt_file": "",
+ "logo_meta": []
 }

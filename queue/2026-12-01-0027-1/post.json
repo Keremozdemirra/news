@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-12-01T00:27:08+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "OAKA Basketball Arena in December 2024.jpg",
-   "credit": "Photo: Skywalkerr42, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Skywalkerr42",
-    "licence": "CC0",
-    "file": "OAKA Basketball Arena in December 2024.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:OAKA_Basketball_Arena_in_December_2024.jpg",
-    "title": "OAKA Basketball Arena in December 2024",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "photo+",
@@ -41,8 +27,8 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "OAKA Basketball Arena in December 2024.jpg",
- "photo_kind": "place",
+ "photo_file": "Eric Holcomb 2024 NBA All Star Game Indiana 4.jpg",
+ "photo_kind": "person",
  "photo_alt": "",
  "score": 8.491,
  "figure": "",
@@ -75,15 +61,15 @@
  "source_urls": [
   "https://www.espn.com/nba/story/_/id/50648576/adam-silver-open-minded-shortening-length-nba-games"
  ],
- "credit": "Photo: Skywalkerr42, CC0, via Wikimedia Commons",
- "credit_file": "OAKA Basketball Arena in December 2024.jpg",
+ "credit": "Photo: Governor Eric Holcomb, Public domain, via Wikimedia Commons",
+ "credit_file": "Eric Holcomb 2024 NBA All Star Game Indiana 4.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Skywalkerr42",
-  "licence": "CC0",
-  "file": "OAKA Basketball Arena in December 2024.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:OAKA_Basketball_Arena_in_December_2024.jpg",
-  "title": "OAKA Basketball Arena in December 2024",
+  "creator": "Governor Eric Holcomb",
+  "licence": "Public domain",
+  "file": "Eric Holcomb 2024 NBA All Star Game Indiana 4.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Eric_Holcomb_2024_NBA_All_Star_Game_Indiana_4.jpg",
+  "title": "Eric Holcomb 2024 NBA All Star Game Indiana 4",
   "source": "wikimedia-commons"
  },
  "status": "web",
@@ -92,5 +78,6 @@
  "reaudit_gate": 6,
  "gate_version": 3,
  "reaudited": "2026-12-02T17:53:02+00:00",
- "published": "2026-12-02T17:53:02+00:00"
+ "published": "2026-12-02T17:53:02+00:00",
+ "photo_alt_file": "Eric Holcomb 2024 NBA All Star Game Indiana 4.jpg"
 }

@@ -4,21 +4,7 @@
  "n": 2,
  "created": "2026-12-01T03:19:22+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Port of Algeciras 2023 and BF CARODA ship.jpg",
-   "credit": "Photo: Melenn14, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Melenn14",
-    "licence": "CC0",
-    "file": "Port of Algeciras 2023 and BF CARODA ship.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Port_of_Algeciras_2023_and_BF_CARODA_ship.jpg",
-    "title": "Port of Algeciras 2023 and BF CARODA ship",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "scene",
@@ -41,9 +27,9 @@
   "business"
  ],
  "topic": "Economy",
- "photo_file": "Port of Algeciras 2023 and BF CARODA ship.jpg",
- "photo_kind": "scene",
- "photo_alt": "Port of Algeciras 2023 and BF CARODA ship",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.0,
  "figure": "",
  "company": "",
@@ -92,18 +78,12 @@
  "source_urls": [
   "https://www.koreaherald.com/article/10955194"
  ],
- "credit": "Photo: Melenn14, CC0, via Wikimedia Commons",
- "credit_file": "Port of Algeciras 2023 and BF CARODA ship.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "Melenn14",
-  "licence": "CC0",
-  "file": "Port of Algeciras 2023 and BF CARODA ship.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Port_of_Algeciras_2023_and_BF_CARODA_ship.jpg",
-  "title": "Port of Algeciras 2023 and BF CARODA ship",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-12-01T03:19:22+00:00",
- "story": ""
+ "story": "",
+ "photo_alt_file": ""
 }

@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-12-01T05:18:12+00:00",
  "layout": "type",
- "photos": [
-  {
-   "file": "Fiber Optic cable inside a box at McKinney, TX.jpg",
-   "credit": "Photo: Ranch9613, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Ranch9613",
-    "licence": "CC0",
-    "file": "Fiber Optic cable inside a box at McKinney, TX.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Fiber_Optic_cable_inside_a_box_at_McKinney%2C_TX.jpg",
-    "title": "Fiber Optic cable inside a box at McKinney, TX",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "photo+",
@@ -43,9 +29,9 @@
   "news"
  ],
  "topic": "Economy",
- "photo_file": "Fiber Optic cable inside a box at McKinney, TX.jpg",
- "photo_kind": "place",
- "photo_alt": "Cell Tower in Stykkishólmur",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.775,
  "figure": "",
  "company": "",
@@ -88,18 +74,12 @@
   "https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns",
   "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
  ],
- "credit": "Photo: Ranch9613, CC0, via Wikimedia Commons",
- "credit_file": "Fiber Optic cable inside a box at McKinney, TX.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "Ranch9613",
-  "licence": "CC0",
-  "file": "Fiber Optic cable inside a box at McKinney, TX.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Fiber_Optic_cable_inside_a_box_at_McKinney%2C_TX.jpg",
-  "title": "Fiber Optic cable inside a box at McKinney, TX",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-12-01T05:18:12+00:00",
- "story": ""
+ "story": "",
+ "photo_alt_file": ""
 }

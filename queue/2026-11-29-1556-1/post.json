@@ -28,9 +28,9 @@
   "business"
  ],
  "topic": "Business",
- "photo_file": "Industrial production line operating in a large modern factory.jpg",
- "photo_kind": "scene",
- "photo_alt": "A production line in a factory hall",
+ "photo_file": "Louis Vuitton flagship store at Avenue des Champs-Élysées (22288053650).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
  "score": 8.132,
  "figure": "",
  "company": "Louis Vuitton",
@@ -59,17 +59,17 @@
   "https://www.livemint.com/companies/news/louis-vuitton-plans-china-leadership-change-amid-sales-slump-daniel-dicicco-may-exit-role-11795965920286.html",
   "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge"
  ],
- "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Industrial production line operating in a large modern factory.jpg",
+ "credit": "Photo: Jorge Láscar from Melbourne, Australia, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Louis Vuitton flagship store at Avenue des Champs-Élysées (22288053650).jpg",
  "status": "web",
  "published": "2026-11-29T15:56:59+00:00",
  "story": "",
  "photo_meta": {
-  "creator": "Shixart1985",
+  "creator": "Jorge Láscar from Melbourne, Australia",
   "licence": "CC BY 2.0",
-  "file": "Industrial production line operating in a large modern factory.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Industrial_production_line_operating_in_a_large_modern_factory.jpg",
-  "title": "Industrial production line operating in a large modern factory",
+  "file": "Louis Vuitton flagship store at Avenue des Champs-Élysées (22288053650).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Louis_Vuitton_flagship_store_at_Avenue_des_Champs-%C3%89lys%C3%A9es_%2822288053650%29.jpg",
+  "title": "Louis Vuitton flagship store at Avenue des Champs-Élysées (22288053650)",
   "source": "wikimedia-commons"
  },
  "logo_meta": [
@@ -80,7 +80,8 @@
    "creator": "Unknown authorUnknown author",
    "source": "public-domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:Louis_Vuitton_logo.svg",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-12-10"
   }
- ]
+ ],
+ "photo_alt_file": "Louis Vuitton flagship store at Avenue des Champs-Élysées (22288053650).jpg"
 }

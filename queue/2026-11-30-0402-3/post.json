@@ -28,9 +28,9 @@
   "funding"
  ],
  "topic": "Business",
- "photo_file": "Office Building Off Old Street (215200145).jpeg",
- "photo_kind": "scene",
- "photo_alt": "An office block lit at dusk",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.598,
  "figure": "$75M",
  "company": "Astrobase",
@@ -58,19 +58,12 @@
   "https://www.livemint.com/companies/start-ups/meet-astrobase-bengaluru-space-startup-that-raised-75-million-to-build-spacex-style-reusable-rockets-11796008106044.html",
   "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
  ],
- "credit": "Photo: Francisco Anzola, CC BY 3.0, via Wikimedia Commons",
- "credit_file": "Office Building Off Old Street (215200145).jpeg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-30T04:02:52+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Francisco Anzola",
-  "licence": "CC BY 3.0",
-  "file": "Office Building Off Old Street (215200145).jpeg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Office_Building_Off_Old_Street_%28215200145%29.jpeg",
-  "title": "Office Building Off Old Street (215200145)",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "source_diffs": {
   "v": 1,
   "status": "agree",
@@ -95,5 +88,7 @@
     "$75M"
    ]
   }
- }
+ },
+ "photo_alt_file": "",
+ "logo_meta": []
 }

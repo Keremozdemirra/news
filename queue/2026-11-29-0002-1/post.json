@@ -28,9 +28,9 @@
   "news"
  ],
  "topic": "World",
- "photo_file": "Office Building Off Old Street (215200145).jpeg",
- "photo_kind": "scene",
- "photo_alt": "An office block lit at dusk",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.052,
  "figure": "5.0",
  "company": "",
@@ -59,8 +59,8 @@
   "https://www.japantimes.co.jp/news/2026/11/29/world/earthquake-aftershocks-los-angeles/",
   "https://www.lemonde.fr/en/environment/article/2026/11/28/earthquake-multiple-aftershocks-rattle-los-angeles_6790852_114.html"
  ],
- "credit": "Photo: Francisco Anzola, CC BY 3.0, via Wikimedia Commons",
- "credit_file": "Office Building Off Old Street (215200145).jpeg",
+ "credit": "",
+ "credit_file": "",
  "status": "published",
  "publish_after": "2026-11-29T00:16:11+00:00",
  "story": "",
@@ -114,14 +114,7 @@
    "at": "2026-11-30T23:01:21+00:00"
   }
  },
- "photo_meta": {
-  "creator": "Francisco Anzola",
-  "licence": "CC BY 3.0",
-  "file": "Office Building Off Old Street (215200145).jpeg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Office_Building_Off_Old_Street_%28215200145%29.jpeg",
-  "title": "Office Building Off Old Street (215200145)",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "source_diffs": {
   "v": 1,
   "status": "agree",
@@ -146,5 +139,7 @@
     "5.0 earthquake"
    ]
   }
- }
+ },
+ "photo_alt_file": "",
+ "logo_meta": []
 }

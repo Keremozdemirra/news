@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "Anfield Road, Liverpool (12969738395).jpg",
+   "file": "This is Anfield (1) (24570509465).jpg",
    "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
    "name": "",
    "meta": {
     "creator": "Daniel from Glasgow, United Kingdom",
     "licence": "CC BY 2.0",
-    "file": "Anfield Road, Liverpool (12969738395).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Anfield_Road%2C_Liverpool_%2812969738395%29.jpg",
-    "title": "Anfield Road, Liverpool (12969738395)",
+    "file": "This is Anfield (1) (24570509465).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:This_is_Anfield_%281%29_%2824570509465%29.jpg",
+    "title": "This is Anfield (1) (24570509465)",
     "source": "wikimedia-commons"
    }
   }
@@ -45,10 +45,10 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "Anfield Road, Liverpool (12969738395).jpg",
- "photo_kind": "company",
+ "photo_file": "This is Anfield (1) (24570509465).jpg",
+ "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "Anfield Road, Liverpool (12969738395).jpg",
+ "photo_alt_file": "This is Anfield (1) (24570509465).jpg",
  "score": 7.45,
  "figure": "",
  "company": "Liverpool",
@@ -82,14 +82,14 @@
   "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live"
  ],
  "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Anfield Road, Liverpool (12969738395).jpg",
+ "credit_file": "This is Anfield (1) (24570509465).jpg",
  "logo_meta": [],
  "photo_meta": {
   "creator": "Daniel from Glasgow, United Kingdom",
   "licence": "CC BY 2.0",
-  "file": "Anfield Road, Liverpool (12969738395).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Anfield_Road%2C_Liverpool_%2812969738395%29.jpg",
-  "title": "Anfield Road, Liverpool (12969738395)",
+  "file": "This is Anfield (1) (24570509465).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:This_is_Anfield_%281%29_%2824570509465%29.jpg",
+  "title": "This is Anfield (1) (24570509465)",
   "source": "wikimedia-commons"
  },
  "status": "web",

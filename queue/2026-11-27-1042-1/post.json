@@ -24,9 +24,9 @@
   "business"
  ],
  "topic": "Economy",
- "photo_file": "Burnaby Refinery.jpg",
- "photo_kind": "scene",
- "photo_alt": "An oil refinery at dusk by the water",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.966,
  "figure": "2.9%",
  "company": "",
@@ -44,8 +44,8 @@
   "https://www.euronews.com/2026/11/27/frances-inflation-slows-to-29-in-november-as-energy-prices-fall",
   "https://www.bloomberg.com/news/articles/2026-11-27/french-inflation-slows-much-more-than-expected-as-energy-eases"
  ],
- "credit": "Photo: Robert Stupka, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Burnaby Refinery.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-27T10:42:04+00:00",
  "story": "",
@@ -84,12 +84,7 @@
    "at": "2026-11-30T20:47:26+00:00"
   }
  },
- "photo_meta": {
-  "creator": "Robert Stupka",
-  "licence": "CC BY 2.0",
-  "file": "Burnaby Refinery.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Burnaby_Refinery.jpg",
-  "title": "Burnaby Refinery",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "photo_alt_file": "",
+ "logo_meta": []
 }

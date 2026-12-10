@@ -4,21 +4,7 @@
  "n": 2,
  "created": "2026-12-01T05:18:16+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "View north from the 43rd floor of the Four Points by Sheraton Hotel - panoramio.jpg",
-   "credit": "Photo: ianpudsey, CC BY 3.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "ianpudsey",
-    "licence": "CC BY 3.0",
-    "file": "View north from the 43rd floor of the Four Points by Sheraton Hotel - panoramio.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:View_north_from_the_43rd_floor_of_the_Four_Points_by_Sheraton_Hotel_-_panoramio.jpg",
-    "title": "View north from the 43rd floor of the Four Points by Sheraton Hotel - panoramio",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "photo+",
@@ -41,9 +27,9 @@
   "markets"
  ],
  "topic": "Markets",
- "photo_file": "View north from the 43rd floor of the Four Points by Sheraton Hotel - panoramio.jpg",
+ "photo_file": "MC 澳門 Macau 路氹 Cotai Avenue Strip Sands Cotai Central 倫敦人酒店 The Londoner Hotel November 2023 R12S 02.jpg",
  "photo_kind": "place",
- "photo_alt": "NYSE facade",
+ "photo_alt": "",
  "score": 8.151,
  "figure": "",
  "company": "Galaxy Entertainment Group",
@@ -160,15 +146,15 @@
  "source_urls": [
   "https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets"
  ],
- "credit": "Photo: ianpudsey, CC BY 3.0, via Wikimedia Commons",
- "credit_file": "View north from the 43rd floor of the Four Points by Sheraton Hotel - panoramio.jpg",
+ "credit": "Photo: Kamfutiam Georgez, CC0, via Wikimedia Commons",
+ "credit_file": "MC 澳門 Macau 路氹 Cotai Avenue Strip Sands Cotai Central 倫敦人酒店 The Londoner Hotel November 2023 R12S 02.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "ianpudsey",
-  "licence": "CC BY 3.0",
-  "file": "View north from the 43rd floor of the Four Points by Sheraton Hotel - panoramio.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:View_north_from_the_43rd_floor_of_the_Four_Points_by_Sheraton_Hotel_-_panoramio.jpg",
-  "title": "View north from the 43rd floor of the Four Points by Sheraton Hotel - panoramio",
+  "creator": "Kamfutiam Georgez",
+  "licence": "CC0",
+  "file": "MC 澳門 Macau 路氹 Cotai Avenue Strip Sands Cotai Central 倫敦人酒店 The Londoner Hotel November 2023 R12S 02.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:MC_%E6%BE%B3%E9%96%80_Macau_%E8%B7%AF%E6%B0%B9_Cotai_Avenue_Strip_Sands_Cotai_Central_%E5%80%AB%E6%95%A6%E4%BA%BA%E9%85%92%E5%BA%97_The_Londoner_Hotel_November_2023_R12S_02.jpg",
+  "title": "MC 澳門 Macau 路氹 Cotai Avenue Strip Sands Cotai Central 倫敦人酒店 The Londoner Hotel November 2023 R12S 02",
   "source": "wikimedia-commons"
  },
  "status": "web",
@@ -206,5 +192,6 @@
    "replies": 0,
    "at": "2026-12-07T06:03:07+00:00"
   }
- }
+ },
+ "photo_alt_file": "MC 澳門 Macau 路氹 Cotai Avenue Strip Sands Cotai Central 倫敦人酒店 The Londoner Hotel November 2023 R12S 02.jpg"
 }
