@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T10:34:36+00:00",
-   "checked": 4,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T10:35:30+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T11:10:46+00:00",
    "checked": 8,
    "held": 1,
@@ -1199,50 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T01:00:33+00:00",
+   "checked": 6,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T01:01:49+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3377356/afghanistan-says-it-hit-targets-pakistans-balochistan-row-over-mine-attack-deepens",
-   "headline": "Afghanistan says air strikes in Pakistan kill or wound 24 personnel",
-   "claim": "H",
-   "text": "Afghanistan says air strikes in Pakistan kill or wound 24 personnel",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T23:28:56+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/08/ex-anthropic-mirendil-behnam-neyshabur-recursive-self-improvement-science/",
-   "headline": "Mirendil CEO says one researcher built the lab's first model",
-   "claim": "H",
-   "text": "Mirendil CEO says one researcher built the lab's first model",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T23:28:56+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "headline": "S&P 500 falls 1% Monday for a second straight decline",
-   "claim": "H",
-   "text": "S&P 500 falls 1% Monday for a second straight decline",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T23:28:56+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/us-senate-blocks-bid-to-stop-trumps-saudi-nuclear-deal",
-   "headline": "US Senate rejects bid to block Saudi nuclear deal",
-   "claim": "S1",
-   "text": "Democrats warned that the agreement could set a dangerous precedent and weaken decades of work to stop nuclear weapons from spreading.",
-   "why": "source says would set, copy says could set",
-   "verdict": "line dropped",
-   "at": "2026-12-09T00:06:48+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/us-senate-blocks-bid-to-stop-trumps-saudi-nuclear-deal",
-   "headline": "US Senate rejects bid to block Saudi nuclear deal",
-   "claim": "H",
-   "text": "US Senate rejects bid to block Saudi nuclear deal",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T00:06:48+00:00"
-  },
   {
    "url": "https://fortune.com/2026/12/08/ex-anthropic-mirendil-behnam-neyshabur-recursive-self-improvement-science/",
    "headline": "Mirendil CEO Neyshabur says one researcher built the lab's first model",
@@ -3738,6 +3697,48 @@
    "text": "Reuters poll: Bank of Japan to raise rates in December, reach 2% next year",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T00:25:51+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10964995",
+   "headline": "Fed raises the key rate a quarter point in a 12-0 vote",
+   "claim": "W",
+   "text": "Borrowers face higher costs on loans tied to the Fed's key rate.",
+   "why": "Sources never mention borrowers or loan costs.",
+   "verdict": "line dropped",
+   "at": "2026-12-10T01:00:33+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10964995",
+   "headline": "Fed raises the key rate a quarter point in a 12-0 vote",
+   "claim": "H",
+   "text": "Fed raises the key rate a quarter point in a 12-0 vote",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T01:00:33+00:00"
+  },
+  {
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "headline": "Bank of Canada raises overnight rate to 2.75%",
+   "claim": "H",
+   "text": "Bank of Canada raises overnight rate to 2.75%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T01:00:33+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
+   "headline": "Rubio calls Zelenskyy ungrateful and sees no quick end to the war",
+   "claim": "H",
+   "text": "Rubio calls Zelenskyy ungrateful and sees no quick end to the war",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T01:00:33+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176",
+   "headline": "Reuters poll sees BOJ raising rates in December",
+   "claim": "H",
+   "text": "A Reuters poll expects the BOJ to hike in December and twice more, bringing its rate to 2% next year.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T01:00:33+00:00"
   }
  ]
 }

@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-10-0101-1",
+ "batch": "2026-12-10-0101",
+ "n": 1,
+ "created": "2026-12-10T01:01:11+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Fitch downgrades Delaware Life, Mark Walter's biggest insurer\n\nDelaware Life, Mark Walter · Markets\n\nFitch Ratings cut the insurer's financial-strength and credit ratings, citing its lending to the other businesses of billionaire Mark Walter. Fitch voiced concern about how quickly the insurer can unwind that lending and strengthen internal oversight.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-10-0101-1\n\nSend this on if you hold Delaware Life policies or debt.\n\n#delawarelife #markwalter #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-10/mark-walter-s-delaware-life-downgraded-by-fitch-amid-doj-probe"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-10/mark-walter-s-delaware-life-downgraded-by-fitch-amid-doj-probe"
+ ],
+ "headlines": [
+  "Fitch downgrades Delaware Life, Mark Walter's biggest insurer"
+ ],
+ "cover": "Fitch downgrades Mark Walter's biggest insurer",
+ "share_for": "if you hold Delaware Life policies or debt",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.358,
+ "figure": "",
+ "company": "Delaware Life",
+ "ticker": null,
+ "person": "Mark Walter",
+ "person_role": "American billionaire, Guggenheim Partners chief executive",
+ "image_query": "",
+ "orgs": [
+  "Fitch Ratings",
+  "Delaware Life"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Fitch Ratings cut the insurer's financial-strength and credit ratings, citing its lending to the other businesses of billionaire Mark Walter.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Fitch voiced concern about how quickly the insurer can unwind that lending and strengthen internal oversight.",
+ "supported": "5fa0fe92b282",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-10T00:03:59+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-10/mark-walter-s-delaware-life-downgraded-by-fitch-amid-doj-probe"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T01:01:11+00:00",
+ "story": ""
+}

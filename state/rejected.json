@@ -4,21 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R48"
  },
- "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1": {
-  "at": "2026-12-09T00:08:15+00:00",
-  "n": 2,
-  "why": "an allegation with no response from the accused in any source: held, does not fit its slot"
- },
- "https://www.cnbc.com/2026/12/08/cramer-says-higher-interest-rates-wont-fix-americas-inflation-problem.html": {
-  "at": "2026-12-09T00:08:15+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.techmeme.com/261208/p59#a261208p59": {
-  "at": "2026-12-09T00:41:20+00:00",
-  "n": 1,
-  "why": "repeats recent headline R3"
- },
  "https://www.japantimes.co.jp/business/2026/12/09/economy/takaichi-inflation-voter-frustrations/": {
   "at": "2026-12-09T01:56:05+00:00",
   "n": 2,
@@ -285,9 +270,9 @@
   "why": "repeats recent headline R14"
  },
  "https://www.cbssports.com/nfl/news/michael-penix-jr-injured-reserve-falcons-2027-nfl-draft/": {
-  "at": "2026-12-09T18:57:13+00:00",
+  "at": "2026-12-10T01:01:49+00:00",
   "n": 1,
-  "why": "dek: drops the source's hedge (\"Atlanta's 3-9 record and a looming fifth-year option decision could push the Falcons to "
+  "why": "report: drops the source's hedge (\"Atlanta's 3-9 record and a looming fifth-year option decision could push the Falcons "
  },
  "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html": {
   "at": "2026-12-09T19:34:30+00:00",
@@ -438,5 +423,15 @@
   "at": "2026-12-09T23:52:11+00:00",
   "n": 1,
   "why": "same event as story 11"
+ },
+ "https://www.japantimes.co.jp/business/2026/12/10/economy/fed-rate-hikes-warsh-inflation/": {
+  "at": "2026-12-10T01:00:58+00:00",
+  "n": 4,
+  "why": "repeats recent headline R16"
+ },
+ "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf": {
+  "at": "2026-12-10T01:00:58+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
