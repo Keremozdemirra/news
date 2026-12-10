@@ -260,9 +260,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.lemonde.fr/en/international/article/2026/12/09/uk-prosecutors-charge-andrew-tate-with-committing-sexual-acts-on-underage-girl_6799828_4.html": {
-  "at": "2026-12-09T18:55:54+00:00",
+  "at": "2026-12-10T01:39:23+00:00",
   "n": 3,
-  "why": "an allegation with no response from the accused in any source: held, not relevant to the audience"
+  "why": "not relevant to the audience"
  },
  "https://www.engadget.com/2341192/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week/": {
   "at": "2026-12-09T18:55:54+00:00",
@@ -310,7 +310,7 @@
   "why": "repeats recent headline R19"
  },
  "https://www.cbssports.com/nfl/news/agents-take-a-j-brown-trey-hendrickson-costly-2026-nfl-veteran-acquisitions/": {
-  "at": "2026-12-09T19:36:06+00:00",
+  "at": "2026-12-10T01:41:27+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -433,5 +433,10 @@
   "at": "2026-12-10T01:00:58+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.koreaherald.com/article/10964995": {
+  "at": "2026-12-10T01:39:23+00:00",
+  "n": 3,
+  "why": "repeats recent headline R17"
  }
 }

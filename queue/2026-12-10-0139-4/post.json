@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-10-0139-4",
+ "batch": "2026-12-10-0139",
+ "n": 4,
+ "created": "2026-12-10T01:40:14+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Fed raises rates and says it has more work to do on inflation\n\nThe Federal Reserve lifted rates Wednesday, with officials pointing to more increases, despite calls from President Donald Trump for cuts.\n\nOfficial figure: The consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940. Source: U.S. Bureau of Labor Statistics.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-10-0139-4\n\n#inflation #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html"
+ ],
+ "headlines": [
+  "Fed raises rates and says it has more work to do on inflation"
+ ],
+ "cover": "Fed raises rates, says more work remains on inflation",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.372,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Eccles Building Washington",
+ "orgs": [
+  "Federal Reserve"
+ ],
+ "venue": "Federal Reserve",
+ "logo_names": [],
+ "dek": "The Federal Reserve lifted rates Wednesday, with officials pointing to more increases, despite calls from President Donald Trump for cuts.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "c9716b1ff7d3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-10T00:44:30+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2% The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-10"
+  },
+  {
+   "text": "In September 2026 the consumer price index was 3.7% above its level a year earlier, at 336.940 against 324.800.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2% The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-09"
+  },
+  {
+   "text": "The federal funds target range stood at 3.75% to 4.00% from Sep 17, 2026, after 3.50% to 3.75%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2% The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-09"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in both October and November 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2% The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://data.bls.gov/timeseries/CUUR0000SA0"
+ },
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

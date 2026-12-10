@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-10-0139-5",
+ "batch": "2026-12-10-0139",
+ "n": 5,
+ "created": "2026-12-10T01:40:26+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Joe Biden presidential portrait.jpg",
+   "credit": "Photo: Adam Schultz, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Adam Schultz",
+    "licence": "Public domain",
+    "file": "Joe Biden presidential portrait.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg",
+    "title": "Joe Biden presidential portrait",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Wilmington library board opposes Biden library site\n\nJoe Biden · Politics\n\nDelaware's public library in Wilmington denies agreeing to host former President Joe Biden's collection and says it was not consulted. The planned venue is considerably more modest than former President Barack Obama's $850m presidential center in Chicago, The Guardian reported.\n\nReported by The Guardian; The New York Times.\nFull article and sources: boardread.news/s/2026-12-10-0139-5\n\nSend this on if you follow Biden's post-presidency plans.\n\n#joebiden #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/09/delaware-joe-biden-presidential-library"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/08/us/politics/biden-presidential-library-wilmington.html",
+  "https://www.theguardian.com/us-news/2026/dec/09/delaware-joe-biden-presidential-library"
+ ],
+ "headlines": [
+  "Wilmington library board opposes Biden library site"
+ ],
+ "share_for": "if you follow Biden's post-presidency plans",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "Joe Biden presidential portrait.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Joe Biden presidential portrait.jpg",
+ "score": 8.355,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Joe Biden",
+ "person_role": "American politician, 46th US President",
+ "image_query": "Wilmington Library Delaware",
+ "orgs": [
+  "Joe and Jill Biden Foundation"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Delaware's public library in Wilmington denies agreeing to host former President Joe Biden's collection and says it was not consulted.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The mayor of Wilmington announced a day earlier that the former president's library foundation had settled on the city's public library as a site. The planned venue is considerably more modest than former President Barack Obama's $850m presidential center in Chicago, The Guardian reported.",
+ "supported": "e188fcf41d62",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-09T04:01:29+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-10T00:49:27+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 230,
+    "s": "$850m",
+    "quote": "… considerably more modest than Barack Obama’s sprawling $850m presidential centre in Chicago.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/09/delaware-joe-biden-presidential-library",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/09/delaware-joe-biden-presidential-library",
+  "https://www.nytimes.com/2026/12/08/us/politics/biden-presidential-library-wilmington.html"
+ ],
+ "credit": "Photo: Adam Schultz, Public domain, via Wikimedia Commons",
+ "credit_file": "Joe Biden presidential portrait.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Adam Schultz",
+  "licence": "Public domain",
+  "file": "Joe Biden presidential portrait.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg",
+  "title": "Joe Biden presidential portrait",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T01:40:26+00:00",
+ "story": ""
+}

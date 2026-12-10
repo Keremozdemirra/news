@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-10-0139-2",
+ "batch": "2026-12-10-0139",
+ "n": 2,
+ "created": "2026-12-10T01:40:10+00:00",
+ "layout": "split",
+ "photos": [
+  {
+   "file": "Volodymyr Zelensky Official portrait (cropped).jpg",
+   "credit": "Photo: president.gov.ua, CC BY 4.0, via Wikimedia Commons",
+   "name": "Marco Rubio",
+   "meta": {
+    "creator": "president.gov.ua",
+    "licence": "CC BY 4.0",
+    "file": "Volodymyr Zelensky Official portrait (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_Official_portrait_%28cropped%29.jpg",
+    "title": "Volodymyr Zelensky Official portrait (cropped)",
+    "source": "wikimedia-commons"
+   }
+  },
+  {
+   "file": "Volodymyr Zelensky Official portrait (cropped).jpg",
+   "credit": "Photo: president.gov.ua, CC BY 4.0, via Wikimedia Commons",
+   "name": "Volodymyr Zelensky",
+   "meta": {
+    "creator": "president.gov.ua",
+    "licence": "CC BY 4.0",
+    "file": "Volodymyr Zelensky Official portrait (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_Official_portrait_%28cropped%29.jpg",
+    "title": "Volodymyr Zelensky Official portrait (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Rubio calls Zelenskyy ungrateful and doubts a quick end to the Ukraine war\n\nMarco Rubio · World\n\nUkrainian President Volodymyr Zelenskyy had accused President Donald Trump's administration, in an interview, of not wanting Ukraine to prevail in its war with Russia. The FBI director visited Moscow a few days before Rubio spoke.\n\nReported by Financial Times; BBC; Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-10-0139-2\n\nSend this on if you follow the Russia-Ukraine war.\n\n#marcorubio #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
+  "https://www.lemonde.fr/en/international/article/2026/12/09/rubio-calls-zelensky-ungrateful-casting-a-grim-view-of-talks-on-the-russia-ukraine-war_6799861_4.html"
+ ],
+ "headlines": [
+  "Rubio calls Zelenskyy ungrateful and doubts a quick end to the Ukraine war"
+ ],
+ "cover": "Rubio calls Zelenskyy ungrateful, doubts quick peace",
+ "share_for": "if you follow the Russia-Ukraine war",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Volodymyr Zelensky Official portrait (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Volodymyr Zelensky Official portrait (cropped).jpg",
+ "score": 8.548,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Marco Rubio",
+ "person_role": "American politician, US Secretary of State",
+ "image_query": "Harry S Truman Building",
+ "orgs": [
+  "FBI"
+ ],
+ "venue": "United States Department of State",
+ "logo_names": [],
+ "dek": "Rubio called Zelenskyy ungrateful for saying Washington does not want Ukraine to win, and said the war is not near its end.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ukrainian President Volodymyr Zelenskyy had accused President Donald Trump's administration, in an interview, of not wanting Ukraine to prevail in its war with Russia. Rubio objected to Zelenskyy questioning Trump's support. The FBI director visited Moscow a few days before Rubio spoke.",
+ "supported": "4edb06978f30",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "BBC",
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-09T19:25:51+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-09T21:21:32+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-09T22:35:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
+  "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+  "https://www.lemonde.fr/en/international/article/2026/12/09/rubio-calls-zelensky-ungrateful-casting-a-grim-view-of-talks-on-the-russia-ukraine-war_6799861_4.html"
+ ],
+ "credit": "Photo: president.gov.ua, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Volodymyr Zelensky Official portrait (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "president.gov.ua",
+  "licence": "CC BY 4.0",
+  "file": "Volodymyr Zelensky Official portrait (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_Official_portrait_%28cropped%29.jpg",
+  "title": "Volodymyr Zelensky Official portrait (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T01:40:10+00:00",
+ "story": ""
+}

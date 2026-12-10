@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T11:10:46+00:00",
-   "checked": 8,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T11:11:56+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T11:43:53+00:00",
    "checked": 3,
    "held": 2,
@@ -1199,60 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T01:36:54+00:00",
+   "checked": 10,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T01:41:05+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://fortune.com/2026/12/08/ex-anthropic-mirendil-behnam-neyshabur-recursive-self-improvement-science/",
-   "headline": "Mirendil CEO Neyshabur says one researcher built the lab's first model",
-   "claim": "H",
-   "text": "Mirendil CEO Neyshabur says one researcher built the lab's first model",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T00:06:48+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "headline": "S&P 500 falls 1% on Monday, second straight drop",
-   "claim": "H",
-   "text": "S&P 500 falls 1% on Monday, second straight drop",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T00:06:48+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/markets/asx-set-to-decline-wall-street-wobbles-ahead-of-fed-decision-20261209-p61kvz.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "ASX falls as Woolworths shares drop",
-   "claim": "H",
-   "text": "Woolworths shares slumped after a cyber breach, while big tech stocks weighed on Wall Street and kept trading uncertain.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T00:06:48+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-   "headline": "Anthropic bans use of Claude for research into cracking encryption",
-   "claim": "C",
-   "text": "Anthropic bans Claude use for cracking encryption",
-   "why": "drops 'research' qualifier, broadening the ban",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T00:40:39+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-   "headline": "Anthropic bans use of Claude for research into cracking encryption",
-   "claim": "S3",
-   "text": "Anthropic mathematician Levent Alpöge announced more AI-assisted proofs and called the result of his work with Claude \"quite sci-fi to actually have in hand.\"",
-   "why": "about Alpöge's proofs, a different event than the ban",
-   "verdict": "line dropped",
-   "at": "2026-12-09T00:40:39+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-   "headline": "Senate rejects bid to block Trump's nuclear technology deal with Saudi Arabia",
-   "claim": "H",
-   "text": "Senate rejects bid to block Trump's nuclear technology deal with Saudi Arabia",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T00:40:39+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
    "headline": "S&P 500 loses 1% on Monday, its second decline in a row",
@@ -3739,6 +3688,58 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-10T01:00:33+00:00"
+  },
+  {
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "headline": "Bank of Canada raises its overnight rate target by 25 basis points to 2.75%",
+   "claim": "C",
+   "text": "Bank of Canada raises rate 25 basis points to 2.75%",
+   "why": "drops 'overnight target' qualifier; 'rate' alone is ambiguous",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T01:36:54+00:00"
+  },
+  {
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "headline": "Bank of Canada raises its overnight rate target by 25 basis points to 2.75%",
+   "claim": "H",
+   "text": "Bank of Canada raises its overnight rate target by 25 basis points to 2.75%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T01:36:54+00:00"
+  },
+  {
+   "url": "https://siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding/",
+   "headline": "Hercules raises $41M in a Series A round led by General Catalyst",
+   "claim": "H",
+   "text": "General Catalyst led the $41M round for Hercules, which drew money from Google and Anthropic employees.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T01:36:54+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
+   "headline": "Senate holds out for a broader funding deal as Friday shutdown deadline nears",
+   "claim": "H",
+   "text": "Senate holds out for a broader funding deal as Friday shutdown deadline nears",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T01:36:54+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
+   "headline": "Rubio calls Zelenskyy ungrateful and doubts a quick end to the Ukraine war",
+   "claim": "H",
+   "text": "Rubio called Zelenskyy ungrateful for saying Washington does not want Ukraine to win, and said the war is not near its end.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T01:36:54+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html",
+   "headline": "House passes bill to limit stock trading by Congress, president and justices",
+   "claim": "H",
+   "text": "The House passed a bipartisan ban on officials buying shares of public companies, while a second, broader proposal fell short.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T01:36:54+00:00"
   }
  ]
 }

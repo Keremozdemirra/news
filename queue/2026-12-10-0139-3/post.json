@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-10-0139-3",
+ "batch": "2026-12-10-0139",
+ "n": 3,
+ "created": "2026-12-10T01:40:14+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Cracked Stone on Capitol Building (13699969694).jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Cracked Stone on Capitol Building (13699969694).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cracked_Stone_on_Capitol_Building_%2813699969694%29.jpg",
+    "title": "Cracked Stone on Capitol Building (13699969694)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "House passes bill to limit stock trading by Congress, president and justices\n\nThe House passed a bipartisan ban on officials buying shares of public companies, while a second, broader proposal fell short. The measure has drawn broad support.\n\nReported by The New York Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-10-0139-3\n\nSend this on if you follow Congress or government ethics.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html",
+  "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials"
+ ],
+ "headlines": [
+  "House passes bill to limit stock trading by Congress, president and justices"
+ ],
+ "cover": "House passes bill limiting stock trading by officials",
+ "share_for": "if you follow Congress or government ethics",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Politics",
+ "photo_file": "Cracked Stone on Capitol Building (13699969694).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Cracked Stone on Capitol Building (13699969694).jpg",
+ "score": 8.446,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "United States Capitol",
+ "orgs": [],
+ "venue": "United States Capitol",
+ "logo_names": [],
+ "dek": "The House passed a bipartisan ban on officials buying shares of public companies, while a second, broader proposal fell short.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Efforts to curb stock trading by members of Congress have been bipartisan and fell short in recent sessions. The measure has drawn broad support.",
+ "supported": "3ec8c163c008",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-10T00:22:09+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-10T01:22:59+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html",
+  "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Cracked Stone on Capitol Building (13699969694).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Cracked Stone on Capitol Building (13699969694).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Cracked_Stone_on_Capitol_Building_%2813699969694%29.jpg",
+  "title": "Cracked Stone on Capitol Building (13699969694)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T01:40:14+00:00",
+ "story": ""
+}
