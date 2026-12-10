@@ -233,7 +233,7 @@
     "on": true,
     "instagram": true,
     "per_day": 5,
-    "format": "alternate",
+    "format": "card",
     "trial": "SS_PERFORMANCE",
     "trial_all": true,
     "trial_layouts": ["plain"],
