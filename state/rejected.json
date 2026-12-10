@@ -9,16 +9,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theglobeandmail.com/business/article-trump-pressures-the-federal-reserve-to-lower-interest-rates-ahead-of/": {
-  "at": "2026-12-09T12:36:32+00:00",
-  "n": 2,
-  "why": "repeats recent headline R16"
- },
- "https://businessday.ng/news-2/article/nasarawa-revenue-service-intensifies-crackdown-on-illegal-roadblocks-after-project-launch/": {
-  "at": "2026-12-09T12:36:32+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.skysports.com/darts/news/12040/13621876/premier-league-darts-increased-to-10-players-with-new-format-revealed": {
   "at": "2026-12-09T18:57:13+00:00",
   "n": 1,
@@ -280,7 +270,7 @@
   "why": "repeats recent headline R7"
  },
  "https://www.theverge.com/entertainment/1052942/dune-part-three-review": {
-  "at": "2026-12-09T22:52:22+00:00",
+  "at": "2026-12-10T12:39:23+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -493,5 +483,10 @@
   "at": "2026-12-10T12:08:13+00:00",
   "n": 2,
   "why": "same event as story 1"
+ },
+ "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window": {
+  "at": "2026-12-10T12:40:22+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

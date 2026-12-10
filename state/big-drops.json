@@ -1,15 +1,4 @@
 {
- "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss": {
-  "at": "2026-12-09T12:36:32+00:00",
-  "first": "2026-12-09T12:36:32+00:00",
-  "headline": "Houthi attack damages Kingdom Tower in Riyadh, 13 injured",
-  "why": "skip topic",
-  "newsrooms": 6,
-  "score": 10.31,
-  "dek": "Saudi civil defense says 13 people, seven Saudis and six residents, were hurt when a Houthi projectile struck a tower early Wednesday.",
-  "person": "",
-  "company": ""
- },
  "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss": {
   "at": "2026-12-09T22:46:26+00:00",
   "first": "2026-12-09T22:46:26+00:00",
@@ -33,14 +22,14 @@
   "company": ""
  },
  "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html": {
-  "at": "2026-12-10T11:25:53+00:00",
+  "at": "2026-12-10T12:39:23+00:00",
   "first": "2026-12-10T00:27:36+00:00",
-  "headline": "Colombia's president says drone aimed at his helicopter killed a woman",
+  "headline": "Colombia's president says a drone aimed at him killed a woman",
   "why": "skip topic",
-  "newsrooms": 7,
-  "score": 11.55,
-  "dek": "Colombian President Abelardo De La Espriella said an armed drone killed a woman blocks from his landing pad in Pasto.",
-  "person": "Abelardo de la Espriella",
+  "newsrooms": 6,
+  "score": 10.99,
+  "dek": "Colombian President Abelardo De La Espriella said an explosives-armed drone killed a woman blocks from his helicopter's landing pad in Pasto.",
+  "person": "Abelardo De La Espriella",
   "company": ""
  },
  "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf": {

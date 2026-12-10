@@ -17,11 +17,17 @@
    "why": "Portrait of a man in a suit; file title identifies him as Emmanuel Macron, the story's subject.",
    "file": "Emmanuel Macron 2025 (cropped).jpg",
    "at": "2026-12-10T12:08:11+00:00"
+  },
+  "a946728551666cc4ca0e": {
+   "ok": true,
+   "why": "Supreme Court of Japan building exterior in Tokyo, the institution named in the story.",
+   "file": "Supreme Court of Japan building seen from the street in Chiyoda, Tokyo.jpg",
+   "at": "2026-12-10T12:39:22+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 12,
+   "calls": 13,
    "refused": 0,
    "error": 9
   }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T11:13:44+00:00",
-   "checked": 6,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-07T11:14:30+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-07T11:49:52+00:00",
    "checked": 9,
    "held": 7,
@@ -1199,72 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T12:38:56+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T12:39:50+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1",
-   "headline": "British-Iranian man charged with spying on Foreign Office staff for Iran",
-   "claim": "C",
-   "text": "British-Iranian man charged with spying for Iran",
-   "why": "Drops 'on Foreign Office staff' target qualifier from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T09:36:23+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
-   "headline": "UK to ban public sector from paying ransoms to hackers",
-   "claim": "S1",
-   "text": "Jarvis gives a speech on the plan on Wednesday.",
-   "why": "Sources say 'today'; no Wednesday stated.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T09:36:23+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/philippine-vp-duterte-s-plea-against-lower-vote-threshold-denied",
-   "headline": "Philippine Supreme Court denies Sara Duterte's plea on impeachment vote bar",
-   "claim": "C",
-   "text": "Philippine court denies Duterte plea on vote bar",
-   "why": "Drops 'Supreme' and Sara's name; 'Duterte' alone ambiguous.",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T09:36:23+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
-   "headline": "Houthi strike on Riyadh's Kingdom Tower injures 13",
-   "claim": "H",
-   "text": "Thirteen people were hurt when a Houthi projectile hit the Riyadh tower, the third strike on a major Saudi skyscraper in a week.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T09:36:23+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1",
-   "headline": "British-Iranian man charged with spying on Foreign Office staff for Iran",
-   "claim": "H",
-   "text": "Siavash Rastinifard, 45, of Borehamwood is charged over alleged help to Iranian intelligence between May 2025 and March 2026.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T09:36:23+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks",
-   "headline": "Australia becomes latest victim of AI-fuelled hacks",
-   "claim": "H",
-   "text": "Australian cybersecurity and intelligence agencies are investigating the attacks, part of a global surge of AI-driven hacks.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T09:36:23+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
-   "headline": "GIC, LIC set to lead anchor round in Oyo parent PRISM's IPO, sources say",
-   "claim": "H",
-   "text": "GIC and LIC are set to lead an anchor round of about $211 million ahead of the IPO's public launch, according to sources.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T09:36:23+00:00"
-  },
   {
    "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
    "headline": "Zelenskyy says Washington does not want Ukraine to win",
@@ -3741,6 +3678,64 @@
    "text": "Former BBC rugby commentator Ian Robertson dies at 81",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T12:09:27+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/society/japan-same-sex-marriage-hopes/",
+   "headline": "Japan high courts find gay marriage ban unconstitutional in five of six rulings",
+   "claim": "C",
+   "text": "Japan courts find gay marriage ban unconstitutional",
+   "why": "Drops 'five of six' qualifier, implying all courts ruled unconstitutional.",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T12:38:56+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+   "headline": "UK suspends visas for all Eritreans, a first for the Home Office",
+   "claim": "H",
+   "text": "UK suspends visas for all Eritreans, a first for the Home Office",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T12:38:56+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html",
+   "headline": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
+   "claim": "H",
+   "text": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T12:38:56+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows",
+   "headline": "ECB widens its review of banks' exposure to the AI industry",
+   "claim": "H",
+   "text": "ECB widens its review of banks' exposure to the AI industry",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T12:38:56+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+   "headline": "Europe could soon ban dismissals decided by AI",
+   "claim": "H",
+   "text": "Europe could soon ban dismissals decided by AI",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T12:38:56+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/10/leah-williamson-world-cup-2027-draw-ionesses-brazil",
+   "headline": "Leah Williamson says she wanted another World Cup",
+   "claim": "H",
+   "text": "The England captain missed the 2023 tournament injured, and the Lionesses learn their group opponents at Friday's draw in Rio.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T12:39:50+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
+   "headline": "NFL teams could clinch first playoff spots in Week 14",
+   "claim": "H",
+   "text": "NFL teams could clinch first playoff spots in Week 14",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T12:39:50+00:00"
   }
  ]
 }
