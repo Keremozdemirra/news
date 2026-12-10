@@ -108,8 +108,8 @@
   "title": "Woolworths HQ - panoramio",
   "source": "wikimedia-commons"
  },
- "status": "queued",
- "published": "2026-12-10T02:45:59+00:00",
+ "status": "published",
+ "published": "2026-12-10T12:21:14+00:00",
  "story": "",
  "qa": {
   "key": "6e0bda826ad0872509bdb02d",
@@ -145,5 +145,24 @@
  },
  "publish_after": "2026-12-10T11:31:05+00:00",
  "slot_fill": true,
- "issue": 82
+ "issue": 82,
+ "photo_truth": {
+  "at": "2026-12-10T12:20:59+00:00",
+  "files": {
+   "Woolworths HQ - panoramio.jpg": {
+    "file": "Woolworths HQ - panoramio.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Gonzo Gooner",
+    "licence": "CC BY 3.0",
+    "credit": "Photo: Gonzo Gooner, CC BY 3.0, via Wikimedia Commons",
+    "sha1": "61b33c982487e1fcd12b12c9db8683a0a8ce3a8d",
+    "checked_at": "2026-12-10T12:20:59+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-10T12:20:59+00:00",
+ "media_id": "18167890717495459",
+ "permalink": "https://www.instagram.com/p/DgxJC8cl6PD/"
 }
