@@ -115,7 +115,7 @@
   "visual gate: detail slide: a logo does not show on its ground"
  ],
  "photo_truth": {
-  "at": "2026-12-10T20:11:17+00:00",
+  "at": "2026-12-10T20:21:27+00:00",
   "files": {
    "Royal Courts of Justice 2019.jpg": {
     "file": "Royal Courts of Justice 2019.jpg",
@@ -125,10 +125,10 @@
     "licence": "CC0",
     "credit": "Photo: This image was produced by me, David Castor (user:dcastor). The pictures I submit to the Wikipedia Project are released to the public domain. This gives you the right to use them in any way you like, without any kind of notification. This said, I would still appreciate to be mentioned as the originator whenever you think it complies well with your use of the picture. A message to me  about how it has been used would also be welcome. You are obviously not required to respond to these wishes of mine, just in a friendly manner encouraged to. (All my photos are placed in Category:Images by David Castor or a subcategory thereof.), CC0, via Wikimedia Commons",
     "sha1": "f90ae5a12c3af267de23b477b620b48ecdd4ba07",
-    "checked_at": "2026-12-10T20:11:17+00:00"
+    "checked_at": "2026-12-10T20:21:27+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 1
+ "reaudits": 2
 }
