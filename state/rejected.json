@@ -483,5 +483,10 @@
   "at": "2026-12-10T10:17:19+00:00",
   "n": 1,
   "why": "period: 1 is tied to year ['2026'] in the copy, ['2027'] in the source, does not fit its slot, not relevant to the audie"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/japan/victim-crime-benefits-inflation/": {
+  "at": "2026-12-10T10:49:11+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
