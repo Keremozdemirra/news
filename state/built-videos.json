@@ -280,5 +280,72 @@
    ],
    "silent_build": true
   }
+ },
+ "2026-12-10-1208-1": {
+  "file": "2026-12-10-1315-short-2026-12-10-1208-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-10T13:15:07+00:00",
+  "design": "d-b587db39af",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 17.1,
+   "narrated": false,
+   "voice_plan": {
+    "score": 7.1,
+    "parts": {
+     "importance": 3.0,
+     "quotes": 1.0,
+     "complexity": 0.7,
+     "audience": 2.4
+    },
+    "threshold": 7.5,
+    "left": 1,
+    "late": false,
+    "rank": 2,
+    "voiced": false,
+    "why": "score 7.1 is under the threshold 7.5"
+   },
+   "credits": [
+    "Photo: fdecomite, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: corno.fulgur75, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: fdecomite, CC BY 2.0, via Wikimedia Commons. Edited | Photo: corno.fulgur75, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     3.0,
+     0
+    ],
+    [
+     3.0,
+     7.25,
+     1
+    ],
+    [
+     7.25,
+     10.0,
+     2
+    ],
+    [
+     10.0,
+     14.5,
+     3
+    ],
+    [
+     14.5,
+     17.1,
+     11
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "photo:pic2.jpg",
+    "photo:pic3.jpg",
+    "card:end"
+   ],
+   "silent_build": true
+  }
  }
 }

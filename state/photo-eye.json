@@ -23,12 +23,120 @@
    "why": "Supreme Court of Japan building exterior in Tokyo, the institution named in the story.",
    "file": "Supreme Court of Japan building seen from the street in Chiyoda, Tokyo.jpg",
    "at": "2026-12-10T12:39:22+00:00"
+  },
+  "83b542c29e4ad463d285": {
+   "ok": false,
+   "why": "Office building at 731 Lexington Avenue, New York; generic stand-in, not an EU institution.",
+   "file": "731 Lexington Avenue (55272623112).jpg",
+   "at": "2026-12-10T13:02:57+00:00"
+  },
+  "44cfc3029ea25a08d367": {
+   "ok": false,
+   "why": "Bloomberg's London office building; story is about EU digital euro, so it's a generic office block.",
+   "file": "Bloomberg European Headquarters, London.jpg",
+   "at": "2026-12-10T13:03:05+00:00"
+  },
+  "ad49743d6497956dfcfd": {
+   "ok": false,
+   "why": "Headphones on a 'Reserved Press' sheet; generic stand-in, no clear link to digital euro.",
+   "file": "Headphones used for simultaneous interpretation in the European Parliament.jpg",
+   "at": "2026-12-10T13:03:37+00:00"
+  },
+  "c43ca9212d23ac01cd77": {
+   "ok": true,
+   "why": "Wall plaque reading 'European Parliament' in many EU languages, with EU flag; the institution's own building.",
+   "file": "European Parliament languages.jpg",
+   "at": "2026-12-10T13:03:52+00:00"
+  },
+  "0857843d19afee4ce49d": {
+   "ok": false,
+   "why": "Two people seated equally large; the second is unnamed in the story and the title.",
+   "file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-02).jpg",
+   "at": "2026-12-10T13:04:47+00:00"
+  },
+  "9e58dc30a8edf3479a95": {
+   "ok": true,
+   "why": "Glass facade of the European Parliament's Espace Léopold complex in Brussels, an institution named in the story.",
+   "file": "Bruxelles - Espace Léopold (1).jpg",
+   "at": "2026-12-10T13:05:02+00:00"
+  },
+  "3aee8bdcd9eac8086694": {
+   "ok": true,
+   "why": "European Parliament's own Brussels complex, with Parlamentarium and Hemicycle visitor signs, matching a named institution in the story.",
+   "file": "Bruxelles - Espace Léopold (2).jpg",
+   "at": "2026-12-10T13:05:43+00:00"
+  },
+  "dbcec1e707451eca40bd": {
+   "ok": true,
+   "why": "European Parliament building in Brussels with EU flag, an institution named in the story.",
+   "file": "Bruxelles - Espace Léopold (23190915719).jpg",
+   "at": "2026-12-10T13:06:20+00:00"
+  },
+  "57ec28bbae23f9ab851f": {
+   "ok": true,
+   "why": "Facade of the European Parliament's Espace Léopold building in Brussels, an institution named in the story.",
+   "file": "Bruxelles - Espace Léopold.jpg",
+   "at": "2026-12-10T13:07:00+00:00"
+  },
+  "117ccda0ccda5106d982": {
+   "ok": false,
+   "why": "Handshake in a lounge; the man beside the Commission president is unnamed and equally prominent.",
+   "file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-05).jpg",
+   "at": "2026-12-10T13:07:40+00:00"
+  },
+  "8f8a4c04c71c478258c4": {
+   "ok": true,
+   "why": "Berlaymont building, the European Commission's headquarters in Brussels, which the story names.",
+   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+   "at": "2026-12-10T13:07:48+00:00"
+  },
+  "d0c01ffc3fec4a548c69": {
+   "ok": true,
+   "why": "Berlaymont building, the European Commission's headquarters, with EU flags in front",
+   "file": "Berlaymont building 2022.jpg",
+   "at": "2026-12-10T13:08:29+00:00"
+  },
+  "9de5cb010cc34112182a": {
+   "ok": true,
+   "why": "Berlaymont building in Brussels, the European Commission's headquarters, lined with EU flags.",
+   "file": "Berlaymont building Brussels.jpg",
+   "at": "2026-12-10T13:09:08+00:00"
+  },
+  "d11c9f30456eab6c5ca9": {
+   "ok": true,
+   "why": "Berlaymont building, the European Commission's headquarters, which the story names, under a cloudy sky.",
+   "file": "Berlaymont building in April of 2026.jpg",
+   "at": "2026-12-10T13:09:49+00:00"
+  },
+  "19cf0d194d518bea22e3": {
+   "ok": true,
+   "why": "Berlaymont building in Brussels, European Commission's headquarters, with EU flags, an institution the story names.",
+   "file": "Berlaymont building in Brussels.jpg",
+   "at": "2026-12-10T13:10:28+00:00"
+  },
+  "9025db2dc33bfd4840fd": {
+   "ok": false,
+   "why": "Building facade lit in French tricolour; reads as France or a tribute, not the digital euro.",
+   "file": "Berlaymont building lit in French colours after 2015 Paris attack (1).jpg",
+   "at": "2026-12-10T13:11:10+00:00"
+  },
+  "efaf882ec53d2a48f28c": {
+   "ok": false,
+   "why": "Berlaymont building lit as French tricolour for Paris attacks; reads as France, not digital euro",
+   "file": "Berlaymont building lit in French colours after 2015 Paris attack (2).jpg",
+   "at": "2026-12-10T13:11:18+00:00"
+  },
+  "91de51b7a2868e673d36": {
+   "ok": true,
+   "why": "Berlaymont, the European Commission's headquarters, lit in French colours at night; the Commission is named in the story.",
+   "file": "Berlaymont building lit in French colours after 2015 Paris attack (3).jpg",
+   "at": "2026-12-10T13:11:25+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 13,
-   "refused": 0,
+   "calls": 31,
+   "refused": 7,
    "error": 9
   }
  }

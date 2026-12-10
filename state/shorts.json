@@ -146,6 +146,35 @@
    "media": "2026-12-10-0913-short-2026-12-10-0356-1",
    "video_id": "SB7X5QSACKE",
    "url": "https://youtube.com/shorts/SB7X5QSACKE"
+  },
+  "2026-12-10-1208-1": {
+   "at": "2026-12-10T13:15:04+00:00",
+   "headline": "European Parliament and Council agree on a digital euro framework",
+   "structure": "story",
+   "voice_plan": {
+    "score": 7.1,
+    "parts": {
+     "importance": 3.0,
+     "quotes": 1.0,
+     "complexity": 0.7,
+     "audience": 2.4
+    },
+    "threshold": 7.5,
+    "left": 1,
+    "late": false,
+    "rank": 2,
+    "voiced": false,
+    "why": "score 7.1 is under the threshold 7.5"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Parliament and Council agree digital euro framework",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-10-1315-short-2026-12-10-1208-1",
+   "video_id": "IpbTPkoJNPk",
+   "url": "https://youtube.com/shorts/IpbTPkoJNPk"
   }
  },
  "build_date": "2026-11-28",
