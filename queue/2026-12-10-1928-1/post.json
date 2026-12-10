@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-10-1928-1",
+ "batch": "2026-12-10-1928",
+ "n": 1,
+ "created": "2026-12-10T19:28:41+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 19% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EFL confirms managers can challenge referee calls in Trophy trial\n\nEFL · Sport\n\nThe EFL says a possible alternative to VAR will be piloted this season in the Jersey Mike's Trophy. The pilot uses a variation of VAR in which managers challenge decisions by referees.\n\nReported by ESPN; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-10-1928-1\n\nSend this on if you follow the EFL Trophy or VAR.\n\n#efl #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50742237/var-alternative-efl-trophy-trial"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/soccer/story/_/id/50742237/var-alternative-efl-trophy-trial"
+ ],
+ "headlines": [
+  "EFL confirms managers can challenge referee calls in Trophy trial"
+ ],
+ "share_for": "if you follow the EFL Trophy or VAR",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.114,
+ "figure": "",
+ "company": "EFL",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The EFL says a possible alternative to VAR will be piloted this season in the Jersey Mike's Trophy.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The pilot uses a variation of VAR in which managers challenge decisions by referees.",
+ "supported": "e00549496f83",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-10T17:00:05+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-10T19:01:40+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50742237/var-alternative-efl-trophy-trial",
+  "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T19:28:41+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

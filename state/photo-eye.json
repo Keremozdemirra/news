@@ -329,12 +329,48 @@
    "why": "East front of the U.S. Capitol, the institution's own building, clearly visible under blue sky.",
    "file": "United States Capitol, east front (2014).jpg",
    "at": "2026-12-10T18:49:52+00:00"
+  },
+  "b30acc3cb02f05005508": {
+   "ok": true,
+   "why": "US Capitol dome with American flag; the Capitol is named in the story as the venue.",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-10T19:26:49+00:00"
+  },
+  "871108d4d37a0cb2bb24": {
+   "ok": false,
+   "why": "Distant helicopter on a Tokyo heliport; story is about software platform, not this place.",
+   "file": "US Air Force helicopter taking off from Roppongi 2.jpg",
+   "at": "2026-12-10T19:27:17+00:00"
+  },
+  "45d8afa43e243e12d091": {
+   "ok": false,
+   "why": "Aerial view of a Tokyo heliport with a small helicopter; generic, unrelated to Platform One software story.",
+   "file": "US Air Force helicopter taking off from Roppongi 3.jpg",
+   "at": "2026-12-10T19:27:21+00:00"
+  },
+  "02c245265daab0c8c957": {
+   "ok": false,
+   "why": "Small USAF helicopter over a Tokyo cemetery and heliport; generic stand-in, not Platform One.",
+   "file": "US Air Force helicopter taking off from Roppongi.jpg",
+   "at": "2026-12-10T19:27:24+00:00"
+  },
+  "6ddb8220fd4a4732938d": {
+   "ok": false,
+   "why": "Generic USAF Dornier 328 aircraft at Larnaca; story is about Platform One software, not this plane.",
+   "file": "01 United States Air Force, Dornier Do-328-110, Larnaca, Cyprus.jpg",
+   "at": "2026-12-10T19:27:38+00:00"
+  },
+  "36fa2ceac04fbf1423a6": {
+   "ok": false,
+   "why": "Civil Air Patrol-USAF emblem: a different organisation, an auxiliary, not the Air Force itself or Platform One.",
+   "file": "Civil Air Patrol-United States Air Force Emblem.jpg",
+   "at": "2026-12-10T19:27:46+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 64,
-   "refused": 21,
+   "calls": 70,
+   "refused": 26,
    "error": 9
   }
  }

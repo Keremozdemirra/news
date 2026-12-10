@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-10-1927-1",
+ "batch": "2026-12-10-1927",
+ "n": 1,
+ "created": "2026-12-10T19:27:58+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Capitol_Dome_%281%29.jpg",
+    "title": "Flickr - USCapitol - Capitol Dome (1)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia's Huang apologizes to Congress over affair with suspected Chinese spy\n\nNvidia (NASDAQ: NVDA), Jensen Huang · Business\n\nHuang was expected at the US Capitol on Thursday for a classified interview with the House Intelligence Committee. Thursday's meeting will be Huang's third appearance before Congress, after a public Senate session last week.\n\nEarlier on BoardRead: BoardRead's 12th report on Nvidia in seven days. On 9 Dec: US charges three over diverting Nvidia servers to China.\n\nReported by CNBC; South China Morning Post; Financial Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-10-1927-1\n\nSend this on if you hold Nvidia stock or follow the inquiry.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+  "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+  "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
+  "https://www.techmeme.com/261210/p41#a261210p41",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRzViV3RTOW5MNUtHNl9SSExsWXdPZl9UREhIQ3N5bmdVSHZKLUsxYzBoOWJCYk5CalR1SDAzYzhRVnNJZFAzd3lveTFXN2tLaWtCUUNkUDltanhyUFJ6dEZpQVpKSGFvVzFIUEQ3ZXhhQ2hYak9lellqWjkwTW9HWEo2cDgzRjI5SDMtdnp4bkpSOGhQQ2p0ODFXSXdJemRpMjhBdjNn?oc=5",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlNXbFU3WWl3Q1A2c2llSFFCbTdpaVBGQl9zLVVYeGN1NFVuSlgyT1AycHhNY25ScVlqTi1LVlNTa1JJbFhSSUlUc2t5d1FTVjlEU0RKbzU5UVlpTDRXQkIzTTgzNnJqMHdXd29mLUVnVWhuWWs1Vi1Da3lhdUhTaFNNV0hkUUFxa2l2aE1JUF91RTZnUnZaRzhYYWJlN20yYldZdVA3Z2NLREgyTTFV?oc=5",
+  "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-back-on-capitol-hill-for-closed-hearing-video"
+ ],
+ "headlines": [
+  "Nvidia's Huang apologizes to Congress over affair with suspected Chinese spy"
+ ],
+ "share_for": "if you hold Nvidia stock or follow the inquiry",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+ "score": 8.608,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "Jensen Huang",
+ "person_role": "Taiwanese-American businessman, Nvidia CEO and co-founder",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia",
+  "House Select Committee on Intelligence"
+ ],
+ "venue": "United States Capitol",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "Nvidia CEO Jensen Huang apologized over his relationship with a suspected Chinese spy and says Nvidia will overhaul chip sales.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Huang was expected at the US Capitol on Thursday for a classified interview with the House Intelligence Committee. Thursday's meeting will be Huang's third appearance before Congress, after a public Senate session last week. Lawmakers are investigating the national security risks of Nvidia chips reaching China.",
+ "supported": "2b31424a5893",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "South China Morning Post",
+  "Financial Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-10T16:42:26+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-10T18:59:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-09-0305-1/",
+  "ref": "2026-12-09-0305-1",
+  "text": "BoardRead's 12th report on Nvidia in seven days. On 9 Dec: US charges three over diverting Nvidia servers to China."
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+  "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+  "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
+  "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-back-on-capitol-hill-for-closed-hearing-video"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Capitol_Dome_%281%29.jpg",
+  "title": "Flickr - USCapitol - Capitol Dome (1)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T19:27:58+00:00",
+ "story": ""
+}

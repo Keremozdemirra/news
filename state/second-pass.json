@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T07:06:27+00:00",
-   "checked": 15,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T08:05:53+00:00",
-   "checked": 14,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T08:44:49+00:00",
    "checked": 13,
    "held": 4,
@@ -1199,53 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T19:25:28+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T19:28:18+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-   "headline": "Israel's Eisenkot gets coalition deal with ultra-Orthodox party",
-   "claim": "H",
-   "text": "The deal with United Torah Judaism and its seven seats improves his odds ahead of a Thursday confidence vote to replace Netanyahu.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T14:25:43+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789",
-   "headline": "EU bans battery black mass exports to non-OECD countries",
-   "claim": "H",
-   "text": "EU bans battery black mass exports to non-OECD countries",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T14:25:43+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/australia-hits-tiktok-with-first-fine-over-social-media-ban",
-   "headline": "Australia fines TikTok £184,000 under its under-16 social media ban",
-   "claim": "C",
-   "text": "Australia fines TikTok £184,000 under social media ban",
-   "why": "drops the under-16 qualifier from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T15:00:16+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
-   "headline": "Iran orders one-day nationwide shutdown",
-   "claim": "C",
-   "text": "Iran orders one-day nationwide shutdown over flu surge",
-   "why": "adds 'over flu surge', which the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T15:00:16+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/singapores-temasek-plans-to-add-ai-exposure-after-stock-sell-off",
-   "headline": "Temasek plans to raise its AI exposure",
-   "claim": "C",
-   "text": "Temasek plans to raise AI exposure after sell-off",
-   "why": "adds 'after sell-off', which the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T15:00:16+00:00"
-  },
   {
    "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
    "headline": "European Commission proposes kill switch to restrict access to EU markets",
@@ -3740,6 +3696,50 @@
    "text": "London Mayor Sadiq Khan considers a fourth term",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T18:49:22+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+   "headline": "Nvidia's Huang apologizes to Congress over affair with suspected Chinese spy",
+   "claim": "C",
+   "text": "Nvidia's Huang apologizes to Congress over affair",
+   "why": "drops 'suspected' hedge on spy claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T19:25:28+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+   "headline": "UK appeals court rejects Getty Images' copyright appeal against Stability AI",
+   "claim": "C",
+   "text": "UK court rejects Getty appeal against Stability AI",
+   "why": "drops 'appeals' from court; headline says appeals court",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T19:25:28+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261210/p39#a261210p39",
+   "headline": "Sources: Air Force limits Platform One after startup flags Chinese code",
+   "claim": "C",
+   "text": "Sources: Air Force limits Platform One after code flag",
+   "why": "drops 'Chinese' from flagged code; headline specifies it",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T19:25:28+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+   "headline": "UK appeals court rejects Getty Images' copyright appeal against Stability AI",
+   "claim": "H",
+   "text": "UK appeals court rejects Getty Images' copyright appeal against Stability AI",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T19:25:28+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50742237/var-alternative-efl-trophy-trial",
+   "headline": "EFL confirms managers can challenge referee calls in Trophy trial",
+   "claim": "C",
+   "text": "EFL confirms managers can challenge calls in Trophy",
+   "why": "drops 'trial', implying the change is permanent rather than piloted",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T19:28:18+00:00"
   }
  ]
 }

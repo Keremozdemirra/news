@@ -9,11 +9,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.skysports.com/darts/news/12040/13621876/premier-league-darts-increased-to-10-players-with-new-format-revealed": {
-  "at": "2026-12-09T18:57:13+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC": {
   "at": "2026-12-10T08:30:37+00:00",
   "n": 1,
@@ -23,11 +18,6 @@
   "at": "2026-12-10T01:39:23+00:00",
   "n": 3,
   "why": "not relevant to the audience"
- },
- "https://www.engadget.com/2341192/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week/": {
-  "at": "2026-12-09T18:55:54+00:00",
-  "n": 2,
-  "why": "repeats recent headline R14"
  },
  "https://www.cbssports.com/nfl/news/michael-penix-jr-injured-reserve-falcons-2027-nfl-draft/": {
   "at": "2026-12-10T01:01:49+00:00",
@@ -538,5 +528,25 @@
   "at": "2026-12-10T18:50:26+00:00",
   "n": 1,
   "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
+ },
+ "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/": {
+  "at": "2026-12-10T19:27:47+00:00",
+  "n": 4,
+  "why": "repeats recent headline R46"
+ },
+ "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1": {
+  "at": "2026-12-10T19:27:47+00:00",
+  "n": 2,
+  "why": "same event as story 3"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-back-on-capitol-hill-for-closed-hearing-video": {
+  "at": "2026-12-10T19:27:47+00:00",
+  "n": 1,
+  "why": "same event as story 3"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/": {
+  "at": "2026-12-10T19:27:47+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
