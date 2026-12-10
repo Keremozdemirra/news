@@ -258,6 +258,7 @@ class Run(Choice):
         gate = mock.patch.object(videogate, "check", return_value=[])  # the renders here write three bytes, not video: the gate has tests/test_videogate.py
         gate.start()
         self.addCleanup(gate.stop)
+        self.enterContext(mock.patch.object(SH, "qa_gate", return_value=""))   # no frames in three bytes either: tests/test_qa.py
 
     def render(self, p, out, **kw):
         Path(out).write_bytes(b"mp4")
@@ -283,7 +284,7 @@ class Run(Choice):
     def test_failed_upload_is_never_retried(self):
         self.good()
         f = Fake(put=[(400, {}, b'{"error": {"message": "bad"}}')])
-        with mock.patch.dict("os.environ", ENV), mock.patch.object(CV, "audit_file", return_value=[]), mock.patch.object(SH, "qa_gate", return_value=""):
+        with mock.patch.dict("os.environ", ENV), mock.patch.object(CV, "audit_file", return_value=[]):
             self.assertIsNone(SH.run(f, render=self.render))
         self.assertIn("bad", SH._state()["attempted"]["a"]["error"])
         self.assertEqual(SH.candidates(), [])
