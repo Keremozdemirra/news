@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T08:44:49+00:00",
-   "checked": 13,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T08:46:34+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T09:15:10+00:00",
    "checked": 9,
    "held": 2,
@@ -1199,60 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T20:05:22+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T20:07:00+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
-   "headline": "European Commission proposes kill switch to restrict access to EU markets",
-   "claim": "H",
-   "text": "European Commission proposes kill switch to restrict access to EU markets",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T15:00:16+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-09/what-to-expect-from-the-fed-s-rate-decision-video",
-   "headline": "Fed expected to raise rates by a quarter point on Wednesday",
-   "claim": "H",
-   "text": "Fed expected to raise rates by a quarter point on Wednesday",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T15:00:16+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/banks-sweeten-terms-on-6-25-billion-of-debt-to-fund-adt-buyout",
-   "headline": "Banks sweeten terms on $6.25 billion debt sale for Thrive's ADT buyout",
-   "claim": "H",
-   "text": "Banks sweeten terms on $6.25 billion debt sale for Thrive's ADT buyout",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T15:00:16+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
-   "headline": "Nasdaq rebounds from early decline",
-   "claim": "C",
-   "text": "Nasdaq rebounds from early decline before Fed decision",
-   "why": "adds 'before Fed decision', not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T15:34:41+00:00"
-  },
-  {
-   "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-   "headline": "Bank of England holds first Systemic Resilience Council meeting",
-   "claim": "C",
-   "text": "Bank of England holds first resilience council meeting",
-   "why": "drops 'Systemic' from the council's name",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T15:34:41+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/megaspeed-says-it-never-authorized-sam-shao-to-act-on-its-behalf",
-   "headline": "Megaspeed says it never authorized Shuwei Shao to work for it",
-   "claim": "C",
-   "text": "Megaspeed says it never authorized Shuwei Shao",
-   "why": "drops 'to work for it', broadening the authorization claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T15:34:41+00:00"
-  },
   {
    "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
    "headline": "European Commission proposes kill switch to restrict EU market access",
@@ -3740,6 +3689,56 @@
    "why": "drops 'trial', implying the change is permanent rather than piloted",
    "verdict": "cover dropped",
    "at": "2026-12-10T19:28:18+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/looking-for-clear-answers-from-lutnick-on-nvidia-budd-video",
+   "headline": "Sen. Budd wants clear answers from Lutnick on Nvidia export controls",
+   "claim": "S2",
+   "text": "Budd talked about congressional measures to prevent a government shutdown.",
+   "why": "Shutdown remarks concern a different event than the Lutnick headline",
+   "verdict": "line dropped",
+   "at": "2026-12-10T20:05:22+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-federal-crime-taskforce-us-cities",
+   "headline": "Trump signs order seeking harsher sentences for minors after subway killing",
+   "claim": "S4",
+   "text": "Trump says a recent call with Chinese leader Xi Jinping covered travel for the family of a Chinese chef killed in a subway beating.",
+   "why": "Xi call is a different event from the order",
+   "verdict": "line dropped",
+   "at": "2026-12-10T20:05:22+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
+   "headline": "SEC moves to ease Wall Street record-keeping rules on messaging apps",
+   "claim": "H",
+   "text": "SEC moves to ease Wall Street record-keeping rules on messaging apps",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T20:05:22+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/looking-for-clear-answers-from-lutnick-on-nvidia-budd-video",
+   "headline": "Sen. Budd wants clear answers from Lutnick on Nvidia export controls",
+   "claim": "H",
+   "text": "Sen. Budd wants clear answers from Lutnick on Nvidia export controls",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T20:05:22+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
+   "headline": "Oracle stock could recover as AI financing worries ease",
+   "claim": "H",
+   "text": "Oracle stock could recover as AI financing worries ease",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T20:05:22+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12",
+   "headline": "OpenAI hires investor relations staff for IPO, with pay of $325,000",
+   "claim": "H",
+   "text": "OpenAI hires investor relations staff for IPO, with pay of $325,000",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T20:05:22+00:00"
   }
  ]
 }

@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-10-2006-1",
+ "batch": "2026-12-10-2006",
+ "n": 1,
+ "created": "2026-12-10T20:06:41+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Royal Courts of Justice 2019.jpg",
+   "credit": "Photo: This image was produced by me, David Castor (user:dcastor). The pictures I submit to the Wikipedia Project are released to the public domain. This gives you the right to use them in any way you like, without any kind of notification. This said, I would still appreciate to be mentioned as the originator whenever you think it complies well with your use of the picture. A message to me  about how it has been used would also be welcome. You are obviously not required to respond to these wishes of mine, just in a friendly manner encouraged to. (All my photos are placed in Category:Images by David Castor or a subcategory thereof.), CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "This image was produced by me, David Castor (user:dcastor). The pictures I submit to the Wikipedia Project are released to the public domain. This gives you the right to use them in any way you like, without any kind of notification. This said, I would still appreciate to be mentioned as the originator whenever you think it complies well with your use of the picture. A message to me  about how it has been used would also be welcome. You are obviously not required to respond to these wishes of mine, just in a friendly manner encouraged to. (All my photos are placed in Category:Images by David Castor or a subcategory thereof.)",
+    "licence": "CC0",
+    "file": "Royal Courts of Justice 2019.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice_2019.jpg",
+    "title": "Royal Courts of Justice 2019",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [
+  "detail slide: a logo does not show on its ground"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Getty loses UK copyright appeal against Stability AI\n\nStability AI · Politics\n\nThe court found that a model trained on copyrighted photos is not itself a copyright violation. Without a copy, the court reasoned, there can be no infringing copy.\n\nReported by The Decoder.\nFull article and sources: boardread.news/s/2026-12-10-2006-1\n\nSend this on if you train AI models or license images.\n\n#stabilityai #gettyimages #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+ ],
+ "links": [
+  "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+ ],
+ "headlines": [
+  "Getty loses UK copyright appeal against Stability AI"
+ ],
+ "share_for": "if you train AI models or license images",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Royal Courts of Justice 2019.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Royal Courts of Justice 2019.jpg",
+ "score": 8.337,
+ "figure": "",
+ "company": "Stability AI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Royal Courts of Justice",
+ "orgs": [
+  "Getty Images",
+  "Stability AI"
+ ],
+ "venue": "Royal Courts of Justice",
+ "logo_names": [
+  "Stability AI"
+ ],
+ "dek": "The court found that a model trained on copyrighted photos is not itself a copyright violation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Without a copy, the court reasoned, there can be no infringing copy.",
+ "supported": "5c1441beed8c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Decoder"
+ ],
+ "coverage": [
+  [
+   "The Decoder",
+   "2026-12-10T19:01:31+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+ ],
+ "credit": "Photo: This image was produced by me, David Castor (user:dcastor). The pictures I submit to the Wikipedia Project are released to the public domain. This gives you the right to use them in any way you like, without any kind of notification. This said, I would still appreciate to be mentioned as the originator whenever you think it complies well with your use of the picture. A message to me  about how it has been used would also be welcome. You are obviously not required to respond to these wishes of mine, just in a friendly manner encouraged to. (All my photos are placed in Category:Images by David Castor or a subcategory thereof.), CC0, via Wikimedia Commons",
+ "credit_file": "Royal Courts of Justice 2019.jpg",
+ "logo_meta": [
+  {
+   "name": "Stability AI",
+   "file": "Stability Ai — wordmark.png",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Stability_Ai_%E2%80%94_wordmark.png",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "photo_meta": {
+  "creator": "This image was produced by me, David Castor (user:dcastor). The pictures I submit to the Wikipedia Project are released to the public domain. This gives you the right to use them in any way you like, without any kind of notification. This said, I would still appreciate to be mentioned as the originator whenever you think it complies well with your use of the picture. A message to me  about how it has been used would also be welcome. You are obviously not required to respond to these wishes of mine, just in a friendly manner encouraged to. (All my photos are placed in Category:Images by David Castor or a subcategory thereof.)",
+  "licence": "CC0",
+  "file": "Royal Courts of Justice 2019.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice_2019.jpg",
+  "title": "Royal Courts of Justice 2019",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: detail slide: a logo does not show on its ground"
+ ]
+}
