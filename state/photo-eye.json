@@ -221,11 +221,17 @@
    "why": "Kingdom Centre tower in Riyadh, the named building the story is about, shown at dusk.",
    "file": "Kingdom Centre, Feb2009.jpg",
    "at": "2026-12-10T15:15:38+00:00"
+  },
+  "8023e23a615b6bfa94e6": {
+   "ok": true,
+   "why": "Wall Street with the NYSE building and a large US flag, matching the headline's named place",
+   "file": "Wall Street (55314253740).jpg",
+   "at": "2026-12-10T15:49:43+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 46,
+   "calls": 47,
    "refused": 14,
    "error": 9
   }

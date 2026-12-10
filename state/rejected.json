@@ -19,16 +19,6 @@
   "n": 1,
   "why": "headline too long, does not fit its slot, not relevant to the audience"
  },
- "https://www.bloomberg.com/news/videos/2026-12-09/megaspeed-says-shuwei-shao-never-worked-for-company-video": {
-  "at": "2026-12-09T15:35:33+00:00",
-  "n": 2,
-  "why": "repeats recent headline R29"
- },
- "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html": {
-  "at": "2026-12-09T15:35:33+00:00",
-  "n": 3,
-  "why": "repeats recent headline R2"
- },
  "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-09T16:17:03+00:00",
   "n": 2,
@@ -375,9 +365,9 @@
   "why": "repeats recent headline R20"
  },
  "https://www.espn.com/soccer/story/_/id/50739315/transfer-rumors-news-arsenal-nusa-vinicius-jr-leipzig-madrid": {
-  "at": "2026-12-10T09:05:16+00:00",
+  "at": "2026-12-10T15:50:38+00:00",
   "n": 2,
-  "why": "not relevant to the audience"
+  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-10T10:16:04+00:00",
@@ -523,5 +513,15 @@
   "at": "2026-12-10T15:17:19+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss": {
+  "at": "2026-12-10T15:49:44+00:00",
+  "n": 3,
+  "why": "repeats recent headline R17"
+ },
+ "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing": {
+  "at": "2026-12-10T15:49:44+00:00",
+  "n": 1,
+  "why": "repeats recent headline R38"
  }
 }

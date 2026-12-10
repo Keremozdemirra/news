@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T14:14:54+00:00",
-   "checked": 7,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-07T14:16:42+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-07T14:48:12+00:00",
    "checked": 4,
    "held": 0,
@@ -1199,43 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T15:49:08+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T15:50:38+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261209/p23#a261209p23",
-   "headline": "Apple challenges EU's $2B music streaming fine at General Court",
-   "claim": "H",
-   "text": "Apple says EU officials found no credible evidence that its App Store steering rules harmed streaming apps or users.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T12:35:39+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/hong-kong-passes-tax-break-bill-in-major-boost-for-hedge-funds",
-   "headline": "Hong Kong passes a tax-break bill for hedge funds",
-   "claim": "H",
-   "text": "Hong Kong passes a tax-break bill for hedge funds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T12:35:39+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-6653891",
-   "headline": "Fed poised to raise interest rates, with new projections due",
-   "claim": "H",
-   "text": "Fed poised to raise interest rates, with new projections due",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T12:35:39+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-   "headline": "Microsoft's Brad Smith says world should not wait for AI catastrophe",
-   "claim": "H",
-   "text": "Microsoft's president says the world is on borrowed time on AI safety and should act before a disaster strikes.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T12:35:39+00:00"
-  },
   {
    "url": "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms",
    "headline": "China voices concern over report CIA shares intelligence with AI firms",
@@ -3736,6 +3702,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-10T15:17:16+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
+   "headline": "Final Basel rules give Wall Street banks a $60bn capital boost",
+   "claim": "H",
+   "text": "The final rules ease capital requirements for the big US lenders after they pressed regulators to loosen the proposed standards, a major win for the industry.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T15:49:08+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team",
+   "headline": "NBA expansion committee backs Laurie's $13 billion Las Vegas bid, sources say",
+   "claim": "S1",
+   "text": "The expansion committee's recommendation goes to the league's board of governors.",
+   "why": "source says 'reportedly'; copy states it as fact",
+   "verdict": "line dropped",
+   "at": "2026-12-10T15:50:38+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team",
+   "headline": "NBA expansion committee backs Laurie's $13 billion Las Vegas bid, sources say",
+   "claim": "H",
+   "text": "NBA expansion committee backs Laurie's $13 billion Las Vegas bid, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T15:50:38+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
+   "headline": "Porto win at Anfield to end a 57-year wait",
+   "claim": "H",
+   "text": "Porto win at Anfield to end a 57-year wait",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T15:50:38+00:00"
   }
  ]
 }
