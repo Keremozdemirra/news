@@ -30,7 +30,6 @@ HEAD_MIN_AREA, OTHER_MIN_AREA = 0.012, 0.0015  # blob area as a share of the dec
 NUMBER = re.compile(r"(\$|€|£)?\s?(\d[\d,]*(?:\.\d+)?)\s?(thousand|million|billion|trillion|percent|%)?", re.I)
 SUFFIX = {"thousand": "K", "million": "M", "billion": "B", "trillion": "T"}
 PERSON_FILE = re.compile(r"\b(?:Dr|Mr|Mrs|Ms|Prof|Sen|Rep|Gen|Adm|Gov)\.?\s|portrait|headshot|official photo", re.I)
-MOVES = ["push", "drift_r", "pull", "drift_l"]
 
 
 def cfg(name, default):
@@ -152,7 +151,9 @@ def voice_id():
 # ---- script ------------------------------------------------------------------------------------------------------------------
 
 def sentences_of(text):
-    out = [s.strip() for s in re.split(r"(?<=[.!?])\s+(?=[A-Z\"'$0-9])", (text or "").strip()) if s.strip()]
+    # "Senator Adam B. Schiff and ..." was cut at the initial and the beat read "Schiff and ..." (10 Dec 2026): the desk's own splitter knows better
+    from .copy import sentences
+    out = [s.strip() for s in sentences(text)]
     return [s if s[-1] in ".!?" else s + "." for s in out]
 
 
@@ -439,7 +440,7 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
                 continue
             meta = E._commons_info(file_).get("extmetadata", {})
             fx, fy = aim(post, label if kind == "person" else "", file_, path)
-            pic = dict(path=path, credit=credit, fx=fx, fy=fy, face=kind == "person", move=MOVES[len(pics) % 4], z=1.0, amt=0.1 if kind == "person" else 0.12,
+            pic = dict(path=path, credit=credit, fx=fx, fy=fy, face=kind == "person", z=1.0,
                        file=N.file_label(meta.get("DateTimeOriginal", {}).get("value", ""), story_day), name=file_, kind=kind, anchor_name=label)
             if kind == "person":
                 pic["who"] = label
@@ -469,7 +470,7 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
             continue
         meta = E._commons_info(file_).get("extmetadata", {})
         fx, fy = aim(post, post.get("person") if kind == "person" else "", file_, path)
-        pic = dict(path=path, credit=credit, fx=fx, fy=fy, face=kind == "person", move=MOVES[len(pics) % 4], z=1.0, amt=0.1 if kind == "person" else 0.12,
+        pic = dict(path=path, credit=credit, fx=fx, fy=fy, face=kind == "person", z=1.0,
                    file=N.file_label(meta.get("DateTimeOriginal", {}).get("value", ""), story_day), name=file_, kind=kind)
         pic.update(label_for(kind, post, file_, [n for n, _ in named]))
         pic.setdefault("anchor_name", pic.get("who") or post.get("company") or "")
@@ -741,7 +742,7 @@ def make_card(tmp, kind, big, small, who=""):
     bg = Path(tmp) / "cardbg.png"
     if not bg.exists():
         N.card_background(tmp)
-    pic = dict(path=bg, credit="", fx=.5, fy=.5, face=False, move="push", z=1.0, amt=0.1, card=True, kind="card", solo=True)
+    pic = dict(path=bg, credit="", fx=.5, fy=.5, face=False, z=1.0, card=True, kind="card", solo=True)
     if kind == "figure":
         pic.update(figure=big, small=small)
     elif kind == "bars":
@@ -800,7 +801,7 @@ def silent_beats(post, pics, sentences, tmp):
             if c and c[0] == i:
                 beats.append(dict(kind="card", pic=add_card(kind, c[2], c[3], f"scard-{kind}")))
     end = N.end_card(tmp)
-    pics.append(dict(path=end, credit="", fx=.5, fy=.5, face=False, move="push", z=1.0, amt=0.03, card=True, kind="card", solo=True))
+    pics.append(dict(path=end, credit="", fx=.5, fy=.5, face=False, z=1.0, card=True, kind="card", solo=True))
     beats.append(dict(kind="end", pic=len(pics) - 1))
     return beats
 

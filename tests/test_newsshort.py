@@ -1,3 +1,4 @@
+import re
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -38,26 +39,43 @@ class Timeline(unittest.TestCase):
 
 class Camera(unittest.TestCase):
     def test_a_face_sits_in_the_upper_half(self):
-        z0, z1, a, b = N.move_for("push", 0.5, 0.2)
+        _, _, a, _ = N.move_for(0.5, 0.2)
         self.assertGreater(a[1], 0.2)  # the window centre sits below the face
         self.assertLess(a[1], 0.5)
-        self.assertEqual((z0 < z1), True)
 
     def test_a_place_keeps_its_centre(self):
-        _, _, a, _ = N.move_for("push", 0.5, 0.4, face=False)
+        _, _, a, _ = N.move_for(0.5, 0.4, face=False)
         self.assertEqual(a[1], 0.4)
 
-    def test_pull_ends_wider_than_it_starts(self):
-        z0, z1, _, _ = N.move_for("pull", 0.5, 0.2, z=1.0, amt=0.1)
-        self.assertGreater(z0, z1)
+    def test_every_picture_comes_closer_at_the_same_speed(self):
+        for seconds in (2.5, 3.0, 5.0):
+            for fx, fy in ((.5, .3), (.02, .9), (.98, .05)):      # a subject at the very edge too: a pan there used to stand still
+                z0, z1, a, b = N.slow_push(N.move_for(fx, fy), seconds)
+                self.assertAlmostEqual((z1 / z0 - 1) / seconds, N.PUSH_PER_SECOND)
+                self.assertEqual(a, b)
 
-    def test_a_drift_moves_across(self):
-        _, _, a, b = N.move_for("drift_r", 0.5, 0.3, face=False)
-        self.assertLess(a[0], b[0])
+    def test_the_window_only_ever_closes_in_and_stays_inside_the_picture(self):
+        from aidaily import briefmotion as BM
+        cw, ch = 4320, 2880
+        for fx, fy in ((.5, .3), (.02, .9), (.98, .05)):
+            first, last = BM.window_path(cw, ch, N.H, N.slow_push(N.move_for(fx, fy), 4), N.W)
+            self.assertTrue(0 <= first[0] <= last[0] < last[1] <= first[1] <= cw, (fx, fy))
+            self.assertTrue(0 <= first[2] <= last[2] < last[3] <= first[3] <= ch, (fx, fy))
 
-    def test_unknown_style_is_refused(self):
-        with self.assertRaises(ValueError):
-            N.move_for("spin", 0.5, 0.5)
+    def test_the_camera_runs_at_one_speed(self):
+        """No easing and no per-frame clamp in either camera: every corner is a linear function of the frame number."""
+        from aidaily import briefmotion as BM, cardvideo as CV
+        for chain in (BM.camera(4320, 2880, N.H, N.slow_push(N.move_for(.9, .1), 4), 4, N.W), CV.camera(3000, 2000, 1350, .9, .1)):
+            for bad in ("pow(", "max(", "min("):
+                self.assertNotIn(bad, chain)
+
+
+class SentenceSplit(unittest.TestCase):
+    def test_a_middle_initial_ends_no_sentence_in_any_video(self):
+        from aidaily import autoshort, reelcard, shortforms, spoken
+        text = "Senator Adam B. Schiff wants a vote. It costs more. $5 billion is at stake."
+        for split in (autoshort.sentences_of, reelcard._sentences, shortforms._sentences, spoken.sentences):
+            self.assertEqual(split(text), ["Senator Adam B. Schiff wants a vote.", "It costs more.", "$5 billion is at stake."], split.__module__)
 
 
 class Layers(unittest.TestCase):
@@ -115,6 +133,15 @@ class SilentDesign(unittest.TestCase):
         self.assertIn(f"top:{N.WORDMARK_TOP}px", html)
         self.assertGreaterEqual(N.WORDMARK_TOP, 330)             # Instagram's account name and "Original audio", YouTube Shorts' top bar
         self.assertNotIn("top:112px", html)
+
+    def test_the_fades_are_black_at_both_edges_and_only_thin_toward_the_picture(self):
+        fades = re.findall(r"linear-gradient\(to (top|bottom),(.*?)\)\">", N.base_layer("Photo: X"))
+        self.assertEqual({d for d, _ in fades}, {"top", "bottom"})
+        for _, stops in fades:
+            dark = [1.0 if a == "#000" else float(a.rsplit(",", 1)[1][:-1]) for a in re.findall(r"#000|rgba\([^)]*\)", stops)]
+            self.assertGreaterEqual(dark[0], .9)
+            self.assertEqual(dark, sorted(dark, reverse=True))
+            self.assertEqual(dark[-1], 0)
 
     def test_a_code_drawn_card_has_no_fade_to_grey_the_figure(self):
         self.assertNotIn("linear-gradient", N.base_layer("", fade=False))
@@ -400,12 +427,16 @@ class Labels(unittest.TestCase):
 
 
 class HeadFrame(unittest.TestCase):
-    def test_a_head_with_room_above_is_kept_whole_with_headroom_and_pulls_out(self):
+    def test_a_head_with_room_above_is_kept_whole_with_headroom_to_the_last_frame(self):
         head = (.45, .3, .65, .7)  # plenty of picture above it
         z0, z1, (cx, cy), _ = N.head_move(head, (3000, 2000))
         self.assertGreaterEqual(N.head_headroom(head, (3000, 2000)), N.HEAD_TOP - 0.005)
-        self.assertGreater(z0, z1)
-        self.assertGreaterEqual(z1, 1.0)
+        self.assertGreaterEqual(z0, 1.0)
+        from aidaily import briefmotion as BM
+        k = max(N.W * N.ZM / 3000, N.H * N.ZM / 2000)
+        cw, ch = 3000 * k, 2000 * k
+        _, (x0, x1, y0, y1) = BM.window_path(cw, ch, N.H, N.slow_push(N.head_move(head, (3000, 2000)), N.MAX_READ), N.W)
+        self.assertTrue(x0 < head[0] * cw and head[2] * cw < x1 and y0 < head[1] * ch and head[3] * ch < y1)
 
     def test_a_head_under_the_top_edge_needs_the_ground_extended(self):
         head = (.45, .05, .65, .46)

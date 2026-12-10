@@ -213,18 +213,25 @@ def moves(fx, fy):
     }
 
 
+def window_path(cw, ch, wh, move, ww0=W):
+    """The window (x0, x1, y0, y1) on the canvas at the first and the last frame of a move, both inside the picture. The camera goes from one
+    to the other in a straight line at one speed. It used to hold the window inside the picture frame by frame, so a window near an edge
+    changed direction in the middle of the beat, and an eased zoom rushed and then stalled (owner, 10 Dec 2026)."""
+    z0, z1, a, b = move
+
+    def window(z, c):
+        w, h = ww0 * ZM / z, wh * ZM / z
+        x, y = max(0, min(cw - w, cw * c[0] - w / 2)), max(0, min(ch - h, ch * c[1] - h / 2))
+        return x, x + w, y, y + h
+    return window(z0, a), window(z1, b)
+
+
 def camera(cw, ch, wh, move, seconds, ww0=W):
     """The filter chain that turns the canvas PNG (looped, input 0) into the moving window, and its output label [win].
     perspective samples the quadrilateral with sub-pixel precision; the canvas is ZM times the window so the output is a
     downscale and never a stretch."""
-    z0, z1, (ax, ay), (bx, by) = move
     n = max(int(round(seconds * FPS)), 2)
-    e = f"(0.3*in/{n - 1}+0.7*(1-pow(1-in/{n - 1},2)))"
-    ww = f"({ww0 * ZM}/({z0}+({z1}-{z0})*{e}))"
-    wh_ = f"({wh * ZM}/({z0}+({z1}-{z0})*{e}))"
-    cx = f"max({ww}/2,min({cw}-{ww}/2,{cw}*({ax}+({bx}-{ax})*{e})))"
-    cy = f"max({wh_}/2,min({ch}-{wh_}/2,{ch}*({ay}+({by}-{ay})*{e})))"
-    x0, x1, y0, y1 = f"{cx}-{ww}/2", f"{cx}+{ww}/2", f"{cy}-{wh_}/2", f"{cy}+{wh_}/2"
+    x0, x1, y0, y1 = (f"({a:.3f}+({b - a:.3f})*in/{n - 1})" for a, b in zip(*window_path(cw, ch, wh, move, ww0)))
     return (f"[0:v]perspective=x0='{x0}':y0='{y0}':x1='{x1}':y1='{y0}':x2='{x0}':y2='{y1}':x3='{x1}':y3='{y1}'"
             f":interpolation=cubic:eval=frame,scale={ww0}:{wh}:flags=bicubic[win]")
 

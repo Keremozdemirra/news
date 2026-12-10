@@ -61,7 +61,8 @@ def read_seconds(text, lo=3.0, hi=6.0):
 # what a post can carry
 
 def _sentences(text):
-    return [s.strip() for s in re.split(r"(?<=[.!?])\s+(?=[A-Z“\"'])", text or "") if s.strip()]
+    from .copy import sentences  # the one splitter that knows "Adam B. Schiff" and "Nov. 3" end no sentence
+    return [s.strip() for s in sentences(text)]
 
 
 def quote_of(post):

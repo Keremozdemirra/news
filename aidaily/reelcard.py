@@ -164,7 +164,8 @@ def pick(seed, options, avoid=None):
 # what the Reel says
 
 def _sentences(text):
-    return [s.strip() for s in re.split(r"(?<=[.!?])\s+(?=[A-Z“\"'])", text or "") if s.strip()]
+    from .copy import sentences  # the one splitter that knows "Adam B. Schiff" and "Nov. 3" end no sentence
+    return [s.strip() for s in sentences(text)]
 
 
 def _words(s):
@@ -300,9 +301,10 @@ def _fade(name):
                 '<div class="c-grad" style="position:absolute;left:0;right:0;bottom:0;height:820px;background:linear-gradient(to top,rgba(0,0,0,.9) 0%,rgba(0,0,0,.85) 48%,'
                 'rgba(0,0,0,.55) 68%,rgba(0,0,0,0) 100%)"></div>')
     else:
-        rise = ('<div class="c-grad" style="position:absolute;left:0;right:0;bottom:0;height:1500px;background:linear-gradient(to top,rgba(0,0,0,.42) 0%,'
-                'rgba(0,0,0,.5) 12%,rgba(0,0,0,.76) 27%,rgba(0,0,0,.8) 48%,rgba(0,0,0,.66) 62%,rgba(0,0,0,.3) 80%,rgba(0,0,0,0) 100%)"></div>'
-                '<div class="c-grad" style="position:absolute;left:0;right:0;top:0;height:700px;background:linear-gradient(to bottom,rgba(0,0,0,.74),rgba(0,0,0,.55) 35%,rgba(0,0,0,.3) 60%,rgba(0,0,0,0))"></div>')
+        # black at the very edges, thinning steadily toward the picture: the same two fades as newsshort.base_layer (owner, 10 Dec 2026)
+        rise = ('<div class="c-grad" style="position:absolute;left:0;right:0;bottom:0;height:1500px;background:linear-gradient(to top,#000 0%,'
+                'rgba(0,0,0,.9) 16%,rgba(0,0,0,.84) 42%,rgba(0,0,0,.72) 62%,rgba(0,0,0,.34) 82%,rgba(0,0,0,0) 100%)"></div>'
+                '<div class="c-grad" style="position:absolute;left:0;right:0;top:0;height:640px;background:linear-gradient(to bottom,rgba(0,0,0,.9),rgba(0,0,0,.66) 30%,rgba(0,0,0,.4) 60%,rgba(0,0,0,.14) 82%,rgba(0,0,0,0))"></div>')
     return rise
 
 

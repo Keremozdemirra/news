@@ -1583,7 +1583,7 @@ def sentences(text):
     out = []
     # a sentence may end inside its closing quote ('He said "we will win." The team left.'): left joined, the next
     # sentence went wherever the quoted one went, cut by strip_copied with it
-    for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"“‘'])|(?<=[.!?][\"”’])\s+(?=[A-Z0-9\"“‘'])", text or ""):
+    for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9$€£\"“‘'])|(?<=[.!?][\"”’])\s+(?=[A-Z0-9$€£\"“‘'])", text or ""):
         if not x.strip():
             continue
         if out and ABBR.search(out[-1]):

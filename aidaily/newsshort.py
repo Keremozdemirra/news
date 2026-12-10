@@ -113,11 +113,11 @@ MIN_WINDOW_PX = 720  # a window narrower than this many source pixels would be b
 HEAD_TOP = 0.13  # a head's top sits this far (of the window's height) below the window's top: clear of the wordmark
 
 
-def head_move(head, src_size, amt=0.04):
-    """A camera move that keeps a whole head in frame with headroom: `head` is the head's box as fractions of the picture
+def head_move(head, src_size):
+    """The framing that keeps a whole head in frame with headroom: `head` is the head's box as fractions of the picture
     (x0, y0, x1, y1), src_size its pixel size. The zoom is the largest at which the head is at most half the window's height and
-    three quarters of its width, never under 1; the window's centre puts the head's top HEAD_TOP below the window's top. The move
-    is a slow pull (from that zoom outwards), so the head never leaves the frame while it moves. Returns BM.camera's tuple."""
+    three quarters of its width, never under 1; the window's centre puts the head's top HEAD_TOP below the window's top, which leaves
+    the slow push (slow_push) room to come closer with the head whole. Returns BM.camera's tuple."""
     x0, y0, x1, y1 = head
     sw, sh = src_size
     k = max(W * ZM / sw, H * ZM / sh)  # the canvas is the picture scaled to cover a window ZM times the output
@@ -127,7 +127,7 @@ def head_move(head, src_size, amt=0.04):
     vh = vh1 / z
     cy = min(1 - vh / 2, max(vh / 2, y0 + (0.5 - HEAD_TOP) * vh))
     cx = (x0 + x1) / 2
-    return (z, max(1.0, z - amt), (cx, cy), (cx, cy))
+    return (z, z, (cx, cy), (cx, cy))
 
 
 def head_headroom(head, src_size):
@@ -254,7 +254,7 @@ def resolve_unclear(plan, spec, tmp):
         if cut:
             try:
                 staged = stage_cutout(cut, tmp / f"cut{sh['pic']}.png")
-                spec["pics"].append(dict(pic, path=staged, fx=.5, fy=.5, face=False, edited=True, head=None, others=(), solo=True, move="push", z=1.0, amt=0.04))
+                spec["pics"].append(dict(pic, path=staged, fx=.5, fy=.5, face=False, edited=True, head=None, others=(), solo=True, z=1.0))
                 sh["pic"] = len(spec["pics"]) - 1
                 continue
             except (RuntimeError, OSError, subprocess.SubprocessError):
@@ -290,7 +290,7 @@ def resolve_unclear(plan, spec, tmp):
     return plan
 
 
-def head_plan(path, head, dest, amt=0.04, others=()):
+def head_plan(path, head, dest, others=()):
     """(picture path, move) that keep a whole head in frame with HEAD_TOP of headroom. When the photograph has too little room above
     the head, the ground above it is extended (extend_top) by the smallest amount that gives the headroom, and the head box and the
     credit follow. Returns (path, move, edited)."""
@@ -303,7 +303,7 @@ def head_plan(path, head, dest, amt=0.04, others=()):
             break
         f += 0.03
     box = (x0, (y0 + f) / (1 + f), x1, (y1 + f) / (1 + f))
-    move = head_move(box, (sw, round(sh * (1 + f))), amt)
+    move = head_move(box, (sw, round(sh * (1 + f))))
     if others:  # other faces are given for the original picture: their boxes follow the extension too
         shifted = [(o[0], (o[1] + f) / (1 + f), o[2], (o[3] + f) / (1 + f)) for o in others]
         move = shift_clear(move, box, shifted, (sw, round(sh * (1 + f))))
@@ -314,20 +314,21 @@ def head_plan(path, head, dest, amt=0.04, others=()):
     return path, move, f > 0
 
 
-def move_for(style, fx, fy, face=True, z=1.0, amt=0.12):
-    """A camera move (BM.camera's tuple). fx, fy is the subject's centre as a fraction of the picture. A face is kept in the
-    upper half of the frame: the window centre sits below the face, so the face lands at about a third of the frame height.
-    push: a slow move in; drift: a slow pan across; pull: a slow move out."""
-    cy = min(0.72, fy + (0.13 if face else 0.0))
-    if style == "push":
-        return (z, z + amt, (fx, cy), (fx, cy))
-    if style == "pull":
-        return (z + amt, z, (fx, cy), (fx, cy))
-    if style == "drift_r":
-        return (z + amt, z + amt, (max(0.0, fx - 0.07), cy), (min(1.0, fx + 0.07), cy))
-    if style == "drift_l":
-        return (z + amt, z + amt, (min(1.0, fx + 0.07), cy), (max(0.0, fx - 0.07), cy))
-    raise ValueError(style)
+PUSH_PER_SECOND = 0.02  # how much closer a picture comes each second: the same in every beat, whatever its length
+
+
+def move_for(fx, fy, face=True, z=1.0):
+    """The framing a picture starts from (BM.camera's tuple). fx, fy is the subject's centre as a fraction of the picture. A face is kept
+    in the upper half of the frame: the window centre sits below the face, so the face lands at about a third of the frame height."""
+    c = (fx, min(0.72, fy + (0.13 if face else 0.0)))
+    return (z, z, c, c)
+
+
+def slow_push(framing, seconds):
+    """Every picture moves the same way: from its framing, straight in, at one speed. Push, pull and pan used to alternate from beat to beat,
+    which read as zooming in and out, and a pan at the picture's edge stood still (owner, 10 Dec 2026)."""
+    z, _, c, _ = framing
+    return (z, z * (1 + PUSH_PER_SECOND * seconds), c, c)
 
 
 # ---- text layers (Chrome, transparent) ----------------------------------------------------------------------------------
@@ -355,14 +356,15 @@ def credit_with_edit(credit, edited):
 
 
 def base_layer(credit, site=False, fade=True):
-    """The part every frame shares: the fade up from the bottom, a light fade under the wordmark, the wordmark. The credit is kept in the
+    """The part every frame shares: the fade up from the bottom, the fade down from the top, the wordmark. The credit is kept in the
     markup and not drawn (templates.head: the caption carries it; owner, 10 Dec 2026). `fade` false (a
     code-drawn card on black) leaves the black as it is: a fade would grey the white figure."""
-    # darkest behind the words, lighter again under them: the words cannot go lower (the players draw their own text there), and a
-    # black field down to the edge made the frame look empty (owner, 10 Dec 2026)
-    shade = (f'<div class=a style="left:0;top:0;width:{W}px;height:360px;background:linear-gradient(to bottom,rgba(0,0,0,.5),rgba(0,0,0,0))"></div>'
-             f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:linear-gradient(to top,rgba(0,0,0,.42) 0%,rgba(0,0,0,.5) 10%,rgba(0,0,0,.74) 21%,rgba(0,0,0,.76) 30%,'
-             f'rgba(0,0,0,.5) 42%,rgba(0,0,0,.16) 56%,rgba(0,0,0,0) 66%)"></div>') if fade else ""
+    # two fades that read as fades on any picture (owner, 10 Dec 2026): black at the very top and bottom edge, thinning steadily toward the
+    # picture. The bottom one carries the words, the top one the wordmark, which stands on a light sky or grey hair as often as not.
+    shade = (f'<div class=a style="left:0;top:0;width:{W}px;height:640px;background:linear-gradient(to bottom,rgba(0,0,0,.9) 0%,rgba(0,0,0,.66) 30%,'
+             f'rgba(0,0,0,.4) 60%,rgba(0,0,0,.14) 82%,rgba(0,0,0,0) 100%)"></div>'
+             f'<div class=a style="left:0;bottom:0;width:{W}px;height:1060px;background:linear-gradient(to top,#000 0%,rgba(0,0,0,.86) 16%,rgba(0,0,0,.72) 42%,'
+             f'rgba(0,0,0,.52) 62%,rgba(0,0,0,.2) 82%,rgba(0,0,0,0) 100%)"></div>') if fade else ""
     body = (shade
             + f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
             f'<div class=a data-credit style="display:none;left:{LEFT}px;bottom:{H - 1560}px;width:{640 if site else TEXT_W + 40}px;font-size:{22 if site else 24}px;font-weight:500;'
@@ -371,13 +373,18 @@ def base_layer(credit, site=False, fade=True):
     return page(body)
 
 
+# the dark behind a block of words, as tall as the block: six lines reach above the bottom fade, two do not (a label on a white sign was unreadable)
+WORDS_FADE = (f'<div style="position:absolute;z-index:-1;left:{-LEFT}px;width:{W}px;top:-220px;bottom:-80px;'
+              'background:linear-gradient(to bottom,rgba(0,0,0,0) 0,rgba(0,0,0,.3) 120px,rgba(0,0,0,.5) 230px,rgba(0,0,0,.5) 60%,rgba(0,0,0,0) 100%)"></div>')
+
+
 FIT_JS = """<script>document.fonts.ready.then(function(){var el=document.getElementById('h');
 for(var s=+el.dataset.max;s>=+el.dataset.min;s-=2){el.style.fontSize=s+'px';
 if(Math.round(el.getBoundingClientRect().height/(s*1.04))<=+el.dataset.lines&&el.scrollWidth<=el.clientWidth+1)break;}});</script>"""
 
 
 def headline_layer(text, topic):
-    body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - CAP_BOTTOM + 35}px">'
+    body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - CAP_BOTTOM + 35}px">{WORDS_FADE}'
             f'<div style="font-size:26px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-bottom:20px">{T.e(topic)}</div>'
             f'<div id=h data-max=94 data-min=60 data-lines=4 style="text-wrap:balance;font-weight:800;letter-spacing:-0.03em;line-height:1.04;font-size:94px">{T.e(curly(text))}</div></div>')
     return page(body) .replace("</body>", FIT_JS + "</body>")
@@ -811,7 +818,7 @@ def beat_video(tmp, name, ph, move, seconds, layers):
     cmd = ["ffmpeg", "-y", "-loglevel", "error"] + n() + ["-i", str(ph["canvas"])] + n() + ["-i", str(ph["base"])]
     for png, *_ in layers:
         cmd += n() + ["-i", str(png)]
-    chain = [BM.camera(ph["cw"], ph["ch"], H, move, seconds + 0.2, W), f"[1:v]format=rgba[bl]",
+    chain = [BM.camera(ph["cw"], ph["ch"], H, slow_push(move, seconds + 0.2), seconds + 0.2, W), f"[1:v]format=rgba[bl]",
              "[win][bl]overlay=0:0:format=auto[b0]"]
     last = "b0"
     for k, (_, t0, t1, rise) in enumerate(layers):
@@ -851,7 +858,7 @@ def read_layer(text, step="", label=""):
     """A complete sentence or fact, set large in white Libre Franklin on the bottom fade, to be read (the silent design: no word-by-word captions).
     `step` ("2 / 4") is the quiet cue that this is a short read; `label` (the name or "File photo" line of a picture's first appearance) sits above it,
     so no second layer competes for the same lines."""
-    body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - 1490}px">'
+    body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - 1490}px">{WORDS_FADE}'
             + (f'<div style="font-size:26px;font-weight:600;color:rgba(255,255,255,.85);margin-bottom:6px">{T.e(label)}</div>' if label else "")
             + (f'<div style="font-size:24px;font-weight:600;letter-spacing:.14em;color:rgba(255,255,255,.7);margin-bottom:16px">{T.e(step)}</div>' if step else "")
             + f'<div id=h data-max=76 data-min=46 data-lines=6 style="text-wrap:balance;font-weight:700;letter-spacing:-0.02em;line-height:1.1;font-size:76px">{T.e(curly(text))}</div></div>')
@@ -908,14 +915,14 @@ def build_silent(spec, out_mp4, tmp=None):
         cw, ch = BM.canvas(pic["path"], cv, H, W)
         seconds = b["t1"] - b["t0"]
         if pic.get("head"):
-            hp, move, ext = head_plan(pic["path"], pic["head"], tmp / f"shead{b['pic']}_{k}.png", pic.get("amt", 0.04), pic.get("others", ()))
+            hp, move, ext = head_plan(pic["path"], pic["head"], tmp / f"shead{b['pic']}_{k}.png", pic.get("others", ()))
             if move is None:
-                move = move_for(pic.get("move", "push"), pic.get("fx"), pic.get("fy"), pic.get("face", True), pic.get("z", 1.0), pic.get("amt", 0.12))
+                move = move_for(pic.get("fx"), pic.get("fy"), pic.get("face", True), pic.get("z", 1.0))
             elif ext and hp != pic["path"]:
                 cv = tmp / f"scanvasH{b['pic']}_{k}.png"
                 cw, ch = BM.canvas(hp, cv, H, W)
         else:
-            move = move_for(pic.get("move", "push"), pic.get("fx"), pic.get("fy"), pic.get("face", True), pic.get("z", 1.0), pic.get("amt", 0.12))
+            move = move_for(pic.get("fx"), pic.get("fy"), pic.get("face", True), pic.get("z", 1.0))
         timed = []
         if pic.get("figure"):
             beats.append(figure_beat(tmp, pic["figure"], pic.get("small", ""), seconds, f"sfig{k}"))
@@ -950,9 +957,6 @@ def fetch_logo(name, dest):
         raise ValueError(f"{name}: licence {lic!r} is not public domain, Apache, MIT or BSD")
     Path(dest).write_bytes(E._get(info["url"], raw=True))
     return Path(dest)
-
-
-OTHER_MOVE = {"push": "pull", "pull": "push", "drift_r": "push", "drift_l": "push"}
 
 
 def _abs_words(spoken, starts, i):
@@ -1202,10 +1206,10 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     """Render one Short.
 
     spec = {id, headline, topic, sources:[...],
-            pics: [{path, credit, fx, fy, move: push|pull|drift_r|drift_l, face: bool, z, amt,
+            pics: [{path, credit, fx, fy, face: bool, z,
                     who: person whose face is in the picture, place: what a place picture shows, role, file: "File photo, <when>"}],
             sentences: [{text, shots: [{pic: index into pics, callout: (big, small) | None,
-                                        move, fx, fy, z, amt: overrides for a second framing of the same picture}]}],
+                                        fx, fy, z: overrides for a second framing of the same picture}]}],
             logo: {svg, css} | None}
     The first sentence is the hook the headline carries; captions start where the headline's shot ends.
     Returns {"seconds", "beats", "words"}."""
@@ -1250,7 +1254,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         prepared[plan[0]["pic"]] = (cv0, cw0, ch0)
         g0 = lambda key_, d=None: plan[0].get(key_, pic0.get(key_, d))  # noqa: E731
         probe = beat_video(tmp, "probe", {"canvas": cv0, "cw": cw0, "ch": ch0, "base": layers["base0"]},
-                           move_for(g0("move", "push"), g0("fx"), g0("fy"), g0("face", True), g0("z", 1.0), g0("amt", 0.12)), 0.2, [])
+                           move_for(g0("fx"), g0("fy"), g0("face", True), g0("z", 1.0)), 0.2, [])
         frame0 = tmp / "probe.png"
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(probe), "-frames:v", "1", str(frame0)])
         luma = backdrop_luma(frame0, lg["box"])
@@ -1268,15 +1272,15 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         seconds = sh["t1"] - sh["t0"]
         g = lambda key_, d=None: sh.get(key_, pic.get(key_, d))  # noqa: E731  a shot may override its picture's framing
         if g("head"):
-            hp, move, ext = head_plan(pic["path"], g("head"), tmp / f"head{sh['pic']}.png", g("amt", 0.04), g("others", ()))
+            hp, move, ext = head_plan(pic["path"], g("head"), tmp / f"head{sh['pic']}.png", g("others", ()))
             if move is None:  # unreachable after resolve_unclear; a render never stops here either
-                move = move_for(g("move", "push"), g("fx"), g("fy"), g("face", True), g("z", 1.0), g("amt", 0.12))
+                move = move_for(g("fx"), g("fy"), g("face", True), g("z", 1.0))
             elif ext and hp != pic["path"]:
                 cv = tmp / f"canvasH{sh['pic']}.png"
                 cw, ch = BM.canvas(hp, cv, H, W)
                 ph = dict(ph, canvas=cv, cw=cw, ch=ch)
         else:
-            move = move_for(g("move", "push"), g("fx"), g("fy"), g("face", True), g("z", 1.0), g("amt", 0.12))
+            move = move_for(g("fx"), g("fy"), g("face", True), g("z", 1.0))
         timed = []
         if pic.get("figure"):  # a figure card is its own motion: the number counts up (the wordmark is drawn in it)
             beats.append(figure_beat(tmp, pic["figure"], pic.get("small", ""), seconds, f"fig{k}"))

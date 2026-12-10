@@ -94,7 +94,8 @@ def content_words(sentence):
 
 
 def sentences(text):
-    return [s.strip() for s in re.split(r"(?<=[.!])\s+", text.strip()) if s.strip()]
+    from .copy import sentences  # the one splitter that knows "Adam B. Schiff" and "Nov. 3" end no sentence
+    return [s.strip() for s in sentences(text)]
 
 
 def _norm(s):

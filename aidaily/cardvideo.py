@@ -92,7 +92,7 @@ def camera(src_w, src_h, h, fx, fy, seconds=SECONDS, push=PUSH, origin=None):
     canvas SS times the output. A window then narrows by `push` and its centre travels a third of the way toward the
     focal point. The `perspective` filter samples the window with sub-pixel precision; zoompan rounds its window to
     whole pixels and judders when the move is slower than a pixel a frame, which a calm push always is. The move
-    eases out but never stops (a third of it is linear), so the picture is still alive in the last second."""
+    is one straight line at one speed: an eased push rushes and then stalls (owner, 10 Dec 2026)."""
     cw, ch = W * SS, h * SS
     n = int(round(seconds * FPS))
     # the largest canvas-aspect crop of the photo, centred on the focal point as far as the photo allows
@@ -106,12 +106,12 @@ def camera(src_w, src_h, h, fx, fy, seconds=SECONDS, push=PUSH, origin=None):
     # the focal point in canvas coordinates, and where the window's centre ends: a third of the way to it
     dx = ((fx * src_w - ax) * r - cw / 2) / 3
     dy = ((fy * src_h - ay) * r - ch / 2) / 3
-    e = f"(0.35*in/{n - 1}+0.65*(1-pow(1-in/{n - 1},2)))"
-    ww, wh = f"({cw}/(1+{push}*{e}))", f"({ch}/(1+{push}*{e}))"
-    cx = f"max({ww}/2,min({cw}-{ww}/2,{cw / 2}+{dx:.2f}*{e}))"
-    cy = f"max({wh}/2,min({ch}-{wh}/2,{ch / 2}+{dy:.2f}*{e}))"
-    x0, x1 = f"{cx}-{ww}/2", f"{cx}+{ww}/2"
-    y0, y1 = f"{cy}-{wh}/2", f"{cy}+{wh}/2"
+    ww, wh = cw / (1 + push), ch / (1 + push)   # the last window; the first is the whole canvas
+    ex = max(0, min(cw - ww, cw / 2 + dx - ww / 2))
+    ey = max(0, min(ch - wh, ch / 2 + dy - wh / 2))
+    p = f"in/{n - 1}"
+    x0, x1 = f"({ex:.3f}*{p})", f"({cw}-{cw - ex - ww:.3f}*{p})"
+    y0, y1 = f"({ey:.3f}*{p})", f"({ch}-{ch - ey - wh:.3f}*{p})"
     return (f"[0:v]crop={int(aw)}:{int(ah)}:{int(ax)}:{int(ay)},scale={cw}:{ch}:flags=lanczos,setsar=1,fps={FPS},"
             f"perspective=x0='{x0}':y0='{y0}':x1='{x1}':y1='{y0}':x2='{x0}':y2='{y1}':x3='{x1}':y3='{y1}'"
             f":interpolation=cubic:eval=frame,scale={W}:{h}:flags=lanczos,format=rgba[bg]")
