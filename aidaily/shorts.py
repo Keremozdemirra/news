@@ -957,7 +957,7 @@ def qa_gate(job, post, mp4):
             meta = metadata_job(job)
             sn = meta.get("snippet", {})
             p = post or {}
-            v = qa.gate_files(job["key"], [(f"short {q.stem}", q) for q in qa.video_frames(mp4, work)], caption=sn.get("description", ""),
+            v = qa.gate_files(job["key"], [(f"short {q.stem}", q) for q in qa.video_frames(mp4, work, qa.VIDEO_SHARES)], caption=sn.get("description", ""),
                               headline=(p.get("headlines") or [sn.get("title", "")])[0], dek=p.get("dek", ""), post_id=p.get("id", job["key"]),
                               photo_file=p.get("photo_file", ""), credit=p.get("credit", ""), sources=p.get("sources") or [], body=p.get("body", ""),
                               categories=qa.commons_categories(p.get("photo_file", "")) if p.get("photo_file") else [])

@@ -334,7 +334,7 @@ class ShortGate(unittest.TestCase):
         from aidaily import shorts
         self.shorts = shorts
         shorts.QA_FAILS.update(n=0, errors=0)
-        for x in (mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": True, "qa_gate_dry": False}), mock.patch.object(qa, "video_frames", lambda m, w: [FIX / "good-cover-huang.jpg"]),
+        for x in (mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": True, "qa_gate_dry": False}), mock.patch.object(qa, "video_frames", lambda m, w, s=(): [FIX / "good-cover-huang.jpg"]),
                   mock.patch.object(shorts, "metadata_job", lambda job: {"snippet": {"title": "T", "description": "D"}}),
                   mock.patch.object(qa, "commons_categories", lambda f: [])):
             x.start()

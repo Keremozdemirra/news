@@ -25,7 +25,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import desk
-from . import videogate
+from . import qa, videogate
 
 STRATEGY = "SS_PERFORMANCE"
 MONTH_CAP = 240  # the monthly cap checked here (no official Meta source found for it; the ramp below is the real brake)
@@ -254,6 +254,10 @@ def build(now=None, out=None, post=None, narrate=None):
             _, checked = videogate.guard("trial", p["id"], dest, info, rebuild, record=not out and post is None)
             if checked is not info:
                 info, fresh = checked, True
+            # a Short's video had its look before upload; one built here has had none
+            why = qa.judge_video(p, dest, cap) if fresh and post is None else ""
+            if why:
+                raise ValueError(f"qa gate: {why}")
             if fresh and not out:
                 autoshort.register(p["id"], f"{rid}/reel.mp4", info)
         except Exception as e:  # noqa: BLE001  one story failing never stops the lane: set aside, the next is tried

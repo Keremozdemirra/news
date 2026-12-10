@@ -367,6 +367,13 @@ def anchor_of(pic, sentences):
     return None
 
 
+def aim(post, person, file_, path):
+    """Where the crop points in one picture. The post's own file name and hand-set focus speak for its cover photo only: on 10 Dec 2026 the
+    "(cropped)" of Jensen Huang's portrait had the Nvidia sign searched for a face, one was found in the trees, and the sign left the frame."""
+    own = file_ == post.get("photo_file")
+    return FO.for_post(dict(post, person=person or "", photo_file=file_ if person else "", focus=post.get("focus") if own else None), path)[0]
+
+
 def gather(post, tmp, fetch=True, story_day=None, texts=()):
     """Up to MAX_PICTURES picture dicts for newsshort, in the order they should be shown: the named person first, then places, then more
     of the person. Every one passed newsshort.fetch_photo's licence read; none is a repeat."""
@@ -431,7 +438,7 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
             if kind != "person" and photoeye.refuses(path, file_, dict(post, headline=post["headlines"][0], venue=label)):
                 continue
             meta = E._commons_info(file_).get("extmetadata", {})
-            fx, fy = FO.for_post(dict(post, person=label if kind == "person" else ""), path)[0]
+            fx, fy = aim(post, label if kind == "person" else "", file_, path)
             pic = dict(path=path, credit=credit, fx=fx, fy=fy, face=kind == "person", move=MOVES[len(pics) % 4], z=1.0, amt=0.1 if kind == "person" else 0.12,
                        file=N.file_label(meta.get("DateTimeOriginal", {}).get("value", ""), story_day), name=file_, kind=kind, anchor_name=label)
             if kind == "person":
@@ -461,7 +468,7 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
             print(f"autoshort: {file_}: {str(e)[:100]}")
             continue
         meta = E._commons_info(file_).get("extmetadata", {})
-        fx, fy = FO.for_post(dict(post, person=post.get("person") if kind == "person" else ""), path)[0]
+        fx, fy = aim(post, post.get("person") if kind == "person" else "", file_, path)
         pic = dict(path=path, credit=credit, fx=fx, fy=fy, face=kind == "person", move=MOVES[len(pics) % 4], z=1.0, amt=0.1 if kind == "person" else 0.12,
                    file=N.file_label(meta.get("DateTimeOriginal", {}).get("value", ""), story_day), name=file_, kind=kind)
         pic.update(label_for(kind, post, file_, [n for n, _ in named]))

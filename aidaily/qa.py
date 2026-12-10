@@ -32,7 +32,7 @@ from pathlib import Path
 
 from . import copy
 
-VERSION = "1"                      # part of every key: a new style guide or prompt judges again
+VERSION = "2"                      # part of every key: a new style guide or prompt judges again
 STATE_FILE = "qa.json"
 CACHE_MAX = 600
 FRAME_SIDE = 720                   # longest side of a frame sent to the model: 1080x1350 becomes 576x720
@@ -78,7 +78,7 @@ The attached images are, in order: {frame_names}.
 
 FAIL when any of these is clearly true (give the code):
 - old_design: any rejected old look above (serif type, boxed plate, tab box, paper or grey field, yellow, "Reported by N newsrooms")
-- wrong_subject: the picture does not match the named subject: a different company, brand, product, country or place than the story's (for example a South African shop sign or rand prices on an Australian story, or a different company's building), or a Commons title or category that places the photo with another entity than the story's. You never identify a person from a face; for people rely on the Commons title, categories and credit, and fail only if they name someone else or the picture shows a visible name or caption of someone else. A photo labelled as an archive photo of the right entity is fine.
+- wrong_subject: the picture does not match the named subject: a different company, brand, product, country or place than the story's, or a frame labelled with a name ("Nvidia") whose picture shows no sign of it, only trees, sky or a bare wall (for example a South African shop sign or rand prices on an Australian story, or a different company's building), or a Commons title or category that places the photo with another entity than the story's. You never identify a person from a face; for people rely on the Commons title, categories and credit, and fail only if they name someone else or the picture shows a visible name or caption of someone else. A photo labelled as an archive photo of the right entity is fine.
 - text_on_face: headline, caption or any text drawn over a person's face (eyes, nose, mouth); a fade over the chin or suit is fine
 - cut_text: a word or line clipped by the frame edge or hidden, a headline that stops mid-word, text running into the screen edge or the platform's own UI zone
 - platform_term: a wrong platform term anywhere on the frames or in the caption (see PLATFORM TERMS)
@@ -265,6 +265,27 @@ def video_frames(mp4, out_dir, shares=(0.08, 0.5, 0.95)):
                         "-frames:v", "1", str(f)], check=True, timeout=60)
         out.append(f)
     return out
+
+
+VIDEO_SHARES = (0.08, 0.25, 0.42, 0.58, 0.75, 0.95)   # a built video changes picture every three or four seconds: three looks missed one of them
+
+
+def judge_video(post, mp4, caption="", platforms=("instagram",)):
+    """Why a video built from `post` must not go up, "" when it may. A judge that cannot look says nothing."""
+    if not enabled() or dry():
+        return ""
+    import tempfile
+    try:
+        with tempfile.TemporaryDirectory() as work:
+            file_ = post.get("photo_file") or ""
+            v = gate_files(post["id"], [(f"video {q.stem}", q) for q in video_frames(mp4, work, VIDEO_SHARES)], caption=caption,
+                           headline=(post.get("headlines") or [""])[0], dek=post.get("dek", ""), platforms=platforms, photo_file=file_,
+                           credit=post.get("credit", ""), post_id=post["id"], sources=post.get("sources") or [], body=post.get("body", ""),
+                           categories=commons_categories(file_) if file_ else [])
+    except Exception as e:  # noqa: BLE001
+        print(f"{post.get('id')}: qa gate could not look at the video: {type(e).__name__}: {str(e)[:160]}")
+        return ""
+    return "; ".join(r_text(r) for r in v["reasons"])[:300] or "fail" if v["verdict"] == "fail" else ""
 
 
 def frames_of(post, work):

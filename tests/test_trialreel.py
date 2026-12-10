@@ -268,6 +268,24 @@ class Building(Env):
             self.assertIsNone(TR.build(at(8, 30)))
         self.assertEqual(TR._state()["failed_ticks"]["n"], 1)
 
+    def test_a_video_the_judge_fails_gives_way_to_the_next_story(self):
+        self.state()
+        from aidaily import autoshort, qa
+
+        def fake_build(p, dest, info=None, **kw):
+            Path(dest).write_bytes(b"x")
+            info.update(narrated=True, seconds=20.0)
+            return Path(dest), "Photo: X"
+        with self._posts(post("bad", score=9), post("good", score=5)), mock.patch.object(desk, "video_allowed", return_value=True), \
+                mock.patch.object(desk, "MEDIA", Path(self.tmp) / "media"), mock.patch.object(autoshort, "build", fake_build), \
+                mock.patch.object(autoshort, "shared", return_value=None), mock.patch.object(autoshort, "register") as reg, \
+                mock.patch.object(videogate, "check", return_value=[]), mock.patch.object(TR, "caption_for", side_effect=lambda p: "cap"), \
+                mock.patch.object(qa, "judge_video", side_effect=lambda p, *a: "trees, no sign" if p["id"] == "bad" else ""):
+            rec = TR.build(at(8, 30))
+        self.assertEqual(rec["post"], "good")
+        self.assertIn("bad", TR._state()["set_aside"])
+        self.assertEqual([c.args[0] for c in reg.call_args_list], ["good"])
+
     def test_a_video_the_gate_refuses_is_forgotten_rebuilt_once_and_then_the_story_is_set_aside(self):
         self.state()
         from aidaily import autoshort

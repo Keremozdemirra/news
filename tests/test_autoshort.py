@@ -235,6 +235,18 @@ class PlacePictures(unittest.TestCase):
         self.assertEqual(len(self._gather("RAAF Darwin control tower.jpg")), 1)
 
 
+class Aim(unittest.TestCase):
+    """10 Dec 2026: the "(cropped)" in the cover portrait's name had the Nvidia sign searched for a face; the crop went to the trees beside it."""
+
+    def test_the_cover_s_file_name_and_focus_do_not_aim_another_picture(self):
+        from aidaily import focus
+        p = dict(POST, photo_file="Someone (cropped).jpg", focus=[0.9, 0.1])
+        with mock.patch.object(focus, "detect_face", return_value=(0.85, 0.35, 0.2)), mock.patch.object(focus, "jpeg_size", return_value=(3711, 3020)):
+            self.assertEqual(A.aim(p, "", "Nvidia sign.jpg", "x.jpg"), focus.PRIOR_SCENE)
+            self.assertEqual(A.aim(p, "Jensen Huang", "Jensen Huang 2.jpg", "x.jpg")[0], 0.85)
+            self.assertEqual(A.aim(p, "", "Someone (cropped).jpg", "x.jpg"), (0.9, 0.1))
+
+
 class NameOnThePicture(unittest.TestCase):
     """10 Dec 2026, a sample Short: Zelenskyy's portrait carried "Marco Rubio, US Secretary of State", because the post was filed under Rubio."""
 
