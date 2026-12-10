@@ -5805,10 +5805,48 @@ def fill_feed_slot(dry=False, strict_subject=True):
                                            r[0].get("published", "")))
     if dry:
         return post["id"]
+    fmt = plan_format(videos_last_24h() < int(video_cfg("per_day", 0))) if video_cfg("on") and not post.get("video") else "photo"
     post.update(tier="instagram", status="queued", publish_after=now().isoformat(timespec="seconds"), slot_fill=True)
+    if fmt == "card":
+        post["motion"] = fmt   # animate_fills makes its moving card; a site post is drawn without one
     _save(path, post)
     print(f"{post['id']}: open Instagram slot, queued from the site: {(post.get('headlines') or [''])[0][:70]}")
     return post["id"]
+
+
+def animate_fills():
+    """The moving card of a post the slot fill took from the site. The daily run renders a video only for the posts it sends to
+    Instagram itself, so a site post went out as stills whatever the mix asked for: 5 of 10 news posts of 8 to 10 Dec 2026, the
+    Carney one the first after the switch to the moving card. One try a post; without a video the stills go, as before.
+    Returns how many were made."""
+    from . import entities as E, restyle
+    rows = [(p, path) for p, path in posts() if p.get("motion") and p.get("status") == "queued" and not p.get("attempted")
+            and restyle.stale(p)]   # one still due for its redraw is animated after it, from the photo it ends up with
+    if not rows:
+        return 0
+    live = os.environ.get("DESK_PUBLISH") == "1"
+    if live:
+        ensure_media()
+    made = 0
+    for post, path in rows:
+        shape = post.pop("motion")
+        img = MEDIA / post["id"]
+        photo = img / "photo.jpg"
+        video = None
+        if post.get("photo_file") and post.get("credit") and photo.exists():
+            names = [n for n in post.get("logo_names") or [] if E.logo(n) and E.logo_meta(n)]
+            try:
+                video = make_video(restyle._story(post, photo, [E.logo(n) for n in names], names), img, post["id"], shape=shape)
+            except Exception as e:  # noqa: BLE001  a render failure costs the video, never the post
+                print(f"{post['id']}: no moving card: {type(e).__name__}: {str(e)[:160]}")
+        if video and live and not push_media():   # Instagram fetches it from the media branch
+            video = None
+        if video:
+            post["video"] = video
+            made += 1
+            print(f"{post['id']}: moving card made for the open slot")
+        _save(path, post)
+    return made
 
 
 SLOT_WAIT_MINUTES = 30   # an open slot waits this long for a photo whose file names the story's subject
@@ -6046,6 +6084,7 @@ def publish(client=None, dry=False):
             if done and os.environ.get("DESK_PUBLISH") == "1":
                 push_media()   # Instagram fetches the images from the media branch: the redrawn ones must be there before the send
         step("restyle", _restyle)  # a failed redraw keeps the old images and never stops the publish step
+        step("moving cards", animate_fills)  # after the redraw, so the video shows the photo the card ends up with
     sent = _publish(client, dry)
     if dry and not paused():
         lead_report()

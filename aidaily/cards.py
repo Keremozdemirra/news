@@ -739,7 +739,7 @@ def plate_cover(story, layout, a, title, dark, motion=False):
         credit = FL.compact_credit([(person, x["portrait"]), ("Place", x["scene"])])
     else:
         head_pos = _fill_pos(a["photo"], a.get("kind", ""), story.get("person", ""), clear)[0]
-        lowered = 0 if (top or motion) else _headroom(a["photo"], a.get("kind", ""), head_pos)   # a video's photo fills the frame: no let-down
+        lowered = 0 if top else _headroom(a["photo"], a.get("kind", ""), head_pos)   # a video's photo is let down as far (let_down)
         pics = _filled(a["photo"], 0, W, a.get("kind", ""), a.get("file", ""), story.get("person", ""), clear, lowered)
         from . import entities as _E
         if a.get("file") in _E.FORMER_OFFICE and a.get("kind") == "person" and not motion:
@@ -965,6 +965,16 @@ def video_origin(story, layout="photo"):
     except ValueError:
         return None
     return x, y
+
+
+def let_down(story):
+    """How far (px) the still cover lets this story's photo down so the wordmark stands clear of the head, 0 when it need not. The video
+    card takes the same room: at full height Carney's hair touched "boardread." (10 Dec 2026)."""
+    a = T.assets(story)
+    if not a.get("photo"):
+        return 0
+    clear = fade_room(story, a, T.cover_title(story))[0]
+    return _headroom(a["photo"], a.get("kind", ""), _fill_pos(a["photo"], a.get("kind", ""), story.get("person", ""), clear)[0])
 
 
 def footage_overlay(story, title):

@@ -150,10 +150,15 @@ def _day(st, now=None):
 
 # ---------------------------------------------------------------- what is judged
 
+def _out_already(post):
+    """A platform has the post, so its verdict is settled, unless it now waits for Instagram with a moving card nobody has looked at."""
+    return bool(post.get("platforms")) and not (post.get("status") == "queued" and post.get("video"))
+
+
 def needs_review(post):
     """True for a post that would leave for a platform: a feed post or story that is queued, or a web-tier post strong enough
     to be crossposted, that nothing has sent yet, and that every other social rule lets through."""
-    if not post or post.get("kind") in SKIP_KINDS or post.get("platforms") or post.get("media_id") or post.get("permalink"):
+    if not post or post.get("kind") in SKIP_KINDS or _out_already(post) or post.get("media_id") or post.get("permalink"):
         return False
     if post.get("status") not in ("queued", "web"):
         return False
@@ -206,7 +211,7 @@ def block(post):
         return "qa gate: " + "; ".join(r_text(r) for r in q.get("reasons") or [])[:300]
     if fresh and q.get("verdict") == "error" and int(q.get("errors") or 0) >= MAX_ERRORS:
         return ""   # the judge is down, not the post: the desk never stops posting for it (9 and 10 Dec 2026: 21 of 43 looks failed)
-    if not (post.get("cards") or post.get("story")) or post.get("kind") in SKIP_KINDS or post.get("platforms"):
+    if not (post.get("cards") or post.get("story")) or post.get("kind") in SKIP_KINDS or _out_already(post):
         return ""
     if _from() and (post.get("created") or "") < _from():
         return ""

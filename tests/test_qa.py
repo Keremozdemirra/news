@@ -314,6 +314,9 @@ class Scope(unittest.TestCase):
 
     def test_what_is_never_judged_or_held(self):
         self.assertEqual(qa.block(post(platforms={"bluesky": {"id": "1"}})), "")          # already sent
+        # on Bluesky from the site, now queued for Instagram with a moving card nobody has looked at (10 Dec 2026)
+        moving = post(platforms={"bluesky": {"id": "1"}}, status="queued", video={"shape": "card", "file": "video.mp4"})
+        self.assertEqual(qa.block(moving), "qa gate: not judged yet")
         self.assertEqual(qa.block(post(status="published")), "")
         self.assertEqual(qa.block(post(created="2026-12-08T09:00:00+00:00")), "")        # before the gate began
         self.assertEqual(qa.block(post(kind="data")), "")

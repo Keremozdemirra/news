@@ -232,6 +232,8 @@ class Card(unittest.TestCase):
             self.assertIn(".c-grad", html_)
             self.assertIn("CC BY 4.0, via Wikimedia Commons, edited", CV.layer_html(s, "card", "base"))
             self.assertIn("height:1920px", CV.layer_html(s, "reel", "base"))
+            self.assertIn("#000 150px", CV.layer_html(s, "card", "base", room=150))     # the photo fades in below the wordmark
+            self.assertNotIn("#000 150px", CV.layer_html(s, "card", "head", room=150))  # and only the base layer paints it
             # the still card is unchanged: its photo is still in it
             self.assertIn(Path(f.name).resolve().as_uri(), render.T.card(s))
 

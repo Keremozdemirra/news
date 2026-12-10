@@ -410,6 +410,39 @@ class SlotFill(Pacing):
             with mock.patch.object(desk, "now", return_value=day + timedelta(minutes=30)):
                 self.assertEqual(desk.fill_open_slot(), "dol")
 
+    def test_a_site_post_that_takes_a_slot_gets_its_moving_card(self):
+        """10 Dec 2026, 20:12: Carney went out as stills, as every slot-filled post had, because only the daily run made videos."""
+        base = desk.now().replace(hour=10, minute=20, second=0, microsecond=0)
+        video = {"shape": "card", "file": "video.mp4", "cover": "cover.jpg"}
+        with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None), \
+                mock.patch.object(desk, "make_video", return_value=video) as made:
+            _, path = self.web("w1", "Samsung phones face US import limits", score=8.5, credit="Photo: A, CC0, via Wikimedia Commons",
+                               render_version=desk.R.T.RENDER_VERSION, photos=[{"file": "w1.jpg"}])
+            (desk.MEDIA / "w1").mkdir(parents=True, exist_ok=True)
+            (desk.MEDIA / "w1" / "photo.jpg").write_bytes(b"x")
+            self.assertEqual(desk.fill_feed_slot(), "w1")
+            self.assertEqual(desk.animate_fills(), 1)
+            self.assertEqual(made.call_args.kwargs["shape"], "card")
+            got = json.loads(path.read_text())
+            self.assertEqual((got["video"], got["status"]), (video, "queued"))
+            self.assertNotIn("motion", got)
+            self.assertEqual(desk.animate_fills(), 0)   # one try a post: a video the gate took off is not made again
+
+    def test_a_moving_card_that_cannot_reach_the_media_branch_leaves_the_stills(self):
+        base = desk.now().replace(hour=10, minute=20, second=0, microsecond=0)
+        with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None), \
+                mock.patch.object(desk, "make_video", return_value={"shape": "card"}), mock.patch.dict(os.environ, {"DESK_PUBLISH": "1"}), \
+                mock.patch.object(desk, "ensure_media", return_value=True), mock.patch.object(desk, "push_media", return_value=False):
+            _, path = self.web("w1", "Samsung phones face US import limits", score=8.5, credit="Photo: A, CC0, via Wikimedia Commons",
+                               render_version=desk.R.T.RENDER_VERSION, photos=[{"file": "w1.jpg"}])
+            (desk.MEDIA / "w1").mkdir(parents=True, exist_ok=True)
+            (desk.MEDIA / "w1" / "photo.jpg").write_bytes(b"x")
+            desk.fill_feed_slot()
+            self.assertEqual(desk.animate_fills(), 0)
+            got = json.loads(path.read_text())
+            self.assertNotIn("video", got)
+            self.assertEqual(got["status"], "queued")
+
     def test_no_fill_before_the_first_slot(self):
         base = desk.now().replace(hour=5, minute=0, second=0, microsecond=0)
         with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None):

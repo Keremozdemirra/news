@@ -117,8 +117,9 @@ def camera(src_w, src_h, h, fx, fy, seconds=SECONDS, push=PUSH, origin=None):
             f":interpolation=cubic:eval=frame,scale={W}:{h}:flags=lanczos,format=rgba[bg]")
 
 
-def layer_html(story, shape, only):
-    """The card's text in one layer: every other part hidden (visibility keeps the layout, so the layers line up)."""
+def layer_html(story, shape, only, room=0):
+    """The card's text in one layer: every other part hidden (visibility keeps the layout, so the layers line up).
+    room: the px the photo is let down; the base layer then fades the photo in from black below it, as the still's mask does."""
     html_ = T.card(story, motion=True, height=HEIGHT[shape])
     parts = {"base": (".c-meta", ".c-head", ".c-chips"), "meta": (".c-grad", ".c-head", ".c-chips", ".c-foot"),
              "head": (".c-grad", ".c-meta", ".c-chips", ".c-foot"), "chips": (".c-grad", ".c-meta", ".c-head", ".c-foot"),
@@ -127,7 +128,9 @@ def layer_html(story, shape, only):
     # the credit line is set at 16 px for the still card; on a moving video in a phone feed that does not read (QA,
     # 2026-11-27), so the video layers set it at 22 px
     css += '.c-foot div[style*="font-size:16px"]{font-size:22px!important}'
-    return html_.replace("</body>", f"<style>{css}</style></body>")
+    top = (f'<div style="position:absolute;left:0;right:0;top:0;height:{room * 1.9:.0f}px;'
+           f'background:linear-gradient(to bottom,#000 {room}px,rgba(0,0,0,0))"></div>') if room and only == "base" else ""
+    return html_.replace("</body>", f"{top}<style>{css}</style></body>")
 
 
 def shoot_layer(html_text, png, w, h):
@@ -235,11 +238,11 @@ def build(story, out_mp4, shape="card", seconds=SECONDS, footage=None, layout=No
     src = photo_path(story)
     sw, sh = probe_size(src) if src else (None, None)   # a clip is the picture: the story may have no photo
     fx, fy = focus(story)
-    origin = None
+    origin, room = None, 0
     if not footage:
         if shape == "card":
             from . import cards
-            origin = cards.video_origin(story)
+            origin, room = cards.video_origin(story), cards.let_down(story)
         else:
             from . import reelcard as RC
             rfx, rfy, rface, _ = reel_focus(story)
@@ -250,7 +253,7 @@ def build(story, out_mp4, shape="card", seconds=SECONDS, footage=None, layout=No
         pngs = {}
         for name in LAYERS:
             pngs[name] = Path(tmp) / f"{name}.png"
-            shoot_layer(layer_html(story, shape, name), pngs[name], W, h)
+            shoot_layer(layer_html(story, shape, name, room), pngs[name], W, h)
         if footage:
             cmd = ["ffmpeg", "-y", "-loglevel", "error", "-t", f"{seconds}", "-i", str(footage)]
         else:
@@ -263,7 +266,9 @@ def build(story, out_mp4, shape="card", seconds=SECONDS, footage=None, layout=No
             from . import broll
             chain = [broll.background(*probe_size(footage), W, h, seconds, FPS)]
         else:
-            chain = [camera(sw, sh, h, fx, fy, seconds, origin=origin)]
+            chain = [camera(sw, sh, h - room, fx, fy, seconds, origin=origin)]
+            if room:
+                chain[0] = chain[0].removesuffix("[bg]") + f",pad={W}:{h}:0:{room}:black[bg]"
         chain.append("[1:v]format=rgba[l1];[bg][l1]overlay=0:0:format=auto[v1]")
         last = "v1"
         for i, name in enumerate(LAYERS[1:], start=2):
