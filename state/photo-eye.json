@@ -149,12 +149,60 @@
    "why": "Generic skyline of glass office towers at dusk (Istanbul Financial Center), not the central bank's building.",
    "file": "IFM Görsel (cropped).jpg",
    "at": "2026-12-10T14:07:12+00:00"
+  },
+  "607250d59f2becffd983": {
+   "ok": true,
+   "why": "International Criminal Court's own sign and building, the institution the story is about",
+   "file": "ICC - The International Criminal Court - The Hague.jpg",
+   "at": "2026-12-10T14:41:33+00:00"
+  },
+  "2250467829fc33b4b05c": {
+   "ok": false,
+   "why": "Musashi-branded dispensing robot at a trade show, a different company's equipment, not Mimic or Black Forest Labs.",
+   "file": "Industrial automation setup shows robotic arm and equipment for laboratory tasks.jpg",
+   "at": "2026-12-10T14:42:06+00:00"
+  },
+  "b9202f739ef4bf71aee2": {
+   "ok": true,
+   "why": "Official portrait of Nigel Farage, the named subject of the story, per file title.",
+   "file": "Official portrait of Nigel Farage MP crop 2.jpg",
+   "at": "2026-12-10T14:42:23+00:00"
+  },
+  "c3c8ce55fa02c4aade20": {
+   "ok": true,
+   "why": "Smiling man in suit and blue tie, file title names Donald Trump, who is named in the story.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "at": "2026-12-10T14:42:44+00:00"
+  },
+  "196f9b1d2ce077292fe0": {
+   "ok": false,
+   "why": "Generic Doha skyline of towers and park; stand-in for a budget deficit story.",
+   "file": "Doha Skyline 09.jpg",
+   "at": "2026-12-10T14:43:09+00:00"
+  },
+  "ee0667187e63b6a5bfec": {
+   "ok": false,
+   "why": "Generic Doha skyline of towers and palms; a stand-in for a budget deficit story.",
+   "file": "Doha Skyline 10.jpg",
+   "at": "2026-12-10T14:43:13+00:00"
+  },
+  "e4f0acf2cae691a4f2e3": {
+   "ok": false,
+   "why": "Generic Doha skyline of towers and palm trees; a stand-in, not about budget deficit.",
+   "file": "Doha Skyline 14.jpg",
+   "at": "2026-12-10T14:43:17+00:00"
+  },
+  "ecb2067e562f9be72077": {
+   "ok": true,
+   "why": "Footballer in Orlando Pride training bib at a match, file titled as Alanna Kennedy, the named subject.",
+   "file": "Alanna Kennedy (28202540957).jpg",
+   "at": "2026-12-10T14:46:06+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 34,
-   "refused": 9,
+   "calls": 42,
+   "refused": 13,
    "error": 9
   }
  }

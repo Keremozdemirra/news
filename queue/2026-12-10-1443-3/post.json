@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-10-1443-3",
+ "batch": "2026-12-10-1443",
+ "n": 3,
+ "created": "2026-12-10T14:45:03+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Official portrait of Nigel Farage MP crop 2.jpg",
+   "credit": "Photo: Laurie Noble, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Laurie Noble",
+    "licence": "CC BY 3.0",
+    "file": "Official portrait of Nigel Farage MP crop 2.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Nigel_Farage_MP_crop_2.jpg",
+    "title": "Official portrait of Nigel Farage MP crop 2",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Farage welcomes UK visa ban on Eritreans, wants more countries added\n\nNigel Farage · Politics\n\nReform leader Nigel Farage says Home Secretary Shabana Mahmood should extend the ban to Pakistan. The Home Office bans all Eritreans from visiting the UK, a step it has not taken before.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-10-1443-3\n\n#nigelfarage #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives"
+ ],
+ "links": [
+  "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives"
+ ],
+ "headlines": [
+  "Farage welcomes UK visa ban on Eritreans, wants more countries added"
+ ],
+ "cover": "Farage welcomes Eritrean visa ban, wants more countries",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Official portrait of Nigel Farage MP crop 2.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Official portrait of Nigel Farage MP crop 2.jpg",
+ "score": 8.469,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Nigel Farage",
+ "person_role": "British politician, Reform UK leader",
+ "image_query": "2 Marsham Street",
+ "orgs": [
+  "Home Office"
+ ],
+ "venue": "Home Office",
+ "logo_names": [],
+ "dek": "Reform leader Nigel Farage says Home Secretary Shabana Mahmood should extend the ban to Pakistan.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Home Office bans all Eritreans from visiting the UK, a step it has not taken before.",
+ "supported": "0d5e2b6e982a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-10T14:25:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives"
+ ],
+ "credit": "Photo: Laurie Noble, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Official portrait of Nigel Farage MP crop 2.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Laurie Noble",
+  "licence": "CC BY 3.0",
+  "file": "Official portrait of Nigel Farage MP crop 2.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Nigel_Farage_MP_crop_2.jpg",
+  "title": "Official portrait of Nigel Farage MP crop 2",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T14:45:03+00:00",
+ "story": ""
+}

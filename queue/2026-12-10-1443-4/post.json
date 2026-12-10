@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-10-1443-4",
+ "batch": "2026-12-10-1443",
+ "n": 4,
+ "created": "2026-12-10T14:45:20+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Presidency of Ukraine",
+    "licence": "CC BY 4.0",
+    "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29.jpg",
+    "title": "Donald Trump in the Oval Office, June 2017 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China pledges more balanced trade before Xi meets Trump next week\n\nBeijing said it would expand imports, but gave no sign of easing its heavy focus on industrial and infrastructure investment. Beijing showed no sign of easing back from putting the bulk of its resources into industry and infrastructure investment.\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-10-1443-4\n\nSend this on if you trade with China or the US.\n\n#trade #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/china-says-it-will-aim-for-more-balanced-trade-as-another-trump-xi-meet-looms"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/china-boost-imports-consumption-central-economic-work-conference-6699816",
+  "https://www.straitstimes.com/asia/china-says-it-will-aim-for-more-balanced-trade-as-another-trump-xi-meet-looms"
+ ],
+ "headlines": [
+  "China pledges more balanced trade before Xi meets Trump next week"
+ ],
+ "cover": "China pledges more balanced trade before Xi meets Trump",
+ "share_for": "if you trade with China or the US",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Economy",
+ "photo_file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+ "score": 8.014,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "container port",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Beijing said it would expand imports, but gave no sign of easing its heavy focus on industrial and infrastructure investment.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Beijing showed no sign of easing back from putting the bulk of its resources into industry and infrastructure investment.",
+ "supported": "2a35dced2162",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-10T12:09:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-10T13:38:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/china-says-it-will-aim-for-more-balanced-trade-as-another-trump-xi-meet-looms",
+  "https://www.channelnewsasia.com/east-asia/china-boost-imports-consumption-central-economic-work-conference-6699816"
+ ],
+ "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Presidency of Ukraine",
+  "licence": "CC BY 4.0",
+  "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29.jpg",
+  "title": "Donald Trump in the Oval Office, June 2017 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T14:45:20+00:00",
+ "story": ""
+}

@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-10-1443-2",
+ "batch": "2026-12-10-1443",
+ "n": 2,
+ "created": "2026-12-10T14:44:52+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US inflation stays at 3.7% in November, lifted by hospitality\n\nInflation was 3.7% again in November, with the hospitality sector boosting the figure.\n\nReported by Financial Times; BBC.\nFull article and sources: boardread.news/s/2026-12-10-1443-2\n\n#inflation #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "US inflation stays at 3.7% in November, lifted by hospitality"
+ ],
+ "cover": "US inflation stays at 3.7% in November",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.137,
+ "figure": "3.7%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "hotel building",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Inflation was 3.7% again in November, with the hospitality sector boosting the figure.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "52e667d7efe9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-10T14:23:08+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-10T14:24:51+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 22,
+    "s": "3.7%",
+    "quote": "US inflation held steady at 3.7% in November.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 14,
+    "s": "3.7%",
+    "quote": "US inflation held steady at 3.7% in November.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+  "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T14:44:52+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again; no report under the dek"
+}

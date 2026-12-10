@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T13:06:22+00:00",
-   "checked": 10,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-07T13:08:07+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-07T13:40:34+00:00",
    "checked": 11,
    "held": 3,
@@ -1199,69 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T14:41:13+00:00",
+   "checked": 10,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T14:45:57+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
-   "headline": "Supreme Court weighs Trump deportations to countries with no ties",
-   "claim": "H",
-   "text": "The court will rule on the policy of sending migrants to countries they have no past link to, as advocates warn of torture and abuse.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T11:25:20+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno?at_medium=RSS&at_campaign=rss",
-   "headline": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
-   "claim": "C",
-   "text": "Uganda beat Jersey by 32 runs in qualifier",
-   "why": "drops 'Cricket World Cup' and 'Play-off' qualifiers from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T11:26:58+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno?at_medium=RSS&at_campaign=rss",
-   "headline": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
-   "claim": "H",
-   "text": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T11:26:58+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-   "headline": "Houthi attack damages Kingdom Tower in Riyadh, injuring 13",
-   "claim": "W",
-   "text": "Residents and workers in Riyadh's high-rises are exposed to repeated strikes, three on major skyscrapers in one week.",
-   "why": "Sources never say residents or workers are exposed.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T11:59:31+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-   "headline": "Houthi attack damages Kingdom Tower in Riyadh, injuring 13",
-   "claim": "S1",
-   "text": "Houthis, an Iran-aligned group, have hit three major skyscrapers in Riyadh in a week.",
-   "why": "Source says third strike on a skyscraper, not three skyscrapers.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T11:59:31+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-   "headline": "Houthi attack damages Kingdom Tower in Riyadh, injuring 13",
-   "claim": "H",
-   "text": "Houthi attack damages Kingdom Tower in Riyadh, injuring 13",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T11:59:31+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/australia-hits-tiktok-first-fine-over-social-media-ban-6653256",
-   "headline": "Australia fines TikTok £184,000 under social media ban",
-   "claim": "H",
-   "text": "Australia fines TikTok £184,000 under social media ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T11:59:31+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
    "headline": "Microsoft's Brad Smith says world should not wait for AI catastrophe",
@@ -3733,6 +3673,66 @@
    "text": "Dollarama raises full-year outlook",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T14:06:23+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261210/p21#a261210p21",
+   "headline": "Black Forest Labs buys Swiss robotics startup Mimic for a nine-figure sum",
+   "claim": "W",
+   "text": "Industrial customers gain a new supplier of complete robotic systems, hardware included.",
+   "why": "Source says team plans to deliver; copy states it as settled.",
+   "verdict": "line dropped",
+   "at": "2026-12-10T14:41:13+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+   "headline": "Colombia's president says drone aimed at his helicopter killed a woman",
+   "claim": "H",
+   "text": "Colombia's president says drone aimed at his helicopter killed a woman",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T14:41:13+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261210/p21#a261210p21",
+   "headline": "Black Forest Labs buys Swiss robotics startup Mimic for a nine-figure sum",
+   "claim": "H",
+   "text": "The deal creates a robotics division with over 60 specialists that plans to sell complete robot systems, hardware included, to industrial customers.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T14:41:13+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html",
+   "headline": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
+   "claim": "H",
+   "text": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T14:41:13+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/china-says-it-will-aim-for-more-balanced-trade-as-another-trump-xi-meet-looms",
+   "headline": "China pledges more balanced trade before Xi meets Trump next week",
+   "claim": "H",
+   "text": "Beijing said it would expand imports, but gave no sign of easing its heavy focus on industrial and infrastructure investment.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T14:41:13+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-dollarama-results-outlook-third-quarter-december-2026/",
+   "headline": "Dollarama lifts full-year outlook on higher third-quarter sales and profit",
+   "claim": "H",
+   "text": "Dollarama lifts full-year outlook on higher third-quarter sales and profit",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T14:41:13+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue?traffic_source=rss",
+   "headline": "Qatar aims for a wider 2027 budget deficit",
+   "claim": "H",
+   "text": "The finance minister says the Iran war has cut revenue and calls the past year the hardest for public finances in decades.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T14:41:13+00:00"
   }
  ]
 }

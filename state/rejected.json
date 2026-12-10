@@ -19,21 +19,6 @@
   "n": 1,
   "why": "headline too long, does not fit its slot, not relevant to the audience"
  },
- "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2768": {
-  "at": "2026-12-09T14:27:02+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2787": {
-  "at": "2026-12-09T14:27:02+00:00",
-  "n": 1,
-  "why": "dek: numbers not in source ['9'], not relevant to the audience"
- },
- "https://ec.europa.eu/commission/presscorner/detail/ov/speech_26_2784": {
-  "at": "2026-12-09T14:27:02+00:00",
-  "n": 1,
-  "why": "dek: numbers not in source ['9'], not relevant to the audience"
- },
  "https://fortune.com/2026/12/09/phone-bans-big-mistake-efekta/": {
   "at": "2026-12-09T15:01:16+00:00",
   "n": 1,
@@ -518,5 +503,15 @@
   "at": "2026-12-10T14:07:41+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.koreaherald.com/article/10965709": {
+  "at": "2026-12-10T14:43:17+00:00",
+  "n": 2,
+  "why": "repeats recent headline R53"
+ },
+ "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html": {
+  "at": "2026-12-10T14:43:17+00:00",
+  "n": 3,
+  "why": "repeats recent headline R53"
  }
 }

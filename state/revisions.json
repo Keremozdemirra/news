@@ -286,9 +286,15 @@
       "2026-11-10",
       "337.476"
      ]
+    ],
+    "2026-11-01": [
+     [
+      "2026-12-10",
+      "337.196"
+     ]
     ]
    },
-   "last": "2026-11-10",
+   "last": "2026-12-10",
    "vintages": [
     "2025-12-18",
     "2026-01-13",
@@ -301,7 +307,8 @@
     "2026-08-12",
     "2026-09-11",
     "2026-10-14",
-    "2026-11-10"
+    "2026-11-10",
+    "2026-12-10"
    ]
   },
   "gdp": {
@@ -749,7 +756,40 @@
     "url": "https://alfred.stlouisfed.org/series?seid=PAYEMS"
    },
    "created": "2026-12-04T14:41:33+00:00"
+  },
+  {
+   "key": "cpi-2026-11-01-2026-12-10",
+   "series": "cpi",
+   "series_id": "CPIAUCSL",
+   "name": "US CPI",
+   "short": "CPI",
+   "obs": "2026-11-01",
+   "obs_label": "November 2026",
+   "vintage": "2026-12-10",
+   "stamp": "FIRST PRINT",
+   "claim": "November 2026 CPI first printed at −0.1%.",
+   "lines": [
+    {
+     "label": "1st print",
+     "vintage": "2026-12-10",
+     "vintage_label": "Dec 10, 2026",
+     "value": "−0.1%",
+     "change": "",
+     "level": "337.196"
+    }
+   ],
+   "net": "",
+   "net_short": "",
+   "relative": "",
+   "headline": "Month-on-month change, percent, seasonally adjusted",
+   "caption": "November 2026 CPI first printed at −0.1%. First print Dec 10, 2026. Source: ALFRED, Federal Reserve Bank of St. Louis (CPIAUCSL); vintage dates are the days ALFRED first held each figure. All vintages: https://boardread.news/revisions/cpi/",
+   "url": "https://boardread.news/revisions/cpi/",
+   "source": {
+    "name": "ALFRED, Federal Reserve Bank of St. Louis",
+    "url": "https://alfred.stlouisfed.org/series?seid=CPIAUCSL"
+   },
+   "created": "2026-12-10T14:36:59+00:00"
   }
  ],
- "updated": "2026-12-10T12:36:56+00:00"
+ "updated": "2026-12-10T14:36:59+00:00"
 }

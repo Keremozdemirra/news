@@ -23,14 +23,14 @@
    "dry": 0
   },
   "2026-12-10": {
-   "calls": 7,
+   "calls": 8,
    "pass": 6,
-   "fail": 1,
+   "fail": 2,
    "error": 4,
    "cached": 3,
    "deterministic": 0,
-   "cost_usd": 0.1368,
-   "seconds": 35.6,
+   "cost_usd": 0.1657,
+   "seconds": 43.8,
    "dry": 0
   }
  },
@@ -332,6 +332,23 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0155,
    "seconds": 4.4
+  },
+  "070e8d1c3e7dfc33215c12b6": {
+   "key": "070e8d1c3e7dfc33215c12b6",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "video frame3",
+     "detail": "The end card shows overlapping text: \"FULL STORY:\" is smudged with the \"WORLD\" kicker, and a ghosted copy of the headline sits behind the large \"boardread.news\", so it looks like a broken mid-crossfade layout."
+    }
+   ],
+   "at": "2026-12-10T14:46:10+00:00",
+   "version": "1",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0289,
+   "seconds": 8.2
   }
  }
 }

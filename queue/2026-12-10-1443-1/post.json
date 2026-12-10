@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-10-1443-1",
+ "batch": "2026-12-10-1443",
+ "n": 1,
+ "created": "2026-12-10T14:44:48+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "ICC - The International Criminal Court - The Hague.jpg",
+   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0",
+    "file": "ICC - The International Criminal Court - The Hague.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:ICC_-_The_International_Criminal_Court_-_The_Hague.jpg",
+    "title": "ICC - The International Criminal Court - The Hague",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nobel laureate Navi Pillay urges nations to back ICC against US sanctions\n\nNavi Pillay · World\n\nPillay, a South African jurist, was named the 2026 Nobel Peace Prize laureate in October. She made the appeal in an interview with Reuters on Thursday.\n\nReported by South China Morning Post; Africanews.\nFull article and sources: boardread.news/s/2026-12-10-1443-1\n\n#navipillay #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/europe/article/3377630/nobel-peace-prize-winner-pillay-urges-europe-support-icc-facing-us-sanctions"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/09/icc-is-not-going-away-says-nobel-peace-prize-winner-pillay/",
+  "https://www.scmp.com/news/world/europe/article/3377630/nobel-peace-prize-winner-pillay-urges-europe-support-icc-facing-us-sanctions"
+ ],
+ "headlines": [
+  "Nobel laureate Navi Pillay urges nations to back ICC against US sanctions"
+ ],
+ "cover": "Nobel laureate Pillay urges nations to back ICC",
+ "categories": [
+  "policy"
+ ],
+ "topic": "World",
+ "photo_file": "ICC - The International Criminal Court - The Hague.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "ICC - The International Criminal Court - The Hague.jpg",
+ "score": 9.531,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Navi Pillay",
+ "person_role": "South African jurist, Nobel Peace Prize laureate, former ICC judge",
+ "image_query": "International Criminal Court building",
+ "orgs": [
+  "International Criminal Court"
+ ],
+ "venue": "International Criminal Court",
+ "logo_names": [],
+ "dek": "Former ICC judge Navi Pillay wants funding and help with payments to circumvent measures imposed by the Trump administration.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Pillay, a South African jurist, was named the 2026 Nobel Peace Prize laureate in October. She made the appeal in an interview with Reuters on Thursday.",
+ "supported": "26ed5fe610fa",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Africanews"
+ ],
+ "coverage": [
+  [
+   "Africanews",
+   "2026-12-10T08:58:34+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-10T13:45:32+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/world/europe/article/3377630/nobel-peace-prize-winner-pillay-urges-europe-support-icc-facing-us-sanctions",
+  "http://www.africanews.com/2026/12/09/icc-is-not-going-away-says-nobel-peace-prize-winner-pillay/"
+ ],
+ "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "ICC - The International Criminal Court - The Hague.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Tony Webster",
+  "licence": "CC BY 2.0",
+  "file": "ICC - The International Criminal Court - The Hague.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:ICC_-_The_International_Criminal_Court_-_The_Hague.jpg",
+  "title": "ICC - The International Criminal Court - The Hague",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "reel",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Nobel laureate Navi Pillay urges nations to back ICC against US sanctions",
+  "photo_file": "ICC - The International Criminal Court - The Hague.jpg",
+  "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 10.4,
+  "layout": "lower",
+  "hook_cover": "photo-claim"
+ },
+ "status": "queued",
+ "publish_after": "2026-12-10T14:44:18+00:00",
+ "story": "",
+ "qa": {
+  "key": "070e8d1c3e7dfc33215c12b6",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "other",
+    "frame": "video frame3",
+    "detail": "The end card shows overlapping text: \"FULL STORY:\" is smudged with the \"WORLD\" kicker, and a ghosted copy of the headline sits behind the large \"boardread.news\", so it looks like a broken mid-crossfade layout."
+   }
+  ],
+  "at": "2026-12-10T14:46:10+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0289,
+  "attempts": 1,
+  "dry": true
+ }
+}
