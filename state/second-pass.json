@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T16:35:10+00:00",
-   "checked": 7,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T17:09:21+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T17:44:16+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,26 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T06:13:08+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T06:14:23+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-   "headline": "US Senate rejects motion to block Trump's nuclear deal with Saudi Arabia",
-   "claim": "H",
-   "text": "US Senate rejects motion to block Trump's nuclear deal with Saudi Arabia",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T04:19:38+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
-   "headline": "Bessent says Iran's economic collapse has entered an acceleration phase",
-   "claim": "C",
-   "text": "Bessent says Iran's economic collapse is accelerating",
-   "why": "Sources attribute the quote to 'US', not Bessent",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T04:55:16+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
    "headline": "Bessent says Iran's economic collapse has entered an acceleration phase",
@@ -3737,6 +3720,22 @@
    "text": "South Korea's bank household loans hit a record 1,208.6 trillion won",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T05:38:29+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum",
+   "headline": "TSMC November sales rise 64%",
+   "claim": "H",
+   "text": "TSMC November sales rise 64%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T06:13:08+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
+   "headline": "NFL could see its first playoff clinches in Week 14",
+   "claim": "H",
+   "text": "NFL could see its first playoff clinches in Week 14",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T06:14:23+00:00"
   }
  ]
 }

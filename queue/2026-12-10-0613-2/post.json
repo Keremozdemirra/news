@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-10-0613-2",
+ "batch": "2026-12-10-0613",
+ "n": 2,
+ "created": "2026-12-10T06:13:54+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hong Kong survey finds 46.5% of firms expect higher 2027 revenue\n\nThe Hong Kong General Chamber of Commerce polled 245 companies, and 46.5% expect higher turnover next year, up from 40.3% in 2025. The share rose for the third consecutive year.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-10-0613-2\n\nSend this on if you do business in Hong Kong.\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377535/hong-kong-firms-expect-revenue-growth-and-more-ai-investment-2027-survey-finds"
+ ],
+ "links": [
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377535/hong-kong-firms-expect-revenue-growth-and-more-ai-investment-2027-survey-finds"
+ ],
+ "headlines": [
+  "Hong Kong survey finds 46.5% of firms expect higher 2027 revenue"
+ ],
+ "share_for": "if you do business in Hong Kong",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.357,
+ "figure": "46.5%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Hong Kong Central skyline",
+ "orgs": [
+  "Hong Kong General Chamber of Commerce"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Hong Kong General Chamber of Commerce polled 245 companies, and 46.5% expect higher turnover next year, up from 40.3% in 2025.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The share rose for the third consecutive year. Companies expect more investment in AI in 2027, though high operating costs remain a challenge, experts said.",
+ "supported": "d0ea0861ac3f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-10T05:18:45+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 23,
+    "s": "46.5%",
+    "quote": "… business groups, said on Thursday that 46.5 per cent of the 245 …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377535/hong-kong-firms-expect-revenue-growth-and-more-ai-investment-2027-survey-finds",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 49,
+    "s": "245",
+    "quote": "… that 46.5 per cent of the 245 companies polled expected higher turnover …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377535/hong-kong-firms-expect-revenue-growth-and-more-ai-investment-2027-survey-finds",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 68,
+    "s": "46.5%",
+    "quote": "… business groups, said on Thursday that 46.5 per cent of the 245 …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377535/hong-kong-firms-expect-revenue-growth-and-more-ai-investment-2027-survey-finds",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377535/hong-kong-firms-expect-revenue-growth-and-more-ai-investment-2027-survey-finds"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T06:13:54+00:00",
+ "story": ""
+}

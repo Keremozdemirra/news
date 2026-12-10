@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-10-0613-1",
+ "batch": "2026-12-10-0613",
+ "n": 1,
+ "created": "2026-12-10T06:13:51+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lunit resubmits FDA application for AI breast cancer risk tool\n\nLunit · AI\n\nLunit, a Korean medical AI company, aims to secure US clearance for its mammography software next year. Lunit said Thursday it resubmitted its 510(k) application to the US Food and Drug Administration for Lunit Insight Image-Based Risk, or IBR.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-10-0613-1\n\nSend this on if you work in medical AI.\n\n#lunit #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10965729"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10965729"
+ ],
+ "headlines": [
+  "Lunit resubmits FDA application for AI breast cancer risk tool"
+ ],
+ "share_for": "if you work in medical AI",
+ "categories": [
+  "policy"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.5,
+ "figure": "",
+ "company": "Lunit",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "mammography",
+ "orgs": [
+  "Lunit",
+  "US Food and Drug Administration"
+ ],
+ "venue": "Food and Drug Administration",
+ "logo_names": [],
+ "dek": "Lunit, a Korean medical AI company, aims to secure US clearance for its mammography software next year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lunit said Thursday it resubmitted its 510(k) application to the US Food and Drug Administration for Lunit Insight Image-Based Risk, or IBR.",
+ "supported": "de9a23dca947",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-10T15:04:10+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 39,
+    "s": "510",
+    "quote": "Lunit said Thursday it had resubmitted an application for 510 …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10965729",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.koreaherald.com/article/10965729"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T06:13:51+00:00",
+ "story": ""
+}
