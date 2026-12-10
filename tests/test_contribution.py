@@ -163,11 +163,11 @@ class Shown(unittest.TestCase):
             self.assertIn("BoardRead check: The 10-year", platforms.threads_text(p))
         self.assertTrue(platforms.bluesky_text(p)[0].startswith("BoardRead check: The 10-year"))
 
-    def test_detail_slide_label_and_source(self):
+    def test_detail_slide_label_without_a_source_line(self):
         story = {"headline": "Treasury yields end November mixed", "dek": "Yields rose.", "topic": "Markets"}
         html = T.detail(story, "Yields rose.", ["Reuters"], so_what=self.c()["text"], label="BoardRead check", source="US Treasury")
         self.assertIn("BoardRead check", html)
-        self.assertIn("Source: US Treasury", html)
+        self.assertNotIn("Source:", html)   # the caption names the source (owner, 10 Dec 2026)
 
     def test_detail_note_prefers_the_contribution(self):
         self.assertEqual(desk.detail_note({"contribution": self.c()})[0], "BoardRead check")

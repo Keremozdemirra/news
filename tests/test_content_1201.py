@@ -275,7 +275,7 @@ class SlideTwo(unittest.TestCase):
         self.assertIn("What was reported", html)
         self.assertIn("Tuesday 1 December 2026", html)
         self.assertIn(">481<", html.replace(" ", ""))
-        self.assertIn("Source: Reuters", html)
+        self.assertNotIn("Reuters", html)         # the caption names the newsroom (owner, 10 Dec 2026)
 
     def test_with_a_short_cover_headline_slide_two_names_the_story_once_in_full(self):
         s = dict(self.S, cover="Apple says OpenAI took at least 481 trade secrets", _assets={"logos": [], "photo": "", "ticker": None})
