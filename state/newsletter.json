@@ -1,16 +1,16 @@
 {
- "date": "2026-12-09",
- "attempted": "2026-12-09T17:30:28+00:00",
- "subject": "Wed 9 Dec: Philippine court orders arrest of Senator Legarda; South Korea's ruling party seeks to impeach chief justice",
+ "date": "2026-12-10",
+ "attempted": "2026-12-10T17:30:28+00:00",
+ "subject": "Thu 10 Dec: Colombia's president says drone targeted his helicopter; Parliament and Council agree digital euro framework",
  "posts": [
-  "2026-12-09-1501-2",
-  "2026-12-09-0640-1",
-  "2026-12-09-1236-1",
-  "2026-12-09-0824-2",
-  "2026-12-09-1535-1",
-  "2026-12-09-0605-1",
-  "2026-12-09-0305-2",
-  "2026-12-09-0937-1"
+  "2026-12-10-1549-1",
+  "2026-12-10-1208-1",
+  "2026-12-10-1443-1",
+  "2026-12-10-1516-2",
+  "2026-12-10-1443-2",
+  "2026-12-10-1407-1",
+  "2026-12-10-1443-3",
+  "2026-12-10-0139-2"
  ],
  "trigger": {
   "event": "workflow_dispatch",
@@ -84,6 +84,18 @@
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]"
    }
+  },
+  {
+   "date": "2026-12-09",
+   "id": "em_7qy53qt6yd9qsvxtw7mjdfft66",
+   "status": "sent",
+   "confirmed": "2026-12-09T17:31:29+00:00",
+   "at": "2026-12-09T17:30:29+00:00",
+   "attempted": "2026-12-09T17:30:28+00:00",
+   "trigger": {
+    "event": "workflow_dispatch",
+    "actor": "github-actions[bot]"
+   }
   }
  ],
  "subscribers": {
@@ -120,8 +132,8 @@
    "pending": 0
   }
  },
- "id": "em_7qy53qt6yd9qsvxtw7mjdfft66",
+ "id": "em_74j0dw81d08yna6xk13f578qrn",
  "status": "sent",
- "at": "2026-12-09T17:30:29+00:00",
- "confirmed": "2026-12-09T17:31:29+00:00"
+ "at": "2026-12-10T17:30:28+00:00",
+ "confirmed": "2026-12-10T17:30:49+00:00"
 }
