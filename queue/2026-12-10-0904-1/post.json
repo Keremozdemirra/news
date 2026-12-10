@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-10-0904-1",
+ "batch": "2026-12-10-0904",
+ "n": 1,
+ "created": "2026-12-10T09:04:38+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Knesset Building Jerusalem Avney Moreshet 4abb3565.jpg",
+   "credit": "Photo: Shlomo Spitzer (שלמה שפיצר), CC BY 2.5, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Shlomo Spitzer (שלמה שפיצר)",
+    "licence": "CC BY 2.5",
+    "file": "Knesset Building Jerusalem Avney Moreshet 4abb3565.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Knesset_Building_Jerusalem_Avney_Moreshet_4abb3565.jpg",
+    "title": "Knesset Building Jerusalem Avney Moreshet 4abb3565",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Israel's Knesset votes Thursday on Eisenkot government replacing Netanyahu\n\nGadi Eisenkot · Politics\n\nGadi Eisenkot needs only a simple majority in the confidence vote to oust Israel's longest-serving prime minister, Netanyahu. Israel's parliament is expected to approve the new government, the BBC reported.\n\nEarlier on BoardRead: On 2 Dec: Israel's President Herzog gives Eisenkot first chance to form government.\n\nReported by BBC; The New York Times.\nFull article and sources: boardread.news/s/2026-12-10-0904-1\n\nSend this on if you follow Israeli politics.\n\n#eisenkot #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html"
+ ],
+ "headlines": [
+  "Israel's Knesset votes Thursday on Eisenkot government replacing Netanyahu"
+ ],
+ "cover": "Israel's Knesset votes Thursday on Eisenkot government",
+ "share_for": "if you follow Israeli politics",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Knesset Building Jerusalem Avney Moreshet 4abb3565.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Knesset Building Jerusalem Avney Moreshet 4abb3565.jpg",
+ "score": 8.681,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Gadi Eisenkot",
+ "person_role": "Israeli politician, former military chief of staff",
+ "image_query": "Knesset building",
+ "orgs": [],
+ "venue": "Knesset",
+ "logo_names": [],
+ "dek": "Gadi Eisenkot needs only a simple majority in the confidence vote to oust Israel's longest-serving prime minister, Netanyahu.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Israel's parliament is expected to approve the new government, the BBC reported.",
+ "supported": "fbe9321948bd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-09T19:38:42+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-10T05:49:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-02-1122-3/",
+  "ref": "2026-12-02-1122-3",
+  "text": "On 2 Dec: Israel's President Herzog gives Eisenkot first chance to form government."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html"
+ ],
+ "credit": "Photo: Shlomo Spitzer (שלמה שפיצר), CC BY 2.5, via Wikimedia Commons",
+ "credit_file": "Knesset Building Jerusalem Avney Moreshet 4abb3565.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Shlomo Spitzer (שלמה שפיצר)",
+  "licence": "CC BY 2.5",
+  "file": "Knesset Building Jerusalem Avney Moreshet 4abb3565.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Knesset_Building_Jerusalem_Avney_Moreshet_4abb3565.jpg",
+  "title": "Knesset Building Jerusalem Avney Moreshet 4abb3565",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T09:04:38+00:00",
+ "story": ""
+}

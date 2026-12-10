@@ -1,15 +1,4 @@
 {
- "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf": {
-  "at": "2026-12-09T09:02:05+00:00",
-  "first": "2026-12-09T05:30:53+00:00",
-  "headline": "Houthi attack damages Riyadh's Kingdom Tower, 13 injured",
-  "why": "skip topic",
-  "newsrooms": 5,
-  "score": 9.49,
-  "dek": "Saudi civil defense says 13 people were hurt, seven Saudi citizens and six residents, in the third strike on a Riyadh skyscraper in a week.",
-  "person": "",
-  "company": ""
- },
  "https://www.bloomberg.com/news/articles/2026-12-09/afghanistan-pakistan-trade-strikes-after-deadly-mine-attack": {
   "at": "2026-12-09T10:11:15+00:00",
   "first": "2026-12-09T06:01:25+00:00",
@@ -55,13 +44,13 @@
   "company": ""
  },
  "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html": {
-  "at": "2026-12-10T03:56:19+00:00",
+  "at": "2026-12-10T09:04:28+00:00",
   "first": "2026-12-10T00:27:36+00:00",
-  "headline": "Colombia's president says a drone aimed at his helicopter killed a woman",
+  "headline": "Colombia's president says a drone targeted his helicopter in Pasto",
   "why": "skip topic",
-  "newsrooms": 7,
-  "score": 11.88,
-  "dek": "President Abelardo de la Espriella called it a terrorist attack in Pasto, the capital of Nariño department near Ecuador.",
+  "newsrooms": 5,
+  "score": 11.07,
+  "dek": "Colombian President Abelardo de la Espriella says the drone killed a woman and seriously injured another person.",
   "person": "Abelardo de la Espriella",
   "company": ""
  },

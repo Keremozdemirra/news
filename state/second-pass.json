@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T07:50:13+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-07T08:20:55+00:00",
-   "checked": 15,
-   "held": 11,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-07T08:22:55+00:00",
    "checked": 4,
    "held": 0,
@@ -1199,49 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T09:04:03+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T09:05:14+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
-   "headline": "GIC and LIC set to lead PRISM's anchor round, sources say",
-   "claim": "H",
-   "text": "GIC and LIC set to lead PRISM's anchor round, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T06:39:50+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261209/p1#a261209p1",
-   "headline": "Polymarket's $1 billion raise is held up, sources say",
-   "claim": "H",
-   "text": "Polymarket's $1 billion raise is held up, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T06:39:50+00:00"
-  },
-  {
-   "url": "https://businessday.ng/news-2/article/2027-icpc-moves-to-tackle-vote-buying-illegal-campaign-financing/",
-   "headline": "Nigeria's ICPC to step up campaigns against 2027 vote buying",
-   "claim": "H",
-   "text": "Nigeria's ICPC to step up campaigns against 2027 vote buying",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T06:39:50+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261209/p1#a261209p1",
-   "headline": "Polymarket's $1 billion raise is held up, sources say",
-   "claim": "H",
-   "text": "Polymarket's $1 billion raise is held up, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T07:17:28+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261209/p4#a261209p4",
-   "headline": "Crypto slump triggers margin calls on Trump Media's $2.5 billion bitcoin bet",
-   "claim": "H",
-   "text": "Crypto slump triggers margin calls on Trump Media's $2.5 billion bitcoin bet",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T07:17:28+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-6647451",
    "headline": "Half of euro zone workers say AI is useful, ECB poll finds",
@@ -3743,6 +3703,48 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-10T08:30:05+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+   "headline": "Colombia's president says a drone targeted his helicopter in Pasto",
+   "claim": "S2",
+   "text": "The drone, which carried explosives, crashed into a house blocks from where the president landed.",
+   "why": "NYT attributes explosives claim to president; copy states it as fact.",
+   "verdict": "line dropped",
+   "at": "2026-12-10T09:04:03+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739",
+   "headline": "European Commission proposes Product Act to replace nine laws",
+   "claim": "H",
+   "text": "European Commission proposes Product Act to replace nine laws",
+   "why": "Excerpt truncated; sources never mention nine laws replaced.",
+   "at": "2026-12-10T09:04:03+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/meta-loses-top-court-spat-over-eu-s-antitrust-document-demands",
+   "headline": "Meta loses EU top court challenge over antitrust document demands",
+   "claim": "H",
+   "text": "Meta loses EU top court challenge over antitrust document demands",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T09:04:03+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/singapore/south-korea-wong-kai-jiun-han-jun-ho-ambassador-apology-6682226",
+   "headline": "Singapore ambassador accepts Han Jun-ho's apology",
+   "claim": "H",
+   "text": "Ambassador Wong Kai Jiun said the nominee's earlier remarks do not match how he views Singapore and its people now.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T09:04:03+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
+   "headline": "Two NFL teams can clinch a playoff spot in Week 14",
+   "claim": "H",
+   "text": "Two NFL teams can clinch a playoff spot in Week 14",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T09:05:14+00:00"
   }
  ]
 }
