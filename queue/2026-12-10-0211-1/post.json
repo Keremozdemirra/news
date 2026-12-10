@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-10-0211-1",
+ "batch": "2026-12-10-0211",
+ "n": 1,
+ "created": "2026-12-10T02:11:48+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nscale pauses construction of $45bn Anthropic data center\n\nNscale · Business\n\nThe UK start-up is scrambling to secure financing for the West Virginia project, its flagship site meant to support Anthropic. Nscale Plc is an AI infrastructure provider.\n\nReported by Financial Times; Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-10-0211-1\n\nSend this on if you work with Anthropic or Nscale.\n\n#nscale #anthropic #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+  "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+  "https://www.channelnewsasia.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-6661581",
+  "https://www.techmeme.com/261209/p53#a261209p53"
+ ],
+ "headlines": [
+  "Nscale pauses construction of $45bn Anthropic data center"
+ ],
+ "cover": "Nscale pauses $45bn Anthropic data center construction",
+ "share_for": "if you work with Anthropic or Nscale",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.61,
+ "figure": "$45bn",
+ "company": "Nscale",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Nscale",
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The UK start-up is scrambling to secure financing for the West Virginia project, its flagship site meant to support Anthropic.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nscale Plc is an AI infrastructure provider.",
+ "supported": "d70c0e489878",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-09T23:29:02+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-10T01:44:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 30,
+    "s": "$45bn",
+    "quote": "Nscale halts construction of $45bn Anthropic data centre.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+  "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+  "https://www.channelnewsasia.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-6661581"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T02:11:48+00:00",
+ "story": ""
+}

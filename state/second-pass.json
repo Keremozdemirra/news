@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T11:43:53+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T11:45:04+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T12:19:39+00:00",
    "checked": 10,
    "held": 5,
@@ -1199,44 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T02:11:05+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T02:12:38+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "headline": "S&P 500 loses 1% on Monday, its second decline in a row",
-   "claim": "H",
-   "text": "S&P 500 loses 1% on Monday, its second decline in a row",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T00:40:39+00:00"
-  },
-  {
-   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-34.html",
-   "headline": "Reserve Bank of Australia sets priorities for payments regulation review",
-   "claim": "H",
-   "text": "The priorities follow a public consultation that began with an Issues Paper released in June 2026.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T00:40:39+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3377356/afghanistan-says-it-hit-targets-pakistans-balochistan-row-over-mine-attack-deepens",
-   "headline": "Afghanistan says air strikes killed or wounded 24 Pakistani personnel",
-   "claim": "S1",
-   "text": "The ministry said the strikes came at about 10.30pm and hit a facility linked to Pakistan's Inter-Services Intelligence agency.",
-   "why": "source says strikes targeted a facility; copy says hit",
-   "verdict": "line dropped",
-   "at": "2026-12-09T01:17:18+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing",
-   "headline": "Congress moves to pass new export controls on AI chips to China",
-   "claim": "C",
-   "text": "Congress moves to pass new AI chip export controls",
-   "why": "drops 'to China', broadening the controls' scope",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T01:17:18+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/politics/us-seismologist-trump-xi-meeting/",
    "headline": "China secretly tries US seismologist, two US officials and his wife say",
@@ -3740,6 +3705,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-10T01:36:54+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+   "headline": "Colombia's president says a drone aimed at his helicopter kills a woman",
+   "claim": "C",
+   "text": "Colombia's president says drone aimed at him kills one",
+   "why": "Cover says drone aimed at him; headline says his helicopter.",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T02:11:05+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+   "headline": "Colombia's president says a drone aimed at his helicopter kills a woman",
+   "claim": "H",
+   "text": "Colombia's president says a drone aimed at his helicopter kills a woman",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T02:11:05+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+   "headline": "Nscale pauses construction of $45bn Anthropic data center",
+   "claim": "H",
+   "text": "The UK start-up is scrambling to secure financing for the West Virginia project, its flagship site meant to support Anthropic.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T02:11:05+00:00"
+  },
+  {
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "headline": "Bank of Canada raises its overnight rate 25 basis points to 2.75%",
+   "claim": "H",
+   "text": "Bank of Canada raises its overnight rate 25 basis points to 2.75%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T02:11:05+00:00"
   }
  ]
 }

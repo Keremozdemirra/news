@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R48"
  },
- "https://www.japantimes.co.jp/business/2026/12/09/economy/takaichi-inflation-voter-frustrations/": {
-  "at": "2026-12-09T01:56:05+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.koreaherald.com/article/10963731": {
   "at": "2026-12-09T02:32:56+00:00",
   "n": 2,
@@ -140,9 +135,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC": {
-  "at": "2026-12-09T19:36:06+00:00",
+  "at": "2026-12-10T02:12:38+00:00",
   "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
+  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/": {
   "at": "2026-12-09T13:18:05+00:00",
@@ -305,9 +300,9 @@
   "why": "repeats recent headline R7"
  },
  "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/": {
-  "at": "2026-12-09T19:34:30+00:00",
+  "at": "2026-12-10T02:11:35+00:00",
   "n": 1,
-  "why": "repeats recent headline R19"
+  "why": "repeats recent headline R40"
  },
  "https://www.cbssports.com/nfl/news/agents-take-a-j-brown-trey-hendrickson-costly-2026-nfl-veteran-acquisitions/": {
   "at": "2026-12-10T01:41:27+00:00",
@@ -320,9 +315,9 @@
   "why": "repeats recent headline R3"
  },
  "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation": {
-  "at": "2026-12-09T20:04:27+00:00",
+  "at": "2026-12-10T02:11:35+00:00",
   "n": 2,
-  "why": "repeats recent headline R3"
+  "why": "repeats recent headline R21"
  },
  "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d": {
   "at": "2026-12-09T20:04:27+00:00",
@@ -438,5 +433,25 @@
   "at": "2026-12-10T01:39:23+00:00",
   "n": 3,
   "why": "repeats recent headline R17"
+ },
+ "https://www.smh.com.au/business/the-economy/not-consequential-the-fed-ignores-trump-s-message-and-lifts-interest-rates-20261210-p61lae.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
+  "at": "2026-12-10T02:11:35+00:00",
+  "n": 1,
+  "why": "repeats recent headline R21"
+ },
+ "https://www.channelnewsasia.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-6661581": {
+  "at": "2026-12-10T02:11:35+00:00",
+  "n": 1,
+  "why": "same event as story 1"
+ },
+ "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm": {
+  "at": "2026-12-10T02:11:35+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm": {
+  "at": "2026-12-10T02:11:35+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
