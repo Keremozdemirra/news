@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T12:56:01+00:00",
-   "checked": 10,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T12:57:04+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T13:33:41+00:00",
    "checked": 3,
    "held": 2,
@@ -1199,61 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T03:19:40+00:00",
+   "checked": 5,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T03:20:47+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
-   "headline": "Supreme Court hears case that could ease voter roll purges near Election Day",
-   "claim": "H",
-   "text": "A ruling for the states could make registering to vote harder, in a case that targets another federal voting law.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T01:17:18+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-   "headline": "Anthropic bans Claude use for cracking encryption",
-   "claim": "W",
-   "text": "Claude users who research cryptography lose access to the chatbot for that work.",
-   "why": "Sources limit ban to cracking encryption, not all cryptography.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T01:55:28+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/world/article-strong-arming-social-media-firms-is-working-australia-says-clone/",
-   "headline": "Australia says tougher penalties get Meta and Google to follow under-16 ban",
-   "claim": "C",
-   "text": "Australia says penalties get Meta, Google to comply",
-   "why": "Drops 'tougher', the qualifier on penalties.",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T01:55:28+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/",
-   "headline": "Japan spends a record ¥27 trillion this year defending the yen",
-   "claim": "C",
-   "text": "Japan spends record ¥27 trillion defending the yen",
-   "why": "Drops 'this year' period qualifier from the record claim.",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T01:55:28+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-   "headline": "US Senate rejects bid to block Trump nuclear deal with Saudi Arabia",
-   "claim": "H",
-   "text": "US Senate rejects bid to block Trump nuclear deal with Saudi Arabia",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T01:55:28+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/china-submarine-aircraft-carriers/",
-   "headline": "China shows new Z-20F anti-submarine helicopter",
-   "claim": "H",
-   "text": "China shows new Z-20F anti-submarine helicopter",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T01:55:28+00:00"
-  },
   {
    "url": "https://www.engadget.com/2340346/crypto-casino-stake-may-end-us-operations-after-legal-troubles/",
    "headline": "Crypto casino Stake stops registering users in the US",
@@ -3738,6 +3686,55 @@
    "text": "Two NFL teams can clinch playoff berths in Week 14",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T02:46:49+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+   "headline": "More Australian kids use eight of ten platforms than before social media ban",
+   "claim": "W",
+   "text": "Platforms with Australian users face fines when children keep using their services after the ban.",
+   "why": "Sources don't state fines for continued child use.",
+   "verdict": "line dropped",
+   "at": "2026-12-10T03:19:40+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+   "headline": "US House passes bill to ban Chinese cars for 15 years",
+   "claim": "H",
+   "text": "US House passes bill to ban Chinese cars for 15 years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T03:19:40+00:00"
+  },
+  {
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "headline": "Bank of Canada raises its overnight rate 25 basis points to 2.75%",
+   "claim": "H",
+   "text": "Bank of Canada raises its overnight rate 25 basis points to 2.75%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T03:19:40+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3377506/memory-maker-rayson-hi-tech-opens-books-us137-million-hong-kong-ipo",
+   "headline": "Rayson Hi-Tech opens books for Hong Kong IPO worth US$137 million",
+   "claim": "H",
+   "text": "Rayson Hi-Tech opens books for Hong Kong IPO worth US$137 million",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T03:19:40+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+   "headline": "US stock futures point lower",
+   "claim": "H",
+   "text": "US stock futures point lower",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T03:19:40+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
+   "headline": "Two NFL teams can clinch playoff spots in Week 14",
+   "claim": "H",
+   "text": "Two NFL teams can clinch playoff spots in Week 14",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T03:20:47+00:00"
   }
  ]
 }

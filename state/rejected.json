@@ -335,9 +335,9 @@
   "why": "repeats recent headline R6"
  },
  "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates": {
-  "at": "2026-12-09T21:15:54+00:00",
+  "at": "2026-12-10T03:19:48+00:00",
   "n": 3,
-  "why": "repeats recent headline R6"
+  "why": "repeats recent headline R23"
  },
  "https://www.channelnewsasia.com/business/us-stocks-and-yields-fall-fed-hikes-signals-more-rate-increases-6642396": {
   "at": "2026-12-09T21:15:54+00:00",
@@ -453,5 +453,15 @@
   "at": "2026-12-10T02:46:49+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-delayed-10-q-flags-possible-taiwan-fines-video": {
+  "at": "2026-12-10T03:19:48+00:00",
+  "n": 2,
+  "why": "repeats recent headline R16"
+ },
+ "https://www.abc.net.au/news/2026-12-10/hobart-stadium-contract-break-cost-significant-abetz-says/107482588": {
+  "at": "2026-12-10T03:19:48+00:00",
+  "n": 1,
+  "why": "x_post: points back 'It', not relevant to the audience"
  }
 }

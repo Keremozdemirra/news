@@ -1876,6 +1876,40 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-10T03:16:21+00:00",
+   "url": "https://www.techmeme.com/261209/p57#a261209p57",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcWJSbzFlc1JZRm9Fb1pVYXJtRkxKbndGc2Jqb1h6Mjh1M2lPUi1LLXhfWWE0RUl4TmhUQTlZTzI3WncyRUd2eDBhdUpLRjlXREY1ZmhGMkNad0ZjUFYzRDB2dTBIMUJFV3E2VVJOZmtlNFJ5V2NzQnFRUlpFbXRGa0lLNU90QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaFIzQWxmYlhlMnA4QUxJdXVPdEhnaGlPZ2Z6T0Q1N0J6SmI5NGU5QkltWUh0bF9CYkpwdjFpN3NSU1BEekE3blozTi02VDFiTFFyYi1ZTnNhZERBS2p0OU5Db3g4QVlyUm90MTlEaVdKZmpmS3c3b09UbFdKWHV4NFhJTkhPbUozRXlpak1oMHpxWEhJelFTQk9jd1ZhWXo50gGoAUFVX3lxTE1xUFFHaWRVWVNJdUt3aFRMOHJYV2ZyWWNHbUh2RG9YbmZSVWJHRGVnRUNzbks5NjFYcE0yV1hnNEFJQWg2V1pIOHpXczhMcGRxOGE3V0pQU2kwSmxfZzN3OW14Rl9IdjhIcXBDekgxYk9QcExyZ3dIS0dsSjF6ZjdaNHdNa1FvbTh6YjJYZWhOV3AxaXhBNHRuT09Da294T1lwWFJ4OUZIVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSnhDNkZxNzBDTDBQTmM5YzB2QnUyOWR3R0VqN3FmSDNrSUNlRXBnZms3dDBqWExrUU01Qm9jZ29Oak9RNmNnVVMwYVFHWm4xb3lza0xTdEdOSFVHZDlOX2xkdmJlYURCSGhNQ1hWMlRaaTF5a1JXYWxKbU94aTRyMXBmQjBqZDJUazhyT3BMV2dmX2J4a0czdUxOSzlfaVUyUm1sZllteTA3d19PTE9KcUtrWnZTTlFCWGxR?oc=5",
+    "https://www.techmeme.com/261209/p57#a261209p57",
+    "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "The U.S. unemployment rate was 4.0% in November 2026, against 4.1% in October 2026.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/LNS14000000",
+     "evidence": "BLS LNS14000000: 2026 M10 4.1; 2026 M11 4.0",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/LNS14000000?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-11"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-10T03:16:21+00:00",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-delayed-10-q-flags-possible-taiwan-fines-video",
+   "urls": [
+    "https://siliconangle.com/2026/12/09/nvidias-delayed-10-q-probes-potential-fines-jensen-huangs-pay-cut/",
+    "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-delayed-10-q-flags-possible-taiwan-fines-video"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }
