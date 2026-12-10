@@ -13,7 +13,8 @@
   "quality-drift",
   "strong-story-held",
   "trial-unavailable",
-  "wf-ci"
+  "wf-ci",
+  "wf-webcheck"
  ],
  "clear_since": null,
  "active": {
