@@ -130,7 +130,7 @@ class Picking(unittest.TestCase):
     def setUp(self):
         self.p = mock.patch.object(desk, "now", return_value=NOW)
         self.p.start()
-        self.q = mock.patch.object(desk, "social_allowed", return_value=True)
+        self.q = mock.patch.object(desk, "video_allowed", return_value=True)
         self.q.start()
 
     def tearDown(self):

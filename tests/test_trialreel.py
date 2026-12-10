@@ -145,7 +145,7 @@ class Candidates(Env):
     def test_recent_non_sport_stories_not_repeated_and_not_set_aside(self):
         self.state(reels=[reel(at(9, 0), post="used")], set_aside={"aside": at(10, 0).isoformat()})
         rows = [post("good"), post("used"), post("aside"), post("sport", topic="Sport"), post("old", hours_ago=40), post("best", score=9)]
-        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "social_allowed", return_value=True):
+        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "video_allowed", return_value=True):
             got = TR.candidates(TR._state(), at(12))
         self.assertEqual([p["id"] for p in got], ["best", "good"])
 
@@ -154,7 +154,7 @@ class OneFormatPerStory(Env):
     def test_a_story_on_the_instagram_feed_or_queued_for_it_gets_no_reel(self):
         self.state()
         rows = [dict(post("feed"), media_id="m1"), dict(post("queued"), status="queued", tier="instagram"), dict(post("web1"), status="web", tier="web")]
-        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "social_allowed", return_value=True):
+        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "video_allowed", return_value=True):
             got = TR.candidates(TR._state(), at(12))
         self.assertEqual([p["id"] for p in got], ["web1"])
 
@@ -162,7 +162,7 @@ class OneFormatPerStory(Env):
         from aidaily import autoshort
         self.state()
         rows = [dict(post("feed-short"), media_id="m1")]
-        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "social_allowed", return_value=True), \
+        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "video_allowed", return_value=True), \
                 mock.patch.object(autoshort, "uploaded_shorts", return_value=["feed-short"]), mock.patch.object(autoshort, "shared", return_value=None):
             self.assertEqual(TR.candidates(TR._state(), at(12)), [])
 
@@ -175,7 +175,7 @@ class WebOnlyStories(Env):
     def test_most_of_a_day_s_stories_are_web_only_and_still_get_a_trial_reel(self):
         self.state()
         rows = [post("pub"), dict(post("web1", score=9), status="web"), dict(post("held"), status="held"), dict(post("exp"), status="expired")]
-        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "social_allowed", return_value=True):
+        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "video_allowed", return_value=True):
             got = TR.candidates(TR._state(), at(12))
         self.assertEqual([p["id"] for p in got], ["web1", "pub"])
 
@@ -206,7 +206,7 @@ class ShortsFirst(Env):
         from aidaily import autoshort
         self.state()
         rows = [post("new", score=9), post("short-a", score=1), post("short-b", score=2)]
-        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "social_allowed", return_value=True), \
+        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "video_allowed", return_value=True), \
                 mock.patch.object(autoshort, "uploaded_shorts", return_value=["short-b", "short-a"]), mock.patch.object(autoshort, "shared", return_value=None):
             got = TR.candidates(TR._state(), at(12))
         self.assertEqual([p["id"] for p in got], ["short-b", "short-a", "new"])
@@ -215,7 +215,7 @@ class ShortsFirst(Env):
         from aidaily import autoshort
         self.state(reels=[reel(at(9, 0), post="short-a")])
         rows = [post("short-a"), post("short-b")]
-        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "social_allowed", return_value=True), \
+        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "video_allowed", return_value=True), \
                 mock.patch.object(autoshort, "uploaded_shorts", return_value=["short-a", "short-b"]), mock.patch.object(autoshort, "shared", return_value=None):
             got = TR.candidates(TR._state(), at(12))
         self.assertEqual([p["id"] for p in got], ["short-b"])
@@ -249,7 +249,7 @@ class Building(Env):
             Path(dest).write_bytes(b"x")
             info.update(narrated=True, seconds=20.0)
             return Path(dest), "Photo: X"
-        with self._posts(post("bad", score=9), post("good", score=5)), mock.patch.object(desk, "social_allowed", return_value=True), \
+        with self._posts(post("bad", score=9), post("good", score=5)), mock.patch.object(desk, "video_allowed", return_value=True), \
                 mock.patch.object(desk, "MEDIA", Path(self.tmp) / "media"), mock.patch.object(autoshort, "build", fake_build), \
                 mock.patch.object(autoshort, "shared", return_value=None), mock.patch.object(autoshort, "register"), \
                 mock.patch.object(TR, "caption_for", side_effect=lambda p: "cap"):
@@ -262,7 +262,7 @@ class Building(Env):
     def test_when_every_story_fails_the_lane_counts_it_and_goes_on_next_tick(self):
         self.state()
         from aidaily import autoshort
-        with self._posts(post("a")), mock.patch.object(desk, "social_allowed", return_value=True), \
+        with self._posts(post("a")), mock.patch.object(desk, "video_allowed", return_value=True), \
                 mock.patch.object(autoshort, "build", side_effect=RuntimeError("no")), mock.patch.object(autoshort, "shared", return_value=None), \
                 mock.patch.object(TR, "caption_for", side_effect=lambda p: "cap"), mock.patch.object(desk, "MEDIA", Path(self.tmp) / "m"):
             self.assertIsNone(TR.build(at(8, 30)))
@@ -279,7 +279,7 @@ class Building(Env):
             info.update(narrated=True, seconds=20.0)
             return Path(dest), "Photo: X"
         refuse = lambda path, info=None: ["one picture holds 20.0 s"] if Path(path).read_bytes() == b"bad" else []  # noqa: E731  only the first story's file
-        with self._posts(post("bad", score=9), post("good", score=5)), mock.patch.object(desk, "social_allowed", return_value=True), \
+        with self._posts(post("bad", score=9), post("good", score=5)), mock.patch.object(desk, "video_allowed", return_value=True), \
                 mock.patch.object(desk, "MEDIA", Path(self.tmp) / "media"), mock.patch.object(autoshort, "build", fake_build), \
                 mock.patch.object(autoshort, "shared", return_value=None), mock.patch.object(autoshort, "register") as reg, \
                 mock.patch.object(autoshort, "unregister") as unreg, mock.patch.object(videogate, "check", side_effect=refuse), \
@@ -297,7 +297,7 @@ class Building(Env):
         from aidaily import autoshort
         src = Path(self.tmp) / "short.mp4"
         src.write_bytes(b"video")
-        with self._posts(post("a")), mock.patch.object(desk, "social_allowed", return_value=True), \
+        with self._posts(post("a")), mock.patch.object(desk, "video_allowed", return_value=True), \
                 mock.patch.object(autoshort, "shared", return_value=(src, {"narrated": True, "seconds": 22.0})), \
                 mock.patch.object(autoshort, "build", side_effect=AssertionError("rendered twice")), \
                 mock.patch.object(TR, "caption_for", side_effect=lambda p: "cap"), mock.patch.object(desk, "MEDIA", Path(self.tmp) / "media"):

@@ -283,7 +283,7 @@ class Run(Choice):
     def test_failed_upload_is_never_retried(self):
         self.good()
         f = Fake(put=[(400, {}, b'{"error": {"message": "bad"}}')])
-        with mock.patch.dict("os.environ", ENV), mock.patch.object(CV, "audit_file", return_value=[]):
+        with mock.patch.dict("os.environ", ENV), mock.patch.object(CV, "audit_file", return_value=[]), mock.patch.object(SH, "qa_gate", return_value=""):
             self.assertIsNone(SH.run(f, render=self.render))
         self.assertIn("bad", SH._state()["attempted"]["a"]["error"])
         self.assertEqual(SH.candidates(), [])

@@ -409,6 +409,13 @@ def social_block(item, qa=True):
     return QA.block(item)
 
 
+def video_allowed(post):
+    """social_allowed for the lanes that build their own video (Shorts, trial Reels, the voiced brief): they choose and show their own
+    pictures, so a post the judge has not reached yet may be told; one it has failed for good may not."""
+    q = post.get("qa") or {}
+    return not social_block(post, qa=False) and not (q.get("verdict") == "fail" and q.get("final"))
+
+
 def social_allowed(item):
     """False for a post or story on a website-only topic, unless it scores at the exceptional-sport bar, for a
     post the owner withdrew, for a post whose page the site would hold back (site_holds), for a post whose words a copy
