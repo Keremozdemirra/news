@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "Capitol Building Stone Damage (15401397061).jpg",
-   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "credit": "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "USCapitol",
-    "licence": "Public domain",
-    "file": "Capitol Building Stone Damage (15401397061).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Stone_Damage_%2815401397061%29.jpg",
-    "title": "Capitol Building Stone Damage (15401397061)",
+    "creator": "Ron Cogswell from Arlington, Virginia, USA",
+    "licence": "CC BY 2.0",
+    "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Restored_Dome_of_the_U.S._Capitol_%28West_Front%29_Washington_%28DC%29_October_2016_%2829766573323%29.jpg",
+    "title": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323)",
     "source": "wikimedia-commons"
    }
   }
@@ -48,10 +48,10 @@
   "policy"
  ],
  "topic": "Business",
- "photo_file": "Capitol Building Stone Damage (15401397061).jpg",
+ "photo_file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "Capitol Building Stone Damage (15401397061).jpg",
+ "photo_alt_file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
  "score": 8.665,
  "figure": "",
  "company": "Nvidia",
@@ -102,15 +102,15 @@
   "https://fortune.com/2026/12/03/jensen-huang-nvidia-senate-banking-committee-hearing-megaspeed-china/",
   "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
  ],
- "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
- "credit_file": "Capitol Building Stone Damage (15401397061).jpg",
+ "credit": "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "USCapitol",
-  "licence": "Public domain",
-  "file": "Capitol Building Stone Damage (15401397061).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Stone_Damage_%2815401397061%29.jpg",
-  "title": "Capitol Building Stone Damage (15401397061)",
+  "creator": "Ron Cogswell from Arlington, Virginia, USA",
+  "licence": "CC BY 2.0",
+  "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Restored_Dome_of_the_U.S._Capitol_%28West_Front%29_Washington_%28DC%29_October_2016_%2829766573323%29.jpg",
+  "title": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323)",
   "source": "wikimedia-commons"
  },
  "status": "web",
