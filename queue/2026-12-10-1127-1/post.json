@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-10-1127-1",
+ "batch": "2026-12-10-1127",
+ "n": 1,
+ "created": "2026-12-10T11:27:55+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Unai Emery signs new Aston Villa contract through 2031\n\nAston Villa, Unai Emery · Sport\n\nEmery took charge in November 2022 and won the Europa League last season, the club's first major trophy since 1996. He is the second-longest serving manager in the Premier League.\n\nReported by BBC Sport; The Guardian; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-10-1127-1\n\nSend this on if you follow Aston Villa.\n\n#astonvilla #unaiemery #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13608449/aston-villa-manager-unai-emery-commits-long-term-future-to-club-by-signing-new-contract-until-2031",
+  "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031"
+ ],
+ "headlines": [
+  "Unai Emery signs new Aston Villa contract through 2031"
+ ],
+ "share_for": "if you follow Aston Villa",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Villa Park from Witton Station - sign - Witton for Villa Park - Aston Villa Football Club - North Stand (7951596006).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Villa Park from Witton Station - sign - Witton for Villa Park - Aston Villa Football Club - North Stand (7951596006).jpg",
+ "score": 9.451,
+ "figure": "",
+ "company": "Aston Villa",
+ "ticker": null,
+ "person": "Unai Emery",
+ "person_role": "Spanish football manager, Aston Villa head coach",
+ "image_query": "Villa Park",
+ "orgs": [],
+ "venue": "Villa Park",
+ "logo_names": [],
+ "dek": "Aston Villa head coach Unai Emery has signed a five-year contract that runs until 2031.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Villa have treated Emery's future as a priority since the summer, after interest from other clubs. Emery took charge in November 2022 and won the Europa League last season, the club's first major trophy since 1996. He is the second-longest serving manager in the Premier League.",
+ "supported": "ddf72c13e83d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-10T10:32:00+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-10T10:41:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-10T11:03:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13608449/aston-villa-manager-unai-emery-commits-long-term-future-to-club-by-signing-new-contract-until-2031",
+  "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031"
+ ],
+ "credit": "Photo: Elliott Brown from Birmingham, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Villa Park from Witton Station - sign - Witton for Villa Park - Aston Villa Football Club - North Stand (7951596006).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Elliott Brown from Birmingham, United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "Villa Park from Witton Station - sign - Witton for Villa Park - Aston Villa Football Club - North Stand (7951596006).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_North_Stand_%287951596006%29.jpg",
+  "title": "Villa Park from Witton Station - sign - Witton for Villa Park - Aston Villa Football Club - North Stand (7951596006)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T11:27:55+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

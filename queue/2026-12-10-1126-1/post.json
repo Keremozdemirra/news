@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-10-1126-1",
+ "batch": "2026-12-10-1126",
+ "n": 1,
+ "created": "2026-12-10T11:26:24+00:00",
+ "layout": "photo",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Albuquerque speaks on Europe's venture capital\n\nMaria Luís Albuquerque · Economy\n\nCommissioner Albuquerque spoke on December 10 at a European Parliament discussion on Europe's venture capital ecosystem. Albuquerque thanked Eva Maydell for organizing the event.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-10-1126-1\n\nSend this on if you work in European venture capital.\n\n#albuquerque #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2795"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2795"
+ ],
+ "headlines": [
+  "Albuquerque speaks on Europe's venture capital"
+ ],
+ "share_for": "if you work in European venture capital",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Headphones used for simultaneous interpretation in the European Parliament.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Headphones used for simultaneous interpretation in the European Parliament.jpg",
+ "score": 9.625,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Maria Luís Albuquerque",
+ "person_role": "Portuguese politician, European Commissioner for financial services",
+ "image_query": "European Parliament building Brussels",
+ "orgs": [
+  "European Commission",
+  "European Parliament"
+ ],
+ "venue": "European Parliament",
+ "logo_names": [],
+ "dek": "Commissioner Albuquerque spoke on December 10 at a European Parliament discussion on Europe's venture capital ecosystem.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The high-level discussion covered the financing of European growth. Albuquerque thanked Eva Maydell for organizing the event.",
+ "supported": "a755d76a595e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-10T08:57:04+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2795"
+ ],
+ "credit": "Photo: European Parliament, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Headphones used for simultaneous interpretation in the European Parliament.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "European Parliament",
+  "licence": "CC BY 4.0",
+  "file": "Headphones used for simultaneous interpretation in the European Parliament.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Headphones_used_for_simultaneous_interpretation_in_the_European_Parliament.jpg",
+  "title": "Headphones used for simultaneous interpretation in the European Parliament",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T11:26:24+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "ML Albuquerque 2024.jpg",
+  "now": "Headphones used for simultaneous interpretation in the European Parliament.jpg",
+  "at": "2026-12-10T11:26:36+00:00"
+ }
+}

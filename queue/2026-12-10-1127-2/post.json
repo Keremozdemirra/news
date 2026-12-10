@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-10-1127-2",
+ "batch": "2026-12-10-1127",
+ "n": 2,
+ "created": "2026-12-10T11:27:59+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bristol City sack manager Michael Skubala after 3-0 loss at Derby\n\nBristol City, Michael Skubala · Sport\n\nCity have won once in 12 games. Louis Carey has been placed in interim charge for the game against West Ham.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-10-1127-2\n\nSend this on if you follow Bristol City or the Championship.\n\n#bristolcity #skubala #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/09/championship-roundup-derby-bristol-city-southampton-burnley"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/09/championship-roundup-derby-bristol-city-southampton-burnley"
+ ],
+ "headlines": [
+  "Bristol City sack manager Michael Skubala after 3-0 loss at Derby"
+ ],
+ "cover": "Bristol City sack Skubala after 3-0 loss at Derby",
+ "share_for": "if you follow Bristol City or the Championship",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.114,
+ "figure": "",
+ "company": "Bristol City",
+ "ticker": null,
+ "person": "Michael Skubala",
+ "person_role": "English football manager, Bristol City manager",
+ "image_query": "Ashton Gate Stadium",
+ "orgs": [],
+ "venue": "Ashton Gate Stadium",
+ "logo_names": [],
+ "dek": "Bristol City manager Michael Skubala was sacked after a 3-0 loss at Derby left the club three points above the Championship's bottom three.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "City have won once in 12 games. Louis Carey has been placed in interim charge for the game against West Ham.",
+ "supported": "d1880412a56c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-10T10:35:53+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-10T11:01:18+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 22,
+    "s": "12",
+    "quote": "… Michael Skubala after a run of just one win in 12 games.",
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/09/championship-roundup-derby-bristol-city-southampton-burnley",
+  "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T11:27:59+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

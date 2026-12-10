@@ -124,6 +124,7 @@ jobs:
           DESK_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
         run: |
           if python3 -m aidaily shorts due; then
+            python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
             scripts/ensure-tools.sh ffmpeg claude
             # the script runs as a child: its PATH change is not ours, so the CLI directory is added here for this step
             export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
@@ -148,6 +149,7 @@ jobs:
           DESK_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
         run: |
           if python3 -m aidaily trial due; then
+            python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
             scripts/ensure-tools.sh ffmpeg claude
             export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
             [ -d media ] || scripts/media.sh pull

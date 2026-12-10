@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-10-1126-2",
+ "batch": "2026-12-10-1126",
+ "n": 2,
+ "created": "2026-12-10T11:26:40+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nigeria's Cardoso becomes chairman of global Islamic finance body\n\nCentral Bank of Nigeria, Olayemi Cardoso · Economy\n\nOlayemi Cardoso, governor of the Central Bank of Nigeria, was appointed to lead the Council of the Islamic Financial Services Board. Cardoso takes over the chair from Khalid Humaidan, who is the governor of Bahrain's central bank.\n\nReported by BusinessDay Nigeria; AllAfrica.\nFull article and sources: boardread.news/s/2026-12-10-1126-2\n\nSend this on if you work in Islamic finance.\n\n#cardoso #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://businessday.ng/news-2/article/cbn-governor-emerges-as-chairman-of-global-islamic-finance-body/"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612100125.html",
+  "https://businessday.ng/news-2/article/cbn-governor-emerges-as-chairman-of-global-islamic-finance-body/"
+ ],
+ "headlines": [
+  "Nigeria's Cardoso becomes chairman of global Islamic finance body"
+ ],
+ "cover": "Nigeria's Cardoso chairs global Islamic finance body",
+ "share_for": "if you work in Islamic finance",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.166,
+ "figure": "",
+ "company": "Central Bank of Nigeria",
+ "ticker": null,
+ "person": "Olayemi Cardoso",
+ "person_role": "Nigerian banker, Central Bank of Nigeria governor",
+ "image_query": "Central Bank of Nigeria building",
+ "orgs": [
+  "Central Bank of Nigeria",
+  "Bahrain's Central Bank"
+ ],
+ "venue": "Central Bank of Nigeria",
+ "logo_names": [],
+ "dek": "Olayemi Cardoso, governor of the Central Bank of Nigeria, was appointed to lead the Council of the Islamic Financial Services Board.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Cardoso takes over the chair from Khalid Humaidan, who is the governor of Bahrain's central bank.",
+ "supported": "2dab5eccf145",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BusinessDay Nigeria",
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-10T05:30:19+00:00"
+  ],
+  [
+   "BusinessDay Nigeria",
+   "2026-12-10T11:20:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://businessday.ng/news-2/article/cbn-governor-emerges-as-chairman-of-global-islamic-finance-body/",
+  "https://allafrica.com/stories/202612100125.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T11:26:40+00:00",
+ "story": ""
+}

@@ -39,7 +39,11 @@ jobs:
       # retry (scripts/ensure-tools.sh), and the step has a ceiling well under the job's, so a stuck mirror fails fast.
       - name: Tools
         timeout-minutes: 10
-        run: scripts/ensure-tools.sh
+        # Pillow: the picture check and the QA judge shrink each image before the model looks (photoeye.py, qa.py). Without it every look
+        # failed quietly here (9 and 10 Dec 2026)
+        run: |
+          python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
+          scripts/ensure-tools.sh
       - name: Media branch
         run: scripts/media.sh pull
       - name: Run the day
