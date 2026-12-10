@@ -47,7 +47,7 @@ PLAIN_LINE = 1408                        # the line above the closing row of a f
 # span the tab and plate may cover, which must be free of faces
 GEO = {
     # the words stand on the fade: the box they take (top, bottom, anchor); over a full picture the span they cover, which must be free of faces
-    "lower": {"band": (0, H), "box": (560, 1360, "end"), "span": (860, SAFE_BOTTOM)},
+    "lower": {"band": (0, H), "box": (560, 1440, "end"), "span": (860, SAFE_BOTTOM)},
     "top": {"band": (0, H), "box": (400, 1100, "start"), "span": (SAFE_TOP, 940)},
     # the cross-check replay (replay.py): a shallow window, the checklist and the source card under its line
     "check": {"band": (WIN[1], 640), "box": (664, 1424, "start"), "credit": 1434},
@@ -287,7 +287,7 @@ def _ground(name, story=None, credit=""):
 LABEL_STEPS = "92:2,84:3,76:3,68:4,60:4,52:5"   # the headline's sizes on the fade (Libre Franklin 800) in a 760 px column, each with the lines it may take
 MARK_Y = SAFE_TOP + 12                          # "boardread." as the stories set it: 262 px from the top, at the left of the safe band
 ROW_BOTTOM = SAFE_BOTTOM                        # the foot row (credit left, site right) ends on the players' safe line
-BODY_BOTTOM = 1360                              # the words end here, above the credit row
+BODY_BOTTOM = 1440                              # the words end here, above the site's name
 LOGO_W_MAX, LOGO_W_MIN = 300, 190
 BRIGHT = 0.45
 
@@ -300,8 +300,8 @@ def _fade(name):
                 '<div class="c-grad" style="position:absolute;left:0;right:0;bottom:0;height:820px;background:linear-gradient(to top,rgba(0,0,0,.9) 0%,rgba(0,0,0,.85) 48%,'
                 'rgba(0,0,0,.55) 68%,rgba(0,0,0,0) 100%)"></div>')
     else:
-        rise = ('<div class="c-grad" style="position:absolute;left:0;right:0;bottom:0;height:1500px;background:linear-gradient(to top,rgba(0,0,0,.94) 0%,'
-                'rgba(0,0,0,.93) 34%,rgba(0,0,0,.88) 48%,rgba(0,0,0,.7) 62%,rgba(0,0,0,.3) 80%,rgba(0,0,0,0) 100%)"></div>'
+        rise = ('<div class="c-grad" style="position:absolute;left:0;right:0;bottom:0;height:1500px;background:linear-gradient(to top,rgba(0,0,0,.42) 0%,'
+                'rgba(0,0,0,.5) 12%,rgba(0,0,0,.76) 27%,rgba(0,0,0,.8) 48%,rgba(0,0,0,.66) 62%,rgba(0,0,0,.3) 80%,rgba(0,0,0,0) 100%)"></div>'
                 '<div class="c-grad" style="position:absolute;left:0;right:0;top:0;height:700px;background:linear-gradient(to bottom,rgba(0,0,0,.74),rgba(0,0,0,.55) 35%,rgba(0,0,0,.3) 60%,rgba(0,0,0,0))"></div>')
     return rise
 

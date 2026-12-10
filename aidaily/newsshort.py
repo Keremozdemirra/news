@@ -358,8 +358,10 @@ def base_layer(credit, site=False, fade=True):
     """The part every frame shares: the fade up from the bottom, a light fade under the wordmark, the wordmark. The credit is kept in the
     markup and not drawn (templates.head: the caption carries it; owner, 10 Dec 2026). `fade` false (a
     code-drawn card on black) leaves the black as it is: a fade would grey the white figure."""
+    # darkest behind the words, lighter again under them: the words cannot go lower (the players draw their own text there), and a
+    # black field down to the edge made the frame look empty (owner, 10 Dec 2026)
     shade = (f'<div class=a style="left:0;top:0;width:{W}px;height:360px;background:linear-gradient(to bottom,rgba(0,0,0,.5),rgba(0,0,0,0))"></div>'
-             f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:linear-gradient(to top,rgba(0,0,0,.94) 0%,rgba(0,0,0,.9) 17%,rgba(0,0,0,.8) 28%,'
+             f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:linear-gradient(to top,rgba(0,0,0,.42) 0%,rgba(0,0,0,.5) 10%,rgba(0,0,0,.74) 21%,rgba(0,0,0,.76) 30%,'
              f'rgba(0,0,0,.5) 42%,rgba(0,0,0,.16) 56%,rgba(0,0,0,0) 66%)"></div>') if fade else ""
     body = (shade
             + f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
@@ -377,7 +379,7 @@ if(Math.round(el.getBoundingClientRect().height/(s*1.04))<=+el.dataset.lines&&el
 def headline_layer(text, topic):
     body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - CAP_BOTTOM + 35}px">'
             f'<div style="font-size:26px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-bottom:20px">{T.e(topic)}</div>'
-            f'<div id=h data-max=94 data-min=60 data-lines=4 style="font-weight:800;letter-spacing:-0.03em;line-height:1.04;font-size:94px">{T.e(curly(text))}</div></div>')
+            f'<div id=h data-max=94 data-min=60 data-lines=4 style="text-wrap:balance;font-weight:800;letter-spacing:-0.03em;line-height:1.04;font-size:94px">{T.e(curly(text))}</div></div>')
     return page(body) .replace("</body>", FIT_JS + "</body>")
 
 
@@ -852,7 +854,7 @@ def read_layer(text, step="", label=""):
     body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - 1490}px">'
             + (f'<div style="font-size:26px;font-weight:600;color:rgba(255,255,255,.85);margin-bottom:6px">{T.e(label)}</div>' if label else "")
             + (f'<div style="font-size:24px;font-weight:600;letter-spacing:.14em;color:rgba(255,255,255,.7);margin-bottom:16px">{T.e(step)}</div>' if step else "")
-            + f'<div id=h data-max=76 data-min=46 data-lines=6 style="font-weight:700;letter-spacing:-0.02em;line-height:1.1;font-size:76px">{T.e(curly(text))}</div></div>')
+            + f'<div id=h data-max=76 data-min=46 data-lines=6 style="text-wrap:balance;font-weight:700;letter-spacing:-0.02em;line-height:1.1;font-size:76px">{T.e(curly(text))}</div></div>')
     return page(body).replace("</body>", FIT_JS + "</body>")
 
 
