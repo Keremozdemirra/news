@@ -4,16 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R48"
  },
- "https://www.ft.com/content/d6b2311a-aafb-4e6d-a596-407183ffa393": {
-  "at": "2026-12-09T06:39:58+00:00",
-  "n": 3,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
- },
- "https://www.scmp.com/news/hong-kong/society/article/3377393/hong-kong-bus-operators-explore-new-revenue-sources-after-fare-rises-approved": {
-  "at": "2026-12-09T06:39:58+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://businessday.ng/pro/article/free-december-festivals-open-new-revenue-opportunities-for-nigerian-brands/": {
   "at": "2026-12-09T07:18:44+00:00",
   "n": 1,
@@ -325,9 +315,9 @@
   "why": "repeats recent headline R6"
  },
  "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates": {
-  "at": "2026-12-10T03:19:48+00:00",
-  "n": 3,
-  "why": "repeats recent headline R23"
+  "at": "2026-12-10T06:54:14+00:00",
+  "n": 4,
+  "why": "repeats recent headline R35"
  },
  "https://www.channelnewsasia.com/business/us-stocks-and-yields-fall-fed-hikes-signals-more-rate-increases-6642396": {
   "at": "2026-12-09T21:15:54+00:00",
@@ -481,6 +471,11 @@
  },
  "https://www.espn.com/nba/story/_/id/50658808/nba-early-season-injuries-causes": {
   "at": "2026-12-10T06:14:23+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nba/story/_/id/50710083/chris-paul-lakers-trade-kobe-bryant": {
+  "at": "2026-12-10T06:55:48+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-10-0654-1",
+ "batch": "2026-12-10-0654",
+ "n": 1,
+ "created": "2026-12-10T06:54:49+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 18% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "GalaxySpace completes pre-IPO tutoring for a China listing\n\nGalaxySpace · Business\n\nThe Beijing satellite internet developer's filing with the securities regulator marks a key step toward a domestic listing. Beijing is stepping up efforts to boost the industry as competition with the United States intensifies.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-10-0654-1\n\nSend this on if you follow Chinese space or satellite companies.\n\n#galaxyspace #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/tech/article/3377539/spacex-rival-galaxyspace-advances-towards-ipo-lift-amid-beijings-commercial-push"
+ ],
+ "links": [
+  "https://www.scmp.com/tech/article/3377539/spacex-rival-galaxyspace-advances-towards-ipo-lift-amid-beijings-commercial-push"
+ ],
+ "headlines": [
+  "GalaxySpace completes pre-IPO tutoring for a China listing"
+ ],
+ "share_for": "if you follow Chinese space or satellite companies",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.242,
+ "figure": "",
+ "company": "GalaxySpace",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "satellite",
+ "orgs": [
+  "GalaxySpace",
+  "China Securities Regulatory Commission"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Beijing satellite internet developer's filing with the securities regulator marks a key step toward a domestic listing.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "GalaxySpace is a Chinese commercial space unicorn. Beijing is stepping up efforts to boost the industry as competition with the United States intensifies.",
+ "supported": "1e3de1b40e24",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-10T06:30:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/tech/article/3377539/spacex-rival-galaxyspace-advances-towards-ipo-lift-amid-beijings-commercial-push"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: empty band 18% of the canvas deep"
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-10-0654-2",
+ "batch": "2026-12-10-0654",
+ "n": 2,
+ "created": "2026-12-10T06:55:12+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Capitol Building Stone Damage (15401397061).jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Capitol Building Stone Damage (15401397061).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Stone_Damage_%2815401397061%29.jpg",
+    "title": "Capitol Building Stone Damage (15401397061)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US House votes to ban Chinese cars for 15 years\n\nThe House passed a bill that bars making them in the U.S.; critics say it could hurt American automakers abroad.\n\nReported by The New York Times; The Japan Times.\nFull article and sources: boardread.news/s/2026-12-10-0654-2\n\nSend this on if you make or sell cars in the U.S.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/business/2026/12/10/companies/us-house-ban-chinese-cars/",
+  "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html"
+ ],
+ "headlines": [
+  "US House votes to ban Chinese cars for 15 years"
+ ],
+ "share_for": "if you make or sell cars in the U.S",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Capitol Building Stone Damage (15401397061).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Capitol Building Stone Damage (15401397061).jpg",
+ "score": 9.043,
+ "figure": "15 years",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "car carrier ship",
+ "orgs": [
+  "Senate"
+ ],
+ "venue": "United States Capitol",
+ "logo_names": [],
+ "dek": "The House passed a bill that bars making them in the U.S.; critics say it could hurt American automakers abroad.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "19e5ccf6d4e9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "The Japan Times"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-10T02:06:00+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-10T02:38:18+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 39,
+    "s": "15",
+    "quote": "… sale or manufacture of Chinese cars in the U.S. for 15 years.",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/10/companies/us-house-ban-chinese-cars/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+  "https://www.japantimes.co.jp/business/2026/12/10/companies/us-house-ban-chinese-cars/"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Capitol Building Stone Damage (15401397061).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Capitol Building Stone Damage (15401397061).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Stone_Damage_%2815401397061%29.jpg",
+  "title": "Capitol Building Stone Damage (15401397061)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T06:55:12+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
