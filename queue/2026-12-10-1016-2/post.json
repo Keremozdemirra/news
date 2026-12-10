@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-10-1016-2",
+ "batch": "2026-12-10-1016",
+ "n": 2,
+ "created": "2026-12-10T10:16:24+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 10,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Séjourné presents European Product Act after DiversifyEU law\n\nStéphane Séjourné · Politics\n\nExecutive Vice-President Séjourné said he was proud to present a major law in Brussels on Dec. 10.\n\nFrom the release: A Product Responsibility Record will identify the entity that placed a product on the Single Market if it has no Digital Product Passport. Source: European Commission.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-10-1016-2\n\nSend this on if you sell products in the EU.\n\n#sejourne #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/fr/speech_26_2797"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739",
+  "https://ec.europa.eu/commission/presscorner/detail/fr/speech_26_2797"
+ ],
+ "headlines": [
+  "Séjourné presents European Product Act after DiversifyEU law"
+ ],
+ "cover": "Séjourné presents Product Act after DiversifyEU law",
+ "share_for": "if you sell products in the EU",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "Séjourné EC Portrait 2024 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Séjourné EC Portrait 2024 (cropped).jpg",
+ "score": 8.919,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Stéphane Séjourné",
+ "person_role": "French politician, European Commission executive vice-president",
+ "image_query": "CE marking",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "Executive Vice-President Séjourné said he was proud to present a major law in Brussels on Dec. 10.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "6c913f784f4f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-09T23:00:00+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "A Product Responsibility Record will identify the entity that placed a product on the Single Market if it has no Digital Product Passport.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739",
+   "evidence": "The Act initially replaces and aligns rules from nine sectoral laws under one horizontal framework, with further sectoral acts to be added in 2027. The EPA will replace and align rules across different sectoral laws through a common horizontal framework, initially covering nine sectoral acts, with more to follow in 2027. Where a product has no Digital Product Passport, a Product Responsibility Record will identify the entity that placed it on the Single Market. For products without a Digital Product Passport, a Product Responsibility Record will help identify the responsible entity placing the product on the Single Market. This will simplify reporting for businesses, make checks easier for authorities, and strengthen enforcement. The market surveillance fee will apply to non-EU imports sold through distance sales and be capped at the extra surveillance cost of those products compared wit",
+   "kind": "release"
+  },
+  {
+   "text": "A market surveillance fee will apply to non-EU imports sold through distance sales, capped at the extra surveillance cost compared with domestic products.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739",
+   "evidence": "The Act initially replaces and aligns rules from nine sectoral laws under one horizontal framework, with further sectoral acts to be added in 2027. The EPA will replace and align rules across different sectoral laws through a common horizontal framework, initially covering nine sectoral acts, with more to follow in 2027. Where a product has no Digital Product Passport, a Product Responsibility Record will identify the entity that placed it on the Single Market. For products without a Digital Product Passport, a Product Responsibility Record will help identify the responsible entity placing the product on the Single Market. This will simplify reporting for businesses, make checks easier for authorities, and strengthen enforcement. The market surveillance fee will apply to non-EU imports sold through distance sales and be capped at the extra surveillance cost of those products compared wit",
+   "kind": "release"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the release",
+  "text": "A Product Responsibility Record will identify the entity that placed a product on the Single Market if it has no Digital Product Passport.",
+  "source": "European Commission",
+  "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739"
+ },
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/fr/speech_26_2797",
+  "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739"
+ ],
+ "credit": "Photo: European Commission Audiovisual Service, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Séjourné EC Portrait 2024 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "European Commission Audiovisual Service",
+  "licence": "CC BY 4.0",
+  "file": "Séjourné EC Portrait 2024 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:S%C3%A9journ%C3%A9_EC_Portrait_2024_%28cropped%29.jpg",
+  "title": "Séjourné EC Portrait 2024 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

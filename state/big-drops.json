@@ -1,15 +1,4 @@
 {
- "https://www.bloomberg.com/news/articles/2026-12-09/afghanistan-pakistan-trade-strikes-after-deadly-mine-attack": {
-  "at": "2026-12-09T10:11:15+00:00",
-  "first": "2026-12-09T06:01:25+00:00",
-  "headline": "Afghanistan, Pakistan Trade Strikes After Deadly Mine Attack",
-  "why": "select: skip topic 'Deadly'",
-  "newsrooms": 4,
-  "score": 10.24,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss": {
   "at": "2026-12-09T12:36:32+00:00",
   "first": "2026-12-09T12:36:32+00:00",
@@ -44,13 +33,13 @@
   "company": ""
  },
  "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html": {
-  "at": "2026-12-10T09:37:20+00:00",
+  "at": "2026-12-10T10:16:04+00:00",
   "first": "2026-12-10T00:27:36+00:00",
-  "headline": "Colombia's president says a drone targeted his helicopter in Pasto",
+  "headline": "Colombia's president says a drone aimed at his helicopter killed a woman",
   "why": "skip topic",
-  "newsrooms": 7,
-  "score": 11.81,
-  "dek": "President Abelardo de la Espriella says the drone killed a woman and seriously injured another person in Pasto, in southwestern Colombia.",
+  "newsrooms": 6,
+  "score": 11.33,
+  "dek": "Colombian President Abelardo de la Espriella says the drone hit a house in Pasto, killing a woman and seriously injuring another person.",
   "person": "Abelardo de la Espriella",
   "company": ""
  },

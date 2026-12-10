@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-10-1016-3",
+ "batch": "2026-12-10-1016",
+ "n": 3,
+ "created": "2026-12-10T10:16:40+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 10,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Putin answers media questions at his annual televised news conference\n\nVladimir Putin · Politics\n\nThe event is described as a centerpiece of the Kremlin's domestic public relations effort, according to The New York Times. The newspaper says the war in Ukraine weighs on Russians as Putin takes questions.\n\nReported by The Guardian; The New York Times.\nFull article and sources: boardread.news/s/2026-12-10-1016-3\n\nSend this on if you follow Russian politics.\n\n#putin #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+  "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates"
+ ],
+ "headlines": [
+  "Putin answers media questions at his annual televised news conference"
+ ],
+ "share_for": "if you follow Russian politics",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Vladimir Putin official photo 02.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Vladimir Putin official photo 02.jpg",
+ "score": 8.633,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Vladimir Putin",
+ "person_role": "Russian president",
+ "image_query": "Moscow Kremlin",
+ "orgs": [
+  "Kremlin"
+ ],
+ "venue": "Moscow Kremlin",
+ "logo_names": [],
+ "dek": "Russian President Vladimir Putin takes media questions in a televised event that often runs for hours.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The event is described as a centerpiece of the Kremlin's domestic public relations effort, according to The New York Times. The newspaper says the war in Ukraine weighs on Russians as Putin takes questions.",
+ "supported": "171dfbb08721",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-10T09:57:41+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-10T09:57:58+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+  "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
+ ],
+ "credit": "Photo: Пресс-служба Президента России, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Vladimir Putin official photo 02.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Пресс-служба Президента России",
+  "licence": "CC BY 4.0",
+  "file": "Vladimir Putin official photo 02.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_official_photo_02.jpg",
+  "title": "Vladimir Putin official photo 02",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T10:16:40+00:00",
+ "story": ""
+}

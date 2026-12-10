@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-10-1016-1",
+ "batch": "2026-12-10-1016",
+ "n": 1,
+ "created": "2026-12-10T10:16:17+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Shanghai skyline.jpg",
+   "credit": "Photo: Rose Abrams, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Rose Abrams",
+    "licence": "CC BY 4.0",
+    "file": "Shanghai skyline.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Shanghai_skyline.jpg",
+    "title": "Shanghai skyline",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 10,
+ "render_version": 6,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "number.jpg",
+  "sources.jpg"
+ ],
+ "caption": "DeepSeek targets $250 billion valuation in Shanghai IPO, sources say\n\nDeepSeek · Business\n\nThe Chinese AI startup seeks a valuation of around $250 billion and aims to file documents by Feb. 6, 2027, sources told Reuters. The sources said the debut would come in mid-2027.\n\nReported by Reuters; Bloomberg; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-10-1016-1\n\nSend this on if you invest in Chinese AI companies.\n\n#deepseek #ipo #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261210/p9#a261210p9"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports",
+  "https://www.techmeme.com/261210/p9#a261210p9",
+  "https://www.straitstimes.com/asia/east-asia/deepseek-weighs-us250-billion-ipo-valuation-filing-by-early-february-people-say"
+ ],
+ "headlines": [
+  "DeepSeek targets $250 billion valuation in Shanghai IPO, sources say"
+ ],
+ "cover": "Sources say DeepSeek targets $250 billion IPO valuation",
+ "share_for": "if you invest in Chinese AI companies",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "Shanghai skyline.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Shanghai skyline.jpg",
+ "score": 9.625,
+ "figure": "$250B",
+ "company": "DeepSeek",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Shanghai skyline",
+ "orgs": [
+  "DeepSeek"
+ ],
+ "venue": "",
+ "logo_names": [
+  "DeepSeek"
+ ],
+ "dek": "The Chinese AI startup seeks a valuation of around $250 billion and aims to file documents by Feb. 6, 2027, sources told Reuters.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The sources said the debut would come in mid-2027. Bloomberg said the listing would be among the most awaited Chinese market debuts in years.",
+ "supported": "32793d8db886",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "Bloomberg",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-10T09:23:19+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-10T09:55:02+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 17,
+    "s": "$250 billion",
+    "quote": "… DeepSeek is targeting a $250B valuation for its upcoming Shanghai IPO …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261210/p9#a261210p9",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 51,
+    "s": "$250 billion",
+    "quote": "… DeepSeek is targeting a $250B valuation for its upcoming Shanghai IPO …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261210/p9#a261210p9",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "DeepSeek targets $250 billion valuation in Shanghai IPO, sources say",
+  "figure": "$250 billion",
+  "rows": [
+   {
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261210/p9#a261210p9",
+    "span": "DeepSeek is targeting a $250B valuation for its upcoming Shanghai IPO",
+    "figure": "$250 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports",
+    "span": "DeepSeek Plans IPO at $250 Billion Valuation, Reuters Says.",
+    "figure": "$250 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports",
+  "https://www.straitstimes.com/asia/east-asia/deepseek-weighs-us250-billion-ipo-valuation-filing-by-early-february-people-say"
+ ],
+ "credit": "Photo: Rose Abrams, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Shanghai skyline.jpg",
+ "logo_meta": [
+  {
+   "name": "DeepSeek",
+   "file": "DeepSeek logo.svg",
+   "licence": "MIT",
+   "creator": "DeepSeek",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DeepSeek_logo.svg",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Rose Abrams",
+  "licence": "CC BY 4.0",
+  "file": "Shanghai skyline.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Shanghai_skyline.jpg",
+  "title": "Shanghai skyline",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "publish_after": "2026-12-10T10:15:04+00:00",
+ "story": "",
+ "held": [
+  "photo 'Shanghai skyline.jpg' shows nothing the headline or dek names",
+  "photo could not be dropped: its card was not redrawn (visual gate on number: empty band 18% of the canvas deep)"
+ ]
+}

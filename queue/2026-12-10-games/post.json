@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-10-games",
+ "kind": "story",
+ "created": "2026-12-10T10:11:57+00:00",
+ "publish_after": "2026-12-10T10:11:57+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 6,
+ "urls": [],
+ "headlines": [
+  "Today's games"
+ ],
+ "only": "facebook",
+ "qa": {
+  "key": "f6ffa33938eebe7135f8c52d",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-09T09:40:29+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0109,
+  "attempts": 1,
+  "dry": true
+ }
+}
