@@ -32,9 +32,10 @@ SANS = "'Libre Franklin',Arial,sans-serif"     # every word: headlines and figur
 # 6: every image in that system, no paper cover, no tab box, no serif, 8 Dec 2026 - a queued render 5 card can still be paper;
 # 7: no photo credit and no source line on an image, 10 Dec 2026).
 RENDER_VERSION = 7
-# The oldest render that may still be sent when a redraw is not possible. Render 6 is the same look with the credit line at the foot: holding
-# the day's site posts back from Threads, Telegram and Facebook for that line would cost more than the line does.
-SENDABLE_RENDER = 6
+# The oldest render whose own card may still be sent when a redraw is not possible. It was 6 for the first hours of render 7, and a digital
+# euro card went to Telegram and Threads with the credit line on it after the owner had asked for none (10 Dec 2026). The site's posts are
+# drawn again before they are offered to a platform (restyle.site_post_due), so nothing is held back for it.
+SENDABLE_RENDER = 7
 TRACK = "-0.03em"  # the wordmark's tracking, as the site sets it
 HEAD_TRACK = "-0.025em"  # headlines, in Franklin 800
 LABEL = {"funding": "Funding", "launch": "Launch", "research": "Research", "policy": "Policy",

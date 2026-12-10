@@ -95,6 +95,32 @@ class Run(MediaCase):
         r.assert_not_called()
 
 
+class SitePosts(MediaCase):
+    """10 Dec 2026: the owner had asked for no credit on an image, and a site post drawn that morning went to Telegram and Threads with one."""
+
+    def site(self, **kw):
+        base = dict(status="web", tier="web", score=9.1, topic="Business", layout="photo", photo_file="X.jpg", credit="Photo: A, CC0",
+                    photos=[{"file": "X.jpg"}], published=desk.now().isoformat(timespec="seconds"), render_version=T.RENDER_VERSION - 1)
+        return self.put(**{**base, **kw})
+
+    def test_a_fresh_site_post_is_drawn_again_before_a_platform_takes_it(self):
+        p = self.site()
+        self.assertTrue(desk.platform_skip(p, "telegram").startswith("its card is from an older look"))
+        with mock.patch.object(restyle, "redraw", return_value=(True, "")):
+            self.assertEqual(restyle.run(), 1)
+        r = self.record(p)
+        self.assertEqual((r["render_version"], r["status"], r["tier"]), (T.RENDER_VERSION, "web", "web"))
+        self.assertNotIn("older look", desk.platform_skip(r, "telegram"))
+
+    def test_a_post_no_platform_would_take_is_left(self):
+        old = (desk.now() - desk.timedelta(hours=desk.publish_age_hours() + 1)).isoformat(timespec="seconds")
+        sent = {n: {"id": "1"} for n in ("telegram", "threads", "facebook")}
+        for kw in ({"score": 3.0}, {"published": old}, {"platforms": sent}, {"layout": "split"}, {"restyle_tries": restyle.MAX_TRIES},
+                   {"render_version": T.RENDER_VERSION}, {"kind": "data"}):
+            self.assertFalse(restyle.site_post_due({**post(status="web", score=9.1, layout="photo", photo_file="X.jpg", photos=[{"file": "X.jpg"}],
+                                                            published=desk.now().isoformat(), render_version=T.RENDER_VERSION - 1), **kw}), kw)
+
+
 class FromScratch(MediaCase):
     """The publish job has no media checkout: there is no card.jpg to replace. The card is drawn from the record."""
 
@@ -209,7 +235,7 @@ class OldCardNeverSent(unittest.TestCase):
     def test_a_current_post_and_a_special_post_are_sent_as_they_are(self):
         path = self.tmp / "post.json"
         self.assertFalse(desk.old_card_kept_home(post(render_version=T.RENDER_VERSION), path))
-        self.assertFalse(desk.old_card_kept_home(post(render_version=T.SENDABLE_RENDER), path))   # the same look with a credit line still goes out
+        self.assertFalse(desk.old_card_kept_home(post(render_version=T.SENDABLE_RENDER), path))
         self.assertFalse(desk.old_card_kept_home(post(render_version=1, kind="data"), path))
         self.assertFalse(path.exists())
 

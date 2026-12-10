@@ -4567,6 +4567,8 @@ def platform_skip(post, name):
     """Why this post stays off this platform for now, or "": its lane, its cap or slot, the same story within a day,
     and on Bluesky a post that could only go as a link card once the link cards are used up."""
     from . import platforms
+    if name != "bluesky" and not post.get("kind") and int(post.get("render_version") or R.T.RENDER_VERSION) < R.T.SENDABLE_RENDER:
+        return "its card is from an older look"   # whatever path offers it; Bluesky's image is the site's share card, always current
     if not topic_allowed(post, name) and not lane_fallback(post, name):
         return f"{post.get('topic') or 'no topic'} is outside {name}'s lane"
     from . import europe
@@ -5209,7 +5211,7 @@ def web_social(factories=None):
 
 
 SKIP_WORDS = (("outside", "outside its lane"), ("score floor", "below its score floor"), ("carried this story", "story carried in 24 hours"),
-              ("same subject", "same subject recently"), ("link cards", "no image and link cards used"))
+              ("same subject", "same subject recently"), ("older look", "card from an older look"), ("link cards", "no image and link cards used"))
 
 
 def nothing_sent_report(names, before):
@@ -6027,7 +6029,7 @@ def publish(client=None, dry=False):
 
         def _restyle():
             from . import restyle
-            due = [p for p, _ in posts() if restyle.stale(p) == ""]
+            due = [p for p, _ in posts() if restyle.stale(p) == "" or restyle.site_post_due(p)]
             if due and os.environ.get("DESK_PUBLISH") == "1":
                 ensure_media()
             done = restyle.run()  # queued posts drawn before the current cover system get their images drawn again, before any goes out
