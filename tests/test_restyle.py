@@ -95,6 +95,42 @@ class Run(MediaCase):
         r.assert_not_called()
 
 
+class SitePosts(MediaCase):
+    """10 Dec 2026: the owner had asked for no credit on an image, and a site post drawn that morning went to Telegram and Threads with one."""
+
+    def site(self, **kw):
+        base = dict(status="web", tier="web", score=9.1, topic="Business", layout="photo", photo_file="X.jpg", credit="Photo: A, CC0",
+                    photos=[{"file": "X.jpg"}], published=desk.now().isoformat(timespec="seconds"), render_version=T.RENDER_VERSION - 1,
+                    headlines=["Central bank raises its main rate"], body="The bank raised its main rate on Wednesday.",
+                    dek="The move takes effect on Monday and lenders expect one more this year.")
+        return self.put(**{**base, **kw})
+
+    def test_a_fresh_site_post_is_drawn_again_before_a_platform_takes_it(self):
+        p = self.site()
+        self.assertTrue(desk.platform_skip(p, "telegram").startswith("its card is from an older look"))
+        with mock.patch.object(restyle, "redraw", return_value=(True, "")):
+            self.assertEqual(restyle.run(), 1)
+        r = self.record(p)
+        self.assertEqual((r["render_version"], r["status"], r["tier"]), (T.RENDER_VERSION, "web", "web"))
+        self.assertNotIn("older look", desk.platform_skip(r, "telegram"))
+
+    def test_a_post_no_platform_would_take_is_left(self):
+        old = (desk.now() - desk.timedelta(hours=desk.publish_age_hours() + 1)).isoformat(timespec="seconds")
+        sent = {n: {"id": "1"} for n in ("telegram", "threads", "facebook")}
+        for kw in ({"score": 3.0}, {"published": old}, {"platforms": sent}, {"layout": "split"}, {"restyle_tries": restyle.MAX_TRIES},
+                   {"render_version": T.RENDER_VERSION}, {"kind": "data"}):
+            self.assertFalse(restyle.site_post_due({**post(status="web", score=9.1, layout="photo", photo_file="X.jpg", photos=[{"file": "X.jpg"}],
+                                                            published=desk.now().isoformat(), render_version=T.RENDER_VERSION - 1), **kw}), kw)
+
+
+class PhotoSize(unittest.TestCase):
+    def test_the_photo_is_kept_as_large_as_the_first_draw_keeps_it(self):
+        R = mock.Mock()
+        with mock.patch("aidaily.entities.stored_photo", return_value=(Path("a.jpg"), "Photo: A, CC0")):
+            self.assertTrue(restyle._fetch_photo(post(photo_file="X.jpg"), Path("b.jpg"), R))
+        self.assertEqual(R.thumb.call_args[0][2], desk.PHOTO_MAX)
+
+
 class FromScratch(MediaCase):
     """The publish job has no media checkout: there is no card.jpg to replace. The card is drawn from the record."""
 
@@ -162,7 +198,7 @@ class SwapPhoto(MediaCase):
         post_ = json.loads(self.path.read_text())
         with mock.patch("aidaily.covers.cover_photo", return_value=(self.new, "B, CC BY 4.0", "New.jpg", "place")) as cp, \
                 mock.patch("aidaily.photometa.build", return_value={"file": "New.jpg"}), mock.patch.object(desk, "audit", return_value=list(audit)), \
-                mock.patch("aidaily.render.thumb", lambda src, dest, w: Path(dest).write_bytes(Path(src).read_bytes())), \
+                mock.patch("aidaily.render.thumb", lambda src, dest, w, **k: Path(dest).write_bytes(Path(src).read_bytes())), \
                 mock.patch.object(restyle, "redraw", return_value=redraw):
             return post_, desk.swap_photo(post_, self.path), cp
 
@@ -209,7 +245,7 @@ class OldCardNeverSent(unittest.TestCase):
     def test_a_current_post_and_a_special_post_are_sent_as_they_are(self):
         path = self.tmp / "post.json"
         self.assertFalse(desk.old_card_kept_home(post(render_version=T.RENDER_VERSION), path))
-        self.assertFalse(desk.old_card_kept_home(post(render_version=T.SENDABLE_RENDER), path))   # the same look with a credit line still goes out
+        self.assertFalse(desk.old_card_kept_home(post(render_version=T.SENDABLE_RENDER), path))
         self.assertFalse(desk.old_card_kept_home(post(render_version=1, kind="data"), path))
         self.assertFalse(path.exists())
 

@@ -850,6 +850,14 @@ def sharp_cover(story, a, title, dark, mode):
     else:
         width = min(W, round(dw * MAX_UPSCALE))
         top = 0
+        pos_x = 0.5
+        if kind != "person" and not lettering:
+            # a wide picture set at the card's width is a strip over a black field (a 1400 x 630 Knesset photo, 10 Dec 2026): it is drawn
+            # as tall as its pixels allow, down to the words, and its sides are cropped on its subject
+            tall = min(round(dw * MAX_UPSCALE), round((clear + 120) * dw / dh))
+            if tall > width:
+                width = tall
+                pos_x = float(_fill_pos(uri, kind, "", clear)[0].split()[0].rstrip("%")) / 100
         if face:
             fx, fy, fw = face
             half = 0.65 * fw * width            # half the head's height, as the gate measures it
@@ -861,7 +869,7 @@ def sharp_cover(story, a, title, dark, mode):
             hw = fw * width
             under = hx - hw / 2 < MX + 262 and hx + hw / 2 > MX and hy - hw * 0.65 < MY + 52   # the wordmark lies on the face
             top = 112 if under else 0
-        left = (W - width) // 2
+        left = round((W - width) * pos_x)
         pics = _floating(uri, kind, left, top, width, width < W - 1, bool(top), face, lettering)
         changed = True
     if changed and credit and not re.search(r"\bedited\b", credit, re.I):

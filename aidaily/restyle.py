@@ -8,7 +8,7 @@ keep: headline, cover line, dek, report, sources, logos, credit, layout. It neve
 import json
 import shutil
 import urllib.parse
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
@@ -18,6 +18,22 @@ from . import templates as T
 NOT_REDRAWABLE = {"split", "place"}
 MAX_TRIES = 2        # a post that failed twice keeps its old images and is not tried every run
 SKIP_KINDS = {"story", "reel", "data", "short", "digest"}   # one-frame posts built whole at queue time (stamped, never redrawn)
+
+
+def site_post_due(post, desk=None):
+    """True for a fresh site post that a platform may still take with its own card: one a platform would be offered, drawn before the
+    current look. Its card is what Telegram, Threads and Facebook carry."""
+    if desk is None:
+        from . import desk
+    if post.get("status") != "web" or post.get("kind") or not post.get("photo_file") or (post.get("layout") or "photo") in NOT_REDRAWABLE:
+        return False
+    if int(post.get("render_version") or 1) >= T.RENDER_VERSION or int(post.get("restyle_tries") or 0) >= MAX_TRIES:
+        return False
+    out = desk._stamp(post.get("published", ""))
+    if not out or desk.now() - out > timedelta(hours=desk.publish_age_hours()) or not desk.social_allowed(post):
+        return False
+    return any(desk.CONFIG.get("platforms", {}).get(n) and (post.get("score") or 0) >= desk.social_floor(n)
+               and not (post.get("platforms") or {}).get(n) for n in ("telegram", "threads", "facebook"))
 
 
 def stale(post):
@@ -74,14 +90,15 @@ def _story(post, photo, logos, names):
 
 
 def _fetch_photo(post, dest, R):
-    """The post's photo into `dest` (a 1400 px JPEG): the Commons file its record names, else another picture of its subject
+    """The post's photo into `dest` (at the size the first draw keeps: at 1400 px a wide photo
+    could not fill the card and stood as a strip over black): the Commons file its record names, else another picture of its subject
     from the picker, which the record then takes (photo_file, credit, kind, alt, photo_meta). False when there is none."""
-    from . import entities as E, photometa
+    from . import desk as D, entities as E, photometa
     from . import render as R_
     R = R or R_
     path, credit = E.stored_photo(post["photo_file"])
     if path and credit:
-        R.thumb(path, dest, 1400)
+        R.thumb(path, dest, D.PHOTO_MAX, quality=92)
         return True
     from . import covers
     ask = {"headlines": post["headlines"], "dek": post.get("dek", ""), "company": post.get("company", ""), "person": post.get("person", ""),
@@ -97,7 +114,7 @@ def _fetch_photo(post, dest, R):
     meta = photometa.build(file_, credit)
     if not meta or not credit:
         return False
-    R.thumb(Path(ph), dest, 1400)
+    R.thumb(Path(ph), dest, D.PHOTO_MAX, quality=92)
     post.update(photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt="", photo_alt_file=file_, photo_meta=meta)
     return True
 
@@ -191,13 +208,16 @@ def redraw(post, path, desk=None, R=None, scratch=False):
 
 
 def run(limit=6, desk=None, R=None):
-    """Redraw every due queued post (a few a run: each takes seconds of Chrome). Returns how many were redrawn."""
+    """Redraw every due queued post, then the site posts a platform may still take, best first (a few a run: each takes seconds of
+    Chrome). Returns how many were redrawn."""
     from . import desk as D
     desk = desk or D
     done = 0
-    for post, path in desk.posts():
-        if stale(post) or done >= limit:
-            continue
+    rows = desk.posts()
+    site = sorted((r for r in rows if site_post_due(r[0], desk)), key=lambda r: -(r[0].get("score") or 0))
+    for post, path in [r for r in rows if not stale(r[0])] + site:
+        if done >= limit:
+            break
         pid = post["id"]
         try:
             ok, why = redraw(post, path, desk, R)
@@ -210,7 +230,7 @@ def run(limit=6, desk=None, R=None):
         for k in ("photo_file", "credit", "credit_file", "photo_kind", "photo_alt", "photo_alt_file", "photo_meta", "cards"):
             if ok and k in post:   # a scratch redraw may have taken another photo: the record follows the picture drawn
                 fresh[k] = post[k]          # read again: nothing else may have moved it meanwhile
-        if fresh.get("status") != "queued" or fresh.get("attempted") or fresh.get("media_id"):
+        if fresh.get("status") != post.get("status") or fresh.get("attempted") or fresh.get("media_id"):
             print(f"restyle: {pid}: sent or being sent while redrawn; record untouched")
             continue
         if ok:

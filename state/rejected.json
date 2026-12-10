@@ -19,26 +19,6 @@
   "n": 1,
   "why": "headline too long, does not fit its slot, not relevant to the audience"
  },
- "https://fortune.com/2026/12/09/phone-bans-big-mistake-efekta/": {
-  "at": "2026-12-09T15:01:16+00:00",
-  "n": 1,
-  "why": "linkedin_post: drama word 'sweeping', does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/nfl-week-14-upset-alert-patriots-jets-packers-2026/": {
-  "at": "2026-12-09T15:03:17+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nba/news/celtics-spurs-advance-to-nba-cup-final-michigan-finds-new-focus-for-coaching-search/": {
-  "at": "2026-12-09T15:03:17+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
- "https://www.cbssports.com/soccer/news/what-to-watch-in-uefa-champions-league-on-wednesday-arsenal-vs-real-madrid-como-back-in-action-more/": {
-  "at": "2026-12-09T15:03:17+00:00",
-  "n": 1,
-  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
- },
  "https://www.bloomberg.com/news/videos/2026-12-09/megaspeed-says-shuwei-shao-never-worked-for-company-video": {
   "at": "2026-12-09T15:35:33+00:00",
   "n": 2,
@@ -513,5 +493,35 @@
   "at": "2026-12-10T14:43:17+00:00",
   "n": 3,
   "why": "repeats recent headline R53"
+ },
+ "https://www.scmp.com/news/world/russia-central-asia/article/3377637/putin-doubles-down-ukraine-war-aims-russians-ask-when-it-will-end": {
+  "at": "2026-12-10T15:16:03+00:00",
+  "n": 5,
+  "why": "repeats recent headline R15"
+ },
+ "https://www.scmp.com/news/hong-kong/health-environment/article/3377638/hong-kong-parlour-raided-200-vials-seized-after-scmp-probe-illicit-injections": {
+  "at": "2026-12-10T15:16:03+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-10/blackrock-s-rieder-on-fed-rate-hike-inflation-ai-capex-video": {
+  "at": "2026-12-10T15:16:03+00:00",
+  "n": 1,
+  "why": "repeats recent headline R57"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-10/inflation-is-coming-down-slowly-says-jpm-s-kelly-video": {
+  "at": "2026-12-10T15:16:03+00:00",
+  "n": 1,
+  "why": "repeats recent headline R3"
+ },
+ "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html": {
+  "at": "2026-12-10T15:16:03+00:00",
+  "n": 1,
+  "why": "repeats recent headline R4"
+ },
+ "https://www.cbssports.com/nfl/news/2026-nfl-trade-deadline-winners-best-additions-jeffery-simmons-kirk-cousins/": {
+  "at": "2026-12-10T15:17:19+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

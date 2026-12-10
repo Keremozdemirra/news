@@ -140,7 +140,9 @@ class Cover(unittest.TestCase):
         html = cards.cover(s, "photo")       # "Apple Infinite Loop.jpg": no lettering
         self.assertNotIn("data-lettering", html)
         self.assertIn("data-ground", html)
-        self.assertIn(f"width:{cards.W}px;height:auto", html)
+        width = int(re.search(r"width:(\d+)px;height:auto", html).group(1))
+        self.assertGreater(width, cards.W)                      # drawn taller than the card's width alone allows, its sides cropped
+        self.assertLessEqual(width, round(1400 * cards.MAX_UPSCALE))   # and never past its pixels
 
     def test_a_photo_of_something_else_fills_the_whole_card(self):
         html = cards.cover(story(self.tmp.name), "photo")
