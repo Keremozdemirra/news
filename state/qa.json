@@ -23,14 +23,14 @@
    "dry": 0
   },
   "2026-12-10": {
-   "calls": 10,
+   "calls": 12,
    "pass": 8,
-   "fail": 2,
+   "fail": 4,
    "error": 4,
    "cached": 3,
    "deterministic": 0,
-   "cost_usd": 0.2003,
-   "seconds": 52.0,
+   "cost_usd": 0.2468,
+   "seconds": 64.5,
    "dry": 0
   }
  },
@@ -371,6 +371,45 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0225,
    "seconds": 6.6
+  },
+  "61350a52a8c9bd3fad34ea2a": {
+   "key": "61350a52a8c9bd3fad34ea2a",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "card",
+     "detail": "The cover headline stops at \"hit at least 100,000\" with no noun, so it reads as unfinished and does not match the full headline \"...100,000 people\"; the small \"boardread.news\" at bottom right is also not visible."
+    },
+    {
+     "code": "other",
+     "frame": "card",
+     "detail": "The caption has no photo credit line (\"Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons\"), and the cover has no credit either, so the CC BY attribution appears nowhere."
+    }
+   ],
+   "at": "2026-12-10T17:43:02+00:00",
+   "version": "1",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0247,
+   "seconds": 7.4
+  },
+  "3cab423d064ae763dfe4afe6": {
+   "key": "3cab423d064ae763dfe4afe6",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "cut_text",
+     "frame": "card",
+     "detail": "The cover headline ends at \"hit at least 100,000\" with no noun, so it reads as cut off; the reviewed headline continues \"people\" and also says \"jobs portal\", which the cover drops."
+    }
+   ],
+   "at": "2026-12-10T17:43:13+00:00",
+   "version": "1",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0218,
+   "seconds": 5.1
   }
  }
 }

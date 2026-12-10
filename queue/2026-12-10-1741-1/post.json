@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-10-1741-1",
+ "batch": "2026-12-10-1741",
+ "n": 1,
+ "created": "2026-12-10T17:41:41+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Apple's Managed Financing can lock iPhone apps after a missed payment\n\nApple · Business\n\nApple's rollout starts in South Africa, where a missed payment can put an iPhone in Restricted Mode that disables most apps. Phones in Restricted Mode keep Phone, Messages, Settings, Clock, Passwords and Wallet, according to a support document on Apple's website.\n\nReported by AppleInsider; The Verge.\nFull article and sources: boardread.news/s/2026-12-10-1741-1\n\nSend this on if you finance an iPhone in South Africa.\n\n#apple #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261210/p36#a261210p36"
+ ],
+ "links": [
+  "https://www.techmeme.com/261210/p36#a261210p36",
+  "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps"
+ ],
+ "headlines": [
+  "Apple's Managed Financing can lock iPhone apps after a missed payment"
+ ],
+ "cover": "Apple can lock iPhone apps after a missed payment",
+ "share_for": "if you finance an iPhone in South Africa",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.625,
+ "figure": "",
+ "company": "Apple",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "iPhone",
+ "orgs": [
+  "Apple"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Apple's rollout starts in South Africa, where a missed payment can put an iPhone in Restricted Mode that disables most apps.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Phones in Restricted Mode keep Phone, Messages, Settings, Clock, Passwords and Wallet, according to a support document on Apple's website.",
+ "supported": "3310aecd07be",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "AppleInsider",
+  "The Verge"
+ ],
+ "coverage": [
+  [
+   "The Verge",
+   "2026-12-10T16:50:15+00:00"
+  ],
+  [
+   "AppleInsider",
+   "2026-12-10T17:20:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T17:41:41+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "MacStore, Gran Plaza Mazatlán, 8 de julio de 2023.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'MacStore, Gran Plaza Mazatlán, 8 de julio de 2023.jpg' may show another sense of 'Apple'",
+   "photo 'MacStore, Gran Plaza Mazatlán, 8 de julio de 2023.jpg' shows nothing the headline or dek names",
+   "photo 'MacStore, Gran Plaza Mazatlán, 8 de julio de 2023.jpg' does not name the company the story is about"
+  ],
+  "at": "2026-12-10T17:41:48+00:00"
+ }
+}

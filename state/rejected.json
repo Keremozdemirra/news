@@ -19,16 +19,6 @@
   "n": 1,
   "why": "headline too long, does not fit its slot, not relevant to the audience"
  },
- "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html": {
-  "at": "2026-12-09T17:26:49+00:00",
-  "n": 2,
-  "why": "repeats recent headline R26"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2793": {
-  "at": "2026-12-09T17:26:49+00:00",
-  "n": 1,
-  "why": "dek: numbers not in source ['9'], x_post: numbers not in source ['9'], not relevant to the audience"
- },
  "https://fortune.com/2026/12/09/lululemon-exits-footwear-heidi-oneill-reset/": {
   "at": "2026-12-09T18:03:04+00:00",
   "n": 1,
@@ -538,5 +528,25 @@
   "at": "2026-12-10T17:07:42+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/": {
+  "at": "2026-12-10T17:41:27+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2804": {
+  "at": "2026-12-10T17:41:27+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss": {
+  "at": "2026-12-10T17:41:27+00:00",
+  "n": 1,
+  "why": "repeats recent headline R8"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/": {
+  "at": "2026-12-10T17:41:27+00:00",
+  "n": 1,
+  "why": "x_post: points back 'It', not relevant to the audience"
  }
 }

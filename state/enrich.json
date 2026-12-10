@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T17:27:52+00:00",
-   "url": "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
-   "urls": [
-    "https://www.ft.com/content/4002ff29-c14d-4ef2-bd78-a844d51e3b9b?syn-25a6b1a6=1",
-    "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-08T19:17:11+00:00",
    "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
    "urls": [
@@ -338,8 +329,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-09T17:22:27+00:00",
@@ -347,29 +337,7 @@
    "urls": [
     "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-     "evidence": "FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-     "src": "fred:DFEDTAR",
-     "period": "2026-12-09"
-    },
-    {
-     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
-     "src": "fred:FEDFUNDS",
-     "period": "2026-11-01"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-09T17:56:29+00:00",
@@ -1892,6 +1860,34 @@
      "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
      "src": "fred:FEDFUNDS",
      "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-10T17:36:41+00:00",
+   "url": "https://www.techmeme.com/261210/p36#a261210p36",
+   "urls": [
+    "https://www.techmeme.com/261210/p36#a261210p36",
+    "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-10T17:36:41+00:00",
+   "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry",
+   "urls": [
+    "https://www.nytimes.com/2026/12/09/us/politics/trump-pardons-clemency.html",
+    "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "The report says nearly 14,000 clemency applications are pending at DOJ after Trump fired career Pardon Attorney Elizabeth Oyer and installed Ed Martin.",
+     "label": "U.S. House Judiciary Committee Democrats",
+     "url": "https://democrats-judiciary.house.gov/media-center/press-releases/new-judiciary-democrats-report-exposes-maga-s-cash-for-clemency-racket-which-gives-unrepentant-criminals-a-new-lease-on-life-and-leaves-victims-in-the-dust",
+     "evidence": "Trump\u2019s Demolition of the Clemency Process: Trump fired career Pardon Attorney Elizabeth Oyer with more than 6,000 clemency applications pending, installed Ed Martin, whose stated philosophy is \u201c No MAGA left behind ,\u201d and created a White House \u201cpardon czar.\u201d Nearly 14,000 legitimate clemency applications are now pending before DOJ. The Access Merchants: A lucrative industry of political fixers and Trump insiders now sell access to the President and his inner circle.",
+     "kind": "release"
     }
    ]
   }
