@@ -1221,6 +1221,9 @@ def video_problems(post):
     out = []
     if v.get("shape") not in ("card", "reel") or not v.get("file") or not v.get("cover"):
         out.append("video record incomplete")
+    # a Reel built before the switch to the moving card (10 Dec 2026) goes out as its stills, on every platform
+    if v.get("shape") == "reel" and video_cfg("format", "alternate") == "card":
+        out.append("the one-photo Reel is off (desk.json video.format)")
     if not post.get("credit") or not V.photo_ok(post):
         out.append("photo licence does not allow an edited video")
     # Kerem, 2026-11-29: "every post sent in video form must contain video or a photo, on every platform". A Reel
