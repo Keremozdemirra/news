@@ -159,11 +159,13 @@
  "story": "",
  "qa": {
   "key": "a7c0e2003744d50321b94924",
-  "verdict": "error",
+  "verdict": "pass",
   "reasons": [],
-  "at": "2026-12-10T03:57:42+00:00",
-  "error": "ModuleNotFoundError: No module named 'PIL'",
-  "attempts": 0,
+  "at": "2026-12-10T04:00:36+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0218,
+  "attempts": 1,
   "dry": true
  }
 }
