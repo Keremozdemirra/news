@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-10-1516-1",
+ "batch": "2026-12-10-1516",
+ "n": 1,
+ "created": "2026-12-10T15:16:22+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU Commission proposes Product Act to stop unsafe goods reaching its market\n\nThe European Commission adopted the proposal on Dec. 10, with tighter enforcement on non-compliant products sold online. The Commission said the proposal aims to simplify rules and support refurbishment.\n\nFrom the release: The Act first replaces and aligns rules from nine sectoral laws within one horizontal framework, and more sectoral acts are to follow in 2027. Source: European Commission.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-10-1516-1\n\nSend this on if you sell products in the EU.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2738"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2738"
+ ],
+ "headlines": [
+  "EU Commission proposes Product Act to stop unsafe goods reaching its market"
+ ],
+ "cover": "Commission proposes Product Act against unsafe goods",
+ "share_for": "if you sell products in the EU",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "Berlaymont building Brussels.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Berlaymont building Brussels.jpg",
+ "score": 8.22,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Berlaymont building",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The European Commission adopted the proposal on Dec. 10, with tighter enforcement on non-compliant products sold online.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Commission said the proposal aims to simplify rules and support refurbishment.",
+ "supported": "f9279b136453",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-09T23:00:00+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Act first replaces and aligns rules from nine sectoral laws within one horizontal framework, and more sectoral acts are to follow in 2027.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739",
+   "evidence": "The Act initially replaces and aligns rules from nine sectoral laws under one horizontal framework, with further sectoral acts to be added in 2027. The EPA will replace and align rules across different sectoral laws through a common horizontal framework, initially covering nine sectoral acts, with more to follow in 2027. Where a product has no Digital Product Passport, a Product Responsibility Record will identify the entity that placed it on the Single Market. For products without a Digital Product Passport, a Product Responsibility Record will help identify the responsible entity placing the product on the Single Market. This will simplify reporting for businesses, make checks easier for authorities, and strengthen enforcement. The market surveillance fee will apply to non-EU imports sold through distance sales and be capped at the extra surveillance cost of those products compared wit",
+   "kind": "release"
+  },
+  {
+   "text": "For a product with no Digital Product Passport, a Product Responsibility Record will name the entity that placed it on the Single Market.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739",
+   "evidence": "The Act initially replaces and aligns rules from nine sectoral laws under one horizontal framework, with further sectoral acts to be added in 2027. The EPA will replace and align rules across different sectoral laws through a common horizontal framework, initially covering nine sectoral acts, with more to follow in 2027. Where a product has no Digital Product Passport, a Product Responsibility Record will identify the entity that placed it on the Single Market. For products without a Digital Product Passport, a Product Responsibility Record will help identify the responsible entity placing the product on the Single Market. This will simplify reporting for businesses, make checks easier for authorities, and strengthen enforcement. The market surveillance fee will apply to non-EU imports sold through distance sales and be capped at the extra surveillance cost of those products compared wit",
+   "kind": "release"
+  },
+  {
+   "text": "A market surveillance fee will apply to non-EU imports sold through distance sales, capped at their extra surveillance cost compared with domestic products.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739",
+   "evidence": "The Act initially replaces and aligns rules from nine sectoral laws under one horizontal framework, with further sectoral acts to be added in 2027. The EPA will replace and align rules across different sectoral laws through a common horizontal framework, initially covering nine sectoral acts, with more to follow in 2027. Where a product has no Digital Product Passport, a Product Responsibility Record will identify the entity that placed it on the Single Market. For products without a Digital Product Passport, a Product Responsibility Record will help identify the responsible entity placing the product on the Single Market. This will simplify reporting for businesses, make checks easier for authorities, and strengthen enforcement. The market surveillance fee will apply to non-EU imports sold through distance sales and be capped at the extra surveillance cost of those products compared wit",
+   "kind": "release"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the release",
+  "text": "The Act first replaces and aligns rules from nine sectoral laws within one horizontal framework, and more sectoral acts are to follow in 2027.",
+  "source": "European Commission",
+  "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739"
+ },
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2738"
+ ],
+ "credit": "Photo: KenSwe72, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Berlaymont building Brussels.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "KenSwe72",
+  "licence": "CC BY 4.0",
+  "file": "Berlaymont building Brussels.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+  "title": "Berlaymont building Brussels",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T15:16:22+00:00",
+ "story": ""
+}

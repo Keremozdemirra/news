@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-10-1516-2",
+ "batch": "2026-12-10-1516",
+ "n": 2,
+ "created": "2026-12-10T15:16:32+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Kingdom Centre, Feb2009.jpg",
+   "credit": "Photo: Francisco Anzola, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Francisco Anzola",
+    "licence": "CC BY 2.0",
+    "file": "Kingdom Centre, Feb2009.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre%2C_Feb2009.jpg",
+    "title": "Kingdom Centre, Feb2009",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Houthi media say Saudi-led coalition strikes Yemen after Riyadh tower attack\n\nSaudi-led coalition · World\n\nHouthi media say the coalition launched widespread strikes on Thursday, a day after the group hit Riyadh's Kingdom Tower. Thirteen people were injured.\n\nReported by Africanews; The Guardian.\nFull article and sources: boardread.news/s/2026-12-10-1516-2\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
+  "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+ ],
+ "headlines": [
+  "Houthi media say Saudi-led coalition strikes Yemen after Riyadh tower attack"
+ ],
+ "cover": "Houthi media say Saudi-led coalition hits Yemen",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Kingdom Centre, Feb2009.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Kingdom Centre, Feb2009.jpg",
+ "score": 8.059,
+ "figure": "",
+ "company": "Saudi-led coalition",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Kingdom Centre Riyadh",
+ "orgs": [
+  "Saudi-led coalition"
+ ],
+ "venue": "Kingdom Centre",
+ "logo_names": [],
+ "dek": "Houthi media say the coalition launched widespread strikes on Thursday, a day after the group hit Riyadh's Kingdom Tower.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Thirteen people were injured. The tower, one of Riyadh's most distinctive skyscrapers, was damaged. A skyscraper in the Saudi capital was hit for the second time in a week.",
+ "supported": "08d98c635938",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-09T19:00:14+00:00"
+  ],
+  [
+   "Africanews",
+   "2026-12-10T14:30:51+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
+  "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+ ],
+ "credit": "Photo: Francisco Anzola, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Kingdom Centre, Feb2009.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Francisco Anzola",
+  "licence": "CC BY 2.0",
+  "file": "Kingdom Centre, Feb2009.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre%2C_Feb2009.jpg",
+  "title": "Kingdom Centre, Feb2009",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T15:16:32+00:00",
+ "story": ""
+}

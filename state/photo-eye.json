@@ -197,12 +197,36 @@
    "why": "Footballer in Orlando Pride training bib at a match, file titled as Alanna Kennedy, the named subject.",
    "file": "Alanna Kennedy (28202540957).jpg",
    "at": "2026-12-10T14:46:06+00:00"
+  },
+  "090b5d29e62632f59c29": {
+   "ok": true,
+   "why": "Glass facade of the SEC headquarters behind ornate lamp posts, per file title.",
+   "file": "Facade of the U.S. Securities and Exchange Commission headquarters, Washington, D.C.jpg",
+   "at": "2026-12-10T15:15:05+00:00"
+  },
+  "0c404c7632cf30c80dd9": {
+   "ok": false,
+   "why": "Aerial of Sofia rooftops; EC's Bulgarian office is lost in clutter, not Brussels HQ.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-10T15:15:21+00:00"
+  },
+  "feb2edf878dcf217709c": {
+   "ok": true,
+   "why": "Berlaymont building in Brussels, the European Commission's headquarters, with EU flags in front.",
+   "file": "Berlaymont building Brussels.jpg",
+   "at": "2026-12-10T15:15:29+00:00"
+  },
+  "ef3f7699728bfb73ad37": {
+   "ok": true,
+   "why": "Kingdom Centre tower in Riyadh, the named building the story is about, shown at dusk.",
+   "file": "Kingdom Centre, Feb2009.jpg",
+   "at": "2026-12-10T15:15:38+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 42,
-   "refused": 13,
+   "calls": 46,
+   "refused": 14,
    "error": 9
   }
  }
