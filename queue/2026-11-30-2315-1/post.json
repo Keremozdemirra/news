@@ -6,15 +6,15 @@
  "layout": "type",
  "photos": [
   {
-   "file": "OAKA Basketball Arena in December 2024.jpg",
-   "credit": "Photo: Skywalkerr42, CC0, via Wikimedia Commons",
+   "file": "Kaseya Center Downtown Miami FL, 5 April 2024.jpg",
+   "credit": "Photo: Phillip Pessar, CC BY 2.0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "Skywalkerr42",
-    "licence": "CC0",
-    "file": "OAKA Basketball Arena in December 2024.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:OAKA_Basketball_Arena_in_December_2024.jpg",
-    "title": "OAKA Basketball Arena in December 2024",
+    "creator": "Phillip Pessar",
+    "licence": "CC BY 2.0",
+    "file": "Kaseya Center Downtown Miami FL, 5 April 2024.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kaseya_Center_Downtown_Miami_FL%2C_5_April_2024.jpg",
+    "title": "Kaseya Center Downtown Miami FL, 5 April 2024",
     "source": "wikimedia-commons"
    }
   }
@@ -42,7 +42,7 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "OAKA Basketball Arena in December 2024.jpg",
+ "photo_file": "Kaseya Center Downtown Miami FL, 5 April 2024.jpg",
  "photo_kind": "place",
  "photo_alt": "",
  "score": 8.131,
@@ -81,15 +81,15 @@
   "https://www.espn.com/nba/story/_/id/50647734/adam-silver-says-miami-perfect-host-2028-all-star-weekend",
   "https://www.cbssports.com/nba/news/nba-all-star-weekend-2028-miami-heat/"
  ],
- "credit": "Photo: Skywalkerr42, CC0, via Wikimedia Commons",
- "credit_file": "OAKA Basketball Arena in December 2024.jpg",
+ "credit": "Photo: Phillip Pessar, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Kaseya Center Downtown Miami FL, 5 April 2024.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Skywalkerr42",
-  "licence": "CC0",
-  "file": "OAKA Basketball Arena in December 2024.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:OAKA_Basketball_Arena_in_December_2024.jpg",
-  "title": "OAKA Basketball Arena in December 2024",
+  "creator": "Phillip Pessar",
+  "licence": "CC BY 2.0",
+  "file": "Kaseya Center Downtown Miami FL, 5 April 2024.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kaseya_Center_Downtown_Miami_FL%2C_5_April_2024.jpg",
+  "title": "Kaseya Center Downtown Miami FL, 5 April 2024",
   "source": "wikimedia-commons"
  },
  "status": "web",
@@ -98,5 +98,6 @@
  "reaudit_gate": 6,
  "gate_version": 3,
  "reaudited": "2026-12-02T17:53:02+00:00",
- "published": "2026-12-02T17:53:02+00:00"
+ "published": "2026-12-02T17:53:02+00:00",
+ "photo_alt_file": "Kaseya Center Downtown Miami FL, 5 April 2024.jpg"
 }

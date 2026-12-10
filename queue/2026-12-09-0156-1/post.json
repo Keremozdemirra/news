@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-12-09T01:56:26+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Wall Street (55314253740).jpg",
-   "credit": "Photo: Ajay Suresh, CC BY 4.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Ajay Suresh",
-    "licence": "CC BY 4.0",
-    "file": "Wall Street (55314253740).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Wall_Street_%2855314253740%29.jpg",
-    "title": "Wall Street (55314253740)",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 9,
@@ -45,10 +31,10 @@
   "markets"
  ],
  "topic": "Markets",
- "photo_file": "Wall Street (55314253740).jpg",
- "photo_kind": "place",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "Wall Street (55314253740).jpg",
+ "photo_alt_file": "",
  "score": 8.224,
  "figure": "25%",
  "company": "Citigroup",
@@ -115,8 +101,8 @@
  "source_urls": [
   "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty"
  ],
- "credit": "Photo: Ajay Suresh, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Wall Street (55314253740).jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [
   {
    "name": "Citigroup",
@@ -125,17 +111,10 @@
    "creator": "Citigroup",
    "source": "public-domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:Citi_logo_March_2023.svg",
-   "retrieved": "2026-12-09"
+   "retrieved": "2026-12-10"
   }
  ],
- "photo_meta": {
-  "creator": "Ajay Suresh",
-  "licence": "CC BY 4.0",
-  "file": "Wall Street (55314253740).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Wall_Street_%2855314253740%29.jpg",
-  "title": "Wall Street (55314253740)",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-12-09T01:56:26+00:00",
  "story": "",

@@ -4,21 +4,7 @@
  "n": 2,
  "created": "2026-11-30T23:15:07+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Washington State Ferry with Port of Seattle cranes from Kerry Park, June 2026.jpg",
-   "credit": "Photo: Guywelch2000, CC BY 4.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Guywelch2000",
-    "licence": "CC BY 4.0",
-    "file": "Washington State Ferry with Port of Seattle cranes from Kerry Park, June 2026.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Washington_State_Ferry_with_Port_of_Seattle_cranes_from_Kerry_Park%2C_June_2026.jpg",
-    "title": "Washington State Ferry with Port of Seattle cranes from Kerry Park, June 2026",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "photo",
@@ -43,9 +29,9 @@
   "funding"
  ],
  "topic": "Economy",
- "photo_file": "Washington State Ferry with Port of Seattle cranes from Kerry Park, June 2026.jpg",
- "photo_kind": "scene",
- "photo_alt": "Container cranes above a harbour at sunset",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.505,
  "figure": "",
  "company": "",
@@ -84,17 +70,10 @@
   "https://www.bloomberg.com/news/videos/2026-11-30/us-warns-of-deteriorating-china-investment-climate-video",
   "https://www.bloomberg.com/news/videos/2026-11-30/us-warns-of-deterioration-in-china-investment-climate-video"
  ],
- "credit": "Photo: Guywelch2000, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Washington State Ferry with Port of Seattle cranes from Kerry Park, June 2026.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "Guywelch2000",
-  "licence": "CC BY 4.0",
-  "file": "Washington State Ferry with Port of Seattle cranes from Kerry Park, June 2026.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Washington_State_Ferry_with_Port_of_Seattle_cranes_from_Kerry_Park%2C_June_2026.jpg",
-  "title": "Washington State Ferry with Port of Seattle cranes from Kerry Park, June 2026",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-11-30T23:15:07+00:00",
  "story": "",
@@ -143,5 +122,6 @@
    "views": 1,
    "at": "2026-12-07T06:03:12+00:00"
   }
- }
+ },
+ "photo_alt_file": ""
 }

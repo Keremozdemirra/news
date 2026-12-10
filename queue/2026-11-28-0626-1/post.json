@@ -28,9 +28,9 @@
   "launch"
  ],
  "topic": "World",
- "photo_file": "Palais des Nations unies, à Genève.jpg",
- "photo_kind": "scene",
- "photo_alt": "Flags in front of the Palais des Nations in Geneva",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.707,
  "figure": "",
  "company": "",
@@ -58,17 +58,12 @@
   "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss"
  ],
- "credit": "Photo: Groov3, CC0, via Wikimedia Commons",
- "credit_file": "Palais des Nations unies, à Genève.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-28T06:26:26+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Groov3",
-  "licence": "CC0",
-  "file": "Palais des Nations unies, à Genève.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Palais_des_Nations_unies%2C_%C3%A0_Gen%C3%A8ve.jpg",
-  "title": "Palais des Nations unies, à Genève",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "photo_alt_file": "",
+ "logo_meta": []
 }

@@ -4,21 +4,7 @@
  "n": 3,
  "created": "2026-11-29T14:12:32+00:00",
  "layout": "number",
- "photos": [
-  {
-   "file": "LOOM office seating.jpg",
-   "credit": "Photo: Loominade, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Loominade",
-    "licence": "CC0",
-    "file": "LOOM office seating.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:LOOM_office_seating.jpg",
-    "title": "LOOM office seating",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "none",
@@ -41,9 +27,9 @@
   "markets"
  ],
  "topic": "Politics",
- "photo_file": "LOOM office seating.jpg",
- "photo_kind": "scene",
- "photo_alt": "An open office floor with a lounge area",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.279,
  "figure": "22%",
  "company": "Compass",
@@ -71,17 +57,12 @@
  "source_urls": [
   "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds"
  ],
- "credit": "Photo: Loominade, CC0, via Wikimedia Commons",
- "credit_file": "LOOM office seating.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-29T14:12:32+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Loominade",
-  "licence": "CC0",
-  "file": "LOOM office seating.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:LOOM_office_seating.jpg",
-  "title": "LOOM office seating",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "photo_alt_file": "",
+ "logo_meta": []
 }

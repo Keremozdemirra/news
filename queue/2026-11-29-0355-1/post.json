@@ -27,9 +27,9 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "OAKA Basketball Arena in December 2024.jpg",
- "photo_kind": "scene",
- "photo_alt": "A basketball arena",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 7.528,
  "figure": "",
  "company": "Sydney Sixers",
@@ -54,17 +54,12 @@
   "https://www.cricinfo.com/ci/content/story/1564577.html?ex_cid=OTC-RSS",
   "https://www.bbc.co.uk/sport/cricket/scorecard/e-242452?at_medium=RSS&at_campaign=rss"
  ],
- "credit": "Photo: Skywalkerr42, CC0, via Wikimedia Commons",
- "credit_file": "OAKA Basketball Arena in December 2024.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-29T03:55:17+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Skywalkerr42",
-  "licence": "CC0",
-  "file": "OAKA Basketball Arena in December 2024.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:OAKA_Basketball_Arena_in_December_2024.jpg",
-  "title": "OAKA Basketball Arena in December 2024",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "photo_alt_file": "",
+ "logo_meta": []
 }

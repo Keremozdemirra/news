@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "Palace of Westminster Victoria Tower Gardens South 2020.jpg",
-   "credit": "Photo: Julian Herzog (Website), CC BY 4.0, via Wikimedia Commons",
+   "file": "Entrance to the Parliament Building of Quebec in 2024 - 20240726 133224.jpg",
+   "credit": "Photo: zenm, CC BY 2.0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "Julian Herzog (Website)",
-    "licence": "CC BY 4.0",
-    "file": "Palace of Westminster Victoria Tower Gardens South 2020.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_Victoria_Tower_Gardens_South_2020.jpg",
-    "title": "Palace of Westminster Victoria Tower Gardens South 2020",
+    "creator": "zenm",
+    "licence": "CC BY 2.0",
+    "file": "Entrance to the Parliament Building of Quebec in 2024 - 20240726 133224.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Parliament_Building_of_Quebec_in_2024_-_20240726_133224.jpg",
+    "title": "Entrance to the Parliament Building of Quebec in 2024 - 20240726 133224",
     "source": "wikimedia-commons"
    }
   }
@@ -41,9 +41,9 @@
   "policy"
  ],
  "topic": "Politics",
- "photo_file": "Palace of Westminster Victoria Tower Gardens South 2020.jpg",
- "photo_kind": "scene",
- "photo_alt": "The Victoria Tower of the Palace of Westminster",
+ "photo_file": "Entrance to the Parliament Building of Quebec in 2024 - 20240726 133224.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
  "score": 8.372,
  "figure": "",
  "company": "",
@@ -75,18 +75,19 @@
  "source_urls": [
   "https://www.scmp.com/news/world/united-states-canada/article/3376350/quebec-lawmakers-can-skip-oath-king-charles-now-canada-court-rules"
  ],
- "credit": "Photo: Julian Herzog (Website), CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Palace of Westminster Victoria Tower Gardens South 2020.jpg",
+ "credit": "Photo: zenm, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Entrance to the Parliament Building of Quebec in 2024 - 20240726 133224.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Julian Herzog (Website)",
-  "licence": "CC BY 4.0",
-  "file": "Palace of Westminster Victoria Tower Gardens South 2020.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_Victoria_Tower_Gardens_South_2020.jpg",
-  "title": "Palace of Westminster Victoria Tower Gardens South 2020",
+  "creator": "zenm",
+  "licence": "CC BY 2.0",
+  "file": "Entrance to the Parliament Building of Quebec in 2024 - 20240726 133224.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Parliament_Building_of_Quebec_in_2024_-_20240726_133224.jpg",
+  "title": "Entrance to the Parliament Building of Quebec in 2024 - 20240726 133224",
   "source": "wikimedia-commons"
  },
  "status": "web",
  "published": "2026-11-30T20:54:47+00:00",
- "story": ""
+ "story": "",
+ "photo_alt_file": "Entrance to the Parliament Building of Quebec in 2024 - 20240726 133224.jpg"
 }

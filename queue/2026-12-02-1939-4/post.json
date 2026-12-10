@@ -6,19 +6,6 @@
  "layout": "place",
  "photos": [
   {
-   "file": "Capitol and Blossoms (3378311493).jpg",
-   "credit": "Photo: Paulo O from Halifax, Canada, CC BY 2.0, via Wikimedia Commons",
-   "name": "Place",
-   "meta": {
-    "creator": "Paulo O from Halifax, Canada",
-    "licence": "CC BY 2.0",
-    "file": "Capitol and Blossoms (3378311493).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_and_Blossoms_%283378311493%29.jpg",
-    "title": "Capitol and Blossoms (3378311493)",
-    "source": "wikimedia-commons"
-   }
-  },
-  {
    "file": "Donald Trump (29273256122) - Cropped.jpg",
    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
    "name": "Donald Trump",
@@ -62,10 +49,10 @@
   "policy"
  ],
  "topic": "Politics",
- "photo_file": "Capitol and Blossoms (3378311493).jpg",
- "photo_kind": "place",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "Capitol and Blossoms (3378311493).jpg",
+ "photo_alt_file": "",
  "score": 9.545,
  "figure": "",
  "company": "",
@@ -111,17 +98,10 @@
   "https://www.bloomberg.com/news/articles/2026-12-02/new-epstein-disclosure-bill-passes-senate-heads-to-trump-s-desk",
   "https://www.japantimes.co.jp/news/2026/12/02/world/politics/epstein-disclosure-house-doj/"
  ],
- "credit": "Photo: Paulo O from Halifax, Canada, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Capitol and Blossoms (3378311493).jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "Paulo O from Halifax, Canada",
-  "licence": "CC BY 2.0",
-  "file": "Capitol and Blossoms (3378311493).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_and_Blossoms_%283378311493%29.jpg",
-  "title": "Capitol and Blossoms (3378311493)",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "published",
  "published": "2026-12-02T20:50:44+00:00",
  "story": "",

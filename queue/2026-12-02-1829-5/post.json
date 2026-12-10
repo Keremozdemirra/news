@@ -6,15 +6,15 @@
  "layout": "type",
  "photos": [
   {
-   "file": "Apple Park Wellness Center.jpg",
-   "credit": "Photo: Nicolapps, CC BY 4.0, via Wikimedia Commons",
+   "file": "Apple Park aerial view, June 2024.jpg",
+   "credit": "Photo: Nils Huenerfuerst, CC0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "Nicolapps",
-    "licence": "CC BY 4.0",
-    "file": "Apple Park Wellness Center.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Park_Wellness_Center.jpg",
-    "title": "Apple Park Wellness Center",
+    "creator": "Nils Huenerfuerst",
+    "licence": "CC0",
+    "file": "Apple Park aerial view, June 2024.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Park_aerial_view%2C_June_2024.jpg",
+    "title": "Apple Park aerial view, June 2024",
     "source": "wikimedia-commons"
    }
   }
@@ -46,10 +46,10 @@
   "news"
  ],
  "topic": "Business",
- "photo_file": "Apple Park Wellness Center.jpg",
- "photo_kind": "place",
- "photo_alt": "",
- "photo_alt_file": "Apple Park Wellness Center.jpg",
+ "photo_file": "Apple Park aerial view, June 2024.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Apple Park aerial view, June 2024",
+ "photo_alt_file": "Apple Park aerial view, June 2024.jpg",
  "score": 8.046,
  "figure": "37%",
  "company": "Apple",
@@ -119,15 +119,15 @@
   "https://www.koreaherald.com/article/10956715",
   "https://www.zdnet.com/tech/iphone-duo-outsell-samsung-galaxy/"
  ],
- "credit": "Photo: Nicolapps, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Apple Park Wellness Center.jpg",
+ "credit": "Photo: Nils Huenerfuerst, CC0, via Wikimedia Commons",
+ "credit_file": "Apple Park aerial view, June 2024.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Nicolapps",
-  "licence": "CC BY 4.0",
-  "file": "Apple Park Wellness Center.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Park_Wellness_Center.jpg",
-  "title": "Apple Park Wellness Center",
+  "creator": "Nils Huenerfuerst",
+  "licence": "CC0",
+  "file": "Apple Park aerial view, June 2024.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Park_aerial_view%2C_June_2024.jpg",
+  "title": "Apple Park aerial view, June 2024",
   "source": "wikimedia-commons"
  },
  "status": "web",

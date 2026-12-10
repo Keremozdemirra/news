@@ -4,21 +4,7 @@
  "n": 2,
  "created": "2026-12-09T15:02:40+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Leandro Legarda Leviste staring at Loren Legarda's portrait.jpg",
-   "credit": "Photo: Office of Leandro Legarda Leviste, Public domain, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Office of Leandro Legarda Leviste",
-    "licence": "Public domain",
-    "file": "Leandro Legarda Leviste staring at Loren Legarda's portrait.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Leandro_Legarda_Leviste_staring_at_Loren_Legarda%27s_portrait.jpg",
-    "title": "Leandro Legarda Leviste staring at Loren Legarda's portrait",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 9,
@@ -48,10 +34,10 @@
   "policy"
  ],
  "topic": "Politics",
- "photo_file": "Leandro Legarda Leviste staring at Loren Legarda's portrait.jpg",
- "photo_kind": "person",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "Leandro Legarda Leviste staring at Loren Legarda's portrait.jpg",
+ "photo_alt_file": "",
  "score": 8.898,
  "figure": "",
  "company": "",
@@ -91,17 +77,10 @@
   "https://www.scmp.com/news/asia/southeast-asia/article/3377438/philippine-court-orders-senators-arrest-duterte-impeachment-verdict",
   "https://www.straitstimes.com/asia/se-asia/philippine-court-orders-senators-arrest-ahead-of-duterte-impeachment-verdict"
  ],
- "credit": "Photo: Office of Leandro Legarda Leviste, Public domain, via Wikimedia Commons",
- "credit_file": "Leandro Legarda Leviste staring at Loren Legarda's portrait.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "Office of Leandro Legarda Leviste",
-  "licence": "Public domain",
-  "file": "Leandro Legarda Leviste staring at Loren Legarda's portrait.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Leandro_Legarda_Leviste_staring_at_Loren_Legarda%27s_portrait.jpg",
-  "title": "Leandro Legarda Leviste staring at Loren Legarda's portrait",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "video": {
   "shape": "reel",
   "file": "video.mp4",

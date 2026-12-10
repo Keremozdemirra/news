@@ -31,9 +31,9 @@
   "statement"
  ],
  "topic": "World",
- "photo_file": "Caspian Sea nefteplatforma.jpg",
- "photo_kind": "scene",
- "photo_alt": "Offshore oil platforms seen from the air",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 11.102,
  "figure": "",
  "company": "",
@@ -66,8 +66,8 @@
   "https://www.lemonde.fr/en/international/article/2026/11/28/un-backed-court-rejects-argentine-s-bid-to-stop-falklands-oil-project_6790555_4.html",
   "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal"
  ],
- "credit": "Photo: Dogad75, CC0, via Wikimedia Commons",
- "credit_file": "Caspian Sea nefteplatforma.jpg",
+ "credit": "",
+ "credit_file": "",
  "video": {
   "shape": "reel",
   "file": "video.mp4",
@@ -150,14 +150,7 @@
    "at": "2026-11-30T20:47:23+00:00"
   }
  },
- "photo_meta": {
-  "creator": "Dogad75",
-  "licence": "CC0",
-  "file": "Caspian Sea nefteplatforma.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Caspian_Sea_nefteplatforma.jpg",
-  "title": "Caspian Sea nefteplatforma",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "source_diffs": {
   "v": 1,
   "status": "none",
@@ -176,5 +169,7 @@
    }
   ],
   "differences": []
- }
+ },
+ "photo_alt_file": "",
+ "logo_meta": []
 }

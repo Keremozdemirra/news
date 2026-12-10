@@ -26,9 +26,9 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "OAKA Basketball Arena in December 2024.jpg",
- "photo_kind": "scene",
- "photo_alt": "A basketball arena",
+ "photo_file": "LeBron James (51917011080).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
  "score": 8.418,
  "figure": "",
  "company": "",
@@ -51,17 +51,19 @@
  "source_urls": [
   "https://www.espn.com/nba/story/_/id/50619012/lebron-scores-21-76ers-cruise-nba-cup-knockout-round"
  ],
- "credit": "Photo: Skywalkerr42, CC0, via Wikimedia Commons",
- "credit_file": "OAKA Basketball Arena in December 2024.jpg",
+ "credit": "Photo: Erik Drost, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "LeBron James (51917011080).jpg",
  "status": "web",
  "published": "2026-11-28T12:52:55+00:00",
  "story": "",
  "photo_meta": {
-  "creator": "Skywalkerr42",
-  "licence": "CC0",
-  "file": "OAKA Basketball Arena in December 2024.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:OAKA_Basketball_Arena_in_December_2024.jpg",
-  "title": "OAKA Basketball Arena in December 2024",
+  "creator": "Erik Drost",
+  "licence": "CC BY 2.0",
+  "file": "LeBron James (51917011080).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:LeBron_James_%2851917011080%29.jpg",
+  "title": "LeBron James (51917011080)",
   "source": "wikimedia-commons"
- }
+ },
+ "photo_alt_file": "LeBron James (51917011080).jpg",
+ "logo_meta": []
 }

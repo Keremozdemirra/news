@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "Brazil Nordest House interior.jpg",
-   "credit": "Photo: Wilfredor, CC0, via Wikimedia Commons",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "credit": "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "Wilfredor",
+    "creator": "Jomar Thomas jmrthms",
     "licence": "CC0",
-    "file": "Brazil Nordest House interior.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Brazil_Nordest_House_interior.jpg",
-    "title": "Brazil Nordest House interior",
+    "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Hill%2C_Washington%2C_United_States_%28Unsplash%29.jpg",
+    "title": "Capitol Hill, Washington, United States (Unsplash)",
     "source": "wikimedia-commons"
    }
   }
@@ -43,8 +43,8 @@
   "launch"
  ],
  "topic": "Politics",
- "photo_file": "Brazil Nordest House interior.jpg",
- "photo_kind": "company",
+ "photo_file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+ "photo_kind": "place",
  "photo_alt": "",
  "score": 8.406,
  "figure": "419-4",
@@ -102,18 +102,19 @@
   "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html",
   "https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote"
  ],
- "credit": "Photo: Wilfredor, CC0, via Wikimedia Commons",
- "credit_file": "Brazil Nordest House interior.jpg",
+ "credit": "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
+ "credit_file": "Capitol Hill, Washington, United States (Unsplash).jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Wilfredor",
+  "creator": "Jomar Thomas jmrthms",
   "licence": "CC0",
-  "file": "Brazil Nordest House interior.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Brazil_Nordest_House_interior.jpg",
-  "title": "Brazil Nordest House interior",
+  "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Hill%2C_Washington%2C_United_States_%28Unsplash%29.jpg",
+  "title": "Capitol Hill, Washington, United States (Unsplash)",
   "source": "wikimedia-commons"
  },
  "status": "web",
  "published": "2026-12-01T23:39:46+00:00",
- "story": ""
+ "story": "",
+ "photo_alt_file": "Capitol Hill, Washington, United States (Unsplash).jpg"
 }

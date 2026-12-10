@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-11-30T05:47:57+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Inter&Co Stadium gridiron football configuration.jpg",
-   "credit": "Photo: Keiteay, CC BY 4.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Keiteay",
-    "licence": "CC BY 4.0",
-    "file": "Inter&Co Stadium gridiron football configuration.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Inter%26Co_Stadium_gridiron_football_configuration.jpg",
-    "title": "Inter&Co Stadium gridiron football configuration",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "photo+",
@@ -42,9 +28,9 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "Inter&Co Stadium gridiron football configuration.jpg",
- "photo_kind": "place",
- "photo_alt": "An American football stadium",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.07,
  "figure": "",
  "company": "Cleveland Browns",
@@ -69,19 +55,12 @@
   "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/",
   "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury"
  ],
- "credit": "Photo: Keiteay, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Inter&Co Stadium gridiron football configuration.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-30T05:47:57+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Keiteay",
-  "licence": "CC BY 4.0",
-  "file": "Inter&Co Stadium gridiron football configuration.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Inter%26Co_Stadium_gridiron_football_configuration.jpg",
-  "title": "Inter&Co Stadium gridiron football configuration",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "source_diffs": {
   "v": 1,
   "status": "none",
@@ -96,5 +75,7 @@
    }
   ],
   "differences": []
- }
+ },
+ "photo_alt_file": "",
+ "logo_meta": []
 }

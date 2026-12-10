@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "Woolworths Supermarket (Upper Hutt) (33649725126).jpg",
-   "credit": "Photo: Archives New Zealand from New Zealand, CC BY 2.0, via Wikimedia Commons",
+   "file": "Woolworths HQ - panoramio.jpg",
+   "credit": "Photo: Gonzo Gooner, CC BY 3.0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "Archives New Zealand from New Zealand",
-    "licence": "CC BY 2.0",
-    "file": "Woolworths Supermarket (Upper Hutt) (33649725126).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Woolworths_Supermarket_%28Upper_Hutt%29_%2833649725126%29.jpg",
-    "title": "Woolworths Supermarket (Upper Hutt) (33649725126)",
+    "creator": "Gonzo Gooner",
+    "licence": "CC BY 3.0",
+    "file": "Woolworths HQ - panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Woolworths_HQ_-_panoramio.jpg",
+    "title": "Woolworths HQ - panoramio",
     "source": "wikimedia-commons"
    }
   }
@@ -47,10 +47,10 @@
   "news"
  ],
  "topic": "Business",
- "photo_file": "Woolworths Supermarket (Upper Hutt) (33649725126).jpg",
- "photo_kind": "place",
+ "photo_file": "Woolworths HQ - panoramio.jpg",
+ "photo_kind": "company",
  "photo_alt": "",
- "photo_alt_file": "Woolworths Supermarket (Upper Hutt) (33649725126).jpg",
+ "photo_alt_file": "Woolworths HQ - panoramio.jpg",
  "score": 9.945,
  "figure": "",
  "company": "Woolworths",
@@ -97,15 +97,15 @@
   "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
   "https://www.smh.com.au/business/companies/how-the-woolworths-cyberattack-could-affect-you-20261209-p61l0f.html?ref=rss&utm_medium=rss&utm_source=rss_business"
  ],
- "credit": "Photo: Archives New Zealand from New Zealand, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Woolworths Supermarket (Upper Hutt) (33649725126).jpg",
+ "credit": "Photo: Gonzo Gooner, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Woolworths HQ - panoramio.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Archives New Zealand from New Zealand",
-  "licence": "CC BY 2.0",
-  "file": "Woolworths Supermarket (Upper Hutt) (33649725126).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Woolworths_Supermarket_%28Upper_Hutt%29_%2833649725126%29.jpg",
-  "title": "Woolworths Supermarket (Upper Hutt) (33649725126)",
+  "creator": "Gonzo Gooner",
+  "licence": "CC BY 3.0",
+  "file": "Woolworths HQ - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Woolworths_HQ_-_panoramio.jpg",
+  "title": "Woolworths HQ - panoramio",
   "source": "wikimedia-commons"
  },
  "status": "web",

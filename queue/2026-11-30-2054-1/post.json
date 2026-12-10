@@ -28,9 +28,9 @@
   "news"
  ],
  "topic": "Markets",
- "photo_file": "Manhattan skyline from Upper New York Bay, 20231001 1041 0889.jpg",
- "photo_kind": "scene",
- "photo_alt": "The Lower Manhattan skyline seen from the water",
+ "photo_file": "Us-treasury-building.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
  "score": 9.161,
  "figure": "",
  "company": "",
@@ -68,18 +68,19 @@
   "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main",
   "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html"
  ],
- "credit": "Photo: Jakub Hałun, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Manhattan skyline from Upper New York Bay, 20231001 1041 0889.jpg",
+ "credit": "Photo: MeanieHyaena, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Us-treasury-building.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Jakub Hałun",
+  "creator": "MeanieHyaena",
   "licence": "CC BY 4.0",
-  "file": "Manhattan skyline from Upper New York Bay, 20231001 1041 0889.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Manhattan_skyline_from_Upper_New_York_Bay%2C_20231001_1041_0889.jpg",
-  "title": "Manhattan skyline from Upper New York Bay, 20231001 1041 0889",
+  "file": "Us-treasury-building.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Us-treasury-building.jpg",
+  "title": "Us-treasury-building",
   "source": "wikimedia-commons"
  },
  "status": "web",
  "published": "2026-11-30T20:54:42+00:00",
- "story": ""
+ "story": "",
+ "photo_alt_file": "Us-treasury-building.jpg"
 }

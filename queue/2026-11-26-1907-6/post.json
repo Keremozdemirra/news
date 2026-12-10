@@ -23,7 +23,7 @@
   "news"
  ],
  "topic": "Economy",
- "photo_file": "Coworking space 2026-09-27.jpg",
+ "photo_file": "",
  "score": 8.106,
  "figure": "a million",
  "company": "",
@@ -38,24 +38,20 @@
  "source_urls": [
   "https://www.theguardian.com/society/2026/nov/26/neets-uk-young-people-education-employment-training-andy-burnham"
  ],
- "credit": "Photo: JustWritingHere, CC0, via Wikimedia Commons",
+ "credit": "",
  "status": "web",
  "published": "2026-11-26T19:07:39+00:00",
  "story": "",
- "photo_kind": "scene",
- "photo_alt": "Quiet work booths in a coworking space",
+ "photo_kind": "",
+ "photo_alt": "",
  "rewritten": {
   "at": "2026-11-27T10:24:03.414392+00:00",
   "why": "a sentence restated the dek",
   "dek": "Ministers prepare sweeping changes in response to Alan Milburn's report as Andy Burnham's government targets youth jobs.",
   "body": "The number of young people across the UK not in education, employment or training (Neet) has decreased to below a million. The latest figure remains close to its highest level in a decade. Andy Burnham's government is pushing to tackle the youth jobs crisis, and ministers are preparing sweeping changes in response to Alan Milburn's report."
  },
- "photo_meta": {
-  "creator": "JustWritingHere",
-  "licence": "CC0",
-  "file": "Coworking space 2026-09-27.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Coworking_space_2026-09-27.jpg",
-  "title": "Coworking space 2026-09-27",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "credit_file": "",
+ "photo_alt_file": "",
+ "logo_meta": []
 }

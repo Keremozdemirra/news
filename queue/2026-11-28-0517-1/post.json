@@ -29,9 +29,9 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "The Olympic Rings in Tokyo 04.jpg",
- "photo_kind": "scene",
- "photo_alt": "The Olympic rings",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 9.504,
  "figure": "8-0",
  "company": "",
@@ -59,19 +59,12 @@
   "https://www.espn.com/soccer/story/_/id/50616962/united-states-clinch-women-world-cup-spot",
   "https://www.espn.com/soccer/story/_/id/50618473/uswnt-qualify-womens-world-cup"
  ],
- "credit": "Photo: RuinDig/Yuki Uchida, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "The Olympic Rings in Tokyo 04.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-28T05:17:09+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "RuinDig/Yuki Uchida",
-  "licence": "CC BY 4.0",
-  "file": "The Olympic Rings in Tokyo 04.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:The_Olympic_Rings_in_Tokyo_04.jpg",
-  "title": "The Olympic Rings in Tokyo 04",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "source_diffs": {
   "v": 1,
   "status": "differ",
@@ -108,5 +101,7 @@
     ]
    }
   ]
- }
+ },
+ "photo_alt_file": "",
+ "logo_meta": []
 }

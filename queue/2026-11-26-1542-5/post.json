@@ -24,7 +24,7 @@
   "markets"
  ],
  "topic": "Markets",
- "photo_file": "Buildings in Financial District, Manhattan.jpg",
+ "photo_file": "",
  "score": 8.757,
  "figure": "",
  "company": "",
@@ -38,19 +38,15 @@
  "source_urls": [
   "https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679?syn-25a6b1a6=1"
  ],
- "credit": "Photo: Julian Lupyan, CC0, via Wikimedia Commons",
+ "credit": "",
  "issue": 6,
- "photo_kind": "scene",
- "photo_alt": "Office towers in a financial district",
+ "photo_kind": "",
+ "photo_alt": "",
  "tier": "web",
  "published": "2026-11-26T15:42:13+00:00",
  "web_at": "2026-11-27T03:50:09+00:00",
- "photo_meta": {
-  "creator": "Julian Lupyan",
-  "licence": "CC0",
-  "file": "Buildings in Financial District, Manhattan.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Buildings_in_Financial_District%2C_Manhattan.jpg",
-  "title": "Buildings in Financial District, Manhattan",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "credit_file": "",
+ "photo_alt_file": "",
+ "logo_meta": []
 }

@@ -25,7 +25,7 @@
   "funding"
  ],
  "topic": "Business",
- "photo_file": "GIB Bags New.JPG",
+ "photo_file": "",
  "score": 10.39,
  "dek": "The carrier is seeking urgent funding and will file for bankruptcy without a financial lifeline.",
  "body": "Norse Atlantic has suspended all flights as it faces potential collapse. The carrier is looking for urgent funding. It will file for bankruptcy without a financial lifeline.",
@@ -39,7 +39,7 @@
   "https://www.cnbc.com/2026/11/26/norse-airline-finance-business.html",
   "https://www.theguardian.com/business/2026/nov/26/norse-atlantic-airways-suspends-all-flights-urgent-funding-plea"
  ],
- "credit": "Photo: MKY661, Public domain, via Wikimedia Commons",
+ "credit": "",
  "story": "",
  "published": "2026-11-26T15:19:48+00:00",
  "platforms": {
@@ -63,9 +63,9 @@
   }
  },
  "score_before": 10.397,
- "credit_file": "GIB Bags New.JPG",
- "photo_kind": "scene",
- "photo_alt": "A baggage carousel in an arrivals hall",
+ "credit_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "metrics": {
   "bluesky": {
    "likes": 0,
@@ -83,14 +83,7 @@
    "at": "2026-11-30T20:47:18+00:00"
   }
  },
- "photo_meta": {
-  "creator": "MKY661",
-  "licence": "Public domain",
-  "file": "GIB Bags New.JPG",
-  "file_page": "https://commons.wikimedia.org/wiki/File:GIB_Bags_New.JPG",
-  "title": "GIB Bags New",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "source_diffs": {
   "v": 1,
   "status": "none",
@@ -116,5 +109,8 @@
   "at": "2026-12-02T09:55:00+00:00",
   "why": "card carried a ShareAlike photo under text (audit 2 Dec 2026, PL-01/PL-02); deleted from Instagram by hand, owner approved"
  },
- "tier": "web"
+ "tier": "web",
+ "photo_alt_file": "",
+ "logo_names": [],
+ "logo_meta": []
 }

@@ -27,9 +27,9 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "Boxing ring, MGM Grand.jpg",
- "photo_kind": "scene",
- "photo_alt": "A boxing ring",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 7.308,
  "figure": "",
  "company": "",
@@ -54,19 +54,12 @@
   "https://www.espn.com/boxing/story/_/id/50626164/agit-kabayel-nelson-hysa-defends-wbc-heavyweight-title",
   "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo?at_medium=RSS&at_campaign=rss"
  ],
- "credit": "Photo: Alan Kotok, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Boxing ring, MGM Grand.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-29T07:22:27+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Alan Kotok",
-  "licence": "CC BY 2.0",
-  "file": "Boxing ring, MGM Grand.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Boxing_ring%2C_MGM_Grand.jpg",
-  "title": "Boxing ring, MGM Grand",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "source_diffs": {
   "v": 1,
   "status": "none",
@@ -81,5 +74,7 @@
    }
   ],
   "differences": []
- }
+ },
+ "photo_alt_file": "",
+ "logo_meta": []
 }

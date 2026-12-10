@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-11-29T17:07:50+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Soccer goal low angle.jpg",
-   "credit": "Photo: Jrcla2, Public domain, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Jrcla2",
-    "licence": "Public domain",
-    "file": "Soccer goal low angle.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Soccer_goal_low_angle.jpg",
-    "title": "Soccer goal low angle",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "photo+",
@@ -43,9 +29,9 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "Soccer goal low angle.jpg",
- "photo_kind": "place",
- "photo_alt": "A basketball arena",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.933,
  "figure": "",
  "company": "",
@@ -72,19 +58,12 @@
   "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563",
   "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report"
  ],
- "credit": "Photo: Jrcla2, Public domain, via Wikimedia Commons",
- "credit_file": "Soccer goal low angle.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-29T17:07:50+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Jrcla2",
-  "licence": "Public domain",
-  "file": "Soccer goal low angle.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Soccer_goal_low_angle.jpg",
-  "title": "Soccer goal low angle",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "source_diffs": {
   "v": 1,
   "status": "none",
@@ -99,5 +78,7 @@
    }
   ],
   "differences": []
- }
+ },
+ "photo_alt_file": "",
+ "logo_meta": []
 }

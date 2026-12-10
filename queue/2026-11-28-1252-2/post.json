@@ -27,9 +27,9 @@
   "news"
  ],
  "topic": "World",
- "photo_file": "Palais des Nations unies, à Genève.jpg",
- "photo_kind": "scene",
- "photo_alt": "Flags in front of the Palais des Nations in Geneva",
+ "photo_file": "RAF Lakenheath - runway 24 (15467470620).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
  "score": 8.016,
  "figure": "",
  "company": "RAF Lakenheath",
@@ -57,17 +57,19 @@
   "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november",
   "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1"
  ],
- "credit": "Photo: Groov3, CC0, via Wikimedia Commons",
- "credit_file": "Palais des Nations unies, à Genève.jpg",
+ "credit": "Photo: John Fielding from Norwich, UK, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "RAF Lakenheath - runway 24 (15467470620).jpg",
  "status": "web",
  "published": "2026-11-28T12:52:30+00:00",
  "story": "",
  "photo_meta": {
-  "creator": "Groov3",
-  "licence": "CC0",
-  "file": "Palais des Nations unies, à Genève.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Palais_des_Nations_unies%2C_%C3%A0_Gen%C3%A8ve.jpg",
-  "title": "Palais des Nations unies, à Genève",
+  "creator": "John Fielding from Norwich, UK",
+  "licence": "CC BY 2.0",
+  "file": "RAF Lakenheath - runway 24 (15467470620).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:RAF_Lakenheath_-_runway_24_%2815467470620%29.jpg",
+  "title": "RAF Lakenheath - runway 24 (15467470620)",
   "source": "wikimedia-commons"
- }
+ },
+ "photo_alt_file": "RAF Lakenheath - runway 24 (15467470620).jpg",
+ "logo_meta": []
 }

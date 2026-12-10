@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-11-29T11:27:07+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "UK Polling Booth 2011.JPG",
-   "credit": "Photo: Microchip08, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Microchip08",
-    "licence": "CC0",
-    "file": "UK Polling Booth 2011.JPG",
-    "file_page": "https://commons.wikimedia.org/wiki/File:UK_Polling_Booth_2011.JPG",
-    "title": "UK Polling Booth 2011",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "none",
@@ -42,9 +28,9 @@
   "news"
  ],
  "topic": "Politics",
- "photo_file": "UK Polling Booth 2011.JPG",
- "photo_kind": "scene",
- "photo_alt": "Empty wooden voting booths at a polling station",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.686,
  "figure": "",
  "company": "",
@@ -70,19 +56,12 @@
   "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
   "https://www.lemonde.fr/en/international/article/2026/11/29/spain-s-parliamentary-elections-carry-risk-of-far-right-entering-government_6791017_4.html"
  ],
- "credit": "Photo: Microchip08, CC0, via Wikimedia Commons",
- "credit_file": "UK Polling Booth 2011.JPG",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-29T11:27:07+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Microchip08",
-  "licence": "CC0",
-  "file": "UK Polling Booth 2011.JPG",
-  "file_page": "https://commons.wikimedia.org/wiki/File:UK_Polling_Booth_2011.JPG",
-  "title": "UK Polling Booth 2011",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "source_diffs": {
   "v": 1,
   "status": "none",
@@ -97,5 +76,7 @@
    }
   ],
   "differences": []
- }
+ },
+ "photo_alt_file": "",
+ "logo_meta": []
 }

@@ -4,21 +4,7 @@
  "n": 2,
  "created": "2026-12-09T12:38:26+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "OHB Cornerstone - Flickr - The Central Intelligence Agency.jpg",
-   "credit": "Photo: The Central Intelligence Agency, Public domain, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "The Central Intelligence Agency",
-    "licence": "Public domain",
-    "file": "OHB Cornerstone - Flickr - The Central Intelligence Agency.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:OHB_Cornerstone_-_Flickr_-_The_Central_Intelligence_Agency.jpg",
-    "title": "OHB Cornerstone - Flickr - The Central Intelligence Agency",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 9,
@@ -47,10 +33,10 @@
   "news"
  ],
  "topic": "World",
- "photo_file": "OHB Cornerstone - Flickr - The Central Intelligence Agency.jpg",
+ "photo_file": "Aerial view of CIA headquarters, langley, virginia 14768a.tif",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "OHB Cornerstone - Flickr - The Central Intelligence Agency.jpg",
+ "photo_alt_file": "Aerial view of CIA headquarters, langley, virginia 14768a.tif",
  "score": 8.006,
  "figure": "",
  "company": "CIA",
@@ -93,15 +79,15 @@
   "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms",
   "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms"
  ],
- "credit": "Photo: The Central Intelligence Agency, Public domain, via Wikimedia Commons",
- "credit_file": "OHB Cornerstone - Flickr - The Central Intelligence Agency.jpg",
+ "credit": "Photo: Carol M. Highsmith, Public domain, via Wikimedia Commons",
+ "credit_file": "Aerial view of CIA headquarters, langley, virginia 14768a.tif",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "The Central Intelligence Agency",
+  "creator": "Carol M. Highsmith",
   "licence": "Public domain",
-  "file": "OHB Cornerstone - Flickr - The Central Intelligence Agency.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:OHB_Cornerstone_-_Flickr_-_The_Central_Intelligence_Agency.jpg",
-  "title": "OHB Cornerstone - Flickr - The Central Intelligence Agency",
+  "file": "Aerial view of CIA headquarters, langley, virginia 14768a.tif",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_CIA_headquarters%2C_langley%2C_virginia_14768a.tif",
+  "title": "Aerial view of CIA headquarters, langley, virginia 14768a",
   "source": "wikimedia-commons"
  },
  "status": "web",

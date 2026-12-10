@@ -4,21 +4,7 @@
  "n": 2,
  "created": "2026-12-01T00:26:01+00:00",
  "layout": "type",
- "photos": [
-  {
-   "file": "Skyline of San Francisco.jpg",
-   "credit": "Photo: Yourusernamewillbepublic2, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Yourusernamewillbepublic2",
-    "licence": "CC0",
-    "file": "Skyline of San Francisco.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Skyline_of_San_Francisco.jpg",
-    "title": "Skyline of San Francisco",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "scene",
@@ -41,9 +27,9 @@
   "business"
  ],
  "topic": "Markets",
- "photo_file": "Skyline of San Francisco.jpg",
- "photo_kind": "scene",
- "photo_alt": "Skyline of San Francisco",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.284,
  "figure": "$105M",
  "company": "Coris Bank International Côte d'Ivoire",
@@ -106,22 +92,16 @@
  "source_urls": [
   "https://allafrica.com/stories/202612010004.html"
  ],
- "credit": "Photo: Yourusernamewillbepublic2, CC0, via Wikimedia Commons",
- "credit_file": "Skyline of San Francisco.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "Yourusernamewillbepublic2",
-  "licence": "CC0",
-  "file": "Skyline of San Francisco.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Skyline_of_San_Francisco.jpg",
-  "title": "Skyline of San Francisco",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "story": "",
  "reaudits": 1,
  "reaudit_gate": 6,
  "gate_version": 3,
  "reaudited": "2026-12-02T17:53:02+00:00",
- "published": "2026-12-02T17:53:02+00:00"
+ "published": "2026-12-02T17:53:02+00:00",
+ "photo_alt_file": ""
 }

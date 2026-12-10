@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "George Russell, Formel 3 2015 (cropped).JPG",
-   "credit": "Photo: Chris501, CC BY 3.0, via Wikimedia Commons",
+   "file": "George Russell, British GP 2022 (52381430692) (cropped) (cropped).jpg",
+   "credit": "Photo: Jen Ross, CC BY 2.0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "Chris501",
-    "licence": "CC BY 3.0",
-    "file": "George Russell, Formel 3 2015 (cropped).JPG",
-    "file_page": "https://commons.wikimedia.org/wiki/File:George_Russell%2C_Formel_3_2015_%28cropped%29.JPG",
-    "title": "George Russell, Formel 3 2015 (cropped)",
+    "creator": "Jen Ross",
+    "licence": "CC BY 2.0",
+    "file": "George Russell, British GP 2022 (52381430692) (cropped) (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:George_Russell%2C_British_GP_2022_%2852381430692%29_%28cropped%29_%28cropped%29.jpg",
+    "title": "George Russell, British GP 2022 (52381430692) (cropped) (cropped)",
     "source": "wikimedia-commons"
    }
   }
@@ -43,7 +43,7 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "George Russell, Formel 3 2015 (cropped).JPG",
+ "photo_file": "George Russell, British GP 2022 (52381430692) (cropped) (cropped).jpg",
  "photo_kind": "person",
  "photo_alt": "",
  "score": 8.271,
@@ -73,17 +73,17 @@
   "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1",
   "https://www.theguardian.com/sport/live/2026/nov/28/qatar-grand-prix-formula-1-qualifying-live"
  ],
- "credit": "Photo: Chris501, CC BY 3.0, via Wikimedia Commons",
- "credit_file": "George Russell, Formel 3 2015 (cropped).JPG",
+ "credit": "Photo: Jen Ross, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "George Russell, British GP 2022 (52381430692) (cropped) (cropped).jpg",
  "status": "web",
  "published": "2026-11-29T02:16:40+00:00",
  "story": "",
  "photo_meta": {
-  "creator": "Chris501",
-  "licence": "CC BY 3.0",
-  "file": "George Russell, Formel 3 2015 (cropped).JPG",
-  "file_page": "https://commons.wikimedia.org/wiki/File:George_Russell%2C_Formel_3_2015_%28cropped%29.JPG",
-  "title": "George Russell, Formel 3 2015 (cropped)",
+  "creator": "Jen Ross",
+  "licence": "CC BY 2.0",
+  "file": "George Russell, British GP 2022 (52381430692) (cropped) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:George_Russell%2C_British_GP_2022_%2852381430692%29_%28cropped%29_%28cropped%29.jpg",
+  "title": "George Russell, British GP 2022 (52381430692) (cropped) (cropped)",
   "source": "wikimedia-commons"
  },
  "source_diffs": {
@@ -104,5 +104,7 @@
    }
   ],
   "differences": []
- }
+ },
+ "photo_alt_file": "George Russell, British GP 2022 (52381430692) (cropped) (cropped).jpg",
+ "logo_meta": []
 }

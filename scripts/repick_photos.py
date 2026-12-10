@@ -99,9 +99,15 @@ def repick(pid, dry=False, keep=False, logos_only=False, refused="", skip=()):
         rest = (post.get("photos") or [])[1:]
         if post.get("photos"):
             new["photos"] = ([dict(post["photos"][0], file=file_, credit=credit, meta=new["photo_meta"])] if file_ else []) + rest
+        if refused and not (post.get("media_id") or post.get("permalink") or post.get("platforms")):
+            for k in ("video", "ig_stills"):   # a clip made from the refused photo; one already sent stays on its record
+                new.pop(k, None)
+        if file_ and not dry:
+            photometa.seal(new)   # Commons' own record of the new file, which the audit reads
         # only what the photo decides: an old post's other notes (a caption from before the SOURCE flag) are not this fix's
         # "no photo" is the point of dropping a wrong one
-        problems = [x for x in desk.audit(new) if any(w in x for w in ("photo", "scene", "credit")) and not (not file_ and x == "no photo")]
+        problems = [x for x in desk.audit(new) if any(w in x for w in ("photo", "scene", "credit")) and not (not file_ and x == "no photo")
+                    and not (refused and x.startswith("video:"))]
     print(f"{pid}: {post.get('photo_file')!r} -> {file_!r} ({kind}), logos {post.get('logo_names') or []} -> {names}"
           f"{' HELD: ' + '; '.join(problems) if problems else ''}")
     if problems and refused and file_:
@@ -124,6 +130,8 @@ def repick(pid, dry=False, keep=False, logos_only=False, refused="", skip=()):
             R.thumb(Path(urllib.parse.unquote(urllib.parse.urlparse(ph.as_uri()).path)), img / "photo.jpg", 1400)
         else:
             (img / "photo.jpg").unlink(missing_ok=True)
+    if file_ and not logos_only:
+        photometa.seal(new, img)   # again, with the checksum of the picture the page now shows
     desk._save(path, new)
     return True
 

@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-12-01T08:49:54+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Wall Street (55314253740).jpg",
-   "credit": "Photo: Ajay Suresh, CC BY 4.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Ajay Suresh",
-    "licence": "CC BY 4.0",
-    "file": "Wall Street (55314253740).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Wall_Street_%2855314253740%29.jpg",
-    "title": "Wall Street (55314253740)",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "photo+",
@@ -45,9 +31,9 @@
   "markets"
  ],
  "topic": "Markets",
- "photo_file": "Wall Street (55314253740).jpg",
- "photo_kind": "place",
- "photo_alt": "Financial District May 2010",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 10.778,
  "figure": "",
  "company": "",
@@ -94,17 +80,10 @@
   "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
   "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d?mod=rss_markets_main"
  ],
- "credit": "Photo: Ajay Suresh, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Wall Street (55314253740).jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "Ajay Suresh",
-  "licence": "CC BY 4.0",
-  "file": "Wall Street (55314253740).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Wall_Street_%2855314253740%29.jpg",
-  "title": "Wall Street (55314253740)",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "publish_after": "2026-12-01T08:49:50+00:00",
  "story": "",
@@ -165,5 +144,6 @@
    "views": 1,
    "at": "2026-12-07T06:03:12+00:00"
   }
- }
+ },
+ "photo_alt_file": ""
 }

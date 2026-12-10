@@ -24,9 +24,9 @@
   "business"
  ],
  "topic": "Markets",
- "photo_file": "Anacortes Refinery 31911.JPG",
- "photo_kind": "scene",
- "photo_alt": "An oil refinery with smoking stacks",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.4,
  "figure": "",
  "company": "Dangote Refinery",
@@ -44,18 +44,12 @@
   "https://businessday.ng/companies/article/dangote-refinery-eyes-africas-biggest-stock-market-secondary-listing-in-expansion-move/",
   "https://www.bloomberg.com/news/articles/2026-11-27/jse-courts-dangote-refinery-secondary-listing-in-expansion-push"
  ],
- "credit": "Photo: Walter Siegmund (talk), CC BY 2.5, via Wikimedia Commons",
- "credit_file": "Anacortes Refinery 31911.JPG",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-27T13:02:41+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Walter Siegmund (talk)",
-  "licence": "CC BY 2.5",
-  "file": "Anacortes Refinery 31911.JPG",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Anacortes_Refinery_31911.JPG",
-  "title": "Anacortes Refinery 31911",
-  "source": "wikimedia-commons"
- },
- "logo_meta": []
+ "photo_meta": {},
+ "logo_meta": [],
+ "photo_alt_file": ""
 }

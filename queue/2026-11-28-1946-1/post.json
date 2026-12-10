@@ -30,9 +30,9 @@
   "news"
  ],
  "topic": "Politics",
- "photo_file": "Industrial production line operating in a large modern factory.jpg",
- "photo_kind": "scene",
- "photo_alt": "A production line in a factory hall",
+ "photo_file": "Benjamin Netanyahu 2019 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
  "score": 9.563,
  "figure": "",
  "company": "",
@@ -64,8 +64,8 @@
   "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
   "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first"
  ],
- "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Industrial production line operating in a large modern factory.jpg",
+ "credit": "Photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Benjamin Netanyahu 2019 (cropped).jpg",
  "status": "published",
  "publish_after": "2026-11-28T19:53:54+00:00",
  "story": "",
@@ -120,11 +120,11 @@
   }
  },
  "photo_meta": {
-  "creator": "Shixart1985",
+  "creator": "Subur Martiana / U.S. Embassy Jerusalem",
   "licence": "CC BY 2.0",
-  "file": "Industrial production line operating in a large modern factory.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Industrial_production_line_operating_in_a_large_modern_factory.jpg",
-  "title": "Industrial production line operating in a large modern factory",
+  "file": "Benjamin Netanyahu 2019 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_2019_%28cropped%29.jpg",
+  "title": "Benjamin Netanyahu 2019 (cropped)",
   "source": "wikimedia-commons"
  },
  "source_diffs": {
@@ -145,5 +145,7 @@
    }
   ],
   "differences": []
- }
+ },
+ "photo_alt_file": "Benjamin Netanyahu 2019 (cropped).jpg",
+ "logo_meta": []
 }

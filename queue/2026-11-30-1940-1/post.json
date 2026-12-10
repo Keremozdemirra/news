@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-11-30T19:40:17+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Soccer goals in the south field in Brastad 3.jpg",
-   "credit": "Photo: W.carter, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "W.carter",
-    "licence": "CC0",
-    "file": "Soccer goals in the south field in Brastad 3.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Soccer_goals_in_the_south_field_in_Brastad_3.jpg",
-    "title": "Soccer goals in the south field in Brastad 3",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "photo+",
@@ -41,9 +27,9 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "Soccer goals in the south field in Brastad 3.jpg",
- "photo_kind": "place",
- "photo_alt": "Football goals on a grass field",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.323,
  "figure": "",
  "company": "Racing Santander",
@@ -102,22 +88,16 @@
  "source_urls": [
   "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker"
  ],
- "credit": "Photo: W.carter, CC0, via Wikimedia Commons",
- "credit_file": "Soccer goals in the south field in Brastad 3.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "W.carter",
-  "licence": "CC0",
-  "file": "Soccer goals in the south field in Brastad 3.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Soccer_goals_in_the_south_field_in_Brastad_3.jpg",
-  "title": "Soccer goals in the south field in Brastad 3",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "story": "",
  "reaudits": 1,
  "reaudit_gate": 6,
  "gate_version": 3,
  "reaudited": "2026-12-02T17:53:02+00:00",
- "published": "2026-12-02T17:53:02+00:00"
+ "published": "2026-12-02T17:53:02+00:00",
+ "photo_alt_file": ""
 }

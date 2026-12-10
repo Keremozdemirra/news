@@ -34,7 +34,9 @@ Say no when any of these is clearly true:
 - it is a generic stand-in (an office block, a factory hall, a skyline, a row of flags, server racks, code on a screen, a price board)
 - the main thing in it is a person who is neither named in the story nor the head of a company, government, party or team it names
 - it is an old or black-and-white archive scene, a drawing, a rendering, an advert or a poster, on current news
-- it is too dark, blurred, tilted or cluttered to make out the subject
+- it is too dark, blurred, tilted or cluttered to make out the subject, or the subject is a small strip in a frame of grass, sky or road
+- a second person the story does not name is as large in it as the named one
+- the story is about one country's market or institution and the picture shows another's (Wall Street on a Korean or Asian index)
 Say yes to: the named person, or the head of the company, government or party the story is about, such as its chief executive,
 president or prime minister (trust the file title for who it is, never judge a face); the company's own building, sign, store or
 product; the institution's own building; the team's ground or the sport itself; the named place; or the very thing the news is

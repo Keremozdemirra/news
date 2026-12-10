@@ -4,21 +4,7 @@
  "n": 2,
  "created": "2026-12-09T15:35:52+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Ian di Musinsa Beauty Festa Pop-Up Store 2025.jpg",
-   "credit": "Photo: K-POPIT 케이팝잇 TV10, CC BY 3.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "K-POPIT 케이팝잇 TV10",
-    "licence": "CC BY 3.0",
-    "file": "Ian di Musinsa Beauty Festa Pop-Up Store 2025.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Ian_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
-    "title": "Ian di Musinsa Beauty Festa Pop-Up Store 2025",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 9,
@@ -47,10 +33,10 @@
   "business"
  ],
  "topic": "Business",
- "photo_file": "Ian di Musinsa Beauty Festa Pop-Up Store 2025.jpg",
- "photo_kind": "company",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "Ian di Musinsa Beauty Festa Pop-Up Store 2025.jpg",
+ "photo_alt_file": "",
  "score": 8.127,
  "figure": "",
  "company": "Musinsa",
@@ -91,17 +77,10 @@
   "https://www.koreaherald.com/article/10964347",
   "https://www.straitstimes.com/business/k-beauty-titans-musinsa-olive-young-clash-over-who-gets-the-brands"
  ],
- "credit": "Photo: K-POPIT 케이팝잇 TV10, CC BY 3.0, via Wikimedia Commons",
- "credit_file": "Ian di Musinsa Beauty Festa Pop-Up Store 2025.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "K-POPIT 케이팝잇 TV10",
-  "licence": "CC BY 3.0",
-  "file": "Ian di Musinsa Beauty Festa Pop-Up Store 2025.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Ian_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
-  "title": "Ian di Musinsa Beauty Festa Pop-Up Store 2025",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-12-09T15:35:52+00:00",
  "story": "",

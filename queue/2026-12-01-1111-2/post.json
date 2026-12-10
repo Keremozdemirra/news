@@ -4,21 +4,7 @@
  "n": 2,
  "created": "2026-12-01T11:11:59+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "The bank building facade.jpg",
-   "credit": "Photo: DavidT8, Public domain, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "DavidT8",
-    "licence": "Public domain",
-    "file": "The bank building facade.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:The_bank_building_facade.jpg",
-    "title": "The bank building facade",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "photo+",
@@ -43,9 +29,9 @@
   "news"
  ],
  "topic": "World",
- "photo_file": "The bank building facade.jpg",
- "photo_kind": "place",
- "photo_alt": "Dime Savings Bank Building 011",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.953,
  "figure": "",
  "company": "",
@@ -89,18 +75,12 @@
   "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
   "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss"
  ],
- "credit": "Photo: DavidT8, Public domain, via Wikimedia Commons",
- "credit_file": "The bank building facade.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "DavidT8",
-  "licence": "Public domain",
-  "file": "The bank building facade.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:The_bank_building_facade.jpg",
-  "title": "The bank building facade",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-12-01T11:11:59+00:00",
- "story": ""
+ "story": "",
+ "photo_alt_file": ""
 }
