@@ -37,9 +37,8 @@ class SafeArea(unittest.TestCase):
             post = {"id": "a", "headlines": [LONG], "dek": FACT, "sources": ["The Straits Times", "Bloomberg", "Nikkei Asia"],
                     "topic": "Politics", "photo_file": "P.jpg", "credit": "Photo: Kenneth C. Zirkel, CC0, via Wikimedia Commons"}
             story = SH.story_from(post, photo, post["credit"])
-            pages = {name: CV.layer_html(story, "reel", name) for name in ("meta", "head", "foot")}
+            pages = {name: CV.layer_html(story, "reel", name) for name in ("meta", "head")}
             pages["fact"] = SH.text_layer(story, FACT)
-            pages["sources"] = SH.text_layer(story, "Reported by The Straits Times, Bloomberg and Nikkei Asia", weight=700, size=72)
             for name, html_ in pages.items():
                 png = Path(tmp) / f"{name}.png"
                 CV.shoot_layer(html_, png, CV.W, CV.HEIGHT["reel"])

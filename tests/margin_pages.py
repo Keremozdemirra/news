@@ -82,11 +82,6 @@ def pages(tmp, quick=False):
             if num:
                 out.append((f"number slide case{i}", num, "feed"))
         s = story(CASES[0][0], "$400M", land)
-        for n, names in (("one", ["Reuters"]), ("three", OUTLETS[:3]), ("eleven", OUTLETS)):
-            for cta in ((True,) if quick else (False, True)):
-                if quick and n == "three":
-                    continue
-                out.append((f"sources {n}{' cta' if cta else ''}", T.sources_slide(s, names, cta=cta), "feed"))
         pts = [(f"2026-{9 + (k // 30)}-{k % 28 + 1:02d}", 2.7 + k * 0.01) for k in range(60)]
         out.append(("data chart", T.feed_chart("Natural gas", pts, "$2.70 · 25 Aug 2026", "$3.30 · 24 Nov 2026", "Up 22.2% since 25 Aug 2026", "3 months",
                                               "1 Dec", "Source: U.S. Energy Information Administration."), "feed"))

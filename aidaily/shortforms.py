@@ -198,7 +198,6 @@ def post_timeline(name, post, story, layout, facts, outlets, say=None):
     """The beats of a post-based structure on layout `layout`; `say` sizes the beats to a narration of the same words."""
     room = RC.room(layout)
     head = ([RC.layer(story, layout, "meta"), RC.layer(story, layout, "head")], 4.0, story["headline"])
-    src = ([RC.page(layout, line(f"Reported by {outlets}", 84, room=room))], 2.8, f"Reported by {outlets}.") if outlets else None
     fact_beats = [([RC.page(layout, line(f, room=room))], read_seconds(f), f) for f in facts]
     # a structure without its material is refused (build() then falls back to story), never shown half empty
     if (name == "know" and not unknown_of(post)) or (name == "quote" and not quote_of(post)) or \
@@ -231,8 +230,6 @@ def post_timeline(name, post, story, layout, facts, outlets, say=None):
                       f"What we don't know yet. {u}"))
     else:
         raise ValueError(name)
-    if src:
-        beats.append(src)
     return timeline(RC.layer(story, layout, "base"), beats, RC.layer(story, layout, "end"), say,
                     "Full story on boardread.news.")
 
@@ -246,9 +243,7 @@ def brief_timeline(posts, outlets_of, markets=False, say=None):
     beats = [([RC.page("plain", label(f"{desk.now():%-d %b %Y}") + line(title, 190, 800, 4, room - 120, 90))], 3.4, title + ".")]
     for i, p in enumerate(posts[:3], start=1):
         h = p["headlines"][0]
-        who = outlets_of(p)
-        inner = (label(f"{i} of 3 · {p.get('topic') or 'News'}") + line(h, 104, 800, 5, room - 260, 60)
-                 + (f'<div style="margin-top:36px;font-size:34px;font-weight:600;color:{T.GREY}">Reported by {T.e(who)}</div>' if who else ""))
+        inner = (label(f"{i} of 3 · {p.get('topic') or 'News'}") + line(h, 104, 800, 5, room - 260, 60))
         beats.append(([RC.page("plain", inner)], read_seconds(h, 5.0, 7.0), h))
     story = {"end_line": "Full stories:"}
     return title, timeline(RC.layer(story, "plain", "base"), beats, RC.layer(story, "plain", "end"), say,

@@ -78,10 +78,6 @@ def _day(d):
     return f"{int(d[8:10])} {S.iso(d):%b %Y}"
 
 
-def _src_line(src):
-    return f"{src['publisher']}, {src['title']} ({src.get('date_kind', 'published')} {_day(src['date'])})"
-
-
 SUBJECTS = (("ECB", {"venue": "European Central Bank", "topic": "Economy"}),
             ("10-K", [{"venue": "Securities and Exchange Commission", "topic": "Business"}]),   # no fallback: NYSE found a CIA coin in an exchange box
             ("", {"venue": "Sand Hill Road", "topic": "Tech"}))   # the institution the lesson explains, else the street of venture funding
@@ -102,8 +98,6 @@ def cover(l, pic):
 
 def step(l, i, pic):
     sl, n = l["slides"][i - 1], len(l["slides"])
-    keys = list(dict.fromkeys(e["source"] for e in sl["evidence"]))
-    src = "; ".join(_src_line(l["sources"][k]) for k in keys)
     ev = sl["evidence"][-1]["quote"]
     ev = ev if len(ev) <= 330 else ev[:327].rsplit(" ", 1)[0] + "\u2026"
     what = "From the source table, one row" if sl["evidence"][-1].get("table") else "What the source says"
@@ -112,25 +106,8 @@ def step(l, i, pic):
             + '<div style="flex:1;min-height:16px"></div>'
             + FB.rule(0, 0)
             + f'<div data-text style="margin-top:18px;font-size:22px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:{FB.DIM}">{T.e(what)}</div>'
-            + FB.note(f"\u201c{ev}\u201d", 29, FB.DIM, 10, lh=1.35)
-            + FB.credit("Source: " + src, top=14))
+            + FB.note(f"\u201c{ev}\u201d", 29, FB.DIM, 10, lh=1.35))
     return FB.stage(pic[0], pic[1], body, label(l, f"{i} of {n}"), clear=520, spread=True)
-
-
-def sources(l, today, pic):
-    rows = "".join(
-        f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;border-top:1px solid {FB.HAIR}">'
-        f'<div data-text style="font-size:38px;font-weight:800;letter-spacing:-0.025em;line-height:1.1">{T.t(s["publisher"])}</div>'
-        f'<div data-text style="margin-top:4px;font-size:26px;color:{FB.DIM};line-height:1.3;font-weight:500">{T.t(s["title"])}, {T.t(s.get("date_kind", "published"))} {T.t(_day(s["date"]))}</div>'
-        f'<div data-credit style="margin-top:4px;font-size:22px;color:{FB.MUTE}">{T.t(S.short_url(s["url"], 62))}</div></div>'
-        for s in l["sources"].values())
-    checks = "".join(f'<div data-text style="padding:4px 0;font-size:26px;line-height:1.3;font-weight:500">\u2713 {T.t(sl["heading"])}</div>' for sl in l["slides"])
-    foot = (f'<div style="flex:{1.4 if len(l["slides"]) <= 4 else 2};display:flex;flex-direction:column;justify-content:center;border-top:1px solid {FB.HAIR}">'
-            f'<div data-text style="font-size:24px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:{FB.DIM}">Checked on {T.t(_day(today.isoformat()))}</div>'
-            f'<div style="margin-top:6px">{checks}</div>'
-            + FB.note("Plain-language summary written by AI. Each statement above was found in the text of the sources. "
-                      "It explains how things work; it is not advice or a forecast.", 22, FB.MUTE, 10) + "</div>")
-    return FB.stage(pic[0], pic[1], rows + foot, f"Sources \u00b7 {_day(today.isoformat())}", clear=330, spread=True)
 
 
 def build(lesson, today, fetch=None):
@@ -138,14 +115,14 @@ def build(lesson, today, fetch=None):
     l = verify(lesson, today, fetch)
     pic = FB.pick(subject(l), l["title"], label(l))
     n = len(l["slides"])
-    pics = FB.photos(subject(l), l["title"], label(l), pic, n + 2)
-    slides = [("cover", cover(l, pic))] + [(f"step{i}", step(l, i, pics[i])) for i in range(1, n + 1)] + [("sources", sources(l, today, pics[n + 1]))]
+    pics = FB.photos(subject(l), l["title"], label(l), pic, n + 1)
+    slides = [("cover", cover(l, pic))] + [(f"step{i}", step(l, i, pics[i])) for i in range(1, n + 1)]
     cap = [l["title"], "", l["lede"], ""]
     for i, sl in enumerate(l["slides"], 1):
         cap.append(f"{i}. {sl['heading']} {sl['body']}")
     cap += ["", "Source: " + "; ".join(s["publisher"] for s in l["sources"].values()) + ". Dates and links:"] + [f"{s['publisher']}, {s['title']}, {s.get('date_kind', 'published')} {s['date']}: {s['url']}" for s in l["sources"].values()]
     cap += ["", "Each statement was checked against the text of these sources. It explains how things work; it is not advice or a forecast.",
-            "", "Written by AI from named sources."]
+            *FB.photo_lines(pics), "", "Written by AI from named sources."]
     return {"slides": slides, "caption": "\n".join(cap), "headline": l["title"],
-            "alts": [f"{KICKER[l['kind']]}: {l['title']}."] + [f"{sl['heading']} {sl['body']}" for sl in l["slides"]] + ["Sources: " + "; ".join(s["publisher"] for s in l["sources"].values()) + "."],
+            "alts": [f"{KICKER[l['kind']]}: {l['title']}."] + [f"{sl['heading']} {sl['body']}" for sl in l["slides"]],
             "sources": list(l["sources"].values()), "topic": KICKER[l["kind"]]}

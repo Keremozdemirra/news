@@ -17,7 +17,7 @@ class OgCard(unittest.TestCase):
         self.assertIn("linear-gradient(to top,#000", html)        # the black fade
         self.assertIn("boardread.</div>", html)                   # the wordmark, top left
         self.assertIn("boardread.news", html)
-        self.assertIn("data-credit", html)
+        self.assertNotIn("data-credit", html)                     # the article carries the credit
         self.assertIn(f"width:{site.OG_W}px;height:{site.OG_H}px", html)
         self.assertEqual((site.OG_W, site.OG_H), (1200, 630))
 

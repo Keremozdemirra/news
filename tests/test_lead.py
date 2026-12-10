@@ -189,7 +189,7 @@ class Lead(Tmp):
         """2026-12-08-2000-2 (render 5) went to Telegram at 21:00 UTC in the serif plate the owner rejected. Bluesky shows the site's share card,
         which every build draws in the current system; Telegram, Threads and Facebook show the post's own card.jpg."""
         w = self.write_post("w", status="web", tier="web", score=12.0, urls=["w"], headlines=["Story w"], published=stamp(minutes=1),
-                            render_version=desk.R.T.RENDER_VERSION - 1)
+                            render_version=desk.R.T.SENDABLE_RENDER - 1)
         with self.at(45):
             desk.web_social(self.fact)
         self.assertEqual(sorted(self.load(w).get("platforms") or {}), ["bluesky"])

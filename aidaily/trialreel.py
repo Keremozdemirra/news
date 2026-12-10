@@ -208,6 +208,13 @@ def caption_for(post):
     return cap
 
 
+def with_credits(cap, info):
+    """The caption with the credit of every picture in the video and, for a voiced one, that the voice is AI: the video draws neither."""
+    line = desk.photo_line({}, info.get("credits") or [c for c in (info.get("credit") or "").split(" | ") if c])
+    line = " ".join(x for x in (line, "Voice: AI." if info.get("narrated") else "") if x)
+    return desk.with_ai_line(desk.with_photo_line(cap, line)) if line else cap
+
+
 def build(now=None, out=None, post=None, narrate=None):
     """Build the next story's video into media/<id>/reel.mp4 (or `out`) and record it as pending. Returns the pending record or None.
     `post` (a post dict) builds that story instead of picking one: the local samples."""
@@ -255,6 +262,7 @@ def build(now=None, out=None, post=None, narrate=None):
             st.setdefault("set_aside", {})[p["id"]] = now.isoformat(timespec="seconds")
             print(f"trial: {p['id']} set aside: {str(e)[-200:]}")
             continue
+        cap = with_credits(cap, info)
         rec = {"id": rid, "post": p["id"], "built": now.isoformat(timespec="seconds"), "narrated": bool(info.get("narrated")), "voice_plan": info.get("voice_plan"), "caption": cap,
                "seconds": info.get("seconds"), "gate_info": {k: info[k] for k in videogate.INFO_KEYS if info.get(k) is not None}}
         if post is not None:  # a local sample leaves no state

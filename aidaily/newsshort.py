@@ -355,14 +355,15 @@ def credit_with_edit(credit, edited):
 
 
 def base_layer(credit, site=False, fade=True):
-    """The part every frame shares: the fade up from the bottom, a light fade under the wordmark, the wordmark, the credit. `fade` false (a
+    """The part every frame shares: the fade up from the bottom, a light fade under the wordmark, the wordmark. The credit is kept in the
+    markup and not drawn (templates.head: the caption carries it; owner, 10 Dec 2026). `fade` false (a
     code-drawn card on black) leaves the black as it is: a fade would grey the white figure."""
     shade = (f'<div class=a style="left:0;top:0;width:{W}px;height:360px;background:linear-gradient(to bottom,rgba(0,0,0,.5),rgba(0,0,0,0))"></div>'
              f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:linear-gradient(to top,rgba(0,0,0,.94) 0%,rgba(0,0,0,.9) 17%,rgba(0,0,0,.8) 28%,'
              f'rgba(0,0,0,.5) 42%,rgba(0,0,0,.16) 56%,rgba(0,0,0,0) 66%)"></div>') if fade else ""
     body = (shade
             + f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
-            f'<div class=a style="left:{LEFT}px;bottom:{H - 1560}px;width:{640 if site else TEXT_W + 40}px;font-size:{22 if site else 24}px;font-weight:500;'
+            f'<div class=a data-credit style="display:none;left:{LEFT}px;bottom:{H - 1560}px;width:{640 if site else TEXT_W + 40}px;font-size:{22 if site else 24}px;font-weight:500;'
             f'color:rgba(255,255,255,.78);line-height:1.25">{T.e(credit)}</div>'
             + (f'<div class=a style="right:{W - 900}px;bottom:{H - 1560}px;font-size:26px;font-weight:600;color:#fff">boardread.news</div>' if site else ""))
     return page(body)
@@ -412,10 +413,10 @@ def file_label(date_text, story_date="2026-12-06"):
 
 def shot_strap(pic, callout=False):
     """The name line a shot carries, from its picture alone, so it survives every cut and split: the person's name only when that
-    person's face is in the picture, otherwise the place; the file-photo label whenever the picture is older than the story. Under a
-    large figure a place is not named (a figure over "White House ballroom" reads as the ballroom's cost): the label alone."""
+    person's face is in the picture, otherwise the place. That the pictures are from the archive is said in the caption. Under a
+    large figure a place is not named (a figure over "White House ballroom" reads as the ballroom's cost)."""
     name = pic.get("who") or (None if callout else pic.get("place"))
-    role = " \u00b7 ".join(x for x in (pic.get("role"), pic.get("file")) if x)
+    role = pic.get("role") or ""
     if not name and role:
         return (role, "")
     return (name, role) if (name or role) else None

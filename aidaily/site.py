@@ -1095,8 +1095,6 @@ def card_html(p, photo=None):
             mask = "linear-gradient(to right,transparent 0,#000 80px,#000 calc(100% - 80px),transparent 100%)" if width < OG_W - 1 else "none"
             img = (f'<img class="gr" src="file://{photo}"><img class="sm" src="file://{photo}" style="left:{(OG_W - width) // 2}px;width:{width}px;'
                    f'-webkit-mask-image:{mask}">')
-    # the credit travels with the photo (the article carries it in full)
-    credit = (f'<div class="c" data-credit>{T.e(entities.edited(credit_line(p)))}</div>' if photo and p.get("credit") else "")
     return f"""<!doctype html><meta charset="utf-8"><style>{face}
 *{{box-sizing:border-box;margin:0}}body{{position:relative;width:{OG_W}px;height:{OG_H}px;background:{T.FIELD};color:{T.TEXT};font-family:{T.SANS};overflow:hidden}}
 .ph{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}
@@ -1105,11 +1103,10 @@ def card_html(p, photo=None):
 .fade{{position:absolute;left:0;right:0;bottom:0;height:{OG_H * 0.8:.0f}px;background:linear-gradient(to top,#000 0%,#000 28%,rgba(0,0,0,.82) 50%,rgba(0,0,0,.4) 74%,rgba(0,0,0,0) 100%)}}
 .top{{position:absolute;left:0;right:0;top:0;height:170px;background:linear-gradient(to bottom,rgba(0,0,0,.6),rgba(0,0,0,0))}}
 .mark{{position:absolute;left:56px;top:40px;font:800 40px/1 {T.SANS};letter-spacing:{T.TRACK};text-shadow:0 2px 12px rgba(0,0,0,.45)}}
-h1{{position:absolute;left:56px;right:56px;bottom:{76 if credit else 72}px;font:800 {size}px/1.04 {T.SANS};letter-spacing:{T.HEAD_TRACK};text-wrap:balance;max-height:{OG_H - 190}px;
+h1{{position:absolute;left:56px;right:56px;bottom:72px;font:800 {size}px/1.04 {T.SANS};letter-spacing:{T.HEAD_TRACK};text-wrap:balance;max-height:{OG_H - 190}px;
 display:flex;align-items:flex-end}}
-.u{{position:absolute;right:56px;bottom:26px;font:500 22px/1 {T.SANS};color:#d6d6d6}}
-.c{{position:absolute;left:56px;bottom:22px;width:820px;font:500 18px/1.3 {T.SANS};color:#a8a8a8}}</style>
-<body>{img}<div class="fade"></div><div class="top"></div><div class="mark">boardread.</div><h1><span>{T.t(head)}</span></h1><div class="u">boardread.news</div>{credit}</body>"""
+.u{{position:absolute;right:56px;bottom:26px;font:500 22px/1 {T.SANS};color:#d6d6d6}}</style>
+<body>{img}<div class="fade"></div><div class="top"></div><div class="mark">boardread.</div><h1><span>{T.t(head)}</span></h1><div class="u">boardread.news</div></body>"""
 
 
 def share_card(p, photo, dest):

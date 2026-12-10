@@ -116,8 +116,7 @@ class Cover(unittest.TestCase):
     def test_covers_and_slides_share_the_one_field(self):
         s = story(self.tmp.name)
         # every card, the photo cover included, stands on the one black field with the same wordmark and no tab
-        for page in (FL.html(s, "photo"), FL.html(dict(s, _frame="window"), "photo"), T.detail(s, "Apple filed on Monday.", ["Reuters"]),
-                     T.sources_slide(s, ["Reuters", "CNA"])):
+        for page in (FL.html(s, "photo"), FL.html(dict(s, _frame="window"), "photo"), T.detail(s, "Apple filed on Monday.", ["Reuters"])):
             self.assertIn(T.FIELD, page)
             self.assertIn("boardread.", page)
             self.assertNotIn('class="tab"', page)

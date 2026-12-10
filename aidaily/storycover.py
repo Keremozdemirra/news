@@ -205,6 +205,13 @@ def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None, scale=1.0, room
     return _floating(photo_uri, kind, pos, (FRAME_W - width) // 2, 0, width, width < FRAME_W, False, ground=True)
 
 
+def hide_free(credit):
+    """The inline style that keeps a story's credit off the frame when the licence asks for none (public domain, CC0). A story has no
+    caption, so a CC BY photo's or a licensed logo's credit stays on it, small (owner, 10 Dec 2026: credits belong in the caption)."""
+    free = re.search(r"(?i)\b(?:CC0|public domain)\b", credit or "") and not re.search(r"(?i)\bCC BY\b|Logo: [^;]*(?:Apache|MIT|BSD|press kit)", credit)
+    return "display:none;" if free else ""
+
+
 def story_cover(photo_uri, headline, topic, credit, logo_uri="", logo_css="", logo_credit="", pos=None, shade="", zoom=1.0,
                 white_logo=False, top=0):
     """photo_uri: the licensed photo (file://); credit: its credit line; logo_uri: a licensed logo (a white one is drawn);
@@ -220,7 +227,7 @@ def story_cover(photo_uri, headline, topic, credit, logo_uri="", logo_css="", lo
     logo += (f'<img data-logo src="{logo_uri}" style="position:absolute;{logo_css};filter:{"" if white_logo else "brightness(0) invert(1) "}drop-shadow(0 4px 18px rgba(0,0,0,.55))">'
              if logo_uri else "")
     return T.head() + f"""
-<div style="position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;color:#fff;font-family:{T.SANS}">
+<div class="story" style="position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;color:#fff;font-family:{T.SANS}">
   {under}
   <div style="position:absolute;left:0;right:0;top:0;height:560px;background:linear-gradient(to bottom,rgba(0,0,0,.55),rgba(0,0,0,0))"></div>
   {logo}
@@ -230,7 +237,7 @@ def story_cover(photo_uri, headline, topic, credit, logo_uri="", logo_css="", lo
     <div style="font-weight:500;font-size:30px;letter-spacing:.12em;text-transform:uppercase;color:#f0f0f0;margin-bottom:26px">{T.e(topic)}</div>
     <div style="font-weight:800;font-size:{_size(headline)}px;line-height:1.04;letter-spacing:-0.025em;text-wrap:balance;padding-right:8px">{T.t(headline)}</div>
     <div style="display:flex;justify-content:space-between;gap:40px;align-items:flex-end;margin-top:40px;color:#a8a8a8;font-weight:500">
-      <span data-credit style="font-size:22px;line-height:1.3;max-width:680px">{T.e(line)}</span><span style="font-size:24px;color:#d8d8d8;white-space:nowrap">boardread.news</span>
+      <span data-credit style="{hide_free(line)}font-size:22px;line-height:1.3;max-width:680px">{T.e(line)}</span><span style="font-size:24px;color:#d8d8d8;white-space:nowrap;margin-left:auto">boardread.news</span>
     </div>
   </div>
 </div></body></html>"""

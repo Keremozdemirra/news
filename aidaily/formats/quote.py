@@ -71,17 +71,16 @@ def context(c, pic):
     body = (FB.note(f"{c['person']}, {c['role']}", 28, FB.DIM, 0, 700) + FB.head(c["headline"], FB.scale(c["headline"], ((60, 40), (90, 38), (999, 36))), top=8)
             + '<div style="flex:1;min-height:20px"></div>'
             + f'<div data-text style="padding:26px 0;border-top:1px solid {FB.HAIR};border-bottom:1px solid {FB.HAIR};font-size:{size}px;font-weight:500;line-height:1.3;color:{FB.WHITE};text-wrap:pretty">{T.t(shown)}</div>'
-            + FB.note("The paragraph above is the source's own text, unchanged.", 26, FB.DIM, 20)
-            + FB.credit(f"{c['publisher']}, {_day(c['date'])}: {S.short_url(c['url'], 60)}", top=14))
+            + FB.note("The paragraph above is the source's own text, unchanged.", 26, FB.DIM, 20))
     return FB.stage(pic[0], pic[1], body, "In context", clear=380, spread=True)
 
 
 def build(c):
     cap = [f'“{c["quote"]}”', f'{c["person"]}, {c["role"]}', "", c["headline"], "",
-           f'Source: {c["publisher"]}, {_day(c["date"])}, {c["url"]}', "The quote is word for word from the source article.", "",
-           "Written by AI from named sources."]
+           f'Source: {c["publisher"]}, {_day(c["date"])}, {c["url"]}', "The quote is word for word from the source article."]
     pic = FB.pick(c["subject"], c["headline"], "Quote")
     inner = FB.photos(c["subject"], c["headline"], "Quote", pic, 2)[1]
+    cap += [*FB.photo_lines((pic, inner)), "", "Written by AI from named sources."]
     return {"slides": [("quote", card(c, pic)), ("context", context(c, inner))], "caption": "\n".join(cap), "headline": f'{c["person"]}: {c["quote"][:70]}',
             "alts": [f'Quote card: “{c["quote"]}”, {c["person"]}, {c["role"]}.', f'The paragraph the quote comes from, in {c["publisher"]}.'],
             "sources": [{"publisher": c["publisher"], "url": c["url"], "date": c["date"]}], "topic": "Quote"}

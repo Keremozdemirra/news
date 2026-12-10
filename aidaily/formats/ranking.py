@@ -141,30 +141,13 @@ def listing(ds, rows, label, pic):
     return FB.stage(pic[0], pic[1], body, "Latest priced round" if reported else "Change over 30 days", clear=400, spread=True)
 
 
-def sources(ds, rows, label, pic):
-    lines = ""
-    for r in rows:
-        s = r["source"]
-        lines += (f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:6px 0;border-top:1px solid {FB.HAIR}">'
-                  f'<div data-text style="font-size:30px;font-weight:800;line-height:1.2">{T.t(r["name"])} <span style="font-weight:500;color:{FB.DIM}">'
-                  f'\u00b7 {T.t(s["publisher"])}, {T.t(_dm(s["date"]) + " " + s["date"][:4])}</span></div>'
-                  f'<div data-credit style="margin-top:2px;font-size:22px;line-height:1.3;color:{FB.MUTE}">{T.t(S.short_url(s["url"], 62))}</div></div>')
-    if ds.get("excluded"):
-        x = ds["excluded"][0]
-        s = x["source"]
-        lines += (f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:6px 0;border-top:1px solid {FB.HAIR}"><div data-text style="font-size:24px;line-height:1.3;color:{FB.DIM}">Left out: {T.t(x["name"])}, {T.t(x["why"])} '
-                  f'({T.t(s["publisher"])}, {T.t(_dm(s["date"]) + " " + s["date"][:4])}).</div></div>')
-    lines += f'<div style="flex:1.3;display:flex;flex-direction:column;justify-content:center;border-top:1px solid {FB.HAIR}">' + FB.note(ds["foot"], 26, FB.DIM, 0) + '</div>'
-    return FB.stage(pic[0], pic[1], lines, f"Sources \u00b7 read {_dm(ds['read'])} {ds['read'][:4]}", clear=380, spread=True)
-
-
-def caption(ds, rows, label):
+def caption(ds, rows, label, pics=()):
     lines = [ds["title"], ""]
     for i, r in enumerate(rows, 1):
         lines.append(f"{i}. {r['name']}: {_shown(r, ds)}" + (" (reported)" if r.get("reported") else "") + f", {r['note']}")
     pubs = "; ".join(dict.fromkeys(r["source"]["publisher"] for r in rows))
     lines += ["", f"Source: {pubs}. Dates and links:"] + [f"{r['name']}: {r['source']['publisher']}, {r['source']['date']}, {r['source']['url']}" for r in rows]
-    lines += ["", ds["foot"], "", "Written by AI from named sources."]
+    lines += ["", ds["foot"], *FB.photo_lines(pics), "", "Written by AI from named sources."]
     return "\n".join(lines)
 
 
@@ -173,10 +156,9 @@ def build(ds, label=None):
     rows = rows_of(ds)
     label = label or f"{_dm(ds['read'])} {ds['read'][:4]}"
     pic = FB.pick(subjects(ds, rows), ds["title"], f"{ds['kicker']} \u00b7 {label}")
-    _, a, b = FB.photos(subjects(ds, rows), ds["title"], f"{ds['kicker']} \u00b7 {label}", pic, 3)
-    slides = [("cover", cover(ds, rows, label, pic)), ("list", listing(ds, rows, label, a)), ("sources", sources(ds, rows, label, b))]
+    _, a = FB.photos(subjects(ds, rows), ds["title"], f"{ds['kicker']} \u00b7 {label}", pic, 2)
+    slides = [("cover", cover(ds, rows, label, pic)), ("list", listing(ds, rows, label, a))]
     alts = [f"{ds['title']}. Number one: {rows[0]['name']}, {_shown(rows[0], ds)}.",
-            "; ".join(f"{i}. {r['name']} {_shown(r, ds)}" for i, r in enumerate(rows, 1)) + ".",
-            "Sources: " + "; ".join(f"{r['name']}, {r['source']['publisher']} {r['source']['date']}" for r in rows) + "."]
-    return {"slides": slides, "caption": caption(ds, rows, label), "headline": ds["title"], "alts": alts,
+            "; ".join(f"{i}. {r['name']} {_shown(r, ds)}" for i, r in enumerate(rows, 1)) + "."]
+    return {"slides": slides, "caption": caption(ds, rows, label, (pic, a)), "headline": ds["title"], "alts": alts,
             "sources": [r["source"] for r in rows], "topic": ds["kicker"]}

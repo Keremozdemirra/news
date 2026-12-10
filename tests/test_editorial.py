@@ -443,7 +443,7 @@ class PostDesign(unittest.TestCase):
 
     def test_cards_and_slides_are_flat_on_the_black_field_with_no_tab(self):
         s = self.story()
-        slides = [T.detail(s, "Talks are at an early stage.", ["FT"]), T.sources_slide(s, ["FT", "CNA"]),
+        slides = [T.detail(s, "Talks are at an early stage.", ["FT"]),
                   T.number_slide(self.story(headline="UK net migration falls sharply", figure="77,000",
                                             dek="Net migration fell to 77,000 in the year to June."))]
         for html in [T.card(s)] + slides:
@@ -477,7 +477,7 @@ class PostDesign(unittest.TestCase):
                                          dek="The province now expects a surplus of C$8.5 billion this year."))
         self.assertIn(">C$8.5B<", html)
         self.assertIn("expects a surplus of C$8.5 billion", html)
-        self.assertIn("Source: Financial Times; Bloomberg; CNA", html)
+        self.assertNotIn("Source:", html)   # the caption names them
 
     def test_number_slide_falls_back_to_the_report_and_skips_years_and_scores(self):
         from aidaily import desk
@@ -494,20 +494,6 @@ class PostDesign(unittest.TestCase):
                                                   dek="The deal runs until 2029.")), "")
         self.assertEqual(T.number_line(self.story(headline="Bournemouth win", figure="2-1", dek="They won 2-1 away.")), "")
 
-    def test_sources_slide_lists_every_newsroom_and_asks_only_when_told(self):
-        html = T.sources_slide(self.story(), ["FT", "Bloomberg", "CNA"])
-        self.assertIn("Reported by", html)          # the heading; no count of newsrooms on a slide any more
-        self.assertNotRegex(html, r"\d+ newsrooms")
-        for name in ("FT", "Bloomberg", "CNA"):
-            self.assertIn(f">{name}<", html)
-        self.assertIn("Full story and sources", html)  # the foot says where; the slide does not repeat it
-        self.assertNotIn("Every link is on the article", html)
-        self.assertIn("Comment SOURCE", T.sources_slide(self.story(), ["FT"], cta=True))
-        one = T.sources_slide(self.story(), ["Bloomberg"])
-        self.assertIn("Reported by Bloomberg", one)
-        self.assertNotIn("<ol", one)
-
-
 class ExtendedCarousel(unittest.TestCase):
     def rows(self, figure=""):
         s = {"headline": "UK net migration falls to 77,000", "figure": figure,
@@ -522,10 +508,10 @@ class ExtendedCarousel(unittest.TestCase):
         with mock.patch.dict(desk.CONFIG["growth"], {"carousel_extended": False}):
             self.assertEqual(desk.extra_slides(*self.rows("77,000"), web=False, ctas=0), [])
 
-    def test_on_four_slides_with_a_figure_three_without_none_on_the_web(self):
+    def test_on_a_third_slide_with_a_figure_none_without_none_on_the_web(self):
         with mock.patch.dict(desk.CONFIG["growth"], {"carousel_extended": True}):
-            self.assertEqual([n for n, _ in desk.extra_slides(*self.rows("77,000"), web=False, ctas=0)], ["number", "sources"])
-            self.assertEqual([n for n, _ in desk.extra_slides(*self.rows(""), web=False, ctas=0)], ["sources"])
+            self.assertEqual([n for n, _ in desk.extra_slides(*self.rows("77,000"), web=False, ctas=0)], ["number"])
+            self.assertEqual([n for n, _ in desk.extra_slides(*self.rows(""), web=False, ctas=0)], [])
             self.assertEqual(desk.extra_slides(*self.rows("77,000"), web=True, ctas=0), [])
 
     def test_no_sentence_is_read_twice_across_the_slides(self):
@@ -548,21 +534,14 @@ class ExtendedCarousel(unittest.TestCase):
 
 
 class Newsrooms(unittest.TestCase):
-    def test_card_count_matches_the_list(self):
+    def test_the_names_are_newsrooms_and_the_card_prints_no_count(self):
         # the card said "Reported by 8 newsrooms" over a slide listing four, one of them an aggregator
         s = {"source": "TechCrunch", "newsrooms": ["TechCrunch", "Techmeme", "Engadget", "FT", "The Decoder", "BBC", "CNBC"],
              "timeline": [["x", ""]] * 9}
         names = desk.outlets(s, s)
         self.assertNotIn("Techmeme", names)
-        slide = T.sources_slide(s, names)
-        self.assertIn("Reported by", slide)                  # the slide lists every name; it prints no count
-        self.assertNotRegex(slide, r"\d+ newsrooms")
-        for name in names:
-            self.assertIn(name, slide)
         self.assertNotIn("newsrooms", T.card(s))                # v3: the cover face carries no count
         self.assertEqual(desk.reported_by(names), "TechCrunch; Engadget; Financial Times; The Decoder and 2 more")
-        one = {"source": "CNBC Top News", "newsrooms": ["CNBC"]}
-        self.assertNotIn("Reported by 1 newsroom", T.sources_slide(one, desk.outlets(one, one)))
 
 
 class Caption(unittest.TestCase):

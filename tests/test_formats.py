@@ -106,8 +106,9 @@ class Quote(unittest.TestCase):
         slides = dict(quote.build(c)["slides"])
         for part in ("Sébastien Martin", "French Industry Minister"):   # the cover names who said it
             self.assertIn(part, slides["quote"])
-        for part in ("Sébastien Martin", "French Industry Minister", "Politico Europe", "1 Dec 2026"):   # the second slide says where and when
+        for part in ("Sébastien Martin", "French Industry Minister"):
             self.assertIn(part, slides["context"])
+        self.assertIn("Source: Politico Europe, 1 Dec 2026", quote.build(c)["caption"])   # where and when: the caption
 
     def test_a_story_without_a_person_gives_no_card(self):
         with self.assertRaises(S.Unsourced):
@@ -150,9 +151,11 @@ class Numbers(unittest.TestCase):
             numbers.make(POST, "Title\nThe company raised $75 million in a round that closed on Monday afternoon.\nNothing else happened.\n")
 
     def test_the_card_names_the_source_and_prints_all_three_figures(self):
-        slides = dict(numbers.build(numbers.make(POST, ARTICLE))["slides"])
-        for part in ("$75 million", "$84 million", "$500 million", "Politico Europe"):
-            self.assertIn(part, slides["figures"] + slides["source"])
+        built = numbers.build(numbers.make(POST, ARTICLE))
+        for part in ("$75 million", "$84 million", "$500 million"):
+            self.assertIn(part, dict(built["slides"])["figures"])
+        self.assertIn("Source: Politico Europe", built["caption"])
+        self.assertNotIn("Politico Europe", "".join(h for _, h in built["slides"]))
 
 
 def src(pub="Reuters", d="2026-11-06", url="https://example.com/a"):
@@ -183,12 +186,12 @@ class Ranking(unittest.TestCase):
             with self.assertRaises(S.Unsourced, msg=str(bad)):
                 ranking.build(ds)
 
-    def test_the_last_slide_names_every_rows_publisher_and_date(self):
+    def test_the_caption_names_every_rows_publisher_and_date(self):
         ds = {**DS, "rows": [row(n, v, src(f"Pub{n}", f"2026-11-0{v}")) for n, v in (("A", 5), ("B", 4), ("C", 3), ("D", 2))]}
-        slides = dict(ranking.build(ds)["slides"])
+        built = ranking.build(ds)
+        self.assertEqual([n for n, _ in built["slides"]], ["cover", "list"])
         for n, v in (("A", 5), ("B", 4), ("C", 3), ("D", 2)):
-            self.assertIn(f"Pub{n}", slides["sources"])
-            self.assertIn(f"{v} Nov 2026", slides["sources"])
+            self.assertIn(f"{n}: Pub{n}, 2026-11-0{v}", built["caption"])
 
     def test_the_caption_lists_each_source_with_its_link(self):
         cap = ranking.build(DS)["caption"]
@@ -272,7 +275,7 @@ class Lesson(unittest.TestCase):
         for l in lesson.load():
             lesson.verify(l, TODAY, fake({}))      # numbers covered by evidence, every source dated, stamp fresh
             built = lesson.build(l, TODAY, fake({}))
-            self.assertTrue(built["slides"][-1][0] == "sources")
+            self.assertTrue(built["slides"][-1][0].startswith("step"))
             self.assertIn("Source: ", built["caption"])
             assert_no_photo_twice_in_a_row(self, built["slides"])
 
@@ -350,7 +353,7 @@ class Schedule(unittest.TestCase):
             post = json.loads(path.read_text())
             self.assertEqual((post["kind"], post["format"], post["status"], post["tier"]), ("data", "ranking", "queued", "instagram"))
             self.assertEqual(desk.audit(post), [])
-            self.assertEqual(post["cards"], ["cover.jpg", "list.jpg", "sources.jpg"])
+            self.assertEqual(post["cards"], ["cover.jpg", "list.jpg"])
         with mock.patch.object(desk, "QUEUE", q), mock.patch.object(desk, "STATE", s), mock.patch.object(schedule, "content", side_effect=S.Unsourced("no source")):
             self.assertIsNone(schedule.queue("quote", t, render=False))
             self.assertFalse((q / schedule.pid(t, "quote")).exists())
@@ -496,7 +499,7 @@ class FullBleed(unittest.TestCase):
             self.skipTest("no Chrome")
         files, held = FR.render(ranking.build(DS), tempfile.mkdtemp())
         self.assertEqual(held, [])
-        self.assertEqual(len(files), 3)
+        self.assertEqual(len(files), 2)
 
 
 if __name__ == "__main__":

@@ -200,7 +200,7 @@ class OldCardNeverSent(unittest.TestCase):
 
     def test_a_queued_post_from_an_older_render_goes_to_the_site_not_to_the_platforms(self):
         path = self.tmp / "post.json"
-        p = post(render_version=T.RENDER_VERSION - 1, publish_after="2026-12-08T10:00:00+00:00", story="story.jpg")
+        p = post(render_version=T.SENDABLE_RENDER - 1, publish_after="2026-12-08T10:00:00+00:00", story="story.jpg")
         self.assertTrue(desk.old_card_kept_home(p, path))
         self.assertEqual((p["status"], p["tier"], p["story"]), ("web", "web", ""))
         self.assertNotIn("publish_after", p)
@@ -209,6 +209,7 @@ class OldCardNeverSent(unittest.TestCase):
     def test_a_current_post_and_a_special_post_are_sent_as_they_are(self):
         path = self.tmp / "post.json"
         self.assertFalse(desk.old_card_kept_home(post(render_version=T.RENDER_VERSION), path))
+        self.assertFalse(desk.old_card_kept_home(post(render_version=T.SENDABLE_RENDER), path))   # the same look with a credit line still goes out
         self.assertFalse(desk.old_card_kept_home(post(render_version=1, kind="data"), path))
         self.assertFalse(path.exists())
 

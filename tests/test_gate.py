@@ -184,25 +184,13 @@ class ExtraSlides(unittest.TestCase):
                 "dek": "Verizon would pay $6B for the fibre operator, Bloomberg reported.",
                 "_assets": {"photo": "", "logo": "", "logos": [], "logo_names": [], "credit": "", "file": "", "kind": ""}}
 
-    def test_number_and_sources_slides_pass(self):
+    def test_the_number_slide_passes(self):
         with tempfile.TemporaryDirectory() as tmp, mock.patch.object(T, "domain", return_value="boardread.news"):
-            for name, html in (("number", T.number_slide(self.story())),
-                               ("sources-3", T.sources_slide(self.story(), ["Financial Times", "Bloomberg", "Mint"])),
-                               ("sources-8", T.sources_slide(self.story(), [f"Newsroom {i}" for i in range(1, 11)], cta=True))):
+            for name, html in (("number", T.number_slide(self.story())),):
                 png = Path(tmp) / f"{name}.png"
                 render.shoot(html, png, 1080, 1350)
                 with self.subTest(slide=name):
                     self.assertEqual(gate.check(html, "feed", png), [])
-
-
-    # Regression (found 2 Dec 2026, fixed the same day): T.sources_slide(story, ["Fortune"]) (one newsroom) leaves an empty band of 16 percent of the
-    # canvas, over gate.DEAD (15 percent), so the gate would hold a post carrying it.
-    def test_a_sources_slide_with_one_newsroom_passes(self):
-        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(T, "domain", return_value="boardread.news"):
-            html = T.sources_slide(self.story(), ["Fortune"])
-            png = Path(tmp) / "s1.png"
-            render.shoot(html, png, 1080, 1350)
-            self.assertEqual(gate.check(html, "feed", png), [])
 
 
 @unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")

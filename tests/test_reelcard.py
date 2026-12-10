@@ -82,21 +82,16 @@ class Says(unittest.TestCase):
         s = dict(STORY, dek="")
         self.assertEqual(RC.fact(s), ("", ""))
         parts, total = RC.plan(s)
-        self.assertEqual([p[0] for p in parts], ["base", "meta", "head", "source", "end"])
+        self.assertEqual([p[0] for p in parts], ["base", "meta", "head", "end"])
         self.assertEqual(parts[2][2], RC.HEAD_ALONE)
 
     def test_a_dek_that_restates_the_headline_is_skipped(self):
         s = dict(STORY, dek="South Korean banks' net profit rises 2.1% to 21.5 trillion won.")
         self.assertEqual(RC.fact(s), ("", ""))
 
-    def test_source_line_names_the_newsrooms_only_when_the_meta_line_does_not(self):
-        self.assertEqual(RC.source_line(STORY), "Reported by The Korea Herald, Yonhap and Reuters")
-        self.assertEqual(RC.source_line(dict(STORY, outlets=["The Korea Herald"])), "")
-        self.assertEqual(RC.source_line(dict(STORY, primary="OpenAI blog")), "Announced by OpenAI")
-
     def test_plan_order_and_length(self):
         parts, total = RC.plan(STORY)
-        self.assertEqual([p[0] for p in parts], ["base", "meta", "head", "fact", "source", "end"])
+        self.assertEqual([p[0] for p in parts], ["base", "meta", "head", "fact", "end"])
         for (_, a_in, a_out), (_, b_in, _) in zip(parts[2:], parts[3:]):
             self.assertAlmostEqual(a_out, b_in)  # each beat hands over to the next
         self.assertLessEqual(total, 15)
@@ -116,7 +111,7 @@ class SafeArea(unittest.TestCase):
                      _assets={"photo": photo.as_uri(), "credit": "Photo: K. Zirkel, CC BY 4.0, via Wikimedia Commons",
                               "file": "P.jpg", "kind": "photo", "logos": []})
             for name in RC.LAYOUTS:
-                for part in ("base", "meta", "head", "fact", "source"):
+                for part in ("base", "meta", "head", "fact"):
                     png = Path(tmp) / f"{name}-{part}.png"
                     page = RC.layer(s, name, part)
                     if part == "base":  # the mark, the logo and the credit row only: the fades run edge to edge
@@ -210,7 +205,7 @@ class V3Contract(unittest.TestCase):
 
     def test_the_structures_that_keep_the_old_geometry_paint_no_dark_look(self):
         for name in ("check", "plain"):
-            for part in ("base", "meta", "head", "fact", "source", "end"):
+            for part in ("base", "meta", "head", "fact", "end"):
                 html = RC.layer(dict(STORY, _assets=self.ASSETS), name, part)
                 for bad in ("rgba(", "border-radius", "linear-gradient", "#fff;", '"#fff"', "#c8102e", "#9aa0a8", "#3a3a3a"):
                     self.assertNotIn(bad, html, f"{name}/{part}")
@@ -228,7 +223,7 @@ class V3Contract(unittest.TestCase):
         s = dict(STORY, _assets=self.ASSETS)
         for name in RC.PLACES:
             self.assertEqual(RC.GEO[name]["band"], (0, RC.H), name)
-            for part in ("base", "meta", "head", "fact", "source", "end"):
+            for part in ("base", "meta", "head", "fact", "end"):
                 html = RC.layer(s, name, part)
                 for bad in ("data-plate", 'class="tab', 'class="serif', "box-shadow", "#FFD", "#ffd"):
                     self.assertNotIn(bad, html, f"{name}/{part}")

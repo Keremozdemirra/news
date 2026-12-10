@@ -456,7 +456,7 @@ def hashtags(post):
     return " ".join(x for x in ("#Shorts", f"#{topic}" if topic else "", f"#{who}" if 2 < len(who) < 30 else "") if x)
 
 
-def description(post, credit):
+def description(post, credit, narrated=False):
     """The news sentence first (it is what shows under the Short), then who reported it, then the link to the full
     story and sources, then the photo credit and the hashtags; the AI line closes it (_fit_description)."""
     news = _clean(post.get("dek")) or _clean(post["headlines"][0])
@@ -472,6 +472,8 @@ def description(post, credit):
         lic = re.search(r"\bCC BY \d(?:\.\d)?", credit)
         if lic and entities.licence_url(lic.group(0)):
             lines.append(f"Licence: {entities.licence_url(lic.group(0))}")
+    if narrated:  # said here and by YouTube's own label, not on the picture (owner, 10 Dec 2026)
+        lines += ["", "Voice: AI."]
     if desk.lane(post):  # the series name, fixed for four weeks (algorithms-2026-11-30.md action 4)
         lines += ["", f"BoardRead · {desk.lane(post)}"]
     lines += ["", hashtags(post)]
@@ -490,12 +492,12 @@ def _fit_description(text):
 AI_LINE = "Written by AI from the sources listed."
 
 
-def metadata(post, credit, claim=""):
+def metadata(post, credit, claim="", narrated=False):
     """The videos resource for insert. containsSyntheticMedia is set although the pictures are real: the text is
     written by AI, and the flag is the conservative choice (YouTube says it does not limit reach,
     support.google.com/youtube/answer/14328491)."""
     tags = [x for x in (desk.lane(post), post.get("series", ""), post.get("topic"), "business news", "news") if x]
-    return {"snippet": {"title": short_title(post, claim) or title(post), "description": description(post, credit), "categoryId": NEWS_CATEGORY,
+    return {"snippet": {"title": short_title(post, claim) or title(post), "description": description(post, credit, narrated), "categoryId": NEWS_CATEGORY,
                         "tags": tags, "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": _status()}
 
@@ -538,7 +540,7 @@ def metadata_job(job, credit=""):
     if job["structure"] == "replay":
         from . import replay
         return replay.metadata(job, credit)
-    return metadata(job["post"], credit, job.get("claim", ""))
+    return metadata(job["post"], credit, job.get("claim", ""), bool(job.get("narrated")))
 
 
 # choice
@@ -1088,7 +1090,7 @@ def run(http=_http, render=build):
             st["replay_day"] = day
         _save(st)  # on disk before the upload: never twice
         try:
-            vid = upload(mp4, metadata_job(job, credit), token, http)
+            vid = upload(mp4, metadata_job(dict(job, narrated=info.get("narrated")), credit), token, http)
             rec["media"] = keep_copy(mp4, job["key"])
             if post and rec["media"]:
                 from . import autoshort

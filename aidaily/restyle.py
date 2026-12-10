@@ -138,7 +138,10 @@ def redraw(post, path, desk=None, R=None, scratch=False):
     shutil.rmtree(tmp, ignore_errors=True)
     tmp.mkdir(parents=True)
     try:
-        cards = post.get("cards") or ["card.jpg", "detail.jpg"]
+        # the slide of newsroom names is gone (owner, 10 Dec 2026): the caption names them
+        cards = [c for c in post.get("cards") or ["card.jpg", "detail.jpg"] if c != "sources.jpg"]
+        if post.get("cards"):
+            post["cards"] = cards
         extras = [c[:-4] for c in cards if c not in ("card.jpg", "detail.jpg")]
         web = post.get("tier") == "web"
         m = {"source": story["source"], "url": (post.get("urls") or [""])[0], "headline": story["headline"],
@@ -158,8 +161,6 @@ def redraw(post, path, desk=None, R=None, scratch=False):
             pages["_detail_args"] = (text, detail_args)
         if "number" in extras:
             pages["number"] = T.number_slide(story)
-        if "sources" in extras:
-            pages["sources"] = T.sources_slide(story, desk.outlets(m, story), cta=bool(post.get("source_cta")))
         detail_text_args = pages.pop("_detail_args", None)
         if not all(pages.values()):
             return False, "a slide the record cannot rebuild"
@@ -206,7 +207,7 @@ def run(limit=6, desk=None, R=None):
         except Exception as e:  # noqa: BLE001  a redraw never costs a post: the old images stay
             ok, why = False, f"{type(e).__name__}: {str(e)[:160]}"
         fresh = json.loads(Path(path).read_text())
-        for k in ("photo_file", "credit", "credit_file", "photo_kind", "photo_alt", "photo_alt_file", "photo_meta"):
+        for k in ("photo_file", "credit", "credit_file", "photo_kind", "photo_alt", "photo_alt_file", "photo_meta", "cards"):
             if ok and k in post:   # a scratch redraw may have taken another photo: the record follows the picture drawn
                 fresh[k] = post[k]          # read again: nothing else may have moved it meanwhile
         if fresh.get("status") != "queued" or fresh.get("attempted") or fresh.get("media_id"):

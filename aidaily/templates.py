@@ -29,8 +29,12 @@ SANS = "'Libre Franklin',Arial,sans-serif"     # every word: headlines and figur
 # Stamped on every post when its images are drawn. Bump it when the covers or slides change look: restyle.run draws the
 # images of a queued, unsent post again when its stamp is older (no stamp: render 1, the white system; 2: the dark covers
 # with the amber accent, 1 Dec 2026; 3: the same covers with the accent made neutral, 2 Dec 2026; 4: post design v3; 5: full-bleed photo under a black fade, 7 Dec 2026;
-# 6: every image in that system, no paper cover, no tab box, no serif, 8 Dec 2026 - a queued render 5 card can still be paper).
-RENDER_VERSION = 6
+# 6: every image in that system, no paper cover, no tab box, no serif, 8 Dec 2026 - a queued render 5 card can still be paper;
+# 7: no photo credit and no source line on an image, 10 Dec 2026).
+RENDER_VERSION = 7
+# The oldest render that may still be sent when a redraw is not possible. Render 6 is the same look with the credit line at the foot: holding
+# the day's site posts back from Threads, Telegram and Facebook for that line would cost more than the line does.
+SENDABLE_RENDER = 6
 TRACK = "-0.03em"  # the wordmark's tracking, as the site sets it
 HEAD_TRACK = "-0.025em"  # headlines, in Franklin 800
 LABEL = {"funding": "Funding", "launch": "Launch", "research": "Research", "policy": "Policy",
@@ -522,7 +526,11 @@ def head():
             f".num{{font-variant-numeric:tabular-nums lining-nums}}.kick{{font-weight:700}}.hd{{font-family:{SANS};letter-spacing:{HEAD_TRACK}}}"
             # the wordmark: plain white type on the field or the photo, no box (the tab was dropped on 8 Dec 2026)
             f".mark{{display:inline-block;color:{TEXT};font:800 28px/1 {SANS};letter-spacing:{TRACK};white-space:nowrap}}"
-            ".mark.tall{font-size:34px}</style></head><body>")
+            ".mark.tall{font-size:34px}"
+            # owner, 10 Dec 2026: no photo credit and no source line on a post's picture or video; the caption carries them
+            # (desk.with_photo_line). The line stays in the markup, where the gate checks that the photo has one. A story has no
+            # caption, so its frame keeps it.
+            "[data-credit]{display:none}.story [data-credit]{display:block}</style></head><body>")
 
 
 TOPICS = {"AI", "Tech", "Business", "Markets", "Economy", "Politics", "World", "Culture", "Sport"}
@@ -743,9 +751,9 @@ def dek_adds(story):
 
 def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means", end=True, fill=False, source="", info="",
            figure_line=""):
-    """Second slide of a single-story post, on the black field: the checked report in white Franklin and who reported it.
+    """Second slide of a single-story post, on the black field: the checked report in white Franklin (who reported it is in the caption).
     A labelled note sits under the report when there is one: what BoardRead added (contribution.py: "From the filing",
-    "BoardRead check", "Earlier on BoardRead"), with its source in small type, or the checked "what it means" line.
+    "BoardRead check", "Earlier on BoardRead"), or the checked "what it means" line.
     end: the carousel's last slide, which carries the follow and site line; otherwise the site alone. The report
     text shrinks in the browser if it would push the foot off the slide (a long report did, 2026-11-28, and the
     gate held the post). fill: the report grows until the slide is full, for a report so short that even its largest
@@ -773,7 +781,7 @@ def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means",
         figure = (f'<div style="margin-top:28px;padding-top:28px;border-top:1px solid {LINE};display:flex;align-items:baseline;gap:32px">'
                   f'<div class="num hd" style="font-size:{min(96 if so_what else 160, int(400 / (0.62 * max(len(fig), 1))))}px;font-weight:800;line-height:0.9;'
                   f'letter-spacing:-0.02em;flex:none">{e(fig)}</div><div><div style="font-size:30px;line-height:1.3;font-weight:500">{t(figure_line)}</div>'
-                  f'<div style="margin-top:10px;font-size:22px;color:{GREY}">Source: {e(desk_reported(outlets, story))}</div></div></div>')
+                  f'</div></div>')
     new_path = bool(info or figure_line)
     # the cover sets the short cover headline: the full one stands here once, so a slide Instagram shows on its own still
     # names the story. With no cover headline the cover already set it, and a second copy only repeats it
@@ -792,17 +800,14 @@ def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means",
         meaning = (f'<div style="margin-top:8px;padding-top:32px;padding-bottom:24px;border-top:1px solid {LINE}">'
                    f'<div style="font-size:24px;font-weight:700;color:{GREY}">{e(label)}</div>'
                    f'<div class="hd" style="margin-top:14px;font-size:{min(max(size - 4, 34), 48)}px;font-weight:800;line-height:1.24;letter-spacing:{HEAD_TRACK}">{t(so_what)}</div>'
-                   + (f'<div style="margin-top:14px;font-size:22px;color:{GREY}">Source: {e(source)}</div>' if source else "") + '</div>')
-    from . import desk
-    src = desk.reported_by(outlets) if outlets else story.get("source", "")
+                   + '</div>')
     # a filled slide shares the room its lines cannot take between the paragraphs (the fit stops at a whole line, which
     # left a fifth of the slide empty under a two-sentence report); the block cannot shrink below its text, so the fit
     # still sees a size that is too large
     spread = "flex:1;display:flex;flex-direction:column;justify-content:space-evenly;" if fill else ""
     inner = (f'{headline_h2}{label_div}{where}'
              f'<div data-fill data-max="{size}" data-floor="24" style="{spread}margin-top:{28 if new_path else 40}px;font-size:{size}px;font-weight:500;'
-             f'line-height:1.26;letter-spacing:-0.006em">{paras}</div>{figure}{meaning}{"" if fill else "<div style=flex:1></div>"}'
-             f'{rule()}<div style="padding-top:24px;font-size:24px;color:{GREY};line-height:1.4">Reported by {e(src)}</div>')
+             f'line-height:1.26;letter-spacing:-0.006em">{paras}</div>{figure}{meaning}{"" if fill else "<div style=flex:1></div>"}')
     return _page(topic_label(story), day(story), inner, brand, end, _detail_logo(story))
 
 
@@ -813,11 +818,6 @@ def rule(side=72, top=0):
     """The rule: one grey line across the field, between its margins, closing a block of type. `side` is kept for the
     callers that named their column's padding."""
     return f'<div data-bleed style="margin:{top}px 0 0;height:2px;background:{HAIR_STRONG};flex:none"></div>'
-
-
-def desk_reported(outlets, story):
-    from . import desk
-    return desk.reported_by(outlets) if outlets else story.get("source", "")
 
 
 def _wordmark_row(brand):
@@ -831,7 +831,7 @@ def _end_cta(brand):
     the whole article and its sources are. (It was a white button until 2 Dec 2026: a button in an image cannot be pressed.)"""
     return (f'<div style="margin-top:26px;display:flex;justify-content:space-between;align-items:baseline;gap:24px">'
             f'<div style="font-size:34px;font-weight:800;letter-spacing:-0.02em">Follow {e(brand["handle"])}</div>'
-            f'<div style="text-align:right;font-size:26px;line-height:1.25"><span style="font-weight:700">Full story and sources</span>'
+            f'<div style="text-align:right;font-size:26px;line-height:1.25"><span style="font-weight:700">Full story</span>'
             f'<br><span style="color:{GREY}">{e(domain())}</span></div></div>')
 
 
@@ -920,53 +920,12 @@ def number_slide(story, brand=BRAND):
     if not line:
         return None
     fig = short_figure(story["figure"]) if story.get("figure") else _headline_figure(story)
-    names = desk.outlets(story, story)
-    src = f"Source: {desk.reported_by(names)}" if names else ""
     size = min(380, int(936 / (0.6 * max(len(fig), 1))))  # Newsreader 600 figures run about 0.55 em a glyph
     inner = (f'<div class="num hd" data-figure style="margin-top:56px;font-size:{size}px;font-weight:800;line-height:0.9;letter-spacing:-0.03em;white-space:nowrap">{e(fig)}</div>'
              f'<div style="flex:1;min-height:36px"></div>'
              f'{rule()}<div style="padding-top:34px">{_fill(line, 112, lines=4)}</div>'
-             f'<div style="margin-top:32px;font-size:28px;color:{GREY}">{e(src)}</div><div style="flex:1;min-height:36px"></div>')
+             f'<div style="flex:1;min-height:36px"></div>')
     return _slide(story, "The number", inner, brand)
-
-
-def sources_slide(story, outlets, cta=False, brand=BRAND):
-    """Every newsroom that reported it, in the order they ran it, and where the links are. The list starts small and is
-    grown in the browser until the slide is full (it is fitted after the heading, which must find room first); the foot
-    asks for the follow and names the site."""
-    names = list(outlets) or [story.get("source", "")]
-    shown = names[:8]
-    n = len(shown)
-    # the names are set as large as the slide allows (feedlayouts.FIT grows the list until the column is full): two
-    # names at a fixed size left a sixth of the slide empty once the heading lost its count
-    fs = 220 if n <= 2 else 160 if n <= 3 else 110 if n <= 5 else 72
-    rows = "".join(f'<li style="border-bottom:1px solid {LINE};padding:0.12em 0 0.15em">{e(nm)}</li>' for nm in shown)
-    more = f'<div style="margin-top:18px;font-size:30px;color:{GREY}">and {len(names) - 8} more</div>' if len(names) > 8 else ""
-    # the foot already says where the full story and its sources are; the slide adds only the comment ask
-    ask = ("Comment SOURCE and we'll DM the links." if cta else
-           "The link to their report is on our article." if len(names) == 1 else "")
-    # the names are the point; the slide prints no count of them (owner, 2 Dec 2026: no "Reported by N newsrooms" on a card)
-    head_ = "Reported by" if len(names) > 1 else f"Reported by {names[0]}"
-    # one newsroom is named in the heading; a list of one would say it twice
-    # the list takes the room that is left and spreads its rows over it, so what the fit cannot fill is shared between
-    # the rows; it cannot shrink below its rows, which is how the fit knows a size is too large
-    listed = (f'<ol class="hd" data-fill data-max="{fs}" style="list-style:none;margin:36px 0 0;padding:0;font-size:40px;font-weight:800;'
-              f'line-height:1.12;letter-spacing:{HEAD_TRACK};border-top:1px solid {LINE};flex:1;display:flex;flex-direction:column;'
-              f'justify-content:space-evenly">{rows}</ol>{more}') if len(names) > 1 else ""
-    # one newsroom: its name is the slide, centred in the space a list would take
-    # one line for "Reported by" over the list, three for one newsroom's name, which is set a step smaller
-    # one newsroom: its name is the slide, set as large as four lines allow; the room that is left is shared above and
-    # below the ask, so no band of the slide is empty (a block centred between two spacers left a sixth empty twice)
-    top = (f'<div style="margin-top:52px">{_fill(head_, 140, lines=1)}</div>' if len(names) > 1 else
-           f'<div style="margin-top:52px">{_fill(head_, 230, lines=4)}</div>'
-           f'<div style="margin-top:32px;font-size:44px;font-weight:500;line-height:1.2;color:{GREY}">One newsroom has reported this so far.</div>'
-           f'<div style="flex:1;min-height:20px"></div>'
-           + (f'{rule()}<div class="hd" style="padding-top:38px;font-size:72px;font-weight:800;'
-              f'line-height:1.12;letter-spacing:{HEAD_TRACK}">{e(ask)}</div><div style="flex:1;min-height:0"></div>' if ask else ""))
-    bottom = (f'{rule(top=30)}<div class="hd" style="padding-top:26px;font-size:50px;font-weight:800;line-height:1.16;letter-spacing:{HEAD_TRACK}">{e(ask)}</div>'
-              if ask and len(names) > 1 else "")
-    inner = f'{top}{listed}{bottom}'
-    return _slide(story, "Sources", inner, brand, end=True)
 
 
 # Instagram stories, 1080x1920, in post design v3: paper, ink type, Newsreader for every heading; a photo runs edge to edge

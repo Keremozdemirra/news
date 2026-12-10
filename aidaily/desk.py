@@ -838,17 +838,12 @@ def detail_needed(m, s, web, ctas):
 
 def extra_slides(m, s, web, ctas):
     """[(name, html)] of the slides after the detail slide, with growth.carousel_extended on: "number" when the post
-    has a figure the headline or dek states (the figure, the sentence that holds it, its source), then "sources" (every
-    newsroom that reported it and where the links are). Off, or for the web tier, there are none: the post stays two
-    slides. An A/B option, off by default."""
+    has a figure the headline or dek states (the figure and the sentence that holds it). No slide lists the newsrooms: the
+    caption does (owner, 10 Dec 2026). Off, or for the web tier, there are none: the post stays two slides."""
     if web or not growth("carousel_extended"):
         return []
-    out = []
     num = R.T.number_slide(s)
-    if num:
-        out.append(("number", num))
-    out.append(("sources", R.T.sources_slide(s, outlets(m, s), cta=wants_source_cta(m, web, ctas))))
-    return out
+    return [("number", num)] if num else []
 
 
 def alt_texts(post):
@@ -946,6 +941,50 @@ def keyword_line(headline, lead, s):
 def ai_line():
     """The disclosure every caption carries (Kerem, 2026-11-27: "Yes, every caption"), or "" when switched off."""
     return CONFIG.get("ai_line", "Written by AI from named newsrooms.") if growth("caption_ai_line") else ""
+
+
+PHOTO_ROW = re.compile(r"^(?:Photos?|Logo): |^Voice: AI\.$")
+
+
+def photo_line(post, credits=None):
+    """The photo credit as the caption gives it, "" for a post without a photo: who took it, the licence, that it was edited, and that it
+    is an archive photo. The pictures themselves carry none of it (owner, 10 Dec 2026: "these belong in the caption").
+    `credits`: the credits of every picture of a video or carousel, instead of the post's own."""
+    if credits is None:
+        clip = ((post.get("video") or {}).get("footage") or {}).get("credit")
+        shown = [x.get("credit") for x in post.get("photos") or []]   # a cover of two photos names both
+        credits = [c for c in (*(shown if len(shown) > 1 else [post.get("credit")]), clip if not post.get("ig_stills") else "") if c]
+    out = []
+    for c in credits:
+        c = re.sub(r"\s+https?://[^\s,;]+", "", R.T.entities.clean_credit(c))
+        c = re.sub(r"\s+", " ", c.replace("\u2014", "-").replace("\u2013", "-").replace("#", "")).strip()
+        c = re.sub(r"\.\s*Edited\b\.?", ", edited", c if re.search(r"(?i)\bedited\b", c) else R.T.entities.edited(c)).rstrip(". ")
+        c = re.sub(r"^Photo: ", "", c)
+        if c and c not in out:
+            out.append(c)
+    from .cards import _logo_credit as logo_credit_
+    marks = [x for x in (logo_credit_(post, n) for n in post.get("logo_names") or []) if x and not x.endswith("public domain")]
+    if not out:
+        return f"{'; '.join(marks)}." if marks else ""
+    line = f"{'Photo' if len(out) == 1 else 'Photos'}: {'; '.join(out)}."
+    if not re.search(r"(?i)\barchive\b", line):
+        line += f" Archive {'photo' if len(out) == 1 else 'photos'} from before this event."
+    return " ".join([line, *(f"{m}." for m in marks)])
+
+
+def with_photo_line(text, line):
+    """The caption with the photo credit under its sources: after the "Full article" row, else above the hashtags and the AI line.
+    Written at the send, so a photo picked again after the caption was written is credited as it is. A line already there is replaced."""
+    rows = [r for r in (text or "").split("\n") if not PHOTO_ROW.match(r)]
+    if not line:
+        return "\n".join(rows)
+    at = next((i + 1 for i, r in enumerate(rows) if r.startswith("Full article")), None)
+    if at is None:
+        at = next((i for i, r in enumerate(rows) if re.match(r"#\w", r) or r.strip() == (ai_line() or None)), len(rows))
+        new = [line, ""] if at < len(rows) else ["", line]
+    else:
+        new = [line]
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(rows[:at] + new + rows[at:]))
 
 
 def with_ai_line(text, limit=2200):
@@ -5144,7 +5183,7 @@ def web_social(factories=None):
                  # Telegram, Threads and Facebook carry the post's own card.jpg; a card drawn before the current cover system is the old look
                  # (2026-12-08-2000-2, render 5, went to Telegram at 21:00 in the serif plate). Bluesky's image is the site's share card,
                  # drawn by every site build in the current system.
-                 and (name == "bluesky" or int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.RENDER_VERSION)]
+                 and (name == "bluesky" or int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.SENDABLE_RENDER)]
         # hours where web posts earned clearly less on Threads and Bluesky (weekly insights, at most six a day) wait,
         # except a breaking story
         if quiet and name in WEB_PLATFORMS:
@@ -5706,7 +5745,7 @@ def feed_fill_candidates(strict_subject=True, rows=None):
                 and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])
                 # a card drawn before the current look is not sent as it is (render 2 carried the amber accent the owner
                 # removed from the grid on 2 Dec 2026); a record without a stamp is an older fixture or the white system
-                and (int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.RENDER_VERSION or _redrawable(p))):
+                and (int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.SENDABLE_RENDER or _redrawable(p))):
             continue
         if event_crowded({"headline": p["headlines"][0]}, p, rows=rows) or subject_over_cap(p, "instagram", rows=rows):
             continue
@@ -5903,7 +5942,7 @@ def old_card_kept_home(post, path):
     """True when the queued post's card is from an older render than the current cover system: it is never sent (owner, 8 Dec 2026:
     2026-12-08-0845-5, render 4, went to every platform in the v3 plate). The restyle step before the send drew it again in the current
     system or it did not; it did not, so the post is filed on the site and the platforms never see its card."""
-    if post.get("kind") or int(post.get("render_version") or R.T.RENDER_VERSION) >= R.T.RENDER_VERSION:
+    if post.get("kind") or int(post.get("render_version") or R.T.RENDER_VERSION) >= R.T.SENDABLE_RENDER:
         return False
     post.update(tier="web", status="web", published=now().isoformat(timespec="seconds"), story="")
     post.pop("publish_after", None)
@@ -6216,7 +6255,7 @@ def _publish(client, dry):
             continue
         if check_video(post):
             _save(path, post)
-        if post.get("slot_fill") and int(post.get("render_version") or 0) < R.T.RENDER_VERSION:
+        if post.get("slot_fill") and int(post.get("render_version") or 0) < R.T.SENDABLE_RENDER:
             print(f"{post['id']}: not sent: taken from the site and not yet redrawn in the current covers")
             continue
         if old_card_kept_home(post, path):
@@ -6292,7 +6331,7 @@ def _publish(client, dry):
             print(f"{post['id']}: not checked against the account's posts, skipped")
             continue
         # posts queued before today: the catch-all #news goes, the AI line comes last
-        post["caption"] = with_ai_line(drop_news_tag(post["caption"]))
+        post["caption"] = with_ai_line(with_photo_line(drop_news_tag(post["caption"]), photo_line(post)) if photo_line(post) else drop_news_tag(post["caption"]))
         # the lint runs again on what is actually sent: dropping #news or fitting the AI line under the 2200 limit can take a
         # caption below three tags (114 real captions, review 2026-12-02), and nothing leaves that fails it
         late = captionlint.problems(post)

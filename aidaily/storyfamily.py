@@ -60,12 +60,12 @@ def stage(body, *, label="", foot="", photo="", credit="", pos=None, top=120, zo
     lines = [credit] if isinstance(credit, str) else list(credit or [])  # one line per credit: a photo's and a logo's are never run together
     creds = [T.entities.edited(T.entities.clean_credit(re.sub(r"\s+https?://[^\s,]+", "", c))) for c in lines if c]
     foot_row = (f'<div style="margin-top:30px">'
-                + "".join(f'<div data-credit style="font-size:22px;line-height:1.3;color:{MUTE};margin-bottom:12px;text-wrap:balance">{e(c)}</div>' for c in creds)
+                + "".join(f'<div data-credit style="{storycover.hide_free(c)}font-size:22px;line-height:1.3;color:{MUTE};margin-bottom:12px;text-wrap:balance">{e(c)}</div>' for c in creds)
                 + f'<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:40px">'
                 f'<div style="font-size:30px;font-weight:700;color:{DIM}">{e(foot)}</div>'
                 f'<div style="font-size:26px;font-weight:600;color:{DIM};white-space:nowrap">boardread.news</div></div></div>')
     return T.head() + f"""
-<div style="position:relative;width:1080px;height:1920px;overflow:hidden;background:{FIELD};color:{WHITE};{FRANKLIN}">
+<div class="story" style="position:relative;width:1080px;height:1920px;overflow:hidden;background:{FIELD};color:{WHITE};{FRANKLIN}">
 {layer}{washes}{extra}
 <div data-text style="position:absolute;left:{SIDE}px;top:{storycover.WORDMARK_TOP}px;font-weight:800;font-size:58px;letter-spacing:-0.03em;line-height:1">boardread.</div>{date}
 <div style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{TOP}px;bottom:{BOTTOM}px;display:flex;flex-direction:column">
@@ -321,11 +321,11 @@ def _qa(options, label, *, title, prompt="", prompt_size=60, kind="text", photo=
                   f'<div style="position:absolute;left:0;right:0;top:{opt_top - 330}px;bottom:0;background:linear-gradient(to bottom,rgba(0,0,0,0),'
                   'rgba(0,0,0,.82) 40%,rgba(0,0,0,.9))"></div>')
     foot = (f'<div data-slot="foot" style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{QA_FOOT_TOP}px">'
-            + (f'<div data-credit style="font-size:22px;line-height:1.3;color:{MUTE};margin-bottom:12px">{e(cred)}</div>' if cred else "")
+            + (f'<div data-credit style="{"visibility:hidden;" if storycover.hide_free(cred) else ""}font-size:22px;line-height:1.3;color:{MUTE};margin-bottom:12px">{e(cred)}</div>' if cred else "")
             + f'<div style="display:flex;justify-content:space-between;font-size:30px;font-weight:700;color:{DIM}"><span>{e(cta)}</span>'
             f'<span style="font-size:26px;font-weight:600">boardread.news</span></div></div>')
     return T.head() + f"""
-<div style="position:relative;width:1080px;height:1920px;overflow:hidden;background:{FIELD};color:{WHITE};{FRANKLIN}">
+<div class="story" style="position:relative;width:1080px;height:1920px;overflow:hidden;background:{FIELD};color:{WHITE};{FRANKLIN}">
 {layer}{washes}
 <div data-text style="position:absolute;left:{SIDE}px;top:{storycover.WORDMARK_TOP}px;font-weight:800;font-size:58px;letter-spacing:-0.03em;line-height:1">boardread.</div>
 <div class="num" data-text style="position:absolute;right:{SIDE}px;top:{storycover.WORDMARK_TOP + 14}px;font-size:34px;font-weight:600;color:{DIM}">{e(label)}</div>

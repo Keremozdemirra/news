@@ -19,7 +19,7 @@ about 54 px of each side of a 1080 px frame is cut off, and the like/comment/sha
 half. Text runs from x=120 to x=880 and from y=250 down to y=1500 (clear of the username and caption over the bottom fifth).
 
 The sequence: the headline, then one fact from the published dek set large on its own (a figure when the dek has one the
-headline lacks), then who reported it, then the end frame (the picture under a darker fade with the site set large).
+headline lacks), then the end frame (the picture under a darker fade with the site set large).
 Each beat is its own layer over the same picture and fade; the credit keeps one place through the whole video.
 
 (reel.py is the daily recap Reel, a different thing.)
@@ -63,7 +63,7 @@ FACE_GAP, FACE_MARGIN = 60, 380
 # places within this ratio of the quietest count as alike; above BUSY_MAX no place is quiet enough to set text on
 QUIET_RATIO, BUSY_MAX = 1.2, 30
 
-HEAD_SECONDS, HEAD_ALONE, SOURCE_SECONDS, END_SECONDS = 4.2, 5.4, 2.0, 1.6
+HEAD_SECONDS, HEAD_ALONE, END_SECONDS = 4.2, 5.4, 1.6
 FADE_IN, FADE_OUT, RISE = 0.4, 0.3, 26
 FACT_MAX_CHARS = 170
 # a number worth setting large: money, a share, or a count in the thousands or with a unit word
@@ -189,30 +189,15 @@ def fact(story):
     return next((f for f in found if f[0]), found[0] if found else ("", ""))
 
 
-def source_line(story):
-    """Who reported it, by name ("Reported by Reuters, Bloomberg and Nikkei Asia"), when more than one newsroom did; who
-    announced it, for a release. "" when the meta line already says it all."""
-    if story.get("primary"):
-        return f"Announced by {re.sub(r' [Bb]log$', '', story['primary'])}"
-    names = [n for n in (story.get("outlets") or []) if n][:3]
-    if len(names) < 2:  # one newsroom: the meta line already says "Source: <name>"
-        return ""
-    return "Reported by " + (names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1])
-
-
 def plan(story):
     """([(part, t_in, t_out)], total seconds). t_out None stays to the end; the parts are the layers layer() draws."""
     big, line = fact(story)
-    src = source_line(story)
     head = HEAD_SECONDS if line else HEAD_ALONE
     out, t = [("base", 0.0, None), ("meta", 0.0, head), ("head", 0.0, head)], head
     if line:
         d = round(min(max(len(line.split()) / 3.0 + (1.2 if big else 0.8), 3.0), 4.6), 2)
         out.append(("fact", t, t + d))
         t += d
-    if src:
-        out.append(("source", t, t + SOURCE_SECONDS))
-        t += SOURCE_SECONDS
     out.append(("end", t, None))
     return out, round(t + END_SECONDS, 2)
 
@@ -451,7 +436,7 @@ def overlay(story, name="lower"):
 
 def layer(story, name, part):
     """One transparent 1080x1920 layer of layout `name`: base (what stays: the fade, the mark, the logo, the credit row), meta (the
-    label), head, fact, source or end. Every part is drawn on its own page with the same geometry, so the layers line up."""
+    label), head, fact or end. Every part is drawn on its own page with the same geometry, so the layers line up."""
     name = LEGACY.get(name, name)
     if name in ("plain", "check"):   # the replay's and the Short's own structures keep their geometry
         return _legacy_layer(story, name, part)
@@ -471,10 +456,6 @@ def layer(story, name, part):
         text = (f'<div data-text data-fill data-even data-max="{top_px}" data-lines="{6 if big else 7}" style="font-size:{top_px}px;font-weight:700;'
                 f'line-height:1.1;letter-spacing:-0.02em;text-wrap:balance;color:#fff">{T.t(line)}</div>')
         inner = _col(name, figure + text)
-    elif part == "source":
-        text = (f'<div data-text data-fill data-even data-max="84" data-lines="5" style="font-size:84px;font-weight:800;line-height:1.06;'
-                f'letter-spacing:-0.025em;text-wrap:balance;color:#fff">{T.t(source_line(story))}</div>')
-        inner = _col(name, text)
     elif part == "end":
         # the end frame is the picture under a darker fade with the site set large: no flat frame, no plate
         inner = ('<div style="position:absolute;inset:0;background:rgba(0,0,0,.62)"></div>'
@@ -504,8 +485,6 @@ def _legacy_layer(story, name, part):
         top_px = (92 if n <= 45 else 80 if n <= 90 else 66) + 16 + (24 if name == "plain" else 0) - (12 if big else 0)
         parts += _fit(line, top_px, 40, 6 if big else 7, txt - (300 if big else 0), 1.16, weight=500, track="-0.008em", wrap="pretty")
         inner = page_inner(name, parts, story, ink=True)
-    elif part == "source":
-        inner = page_inner(name, _fit(source_line(story), 110 if name == "plain" else 76, 44, 5, txt, 1.1, weight=700, wrap="pretty"), story, ink=True)
     elif part == "end":
         inner = (f'<div style="position:absolute;inset:0;background:{T.FIELD};color:{T.TEXT}">'
                  f'<div class="mark tall" style="position:absolute;left:{LEFT}px;top:704px">{T.e(T.BRAND["name"])}</div>'

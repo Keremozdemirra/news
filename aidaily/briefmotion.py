@@ -130,7 +130,7 @@ def top_html(topic, i, n):
 def credit_html(text):
     if not text:
         return ""
-    return (f'<div class=a style="left:{MARGIN_X}px;top:{CREDIT_Y}px;width:{W - 2 * MARGIN_X - 100}px;font-size:24px;font-weight:500;'
+    return (f'<div class=a data-credit style="left:{MARGIN_X}px;top:{CREDIT_Y}px;width:{W - 2 * MARGIN_X - 100}px;font-size:24px;font-weight:500;'
             f'color:#aaaaa4;line-height:1.3">{T.e(text)}</div>')
 
 

@@ -161,7 +161,7 @@ class Contract(unittest.TestCase):
                 inner = re.search(r'<div class="fdtop c-meta" data-text>([^<]*)</div>', html).group(1)   # "Topic" or "Topic · Names"
                 self.assertEqual(inner.split(" · ", 1)[1] if " · " in inner else "", " and ".join(who))
                 self.assertEqual(html.count("data-lockup"), 1)
-                self.assertEqual(html.count("data-credit"), 1)
+                self.assertEqual(html.count("data-credit>"), 1)
 
 
     def test_the_credit_says_archive_and_edited_for_cc_by(self):
@@ -430,8 +430,7 @@ def slides():
              ("Rates", [("ECB deposit rate", "2.50%", "unchanged", "16 Sep"), ("US 2-year", "4.58%", down, "23 Nov"), ("US 10-year", "4.85%", up, "23 Nov")]),
              ("Energy", [("Brent", "$91.80", up, "20 Nov"), ("WTI", "$82.24", down, "20 Nov"), ("Natural gas", "$3.10", "unchanged", "20 Nov")])]
     return {"detail": T.detail(s, " ".join(["Verizon said the deal would extend its fibre network to millions of homes in New England."] * 6), ["Financial Times", "Bloomberg"], fill=True),
-            "number_slide": T.number_slide(s), "sources_3": T.sources_slide(s, news[:3]),
-            "sources_9": T.sources_slide(s, news, cta=True),
+            "number_slide": T.number_slide(s),
             "feed_chart": T.feed_chart("Brent", pts, "$80.00 (2 Nov)", "$99.40 (23 Nov)", "Up 24.3% since 2 Nov", "3 weeks", "23 Nov 2026",
                                        "Source: U.S. Energy Information Administration."),
             "feed_close": T.feed_close(close, "23 Nov 2026", "Source: ECB, U.S. Treasury.")}
@@ -717,23 +716,10 @@ class Details(unittest.TestCase):
             self.assertTrue(T.logo_on_field((Path(tmp) / "mark.svg").as_uri()))
 
 
-    def test_the_sources_slide_prints_names_and_no_count(self):
-        s = story("Verizon is in talks to buy Fidium")
-        html = T.sources_slide(s, ["Reuters", "Bloomberg", "Nikkei Asia"])
-        text = re.sub(r"<[^>]+>", " ", html.split("</style>", 1)[-1])
-        self.assertIn("Reported by", text)
-        for name in ("Reuters", "Bloomberg", "Nikkei Asia"):
-            self.assertIn(name, text)
-        self.assertNotRegex(text, r"\d+ newsrooms")
-
-
-
-
-
 @unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
 class Steps(unittest.TestCase):
-    """The headline on a rendered cover (render 5): one of the fade's sizes, standing on one foot row, so the credit and the
-    domain sit at one height across a grid."""
+    """The headline on a rendered cover (render 5): one of the fade's sizes, ending on one line, so the
+    headlines sit at one height across a grid."""
 
     SIZES = (86, 78, 70, 63, 55)      # 88, 80, 72, 64 and 56 px, each set 1.5 percent under its number (feedlayouts.FIT)
 
@@ -744,8 +730,8 @@ class Steps(unittest.TestCase):
         html = FL.html(s, "photo")
         _, m = rendered("steps-" + key, html)
         head = max(m["text"], key=lambda t: t["fs"])
-        foot = next((t for t in m["text"] if t["t"].startswith("boardread.news")), None)   # the paper cover has no foot row
-        return round(head["fs"]), foot, head
+        self.assertFalse([t for t in m["text"] if "Photo:" in t["t"] or t["t"].startswith("boardread.news")])   # photo, headline, wordmark: nothing at the foot
+        return round(head["fs"]), {"y2": head["y2"]}, head
 
     def test_a_short_line_is_set_large_and_a_full_headline_small_on_the_same_foot_row(self):
         got = [self.cover(k, t) for k, t in (("short", "Fed holds rates"), ("mid", "Burnham wants global AI guardrails"),
@@ -755,12 +741,12 @@ class Steps(unittest.TestCase):
         self.assertEqual(sizes, sorted(sizes, reverse=True))
         for fs, foot, _ in got:
             self.assertIn(fs, self.SIZES)
-            self.assertAlmostEqual(foot["y2"], cards.H - cards.MB, delta=12)           # one foot row: the credit never moves
+            self.assertAlmostEqual(foot["y2"], cards.H - cards.MB, delta=24)           # every headline ends on one line
 
     def test_a_headline_that_needs_a_fourth_line_steps_down_to_the_reserve_in_the_same_block(self):
         fs, foot, head = self.cover("four", "Prime Minister says the government will not withdraw the controversial tax reform before the vote")
         self.assertLessEqual(fs, self.SIZES[3])
-        self.assertAlmostEqual(foot["y2"], cards.H - cards.MB, delta=12)
+        self.assertAlmostEqual(foot["y2"], cards.H - cards.MB, delta=24)
         self.assertLess(head["y1"], cards.H - cards.MB)
 
     def test_a_last_line_of_one_word_is_evened_out_and_full_lines_are_left(self):

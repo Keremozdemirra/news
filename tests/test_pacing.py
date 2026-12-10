@@ -354,7 +354,7 @@ class SlotFill(Pacing):
             return True
         with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None), \
                 mock.patch.dict(os.environ, {"DESK_PUBLISH": "1"}), mock.patch.object(desk, "ensure_media", side_effect=pull):
-            self.web("old5", "JPMorgan says it finds no evidence of data breach", score=9.0, render_version=desk.R.T.RENDER_VERSION - 1,
+            self.web("old5", "JPMorgan says it finds no evidence of data breach", score=9.0, render_version=desk.R.T.SENDABLE_RENDER - 1,
                      photos=[{"file": "old5.jpg", "credit": "Photo: A, CC0, via Wikimedia Commons"}])
             self.assertEqual(desk.fill_feed_slot(), "old5")
         self.assertEqual(pulled, [1])

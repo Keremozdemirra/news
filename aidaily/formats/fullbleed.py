@@ -77,6 +77,14 @@ def credit_text(story, a):
     return re.sub(r"\.\s*Edited\b", ", edited", credit)   # one form on every slide: ", edited" after the licence
 
 
+def photo_lines(pics):
+    """The caption's credit for the photos of a format's slides, [] when there are none: the slides draw no credit (templates.head).
+    `pics`: (story, assets) pairs, an empty second entry for a slide with no photo."""
+    from .. import desk
+    line = desk.photo_line({}, [T.entities.clean_credit(a["credit"]) for _, a in pics if a and a.get("credit")])
+    return ["", line] if line else []
+
+
 def _photo_band(a, clear):
     """(markup, solid, lowered): the photo as a band from the top of the card to `solid`, where the fade turns solid.
     A place or building is shown whole in a band that ends there; a portrait is cropped on its face and let down under the

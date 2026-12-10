@@ -142,7 +142,7 @@ def head_css():
     return (f"<!doctype html><html><head><meta charset='utf-8'><style>{face}"
             f"*{{margin:0;padding:0;box-sizing:border-box}}html,body{{width:{W}px;height:{H}px;overflow:hidden;background:transparent}}"
             f"body{{font-family:'Libre Franklin',sans-serif;color:{INK};font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}}"
-            f".a{{position:absolute}}</style></head><body>")
+            f".a{{position:absolute}}[data-credit]{{display:none}}</style></head><body>")   # credits are in the caption, as on the cards (templates.head)
 
 
 def words(text, t, t0, size, weight=800, color=INK, track=-0.035, lead=1.04, stagger=0.06, dur=0.6, style=""):
@@ -226,7 +226,7 @@ def chart_scene(t, t0, ch, dek):
             + f'<svg class="a" style="left:0;top:0" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{grid}'
               f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>{ring}'
               f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="13" fill="{INK}"/></svg>'
-            + f'<div class="a" style="left:{LEFT}px;top:{box_t + box_h + 22}px;font-size:28px;font-weight:500;color:{GREY};opacity:{inout(p(t, t0 + 1.0, 0.5)):.3f}">{e(d0)} &ndash; {e(d1)} &middot; Source: {e(ch["source"].rstrip("."))}</div>'
+            + f'<div class="a" style="left:{LEFT}px;top:{box_t + box_h + 22}px;font-size:28px;font-weight:500;color:{GREY};opacity:{inout(p(t, t0 + 1.0, 0.5)):.3f}">{e(d0)} &ndash; {e(d1)}</div>'
             + extra)
     if dek:
         body += words(dek, t, t0 + 2.4, 42, 500, INK, -0.01, 1.28, 0.03, 0.5, f"position:absolute;left:{LEFT}px;top:1436px;width:{W - LEFT - RIGHT - 80}px;opacity:.92")
@@ -274,7 +274,7 @@ def end_scene(t, t0):
             f'transform:translateY({(1 - out5(p(t, t0 + 0.1, 0.7))) * 40:.1f}px)">boardread.</div>'
             f'<div class="a" style="left:{LEFT}px;top:930px;font-size:64px;font-weight:600;letter-spacing:-0.02em;color:{GREY};'
             f'opacity:{inout(p(t, t0 + 0.4, 0.5)):.3f}">boardread.news</div>'
-            f'<div class="a" style="left:{LEFT}px;top:1030px;font-size:36px;font-weight:500;color:{DIM};opacity:{inout(p(t, t0 + 0.6, 0.5)):.3f}">Sources for every story</div></div>')
+            f'<div class="a" style="left:{LEFT}px;top:1030px;font-size:36px;font-weight:500;color:{DIM};opacity:{inout(p(t, t0 + 0.6, 0.5)):.3f}">Every story in full</div></div>')
 
 
 def scrim(a):

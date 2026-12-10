@@ -157,12 +157,13 @@ class ShortsViews(Env):
         self.assertEqual(sum(n for n, _ in avg.values()), 2)
 
     def test_slide_2_stands_alone(self):
-        # Instagram may resurface a carousel at slide 2: it carries the headline, who reported it and the brand
+        # Instagram may resurface a carousel at slide 2: it carries the headline and the brand
         from aidaily import templates as T
         html = T.detail({"headline": "Acme cuts 500 jobs", "title": "Acme cuts 500 jobs", "_assets": {}, "topic": "Business"},
                         "Acme said on Monday it will cut 500 jobs.", ["Reuters"])
-        for part in ("Acme cuts 500 jobs", "Reported by Reuters", T.BRAND["name"]):
+        for part in ("Acme cuts 500 jobs", T.BRAND["name"]):
             self.assertIn(part, html)
+        self.assertNotIn("Reuters", html)   # who reported it is in the caption
 
 
 class ShortCopy(Env):

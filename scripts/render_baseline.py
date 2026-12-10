@@ -210,7 +210,6 @@ def cards(work):
     add("slide-detail-brief", "brief", T.detail(s_brief, body, ["Reuters", "Bloomberg"], so_what="Borrowing costs stay where they are for the winter.", source="Central bank statement"))
     add("slide-detail-new-path", "brief", T.detail(s_number, body, ["Reuters"], end=False, info="London, 1 Dec", figure_line="Retail sales, November, year on year"))
     add("slide-number", "number", T.number_slide(s_number))
-    add("slide-sources", "brief", T.sources_slide(s_brief, ["Reuters", "Bloomberg", "Financial Times"], cta=True))
 
     # ---- story frames 1080x1920
     for id_, html in (

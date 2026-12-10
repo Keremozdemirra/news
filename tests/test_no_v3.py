@@ -138,8 +138,6 @@ def paths(work):
                                               so_what="Costs stay where they are.", source="Statement", info="London, 1 Dec", figure_line="Sales, November"))
         mark(f"slide/{name}/detail-filled", T.detail(s, "One sentence.", ["Reuters"], fill=True))
         mark(f"slide/{name}/number", T.number_slide(s) or "")
-        mark(f"slide/{name}/sources-many", T.sources_slide(s, ["Reuters", "Bloomberg", "Financial Times", "BBC"], cta=True))
-        mark(f"slide/{name}/sources-one", T.sources_slide(s, ["Reuters"], cta=True))
         mark(f"story/{name}/frame", T.story_frame(big))
     # the Instagram stories, the hook cover of a Short, the story cover (a one-post story)
     mark("story/cover", storycover.story_cover(big, head, "Business", "Photo: A. Author, CC BY 4.0"))
@@ -152,10 +150,10 @@ def paths(work):
     s = cases["plate"]
     for name in ("lower", "top"):
         mark(f"reel/overlay-{name}", reelcard.overlay(s, name))
-        for part in ("base", "meta", "head", "fact", "source", "end"):
+        for part in ("base", "meta", "head", "fact", "end"):
             mark(f"reel/layer-{name}-{part}", reelcard.layer(s, name, part))
     for name in ("plain", "check"):
-        for part in ("base", "meta", "head", "fact", "source", "end"):
+        for part in ("base", "meta", "head", "fact", "end"):
             mark(f"reel/legacy-{name}-{part}", reelcard.layer(s, name, part))
     mark("short/beat", reelcard.page("lower", shortforms.label("The number") + shortforms.big("2.4%") + shortforms.line("Sales rose in November.")))
     mark("short/beat-plain", reelcard.page("plain", shortforms.label("Number of the day") + shortforms.big("6.6646") + shortforms.chart_svg([("2026-11-01", 1.0), ("2026-11-02", 2.0)])))
@@ -241,9 +239,9 @@ class Framings(unittest.TestCase):
     def story(self, photo, file_="Own.jpg", **kw):
         return RB.story("Northwind opens a second plant in Rotterdam", photo, "company", file_=file_, company="Northwind", **kw)
 
-    def test_the_render_version_is_six(self):
+    def test_the_render_version_is_seven(self):
         from aidaily import templates as T
-        self.assertEqual(T.RENDER_VERSION, 6)
+        self.assertEqual(T.RENDER_VERSION, 7)
 
     def test_framings(self):
         from aidaily import cards

@@ -51,7 +51,10 @@ CSS = f"""
 .fd{{justify-content:flex-start}}.fdtop{{font:500 26px/1.15 {SANS};letter-spacing:.12em;text-transform:uppercase;color:#d2d2d2;margin-bottom:20px}}
 .fd .fdh{{margin:0;font-family:{SANS};font-weight:800;line-height:1.04;letter-spacing:-0.025em;color:{TEXT};text-wrap:balance}}
 h1[data-even]{{text-wrap:pretty}}
-.fdrow{{display:flex;justify-content:space-between;align-items:flex-end;gap:36px;margin-top:24px}}
+/* the foot row (credit and site) is not drawn: a cover is its photo, its headline and the wordmark (owner, 10 Dec 2026). The row keeps
+   16 px, because the headline's descenders under its last line count as overflow when nothing follows it, and the fit then set it at 40 px */
+.fdrow{{height:16px;flex:none;margin:0!important}}.fdrow>*{{display:none!important}}
+.fdrow.fdkeep{{height:auto;margin-top:24px!important}}.fdrow.fdkeep>*{{display:block!important}}
 .fdrow .cr.fdcr{{flex:1;color:#a8a8a8;font:500 22px/1.32 {SANS}}}.fdsite{{flex:none;color:#d6d6d6;font:500 22px/1.32 {SANS};white-space:nowrap}}
 .fdmark{{position:absolute;color:{TEXT};font:800 52px/1 {SANS};letter-spacing:-0.03em;text-shadow:0 2px 14px rgba(0,0,0,.45)}}
 """
@@ -892,7 +895,7 @@ def type_cover(story, layout, a, title, dark):
              f'<div class="fdtop c-meta" data-text>{T.e(_label(story, "", dark))}</div>'
              f'<h1 class="c-head fdh" data-text data-fill data-max="{biggest}" data-lines="8" style="font-size:{px}px">{T.t(glue(title))}</h1>'
              f'<div style="flex:1;min-height:0"></div>'
-             f'<div class="fdrow"><span></span><span class="fdsite c-foot" data-text>{T.e(T.domain())}</span></div></div>')
+             f'<div class="fdrow fdkeep"><span></span><span class="fdsite c-foot" data-text>{T.e(T.domain())}</span></div></div>')
     return page(crown + mark + block, H, GROUND, cls=" sol" if dark else "")
 
 

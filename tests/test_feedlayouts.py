@@ -143,7 +143,7 @@ class Choice(unittest.TestCase):
 # load, a busy machine caught the headline at its first estimate, before the fit, and failed main (2026-11-30)
 SAFE = """<script>(function wait(n){const ready=!document.querySelector('[data-fill]')||document.body.hasAttribute('data-fitted');
 if(!ready&&n<100){return setTimeout(()=>wait(n+1),50)}const r=[...document.querySelectorAll(
-'[data-text],[data-credit],h1,[data-portrait]')].map(e=>{const b=e.getBoundingClientRect();return [e.tagName,b.left,b.top,b.right,b.bottom]});
+'[data-text],[data-credit],h1,[data-portrait]')].filter(e=>e.getBoundingClientRect().width>0).map(e=>{const b=e.getBoundingClientRect();return [e.tagName,b.left,b.top,b.right,b.bottom]});
 document.body.setAttribute('data-rects',JSON.stringify(r))})(0)</script></body>"""
 
 
@@ -249,10 +249,7 @@ class DetailFoot(unittest.TestCase):
                             source="BoardRead", end=end, info="Tuesday 8 December 2026 \u00b7 Washington", figure_line=fig)
             self.assertEqual(self.edges(page), [], f"end={end}")
 
-    def test_the_sources_and_number_slides_keep_their_foot(self):
-        for k in (1, 3, 8):
-            page = T.sources_slide(self.STORY, ["Reuters", "Bloomberg", "Financial Times", "The Wall Street Journal", "Associated Press", "BBC", "CNBC", "Nikkei Asia"][:k], cta=True)
-            self.assertEqual(self.edges(page), [], f"sources k={k}")
+    def test_the_number_slide_keeps_its_foot(self):
         page = T.number_slide(dict(self.STORY, outlets=["BBC", "Mint"]))
         if page:
             self.assertEqual(self.edges(page), [], "number")
