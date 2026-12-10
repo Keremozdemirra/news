@@ -19,16 +19,6 @@
   "n": 1,
   "why": "headline too long, does not fit its slot, not relevant to the audience"
  },
- "https://www.engadget.com/2340941/the-first-sonic-the-hedgehog-4-trailer-is-filled-with-time-travel-shenanigans/": {
-  "at": "2026-12-09T16:50:53+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/bengals-vs-chiefs-nfl-joe-burrow-patrick-mahomes-2026/": {
-  "at": "2026-12-09T16:52:56+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html": {
   "at": "2026-12-09T17:26:49+00:00",
   "n": 2,
@@ -533,5 +523,20 @@
   "at": "2026-12-10T16:26:32+00:00",
   "n": 1,
   "why": "does not fit its slot"
+ },
+ "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates": {
+  "at": "2026-12-10T17:07:42+00:00",
+  "n": 2,
+  "why": "repeats recent headline R21"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-ceo-to-be-grilled-by-congress-behind-closed-doors-video": {
+  "at": "2026-12-10T17:07:42+00:00",
+  "n": 2,
+  "why": "repeats recent headline R11"
+ },
+ "https://www.businessinsider.com/where-every-current-supreme-court-justice-went-to-college-2026-12": {
+  "at": "2026-12-10T17:07:42+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

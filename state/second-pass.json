@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T15:23:01+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-07T16:05:11+00:00",
-   "checked": 11,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-07T16:40:26+00:00",
    "checked": 14,
    "held": 12,
@@ -1199,45 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T17:05:44+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T17:08:17+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-to-tell-rbi-it-plans-ipo-within-6-months-of-shareholder-approval-as-bid-to-avoid-mandatory-listing-is-rejected-11796821083015.html",
-   "headline": "Tata Sons plans IPO within six months of approval",
-   "claim": "H",
-   "text": "The Tata Group holding company will tell the RBI how it will meet mandatory listing rules after a failed attempt to avoid going public.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T13:17:02+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/australia-hits-tiktok-with-first-fine-over-social-media-ban",
-   "headline": "Australia fines TikTok £184,000 in first penalty under social media ban",
-   "claim": "C",
-   "text": "Australia fines TikTok £184,000 under social media ban",
-   "why": "drops 'first' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T13:49:06+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377438/philippine-court-orders-senators-arrest-duterte-impeachment-verdict",
-   "headline": "Philippine court orders arrest of Senator Loren Legarda on plunder charges",
-   "claim": "C",
-   "text": "Philippine court orders arrest of Senator Legarda",
-   "why": "drops 'on plunder charges' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T13:49:06+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261209/p19#a261209p19",
-   "headline": "EU General Court rules against Meta",
-   "claim": "C",
-   "text": "EU court rules against Meta over ad privacy order",
-   "why": "adds 'over ad privacy order' not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T13:49:06+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/australianz/australia-hits-tiktok-with-first-fine-over-social-media-ban",
    "headline": "Australia fines TikTok £184,000 in first penalty under social media ban",
@@ -3735,6 +3699,41 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-10T16:26:19+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
+   "headline": "FCC Chair Carr expects more China tech products on Covered List",
+   "claim": "S2",
+   "text": "Reuters reported earlier that the additions will continue into next year.",
+   "why": "source says Carr is planning; copy says additions will continue",
+   "verdict": "line dropped",
+   "at": "2026-12-10T17:05:44+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-company-tells-rbi-it-will-list-within-180-days-of-shareholder-approval-amid-tata-trusts-opposition-11796918332516.html",
+   "headline": "Tata Sons tells RBI it will list within 180 days of shareholder approval",
+   "claim": "C",
+   "text": "Tata Sons sets 180-day listing window after approval",
+   "why": "'sets' window replaces telling RBI; drops RBI disclosure",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T17:05:44+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/stocks-fall-on-ai-financing-jitters-video",
+   "headline": "Peter Tchir says AI financing concerns return as stocks fall",
+   "claim": "H",
+   "text": "Peter Tchir says AI financing concerns return as stocks fall",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T17:05:44+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-company-tells-rbi-it-will-list-within-180-days-of-shareholder-approval-amid-tata-trusts-opposition-11796918332516.html",
+   "headline": "Tata Sons tells RBI it will list within 180 days of shareholder approval",
+   "claim": "H",
+   "text": "Tata Trusts' opposition, a Bombay High Court case and limits on Sir Ratan Tata Trust's activities could still push the listing back.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T17:05:44+00:00"
   }
  ]
 }

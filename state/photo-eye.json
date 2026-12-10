@@ -227,12 +227,36 @@
    "why": "Wall Street with the NYSE building and a large US flag, matching the headline's named place",
    "file": "Wall Street (55314253740).jpg",
    "at": "2026-12-10T15:49:43+00:00"
+  },
+  "7bc2fbbbc21a7c721734": {
+   "ok": false,
+   "why": "Historic brick building in Ogden, Utah, not the Federal Reserve's Washington headquarters; only the name matches.",
+   "file": "Eccles Building Ogden Utah.jpeg",
+   "at": "2026-12-10T17:06:27+00:00"
+  },
+  "de54aa77d12e449a17d3": {
+   "ok": false,
+   "why": "Old black-and-white archive photo of a plague house street in Bombay; unrelated to Tata Sons listing news.",
+   "file": "Photograph; plague house in Bombay, anon, Wellcome L0013982.jpg",
+   "at": "2026-12-10T17:07:29+00:00"
+  },
+  "9ace2cb65f2e3b69343e": {
+   "ok": false,
+   "why": "Bombay Natural History Society's Hornbill House building, unrelated to Tata Sons, RBI or Tata Trusts.",
+   "file": "Bombay Natural History Society, Hornbill House, Mumbai.jpg",
+   "at": "2026-12-10T17:07:35+00:00"
+  },
+  "b65702df0cfa30de84f0": {
+   "ok": false,
+   "why": "A house wren perched on a branch; unrelated to Tata Sons or RBI.",
+   "file": "House wren bombay hook nwr 6.3.20 DSC 6250.jpg",
+   "at": "2026-12-10T17:07:40+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 47,
-   "refused": 14,
+   "calls": 51,
+   "refused": 18,
    "error": 9
   }
  }

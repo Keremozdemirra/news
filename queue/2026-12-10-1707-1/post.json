@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-10-1707-1",
+ "batch": "2026-12-10-1707",
+ "n": 1,
+ "created": "2026-12-10T17:07:59+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Federal Reserve and other agencies finalize bank capital rules\n\nThe Federal Reserve says the agencies finalized rules meant to modernize the regulatory capital framework and keep the banking system strong.\n\nReported by Federal Reserve.\nFull article and sources: boardread.news/s/2026-12-10-1707-1\n\nSend this on if you work at a bank or lend to one.\n\n#banking #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+ ],
+ "links": [
+  "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+ ],
+ "headlines": [
+  "Federal Reserve and other agencies finalize bank capital rules"
+ ],
+ "cover": "Fed and other agencies finalize bank capital rules",
+ "share_for": "if you work at a bank or lend to one",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.953,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Eccles Building",
+ "orgs": [],
+ "venue": "Federal Reserve",
+ "logo_names": [],
+ "dek": "The Federal Reserve says the agencies finalized rules meant to modernize the regulatory capital framework and keep the banking system strong.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "de9228160d87",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Federal Reserve"
+ ],
+ "coverage": [
+  [
+   "Federal Reserve",
+   "2026-12-10T16:45:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T17:07:59+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
