@@ -5788,6 +5788,21 @@ def fill_feed_slot(dry=False, strict_subject=True):
     return post["id"]
 
 
+SLOT_WAIT_MINUTES = 30   # an open slot waits this long for a photo whose file names the story's subject
+
+
+def fill_open_slot():
+    """fill_feed_slot, and once the slot has stood open for SLOT_WAIT_MINUTES any photo kind may take it. The file-name rule dates from
+    before a model looked at every photo (photoeye): on 10 Dec 2026 the 07:00 and 10:00 slots passed empty while a 10.5 story on state
+    unemployment systems, with the Labor Department's building on its card, stood on the site. Score, repeats, the photo judge and the
+    audit still hold."""
+    got = fill_feed_slot()
+    hours = [h for h in (CONFIG.get("platform_slots_utc") or {}).get("instagram") or [] if h <= now().hour]
+    if got or not hours or (now().hour - max(hours)) * 60 + now().minute < SLOT_WAIT_MINUTES:
+        return got
+    return fill_feed_slot(strict_subject=False)
+
+
 # when desk.json has no reaudit_hours. 72: 72 held records (33 of them strong) passed the audit on 2 Dec 2026 and sat out
 # because the window was 12 hours; one older than max_publish_age_hours is released to the website only.
 REAUDIT_HOURS = 72
@@ -5997,7 +6012,7 @@ def publish(client=None, dry=False):
         step("recovery", _recover)  # a failed recovery never stops the publish step
     if not dry:
         step("re-audit", reaudit_held)  # a failed re-audit never stops the publish step
-        step("slot fill", fill_feed_slot)  # a failed pick never stops the publish step
+        step("slot fill", fill_open_slot)  # a failed pick never stops the publish step
 
         def _restyle():
             from . import restyle

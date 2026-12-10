@@ -393,6 +393,16 @@ class SlotFill(Pacing):
         got = json.loads(path.read_text())
         self.assertEqual((got["status"], got["tier"], got["published"]), ("web", "web", (base - timedelta(hours=2)).isoformat(timespec="seconds")))
 
+    def test_a_slot_open_for_half_an_hour_takes_a_photo_whose_file_does_not_name_the_story(self):
+        """10 Dec 2026: 07:00 and 10:00 passed empty beside a 10.5 story with the Labor Department's building on its card."""
+        day = desk.now().replace(hour=10, minute=5, second=0, microsecond=0)
+        with mock.patch.object(desk, "cooldown_until", return_value=None), mock.patch.object(desk, "audit", return_value=[]):
+            with mock.patch.object(desk, "now", return_value=day):
+                self.web("dol", "AI attacks hit state unemployment systems", score=10.5, photo_kind="place")
+                self.assertEqual(desk.fill_open_slot(), "")          # a better-matched story has half an hour
+            with mock.patch.object(desk, "now", return_value=day + timedelta(minutes=30)):
+                self.assertEqual(desk.fill_open_slot(), "dol")
+
     def test_no_fill_before_the_first_slot(self):
         base = desk.now().replace(hour=5, minute=0, second=0, microsecond=0)
         with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None):
