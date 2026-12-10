@@ -44,35 +44,10 @@
   "n": 4,
   "why": "repeats recent headline R35"
  },
- "https://www.axios.com/2026/12/09/fed-rates-warsh-trump": {
-  "at": "2026-12-09T22:52:22+00:00",
-  "n": 2,
-  "why": "repeats recent headline R7"
- },
- "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html": {
-  "at": "2026-12-09T22:52:22+00:00",
-  "n": 3,
-  "why": "same event as story 7"
- },
- "https://www.bloomberg.com/news/articles/2026-12-09/trump-accuses-fed-of-trying-to-kill-us-economy-with-rate-hike": {
-  "at": "2026-12-09T22:52:22+00:00",
-  "n": 1,
-  "why": "repeats recent headline R7"
- },
- "https://www.thenationalnews.com/future/technology/2026/12/09/us-fed-on-alert-for-ai-cyber-criminals-kevin-warsh-says/": {
-  "at": "2026-12-09T22:52:22+00:00",
-  "n": 2,
-  "why": "repeats recent headline R7"
- },
  "https://www.theverge.com/entertainment/1052942/dune-part-three-review": {
   "at": "2026-12-10T12:39:23+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.channelnewsasia.com/business/trump-meets-ai-advisers-corporate-executives-about-ai-powered-hacks-6660226": {
-  "at": "2026-12-09T22:52:22+00:00",
-  "n": 1,
-  "why": "repeats recent headline R52"
  },
  "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-surveillance-the-fed-decides-12-9-2026-video": {
   "at": "2026-12-09T23:52:11+00:00",
@@ -105,9 +80,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.koreaherald.com/article/10964995": {
-  "at": "2026-12-10T16:25:22+00:00",
-  "n": 4,
-  "why": "repeats recent headline R60"
+  "at": "2026-12-10T23:04:28+00:00",
+  "n": 3,
+  "why": "repeats recent headline R77"
  },
  "https://www.smh.com.au/business/the-economy/not-consequential-the-fed-ignores-trump-s-message-and-lifts-interest-rates-20261210-p61lae.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
   "at": "2026-12-10T02:11:35+00:00",
@@ -518,5 +493,10 @@
   "at": "2026-12-10T22:25:28+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-10/israel-s-eisenkot-unseats-netanyahu-as-prime-minister-video": {
+  "at": "2026-12-10T23:04:28+00:00",
+  "n": 3,
+  "why": "same event as story 0"
  }
 }

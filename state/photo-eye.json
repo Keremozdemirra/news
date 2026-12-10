@@ -491,11 +491,29 @@
    "why": "Bank of Japan's own Oita branch building, clearly shown in daylight",
    "file": "Bank of Japan Oita Branch.jpg",
    "at": "2026-12-10T22:25:27+00:00"
+  },
+  "b97d7d8db47304178585": {
+   "ok": true,
+   "why": "Knesset building, Israel's parliament, which the story names; the institution's own building.",
+   "file": "Knesset Israeli Parliament Building (41404889170).jpg",
+   "at": "2026-12-10T23:03:50+00:00"
+  },
+  "bc2463bcc8bb9a4c556e": {
+   "ok": true,
+   "why": "Official portrait of the story's named subject, smiling woman in cream blazer, EU flag behind",
+   "file": "Official Portrait of Ursula von der Leyen (3x4 cropped).jpg",
+   "at": "2026-12-10T23:04:14+00:00"
+  },
+  "40355677dae74ff76151": {
+   "ok": true,
+   "why": "Toronto City Hall's twin curved towers and council chamber dome, the institution's own building.",
+   "file": "City Hall Toronto CA 2040 (4026204160).jpg",
+   "at": "2026-12-10T23:04:27+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 91,
+   "calls": 94,
    "refused": 32,
    "error": 9
   }

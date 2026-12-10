@@ -1,15 +1,4 @@
 {
- "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss": {
-  "at": "2026-12-09T22:46:26+00:00",
-  "first": "2026-12-09T22:46:26+00:00",
-  "headline": "One killed in drone attack that Colombian president says targeted him",
-  "why": "select: skip topic 'killed'",
-  "newsrooms": 4,
-  "score": 10.59,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack": {
   "at": "2026-12-09T23:52:11+00:00",
   "first": "2026-12-09T23:52:11+00:00",
@@ -63,6 +52,17 @@
   "score": 10.35,
   "dek": "",
   "person": "",
+  "company": ""
+ },
+ "https://www.scmp.com/news/world/united-states-canada/article/3377656/don-mclean-who-wrote-masterpiece-eulogy-american-pie-dies-81": {
+  "at": "2026-12-10T23:04:29+00:00",
+  "first": "2026-12-10T23:04:29+00:00",
+  "headline": "Don McLean, singer of American Pie, dies at 81",
+  "why": "skip topic",
+  "newsrooms": 4,
+  "score": 9.58,
+  "dek": "McLean died Thursday of cardiac arrest from heart disease complications, his brand manager said, and he was in the Songwriters Hall of Fame.",
+  "person": "Don McLean",
   "company": ""
  }
 }

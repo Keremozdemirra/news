@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-10-2304-2",
+ "batch": "2026-12-10-2304",
+ "n": 2,
+ "created": "2026-12-10T23:05:14+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Von der Leyen says she won't seek a third term at the European Commission\n\nUrsula von der Leyen · Politics\n\nVon der Leyen is described as a famed workaholic who has pulled power toward the Commission, the EU's executive arm, and is planning an exit.\n\nEarlier on BoardRead: On 3 Dec: Von der Leyen speaks at Adopt AI Summit by video.\n\nReported by The New York Times; Politico Europe.\nFull article and sources: boardread.news/s/2026-12-10-2304-2\n\n#leyen #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
+  "https://www.politico.eu/article/five-takeaways-from-ursula-von-der-leyen-politico-28-interview/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.politico.eu/article/von-der-leyen-rules-out-third-term-says-its-time-to-move-on-politico-28/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "Von der Leyen says she won't seek a third term at the European Commission"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Official Portrait of Ursula von der Leyen (3x4 cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Official Portrait of Ursula von der Leyen (3x4 cropped).jpg",
+ "score": 9.117,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Ursula von der Leyen",
+ "person_role": "German politician, European Commission president",
+ "image_query": "Berlaymont building",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "Von der Leyen is described as a famed workaholic who has pulled power toward the Commission, the EU's executive arm, and is planning an exit.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "99bb5f801f7d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Politico Europe"
+ ],
+ "coverage": [
+  [
+   "Politico Europe",
+   "2026-12-10T19:24:11+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-10T22:41:59+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-03-1551-3/",
+  "ref": "2026-12-03-1551-3",
+  "text": "On 3 Dec: Von der Leyen speaks at Adopt AI Summit by video."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
+  "https://www.politico.eu/article/five-takeaways-from-ursula-von-der-leyen-politico-28-interview/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.politico.eu/article/von-der-leyen-rules-out-third-term-says-its-time-to-move-on-politico-28/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "Photo: Etienne Ansotte, © European Union, 2021, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Official Portrait of Ursula von der Leyen (3x4 cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Etienne Ansotte, © European Union, 2021",
+  "licence": "CC BY 4.0",
+  "file": "Official Portrait of Ursula von der Leyen (3x4 cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_Ursula_von_der_Leyen_%283x4_cropped%29.jpg",
+  "title": "Official Portrait of Ursula von der Leyen (3x4 cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T23:05:14+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

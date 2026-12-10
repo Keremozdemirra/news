@@ -1,0 +1,195 @@
+{
+ "id": "2026-12-10-2304-1",
+ "batch": "2026-12-10-2304",
+ "n": 1,
+ "created": "2026-12-10T23:04:48+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Knesset Israeli Parliament Building (41404889170).jpg",
+   "credit": "Photo: Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Gary Todd from Xinzheng, China",
+    "licence": "CC0",
+    "file": "Knesset Israeli Parliament Building (41404889170).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Knesset_Israeli_Parliament_Building_%2841404889170%29.jpg",
+    "title": "Knesset Israeli Parliament Building (41404889170)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Eisenkot sworn in as Israel's prime minister after 58-50 Knesset vote\n\nKnesset, Gadi Eisenkot · Politics\n\nFormer military chief Gadi Eisenkot replaces Benjamin Netanyahu, Israel's longest-serving leader, after four years of far-right rule. Lawmakers in the Knesset backed Eisenkot's new government 58 to 50 in Thursday's confidence vote.\n\nEarlier on BoardRead: BoardRead's 3rd report on Gadi Eisenkot in seven days. On 10 Dec: Israel's Knesset votes Thursday on Eisenkot government replacing Netanyahu.\n\nReported by The Guardian; Le Monde in English; CNBC; Al Jazeera and 3 more.\nFull article and sources: boardread.news/s/2026-12-10-2304-1\n\n#knesset #eisenkot #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html",
+  "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
+  "https://www.ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d?syn-25a6b1a6=1",
+  "https://www.lemonde.fr/en/international/article/2026/12/10/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu_6800686_4.html",
+  "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-10/israel-s-eisenkot-unseats-netanyahu-after-hard-fought-vote",
+  "https://www.bloomberg.com/news/videos/2026-12-10/israel-s-eisenkot-unseats-netanyahu-as-prime-minister-video",
+  "https://www.bloomberg.com/news/videos/2026-12-10/israel-s-eisenkot-unseats-netanyahu-video"
+ ],
+ "headlines": [
+  "Eisenkot sworn in as Israel's prime minister after 58-50 Knesset vote"
+ ],
+ "cover": "Eisenkot becomes Israel's PM after 58-50 Knesset vote",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Knesset Israeli Parliament Building (41404889170).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Knesset Israeli Parliament Building (41404889170).jpg",
+ "score": 11.526,
+ "figure": "58-50",
+ "company": "Knesset",
+ "ticker": null,
+ "person": "Gadi Eisenkot",
+ "person_role": "Israeli politician, former military chief, prime minister",
+ "image_query": "Knesset building",
+ "orgs": [
+  "Knesset"
+ ],
+ "venue": "Knesset",
+ "logo_names": [],
+ "dek": "Former military chief Gadi Eisenkot replaces Benjamin Netanyahu, Israel's longest-serving leader, after four years of far-right rule.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lawmakers in the Knesset backed Eisenkot's new government 58 to 50 in Thursday's confidence vote. He told them he will heal \"national rupture and division\" and restore Israel's international standing. Eisenkot gave particular emphasis to its standing among democracies and allies in Europe. He vowed to change the country's course. His opponents shouted at lawmakers who voted in favor.",
+ "supported": "7aea06a6750d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Le Monde in English",
+  "CNBC",
+  "Al Jazeera",
+  "BBC",
+  "Financial Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Le Monde in English",
+   "2026-12-10T20:29:06+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-10T20:49:16+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-10T21:08:34+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-10T21:51:00+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-10T21:51:37+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-10T22:28:35+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-10-0904-1/",
+  "ref": "2026-12-10-0904-1",
+  "text": "BoardRead's 3rd report on Gadi Eisenkot in seven days. On 10 Dec: Israel's Knesset votes Thursday on Eisenkot government replacing Netanyahu."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 51,
+    "s": "58",
+    "quote": "… new government in the Knesset by a vote of 58 to 50.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 58,
+    "s": "58",
+    "quote": "… new government in the Knesset by a vote of 58 to 50.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 64,
+    "s": "50",
+    "quote": "… new government in the Knesset by a vote of 58 to 50.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html",
+  "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons",
+ "credit_file": "Knesset Israeli Parliament Building (41404889170).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Gary Todd from Xinzheng, China",
+  "licence": "CC0",
+  "file": "Knesset Israeli Parliament Building (41404889170).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Knesset_Israeli_Parliament_Building_%2841404889170%29.jpg",
+  "title": "Knesset Israeli Parliament Building (41404889170)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T23:04:48+00:00",
+ "story": "",
+ "qa": {
+  "key": "f284537f2670fbff03ffb18e",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-10T23:06:12+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0218,
+  "attempts": 1,
+  "dry": false
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-10-2304-3",
+ "batch": "2026-12-10-2304",
+ "n": 3,
+ "created": "2026-12-10T23:05:21+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cyber director nominee Kirsten Davies backs reporting of rogue AI incidents\n\nKirsten Davies · Politics\n\nKirsten Davies, Trump's nominee for national cyber director, otherwise made few policy commitments at her confirmation hearing. She refused to call January 6 an attack.\n\nReported by Cybersecurity Dive; CNBC.\nFull article and sources: boardread.news/s/2026-12-10-2304-3\n\nSend this on if you work in cybersecurity or AI policy.\n\n#davies #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261210/p51#a261210p51"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+  "https://www.techmeme.com/261210/p51#a261210p51"
+ ],
+ "headlines": [
+  "Cyber director nominee Kirsten Davies backs reporting of rogue AI incidents"
+ ],
+ "cover": "Cyber nominee Davies backs rogue AI incident reporting",
+ "share_for": "if you work in cybersecurity or AI policy",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.112,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Kirsten Davies",
+ "person_role": "American cybersecurity executive, nominee for national cyber director",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Kirsten Davies, Trump's nominee for national cyber director, otherwise made few policy commitments at her confirmation hearing.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Davies endorsed a reporting requirement for incidents involving rogue AI. She refused to call January 6 an attack.",
+ "supported": "9ed7e8d7fc6e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Cybersecurity Dive",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-10T21:14:53+00:00"
+  ],
+  [
+   "Cybersecurity Dive",
+   "2026-12-10T22:40:02+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T23:05:21+00:00",
+ "story": ""
+}

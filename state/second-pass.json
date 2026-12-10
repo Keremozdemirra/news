@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T11:42:17+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T12:15:48+00:00",
-   "checked": 6,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T12:16:58+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,50 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T23:03:44+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T23:06:10+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
-   "headline": "US counts on economic pressure on Iran",
-   "claim": "C",
-   "text": "US counts on economic pressure as Iran talks stall",
-   "why": "adds 'as Iran talks stall', which H lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T17:25:53+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-   "headline": "Broadcom is set to report earnings in an extended AI selloff",
-   "claim": "H",
-   "text": "Broadcom is set to report earnings in an extended AI selloff",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T17:25:53+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
-   "headline": "Falling stocks complicate Fed's rate plan, NYT says",
-   "claim": "H",
-   "text": "Falling stocks complicate Fed's rate plan, NYT says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T17:25:53+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/09/dan-chungs-ai-stock-picks-anthropic-tsmc-and-more.html",
-   "headline": "Alger CEO Dan Chung stays bullish on AI after the selloff",
-   "claim": "H",
-   "text": "Alger CEO Dan Chung stays bullish on AI after the selloff",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T17:25:53+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/apollo-s-rowan-sees-the-collapse-of-a-whole-wave-of-insurers",
-   "headline": "Apollo's Marc Rowan expects a wave of insurer collapses in 2027",
-   "claim": "H",
-   "text": "Apollo's Marc Rowan expects a wave of insurer collapses in 2027",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T17:25:53+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
    "headline": "US counts on economic pressure on Iran",
@@ -3742,6 +3701,49 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-10T22:25:59+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
+   "headline": "Von der Leyen says she won't seek a third term at the European Commission",
+   "claim": "C",
+   "text": "Von der Leyen says she won't seek third term",
+   "why": "drops 'at the European Commission', leaving which term unspecified",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T23:03:44+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261210/p51#a261210p51",
+   "headline": "Cyber director nominee Kirsten Davies backs reporting of rogue AI incidents",
+   "claim": "S3",
+   "text": "Davies said threats to the United States are at their greatest level in history, CNBC reported.",
+   "why": "source says 'threat level', not 'threats to the United States'",
+   "verdict": "line dropped",
+   "at": "2026-12-10T23:03:44+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3377656/don-mclean-who-wrote-masterpiece-eulogy-american-pie-dies-81",
+   "headline": "Don McLean, singer of American Pie, dies at 81",
+   "claim": "H",
+   "text": "McLean died Thursday of cardiac arrest from heart disease complications, his brand manager said, and he was in the Songwriters Hall of Fame.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T23:03:44+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o?at_medium=RSS&at_campaign=rss",
+   "headline": "Imane Khelif considered leaving boxing",
+   "claim": "H",
+   "text": "Imane Khelif considered leaving boxing",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T23:06:10+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
+   "headline": "Porto win at Anfield",
+   "claim": "H",
+   "text": "Porto win at Anfield",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T23:06:10+00:00"
   }
  ]
 }
