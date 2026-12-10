@@ -125,7 +125,7 @@
   ],
   "seconds": 8.0
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-09T23:02:35+00:00",
  "story": "",
  "qa": {
@@ -139,5 +139,25 @@
   "attempts": 1,
   "dry": true
  },
- "issue": 81
+ "issue": 81,
+ "photo_truth": {
+  "at": "2026-12-10T00:30:54+00:00",
+  "files": {
+   "Official Portrait of FBI Director Kash Patel.jpg": {
+    "file": "Official Portrait of FBI Director Kash Patel.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Federal Bureau of Investigation",
+    "licence": "Public domain",
+    "credit": "Photo: Federal Bureau of Investigation, Public domain, via Wikimedia Commons",
+    "sha1": "4ccddd00a2a507f0f5f204ad3f19c4a61126ec27",
+    "checked_at": "2026-12-10T00:30:54+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-10T00:30:54+00:00",
+ "published": "2026-12-10T00:32:40+00:00",
+ "media_id": "18086069813358070",
+ "permalink": "https://www.instagram.com/p/Dgv35_lEVNm/"
 }
