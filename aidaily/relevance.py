@@ -237,6 +237,8 @@ def problem(file_, story_text, kind="", topic="", alt="", cats="", headline="", 
         return f"photo {file_!r} does not show {s_sport}"
     if kind in ("company", "place") and _person_title(title, kind) and not is_venue(title):
         return f"photo {file_!r} is of a person the story does not name"
+    if kind in ("company", "place") and entities.defect(title, f"{story_text} {venue}"):
+        return f"photo {file_!r} shows {entities.defect(title, f'{story_text} {venue}').lower()} the story does not mention"
     # a plant or mill that shares no word with the story and that the story never hints at is another company's picture;
     # a company's own premises found by its name (kind "company") are the subject, the rest are not
     if kind != "company" and INDUSTRY.search(shown) and not INDUSTRY.search(story_text or "") and not shares_a_word(shown, story_text):

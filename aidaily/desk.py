@@ -5630,7 +5630,8 @@ def _place_named(p):
 # 7 (2026-12-02): a social block names its own check; cards held as a "website-only topic" (0750-1) get their real reason
 # 8 (2026-12-02): the publish job's re-audit used up a post's three tries on a photo hold it could not redraw (reaudit_held counts only verdicts now)
 # 9 (2026-12-02): the caption lint (captionlint.py) holds what no rule can mend
-AUDIT_VERSION = 9
+# 10 (2026-12-10): a photo of a defect or of works at the place is not the place (entities.defect)
+AUDIT_VERSION = 10
 
 
 def gate_version():

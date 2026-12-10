@@ -41,6 +41,46 @@ class Accepted(unittest.TestCase):
         self.assertEqual(relevance.problem("Oil refinery at dusk.jpg", "Refinery outage lifts crude", "scene", "Economy"), "")
 
 
+class Defects(unittest.TestCase):
+    """10 Dec 2026: a chipped marble window frame led the site on a House vote to ban Chinese cars."""
+    HOUSE = "US House votes to ban Chinese cars for 15 years"
+
+    def test_a_defect_or_works_at_the_place_is_not_the_place(self):
+        for f in ("Capitol Building Stone Damage (15401397061).jpg", "Cracked Stone on Capitol Building (13699969694).jpg",
+                  "2025 construction Eccles Federal Reserve Building Washington DC 2025-12-17 13-01-38 1.jpg"):
+            for kind in ("place", "company"):
+                self.assertIn("the story does not mention", relevance.problem(f, self.HOUSE, kind, "Politics", venue="United States Capitol"), f)
+
+    def test_a_story_about_it_keeps_the_photo(self):
+        self.assertEqual(relevance.problem("Capitol Building Stone Damage (1).jpg", "Storm damaged the Capitol", "place", "Politics"), "")
+        # another kind of damage in the story does not excuse it
+        self.assertTrue(relevance.problem("Cracked Stone on Capitol Building.jpg", "Storm damaged the Capitol", "place", "Politics"))
+
+    def test_an_ordinary_view_passes(self):
+        for f in ("United States Capitol west front.jpg", "Bank of Canada building (8348999282).jpg", "Palace of Westminster 2012-09-01.jpg"):
+            self.assertEqual(entities.defect(f, self.HOUSE), "")
+
+    def test_the_checked_views_come_first_and_pass_every_title_rule(self):
+        with mock.patch.object(entities, "venue_entity", return_value=(None, {})):
+            for name, want in (("U.S. Capitol", entities.CAPITOL), ("United States Senate", entities.CAPITOL), ("the Federal Reserve", entities.FED)):
+                self.assertEqual(entities.candidates(name, venue=True), list(want))
+            self.assertEqual(entities.candidates("Texas State Capitol", venue=True), [])
+        for f in entities.CAPITOL + entities.FED:
+            for rx in (entities.NOT_PHOTO, entities.NATURE, entities.ART, entities.EVENT, entities.CROWD):
+                self.assertIsNone(rx.search(f), f)
+            self.assertEqual(relevance.problem(f, self.HOUSE, "place", "Politics", venue="United States Capitol"), "", f)
+
+    def test_the_picker_passes_over_it(self):
+        bad, good = "Capitol Building Stone Damage (1).jpg", "United States Capitol west front.jpg"
+        info = {"width": 3000, "height": 2000, "extmetadata": {}}
+        with mock.patch.object(entities, "candidates", return_value=[bad, good]), mock.patch.object(entities, "never_use", return_value=set()), \
+                mock.patch.object(entities, "_commons_info", return_value=info), mock.patch.object(entities, "photo_ok", return_value=(True, "Photo: x")), \
+                mock.patch.object(entities, "edited_composite", return_value=False), mock.patch.object(entities, "derivative_blocked", return_value=False), \
+                mock.patch.object(entities, "shows_person", return_value=False), mock.patch.object(entities, "_strongest", side_effect=lambda p: p[0]):
+            got = entities.fresh_photo([("United States Capitol", False, None, "venue")], set(), allow=self.HOUSE)
+        self.assertEqual(got[2], good)
+
+
 class Pickers(unittest.TestCase):
     DATA = {"sport": [], "topics": {}, "retired": [], "rules": []}
 

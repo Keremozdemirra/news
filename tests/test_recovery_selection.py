@@ -337,7 +337,7 @@ class Recovery(Fixtures):
         self.assertEqual(self.run_it(), ["r"])
 
     def test_the_audit_version_gives_its_tries_back(self):
-        self.assertEqual(desk.AUDIT_VERSION, 9)
+        self.assertEqual(desk.AUDIT_VERSION, 10)
         path = self.held("a", "Nvidia names a chief compliance officer", hours=30, reaudits=desk.REAUDIT_MAX, audit_version=5)
         self.assertEqual(self.run_it(), ["a"])
         self.assertEqual(self.load(path)["status"], "web")

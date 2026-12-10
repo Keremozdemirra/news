@@ -1566,6 +1566,29 @@ AGENCY_NAMES = {"office of the director of intelligence": "Office of the Directo
                 "cia central intelligence agency": "Central Intelligence Agency"}
 
 
+# Views of the two buildings the news names most, each looked at by eye (10 Dec 2026). Their Commons categories hold mostly scans,
+# details and staff: once the few good files were used, the next "Capitol" was a chipped window frame and the next a bell player.
+CAPITOL = ("US Capitol Building, East Front towards the House of Representatives Chamber.jpg", "U.S. Capitol east front in 2020.jpg",
+           "East Front of the U.S. Capitol at Sunrise (51853453592).jpg", "US Capitol Building, East Front-Senate Side.jpg",
+           "The dome of the United States Capitol building.jpg", "East Front of the U.S. Capitol at Sunrise (51854491378).jpg",
+           "Capitol Hill, Washington, United States (Unsplash).jpg", "United States Capitol, east front (2014).jpg",
+           "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+           "Flickr - USCapitol - Capitol Dome (1).jpg", "West Front of Capitol Sunset (8365553030).jpg",
+           "Capitol Dome on Blue Sky day in April (8614606690).jpg", "United States Capitol (5946373214).jpg",
+           "Flickr - USCapitol - Capitol Dome.jpg")
+FED = ("The Federal Reserve - Washington DC.jpg", "The Federal Reserve Building - Washington D.C..jpg")
+VIEWS = {**dict.fromkeys(("united states capitol", "us capitol", "capitol", "capitol building", "united states congress", "us congress", "congress",
+                          "united states senate", "us senate", "united states house of representatives", "us house of representatives"), CAPITOL),
+         **dict.fromkeys(("federal reserve", "federal reserve system", "federal reserve board", "us federal reserve", "federal reserve building",
+                          "marriner s eccles federal reserve board building"), FED)}
+
+
+def views(subject):
+    """The hand-checked views of a named building, best first; () for any other."""
+    key = re.sub(r"\s+", " ", (subject or "").lower().replace(".", "")).strip()
+    return VIEWS.get(key.removeprefix("the "), ())
+
+
 def candidates(subject, person=False, company=False, role=None, venue=False):
     """Commons JPEG names that may show the subject: a person's Wikidata image and category, or a search
     whose hits must name the subject in their own title and must not be photos of people or events.
@@ -1575,7 +1598,7 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
         return fallback_files(subject, venue)
     if venue:
         label, claims = venue_entity(subject, exact=venue == "exact")
-        files = venue_files(claims, label) if claims else []
+        files = list(views(subject)) + (venue_files(claims, label) if claims else [])
         if claims and not _is_venue(claims, roots=BUILDING_ROOTS):
             # an institution is photographed as the building it sits in: the Senate's headquarters is the Capitol, the
             # Supreme Court's its courthouse (its own image is a chamber, a seal, a seat chart)
@@ -1712,6 +1735,19 @@ LIVE = re.compile(r"\b(cameramen|cameraman|camerawoman|journalists?|reporters?|l
 DETAIL = re.compile(r"\b(sapling|hedge|hedges|branch|leaf|leaves|moss|bark|blossoms?|mounting block|plaque|doors?|gates?|fence|bench|"
                     r"chimney|windows?|stairs?|staircase|fireplace|cellar|kitchen|toilets?|gardens?|lawn|bush|bushes|mushrooms?|"
                     r"fung(?:us|i)|rubbish|bins?|ceiling|floor|walls?|tiles?|furniture|chairs?|table)\b", re.I)
+# a defect or a building site at the place, filed under the place's name: "Capitol Building Stone Damage" led the site on a
+# House vote to ban Chinese cars (10 Dec 2026), and "Cracked Stone on Capitol Building" ran on two more votes
+DEFECT = re.compile(r"\b(damag(?:e|es|ed|ing)|crack(?:s|ed|ing)?|crumbl(?:e|es|ed|ing)|deteriorat(?:ed|ing|ion)|corro(?:ded|sion)|leak(?:s|ed|ing)?|"
+                    r"scaffold(?:s|ing)?|restoration|renovat(?:ed|ion|ions)|refurbishment|repairs?|repaired|vandali[sz](?:ed|m)|rubble|debris|"
+                    r"construction)\b", re.I)
+
+
+def defect(shown, story_text):
+    """The word in a photo's title that says it shows a defect or works at the place, when the story does not say it too; else ''."""
+    told = {w.lower()[:5] for w in DEFECT.findall(story_text or "")}
+    return next((w for w in DEFECT.findall(shown or "") if w.lower()[:5] not in told), "")
+
+
 # a game's screenshot is the studio's artwork, whatever licence its uploader chose
 SCREENSHOT = re.compile(r"screenshots?|video games?|\bgameplay\b", re.I)
 
@@ -2008,6 +2044,9 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                     not is_person and foreign_names(f, allow + " " + text)) or (
                     not is_person and foreign_brand(desc_brands, allow + " " + text, own=f)):
                 _skip("other brand or place named", f, text)
+                continue
+            if not is_person and defect(f, allow + " " + text):
+                _skip("defect or works at the place", f, text)
                 continue
             raw_cats = (info.get("extmetadata", {}).get("Categories") or {}).get("value", "")
             cats = raw_cats.replace("|", " ")
