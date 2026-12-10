@@ -808,5 +808,11 @@
   "alarm": "stale-game-topfloor",
   "action": "rebuild the site",
   "result": "serves 2026-12-09, today is 2026-12-10: requested through the site fingerprint"
+ },
+ {
+  "time": "2026-12-10T02:14:05+00:00",
+  "alarm": "stale-game-topfloor",
+  "action": "rebuild the site",
+  "result": "serves 2026-12-09, today is 2026-12-10: requested through the site fingerprint"
  }
 ]
