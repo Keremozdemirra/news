@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T08:01:08+00:00",
-   "url": "https://www.techmeme.com/261207/p66#a261207p66",
-   "urls": [
-    "https://www.channelnewsasia.com/business/nvidia-directors-mull-further-delay-in-filing-earnings-report-semafor-says-6620661",
-    "https://www.techmeme.com/261207/p66#a261207p66"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-08T08:01:08+00:00",
-   "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-   "urls": [
-    "https://www.channelnewsasia.com/business/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-6630101",
-    "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-08T08:36:27+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-12-08/walmart-s-phonepe-said-to-plan-update-to-ipo-filing-this-month",
    "urls": [
@@ -361,8 +343,7 @@
    "urls": [
     "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-09T08:56:49+00:00",

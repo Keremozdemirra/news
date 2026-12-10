@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-10-number",
+ "kind": "story",
+ "created": "2026-12-10T08:26:41+00:00",
+ "publish_after": "2026-12-10T08:26:41+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 6,
+ "urls": [],
+ "headlines": [
+  "Number"
+ ],
+ "refs": [
+  "2026-12-10-0504-4"
+ ],
+ "photo_of": "2026-12-10-0504-4",
+ "qa": {
+  "key": "063106ddcfc82b6c16c8cfb9",
+  "verdict": "error",
+  "reasons": [],
+  "at": "2026-12-10T08:30:38+00:00",
+  "error": "ModuleNotFoundError: No module named 'PIL'",
+  "attempts": 0,
+  "dry": true
+ }
+}

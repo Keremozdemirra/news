@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R4"
  },
- "https://www.livemint.com/companies/people/tata-sons-ipo-listing-who-are-saurabh-agrawal-and-ankur-verma-meet-key-men-leading-the-highly-awaited-issue-process-11796801921502.html": {
-  "at": "2026-12-09T08:24:00+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-10T02:46:49+00:00",
   "n": 2,
@@ -90,9 +85,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC": {
-  "at": "2026-12-10T02:12:38+00:00",
+  "at": "2026-12-10T08:30:37+00:00",
   "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "headline too long, does not fit its slot, not relevant to the audience"
  },
  "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/": {
   "at": "2026-12-09T13:18:05+00:00",
@@ -255,9 +250,9 @@
   "why": "repeats recent headline R7"
  },
  "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/": {
-  "at": "2026-12-10T02:11:35+00:00",
+  "at": "2026-12-10T08:29:34+00:00",
   "n": 1,
-  "why": "repeats recent headline R40"
+  "why": "repeats recent headline R58"
  },
  "https://www.cbssports.com/nfl/news/agents-take-a-j-brown-trey-hendrickson-costly-2026-nfl-veteran-acquisitions/": {
   "at": "2026-12-10T01:41:27+00:00",
@@ -483,5 +478,15 @@
   "at": "2026-12-10T07:57:42+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-10/key-takeaways-from-the-fed-s-rate-hike-decision-video": {
+  "at": "2026-12-10T08:29:34+00:00",
+  "n": 4,
+  "why": "repeats recent headline R39"
+ },
+ "https://www.scmp.com/business/china-business/article/3377545/us-stock-trading-ban-prompts-chinese-investors-call-similar-move": {
+  "at": "2026-12-10T08:29:34+00:00",
+  "n": 1,
+  "why": "repeats recent headline R20"
  }
 }
