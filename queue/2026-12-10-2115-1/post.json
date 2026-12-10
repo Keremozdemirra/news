@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-10-2115-1",
+ "batch": "2026-12-10-2115",
+ "n": 1,
+ "created": "2026-12-10T21:15:35+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "ink within 72 px of the left edge: 44 px at x 67 to 69, y 742 to 757"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI posts IPO team jobs paying $325,000 ahead of expected 2027 listing\n\nOpenAI · Business\n\nOpenAI's investor relations lead, who started in November, will oversee two new roles, one for retail and one for Wall Street. OpenAI listed the two roles on its Careers page on Wednesday with pay of $325,000, as it builds out the team for its IPO process.\n\nEarlier on BoardRead: BoardRead's 8th report on OpenAI in seven days. On 4 Dec: OpenAI tells staff to put revenue first before expected listing.\n\nReported by Business Insider.\nFull article and sources: boardread.news/s/2026-12-10-2115-1\n\nSend this on if you follow OpenAI or work in investor relations.\n\n#openai #ipo #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12"
+ ],
+ "links": [
+  "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12"
+ ],
+ "headlines": [
+  "OpenAI posts IPO team jobs paying $325,000 ahead of expected 2027 listing"
+ ],
+ "share_for": "if you follow OpenAI or work in investor relations",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.012,
+ "figure": "$325,000",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "OpenAI office",
+ "orgs": [
+  "OpenAI"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "OpenAI's investor relations lead, who started in November, will oversee two new roles, one for retail and one for Wall Street.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "OpenAI listed the two roles on its Careers page on Wednesday with pay of $325,000, as it builds out the team for its IPO process.",
+ "supported": "b28513dda4a3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider"
+ ],
+ "coverage": [
+  [
+   "Business Insider",
+   "2026-12-10T19:23:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-04-1925-3/",
+  "ref": "2026-12-04-1925-3",
+  "text": "BoardRead's 8th report on OpenAI in seven days. On 4 Dec: OpenAI tells staff to put revenue first before expected listing."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T21:15:35+00:00",
+ "story": ""
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T09:50:20+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T10:27:46+00:00",
-   "checked": 9,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T10:28:56+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T21:14:51+00:00",
+   "checked": 4,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T21:15:51+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/megaspeed-says-it-never-authorized-sam-shao-to-act-on-its-behalf",
-   "headline": "Megaspeed says it never authorized Shuwei Shao to work for it",
-   "claim": "H",
-   "text": "Megaspeed says it never authorized Shuwei Shao to work for it",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T15:34:41+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
-   "headline": "US war, sanctions and Hormuz blockade pressure Iran's economy",
-   "claim": "C",
-   "text": "US war, sanctions and blockade pressure Iran's economy",
-   "why": "drops Hormuz from blockade, broadening scope",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T16:16:21+00:00"
-  },
-  {
-   "url": "https://businessday.ng/aviation/article/subsidy-savings-fund-n750bn-lagos-international-airport-rebuild-as-fg-halts-concession-keyamo/",
-   "headline": "Keyamo says subsidy savings fund N750bn Lagos airport terminal rebuild",
-   "claim": "C",
-   "text": "Keyamo says subsidy savings fund N750bn airport rebuild",
-   "why": "drops Lagos and terminal, broadening scope",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T16:16:21+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
-   "headline": "European Commission proposes kill switch to restrict access to EU markets",
-   "claim": "H",
-   "text": "European Commission proposes kill switch to restrict access to EU markets",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T16:16:21+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
-   "headline": "GIC and LIC set to lead PRISM's $211 million anchor round, sources say",
-   "claim": "H",
-   "text": "The Oyo parent plans to raise the money from anchor investors before its stock offering opens to the public.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T16:16:21+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
-   "headline": "US war, sanctions and Hormuz blockade pressure Iran's economy",
-   "claim": "H",
-   "text": "US war, sanctions and Hormuz blockade pressure Iran's economy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T16:16:21+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-09/banks-sweeten-terms-on-6-25-billion-of-debt-to-fund-adt-buyout",
    "headline": "Banks sweeten terms on $6.25B debt sale for Thrive's ADT buyout",
@@ -3740,6 +3689,57 @@
    "text": "Options traders pile into falling CoreWeave and neocloud stocks",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T20:39:36+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
+   "headline": "SEC aims to unwind Wall Street's messaging app record-keeping restrictions",
+   "claim": "W",
+   "text": "Wall Street firms gain looser limits on messaging apps and other communications.",
+   "why": "Source says SEC aims to unwind; copy states firms already gain looser limits",
+   "verdict": "line dropped",
+   "at": "2026-12-10T21:14:51+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
+   "headline": "Oracle shares could recover as Wall Street warms to its AI financing plans",
+   "claim": "C",
+   "text": "Oracle stock could recover as AI financing worries ease",
+   "why": "Adds easing worries; headline says Wall Street warms to plans",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T21:14:51+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12",
+   "headline": "OpenAI posts IPO team jobs paying $325,000 ahead of expected 2027 listing",
+   "claim": "C",
+   "text": "OpenAI posts IPO team jobs paying $325,000",
+   "why": "Drops hedged 'expected' 2027 IPO timing from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T21:14:51+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+   "headline": "House stalls defense act that carries chip export controls",
+   "claim": "H",
+   "text": "House stalls defense act that carries chip export controls",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T21:14:51+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
+   "headline": "SEC aims to unwind Wall Street's messaging app record-keeping restrictions",
+   "claim": "H",
+   "text": "SEC aims to unwind Wall Street's messaging app record-keeping restrictions",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T21:14:51+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
+   "headline": "Oracle shares could recover as Wall Street warms to its AI financing plans",
+   "claim": "H",
+   "text": "Oracle shares could recover as Wall Street warms to its AI financing plans",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T21:14:51+00:00"
   }
  ]
 }

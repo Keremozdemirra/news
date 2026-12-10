@@ -437,12 +437,18 @@
    "why": "Man in suit and blue tie speaking; file title names Mark Carney, the story's subject.",
    "file": "Mark Carney in Calgary after Canada–Alberta energy agreement, May 15 2026 (cropped).jpg",
    "at": "2026-12-10T21:03:42+00:00"
+  },
+  "f4ff4c75e99f4f9b65bf": {
+   "ok": false,
+   "why": "Wall Street street scene with NYSE building and crowds; generic stand-in, not OpenAI.",
+   "file": "Wall Street (55314253740).jpg",
+   "at": "2026-12-10T21:15:01+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 82,
-   "refused": 28,
+   "calls": 83,
+   "refused": 29,
    "error": 9
   }
  }
