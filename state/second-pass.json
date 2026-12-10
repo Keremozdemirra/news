@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T08:22:55+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-07T08:56:45+00:00",
    "checked": 15,
    "held": 4,
@@ -1199,17 +1193,15 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T09:37:01+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-6647451",
-   "headline": "Half of euro zone workers say AI is useful, ECB poll finds",
-   "claim": "H",
-   "text": "Half of euro zone workers say AI is useful, ECB poll finds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T07:17:28+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
    "headline": "Microsoft's Brad Smith warns time is short on AI safety",
@@ -3745,6 +3737,14 @@
    "text": "Two NFL teams can clinch a playoff spot in Week 14",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T09:05:14+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739",
+   "headline": "European Commission proposes European Product Act to replace nine laws",
+   "claim": "H",
+   "text": "European Commission proposes European Product Act to replace nine laws",
+   "why": "Source excerpt doesn't mention replacing nine laws.",
+   "at": "2026-12-10T09:37:01+00:00"
   }
  ]
 }
