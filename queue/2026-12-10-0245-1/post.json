@@ -113,11 +113,19 @@
  "story": "",
  "qa": {
   "key": "6e0bda826ad0872509bdb02d",
-  "verdict": "error",
-  "reasons": [],
-  "at": "2026-12-10T02:46:49+00:00",
-  "error": "ModuleNotFoundError: No module named 'PIL'",
-  "attempts": 0,
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "wrong_subject",
+    "frame": "card",
+    "detail": "The photo's Commons title is 'Woolworths Supermarket (Upper Hutt)', from Archives New Zealand. It shows a New Zealand store, but the story is about Australia's Woolworths and an Australian cyber-attack wave."
+   }
+  ],
+  "at": "2026-12-10T02:50:51+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.022,
+  "attempts": 1,
   "dry": true
  }
 }
