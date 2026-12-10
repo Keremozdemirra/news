@@ -44,16 +44,6 @@
   "n": 4,
   "why": "repeats recent headline R35"
  },
- "https://www.bloomberg.com/news/videos/2026-12-09/bank-of-canada-raises-rates-to-fight-inflation-video": {
-  "at": "2026-12-09T21:56:36+00:00",
-  "n": 1,
-  "why": "same event as story 0"
- },
- "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111": {
-  "at": "2026-12-09T21:56:36+00:00",
-  "n": 1,
-  "why": "same event as story 6"
- },
  "https://www.axios.com/2026/12/09/fed-rates-warsh-trump": {
   "at": "2026-12-09T22:52:22+00:00",
   "n": 2,
@@ -445,9 +435,9 @@
   "why": "repeats recent headline R42"
  },
  "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html": {
-  "at": "2026-12-10T18:49:53+00:00",
-  "n": 3,
-  "why": "repeats recent headline R6"
+  "at": "2026-12-10T22:25:28+00:00",
+  "n": 4,
+  "why": "repeats recent headline R15"
  },
  "https://www.smh.com.au/business/markets/asx-set-to-fall-wall-street-tumbles-on-inflation-report-20261211-p61lk7.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
   "at": "2026-12-10T18:49:53+00:00",
@@ -523,5 +513,10 @@
   "at": "2026-12-10T21:51:48+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/": {
+  "at": "2026-12-10T22:25:28+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

@@ -461,12 +461,42 @@
    "why": "Close-up portrait of a woman speaking at a microphone; file title identifies her as Marine Le Pen, the story's subject.",
    "file": "Marine Le Pen VIVA 24 (2) (cropped).jpg",
    "at": "2026-12-10T21:51:17+00:00"
+  },
+  "890480a08842aea207e1": {
+   "ok": true,
+   "why": "Knesset building exterior behind a fence, the institution named in the story",
+   "file": "Knesset Israeli Parliament Building (41404889170).jpg",
+   "at": "2026-12-10T22:24:37+00:00"
+  },
+  "a40c4d9a96da49ad9965": {
+   "ok": false,
+   "why": "Fisheye shot of generic server racks with a technician; unnamed person, not tied to named companies.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-10T22:24:47+00:00"
+  },
+  "50a39e0266402756577a": {
+   "ok": true,
+   "why": "Glass facade of the SEC headquarters behind ornate lamp posts, per the file title.",
+   "file": "Facade of the U.S. Securities and Exchange Commission headquarters, Washington, D.C.jpg",
+   "at": "2026-12-10T22:24:58+00:00"
+  },
+  "2eff40e0e4e6f4b5ff2a": {
+   "ok": false,
+   "why": "Ahmadiyya mosque in Tamale, Ghana; story concerns US mosques, so wrong country and place.",
+   "file": "Mosque, Tamale, Northern region, Dagbon.jpg",
+   "at": "2026-12-10T22:25:09+00:00"
+  },
+  "9c1a857b61d2a52f8bcc": {
+   "ok": true,
+   "why": "Bank of Japan's own Oita branch building, clearly shown in daylight",
+   "file": "Bank of Japan Oita Branch.jpg",
+   "at": "2026-12-10T22:25:27+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 86,
-   "refused": 30,
+   "calls": 91,
+   "refused": 32,
    "error": 9
   }
  }

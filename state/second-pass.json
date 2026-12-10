@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T11:04:36+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T11:40:05+00:00",
-   "checked": 9,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T11:42:17+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,68 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T22:24:08+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T22:25:59+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nba/news/nba-cup-semifinals-winners-losers-celtics-hawks-spurs-grizzlies/",
-   "headline": "Spurs meet Celtics in the NBA Cup final",
-   "claim": "H",
-   "text": "Victor Wembanyama is on a career-best run and Jayson Tatum shot brilliantly as the Spurs and Celtics reached the final.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T16:17:40+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
-   "headline": "US bets economic pressure will push Iran to restore Hormuz shipping",
-   "claim": "C",
-   "text": "US bets economic pressure will restore Hormuz shipping",
-   "why": "Drops Iran as the party pressured to restore shipping.",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T16:49:16+00:00"
-  },
-  {
-   "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-   "headline": "Bank of England holds first Systemic Resilience Council meeting",
-   "claim": "C",
-   "text": "Bank of England holds first resilience council meeting",
-   "why": "Drops 'Systemic' from the council's official name.",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T16:49:16+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
-   "headline": "European Commission proposes kill switch among new trade war tools",
-   "claim": "H",
-   "text": "European Commission proposes kill switch among new trade war tools",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T16:49:16+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
-   "headline": "US bets economic pressure will push Iran to restore Hormuz shipping",
-   "claim": "H",
-   "text": "US bets economic pressure will push Iran to restore Hormuz shipping",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T16:49:16+00:00"
-  },
-  {
-   "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-   "headline": "Bank of England holds first Systemic Resilience Council meeting",
-   "claim": "H",
-   "text": "Bank of England holds first Systemic Resilience Council meeting",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T16:49:16+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cme87pwy2py7o?at_medium=RSS&at_campaign=rss",
-   "headline": "Rute Cardoso lays wreath at Anfield for Diogo Jota and André Silva",
-   "claim": "H",
-   "text": "Rute Cardoso lays wreath at Anfield for Diogo Jota and André Silva",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T16:52:56+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
    "headline": "US counts on economic pressure on Iran",
@@ -3739,6 +3680,68 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-10T21:50:43+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/israel-s-eisenkot-unseats-netanyahu-as-prime-minister-video",
+   "headline": "Gadi Eisenkot replaces Benjamin Netanyahu",
+   "claim": "C",
+   "text": "Eisenkot replaces Netanyahu as Israel's prime minister",
+   "why": "copy says 'replaces'; cover headline drops nothing, but dek/report absent—verify",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T22:24:08+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+   "headline": "US stocks fall Thursday, with the S&P down 2.9%",
+   "claim": "S1",
+   "text": "Investors appeared particularly rattled by that news.",
+   "why": "source does not say investors appeared rattled by that news",
+   "verdict": "line dropped",
+   "at": "2026-12-10T22:24:08+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
+   "headline": "SEC aims to loosen Wall Street messaging app limits",
+   "claim": "W",
+   "text": "Wall Street firms face fewer record-keeping limits on messaging apps.",
+   "why": "sources say SEC aims to ease rules, not that firms face fewer limits",
+   "verdict": "line dropped",
+   "at": "2026-12-10T22:24:08+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss",
+   "headline": "US Muslim group demands federal investigation into emailed mosque threats",
+   "claim": "C",
+   "text": "US Muslim group demands federal probe of mosque threats",
+   "why": "cover drops 'demands federal investigation' detail? no—see note",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T22:24:08+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/boj-watchers-expect-rate-hikes-in-both-december-and-march",
+   "headline": "Analysts widely expect Bank of Japan to raise rates in December and March",
+   "claim": "C",
+   "text": "Analysts expect Bank of Japan hikes in December, March",
+   "why": "cover drops 'widely expect' hedge the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T22:24:08+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
+   "headline": "Oracle shares could rebound",
+   "claim": "H",
+   "text": "Oracle shares could rebound",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T22:24:08+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/10/luca-cumani-legendary-horse-racing-trainer-dies-aged-77",
+   "headline": "Luca Cumani, Flat racing trainer, dies at 77",
+   "claim": "H",
+   "text": "His family announced the death on Thursday, and Frankie Dettori and others in racing paid tribute to one of the postwar era's finest trainers.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T22:25:59+00:00"
   }
  ]
 }

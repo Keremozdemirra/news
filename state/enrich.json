@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T22:17:01+00:00",
-   "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-08T23:26:52+00:00",
    "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
    "urls": [
@@ -451,8 +443,7 @@
     "https://www.techmeme.com/261209/p46#a261209p46",
     "https://www.theglobeandmail.com/business/article-broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand/"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-09T21:51:42+00:00",
@@ -460,8 +451,7 @@
    "urls": [
     "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-09T22:46:26+00:00",
@@ -1682,6 +1672,36 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-10T22:21:40+00:00",
+   "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+   "urls": [
+    "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-11"
+    },
+    {
+     "text": "The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-11"
+    }
+   ]
   }
  ]
 }

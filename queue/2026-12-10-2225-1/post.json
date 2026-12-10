@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-10-2225-1",
+ "batch": "2026-12-10-2225",
+ "n": 1,
+ "created": "2026-12-10T22:25:29+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US stocks fall Thursday, with the S&P down 2.9%\n\nThe Dow lost 3.1%, over 1,500 points, and the Nasdaq fell 3.03%, while November inflation ran at 3.7% from a year earlier.\n\nOfficial figure: The consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511, according to the Bureau of Labor Statistics. Source: U.S. Bureau of Labor Statistics.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-10-2225-1\n\nSend this on if you hold US stocks or fund AI data centers.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
+ ],
+ "links": [
+  "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
+ ],
+ "headlines": [
+  "US stocks fall Thursday, with the S&P down 2.9%"
+ ],
+ "share_for": "if you hold US stocks or fund AI data centers",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.249,
+ "figure": "2.9%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Nscale",
+  "Nvidia",
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Dow lost 3.1%, over 1,500 points, and the Nasdaq fell 3.03%, while November inflation ran at 3.7% from a year earlier.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "d5b921d4c078",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-10T22:02:47+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511, according to the Bureau of Labor Statistics.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  },
+  {
+   "text": "The index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511, according to the Bureau of Labor Statistics.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://data.bls.gov/timeseries/CUUR0000SA0"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 43,
+    "s": "2.9%",
+    "quote": "The S&P fell 2.9% Thursday …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 13,
+    "s": "3.1%",
+    "quote": "… while the Dow closed at 3.1% …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 24,
+    "s": "1,500",
+    "quote": "… Dow closed at 3.1%, or over 1,500 points, and the tech-heavy Nasdaq …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 58,
+    "s": "3.03%",
+    "quote": "… and the tech-heavy Nasdaq index was down 3.03%.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 97,
+    "s": "3.7%",
+    "quote": "… increased at an annual rate of 3.7% US stocks took a tumble …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+    "primary": {
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0"
+    },
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
