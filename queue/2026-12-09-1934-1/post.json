@@ -151,8 +151,9 @@
  "status": "held",
  "story": "",
  "held": [
-  "visual gate: empty band 16% of the canvas deep"
+  "headline number 0 is not in the dek or report",
+  "headline number 12 is not in the dek or report"
  ],
- "reaudits": 3,
- "reaudit_gate": 10
+ "reaudits": 1,
+ "reaudit_gate": 11
 }
