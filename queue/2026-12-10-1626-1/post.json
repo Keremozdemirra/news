@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-10-1626-1",
+ "batch": "2026-12-10-1626",
+ "n": 1,
+ "created": "2026-12-10T16:27:02+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NBA expansion committee recommends $13 billion Las Vegas bid, sources say\n\nNBA, Nancy Walton Laurie · Sport\n\nWalmart heiress Nancy Walton Laurie and her husband, Bill Laurie, bid $13 billion for the Las Vegas franchise and a new arena. The committee has reportedly sent Walton Laurie's bid to the NBA board of governors for approval.\n\nEarlier on BoardRead: BoardRead's 4th report on NBA in seven days. On 28 Nov: NBA announces arena funding plan for Europe with a target near $11 billion.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-10-1626-1\n\nSend this on if you follow NBA expansion or Las Vegas sports.\n\n#nba #laurie #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team"
+ ],
+ "links": [
+  "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-recommendation/",
+  "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team"
+ ],
+ "headlines": [
+  "NBA expansion committee recommends $13 billion Las Vegas bid, sources say"
+ ],
+ "share_for": "if you follow NBA expansion or Las Vegas sports",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.508,
+ "figure": "$13 billion",
+ "company": "NBA",
+ "ticker": null,
+ "person": "Nancy Walton Laurie",
+ "person_role": "American businesswoman, Walmart heiress, NBA expansion bidder",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, bid $13 billion for the Las Vegas franchise and a new arena.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The committee has reportedly sent Walton Laurie's bid to the NBA board of governors for approval.",
+ "supported": "e11269501e9c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-10T14:29:23+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-10T14:46:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-11-28-0702-1/",
+  "ref": "2026-11-28-0702-1",
+  "text": "BoardRead's 4th report on NBA in seven days. On 28 Nov: NBA announces arena funding plan for Europe with a target near $11 billion."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 35,
+    "s": "$13 billion",
+    "quote": "… at $13 billion for the franchise and a new arena …",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 70,
+    "s": "$13 billion",
+    "quote": "… at $13 billion for the franchise and a new arena …",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "NBA expansion committee recommends $13 billion Las Vegas bid, sources say",
+  "figure": "$13 billion",
+  "rows": [
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team",
+    "span": "at $13 billion for the franchise and a new arena",
+    "figure": "$13 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-recommendation/",
+    "span": "Walmart heiress' $13 billion bid for Las Vegas NBA expansion team recommended",
+    "figure": "$13 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team",
+  "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-recommendation/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T16:27:02+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

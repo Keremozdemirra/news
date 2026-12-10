@@ -19,11 +19,6 @@
   "n": 1,
   "why": "headline too long, does not fit its slot, not relevant to the audience"
  },
- "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-09T16:17:03+00:00",
-  "n": 2,
-  "why": "repeats recent headline R67"
- },
  "https://www.engadget.com/2340941/the-first-sonic-the-hedgehog-4-trailer-is-filled-with-time-travel-shenanigans/": {
   "at": "2026-12-09T16:50:53+00:00",
   "n": 2,
@@ -255,9 +250,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.koreaherald.com/article/10964995": {
-  "at": "2026-12-10T14:07:09+00:00",
-  "n": 3,
-  "why": "repeats recent headline R52"
+  "at": "2026-12-10T16:25:22+00:00",
+  "n": 4,
+  "why": "repeats recent headline R60"
  },
  "https://www.smh.com.au/business/the-economy/not-consequential-the-fed-ignores-trump-s-message-and-lifts-interest-rates-20261210-p61lae.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
   "at": "2026-12-10T02:11:35+00:00",
@@ -523,5 +518,20 @@
   "at": "2026-12-10T15:49:44+00:00",
   "n": 1,
   "why": "repeats recent headline R38"
+ },
+ "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss": {
+  "at": "2026-12-10T16:25:22+00:00",
+  "n": 4,
+  "why": "repeats recent headline R19"
+ },
+ "https://www.cnbc.com/2026/12/10/tradeweb-stock-bond-market-volatility.html": {
+  "at": "2026-12-10T16:25:22+00:00",
+  "n": 3,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool": {
+  "at": "2026-12-10T16:26:32+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
  }
 }

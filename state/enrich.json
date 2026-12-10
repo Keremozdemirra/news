@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T16:21:34+00:00",
-   "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
-   "urls": [
-    "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
-    "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-08T17:27:52+00:00",
    "url": "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
    "urls": [

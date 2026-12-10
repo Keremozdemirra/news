@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T14:48:12+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-07T14:49:38+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-07T15:23:01+00:00",
    "checked": 3,
    "held": 2,
@@ -1199,77 +1187,21 @@
    "checked": 2,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T16:25:22+00:00",
+   "checked": 5,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T16:26:19+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms",
-   "headline": "China voices concern over report CIA shares intelligence with AI firms",
-   "claim": "H",
-   "text": "China objected to a Washington Post report that the CIA briefs US AI firms such as OpenAI and Anthropic on Chinese AI development.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T12:35:39+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
-   "headline": "Oracle options imply a historically large move at earnings next week",
-   "claim": "C",
-   "text": "Oracle options imply historically large earnings move",
-   "why": "drops 'next week' timing the headline states",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T13:17:02+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-   "headline": "Houthis damage Riyadh's Kingdom Tower, injuring 13",
-   "claim": "H",
-   "text": "The overnight missile strike on the Saudi capital's skyscraper was the third on a major tower there in a week, officials said.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T13:17:02+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1",
-   "headline": "Israel's Eisenkot gets coalition deal with ultra-Orthodox party",
-   "claim": "H",
-   "text": "Israel's Eisenkot gets coalition deal with ultra-Orthodox party",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T13:17:02+00:00"
-  },
-  {
-   "url": "https://siliconangle.com/2026/12/09/ai-sales-agent-startup-gojiberry-raises-4m-after-hitting-5m-in-recurring-revenue/",
-   "headline": "Gojiberry raises $4M after reaching $5M in recurring revenue",
-   "claim": "H",
-   "text": "Gojiberry raises $4M after reaching $5M in recurring revenue",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T13:17:02+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/hong-kong-passes-tax-break-bill-in-major-boost-for-hedge-funds",
-   "headline": "Hong Kong passes bill giving hedge funds a tax break",
-   "claim": "H",
-   "text": "Hong Kong passes bill giving hedge funds a tax break",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T13:17:02+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
-   "headline": "Piper Sandler cuts Robinhood target to $110",
-   "claim": "H",
-   "text": "Piper Sandler cuts Robinhood target to $110",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T13:17:02+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html",
-   "headline": "Amca signs Army deal to re-engineer military parts",
-   "claim": "H",
-   "text": "The two-year-old maker of parts for big weapons systems raised $960 million.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T13:17:02+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/tata-sons-to-tell-rbi-it-plans-ipo-within-6-months-of-shareholder-approval-as-bid-to-avoid-mandatory-listing-is-rejected-11796821083015.html",
    "headline": "Tata Sons plans IPO within six months of approval",
@@ -3736,6 +3668,73 @@
    "text": "Porto win at Anfield to end a 57-year wait",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T15:50:38+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261210/p31#a261210p31",
+   "headline": "IBM expects $30 billion in annual quantum revenue potential within a decade",
+   "claim": "C",
+   "text": "IBM expects $30B quantum revenue potential in a decade",
+   "why": "drops 'annual' from the $30B revenue figure",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T16:25:22+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-company-tells-rbi-it-will-list-within-180-days-of-shareholder-approval-amid-tata-trusts-opposition-11796918332516.html",
+   "headline": "Tata Sons tells RBI it will complete its IPO within 180 days of approval",
+   "claim": "C",
+   "text": "Tata Sons IPO to complete within 180 days of approval",
+   "why": "drops 'tells RBI' attribution, stating company pledge as fact",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T16:25:22+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261210/p21#a261210p21",
+   "headline": "Black Forest Labs buys Swiss robotics startup Mimic for a nine-figure sum",
+   "claim": "H",
+   "text": "Black Forest Labs buys Swiss robotics startup Mimic for a nine-figure sum",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T16:25:22+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b36a36d9-2772-4ee0-89f5-2f24d55889f6?syn-25a6b1a6=1",
+   "headline": "Canada plans to create its first foreign spy agency, Carney says",
+   "claim": "H",
+   "text": "Canada plans to create its first foreign spy agency, Carney says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T16:25:22+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261210/p31#a261210p31",
+   "headline": "IBM expects $30 billion in annual quantum revenue potential within a decade",
+   "claim": "H",
+   "text": "IBM expects $30 billion in annual quantum revenue potential within a decade",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T16:25:22+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-company-tells-rbi-it-will-list-within-180-days-of-shareholder-approval-amid-tata-trusts-opposition-11796918332516.html",
+   "headline": "Tata Sons tells RBI it will complete its IPO within 180 days of approval",
+   "claim": "H",
+   "text": "Tata Sons tells RBI it will complete its IPO within 180 days of approval",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T16:25:22+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/skyroot-ceo-recalls-modi-s-call-for-weekly-launches",
+   "headline": "Skyroot CEO Pawan Kumar Chandana recalls Modi's call for weekly launches",
+   "claim": "H",
+   "text": "Skyroot CEO Pawan Kumar Chandana recalls Modi's call for weekly launches",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T16:25:22+00:00"
+  },
+  {
+   "url": "https://www.espn.com/college-football/story/_/id/50742166/baylor-dj-lagway-enter-transfer-portal-miss-bowl-game",
+   "headline": "Baylor QB DJ Lagway plans to enter transfer portal, will skip Texas Bowl",
+   "claim": "H",
+   "text": "The former five-star recruit would be changing schools for the third time, after starting at Florida and a career year at Baylor.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T16:26:19+00:00"
   }
  ]
 }

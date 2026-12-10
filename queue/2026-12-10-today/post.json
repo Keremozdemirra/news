@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-10-today",
+ "kind": "story",
+ "created": "2026-12-10T16:22:29+00:00",
+ "publish_after": "2026-12-10T16:22:29+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Today on BoardRead: European Parliament and Council agree on a digital euro framework; AI attacks hit at least 17 states' unemployment systems, US official says; Woolworths website and apps stay offline; Nobel laureate Navi Pillay urges nations to back ICC against US sanctions"
+ ],
+ "refs": [
+  "2026-12-10-1208-1",
+  "2026-12-10-0356-1",
+  "2026-12-10-0245-1",
+  "2026-12-10-1443-1"
+ ],
+ "qa": {
+  "key": "adeda3458c67026ed5465d1f",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-10T16:27:07+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0121,
+  "attempts": 1,
+  "dry": false
+ }
+}

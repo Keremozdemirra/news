@@ -42,5 +42,16 @@
   "dek": "Colombian President Abelardo De La Espriella says a drone attack on Wednesday killed a woman and seriously injured another person.",
   "person": "Abelardo de la Espriella",
   "company": ""
+ },
+ "https://www.cnbc.com/2026/12/10/luigi-mangione-state-murder-case.html": {
+  "at": "2026-12-10T16:22:29+00:00",
+  "first": "2026-12-10T16:22:29+00:00",
+  "headline": "Mangione's state murder case may proceed despite federal plea, judge rules",
+  "why": "select: skip topic 'murder'",
+  "newsrooms": 3,
+  "score": 10.46,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }
