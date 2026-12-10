@@ -221,6 +221,35 @@ def fallback_chances(story, head_, co, sport=False):
     return out
 
 
+OBJECT_LOOKS = 3  # pictures looked at for one story before it goes without
+
+
+def object_photo(story, title, allow):
+    """(path, credit, file) of a picture of the thing the writer asked for ("smart glasses", "aircraft engine", "data center"), or
+    (None, "", ""). The last resort, after every named subject and the vetted scenes: half the stories of 9 and 10 Dec 2026 had no
+    picture although their own query named something Commons shows well. No name ties such a file to the story, so it runs only when
+    the model looked at it and said yes (photoeye.approves); where nobody can look, there is no picture. The reviewed pool by beat was
+    tried here too: of 35 of its photos shown to the model on ten stories it took none."""
+    iq = (story.get("image_query") or "").strip()
+    if not iq or not photoeye.enabled() or entities.CURRENCY.search(iq):
+        return None, "", ""
+    home, seen = homeland.story_home(story), set()
+    text = title + " " + (story.get("dek") or story.get("summary") or "")
+    look = dict(story, headline=title)
+    for _ in range(OBJECT_LOOKS):
+        ph, credit, file_ = entities.fresh_photo([(iq, False, None, "object")], USED | seen, allow=allow + " " + text)
+        if not file_:
+            break
+        seen.add(file_)
+        cats = relevance.categories(file_)
+        if relevance.problem(file_, text, "scene", story.get("topic", ""), cats=cats, headline=title) or focus.prominent_heads(ph) > 0 \
+                or homeland.wrong_country(file_, cats, entities._commons_info(file_), home):
+            continue
+        if photoeye.approves(ph, file_, look, cats):
+            return ph, credit, file_
+    return None, "", ""
+
+
 def pick_photo(story, head_, co, fetch=True, sport=False):
     """(path, credit, Commons file, kind, alt) of the photo a story carries; kind is person, company or scene.
 
@@ -283,9 +312,15 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
     if not file_ and fetch:
         ph, credit, file_, alt = scenes.photo(named, story.get("topic", ""), USED, LAST, fetch=fetch, sport=sport,
                                               title=title, batch=BATCH, known=known)
-        kind = "scene" if file_ else ""
+        from . import photopool
+        # the pool also holds companies' head offices, offered only when the headline names the company: the subject, not a stand-in
+        hq = any(i["file"] == file_ and i["kind"] == "hq" for i in photopool.load()["photos"]) if file_ else False
+        kind = "company" if hq else "scene" if file_ else ""
         if file_ and photoeye.refuses(ph, file_, dict(story, headline=title)):
             ph, credit, file_, kind, alt = None, "", "", "", ""   # no stand-in is better than one that shows something else
+    if not file_ and fetch and not sport:
+        ph, credit, file_ = object_photo(story, title, allow)
+        kind = "object" if file_ else ""
     if file_:
         USED.add(file_)
         BATCH.add(file_)
@@ -357,7 +392,8 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
             # the photo must be of the story's country, sport and subject (relevance.py); else the next one, then the
             # next list, then the pool, then none
             why = relevance.problem(file_, title + " " + story.get("summary", ""), tag, story.get("topic", ""),
-                                    cats=relevance.categories(file_), headline=title) if relevance.enabled() else ""
+                                    cats=relevance.categories(file_), headline=title,
+                                    owners=[story.get("company"), *(story.get("orgs") or [])]) if relevance.enabled() else ""
             # a company's or venue's photo must show it by name: the headline or dek names what the Commons title
             # shows (photofit; audit 2026-12-01: an Orlando stadium for the Browns, a Melbourne skyline for the RBA)
             # a place resolved on Wikidata (the venue) comes from that place's own images: its title naming the place is enough

@@ -19,6 +19,7 @@ from . import relevance
 # a phrase, a currency or a market that only one country uses
 CUES = [
     (r"A\$|\bAUD\b|Australian dollar|\bASX\b|Everyday Rewards|Medicare\b", "australia"),
+    (r"\bFederal Reserve\b|\bthe Fed\b|\bFed\b(?= (?:lifts?|raises?|cuts?|holds?|votes?|decision|rate|board|chair))", "us"),
     (r"NZ\$|\bNZX\b|New Zealand dollar", "new_zealand"),
     (r"S\$|\bSGX\b|Singapore dollar", "singapore"),
     (r"C\$|\bTSX\b|Canadian dollar", "canada"),

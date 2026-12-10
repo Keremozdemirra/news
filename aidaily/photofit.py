@@ -45,6 +45,7 @@ ALIASES = {
     "european central bank": ("ecb",),
     "bank of england": ("bank of england",),
     "boj": ("bank of japan",),
+    "meta": ("facebook headquarters", "facebook offices", "facebook campus"),
     "pentagon": ("pentagon",),
     "kremlin": ("kremlin",),
     "downing street": ("10 downing street",),

@@ -1718,8 +1718,10 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
 #   query  the writer's picture query ("Xpeng P7", "Gaia spacecraft"): files whose title carries that phrase
 #   search an institution or place Wikidata holds no building for: files whose title carries its exact name
 #   hq     a company's premises: the Commons categories of its headquarters, offices, plants and stores
+#   object a thing that no name is tied to ("smart glasses", "aircraft engine"): files whose title carries every word of it. Nothing on
+#          Commons says such a file suits the story, so it runs only after somebody looked at it (templates.object_photo)
 #   city   a city or country the story names: the lead image Wikidata gives it
-FALLBACK_MODES = ("query", "search", "hq", "city")
+FALLBACK_MODES = ("query", "search", "hq", "city", "object")
 PROVEN = set()   # files a Wikidata or Commons-category link shows to be of the subject: their title need not name it
 OWN = set()      # files in the own Commons category of a company that the story's country (or its being the only one of the name) verifies:
                  # its offices abroad are its own, so the country gate leaves them alone
@@ -1784,6 +1786,10 @@ def _fallback_files(subject, mode):
     if mode in ("query", "search"):
         phrase = re.compile(r"(?<![a-z0-9])" + re.escape(subject) + r"(?![a-z0-9])", re.I)
         files = [n for n in _search_titles('"' + subject + '"') if phrase_in(subject, n) and _unpeopled(phrase.sub(" ", n))]
+    elif mode == "object":
+        stems = [re.sub(r"(?:re|er)$", "", w.rstrip("s")) for w in _flat(subject).split()]
+        files = [n for n in _search_titles(subject) if all(re.search(r"\b" + re.escape(x), _flat(n)) for x in stems)]
+        files = [n for n in files if _unpeopled(re.sub("|".join(map(re.escape, subject.split())), " ", n, flags=re.I))]
     elif mode == "hq":
         try:
             _, _, claims, groups = company_for_story_id(subject, HOME["groups"])

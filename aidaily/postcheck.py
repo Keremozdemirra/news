@@ -94,7 +94,7 @@ def review(post):
     photo fails, "contribution": what BoardRead added or ""}. Reads the post only; changes nothing."""
     from . import photofit
     photo = ""
-    if post.get("visual") != "none" and post.get("photo_file") and post.get("photo_kind") != "person":
+    if post.get("visual") != "none" and post.get("photo_file") and post.get("photo_kind") not in ("person", "object"):
         head_ = (post.get("headlines") or [post.get("headline") or ""])[0]
         known = [post.get("company") or "", post.get("venue") or ""] + list(post.get("orgs") or [])
         if not photofit.depicts(post["photo_file"], f"{head_}. {post.get('dek') or ''}", known):

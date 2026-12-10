@@ -1804,12 +1804,19 @@ def audit(post):
     own_venue = post.get("venue") or ""
     if not (pf and post.get("photo_kind") in ("place", "company") and own_venue and entities_words(own_venue) <= entities_words(pf)):
         own_venue = ""
+    # the organisations the headline or dek names, whose premises may stand for the story: TikTok's on a social media ban, the Fed's bank
+    # on "Yen drops after the Fed lifts rates". The picker offered them and the audit threw each one out again (10 Dec 2026)
+    from . import photofit
+    told = head_ + ". " + (post.get("dek") or "")
+    named_orgs = [n for n in post.get("orgs") or [] if pf and E.phrase_in(n, pf) and (
+        E.phrase_in(n, told) or any(E.phrase_in(x, told) and n.lower() in also for x, also in photofit.ALIASES.items()))]
+    said = " ".join(named_orgs)
     # E009: no photo twice inside 48 hours on a social post (the gate fails above 0); the queue drops a repeat first
     if social_allowed(post) and post.get("tier") == "instagram" and repeated_on(post):
         photo_problem(f"photo already ran on {repeated_on(post)} inside {REPEAT_HOURS} hours")
     # a ground names itself ("Acrisure Stadium" on a Steelers story); sport has the team check instead
-    if pf and post.get("photo_kind") != "scene" and not post.get("person") and post.get("topic") != "Sport":
-        other = E.foreign_names(pf, head_ + " " + (post.get("company") or "") + " " + own_venue)
+    if pf and post.get("photo_kind") not in ("scene", "object") and not post.get("person") and post.get("topic") != "Sport":
+        other = E.foreign_names(pf, head_ + " " + (post.get("company") or "") + " " + own_venue + " " + said)
         if other:
             photo_problem(f"photo file names {other}, which the story does not name")
     if "BY-SA" in post.get("credit", ""):
@@ -1838,13 +1845,15 @@ def audit(post):
             and not E.company_context(pf, post["company"]):
         photo_problem(f"photo {pf!r} may show another sense of {post['company']!r}")
     owners = [n for n in [post.get("company")] + list(post.get("logo_names") or []) if n]
-    scene = post.get("photo_kind") == "scene"  # a vetted stand-in for the sport, shown as such; it names no subject
+    # a vetted stand-in for the sport, or a thing the model looked at (templates.object_photo), shown as such; it names no subject
+    scene = post.get("photo_kind") in ("scene", "object")
     # a team's story is shown at its ground, and a ground names itself ("Emirates Stadium" on an Arsenal story); the team
     # check above still holds a photo of another team's. Site-only and nothing at stake (audit 2026-12-01: 5 of 6 false)
     from . import relevance
     venue = post.get("topic") == "Sport" and post.get("photo_kind") in ("company", "place") and relevance.is_venue(pf)
-    if pf and not scene and not venue and all(E.foreign_brand(pf, head_ + " " + n + " " + own_venue, own=n) for n in owners or [""]):
-        other = E.foreign_brand(pf, head_ + " " + (owners[0] if owners else "") + " " + own_venue, own=owners[0] if owners else "")
+    if pf and not scene and not venue and all(
+            E.foreign_brand(pf, head_ + " " + n + " " + own_venue + " " + said, own=n) for n in owners or [""]):
+        other = E.foreign_brand(pf, head_ + " " + (owners[0] if owners else "") + " " + own_venue + " " + said, own=owners[0] if owners else "")
         photo_problem(f"photo file names {other}, which the story does not name")
     # every article carries a dek and a report of facts beyond it; a story pulled from a feed with one line of
     # summary used to reach the site as a headline and a dek (26 of 91 articles on 2026-11-27)
@@ -1910,7 +1919,7 @@ def audit(post):
         from . import relevance
         why = relevance.problem(pf, " ".join([head_, post.get("dek", ""), post.get("body", "")]), post.get("photo_kind", ""),
                                 post.get("topic", ""), alt=post.get("photo_alt", ""), headline=head_,
-                                venue=post.get("venue") or "")
+                                venue=post.get("venue") or "", owners=[post.get("company"), *(post.get("orgs") or [])])
         if why:
             photo_problem(why)
     # E027/E028: where each picture came from is stored with the post and must be the credit that is drawn
@@ -1952,7 +1961,8 @@ def audit(post):
         photo_problem(f"credit belongs to {post['credit_file']!r}, the card shows {pf!r}")
     # a company photo shows the company's own premises, sign or (for an airline or planemaker) its own aircraft
     if pf and post.get("photo_kind") == "company" and not post.get("person") and not venue:
-        subject = next((n for n in owners if R.T.entities.phrase_in(n, pf)), "")
+        subject = next((n for n in owners + named_orgs if R.T.entities.phrase_in(n, pf)), "") \
+            or next((n for n in owners if photofit.depicts(pf, n, [n])), "")   # Meta's head office is filed as Facebook's
         if not subject:
             photo_problem(f"photo {pf!r} does not name the company the story is about")
         elif not (E.PREMISES.search(pf.replace(subject, " ")) or (E.AIR_COMPANY.search(subject) and E.AIRCRAFT.search(pf))):
@@ -3774,7 +3784,7 @@ def photo_less_text(post):
     return False  # a typographic cover is sent as its card image everywhere (owner, 2026-12-01)
 
 
-VISUAL_KINDS = ("person", "company", "place", "venue", "name")
+VISUAL_KINDS = ("person", "company", "place", "venue", "name", "object")
 
 
 def visual_of(post, search=False):

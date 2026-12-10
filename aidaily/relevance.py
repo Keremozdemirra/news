@@ -179,6 +179,16 @@ def own_subject(title, venue=""):
     return bool(need) and all(w in words for w in need)
 
 
+OWN_HQ = re.compile(r"\b(?:headquarters?|hq|head ?offices?|campus)\b", re.I)
+
+
+def own_headquarters(title, names):
+    """True when a photo's title says it is the head office of one of `names` (the company and organisations the story names): the town
+    beside it is where that company sits. "Meta Platforms Headquarters Menlo Park California" was refused on Meta's launch in the UAE as a
+    picture of the US (2026-12-10-1208-2). A namesake's head office is the country check's business (homeland.wrong_country)."""
+    return bool(OWN_HQ.search(title or "")) and any(n and entities.phrase_in(n, title) for n in names)
+
+
 AGENCY = re.compile(r"\b(?:commission|securities|administration|bureau|authority)\b", re.I)
 PLACE_WORD = re.compile(r"\b(?:building|headquarters|hq|office|exterior|fa[cç]ade|station place|\d+ [A-Z] street)\b", re.I)
 PERSON_SIGNAL = re.compile(r"\b(?:portrait|official photo|chair(?:man|woman|person)?|commissioner|director|secretary|speaking|testif\w*)\b", re.I)
@@ -215,16 +225,17 @@ def _person_title(title, kind=""):
     return not any(w.lower() in entities.ORG_CUE or entities.CORP_WORDS.fullmatch(w) for w in lead)
 
 
-def problem(file_, story_text, kind="", topic="", alt="", cats="", headline="", venue=""):
+def problem(file_, story_text, kind="", topic="", alt="", cats="", headline="", venue="", owners=()):
     """Why this photo does not suit the story, or '' when it does. `kind` is person, company, place or scene. `venue` is
-    the institution or ground the story names (the post's own field), whose place name on the file is its location."""
+    the institution or ground the story names (the post's own field), whose place name on the file is its location; `owners` are the company and
+    organisations whose head office may stand in another country than the news."""
     title = re.sub(r"\.\w+$", "", file_ or "")
     shown = f"{title} {alt}"
     want, have = countries(story_text), countries(shown)
     # one UK story names England, Scotland or Wales; "UK" on a file also fits a story about a UK nation's town
     # a person's photo may be from a visit abroad; every other photo must be of the story's own country
     # a story that names no country (a minister, a council) cannot be contradicted by one
-    if kind != "person" and have and want and not (have & want) and not own_subject(title, venue) and file_ not in entities.views(venue):
+    if kind != "person" and have and want and not (have & want) and not own_subject(title, venue) and not own_headquarters(title, owners) and file_ not in entities.views(venue):
         return f"photo {file_!r} names {sorted(have)}, which the story does not"
     s_sport = story_sport(headline or story_text) or story_sport(story_text)
     # "stadium" alone puts a baseball park or an NFL ground under football: only a named sport counts

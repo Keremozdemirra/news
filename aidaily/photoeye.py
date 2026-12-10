@@ -100,6 +100,15 @@ def refuses(path, file_, story, cats="", runner=subprocess.run):
     return ""
 
 
+def approves(path, file_, story, cats="", runner=subprocess.run):
+    """True only when somebody looked at the photo and said yes: for a picture that nothing but the look ties to the story."""
+    if not enabled() or refuses(path, file_, story, cats, runner):
+        return False
+    from . import desk
+    k = _key(file_, story.get("headline") or story.get("title") or "")
+    return bool(((desk._load(desk.STATE / STATE_FILE, {}).get("cache") or {}).get(k) or {}).get("ok"))
+
+
 def alarms(t):
     """[(key, message)] for the health issue when the last day's looks mostly failed: a check that cannot see lets every photo through."""
     from . import desk

@@ -73,7 +73,7 @@ def pick(headline, topic, used, last=None, batch=(), title=None, data=None, know
     title = headline if title is None else title
     items = [i for i in data["photos"] if (DIR / i["path"]).exists() and fits(i, title, headline, data)
              and not (relevance.enabled() and relevance.problem(i["file"], headline, "scene", topic, alt=i.get("alt", ""),
-                                                                headline=title))
+                                                                headline=title, owners=known))
              # a beat is a reason to look, never a reason to print: the photo itself must show a name the story holds
              and photofit.depicts(i["file"], headline, known)]
     # the company's own premises before a beat's general view

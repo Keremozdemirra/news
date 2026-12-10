@@ -280,7 +280,7 @@ def photo_fit(story):
     # a face the headline does not name was held back while covers set type across it (Estonia's border closure under the
     # prime minister's eyes and mouth, content audit 2026-12-01). Post design v3 keeps type off every face and prints the
     # person's name with the credit (cards.lockup), so the portrait is shown; the gate holds a face the card does not name
-    if kind in ("person", "company", "place"):
+    if kind in ("person", "company", "place", "object"):
         return "high"
     title = story.get("headline") or story.get("title") or (story.get("headlines") or [""])[0]
     text = " ".join([title, story.get("dek", ""), story.get("summary", ""), story.get("body", "")])

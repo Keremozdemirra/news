@@ -777,7 +777,7 @@ def generic_photo(p):
     """True when the picture is a stand-in for the subject (a cash register under an inflation story, an office block under a
     whistleblower), not a picture of the person or company the article names. The desk marks those photo_kind "scene". Cards and the
     article carry it with its "Archive photo from before this event." caption; only the search crops (structured data) leave it out."""
-    return p.get("photo_kind") == "scene" and topic(p) != "Sport"
+    return p.get("photo_kind") in ("scene", "object") and topic(p) != "Sport"
 
 
 def shows_photo(p):
@@ -788,8 +788,8 @@ def shows_photo(p):
     # the card's own visual says whether it carried the photo; a type card with a photo band ("visual": "photo") did
     if p.get("visual") == "none" or (p.get("layout") in desk.PHOTOLESS_LAYOUTS and not p.get("visual")):
         return False
-    if p.get("photo_kind") == "person" or not p.get("photo_file"):
-        return True
+    if p.get("photo_kind") in ("person", "object") or not p.get("photo_file"):
+        return True  # an object was looked at before it was drawn (templates.object_photo); no name ties it to the story
     from . import entities, photofit
     if p.get("person") and entities.phrase_in(p["person"], p["photo_file"]):
         return True  # a portrait of the story's person, recorded before photo_kind existed
