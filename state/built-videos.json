@@ -136,5 +136,81 @@
    ],
    "silent_build": true
   }
+ },
+ "2026-12-10-0356-1": {
+  "file": "2026-12-10-0601-trial-2026-12-10-0356-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-10T06:07:15+00:00",
+  "design": "d-a8facb91ca",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 18.92,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 7.38,
+    "parts": {
+     "importance": 3.0,
+     "breaking": 1.5,
+     "quotes": 1.0,
+     "complexity": 0.58,
+     "audience": 1.3
+    },
+    "threshold": 5.5,
+    "left": 2,
+    "late": false,
+    "rank": 1,
+    "voiced": true,
+    "why": "top of the day's candidates"
+   },
+   "credits": [
+    "Photo: US Department of Labor, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: US Department of Labor, CC BY 2.0, via Wikimedia Commons. Edited | Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons. Edited | Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     3.79,
+     0
+    ],
+    [
+     3.79,
+     7.93,
+     1
+    ],
+    [
+     7.93,
+     10.11,
+     2
+    ],
+    [
+     10.11,
+     12.69,
+     3
+    ],
+    [
+     12.69,
+     15.35,
+     4
+    ],
+    [
+     15.35,
+     18.92,
+     5
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "photo:pic2.jpg",
+    "photo:pic3.jpg",
+    "photo:pic4.jpg",
+    "photo:pic5.jpg"
+   ],
+   "silent_build": false
+  }
  }
 }
