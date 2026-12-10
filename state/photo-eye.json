@@ -275,12 +275,54 @@
    "why": "Close portrait of a gray-haired man in glasses and leather jacket; file title names Jensen Huang, the story's subject.",
    "file": "Jensen huang stanford 2026-04-30 010 (cropped).jpg",
    "at": "2026-12-10T17:23:23+00:00"
+  },
+  "641ddb0710c727394fe0": {
+   "ok": true,
+   "why": "Apple-branded MacStore storefront with Apple logo and sign, clearly visible in a mall.",
+   "file": "MacStore, Gran Plaza Mazatlán, 8 de julio de 2023.jpg",
+   "at": "2026-12-10T17:40:42+00:00"
+  },
+  "0ab231e86a40677dee85": {
+   "ok": true,
+   "why": "The FBI's own J. Edgar Hoover headquarters building, the institution named in the story.",
+   "file": "FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg",
+   "at": "2026-12-10T17:40:52+00:00"
+  },
+  "73110742313a77cf8c0f": {
+   "ok": false,
+   "why": "Generic Musashi dispensing robot at a trade show; unrelated to Black Forest Labs or Mimic.",
+   "file": "Industrial automation setup shows robotic arm and equipment for laboratory tasks.jpg",
+   "at": "2026-12-10T17:41:10+00:00"
+  },
+  "40e35884d01a33884298": {
+   "ok": true,
+   "why": "IBM Quantum System One cryostat, IBM's own quantum computing product, clearly visible",
+   "file": "IBM Quantum System One.jpg",
+   "at": "2026-12-10T17:41:17+00:00"
+  },
+  "0fd76b1ea88d1165ea88": {
+   "ok": true,
+   "why": "Smartphone with crypto wallet QR code, Bitcoin whitepaper and coins; directly illustrates cryptoassets.",
+   "file": "Bitcoin Cash wallet and whitepaper 2.jpg",
+   "at": "2026-12-10T17:41:27+00:00"
+  },
+  "883c60a06e9df8a53287": {
+   "ok": false,
+   "why": "Wooden-roofed walkway beside glass at a campus; no iPhone, logo or product, generic architecture.",
+   "file": "Apple Park Wellness Center.jpg",
+   "at": "2026-12-10T17:41:45+00:00"
+  },
+  "627423bc4774f38203dc": {
+   "ok": false,
+   "why": "Empty Silverstone F2 grid with Rolex signage; no Aston Martin, Wheatley, or team shown.",
+   "file": "2018 FIA Formula 2 Championship, Silverstone Circuit (43741909431).jpg",
+   "at": "2026-12-10T17:42:45+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 55,
-   "refused": 18,
+   "calls": 62,
+   "refused": 21,
    "error": 9
   }
  }

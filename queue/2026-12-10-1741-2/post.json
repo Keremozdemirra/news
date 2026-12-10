@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-10-1741-2",
+ "batch": "2026-12-10-1741",
+ "n": 2,
+ "created": "2026-12-10T17:41:58+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg",
+   "credit": "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "ajay_suresh",
+    "licence": "CC BY 2.0",
+    "file": "FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg",
+    "title": "FBI Headquarters - J. Edgar Hoover Building (53840035941)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lawmaker says FBI jobs portal hack hit at least 100,000 people\n\nFBI, Jamie Raskin · Politics\n\nRepresentative Jamie Raskin, the top Democrat on the House Judiciary Committee, wants FBI Director Kash Patel to testify before Congress. The New York Times attributes the hack to ShinyHunters.\n\nReported by South China Morning Post; The New York Times.\nFull article and sources: boardread.news/s/2026-12-10-1741-2\n\nSend this on if you work in federal government.\n\n#fbi #jamieraskin #cybersecurity\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3377646/fbi-jobs-portal-hack-compromised-personal-data-over-100000-people-lawmaker-says"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html",
+  "https://www.scmp.com/news/world/united-states-canada/article/3377646/fbi-jobs-portal-hack-compromised-personal-data-over-100000-people-lawmaker-says"
+ ],
+ "headlines": [
+  "Lawmaker says FBI jobs portal hack hit at least 100,000 people"
+ ],
+ "cover": "Lawmaker says FBI portal hack hit at least 100,000",
+ "share_for": "if you work in federal government",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg",
+ "score": 9.15,
+ "figure": "",
+ "company": "FBI",
+ "ticker": null,
+ "person": "Jamie Raskin",
+ "person_role": "American congressman, Maryland Democrat, House Judiciary Committee",
+ "image_query": "J. Edgar Hoover Building",
+ "orgs": [
+  "FBI",
+  "House Judiciary Committee"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Representative Jamie Raskin, the top Democrat on the House Judiciary Committee, wants FBI Director Kash Patel to testify before Congress.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Raskin says the autumn hack of the FBI's recruitment portal exposed personal data of at least 100,000 people. The New York Times attributes the hack to ShinyHunters.",
+ "supported": "77913e621983",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-10T09:45:05+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-10T17:29:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 48,
+    "s": "100,000",
+    "quote": "… jobs portal hack compromised personal data of over 100,000 people, lawmaker says.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3377646/fbi-jobs-portal-hack-compromised-personal-data-over-100000-people-lawmaker-says",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 94,
+    "s": "100,000",
+    "quote": "… jobs portal hack compromised personal data of over 100,000 people, lawmaker says.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3377646/fbi-jobs-portal-hack-compromised-personal-data-over-100000-people-lawmaker-says",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3377646/fbi-jobs-portal-hack-compromised-personal-data-over-100000-people-lawmaker-says",
+  "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html"
+ ],
+ "credit": "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "ajay_suresh",
+  "licence": "CC BY 2.0",
+  "file": "FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg",
+  "title": "FBI Headquarters - J. Edgar Hoover Building (53840035941)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T17:41:58+00:00",
+ "story": "",
+ "qa": {
+  "key": "3cab423d064ae763dfe4afe6",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "cut_text",
+    "frame": "card",
+    "detail": "The cover headline ends at \"hit at least 100,000\" with no noun, so it reads as cut off; the reviewed headline continues \"people\" and also says \"jobs portal\", which the cover drops."
+   }
+  ],
+  "at": "2026-12-10T17:43:13+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0218,
+  "attempts": 2,
+  "dry": false,
+  "redrawn": "drawn again in the current look",
+  "final": true
+ },
+ "restyled": "2026-12-10T17:43:13+00:00"
+}

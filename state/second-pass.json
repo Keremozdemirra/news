@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T16:40:26+00:00",
-   "checked": 14,
-   "held": 12,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-07T17:17:11+00:00",
-   "checked": 12,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-07T17:48:46+00:00",
    "checked": 5,
    "held": 1,
@@ -1199,65 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T17:40:36+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T17:42:39+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/australia-hits-tiktok-with-first-fine-over-social-media-ban",
-   "headline": "Australia fines TikTok £184,000 in first penalty under social media ban",
-   "claim": "H",
-   "text": "Australia fines TikTok £184,000 in first penalty under social media ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T13:49:06+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-   "headline": "Houthi attack damages Riyadh's Kingdom Tower, 13 injured",
-   "claim": "H",
-   "text": "Houthi attack damages Riyadh's Kingdom Tower, 13 injured",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T13:49:06+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/middle-east/article/3377471/israels-eisenkot-strikes-deal-ultra-orthodox-party-boosting-pm-bid",
-   "headline": "Israel's Eisenkot strikes deal with United Torah Judaism party",
-   "claim": "H",
-   "text": "Israel's Eisenkot strikes deal with United Torah Judaism party",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T13:49:06+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377438/philippine-court-orders-senators-arrest-duterte-impeachment-verdict",
-   "headline": "Philippine court orders arrest of Senator Loren Legarda on plunder charges",
-   "claim": "H",
-   "text": "Philippine court orders arrest of Senator Loren Legarda on plunder charges",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T13:49:06+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/hong-kong-passes-tax-break-bill-in-major-boost-for-hedge-funds",
-   "headline": "Hong Kong passes Bill with tax breaks for hedge funds",
-   "claim": "H",
-   "text": "Hong Kong passes Bill with tax breaks for hedge funds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T13:49:06+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
-   "headline": "Piper Sandler cuts Robinhood price target to $110",
-   "claim": "H",
-   "text": "Piper Sandler cuts Robinhood price target to $110",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T13:49:06+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2787",
-   "headline": "Kubilius addresses ASD Brussels Conference 2026",
-   "claim": "H",
-   "text": "Kubilius addresses ASD Brussels Conference 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T13:49:06+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261209/p19#a261209p19",
    "headline": "EU General Court rules against Meta",
@@ -3734,6 +3678,68 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-10T17:05:44+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry",
+   "headline": "Trump asks White House lawyers to review the pardon industry",
+   "claim": "C",
+   "text": "Trump asks his lawyers to review pardon industry",
+   "why": "says 'his lawyers', not White House lawyers",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T17:40:36+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry",
+   "headline": "Trump asks White House lawyers to review the pardon industry",
+   "claim": "S1",
+   "text": "In the industry, convicted or incarcerated people pay brokers large sums in the hope of winning clemency from the president.",
+   "why": "source says 'can pay'; copy states it as fact",
+   "verdict": "line dropped",
+   "at": "2026-12-10T17:40:36+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+   "headline": "IBM sees quantum revenue potential of $30 billion a year within a decade",
+   "claim": "C",
+   "text": "IBM sees $30 billion annual quantum revenue potential",
+   "why": "drops 'within a decade' timeframe",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T17:40:36+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-targets-criminal-use-of-cryptoassets-in-fresh-sanctions-push",
+   "headline": "UK starts a crackdown on criminals' use of cryptoassets to enforce sanctions",
+   "claim": "C",
+   "text": "UK starts crypto crackdown to enforce sanctions",
+   "why": "'crypto crackdown' drops that it targets criminals' use",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T17:40:36+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/stocks-fall-on-ai-financing-jitters-video",
+   "headline": "Stocks fall on AI financing worries and the risk of more Fed hikes",
+   "claim": "H",
+   "text": "Stocks fall on AI financing worries and the risk of more Fed hikes",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T17:40:36+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-targets-criminal-use-of-cryptoassets-in-fresh-sanctions-push",
+   "headline": "UK starts a crackdown on criminals' use of cryptoassets to enforce sanctions",
+   "claim": "H",
+   "text": "The new initiative aims to strengthen enforcement of sanctions on Russia and other countries by targeting how criminals use crypto.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T17:40:36+00:00"
+  },
+  {
+   "url": "https://www.espn.com/boxing/story/_/id/50742439/anthony-johsua-tyson-fury-weigh-in",
+   "headline": "Thousands attend Fury-Joshua weigh-in in Cardiff",
+   "claim": "H",
+   "text": "The weigh-in opened the final countdown to the heavyweight fight between the two British stars, which is set for Friday night in Wales.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T17:42:39+00:00"
   }
  ]
 }
