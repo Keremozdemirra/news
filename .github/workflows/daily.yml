@@ -48,6 +48,7 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           DESK_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
           DESK_SEC_CONTACT: ${{ secrets.DESK_SEC_CONTACT }}
+          PHOTO_EYE: "1"  # somebody looks at each photo before it is drawn (aidaily/photoeye.py)
         run: python3 -m aidaily daily
       - name: Push media
         run: scripts/media.sh push

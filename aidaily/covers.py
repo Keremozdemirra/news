@@ -190,7 +190,7 @@ def cover_photo(post, story=None, fetch=True, avoid=()):
     which the desk refuses to repeat: the top hit came back and the story went without a picture)."""
     from . import entities as E
     from . import feedlayouts as FL
-    from . import scenes
+    from . import photoeye, scenes
     if not fetch:
         return None
     head_ = post["headlines"][0]
@@ -213,9 +213,15 @@ def cover_photo(post, story=None, fetch=True, avoid=()):
     for tag, subject, leader in chances:
         if not subject[0]:
             continue
-        try:
-            found = E.fresh_photo([subject], set(avoid), fetch=True, allow=head_ + " " + co, teams=sport)
-        except Exception:  # noqa: BLE001  one failed lookup moves on to the next subject
+        refused = set()
+        for _ in range(3):
+            try:
+                found = E.fresh_photo([subject], set(avoid) | refused, fetch=True, allow=head_ + " " + co, teams=sport)
+            except Exception:  # noqa: BLE001  one failed lookup moves on to the next subject
+                found = (None, "", "")
+            if not found[2] or not photoeye.refuses(found[0], found[2], dict(post, headline=head_)):
+                break
+            refused.add(found[2])
             found = (None, "", "")
         if found[2]:
             kind = tag
@@ -230,6 +236,8 @@ def cover_photo(post, story=None, fetch=True, avoid=()):
         except Exception:  # noqa: BLE001
             found = (None, "", "")
     ph, credit, file_ = found
+    if file_ and photoeye.refuses(ph, file_, dict(post, headline=head_)):  # kept answers: only a scene view is a new look here
+        return None
     if not file_ or not ph or not credit or "BY-SA" in credit or E.AI_MADE.search(file_):
         return None
     return Path(ph), E.clean_credit(credit), file_, kind
