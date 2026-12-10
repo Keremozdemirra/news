@@ -203,6 +203,38 @@
    "media": "2026-12-10-1726-short-2026-12-10-1326-1",
    "video_id": "cGF3k5pgDew",
    "url": "https://youtube.com/shorts/cGF3k5pgDew"
+  },
+  "2026-12-10-1849-2": {
+   "at": "2026-12-10T21:07:46+00:00",
+   "headline": "Carney says Canada will launch a foreign spy agency",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 7.24,
+    "parts": {
+     "importance": 2.42,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.82,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 1,
+    "late": true,
+    "rank": 3,
+    "voiced": true,
+    "why": "late in the day, the next good story"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Carney says Canada will launch a foreign spy agency",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-10-2107-short-2026-12-10-1849-2",
+   "video_id": "EdF45-e7J_k",
+   "url": "https://youtube.com/shorts/EdF45-e7J_k"
   }
  },
  "build_date": "2026-11-28",

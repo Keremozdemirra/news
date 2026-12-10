@@ -139,5 +139,14 @@
  },
  "attempted": "2026-12-10T20:11:20+00:00",
  "media_id": "18112024676561642",
- "permalink": "https://www.instagram.com/p/Dgx-4U0jw0Y/"
+ "permalink": "https://www.instagram.com/p/Dgx-4U0jw0Y/",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4drkbilnu23",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4drkbilnu23",
+   "at": "2026-12-10T21:01:18+00:00",
+   "format": "image",
+   "alt": "Carney says Canada will launch a foreign spy agency. Archive portrait of Mark Carney"
+  }
+ }
 }

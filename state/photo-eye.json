@@ -389,11 +389,59 @@
    "why": "Fisheye view of generic server racks with a technician, at an observatory, not Nscale",
    "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
    "at": "2026-12-10T20:39:47+00:00"
+  },
+  "8e59e5559a90c249cea0": {
+   "ok": true,
+   "why": "Man in navy jacket and white polo outdoors; file title identifies him as PM Mark Carney.",
+   "file": "PM Mark Carney Canada Day Message (cropped).jpg",
+   "at": "2026-12-10T21:02:46+00:00"
+  },
+  "987eaed58b58f3c69ae8": {
+   "ok": true,
+   "why": "Close-up portrait of an older man in suit and tie, file titled as Prime Minister Mark Carney, the story's subject.",
+   "file": "Prime Minister Mark Carney - 2025 (54591686189) (cropped).jpg",
+   "at": "2026-12-10T21:02:55+00:00"
+  },
+  "28e2e615875a8640cede": {
+   "ok": true,
+   "why": "Close-up portrait of a suited man; file title identifies him as Prime Minister Mark Carney, the story's subject.",
+   "file": "Prime Minister Mark Carney - 2025 (54591686189) (cropped2).jpg",
+   "at": "2026-12-10T21:03:04+00:00"
+  },
+  "0c37d2aa1c52e07e2bd8": {
+   "ok": true,
+   "why": "Close-up of a man speaking at a podium; file title identifies him as Mark Carney, the story's subject.",
+   "file": "Mark Carney (cropped).jpg",
+   "at": "2026-12-10T21:03:12+00:00"
+  },
+  "cbce31357cd776dc7c97": {
+   "ok": true,
+   "why": "Close-up of a man speaking at a podium; file title identifies him as Mark Carney, the story's subject.",
+   "file": "Mark Carney (cropped1).jpg",
+   "at": "2026-12-10T21:03:19+00:00"
+  },
+  "f34f86869667175507f3": {
+   "ok": true,
+   "why": "Smiling man in dark suit and tie before blue backdrop; file title names Mark Carney, the story's subject.",
+   "file": "Mark Carney - 2020 (cropped).jpg",
+   "at": "2026-12-10T21:03:27+00:00"
+  },
+  "44075a3d8eeb4bd43452": {
+   "ok": true,
+   "why": "Formal portrait of a man in suit and tie, file title names Mark Carney, the story's subject.",
+   "file": "Mark Carney in 2020 - Climate Finance (cropped).jpg",
+   "at": "2026-12-10T21:03:34+00:00"
+  },
+  "03a35fb0a34cd5f364a7": {
+   "ok": true,
+   "why": "Man in suit and blue tie speaking; file title names Mark Carney, the story's subject.",
+   "file": "Mark Carney in Calgary after Canada–Alberta energy agreement, May 15 2026 (cropped).jpg",
+   "at": "2026-12-10T21:03:42+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 74,
+   "calls": 82,
    "refused": 28,
    "error": 9
   }
