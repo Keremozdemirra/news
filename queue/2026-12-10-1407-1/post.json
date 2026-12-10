@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-10-1407-1",
+ "batch": "2026-12-10-1407",
+ "n": 1,
+ "created": "2026-12-10T14:07:17+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Turkey's central bank holds interest rates\n\nTurkey's central bank left rates unchanged, the third interruption to its rate-cutting cycle.\n\nReported by Financial Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-10-1407-1\n\nSend this on if you lend to or borrow in Turkey.\n\n#interestrates #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-10/turkey-central-bank-leaves-rates-unchanged-after-reserves-drop",
+  "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Turkey's central bank holds interest rates"
+ ],
+ "share_for": "if you lend to or borrow in Turkey",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.061,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Turkish lira banknotes",
+ "orgs": [],
+ "venue": "Central Bank of the Republic of Turkey",
+ "logo_names": [],
+ "dek": "Turkey's central bank left rates unchanged, the third interruption to its rate-cutting cycle.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "5d92e96964ba",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-10T11:00:50+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-10T13:21:33+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
+  "https://www.bloomberg.com/news/articles/2026-12-10/turkey-central-bank-leaves-rates-unchanged-after-reserves-drop"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T14:07:17+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

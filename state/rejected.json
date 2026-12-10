@@ -19,11 +19,6 @@
   "n": 1,
   "why": "headline too long, does not fit its slot, not relevant to the audience"
  },
- "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": {
-  "at": "2026-12-09T13:49:29+00:00",
-  "n": 2,
-  "why": "headline: title case headline, not relevant to the audience"
- },
  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2768": {
   "at": "2026-12-09T14:27:02+00:00",
   "n": 1,
@@ -305,9 +300,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.koreaherald.com/article/10964995": {
-  "at": "2026-12-10T07:56:44+00:00",
+  "at": "2026-12-10T14:07:09+00:00",
   "n": 3,
-  "why": "repeats recent headline R37"
+  "why": "repeats recent headline R52"
  },
  "https://www.smh.com.au/business/the-economy/not-consequential-the-fed-ignores-trump-s-message-and-lifts-interest-rates-20261210-p61lae.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
   "at": "2026-12-10T02:11:35+00:00",
@@ -360,9 +355,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/": {
-  "at": "2026-12-10T05:05:38+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
+  "at": "2026-12-10T14:07:41+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html": {
   "at": "2026-12-10T13:26:12+00:00",
@@ -503,5 +498,25 @@
   "at": "2026-12-10T13:26:44+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.ft.com/content/6427f904-ced8-42a2-89c0-ef2f2eb5fb17?syn-25a6b1a6=1": {
+  "at": "2026-12-10T14:07:09+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theglobeandmail.com/world/article-nvidia-ceo-jensen-huang-us-lawmakers-classified-intelligence-briefing/": {
+  "at": "2026-12-10T14:07:09+00:00",
+  "n": 2,
+  "why": "repeats recent headline R1"
+ },
+ "https://www.bloomberg.com/news/features/2026-12-10/google-smart-glasses-review-worthy-ray-ban-meta-rival-but-still-controversial": {
+  "at": "2026-12-10T14:07:09+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.theguardian.com/sport/2026/dec/10/luca-cumani-legendary-horse-racing-trainer-dies-aged-77": {
+  "at": "2026-12-10T14:07:41+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

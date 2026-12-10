@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T12:26:08+00:00",
-   "checked": 12,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-07T12:28:31+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-07T13:06:22+00:00",
    "checked": 10,
    "held": 5,
@@ -1199,95 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T14:06:23+00:00",
+   "checked": 12,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T14:07:41+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/09/german-far-right-appoints-all-male-cabinet-for-new-saxony-anhalt-government_6799201_4.html",
-   "headline": "Saxony-Anhalt's far-right AfD government names an all-male cabinet",
-   "claim": "S1",
-   "text": "Saxony-Anhalt could draw big, socially conservative German-born families and become a difficult place for many immigrants, according to The New York Times.",
-   "why": "source says 'hostile environment'; copy softens to 'difficult place'",
-   "verdict": "line dropped",
-   "at": "2026-12-09T10:49:39+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
-   "headline": "Houthi strike on Riyadh's Kingdom Tower injures 13",
-   "claim": "H",
-   "text": "A Houthi projectile hit the Riyadh skyscraper early Wednesday, the third strike on a major tower in the Saudi capital within a week, civil defence said.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T10:49:39+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-loses-eu-court-fight-over-facebook-instagram-ad-data",
-   "headline": "Meta loses EU court challenge to privacy order on ad targeting",
-   "claim": "H",
-   "text": "Meta loses EU court challenge to privacy order on ad targeting",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T10:49:39+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/09/german-far-right-appoints-all-male-cabinet-for-new-saxony-anhalt-government_6799201_4.html",
-   "headline": "Saxony-Anhalt's far-right AfD government names an all-male cabinet",
-   "claim": "H",
-   "text": "The new state government includes defectors from the Christian Democrats and former members of a neo-Nazi group, all set on carrying out the AfD platform.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T10:49:39+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno?at_medium=RSS&at_campaign=rss",
-   "headline": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
-   "claim": "H",
-   "text": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T10:51:44+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
-   "headline": "Supreme Court weighs Trump deportations to countries with no ties",
-   "claim": "C",
-   "text": "Supreme Court weighs Trump deportation policy",
-   "why": "drops 'to countries with no ties' qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T11:25:20+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-   "headline": "Houthi strike damages Kingdom Tower in Riyadh, injuring 13",
-   "claim": "H",
-   "text": "The overnight projectile hit the Saudi capital's skyscraper, the third strike on a major tower there in a week, and seven Saudis were among the hurt.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T11:25:20+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-loses-eu-court-fight-over-facebook-instagram-ad-data",
-   "headline": "EU court rejects Meta's challenge to privacy order on ad targeting",
-   "claim": "H",
-   "text": "EU court rejects Meta's challenge to privacy order on ad targeting",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T11:25:20+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/hong-kong-passes-tax-break-bill-in-major-boost-for-hedge-funds",
-   "headline": "Hong Kong passes tax-break Bill for hedge funds",
-   "claim": "H",
-   "text": "Hong Kong passes tax-break Bill for hedge funds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T11:25:20+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
-   "headline": "Advent and Bain approach Melrose over £8.8bn takeover",
-   "claim": "H",
-   "text": "The FTSE 100 aerospace company's shares jumped more than 20% after the private equity firms made their approach.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T11:25:20+00:00"
-  },
   {
    "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
    "headline": "Supreme Court weighs Trump deportations to countries with no ties",
@@ -3732,6 +3646,93 @@
    "text": "Dollarama raises full-year forecast after third-quarter growth",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T13:25:45+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
+   "headline": "Turkey's central bank holds interest rates",
+   "claim": "W",
+   "text": "Borrowers in Turkey face unchanged borrowing costs after last month's increase.",
+   "why": "sources give policy rate, not borrowers' actual costs",
+   "verdict": "line dropped",
+   "at": "2026-12-10T14:06:23+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
+   "headline": "Turkey's central bank holds interest rates",
+   "claim": "C",
+   "text": "Turkey's central bank holds rates after reserves drop",
+   "why": "adds 'after reserves drop', which H does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T14:06:23+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-dollarama-results-outlook-third-quarter-december-2026/",
+   "headline": "Dollarama raises full-year outlook",
+   "claim": "C",
+   "text": "Dollarama raises outlook as sales and profit climb",
+   "why": "adds 'as sales and profit climb', which H does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T14:06:23+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+   "headline": "Colombia's president says a drone targeted his helicopter, killing a woman",
+   "claim": "H",
+   "text": "President Abelardo De La Espriella called it a terrorist attack in Pasto; the drone hit a house blocks from where the helicopter was to land.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T14:06:23+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+   "headline": "US inflation holds steady at 3.7% in November",
+   "claim": "H",
+   "text": "US inflation holds steady at 3.7% in November",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T14:06:23+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+   "headline": "Europe could soon ban AI from firing workers",
+   "claim": "H",
+   "text": "A law professor at IE University says keeping machines out of such decisions is only a bare minimum of decency for workers.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T14:06:23+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html",
+   "headline": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
+   "claim": "H",
+   "text": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T14:06:23+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
+   "headline": "Saudi-led coalition launches strikes on Yemen, Houthi media say",
+   "claim": "H",
+   "text": "The reported strikes came a day after the Houthis hit Riyadh's Kingdom Tower, an attack that injured 13 people, Saudi civil defense said.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T14:06:23+00:00"
+  },
+  {
+   "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+   "headline": "Real US consumer spending rises 2.6% in 2025, BEA says",
+   "claim": "H",
+   "text": "Spending grew in 47 states and D.C., from 5.6% in Florida to a 0.1% drop in Nebraska and Utah, while South Dakota was flat.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T14:06:23+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-dollarama-results-outlook-third-quarter-december-2026/",
+   "headline": "Dollarama raises full-year outlook",
+   "claim": "H",
+   "text": "Dollarama raises full-year outlook",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T14:06:23+00:00"
   }
  ]
 }
