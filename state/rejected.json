@@ -380,9 +380,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html": {
-  "at": "2026-12-10T05:38:29+00:00",
+  "at": "2026-12-10T12:08:13+00:00",
   "n": 3,
-  "why": "repeats recent headline R9"
+  "why": "repeats recent headline R24"
  },
  "https://www.straitstimes.com/business/companies-markets/market-on-the-move-singapore-banks-slip-after-fed-rate-hike-but-close-higher-by-noon": {
   "at": "2026-12-10T05:38:29+00:00",
@@ -483,5 +483,15 @@
   "at": "2026-12-10T11:27:35+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://businessday.ng/business-economy/article/nigerias-17-percent-bond-yields-face-test-as-fed-hikes-rate/": {
+  "at": "2026-12-10T12:08:13+00:00",
+  "n": 1,
+  "why": "repeats recent headline R48"
+ },
+ "https://www.lemonde.fr/en/economy/article/2026/12/10/eu-agrees-to-create-a-digital-euro-to-reduce-reliance-on-us-payment-giants_6800224_19.html": {
+  "at": "2026-12-10T12:08:13+00:00",
+  "n": 2,
+  "why": "same event as story 1"
  }
 }
