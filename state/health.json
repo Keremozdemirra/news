@@ -32,6 +32,6 @@
   "silent-fb-stories": "No story went out on the Page for 5 hours (last 10 Dec 16:30 UTC).",
   "live-verify-stale": "The live check has not run since 2026-12-10 07:58 UTC.",
   "qa-gate-kept": "The QA gate kept 1 post off social in the last 24 hours (web only): 2026-12-10-1741-2 'Lawmaker says FBI jobs portal hack hit at least 10': other: The cover headline reads 'Lawmaker says FBI portal hack hit at least 100,000' and stops without 'people'. It also drops 'jobs' from t.",
-  "quality-drift": "Writer quality drift on 2026-12-10: the voice gate rejects 12% of the writer's output (48 of 390) against 5% over the previous 7 days. Writers that day: {'claude-sonnet-5-5': 65}"
+  "quality-drift": "Writer quality drift on 2026-12-10: the voice gate rejects 12% of the writer's output (49 of 397) against 5% over the previous 7 days. Writers that day: {'claude-sonnet-5-5': 66}"
  }
 }
