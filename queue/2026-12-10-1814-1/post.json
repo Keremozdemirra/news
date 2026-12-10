@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-10-1814-1",
+ "batch": "2026-12-10-1814",
+ "n": 1,
+ "created": "2026-12-10T18:14:32+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "England told to stay alert after shootout near hotel\n\nEngland · Sport\n\nEngland are staying in Umhlanga, a Durban suburb, on their tour of South Africa. The robbery took place in the early hours of Thursday, and the shootout ended 350m from the team hotel.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-10-1814-1\n\nSend this on if you follow England's tour of South Africa.\n\n#england #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/10/england-told-to-stay-alert-after-shootout-near-hotel-as-emilio-gay-suffers-injury-scare"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/10/england-told-to-stay-alert-after-shootout-near-hotel-as-emilio-gay-suffers-injury-scare"
+ ],
+ "headlines": [
+  "England told to stay alert after shootout near hotel"
+ ],
+ "share_for": "if you follow England's tour of South Africa",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.952,
+ "figure": "",
+ "company": "England",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Two police officers were hurt in a chase after a jewellery shop raid in Umhlanga, and one is in critical condition after emergency surgery.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "England are staying in Umhlanga, a Durban suburb, on their tour of South Africa. The robbery took place in the early hours of Thursday, and the shootout ended 350m from the team hotel.",
+ "supported": "37bb64a92eb5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-10T13:44:16+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-10T16:50:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 159,
+    "s": "350m",
+    "quote": "… of Thursday morning ended with a shootout just 350m from their hotel.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/10/england-told-to-stay-alert-after-shootout-near-hotel-as-emilio-gay-suffers-injury-scare",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/10/england-told-to-stay-alert-after-shootout-near-hotel-as-emilio-gay-suffers-injury-scare",
+  "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T18:14:32+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

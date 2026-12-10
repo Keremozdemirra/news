@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-10-1813-1",
+ "batch": "2026-12-10-1813",
+ "n": 1,
+ "created": "2026-12-10T18:13:53+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Census Bureau research says sexual orientation question may not be harder\n\nCensus Bureau · Politics\n\nTrump officials proposed banning the census question on sexual orientation, citing its sensitive nature. Newly released research shows the question may be no harder to answer than common survey questions.\n\nReported by NPR.\nFull article and sources: boardread.news/s/2026-12-10-1813-1\n\nSend this on if you use census data or work on LGBTQ+ policy.\n\n#censusbureau #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity"
+ ],
+ "links": [
+  "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity"
+ ],
+ "headlines": [
+  "Census Bureau research says sexual orientation question may not be harder"
+ ],
+ "share_for": "if you use census data or work on LGBTQ+ policy",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.269,
+ "figure": "",
+ "company": "Census Bureau",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "census form",
+ "orgs": [
+  "Census Bureau"
+ ],
+ "venue": "United States Census Bureau",
+ "logo_names": [],
+ "dek": "Trump officials proposed banning the census question on sexual orientation, citing its sensitive nature.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Newly released research shows the question may be no harder to answer than common survey questions.",
+ "supported": "f4c7e51901b0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "NPR"
+ ],
+ "coverage": [
+  [
+   "NPR",
+   "2026-12-10T18:00:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T18:13:53+00:00",
+ "story": ""
+}

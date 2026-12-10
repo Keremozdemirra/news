@@ -345,37 +345,7 @@
    "urls": [
     "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792"
    ],
-   "facts": 4,
-   "kept": [
-    {
-     "text": "The Commission says about 240 million day-old chicks are killed in EU hatcheries every year, and the poultry proposal would end that systematic killing.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
-     "evidence": "We are talking about 240 million animals killed this way every year in the European Union. And we think that, by now, we have the technology to move on and create the opportunity to deselect the male chicks already as eggs, without having to kill them and without having to use inhumane methods.",
-     "kind": "release"
-    },
-    {
-     "text": "In-ovo sexing, which identifies male chicks before hatching, is already applied to 40% of eggs in the EU, the Commissioner said.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
-     "evidence": "Currently, 40% of the eggs in the European Union are already subject to in-ovo sexing. The third is, of course, a better monitoring system: introducing common indicators for animal welfare when it comes to broilers, creating harmonised data collection, better use of digital tools and also much more effective enforcement.",
-     "kind": "release"
-    },
-    {
-     "text": "The Commissioner said EU fur farming has contracted by 75% over the past decade, and described it as a sector on its way out.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
-     "evidence": "I would say this is a sector which is an outgoing part of the farming sector: a 75% drop has happened in the last ten years. On the other hand, we also see that in some Member States and in some areas, rural areas, this sector is still a very important employer, a very important contributor to the local economy and also to local society.",
-     "kind": "release"
-    },
-    {
-     "text": "The Commission aims to table its next animal welfare proposal, covering pigs, in next year's second quarter.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
-     "evidence": "in the second quarter of next year we aim to come with the next one, which will relate to the pig sector.",
-     "kind": "release"
-    }
-   ]
+   "facts": 4
   },
   {
    "at": "2026-12-09T17:56:29+00:00",
@@ -384,8 +354,7 @@
     "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
     "https://www.nytimes.com/2026/12/09/business/retirement-submission.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-09T18:18:39+00:00",
@@ -1888,6 +1857,56 @@
      "url": "https://democrats-judiciary.house.gov/media-center/press-releases/new-judiciary-democrats-report-exposes-maga-s-cash-for-clemency-racket-which-gives-unrepentant-criminals-a-new-lease-on-life-and-leaves-victims-in-the-dust",
      "evidence": "Trump\u2019s Demolition of the Clemency Process: Trump fired career Pardon Attorney Elizabeth Oyer with more than 6,000 clemency applications pending, installed Ed Martin, whose stated philosophy is \u201c No MAGA left behind ,\u201d and created a White House \u201cpardon czar.\u201d Nearly 14,000 legitimate clemency applications are now pending before DOJ. The Access Merchants: A lucrative industry of political fixers and Trump insiders now sell access to the President and his inner circle.",
      "kind": "release"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-10T18:11:40+00:00",
+   "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+   "urls": [
+    "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
+   ],
+   "facts": 4,
+   "kept": [
+    {
+     "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-11"
+    },
+    {
+     "text": "The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-11"
+    },
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-09"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
     }
    ]
   }

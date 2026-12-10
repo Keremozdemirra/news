@@ -19,21 +19,6 @@
   "n": 1,
   "why": "headline too long, does not fit its slot, not relevant to the audience"
  },
- "https://fortune.com/2026/12/09/lululemon-exits-footwear-heidi-oneill-reset/": {
-  "at": "2026-12-09T18:03:04+00:00",
-  "n": 1,
-  "why": "same event as story 9"
- },
- "https://www.cbssports.com/nfl/draft/news/mike-renner-2027-nfl-draft-big-board-top-200-prospects-bowl-season/": {
-  "at": "2026-12-09T18:04:13+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/predicting-2026-nfl-playoff-field-week-14-steelers/": {
-  "at": "2026-12-09T18:04:13+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.ft.com/content/d7692a62-6b13-4268-b42d-7c1eaaadf06b?syn-25a6b1a6=1": {
   "at": "2026-12-09T18:24:59+00:00",
   "n": 2,
@@ -548,5 +533,15 @@
   "at": "2026-12-10T17:41:27+00:00",
   "n": 1,
   "why": "x_post: points back 'It', not relevant to the audience"
+ },
+ "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1": {
+  "at": "2026-12-10T18:13:38+00:00",
+  "n": 2,
+  "why": "repeats recent headline R66"
+ },
+ "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html": {
+  "at": "2026-12-10T18:13:38+00:00",
+  "n": 1,
+  "why": "repeats recent headline R42"
  }
 }
