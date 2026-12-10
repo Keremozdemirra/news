@@ -930,13 +930,23 @@ def autoshort_wanted(job):
     return job.get("structure") not in ("brief", "data", "replay", "lasttime")
 
 
-QA_FAILS = {"n": 0}
+QA_FAILS = {"n": 0, "errors": 0}
+
+
+def _judge_down(why):
+    """`why` the first time in a run, "" from the second: the judge is down, not the Short."""
+    from . import qa
+    QA_FAILS["errors"] += 1
+    if QA_FAILS["errors"] < qa.MAX_ERRORS:
+        return why
+    print(f"shorts: {why}; the Short goes up unjudged")
+    return ""
 
 
 def qa_gate(job, post, mp4):
     """The pre-publish QA gate for a built Short (qa.py): "" when it may go up, else the reasons. Dry-run and the switch off let the run
     go on as before. A fail moves this run to the next structure and a second one stops the run (a bad day costs two calls, not six);
-    a judge that could not look is no pass, so the Short waits for the next run."""
+    a judge that cannot look blocks one Short of the run, not two: a judge that is down never stops the channel."""
     from . import qa
     if not qa.enabled():
         return ""
@@ -953,14 +963,13 @@ def qa_gate(job, post, mp4):
                               categories=qa.commons_categories(p.get("photo_file", "")) if p.get("photo_file") else [])
     except Exception as e:  # noqa: BLE001
         print(f"shorts: qa gate could not look: {type(e).__name__}: {str(e)[:160]}")
-        return "" if qa.dry() else f"the gate could not look ({type(e).__name__})"
+        return "" if qa.dry() else _judge_down(f"the gate could not look ({type(e).__name__})")
     if qa.dry():
         return ""
     if v["verdict"] == "fail":
         QA_FAILS["n"] += 1
         return "; ".join(qa.r_text(r) for r in v["reasons"])[:300]
-    # no verdict is not a pass: with the gate enforcing, a Short the judge could not look at waits for the next run
-    return f"the judge could not look: {v.get('error', '')[:120]}" if v["verdict"] == "error" else ""
+    return _judge_down(f"the judge could not look: {v.get('error', '')[:120]}") if v["verdict"] == "error" else ""
 
 
 def run(http=_http, render=build):

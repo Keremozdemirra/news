@@ -192,6 +192,18 @@ class Review(unittest.TestCase):
         p["caption"] += " changed"
         self.assertEqual(qa.block(p), "qa gate: not judged yet")
 
+    def test_a_judge_that_is_down_holds_a_post_once_and_never_twice(self):
+        p = post()
+        down = {"key": qa.content_key(p), "verdict": "error", "reasons": [], "at": "2026-12-10T10:00:00+00:00", "error": "no Pillow"}
+        with mock.patch.object(qa, "judge", lambda *a, **k: dict(down)):
+            qa.review(p, self.path)
+            self.assertNotEqual(qa.block(p), "")
+            qa.review(p, self.path)
+        self.assertEqual(p["qa"]["errors"], 2)
+        self.assertEqual(qa.block(p), "")
+        p["caption"] += " changed"                       # another post in effect: it is looked at afresh
+        self.assertNotEqual(qa.block(p), "")
+
     def test_a_fail_is_redrawn_once_and_a_second_fail_keeps_the_post_off_social(self):
         p = post()
         r = Runner(self.failing)
@@ -302,7 +314,7 @@ class ShortGate(unittest.TestCase):
     def setUp(self):
         from aidaily import shorts
         self.shorts = shorts
-        shorts.QA_FAILS["n"] = 0
+        shorts.QA_FAILS.update(n=0, errors=0)
         for x in (mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": True, "qa_gate_dry": False}), mock.patch.object(qa, "video_frames", lambda m, w: [FIX / "good-cover-huang.jpg"]),
                   mock.patch.object(shorts, "metadata_job", lambda job: {"snippet": {"title": "T", "description": "D"}}),
                   mock.patch.object(qa, "commons_categories", lambda f: [])):
@@ -319,7 +331,8 @@ class ShortGate(unittest.TestCase):
         with self.verdict("fail", [{"code": "old_design", "detail": "paper field"}]):
             self.assertIn("paper field", self.shorts.qa_gate(self.job, post(), "x.mp4"))
         with self.verdict("error"):
-            self.assertIn("could not look", self.shorts.qa_gate(self.job, post(), "x.mp4"))   # no verdict is no pass
+            self.assertIn("could not look", self.shorts.qa_gate(self.job, post(), "x.mp4"))   # the next structure gets a look
+            self.assertEqual(self.shorts.qa_gate(self.job, post(), "x.mp4"), "")                # the judge is down: the Short goes up
 
     def test_dry_run_lets_every_short_through(self):
         with mock.patch.dict(desk.CONFIG["growth"], {"qa_gate_dry": True}), self.verdict("fail", [{"code": "old_design", "detail": "x"}]):
