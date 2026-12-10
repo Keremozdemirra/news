@@ -138,9 +138,9 @@
   }
  },
  "2026-12-10-0356-1": {
-  "file": "2026-12-10-0601-trial-2026-12-10-0356-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-10T06:07:15+00:00",
+  "file": "2026-12-10-0913-short-2026-12-10-0356-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-10T09:13:15+00:00",
   "design": "d-a8facb91ca",
   "info": {
    "structure": "story",
@@ -164,11 +164,6 @@
     "voiced": true,
     "why": "top of the day's candidates"
    },
-   "credits": [
-    "Photo: US Department of Labor, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited"
-   ],
    "credit": "Photo: US Department of Labor, CC BY 2.0, via Wikimedia Commons. Edited | Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons. Edited | Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited",
    "beats": [
     [

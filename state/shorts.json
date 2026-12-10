@@ -113,6 +113,39 @@
    "media": "2026-12-08-2232-short-2026-12-08-2000-2",
    "video_id": "AHbnkxmCUhw",
    "url": "https://youtube.com/shorts/AHbnkxmCUhw"
+  },
+  "2026-12-10-0356-1": {
+   "at": "2026-12-10T09:13:12+00:00",
+   "headline": "AI attacks hit at least 17 states' unemployment systems, US official says",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 7.38,
+    "parts": {
+     "importance": 3.0,
+     "breaking": 1.5,
+     "quotes": 1.0,
+     "complexity": 0.58,
+     "audience": 1.3
+    },
+    "threshold": 5.5,
+    "left": 2,
+    "late": false,
+    "rank": 1,
+    "voiced": true,
+    "why": "top of the day's candidates"
+   },
+   "layout": "newsshort",
+   "lane": "Tech & security",
+   "claim": "",
+   "claim_words": 0,
+   "title": "AI attacks hit at least 17 states' unemployment",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-10-0913-short-2026-12-10-0356-1",
+   "video_id": "SB7X5QSACKE",
+   "url": "https://youtube.com/shorts/SB7X5QSACKE"
   }
  },
  "build_date": "2026-11-28",
