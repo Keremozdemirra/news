@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-10-1549-1",
+ "batch": "2026-12-10-1549",
+ "n": 1,
+ "created": "2026-12-10T15:49:48+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Colombia's president says a drone attack targeted his helicopter\n\nThe attack happened in Pasto, capital of Nariño, a department on the Ecuador border where criminal groups are strongly present. De la Espriella announced it in a video on the presidency's social media accounts and called it a terrorist attack.\n\nReported by The New York Times; Buenos Aires Times; The Guardian; DW and 1 more.\nFull article and sources: boardread.news/s/2026-12-10-1549-1\n\nSend this on if you follow Colombian politics or regional security.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html"
+ ],
+ "links": [
+  "https://www.batimes.com.ar/news/latin-america/colombian-presidents-helicopter-targeted-in-drone-strike-one-dead.phtml",
+  "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+  "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+  "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+  "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+ ],
+ "headlines": [
+  "Colombia's president says a drone attack targeted his helicopter"
+ ],
+ "cover": "Colombia's president says drone targeted his helicopter",
+ "share_for": "if you follow Colombian politics or regional security",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.163,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Colombian lawyer, President of Colombia",
+ "image_query": "Pasto Colombia",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The attack happened in Pasto, capital of Nariño, a department on the Ecuador border where criminal groups are strongly present.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "De la Espriella announced it in a video on the presidency's social media accounts and called it a terrorist attack.",
+ "supported": "d9b1eacaaaef",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Buenos Aires Times",
+  "The Guardian",
+  "DW",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "Buenos Aires Times",
+   "2026-12-09T21:36:18+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-09T23:29:12+00:00"
+  ],
+  [
+   "DW",
+   "2026-12-10T04:04:00+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-10T06:07:39+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-10T08:24:59+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+  "https://www.batimes.com.ar/news/latin-america/colombian-presidents-helicopter-targeted-in-drone-strike-one-dead.phtml",
+  "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+  "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+  "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T15:49:48+00:00",
+ "story": ""
+}
