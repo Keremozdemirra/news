@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-10-0757-2",
+ "batch": "2026-12-10-0757",
+ "n": 2,
+ "created": "2026-12-10T07:57:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea household loans hit record 1,208.6 trillion won\n\nBank of Korea data show bank lending to households rose 4.7 trillion won in November to 1,208.6 trillion won ($917 billion). Household loans rose 5 trillion won in October and have been rising since March.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-10-0757-2\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10965518"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10965518"
+ ],
+ "headlines": [
+  "South Korea household loans hit record 1,208.6 trillion won"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "The Bank of Korea Chungbuk Branch.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "The Bank of Korea Chungbuk Branch.jpg",
+ "score": 8.5,
+ "figure": "1,208.6 trillion won",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bank of Korea headquarters",
+ "orgs": [
+  "Bank of Korea"
+ ],
+ "venue": "Bank of Korea",
+ "logo_names": [],
+ "dek": "Bank of Korea data show bank lending to households rose 4.7 trillion won in November to 1,208.6 trillion won ($917 billion).",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The rise came despite tight borrowing regulations and higher rates. Household loans rose 5 trillion won in October and have been rising since March.",
+ "supported": "2439680e537a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-10T13:15:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 56,
+    "s": "4.7 trillion",
+    "quote": "… up 4.7 trillion won from the previous month …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10965518",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 110,
+    "s": "$917 billion",
+    "quote": "… $917 billion …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10965518",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 89,
+    "s": "5 trillion",
+    "quote": "In October, such loans soared 5 trillion won.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10965518",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10965518"
+ ],
+ "credit": "Photo: Neoalpha, CC0, via Wikimedia Commons",
+ "credit_file": "The Bank of Korea Chungbuk Branch.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Neoalpha",
+  "licence": "CC0",
+  "file": "The Bank of Korea Chungbuk Branch.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_Bank_of_Korea_Chungbuk_Branch.jpg",
+  "title": "The Bank of Korea Chungbuk Branch",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T07:57:23+00:00",
+ "story": ""
+}

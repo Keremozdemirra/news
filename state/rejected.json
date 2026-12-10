@@ -1,14 +1,4 @@
 {
- "https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html": {
-  "at": "2026-12-09T07:52:08+00:00",
-  "n": 2,
-  "why": "repeats recent headline R48"
- },
- "https://www.euronews.com/2026/12/09/trump-reportedly-urges-fed-governors-to-cut-rates-ahead-of-expected-hike": {
-  "at": "2026-12-09T07:52:08+00:00",
-  "n": 1,
-  "why": "repeats recent headline R7"
- },
  "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html": {
   "at": "2026-12-10T04:32:16+00:00",
   "n": 2,
@@ -395,9 +385,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.koreaherald.com/article/10964995": {
-  "at": "2026-12-10T01:39:23+00:00",
+  "at": "2026-12-10T07:56:44+00:00",
   "n": 3,
-  "why": "repeats recent headline R17"
+  "why": "repeats recent headline R37"
  },
  "https://www.smh.com.au/business/the-economy/not-consequential-the-fed-ignores-trump-s-message-and-lifts-interest-rates-20261210-p61lae.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
   "at": "2026-12-10T02:11:35+00:00",
@@ -478,5 +468,20 @@
   "at": "2026-12-10T07:29:57+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf": {
+  "at": "2026-12-10T07:56:44+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026": {
+  "at": "2026-12-10T07:57:42+00:00",
+  "n": 1,
+  "why": "dek: drops the source's hedge ('Could we see retread coaching hires?'): 'The column asks about Bill Belichick, retread c"
+ },
+ "https://www.espn.com/nfl/story/_/id/50722962/ranking-nfl-head-coach-best-worst-potential-openings-2027": {
+  "at": "2026-12-10T07:57:42+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

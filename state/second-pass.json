@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T19:25:01+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T20:00:42+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T20:35:38+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,49 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T07:55:35+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T07:57:42+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
-   "headline": "Bessent says Iran's economic collapse is in an acceleration phase",
-   "claim": "H",
-   "text": "Bessent says Iran's economic collapse is in an acceleration phase",
-   "why": "Sources attribute the 'acceleration phase' claim to the US, not Bessent.",
-   "at": "2026-12-09T06:04:49+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
-   "headline": "GIC and LIC set to lead anchor investment in Oyo parent PRISM's IPO",
-   "claim": "H",
-   "text": "GIC and LIC set to lead anchor investment in Oyo parent PRISM's IPO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T06:04:49+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/south-koreas-ruling-party-moves-to-impeach-chief-justice",
-   "headline": "South Korea's ruling party moves to impeach Chief Justice Jo Hee-de",
-   "claim": "H",
-   "text": "South Korea's ruling party moves to impeach Chief Justice Jo Hee-de",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T06:04:49+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261209/p1#a261209p1",
-   "headline": "Polymarket's $1 billion fundraising is held up, sources say",
-   "claim": "H",
-   "text": "Polymarket's $1 billion fundraising is held up, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T06:04:49+00:00"
-  },
-  {
-   "url": "https://businessday.ng/news-2/article/2027-icpc-moves-to-tackle-vote-buying-illegal-campaign-financing/",
-   "headline": "Nigeria's ICPC plans drive on vote buying and illegal campaign funding",
-   "claim": "H",
-   "text": "Nigeria's ICPC plans drive on vote buying and illegal campaign funding",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T06:04:49+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/east-asia/south-korea-ruling-party-impeach-top-judge-martial-law-6644551",
    "headline": "South Korea's ruling party seeks to impeach chief justice",
@@ -3739,6 +3699,49 @@
    "text": "South Korea's bank household loans hit a record 1,208.6 trillion won",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T07:28:41+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10965518",
+   "headline": "South Korea household loans hit record 1,208.6 trillion won",
+   "claim": "C",
+   "text": "Korea household loans hit record 1,208.6 trillion won",
+   "why": "drops 'South' from H's 'South Korea'",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T07:55:35+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/papua-protest-urge-indonesia-troop-withdrawal-6682791",
+   "headline": "Residents of riot-hit Papua rally for troop withdrawal",
+   "claim": "H",
+   "text": "Residents of riot-hit Papua rally for troop withdrawal",
+   "why": "Sources say 'Indonesians', not 'residents'; residency not stated.",
+   "at": "2026-12-10T07:55:35+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center",
+   "headline": "Local commission clears land use for SpaceX's $50 billion Arizona data center",
+   "claim": "C",
+   "text": "Panel clears land for SpaceX's $50 billion data center",
+   "why": "drops 'Local' and 'Arizona' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T07:55:35+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/",
+   "headline": "Nvidia warns of material fines",
+   "claim": "H",
+   "text": "Nvidia says it is reviewing some Taiwan deliveries of controlled products tied to a single customer, which could bring the fines.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T07:55:35+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
+   "headline": "Two NFL teams could clinch playoff spots in Week 14",
+   "claim": "H",
+   "text": "Two NFL teams could clinch playoff spots in Week 14",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T07:57:42+00:00"
   }
  ]
 }
