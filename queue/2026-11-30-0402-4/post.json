@@ -27,9 +27,9 @@
   "funding"
  ],
  "topic": "Politics",
- "photo_file": "Industrial production line operating in a large modern factory.jpg",
- "photo_kind": "scene",
- "photo_alt": "A production line in a factory hall",
+ "photo_file": "Hong Kong Cultural Centre - panoramio (2).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
  "score": 8.437,
  "figure": "",
  "company": "",
@@ -53,17 +53,19 @@
  "source_urls": [
   "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376231/hong-kong-arts-sports-funding-should-yield-return-investment-tourism-chief"
  ],
- "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Industrial production line operating in a large modern factory.jpg",
+ "credit": "Photo: Николай Максимович, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Hong Kong Cultural Centre - panoramio (2).jpg",
  "status": "web",
  "published": "2026-11-30T04:02:54+00:00",
  "story": "",
  "photo_meta": {
-  "creator": "Shixart1985",
-  "licence": "CC BY 2.0",
-  "file": "Industrial production line operating in a large modern factory.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Industrial_production_line_operating_in_a_large_modern_factory.jpg",
-  "title": "Industrial production line operating in a large modern factory",
+  "creator": "Николай Максимович",
+  "licence": "CC BY 3.0",
+  "file": "Hong Kong Cultural Centre - panoramio (2).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Cultural_Centre_-_panoramio_%282%29.jpg",
+  "title": "Hong Kong Cultural Centre - panoramio (2)",
   "source": "wikimedia-commons"
- }
+ },
+ "photo_alt_file": "Hong Kong Cultural Centre - panoramio (2).jpg",
+ "logo_meta": []
 }

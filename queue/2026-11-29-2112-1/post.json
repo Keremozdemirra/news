@@ -28,9 +28,9 @@
   "news"
  ],
  "topic": "Politics",
- "photo_file": "Glass office tower seen from below, São Paulo.jpg",
- "photo_kind": "scene",
- "photo_alt": "A glass office tower seen from below",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 9.037,
  "figure": "",
  "company": "People's Party",
@@ -58,8 +58,8 @@
   "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
   "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss"
  ],
- "credit": "Photo: Wilfredor, CC0, via Wikimedia Commons",
- "credit_file": "Glass office tower seen from below, São Paulo.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-29T21:12:46+00:00",
  "story": "",
@@ -98,12 +98,7 @@
    "at": "2026-11-30T23:01:20+00:00"
   }
  },
- "photo_meta": {
-  "creator": "Wilfredor",
-  "licence": "CC0",
-  "file": "Glass office tower seen from below, São Paulo.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Glass_office_tower_seen_from_below%2C_S%C3%A3o_Paulo.jpg",
-  "title": "Glass office tower seen from below, São Paulo",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "photo_alt_file": "",
+ "logo_meta": []
 }

@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-11-27T17:38:32+00:00",
  "layout": "type",
- "photos": [
-  {
-   "file": "Industrial production line operating in a large modern factory.jpg",
-   "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Shixart1985",
-    "licence": "CC BY 2.0",
-    "file": "Industrial production line operating in a large modern factory.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Industrial_production_line_operating_in_a_large_modern_factory.jpg",
-    "title": "Industrial production line operating in a large modern factory",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "tier": "instagram",
  "cards": [
   "card.jpg",
@@ -41,9 +27,9 @@
   "policy"
  ],
  "topic": "Politics",
- "photo_file": "Industrial production line operating in a large modern factory.jpg",
- "photo_kind": "scene",
- "photo_alt": "A production line in a factory hall",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 10.385,
  "figure": "",
  "company": "",
@@ -69,8 +55,8 @@
   "https://www.aljazeera.com/news/2026/11/27/canadas-top-court-largely-upholds-quebecs-religious-symbols-ban?traffic_source=rss",
   "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols"
  ],
- "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Industrial production line operating in a large modern factory.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "published",
  "publish_after": "2026-11-27T17:46:34+00:00",
  "story": "",
@@ -129,14 +115,7 @@
    "at": "2026-11-30T20:47:29+00:00"
   }
  },
- "photo_meta": {
-  "creator": "Shixart1985",
-  "licence": "CC BY 2.0",
-  "file": "Industrial production line operating in a large modern factory.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Industrial_production_line_operating_in_a_large_modern_factory.jpg",
-  "title": "Industrial production line operating in a large modern factory",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "source_diffs": {
   "v": 1,
   "status": "none",
@@ -151,5 +130,7 @@
    }
   ],
   "differences": []
- }
+ },
+ "photo_alt_file": "",
+ "logo_meta": []
 }

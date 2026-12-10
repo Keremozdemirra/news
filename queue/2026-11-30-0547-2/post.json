@@ -27,9 +27,9 @@
   "business"
  ],
  "topic": "Business",
- "photo_file": "Aerial View - Rosskopf1.jpg",
- "photo_kind": "scene",
- "photo_alt": "Wind turbines on forested hills",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.24,
  "figure": "",
  "company": "Maharashtra State Electricity Distribution Co.",
@@ -55,17 +55,12 @@
  "source_urls": [
   "https://www.bloomberg.com/news/articles/2026-11-30/msedcl-said-to-plan-filing-for-up-to-1-billion-ipo-this-week"
  ],
- "credit": "Photo: Taxiarchos228, CC BY 3.0, via Wikimedia Commons",
- "credit_file": "Aerial View - Rosskopf1.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-30T05:47:22+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Taxiarchos228",
-  "licence": "CC BY 3.0",
-  "file": "Aerial View - Rosskopf1.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_View_-_Rosskopf1.jpg",
-  "title": "Aerial View - Rosskopf1",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "photo_alt_file": "",
+ "logo_meta": []
 }

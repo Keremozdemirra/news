@@ -4,21 +4,7 @@
  "n": 2,
  "created": "2026-12-09T02:33:40+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
-   "credit": "Photo: The White House, Public domain, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "The White House",
-    "licence": "Public domain",
-    "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:THE_GREAT_WHITE_HOUSE_BALLROOM%21_%28HAQ0WPBXMAAPgFU%29.jpg",
-    "title": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU)",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 9,
@@ -48,10 +34,10 @@
   "policy"
  ],
  "topic": "Politics",
- "photo_file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
- "photo_kind": "place",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+ "photo_alt_file": "",
  "score": 9.476,
  "figure": "",
  "company": "",
@@ -98,17 +84,10 @@
   "https://www.bloomberg.com/news/articles/2026-12-09/dimon-solomon-among-ceos-invited-to-meet-trump-s-ai-task-force",
   "https://www.channelnewsasia.com/business/trump-ai-task-force-host-cybersecurity-roundtable-critical-infrastructure-executives-official-says-6642106"
  ],
- "credit": "Photo: The White House, Public domain, via Wikimedia Commons",
- "credit_file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "The White House",
-  "licence": "Public domain",
-  "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:THE_GREAT_WHITE_HOUSE_BALLROOM%21_%28HAQ0WPBXMAAPgFU%29.jpg",
-  "title": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU)",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-12-09T02:33:40+00:00",
  "story": "",

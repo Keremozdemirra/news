@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-12-04T11:44:20+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Shwedagon Pagoda, Golden stupa 2, Yangon, Myanmar.jpg",
-   "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Vyacheslav Argenberg",
-    "licence": "CC BY 4.0",
-    "file": "Shwedagon Pagoda, Golden stupa 2, Yangon, Myanmar.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Shwedagon_Pagoda%2C_Golden_stupa_2%2C_Yangon%2C_Myanmar.jpg",
-    "title": "Shwedagon Pagoda, Golden stupa 2, Yangon, Myanmar",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 9,
@@ -46,10 +32,10 @@
   "policy"
  ],
  "topic": "World",
- "photo_file": "Shwedagon Pagoda, Golden stupa 2, Yangon, Myanmar.jpg",
+ "photo_file": "International Court of Justice HQ 2006.jpg",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "Shwedagon Pagoda, Golden stupa 2, Yangon, Myanmar.jpg",
+ "photo_alt_file": "International Court of Justice HQ 2006.jpg",
  "score": 8.429,
  "figure": "",
  "company": "",
@@ -82,15 +68,15 @@
  "source_urls": [
   "https://www.scmp.com/news/asia/southeast-asia/article/3376902/thousands-myanmar-protest-against-rohingya-genocide-ruling"
  ],
- "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Shwedagon Pagoda, Golden stupa 2, Yangon, Myanmar.jpg",
+ "credit": "Photo: International Court of Justice; originally uploaded by Yeu Ninje at en.wikipedia., Public domain, via Wikimedia Commons",
+ "credit_file": "International Court of Justice HQ 2006.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Vyacheslav Argenberg",
-  "licence": "CC BY 4.0",
-  "file": "Shwedagon Pagoda, Golden stupa 2, Yangon, Myanmar.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Shwedagon_Pagoda%2C_Golden_stupa_2%2C_Yangon%2C_Myanmar.jpg",
-  "title": "Shwedagon Pagoda, Golden stupa 2, Yangon, Myanmar",
+  "creator": "International Court of Justice; originally uploaded by Yeu Ninje at en.wikipedia.",
+  "licence": "Public domain",
+  "file": "International Court of Justice HQ 2006.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:International_Court_of_Justice_HQ_2006.jpg",
+  "title": "International Court of Justice HQ 2006",
   "source": "wikimedia-commons"
  },
  "status": "web",

@@ -33,9 +33,9 @@
   "statement"
  ],
  "topic": "World",
- "photo_file": "Palais des Nations unies, à Genève.jpg",
- "photo_kind": "scene",
- "photo_alt": "Flags in front of the Palais des Nations in Geneva",
+ "photo_file": "Kim Jong-un (2019-04-25) 04.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
  "score": 10.935,
  "figure": "",
  "company": "",
@@ -68,17 +68,17 @@
   "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
   "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/"
  ],
- "credit": "Photo: Groov3, CC0, via Wikimedia Commons",
- "credit_file": "Palais des Nations unies, à Genève.jpg",
+ "credit": "Photo: The Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Kim Jong-un (2019-04-25) 04.jpg",
  "status": "web",
  "published": "2026-11-30T04:02:46+00:00",
  "story": "",
  "photo_meta": {
-  "creator": "Groov3",
-  "licence": "CC0",
-  "file": "Palais des Nations unies, à Genève.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Palais_des_Nations_unies%2C_%C3%A0_Gen%C3%A8ve.jpg",
-  "title": "Palais des Nations unies, à Genève",
+  "creator": "The Presidential Press and Information Office",
+  "licence": "CC BY 4.0",
+  "file": "Kim Jong-un (2019-04-25) 04.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_%282019-04-25%29_04.jpg",
+  "title": "Kim Jong-un (2019-04-25) 04",
   "source": "wikimedia-commons"
  },
  "source_diffs": {
@@ -103,5 +103,7 @@
    }
   ],
   "differences": []
- }
+ },
+ "photo_alt_file": "Kim Jong-un (2019-04-25) 04.jpg",
+ "logo_meta": []
 }

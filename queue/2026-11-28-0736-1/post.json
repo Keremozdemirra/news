@@ -29,9 +29,9 @@
   "news"
  ],
  "topic": "Politics",
- "photo_file": "Industrial production line operating in a large modern factory.jpg",
- "photo_kind": "scene",
- "photo_alt": "A production line in a factory hall",
+ "photo_file": "New Sarawak State Legislative Assembly Building from Darul Hana Bridge, Kuching, Sarawak (44099618292).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
  "score": 8.996,
  "figure": "29",
  "company": "",
@@ -58,8 +58,8 @@
   "https://www.channelnewsasia.com/asia/malaysia-sarawak-state-election-gps-abang-johari-openg-uncontested-6586651",
   "https://www.straitstimes.com/asia/se-asia/sarawak-polls-gps-wins-29-seats-unopposed-at-close-of-nominations"
  ],
- "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Industrial production line operating in a large modern factory.jpg",
+ "credit": "Photo: Fabio Achilli from Milano, Italy, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "New Sarawak State Legislative Assembly Building from Darul Hana Bridge, Kuching, Sarawak (44099618292).jpg",
  "status": "published",
  "publish_after": "2026-11-28T07:33:40+00:00",
  "story": "",
@@ -124,11 +124,11 @@
   }
  },
  "photo_meta": {
-  "creator": "Shixart1985",
+  "creator": "Fabio Achilli from Milano, Italy",
   "licence": "CC BY 2.0",
-  "file": "Industrial production line operating in a large modern factory.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Industrial_production_line_operating_in_a_large_modern_factory.jpg",
-  "title": "Industrial production line operating in a large modern factory",
+  "file": "New Sarawak State Legislative Assembly Building from Darul Hana Bridge, Kuching, Sarawak (44099618292).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:New_Sarawak_State_Legislative_Assembly_Building_from_Darul_Hana_Bridge%2C_Kuching%2C_Sarawak_%2844099618292%29.jpg",
+  "title": "New Sarawak State Legislative Assembly Building from Darul Hana Bridge, Kuching, Sarawak (44099618292)",
   "source": "wikimedia-commons"
  },
  "source_diffs": {
@@ -145,5 +145,7 @@
    }
   ],
   "differences": []
- }
+ },
+ "photo_alt_file": "New Sarawak State Legislative Assembly Building from Darul Hana Bridge, Kuching, Sarawak (44099618292).jpg",
+ "logo_meta": []
 }

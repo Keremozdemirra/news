@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-11-30T08:45:32+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Fence and soccer goal in the north field in Brastad 2.jpg",
-   "credit": "Photo: W.carter, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "W.carter",
-    "licence": "CC0",
-    "file": "Fence and soccer goal in the north field in Brastad 2.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Fence_and_soccer_goal_in_the_north_field_in_Brastad_2.jpg",
-    "title": "Fence and soccer goal in the north field in Brastad 2",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "photo+",
@@ -42,9 +28,9 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "Fence and soccer goal in the north field in Brastad 2.jpg",
- "photo_kind": "place",
- "photo_alt": "Football goals on a grass field",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.16,
  "figure": "",
  "company": "Manchester City",
@@ -69,19 +55,12 @@
   "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball",
   "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss"
  ],
- "credit": "Photo: W.carter, CC0, via Wikimedia Commons",
- "credit_file": "Fence and soccer goal in the north field in Brastad 2.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-30T08:45:32+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "W.carter",
-  "licence": "CC0",
-  "file": "Fence and soccer goal in the north field in Brastad 2.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Fence_and_soccer_goal_in_the_north_field_in_Brastad_2.jpg",
-  "title": "Fence and soccer goal in the north field in Brastad 2",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "source_diffs": {
   "v": 1,
   "status": "none",
@@ -96,5 +75,7 @@
    }
   ],
   "differences": []
- }
+ },
+ "photo_alt_file": "",
+ "logo_meta": []
 }

@@ -24,9 +24,9 @@
   "business"
  ],
  "topic": "Economy",
- "photo_file": "Cash register (3537693467).jpg",
- "photo_kind": "scene",
- "photo_alt": "Number keys of an old cash register",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.796,
  "figure": "",
  "company": "",
@@ -44,8 +44,8 @@
   "https://www.channelnewsasia.com/business/core-inflation-in-tokyo-hits-16-month-high-bolsters-case-boj-hike-6586101",
   "https://www.bloomberg.com/news/articles/2026-11-26/tokyo-inflation-accelerates-keeping-boj-wary-of-price-pressure"
  ],
- "credit": "Photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Cash register (3537693467).jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-27T02:08:10+00:00",
  "story": "",
@@ -55,12 +55,7 @@
   "dek": "",
   "body": ""
  },
- "photo_meta": {
-  "creator": "Håkan Dahlström from Malmö, Sweden",
-  "licence": "CC BY 2.0",
-  "file": "Cash register (3537693467).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Cash_register_%283537693467%29.jpg",
-  "title": "Cash register (3537693467)",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "photo_alt_file": "",
+ "logo_meta": []
 }

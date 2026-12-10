@@ -27,9 +27,9 @@
   "launch"
  ],
  "topic": "AI",
- "photo_file": "Data center roof.jpg",
- "photo_kind": "scene",
- "photo_alt": "A data centre roof seen from above",
+ "photo_file": "Google 1600 Amphitheatre (4136750386).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
  "score": 8.427,
  "figure": "",
  "company": "Google DeepMind",
@@ -59,17 +59,17 @@
  "source_urls": [
   "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1"
  ],
- "credit": "Photo: Rsparks3, CC0, via Wikimedia Commons",
- "credit_file": "Data center roof.jpg",
+ "credit": "Photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Google 1600 Amphitheatre (4136750386).jpg",
  "status": "web",
  "published": "2026-11-29T06:11:52+00:00",
  "story": "",
  "photo_meta": {
-  "creator": "Rsparks3",
-  "licence": "CC0",
-  "file": "Data center roof.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Data_center_roof.jpg",
-  "title": "Data center roof",
+  "creator": "Håkan Dahlström from Malmö, Sweden",
+  "licence": "CC BY 2.0",
+  "file": "Google 1600 Amphitheatre (4136750386).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Google_1600_Amphitheatre_%284136750386%29.jpg",
+  "title": "Google 1600 Amphitheatre (4136750386)",
   "source": "wikimedia-commons"
  },
  "logo_meta": [
@@ -80,7 +80,7 @@
    "creator": "Google DeepMind",
    "source": "public-domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:DeepMind_new_logo.svg",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-12-10"
   },
   {
    "name": "Google",
@@ -89,7 +89,8 @@
    "creator": "Google LLC",
    "source": "public-domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:Google_2026_logo.svg",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-12-10"
   }
- ]
+ ],
+ "photo_alt_file": "Google 1600 Amphitheatre (4136750386).jpg"
 }

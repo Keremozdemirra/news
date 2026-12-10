@@ -29,9 +29,9 @@
   "funding"
  ],
  "topic": "Markets",
- "photo_file": "Stockmarket.jpg",
- "photo_kind": "scene",
- "photo_alt": "A wall of stock prices in green and red",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 10.069,
  "figure": "",
  "company": "World Liberty Financial",
@@ -64,8 +64,8 @@
   "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
   "https://www.straitstimes.com/business/trump-backed-world-liberty-crypto-token-falls-around-50-overnight"
  ],
- "credit": "Photo: AhmadArdity, CC0, via Wikimedia Commons",
- "credit_file": "Stockmarket.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-29T01:41:38+00:00",
  "story": "",
@@ -104,14 +104,7 @@
    "at": "2026-11-30T23:01:20+00:00"
   }
  },
- "photo_meta": {
-  "creator": "AhmadArdity",
-  "licence": "CC0",
-  "file": "Stockmarket.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Stockmarket.jpg",
-  "title": "Stockmarket",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "logo_meta": [
   {
    "name": "World Liberty Financial",
@@ -120,7 +113,7 @@
    "creator": "World Liberty Financial",
    "source": "public-domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:World_Liberty_logo_%282025%29.svg",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-12-10"
   }
  ],
  "source_diffs": {
@@ -159,5 +152,6 @@
     ]
    }
   ]
- }
+ },
+ "photo_alt_file": ""
 }

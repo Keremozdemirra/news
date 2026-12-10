@@ -25,7 +25,7 @@
   "funding"
  ],
  "topic": "Economy",
- "photo_file": "Cranes at the Port of Halifax (Nova Scotia).jpg",
+ "photo_file": "",
  "score": 8.125,
  "figure": "",
  "company": "",
@@ -40,21 +40,16 @@
   "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-bus-2091-rdf",
   "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-world-4025-rdf"
  ],
- "credit": "Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons",
+ "credit": "",
  "issue": 4,
- "photo_kind": "scene",
- "photo_alt": "Red container cranes at a busy port",
+ "photo_kind": "",
+ "photo_alt": "",
  "tier": "web",
  "published": "2026-11-26T15:42:17+00:00",
  "score_before": 8.655,
  "web_at": "2026-11-27T03:50:10+00:00",
- "photo_meta": {
-  "creator": "Quintin Soloviev",
-  "licence": "CC BY 4.0",
-  "file": "Cranes at the Port of Halifax (Nova Scotia).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Cranes_at_the_Port_of_Halifax_%28Nova_Scotia%29.jpg",
-  "title": "Cranes at the Port of Halifax (Nova Scotia)",
-  "source": "wikimedia-commons"
- },
- "logo_meta": []
+ "photo_meta": {},
+ "logo_meta": [],
+ "credit_file": "",
+ "photo_alt_file": ""
 }

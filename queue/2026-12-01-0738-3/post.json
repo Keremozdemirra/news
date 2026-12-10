@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "Конвертерный цех Qarmet.jpg",
-   "credit": "Photo: DDEKK, CC0, via Wikimedia Commons",
+   "file": "Samsung Galaxy S25+.jpg",
+   "credit": "Photo: Jakub CA, CC BY 4.0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "DDEKK",
-    "licence": "CC0",
-    "file": "Конвертерный цех Qarmet.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B5%D1%80%D0%BD%D1%8B%D0%B9_%D1%86%D0%B5%D1%85_Qarmet.jpg",
-    "title": "Конвертерный цех Qarmet",
+    "creator": "Jakub CA",
+    "licence": "CC BY 4.0",
+    "file": "Samsung Galaxy S25+.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S25%2B.jpg",
+    "title": "Samsung Galaxy S25+",
     "source": "wikimedia-commons"
    }
   }
@@ -41,9 +41,9 @@
   "business"
  ],
  "topic": "Business",
- "photo_file": "Конвертерный цех Qarmet.jpg",
+ "photo_file": "Samsung Galaxy S25+.jpg",
  "photo_kind": "place",
- "photo_alt": "A bulk carrier at a grain terminal seen from above",
+ "photo_alt": "",
  "score": 8.5,
  "figure": "",
  "company": "Samsung",
@@ -82,8 +82,8 @@
  "source_urls": [
   "https://www.koreaherald.com/article/10954784"
  ],
- "credit": "Photo: DDEKK, CC0, via Wikimedia Commons",
- "credit_file": "Конвертерный цех Qarmet.jpg",
+ "credit": "Photo: Jakub CA, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Samsung Galaxy S25+.jpg",
  "logo_meta": [
   {
    "name": "Samsung",
@@ -92,7 +92,7 @@
    "creator": "Samsung",
    "source": "public-domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg",
-   "retrieved": "2026-12-01"
+   "retrieved": "2026-12-10"
   },
   {
    "name": "Samsung Electronics",
@@ -101,7 +101,7 @@
    "creator": "Samsung",
    "source": "public-domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg",
-   "retrieved": "2026-12-01"
+   "retrieved": "2026-12-10"
   },
   {
    "name": "Maxell",
@@ -110,15 +110,15 @@
    "creator": "The original uploader was Opertinicy at English Wikipedia.",
    "source": "public-domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:Maxell_logo.svg",
-   "retrieved": "2026-12-01"
+   "retrieved": "2026-12-10"
   }
  ],
  "photo_meta": {
-  "creator": "DDEKK",
-  "licence": "CC0",
-  "file": "Конвертерный цех Qarmet.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B5%D1%80%D0%BD%D1%8B%D0%B9_%D1%86%D0%B5%D1%85_Qarmet.jpg",
-  "title": "Конвертерный цех Qarmet",
+  "creator": "Jakub CA",
+  "licence": "CC BY 4.0",
+  "file": "Samsung Galaxy S25+.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S25%2B.jpg",
+  "title": "Samsung Galaxy S25+",
   "source": "wikimedia-commons"
  },
  "status": "web",
@@ -150,5 +150,6 @@
    "views": 1,
    "at": "2026-12-07T06:03:12+00:00"
   }
- }
+ },
+ "photo_alt_file": "Samsung Galaxy S25+.jpg"
 }

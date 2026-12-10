@@ -26,9 +26,9 @@
   "business"
  ],
  "topic": "Business",
- "photo_file": "Glass office tower seen from below, São Paulo.jpg",
- "photo_kind": "scene",
- "photo_alt": "A glass office tower seen from below",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.12,
  "figure": "",
  "company": "Tata Sons",
@@ -56,19 +56,12 @@
  "source_urls": [
   "https://www.livemint.com/companies/news/tata-sons-listing-back-on-the-table-board-set-to-push-ipo-proposal-despite-noel-tata-opposition-11795924540903.html"
  ],
- "credit": "Photo: Wilfredor, CC0, via Wikimedia Commons",
- "credit_file": "Glass office tower seen from below, São Paulo.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-29T05:36:37+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Wilfredor",
-  "licence": "CC0",
-  "file": "Glass office tower seen from below, São Paulo.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Glass_office_tower_seen_from_below%2C_S%C3%A3o_Paulo.jpg",
-  "title": "Glass office tower seen from below, São Paulo",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "logo_meta": [
   {
    "name": "Tata Sons",
@@ -77,7 +70,8 @@
    "creator": "Tata Group",
    "source": "public-domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:Tata_logo.svg",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-12-10"
   }
- ]
+ ],
+ "photo_alt_file": ""
 }

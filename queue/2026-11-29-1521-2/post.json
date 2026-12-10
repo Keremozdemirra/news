@@ -28,9 +28,9 @@
   "news"
  ],
  "topic": "Politics",
- "photo_file": "Office Building Off Old Street (215200145).jpeg",
- "photo_kind": "scene",
- "photo_alt": "An office block lit at dusk",
+ "photo_file": "Benjamin Netanyahu (51111961984).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
  "score": 8.097,
  "figure": "",
  "company": "",
@@ -55,17 +55,19 @@
   "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1",
   "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
  ],
- "credit": "Photo: Francisco Anzola, CC BY 3.0, via Wikimedia Commons",
- "credit_file": "Office Building Off Old Street (215200145).jpeg",
+ "credit": "Photo: U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Benjamin Netanyahu (51111961984).jpg",
  "status": "web",
  "published": "2026-11-29T15:21:56+00:00",
  "story": "",
  "photo_meta": {
-  "creator": "Francisco Anzola",
-  "licence": "CC BY 3.0",
-  "file": "Office Building Off Old Street (215200145).jpeg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Office_Building_Off_Old_Street_%28215200145%29.jpeg",
-  "title": "Office Building Off Old Street (215200145)",
+  "creator": "U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense",
+  "licence": "CC BY 2.0",
+  "file": "Benjamin Netanyahu (51111961984).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_%2851111961984%29.jpg",
+  "title": "Benjamin Netanyahu (51111961984)",
   "source": "wikimedia-commons"
- }
+ },
+ "photo_alt_file": "Benjamin Netanyahu (51111961984).jpg",
+ "logo_meta": []
 }

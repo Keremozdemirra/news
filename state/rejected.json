@@ -9,36 +9,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.axios.com/2026/12/09/aoc-senate-ai-populism-big-tech": {
-  "at": "2026-12-09T10:50:17+00:00",
-  "n": 1,
-  "why": "repeats recent headline R54"
- },
- "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1": {
-  "at": "2026-12-09T10:50:17+00:00",
-  "n": 1,
-  "why": "same event as story 8"
- },
- "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp": {
-  "at": "2026-12-09T11:26:11+00:00",
-  "n": 2,
-  "why": "repeats recent headline R14"
- },
- "https://www.straitstimes.com/asia/east-asia/elephants-join-hunt-for-escaped-tiger-in-india": {
-  "at": "2026-12-09T11:26:11+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2781": {
-  "at": "2026-12-09T11:26:11+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2780": {
-  "at": "2026-12-09T11:26:11+00:00",
-  "n": 1,
-  "why": "linkedin_post: numbers not in source ['9'], not relevant to the audience"
- },
  "https://www.theglobeandmail.com/business/article-trump-pressures-the-federal-reserve-to-lower-interest-rates-ahead-of/": {
   "at": "2026-12-09T12:36:32+00:00",
   "n": 2,
@@ -488,5 +458,30 @@
   "at": "2026-12-10T10:49:11+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.theguardian.com/us-news/2026/dec/10/luigi-mangione-new-york-state-charges": {
+  "at": "2026-12-10T11:25:53+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html": {
+  "at": "2026-12-10T11:25:53+00:00",
+  "n": 4,
+  "why": "repeats recent headline R38"
+ },
+ "https://www.techmeme.com/261210/p10#a261210p10": {
+  "at": "2026-12-10T11:25:53+00:00",
+  "n": 3,
+  "why": "repeats recent headline R34"
+ },
+ "https://businessday.ng/companies/article/nvidia-reduces-ceos-salary-to-1-as-export-probe-raises-penalty-risks/": {
+  "at": "2026-12-10T11:25:53+00:00",
+  "n": 1,
+  "why": "repeats recent headline R32"
+ },
+ "https://www.espn.com/boxing/story/_/id/50721966/fury-joshua-boxing-numbers-data": {
+  "at": "2026-12-10T11:27:35+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

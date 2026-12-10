@@ -44,7 +44,7 @@
    "permalink": "https://www.instagram.com/reel/DgtEnuiBp7G/",
    "published": "2026-12-08T22:25:17+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-09T14:35:19+00:00"
+   "metrics_at": "2026-12-10T11:45:45+00:00"
   },
   {
    "id": "2026-12-09-0611-trial-2026-12-08-2000-2",
@@ -63,7 +63,7 @@
    "permalink": "https://www.instagram.com/reel/Dgt5-lvBlMp/",
    "published": "2026-12-09T06:11:38+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-09T14:35:19+00:00"
+   "metrics_at": "2026-12-10T11:45:45+00:00"
   },
   {
    "id": "2026-12-09-1431-trial-2026-12-09-0640-1",
@@ -130,7 +130,9 @@
    "mode": "normal",
    "media_id": "17882309436567745",
    "permalink": "https://www.instagram.com/reel/Dguzottv0Y1/",
-   "published": "2026-12-09T14:35:19+00:00"
+   "published": "2026-12-09T14:35:19+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-10T11:45:45+00:00"
   },
   {
    "id": "2026-12-10-0601-trial-2026-12-10-0356-1",
@@ -203,6 +205,79 @@
    },
    "attempted": "2026-12-10T06:07:25+00:00",
    "error": "container 17877139233692173: ERROR"
+  },
+  {
+   "id": "2026-12-10-1141-trial-2026-12-10-0904-1",
+   "post": "2026-12-10-0904-1",
+   "built": "2026-12-10T11:41:45+00:00",
+   "narrated": false,
+   "voice_plan": {
+    "score": 5.01,
+    "parts": {
+     "importance": 2.01,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 7.5,
+    "left": 1,
+    "late": false,
+    "rank": 26,
+    "voiced": false,
+    "why": "score 5.01 is under the threshold 7.5"
+   },
+   "caption": "Israel's Knesset votes Thursday on Eisenkot government replacing Netanyahu\n\nGadi Eisenkot · Politics\n\nGadi Eisenkot needs only a simple majority in the confidence vote to oust Israel's longest-serving prime minister, Netanyahu. Israel's parliament is expected to approve the new government, the BBC reported.\n\nEarlier on BoardRead: On 2 Dec: Israel's President Herzog gives Eisenkot first chance to form government.\n\nReported by BBC; The New York Times.\nFull article and sources: boardread.news/s/2026-12-10-0904-1\n\nSend this on if you follow Israeli politics.\n\n#eisenkot #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 16.4,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 16.4,
+    "narrated": false,
+    "beats": [
+     [
+      0.0,
+      3.0,
+      0
+     ],
+     [
+      3.0,
+      5.5,
+      1
+     ],
+     [
+      5.5,
+      8.5,
+      2
+     ],
+     [
+      8.5,
+      11.0,
+      3
+     ],
+     [
+      11.0,
+      13.8,
+      4
+     ],
+     [
+      13.8,
+      16.4,
+      5
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "card:That would end the run of Israel's longest-serving prime minister.",
+     "card:(31.0, 35.0, 'Israel')",
+     "card:end"
+    ],
+    "silent_build": true
+   },
+   "attempted": "2026-12-10T11:45:45+00:00",
+   "mode": "normal",
+   "media_id": "18080427842737613",
+   "permalink": "https://www.instagram.com/reel/DgxFF3fIPbc/",
+   "published": "2026-12-10T11:45:45+00:00"
   }
  ],
  "set_aside": {

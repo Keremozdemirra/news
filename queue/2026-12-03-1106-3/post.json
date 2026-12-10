@@ -6,19 +6,6 @@
  "layout": "split",
  "photos": [
   {
-   "file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
-   "credit": "Photo: Auledas, CC BY 4.0, via Wikimedia Commons",
-   "name": "Amazon",
-   "meta": {
-    "creator": "Auledas",
-    "licence": "CC BY 4.0",
-    "file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:BRS2_Amazon_fulfilment_centre_drive_unit_robot.jpg",
-    "title": "BRS2 Amazon fulfilment centre drive unit robot",
-    "source": "wikimedia-commons"
-   }
-  },
-  {
    "file": "Lunar Plant 1, Blue Origin, Space Commerce Way, Merritt Island, FL (55608506062).jpg",
    "credit": "Photo: Charles & Maggie Boyer, CC BY 4.0, via Wikimedia Commons",
    "name": "Blue Origin",
@@ -60,10 +47,10 @@
   "launch"
  ],
  "topic": "Business",
- "photo_file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
- "photo_kind": "company",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+ "photo_alt_file": "",
  "score": 8.403,
  "figure": "120",
  "company": "Amazon",
@@ -138,8 +125,8 @@
   "https://www.channelnewsasia.com/business/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-6602166",
   "https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin"
  ],
- "credit": "Photo: Auledas, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [
   {
    "name": "Amazon",
@@ -148,7 +135,7 @@
    "creator": "Amazon.com, Inc., Koto, and NaN (typeface creator)",
    "source": "public-domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg",
-   "retrieved": "2026-12-03"
+   "retrieved": "2026-12-10"
   },
   {
    "name": "Blue Origin",
@@ -157,17 +144,10 @@
    "creator": "Blue Origin",
    "source": "public-domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:Blue_Origin_new_logo.svg",
-   "retrieved": "2026-12-03"
+   "retrieved": "2026-12-10"
   }
  ],
- "photo_meta": {
-  "creator": "Auledas",
-  "licence": "CC BY 4.0",
-  "file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:BRS2_Amazon_fulfilment_centre_drive_unit_robot.jpg",
-  "title": "BRS2 Amazon fulfilment centre drive unit robot",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-12-03T11:06:33+00:00",
  "story": "",

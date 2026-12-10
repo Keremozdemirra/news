@@ -1383,18 +1383,18 @@
    ]
   },
   "2026-12-10": {
-   "attempted": 220,
-   "rejected": 133,
+   "attempted": 233,
+   "rejected": 138,
    "voice_rejected": 29,
-   "copied_cut": 118,
+   "copied_cut": 127,
    "rejected_by": {
     "voice_tells": 29,
-    "other": 103,
+    "other": 108,
     "headline_copy": 1,
     "fact_mismatch": 1
    },
    "models": {
-    "claude-sonnet-5-5": 220
+    "claude-sonnet-5-5": 233
    }
   }
  },

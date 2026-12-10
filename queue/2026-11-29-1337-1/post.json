@@ -27,9 +27,9 @@
   "business"
  ],
  "topic": "Business",
- "photo_file": "Glass office tower seen from below, São Paulo.jpg",
- "photo_kind": "scene",
- "photo_alt": "A glass office tower seen from below",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.3,
  "figure": "",
  "company": "Hanwha Life Insurance",
@@ -55,17 +55,12 @@
  "source_urls": [
   "https://www.koreaherald.com/article/10952940"
  ],
- "credit": "Photo: Wilfredor, CC0, via Wikimedia Commons",
- "credit_file": "Glass office tower seen from below, São Paulo.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-29T13:37:07+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Wilfredor",
-  "licence": "CC0",
-  "file": "Glass office tower seen from below, São Paulo.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Glass_office_tower_seen_from_below%2C_S%C3%A3o_Paulo.jpg",
-  "title": "Glass office tower seen from below, São Paulo",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "photo_alt_file": "",
+ "logo_meta": []
 }

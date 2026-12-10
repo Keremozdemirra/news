@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "Bitcoin and cryptocurrency (38688311185).jpg",
-   "credit": "Photo: Stock Catalog, CC BY 2.0, via Wikimedia Commons",
+   "file": "Bitcoin on Laptop Keyboard.jpg",
+   "credit": "Photo: Satheesh Sankaran, CC BY 2.0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "Stock Catalog",
+    "creator": "Satheesh Sankaran",
     "licence": "CC BY 2.0",
-    "file": "Bitcoin and cryptocurrency (38688311185).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Bitcoin_and_cryptocurrency_%2838688311185%29.jpg",
-    "title": "Bitcoin and cryptocurrency (38688311185)",
+    "file": "Bitcoin on Laptop Keyboard.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg",
+    "title": "Bitcoin on Laptop Keyboard",
     "source": "wikimedia-commons"
    }
   }
@@ -46,10 +46,10 @@
   "policy"
  ],
  "topic": "Markets",
- "photo_file": "Bitcoin and cryptocurrency (38688311185).jpg",
+ "photo_file": "Bitcoin on Laptop Keyboard.jpg",
  "photo_kind": "scene",
- "photo_alt": "A heap of bitcoin coins",
- "photo_alt_file": "Bitcoin and cryptocurrency (38688311185).jpg",
+ "photo_alt": "A gold bitcoin coin on a laptop keyboard",
+ "photo_alt_file": "Bitcoin on Laptop Keyboard.jpg",
  "score": 8.607,
  "figure": "",
  "company": "NSA",
@@ -97,15 +97,15 @@
   "https://www.bloomberg.com/news/videos/2026-12-03/bitcoin-hits-two-year-low-on-ai-quantum-concerns-video",
   "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"
  ],
- "credit": "Photo: Stock Catalog, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Bitcoin and cryptocurrency (38688311185).jpg",
+ "credit": "Photo: Satheesh Sankaran, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Bitcoin on Laptop Keyboard.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Stock Catalog",
+  "creator": "Satheesh Sankaran",
   "licence": "CC BY 2.0",
-  "file": "Bitcoin and cryptocurrency (38688311185).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Bitcoin_and_cryptocurrency_%2838688311185%29.jpg",
-  "title": "Bitcoin and cryptocurrency (38688311185)",
+  "file": "Bitcoin on Laptop Keyboard.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg",
+  "title": "Bitcoin on Laptop Keyboard",
   "source": "wikimedia-commons"
  },
  "status": "web",

@@ -105,13 +105,11 @@
    "retrieved": "2026-12-09"
   }
  ],
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "visual gate: empty band 39% of the canvas deep",
-  "visual gate: a logo does not show on its ground",
-  "visual gate: detail slide: a logo does not show on its ground"
- ],
- "reaudits": 3,
- "reaudit_gate": 10
+ "reaudits": 1,
+ "reaudit_gate": 11,
+ "reaudited": "2026-12-10T11:41:08+00:00",
+ "released_late": true,
+ "published": "2026-12-09T05:31:06+00:00"
 }

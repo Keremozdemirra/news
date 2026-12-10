@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-12-02T12:36:47+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Trocadero pic1.jpg",
-   "credit": "Photo: AlfvanBeem, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "AlfvanBeem",
-    "licence": "CC0",
-    "file": "Trocadero pic1.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Trocadero_pic1.jpg",
-    "title": "Trocadero pic1",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "gate_version": 3,
  "audit_version": 4,
@@ -46,10 +32,10 @@
   "policy"
  ],
  "topic": "World",
- "photo_file": "Trocadero pic1.jpg",
- "photo_kind": "place",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "Trocadero pic1.jpg",
+ "photo_alt_file": "",
  "score": 8.311,
  "figure": "",
  "company": "SpaceX",
@@ -85,17 +71,10 @@
  "source_urls": [
   "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss"
  ],
- "credit": "Photo: AlfvanBeem, CC0, via Wikimedia Commons",
- "credit_file": "Trocadero pic1.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "AlfvanBeem",
-  "licence": "CC0",
-  "file": "Trocadero pic1.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Trocadero_pic1.jpg",
-  "title": "Trocadero pic1",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-12-02T12:36:47+00:00",
  "story": ""

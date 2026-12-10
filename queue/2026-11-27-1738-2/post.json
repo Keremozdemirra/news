@@ -4,21 +4,7 @@
  "n": 2,
  "created": "2026-11-27T17:38:33+00:00",
  "layout": "number",
- "photos": [
-  {
-   "file": "Office Building Off Old Street (215200145).jpeg",
-   "credit": "Photo: Francisco Anzola, CC BY 3.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Francisco Anzola",
-    "licence": "CC BY 3.0",
-    "file": "Office Building Off Old Street (215200145).jpeg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Office_Building_Off_Old_Street_%28215200145%29.jpeg",
-    "title": "Office Building Off Old Street (215200145)",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "tier": "instagram",
  "cards": [
   "card.jpg",
@@ -42,9 +28,9 @@
   "statement"
  ],
  "topic": "Business",
- "photo_file": "Office Building Off Old Street (215200145).jpeg",
- "photo_kind": "scene",
- "photo_alt": "An office block lit at dusk",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 9.388,
  "figure": "$300M",
  "company": "Palantir Technologies",
@@ -74,8 +60,8 @@
   "https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense",
   "https://www.channelnewsasia.com/business/poland-signs-contract-palantir-worth-300-million-over-5-years-6587816"
  ],
- "credit": "Photo: Francisco Anzola, CC BY 3.0, via Wikimedia Commons",
- "credit_file": "Office Building Off Old Street (215200145).jpeg",
+ "credit": "",
+ "credit_file": "",
  "status": "published",
  "publish_after": "2026-11-27T18:31:34+00:00",
  "story": "",
@@ -129,14 +115,7 @@
    "at": "2026-11-30T20:47:29+00:00"
   }
  },
- "photo_meta": {
-  "creator": "Francisco Anzola",
-  "licence": "CC BY 3.0",
-  "file": "Office Building Off Old Street (215200145).jpeg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Office_Building_Off_Old_Street_%28215200145%29.jpeg",
-  "title": "Office Building Off Old Street (215200145)",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "logo_meta": [
   {
    "name": "Palantir Technologies",
@@ -145,7 +124,7 @@
    "creator": "Palantir Technologies.\n\nThe original uploader was KarimKoueider at English Wikipedia.",
    "source": "public-domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:Palantir_Technologies_logo.svg",
-   "retrieved": "2026-11-30"
+   "retrieved": "2026-12-10"
   }
  ],
  "source_diffs": {
@@ -172,5 +151,6 @@
     "$300M"
    ]
   }
- }
+ },
+ "photo_alt_file": ""
 }

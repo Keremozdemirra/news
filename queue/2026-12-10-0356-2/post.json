@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "Capitol and Blossoms (3378311493).jpg",
-   "credit": "Photo: Paulo O from Halifax, Canada, CC BY 2.0, via Wikimedia Commons",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "Paulo O from Halifax, Canada",
+    "creator": "David",
     "licence": "CC BY 2.0",
-    "file": "Capitol and Blossoms (3378311493).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_and_Blossoms_%283378311493%29.jpg",
-    "title": "Capitol and Blossoms (3378311493)",
+    "file": "US Capitol Building, East Front-Senate Side.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building%2C_East_Front-Senate_Side.jpg",
+    "title": "US Capitol Building, East Front-Senate Side",
     "source": "wikimedia-commons"
    }
   }
@@ -45,10 +45,10 @@
   "funding"
  ],
  "topic": "Politics",
- "photo_file": "Capitol and Blossoms (3378311493).jpg",
+ "photo_file": "US Capitol Building, East Front-Senate Side.jpg",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "Capitol and Blossoms (3378311493).jpg",
+ "photo_alt_file": "US Capitol Building, East Front-Senate Side.jpg",
  "score": 8.261,
  "figure": "",
  "company": "",
@@ -90,15 +90,15 @@
   "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
   "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html"
  ],
- "credit": "Photo: Paulo O from Halifax, Canada, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Capitol and Blossoms (3378311493).jpg",
+ "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "US Capitol Building, East Front-Senate Side.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Paulo O from Halifax, Canada",
+  "creator": "David",
   "licence": "CC BY 2.0",
-  "file": "Capitol and Blossoms (3378311493).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_and_Blossoms_%283378311493%29.jpg",
-  "title": "Capitol and Blossoms (3378311493)",
+  "file": "US Capitol Building, East Front-Senate Side.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building%2C_East_Front-Senate_Side.jpg",
+  "title": "US Capitol Building, East Front-Senate Side",
   "source": "wikimedia-commons"
  },
  "status": "web",

@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-12-01T03:53:39+00:00",
  "layout": "type",
- "photos": [
-  {
-   "file": "Katrin Radio Tower.jpg",
-   "credit": "Photo: AVDLCZ, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "AVDLCZ",
-    "licence": "CC0",
-    "file": "Katrin Radio Tower.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Katrin_Radio_Tower.jpg",
-    "title": "Katrin Radio Tower",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "web",
  "visual": "scene",
@@ -45,9 +31,9 @@
   "statement"
  ],
  "topic": "Tech",
- "photo_file": "Katrin Radio Tower.jpg",
- "photo_kind": "scene",
- "photo_alt": "A radio tower on a mountain ridge",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 11.083,
  "figure": "",
  "company": "",
@@ -100,18 +86,12 @@
   "https://www.channelnewsasia.com/world/canada-detects-ai-enabled-cyber-intrusion-public-websites-6594701",
   "https://www.theglobeandmail.com/business/technology/article-federal-government-detects-ai-assisted-cyberattack/"
  ],
- "credit": "Photo: AVDLCZ, CC0, via Wikimedia Commons",
- "credit_file": "Katrin Radio Tower.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "AVDLCZ",
-  "licence": "CC0",
-  "file": "Katrin Radio Tower.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Katrin_Radio_Tower.jpg",
-  "title": "Katrin Radio Tower",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "status": "web",
  "published": "2026-12-01T03:53:39+00:00",
- "story": ""
+ "story": "",
+ "photo_alt_file": ""
 }

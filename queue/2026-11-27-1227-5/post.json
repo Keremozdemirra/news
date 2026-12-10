@@ -23,9 +23,9 @@
   "markets"
  ],
  "topic": "Economy",
- "photo_file": "Caja registradora - Cash Register (17012506459).jpg",
- "photo_kind": "scene",
- "photo_alt": "The keys of a shop cash register",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.146,
  "figure": "0.2%",
  "company": "",
@@ -41,17 +41,12 @@
  "source_urls": [
   "https://www.lemonde.fr/en/economy/article/2026/11/27/france-enters-recession-after-two-consecutive-quarters-of-gdp-decline_6789838_19.html"
  ],
- "credit": "Photo: Microsiervos, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Caja registradora - Cash Register (17012506459).jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-27T12:28:32+00:00",
  "story": "",
- "photo_meta": {
-  "creator": "Microsiervos",
-  "licence": "CC BY 2.0",
-  "file": "Caja registradora - Cash Register (17012506459).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Caja_registradora_-_Cash_Register_%2817012506459%29.jpg",
-  "title": "Caja registradora - Cash Register (17012506459)",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "photo_alt_file": "",
+ "logo_meta": []
 }

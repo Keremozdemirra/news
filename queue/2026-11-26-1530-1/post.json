@@ -28,7 +28,7 @@
   "launch"
  ],
  "topic": "Tech",
- "photo_file": "North America from low orbiting satellite Suomi NPP.jpg",
+ "photo_file": "",
  "score": 11.993,
  "dek": "SpaceX targets first launches in 2027 and full operation by 2040, while BCG estimates costs stay well above ground-based centers.",
  "body": "The FCC has authorized SpaceX to deploy up to 1 million Starmind satellites to process AI data as orbital data centers. Google and Blue Origin are also working on AI infrastructure in space, and Boston Consulting Group estimates costs will stay well above ground-based data centers for now.",
@@ -45,7 +45,7 @@
   "https://www.engadget.com/2329071/spacex-gets-fcc-approval-to-deploy-1-million-satellites-for-its-ai-orbital-data-center/",
   "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
  ],
- "credit": "Photo: NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring, Public domain, via Wikimedia Commons",
+ "credit": "",
  "story": "",
  "published": "2026-11-26T15:24:49+00:00",
  "media_id": "18122955578052987",
@@ -91,14 +91,7 @@
    "at": "2026-11-30T20:47:21+00:00"
   }
  },
- "photo_meta": {
-  "creator": "NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring",
-  "licence": "Public domain",
-  "file": "North America from low orbiting satellite Suomi NPP.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:North_America_from_low_orbiting_satellite_Suomi_NPP.jpg",
-  "title": "North America from low orbiting satellite Suomi NPP",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "source_diffs": {
   "v": 1,
   "status": "none",
@@ -125,5 +118,11 @@
    }
   ],
   "differences": []
- }
+ },
+ "credit_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "logo_names": [],
+ "logo_meta": []
 }

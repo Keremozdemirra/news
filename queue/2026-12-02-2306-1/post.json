@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "Apple Park Wellness Center.jpg",
-   "credit": "Photo: Nicolapps, CC BY 4.0, via Wikimedia Commons",
+   "file": "Apple Store LA.jpg",
+   "credit": "Photo: Flickr user Butz.2013, CC BY 2.0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "Nicolapps",
-    "licence": "CC BY 4.0",
-    "file": "Apple Park Wellness Center.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Park_Wellness_Center.jpg",
-    "title": "Apple Park Wellness Center",
+    "creator": "Flickr user Butz.2013",
+    "licence": "CC BY 2.0",
+    "file": "Apple Store LA.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Store_LA.jpg",
+    "title": "Apple Store LA",
     "source": "wikimedia-commons"
    }
   }
@@ -48,10 +48,10 @@
   "launch"
  ],
  "topic": "Business",
- "photo_file": "Apple Park Wellness Center.jpg",
+ "photo_file": "Apple Store LA.jpg",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "Apple Park Wellness Center.jpg",
+ "photo_alt_file": "Apple Store LA.jpg",
  "score": 9.254,
  "figure": "",
  "company": "Apple",
@@ -98,15 +98,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks",
   "https://www.channelnewsasia.com/business/apple-retail-stores-face-iphone-duo-parts-shortages-bloomberg-news-reports-6600316"
  ],
- "credit": "Photo: Nicolapps, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Apple Park Wellness Center.jpg",
+ "credit": "Photo: Flickr user Butz.2013, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Apple Store LA.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Nicolapps",
-  "licence": "CC BY 4.0",
-  "file": "Apple Park Wellness Center.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Park_Wellness_Center.jpg",
-  "title": "Apple Park Wellness Center",
+  "creator": "Flickr user Butz.2013",
+  "licence": "CC BY 2.0",
+  "file": "Apple Store LA.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Store_LA.jpg",
+  "title": "Apple Store LA",
   "source": "wikimedia-commons"
  },
  "status": "web",

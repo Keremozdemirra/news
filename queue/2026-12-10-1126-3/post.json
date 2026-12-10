@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-10-1126-3",
+ "batch": "2026-12-10-1126",
+ "n": 3,
+ "created": "2026-12-10T11:26:44+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Indonesia arrests suspected mastermind of Malaysian military drug ring\n\nIndonesian authorities arrested Udin in North Kalimantan on Wednesday. Hussein Omar Khan, director of Malaysia's Narcotics Crime Investigation Department, said Indonesian police acted on intelligence the department shared on December 9.\n\nReported by CNA; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-10-1126-3\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/devid-udin-malaysia-drug-smuggling-ring-arrested-indonesia-6691826"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/devid-udin-malaysia-drug-smuggling-ring-arrested-indonesia-6691826",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3377570/indonesia-arrests-suspected-mastermind-malaysian-military-drug-smuggling-ring"
+ ],
+ "headlines": [
+  "Indonesia arrests suspected mastermind of Malaysian military drug ring"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.065,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Malaysian businessman and politician from Sabah",
+ "image_query": "Royal Malaysian Air Force aircraft",
+ "orgs": [
+  "Royal Malaysian Air Force",
+  "Indonesian National Police",
+  "Narcotics Crime Investigation Department"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Indonesian authorities arrested Udin in North Kalimantan on Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Hussein Omar Khan, director of Malaysia's Narcotics Crime Investigation Department, said Indonesian police acted on intelligence the department shared on December 9. The syndicate allegedly used the assets to transport drugs.",
+ "supported": "334d6ed29eb2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-10T07:58:11+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-10T10:43:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/devid-udin-malaysia-drug-smuggling-ring-arrested-indonesia-6691826",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3377570/indonesia-arrests-suspected-mastermind-malaysian-military-drug-smuggling-ring"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T11:26:44+00:00",
+ "story": ""
+}

@@ -24,9 +24,9 @@
   "launch"
  ],
  "topic": "World",
- "photo_file": "Palais des Nations unies, à Genève.jpg",
- "photo_kind": "scene",
- "photo_alt": "Flags in front of the Palais des Nations in Geneva",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.207,
  "figure": "",
  "company": "",
@@ -43,8 +43,8 @@
   "http://www.africanews.com/2026/11/27/italy-not-informed-about-ukraine-drone-strike-on-russian-ships-in-libya/",
   "http://www.africanews.com/2026/11/26/italys-meloni-concerned-after-ukraine-attack-on-russian-ship-in-libya/"
  ],
- "credit": "Photo: Groov3, CC0, via Wikimedia Commons",
- "credit_file": "Palais des Nations unies, à Genève.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-27T07:52:06+00:00",
  "story": "",
@@ -54,12 +54,7 @@
   "dek": "Italy's foreign minister warned parliament that further military action could jeopardize efforts to reunify Libya.",
   "body": "Italy has joined the voices expressing concern about Ukraine's attack on Russian ships in Libyan waters."
  },
- "photo_meta": {
-  "creator": "Groov3",
-  "licence": "CC0",
-  "file": "Palais des Nations unies, à Genève.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Palais_des_Nations_unies%2C_%C3%A0_Gen%C3%A8ve.jpg",
-  "title": "Palais des Nations unies, à Genève",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "photo_alt_file": "",
+ "logo_meta": []
 }

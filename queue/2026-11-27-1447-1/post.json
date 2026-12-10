@@ -25,9 +25,9 @@
   "news"
  ],
  "topic": "Business",
- "photo_file": "El Alto International Airport main hall.jpg",
- "photo_kind": "scene",
- "photo_alt": "A bright airport terminal hall with a steel roof",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 9.099,
  "figure": "",
  "company": "Norse Atlantic",
@@ -52,8 +52,8 @@
   "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
   "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-world-4025-rdf"
  ],
- "credit": "Photo: EEJCC, CC0, via Wikimedia Commons",
- "credit_file": "El Alto International Airport main hall.jpg",
+ "credit": "",
+ "credit_file": "",
  "status": "web",
  "published": "2026-11-27T14:47:19+00:00",
  "story": "",
@@ -92,14 +92,7 @@
    "at": "2026-11-30T20:47:26+00:00"
   }
  },
- "photo_meta": {
-  "creator": "EEJCC",
-  "licence": "CC0",
-  "file": "El Alto International Airport main hall.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:El_Alto_International_Airport_main_hall.jpg",
-  "title": "El Alto International Airport main hall",
-  "source": "wikimedia-commons"
- },
+ "photo_meta": {},
  "logo_meta": [],
  "source_diffs": {
   "v": 1,
@@ -115,5 +108,6 @@
    }
   ],
   "differences": []
- }
+ },
+ "photo_alt_file": ""
 }
