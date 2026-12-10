@@ -317,11 +317,23 @@
    "why": "Empty Silverstone F2 grid with Rolex signage; no Aston Martin, Wheatley, or team shown.",
    "file": "2018 FIA Formula 2 Championship, Silverstone Circuit (43741909431).jpg",
    "at": "2026-12-10T17:42:45+00:00"
+  },
+  "4b1982e193755c102b90": {
+   "ok": true,
+   "why": "Portrait of a man at a Policy Exchange event, file titled Mark Carney, the story's subject.",
+   "file": "Mark Carney.jpg",
+   "at": "2026-12-10T18:49:33+00:00"
+  },
+  "39b9e3b3e869ed52671b": {
+   "ok": true,
+   "why": "East front of the U.S. Capitol, the institution's own building, clearly visible under blue sky.",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-10T18:49:52+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 62,
+   "calls": 64,
    "refused": 21,
    "error": 9
   }

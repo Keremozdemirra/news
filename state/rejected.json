@@ -19,26 +19,6 @@
   "n": 1,
   "why": "headline too long, does not fit its slot, not relevant to the audience"
  },
- "https://www.ft.com/content/d7692a62-6b13-4268-b42d-7c1eaaadf06b?syn-25a6b1a6=1": {
-  "at": "2026-12-09T18:24:59+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794": {
-  "at": "2026-12-09T18:24:59+00:00",
-  "n": 1,
-  "why": "x_post: numbers not in source ['9'], not relevant to the audience"
- },
- "https://www.theglobeandmail.com/business/commentary/article-the-bank-of-canada-should-be-in-no-rush-to-raise-rates-again/": {
-  "at": "2026-12-09T18:24:59+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/college-basketball/news/arizona-basketball-amazon-prime-video-multiyear-rights-deal/": {
-  "at": "2026-12-09T18:26:47+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.lemonde.fr/en/international/article/2026/12/09/uk-prosecutors-charge-andrew-tate-with-committing-sexual-acts-on-underage-girl_6799828_4.html": {
   "at": "2026-12-10T01:39:23+00:00",
   "n": 3,
@@ -543,5 +523,20 @@
   "at": "2026-12-10T18:13:38+00:00",
   "n": 1,
   "why": "repeats recent headline R42"
+ },
+ "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html": {
+  "at": "2026-12-10T18:49:53+00:00",
+  "n": 3,
+  "why": "repeats recent headline R6"
+ },
+ "https://www.smh.com.au/business/markets/asx-set-to-fall-wall-street-tumbles-on-inflation-report-20261211-p61lk7.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
+  "at": "2026-12-10T18:49:53+00:00",
+  "n": 1,
+  "why": "repeats recent headline R14"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/10/milan-sunderland-bournemouth-viktoria-plzen-europa-league-live": {
+  "at": "2026-12-10T18:50:26+00:00",
+  "n": 1,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  }
 }

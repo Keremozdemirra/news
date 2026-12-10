@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T19:05:31+00:00",
-   "checked": 8,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-07T20:41:52+00:00",
-   "checked": 10,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T07:06:27+00:00",
    "checked": 15,
    "held": 6,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T18:49:22+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T18:50:26+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/inflation-replaces-fed-rate-move-as-stock-traders-biggest-worry",
-   "headline": "Inflation data worries stock traders more than Fed hike",
-   "claim": "S1",
-   "text": "Bloomberg surveyed traders on market risks over the next two days.",
-   "why": "source says traders surveyed risks; doesn't name Bloomberg as surveyor",
-   "verdict": "line dropped",
-   "at": "2026-12-09T14:25:43+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
    "headline": "Israel's Eisenkot gets coalition deal with ultra-Orthodox party",
@@ -3741,6 +3732,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-10T18:14:19+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/london-mayor-sadiq-khan-considers-fourth-term-leading-uk-capital",
+   "headline": "London Mayor Sadiq Khan considers a fourth term",
+   "claim": "H",
+   "text": "London Mayor Sadiq Khan considers a fourth term",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T18:49:22+00:00"
   }
  ]
 }

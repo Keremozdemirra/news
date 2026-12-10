@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-10-1849-2",
+ "batch": "2026-12-10-1849",
+ "n": 2,
+ "created": "2026-12-10T18:50:16+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Mark Carney.jpg",
+   "credit": "Photo: Policy Exchange, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Policy Exchange",
+    "licence": "CC BY 2.0",
+    "file": "Mark Carney.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mark_Carney.jpg",
+    "title": "Mark Carney",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Carney says Canada will launch a foreign spy agency\n\nMark Carney · Politics\n\nPrime Minister Mark Carney says Canada has too few intelligence officers abroad and will set up its first overseas service. The New York Times says Canada's relationship with the United States is souring.\n\nReported by Al Jazeera; Financial Times; The New York Times.\nFull article and sources: boardread.news/s/2026-12-10-1849-2\n\nSend this on if you work in diplomacy or trade with Canada.\n\n#markcarney #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss",
+  "https://www.ft.com/content/b36a36d9-2772-4ee0-89f5-2f24d55889f6?syn-25a6b1a6=1",
+  "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html"
+ ],
+ "headlines": [
+  "Carney says Canada will launch a foreign spy agency"
+ ],
+ "share_for": "if you work in diplomacy or trade with Canada",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "Mark Carney.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Mark Carney.jpg",
+ "score": 9.229,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Mark Carney",
+ "person_role": "Canadian prime minister, Liberal Party leader",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Prime Minister Mark Carney says Canada has too few intelligence officers abroad and will set up its first overseas service.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Carney says expanded intelligence on foreign diplomacy and trade will help Canada determine its own destiny. The agency is part of a plan to modernize how Canada collects intelligence at home and abroad. The New York Times says Canada's relationship with the United States is souring.",
+ "supported": "e0c1244060fd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "Financial Times",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-10T15:54:51+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-10T17:34:15+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-10T18:20:23+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss",
+  "https://www.ft.com/content/b36a36d9-2772-4ee0-89f5-2f24d55889f6?syn-25a6b1a6=1",
+  "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html"
+ ],
+ "credit": "Photo: Policy Exchange, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Mark Carney.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Policy Exchange",
+  "licence": "CC BY 2.0",
+  "file": "Mark Carney.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Mark_Carney.jpg",
+  "title": "Mark Carney",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T18:50:16+00:00",
+ "story": "",
+ "qa": {
+  "key": "36dbd04dff26abfbcaf5bcfe",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-10T18:50:27+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0201,
+  "attempts": 1,
+  "dry": false
+ }
+}

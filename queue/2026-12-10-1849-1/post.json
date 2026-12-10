@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-10-1849-1",
+ "batch": "2026-12-10-1849",
+ "n": 1,
+ "created": "2026-12-10T18:49:58+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "United States Capitol, east front (2014).jpg",
+   "credit": "Photo: Michael Scialdone, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Michael Scialdone",
+    "licence": "CC BY 2.0",
+    "file": "United States Capitol, east front (2014).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol%2C_east_front_%282014%29.jpg",
+    "title": "United States Capitol, east front (2014)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Democrats propose resolution against an AI bailout\n\nSenator Adam B. Schiff and Representative Alexandria Ocasio-Cortez want any federal response to an AI downturn to center on workers. The nonbinding resolution would put Congress on record, with any federal response to an AI-related downturn focused on workers and communities.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-10-1849-1\n\nSend this on if you work in AI or hold AI stocks.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZzN1T1JFVVo1Q2ZrOWRaT3RvRmxXcnN5T05zSlpWQ0ZULUhpcHFPcW40RU5DMS03NjM3ay1Kam52LWJGM2ZjMDVwZ0kwQXgwUzkxcWVadWJFNHFyUzhvQzhXY3AzTVk3eGRWd2w1NDJlM1ZFVkpWUUc1SGZtNHVDNV80TExCMThaYUxHVmZWWmdYOFRPYnUzdE16VlNOQzhjVk9MUQ?oc=5",
+  "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html"
+ ],
+ "headlines": [
+  "Democrats propose resolution against an AI bailout"
+ ],
+ "share_for": "if you work in AI or hold AI stocks",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "United States Capitol, east front (2014).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "United States Capitol, east front (2014).jpg",
+ "score": 9.449,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "American senator from California, Democrat",
+ "image_query": "",
+ "orgs": [],
+ "venue": "United States Capitol",
+ "logo_names": [],
+ "dek": "Senator Adam B. Schiff and Representative Alexandria Ocasio-Cortez want any federal response to an AI downturn to center on workers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The nonbinding resolution would put Congress on record, with any federal response to an AI-related downturn focused on workers and communities.",
+ "supported": "a6a03d1019a9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-10T16:09:04+00:00"
+  ],
+  [
+   "GV Wire",
+   "2026-12-10T17:23:33+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html"
+ ],
+ "credit": "Photo: Michael Scialdone, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "United States Capitol, east front (2014).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Michael Scialdone",
+  "licence": "CC BY 2.0",
+  "file": "United States Capitol, east front (2014).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol%2C_east_front_%282014%29.jpg",
+  "title": "United States Capitol, east front (2014)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T18:49:58+00:00",
+ "story": "",
+ "qa": {
+  "key": "b6dd6724b4cff8c20c169a48",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-10T18:50:32+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0207,
+  "attempts": 1,
+  "dry": false
+ }
+}
