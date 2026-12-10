@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T15:53:44+00:00",
-   "checked": 6,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T15:55:53+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T16:35:10+00:00",
    "checked": 7,
    "held": 2,
@@ -1199,59 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T05:38:29+00:00",
+   "checked": 4,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T05:38:44+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-   "headline": "US Senate rejects motion to block Trump's nuclear deal with Saudi Arabia",
-   "claim": "H",
-   "text": "US Senate rejects motion to block Trump's nuclear deal with Saudi Arabia",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T04:13:58+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
-   "headline": "GIC, LIC set to lead anchor round in IPO of Oyo parent PRISM, sources say",
-   "claim": "H",
-   "text": "GIC, LIC set to lead anchor round in IPO of Oyo parent PRISM, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T04:13:58+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks",
-   "headline": "Australia's cyber and intelligence agencies investigate AI-fuelled hacks",
-   "claim": "H",
-   "text": "Australia's cyber and intelligence agencies investigate AI-fuelled hacks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T04:13:58+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/russia-chinese-deep-sea-robots/",
-   "headline": "Russia buys deep-sea robots from Chinese maker with device patents",
-   "claim": "H",
-   "text": "The purchase widens Moscow's dual-use imports from China past drone parts and electronics, and the maker has patented underwater designs.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T04:13:58+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-   "headline": "Anthropic bans use of Claude for research into cracking encryption",
-   "claim": "S3",
-   "text": "Anthropic mathematician Levent Alpöge announced more AI-assisted proofs and called his work with Claude “quite sci-fi to actually have in hand.”",
-   "why": "Different event from the headline's ban; not about the policy.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T04:19:38+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
-   "headline": "Bessent says Iran's economic collapse is accelerating",
-   "claim": "H",
-   "text": "Bessent says Iran's economic collapse is accelerating",
-   "why": "Source attributes 'acceleration phase' to the US, not Bessent.",
-   "at": "2026-12-09T04:19:38+00:00"
-  },
   {
    "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
    "headline": "US Senate rejects motion to block Trump's nuclear deal with Saudi Arabia",
@@ -3737,6 +3687,56 @@
    "text": "US and South Korea call North Korea's denuclearization a shared goal",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T05:04:13+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+   "headline": "US House votes to ban Chinese cars for 15 years",
+   "claim": "S1",
+   "text": "Beyond sales, the measure would bar Chinese cars from being imported into or made in the U.S. Backers present it as a way to shield American industry.",
+   "why": "Sources don't attribute the shielding framing to backers.",
+   "verdict": "line dropped",
+   "at": "2026-12-10T05:38:29+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10965518",
+   "headline": "South Korea's bank household loans hit a record 1,208.6 trillion won",
+   "claim": "C",
+   "text": "Korean household loans hit record 1,208.6 trillion won",
+   "why": "Drops 'bank' qualifier; loans are bank-extended only.",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T05:38:29+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377535/hong-kong-firms-expect-revenue-growth-and-more-ai-investment-2027-survey-finds",
+   "headline": "46.5% of Hong Kong firms expect higher 2027 turnover",
+   "claim": "H",
+   "text": "46.5% of Hong Kong firms expect higher 2027 turnover",
+   "why": "Source: 46.5% of 245 polled companies, not all firms.",
+   "at": "2026-12-10T05:38:29+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+   "headline": "Colombia's president says a drone targeted his helicopter in Pasto",
+   "claim": "H",
+   "text": "Colombia's president says a drone targeted his helicopter in Pasto",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T05:38:29+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+   "headline": "US House votes to ban Chinese cars for 15 years",
+   "claim": "H",
+   "text": "US House votes to ban Chinese cars for 15 years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T05:38:29+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10965518",
+   "headline": "South Korea's bank household loans hit a record 1,208.6 trillion won",
+   "claim": "H",
+   "text": "South Korea's bank household loans hit a record 1,208.6 trillion won",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T05:38:29+00:00"
   }
  ]
 }

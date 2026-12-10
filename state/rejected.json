@@ -468,5 +468,15 @@
   "at": "2026-12-10T05:05:38+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html": {
+  "at": "2026-12-10T05:38:29+00:00",
+  "n": 3,
+  "why": "repeats recent headline R9"
+ },
+ "https://www.straitstimes.com/business/companies-markets/market-on-the-move-singapore-banks-slip-after-fed-rate-hike-but-close-higher-by-noon": {
+  "at": "2026-12-10T05:38:29+00:00",
+  "n": 1,
+  "why": "repeats recent headline R33"
  }
 }
