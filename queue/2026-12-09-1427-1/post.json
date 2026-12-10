@@ -106,5 +106,6 @@
  "held": [
   "visual gate: empty band 25% of the canvas deep"
  ],
- "reaudits": 3
+ "reaudits": 1,
+ "reaudit_gate": 10
 }

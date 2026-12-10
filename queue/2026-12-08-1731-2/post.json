@@ -141,7 +141,9 @@
  "story": "",
  "held": [
   "visual gate: detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1289 of 1350)",
-  "visual gate: detail slide: ink within 72 px of the bottom edge: 302 px at x 815 to 1006, y 1280 to 1282"
+  "visual gate: detail slide: ink within 72 px of the bottom edge: 302 px at x 815 to 1006, y 1280 to 1282",
+  "voice: points back 'It'"
  ],
- "reaudits": 3
+ "reaudits": 1,
+ "reaudit_gate": 10
 }
