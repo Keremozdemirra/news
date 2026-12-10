@@ -9,6 +9,7 @@
  },
  "issue": 65,
  "reported": [
+  "big-story-dropped",
   "live-verify-stale",
   "missed-instagram-slot",
   "quality-drift",
