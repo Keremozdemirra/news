@@ -70,6 +70,12 @@ class Defects(unittest.TestCase):
                 self.assertIsNone(rx.search(f), f)
             self.assertEqual(relevance.problem(f, self.HOUSE, "place", "Politics", venue="United States Capitol"), "", f)
 
+    def test_a_checked_view_passes_when_the_story_names_only_another_country(self):
+        story = "Senate questions Nvidia's chief over sales to China"
+        for f in entities.CAPITOL:
+            self.assertEqual(relevance.problem(f, story, "place", "Politics", venue="United States Senate"), "", f)
+        self.assertTrue(relevance.problem(entities.CAPITOL[8], story, "place", "Politics", venue="Great Hall of the People"))
+
     def test_the_picker_passes_over_it(self):
         bad, good = "Capitol Building Stone Damage (1).jpg", "United States Capitol west front.jpg"
         info = {"width": 3000, "height": 2000, "extmetadata": {}}

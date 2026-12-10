@@ -224,7 +224,7 @@ def problem(file_, story_text, kind="", topic="", alt="", cats="", headline="", 
     # one UK story names England, Scotland or Wales; "UK" on a file also fits a story about a UK nation's town
     # a person's photo may be from a visit abroad; every other photo must be of the story's own country
     # a story that names no country (a minister, a council) cannot be contradicted by one
-    if kind != "person" and have and want and not (have & want) and not own_subject(title, venue):
+    if kind != "person" and have and want and not (have & want) and not own_subject(title, venue) and file_ not in entities.views(venue):
         return f"photo {file_!r} names {sorted(have)}, which the story does not"
     s_sport = story_sport(headline or story_text) or story_sport(story_text)
     # "stadium" alone puts a baseball park or an NFL ground under football: only a named sport counts
