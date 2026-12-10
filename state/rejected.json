@@ -4,16 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R48"
  },
- "https://www.koreaherald.com/article/10963731": {
-  "at": "2026-12-09T02:32:56+00:00",
-  "n": 2,
-  "why": "repeats recent headline R7"
- },
- "https://www.scmp.com/news/asia/south-asia/article/3377356/afghanistan-says-it-hit-targets-pakistans-balochistan-row-over-mine-attack-deepens": {
-  "at": "2026-12-09T02:32:56+00:00",
-  "n": 3,
-  "why": "same event as story 5"
- },
  "https://www.engadget.com/2340207/the-ghost-of-tsushima-animes-first-trailer-delivers-brief-brutality/": {
   "at": "2026-12-09T03:39:18+00:00",
   "n": 2,
@@ -55,8 +45,8 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-09T15:36:14+00:00",
-  "n": 1,
+  "at": "2026-12-10T02:46:49+00:00",
+  "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bloomberg.com/news/articles/2026-12-09/what-to-expect-from-the-next-congress-on-nvidia-iran-tariffs-and-more": {
@@ -452,6 +442,16 @@
  "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm": {
   "at": "2026-12-10T02:11:35+00:00",
   "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.scmp.com/news/asia/southeast-asia/article/3377505/singapore-envoy-testifies-attack-during-terrifying-malaysia-clinic-robbery": {
+  "at": "2026-12-10T02:45:50+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.espn.com/nfl/draft2027/story/_/id/50670168/2027-nfl-draft-questions-top-prospects-qb-risers-picks": {
+  "at": "2026-12-10T02:46:49+00:00",
+  "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-10-0245-1",
+ "batch": "2026-12-10-0245",
+ "n": 1,
+ "created": "2026-12-10T02:45:59+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Woolworths Supermarket (Upper Hutt) (33649725126).jpg",
+   "credit": "Photo: Archives New Zealand from New Zealand, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Archives New Zealand from New Zealand",
+    "licence": "CC BY 2.0",
+    "file": "Woolworths Supermarket (Upper Hutt) (33649725126).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Woolworths_Supermarket_%28Upper_Hutt%29_%2833649725126%29.jpg",
+    "title": "Woolworths Supermarket (Upper Hutt) (33649725126)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Woolworths website and apps stay offline\n\nWoolworths · Business\n\nAustralia Post was hacked, and a data breach hit 4WD Supacentre. The National Coordination Mechanism meets in response to a wave of cyber-attacks across the country.\n\nReported by The Guardian; ABC News Australia; The Sydney Morning Herald.\nFull article and sources: boardread.news/s/2026-12-10-0245-1\n\nSend this on if you shop at Woolworths or bank with NAB.\n\n#woolworths #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks"
+ ],
+ "links": [
+  "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+  "https://www.smh.com.au/business/companies/how-the-woolworths-cyberattack-could-affect-you-20261209-p61l0f.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks"
+ ],
+ "headlines": [
+  "Woolworths website and apps stay offline"
+ ],
+ "share_for": "if you shop at Woolworths or bank with NAB",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Woolworths Supermarket (Upper Hutt) (33649725126).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Woolworths Supermarket (Upper Hutt) (33649725126).jpg",
+ "score": 9.945,
+ "figure": "",
+ "company": "Woolworths",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Woolworths supermarket",
+ "orgs": [
+  "Woolworths",
+  "NAB"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Woolworths' site and apps are still down a day after an NAB banking outage, and a federal crisis group meets again today.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Australia Post was hacked, and a data breach hit 4WD Supacentre. NAB's online banking services have returned after the outage. A distributed denial-of-service attack caused the NAB outage, the ABC understands, and two other big four banks headed off similar attacks. The National Coordination Mechanism meets in response to a wave of cyber-attacks across the country.",
+ "supported": "410ac0dea26b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "ABC News Australia",
+  "The Sydney Morning Herald"
+ ],
+ "coverage": [
+  [
+   "ABC News Australia",
+   "2026-12-09T06:44:35+00:00"
+  ],
+  [
+   "The Sydney Morning Herald",
+   "2026-12-09T23:53:03+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-10T02:21:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+  "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+  "https://www.smh.com.au/business/companies/how-the-woolworths-cyberattack-could-affect-you-20261209-p61l0f.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "credit": "Photo: Archives New Zealand from New Zealand, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Woolworths Supermarket (Upper Hutt) (33649725126).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Archives New Zealand from New Zealand",
+  "licence": "CC BY 2.0",
+  "file": "Woolworths Supermarket (Upper Hutt) (33649725126).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Woolworths_Supermarket_%28Upper_Hutt%29_%2833649725126%29.jpg",
+  "title": "Woolworths Supermarket (Upper Hutt) (33649725126)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T02:45:59+00:00",
+ "story": "",
+ "qa": {
+  "key": "6e0bda826ad0872509bdb02d",
+  "verdict": "error",
+  "reasons": [],
+  "at": "2026-12-10T02:46:49+00:00",
+  "error": "ModuleNotFoundError: No module named 'PIL'",
+  "attempts": 0,
+  "dry": true
+ }
+}

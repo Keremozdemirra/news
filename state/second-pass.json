@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T12:19:39+00:00",
-   "checked": 10,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T12:20:59+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T12:56:01+00:00",
    "checked": 10,
    "held": 4,
@@ -1199,52 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T02:44:57+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T02:46:49+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/politics/us-seismologist-trump-xi-meeting/",
-   "headline": "China secretly tries US seismologist, two US officials and his wife say",
-   "claim": "C",
-   "text": "China secretly tries US seismologist, officials say",
-   "why": "drops 'two' and the wife as a source",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T01:17:18+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
-   "headline": "Supreme Court hears case that could ease voter roll purges near Election Day",
-   "claim": "C",
-   "text": "Supreme Court hears case that could ease voter purges",
-   "why": "drops 'near Election Day', broadening the purge timing",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T01:17:18+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-   "headline": "US Senate rejects bid to block Trump nuclear technology deal with Saudi Arabia",
-   "claim": "H",
-   "text": "US Senate rejects bid to block Trump nuclear technology deal with Saudi Arabia",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T01:17:18+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/politics/us-seismologist-trump-xi-meeting/",
-   "headline": "China secretly tries US seismologist, two US officials and his wife say",
-   "claim": "H",
-   "text": "China secretly tries US seismologist, two US officials and his wife say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T01:17:18+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-zealand-resumes-raising-rates-to-combat-inflation-pressures",
-   "headline": "New Zealand's central bank raises key rate for a third time this year",
-   "claim": "H",
-   "text": "Policymakers are moving to less stimulatory settings to rein in accelerating inflation.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T01:17:18+00:00"
-  },
   {
    "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
    "headline": "Supreme Court hears case that could ease voter roll purges near Election Day",
@@ -3739,6 +3696,48 @@
    "text": "Bank of Canada raises its overnight rate 25 basis points to 2.75%",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T02:11:05+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+   "headline": "Woolworths website and apps stay offline",
+   "claim": "C",
+   "text": "Woolworths website and apps stay offline after breach",
+   "why": "adds 'after breach', a cause the headline doesn't state",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T02:44:57+00:00"
+  },
+  {
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "headline": "Bank of Canada lifts its overnight rate target 25 basis points to 2.75%",
+   "claim": "H",
+   "text": "Bank of Canada lifts its overnight rate target 25 basis points to 2.75%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T02:44:57+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3377506/memory-maker-rayson-hi-tech-opens-books-us137-million-hong-kong-ipo",
+   "headline": "Rayson Hi-Tech starts taking orders for US$137 million Hong Kong IPO",
+   "claim": "H",
+   "text": "Rayson Hi-Tech starts taking orders for US$137 million Hong Kong IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T02:44:57+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10965411",
+   "headline": "Gaon Cable lifts LSCUS 2027 revenue target to 2 trillion won",
+   "claim": "H",
+   "text": "The US unit should bring in about 870 billion won this year, nearly double its 2025 result, as AI data center spending lifts demand for bus ducts.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T02:44:57+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
+   "headline": "Two NFL teams can clinch playoff berths in Week 14",
+   "claim": "H",
+   "text": "Two NFL teams can clinch playoff berths in Week 14",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T02:46:49+00:00"
   }
  ]
 }
