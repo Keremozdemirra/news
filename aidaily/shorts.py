@@ -358,25 +358,45 @@ def _clean(s):
 
 
 TITLE_TARGET = 50  # characters: the whole title shows under a Short on a phone; the news, never a teaser
-TITLE_RANGE = (31, 50)  # the title gate (2026-11-30): a named subject and what happened, cut only at a word
+TITLE_RANGE = (24, 80)  # the title gate: a named subject and what happened. The top is a whole headline's length: until 10 Dec 2026
+# it was 50 and "US Senate rejects bid" was all the cut left, so every Short of 9 Dec was built for eight minutes and then refused
+CUT_MIN = 31  # a title made by cutting a longer headline keeps at least this much
+COVER_MAX = 56  # the card's own short headline, a whole sentence, may run a little past the target
 COMMA = re.compile(r",\s|;\s")
 CLAUSE = re.compile(r"\s(?:as|after|amid|while|despite|with|over|following|ahead of|before)\s", re.I)
 PHRASE = re.compile(r"\s(?:to|in|for|on|at|by|from|into|against)\s", re.I)
 
 
+def _drops_first_name(short, whole):
+    """True when the short form leaves "Trump" where the headline says "Judd Trump": the title would name someone else."""
+    m = re.search(r"\b([A-Z][a-z]+) Trump\b", whole)
+    return bool(m) and m.group(1) not in ("Donald", "President") and "Trump" in short and m.group(0) not in short
+
+
 def title(post):
-    """The headline as the title, at most TITLE_TARGET characters: when it is longer, the main clause before a trailing
-    "as ...", "after ...", ", ..." (what happened, without the context); failing that, cut at a word."""
-    t = _clean(post["headlines"][0])
+    """The headline when it fits TITLE_TARGET; else the card's short headline (a whole sentence); else the main clause before a
+    trailing "as ...", "after ...", ", ..."; else the whole headline. Cut at a word only when even that is too long: a cut left
+    "AI attacks hit at least 17 states' unemployment" on YouTube (10 Dec 2026)."""
+    t = whole = _clean(post["headlines"][0])
     if len(t) <= TITLE_TARGET:
         return t
+    short = _clean(post.get("cover"))
+    if short and len(short) <= COVER_MAX and not title_problems(short, whole) and not _drops_first_name(short, whole):
+        return short
     # an aside between two commas goes first: "Hamas says Izzeldeen al-Hayya, son of its chief, survived Israeli
     # strike" keeps its verb as "Hamas says Izzeldeen al-Hayya survived Israeli strike"
     m = re.search(r",\s[^,]{3,40},\s", t)
     if m:
         t = (t[:m.start()] + " " + t[m.end():]).strip()
-        if len(t) <= TITLE_TARGET:
+        if len(t) <= COVER_MAX:
             return t
+    for pattern in (COMMA, CLAUSE):
+        cuts = [m.start() for m in pattern.finditer(t) if CUT_MIN <= m.start() <= TITLE_TARGET
+                and not re.search(r"\b(?:years?|months?|weeks?|days?|hours?)$", t[:m.start()])]  # "... pill seven years" (after a ruling)
+        if cuts:
+            return t[:max(cuts)].rstrip(",;: ")
+    if len(whole) <= TITLE_RANGE[1]:
+        return whole
     # then a comma ("..., this time with bacteria" must not leave ", this time"), a linking word, a phrase
     for pattern in (COMMA, CLAUSE, PHRASE):
         cuts = [m.start() for m in pattern.finditer(t) if 20 <= m.start() <= TITLE_TARGET]
@@ -390,7 +410,7 @@ def title(post):
 
 
 def title_problems(t, source=""):
-    """Why a Short title fails the gate, or []: 31 to 58 characters, a named subject (a name or a number), cut at a
+    """Why a Short title fails the gate, or []: TITLE_RANGE characters, a named subject (a name or a number), cut at a
     word (no ellipsis, no dangling joining word)."""
     out = []
     if not TITLE_RANGE[0] <= len(t) <= TITLE_RANGE[1]:
@@ -973,6 +993,8 @@ def run(http=_http, render=build):
                 continue  # another structure of this story was refused a moment ago: it fails the same way
             try:
                 out = Path(tmp) / f"short-{job['structure']}.mp4"
+                if post and not short_title(post):  # before the build, not after it: a title that cannot pass costs the story, not the run
+                    raise PostRefused("title gate: " + "; ".join(title_problems(title(post), post["headlines"][0])))
                 if not post:
                     mp4, credit = build_plain(job, out, info=info)
                     info["layout"] = "plain"

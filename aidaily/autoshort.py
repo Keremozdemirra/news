@@ -320,6 +320,24 @@ def named_people(text, limit=4):
     return out
 
 
+def surname_only(name, text):
+    """None when `name` is not a bare surname; else the well-known person the text means by it ("Trump" is Donald Trump), or "" when
+    that is not clear. A surname looked up as a place found Trump Tower's files, and a Short about a Senate vote opened on two
+    glasses at the Trump Grill (9 Dec 2026)."""
+    from . import entities as E, people
+    if " " in name.strip():
+        return None
+    known = [n for sides in people.GROUPS.values() for names in sides.values() for n in names if people.norm(n).split()[-1] == people.norm(name)]
+    if known:
+        full = known[0]
+        return full if len(known) == 1 and not E.namesake(full.split()[0], full.split()[-1], text, name_words=full.split()) else ""
+    try:
+        kinds = {c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id") for c in E._entity(name)[1].get("P31", [])}
+    except Exception:  # noqa: BLE001  no answer: the name is left out, as a failed is_human lookup does
+        return ""
+    return "" if kinds & {"Q101352", "Q5"} else None  # a family name or a person
+
+
 def anchor_of(pic, sentences):
     """The first sentence that says the picture's subject (a person's surname, a company or institution's name), or None."""
     key = pic.get("anchor_name") or ""
@@ -356,8 +374,12 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
     for line in [*texts, post.get("dek") or ""]:
         for nm in E2.headline_names(line, skip=have):
             if nm.lower() not in have and not any(nm.lower() in h or h in nm.lower() for h in have) and len(wanted) < 12:
-                wanted.append(("company", (nm, False, None, "venue"), nm, 1))
                 have.add(nm.lower())
+                who = surname_only(nm, " ".join([post["headlines"][0], *texts, post.get("dek") or ""]))
+                if who:
+                    wanted.append(("person", (who, True, None), who, 1))
+                elif who is None:
+                    wanted.append(("company", (nm, False, None, "venue"), nm, 1))
     head_text = post["headlines"][0] + " " + (post.get("company") or "")
     # scarce pictures: a second portrait of each named person (a different photograph) before any code-drawn card
     plan_rounds = list(wanted) + [("person", sub, lab, 1) for k, sub, lab, c in wanted if k == "person"]

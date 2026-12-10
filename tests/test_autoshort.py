@@ -235,6 +235,27 @@ class PlacePictures(unittest.TestCase):
         self.assertEqual(len(self._gather("RAAF Darwin control tower.jpg")), 1)
 
 
+class BareSurname(unittest.TestCase):
+    """9 Dec 2026: "Trump" looked up as a place found Trump Tower's files, and the Short opened on glasses at the Trump Grill."""
+
+    def _kinds(self, *ids):
+        from aidaily import entities
+        return mock.patch.object(entities, "_entity", return_value=("x", {"P31": [{"mainsnak": {"datavalue": {"value": {"id": i}}}} for i in ids]}))
+
+    def test_a_known_surname_is_the_person(self):
+        self.assertEqual(A.surname_only("Trump", "US Senate rejects bid to block Trump's nuclear deal"), "Donald Trump")
+
+    def test_a_namesake_is_nobody(self):
+        self.assertEqual(A.surname_only("Trump", "Judd Trump beats Wu Yize 10-6"), "")
+
+    def test_other_surnames_are_left_out_and_places_are_kept(self):
+        with self._kinds("Q101352"):
+            self.assertEqual(A.surname_only("Merkel", ""), "")
+        with self._kinds("Q515"):
+            self.assertIsNone(A.surname_only("Paris", ""))
+        self.assertIsNone(A.surname_only("Saudi Arabia", ""))
+
+
 class Labels(unittest.TestCase):
     def test_a_person_picture_names_the_person_and_a_venue_picture_the_venue(self):
         self.assertEqual(A.label_for("person", {"person": "Michele Bullock"}, "x.jpg"), {"who": "Michele Bullock"})

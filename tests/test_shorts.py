@@ -88,6 +88,25 @@ class TitleGate(unittest.TestCase):
         self.assertTrue(SH.title_problems("Thailand bans chemical exports to Myanmar mines…"))
         self.assertTrue(SH.title_problems("x" * 70))
 
+    def test_a_long_headline_gives_its_card_headline_or_itself_never_a_stump(self):
+        long = "US Senate rejects bid to block Trump's nuclear deal with Saudi Arabia"
+        cover = "US Senate rejects bid to block Saudi nuclear deal"
+        self.assertEqual(SH.title(post(headlines=[long], cover=cover)), cover)
+        self.assertEqual(SH.title(post(headlines=[long], cover="")), long)  # "US Senate rejects bid" stopped the Shorts of 9 Dec 2026
+        states = "AI attacks hit at least 17 states' unemployment systems, US official says"
+        self.assertEqual(SH.title(post(headlines=[states], cover="")), states)
+        for p in (post(headlines=[long], cover=""), post(headlines=[states], cover="")):
+            self.assertTrue(SH.short_title(p))
+
+    def test_a_short_whole_headline_is_a_title_and_a_cut_never_ends_on_a_span(self):
+        self.assertEqual(SH.short_title(post(headlines=["Audi plans to cut 12,500 jobs"])), "Audi plans to cut 12,500 jobs")
+        h = "South Korea approves abortion pill seven years after court struck down ban"
+        self.assertEqual(SH.title(post(headlines=[h], cover="")), h)
+
+    def test_a_card_headline_that_names_someone_else_is_not_the_title(self):
+        h = "Judd Trump beats Wu Yize 10-6 to win a third UK Championship title in York"
+        self.assertNotEqual(SH.title(post(headlines=[h], cover="Trump beats Wu Yize 10-6 for third UK title")), "Trump beats Wu Yize 10-6 for third UK title")
+
     def test_the_title_repeats_the_claim_when_it_passes(self):
         p = post(headlines=["Spain holds snap election, its fifth general vote in over a decade, after budget defeat"])
         self.assertEqual(SH.short_title(p, "Spain holds its fifth general vote in a decade"), "Spain holds its fifth general vote in a decade")
@@ -348,15 +367,15 @@ class Windows(unittest.TestCase):
         with mock.patch.dict(desk.CONFIG, {"growth": {}}):
             self.assertEqual([h for h in range(24) if SH.in_window(at(h))], [0, 16, 17, 18, 22, 23])
 
-    def test_titles_say_the_news_in_60(self):
+    def test_long_titles_drop_the_context_or_stay_whole(self):
         self.assertEqual(SH.title(post(headlines=["Spain heads to early election Sunday as housing and immigration dominate debate"])),
                          "Spain heads to early election Sunday")
         self.assertEqual(SH.title(post(headlines=["South Korean banks' net profit rises 2.1% to 21.5 trillion won"])),
-                         "South Korean banks' net profit rises 2.1%")
+                         "South Korean banks' net profit rises 2.1% to 21.5 trillion won")  # no clean break: the whole headline
         self.assertEqual(SH.title(post(headlines=["India finds second unsafe Bisleri water sample, this time with bacteria"])),
                          "India finds second unsafe Bisleri water sample")
         self.assertEqual(SH.title(post(headlines=["Hamas says Izzeldeen al-Hayya, son of its chief, survived Israeli strike"])),
-                         "Hamas says Izzeldeen al-Hayya survived")  # 50 characters since E126; no dangling "Israeli"
+                         "Hamas says Izzeldeen al-Hayya survived Israeli strike")
 
 
 class OutletsLine(unittest.TestCase):
