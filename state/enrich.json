@@ -1888,6 +1888,37 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-10T04:26:40+00:00",
+   "url": "https://www.straitstimes.com/business/bank-of-japan-risks-fuelling-yen-weakness-as-intervention-worries-grow",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-10/boj-risks-fueling-yen-weakness-as-intervention-worries-grow",
+    "https://www.straitstimes.com/business/bank-of-japan-risks-fuelling-yen-weakness-as-intervention-worries-grow"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-09"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
   }
  ]
 }

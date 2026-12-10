@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-10-0432-3",
+ "batch": "2026-12-10-0432",
+ "n": 3,
+ "created": "2026-12-10T04:32:40+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bank of Canada building (8348999282).jpg",
+   "credit": "Photo: shankar s. from Dubai, united arab emirates, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "shankar s. from Dubai, united arab emirates",
+    "licence": "CC BY 2.0",
+    "file": "Bank of Canada building (8348999282).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Canada_building_%288348999282%29.jpg",
+    "title": "Bank of Canada building (8348999282)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bank of Canada raises overnight rate 25 basis points to 2.75%\n\nThe Bank of Canada said the Bank Rate is now 3% and the deposit rate 2.70%, after the increase to a 2.75% overnight target.\n\nReported by Bank of Canada; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-10-0432-3\n\nSend this on if you borrow or invest in Canada.\n\n#bankofcanada #centralbanks #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+ ],
+ "links": [
+  "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+  "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-benchmark-rate-25-basis-points-predicts-another-50-in-2027"
+ ],
+ "headlines": [
+  "Bank of Canada raises overnight rate 25 basis points to 2.75%"
+ ],
+ "share_for": "if you borrow or invest in Canada",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Bank of Canada building (8348999282).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bank of Canada building (8348999282).jpg",
+ "score": 9.165,
+ "figure": "2.75%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bank of Canada building",
+ "orgs": [
+  "Bank of Canada"
+ ],
+ "venue": "Bank of Canada",
+ "logo_names": [],
+ "dek": "The Bank of Canada said the Bank Rate is now 3% and the deposit rate 2.70%, after the increase to a 2.75% overnight target.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "fe127d56b241",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bank of Canada",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bank of Canada",
+   "2026-12-09T09:47:11+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-09T21:05:41+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 37,
+    "s": "25",
+    "quote": "… of Canada raises the policy rate by 25 basis points to 2¾%.",
+    "outlet": "Bank of Canada",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 56,
+    "s": "2.75%",
+    "quote": "… rate by 25 basis points to 2.75%, with the Bank Rate at …",
+    "outlet": "Bank of Canada",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 45,
+    "s": "3%",
+    "quote": "… with the Bank Rate at 3% and the deposit rate at 2.70%.",
+    "outlet": "Bank of Canada",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 69,
+    "s": "2.70%",
+    "quote": "… with the Bank Rate at 3% and the deposit rate at 2.70%.",
+    "outlet": "Bank of Canada",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 100,
+    "s": "2.75%",
+    "quote": "… rate by 25 basis points to 2.75%, with the Bank Rate at …",
+    "outlet": "Bank of Canada",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+  "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-benchmark-rate-25-basis-points-predicts-another-50-in-2027"
+ ],
+ "credit": "Photo: shankar s. from Dubai, united arab emirates, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Bank of Canada building (8348999282).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "shankar s. from Dubai, united arab emirates",
+  "licence": "CC BY 2.0",
+  "file": "Bank of Canada building (8348999282).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Canada_building_%288348999282%29.jpg",
+  "title": "Bank of Canada building (8348999282)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T04:32:40+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

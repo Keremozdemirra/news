@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T14:10:32+00:00",
-   "checked": 7,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T14:44:37+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T15:19:57+00:00",
    "checked": 6,
    "held": 2,
@@ -1199,115 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T04:31:40+00:00",
+   "checked": 10,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T04:33:28+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-   "headline": "Anthropic bans Claude research into cracking encryption",
-   "claim": "H",
-   "text": "Anthropic bans Claude research into cracking encryption",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T02:32:39+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-   "headline": "US Senate rejects motion to block Trump nuclear deal with Saudi Arabia",
-   "claim": "H",
-   "text": "US Senate rejects motion to block Trump nuclear deal with Saudi Arabia",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T02:32:39+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/japan-submarines-vertical-launch-systems/",
-   "headline": "Japan to start building submarines with vertical launch systems",
-   "claim": "H",
-   "text": "Japan to start building submarines with vertical launch systems",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T02:32:39+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10963480",
-   "headline": "Seoul shares open lower ahead of Nvidia earnings, Fed rate decision",
-   "claim": "H",
-   "text": "Seoul shares open lower ahead of Nvidia earnings, Fed rate decision",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T02:32:39+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/china-submarine-aircraft-carriers/",
-   "headline": "China shows new shipborne anti-submarine helicopter, the Z-20F",
-   "claim": "H",
-   "text": "China shows new shipborne anti-submarine helicopter, the Z-20F",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T02:32:39+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377365/malaysia-says-nearly-us48-billion-1mdb-losses-may-fall-taxpayers",
-   "headline": "Malaysia says taxpayers may bear almost 20 billion ringgit of 1MDB losses",
-   "claim": "H",
-   "text": "Malaysia says taxpayers may bear almost 20 billion ringgit of 1MDB losses",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T02:32:39+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/world/article-strong-arming-social-media-firms-is-working-australia-says-clone/",
-   "headline": "Australia says higher fines make Meta, Google obey ban",
-   "claim": "H",
-   "text": "Australia says higher fines make Meta, Google obey ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T02:32:39+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-   "headline": "Anthropic bans Claude use for research into breaking encryption",
-   "claim": "C",
-   "text": "Anthropic bans Claude use for cracking encryption",
-   "why": "Drops 'research' qualifier; sources say ban on research into cracking.",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T03:04:42+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
-   "headline": "Bessent says Iran's economic collapse is accelerating",
-   "claim": "H",
-   "text": "Bessent says Iran's economic collapse is accelerating",
-   "why": "Sources attribute 'acceleration phase' to the US, not Bessent.",
-   "at": "2026-12-09T03:04:42+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-   "headline": "US Senate rejects motion to block Trump nuclear deal with Saudi Arabia",
-   "claim": "H",
-   "text": "US Senate rejects motion to block Trump nuclear deal with Saudi Arabia",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T03:04:42+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/japan-submarines-vertical-launch-systems/",
-   "headline": "Japan plans submarines with vertical launch systems",
-   "claim": "H",
-   "text": "Japan plans submarines with vertical launch systems",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T03:04:42+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10963769",
-   "headline": "LG Energy Solution expects all 15 battery plants back online Wednesday",
-   "claim": "H",
-   "text": "LG Energy Solution expects all 15 battery plants back online Wednesday",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T03:04:42+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/china-submarine-aircraft-carriers/",
-   "headline": "China shows Z-20F anti-submarine helicopter",
-   "claim": "H",
-   "text": "The helicopter can fly from a variety of ships and carries submarine-tracking and sonar gear, helping carriers operate far from land-based air cover.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T03:04:42+00:00"
-  },
   {
    "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
    "headline": "Anthropic bans use of Claude for research into cracking encryption",
@@ -3734,6 +3628,116 @@
    "text": "Two NFL teams can clinch playoff spots in Week 14",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T03:57:05+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+   "headline": "US House votes to ban sales of Chinese cars for 15 years",
+   "claim": "C",
+   "text": "US House votes to ban Chinese cars for 15 years",
+   "why": "drops 'sales of', broadening the ban's scope",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T04:31:40+00:00"
+  },
+  {
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "headline": "Bank of Canada raises overnight rate 25 basis points to 2.75%",
+   "claim": "C",
+   "text": "Bank of Canada raises rate 25 basis points to 2.75%",
+   "why": "drops 'overnight', the rate qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T04:31:40+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10965518",
+   "headline": "South Korea's bank household loans reach record high in November",
+   "claim": "C",
+   "text": "Korean bank household loans reach record high",
+   "why": "drops 'in November' timing qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T04:31:40+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/bank-of-japan-risks-fuelling-yen-weakness-as-intervention-worries-grow",
+   "headline": "Yen risks further weakness unless Bank of Japan sounds hawkish next week",
+   "claim": "C",
+   "text": "Yen risks weakening unless Bank of Japan sounds hawkish",
+   "why": "drops 'further' and 'next week' qualifiers",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T04:31:40+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/bank-of-japan-risks-fuelling-yen-weakness-as-intervention-worries-grow",
+   "headline": "Yen risks further weakness unless Bank of Japan sounds hawkish next week",
+   "claim": "S1",
+   "text": "A further slide against the dollar raises the prospect of renewed currency intervention.",
+   "why": "source hedges 'risks' and 'if BOJ fails'; copy drops both",
+   "verdict": "line dropped",
+   "at": "2026-12-10T04:31:40+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3377506/memory-maker-rayson-hi-tech-opens-books-us137-million-hong-kong-ipo",
+   "headline": "Rayson Hi-Tech starts taking orders for a US$137 million Hong Kong IPO",
+   "claim": "C",
+   "text": "Rayson Hi-Tech opens orders for US$137 million IPO",
+   "why": "drops 'Hong Kong' venue qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T04:31:40+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+   "headline": "US House votes to ban sales of Chinese cars for 15 years",
+   "claim": "H",
+   "text": "US House votes to ban sales of Chinese cars for 15 years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T04:31:40+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10965518",
+   "headline": "South Korea's bank household loans reach record high in November",
+   "claim": "H",
+   "text": "South Korea's bank household loans reach record high in November",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T04:31:40+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/bank-of-japan-risks-fuelling-yen-weakness-as-intervention-worries-grow",
+   "headline": "Yen risks further weakness unless Bank of Japan sounds hawkish next week",
+   "claim": "H",
+   "text": "Yen risks further weakness unless Bank of Japan sounds hawkish next week",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T04:31:40+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3377506/memory-maker-rayson-hi-tech-opens-books-us137-million-hong-kong-ipo",
+   "headline": "Rayson Hi-Tech starts taking orders for a US$137 million Hong Kong IPO",
+   "claim": "H",
+   "text": "Rayson Hi-Tech starts taking orders for a US$137 million Hong Kong IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T04:31:40+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
+   "headline": "Iraq's media regulator bans Grand Theft Auto VI to protect children",
+   "claim": "H",
+   "text": "Iraq's media regulator bans Grand Theft Auto VI to protect children",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T04:31:40+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
+   "headline": "Two NFL teams can clinch playoff spots in Week 14",
+   "claim": "H",
+   "text": "Two NFL teams can clinch playoff spots in Week 14",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T04:33:28+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50733756/sorsby-taken-accountability-gambling-sooner",
+   "headline": "Brendan Sorsby says he should have taken accountability sooner",
+   "claim": "H",
+   "text": "Brendan Sorsby says he should have taken accountability sooner",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T04:33:28+00:00"
   }
  ]
 }

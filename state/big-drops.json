@@ -1,15 +1,4 @@
 {
- "https://www.japantimes.co.jp/news/2026/12/09/world/politics/houthis-saudi-landmark-warning/": {
-  "at": "2026-12-09T04:17:48+00:00",
-  "first": "2026-12-09T04:11:32+00:00",
-  "headline": "Saudi Kingdom Tower damaged and 13 injured in latest Houthi attack on a Riyadh landmark",
-  "why": "select: skip topic 'injured'",
-  "newsrooms": 6,
-  "score": 10.56,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf": {
   "at": "2026-12-09T09:02:05+00:00",
   "first": "2026-12-09T05:30:53+00:00",
@@ -73,6 +62,17 @@
   "newsrooms": 7,
   "score": 11.88,
   "dek": "President Abelardo de la Espriella called it a terrorist attack in Pasto, the capital of Nariño department near Ecuador.",
+  "person": "Abelardo de la Espriella",
+  "company": ""
+ },
+ "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf": {
+  "at": "2026-12-10T04:32:16+00:00",
+  "first": "2026-12-10T04:32:16+00:00",
+  "headline": "Colombia's president says drone targeted his helicopter",
+  "why": "skip topic",
+  "newsrooms": 8,
+  "score": 12.28,
+  "dek": "Colombian President Abelardo de la Espriella calls it a terrorist attack; one woman died and another person was seriously injured in Pasto.",
   "person": "Abelardo de la Espriella",
   "company": ""
  }
