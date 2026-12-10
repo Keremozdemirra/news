@@ -365,12 +365,30 @@
    "why": "Civil Air Patrol-USAF emblem: a different organisation, an auxiliary, not the Air Force itself or Platform One.",
    "file": "Civil Air Patrol-United States Air Force Emblem.jpg",
    "at": "2026-12-10T19:27:46+00:00"
+  },
+  "909ee4ee044f38b2abcc": {
+   "ok": true,
+   "why": "New York City subway platform with train, matching the story's subway killing setting; plain but relevant.",
+   "file": "Train stopping at a New York subway station (Unsplash).jpg",
+   "at": "2026-12-10T20:05:47+00:00"
+  },
+  "fd2895d02bebc7e00bf3": {
+   "ok": false,
+   "why": "Pedestrian passing a boarded black hoarding at a building corner; Royal Courts not identifiable, subject unclear.",
+   "file": "Banksy censorship round the back of the Royal Courts of Justice 2025-12-09.jpg",
+   "at": "2026-12-10T20:06:19+00:00"
+  },
+  "df39debd5f5180665a4e": {
+   "ok": true,
+   "why": "Royal Courts of Justice main entrance, the court building named in the story",
+   "file": "Royal Courts of Justice 2019.jpg",
+   "at": "2026-12-10T20:06:25+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 70,
-   "refused": 26,
+   "calls": 73,
+   "refused": 27,
    "error": 9
   }
  }

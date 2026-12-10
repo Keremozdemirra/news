@@ -24,34 +24,9 @@
   "n": 1,
   "why": "report: drops the source's hedge (\"Atlanta's 3-9 record and a looming fifth-year option decision could push the Falcons "
  },
- "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html": {
-  "at": "2026-12-09T19:34:30+00:00",
-  "n": 3,
-  "why": "not relevant to the audience"
- },
  "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates": {
   "at": "2026-12-09T20:40:44+00:00",
   "n": 3,
-  "why": "repeats recent headline R7"
- },
- "https://www.cnbc.com/2026/12/09/tax-loss-selling-stocks-evercore-says-could-rebound-.html": {
-  "at": "2026-12-09T19:34:30+00:00",
-  "n": 2,
-  "why": "headline: drops the source's hedge ('Tax-loss selling is adding to the pain for these stocks. It could be a buying oppor"
- },
- "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan": {
-  "at": "2026-12-09T19:34:30+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html": {
-  "at": "2026-12-09T19:34:30+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.theglobeandmail.com/business/article-megaspeed-denies-chinese-ceo-accused-in-nvidia-scheme-was-its-employee/": {
-  "at": "2026-12-09T19:34:30+00:00",
-  "n": 2,
   "why": "repeats recent headline R7"
  },
  "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/": {
@@ -64,25 +39,10 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027": {
-  "at": "2026-12-09T20:04:27+00:00",
-  "n": 3,
-  "why": "repeats recent headline R3"
- },
  "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation": {
   "at": "2026-12-10T09:04:27+00:00",
   "n": 2,
   "why": "repeats recent headline R39"
- },
- "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d": {
-  "at": "2026-12-09T20:04:27+00:00",
-  "n": 1,
-  "why": "repeats recent headline R3"
- },
- "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": {
-  "at": "2026-12-09T20:04:27+00:00",
-  "n": 1,
-  "why": "repeats recent headline R3"
  },
  "https://www.straitstimes.com/business/economy/us-fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027": {
   "at": "2026-12-09T20:40:44+00:00",
@@ -548,5 +508,15 @@
   "at": "2026-12-10T19:27:47+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss": {
+  "at": "2026-12-10T20:06:29+00:00",
+  "n": 2,
+  "why": "repeats recent headline R31"
+ },
+ "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits": {
+  "at": "2026-12-10T20:06:29+00:00",
+  "n": 2,
+  "why": "repeats recent headline R17"
  }
 }
