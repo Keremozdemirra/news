@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T13:33:41+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T13:34:05+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T14:10:32+00:00",
    "checked": 7,
    "held": 1,
@@ -1199,68 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T03:55:27+00:00",
+   "checked": 8,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T03:57:05+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.engadget.com/2340346/crypto-casino-stake-may-end-us-operations-after-legal-troubles/",
-   "headline": "Crypto casino Stake stops registering users in the US",
-   "claim": "H",
-   "text": "Crypto casino Stake stops registering users in the US",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T01:55:28+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/world/article-strong-arming-social-media-firms-is-working-australia-says-clone/",
-   "headline": "Australia says tougher penalties get Meta and Google to follow under-16 ban",
-   "claim": "H",
-   "text": "Australia says tougher penalties get Meta and Google to follow under-16 ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T01:55:28+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/australia-becomes-latest-victim-in-global-wave-ai-cyberattacks-6642171",
-   "headline": "Australia is the latest country hit by AI cyberattacks",
-   "claim": "H",
-   "text": "Australia is the latest country hit by AI cyberattacks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T01:55:28+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-   "headline": "Anthropic bans Claude research into cracking encryption",
-   "claim": "S5",
-   "text": "Anthropic mathematician Levent Alpöge announced more AI-assisted proofs and called his work with Claude \"quite sci-fi to actually have in hand.\"",
-   "why": "Alpöge's proofs are a different event from the encryption ban.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T02:32:39+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
-   "headline": "Scott Bessent says Iran's economic collapse is in an acceleration phase",
-   "claim": "H",
-   "text": "Scott Bessent says Iran's economic collapse is in an acceleration phase",
-   "why": "Source attributes 'acceleration phase' to the US, not Bessent.",
-   "at": "2026-12-09T02:32:39+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377365/malaysia-says-nearly-us48-billion-1mdb-losses-may-fall-taxpayers",
-   "headline": "Malaysia says taxpayers may bear almost 20 billion ringgit of 1MDB losses",
-   "claim": "C",
-   "text": "Malaysian taxpayers may bear almost 20 billion ringgit",
-   "why": "Drops the 'Malaysia says' attribution the headline has.",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T02:32:39+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377365/malaysia-says-nearly-us48-billion-1mdb-losses-may-fall-taxpayers",
-   "headline": "Malaysia says taxpayers may bear almost 20 billion ringgit of 1MDB losses",
-   "claim": "S1",
-   "text": "Of that, 32 billion ringgit has been recovered and channeled toward various government needs.",
-   "why": "Source: 32bn recovered of 51.4bn total, not of remaining 20bn.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T02:32:39+00:00"
-  },
   {
    "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
    "headline": "Anthropic bans Claude research into cracking encryption",
@@ -3735,6 +3676,64 @@
    "text": "Two NFL teams can clinch playoff spots in Week 14",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T03:20:47+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
+   "headline": "Senate holds out for a broader funding deal",
+   "claim": "C",
+   "text": "Senate holds out for broader deal as deadline nears",
+   "why": "adds 'as deadline nears', which the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T03:55:27+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+   "headline": "House passes bill banning Chinese cars in the U.S. for 15 years",
+   "claim": "H",
+   "text": "House passes bill banning Chinese cars in the U.S. for 15 years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T03:55:27+00:00"
+  },
+  {
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "headline": "Bank of Canada raises rate 25 basis points to 2.75%",
+   "claim": "H",
+   "text": "Bank of Canada raises rate 25 basis points to 2.75%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T03:55:27+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
+   "headline": "Senate holds out for a broader funding deal",
+   "claim": "H",
+   "text": "The House passed a narrow bill to fund the government through March, and money runs out at the end of Friday as the Senate balks.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T03:55:27+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3377506/memory-maker-rayson-hi-tech-opens-books-us137-million-hong-kong-ipo",
+   "headline": "Rayson Hi-Tech seeks $137 million in Hong Kong IPO",
+   "claim": "H",
+   "text": "Rayson Hi-Tech seeks $137 million in Hong Kong IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T03:55:27+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
+   "headline": "Iraq bans Grand Theft Auto VI",
+   "claim": "H",
+   "text": "Iraq bans Grand Theft Auto VI",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T03:55:27+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
+   "headline": "Two NFL teams can clinch playoff spots in Week 14",
+   "claim": "H",
+   "text": "Two NFL teams can clinch playoff spots in Week 14",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T03:57:05+00:00"
   }
  ]
 }

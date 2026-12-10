@@ -329,29 +329,7 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-09/indonesia-s-first-ipo-since-msci-threat-pops-25-in-rare-debut"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "MSCI reported revenue of $892.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 20, 2026, against $793.4 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000056/0001408198-26-000056-index.htm",
-     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001408198 10-Q filed 2026-10-20: 2026-07-01 to 2026-09-30 val 892000000; year earlier 2025-07-01 to 2025-09-30 val 793400000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001408198/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "MSCI reported net income of $351.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 20, 2026, against $325.3 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000056/0001408198-26-000056-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001408198 10-Q filed 2026-10-20: 2026-07-01 to 2026-09-30 val 351000000; year earlier 2025-07-01 to 2025-09-30 val 325300000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001408198/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-09T06:01:25+00:00",

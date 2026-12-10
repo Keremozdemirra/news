@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-10-0356-1",
+ "batch": "2026-12-10-0356",
+ "n": 1,
+ "created": "2026-12-10T03:56:26+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 2.jpg",
+   "credit": "Photo: US Department of Labor, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "US Department of Labor",
+    "licence": "CC BY 2.0",
+    "file": "Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 2.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_2.jpg",
+    "title": "Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 2",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "AI attacks hit at least 17 states' unemployment systems, US official says\n\nAI-enabled attacks have hit unemployment systems in at least 17 states since December 4, according to a US official. An official in an affected state said the US Department of Labor was told of the attacks at a meeting with states Wednesday.\n\nOfficial figure: The U.S. unemployment rate was 4.0% in November 2026, against 4.1% in October 2026. Source: U.S. Bureau of Labor Statistics.\n\nReported by Associated Press; The Guardian.\nFull article and sources: boardread.news/s/2026-12-10-0356-1\n\nSend this on if you file or manage state unemployment claims.\n\n#tech #technology #innovation\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261209/p57#a261209p57"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcWJSbzFlc1JZRm9Fb1pVYXJtRkxKbndGc2Jqb1h6Mjh1M2lPUi1LLXhfWWE0RUl4TmhUQTlZTzI3WncyRUd2eDBhdUpLRjlXREY1ZmhGMkNad0ZjUFYzRDB2dTBIMUJFV3E2VVJOZmtlNFJ5V2NzQnFRUlpFbXRGa0lLNU90QQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSnhDNkZxNzBDTDBQTmM5YzB2QnUyOWR3R0VqN3FmSDNrSUNlRXBnZms3dDBqWExrUU01Qm9jZ29Oak9RNmNnVVMwYVFHWm4xb3lza0xTdEdOSFVHZDlOX2xkdmJlYURCSGhNQ1hWMlRaaTF5a1JXYWxKbU94aTRyMXBmQjBqZDJUazhyT3BMV2dmX2J4a0czdUxOSzlfaVUyUm1sZllteTA3d19PTE9KcUtrWnZTTlFCWGxR?oc=5",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOEI0N0x6VTlsNF9MSzRsTWRrektHTHpjaFBXRFJ0R0UzTkRSY0ZJeVlXS2U4Rjc2cUV3N21sM2cxdkhKbGQ0MkttamVzLWR4M25FZzRrdjkzbEZ4ang5c2d2TF9RQzFxY1lPdEZxT21TRUpvNHRKMm4wMkxPV19nY3o3U2xPNjljYlZ0dEtPYUgyelhZVmJ2VWtaN3FnbGF3ZmViVGpjTHJrQzRvNWpBeXN0UkllQ2lYQTRVTTlvNFpBWVpSLXl0WQ?oc=5",
+  "https://www.techmeme.com/261209/p57#a261209p57",
+  "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+ ],
+ "headlines": [
+  "AI attacks hit at least 17 states' unemployment systems, US official says"
+ ],
+ "cover": "Official says AI attacks hit at least 17 states",
+ "share_for": "if you file or manage state unemployment claims",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Tech",
+ "photo_file": "Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 2.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 2.jpg",
+ "score": 10.51,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "US Department of Labor"
+ ],
+ "venue": "United States Department of Labor",
+ "logo_names": [],
+ "dek": "AI-enabled attacks have hit unemployment systems in at least 17 states since December 4, according to a US official.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "An official in an affected state said the US Department of Labor was told of the attacks at a meeting with states Wednesday. The official was not authorized to speak publicly.",
+ "supported": "b482bd4ff84e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Associated Press",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-10T02:11:00+00:00"
+  ],
+  [
+   "WBFF",
+   "2026-12-10T02:24:34+00:00"
+  ],
+  [
+   "10TV",
+   "2026-12-10T02:39:00+00:00"
+  ],
+  [
+   "Associated Press",
+   "2026-12-10T03:01:45+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The U.S. unemployment rate was 4.0% in November 2026, against 4.1% in October 2026.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/LNS14000000",
+   "evidence": "The U.S. unemployment rate was 4.0% in November 2026, against 4.1% in October 2026. BLS LNS14000000: 2026 M10 4.1; 2026 M11 4.0",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The U.S. unemployment rate was 4.0% in November 2026, against 4.1% in October 2026.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://data.bls.gov/timeseries/LNS14000000"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 24,
+    "s": "17",
+    "quote": "A US official says 17+ states' unemployment sites have been hit by …",
+    "outlet": "Associated Press",
+    "url": "https://www.techmeme.com/261209/p57#a261209p57",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 61,
+    "s": "17",
+    "quote": "A US official says 17+ states' unemployment sites have been hit by …",
+    "outlet": "Associated Press",
+    "url": "https://www.techmeme.com/261209/p57#a261209p57",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+ ],
+ "credit": "Photo: US Department of Labor, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 2.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "US Department of Labor",
+  "licence": "CC BY 2.0",
+  "file": "Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 2.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_2.jpg",
+  "title": "Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 2",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T03:56:26+00:00",
+ "story": "",
+ "qa": {
+  "key": "a7c0e2003744d50321b94924",
+  "verdict": "error",
+  "reasons": [],
+  "at": "2026-12-10T03:57:42+00:00",
+  "error": "ModuleNotFoundError: No module named 'PIL'",
+  "attempts": 0,
+  "dry": true
+ }
+}
