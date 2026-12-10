@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-10-2151-2",
+ "batch": "2026-12-10-2151",
+ "n": 2,
+ "created": "2026-12-10T21:51:45+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Marine Le Pen abandons efforts to learn English\n\nMarine Le Pen · Politics\n\nThe far-right front-runner says the French president should champion French, and she would not use English if elected next year. Le Pen made the comments on Wednesday while dominating opinion polls for the first round of next year's election.\n\nReported by South China Morning Post; Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-10-2151-2\n\nSend this on if you follow French politics.\n\n#marinelepen #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/europe/article/3377654/frances-marine-le-pen-says-she-will-not-speak-english-if-she-wins-presidency"
+ ],
+ "links": [
+  "https://www.lemonde.fr/en/france/article/2026/12/10/france-s-le-pen-says-she-will-not-speak-english-if-elected-president_6800587_7.html",
+  "https://www.scmp.com/news/world/europe/article/3377654/frances-marine-le-pen-says-she-will-not-speak-english-if-she-wins-presidency"
+ ],
+ "headlines": [
+  "Marine Le Pen abandons efforts to learn English"
+ ],
+ "share_for": "if you follow French politics",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Marine Le Pen VIVA 24 (2) (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Marine Le Pen VIVA 24 (2) (cropped).jpg",
+ "score": 8.109,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Marine Le Pen",
+ "person_role": "French politician, National Rally leader",
+ "image_query": "Élysée Palace",
+ "orgs": [
+  "Rassemblement National"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The far-right front-runner says the French president should champion French, and she would not use English if elected next year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Le Pen made the comments on Wednesday while dominating opinion polls for the first round of next year's election. France often treats French as a key part of national identity and has long worried about English eroding it.",
+ "supported": "20defd8029bd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "Le Monde in English",
+   "2026-12-10T17:28:15+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-10T21:24:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/world/europe/article/3377654/frances-marine-le-pen-says-she-will-not-speak-english-if-she-wins-presidency",
+  "https://www.lemonde.fr/en/france/article/2026/12/10/france-s-le-pen-says-she-will-not-speak-english-if-elected-president_6800587_7.html"
+ ],
+ "credit": "Photo: Vox España, CC0, via Wikimedia Commons",
+ "credit_file": "Marine Le Pen VIVA 24 (2) (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Vox España",
+  "licence": "CC0",
+  "file": "Marine Le Pen VIVA 24 (2) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_VIVA_24_%282%29_%28cropped%29.jpg",
+  "title": "Marine Le Pen VIVA 24 (2) (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T21:51:45+00:00",
+ "story": ""
+}

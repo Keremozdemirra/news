@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-10-2151-1",
+ "batch": "2026-12-10-2151",
+ "n": 1,
+ "created": "2026-12-10T21:51:29+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "James Cameron 13 Dec 2025 (cropped 1).jpg",
+   "credit": "Photo: Nil NZ, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Nil NZ",
+    "licence": "CC BY 4.0",
+    "file": "James Cameron 13 Dec 2025 (cropped 1).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:James_Cameron_13_Dec_2025_%28cropped_1%29.jpg",
+    "title": "James Cameron 13 Dec 2025 (cropped 1)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "James Cameron signs with Skydance to direct two big-budget films\n\nSkydance, James Cameron · Business\n\nFilmmaker James Cameron's Lightstorm enters an exclusive partnership with David Ellison's Skydance. Cameron will direct two big-budget movies, which Skydance calls \"event-scale theatrical tentpoles.\"\n\nReported by The New York Times; CNBC.\nFull article and sources: boardread.news/s/2026-12-10-2151-1\n\nSend this on if you work in film or follow Disney.\n\n#skydance #cameron #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+  "https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html"
+ ],
+ "headlines": [
+  "James Cameron signs with Skydance to direct two big-budget films"
+ ],
+ "cover": "Cameron to direct two big-budget films for Skydance",
+ "share_for": "if you work in film or follow Disney",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "James Cameron 13 Dec 2025 (cropped 1).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "James Cameron 13 Dec 2025 (cropped 1).jpg",
+ "score": 9.153,
+ "figure": "",
+ "company": "Skydance",
+ "ticker": null,
+ "person": "James Cameron",
+ "person_role": "Canadian filmmaker, Avatar director",
+ "image_query": "movie camera",
+ "orgs": [
+  "Skydance",
+  "Lightstorm",
+  "Disney"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Filmmaker James Cameron's Lightstorm enters an exclusive partnership with David Ellison's Skydance.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Cameron will direct two big-budget movies, which Skydance calls \"event-scale theatrical tentpoles.\"",
+ "supported": "1632472d11ce",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-10T20:48:22+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-10T21:40:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html",
+  "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html"
+ ],
+ "credit": "Photo: Nil NZ, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "James Cameron 13 Dec 2025 (cropped 1).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Nil NZ",
+  "licence": "CC BY 4.0",
+  "file": "James Cameron 13 Dec 2025 (cropped 1).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:James_Cameron_13_Dec_2025_%28cropped_1%29.jpg",
+  "title": "James Cameron 13 Dec 2025 (cropped 1)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T21:51:29+00:00",
+ "story": "",
+ "qa": {
+  "key": "4630ef52c766c0871cf2c03b",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-10T21:51:49+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0205,
+  "attempts": 1,
+  "dry": false
+ }
+}

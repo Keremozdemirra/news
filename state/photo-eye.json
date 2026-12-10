@@ -443,12 +443,30 @@
    "why": "Wall Street street scene with NYSE building and crowds; generic stand-in, not OpenAI.",
    "file": "Wall Street (55314253740).jpg",
    "at": "2026-12-10T21:15:01+00:00"
+  },
+  "b57e54aae0a2e81b6a5a": {
+   "ok": true,
+   "why": "Close-up portrait of a gray-haired, goateed man at an event; file title names James Cameron, the story's subject.",
+   "file": "James Cameron 13 Dec 2025 (cropped 1).jpg",
+   "at": "2026-12-10T21:50:48+00:00"
+  },
+  "c10469f790b1322db306": {
+   "ok": false,
+   "why": "Night shot where the distant Knesset is a small glowing strip behind dark foreground buildings.",
+   "file": "Knesset Building Jerusalem Avney Moreshet 421dc30c.jpg",
+   "at": "2026-12-10T21:51:02+00:00"
+  },
+  "ae10abdf2be22b1dd67f": {
+   "ok": true,
+   "why": "Close-up portrait of a woman speaking at a microphone; file title identifies her as Marine Le Pen, the story's subject.",
+   "file": "Marine Le Pen VIVA 24 (2) (cropped).jpg",
+   "at": "2026-12-10T21:51:17+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 83,
-   "refused": 29,
+   "calls": 86,
+   "refused": 30,
    "error": 9
   }
  }

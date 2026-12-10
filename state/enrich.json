@@ -1,30 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T21:41:41+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-08/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-08T21:41:41+00:00",
-   "url": "https://fortune.com/2026/12/08/kevin-warsh-raise-rates-fed-models-hikes-inflation/",
-   "urls": [
-    "https://fortune.com/2026/12/08/kevin-warsh-raise-rates-fed-models-hikes-inflation/"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-08T21:41:41+00:00",
-   "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-08T22:17:01+00:00",
    "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
    "urls": [
@@ -1693,6 +1669,16 @@
    "urls": [
     "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
     "https://www.techmeme.com/261210/p45#a261210p45"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-10T21:46:41+00:00",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMXMzZEx5NTMyV3dmNzAzRHVhTFJ2a0N4Q2FsVmFNUEJsUDZ2eWRJRVB5YXZ3UzRTMFZ0S0xWOFNSZ3NsamtfZkkxejZNN3ZfZERMNUY1RWpnZkl1Y1FiamdXZVIyUVpteWdSaFhKQTJNT29LZW9OWDlNcjZDeDdUX0RZeno0SmZIeFE?oc=5",
+    "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
    ],
    "facts": 0,
    "kept": []

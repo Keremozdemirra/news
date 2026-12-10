@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T10:28:56+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T11:01:56+00:00",
-   "checked": 7,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T11:04:36+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,35 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T21:50:43+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T21:51:48+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/banks-sweeten-terms-on-6-25-billion-of-debt-to-fund-adt-buyout",
-   "headline": "Banks sweeten terms on $6.25B debt sale for Thrive's ADT buyout",
-   "claim": "H",
-   "text": "Investor demand for the debt that funds the home-security firm's purchase has been sluggish, which pushed lenders to improve the terms.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T16:16:21+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cme87pwy2py7o?at_medium=RSS&at_campaign=rss",
-   "headline": "Rute Cardoso lays wreath at Anfield for Diogo Jota and André Silva",
-   "claim": "S2",
-   "text": "Liverpool goalkeeper Alisson Becker says football should always remember Jota's contribution to the game.",
-   "why": "Sources never say Alisson is a goalkeeper",
-   "verdict": "line dropped",
-   "at": "2026-12-09T16:17:40+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cme87pwy2py7o?at_medium=RSS&at_campaign=rss",
-   "headline": "Rute Cardoso lays wreath at Anfield for Diogo Jota and André Silva",
-   "claim": "H",
-   "text": "Rute Cardoso lays wreath at Anfield for Diogo Jota and André Silva",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T16:17:40+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nba/news/nba-cup-semifinals-winners-losers-celtics-hawks-spurs-grizzlies/",
    "headline": "Spurs meet Celtics in the NBA Cup final",
@@ -3740,6 +3714,31 @@
    "text": "Oracle shares could recover as Wall Street warms to its AI financing plans",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T21:14:51+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
+   "headline": "SEC moves to ease Wall Street record-keeping rules",
+   "claim": "H",
+   "text": "SEC moves to ease Wall Street record-keeping rules",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T21:50:43+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
+   "headline": "Oracle stock could rise",
+   "claim": "H",
+   "text": "Oracle stock could rise",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T21:50:43+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3377654/frances-marine-le-pen-says-she-will-not-speak-english-if-she-wins-presidency",
+   "headline": "Marine Le Pen abandons efforts to learn English",
+   "claim": "H",
+   "text": "The far-right front-runner says the French president should champion French, and she would not use English if elected next year.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T21:50:43+00:00"
   }
  ]
 }
