@@ -156,5 +156,16 @@
  "attempted": "2026-12-10T14:47:13+00:00",
  "published": "2026-12-10T14:47:58+00:00",
  "media_id": "18057319967817373",
- "permalink": "https://www.instagram.com/reel/DgxZx6lMdz7/"
+ "permalink": "https://www.instagram.com/reel/DgxZx6lMdz7/",
+ "platforms": {
+  "threads": {
+   "id": "17973307230191985",
+   "url": "https://www.threads.com/@boardread/post/DgxiMfTlBgk",
+   "at": "2026-12-10T16:02:07+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "17897993196615778"
+   }
+  }
+ }
 }
