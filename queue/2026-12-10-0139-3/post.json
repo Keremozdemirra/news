@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "Cracked Stone on Capitol Building (13699969694).jpg",
-   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "USCapitol",
-    "licence": "Public domain",
-    "file": "Cracked Stone on Capitol Building (13699969694).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Cracked_Stone_on_Capitol_Building_%2813699969694%29.jpg",
-    "title": "Cracked Stone on Capitol Building (13699969694)",
+    "creator": "Senate Democrats",
+    "licence": "CC BY 2.0",
+    "file": "U.S. Capitol east front in 2020.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:U.S._Capitol_east_front_in_2020.jpg",
+    "title": "U.S. Capitol east front in 2020",
     "source": "wikimedia-commons"
    }
   }
@@ -47,10 +47,10 @@
   "markets"
  ],
  "topic": "Politics",
- "photo_file": "Cracked Stone on Capitol Building (13699969694).jpg",
+ "photo_file": "U.S. Capitol east front in 2020.jpg",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "Cracked Stone on Capitol Building (13699969694).jpg",
+ "photo_alt_file": "U.S. Capitol east front in 2020.jpg",
  "score": 8.446,
  "figure": "",
  "company": "",
@@ -88,15 +88,15 @@
   "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html",
   "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials"
  ],
- "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
- "credit_file": "Cracked Stone on Capitol Building (13699969694).jpg",
+ "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "U.S. Capitol east front in 2020.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "USCapitol",
-  "licence": "Public domain",
-  "file": "Cracked Stone on Capitol Building (13699969694).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Cracked_Stone_on_Capitol_Building_%2813699969694%29.jpg",
-  "title": "Cracked Stone on Capitol Building (13699969694)",
+  "creator": "Senate Democrats",
+  "licence": "CC BY 2.0",
+  "file": "U.S. Capitol east front in 2020.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:U.S._Capitol_east_front_in_2020.jpg",
+  "title": "U.S. Capitol east front in 2020",
   "source": "wikimedia-commons"
  },
  "status": "web",

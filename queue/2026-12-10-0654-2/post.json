@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "Capitol Building Stone Damage (15401397061).jpg",
-   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
+   "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "USCapitol",
-    "licence": "Public domain",
-    "file": "Capitol Building Stone Damage (15401397061).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Stone_Damage_%2815401397061%29.jpg",
-    "title": "Capitol Building Stone Damage (15401397061)",
+    "creator": "David",
+    "licence": "CC BY 2.0",
+    "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building%2C_East_Front_towards_the_House_of_Representatives_Chamber.jpg",
+    "title": "US Capitol Building, East Front towards the House of Representatives Chamber",
     "source": "wikimedia-commons"
    }
   }
@@ -46,10 +46,10 @@
   "policy"
  ],
  "topic": "Politics",
- "photo_file": "Capitol Building Stone Damage (15401397061).jpg",
+ "photo_file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "Capitol Building Stone Damage (15401397061).jpg",
+ "photo_alt_file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
  "score": 9.043,
  "figure": "15 years",
  "company": "",
@@ -106,15 +106,15 @@
   "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
   "https://www.japantimes.co.jp/business/2026/12/10/companies/us-house-ban-chinese-cars/"
  ],
- "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
- "credit_file": "Capitol Building Stone Damage (15401397061).jpg",
+ "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "USCapitol",
-  "licence": "Public domain",
-  "file": "Capitol Building Stone Damage (15401397061).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Stone_Damage_%2815401397061%29.jpg",
-  "title": "Capitol Building Stone Damage (15401397061)",
+  "creator": "David",
+  "licence": "CC BY 2.0",
+  "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building%2C_East_Front_towards_the_House_of_Representatives_Chamber.jpg",
+  "title": "US Capitol Building, East Front towards the House of Representatives Chamber",
   "source": "wikimedia-commons"
  },
  "status": "web",

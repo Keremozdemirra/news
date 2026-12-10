@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "2025 construction Eccles Federal Reserve Building Washington DC 2025-12-17 13-25-19.jpg",
-   "credit": "Photo: G. Edward Johnson, CC BY 4.0, via Wikimedia Commons",
+   "file": "The Federal Reserve - Washington DC.jpg",
+   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "G. Edward Johnson",
-    "licence": "CC BY 4.0",
-    "file": "2025 construction Eccles Federal Reserve Building Washington DC 2025-12-17 13-25-19.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:2025_construction_Eccles_Federal_Reserve_Building_Washington_DC_2025-12-17_13-25-19.jpg",
-    "title": "2025 construction Eccles Federal Reserve Building Washington DC 2025-12-17 13-25-19",
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0",
+    "file": "The Federal Reserve - Washington DC.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_Federal_Reserve_-_Washington_DC.jpg",
+    "title": "The Federal Reserve - Washington DC",
     "source": "wikimedia-commons"
    }
   }
@@ -45,10 +45,10 @@
   "business"
  ],
  "topic": "Economy",
- "photo_file": "2025 construction Eccles Federal Reserve Building Washington DC 2025-12-17 13-25-19.jpg",
+ "photo_file": "The Federal Reserve - Washington DC.jpg",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "2025 construction Eccles Federal Reserve Building Washington DC 2025-12-17 13-25-19.jpg",
+ "photo_alt_file": "The Federal Reserve - Washington DC.jpg",
  "score": 8.283,
  "figure": "",
  "company": "",
@@ -118,15 +118,15 @@
  "source_urls": [
   "https://fortune.com/2026/12/08/kevin-warsh-raise-rates-fed-models-hikes-inflation/"
  ],
- "credit": "Photo: G. Edward Johnson, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "2025 construction Eccles Federal Reserve Building Washington DC 2025-12-17 13-25-19.jpg",
+ "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "The Federal Reserve - Washington DC.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "G. Edward Johnson",
-  "licence": "CC BY 4.0",
-  "file": "2025 construction Eccles Federal Reserve Building Washington DC 2025-12-17 13-25-19.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:2025_construction_Eccles_Federal_Reserve_Building_Washington_DC_2025-12-17_13-25-19.jpg",
-  "title": "2025 construction Eccles Federal Reserve Building Washington DC 2025-12-17 13-25-19",
+  "creator": "Tony Webster",
+  "licence": "CC BY 2.0",
+  "file": "The Federal Reserve - Washington DC.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_Federal_Reserve_-_Washington_DC.jpg",
+  "title": "The Federal Reserve - Washington DC",
   "source": "wikimedia-commons"
  },
  "status": "web",

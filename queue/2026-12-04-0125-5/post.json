@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "Cracked Stone on Capitol Building (13699969694).jpg",
-   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "file": "The dome of the United States Capitol building.jpg",
+   "credit": "Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "USCapitol",
-    "licence": "Public domain",
-    "file": "Cracked Stone on Capitol Building (13699969694).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Cracked_Stone_on_Capitol_Building_%2813699969694%29.jpg",
-    "title": "Cracked Stone on Capitol Building (13699969694)",
+    "creator": "peakfocus.agency",
+    "licence": "CC BY 4.0",
+    "file": "The dome of the United States Capitol building.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_dome_of_the_United_States_Capitol_building.jpg",
+    "title": "The dome of the United States Capitol building",
     "source": "wikimedia-commons"
    }
   }
@@ -47,10 +47,10 @@
   "news"
  ],
  "topic": "Politics",
- "photo_file": "Cracked Stone on Capitol Building (13699969694).jpg",
+ "photo_file": "The dome of the United States Capitol building.jpg",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "Cracked Stone on Capitol Building (13699969694).jpg",
+ "photo_alt_file": "The dome of the United States Capitol building.jpg",
  "score": 8.132,
  "figure": "260",
  "company": "",
@@ -104,15 +104,15 @@
   "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
   "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html"
  ],
- "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
- "credit_file": "Cracked Stone on Capitol Building (13699969694).jpg",
+ "credit": "Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "The dome of the United States Capitol building.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "USCapitol",
-  "licence": "Public domain",
-  "file": "Cracked Stone on Capitol Building (13699969694).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Cracked_Stone_on_Capitol_Building_%2813699969694%29.jpg",
-  "title": "Cracked Stone on Capitol Building (13699969694)",
+  "creator": "peakfocus.agency",
+  "licence": "CC BY 4.0",
+  "file": "The dome of the United States Capitol building.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_dome_of_the_United_States_Capitol_building.jpg",
+  "title": "The dome of the United States Capitol building",
   "source": "wikimedia-commons"
  },
  "status": "web",

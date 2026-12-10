@@ -6,15 +6,15 @@
  "layout": "photo",
  "photos": [
   {
-   "file": "Cracked Stone on Capitol Building (15404573625).jpg",
-   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "file": "East Front of the U.S. Capitol at Sunrise (51853453592).jpg",
+   "credit": "Photo: USCapitol from Washington, D.C., United States of America, Public domain, via Wikimedia Commons",
    "name": "",
    "meta": {
-    "creator": "USCapitol",
+    "creator": "USCapitol from Washington, D.C., United States of America",
     "licence": "Public domain",
-    "file": "Cracked Stone on Capitol Building (15404573625).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Cracked_Stone_on_Capitol_Building_%2815404573625%29.jpg",
-    "title": "Cracked Stone on Capitol Building (15404573625)",
+    "file": "East Front of the U.S. Capitol at Sunrise (51853453592).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:East_Front_of_the_U.S._Capitol_at_Sunrise_%2851853453592%29.jpg",
+    "title": "East Front of the U.S. Capitol at Sunrise (51853453592)",
     "source": "wikimedia-commons"
    }
   }
@@ -47,10 +47,10 @@
   "policy"
  ],
  "topic": "Politics",
- "photo_file": "Cracked Stone on Capitol Building (15404573625).jpg",
+ "photo_file": "East Front of the U.S. Capitol at Sunrise (51853453592).jpg",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "Cracked Stone on Capitol Building (15404573625).jpg",
+ "photo_alt_file": "East Front of the U.S. Capitol at Sunrise (51853453592).jpg",
  "score": 8.646,
  "figure": "344-74",
  "company": "House",
@@ -115,15 +115,15 @@
   "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
   "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill"
  ],
- "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
- "credit_file": "Cracked Stone on Capitol Building (15404573625).jpg",
+ "credit": "Photo: USCapitol from Washington, D.C., United States of America, Public domain, via Wikimedia Commons",
+ "credit_file": "East Front of the U.S. Capitol at Sunrise (51853453592).jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "USCapitol",
+  "creator": "USCapitol from Washington, D.C., United States of America",
   "licence": "Public domain",
-  "file": "Cracked Stone on Capitol Building (15404573625).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Cracked_Stone_on_Capitol_Building_%2815404573625%29.jpg",
-  "title": "Cracked Stone on Capitol Building (15404573625)",
+  "file": "East Front of the U.S. Capitol at Sunrise (51853453592).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:East_Front_of_the_U.S._Capitol_at_Sunrise_%2851853453592%29.jpg",
+  "title": "East Front of the U.S. Capitol at Sunrise (51853453592)",
   "source": "wikimedia-commons"
  },
  "status": "web",
