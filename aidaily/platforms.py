@@ -117,6 +117,8 @@ def _with_ticker(post, text, limit, measure=len):
         before = text[:m.start()]
         if before.count('"') % 2 or before.count("\u201c") > before.count("\u201d"):
             continue
+        if re.match(r"(?:Archive photos?|Logo): ", before.rsplit("\n", 1)[-1]):   # nor in a photo or logo credit
+            continue
         longer = f"{text[:m.end()]} ({label}){after}"
         return longer if measure(longer) <= limit else text
     return text
@@ -126,9 +128,17 @@ def story_page(post, channel=None):
     return desk.story_url(post["id"], channel)
 
 
+def photo_credit(post):
+    """The photo credit in one short line ("Archive photo: A. Author, CC BY 4.0, edited."), "" without a photo. The card shows none
+    (owner, 10 Dec 2026), so every platform's text carries it: CC BY asks for the author, the licence and that the photo was changed."""
+    line = desk.photo_line(post)
+    line = re.sub(r" Archive photos? from before this event\.", "", line).replace(", via Wikimedia Commons", "")
+    return re.sub(r"^Photo(s?): ", r"Archive photo\1: ", line)
+
+
 def _tail(post, link):
-    """The sources address, then the AI line when it is on: the tail never gives way to the text (_fit)."""
-    return "\n".join(x for x in (f"Sources: {link}", desk.ai_line()) if x)
+    """The sources address, the photo credit, then the AI line when it is on: the tail never gives way to the text (_fit)."""
+    return "\n".join(x for x in (f"Sources: {link}", photo_credit(post), desk.ai_line()) if x)
 
 
 def _head(post):
@@ -288,14 +298,14 @@ def full_name_first(post, text):
     return f"{text[:m.start()]}{person}{text[m.end():]}"
 
 
-def threads_text(post):
+def threads_text(post, photo=True):
     """One hook, then at most one more line: the headline, what BoardRead added (contribution.py, "BoardRead check: ...")
     or else one sentence of the story that does not open like the headline, then the AI line when it is on. The card goes
     with it as the image. No link: Threads shows links poorly in the main post, so the story page goes in a reply. 500
     characters, emoji counted by UTF-8 bytes; the topic goes in topic_tag, not as a hashtag in the text.
-    The surname alone is written in full at its first mention (full_name_first)."""
+    The surname alone is written in full at its first mention (full_name_first). `photo` False: a text-only post, with no photo to credit."""
     from . import contribution
-    head, tail = _head(post), desk.ai_line()
+    head, tail = _head(post), "\n".join(x for x in (photo_credit(post) if photo else "", desk.ai_line()) if x)
     ask = threads_reply_line(post) or threads_question(post)
     added = contribution.line(post)
     sentences = why_it_matters(post, 2) or [x for x in _sentences(post.get("dek"))[:1] if _standalone(x)]
@@ -418,17 +428,18 @@ def bluesky_text(post):
     alone. 300 graphemes; len() counts code points, never fewer. Alt text: app.bsky.embed.external has no alt
     field, so the card's title and description are the text alternative."""
     from . import contribution
-    claim = bluesky_claim(post)
+    claim, credit = bluesky_claim(post), photo_credit(post)
+    foot = f"\n\n{credit}" if credit else ""
     # what BoardRead added: its label says whose line it is, so it need not name the subject. Under the cover's claim it is
     # the second line; with no claim of its own it stands alone, the card's title being the headline
     added = contribution.line(post)
-    if added and claim != _head(post) and len(claim) + 2 + len(added) <= 280:
-        return _plus_tag(f"{claim}\n\n{added}", bluesky_tag(post), cash=cashtag(post))
-    if added and len(added) <= 280 and claim == _head(post):
-        return _plus_tag(added, bluesky_tag(post), cash=cashtag(post))
+    if added and claim != _head(post) and len(claim) + 2 + len(added) + len(foot) <= 280:
+        return _plus_tag(f"{claim}\n\n{added}{foot}", bluesky_tag(post), cash=cashtag(post))
+    if added and len(added) + len(foot) <= 280 and claim == _head(post):
+        return _plus_tag(added + foot, bluesky_tag(post), cash=cashtag(post))
     # never a sentence from the middle of the article: "Apple filed the amended lawsuit on Monday in federal court in San
     # Jose." led a post because it was the next fact (audit 2026-12-02). The claim the cover prints, else the headline.
-    return _plus_tag(claim[:300], bluesky_tag(post), cash=cashtag(post))
+    return _plus_tag(claim[:300 - len(foot)] + foot, bluesky_tag(post), cash=cashtag(post))
 
 
 def bluesky_claim(post):
@@ -460,7 +471,8 @@ def bluesky_video_text(post):
     facet (docs.bsky.app/docs/advanced-guides/post-richtext: byteStart and byteEnd count UTF-8 bytes). 300
     graphemes, the headline kept whole before the sentence."""
     url = story_page(post, "bluesky")
-    tail = f"Sources: {url}"
+    credit = photo_credit(post)
+    tail = (f"{credit}\n" if credit else "") + f"Sources: {url}"   # the address stays last: its link facet is counted from the end
     dek = post.get("dek") or ""
     # the dek's first sentence, never one from the middle of the article; the headline stays whole
     extra = [x for x in _sentences(dek) if _standalone(x) and not _same_line(x, _head(post))][:1]
@@ -547,6 +559,8 @@ def telegram_caption(post):
     link = f'<a href="{_h(story_page(post, "telegram"))}">Sources</a>'
     tag = telegram_tag(post)
     foot = " · ".join(x for x in (per, link, tag) if x)
+    if photo_credit(post):
+        foot += f"\n{_h(photo_credit(post))}"
     if desk.CONFIG.get("telegram_sign_off"):  # E094, 2026-11-30: every post ends with the channel's address
         foot += f"\n{_h(desk.CONFIG['telegram_sign_off'])}"
     if desk.ai_line():  # the AI line stays the quiet last line
@@ -784,7 +798,7 @@ class Threads(Client):
         # photos are real. Every post carries its card (audit 2026-12-02: the alternating text-only post, 2 of 5 a
         # day, was the half that reached no one; Threads shows an image beside the text).
         text_only = desk.photo_less_text(post)
-        params = ({"media_type": "TEXT", "text": threads_text(post)} if text_only else
+        params = ({"media_type": "TEXT", "text": threads_text(post, photo=False)} if text_only else
                   {"media_type": "IMAGE", "image_url": _images(post)[0], "text": threads_text(post)})
         if threads_tag(post):
             params["topic_tag"] = threads_tag(post)

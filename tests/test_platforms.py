@@ -119,7 +119,8 @@ class Text(Env):
 
     def test_threads_text_is_headline_and_why_it_matters_without_a_link_or_disclosure(self):
         t = platforms.threads_text(post())
-        head, why = t.split("\n\n")
+        head, why, credit = t.split("\n\n")
+        self.assertEqual(credit, "Archive photo: A, CC BY 4.0, edited.")   # the card shows none (10 Dec 2026)
         self.assertEqual(head, "Denny's reshares Nvidia origin story after Jensen Huang's return")
         self.assertTrue(why.startswith("The chain says it reinstalled a plaque"))
         self.assertNotRegex(t, DISCLOSURE)
@@ -215,7 +216,8 @@ class Text(Env):
     def test_bluesky_text_is_the_claim_and_never_the_dek_or_a_body_sentence_and_carries_one_tag(self):
         p = post(headlines=["Denny's shares rise after Jensen Huang's return"])
         t, facets = platforms.bluesky_text(p)
-        claim, tag = t.split("\n\n")
+        claim, credit, tag = t.split("\n\n")
+        self.assertEqual(credit, "Archive photo: A, CC BY 4.0, edited.")
         self.assertEqual(claim, "Denny's shares rise after Jensen Huang's return")  # no cover of its own: the headline
         self.assertNotIn("reinstalled a plaque", t)  # the card's description already says it
         self.assertNotIn("Denny's used Jensen Huang's return", t)  # a sentence from the middle of the article (audit 2026-12-02)
@@ -254,10 +256,10 @@ class Text(Env):
         c = platforms.telegram_caption(post())
         head, _, foot = c.split("\n\n")
         self.assertEqual(head, "<b>Denny&#x27;s reshares Nvidia origin story after Jensen Huang&#x27;s return</b>")
-        self.assertEqual(foot, '<a href="https://boardread.news/s/2026-11-26-1446-1/">Sources</a> · #business\nt.me/boardread')
+        self.assertEqual(foot, '<a href="https://boardread.news/s/2026-11-26-1446-1/">Sources</a> · #business\nArchive photo: A, CC BY 4.0, edited.\nt.me/boardread')
         long = platforms.telegram_caption(post(body="A fact. " * 300, dek="Another " * 200 + "."))
         self.assertLessEqual(platforms._visible(long), 1024)
-        self.assertTrue(long.endswith("#business\nt.me/boardread"))
+        self.assertTrue(long.endswith("#business\nArchive photo: A, CC BY 4.0, edited.\nt.me/boardread"))
         named = platforms.telegram_caption(post(sources=["Reuters", "FT"]))
         # E094: the outlets named inline, by their full names (outlets.newsrooms: "FT" is the Financial Times)
         self.assertIn("Per Reuters, Financial Times · <a href=", named)
@@ -378,7 +380,7 @@ class Clients(Env):
         self.assertTrue(msg.startswith("Denny's reshares Nvidia origin story after Jensen Huang's return.\n\nDenny's used"))
         self.assertNotIn("#", msg)
         self.assertNotIn("reinstalled a plaque", msg)  # the dek is the preview's, not said twice
-        self.assertTrue(msg.endswith("\n\nSources: https://boardread.news/s/2026-11-26-1446-1/"))
+        self.assertTrue(msg.endswith("\n\nSources: https://boardread.news/s/2026-11-26-1446-1/\nArchive photo: A, CC BY 4.0, edited."))
         self.assertNotIn("Written by AI", msg)
         self.assertLessEqual(len(platforms.facebook_text(post(body="word. " * 400))), 700)
 

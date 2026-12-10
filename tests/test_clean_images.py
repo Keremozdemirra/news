@@ -8,7 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from aidaily import templates as T
-from aidaily import desk, newsshort, storycover, trialreel, video
+from aidaily import desk, newsshort, platforms, storycover, trialreel, video
 
 CC = "Photo: A. Author, CC BY 4.0, via Wikimedia Commons"
 FREE = "Photo: B. Author, Public domain, via Wikimedia Commons"
@@ -60,6 +60,37 @@ class Caption(unittest.TestCase):
         self.assertNotIn("edited, edited", cap)
         self.assertIn("Voice: AI.", cap)
         self.assertTrue(cap.endswith("Written by AI from named newsrooms."))
+
+
+class OtherPlatforms(unittest.TestCase):
+    """The same clean card goes to Facebook, Threads, Telegram and Bluesky: their text carries the credit too."""
+    POST = {"id": "2026-12-10-1200-1", "headlines": ["Acme cuts 500 jobs"], "dek": "Acme said on Monday it will cut 500 jobs in Ohio.",
+            "body": "Acme said on Monday it will cut 500 jobs in Ohio.", "topic": "Business", "sources": ["Reuters"], "photo_file": "a.jpg",
+            "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons"}
+    LINE = "Archive photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, edited."
+
+    def texts(self, post):
+        return {"threads": platforms.threads_text(post), "telegram": platforms.telegram_caption(post), "facebook": platforms.facebook_text(post),
+                "facebook link": platforms.facebook_link_text(post), "bluesky": platforms.bluesky_text(post)[0],
+                "bluesky video": platforms.bluesky_video_text(post)[0]}
+
+    def test_every_text_credits_the_photo_once_and_fits(self):
+        room = {"threads": 500, "telegram": 1024, "facebook": 700, "facebook link": 700, "bluesky": 300, "bluesky video": 300}
+        for post in (self.POST, {**self.POST, "headlines": ["Acme cuts jobs " * 8], "dek": "Acme will cut 500 jobs in Ohio. " * 40}):
+            for name, text in self.texts(post).items():
+                with self.subTest(name):
+                    self.assertEqual(text.count(self.LINE), 1, text)
+                    self.assertLessEqual(platforms._visible(text), room[name])
+
+    def test_no_photo_no_line(self):
+        for name, text in self.texts({**self.POST, "credit": "", "photo_file": ""}).items():
+            self.assertNotIn("photo", text.lower(), name)
+        self.assertNotIn("photo", platforms.threads_text(self.POST, photo=False).lower())
+
+    def test_the_video_posts_link_still_points_at_its_address(self):
+        text, facets = platforms.bluesky_video_text(self.POST)
+        at = next(f["index"] for f in facets if "uri" in f["features"][0])
+        self.assertEqual(text.encode()[at["byteStart"]:at["byteEnd"]].decode(), platforms.story_page(self.POST, "bluesky"))
 
 
 class Pictures(unittest.TestCase):
