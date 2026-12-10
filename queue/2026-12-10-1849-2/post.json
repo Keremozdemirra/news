@@ -23,13 +23,13 @@
  "gate_version": 4,
  "audit_version": 11,
  "render_version": 7,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Carney says Canada will launch a foreign spy agency\n\nMark Carney · Politics\n\nPrime Minister Mark Carney says Canada has too few intelligence officers abroad and will set up its first overseas service. The New York Times says Canada's relationship with the United States is souring.\n\nReported by Al Jazeera; Financial Times; The New York Times.\nFull article and sources: boardread.news/s/2026-12-10-1849-2\n\nSend this on if you work in diplomacy or trade with Canada.\n\n#markcarney #politics #government\n\nWritten by AI from named newsrooms.",
+ "caption": "Carney says Canada will launch a foreign spy agency\n\nMark Carney · Politics\n\nPrime Minister Mark Carney says Canada has too few intelligence officers abroad and will set up its first overseas service. The New York Times says Canada's relationship with the United States is souring.\n\nReported by Al Jazeera; Financial Times; The New York Times.\nFull article and sources: boardread.news/s/2026-12-10-1849-2\nPhoto: Policy Exchange, CC BY 2.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nSend this on if you work in diplomacy or trade with Canada.\n\n#markcarney #politics #government\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss"
@@ -105,8 +105,8 @@
   "title": "Mark Carney",
   "source": "wikimedia-commons"
  },
- "status": "web",
- "published": "2026-12-10T18:50:16+00:00",
+ "status": "published",
+ "published": "2026-12-10T20:12:12+00:00",
  "story": "",
  "qa": {
   "key": "36dbd04dff26abfbcaf5bcfe",
@@ -118,5 +118,26 @@
   "cost_usd": 0.0201,
   "attempts": 1,
   "dry": false
- }
+ },
+ "publish_after": "2026-12-10T20:11:18+00:00",
+ "slot_fill": true,
+ "photo_truth": {
+  "at": "2026-12-10T20:11:20+00:00",
+  "files": {
+   "Mark Carney.jpg": {
+    "file": "Mark Carney.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Policy Exchange",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: Policy Exchange, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "c7556e1aa399a65a4203c3a2c2cb30cf257cffaf",
+    "checked_at": "2026-12-10T20:11:20+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-10T20:11:20+00:00",
+ "media_id": "18112024676561642",
+ "permalink": "https://www.instagram.com/p/Dgx-4U0jw0Y/"
 }
