@@ -121,9 +121,26 @@ class Supply(unittest.TestCase):
         self.assertTrue(relevance.problem("Careem office Menlo Park California.jpg", text, "company", "AI", owners=["Meta"]))
         self.assertEqual(self.photo_problems(self.post(text, f, company="Meta", orgs=["Meta"])), [])
 
+    def test_a_reseller_shop_is_not_the_company(self):
+        from aidaily import relevance as R
+        self.assertIn("reseller", R.problem("MacStore, Gran Plaza Mazatlán, 8 de julio de 2023.jpg", "Apple's financing can lock iPhone apps", "company", "Business"))
+        self.assertNotIn("reseller", R.problem("Apple park cupertino 2019.jpg", "Apple's financing can lock iPhone apps", "company", "Business"))
+
+    def test_a_list_of_organisations_in_the_dek_is_no_subject(self):
+        from aidaily import leaders as L
+        head = "more australian kids use eight of ten platforms than before social media ban"
+        story = {"headline": head, "dek": "TikTok and Snapchat use rose.", "orgs": ["TikTok", "Snapchat"]}
+        self.assertEqual([s for t, s, _ in L.more_subjects(story, head, "") if t == "company"], [])
+        one = dict(story, dek="TikTok use rose.", orgs=["TikTok"])
+        self.assertIn(("TikTok", False), [s for t, s, _ in L.more_subjects(one, head, "") if t == "company"])
+
     def test_an_organisation_the_story_names_may_stand_for_it(self):
+        # a regional Reserve Bank's tower is not the Fed that sets rates (10 Dec 2026), so the Board's own building stands for it
         fed = "Federal Reserve Bank Building, Boston, Massachusetts.jpg"
-        self.assertEqual(self.photo_problems(self.post("Yen drops to its lowest since July after the Fed lifts rates", fed, topic="Markets",
+        self.assertTrue(self.photo_problems(self.post("Yen drops to its lowest since July after the Fed lifts rates", fed, topic="Markets",
+                                                      orgs=["Federal Reserve"])))
+        board = "Marriner S. Eccles Federal Reserve Board Building.jpg"
+        self.assertEqual(self.photo_problems(self.post("Yen drops to its lowest since July after the Fed lifts rates", board, topic="Markets",
                                                        orgs=["Federal Reserve"])), [])
         tiktok = "TikTok Headquarters.jpg"
         head = "More Australian kids use eight of ten platforms than before the ban"

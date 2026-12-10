@@ -74,11 +74,17 @@ def more_subjects(story, head_, co):
     from . import feedlayouts as FL
     named = f"{head_} {story.get('dek') or story.get('summary') or ''}".lower()
     out, seen = [], {(co or "").lower(), (story.get("venue") or "").lower()}
+    orgs = []
     for org in story.get("orgs") or []:
         key = (org or "").lower().strip()
         if key and key not in seen and re.search(rf"\b{re.escape(key)}\b", named):
             seen.add(key)
-            out.append(("company", (org, False), None))
+            orgs.append((org, key))
+    # several organisations named in the dek and none in the headline are a list, not a subject: TikTok's head office stood for a
+    # story on children's use of ten platforms (10 Dec 2026). One organisation, or one the headline names, still stands for it.
+    if len(orgs) >= 2 and not any(re.search(rf"\b{re.escape(k)}\b", head_.lower()) for _, k in orgs):
+        orgs = []
+    out += [("company", (org, False), None) for org, _ in orgs]
     own = (story.get("person") or "").lower()
     for name, role in FL.people_named(story):
         if name.lower() != own:

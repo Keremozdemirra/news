@@ -225,6 +225,10 @@ def _person_title(title, kind=""):
     return not any(w.lower() in entities.ORG_CUE or entities.CORP_WORDS.fullmatch(w) for w in lead)
 
 
+REGIONAL_BANK = re.compile(r"Federal Reserve Bank(?: Building)?,?\s+(?:of\s+)?([A-Z][a-z]+(?:\s[A-Z][a-z]+)?)")
+RESELLER = re.compile(r"\b(mac\s?store|istore|re:store|resellers?|authori[sz]ed (?:dealer|reseller)|premium (?:reseller|partner)|franchise)\b", re.I)
+
+
 def problem(file_, story_text, kind="", topic="", alt="", cats="", headline="", venue="", owners=()):
     """Why this photo does not suit the story, or '' when it does. `kind` is person, company, place or scene. `venue` is
     the institution or ground the story names (the post's own field), whose place name on the file is its location; `owners` are the company and
@@ -246,6 +250,13 @@ def problem(file_, story_text, kind="", topic="", alt="", cats="", headline="", 
     # only has to be no other sport's ground
     if kind == "company" and s_sport and s_sport not in p_sport and not is_venue(title):
         return f"photo {file_!r} does not show {s_sport}"
+    # a regional Reserve Bank is not the Fed that sets rates: Boston's tower stood for "the Fed lifts rates" (10 Dec 2026)
+    bank = REGIONAL_BANK.search(title)
+    if kind in ("company", "place") and bank and bank.group(1).lower() not in (story_text or "").lower():
+        return f"photo {file_!r} is of the Federal Reserve Bank of {bank.group(1)}, which the story does not name"
+    # a shop that sells a company's products is not the company's own premises (a Mexican MacStore under an Apple story)
+    if kind in ("company", "place") and RESELLER.search(title):
+        return f"photo {file_!r} is of a reseller, not of the company's own premises"
     if kind in ("company", "place") and _person_title(title, kind) and not is_venue(title):
         return f"photo {file_!r} is of a person the story does not name"
     if kind in ("company", "place") and entities.defect(title, f"{story_text} {venue}"):
