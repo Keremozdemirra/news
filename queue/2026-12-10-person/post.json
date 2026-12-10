@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-10-person",
+ "kind": "story",
+ "created": "2026-12-10T13:21:32+00:00",
+ "publish_after": "2026-12-10T13:21:32+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "In the news: Emmanuel Macron"
+ ],
+ "refs": [
+  "2026-12-10-1208-3"
+ ],
+ "photo_of": "2026-12-10-1208-3",
+ "qa": {
+  "key": "2900aef507927eb9745d76e5",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-10T13:26:50+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0155,
+  "attempts": 1,
+  "dry": true
+ }
+}

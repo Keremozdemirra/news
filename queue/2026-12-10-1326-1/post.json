@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-10-1326-1",
+ "batch": "2026-12-10-1326",
+ "n": 1,
+ "created": "2026-12-10T13:26:25+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Anders Eidesvik",
+    "licence": "CC BY 4.0",
+    "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg",
+    "title": "Jensen huang stanford 2026-04-30 009 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Jensen Huang to appear before House Intelligence Committee on Thursday\n\nNvidia, Jensen Huang · Politics\n\nNvidia chief executive Jensen Huang is expected to discuss classified matters in a closed-door hearing. The New York Times counts it as his third hearing in two weeks, while the Guardian counts a fourth.\n\nEarlier on BoardRead: BoardRead's 6th report on Jensen Huang in seven days. On 7 Dec: Lawmakers unite in questioning Nvidia CEO Jensen Huang in testimony.\n\nReported by The Guardian; The New York Times.\nFull article and sources: boardread.news/s/2026-12-10-1326-1\n\nSend this on if you hold Nvidia or follow chip policy.\n\n#nvidia #jensenhuang #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html",
+  "https://www.techmeme.com/261210/p14#a261210p14",
+  "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates"
+ ],
+ "headlines": [
+  "Jensen Huang to appear before House Intelligence Committee on Thursday"
+ ],
+ "cover": "Jensen Huang to appear before House intelligence panel",
+ "share_for": "if you hold Nvidia or follow chip policy",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+ "score": 8.913,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "Jensen Huang",
+ "person_role": "Taiwanese-American Nvidia co-founder and chief executive",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia",
+  "House Permanent Select Committee on Intelligence"
+ ],
+ "venue": "United States House Permanent Select Committee on Intelligence",
+ "logo_names": [],
+ "dek": "Nvidia chief executive Jensen Huang is expected to discuss classified matters in a closed-door hearing.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The New York Times counts it as his third hearing in two weeks, while the Guardian counts a fourth.",
+ "supported": "eadef1b4e2e7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-10T10:04:37+00:00"
+  ],
+  [
+   "New York Times",
+   "2026-12-10T11:20:02+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-10T12:49:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-07-1227-7/",
+  "ref": "2026-12-07-1227-7",
+  "text": "BoardRead's 6th report on Jensen Huang in seven days. On 7 Dec: Lawmakers unite in questioning Nvidia CEO Jensen Huang in testimony."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+  "https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html"
+ ],
+ "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Anders Eidesvik",
+  "licence": "CC BY 4.0",
+  "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg",
+  "title": "Jensen huang stanford 2026-04-30 009 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T13:26:25+00:00",
+ "story": "",
+ "qa": {
+  "key": "18dbe430e20b03443e4137c3",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-10T13:26:45+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0207,
+  "attempts": 1,
+  "dry": true
+ }
+}

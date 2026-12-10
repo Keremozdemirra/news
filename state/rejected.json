@@ -19,11 +19,6 @@
   "n": 1,
   "why": "headline too long, does not fit its slot, not relevant to the audience"
  },
- "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/": {
-  "at": "2026-12-09T13:18:05+00:00",
-  "n": 2,
-  "why": "repeats recent headline R9"
- },
  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": {
   "at": "2026-12-09T13:49:29+00:00",
   "n": 2,
@@ -370,9 +365,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html": {
-  "at": "2026-12-10T12:08:13+00:00",
-  "n": 3,
-  "why": "repeats recent headline R24"
+  "at": "2026-12-10T13:26:12+00:00",
+  "n": 4,
+  "why": "repeats recent headline R27"
  },
  "https://www.straitstimes.com/business/companies-markets/market-on-the-move-singapore-banks-slip-after-fed-rate-hike-but-close-higher-by-noon": {
   "at": "2026-12-10T05:38:29+00:00",
@@ -486,6 +481,26 @@
  },
  "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window": {
   "at": "2026-12-10T12:40:22+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "http://www.africanews.com/2026/12/10/putin-refuses-to-give-timeline-for-end-of-ukraine-invasion/": {
+  "at": "2026-12-10T13:26:12+00:00",
+  "n": 2,
+  "why": "repeats recent headline R9"
+ },
+ "https://www.bbc.co.uk/news/articles/crx271lppyeqo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-10T13:26:12+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cbssports.com/nfl/news/week-14-super-bowl-stock-report-chiefs-texans/": {
+  "at": "2026-12-10T13:26:44+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nfl/news/it-wouldnt-shock-me-if-for-nfl-week-14-zac-taylors-seat-heats-up-emeka-egbuka-erupts/": {
+  "at": "2026-12-10T13:26:44+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

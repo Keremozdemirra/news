@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T11:49:52+00:00",
-   "checked": 9,
-   "held": 7,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-07T11:50:52+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-07T12:26:08+00:00",
    "checked": 12,
    "held": 1,
@@ -1199,69 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T13:25:45+00:00",
+   "checked": 9,
+   "held": 7,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T13:26:42+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-   "headline": "Zelenskyy says Washington does not want Ukraine to win",
-   "claim": "H",
-   "text": "Zelenskyy told Politico in Finland that Washington does not want Ukraine to win, and he is frustrated by limited US help.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T09:36:23+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
-   "headline": "UK to ban public sector from paying ransoms to hackers",
-   "claim": "H",
-   "text": "Security minister Dan Jarvis launches a National Cyber Action Plan with more than 40 measures, including the ransom ban for public bodies.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T09:36:23+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/philippine-vp-duterte-s-plea-against-lower-vote-threshold-denied",
-   "headline": "Philippine Supreme Court denies Sara Duterte's plea on impeachment vote bar",
-   "claim": "H",
-   "text": "The court rejected her petition against a Senate ruling that lowered the vote needed to convict her in the impeachment trial.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T09:36:23+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nba/news/nba-cup-semifinals-winners-losers-celtics-hawks-spurs-grizzlies/",
-   "headline": "Spurs and Celtics set for NBA Cup final",
-   "claim": "H",
-   "text": "Wembanyama is in the best stretch of his career and Tatum put on a shotmaking clinic as the Spurs and Celtics reach the title game.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T09:38:44+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-loses-eu-court-fight-over-facebook-instagram-ad-data",
-   "headline": "Meta loses EU court challenge to privacy order on ad targeting",
-   "claim": "H",
-   "text": "Meta loses EU court challenge to privacy order on ad targeting",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T10:14:04+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/hong-kong-passes-tax-break-bill-in-major-boost-for-hedge-funds",
-   "headline": "Hong Kong passes tax-break Bill aimed at hedge funds",
-   "claim": "H",
-   "text": "Hong Kong passes tax-break Bill aimed at hedge funds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T10:14:04+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
-   "headline": "Supreme Court weighs Trump deportations to countries with no ties",
-   "claim": "H",
-   "text": "Supreme Court weighs Trump deportations to countries with no ties",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T10:14:04+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/international/article/2026/12/09/german-far-right-appoints-all-male-cabinet-for-new-saxony-anhalt-government_6799201_4.html",
    "headline": "Saxony-Anhalt's far-right AfD government names an all-male cabinet",
@@ -3736,6 +3676,62 @@
    "text": "NFL teams could clinch first playoff spots in Week 14",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T12:39:50+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+   "headline": "Colombia's president says drone aimed at his helicopter killed a woman",
+   "claim": "H",
+   "text": "Colombia's president says drone aimed at his helicopter killed a woman",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T13:25:45+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+   "headline": "Europe could soon ban AI from firing workers",
+   "claim": "H",
+   "text": "Europe could soon ban AI from firing workers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T13:25:45+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+   "headline": "UK Home Office suspends visas for all Eritreans, a first for any country",
+   "claim": "H",
+   "text": "UK Home Office suspends visas for all Eritreans, a first for any country",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T13:25:45+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html",
+   "headline": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
+   "claim": "H",
+   "text": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T13:25:45+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows",
+   "headline": "ECB steps up review of banks' AI exposure",
+   "claim": "H",
+   "text": "ECB steps up review of banks' AI exposure",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T13:25:45+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/carlyle-sees-one-more-hike-and-clear-guidance-from-fed-video",
+   "headline": "Carlyle's Jason Thomas expects one more Fed hike",
+   "claim": "H",
+   "text": "Carlyle's Jason Thomas expects one more Fed hike",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T13:25:45+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-dollarama-results-outlook-third-quarter-december-2026/",
+   "headline": "Dollarama raises full-year forecast after third-quarter growth",
+   "claim": "H",
+   "text": "Dollarama raises full-year forecast after third-quarter growth",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T13:25:45+00:00"
   }
  ]
 }
