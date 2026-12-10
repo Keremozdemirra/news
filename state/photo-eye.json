@@ -383,12 +383,18 @@
    "why": "Royal Courts of Justice main entrance, the court building named in the story",
    "file": "Royal Courts of Justice 2019.jpg",
    "at": "2026-12-10T20:06:25+00:00"
+  },
+  "295ec1b9793f11fdab3c": {
+   "ok": false,
+   "why": "Fisheye view of generic server racks with a technician, at an observatory, not Nscale",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-10T20:39:47+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 73,
-   "refused": 27,
+   "calls": 74,
+   "refused": 28,
    "error": 9
   }
  }

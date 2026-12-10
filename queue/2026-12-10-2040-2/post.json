@@ -1,0 +1,143 @@
+{
+ "id": "2026-12-10-2040-2",
+ "batch": "2026-12-10-2040",
+ "n": 2,
+ "created": "2026-12-10T20:40:27+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 22% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic launches Claude Duet in more than 150 countries with no waitlist\n\nAnthropic · AI\n\nClaude Duet runs on Claude Opus 5.5 and includes its own cloud browser. Users in the European Economic Area, the UK and Switzerland are left out for now.\n\nEarlier on BoardRead: BoardRead's 4th report on Anthropic in seven days. On 9 Dec: Anthropic bars Claude from encryption-cracking research.\n\nReported by The Decoder; Claude.\nFull article and sources: boardread.news/s/2026-12-10-2040-2\n\nSend this on if you use Claude on a paid plan.\n\n#anthropic #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+ ],
+ "links": [
+  "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+  "https://www.techmeme.com/261210/p42#a261210p42"
+ ],
+ "headlines": [
+  "Anthropic launches Claude Duet in more than 150 countries with no waitlist"
+ ],
+ "cover": "Anthropic launches Claude Duet in over 150 countries",
+ "share_for": "if you use Claude on a paid plan",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.426,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "laptop computer",
+ "orgs": [
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Claude Duet, Anthropic's proactive AI work agent, is out of research preview with no waitlist in more than 150 countries.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Claude Duet runs on Claude Opus 5.5 and includes its own cloud browser. Claude Duet connects to more than 15,000 integrations. Users in the European Economic Area, the UK and Switzerland are left out for now.",
+ "supported": "c401efe13766",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Decoder",
+  "Claude"
+ ],
+ "coverage": [
+  [
+   "Claude",
+   "2026-12-10T19:20:01+00:00"
+  ],
+  [
+   "The Decoder",
+   "2026-12-10T20:20:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-09-0531-1/",
+  "ref": "2026-12-09-0531-1",
+  "text": "BoardRead's 4th report on Anthropic in seven days. On 9 Dec: Anthropic bars Claude from encryption-cracking research."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 44,
+    "s": "150",
+    "quote": "… officially launches Claude Duet in more than 150 countries without a waitlist.",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 107,
+    "s": "150",
+    "quote": "… officially launches Claude Duet in more than 150 countries without a waitlist.",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 32,
+    "s": "5.5",
+    "quote": "The app runs on Claude Opus 5.5 …",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 106,
+    "s": "15,000",
+    "quote": "… includes its own cloud browser, and connects to more than 15,000 integrations.",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T20:40:27+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

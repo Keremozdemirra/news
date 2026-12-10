@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-10-2040-1",
+ "batch": "2026-12-10-2040",
+ "n": 1,
+ "created": "2026-12-10T20:40:20+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nscale is in talks to raise capital, including selling West Virginia site\n\nNscale · Business\n\nNscale's $35 billion IPO is delayed, and a sale of its 2,250-acre data center campus is one of several options. Nscale's board is weighing a sale of the flagship site, the Financial Times reported, citing sources.\n\nEarlier on BoardRead: On 10 Dec: Nscale pauses construction of $45bn Anthropic data center.\n\nReported by Financial Times.\nFull article and sources: boardread.news/s/2026-12-10-2040-1\n\nSend this on if you follow Nscale or AI data center financing.\n\n#nscale #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261210/p45#a261210p45"
+ ],
+ "links": [
+  "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
+  "https://www.techmeme.com/261210/p45#a261210p45"
+ ],
+ "headlines": [
+  "Nscale is in talks to raise capital, including selling West Virginia site"
+ ],
+ "cover": "Nscale in talks to raise capital, including site sale",
+ "share_for": "if you follow Nscale or AI data center financing",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.344,
+ "figure": "$35B",
+ "company": "Nscale",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Nscale",
+  "Financial Times"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Nscale's $35 billion IPO is delayed, and a sale of its 2,250-acre data center campus is one of several options.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nscale's board is weighing a sale of the flagship site, the Financial Times reported, citing sources. The talks to raise capital are urgent, the sources say, and Nscale faces financial uncertainty.",
+ "supported": "d93b750cc83c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-10T19:29:53+00:00"
+  ],
+  [
+   "Financial Times",
+   "2026-12-10T19:50:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-10-0211-1/",
+  "ref": "2026-12-10-0211-1",
+  "text": "On 10 Dec: Nscale pauses construction of $45bn Anthropic data center."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 55,
+    "s": "2,250",
+    "quote": "… IPO is delayed — Sale of 2,250-acre data centre campus would be …",
+    "outlet": "Financial Times",
+    "url": "https://www.techmeme.com/261210/p45#a261210p45",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T20:40:20+00:00",
+ "story": ""
+}
