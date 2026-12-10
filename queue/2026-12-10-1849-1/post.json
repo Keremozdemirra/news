@@ -110,5 +110,22 @@
   "cost_usd": 0.0207,
   "attempts": 1,
   "dry": false
+ },
+ "platforms": {
+  "threads": {
+   "id": "18478698604137130",
+   "url": "https://www.threads.com/@boardread/post/Dgx20RNlEXd",
+   "at": "2026-12-10T19:02:19+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "17913464520670593"
+   }
+  },
+  "telegram": {
+   "id": "186",
+   "url": "https://t.me/boardread/186",
+   "at": "2026-12-10T19:02:21+00:00",
+   "format": "photo"
+  }
  }
 }
