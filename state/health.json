@@ -26,6 +26,6 @@
   "silent-ig-stories": "No story went out on Instagram for 2 hours (last 10 Dec 13:30 UTC).",
   "silent-fb-stories": "No story went out on the Page for 2 hours (last 10 Dec 13:31 UTC).",
   "live-verify-stale": "The live check has not run since 2026-12-10 07:58 UTC.",
-  "quality-drift": "Writer quality drift on 2026-12-10: the voice gate rejects 11% of the writer's output (34 of 313) against 5% over the previous 7 days. Writers that day: {'claude-sonnet-5-5': 49}"
+  "quality-drift": "Writer quality drift on 2026-12-10: the voice gate rejects 11% of the writer's output (35 of 321) against 5% over the previous 7 days. Writers that day: {'claude-sonnet-5-5': 50}"
  }
 }
