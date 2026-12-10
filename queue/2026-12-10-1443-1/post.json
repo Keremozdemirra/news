@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Nobel laureate Navi Pillay urges nations to back ICC against US sanctions\n\nNavi Pillay · World\n\nPillay, a South African jurist, was named the 2026 Nobel Peace Prize laureate in October. She made the appeal in an interview with Reuters on Thursday.\n\nReported by South China Morning Post; Africanews.\nFull article and sources: boardread.news/s/2026-12-10-1443-1\n\n#navipillay #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "caption": "Nobel laureate Navi Pillay urges nations to back ICC against US sanctions\n\nNavi Pillay · World\n\nPillay, a South African jurist, was named the 2026 Nobel Peace Prize laureate in October. She made the appeal in an interview with Reuters on Thursday.\n\nReported by South China Morning Post; Africanews.\nFull article and sources: boardread.news/s/2026-12-10-1443-1\nPhoto: Tony Webster, CC BY 2.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\n#navipillay #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.scmp.com/news/world/europe/article/3377630/nobel-peace-prize-winner-pillay-urges-europe-support-icc-facing-us-sanctions"
@@ -116,7 +116,7 @@
   "layout": "lower",
   "hook_cover": "photo-claim"
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-10T14:44:18+00:00",
  "story": "",
  "qa": {
@@ -136,5 +136,25 @@
   "attempts": 1,
   "dry": true
  },
- "issue": 83
+ "issue": 83,
+ "photo_truth": {
+  "at": "2026-12-10T14:47:12+00:00",
+  "files": {
+   "ICC - The International Criminal Court - The Hague.jpg": {
+    "file": "ICC - The International Criminal Court - The Hague.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "ea5e6f8d4c0799fcb957f0988519b7e5113d0188",
+    "checked_at": "2026-12-10T14:47:12+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-10T14:47:13+00:00",
+ "published": "2026-12-10T14:47:58+00:00",
+ "media_id": "18057319967817373",
+ "permalink": "https://www.instagram.com/reel/DgxZx6lMdz7/"
 }
