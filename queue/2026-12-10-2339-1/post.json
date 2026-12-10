@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-10-2339-1",
+ "batch": "2026-12-10-2339",
+ "n": 1,
+ "created": "2026-12-10T23:39:39+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Alanna Kennedy (28202540957).jpg",
+   "credit": "Photo: Jamie Smed from Cincinnati, Ohio, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jamie Smed from Cincinnati, Ohio",
+    "licence": "CC BY 2.0",
+    "file": "Alanna Kennedy (28202540957).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Alanna_Kennedy_%2828202540957%29.jpg",
+    "title": "Alanna Kennedy (28202540957)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Alanna Kennedy says Fifa's $220m Women's World Cup prize pool falls short\n\nMatildas, Alanna Kennedy · Sport\n\nMatildas midfielder Alanna Kennedy says the reported $220m is less than half the men's prize money and short of Fifa's commitment. Kennedy, an Australian players' union executive member, says the offer is \"falling short of its own commitment\" to equalise prize money.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-10-2339-1\n\nSend this on if you follow the Matildas or women's football pay.\n\n#matildas #kennedy #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/10/falling-short-matildas-star-calls-out-unequal-2027-womens-world-cup-prize-money"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/dec/10/falling-short-matildas-star-calls-out-unequal-2027-womens-world-cup-prize-money"
+ ],
+ "headlines": [
+  "Alanna Kennedy says Fifa's $220m Women's World Cup prize pool falls short"
+ ],
+ "cover": "Kennedy says Fifa's $220m prize money falls short",
+ "share_for": "if you follow the Matildas or women's football pay",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Alanna Kennedy (28202540957).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Alanna Kennedy (28202540957).jpg",
+ "score": 7.259,
+ "figure": "$220m",
+ "company": "Matildas",
+ "ticker": null,
+ "person": "Alanna Kennedy",
+ "person_role": "Australian footballer, Matildas midfielder",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Matildas midfielder Alanna Kennedy says the reported $220m is less than half the men's prize money and short of Fifa's commitment.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Kennedy, an Australian players' union executive member, says the offer is \"falling short of its own commitment\" to equalise prize money.",
+ "supported": "a4db08e2b8d8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-10T14:00:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 27,
+    "s": "$220m",
+    "quote": "Fifa will commit $220m to the 2027 edition …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/10/falling-short-matildas-star-calls-out-unequal-2027-womens-world-cup-prize-money",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 53,
+    "s": "$220m",
+    "quote": "Fifa will commit $220m to the 2027 edition …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/10/falling-short-matildas-star-calls-out-unequal-2027-womens-world-cup-prize-money",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/10/falling-short-matildas-star-calls-out-unequal-2027-womens-world-cup-prize-money"
+ ],
+ "credit": "Photo: Jamie Smed from Cincinnati, Ohio, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Alanna Kennedy (28202540957).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jamie Smed from Cincinnati, Ohio",
+  "licence": "CC BY 2.0",
+  "file": "Alanna Kennedy (28202540957).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Alanna_Kennedy_%2828202540957%29.jpg",
+  "title": "Alanna Kennedy (28202540957)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T23:39:39+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

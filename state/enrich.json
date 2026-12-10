@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T23:26:52+00:00",
-   "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-   "urls": [
-    "https://www.channelnewsasia.com/business/samsung-electronics-buy-modexus-solutions-145-billion-6642016",
-    "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-09T00:02:14+00:00",
    "url": "https://www.cnbc.com/2026/12/08/cramer-says-higher-interest-rates-wont-fix-americas-inflation-problem.html",
    "urls": [

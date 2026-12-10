@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T12:16:58+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T12:50:48+00:00",
-   "checked": 6,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T12:52:02+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,34 +1187,21 @@
    "checked": 2,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T23:37:50+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T23:39:03+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
-   "headline": "US counts on economic pressure on Iran",
-   "claim": "H",
-   "text": "US counts on economic pressure on Iran",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T17:25:53+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
-   "headline": "Panel says Arsenal's late equaliser against Man City should have been ruled out",
-   "claim": "H",
-   "text": "Panel says Arsenal's late equaliser against Man City should have been ruled out",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T17:28:39+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-   "headline": "Hezbollah supporters block Lebanon roads in second week of standoff",
-   "claim": "C",
-   "text": "Hezbollah supporters block Lebanon roads in standoff",
-   "why": "drops 'second week' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T18:01:43+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
    "headline": "Broadcom is set to report earnings after an extended AI selloff",
@@ -3744,6 +3719,31 @@
    "text": "Porto win at Anfield",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T23:06:10+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/north-korea-nuclear-programme-warn-us-south-6709031",
+   "headline": "North Korea says its nuclear program is irreversible",
+   "claim": "H",
+   "text": "North Korea says its nuclear program is irreversible",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T23:37:50+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o?at_medium=RSS&at_campaign=rss",
+   "headline": "Imane Khelif considered leaving boxing",
+   "claim": "C",
+   "text": "Imane Khelif considered leaving boxing after Paris row",
+   "why": "adds 'after Paris row', which the headline doesn't say",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T23:39:03+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o?at_medium=RSS&at_campaign=rss",
+   "headline": "Imane Khelif considered leaving boxing",
+   "claim": "H",
+   "text": "Imane Khelif considered leaving boxing",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T23:39:03+00:00"
   }
  ]
 }
