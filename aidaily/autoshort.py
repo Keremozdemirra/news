@@ -355,6 +355,7 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
     of the person. Every one passed newsshort.fetch_photo's licence read; none is a repeat."""
     from . import covers
     from . import entities as E
+    from . import photoeye
     from . import shorts
     tmp = Path(tmp)
     story_day = story_day or (post.get("created") or desk.now().isoformat())[:10]
@@ -406,6 +407,9 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
                 continue
             if kind != "person" and (PERSON_FILE.search(file_) or prominent_face(path)):
                 print(f"autoshort: {file_}: a photograph of a person under a place or company subject, left out")
+                continue
+            # covers.cover_photo has the story's own pictures looked at; these side subjects are found here, on a name alone
+            if kind != "person" and photoeye.refuses(path, file_, dict(post, headline=post["headlines"][0], venue=label)):
                 continue
             meta = E._commons_info(file_).get("extmetadata", {})
             fx, fy = FO.for_post(dict(post, person=label if kind == "person" else ""), path)[0]

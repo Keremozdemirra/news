@@ -235,6 +235,23 @@ class PlacePictures(unittest.TestCase):
         self.assertEqual(len(self._gather("RAAF Darwin control tower.jpg")), 1)
 
 
+class SideSubjectPictures(unittest.TestCase):
+    def test_a_refused_picture_of_a_side_subject_gives_way_to_the_next(self):
+        from aidaily import covers, entities, newsshort, photoeye
+        with tempfile.TemporaryDirectory() as t:
+            f = Path(t) / "src.jpg"
+            skin_image(f, [])
+            files = iter(["Trump Tower (Manhattan) 03.jpg", "Example Corp headquarters.jpg"])
+            with mock.patch.object(covers, "cover_photo", return_value=None), \
+                    mock.patch.object(entities, "fresh_photo", side_effect=lambda *a, **k: (f, "c", next(files, ""))), \
+                    mock.patch.object(newsshort, "fetch_photo", return_value=(f, "Photo: X, CC0")), \
+                    mock.patch.object(entities, "headline_names", return_value=[]), mock.patch.object(A, "named_people", return_value=[]), \
+                    mock.patch.object(entities, "_commons_info", return_value={}), \
+                    mock.patch.object(photoeye, "refuses", side_effect=lambda p, name, *a, **k: "glasses" if "Tower" in name else ""):
+                got = A.gather(dict(POST, person="", company="Example Corp", orgs=[], venue=""), t)
+        self.assertEqual([x["name"] for x in got], ["Example Corp headquarters.jpg"])
+
+
 class BareSurname(unittest.TestCase):
     """9 Dec 2026: "Trump" looked up as a place found Trump Tower's files, and the Short opened on glasses at the Trump Grill."""
 
