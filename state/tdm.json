@@ -75,7 +75,7 @@
   "reserved": false,
   "how": "",
   "readable": false,
-  "checked": "2026-12-08T07:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "batimes.com.ar": {
   "reserved": false,
@@ -111,7 +111,7 @@
   "reserved": false,
   "how": "",
   "readable": false,
-  "checked": "2026-12-08T07:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "businessday.ng": {
   "reserved": false,
@@ -147,7 +147,7 @@
   "reserved": false,
   "how": "",
   "readable": false,
-  "checked": "2026-12-08T07:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "deepmind.google": {
   "reserved": false,
@@ -165,19 +165,19 @@
   "reserved": false,
   "how": "",
   "readable": true,
-  "checked": "2026-12-02T19:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "ecb.europa.eu": {
   "reserved": false,
   "how": "",
   "readable": true,
-  "checked": "2026-12-02T19:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "economist.com": {
   "reserved": false,
   "how": "",
   "readable": false,
-  "checked": "2026-12-08T07:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "engadget.com": {
   "reserved": false,
@@ -188,14 +188,14 @@
  "espn.com": {
   "reserved": false,
   "how": "",
-  "readable": false,
-  "checked": "2026-12-08T07:50:15+00:00"
+  "readable": true,
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "espncricinfo.com": {
   "reserved": false,
   "how": "",
   "readable": false,
-  "checked": "2026-12-08T07:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "euronews.com": {
   "reserved": false,
@@ -225,7 +225,7 @@
   "reserved": false,
   "how": "",
   "readable": false,
-  "checked": "2026-12-08T07:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "feeds.feedburner.com": {
   "reserved": false,
@@ -327,7 +327,7 @@
   "reserved": false,
   "how": "",
   "readable": false,
-  "checked": "2026-12-08T07:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "mexiconewsdaily.com": {
   "reserved": false,
@@ -345,7 +345,7 @@
   "reserved": false,
   "how": "",
   "readable": false,
-  "checked": "2026-12-08T07:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "news.google.com": {
   "reserved": false,
@@ -357,7 +357,7 @@
   "reserved": false,
   "how": "",
   "readable": false,
-  "checked": "2026-12-08T07:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "npr.org": {
   "reserved": false,
@@ -399,7 +399,7 @@
   "reserved": false,
   "how": "",
   "readable": true,
-  "checked": "2026-12-02T19:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "research.google": {
   "reserved": false,
@@ -441,13 +441,13 @@
   "reserved": false,
   "how": "",
   "readable": false,
-  "checked": "2026-12-08T07:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "sec.gov": {
   "reserved": false,
   "how": "",
   "readable": false,
-  "checked": "2026-12-08T07:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "siliconangle.com": {
   "reserved": false,
@@ -459,7 +459,7 @@
   "reserved": false,
   "how": "",
   "readable": true,
-  "checked": "2026-12-02T19:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "smh.com.au": {
   "reserved": false,
@@ -525,7 +525,7 @@
   "reserved": false,
   "how": "",
   "readable": false,
-  "checked": "2026-12-08T07:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "thenationalnews.com": {
   "reserved": false,
@@ -579,7 +579,7 @@
   "reserved": false,
   "how": "",
   "readable": false,
-  "checked": "2026-12-08T07:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "zdnet.com": {
   "reserved": false,
@@ -597,13 +597,13 @@
   "reserved": false,
   "how": "",
   "readable": true,
-  "checked": "2026-12-02T19:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "reuters.com": {
   "reserved": false,
   "how": "",
   "readable": false,
-  "checked": "2026-12-08T07:50:15+00:00"
+  "checked": "2026-12-10T02:20:22+00:00"
  },
  "arxiv.org": {
   "reserved": false,
