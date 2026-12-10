@@ -38,6 +38,7 @@ CACHE_MAX = 600
 FRAME_SIDE = 720                   # longest side of a frame sent to the model: 1080x1350 becomes 576x720
 MAX_FRAMES = 3
 ATTEMPTS = 2                       # the first look and one look after the redraw
+JUDGE_WAIT_MINUTES = 60             # a post no run has looked at for this long after its time goes out: an empty slot costs more
 MAX_ERRORS = 2                     # looks the judge could not take, after which the post goes out unjudged
 PLATFORMS = ("instagram", "facebook", "threads", "bluesky", "telegram")
 SKIP_KINDS = {"data", "digest", "reel"}   # own fixed templates with no photo and no claim of ours to judge
@@ -185,6 +186,13 @@ def settled(post):
     return q.get("verdict") == "pass" or (q.get("verdict") == "fail" and (q.get("final") or (q.get("dry") and dry())))
 
 
+def _waited(post):
+    """True when a post with no verdict has been due for JUDGE_WAIT_MINUTES: the judge's step never ran or its daily budget is spent."""
+    d = _desk()
+    due = d._stamp(post.get("publish_after") or post.get("published") or post.get("created") or "")
+    return bool(due) and d.now() - due > timedelta(minutes=JUDGE_WAIT_MINUTES)
+
+
 def block(post):
     """Why the QA gate keeps this post off every platform, "" when it may go. Reads the stored verdict only: no model, no
     network, so every send path can ask it. Silent in dry-run and with the switch off."""
@@ -204,6 +212,8 @@ def block(post):
         return ""
     # not yet judged, judged under an older render, or judged and sent back for a redraw: held back until a run has looked.
     # A web post under the crosspost bar never goes to a platform, so nothing waits for it (needs_review's own rule).
+    if not fresh and _waited(post):
+        return ""
     if post.get("status") == "queued" or (post.get("status") == "web" and (post.get("kind") or (post.get("score") or 0) >= _desk().CONFIG["social_min_score"])):
         return "qa gate: not judged yet" if not fresh else "qa gate: waiting for the redraw"
     return ""
@@ -269,7 +279,7 @@ def frames_of(post, work):
         if not local.exists():
             local = _fetch(pid, n, Path(work) / f"{pid}-{n}")
         out.append((n.rsplit(".", 1)[0], local))
-    v = post.get("video") if not post.get("ig_stills") else None
+    v = post.get("video")   # with ig_stills Instagram shows the stills, the other platforms still send the video
     if v and v.get("file") and (d.MEDIA / pid / v["file"]).exists():
         try:
             out += [(f"video {p.stem}", p) for p in video_frames(d.MEDIA / pid / v["file"], work)]
@@ -502,6 +512,11 @@ def remedy(post, path, reasons):
     if post.get("status") != "queued" and post.get("tier") != "web":
         return ""
     try:
+        if post.get("video") and reasons and all(str(r.get("frame") or "").startswith("video") for r in reasons):
+            # only the video is wrong (two headlines over each other in the Reel of 2026-12-10-1443-1): the post goes out as its stills
+            post["video_held"] = ["qa gate: " + r_text(r) for r in reasons]
+            post.pop("video")
+            return "video dropped, stills instead"
         if codes & PHOTO_CODES and post.get("photo_file"):
             problems = [d.PhotoProblem("qa gate: " + r_text(r)) for r in reasons if r["code"] in PHOTO_CODES]
             left = d.without_photo(post, path, problems, images=True)

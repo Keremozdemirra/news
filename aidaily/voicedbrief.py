@@ -82,7 +82,7 @@ def on():
 
 def eligible(post, floor, since):
     """Why a story cannot be in the brief, or "". The Short's rules (shorts.candidates) plus a second newsroom."""
-    if post.get("status") not in ("published", "web") or post.get("kind") in desk.NO_CROSSPOST or not desk.social_allowed(post):
+    if post.get("status") not in ("published", "web") or post.get("kind") in desk.NO_CROSSPOST or not desk.video_allowed(post):
         return "not on the site or not for social"
     if (post.get("score") or 0) < floor:
         return "below the score floor"

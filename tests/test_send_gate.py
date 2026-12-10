@@ -5,6 +5,7 @@ Fields, held as a website-only topic while its report was empty)."""
 import json
 import os
 from datetime import timedelta
+import unittest
 from unittest import mock
 
 from aidaily import desk, platforms, site
@@ -15,6 +16,12 @@ WILSON = "Morgan Stanley's Wilson says investors should buy US stocks now"
 OPENAI = "OpenAI is on pace to burn $45 billion in cash in 2026, The Information says"
 CHARACTER = "Bankrupt Character.AI plans to sell user data for $10M to an unnamed buyer"
 GOLD = "Gold Fields raises the cash part of its bid for Northern Star Resources"
+
+
+def setUpModule():
+    gate = mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": False})   # no post here carries a verdict; the gate has tests/test_qa.py
+    gate.start()
+    unittest.addModuleCleanup(gate.stop)
 
 
 def stamp(**kw):

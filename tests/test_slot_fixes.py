@@ -5,6 +5,7 @@ import json
 from contextlib import redirect_stdout
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+import unittest
 from unittest import mock
 
 from aidaily import desk, liveness
@@ -16,6 +17,12 @@ DAY = datetime(2026, 12, 1, tzinfo=timezone.utc)
 
 def at(hour, minute=0, day=DAY):
     return day.replace(hour=hour, minute=minute)
+
+
+def setUpModule():
+    gate = mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": False})   # no post here carries a verdict; the gate has tests/test_qa.py
+    gate.start()
+    unittest.addModuleCleanup(gate.stop)
 
 
 class Base(Tmp):

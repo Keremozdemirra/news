@@ -10,6 +10,12 @@ from aidaily import desk, instagram, photometa, render
 from test_desk import FakeIG, Tmp
 
 
+def setUpModule():
+    gate = mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": False})   # no post here carries a verdict; the gate has tests/test_qa.py
+    gate.start()
+    unittest.addModuleCleanup(gate.stop)
+
+
 class Recorder(instagram.Client):
     """Answers every Graph call from a script and records it; nothing leaves the machine."""
 
@@ -122,6 +128,7 @@ class Publish(Tmp):
         self.assertEqual(json.loads(p.read_text())["status"], "published")
 
     def test_reel_shape_posts_a_reel_with_its_cover(self):
+        self.enterContext(mock.patch.dict(desk.CONFIG["video"], {"format": "alternate"}))   # the Reel path, off in desk.json since 10 Dec 2026
         self.post(shape="reel")
         ig = VideoIG()
         self.assertEqual(desk.publish(client=ig), 1)
@@ -129,6 +136,7 @@ class Publish(Tmp):
         self.assertTrue(ig.calls[0][2].endswith("/a/cover.jpg"))
 
     def test_refused_video_publishes_the_stills_in_the_same_run(self):
+        self.enterContext(mock.patch.dict(desk.CONFIG["video"], {"format": "alternate"}))   # the Reel path, off in desk.json since 10 Dec 2026
         p = self.post(shape="reel")
         ig = VideoIG(reject=True)
         self.assertEqual(desk.publish(client=ig), 1)
@@ -162,6 +170,8 @@ class Checks(unittest.TestCase):
         self.assertTrue(desk.video_problems(self.base(headline="Another story")))
         self.assertTrue(desk.video_problems(self.base(photo_file="Other.jpg")))
         self.assertTrue(desk.video_problems(self.base(shape="square")))
+        with mock.patch.dict(desk.CONFIG["video"], {"format": "card"}):   # a Reel built before the switch goes out as its stills
+            self.assertIn("one-photo Reel is off", " ".join(desk.video_problems(self.base(shape="reel"))))
 
     def test_audit_holds_a_video_that_skipped_its_check(self):
         post = self.base(spec=["frame rate 25/1"])

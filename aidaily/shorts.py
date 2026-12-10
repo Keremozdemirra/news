@@ -574,7 +574,7 @@ def candidates():
     refused = (st.get("refused") or {}).get(f"{desk.now():%Y-%m-%d}") or {}
     rows = []
     for p, _ in desk.posts():
-        if p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST or not desk.social_allowed(p):
+        if p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST or not desk.video_allowed(p):
             continue
         if p["id"] in refused:
             continue
@@ -682,7 +682,7 @@ def brief_pool():
     told_ids, told = used_stories(_state())
     rows, seen = [], set(told)
     for p, _ in desk.posts():
-        if p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST or not desk.social_allowed(p) or p["id"] in told_ids:
+        if p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST or not desk.video_allowed(p) or p["id"] in told_ids:
             continue
         when = _dt(p["published"]) if p.get("published") else None
         if not when or when < since or (p.get("score") or 0) < floor or _norm(p["headlines"][0]) in seen:

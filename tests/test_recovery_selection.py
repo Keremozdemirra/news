@@ -14,6 +14,12 @@ from aidaily import desk, liveness
 from test_desk import FakeIG as _FakeIG, Tmp
 
 
+def setUpModule():
+    gate = mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": False})   # no post here carries a verdict; the gate has tests/test_qa.py
+    gate.start()
+    unittest.addModuleCleanup(gate.stop)
+
+
 class FakeIG(_FakeIG):
     def post_carousel(self, urls, caption, **kw):  # alt texts and the like: the fixture carries a photo
         return super().post_carousel(urls, caption)

@@ -3,6 +3,7 @@ covers sent as images; since 2026-12-02 (owner: no social post without a visual)
 import json
 import urllib.parse
 from pathlib import Path
+import unittest
 from unittest import mock
 
 from aidaily import desk, insights, platforms
@@ -11,6 +12,12 @@ from test_platforms import Env, Fake, post
 
 def bare(**kw):
     return post(layout="type", **kw)
+
+
+def setUpModule():
+    gate = mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": False})   # no post here carries a verdict; the gate has tests/test_qa.py
+    gate.start()
+    unittest.addModuleCleanup(gate.stop)
 
 
 class TextPlatforms(Env):

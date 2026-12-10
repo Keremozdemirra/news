@@ -35,7 +35,14 @@ class Plan(Tmp):
     def setUp(self):
         super().setUp()
         # the mix rules, with the Instagram video shapes on (desk.json may hold them off while their overlay is redrawn)
-        self.enterContext(mock.patch.dict(desk.CONFIG["video"], {"instagram": True}))
+        self.enterContext(mock.patch.dict(desk.CONFIG["video"], {"instagram": True, "format": "alternate"}))
+
+    def test_the_one_photo_reel_is_off(self):
+        """10 Dec 2026, the Reel of 2026-12-10-1443-1: two headlines over each other, a third of the frame black. The moving card only."""
+        with mock.patch.dict(desk.CONFIG["video"], {"format": "card"}):
+            self.sent("b", 50, video=CARD)
+            self.sent("c", 10)
+            self.assertEqual(desk.plan_format(True), "card")
 
     def test_instagram_video_off_gives_a_photo_post(self):
         with mock.patch.dict(desk.CONFIG["video"], {"instagram": False}):

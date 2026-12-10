@@ -258,6 +258,7 @@ class Run(Choice):
         gate = mock.patch.object(videogate, "check", return_value=[])  # the renders here write three bytes, not video: the gate has tests/test_videogate.py
         gate.start()
         self.addCleanup(gate.stop)
+        self.enterContext(mock.patch.object(SH, "qa_gate", return_value=""))   # no frames in three bytes either: tests/test_qa.py
 
     def render(self, p, out, **kw):
         Path(out).write_bytes(b"mp4")

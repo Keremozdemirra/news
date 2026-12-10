@@ -23,6 +23,12 @@ def ig(reach, shares=0, saved=0):
     return {"metrics": {"instagram": {"reach": reach, "shares": shares, "saved": saved}}}
 
 
+def setUpModule():
+    gate = mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": False})   # no post here carries a verdict; the gate has tests/test_qa.py
+    gate.start()
+    unittest.addModuleCleanup(gate.stop)
+
+
 class Value(unittest.TestCase):
     def test_instagram_is_sends_and_saves_per_reach_and_needs_reach(self):
         self.assertAlmostEqual(insights.value("instagram", {"reach": 100, "shares": 3, "saved": 2}), 0.05)

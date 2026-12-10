@@ -5,6 +5,7 @@ import json
 import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+import unittest
 from unittest import mock
 
 from aidaily import desk, insights
@@ -17,6 +18,12 @@ def sent(post, name, hours_ago=1, at=None):
 
 
 REAL = json.loads(Path(__file__).resolve().parent.parent.joinpath("desk.json").read_text())
+
+
+def setUpModule():
+    gate = mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": False})   # no post here carries a verdict; the gate has tests/test_qa.py
+    gate.start()
+    unittest.addModuleCleanup(gate.stop)
 
 
 class Pacing(Tmp):
