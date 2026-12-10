@@ -88,11 +88,11 @@
  "credit": "",
  "credit_file": "",
  "logo_meta": [],
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "visual gate: empty band 22% of the canvas deep"
- ],
- "reaudits": 3,
- "reaudit_gate": 10
+ "reaudits": 1,
+ "reaudit_gate": 11,
+ "reaudited": "2026-12-10T11:41:08+00:00",
+ "released_late": true,
+ "published": "2026-12-10T11:41:08+00:00"
 }

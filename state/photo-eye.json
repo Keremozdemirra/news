@@ -2,9 +2,9 @@
  "cache": {},
  "days": {
   "2026-12-10": {
-   "calls": 5,
+   "calls": 9,
    "refused": 0,
-   "error": 5
+   "error": 9
   }
  }
 }
