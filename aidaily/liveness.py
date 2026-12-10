@@ -460,6 +460,16 @@ def live_verify(rows, t):
         return [("live-verify-broken", f"The live check's alarm read failed: {type(e).__name__}: {str(e)[:120]}")]
 
 
+def photo_eye_alarms(t):
+    """The picture check that cannot see (photoeye.alarms). Never raises."""
+    try:
+        from . import photoeye
+        return photoeye.alarms(t)
+    except Exception as e:  # noqa: BLE001
+        print(f"photo eye alarms not read: {str(e)[:120]}")
+        return []
+
+
 def qa_alarms(rows, t):
     """The QA gate's two alarms (qa.alarms): posts it kept off social, and a judge that cannot run. Never raises."""
     try:
@@ -474,4 +484,4 @@ def problems(t=None, rows=None):
     t = t or desk.now()
     rows = rows if rows is not None else [p for p, _ in desk.posts()]
     return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + big_story_dropped(rows, t) + strong_held(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + instagram_insights_refused(t) + duplicates(rows, t) + token_dates(t.date()) + selfrun.problems(t) + meta_blocked(t)
-            + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})) + step_failures(t) + live_verify(rows, t) + qa_alarms(rows, t))
+            + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})) + step_failures(t) + live_verify(rows, t) + qa_alarms(rows, t) + photo_eye_alarms(t))

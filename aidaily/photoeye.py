@@ -98,3 +98,16 @@ def refuses(path, file_, story, cats="", runner=subprocess.run):
         print(f"photo eye: refused {file_!r}: {why}")
         return "the picture does not show the story: " + why
     return ""
+
+
+def alarms(t):
+    """[(key, message)] for the health issue when the last day's looks mostly failed: a check that cannot see lets every photo through."""
+    from . import desk
+    if not desk.growth("photo_eye"):
+        return []
+    day = (desk._load(desk.STATE / STATE_FILE, {}).get("days") or {}).get(f"{t:%Y-%m-%d}") or {}
+    calls, bad = day.get("calls", 0), day.get("error", 0)
+    if calls < 4 or bad * 2 < calls:
+        return []
+    return [("photo-eye-blind", f"The picture check could not look at {bad} of {calls} photos today, so they ran unseen (aidaily/photoeye.py; "
+             "the reason is in the daily run's log, \"photo eye: could not look\").")]

@@ -49,6 +49,22 @@ class Eye(unittest.TestCase):
             self.assertEqual(photoeye.refuses(FIX, "Rink.jpg", STORY, runner=run), "")
         run.assert_not_called()
 
+    def test_a_check_that_cannot_see_raises_the_alarm(self):
+        """10 Dec 2026: its first day in CI it had no Pillow, every look failed and nothing said so."""
+        broken = mock.Mock(return_value=SimpleNamespace(returncode=1, stdout="", stderr="x"))
+        for n in range(4):
+            self.assertEqual(photoeye.alarms(desk.now()), [])
+            photoeye.refuses(FIX, f"{n}.jpg", STORY, runner=broken)
+        self.assertEqual(photoeye.alarms(desk.now())[0][0], "photo-eye-blind")
+
+    def test_every_job_that_looks_has_what_it_needs(self):
+        root = Path(__file__).resolve().parent.parent / ".github" / "workflows"
+        daily, publish = (root / "daily.yml").read_text(), (root / "publish.yml").read_text()
+        self.assertLess(daily.index("requirements-build.txt"), daily.index("PHOTO_EYE"))
+        for step in publish.split("      - name: "):
+            if "PHOTO_EYE" in step:
+                self.assertIn("requirements-build.txt", step)
+
     def test_the_day_has_a_cap(self):
         run = says(True)
         with mock.patch.object(photoeye, "DAILY_CALLS", 1):
