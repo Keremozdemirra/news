@@ -26,6 +26,6 @@
   "strong-story-held": "10 strong stories are held and nothing on the story is out: 2026-12-09-1427-1 (10.6) \"Israel's Eisenkot gets coalition deal with ultra-Orthodox party\": visual gate: empty band 25% of the canvas deep; 2026-12-09-1934-1 (9.7) 'Fed votes 12-0 to raise its benchmark interest rate': headline number 0 is not in the dek or report; headline number 12 is not in the dek or report; 2026-12-10-1016-1 (9.6) 'DeepSeek targets $250 billion valuation in Shanghai IPO, sources say': photo 'Shanghai skyline.jpg' shows nothing the headline or dek names; photo could not be dropped: its card was not redrawn (visual gate on n; and 7 more.",
   "live-verify-stale": "The live check has not run since 2026-12-10 07:58 UTC.",
   "qa-gate-kept": "The QA gate kept 1 post off social in the last 24 hours (web only): 2026-12-10-1741-2 'Lawmaker says FBI jobs portal hack hit at least 10': other: The cover headline reads 'Lawmaker says FBI portal hack hit at least 100,000' and stops without 'people'. It also drops 'jobs' from t.",
-  "quality-drift": "Writer quality drift on 2026-12-10: the voice gate rejects 11% of the writer's output (42 of 366) against 5% over the previous 7 days. Writers that day: {'claude-sonnet-5-5': 60}"
+  "quality-drift": "Writer quality drift on 2026-12-10: the voice gate rejects 12% of the writer's output (43 of 373) against 5% over the previous 7 days. Writers that day: {'claude-sonnet-5-5': 62}"
  }
 }
