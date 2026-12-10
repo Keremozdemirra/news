@@ -453,5 +453,20 @@
   "at": "2026-12-10T03:19:48+00:00",
   "n": 1,
   "why": "x_post: points back 'It', not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline": {
+  "at": "2026-12-10T05:04:38+00:00",
+  "n": 1,
+  "why": "repeats recent headline R23"
+ },
+ "https://www.lemonde.fr/en/pixels/article/2026/12/10/cybersecurity-faces-new-threats-as-ai-makes-rapid-advances_6799967_13.html": {
+  "at": "2026-12-10T05:04:38+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/": {
+  "at": "2026-12-10T05:05:38+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

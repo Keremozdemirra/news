@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-10-0504-2",
+ "batch": "2026-12-10-0504",
+ "n": 2,
+ "created": "2026-12-10T05:05:03+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "World Mechanics launches with $30M pre-seed led by a16z for physical AI\n\nWorld Mechanics · AI\n\nWorld Mechanics, a public benefit corporation founded this year, develops interpretability for world models and physical AI. The $30 million pre-seed funding is meant to help people understand AI systems that work in the physical world and deploy them more safely.\n\nReported by TechCrunch; SiliconANGLE.\nFull article and sources: boardread.news/s/2026-12-10-0504-2\n\nSend this on if you build or invest in physical AI.\n\n#worldmechanics #a16z #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261209/p62#a261209p62"
+ ],
+ "links": [
+  "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
+  "https://www.techmeme.com/261209/p62#a261209p62"
+ ],
+ "headlines": [
+  "World Mechanics launches with $30M pre-seed led by a16z for physical AI"
+ ],
+ "cover": "World Mechanics launches with $30M pre-seed led by a16z",
+ "share_for": "if you build or invest in physical AI",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.345,
+ "figure": "$30M",
+ "company": "World Mechanics",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "robotic arm",
+ "orgs": [
+  "World Mechanics",
+  "a16z"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "World Mechanics, a public benefit corporation founded this year, develops interpretability for world models and physical AI.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The $30 million pre-seed funding is meant to help people understand AI systems that work in the physical world and deploy them more safely.",
+ "supported": "79e543991172",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "TechCrunch",
+  "SiliconANGLE"
+ ],
+ "coverage": [
+  [
+   "SiliconANGLE",
+   "2026-12-09T18:00:05+00:00"
+  ],
+  [
+   "TechCrunch",
+   "2026-12-10T04:15:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 30,
+    "s": "$30M",
+    "quote": "… launches with a $30M pre-seed led by a16z …",
+    "outlet": "TechCrunch",
+    "url": "https://www.techmeme.com/261209/p62#a261209p62",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 4,
+    "s": "$30 million",
+    "quote": "… Mechanics PBC formally launched today with $30 million in new funding to …",
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "World Mechanics launches with $30M pre-seed led by a16z for physical AI",
+  "figure": "$30M",
+  "rows": [
+   {
+    "outlet": "TechCrunch",
+    "url": "https://www.techmeme.com/261209/p62#a261209p62",
+    "span": "launches with a $30M pre-seed led by a16z — Understanding what goes",
+    "figure": "$30M",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
+    "span": "Physical artificial intelligence interpretability startup World Mechanics PBC formally launched today with",
+    "figure": "$30M",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T05:05:03+00:00",
+ "story": ""
+}

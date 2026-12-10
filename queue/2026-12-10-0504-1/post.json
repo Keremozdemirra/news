@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-10-0504-1",
+ "batch": "2026-12-10-0504",
+ "n": 1,
+ "created": "2026-12-10T05:04:57+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Adidas Campus 00s.jpg",
+   "credit": "Photo: LeDroider, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "LeDroider",
+    "licence": "CC0",
+    "file": "Adidas Campus 00s.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Adidas_Campus_00s.jpg",
+    "title": "Adidas Campus 00s",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea fines Adidas Korea 255 million won over retailer ordering limits\n\nAdidas (Xetra: ADS) · Business\n\nThe Fair Trade Commission says Adidas Korea limited which items lower-rated retailers could order. The commission decided Thursday to fine the German brand's South Korean arm 255 million won ($193,260) for violating the Fair Agency Transaction Act.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-10-0504-1\n\nSend this on if you sell sportswear through retailers in South Korea.\n\n#adidas #adidaskorea #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10965582"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10965582"
+ ],
+ "headlines": [
+  "South Korea fines Adidas Korea 255 million won over retailer ordering limits"
+ ],
+ "cover": "South Korea fines Adidas Korea 255 million won",
+ "share_for": "if you sell sportswear through retailers in South Korea",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Adidas Campus 00s.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Adidas Campus 00s.jpg",
+ "score": 8.5,
+ "figure": "255 million won",
+ "company": "Adidas",
+ "ticker": {
+  "exchange": "Xetra",
+  "symbol": "ADS"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Adidas store",
+ "orgs": [
+  "Adidas",
+  "Adidas Korea",
+  "Fair Trade Commission"
+ ],
+ "venue": "Korea Fair Trade Commission",
+ "logo_names": [
+  "Adidas"
+ ],
+ "dek": "The Fair Trade Commission says Adidas Korea limited which items lower-rated retailers could order.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The commission decided Thursday to fine the German brand's South Korean arm 255 million won ($193,260) for violating the Fair Agency Transaction Act. Adidas Korea graded retailers by store location, sales and size, which put lower-rated stores at a disadvantage, the commission says.",
+ "supported": "19fdf82aff6e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-10T13:36:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 31,
+    "s": "255 million",
+    "quote": "… to fine German fashion brand Adidas 255 million won ($193,260) for restricting …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10965582",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 76,
+    "s": "255 million",
+    "quote": "… to fine German fashion brand Adidas 255 million won ($193,260) for restricting …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10965582",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 93,
+    "s": "$193,260",
+    "quote": "… fashion brand Adidas 255 million won ($193,260) for restricting which items retailers …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10965582",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10965582"
+ ],
+ "credit": "Photo: LeDroider, CC0, via Wikimedia Commons",
+ "credit_file": "Adidas Campus 00s.jpg",
+ "logo_meta": [
+  {
+   "name": "Adidas",
+   "file": "Adidas 2022 logo.svg",
+   "licence": "Public domain",
+   "creator": "Adidas",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Adidas_2022_logo.svg",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "photo_meta": {
+  "creator": "LeDroider",
+  "licence": "CC0",
+  "file": "Adidas Campus 00s.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Adidas_Campus_00s.jpg",
+  "title": "Adidas Campus 00s",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T05:04:57+00:00",
+ "story": ""
+}

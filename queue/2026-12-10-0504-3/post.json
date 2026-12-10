@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-10-0504-3",
+ "batch": "2026-12-10-0504",
+ "n": 3,
+ "created": "2026-12-10T05:05:09+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 24% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "American Bar Association loses federal role accrediting law schools\n\nAmerican Bar Association · Politics\n\nUnder Secretary of Education Nicholas Kent told the ABA its status as designated accreditor is \"terminated, effective immediately.\" The department found the association's accreditation division was not sufficiently independent, ending its 74-year run as federally recognized accreditor.\n\nReported by Business Insider; The Guardian; CNBC.\nFull article and sources: boardread.news/s/2026-12-10-0504-3\n\nSend this on if you run or attend a law school.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/trump-administration-strips-american-bar-associations-oversight-power-2026-12"
+ ],
+ "links": [
+  "https://www.businessinsider.com/trump-administration-strips-american-bar-associations-oversight-power-2026-12",
+  "https://www.cnbc.com/2026/12/10/trump-american-bar-association-accrediting-law-schools.html",
+  "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor"
+ ],
+ "headlines": [
+  "American Bar Association loses federal role accrediting law schools"
+ ],
+ "cover": "ABA loses federal role accrediting law schools",
+ "share_for": "if you run or attend a law school",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.66,
+ "figure": "",
+ "company": "American Bar Association",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "law school",
+ "orgs": [
+  "American Bar Association",
+  "Education Department"
+ ],
+ "venue": "United States Department of Education",
+ "logo_names": [],
+ "dek": "Under Secretary of Education Nicholas Kent told the ABA its status as designated accreditor is \"terminated, effective immediately.\"",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The department found the association's accreditation division was not sufficiently independent, ending its 74-year run as federally recognized accreditor. Schools can still receive accreditation from the ABA but may need another accreditor to receive federal student aid. Department staff had recommended ending the relationship.",
+ "supported": "addeec6b8853",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "The Guardian",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-10T00:53:20+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-10T01:26:18+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-10T02:51:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 107,
+    "s": "74",
+    "quote": "… Wednesday ended the ⁠American Bar Association’s 74-year run as the federally recognized …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.businessinsider.com/trump-administration-strips-american-bar-associations-oversight-power-2026-12",
+  "https://www.cnbc.com/2026/12/10/trump-american-bar-association-accrediting-law-schools.html",
+  "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: empty band 24% of the canvas deep"
+ ]
+}

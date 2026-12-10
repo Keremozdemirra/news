@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-10-0504-4",
+ "batch": "2026-12-10-0504",
+ "n": 4,
+ "created": "2026-12-10T05:05:20+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C..jpg",
+   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0",
+    "file": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C..jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:International_Monetary_Fund_%28IMF%29_Building_-_700_19th_St_NW_-_Washington_D.C..jpg",
+    "title": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C.",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "IMF approves $203 million financing program for Niger\n\nNiger · Economy\n\nThe $203 million arrangement runs 38 months under the Extended Credit Facility and releases about $3 million to Niger immediately. The approval was announced on December 8, 2026, and the remaining funds are available under the program's terms.\n\nReported by AllAfrica.\nFull article and sources: boardread.news/s/2026-12-10-0504-4\n\nSend this on if you lend to or invest in Niger.\n\n#niger #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://allafrica.com/stories/202612100005.html"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612100005.html"
+ ],
+ "headlines": [
+  "IMF approves $203 million financing program for Niger"
+ ],
+ "share_for": "if you lend to or invest in Niger",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C..jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C..jpg",
+ "score": 8.407,
+ "figure": "$203 million",
+ "company": "Niger",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Niamey",
+ "orgs": [
+  "International Monetary Fund",
+  "Niger"
+ ],
+ "venue": "International Monetary Fund",
+ "logo_names": [],
+ "dek": "The $203 million arrangement runs 38 months under the Extended Credit Facility and releases about $3 million to Niger immediately.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The approval was announced on December 8, 2026, and the remaining funds are available under the program's terms.",
+ "supported": "17f7f1c05b1d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-10T04:26:58+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 13,
+    "s": "$203 million",
+    "quote": "… IMF Approves $203m to Support Niger's Growth …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612100005.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "$203 million",
+    "quote": "… IMF Approves $203m to Support Niger's Growth …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612100005.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 34,
+    "s": "38",
+    "quote": "… will run for 38 months under the IMF's Extended Credit Facility …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612100005.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 98,
+    "s": "$3 million",
+    "quote": "The approval allows Niger to receive approximately $3 million immediately …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612100005.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://allafrica.com/stories/202612100005.html"
+ ],
+ "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C..jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Tony Webster",
+  "licence": "CC BY 2.0",
+  "file": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C..jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:International_Monetary_Fund_%28IMF%29_Building_-_700_19th_St_NW_-_Washington_D.C..jpg",
+  "title": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C.",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T05:05:20+00:00",
+ "story": ""
+}

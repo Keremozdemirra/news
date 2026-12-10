@@ -1919,6 +1919,16 @@
      "period": "2026-11-01"
     }
    ]
+  },
+  {
+   "at": "2026-12-10T05:01:13+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLXUxYWNSeGtVT25Hd0dIQzZpM2pKRDJaN1pQNzI4eHgyUnNiRnkwUHpEekJHTnNudVd1c2dQTUNJNXNEUkozRk1jNDVvcy1TSWlqSkkyWjVFYXpXS3FUUzRYV1NqSXlLeWE3TEh0QTZlaFB3LWoydVgwamRoRV9LNC1YT01JVmJudnJZekQxVno0U01BQUVjQ3ZCR1RMaGQ3Vy1LTWlId21zTmd2SS1ucmNFbmNmZFU?oc=5",
+    "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

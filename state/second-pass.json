@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T15:19:57+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T15:21:23+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T15:53:44+00:00",
    "checked": 6,
    "held": 3,
@@ -1199,70 +1187,21 @@
    "checked": 4,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T05:04:13+00:00",
+   "checked": 10,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T05:05:38+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-   "headline": "Anthropic bans use of Claude for research into cracking encryption",
-   "claim": "C",
-   "text": "Anthropic bans Claude use for cracking encryption",
-   "why": "Drops 'research' qualifier; widens ban to cracking itself.",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T03:39:02+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-   "headline": "US Senate fails to advance bid to block Trump's Saudi nuclear deal",
-   "claim": "C",
-   "text": "Senate fails to block Trump's Saudi nuclear deal",
-   "why": "Drops 'advance bid' qualifier; implies the block itself failed.",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T03:39:02+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/indonesia-s-first-ipo-since-msci-threat-pops-25-in-rare-debut",
-   "headline": "Bumi Atsiri Prima shares jump 25% in Indonesia IPO debut",
-   "claim": "S1",
-   "text": "Debuts have been rare in Indonesia since the MSCI warning.",
-   "why": "Source says first IPO since warning; 'rare' is not stated.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T03:39:02+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-   "headline": "US Senate fails to advance bid to block Trump's Saudi nuclear deal",
-   "claim": "H",
-   "text": "US Senate fails to advance bid to block Trump's Saudi nuclear deal",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T03:39:02+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/malaysia-presses-on-with-long-running-corporate-mafia-probe",
-   "headline": "Malaysia presses on with probe of alleged plot to oust executives",
-   "claim": "H",
-   "text": "A minister says the inquiry into businessmen and anti-graft officials allegedly working together continues after running for a long time.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T03:39:02+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-   "headline": "Anthropic bans use of Claude for cracking encryption",
-   "claim": "W",
-   "text": "Claude users researching encryption algorithms lose access to the chatbot for that work.",
-   "why": "Ban covers cracking research only, not all encryption research",
-   "verdict": "line dropped",
-   "at": "2026-12-09T04:13:58+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
-   "headline": "US Treasury chief Bessent says Iran's economic collapse is accelerating",
-   "claim": "H",
-   "text": "US Treasury chief Bessent says Iran's economic collapse is accelerating",
-   "why": "Source says 'US', not Bessent, made the collapse claim",
-   "at": "2026-12-09T04:13:58+00:00"
-  },
   {
    "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
    "headline": "US Senate rejects motion to block Trump's nuclear deal with Saudi Arabia",
@@ -3738,6 +3677,66 @@
    "text": "Brendan Sorsby says he should have taken accountability sooner",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T04:33:28+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+   "headline": "US House passes bill banning Chinese cars for 15 years",
+   "claim": "S2",
+   "text": "Supporters present it as a way to shield American industry.",
+   "why": "Source states purpose outright; copy adds 'supporters present it'",
+   "verdict": "line dropped",
+   "at": "2026-12-10T05:04:13+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10965518",
+   "headline": "Korean household bank loans hit record 1,208.6 trillion won ($917 billion)",
+   "claim": "C",
+   "text": "Korean household loans hit record 1,208.6 trillion won",
+   "why": "Drops 'bank'; source figure covers loans by banks only",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T05:04:13+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/us-south-korea-shared-goals-north-nuclear-6660676",
+   "headline": "US and South Korea call North Korea's denuclearization a shared goal",
+   "claim": "C",
+   "text": "US, South Korea call denuclearization a shared goal",
+   "why": "Drops 'North Korea's'; claims denuclearization generally",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T05:04:13+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+   "headline": "US House passes bill banning Chinese cars for 15 years",
+   "claim": "H",
+   "text": "US House passes bill banning Chinese cars for 15 years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T05:04:13+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612100052.html",
+   "headline": "Ethiopian Airlines to manage Mozambique's state carrier Air Mozambique",
+   "claim": "H",
+   "text": "Ethiopian Airlines chief Mesfin Tasew says the carrier will run the airline day to day but will take no ownership stake in it.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T05:04:13+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10965518",
+   "headline": "Korean household bank loans hit record 1,208.6 trillion won ($917 billion)",
+   "claim": "H",
+   "text": "Korean household bank loans hit record 1,208.6 trillion won ($917 billion)",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T05:04:13+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/us-south-korea-shared-goals-north-nuclear-6660676",
+   "headline": "US and South Korea call North Korea's denuclearization a shared goal",
+   "claim": "H",
+   "text": "US and South Korea call North Korea's denuclearization a shared goal",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T05:04:13+00:00"
   }
  ]
 }
