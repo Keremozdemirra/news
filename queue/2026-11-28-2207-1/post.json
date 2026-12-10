@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-11-28T22:07:48+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Chiang Wan-an Mayoral Election Advert Flyer (cropped).jpg",
-   "credit": "Photo: National Cultural Memory Bank 2.0 Online Curatorial Platform (National Taiwan History Museum), CC BY 3.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "National Cultural Memory Bank 2.0 Online Curatorial Platform (National Taiwan History Museum)",
-    "licence": "CC BY 3.0",
-    "file": "Chiang Wan-an Mayoral Election Advert Flyer (cropped).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Chiang_Wan-an_Mayoral_Election_Advert_Flyer_%28cropped%29.jpg",
-    "title": "Chiang Wan-an Mayoral Election Advert Flyer (cropped)",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "tier": "instagram",
  "cards": [
@@ -42,7 +28,7 @@
   "news"
  ],
  "topic": "Politics",
- "photo_file": "Chiang Wan-an Mayoral Election Advert Flyer (cropped).jpg",
+ "photo_file": "Chiang Wan-an 20240106 01.jpg",
  "photo_kind": "person",
  "photo_alt": "",
  "score": 8.272,
@@ -72,8 +58,8 @@
   "https://www.bloomberg.com/news/videos/2026-11-28/taiwan-s-dpp-concedes-taipei-race-gains-key-cities-video",
   "https://www.straitstimes.com/asia/east-asia/taiwans-ruling-dpp-concedes-taipei-race-gains-key-cities"
  ],
- "credit": "Photo: National Cultural Memory Bank 2.0 Online Curatorial Platform (National Taiwan History Museum), CC BY 3.0, via Wikimedia Commons",
- "credit_file": "Chiang Wan-an Mayoral Election Advert Flyer (cropped).jpg",
+ "credit": "Photo: 曾 成訓, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Chiang Wan-an 20240106 01.jpg",
  "video": {
   "shape": "card",
   "file": "video.mp4",
@@ -145,11 +131,13 @@
   }
  },
  "photo_meta": {
-  "creator": "National Cultural Memory Bank 2.0 Online Curatorial Platform (National Taiwan History Museum)",
-  "licence": "CC BY 3.0",
-  "file": "Chiang Wan-an Mayoral Election Advert Flyer (cropped).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Chiang_Wan-an_Mayoral_Election_Advert_Flyer_%28cropped%29.jpg",
-  "title": "Chiang Wan-an Mayoral Election Advert Flyer (cropped)",
+  "creator": "曾 成訓",
+  "licence": "CC BY 2.0",
+  "file": "Chiang Wan-an 20240106 01.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Chiang_Wan-an_20240106_01.jpg",
+  "title": "Chiang Wan-an 20240106 01",
   "source": "wikimedia-commons"
- }
+ },
+ "photo_alt_file": "Chiang Wan-an 20240106 01.jpg",
+ "logo_meta": []
 }
