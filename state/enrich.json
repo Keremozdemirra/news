@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T13:22:09+00:00",
-   "url": "https://www.straitstimes.com/asia/se-asia/exxonmobil-to-divest-from-indonesias-cepu-oil-and-gas-block-upstream-regulator-says",
-   "urls": [
-    "https://www.straitstimes.com/asia/se-asia/exxonmobil-to-divest-from-indonesias-cepu-oil-and-gas-block-upstream-regulator-says"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-08T13:57:06+00:00",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-   "urls": [
-    "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american"
-   ],
-   "facts": 1
-  },
-  {
    "at": "2026-12-08T14:36:42+00:00",
    "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-what-the-supreme-court-has-said-recently-about-other-voting-rules",
    "urls": [
@@ -1800,6 +1784,57 @@
      "period": "2026-11-01"
     }
    ]
+  },
+  {
+   "at": "2026-12-10T14:01:44+00:00",
+   "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+    "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-10T14:01:44+00:00",
+   "url": "https://www.channelnewsasia.com/business/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator-6702336",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRWlyaWFoajhGQVQ5RUliVzdoSHhlblNhcUpkd19kU0dOTTlUQ1FLMVROSmF4MFB6WTVpbHZMUy1VQjYyWU8xS2laWVdIUHJNZWpNcHR1VGsyTWtLdTcyRXZJUFNVSGtKNTNBMjVJT2RUa2p5dXVhOTkwT1BoRFFjb05CM1lDTmduYXZKNjc2Z2JzVEx0bmNrdnlJZjMzWDFLcFNMNndXZw?oc=5",
+    "https://www.channelnewsasia.com/business/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator-6702336"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Getty Images Holdings reported revenue of $234.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Nov 16, 2026, against $240.0 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828026074191/0001628280-26-074191-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001898496 10-Q filed 2026-11-16: 2026-07-01 to 2026-09-30 val 234029000; year earlier 2025-07-01 to 2025-09-30 val 240044000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001898496/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Getty Images Holdings reported net income of $21.6 million for the quarter ended Sep 30, 2025, in its 10-Q filed Nov 10, 2025, against a net loss of $2.5 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828025051077/0001628280-25-051077-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001898496 10-Q filed 2025-11-10: 2025-07-01 to 2025-09-30 val 21618000; year earlier 2024-07-01 to 2024-09-30 val -2527000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001898496/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2025-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-10T14:01:44+00:00",
+   "url": "https://www.theglobeandmail.com/world/article-nvidia-ceo-jensen-huang-us-lawmakers-classified-intelligence-briefing/",
+   "urls": [
+    "https://www.channelnewsasia.com/world/us-lawmakers-grill-nvidia-ceo-jensen-huang-briefing-6696116",
+    "https://www.theglobeandmail.com/world/article-nvidia-ceo-jensen-huang-us-lawmakers-classified-intelligence-briefing/"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

@@ -137,12 +137,24 @@
    "why": "Close-up portrait of a gray-haired man in glasses and leather jacket, titled as Jensen Huang.",
    "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
    "at": "2026-12-10T13:26:10+00:00"
+  },
+  "b4a041f560ae920dab5e": {
+   "ok": false,
+   "why": "Supermarket parsley and green onions with a 99¢ price tag; generic stand-in, not tied to the BEA story.",
+   "file": "Parsley for 99 cents, and other vegetables, in supermarket in Clearwater, Florida, US on 25 September 2020.jpg",
+   "at": "2026-12-10T14:07:08+00:00"
+  },
+  "de4ed1bcf281a5db9a9e": {
+   "ok": false,
+   "why": "Generic skyline of glass office towers at dusk (Istanbul Financial Center), not the central bank's building.",
+   "file": "IFM Görsel (cropped).jpg",
+   "at": "2026-12-10T14:07:12+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 32,
-   "refused": 7,
+   "calls": 34,
+   "refused": 9,
    "error": 9
   }
  }
