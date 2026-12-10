@@ -25,6 +25,9 @@ _exact = mock.patch.object(copy, "HEADLINE_EXACT", False)
 
 def setUpModule():
     _exact.start()
+    gate = mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": False})   # no post here carries a verdict; the gate has tests/test_qa.py
+    gate.start()
+    unittest.addModuleCleanup(gate.stop)
 
 
 def tearDownModule():

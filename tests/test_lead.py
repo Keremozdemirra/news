@@ -3,12 +3,19 @@ import json
 import os
 from contextlib import redirect_stdout
 from datetime import timedelta
+import unittest
 from unittest import mock
 
 from aidaily import desk, platforms, site
 from test_desk import FakeIG as _FakeIG, Tmp
 from test_platforms import SECRETS
 from test_tiers import stamp
+
+
+def setUpModule():
+    gate = mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": False})   # no post here carries a verdict; the gate has tests/test_qa.py
+    gate.start()
+    unittest.addModuleCleanup(gate.stop)
 
 
 class FakeIG(_FakeIG):

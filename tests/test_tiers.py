@@ -2,6 +2,7 @@ import json
 import os
 from datetime import timedelta
 from pathlib import Path
+import unittest
 from unittest import mock
 
 from aidaily import desk, platforms, site
@@ -10,6 +11,12 @@ from test_platforms import SECRETS
 
 def stamp(**kw):
     return (desk.now() - timedelta(**kw)).isoformat(timespec="seconds")
+
+
+def setUpModule():
+    gate = mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": False})   # no post here carries a verdict; the gate has tests/test_qa.py
+    gate.start()
+    unittest.addModuleCleanup(gate.stop)
 
 
 class Day(Tmp):

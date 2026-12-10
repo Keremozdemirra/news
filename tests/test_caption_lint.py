@@ -70,6 +70,12 @@ MORGAN = post(id="2026-11-30-1028-1", topic="Markets", company="Morgan Stanley",
                           "Boardread · Markets", "#markets #morganstanley", AI))
 
 
+def setUpModule():
+    gate = mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": False})   # no post here carries a verdict; the gate has tests/test_qa.py
+    gate.start()
+    unittest.addModuleCleanup(gate.stop)
+
+
 class Tags(unittest.TestCase):
     def setUp(self):
         setUp_growth(self)

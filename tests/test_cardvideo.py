@@ -10,6 +10,12 @@ from aidaily import desk, instagram, photometa, render
 from test_desk import FakeIG, Tmp
 
 
+def setUpModule():
+    gate = mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": False})   # no post here carries a verdict; the gate has tests/test_qa.py
+    gate.start()
+    unittest.addModuleCleanup(gate.stop)
+
+
 class Recorder(instagram.Client):
     """Answers every Graph call from a script and records it; nothing leaves the machine."""
 

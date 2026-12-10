@@ -30,6 +30,12 @@ def story(**kw):
     return dict(STORY, **kw)
 
 
+def setUpModule():
+    gate = mock.patch.dict(desk.CONFIG["growth"], {"qa_gate": False})   # no post here carries a verdict; the gate has tests/test_qa.py
+    gate.start()
+    unittest.addModuleCleanup(gate.stop)
+
+
 class Log(unittest.TestCase):
     def test_the_figure_is_the_headlines_money_or_share(self):
         self.assertEqual(CC.figure_of(HEAD), "$4.7 billion")
