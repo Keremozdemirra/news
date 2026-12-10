@@ -102,5 +102,20 @@
  },
  "status": "web",
  "published": "2026-12-10T14:45:20+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4d5g3pksi2q",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4d5g3pksi2q",
+   "at": "2026-12-10T15:01:03+00:00",
+   "format": "image",
+   "alt": "China pledges more balanced trade before Xi meets Trump next week"
+  },
+  "telegram": {
+   "id": "184",
+   "url": "https://t.me/boardread/184",
+   "at": "2026-12-10T15:01:07+00:00",
+   "format": "photo"
+  }
+ }
 }
