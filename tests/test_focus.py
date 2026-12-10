@@ -90,6 +90,10 @@ class Detector(unittest.TestCase):
         self.assertIsNone(focus.head_from_mask(blob(64, 85, 2, 62, 2, 60)))  # skin-toned wall: wider than any head
         self.assertIsNone(focus.head_from_mask(blob(64, 85, 5, 6, 5, 6)))  # a speck
 
+    def test_a_curtain_beside_the_person_is_not_the_head(self):
+        m = [[a | b for a, b in zip(r1, r2)] for r1, r2 in zip(blob(64, 85, 5, 18, 0, 62), blob(64, 85, 28, 46, 14, 40))]
+        self.assertGreater(focus.head_from_mask(m)[0], 0.45)   # Zelenskyy's official portrait, 10 Dec 2026
+
     def test_higher_blob_wins_over_a_lower_one(self):
         m = [[a | b for a, b in zip(r1, r2)] for r1, r2 in zip(blob(64, 85, 24, 40, 8, 26), blob(64, 85, 24, 40, 60, 78))]
         self.assertLess(focus.head_from_mask(m)[1], 0.4)

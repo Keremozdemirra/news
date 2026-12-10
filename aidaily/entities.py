@@ -1915,6 +1915,15 @@ def stored_photo(filename):
         return None, ""
 
 
+def file_names(person, filename):
+    """True when a photo's file name carries the person's surname, whatever the spelling of its ending ("Volodymyr Zelensky Official
+    portrait" is Zelenskyy's; "Rubio" is not in it)."""
+    if surname_named(person, filename):
+        return True
+    last = split_name(_fold(person))[1].lower()
+    return len(last) >= 7 and bool(re.search(rf"(?<![a-z]){re.escape(last[:-2])}[a-z]{{0,3}}(?![a-z])", _fold(filename).lower().replace("_", " ")))
+
+
 def shows_person(filename, cats, named, depicted=None):
     """The person a non-person photo shows, when the story's text (`named`) does not name them; "" when it shows
     nobody, or only people the text names."""

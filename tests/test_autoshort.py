@@ -235,6 +235,30 @@ class PlacePictures(unittest.TestCase):
         self.assertEqual(len(self._gather("RAAF Darwin control tower.jpg")), 1)
 
 
+class NameOnThePicture(unittest.TestCase):
+    """10 Dec 2026, a sample Short: Zelenskyy's portrait carried "Marco Rubio, US Secretary of State", because the post was filed under Rubio."""
+
+    FILE = "Volodymyr Zelensky Official portrait (cropped).jpg"
+
+    def test_the_name_comes_from_the_file_and_never_from_the_record_alone(self):
+        post = {"person": "Marco Rubio"}
+        self.assertEqual(A.label_for("person", post, self.FILE, ["Volodymyr Zelenskyy"]), {"who": "Volodymyr Zelenskyy"})
+        self.assertEqual(A.label_for("person", post, self.FILE), {})
+        self.assertEqual(A.label_for("person", post, "Marco Rubio, 2025 portrait.jpg"), {"who": "Marco Rubio"})
+
+    def test_the_cover_label_does_not_name_the_other_person(self):
+        from aidaily import cards
+        s = {"person": "Marco Rubio", "dek": "Marco Rubio spoke on Wednesday.", "_assets": {"file": self.FILE}}
+        self.assertEqual(cards._named(s, "US doubts Zelenskyy on the war"), "")
+        self.assertEqual(cards._named(dict(s, _assets={"file": "Marco Rubio, 2025.jpg"}), "US doubts Zelenskyy on the war"), "Marco Rubio")
+
+    def test_a_title_is_no_part_of_the_name(self):
+        from aidaily import entities as E
+        with mock.patch.object(E, "is_human", return_value=True):
+            self.assertEqual(A.named_people("Ukrainian President Volodymyr Zelenskyy accused President Donald Trump's administration."),
+                             [("Volodymyr Zelenskyy", "president"), ("Donald Trump", "president")])
+
+
 class SideSubjectPictures(unittest.TestCase):
     def test_a_refused_picture_of_a_side_subject_gives_way_to_the_next(self):
         from aidaily import covers, entities, newsshort, photoeye
@@ -275,7 +299,7 @@ class BareSurname(unittest.TestCase):
 
 class Labels(unittest.TestCase):
     def test_a_person_picture_names_the_person_and_a_venue_picture_the_venue(self):
-        self.assertEqual(A.label_for("person", {"person": "Michele Bullock"}, "x.jpg"), {"who": "Michele Bullock"})
+        self.assertEqual(A.label_for("person", {"person": "Michele Bullock"}, "Michele Bullock 2024.jpg"), {"who": "Michele Bullock"})
         self.assertEqual(A.label_for("place", {"venue": "Federal Court of Australia"}, "x.jpg"), {"place": "Federal Court of Australia"})
 
     def test_a_company_is_named_only_when_the_file_s_title_names_it(self):

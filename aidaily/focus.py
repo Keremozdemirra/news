@@ -118,6 +118,12 @@ def blobs(mask):
     return out
 
 
+def backdrop_strip(x0, x1, y0, y1, w):
+    """True for a tall skin-toned strip that hangs from the top edge at one side: a curtain or a wall, not a head. Zelenskyy's official
+    portrait was framed on the gold curtain beside him, his face cut in half (10 Dec 2026)."""
+    return y0 == 0 and (x1 < 0.45 * w or x0 > 0.55 * w) and (y1 - y0 + 1) > 1.8 * (x1 - x0 + 1)
+
+
 def head_from_mask(mask, widest=0.6):
     """(fx, fy, head width) of the most head-like skin blob as fractions, or None.
 
@@ -131,6 +137,8 @@ def head_from_mask(mask, widest=0.6):
             continue
         xs, ys = [p[0] for p in pts], [p[1] for p in pts]
         x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys)
+        if backdrop_strip(x0, x1, y0, y1, w):
+            continue
         fill = len(pts) / ((x1 - x0 + 1) * (y1 - y0 + 1))
         score = len(pts) * (1.2 - (y0 + y1) / 2 / h) * (fill + 0.3)
         if best is None or score > best[0]:

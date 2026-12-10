@@ -228,7 +228,7 @@ def head_boxes(path):
         x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys)
         fill = len(pts) / ((x1 - x0 + 1) * (y1 - y0 + 1))
         bw = x1 - x0 + 1
-        if bw < 0.05 * w or fill < 0.35:
+        if bw < 0.05 * w or fill < 0.35 or FO.backdrop_strip(x0, x1, y0, y1, w):
             continue
         head_h = min(1.15 * bw, y1 - y0 + 1)
         box = (max(0.0, (x0 - 0.25 * bw) / w), max(0.0, (y0 - 0.45 * head_h) / h), min(1.0, (x1 + 1 + 0.25 * bw) / w), min(1.0, (y0 + head_h + 0.2 * head_h) / h))
@@ -280,12 +280,20 @@ def mark_faces(pic, named):
     return pic
 
 
-def label_for(kind, post, file_name):
+# a title before a full name ("Ukrainian President Volodymyr Zelenskyy"): read in lower case, so it is the role and not part of the name
+TITLE_WORD = re.compile(r"\b(?:Vice President|President|Prime Minister|Minister|Chancellor|Senator|Governor|Secretary|Mayor|Judge|Justice|Premier|Speaker)(?= [A-Z][a-z]+ [A-Z][a-z])")
+
+
+def label_for(kind, post, file_name, people=()):
     """The name line a picture may carry: the named person for a person's picture; the venue the post names for a place picture; the company
     only when the file's own title names it (a SpaceX building, not the Times building filed under the same story). Otherwise none: the shot
     carries only its File photo label, never a name the picture does not show."""
+    from . import entities
     if kind == "person":
-        return {"who": post.get("person", "")}
+        # the post's photo may be of another person the story names: the name comes from the picture's own file, never from the record alone
+        # (Zelenskyy's portrait carried "Marco Rubio, US Secretary of State", 10 Dec 2026). `people`: the other names in the text
+        names = [n for n in (post.get("person", ""), *people) if n and entities.file_names(n, file_name)]
+        return {"who": names[0]} if names else {}
     venue, company = (post.get("venue") or "").strip(), (post.get("company") or "").strip()
     if kind == "place" and venue:
         return {"place": venue}
@@ -306,7 +314,7 @@ def named_people(text, limit=4):
     ("shadow chancellor"): the picker's current-role rule reads them. Organisations and places are dropped by shape and by Wikidata (is_human)."""
     from . import entities as E
     out, seen = [], set()
-    for m in NAME.finditer(text or ""):
+    for m in NAME.finditer(TITLE_WORD.sub(lambda t: t.group(0).lower(), text or "")):
         name, before = m.group(2).strip(), m.group(1).strip().split()
         if NOT_PERSON.search(name) or name.lower() in seen or len(name.split()) > 3:
             continue
@@ -318,6 +326,15 @@ def named_people(text, limit=4):
         if len(out) >= limit:
             break
     return out
+
+
+def is_country(name):
+    """True for a sovereign state, by Wikidata; an unanswered lookup is False."""
+    from . import entities as E
+    try:
+        return bool({c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id") for c in E._entity(name)[1].get("P31", [])} & {"Q6256", "Q3624078"})
+    except Exception:  # noqa: BLE001
+        return False
 
 
 def surname_only(name, text):
@@ -362,7 +379,7 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
     taken, pics = set(), []
     # every person the script or the dek names in full gets their own licensed portrait (the desk's picker: current role, the face of that
     # name, no wire copy), and the company or institution named gets its premises; then the story's own subject lookups fill what is left
-    people = named_people(" ".join([*texts, post.get("dek") or ""]))
+    people = named = named_people(" ".join([*texts, post.get("dek") or ""]))
     wanted = [("person", (n, True, r or None), n, 1) for n, r in people]
     if post.get("person") and post["person"].lower() not in {w[2].lower() for w in wanted}:
         wanted.insert(0, ("person", (post["person"], True, post.get("person_role") or None), post["person"], 1))
@@ -376,6 +393,8 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
         for nm in E2.headline_names(line, skip=have):
             if nm.lower() not in have and not any(nm.lower() in h or h in nm.lower() for h in have) and len(wanted) < 12:
                 have.add(nm.lower())
+                if is_country(nm):   # a country's name finds whatever is called after it: "Ukraine" opened a war story on a football stadium
+                    continue
                 who = surname_only(nm, " ".join([post["headlines"][0], *texts, post.get("dek") or ""]))
                 if who:
                     wanted.append(("person", (who, True, None), who, 1))
@@ -418,7 +437,7 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
             if kind == "person":
                 pic["who"] = label
                 if subject[2]:
-                    pic["role"] = subject[2]
+                    pic["role"] = subject[2][:1].upper() + subject[2][1:]
                 mark_faces(pic, True)
             else:
                 pic.update(place=label)
@@ -445,9 +464,9 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
         fx, fy = FO.for_post(dict(post, person=post.get("person") if kind == "person" else ""), path)[0]
         pic = dict(path=path, credit=credit, fx=fx, fy=fy, face=kind == "person", move=MOVES[len(pics) % 4], z=1.0, amt=0.1 if kind == "person" else 0.12,
                    file=N.file_label(meta.get("DateTimeOriginal", {}).get("value", ""), story_day), name=file_, kind=kind)
-        pic.update(label_for(kind, post, file_))
-        pic.setdefault("anchor_name", post.get("person") or post.get("company") or "")
-        if kind == "person" and post.get("person_role"):
+        pic.update(label_for(kind, post, file_, [n for n, _ in named]))
+        pic.setdefault("anchor_name", pic.get("who") or post.get("company") or "")
+        if kind == "person" and post.get("person_role") and pic.get("who") == post.get("person"):
             pic["role"] = post["person_role"]
         if kind == "person":
             mark_faces(pic, True)

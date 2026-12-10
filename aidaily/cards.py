@@ -144,6 +144,11 @@ def _named(story, title):
     if not who or (last and entities.phrase_in(last, title)):
         return ""
     text = " ".join(str(story.get(k) or "") for k in ("headline", "title", "dek", "summary", "body", "linkedin_post"))
+    # the photo may be of another person the story names (Zelenskyy's portrait on a story filed under Marco Rubio, 10 Dec 2026)
+    file_ = (story.get("_assets") or {}).get("file") or ""
+    if not story.get("_leader") and file_ and not entities.file_names(who, file_) and any(
+            len(w) >= 5 and entities.file_names(w, file_) for w in re.findall(r"\b[A-Z][a-z]+\b", title)):
+        return ""
     return who if story.get("_leader") or entities.phrase_in(last, text) else ""
 
 
