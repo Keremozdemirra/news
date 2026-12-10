@@ -1,25 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T07:00:52+00:00",
-   "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
-   "urls": [
-    "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
-    "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows",
-    "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-08T07:00:52+00:00",
-   "url": "https://www.techmeme.com/261208/p6#a261208p6",
-   "urls": [
-    "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
-    "https://www.techmeme.com/261208/p6#a261208p6"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-08T08:01:08+00:00",
    "url": "https://www.techmeme.com/261207/p66#a261207p66",
    "urls": [
@@ -347,29 +328,7 @@
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1NicE1DLVVzay1aRldmcXZqOER0bFBHUjF2b2xvRExPWlcyZDh3WnRwVy1XRjFtWUFmY0djNGUtbE9JQWlHbDdGdkZvTE9CVEJFY1lhTFNLTXlOenNiWHF0ZEM4SEJsMkZBRzRZT0lwcjh3RzJlQ1hPUVpLM0RnX3hGbld0UWFtU0ZsY2VSN0xkbkd1RlkyZExFdE14TEgwMGpkTDZLenBuLUkxcUpkb2V5LUlHdVU?oc=5",
     "https://www.channelnewsasia.com/business/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-6647451"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.",
-     "label": "European Central Bank",
-     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV",
-     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-12-07T16:36:20.403+00:00",
-     "kind": "stat",
-     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=2&format=jsondata",
-     "src": "ecb",
-     "period": "2026-09-16"
-    },
-    {
-     "text": "The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026.",
-     "label": "European Central Bank",
-     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
-     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
-     "kind": "stat",
-     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?lastNObservations=2&format=jsondata",
-     "src": "ecb",
-     "period": "2026-09-16"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-09T07:11:47+00:00",
@@ -378,29 +337,7 @@
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGM5OVpwcTFOU0U5eUJRd3ByZVp5bmdqZzhtUUVlZXF3ZU1RN1BQdVNFblpGTzJwVUxVRk9WdmQ1OGdISnFKZUc4Q0NjOV9EMU42UFBCT2ZGbThWYm1xZTFpRlZ6M0Zfa1ptQ08tQkVFRzZxRngtaGtBVHJGTVlDUThmV0FyejBlN1ozYmswdEs2NmZlSnJCNnNJaExYRTdiS2Z5M0hCZmpiMlMzS2ZZQU95b2d5S1hMUzhEXy02WWzSAcgBQVVfeXFMTkFXb2JSMTJFbFZrb3ZuLUxtRE5YSDZkLU1Cd2RYSXF0R0VVR1ZhOFFUcEtmN2tacXVJVnlEdmdJczZLU0xZZDdoOHJMaC1BcVhPUmZpN3pUelAwNHZicXNSUWthSFl4YTdnTjZLSVN2RThVeGlwLVZyRGhLQl9SZkJaeFhRWnJNTHRacjF4QVhraGdPRXBOdDNRdUxKbzFQMWh2M0drdFRDbDNGeTdtMmVxZkNQZXI2cVZHWEV0RlQyUlV3X25RbTk?oc=5",
     "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Microsoft reported revenue of $92.28 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $77.67 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
-     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000789019 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 92279000000; year earlier 2025-07-01 to 2025-09-30 val 77673000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Microsoft reported net income of $36.63 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $27.75 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0000789019 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 36629000000; year earlier 2025-07-01 to 2025-09-30 val 27747000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-09T07:46:50+00:00",
@@ -1956,6 +1893,37 @@
      "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
      "src": "fred:FEDFUNDS",
      "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-10T07:26:22+00:00",
+   "url": "https://www.channelnewsasia.com/business/new-york-set-pass-amazon-delivery-worker-bill-6681861",
+   "urls": [
+    "https://www.channelnewsasia.com/business/new-york-set-pass-amazon-delivery-worker-bill-6681861",
+    "https://www.techmeme.com/261210/p4#a261210p4"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Amazon Com reported revenue of $201.94 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $180.17 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001018724 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 201944000000; year earlier 2025-07-01 to 2025-09-30 val 180169000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Amazon Com reported net income of $134.78 billion for the year ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $76.48 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001018724 10-Q filed 2026-10-30: 2025-10-01 to 2026-09-30 val 134779000000; year earlier 2024-10-01 to 2025-09-30 val 76482000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
     }
    ]
   }

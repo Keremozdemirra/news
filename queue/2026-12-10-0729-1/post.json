@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-10-0729-1",
+ "batch": "2026-12-10-0729",
+ "n": 1,
+ "created": "2026-12-10T07:29:33+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "New York's mayor and City Council reach deal on Amazon delivery bill\n\nAmazon (NASDAQ: AMZN), Zohran Mamdani · Politics\n\nThe Delivery Protection Act is meant to improve conditions for Amazon delivery workers. The bill is a compromise between Mamdani and Julie Menin.\n\nEarlier on BoardRead: On 9 Dec: Mamdani releases $8 billion tax plan aimed at the rich.\n\nReported by CNA; The New York Times.\nFull article and sources: boardread.news/s/2026-12-10-0729-1\n\nSend this on if you follow Amazon or New York City politics.\n\n#amazon #mamdani #dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/new-york-set-pass-amazon-delivery-worker-bill-6681861"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/new-york-set-pass-amazon-delivery-worker-bill-6681861",
+  "https://www.techmeme.com/261210/p4#a261210p4"
+ ],
+ "headlines": [
+  "New York's mayor and City Council reach deal on Amazon delivery bill"
+ ],
+ "share_for": "if you follow Amazon or New York City politics",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "A committee, including David Dubinsky, Robert Wagner, and Jacob Potofsky, meet at City Hall to settle the New York Teacher's dispute. (5279694140).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "A committee, including David Dubinsky, Robert Wagner, and Jacob Potofsky, meet at City Hall to settle the New York Teacher's dispute. (5279694140).jpg",
+ "score": 8.091,
+ "figure": "",
+ "company": "Amazon",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "AMZN"
+ },
+ "person": "Zohran Mamdani",
+ "person_role": "American politician, New York City mayor",
+ "image_query": "Amazon delivery van",
+ "orgs": [
+  "Amazon"
+ ],
+ "venue": "New York City Hall",
+ "logo_names": [
+  "Amazon"
+ ],
+ "dek": "The Delivery Protection Act is meant to improve conditions for Amazon delivery workers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The bill is a compromise between Mamdani and Julie Menin. New York is set to pass it, CNA reported.",
+ "supported": "f8d9f3827d26",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "New York Times",
+   "2026-12-10T05:55:24+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-10T06:57:18+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-09-0902-2/",
+  "ref": "2026-12-09-0902-2",
+  "text": "On 9 Dec: Mamdani releases $8 billion tax plan aimed at the rich."
+ },
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/new-york-set-pass-amazon-delivery-worker-bill-6681861"
+ ],
+ "credit": "Photo: Kheel Center, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "A committee, including David Dubinsky, Robert Wagner, and Jacob Potofsky, meet at City Hall to settle the New York Teacher's dispute. (5279694140).jpg",
+ "logo_meta": [
+  {
+   "name": "Amazon",
+   "file": "Amazon 2024.svg",
+   "licence": "Public domain",
+   "creator": "Amazon.com, Inc., Koto, and NaN (typeface creator)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Kheel Center",
+  "licence": "CC BY 2.0",
+  "file": "A committee, including David Dubinsky, Robert Wagner, and Jacob Potofsky, meet at City Hall to settle the New York Teacher's dispute. (5279694140).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:A_committee%2C_including_David_Dubinsky%2C_Robert_Wagner%2C_and_Jacob_Potofsky%2C_meet_at_City_Hall_to_settle_the_New_York_Teacher%27s_dispute._%285279694140%29.jpg",
+  "title": "A committee, including David Dubinsky, Robert Wagner, and Jacob Potofsky, meet at City Hall to settle the New York Teacher's dispute. (5279694140)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T07:29:33+00:00",
+ "story": ""
+}

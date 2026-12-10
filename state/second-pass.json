@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T18:53:12+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T18:54:03+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T19:25:01+00:00",
    "checked": 6,
    "held": 2,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T07:28:41+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T07:29:57+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
-   "headline": "GIC, LIC set to lead anchor round in PRISM IPO, sources say",
-   "claim": "H",
-   "text": "GIC, LIC set to lead anchor round in PRISM IPO, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T05:29:06+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf",
-   "headline": "Houthi strike damages Kingdom Tower in Riyadh, 13 injured",
-   "claim": "W",
-   "text": "Residents and workers in Riyadh face repeated strikes on major buildings in the capital.",
-   "why": "Sources don't say residents or workers are affected.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T06:04:49+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
    "headline": "Bessent says Iran's economic collapse is in an acceleration phase",
@@ -3740,6 +3723,22 @@
    "text": "Two NFL teams can clinch playoff spots in Week 14",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T06:55:48+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/",
+   "headline": "Nvidia warns of material fines",
+   "claim": "H",
+   "text": "Nvidia warns of material fines",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T07:28:41+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10965518",
+   "headline": "South Korea's bank household loans hit a record 1,208.6 trillion won",
+   "claim": "H",
+   "text": "South Korea's bank household loans hit a record 1,208.6 trillion won",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T07:28:41+00:00"
   }
  ]
 }

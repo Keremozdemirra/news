@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R48"
  },
- "https://businessday.ng/pro/article/free-december-festivals-open-new-revenue-opportunities-for-nigerian-brands/": {
-  "at": "2026-12-09T07:18:44+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.euronews.com/2026/12/09/trump-reportedly-urges-fed-governors-to-cut-rates-ahead-of-expected-hike": {
   "at": "2026-12-09T07:52:08+00:00",
   "n": 1,
@@ -478,5 +473,10 @@
   "at": "2026-12-10T06:55:48+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.skysports.com/f1/news/12040/13621278/fernando-alonso-reveals-who-he-ranks-alongside-himself-among-f1s-top-four-drivers-following-2026-season": {
+  "at": "2026-12-10T07:29:57+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
