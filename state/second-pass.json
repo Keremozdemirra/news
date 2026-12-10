@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T10:05:07+00:00",
-   "checked": 7,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-07T10:06:51+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-07T10:39:32+00:00",
    "checked": 6,
    "held": 1,
@@ -1199,45 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T11:25:32+00:00",
+   "checked": 8,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T11:27:25+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/health/article/fg-approves-30-salary-raise-for-doctors-nurses-others/",
-   "headline": "Nigeria's government approves 30% raise in pay for doctors and nurses",
-   "claim": "H",
-   "text": "The federal government raised basic salaries and allowances by 30 per cent for health workers including doctors and nurses.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T07:51:02+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/south-korea-approves-abortion-pill-landmark-ruling-6647036",
-   "headline": "South Korea approves abortion pill seven years after ruling",
-   "claim": "C",
-   "text": "South Korea approves abortion pill after ruling",
-   "why": "drops 'seven years' timing qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T08:23:27+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice",
-   "headline": "Westminster commission says joint enterprise law is too broad",
-   "claim": "H",
-   "text": "The parliamentary group found people get long sentences for little or no part in serious crimes, and says the law amplifies racial prejudice.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T08:23:27+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261209/p1#a261209p1",
-   "headline": "Polymarket's $1 billion raise is held up, sources say",
-   "claim": "H",
-   "text": "Investors worry about rival Kalshi and a political backlash, as Polymarket seeks a valuation above $20 billion and Democrats promise a crackdown.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T08:23:27+00:00"
-  },
   {
    "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
    "headline": "Nasdaq futures fall before Nvidia's delayed report, Fed decision",
@@ -3746,6 +3710,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-10T10:48:33+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+   "headline": "Colombia's president says drone aimed at his helicopter killed a woman",
+   "claim": "C",
+   "text": "Colombian leader says drone aimed at him killed woman",
+   "why": "copy says drone aimed at him; sources say his helicopter",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T11:25:32+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/devid-udin-malaysia-drug-smuggling-ring-arrested-indonesia-6691826",
+   "headline": "Indonesia arrests suspected mastermind of Malaysian military drug ring",
+   "claim": "C",
+   "text": "Indonesia arrests suspected Malaysian drug mastermind",
+   "why": "drops 'military', a defining detail of the ring",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T11:25:32+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
+   "headline": "European Parliament and Council agree on a digital euro framework",
+   "claim": "H",
+   "text": "European Parliament and Council agree on a digital euro framework",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T11:25:32+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/bristol-myers-strikes-about-2-billion-deal-for-halia-therapeutics.html",
+   "headline": "Bristol Myers Squibb agrees to buy Halia Therapeutics for $1.8 billion",
+   "claim": "H",
+   "text": "Bristol Myers Squibb agrees to buy Halia Therapeutics for $1.8 billion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T11:25:32+00:00"
   }
  ]
 }
