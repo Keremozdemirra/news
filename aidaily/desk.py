@@ -2058,7 +2058,7 @@ def swap_photo(post, path):
         return False
     kept = (img / "photo.jpg").read_bytes() if (img / "photo.jpg").exists() else None
     try:
-        R.thumb(Path(ph), img / "photo.jpg", 1400)
+        R.thumb(Path(ph), img / "photo.jpg", PHOTO_MAX, quality=92)
         from . import restyle as RS
         ok, why = RS.redraw(trial, path)
         if not ok and "logos are not in the cache" in why:

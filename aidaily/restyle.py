@@ -90,14 +90,15 @@ def _story(post, photo, logos, names):
 
 
 def _fetch_photo(post, dest, R):
-    """The post's photo into `dest` (a 1400 px JPEG): the Commons file its record names, else another picture of its subject
+    """The post's photo into `dest` (at the size the first draw keeps: at 1400 px a wide photo
+    could not fill the card and stood as a strip over black): the Commons file its record names, else another picture of its subject
     from the picker, which the record then takes (photo_file, credit, kind, alt, photo_meta). False when there is none."""
-    from . import entities as E, photometa
+    from . import desk as D, entities as E, photometa
     from . import render as R_
     R = R or R_
     path, credit = E.stored_photo(post["photo_file"])
     if path and credit:
-        R.thumb(path, dest, 1400)
+        R.thumb(path, dest, D.PHOTO_MAX, quality=92)
         return True
     from . import covers
     ask = {"headlines": post["headlines"], "dek": post.get("dek", ""), "company": post.get("company", ""), "person": post.get("person", ""),
@@ -113,7 +114,7 @@ def _fetch_photo(post, dest, R):
     meta = photometa.build(file_, credit)
     if not meta or not credit:
         return False
-    R.thumb(Path(ph), dest, 1400)
+    R.thumb(Path(ph), dest, D.PHOTO_MAX, quality=92)
     post.update(photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt="", photo_alt_file=file_, photo_meta=meta)
     return True
 
