@@ -431,7 +431,8 @@ def pick_latest(claims, fn):
 
 
 def wd_figures(qid, ent, today_year):
-    label = ent.get("labels", {}).get("en", {}).get("value")
+    names = ent.get("labels") or {}
+    label = (names.get("en") or names.get("mul") or {}).get("value")
     if not label:
         return []
     cl = ent.get("claims", {})
@@ -522,7 +523,7 @@ def wikidata_pool(posts, today_year, report, today=None, lookups=None):
     ents = {}
     for i in range(0, len(ids), 40):
         chunk = ids[i:i + 40]
-        url = API + "?action=wbgetentities&props=claims|labels|sitelinks&languages=en&format=json&ids=" + "|".join(chunk)
+        url = API + "?action=wbgetentities&props=claims|labels|sitelinks&languages=en|mul&format=json&ids=" + "|".join(chunk)
         ents.update(cached("es|" + "|".join(chunk), url)["entities"])
     listed, named = topfloor_names(), story_companies(posts, today)
     figs, unknown = [], []

@@ -31,8 +31,9 @@ def failing():
     return out
 
 
-def repick(pid, dry=False, keep=False, logos_only=False, refused=""):
-    """`refused`: why somebody who looked at the photo turned it down (photoeye.py); it goes even when no other photo passes."""
+def repick(pid, dry=False, keep=False, logos_only=False, refused="", skip=()):
+    """`refused`: why somebody who looked at the photo turned it down (photoeye.py); it goes even when no other photo passes.
+    `skip`: candidates the audit already held in this call."""
     path = desk.QUEUE / pid / "post.json"
     post = json.loads(path.read_text())
     head_ = post["headlines"][0]
@@ -48,6 +49,7 @@ def repick(pid, dry=False, keep=False, logos_only=False, refused=""):
     T.USED.clear()
     T.USED.update(desk.used_photos() - {post.get("photo_file")})
     T.USED.add(post.get("photo_file"))  # never the photo being replaced
+    T.USED.update(skip)
     if logos_only:
         ph = desk.MEDIA / pid / "photo.jpg"
         if not ph.exists():
@@ -64,6 +66,8 @@ def repick(pid, dry=False, keep=False, logos_only=False, refused=""):
             print(f"{pid}: {file_!r} fails the licence check; left as it is")
             return False
         ph = E._fetched(info, credit, file_)[0]
+    elif len(skip) > 3:
+        ph, credit, file_, kind, alt = None, "", "", "", ""   # four candidates held: the page goes without a photo
     else:
         ph, credit, file_, kind, alt = T.pick_photo(story, head_.lower(), story["company"], fetch=True, sport=sport)
     if not file_:
@@ -100,6 +104,8 @@ def repick(pid, dry=False, keep=False, logos_only=False, refused=""):
         problems = [x for x in desk.audit(new) if any(w in x for w in ("photo", "scene", "credit")) and not (not file_ and x == "no photo")]
     print(f"{pid}: {post.get('photo_file')!r} -> {file_!r} ({kind}), logos {post.get('logo_names') or []} -> {names}"
           f"{' HELD: ' + '; '.join(problems) if problems else ''}")
+    if problems and refused and file_:
+        return repick(pid, dry, refused=refused, skip={*skip, file_})
     if dry or problems:
         return False
     img = desk.MEDIA / pid

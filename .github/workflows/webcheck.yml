@@ -71,7 +71,7 @@ jobs:
         run: |
           site=$(python3 -c 'import json; print(json.load(open("desk.json"))["site_url"])')
           bad=0
-          for p in / /latest/ /play/ /status/status.json /sitemap.xml /feed.xml /assets/site.css /assets/theme.js \
+          for p in / /latest/ /play/ /status/ /status/status.json /sitemap.xml /feed.xml /assets/site.css /assets/theme.js \
                    /play/topfloor/assets/data/today.json /play/tickerflip/assets/data/today.json /play/face-the-figure/assets/data/today.json; do
             code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$site$p?t=$(date +%s)")
             [ "$code" = 200 ] || { echo "::error::$site$p answered $code"; bad=1; }

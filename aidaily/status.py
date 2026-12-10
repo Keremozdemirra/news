@@ -186,7 +186,7 @@ def snapshot(runs=None):
         "workflows": workflows(runs) if runs is not None else {},
         "quarantined": list(_quarantined()),
         "indexing": _indexing(t),
-        "digest": desk._load(desk.STATE / "digest.json", {}),   # the weekly dead-man summary (selfrun.py)
+        "digest": desk._load(desk.STATE / "selfrun-digest.json", {}),   # the weekly dead-man summary (selfrun.py)
     }
     return snap
 

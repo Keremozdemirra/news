@@ -198,11 +198,14 @@ def wd_lookup(names):
     for name, q in cand.items():
         if q not in biz:
             continue
-        e = http(API + f"?action=wbgetentities&ids={q}&props=labels|aliases|sitelinks&languages=en&format=json")["entities"][q]
+        e = http(API + f"?action=wbgetentities&ids={q}&props=labels|aliases|sitelinks&languages=en|mul&format=json")["entities"][q]
         sl = len(e.get("sitelinks", {}))
         als = [a["value"] for a in e.get("aliases", {}).get("en", [])]
+        # an item may carry its name under "mul" (one name for every language) or under no language asked for; on 10 Dec 2026 one such
+        # company stopped the whole day's puzzle for hours
+        label = next((e["labels"][x]["value"] for x in ("en", "mul") if x in (e.get("labels") or {})), name)
         # statement count is not fetched here; sitelinks alone rank this small set
-        out[name] = {"id": q, "label": e["labels"]["en"]["value"], "aliases": als, "sl": sl, "st": 0}
+        out[name] = {"id": q, "label": label, "aliases": als, "sl": sl, "st": 0}
     return out
 
 
@@ -294,7 +297,11 @@ def build(date: dt.date, queue: Path, avoid=None, shown=None):
         for d in range(span + 1):
             names.update(boardread_names(queue, date - dt.timedelta(days=d), shown))
         span += 1
-    looked = wd_lookup([n for n, _ in names.values()])
+    try:
+        looked = wd_lookup([n for n, _ in names.values()])
+    except Exception as e:  # noqa: BLE001  this prompt is one of many: without it the day gets one more list, not yesterday's puzzle
+        looked = {}
+        report.append(f"today's companies not looked up: {type(e).__name__}: {str(e)[:120]}")
     rows, heads = [], {}
     for k, (name, head) in names.items():
         w = looked.get(name)

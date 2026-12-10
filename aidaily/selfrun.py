@@ -5,7 +5,7 @@ The zero-touch plan (AUTONOMY-PLAN.md, "Ops") has the desk renew its own tokens 
   healed  an action the desk took and that worked (a token renewed, a stuck run cancelled, publish started again)
   failed  an action that did not work, or a stall that no action cured
 The digest (`python3 -m aidaily selfrun digest`, run by weekly.yml) turns the last seven days of those lines, the token
-dates and the problems still open into state/digest.json. The status page shows it. Nothing is sent to anyone: the digest
+dates and the problems still open into state/selfrun-digest.json. The status page shows it. Nothing is sent to anyone: the digest
 is a file, and the open problems in it are the same ones the health issue already carries.
 
 No token value is ever written here: every text goes through desk._save, which scrubs the secret values and token shapes.
@@ -17,7 +17,7 @@ from datetime import datetime, timedelta, timezone
 from . import desk
 
 EVENTS = "selfrun.json"
-DIGEST = "digest.json"
+DIGEST = "selfrun-digest.json"   # not digest.json: that is the Telegram digest's own record (desk.py), and one overwrote the other until 10 Dec 2026
 TOKENS = "tokens.json"
 KEEP = 400            # events kept; a week of the busiest case (a watchdog every 10 minutes that always acts) is about 1000
 KINDS = ("healed", "failed")
@@ -127,7 +127,7 @@ def _token_rows(t):
 
 
 def digest(t=None, open_problems=None):
-    """state/digest.json for the week to `t`. `open_problems` is liveness.problems() as [(key, message)], read here when not given."""
+    """state/selfrun-digest.json for the week to `t`. `open_problems` is liveness.problems() as [(key, message)], read here when not given."""
     t = t or desk.now()
     cut = t - timedelta(days=DIGEST_DAYS)
     week = [e for e in events() if (_t(e.get("at")) or cut) > cut]
@@ -157,7 +157,7 @@ def digest(t=None, open_problems=None):
 def render(d):
     """The digest as the status page's section (HTML, text escaped by the caller's E)."""
     from html import escape as E
-    if not d:
+    if not d or "week_to" not in d:
         return ""
     heal = "".join(f"<li>{E(e['at'][:16].replace('T', ' '))} UTC, {E(e['source'])}: {E(e['what'])}</li>" for e in d.get("self_healed", [])[-12:])
     fail = "".join(f"<li>{E(str(e.get('at') or '')[:16].replace('T', ' '))} UTC, {E(e['source'])}: {E(e['what'])}</li>" for e in d.get("failed", [])[-12:])

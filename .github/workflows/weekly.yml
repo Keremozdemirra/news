@@ -54,7 +54,7 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 -m aidaily health --weekly
-      # the dead-man summary: what failed and what mended itself in the last 7 days, to state/digest.json (the status page shows it).
+      # the dead-man summary: what failed and what mended itself in the last 7 days, to state/selfrun-digest.json (the status page shows it).
       # A file only: nothing is sent to anyone.
       - name: Weekly digest
         if: ${{ !cancelled() }}

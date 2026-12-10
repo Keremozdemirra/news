@@ -328,6 +328,14 @@ class Digest(Base):
         self.assertIn("Nothing is sent", html)
         self.assertEqual(selfrun.render({}), "")
 
+    def test_it_has_a_file_of_its_own(self):
+        """Until 10 Dec 2026 it shared digest.json with the Telegram digest: the status page was missing from the site for a day."""
+        telegram = {"date": "2026-12-08", "posts": ["a"], "id": "172"}
+        desk._save(desk.STATE / "digest.json", telegram)
+        selfrun.digest(T, open_problems=[])
+        self.assertEqual(desk._load(desk.STATE / "digest.json", {}), telegram)
+        self.assertEqual(selfrun.render(telegram), "")
+
 
 # ------------------------------------------------------------------ the watchdog
 
