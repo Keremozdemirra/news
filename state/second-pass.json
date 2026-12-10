@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T09:28:30+00:00",
-   "checked": 7,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-07T09:29:44+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-07T10:05:07+00:00",
    "checked": 7,
    "held": 1,
@@ -1199,34 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T10:48:33+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T10:50:04+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
-   "headline": "GIC, LIC set to lead PRISM anchor round, sources say",
-   "claim": "H",
-   "text": "GIC, LIC set to lead PRISM anchor round, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T07:51:02+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261209/p1#a261209p1",
-   "headline": "Polymarket's $1B fundraising is held up by investor concerns, FT says",
-   "claim": "H",
-   "text": "Polymarket's $1B fundraising is held up by investor concerns, FT says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T07:51:02+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261209/p4#a261209p4",
-   "headline": "Falling crypto prices trigger margin calls on Trump Media's $2.5B bitcoin bet",
-   "claim": "H",
-   "text": "Trump Media shares have lost over 90% from their peak as the slide in cryptocurrency squeezes the company's balance sheet.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T07:51:02+00:00"
-  },
   {
    "url": "https://businessday.ng/health/article/fg-approves-30-salary-raise-for-doctors-nurses-others/",
    "headline": "Nigeria's government approves 30% raise in pay for doctors and nurses",
@@ -3745,6 +3720,32 @@
    "text": "Two NFL teams can clinch playoff spots in Week 14",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T10:17:19+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
+   "headline": "European Parliament and Council agree framework for a digital euro",
+   "claim": "H",
+   "text": "European Parliament and Council agree framework for a digital euro",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T10:48:33+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612100297.html",
+   "headline": "Ethiopian Airlines to manage Air Mozambique for 10 years",
+   "claim": "H",
+   "text": "The airline's chief executive says Ethiopian will take no ownership stake in the Mozambican state carrier, which the transport minister announced.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T10:48:33+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html",
+   "headline": "Schiff and Ocasio-Cortez propose resolution against an AI bailout",
+   "claim": "H",
+   "text": "The nonbinding measure would direct any federal response to an AI-related downturn toward workers and communities.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T10:48:33+00:00"
   }
  ]
 }

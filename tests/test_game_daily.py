@@ -87,6 +87,21 @@ class Daily(unittest.TestCase):
         self.assertFalse([x for x in reports if "every pair" in x], "the pool was wide enough: no day may fall back")
         self.assertTrue(all(len(v) >= ftf.CHAIN_MIN for v in days.values()))
 
+    def test_a_company_without_an_english_name_does_not_stop_the_day(self):
+        """10 Dec 2026: one Wikidata item had no "en" label, and Topfloor served the day before's puzzle until the list moved on."""
+        top = load("topfloor")
+        item = {"labels": {"mul": {"value": "Acme"}}, "aliases": {}, "sitelinks": {}}
+        top.http = lambda url, retries=3: {"search": [{"id": "Q1", "label": "Acme"}]} if "wbsearch" in url else {"entities": {"Q1": item}}
+        top.sparql = lambda q, k: [{"x": {"value": "http://www.wikidata.org/entity/Q1"}}]
+        self.assertEqual(top.wd_lookup(["Acme"])["Acme"]["label"], "Acme")
+        item["labels"] = {}
+        self.assertEqual(top.wd_lookup(["Acme"])["Acme"]["label"], "Acme")
+
+        def down(names):
+            raise OSError("no answer")
+        top.wd_lookup = down
+        self.assertTrue(top.build(START, ROOT / "queue", {})[0]["prompts"])
+
     def test_topfloor_asks_what_a_reader_can_answer_easy_first_and_rotates_its_categories(self):
         """Kerem on his phone, 1 Dec 2026, at "Name a software company from Canada": the questions are hard and every
         answer is niche. Fame is measured (the Wikipedias that write about the eighth best known answer), the first

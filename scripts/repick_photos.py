@@ -31,7 +31,9 @@ def failing():
     return out
 
 
-def repick(pid, dry=False, keep=False, logos_only=False):
+def repick(pid, dry=False, keep=False, logos_only=False, refused="", skip=()):
+    """`refused`: why somebody who looked at the photo turned it down (photoeye.py); it goes even when no other photo passes.
+    `skip`: candidates the audit already held in this call."""
     path = desk.QUEUE / pid / "post.json"
     post = json.loads(path.read_text())
     head_ = post["headlines"][0]
@@ -47,6 +49,7 @@ def repick(pid, dry=False, keep=False, logos_only=False):
     T.USED.clear()
     T.USED.update(desk.used_photos() - {post.get("photo_file")})
     T.USED.add(post.get("photo_file"))  # never the photo being replaced
+    T.USED.update(skip)
     if logos_only:
         ph = desk.MEDIA / pid / "photo.jpg"
         if not ph.exists():
@@ -63,13 +66,17 @@ def repick(pid, dry=False, keep=False, logos_only=False):
             print(f"{pid}: {file_!r} fails the licence check; left as it is")
             return False
         ph = E._fetched(info, credit, file_)[0]
+    elif len(skip) > 3:
+        ph, credit, file_, kind, alt = None, "", "", "", ""   # four candidates held: the page goes without a photo
     else:
         ph, credit, file_, kind, alt = T.pick_photo(story, head_.lower(), story["company"], fetch=True, sport=sport)
     if not file_:
         # a photo the relevance gate (aidaily/relevance.py) now rejects is dropped rather than kept: the card goes out
         # as a type card, never with a wrong picture. Any other post is left as it is.
         wrong = [x for x in desk.audit(post) if x.startswith("photo ") and ("names [" in x or "shows [" in x or "does not show" in x
-                                                                          or "is of a person" in x or "landscape" in x)]
+                                                                          or "is of a person" in x or "landscape" in x or "does not mention" in x)]
+        if refused:
+            wrong = [refused]
         if not (wrong and post.get("photo_file")):
             print(f"{pid}: no photo passes; left as it is")
             return False
@@ -88,11 +95,17 @@ def repick(pid, dry=False, keep=False, logos_only=False):
     else:
         new = dict(post, photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt=alt or "", photo_alt_file=file_,
                    photo_meta=photometa.build(file_, credit) if file_ else {}, logo_names=names, logo_meta=story["_assets"]["logo_meta"])  # the old photo's alt never describes the new one
+        # the first of `photos` is the same picture under its own record (the site's credits page reads it)
+        rest = (post.get("photos") or [])[1:]
+        if post.get("photos"):
+            new["photos"] = ([dict(post["photos"][0], file=file_, credit=credit, meta=new["photo_meta"])] if file_ else []) + rest
         # only what the photo decides: an old post's other notes (a caption from before the SOURCE flag) are not this fix's
         # "no photo" is the point of dropping a wrong one
         problems = [x for x in desk.audit(new) if any(w in x for w in ("photo", "scene", "credit")) and not (not file_ and x == "no photo")]
     print(f"{pid}: {post.get('photo_file')!r} -> {file_!r} ({kind}), logos {post.get('logo_names') or []} -> {names}"
           f"{' HELD: ' + '; '.join(problems) if problems else ''}")
+    if problems and refused and file_:
+        return repick(pid, dry, refused=refused, skip={*skip, file_})
     if dry or problems:
         return False
     img = desk.MEDIA / pid

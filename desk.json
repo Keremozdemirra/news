@@ -284,6 +284,7 @@
     "daily_reel": false,
     "photo_pool": true,
     "photo_relevance": true,
+    "photo_eye": true,
     "reel_hour": 18,
     "reel_size": 5,
     "reel_min": 3,

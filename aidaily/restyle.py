@@ -173,6 +173,7 @@ def redraw(post, path, desk=None, R=None, scratch=False):
                 page = T.detail(story, detail_text_args[0], desk.outlets(m, story), fill=True, **detail_text_args[1])
                 R.shoot(page, png, 1080, 1350)
                 problems = desk._gate(page, png, None, "", "")
+            problems = desk.holding_gate(post, problems)
             if problems:
                 return False, f"visual gate on {name}: {'; '.join(problems)[:200]}"
             R.jpeg(png)

@@ -1686,6 +1686,19 @@ def photo_only(problems):
     return bool(problems) and all(isinstance(x, PhotoProblem) for x in problems)
 
 
+# what is wrong with the look of a card and not with what it says
+CARD_LOOK = re.compile(r"^(?:\w+ slide: )?(?:empty band|ink within|ink in the margin|text within|a logo does not show on its ground|same layout as)")
+
+
+def holding_gate(post, problems):
+    """The visual-gate problems that may hold this post. A story without a picture runs on the site alone (social_blocks: no visual), and
+    its page is set in type, not in the card; the look of a card nobody is sent is no reason to keep the news back. 8 to 10 Dec 2026:
+    fifteen strong stories, a resignation from the White House and a coalition deal in Israel among them, were held for an "empty band"."""
+    if post.get("kind") or not post.get("layout") or not card_photo_less(post) or post.get("video"):
+        return list(problems or [])
+    return [x for x in problems or [] if not CARD_LOOK.match(str(x))]
+
+
 def audit(post):
     """Fixed checks a post must pass before it is queued and again before it is published. Any problem holds it."""
     if post.get("kind") == "data":
@@ -1693,7 +1706,7 @@ def audit(post):
         cap = post.get("caption", "")
         return ([] if "Source: " in cap else ["no source line"]) + [f"{w} is licensed data" for w in LICENSED
                                                                      if re.search(rf"\b{re.escape(w)}\b", cap)]
-    problems = [f"visual gate: {x}" for x in post.get("gate") or []]
+    problems = [f"visual gate: {x}" for x in holding_gate(post, post.get("gate"))]
 
     def photo_problem(msg):
         problems.append(PhotoProblem(msg))
@@ -5631,7 +5644,8 @@ def _place_named(p):
 # 8 (2026-12-02): the publish job's re-audit used up a post's three tries on a photo hold it could not redraw (reaudit_held counts only verdicts now)
 # 9 (2026-12-02): the caption lint (captionlint.py) holds what no rule can mend
 # 10 (2026-12-10): a photo of a defect or of works at the place is not the place (entities.defect)
-AUDIT_VERSION = 10
+# 11 (2026-12-10): the look of a card that is sent nowhere does not hold its story (holding_gate)
+AUDIT_VERSION = 11
 
 
 def gate_version():
@@ -5862,7 +5876,7 @@ def reaudit_held(t=None, dry=False):
         if any(_same_coverage(row, o) for o in seen):
             continue  # another post carries this story: it stays held, without using a try
         p["reaudits"] = p.get("reaudits", 0) + 1
-        tier = p.get("tier") or "instagram"
+        tier = "web" if card_photo_less(p) and not p.get("video") else p.get("tier") or "instagram"   # no picture: the site alone
         late = born < fresh
         if tier == "instagram" and (late or event_crowded({"headline": p["headlines"][0]}, p) or subject_over_cap(p, "instagram")
                                     or (p.get("score") or 0) < ig_floor()):

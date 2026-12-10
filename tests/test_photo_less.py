@@ -275,3 +275,21 @@ class OwnElementPreference(Env):
     def test_credits_read_as_text(self):
         from aidaily import entities as E
         self.assertEqual(E.clean_credit("Photo: A &amp; B, Public domain"), "Photo: A & B, Public domain")
+
+
+class CardLook(Env):
+    """10 Dec 2026: "Fed votes 12-0 to raise its benchmark interest rate" and fourteen other strong stories sat held for an empty band on a
+    card that is sent nowhere. The look of such a card holds nothing; what the card says still does."""
+
+    LOOK = ["empty band 16% of the canvas deep", "ink within 72 px of the left edge: 46 px at x 67 to 69, y 826 to 841",
+            "a logo does not show on its ground", "detail slide: a logo does not show on its ground", "number slide: empty band 18% of the canvas deep"]
+
+    def test_the_look_of_a_card_nobody_is_sent_does_not_hold_its_story(self):
+        p = post(layout="brief", render_version=desk.V3_RENDER, photos=[])
+        self.assertEqual(desk.holding_gate(p, self.LOOK), [])
+        self.assertEqual(desk.holding_gate(p, [*self.LOOK, "text off the canvas: 'x'"]), ["text off the canvas: 'x'"])
+
+    def test_a_card_that_is_sent_is_held_for_its_look(self):
+        for p in (post(layout="photo", render_version=desk.V3_RENDER, photos=Anywhere.PHOTOS), post(layout="brief", video={"footage": {}}, photos=[]),
+                  post(kind="story", layout="type", photos=[])):
+            self.assertEqual(desk.holding_gate(p, self.LOOK), self.LOOK)

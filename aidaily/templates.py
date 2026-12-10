@@ -14,7 +14,7 @@ import time
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 
-from . import cutout, entities, focus, homeland, photofit, photometa, relevance, scenes
+from . import cutout, entities, focus, homeland, photoeye, photofit, photometa, relevance, scenes
 
 FONTS = "https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&display=swap"
 BRAND = {"name": "boardread.", "handle": "@boardread"}
@@ -280,6 +280,8 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
         ph, credit, file_, alt = scenes.photo(named, story.get("topic", ""), USED, LAST, fetch=fetch, sport=sport,
                                               title=title, batch=BATCH, known=known)
         kind = "scene" if file_ else ""
+        if file_ and photoeye.refuses(ph, file_, dict(story, headline=title)):
+            ph, credit, file_, kind, alt = None, "", "", "", ""   # no stand-in is better than one that shows something else
     if file_:
         USED.add(file_)
         BATCH.add(file_)
@@ -389,6 +391,9 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
                 iso = cutout.make(ph)
                 if not iso or cutout.touches_edge(iso):   # no cut-out, or one that meets the frame: the earlier office's seal would show
                     why = "a former-office portrait needs a clean cut-out of its subject"
+            # last, because it costs a model call: somebody looks at the picture (photoeye)
+            if not why:
+                why = photoeye.refuses(ph, file_, dict(story, headline=title), cats=relevance.categories(file_) if photoeye.enabled() else "")
             if not why:
                 break
             rejected.add(file_)

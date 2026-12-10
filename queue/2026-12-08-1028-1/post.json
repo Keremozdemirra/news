@@ -127,12 +127,11 @@
    "retrieved": "2026-12-08"
   }
  ],
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "visual gate: detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1293 of 1350)",
-  "visual gate: detail slide: ink within 72 px of the bottom edge: 610 px at x 815 to 1006, y 1280 to 1286"
- ],
- "reaudits": 3,
- "reaudit_gate": 10
+ "reaudits": 1,
+ "reaudit_gate": 11,
+ "reaudited": "2026-12-10T11:11:03+00:00",
+ "released_late": true,
+ "published": "2026-12-08T10:28:35+00:00"
 }

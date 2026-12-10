@@ -90,12 +90,12 @@
  "credit": "",
  "credit_file": "",
  "logo_meta": [],
- "status": "held",
+ "status": "web",
  "story": "",
  "web_reason": "copy check: dek says the headline again",
- "held": [
-  "visual gate: empty band 16% of the canvas deep"
- ],
- "reaudits": 3,
- "reaudit_gate": 10
+ "reaudits": 1,
+ "reaudit_gate": 11,
+ "reaudited": "2026-12-10T11:11:03+00:00",
+ "released_late": true,
+ "published": "2026-12-08T21:46:50+00:00"
 }

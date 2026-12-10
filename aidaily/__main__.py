@@ -521,7 +521,7 @@ def main(argv=None):
         try:
             status.write(out / "status")
         except Exception as e:  # noqa: BLE001  the news pages ship even if the status page cannot be made
-            print(f"status page failed: {str(e)[:200]}")
+            print(f"::error title=Status page::status page failed: {type(e).__name__}: {str(e)[:200]}")
         return 0
     if args.cmd == "status":
         from . import status
