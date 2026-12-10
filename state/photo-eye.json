@@ -251,11 +251,35 @@
    "why": "A house wren perched on a branch; unrelated to Tata Sons or RBI.",
    "file": "House wren bombay hook nwr 6.3.20 DSC 6250.jpg",
    "at": "2026-12-10T17:07:40+00:00"
+  },
+  "81378eb7c6d26c7e55f3": {
+   "ok": true,
+   "why": "Nvidia's own corporate sign with logo and address, the company in the story.",
+   "file": "Nvidia sign.jpg",
+   "at": "2026-12-10T17:22:57+00:00"
+  },
+  "612207af164c87ada3b5": {
+   "ok": true,
+   "why": "Portrait of a gray-haired man in glasses and leather jacket; file title names Jensen Huang, the story's subject.",
+   "file": "Jensen huang stanford 2026-04-30 010 (cropped 3).jpg",
+   "at": "2026-12-10T17:23:12+00:00"
+  },
+  "7eb2b665543040529be2": {
+   "ok": true,
+   "why": "Gray-haired man in glasses and black leather jacket; file title names Jensen Huang, the story's subject.",
+   "file": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg",
+   "at": "2026-12-10T17:23:17+00:00"
+  },
+  "9e2809ae7a69da5cc47c": {
+   "ok": true,
+   "why": "Close portrait of a gray-haired man in glasses and leather jacket; file title names Jensen Huang, the story's subject.",
+   "file": "Jensen huang stanford 2026-04-30 010 (cropped).jpg",
+   "at": "2026-12-10T17:23:23+00:00"
   }
  },
  "days": {
   "2026-12-10": {
-   "calls": 51,
+   "calls": 55,
    "refused": 18,
    "error": 9
   }

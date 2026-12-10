@@ -175,6 +175,34 @@
    "media": "2026-12-10-1315-short-2026-12-10-1208-1",
    "video_id": "IpbTPkoJNPk",
    "url": "https://youtube.com/shorts/IpbTPkoJNPk"
+  },
+  "2026-12-10-1326-1": {
+   "at": "2026-12-10T17:26:02+00:00",
+   "headline": "Jensen Huang to appear before House Intelligence Committee on Thursday",
+   "structure": "story",
+   "voice_plan": {
+    "score": 5.58,
+    "parts": {
+     "importance": 2.18,
+     "people": 1.0,
+     "audience": 2.4
+    },
+    "threshold": 7.5,
+    "left": 1,
+    "late": false,
+    "rank": 23,
+    "voiced": false,
+    "why": "score 5.58 is under the threshold 7.5"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Jensen Huang to appear before House intelligence panel",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-10-1726-short-2026-12-10-1326-1",
+   "video_id": "cGF3k5pgDew",
+   "url": "https://youtube.com/shorts/cGF3k5pgDew"
   }
  },
  "build_date": "2026-11-28",
