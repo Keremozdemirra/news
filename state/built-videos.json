@@ -207,5 +207,78 @@
    ],
    "silent_build": false
   }
+ },
+ "2026-12-10-0904-1": {
+  "file": "2026-12-10-1141-trial-2026-12-10-0904-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-10T11:45:36+00:00",
+  "design": "d-a8facb91ca",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 16.4,
+   "narrated": false,
+   "voice_plan": {
+    "score": 5.01,
+    "parts": {
+     "importance": 2.01,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 7.5,
+    "left": 1,
+    "late": false,
+    "rank": 26,
+    "voiced": false,
+    "why": "score 5.01 is under the threshold 7.5"
+   },
+   "credits": [
+    "Photo: Gary Lee Todd, Ph.D., CC0, via Wikimedia Commons",
+    "Photo: Shlomo Spitzer (שלמה שפיצר), CC BY 2.5, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain"
+   ],
+   "credit": "Photo: Gary Lee Todd, Ph.D., CC0, via Wikimedia Commons | Photo: Shlomo Spitzer (שלמה שפיצר), CC BY 2.5, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
+   "beats": [
+    [
+     0.0,
+     3.0,
+     0
+    ],
+    [
+     3.0,
+     5.5,
+     1
+    ],
+    [
+     5.5,
+     8.5,
+     2
+    ],
+    [
+     8.5,
+     11.0,
+     3
+    ],
+    [
+     11.0,
+     13.8,
+     4
+    ],
+    [
+     13.8,
+     16.4,
+     5
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "photo:pic2.jpg",
+    "card:That would end the run of Israel's longest-serving prime minister.",
+    "card:(31.0, 35.0, 'Israel')",
+    "card:end"
+   ],
+   "silent_build": true
+  }
  }
 }
