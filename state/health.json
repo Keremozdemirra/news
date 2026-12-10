@@ -9,6 +9,7 @@
  },
  "issue": 65,
  "reported": [
+  "big-story-dropped",
   "quality-drift",
   "strong-story-held",
   "trial-unavailable",
