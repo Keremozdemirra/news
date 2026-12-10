@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-10-0027-2",
+ "batch": "2026-12-10-0027",
+ "n": 2,
+ "created": "2026-12-10T00:28:04+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hong Kong Monetary Authority lifts base rate to 4.5%\n\nHong Kong Monetary Authority · Economy\n\nThe quarter-point move, the city's second this year, came hours after the US Federal Reserve raised its own rate. The Federal Open Market Committee raised the Fed's rate at its final meeting of the year.\n\nOfficial figure: The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. Source: Federal Reserve Board via FRED.\n\nReported by Bloomberg; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-10-0027-2\n\n#interestrates #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
+  "https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year"
+ ],
+ "headlines": [
+  "Hong Kong Monetary Authority lifts base rate to 4.5%"
+ ],
+ "categories": [
+  "funding"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.581,
+ "figure": "4.5%",
+ "company": "Hong Kong Monetary Authority",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Two International Finance Centre",
+ "orgs": [
+  "Hong Kong Monetary Authority",
+  "Federal Reserve"
+ ],
+ "venue": "Hong Kong Monetary Authority",
+ "logo_names": [],
+ "dek": "The quarter-point move, the city's second this year, came hours after the US Federal Reserve raised its own rate.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Hong Kong Monetary Authority, the city's de facto central bank, acted on Thursday. The Federal Open Market Committee raised the Fed's rate at its final meeting of the year.",
+ "supported": "c9019598a1f9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-09T23:31:22+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-09T23:48:38+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-09"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 48,
+    "s": "4.5%",
+    "quote": "… increased the city’s base rate to 4.5 per cent …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
+  "https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T00:28:04+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Federal Reserve Bank Building, Boston, Massachusetts.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'Federal Reserve Bank Building, Boston, Massachusetts.jpg' does not name the company the story is about"
+  ],
+  "at": "2026-12-10T00:28:12+00:00"
+ }
+}

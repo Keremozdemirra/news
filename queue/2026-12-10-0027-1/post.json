@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-10-0027-1",
+ "batch": "2026-12-10-0027",
+ "n": 1,
+ "created": "2026-12-10T00:27:55+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Broadcom revenue rises 97% year on year to $35.4 billion\n\nBroadcom · Business\n\nAI chip sales climbed 245% to $22.3 billion, and the company's forecast for the current quarter beat estimates. Broadcom builds tailor-made AI chips for big cloud companies and AI labs.\n\nReported by CNBC; The Globe and Mail.\nFull article and sources: boardread.news/s/2026-12-10-0027-1\n\nSend this on if you hold Broadcom or buy AI chips.\n\n#broadcom #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261209/p46#a261209p46"
+ ],
+ "links": [
+  "https://www.techmeme.com/261209/p46#a261209p46",
+  "https://www.theglobeandmail.com/business/article-broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand/"
+ ],
+ "headlines": [
+  "Broadcom revenue rises 97% year on year to $35.4 billion"
+ ],
+ "cover": "Broadcom revenue rises 97% year on year to $35.4B",
+ "share_for": "if you hold Broadcom or buy AI chips",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.066,
+ "figure": "97%",
+ "company": "Broadcom",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "semiconductor wafer",
+ "orgs": [
+  "Broadcom"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "AI chip sales climbed 245% to $22.3 billion, and the company's forecast for the current quarter beat estimates.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Broadcom builds tailor-made AI chips for big cloud companies and AI labs.",
+ "supported": "221a3b892f28",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "The Globe and Mail",
+   "2026-12-09T21:29:03+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-09T21:45:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 23,
+    "s": "97%",
+    "quote": "Broadcom reports Q4 revenue up 97% YoY to $35.4B …",
+    "outlet": "CNBC",
+    "url": "https://www.techmeme.com/261209/p46#a261209p46",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 22,
+    "s": "245%",
+    "quote": "… AI chip revenue up 245% to $22.3B …",
+    "outlet": "CNBC",
+    "url": "https://www.techmeme.com/261209/p46#a261209p46",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theglobeandmail.com/business/article-broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-10T00:27:55+00:00",
+ "story": ""
+}

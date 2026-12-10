@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-10-0027-3",
+ "batch": "2026-12-10-0027",
+ "n": 3,
+ "created": "2026-12-10T00:28:21+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Capitol Carillonneur (14115208616).jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Capitol Carillonneur (14115208616).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Carillonneur_%2814115208616%29.jpg",
+    "title": "Capitol Carillonneur (14115208616)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US House passes bill to bar Chinese-linked connected vehicles\n\nThe Connected Vehicle Security Act of 2026 passed Wednesday after months of talks over how broadly the limits should apply. Republican Representative John Moolenaar and Democratic Representative Debbie Dingell sponsored the bipartisan bill.\n\nReported by South China Morning Post; CNA.\nFull article and sources: boardread.news/s/2026-12-10-0027-3\n\nSend this on if you make or sell connected vehicles.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111",
+  "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations"
+ ],
+ "headlines": [
+  "US House passes bill to bar Chinese-linked connected vehicles"
+ ],
+ "share_for": "if you make or sell connected vehicles",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Capitol Carillonneur (14115208616).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Capitol Carillonneur (14115208616).jpg",
+ "score": 9.493,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "BYD Han",
+ "orgs": [
+  "US House of Representatives"
+ ],
+ "venue": "United States Capitol",
+ "logo_names": [],
+ "dek": "The Connected Vehicle Security Act of 2026 passed Wednesday after months of talks over how broadly the limits should apply.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Republican Representative John Moolenaar and Democratic Representative Debbie Dingell sponsored the bipartisan bill.",
+ "supported": "c5ea9c661d6d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-09T21:32:12+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-09T23:15:17+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations",
+  "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Capitol Carillonneur (14115208616).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Capitol Carillonneur (14115208616).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Carillonneur_%2814115208616%29.jpg",
+  "title": "Capitol Carillonneur (14115208616)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'Capitol Carillonneur (14115208616).jpg' shows nothing the headline or dek names",
+  "photo could not be dropped: its card was not redrawn (visual gate on card: empty band 16% of the canvas deep)"
+ ]
+}
