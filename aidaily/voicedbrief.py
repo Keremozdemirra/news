@@ -4,7 +4,7 @@ Why a second video format next to the 20-second Short (shorts.py): a brief a vie
 recommendation than three Shorts abandoned at second four, and one narrated story is a thin offer for the "inauthentic
 content" rule. Here the editorial work is visible: the stories are picked by the desk's own score, each is told from the
 published copy and nothing else, every spoken number is checked against that copy (spoken.gate), the picture is the
-story's own licensed photo, a chart or timeline we drew from data the desk holds (ownshort.py) appears where the
+story's own licensed photo, a chart we drew from data the desk holds (ownshort.py) appears where the
 story has one, the photo credit and the newsrooms are on screen.
 
 Voice: ElevenLabs Voice Library "Global Artist - Newsreader" (UK, female), model eleven_v4 through the text-to-speech
@@ -433,11 +433,14 @@ def build(posts, out_mp4, key, day=None, fetch=True, ask=None, speak_fn=speak, s
             all_words += [(w, a + t, b + t) for w, a, b in local]
             scenes_info.append({"id": p["id"], "headline": p["headlines"][0], "start": round(t, 2), "seconds": round(dur, 2),
                                 "words": len(text.split()), "chars": len(text), "credit": prep["credit"],
+                                # every picture shown: the frames carry no credit (10 Dec 2026), the description does
+                                "credits": list(dict.fromkeys([c for _, c, _ in prep["found"]] + ([clip["credit"]] if clip else []))),
+                                "data": ownshort.source_of(el),
                                 "pictures": [m[3] for m in made], "cuts": [round(m[1], 2) for m in made],
-                                "element": next((m[3] for m in made if m[3] in ("compare", "history", "stat", "timeline", "added")), None),
+                                "element": next((m[3] for m in made if m[3] in ("compare", "history", "stat")), None),
                                 "sources": p.get("sources") or [], "script": text})
             t += dur
-        end_items = [(p["headlines"][0], shorts.outlets_line(p)) for p, _, _ in told]
+        end_items = [p["headlines"][0] for p, _, _ in told]
         dur = LEAD + csecs + TAIL
         beats.append(BM.anim_beat(tmp, "end", lambda tt: BM.end_frame(end_items, f"{day:%-d %B %Y}", tt), BM.frames_of(t + dur) / FPS - BM.frames_of(t) / FPS,
                                   2.0, full=True))
@@ -520,7 +523,7 @@ def metadata(info, day, posts):
     for s in info["scenes"]:
         p = by_id[s["id"]]
         lines += [f"{shorts._clean(s['headline'])}", f"Reported by {shorts.outlets_line(p)}. {desk.story_url(p['id'], 'youtube')}",
-                  f"Photo: {s['credit']}" if s["credit"] else "", ""]
+                  desk.photo_line({}, s.get("credits") or ([s["credit"]] if s["credit"] else [])), s.get("data") or None, ""]
     lines += [DISCLOSURE, "", "#Shorts #BusinessNews #BoardRead"]
     return {"snippet": {"title": title(info, day), "description": shorts._fit_description("\n".join(x for x in lines if x is not None)),
                         "categoryId": shorts.NEWS_CATEGORY, "tags": ["business news", "news", "daily brief", "markets"],

@@ -302,7 +302,7 @@ def compare_frame(rows, fact, t, src=""):
     return out
 
 
-def history_frame(name, last, lo, hi, pts, t, src=""):
+def history_frame(name, last, lo, hi, pts, t):
     vals = [v for _, v in pts]
     vmin, vmax = min(vals), max(vals)
     wd, ht = W - 2 * MARGIN_X - 100, 520
@@ -316,11 +316,11 @@ def history_frame(name, last, lo, hi, pts, t, src=""):
            f'fill="none" stroke="{INK}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1" '
            f'stroke-dashoffset="{1 - q:.4f}"/></svg>',
            f'<div class=a style="left:{MARGIN_X}px;top:1240px;font-size:32px;color:{DIM};{fade(prog(t, 1.3, 0.5), 10)}">'
-           f'Low {T.e(lo)} &middot; High {T.e(hi)}{(" &middot; " + T.e(src)) if src else ""}</div>']
+           f'Low {T.e(lo)} &middot; High {T.e(hi)}</div>']
     return out
 
 
-def stat_frame(figure, label, headline, sources, t):
+def stat_frame(figure, label, headline, t):
     """The headline's own number, filling the screen and counting up."""
     q = ease(t / 1.2)
     size = 300 if len(figure) <= 4 else 230 if len(figure) <= 6 else 170
@@ -328,37 +328,7 @@ def stat_frame(figure, label, headline, sources, t):
             f'<div class=a style="left:{MARGIN_X}px;top:420px;width:{W - 2 * MARGIN_X - 40}px;font-size:{size}px;font-weight:800;letter-spacing:-0.05em;'
             f'line-height:1">{T.e(count_text(figure, q))}</div>',
             f'<div class=a style="left:{MARGIN_X + 6}px;top:{420 + size + 30}px;width:{W - 2 * MARGIN_X - 100}px;font-size:{fit_px(headline) - 14}px;'
-            f'font-weight:700;letter-spacing:-0.02em;line-height:1.14;color:#e6e6e2;{fade(prog(t, 0.7, 0.5), 18)}">{T.e(headline)}</div>',
-            f'<div class=a style="left:{MARGIN_X + 6}px;top:1180px;font-size:30px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;'
-            f'color:{DIM};{fade(prog(t, 1.1, 0.5), 10)}">{T.e(", ".join(sources[:3]))}</div>']
-
-
-def timeline_frame(rows, t):
-    """The newsrooms that reported it, one after another, with the wait between them. The first is on screen from the first
-    frame, the others follow."""
-    pitch = 200 if len(rows) <= 3 else 170
-    y0 = max(440, 640 - len(rows) * pitch // 2 + 60)
-    out = [kicker(f"Reported by {len(rows)} newsrooms" if len(rows) > 1 else "Reported by")]
-    out.append(f'<div class=a style="left:{MARGIN_X + 21}px;top:{y0 + 30}px;width:4px;height:{(len(rows) - 1) * pitch * min(1.0, t / (0.35 * len(rows) + 0.3)):.0f}px;background:#3a3a3a"></div>')
-    for k, (name, when) in enumerate(rows):
-        q = 1.0 if k == 0 else prog(t, 0.2 + k * 0.35, 0.5)
-        y = y0 + k * pitch
-        out.append(f'<div class=a style="left:{MARGIN_X}px;top:{y + 14}px;width:46px;height:46px;border-radius:23px;'
-                   f'background:{INK if k == 0 else "#5b6470"};opacity:{q:.3f}"></div>'
-                   f'<div class=a style="left:{MARGIN_X + 90}px;top:{y}px;width:{W - 2 * MARGIN_X - 190}px;white-space:nowrap;overflow:hidden;'
-                   f'text-overflow:ellipsis;font-size:78px;font-weight:800;letter-spacing:-0.03em;line-height:1.05;{fade(q)}">{T.e(name)}'
-                   f'<div style="font-size:42px;font-weight:600;letter-spacing:0;color:{INK if k == 0 else DIM};margin-top:8px">{T.e(when)}</div></div>')
-    return out
-
-
-def added_frame(rows, t):
-    out = [kicker("What each newsroom added")]
-    for k, (outlet, line) in enumerate(rows[:2]):
-        q = prog(t, 0.2 + k * 0.6, 0.6)
-        out.append(f'<div class=a style="left:{MARGIN_X}px;top:{440 + k * 380}px;width:{W - 2 * MARGIN_X - 100}px;{fade(q)}">'
-                   f'<div style="font-size:34px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:{DIM}">{T.e(outlet)}</div>'
-                   f'<div style="font-size:50px;font-weight:600;line-height:1.2;margin-top:12px">{T.e(line[:140])}</div></div>')
-    return out
+            f'font-weight:700;letter-spacing:-0.02em;line-height:1.14;color:#e6e6e2;{fade(prog(t, 0.7, 0.5), 18)}">{T.e(headline)}</div>']
 
 
 def end_frame(items, day_text, t):
@@ -367,17 +337,16 @@ def end_frame(items, day_text, t):
            f'<div class=a style="left:{MARGIN_X + 4}px;top:390px;font-size:28px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;'
            f'color:#cfcfca;{fade(prog(t, 0.1, 0.5), 10)}">The brief &middot; {T.e(day_text)}</div>']
     y = 450
-    for k, (headline, outlets) in enumerate(items):
+    for k, headline in enumerate(items):
         q = prog(t, 0.35 + k * 0.3, 0.5)
         out.append(f'<div class=a style="left:{MARGIN_X}px;top:{y}px;width:{W - 2 * MARGIN_X - 100}px;height:2px;background:#2b2b2b;opacity:{q:.3f}"></div>'
                    f'<div class=a style="left:{MARGIN_X}px;top:{y + 30}px;width:90px;font-size:50px;font-weight:800;color:#5b6470;{fade(q, 14)}">{k + 1:02d}</div>'
                    f'<div class=a style="left:{MARGIN_X + 100}px;top:{y + 30}px;width:{W - 2 * MARGIN_X - 200}px;{fade(q, 14)}">'
-                   f'<div style="font-size:37px;font-weight:700;line-height:1.14">{T.e(headline)}</div>'
-                   f'<div style="font-size:27px;font-weight:500;color:{DIM};margin-top:10px">{T.e(outlets)}</div></div>')
+                   f'<div style="font-size:37px;font-weight:700;line-height:1.14">{T.e(headline)}</div></div>')
         y += 205
     q = prog(t, 1.4, 0.6)
     out.append(f'<div class=a style="left:{MARGIN_X}px;top:1085px;width:{W - 2 * MARGIN_X - 100}px;height:2px;background:#2b2b2b;opacity:{q:.3f}"></div>'
-               f'<div class=a style="left:{MARGIN_X}px;top:1112px;font-size:40px;font-weight:700;color:#cfcfca;{fade(q, 12)}">Full stories and sources</div>'
+               f'<div class=a style="left:{MARGIN_X}px;top:1112px;font-size:40px;font-weight:700;color:#cfcfca;{fade(q, 12)}">Full stories</div>'
                f'<div class=a style="left:{MARGIN_X}px;top:1172px;font-size:84px;font-weight:800;letter-spacing:-0.035em;{fade(q, 12)}">'
                f'{T.e(desk.brand_domain())}</div>')
     return out
@@ -552,7 +521,7 @@ def photo_assets(tmp, key, path, credit, focus_xy):
 
 def data_of(post, el, stat):
     """(kind, frame_fn, anim seconds) for the figure this story can draw, or None. The chart or series the desk holds first,
-    then the headline's own number, then who reported it."""
+    then the headline's own number. No frame lists the newsrooms: the description does (owner, 10 Dec 2026)."""
     from . import ownshort as OS
     if el and el["kind"] == "compare":
         rows, fact = el["data"]
@@ -562,16 +531,10 @@ def data_of(post, el, stat):
         key, pts = el["data"]
         vals = [v for _, v in pts]
         name = OS.NAMES.get(key, M.SERIES[key][0])
-        src = M.SRC_OF.get(M.SERIES[key][3], "").replace("Source: ", "Data: ").rstrip(".")
-        return "history", lambda t: history_frame(name, M.fmt(key, vals[-1]), M.fmt(key, min(vals)), M.fmt(key, max(vals)), pts, t, src), 2.0
+        return "history", lambda t: history_frame(name, M.fmt(key, vals[-1]), M.fmt(key, min(vals)), M.fmt(key, max(vals)), pts, t), 2.0
     if stat:
         figure, label = stat
-        return "stat", lambda t: stat_frame(figure, label, post["headlines"][0], post.get("sources") or [], t), 1.8
-    if el and el["kind"] == "timeline":
-        rows = OS.timeline_rows(el["data"])
-        return "timeline", lambda t: timeline_frame(rows, t), 0.4 * len(rows) + 0.8
-    if el and el["kind"] == "added":
-        return "added", lambda t: added_frame(el["data"], t), 1.8
+        return "stat", lambda t: stat_frame(figure, label, post["headlines"][0], t), 1.8
     return None
 
 

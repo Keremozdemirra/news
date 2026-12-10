@@ -3,12 +3,13 @@ drawn on a post's picture or video; the caption carries them."""
 import re
 import sys
 import unittest
+from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from aidaily import templates as T
-from aidaily import desk, newsshort, platforms, storycover, trialreel, video
+from aidaily import briefmotion, desk, newsshort, platforms, storycover, trialreel, video, voicedbrief
 
 CC = "Photo: A. Author, CC BY 4.0, via Wikimedia Commons"
 FREE = "Photo: B. Author, Public domain, via Wikimedia Commons"
@@ -94,6 +95,16 @@ class OtherPlatforms(unittest.TestCase):
 
 
 class Pictures(unittest.TestCase):
+    def test_the_brief_names_no_newsroom_and_its_description_credits_every_picture(self):
+        frame = "".join(briefmotion.end_frame(["Acme cuts 500 jobs"], "10 December 2026", 9))
+        self.assertNotIn("ources", frame)
+        post = {"id": "a", "headlines": ["Acme cuts 500 jobs"], "sources": ["Reuters"]}
+        info = {"scenes": [{"id": "a", "headline": "Acme cuts 500 jobs", "start": 0.0, "seconds": 20.0, "credit": CC, "credits": [CC, FREE],
+                            "data": "Data: ECB statistics."}]}
+        text = voicedbrief.metadata(info, date(2026, 12, 10), [post])["snippet"]["description"]
+        for part in ("Reported by Reuters", "A. Author, CC BY 4.0", "B. Author", "Data: ECB statistics."):
+            self.assertIn(part, text)
+
     def test_every_page_hides_the_credit(self):
         for head in (T.head(), video.head_css(), newsshort.base_layer(CC)):
             self.assertIn("[data-credit]{display:none}", head)

@@ -1,5 +1,6 @@
-"""One element of our own in every Short (E042): a chart against history, a timeline of who reported it and when, or
-what two newsrooms each added.
+"""One element of our own in every Short (E042): two bars against the figure before, or a market
+series against its own last readings. The two that listed newsrooms (who reported it and when, what each added) are gone: no
+picture names the sources, the description does (owner, 10 Dec 2026).
 
 YouTube's inauthentic-content rule asks for something the channel made, not a slideshow of a headline. Each element
 is drawn here from data the desk already holds, and adds no claim the story page does not carry:
@@ -7,26 +8,20 @@ is drawn here from data the desk already holds, and adds no claim the story page
   compare   a primary-source fact from enrich ("$96.22 billion ... against $46.74 billion a year earlier") drawn as two
             bars. Both figures are read from the published fact's own text; the source is the fact's own label.
   history   the story is about a market series the desk keeps (Brent, the 10-year yield, the yen ...): the last 90
-            readings of that series as one line, its low and high, the publisher named (markets.json, as the
-            number-of-the-day Short already does).
-  timeline  post["coverage"], the first time each newsroom ran the story in the feeds BoardRead reads, oldest first:
-            "who reported it, and when". Needs two newsrooms.
-  added     post["by_source"], the one fact each newsroom alone gave (growth.by_source), two newsrooms at least.
+            readings of that series as one line, its low and high; the publisher goes in the description (source_of).
 
 element(post) picks one by the data the story has, in that order, and says why. add() puts it into a Short's plan
 right after the opening claim, so the claim stays frame 0 (shortforms, 2026-11-30) and the element is the second beat.
 Standard library only. The switch is growth.shorts_own_element (shorts.py reads it).
 """
 import re
-from datetime import datetime, timezone
+from datetime import datetime
 
 from . import reelcard as RC
 from . import shortforms as SF
 from . import templates as T
 
-BAR_SECONDS, HISTORY_SECONDS, TIMELINE_SECONDS, ADDED_SECONDS = 5.5, 6.0, 5.5, 6.0
-MAX_ROWS = 4
-MIN_SPREAD = 10  # minutes between the first and last of two newsrooms
+BAR_SECONDS, HISTORY_SECONDS = 5.5, 6.0
 HISTORY_POINTS = 90
 FRESH_DAYS = 6  # a series whose last reading is older than this says nothing about today's story
 INK, MUTED = T.TEXT, T.GREY  # the second series and secondary text are the one grey; the plate or the field is the ground
@@ -126,47 +121,14 @@ def history_of(post, markets):
     return None
 
 
-def coverage_of(post):
-    """[(outlet, datetime)] oldest first from post["coverage"], at least two newsrooms."""
-    rows = []
-    for name, iso in post.get("coverage") or []:
-        try:
-            when = datetime.fromisoformat(iso)
-        except (TypeError, ValueError):
-            continue
-        rows.append((name, when if when.tzinfo else when.replace(tzinfo=timezone.utc)))
-    rows.sort(key=lambda r: r[1])
-    # the page names its newsrooms (post["sources"]): the timeline never shows one the page does not, or the Short would
-    # say "reported by A and B" beside a chart of four
-    listed = {n.lower() for n in post.get("sources") or []}
-    if listed:
-        from . import desk
-        rows = [r for r in rows if desk.outlet(r[0]).lower() in listed]
-    names = {n for n, _ in rows}
-    # two newsrooms in the same minute are no timeline: it needs three, or ten minutes between the first and the last
-    if len(names) >= 3 or (len(names) == 2 and (rows[-1][1] - rows[0][1]).total_seconds() >= MIN_SPREAD * 60):
-        return rows
-    return None
-
-
-def added_of(post):
-    rows = [(r["outlet"], r["line"]) for r in post.get("by_source") or [] if r.get("outlet") and r.get("line")]
-    return rows if len(rows) >= 2 else None
-
-
 def element(post, markets=None):
-    """{"kind", "why", "data"} for the element this story can carry, or None. Chart first, then timeline, then the
-    newsrooms' own facts: the order is by how much of it is ours and how little it repeats the text."""
+    """{"kind", "why", "data"} for the element this story can carry, or None: the fact's own comparison first, then the series."""
     if (c := compare_of(post)):
         return {"kind": "compare", "why": f"fact: {c[1].get('label', '')}", "data": c}
     if markets is None:
         markets = _markets()
     if (h := history_of(post, markets)):
         return {"kind": "history", "why": f"series {h[0]}", "data": h}
-    if (t := coverage_of(post)):
-        return {"kind": "timeline", "why": f"{len(t)} newsrooms", "data": t}
-    if (a := added_of(post)):
-        return {"kind": "added", "why": f"{len(a)} newsrooms", "data": a}
     return None
 
 
@@ -236,84 +198,37 @@ def bars_svg(rows, w=688, h=330):
     return "".join(out)
 
 
-def _clock(first, when):
-    """The first newsroom's date and clock time; the others as the wait after it, with their date when it is a later
-    day ("+12 h 14 min" alone read as the same day, 2026-11-30)."""
-    mins = round((when - first).total_seconds() / 60)
-    if when == first:
-        return f"{when:%-d %b, %H:%M} UTC"
-    if mins <= 0:
-        return "same minute"
-    wait = f"+{mins} min" if mins < 60 else f"+{mins // 60} h {mins % 60:02d} min" if mins % 60 else f"+{mins // 60} h"
-    return wait if when.date() == first.date() else f"{wait}, {when:%-d %b}"
-
-
-def timeline_rows(rows):
-    """[(outlet, label)] for up to MAX_ROWS newsrooms: the first with its clock time, the rest as the wait after it."""
-    first = rows[0][1]
-    out = []
-    for name, when in rows:
-        if (when - first).total_seconds() > 36 * 3600:
-            break
-        out.append((name, _clock(first, when)))
-    return out[:MAX_ROWS]
-
-
-def timeline_html(rows):
-    shown = timeline_rows(rows)
-    # the time sits under the name, so a long newsroom name never runs into it (craft check 2026-11-30)
-    h = 100
-    items = []
-    for i, (name, when) in enumerate(shown):
-        y = i * h
-        dot = INK if i == 0 else MUTED
-        items.append(f'<div style="position:absolute;left:0;top:{y + 10}px;width:24px;height:24px;background:{dot}"></div>'
-                     f'<div style="position:absolute;left:50px;right:0;top:{y}px;font-size:40px;font-weight:700;line-height:44px;'
-                     f'white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{T.e(name)}</div>'
-                     f'<div style="position:absolute;left:50px;top:{y + 46}px;font-size:32px;font-weight:600;line-height:38px;'
-                     f'color:{INK if i == 0 else MUTED}">{T.e(when)}</div>')
-    rail = f'<div style="position:absolute;left:11px;top:22px;width:2px;height:{(len(shown) - 1) * h}px;background:{T.LINE}"></div>'
-    body = f'<div style="position:relative;height:{len(shown) * h}px">{rail}{"".join(items)}</div>'
-    return _panel("Who reported it, and when", body, "First appearance in each newsroom's feed, UTC.")
-
-
 def history_html(key, pts):
     from . import markets as M
     name = NAMES.get(key, M.SERIES[key][0])
     vals = [v for _, v in pts]
     lo, hi = min(vals), max(vals)
-    src = M.SRC_OF.get(M.SERIES[key][3], "").replace("Source: ", "Data: ").rstrip(".")
     head = (f'<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px">'
             f'<span style="font-size:40px;font-weight:700">{T.e(name)}</span>'
             f'<span class="hd num" style="font-size:56px;font-weight:800;letter-spacing:-0.02em">{T.e(M.fmt(key, vals[-1]))}</span></div>')
     chart = SF.chart_svg(pts, 688, 150)
     return _panel(f"Last {len(pts)} readings", head + chart,
-                  f"Low {M.fmt(key, lo)} · High {M.fmt(key, hi)} · {src}")
+                  f"Low {M.fmt(key, lo)} · High {M.fmt(key, hi)}")
+
+
+def source_of(el):
+    """The description's line for a series that is drawn ("Data: U.S. Department of the Treasury."), "" for anything else."""
+    from . import markets as M
+    return M.SRC_OF.get(M.SERIES[el["data"][0]][3], "").replace("Source: ", "Data: ") if el and el["kind"] == "history" else ""
 
 
 def compare_html(rows, fact):
     return _panel("Against its own past", bars_svg(rows), f"{fact.get('label', '')}".strip())
 
 
-def added_html(rows):
-    items = "".join(f'<div style="margin-bottom:22px"><div style="font-size:30px;font-weight:700;letter-spacing:1px;color:{MUTED}">{T.e(o)}</div>'
-                    f'<div class="hd" style="margin-top:4px;font-size:42px;font-weight:500;line-height:1.14;letter-spacing:{T.HEAD_TRACK};'
-                    f'color:{INK}">{T.e(line[:140])}</div></div>' for o, line in rows[:2])
-    return _panel("What each newsroom added", items)
-
-
 def html_of(el):
     k, d = el["kind"], el["data"]
     if k == "compare":
         return compare_html(*d)
-    if k == "history":
-        return history_html(*d)
-    if k == "timeline":
-        return timeline_html(d)
-    return added_html(d)
+    return history_html(*d)
 
 
-SECONDS = {"compare": BAR_SECONDS, "history": HISTORY_SECONDS, "timeline": TIMELINE_SECONDS, "added": ADDED_SECONDS}
+SECONDS = {"compare": BAR_SECONDS, "history": HISTORY_SECONDS}
 
 
 # ---- the plan --------------------------------------------------------------------------------------------------

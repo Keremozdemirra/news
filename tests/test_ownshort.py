@@ -1,6 +1,6 @@
 import re
 import unittest
-from datetime import datetime, timedelta, timezone
+from datetime import timedelta
 
 import shutil
 from pathlib import Path
@@ -67,16 +67,15 @@ class CompareGate(unittest.TestCase):
 
 
 class Pick(unittest.TestCase):
-    def test_order_is_compare_history_timeline_added(self):
+    def test_order_is_compare_then_history_and_never_a_list_of_newsrooms(self):
         cov = [["Reuters", "2026-11-30T06:00:00+00:00"], ["BBC", "2026-11-30T06:25:00+00:00"]]
-        self.assertEqual(O.element(post(context=[FACT], coverage=cov), {})["kind"], "compare")
-        oil = post(headlines=["Oil prices fall as OPEC weighs output"], coverage=cov)
-        self.assertEqual(O.element(oil, markets())["kind"], "history")
-        self.assertEqual(O.element(post(coverage=cov), {})["kind"], "timeline")
         rows = [{"outlet": "A", "line": "x"}, {"outlet": "B", "line": "y"}]
-        self.assertEqual(O.element(post(by_source=rows), {})["kind"], "added")
-        self.assertIsNone(O.element(post(), {}))
-        self.assertIsNone(O.element(post(coverage=cov[:1]), {}))
+        self.assertEqual(O.element(post(context=[FACT], coverage=cov), {})["kind"], "compare")
+        el = O.element(post(headlines=["Oil prices fall as OPEC weighs output"], coverage=cov), markets())
+        self.assertEqual(el["kind"], "history")
+        self.assertNotIn("Data:", O.html_of(el))   # the publisher is in the description (owner, 10 Dec 2026)
+        self.assertTrue(O.source_of(el).startswith("Data: "))
+        self.assertIsNone(O.element(post(coverage=cov, by_source=rows), {}))
 
     def test_a_stale_or_short_series_says_nothing(self):
         oil = post(headlines=["Oil prices fall"])
@@ -86,27 +85,6 @@ class Pick(unittest.TestCase):
 
     def test_the_series_word_must_be_in_headline_or_dek_not_the_body(self):
         self.assertIsNone(O.element(post(body="Oil prices fell too."), markets()))
-
-
-class Timeline(unittest.TestCase):
-    def test_first_newsroom_has_the_clock_the_rest_the_wait(self):
-        t0 = datetime(2026, 11, 30, 6, 12, tzinfo=timezone.utc)
-        rows = [("B", t0 + timedelta(minutes=38)), ("A", t0), ("C", t0 + timedelta(minutes=95)), ("D", t0 + timedelta(hours=40))]
-        self.assertEqual(O.timeline_rows(sorted(rows, key=lambda r: r[1])), [("A", O.timeline_rows(sorted(rows, key=lambda r: r[1]))[0][1]), ("B", "+38 min"), ("C", "+1 h 35 min")])
-
-
-class Listed(unittest.TestCase):
-    def test_the_timeline_shows_only_newsrooms_the_page_lists(self):
-        cov = [["Bloomberg", "2026-11-30T08:01:10+00:00"], ["CNBC", "2026-11-30T08:01:20+00:00"], ["The Verge", "2026-11-30T13:15:00+00:00"]]
-        rows = O.coverage_of(post(coverage=cov, sources=["CNBC", "Bloomberg", "The Verge"]))
-        self.assertEqual([c for _, c in O.timeline_rows(rows)], [O.timeline_rows(rows)[0][1], "same minute", "+5 h 14 min"])
-        rows = O.coverage_of(post(coverage=cov, sources=["Bloomberg", "The Verge"]))
-        self.assertEqual([n for n, _ in rows], ["Bloomberg", "The Verge"])
-        self.assertIsNone(O.coverage_of(post(coverage=cov, sources=["CNBC"])))
-        # two newsrooms in the same minute are no timeline; ten minutes apart they are
-        self.assertIsNone(O.coverage_of(post(coverage=cov[:2], sources=["CNBC", "Bloomberg"])))
-        late = [cov[0], ["CNBC", "2026-11-30T08:15:00+00:00"]]
-        self.assertEqual(len(O.coverage_of(post(coverage=late, sources=["CNBC", "Bloomberg"]))), 2)
 
 
 class Add(unittest.TestCase):
@@ -119,21 +97,21 @@ class Add(unittest.TestCase):
         return p
 
     def post(self):
-        return post(coverage=[["A", "2026-11-30T06:00:00+00:00"], ["B", "2026-11-30T06:10:00+00:00"]])
+        return post(context=[FACT])
 
     def test_the_element_is_the_second_beat_and_the_opening_claim_keeps_frame_zero(self):
         plan, kind = O.add(self.plan(), self.post(), "lower")
-        self.assertEqual(kind, "timeline")
+        self.assertEqual(kind, "compare")
         starts = [(p[1], p[2]) for p in plan[0] if p[3] == "text"]
         self.assertEqual(starts[0], (0.0, 5.0))
         self.assertEqual(starts[2][0], 5.0)  # the element, after the claim
-        self.assertAlmostEqual(plan[1], 3 * 5.0 + O.TIMELINE_SECONDS + SF.END_SECONDS)
+        self.assertAlmostEqual(plan[1], 3 * 5.0 + O.BAR_SECONDS + SF.END_SECONDS)
         end = plan[0][-1]
-        self.assertEqual((end[3], end[1]), ("end", 15.0 + O.TIMELINE_SECONDS))
+        self.assertEqual((end[3], end[1]), ("end", 15.0 + O.BAR_SECONDS))
 
     def test_trailing_beats_go_before_the_cap_is_broken(self):
         plan, kind = O.add(self.plan(n=8, d=5.0), self.post(), "lower")
-        self.assertEqual(kind, "timeline")
+        self.assertEqual(kind, "compare")
         self.assertLessEqual(plan[1], SF.MAX_SECONDS)
 
     def test_no_element_or_a_narrated_plan_comes_back_as_it_was(self):
@@ -146,7 +124,7 @@ class Add(unittest.TestCase):
         el = O.element(self.post(), {})
         for layout in RC.GEO:
             if layout != "plain":
-                self.assertIn("Who reported it", RC.page(layout, O.html_of(el)))
+                self.assertIn("Against its own past", RC.page(layout, O.html_of(el)))
 
 
 class Credit(unittest.TestCase):
@@ -165,23 +143,11 @@ class Credit(unittest.TestCase):
 
 class V3Contract(unittest.TestCase):
     def test_no_element_paints_a_panel_or_a_colour(self):
-        now = datetime(2026, 12, 1, 8, 0, tzinfo=timezone.utc)
         rows = [("Quarter to July", "$96.22 billion", 96.22), ("The same quarter last year", "$46.74 billion", 46.74)]
-        pages = [O.compare_html(rows, FACT), O.timeline_html([("Reuters", now), ("Bloomberg", now + timedelta(minutes=30))]),
-                 O.added_html([("Reuters", "One fact."), ("Bloomberg", "Another fact.")])]
+        pages = [O.compare_html(rows, FACT)]
         for html in pages:
             for bad in ("rgba(", "border-radius", "linear-gradient", "#fff;", '"#fff"', "#c8102e", "#9aa0a8", "#3a3a3a"):
                 self.assertNotIn(bad, html)
-
-
-class DatedTimeline(unittest.TestCase):
-    """2026-11-30: the first newsroom carries its date, and a later day is named ("+12 h 14 min" alone read as today)."""
-
-    def test_next_day_shows_the_date(self):
-        from datetime import datetime, timedelta, timezone
-        t0 = datetime(2026, 11, 29, 21, 30, tzinfo=timezone.utc)
-        got = O.timeline_rows([("A", t0), ("B", t0 + timedelta(minutes=41)), ("C", t0 + timedelta(hours=12, minutes=14))])
-        self.assertEqual([c for _, c in got], ["29 Nov, 21:30 UTC", "+41 min", "+12 h 14 min, 30 Nov"])
 
 
 if __name__ == "__main__":

@@ -3245,7 +3245,8 @@ def data_carousel():
     lines = [head_, "", f"Chart: {name}, {move[0].lower() + move[1:]}. {first.replace(' · ', ' on ')}, {last_.replace(' · ', ' on ')}.", ""]
     for h, rows in groups:
         lines += [h] + [f"{n}: {v}, {c} {d}" if d.startswith(("since", "today")) else f"{n}: {v} ({d}), {c}" for n, v, c, d in rows] + [""]
-    lines.append(_market_source(keys).replace("U.S. EIA", "U.S. Energy Information Administration"))
+    # the chart's own source too: the slides print none (10 Dec 2026), and a gasoline chart went out over "Source: ECB, U.S. Treasury" (9 Dec)
+    lines.append(_market_source(list(dict.fromkeys([*keys, k]))).replace("U.S. EIA", "U.S. Energy Information Administration"))
     post = {"id": pid, "kind": "data", "batch": pid, "n": 1, "created": t.isoformat(timespec="seconds"),
             "tier": "instagram", "status": "queued", "publish_after": when.isoformat(timespec="seconds"), "render_version": R.T.RENDER_VERSION,
             "cards": ["chart.jpg", "close.jpg"], "caption": "\n".join(lines), "urls": [], "headlines": [head_],
