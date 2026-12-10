@@ -1,8 +1,27 @@
 {
- "cache": {},
+ "cache": {
+  "09c879cea21d880451f6": {
+   "ok": true,
+   "why": "Commission President von der Leyen meeting Parliament President Metsola, heads of two institutions named in the story.",
+   "file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-01).jpg",
+   "at": "2026-12-10T12:06:59+00:00"
+  },
+  "ac4a4c0a193a5871e545": {
+   "ok": true,
+   "why": "East front of the United States Capitol, home of the House, the story's named place.",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-10T12:07:16+00:00"
+  },
+  "2a9fa693d3babbd47fba": {
+   "ok": true,
+   "why": "Portrait of a man in a suit; file title identifies him as Emmanuel Macron, the story's subject.",
+   "file": "Emmanuel Macron 2025 (cropped).jpg",
+   "at": "2026-12-10T12:08:11+00:00"
+  }
+ },
  "days": {
   "2026-12-10": {
-   "calls": 9,
+   "calls": 12,
    "refused": 0,
    "error": 9
   }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T10:39:32+00:00",
-   "checked": 6,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-07T10:40:54+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-07T11:13:44+00:00",
    "checked": 6,
    "held": 4,
@@ -1199,96 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T12:06:18+00:00",
+   "checked": 10,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T12:09:27+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
-   "headline": "Nasdaq futures fall before Nvidia's delayed report, Fed decision",
-   "claim": "C",
-   "text": "Nasdaq futures fall before Nvidia filing, Fed decision",
-   "why": "drops 'delayed' qualifier from Nvidia report",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T09:01:09+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/north-korea-fires-multiple-ballistic-missiles-towards-sea-south-korea-says",
-   "headline": "North Korea fires multiple ballistic missiles, South Korea says",
-   "claim": "C",
-   "text": "North Korea fires ballistic missiles, South Korea says",
-   "why": "drops 'multiple' from missile count",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T09:01:09+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
-   "headline": "GIC, LIC set to lead PRISM's $211 million anchor round",
-   "claim": "H",
-   "text": "GIC, LIC set to lead PRISM's $211 million anchor round",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T09:01:09+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
-   "headline": "Nasdaq futures fall before Nvidia's delayed report, Fed decision",
-   "claim": "H",
-   "text": "Nasdaq futures fall before Nvidia's delayed report, Fed decision",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T09:01:09+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10964347",
-   "headline": "Musinsa sends Olive Young notice",
-   "claim": "H",
-   "text": "The fashion platform says the retailer blocked its effort to sign cosmetics brands for new stores, which Olive Young calls one-sided.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T09:01:09+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1",
-   "headline": "British-Iranian man charged with spying on Foreign Office staff for Iran",
-   "claim": "H",
-   "text": "British-Iranian man charged with spying on Foreign Office staff for Iran",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T09:01:09+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/09/cricket-australia-sandpapergate-apology-bancroft-warner-smith",
-   "headline": "Cricket Australia open to apologizing to banned sandpaper trio",
-   "claim": "C",
-   "text": "Cricket Australia open to apologizing to sandpaper trio",
-   "why": "drops 'banned' from the H headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T09:02:59+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/09/cricket-australia-sandpapergate-apology-bancroft-warner-smith",
-   "headline": "Cricket Australia open to apologizing to banned sandpaper trio",
-   "claim": "H",
-   "text": "A six-week independent forum will let anyone involved in the 2018 South Africa tour tell their story without fear of sanctions.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T09:02:59+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
-   "headline": "Houthi strike on Riyadh's Kingdom Tower injures 13",
-   "claim": "W",
-   "text": "Office workers in central Riyadh work in skyscrapers that Houthi projectiles have hit.",
-   "why": "Sources never mention office workers or who works there.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T09:36:23+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/",
-   "headline": "North Korea fires multiple ballistic missiles off east coast",
-   "claim": "C",
-   "text": "North Korea fires multiple ballistic missiles",
-   "why": "Drops 'off east coast' location qualifier from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T09:36:23+00:00"
-  },
   {
    "url": "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1",
    "headline": "British-Iranian man charged with spying on Foreign Office staff for Iran",
@@ -3744,6 +3657,90 @@
    "text": "Bristol Myers Squibb agrees to buy Halia Therapeutics for $1.8 billion",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T11:25:32+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
+   "headline": "European Parliament and Council agree on a digital euro framework",
+   "claim": "W",
+   "text": "Cash users keep legal tender protection under the same agreement.",
+   "why": "Source covers legal-tender rules, not users keeping protection.",
+   "verdict": "line dropped",
+   "at": "2026-12-10T12:06:18+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
+   "headline": "European Parliament and Council agree on a digital euro framework",
+   "claim": "S1",
+   "text": "The Commission said the agreement was reached on Thursday.",
+   "why": "Source dates the agreement 10 Dec; never says Thursday.",
+   "verdict": "line dropped",
+   "at": "2026-12-10T12:06:18+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/10/bristol-myers-strikes-about-2-billion-deal-for-halia-therapeutics.html",
+   "headline": "Bristol Myers Squibb agrees to buy Halia Therapeutics for $1.8 billion",
+   "claim": "H",
+   "text": "Bristol Myers Squibb agrees to buy Halia Therapeutics for $1.8 billion",
+   "why": "Source says deal about $2 billion; $1.8B is cash only.",
+   "at": "2026-12-10T12:06:18+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+   "headline": "Drone aimed at Colombian president's helicopter kills a woman, he says",
+   "claim": "H",
+   "text": "Drone aimed at Colombian president's helicopter kills a woman, he says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T12:06:18+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows",
+   "headline": "ECB steps up review of banks' exposure to AI",
+   "claim": "H",
+   "text": "ECB steps up review of banks' exposure to AI",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T12:06:18+00:00"
+  },
+  {
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/10/meta-launches-muse-personal-ai-agent-in-the-uae/",
+   "headline": "Meta brings its Muse personal AI agent to the UAE",
+   "claim": "H",
+   "text": "Meta launched Muse in the UAE with local partners Careem, Carrefour, LuLu and Noon.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T12:06:18+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/blue-owl-drops-sale-stacks-asia-pacific-data-centers-bloomberg-news-reports-6696551",
+   "headline": "Blue Owl shelves Stack's Asia Pacific data center sale, Bloomberg says",
+   "claim": "H",
+   "text": "Blue Owl shelves Stack's Asia Pacific data center sale, Bloomberg says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T12:06:18+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/indian-central-bank-issues-guidelines-financial-sector-ai-adoption-6694496",
+   "headline": "India's central bank issues AI guidelines for the financial sector",
+   "claim": "H",
+   "text": "India's central bank issues AI guidelines for the financial sector",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T12:06:18+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/doors-close-on-myanmar-after-genocide-ruling",
+   "headline": "UN's top court orders Myanmar to facilitate safe return of Rohingya",
+   "claim": "H",
+   "text": "The court told Myanmar to pay compensation, in a genocide ruling over the displaced Rohingya.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T12:06:18+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/10/ian-robertson-scotland-former-bbc-rugby-union-commentator-dies-aged-81",
+   "headline": "Former BBC rugby commentator Ian Robertson dies at 81",
+   "claim": "H",
+   "text": "Former BBC rugby commentator Ian Robertson dies at 81",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-10T12:09:27+00:00"
   }
  ]
 }

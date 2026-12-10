@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-10-1208-3",
+ "batch": "2026-12-10-1208",
+ "n": 3,
+ "created": "2026-12-10T12:08:58+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Emmanuel Macron 2025 (cropped).jpg",
+   "credit": "Photo: Nebojša Tejić, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Nebojša Tejić",
+    "licence": "Public domain",
+    "file": "Emmanuel Macron 2025 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_%28cropped%29.jpg",
+    "title": "Emmanuel Macron 2025 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Macron says doubling France's defense budget since 2017 is not enough\n\nEmmanuel Macron · Politics\n\nFrench President Emmanuel Macron, speaking to future senior officers, urged Europe to back Mistral AI to keep pace with the US and China. He called for a faster overhaul of the military.\n\nReported by Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-10-1208-3\n\nSend this on if you work in defense tech or follow Mistral AI.\n\n#macron #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/france/article/2026/12/10/ai-marks-a-new-era-of-warfare-macron-says-calling-for-faster-military-overhaul_6800323_7.html"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb2theVFCeXdBbmllb0psME5sMUJqUkkxeXNjekZ6Wi1YWnRMdDBjVXM4dGJWN3FFTGo2eWFMMElDd0J1VjN3dUJlTkw1dDZmZ1RUTkRUUGltQ0lNSGlTSml0TXJWVzloQWxRckk4LWdNakZWemE2aHJ0TDh0dnh0aXR1ZGY3aVNTcVhVMllaZVJzVzZUM0hDYUVfRXJoYzlSeTJFdmM2bWN2NUhWNF9QN01fN1V3MW1BVEJDNk1mSFhPNDBvLXczV2x6RFVHQ0lhT1QzZTZ5T3VvUVhrdFE?oc=5",
+  "https://www.lemonde.fr/en/france/article/2026/12/10/ai-marks-a-new-era-of-warfare-macron-says-calling-for-faster-military-overhaul_6800323_7.html"
+ ],
+ "headlines": [
+  "Macron says doubling France's defense budget since 2017 is not enough"
+ ],
+ "cover": "Macron says doubled defense budget is not enough",
+ "share_for": "if you work in defense tech or follow Mistral AI",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Emmanuel Macron 2025 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Emmanuel Macron 2025 (cropped).jpg",
+ "score": 8.112,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Emmanuel Macron",
+ "person_role": "French president",
+ "image_query": "French Army soldiers",
+ "orgs": [
+  "Mistral AI"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "French President Emmanuel Macron, speaking to future senior officers, urged Europe to back Mistral AI to keep pace with the US and China.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Macron said the doubling of the defense budget since 2017 falls short of what a new era of AI warfare demands. He called for a faster overhaul of the military.",
+ "supported": "ae90e482e55f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "Le Monde.fr",
+   "2026-12-10T11:40:16+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-10T11:40:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.lemonde.fr/en/france/article/2026/12/10/ai-marks-a-new-era-of-warfare-macron-says-calling-for-faster-military-overhaul_6800323_7.html"
+ ],
+ "credit": "Photo: Nebojša Tejić, Public domain, via Wikimedia Commons",
+ "credit_file": "Emmanuel Macron 2025 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Nebojša Tejić",
+  "licence": "Public domain",
+  "file": "Emmanuel Macron 2025 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_%28cropped%29.jpg",
+  "title": "Emmanuel Macron 2025 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T12:08:58+00:00",
+ "story": ""
+}

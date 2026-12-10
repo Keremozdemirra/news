@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-10-1208-1",
+ "batch": "2026-12-10-1208",
+ "n": 1,
+ "created": "2026-12-10T12:08:39+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-01).jpg",
+   "credit": "Photo: Dati Bendo, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Dati Bendo",
+    "licence": "CC BY 4.0",
+    "file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-01).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bilateral_meetings_of_Ursula_von_der_Leyen%2C_on_the_sidelines_of_the_plenary_session_of_the_European_Parliament_%28P-070745-00-01%29.jpg",
+    "title": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-01)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "European Parliament and Council agree on a digital euro framework\n\nCouncil · Politics\n\nThe European Commission said the deal includes rules on cash as legal tender, in two legislative initiatives meant to strengthen the euro. Europe intends the digital euro to work alongside cash and to answer its rising reliance on US payment systems, including Visa and MasterCard.\n\nReported by European Commission; Bloomberg; DW; Euronews and 1 more.\nFull article and sources: boardread.news/s/2026-12-10-1208-1\n\nSend this on if you run a bank or payments firm in Europe.\n\n#council #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
+  "https://www.bloomberg.com/news/articles/2026-12-10/european-lawmakers-reach-key-breakthrough-on-the-digital-euro",
+  "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf",
+  "https://www.euronews.com/2026/12/10/eu-agrees-on-deal-to-create-a-digital-version-of-the-euro",
+  "https://www.lemonde.fr/en/economy/article/2026/12/10/eu-agrees-to-create-a-digital-euro-to-reduce-reliance-on-us-payment-giants_6800224_19.html"
+ ],
+ "headlines": [
+  "European Parliament and Council agree on a digital euro framework"
+ ],
+ "cover": "Parliament and Council agree digital euro framework",
+ "share_for": "if you run a bank or payments firm in Europe",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-01).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-01).jpg",
+ "score": 10.632,
+ "figure": "",
+ "company": "Council",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Berlaymont building",
+ "orgs": [
+  "European Commission",
+  "European Parliament",
+  "Council"
+ ],
+ "venue": "European Parliament",
+ "logo_names": [],
+ "dek": "The European Commission said the deal includes rules on cash as legal tender, in two legislative initiatives meant to strengthen the euro.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The project is seen as important to the region's monetary sovereignty. Europe intends the digital euro to work alongside cash and to answer its rising reliance on US payment systems, including Visa and MasterCard.",
+ "supported": "a80abefeaea0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission",
+  "Bloomberg",
+  "DW",
+  "Euronews",
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-09T23:00:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-10T06:18:35+00:00"
+  ],
+  [
+   "DW",
+   "2026-12-10T09:40:00+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
+  "https://www.bloomberg.com/news/articles/2026-12-10/european-lawmakers-reach-key-breakthrough-on-the-digital-euro",
+  "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf",
+  "https://www.euronews.com/2026/12/10/eu-agrees-on-deal-to-create-a-digital-version-of-the-euro",
+  "https://www.lemonde.fr/en/economy/article/2026/12/10/eu-agrees-to-create-a-digital-euro-to-reduce-reliance-on-us-payment-giants_6800224_19.html"
+ ],
+ "credit": "Photo: Dati Bendo, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-01).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Dati Bendo",
+  "licence": "CC BY 4.0",
+  "file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-01).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bilateral_meetings_of_Ursula_von_der_Leyen%2C_on_the_sidelines_of_the_plenary_session_of_the_European_Parliament_%28P-070745-00-01%29.jpg",
+  "title": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-01)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-10T12:08:39+00:00",
+ "story": "",
+ "qa": {
+  "key": "7e67f0a3943df6a1fe0cc9a8",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-10T12:09:27+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0222,
+  "attempts": 1,
+  "dry": true
+ }
+}
