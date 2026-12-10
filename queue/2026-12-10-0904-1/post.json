@@ -22,7 +22,7 @@
  "gate": [],
  "gate_version": 4,
  "audit_version": 9,
- "render_version": 6,
+ "render_version": 7,
  "tier": "web",
  "visual": "photo",
  "cards": [
@@ -109,5 +109,6 @@
  },
  "status": "web",
  "published": "2026-12-10T09:04:38+00:00",
- "story": ""
+ "story": "",
+ "restyled": "2026-12-10T15:22:04+00:00"
 }
