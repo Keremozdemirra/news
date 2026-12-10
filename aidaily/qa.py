@@ -13,7 +13,7 @@ the picture that is sent. This module does, once per post:
 
 On a fail the post is redrawn once (remedy: the current covers, or a cover without the photo); a second fail keeps it off
 every platform ("web only") and names it in the desk health issue. The gate never raises into the desk: a judge that cannot
-run leaves the post unsent until a later run, and a post that is never judged expires like any other.
+run leaves the post unsent until the next run; after MAX_ERRORS such looks the post goes out unjudged.
 
 Switches (desk.json growth): qa_gate (default on) and qa_gate_dry (log verdicts, block nothing, redraw nothing: day one).
 The verdict lives on the post record as `qa`, keyed by the content (headline, dek, caption, photo, render), so a post is
@@ -38,12 +38,14 @@ CACHE_MAX = 600
 FRAME_SIDE = 720                   # longest side of a frame sent to the model: 1080x1350 becomes 576x720
 MAX_FRAMES = 3
 ATTEMPTS = 2                       # the first look and one look after the redraw
+MAX_ERRORS = 2                     # looks the judge could not take, after which the post goes out unjudged
 PLATFORMS = ("instagram", "facebook", "threads", "bluesky", "telegram")
 SKIP_KINDS = {"data", "digest", "reel"}   # own fixed templates with no photo and no claim of ours to judge
 
 STYLE_GUIDE = """BoardRead's approved look (owner-approved 7 and 8 Dec 2026).
 FEED COVER (4:5): one photograph running to all four edges; a soft black fade rising from the bottom; a small topic kicker in
-capitals, then the headline in white Libre Franklin (a heavy sans-serif, tight lines) on the fade; a small credit line under it;
+capitals, then the headline in white Libre Franklin (a heavy sans-serif, tight lines) on the fade, and nothing else: no photo credit
+and no source line on the picture, the caption carries both (a story, which has no caption, may keep a small credit);
 "boardread." in white sans-serif at the top left; "boardread.news" small at the bottom right. A company logo may sit beside a person.
 STORY AND SHORT FRAMES (9:16): the same look: a full-bleed photograph with a dark fade, or near-black with white sans-serif type
 (data and list stories are white type on black and are fine); "boardread." top left, "boardread.news" bottom right.
@@ -68,7 +70,7 @@ Caption or description that will be sent: {caption}
 Story context (not shown on the picture): reported by {newsrooms}. Opening of the report: {body}
 Photo file title on Wikimedia Commons: {photo_title}
 Commons categories of the photo: {photo_categories}
-Photo credit shown: {credit}
+Photo credit (in the caption, not on the picture): {credit}
 Company or person the story is about: {about}
 Deterministic hints from pixel measures (may be wrong, judge the picture yourself): {hints}
 The attached images are, in order: {frame_names}.
@@ -82,7 +84,7 @@ FAIL when any of these is clearly true (give the code):
 - slop: stock AI phrasing in the headline, dek or caption (for example "in today's fast-paced", "game-changer", "landscape", "delve", "not just X but Y", "stay tuned", rhetorical-question hooks, hype, emoji), or filler that says nothing
 - unsupported_claim: a specific figure, name, cause, place or date in the caption or on the frames that the headline, dek and opening of the report neither state nor plainly follow from, or that contradicts them. The headline is the desk's reviewed claim: judge the caption and the frames against it, never its own wording. A video's on-screen sentences come from the whole report and its sources, of which you see the opening only: fail those only when they contradict the headline or dek or are about something else
 - other: anything else a careful editor would stop before posting (broken layout, unreadable text, an empty or placeholder frame, wrong language)
-The desk's own standard lines are never slop: "Reported by ...", "Full article and sources: boardread.news/...", the closing ask ("Send this on if you ..." or "Send this to a colleague who ..."), "Written by AI from named newsrooms.", "Earlier on BoardRead: ..." (the desk's own archive) and the hashtags at the end.
+The desk's own standard lines are never slop: "Reported by ...", "Full article and sources: boardread.news/...", the closing ask ("Send this on if you ..." or "Send this to a colleague who ..."), "Written by AI from named newsrooms.", "Voice: AI.", the photo line ("Photo: <author>, <licence>, via Wikimedia Commons, edited. Archive photo from before this event. Logo: ..."), "Earlier on BoardRead: ..." (the desk's own archive) and the hashtags at the end.
 PASS when none of these is clearly true. Do not fail on taste, on small credit text, or on things you cannot see at this size.
 
 Reply with JSON only, no prose, exactly this shape:
@@ -194,6 +196,8 @@ def block(post):
         return ""
     if fresh and q.get("verdict") == "fail" and q.get("final"):
         return "qa gate: " + "; ".join(r_text(r) for r in q.get("reasons") or [])[:300]
+    if fresh and q.get("verdict") == "error" and int(q.get("errors") or 0) >= MAX_ERRORS:
+        return ""   # the judge is down, not the post: the desk never stops posting for it (9 and 10 Dec 2026: 21 of 43 looks failed)
     if not (post.get("cards") or post.get("story")) or post.get("kind") in SKIP_KINDS or post.get("platforms"):
         return ""
     if _from() and (post.get("created") or "") < _from():
@@ -534,6 +538,8 @@ def review(post, path, runner=subprocess.run, st=None, redraw=True):
     for _ in range(ATTEMPTS):
         attempts += 1 if v["verdict"] != "error" else 0
         post["qa"] = {k: v[k] for k in ("key", "verdict", "reasons", "at", "source", "model", "cost_usd", "error") if k in v}
+        if v["verdict"] == "error":
+            post["qa"]["errors"] = 1 + (int(before.get("errors") or 0) if before.get("key") == v["key"] else 0)
         post["qa"].update(attempts=attempts, dry=is_dry, **({"redrawn": redrawn} if redrawn else {}))
         if v["verdict"] != "fail":
             break
