@@ -5,6 +5,7 @@ The live model's numbers on the same fixtures come from scripts/qa_eval.py (not 
 import json
 import tempfile
 import unittest
+from datetime import timedelta
 from pathlib import Path
 from types import SimpleNamespace
 from unittest import mock
@@ -39,7 +40,7 @@ def post(**kw):
     p = {"id": "2026-12-09-0900-1", "status": "queued", "tier": "instagram", "layout": "photo", "cards": ["good-cover-huang.jpg"],
          "headlines": ["Bank raises rates to 4%"], "dek": "Policymakers voted for the first increase since March as inflation stayed above target, putting the rate at 4%.", "body": "The bank raised its rate to 4%, its first move since March.", "sources": ["Reuters"],
          "caption": "Bank raises rates to 4%\n\n#bank #rates #economy\n\nWritten by AI from named newsrooms.", "score": 9.5, "topic": "Markets",
-         "created": "2026-12-09T09:00:00+00:00", "photo_file": "Bank.jpg", "photo_meta": {"title": "Bank", "file": "Bank.jpg"}}
+         "created": "2026-12-09T09:00:00+00:00", "publish_after": desk.now().isoformat(), "photo_file": "Bank.jpg", "photo_meta": {"title": "Bank", "file": "Bank.jpg"}}
     p.update(kw)
     return p
 
@@ -191,6 +192,24 @@ class Review(unittest.TestCase):
         qa.review(p, self.path, runner=Runner(reply()))
         p["caption"] += " changed"
         self.assertEqual(qa.block(p), "qa gate: not judged yet")
+
+    def test_a_bad_video_costs_the_video_and_not_the_post(self):
+        """2026-12-10-1443-1: two headlines lay over each other in the Reel; its still cards were clean."""
+        p = post(video={"file": "video.mp4", "shape": "reel"})
+        bad = {"code": "other", "frame": "video frame3", "detail": "overlapping text"}
+        self.assertIn("video dropped", qa.remedy(p, self.path, [bad]))
+        self.assertNotIn("video", p)
+        q = post(video={"file": "video.mp4", "shape": "reel"})
+        with mock.patch("aidaily.restyle.redraw", return_value=(False, "x")):
+            qa.remedy(q, self.path, [bad, {"code": "other", "frame": "card", "detail": "x"}])   # the card is wrong too
+        self.assertIn("video", q)
+
+    def test_a_post_no_run_has_looked_at_goes_out_after_an_hour(self):
+        due = desk.now()
+        p = post(publish_after=due.isoformat())
+        self.assertNotEqual(qa.block(p), "")
+        with mock.patch.object(desk, "now", return_value=due + timedelta(minutes=61)):
+            self.assertEqual(qa.block(p), "")
 
     def test_a_judge_that_is_down_holds_a_post_once_and_never_twice(self):
         p = post()

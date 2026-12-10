@@ -322,7 +322,7 @@
     "newsletter_referral": false,
     "fixer": true,
     "qa_gate": true,
-    "qa_gate_dry": true,
+    "qa_gate_dry": false,
     "require_contribution": false,
   "format_ranking": true,
   "format_quote": false,
