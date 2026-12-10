@@ -170,6 +170,13 @@
    },
    "video": true,
    "format": "video"
+  },
+  "facebook": {
+   "id": "1017818910848409",
+   "url": "https://www.facebook.com/1508957942295455/videos/1017818910848409",
+   "at": "2026-12-10T10:01:17+00:00",
+   "video": true,
+   "format": "video"
   }
  }
 }
