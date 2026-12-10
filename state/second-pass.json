@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T13:40:34+00:00",
-   "checked": 11,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-07T13:42:24+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-07T14:14:54+00:00",
    "checked": 7,
    "held": 1,
@@ -1199,51 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T15:14:44+00:00",
+   "checked": 6,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-10T15:17:16+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-   "headline": "Microsoft's Brad Smith says world should not wait for AI catastrophe",
-   "claim": "H",
-   "text": "Microsoft's Brad Smith says world should not wait for AI catastrophe",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T11:59:31+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms",
-   "headline": "China voices concern over report CIA briefs US AI firms",
-   "claim": "H",
-   "text": "China voices concern over report CIA briefs US AI firms",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T11:59:31+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261209/p19#a261209p19",
-   "headline": "EU General Court rules against Meta in privacy order challenge",
-   "claim": "H",
-   "text": "EU General Court rules against Meta in privacy order challenge",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T11:59:31+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cr4gn48g8qywo?at_medium=RSS&at_campaign=rss",
-   "headline": "Springboks assistant Mzwandile Stick banned from upcoming matches",
-   "claim": "C",
-   "text": "Mzwandile Stick banned from Springboks matches",
-   "why": "drops 'upcoming', implying a ban on all Springboks matches",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T12:00:33+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-   "headline": "Houthi attack damages Kingdom Tower in Riyadh, 13 injured",
-   "claim": "W",
-   "text": "Residents and workers in Riyadh face repeated Houthi strikes on major buildings in the capital.",
-   "why": "Sources don't mention residents or workers; consequence is added.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T12:35:39+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261209/p23#a261209p23",
    "headline": "Apple challenges EU's $2B music streaming fine at General Court",
@@ -3733,6 +3691,51 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-10T14:41:13+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-dollarama-results-outlook-third-quarter-december-2026/",
+   "headline": "Dollarama raises full-year outlook",
+   "claim": "C",
+   "text": "Dollarama raises full-year outlook after profit rise",
+   "why": "Adds 'after profit rise' that headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-10T15:14:44+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+   "headline": "Colombian president says drone targeted helicopter, killing a woman",
+   "claim": "H",
+   "text": "The -armed drone crashed into a house in Pasto, killing a woman blocks from the landing pad, and Marco Rubio voiced concern.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T15:14:44+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/delhi-hc-overturns-part-of-vedanta-award-in-barmer-oil-block-dispute-11796911346719.html",
+   "headline": "Delhi High Court sets aside part of Vedanta award",
+   "claim": "H",
+   "text": "The court found the arbitration tribunal posed the wrong question when it asked whether the contract expressly barred exploration after the set period.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T15:14:44+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-dollarama-results-outlook-third-quarter-december-2026/",
+   "headline": "Dollarama raises full-year outlook",
+   "claim": "H",
+   "text": "Higher store traffic and network expansion lifted third-quarter sales and profit as shoppers looked for cheaper items.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T15:14:44+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-recommendation/",
+   "headline": "NBA committee reportedly backs $13 billion Las Vegas expansion bid",
+   "claim": "H",
+   "text": "Walmart heiress Nancy Walton Laurie leads the bid, which goes next to the league's board of governors for a vote on approval.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-10T15:17:16+00:00"
   }
  ]
 }
