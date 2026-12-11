@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T17:56:29+00:00",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
-   "urls": [
-    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-09T17:56:29+00:00",
-   "url": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
-   "urls": [
-    "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
-    "https://www.nytimes.com/2026/12/09/business/retirement-submission.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-09T18:18:39+00:00",
    "url": "https://www.axios.com/2026/12/09/trump-fed-warsh-warren-democrats-senate",
    "urls": [
@@ -543,8 +526,7 @@
     "https://www.techmeme.com/261210/p36#a261210p36",
     "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-10T17:36:41+00:00",
@@ -553,16 +535,7 @@
     "https://www.nytimes.com/2026/12/09/us/politics/trump-pardons-clemency.html",
     "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry"
    ],
-   "facts": 1,
-   "kept": [
-    {
-     "text": "The report says nearly 14,000 clemency applications are pending at DOJ after Trump fired career Pardon Attorney Elizabeth Oyer and installed Ed Martin.",
-     "label": "U.S. House Judiciary Committee Democrats",
-     "url": "https://democrats-judiciary.house.gov/media-center/press-releases/new-judiciary-democrats-report-exposes-maga-s-cash-for-clemency-racket-which-gives-unrepentant-criminals-a-new-lease-on-life-and-leaves-victims-in-the-dust",
-     "evidence": "Trump\u2019s Demolition of the Clemency Process: Trump fired career Pardon Attorney Elizabeth Oyer with more than 6,000 clemency applications pending, installed Ed Martin, whose stated philosophy is \u201c No MAGA left behind ,\u201d and created a White House \u201cpardon czar.\u201d Nearly 14,000 legitimate clemency applications are now pending before DOJ. The Access Merchants: A lucrative industry of political fixers and Trump insiders now sell access to the President and his inner circle.",
-     "kind": "release"
-    }
-   ]
+   "facts": 1
   },
   {
    "at": "2026-12-10T18:11:40+00:00",

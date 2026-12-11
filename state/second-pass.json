@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T06:06:10+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T06:39:50+00:00",
-   "checked": 7,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T06:40:45+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,59 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T18:09:27+00:00",
+   "checked": 7,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T18:11:54+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.koreaherald.com/article/10965518",
-   "headline": "Korean household bank loans hit record 1,208.6 trillion won ($917 billion)",
-   "claim": "H",
-   "text": "Korean household bank loans hit record 1,208.6 trillion won ($917 billion)",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T05:04:13+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/us-south-korea-shared-goals-north-nuclear-6660676",
-   "headline": "US and South Korea call North Korea's denuclearization a shared goal",
-   "claim": "H",
-   "text": "US and South Korea call North Korea's denuclearization a shared goal",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T05:04:13+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-   "headline": "US House votes to ban Chinese cars for 15 years",
-   "claim": "S1",
-   "text": "Beyond sales, the measure would bar Chinese cars from being imported into or made in the U.S. Backers present it as a way to shield American industry.",
-   "why": "Sources don't attribute the shielding framing to backers.",
-   "verdict": "line dropped",
-   "at": "2026-12-10T05:38:29+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10965518",
-   "headline": "South Korea's bank household loans hit a record 1,208.6 trillion won",
-   "claim": "C",
-   "text": "Korean household loans hit record 1,208.6 trillion won",
-   "why": "Drops 'bank' qualifier; loans are bank-extended only.",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T05:38:29+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377535/hong-kong-firms-expect-revenue-growth-and-more-ai-investment-2027-survey-finds",
-   "headline": "46.5% of Hong Kong firms expect higher 2027 turnover",
-   "claim": "H",
-   "text": "46.5% of Hong Kong firms expect higher 2027 turnover",
-   "why": "Source: 46.5% of 245 polled companies, not all firms.",
-   "at": "2026-12-10T05:38:29+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
-   "headline": "Colombia's president says a drone targeted his helicopter in Pasto",
-   "claim": "H",
-   "text": "Colombia's president says a drone targeted his helicopter in Pasto",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T05:38:29+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
    "headline": "US House votes to ban Chinese cars for 15 years",
@@ -3755,6 +3705,57 @@
    "text": "AWS opens preview of Claude Managed Agents on Bedrock",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T17:36:48+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/spain-balks-at-eu-bid-to-lift-sanctions-on-venezuela-s-rodriguez",
+   "headline": "Spain's incoming government opposes EU plan to lift Rodríguez sanctions",
+   "claim": "C",
+   "text": "Spain opposes EU plan to lift Rodríguez sanctions",
+   "why": "Drops 'incoming government' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T18:09:27+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
+   "headline": "Federal ban on hemp-derived THC products takes effect",
+   "claim": "H",
+   "text": "A last-minute court bid by makers and retailers failed, so gummies and drinks with intoxicating THC are now illegal to sell under the closed 2018 farm law gap.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T18:09:27+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+   "headline": "SEC seeks candidates for its Investor Advisory Committee",
+   "claim": "H",
+   "text": "The panel, set up under a 1934 securities law, advises the agency on protecting investors, and the commission wants candidates for membership.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T18:09:27+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/spain-balks-at-eu-bid-to-lift-sanctions-on-venezuela-s-rodriguez",
+   "headline": "Spain's incoming government opposes EU plan to lift Rodríguez sanctions",
+   "claim": "H",
+   "text": "Spain's incoming government opposes EU plan to lift Rodríguez sanctions",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T18:09:27+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "EU approves its 22nd Russia sanctions package since 2022 invasion",
+   "claim": "H",
+   "text": "EU approves its 22nd Russia sanctions package since 2022 invasion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T18:09:27+00:00"
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "headline": "Anthropic's Claude Managed Agents enter preview on Amazon Bedrock",
+   "claim": "H",
+   "text": "Anthropic's Claude Managed Agents enter preview on Amazon Bedrock",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T18:09:27+00:00"
   }
  ]
 }

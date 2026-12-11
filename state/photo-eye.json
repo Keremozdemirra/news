@@ -1451,6 +1451,66 @@
    "why": "Exterior of Hinkle Fieldhouse, the story's venue, with its sign visible above a parking lot.",
    "file": "Hinkle Fieldhouse Exterior.jpg",
    "at": "2026-12-11T17:39:22+00:00"
+  },
+  "e11d5b8df50752314080": {
+   "ok": true,
+   "why": "A single red gummy in an open palm, the very product the THC ban covers.",
+   "file": "Cannabis-infused gummies with CBD.jpg",
+   "at": "2026-12-11T18:09:33+00:00"
+  },
+  "f7f8489a24e97953db32": {
+   "ok": true,
+   "why": "The National Bank of Ukraine's own building in Kyiv, with a crowd in the street.",
+   "file": "National Bank of Ukraine Building (Kiev) , 8-12-2013.JPG",
+   "at": "2026-12-11T18:09:57+00:00"
+  },
+  "639201d8dd109a4c3260": {
+   "ok": false,
+   "why": "Generic Shanghai skyline under cloudy sky; a stand-in, not OpenAI or Aolian.",
+   "file": "Shanghai Skyline 2010 01.jpg",
+   "at": "2026-12-11T18:10:09+00:00"
+  },
+  "ec36c901661a1547df14": {
+   "ok": false,
+   "why": "Generic Shanghai night skyline with a cruise boat; no OpenAI or Aolian connection.",
+   "file": "Shanghai Skyline ^ \"ICBC\" Cruise - panoramio.jpg",
+   "at": "2026-12-11T18:10:13+00:00"
+  },
+  "d3217e4067885d683237": {
+   "ok": false,
+   "why": "Generic Shanghai skyline from the Bund; not OpenAI or Aolian's own building or product.",
+   "file": "Shanghai skyline from the bund.jpg",
+   "at": "2026-12-11T18:10:16+00:00"
+  },
+  "cca9c09c40e37b17e827": {
+   "ok": false,
+   "why": "Generic Shanghai Pudong skyline with Oriental Pearl Tower; no OpenAI or Aolian connection visible.",
+   "file": "Shanghai skyline waterfront pudong 5166168 69 70.jpg",
+   "at": "2026-12-11T18:10:23+00:00"
+  },
+  "59856b1f7b0db2f9b0e6": {
+   "ok": false,
+   "why": "Generic Shanghai skyline of apartment towers and rooftops; no OpenAI or Aolian link.",
+   "file": "Shanghai Skyline 2012.jpg",
+   "at": "2026-12-11T18:10:26+00:00"
+  },
+  "b2df2672fd44d9c20b56": {
+   "ok": false,
+   "why": "Generic Shanghai skyline at dusk; no OpenAI or Aolian connection visible",
+   "file": "Shanghai skyline unsplash.jpg",
+   "at": "2026-12-11T18:10:30+00:00"
+  },
+  "0a15176d6fc274132a4e": {
+   "ok": true,
+   "why": "The SEC's own headquarters building in Washington, D.C., with agency seal visible on facade.",
+   "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+   "at": "2026-12-11T18:10:37+00:00"
+  },
+  "ba325f14547f00fbbf7c": {
+   "ok": true,
+   "why": "Lumen Field stadium exterior in Seattle, with CenturyLink sign and parking lot in front",
+   "file": "Lumen Field @ Seattle (6258750489).jpg",
+   "at": "2026-12-11T18:12:04+00:00"
   }
  },
  "days": {
@@ -1460,8 +1520,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 155,
-   "refused": 79,
+   "calls": 165,
+   "refused": 85,
    "error": 0
   }
  }

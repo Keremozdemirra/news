@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-11-1810-3",
+ "batch": "2026-12-11-1810",
+ "n": 3,
+ "created": "2026-12-11T18:11:21+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "National Bank of Ukraine Building (Kiev) , 8-12-2013.JPG",
+   "credit": "Photo: A1, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "A1",
+    "licence": "CC0",
+    "file": "National Bank of Ukraine Building (Kiev) , 8-12-2013.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:National_Bank_of_Ukraine_Building_%28Kiev%29_%2C_8-12-2013.JPG",
+    "title": "National Bank of Ukraine Building (Kiev) , 8-12-2013",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ukraine's central bank governor Andriy Pyshnyi resigns\n\nAndriy Pyshnyi · Economy\n\nGovernor Andriy Pyshnyi cites tension with President Volodymyr Zelenskyy and will leave the National Bank of Ukraine later this month. The resignation follows a series of anti-graft raids and growing signs that Zelenskyy was unhappy with Pyshnyi, Bloomberg reported.\n\nReported by Financial Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-11-1810-3\n\nSend this on if you follow Ukraine's economy.\n\n#pyshnyi #centralbanks #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/d0a07863-d3f3-4fc4-ade3-a73851109171?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-10/ukrainian-central-banker-resigns-citing-tension-with-zelenskyy",
+  "https://www.ft.com/content/d0a07863-d3f3-4fc4-ade3-a73851109171?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Ukraine's central bank governor Andriy Pyshnyi resigns"
+ ],
+ "share_for": "if you follow Ukraine's economy",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "National Bank of Ukraine Building (Kiev) , 8-12-2013.JPG",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "National Bank of Ukraine Building (Kiev) , 8-12-2013.JPG",
+ "score": 8.152,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Andriy Pyshnyi",
+ "person_role": "Ukrainian banker, National Bank of Ukraine governor",
+ "image_query": "",
+ "orgs": [
+  "National Bank of Ukraine"
+ ],
+ "venue": "National Bank of Ukraine",
+ "logo_names": [],
+ "dek": "Governor Andriy Pyshnyi cites tension with President Volodymyr Zelenskyy and will leave the National Bank of Ukraine later this month.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The resignation follows a series of anti-graft raids and growing signs that Zelenskyy was unhappy with Pyshnyi, Bloomberg reported.",
+ "supported": "c2883885a85e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-10T20:24:37+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-11T10:38:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/d0a07863-d3f3-4fc4-ade3-a73851109171?syn-25a6b1a6=1",
+  "https://www.bloomberg.com/news/articles/2026-12-10/ukrainian-central-banker-resigns-citing-tension-with-zelenskyy"
+ ],
+ "credit": "Photo: A1, CC0, via Wikimedia Commons",
+ "credit_file": "National Bank of Ukraine Building (Kiev) , 8-12-2013.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "A1",
+  "licence": "CC0",
+  "file": "National Bank of Ukraine Building (Kiev) , 8-12-2013.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:National_Bank_of_Ukraine_Building_%28Kiev%29_%2C_8-12-2013.JPG",
+  "title": "National Bank of Ukraine Building (Kiev) , 8-12-2013",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T18:11:21+00:00",
+ "story": ""
+}
