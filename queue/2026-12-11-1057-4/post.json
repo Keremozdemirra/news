@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-11-1057-4",
+ "batch": "2026-12-11-1057",
+ "n": 4,
+ "created": "2026-12-11T10:57:57+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Packers, Seahawks and Rams tied at 7-5 for NFC wildcard\n\nNFL · Sport\n\nNext Gen Stats gives the Packers a 32% chance of the postseason, the Seahawks 47% and the Rams 36%, all at 7-5. Sean McVay's Rams visit 11-1 San Francisco in Week 14 in a game between NFC West rivals in the Bay Area.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-11-1057-4\n\nSend this on if you follow the NFC playoff race.\n\n#nfl #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/11/nfl-playoff-race-packers-seahawks-rams-49ers"
+ ],
+ "links": [
+  "https://www.theguardian.com/sport/2026/dec/11/nfl-playoff-race-packers-seahawks-rams-49ers"
+ ],
+ "headlines": [
+  "Packers, Seahawks and Rams tied at 7-5 for NFC wildcard"
+ ],
+ "share_for": "if you follow the NFC playoff race",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.36,
+ "figure": "7-5",
+ "company": "NFL",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Next Gen Stats gives the Packers a 32% chance of the postseason, the Seahawks 47% and the Rams 36%, all at 7-5.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Sean McVay's Rams visit 11-1 San Francisco in Week 14 in a game between NFC West rivals in the Bay Area. The Bengals play the Chiefs and look for a win to regain momentum.",
+ "supported": "b2fa3800a84a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-11T10:00:02+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 35,
+    "s": "32%",
+    "quote": "… NFL Next Gen Stats gives them a 32% …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/11/nfl-playoff-race-packers-seahawks-rams-49ers",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 78,
+    "s": "47%",
+    "quote": "… 47% and 36% chance of making the postseson respectively …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/11/nfl-playoff-race-packers-seahawks-rams-49ers",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 95,
+    "s": "36%",
+    "quote": "… 47% and 36% chance of making the postseson respectively …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/11/nfl-playoff-race-packers-seahawks-rams-49ers",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 24,
+    "s": "11",
+    "quote": "… the 11-1 San Francisco 4",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/11/nfl-playoff-race-packers-seahawks-rams-49ers",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/11/nfl-playoff-race-packers-seahawks-rams-49ers"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T10:57:57+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

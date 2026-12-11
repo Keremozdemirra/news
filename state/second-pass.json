@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T22:54:08+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T23:28:56+00:00",
-   "checked": 7,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T23:30:22+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,100 +1187,21 @@
    "checked": 2,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T10:55:57+00:00",
+   "checked": 12,
+   "held": 6,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T10:57:44+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "headline": "Bank of Canada raises its rate a quarter point to 2.75%",
-   "claim": "H",
-   "text": "Bank of Canada raises its rate a quarter point to 2.75%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T23:51:46+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations",
-   "headline": "House passes ban on Chinese-linked connected vehicles",
-   "claim": "H",
-   "text": "House passes ban on Chinese-linked connected vehicles",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T23:51:46+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
-   "headline": "Rubio calls Zelenskyy ungrateful, doubts quick Ukraine peace",
-   "claim": "H",
-   "text": "Rubio calls Zelenskyy ungrateful, doubts quick Ukraine peace",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T23:51:46+00:00"
-  },
-  {
-   "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
-   "headline": "UK's CMA investigates Meta",
-   "claim": "H",
-   "text": "UK's CMA investigates Meta",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T23:51:46+00:00"
-  },
-  {
-   "url": "https://www.bangkokpost.com/business/general/3369579/ieat-jittery-over-land-sales-after-new-data-centre-rules",
-   "headline": "Thailand's IEAT says new data center rules could cut land sales",
-   "claim": "H",
-   "text": "Thailand's IEAT says new data center rules could cut land sales",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T23:51:46+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176",
-   "headline": "Reuters poll expects BOJ rate to reach 2% next year",
-   "claim": "H",
-   "text": "Reuters poll expects BOJ rate to reach 2% next year",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T23:51:46+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations",
-   "headline": "US House passes bill to bar Chinese-linked connected vehicles",
-   "claim": "C",
-   "text": "House passes ban on Chinese-linked connected vehicles",
-   "why": "C implies an enacted ban; H says only a bill passed",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T00:25:51+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
-   "headline": "Rubio calls Zelenskyy ungrateful",
-   "claim": "C",
-   "text": "Rubio calls Zelenskyy ungrateful over US support remark",
-   "why": "C adds a reason, 'over US support remark', not in H",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T00:25:51+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/bid-to-restrict-trump-lawmakers-stock-trades-fails-in-house",
-   "headline": "US House bars president, Congress and justices from buying stocks",
-   "claim": "H",
-   "text": "US House bars president, Congress and justices from buying stocks",
-   "why": "Source says House passed a bill; headline says it bars",
-   "at": "2026-12-10T00:25:51+00:00"
-  },
-  {
-   "url": "https://www.bangkokpost.com/business/general/3369579/ieat-jittery-over-land-sales-after-new-data-centre-rules",
-   "headline": "IEAT says new data center rules weigh on Thailand's investment outlook",
-   "claim": "C",
-   "text": "IEAT says data center rules weigh on Thai investment",
-   "why": "Source says investment outlook, not investment itself.",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T00:25:51+00:00"
-  },
-  {
-   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "headline": "Bank of Canada raises overnight rate target 25 basis points to 2.75%",
-   "claim": "H",
-   "text": "Bank of Canada raises overnight rate target 25 basis points to 2.75%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T00:25:51+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
    "headline": "Hong Kong Monetary Authority lifts base rate to 4.5%",
@@ -3745,6 +3654,99 @@
    "text": "Women's World Cup draw takes place in Rio de Janeiro on Friday",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T10:17:10+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+   "headline": "IEA cuts 2027 oil supply forecast by 1.3 million a day",
+   "claim": "W",
+   "text": "Oil buyers face supply that depends on Gulf shipping flows.",
+   "why": "Sources say surplus hinges on Gulf flows; 'shipping' is added.",
+   "verdict": "line dropped",
+   "at": "2026-12-11T10:55:57+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810",
+   "headline": "EU green bonds help avoid 21.8 million tonnes of CO2 yearly",
+   "claim": "C",
+   "text": "EU green bonds help avoid 21.8 million tonnes CO2",
+   "why": "Drops 'yearly' qualifier from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T10:55:57+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/how-drone-strikes-on-russian-ships-changed-naval-warfare-video",
+   "headline": "UFORCE CEO calls Ukraine's sea drone strike off Libya a moment",
+   "claim": "C",
+   "text": "UFORCE CEO calls Ukraine's sea strike a massive moment",
+   "why": "Adds 'massive', which the headline lacks.",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T10:55:57+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/russian-tourist-visa-ban-is-floated-by-eu-s-new-sanctions-chief",
+   "headline": "EU's incoming sanctions envoy calls for tourist visa ban on all Russians",
+   "claim": "C",
+   "text": "EU sanctions envoy urges tourist visa ban on Russians",
+   "why": "Drops 'all' and 'incoming' qualifiers from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T10:55:57+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/india-election-chief-vows-fair-polls-after-voter-roll-uproar",
+   "headline": "India's election chief pledges fair, violence-free Manipur polls",
+   "claim": "C",
+   "text": "India's election chief pledges fair Manipur polls",
+   "why": "Drops 'violence-free' qualifier from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T10:55:57+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+   "headline": "IEA cuts 2027 oil supply forecast by 1.3 million a day",
+   "claim": "H",
+   "text": "IEA cuts 2027 oil supply forecast by 1.3 million a day",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T10:55:57+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/politics/article/2026/12/11/2027-french-presidential-election-lisnard-casts-himself-as-common-sense-candidate-floats-hard-right-measures-on-citizenship_6801115_5.html",
+   "headline": "Lisnard says he is the best antidote to extremes in French race",
+   "claim": "H",
+   "text": "Lisnard says he is the best antidote to extremes in French race",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T10:55:57+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810",
+   "headline": "EU green bonds help avoid 21.8 million tonnes of CO2 yearly",
+   "claim": "H",
+   "text": "EU green bonds help avoid 21.8 million tonnes of CO2 yearly",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T10:55:57+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+   "headline": "Federal ban on hemp-derived THC products takes effect",
+   "claim": "H",
+   "text": "Federal ban on hemp-derived THC products takes effect",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T10:55:57+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/how-drone-strikes-on-russian-ships-changed-naval-warfare-video",
+   "headline": "UFORCE CEO calls Ukraine's sea drone strike off Libya a moment",
+   "claim": "H",
+   "text": "UFORCE CEO calls Ukraine's sea drone strike off Libya a moment",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T10:55:57+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/11/brazil-lulas-re-election-formally-certified-ahead-of-january-inauguration/",
+   "headline": "Brazil's electoral court certifies Lula's re-election",
+   "claim": "H",
+   "text": "Brazil's electoral court certifies Lula's re-election",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T10:55:57+00:00"
   }
  ]
 }

@@ -1,31 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T10:46:20+00:00",
-   "url": "https://www.techmeme.com/261209/p15#a261209p15",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch",
-    "https://www.techmeme.com/261209/p15#a261209p15"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-09T10:46:20+00:00",
-   "url": "https://www.axios.com/2026/12/09/aoc-senate-ai-populism-big-tech",
-   "urls": [
-    "https://www.axios.com/2026/12/09/aoc-senate-ai-populism-big-tech"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-09T10:46:20+00:00",
-   "url": "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-09T11:21:40+00:00",
    "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
    "urls": [

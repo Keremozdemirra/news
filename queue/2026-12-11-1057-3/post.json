@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-11-1057-3",
+ "batch": "2026-12-11-1057",
+ "n": 3,
+ "created": "2026-12-11T10:57:15+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China says Xi will attend G20, gives no word on trade truce\n\nG20 · World\n\nChinese President Xi Jinping will travel Dec. 13 to 16 and give a speech on economic growth, a foreign ministry spokesperson says. The foreign ministry spokesperson said Xi will give an important speech setting out China's positions and proposals on growth and prosperity.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-11-1057-3\n\n#g20 #trade #worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/china-xi-jinping-trump-g20-trade-truce-6710316"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/china-xi-jinping-trump-g20-trade-truce-6710316",
+  "https://www.straitstimes.com/asia/east-asia/chinas-xi-will-attend-g20-summit-in-florida-beijing-says"
+ ],
+ "headlines": [
+  "China says Xi will attend G20, gives no word on trade truce"
+ ],
+ "cover": "China says Xi will attend G20, mum on truce",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.141,
+ "figure": "",
+ "company": "G20",
+ "ticker": null,
+ "person": "",
+ "person_role": "Chinese president, Communist Party general secretary",
+ "image_query": "",
+ "orgs": [
+  "Chinese foreign ministry",
+  "G20"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Chinese President Xi Jinping will travel Dec. 13 to 16 and give a speech on economic growth, a foreign ministry spokesperson says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The foreign ministry spokesperson said Xi will give an important speech setting out China's positions and proposals on growth and prosperity.",
+ "supported": "859d6a385ca9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-11T07:32:31+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-11T10:40:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 52,
+    "s": "16",
+    "quote": "… will travel from Dec 13 to 16 and will deliver a speech …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/east-asia/chinas-xi-will-attend-g20-summit-in-florida-beijing-says",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/china-xi-jinping-trump-g20-trade-truce-6710316",
+  "https://www.straitstimes.com/asia/east-asia/chinas-xi-will-attend-g20-summit-in-florida-beijing-says"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T10:57:15+00:00",
+ "story": ""
+}

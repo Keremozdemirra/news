@@ -965,6 +965,30 @@
    "why": "Generic Seoul skyline with river and trees; no company, building, or subject from the story.",
    "file": "Skyline of Yeouido, a prominent finance district in Seoul.jpg",
    "at": "2026-12-11T10:16:17+00:00"
+  },
+  "f5131eb5d7b18660aeba": {
+   "ok": false,
+   "why": "Passports of Spain, France, Israel and the US; story is about the UK.",
+   "file": "Four Different Passports.jpg",
+   "at": "2026-12-11T10:56:20+00:00"
+  },
+  "7037379aacc7afa9edac": {
+   "ok": false,
+   "why": "Social media photo of a dubious 'Diplomatic Intelligence Service' passport booklet; unrelated to UK government or the hacking story.",
+   "file": "Dis passport.jpg",
+   "at": "2026-12-11T10:56:23+00:00"
+  },
+  "20c4b20d9b6581bbf6a1": {
+   "ok": false,
+   "why": "Social media screenshot of a private 'Diplomatic Intelligence Service' passport; unrelated to EU sanctions or Russian visas.",
+   "file": "Dis passport.jpg",
+   "at": "2026-12-11T10:56:34+00:00"
+  },
+  "a08f44c5c82fb148d730": {
+   "ok": false,
+   "why": "Group photo of many leaders at the 2025 South Africa G20; Xi is not shown and the event is a different summit.",
+   "file": "G20 South Africa leaders photo 000186343.jpg",
+   "at": "2026-12-11T10:57:00+00:00"
   }
  },
  "days": {
@@ -974,8 +998,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 74,
-   "refused": 33,
+   "calls": 78,
+   "refused": 37,
    "error": 0
   }
  }

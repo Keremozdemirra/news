@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-11-1057-1",
+ "batch": "2026-12-11-1057",
+ "n": 1,
+ "created": "2026-12-11T10:57:06+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Oil falls 4% on hopes of Iran war de-escalation\n\nOil dropped 4% on Friday to its lowest level since August after the ousting of Israeli Prime Minister Benjamin Netanyahu. The US House of Representatives on Thursday passed a fourth resolution seeking to stop the war on Iran unless Congress authorizes it.\n\nReported by CNBC; The Guardian.\nFull article and sources: boardread.news/s/2026-12-11-1057-1\n\nSend this on if you trade oil or hold global stocks.\n\n#oil #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+  "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+ ],
+ "headlines": [
+  "Oil falls 4% on hopes of Iran war de-escalation"
+ ],
+ "share_for": "if you trade oil or hold global stocks",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.65,
+ "figure": "4%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil refinery",
+ "orgs": [
+  "US House of Representatives"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Oil dropped 4% on Friday to its lowest level since August after the ousting of Israeli Prime Minister Benjamin Netanyahu.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The US House of Representatives on Thursday passed a fourth resolution seeking to stop the war on Iran unless Congress authorizes it. Global stock markets fell on fears that the US will keep raising interest rates.",
+ "supported": "3ab4449c557d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-11T10:10:35+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-11T10:43:59+00:00"
+  ]
+ ],
+ "consequence": "Buyers of crude pay less than at any point since August.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 10,
+    "s": "4%",
+    "quote": "Oil prices fall 4% as political shifts in the U.S. and Israel …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 12,
+    "s": "4%",
+    "quote": "Oil prices fall 4% as political shifts in the U.S. and Israel …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+  "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T10:57:06+00:00",
+ "story": ""
+}
