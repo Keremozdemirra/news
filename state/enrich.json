@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T17:22:27+00:00",
-   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-09T17:22:27+00:00",
-   "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
-   "urls": [
-    "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-09T17:56:29+00:00",
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
    "urls": [
@@ -534,8 +518,7 @@
     "https://www.bangkokpost.com/business/general/3369945/embattled-nvidia-ceo-faces-new-congress-grilling",
     "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-ceo-to-be-grilled-by-congress-behind-closed-doors-video"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-10T17:02:42+00:00",
@@ -543,8 +526,7 @@
    "urls": [
     "https://www.businessinsider.com/where-every-current-supreme-court-justice-went-to-college-2026-12"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-10T17:02:42+00:00",
@@ -552,29 +534,7 @@
    "urls": [
     "https://www.bloomberg.com/news/videos/2026-12-10/stocks-fall-on-ai-financing-jitters-video"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-     "evidence": "FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-     "src": "fred:DFEDTAR",
-     "period": "2026-12-09"
-    },
-    {
-     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
-     "src": "fred:FEDFUNDS",
-     "period": "2026-11-01"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-10T17:36:41+00:00",
@@ -1231,6 +1191,68 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-11/lisa-cook-s-lawyer-raises-new-concerns-over-white-house-hearing",
     "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-11"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11T17:31:58+00:00",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-video",
+   "urls": [
+    "https://variety.com/2026/tv/news/netflix-fifa-world-cup-streaming-rights-2030-2034-1236972516/",
+    "https://www.bloomberg.com/news/videos/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-video"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Netflix reported revenue of $12.87 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $11.51 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001065280 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 12874176000; year earlier 2025-07-01 to 2025-09-30 val 11510307000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001065280/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Netflix reported net income of $3.66 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $2.55 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001065280 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 3663927000; year earlier 2025-07-01 to 2025-09-30 val 2546916000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001065280/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11T17:31:58+00:00",
+   "url": "https://fortune.com/2026/12/11/fed-chair-kevin-warsh-massive-revolt-lunch-rate-hikes-family-fight-forward-guidance/",
+   "urls": [
+    "https://fortune.com/2026/12/11/fed-chair-kevin-warsh-massive-revolt-lunch-rate-hikes-family-fight-forward-guidance/",
+    "https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html"
    ],
    "facts": 2,
    "kept": [

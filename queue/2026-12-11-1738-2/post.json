@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-11-1738-2",
+ "batch": "2026-12-11-1738",
+ "n": 2,
+ "created": "2026-12-11T17:38:46+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Fed Chair Kevin Warsh's colleagues revolt over lunch, Fortune says\n\nKevin Warsh · Economy\n\nWarsh says he learned from the pushback and let the full hour run for lunch the next day, taking a lesson from staff. Lunch is a sacred cow at the Fed, Fortune says, and the dispute is a family fight.\n\nOfficial figure: The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%. Source: Federal Reserve Board via FRED.\n\nReported by Fortune; The New York Times.\nFull article and sources: boardread.news/s/2026-12-11-1738-2\n\nSend this on if you follow the Federal Reserve or inflation.\n\n#kevinwarsh #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://fortune.com/2026/12/11/fed-chair-kevin-warsh-massive-revolt-lunch-rate-hikes-family-fight-forward-guidance/"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/11/fed-chair-kevin-warsh-massive-revolt-lunch-rate-hikes-family-fight-forward-guidance/",
+  "https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html"
+ ],
+ "headlines": [
+  "Fed Chair Kevin Warsh's colleagues revolt over lunch, Fortune says"
+ ],
+ "cover": "Warsh's Fed colleagues revolt over lunch, Fortune says",
+ "share_for": "if you follow the Federal Reserve or inflation",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Kevin Warsh webtake (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Kevin Warsh webtake (cropped).jpg",
+ "score": 8.129,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Kevin Warsh",
+ "person_role": "American economist, Federal Reserve chair",
+ "image_query": "Federal Reserve building",
+ "orgs": [
+  "Federal Reserve"
+ ],
+ "venue": "Marriner S. Eccles Federal Reserve Board Building",
+ "logo_names": [],
+ "dek": "Warsh says he learned from the pushback and let the full hour run for lunch the next day, taking a lesson from staff.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lunch is a sacred cow at the Fed, Fortune says, and the dispute is a family fight.",
+ "supported": "64d5b0d29188",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Fortune",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-10T13:00:38+00:00"
+  ],
+  [
+   "Fortune",
+   "2026-12-11T17:16:29+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-11"
+  },
+  {
+   "text": "That range has been in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-11"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026, the same as in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "source_urls": [
+  "https://fortune.com/2026/12/11/fed-chair-kevin-warsh-massive-revolt-lunch-rate-hikes-family-fight-forward-guidance/",
+  "https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html"
+ ],
+ "credit": "Photo: The White House, Public domain, via Wikimedia Commons",
+ "credit_file": "Kevin Warsh webtake (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "The White House",
+  "licence": "Public domain",
+  "file": "Kevin Warsh webtake (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kevin_Warsh_webtake_%28cropped%29.jpg",
+  "title": "Kevin Warsh webtake (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T17:38:46+00:00",
+ "story": ""
+}

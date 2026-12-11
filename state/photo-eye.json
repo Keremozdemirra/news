@@ -1415,6 +1415,42 @@
    "why": "Building exterior with red TESLA sign, the company's own premises.",
    "file": "Tesla Visit 3 (9267529364).jpg",
    "at": "2026-12-11T17:07:12+00:00"
+  },
+  "730c2d54a704a627ca9b": {
+   "ok": true,
+   "why": "Smiling man in navy suit before US flags; file title identifies him as Kevin Warsh, the story's subject.",
+   "file": "Kevin Warsh webtake (cropped).jpg",
+   "at": "2026-12-11T17:37:26+00:00"
+  },
+  "d74cab98c0568dc1f10f": {
+   "ok": false,
+   "why": "Colonial courthouse in Maine, not a Washington court or Coinbase; generic stand-in.",
+   "file": "Pownalborough Courthouse in 2023.jpg",
+   "at": "2026-12-11T17:37:48+00:00"
+  },
+  "841a65c8d6ed2c410804": {
+   "ok": false,
+   "why": "Michigan county courthouse (Lenawee County), unrelated to Coinbase or the Washington state court.",
+   "file": "Lenawee County Courthouse Adrian Michigan.JPG",
+   "at": "2026-12-11T17:37:54+00:00"
+  },
+  "f881ef7fa09282299c88": {
+   "ok": true,
+   "why": "Portrait of a smiling bearded man in dark suit; file title identifies Mamdani, the story's subject.",
+   "file": "Zohran Mamdani 05.25.25 (cropped 3x4).jpg",
+   "at": "2026-12-11T17:38:06+00:00"
+  },
+  "f55de6a2acf624c1e593": {
+   "ok": false,
+   "why": "Protest poster 'Guck Nix von der FIFA' on a Cologne street; cluttered, not Netflix story.",
+   "file": "Dies-Irae-Plakat-Koeln-Koernerstrasse-Guck-nix-von-der-FIFA-2022.jpg",
+   "at": "2026-12-11T17:38:20+00:00"
+  },
+  "9c6a197739f5f6531850": {
+   "ok": true,
+   "why": "Exterior of Hinkle Fieldhouse, the story's venue, with its sign visible above a parking lot.",
+   "file": "Hinkle Fieldhouse Exterior.jpg",
+   "at": "2026-12-11T17:39:22+00:00"
   }
  },
  "days": {
@@ -1424,8 +1460,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 149,
-   "refused": 76,
+   "calls": 155,
+   "refused": 79,
    "error": 0
   }
  }
