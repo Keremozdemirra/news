@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-11-1738-1",
+ "batch": "2026-12-11-1738",
+ "n": 1,
+ "created": "2026-12-11T17:38:29+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Netflix wins 2030 and 2034 men's World Cup rights, report says\n\nNetflix · Business\n\nNetflix topped Fox Corp. and Amazon.com Inc. for 2030 and 2034 U.S. media rights, a person familiar with the bidding says. Media reports put the price at more than $3.5 billion, though terms were not disclosed.\n\nReported by Bloomberg; Variety.\nFull article and sources: boardread.news/s/2026-12-11-1738-1\n\nSend this on if you work in streaming or sports media.\n\n#netflix #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-video"
+ ],
+ "links": [
+  "https://variety.com/2026/tv/news/netflix-fifa-world-cup-streaming-rights-2030-2034-1236972516/",
+  "https://www.bloomberg.com/news/videos/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-video"
+ ],
+ "headlines": [
+  "Netflix wins 2030 and 2034 men's World Cup rights, report says"
+ ],
+ "cover": "Netflix wins 2030, 2034 World Cup rights, report says",
+ "share_for": "if you work in streaming or sports media",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.158,
+ "figure": "",
+ "company": "Netflix",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "FIFA World Cup trophy",
+ "orgs": [
+  "Netflix",
+  "Fox Corp.",
+  "Amazon.com Inc."
+ ],
+ "venue": "FIFA",
+ "logo_names": [
+  "Netflix"
+ ],
+ "dek": "Netflix topped Fox Corp. and Amazon.com Inc. for 2030 and 2034 U.S. media rights, a person familiar with the bidding says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Variety calls the deal the streamer's biggest step yet into live sports. Media reports put the price at more than $3.5 billion, though terms were not disclosed.",
+ "supported": "5041fd0f97ca",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-11T17:14:06+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-11T17:27:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-video",
+  "https://variety.com/2026/tv/news/netflix-fifa-world-cup-streaming-rights-2030-2034-1236972516/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Netflix",
+   "file": "Netflix 2015 logo.svg",
+   "licence": "Public domain",
+   "creator": "TM/®Netflix Inc.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Netflix_2015_logo.svg",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-11T17:38:29+00:00",
+ "story": ""
+}

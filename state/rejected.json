@@ -9,41 +9,6 @@
   "n": 3,
   "why": "repeats recent headline R33"
  },
- "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates": {
-  "at": "2026-12-10T17:07:42+00:00",
-  "n": 2,
-  "why": "repeats recent headline R21"
- },
- "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-ceo-to-be-grilled-by-congress-behind-closed-doors-video": {
-  "at": "2026-12-10T17:07:42+00:00",
-  "n": 2,
-  "why": "repeats recent headline R11"
- },
- "https://www.businessinsider.com/where-every-current-supreme-court-justice-went-to-college-2026-12": {
-  "at": "2026-12-10T17:07:42+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/": {
-  "at": "2026-12-10T17:41:27+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2804": {
-  "at": "2026-12-10T17:41:27+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss": {
-  "at": "2026-12-10T17:41:27+00:00",
-  "n": 1,
-  "why": "repeats recent headline R8"
- },
- "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/": {
-  "at": "2026-12-10T17:41:27+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', not relevant to the audience"
- },
  "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1": {
   "at": "2026-12-10T18:13:38+00:00",
   "n": 2,
@@ -190,7 +155,7 @@
   "why": "not relevant to the audience"
  },
  "https://www.scmp.com/news/asia/southeast-asia/article/3377689/singapore-registered-vehicles-unpaid-fines-be-barred-leaving-malaysia": {
-  "at": "2026-12-11T12:06:42+00:00",
+  "at": "2026-12-11T18:10:38+00:00",
   "n": 3,
   "why": "not relevant to the audience"
  },
@@ -260,7 +225,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-11T11:36:15+00:00",
+  "at": "2026-12-11T17:39:24+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -270,9 +235,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns": {
-  "at": "2026-12-11T12:06:42+00:00",
+  "at": "2026-12-11T18:10:38+00:00",
   "n": 3,
-  "why": "repeats recent headline R50"
+  "why": "repeats recent headline R65"
  },
  "https://www.channelnewsasia.com/asia/cyclone-kaani-leaves-bettering-maldives-6710481": {
   "at": "2026-12-11T12:06:42+00:00",
@@ -413,5 +378,20 @@
   "at": "2026-12-11T17:05:15+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss": {
+  "at": "2026-12-11T17:38:08+00:00",
+  "n": 2,
+  "why": "repeats recent headline R41"
+ },
+ "https://fortune.com/2026/12/11/warren-buffett-coca-cola-coke-habit-berkshire-hathaway/": {
+  "at": "2026-12-11T17:38:08+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers": {
+  "at": "2026-12-11T17:39:24+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
  }
 }

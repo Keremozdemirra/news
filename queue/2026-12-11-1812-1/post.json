@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-11-1812-1",
+ "batch": "2026-12-11-1812",
+ "n": 1,
+ "created": "2026-12-11T18:12:22+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "England drawn with Denmark, Colombia and Morocco for 2027 Women's World Cup\n\nEngland · Sport\n\nEngland share a group with Denmark, Colombia and Morocco at the 2027 Women's World Cup, the draw shows. The ceremony was set to start at 4.30pm GMT, which is 11.30am EST.\n\nEarlier on BoardRead: BoardRead's 4th report on England in seven days. On 1 Dec: England play Ukraine in Spain in Women's World Cup playoff first leg.\n\nReported by The Guardian; Sky Sports; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-11-1812-1\n\nSend this on if you follow England or the US women's team.\n\n#england #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/live-blog/12040/13622723/womens-world-cup-draw-live-england-and-republic-of-ireland-to-find-out-opponents-for-2027-tournament-in-brazil",
+  "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates"
+ ],
+ "headlines": [
+  "England drawn with Denmark, Colombia and Morocco for 2027 Women's World Cup"
+ ],
+ "cover": "England drawn with Denmark, Colombia and Morocco",
+ "share_for": "if you follow England or the US women's team",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.444,
+ "figure": "",
+ "company": "England",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "England share a group with Denmark, Colombia and Morocco at the 2027 Women's World Cup, the draw shows.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The ceremony was set to start at 4.30pm GMT, which is 11.30am EST.",
+ "supported": "060ea20e703b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-11T15:16:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-11T17:44:45+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-11T17:46:24+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-01-1622-1/",
+  "ref": "2026-12-01-1622-1",
+  "text": "BoardRead's 4th report on England in seven days. On 1 Dec: England play Ukraine in Spain in Women's World Cup playoff first leg."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates",
+  "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/live-blog/12040/13622723/womens-world-cup-draw-live-england-and-republic-of-ireland-to-find-out-opponents-for-2027-tournament-in-brazil"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T18:12:22+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

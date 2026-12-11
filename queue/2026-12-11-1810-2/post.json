@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-11-1810-2",
+ "batch": "2026-12-11-1810",
+ "n": 2,
+ "created": "2026-12-11T18:11:06+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI opens Aolian, its first subsidiary in mainland China\n\nOpenAI · AI\n\nChatGPT maker OpenAI expands into consumer electronics, with the Shanghai unit set up as a supply chain management company. Aolian will support supply chain operations as OpenAI moves into AI hardware.\n\nEarlier on BoardRead: BoardRead's 7th report on OpenAI in seven days. On 9 Dec: OpenAI names former LG Electronics executive Jung Ki-hyun Korea head.\n\nReported by Reuters; CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-11-1810-2\n\nSend this on if you supply OpenAI or build AI hardware.\n\n#openai #aolian #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261211/p4#a261211p4"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/openai-sets-up-first-mainland-china-subsidiary-6710161",
+  "https://www.straitstimes.com/business/companies-markets/openai-sets-up-first-mainland-china-subsidiary-as-it-expands-into-consumer-hardware",
+  "https://www.techmeme.com/261211/p4#a261211p4"
+ ],
+ "headlines": [
+  "OpenAI opens Aolian, its first subsidiary in mainland China"
+ ],
+ "cover": "OpenAI opens first mainland China subsidiary, Aolian",
+ "share_for": "if you supply OpenAI or build AI hardware",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.032,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Shanghai skyline",
+ "orgs": [
+  "OpenAI",
+  "Aolian"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "ChatGPT maker OpenAI expands into consumer electronics, with the Shanghai unit set up as a supply chain management company.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Aolian will support supply chain operations as OpenAI moves into AI hardware.",
+ "supported": "3bdf6b316ed3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-11T09:45:39+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-11T09:57:50+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-11T11:05:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-09-0156-2/",
+  "ref": "2026-12-09-0156-2",
+  "text": "BoardRead's 7th report on OpenAI in seven days. On 9 Dec: OpenAI names former LG Electronics executive Jung Ki-hyun Korea head."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/openai-sets-up-first-mainland-china-subsidiary-6710161",
+  "https://www.straitstimes.com/business/companies-markets/openai-sets-up-first-mainland-china-subsidiary-as-it-expands-into-consumer-hardware"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T18:11:06+00:00",
+ "story": ""
+}
