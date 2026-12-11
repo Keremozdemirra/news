@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-11-1956-4",
+ "batch": "2026-12-11-1956",
+ "n": 4,
+ "created": "2026-12-11T19:56:43+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US imposes export curbs on quantum computing technology\n\nTrump administration restricts exports of cutting-edge semiconductors and other quantum computing equipment, citing national security. Quantum computing promises faster processing speeds and has become a focus of growing geopolitical competition.\n\nReported by Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-11-1956-4\n\nSend this on if you build quantum hardware or export semiconductors.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
+  "https://www.channelnewsasia.com/business/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-6711296"
+ ],
+ "headlines": [
+  "US imposes export curbs on quantum computing technology"
+ ],
+ "share_for": "if you build quantum hardware or export semiconductors",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.116,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "quantum computer",
+ "orgs": [
+  "Trump administration"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Trump administration restricts exports of cutting-edge semiconductors and other quantum computing equipment, citing national security.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Quantum computing promises faster processing speeds and has become a focus of growing geopolitical competition.",
+ "supported": "428395f0ba0b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-11T19:14:32+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-11T19:31:55+00:00"
+  ]
+ ],
+ "consequence": "Exporters of advanced chips and quantum equipment face new limits on what they can sell abroad.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
+  "https://www.channelnewsasia.com/business/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-6711296"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T19:56:43+00:00",
+ "story": ""
+}

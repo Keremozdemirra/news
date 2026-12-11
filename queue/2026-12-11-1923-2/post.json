@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-11-1923-2",
+ "batch": "2026-12-11-1923",
+ "n": 2,
+ "created": "2026-12-11T19:23:28+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Andy Burnham.jpg",
+   "credit": "Photo: photographic-leigh from ENGLAND, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "photographic-leigh from ENGLAND",
+    "licence": "CC BY 2.0",
+    "file": "Andy Burnham.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Andy_Burnham.jpg",
+    "title": "Andy Burnham",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Burnham discloses 54 meetings with Manchester City\n\nManchester City, Andy Burnham · Sport\n\nThe records cover his eight years as Greater Manchester mayor and include two meetings with club chair Khaldoon al-Mubarak, one a private talk in 2021. Burnham says the details will show he \"acted in the right way.\"\n\nReported by BBC Sport; The Guardian.\nFull article and sources: boardread.news/s/2026-12-11-1923-2\n\nSend this on if you follow Manchester City and its finances.\n\n#manchestercity #andyburnham #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show"
+ ],
+ "headlines": [
+  "Burnham discloses 54 meetings with Manchester City"
+ ],
+ "share_for": "if you follow Manchester City and its finances",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Andy Burnham.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Andy Burnham.jpg",
+ "score": 8.151,
+ "figure": "54",
+ "company": "Manchester City",
+ "ticker": null,
+ "person": "Andy Burnham",
+ "person_role": "British politician, former Greater Manchester mayor",
+ "image_query": "Etihad Stadium",
+ "orgs": [],
+ "venue": "Etihad Stadium",
+ "logo_names": [],
+ "dek": "The records cover his eight years as Greater Manchester mayor and include two meetings with club chair Khaldoon al-Mubarak, one a private talk in 2021.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Burnham says the details will show he \"acted in the right way.\"",
+ "supported": "5190b9246f0a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-11T18:38:19+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-11T19:10:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 18,
+    "s": "54",
+    "quote": "Burnham releases list of 54 events showing dealings with Manchester City.",
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show"
+ ],
+ "credit": "Photo: photographic-leigh from ENGLAND, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Andy Burnham.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "photographic-leigh from ENGLAND",
+  "licence": "CC BY 2.0",
+  "file": "Andy Burnham.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Andy_Burnham.jpg",
+  "title": "Andy Burnham",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T19:23:28+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

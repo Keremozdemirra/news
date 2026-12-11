@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-11-1956-3",
+ "batch": "2026-12-11-1956",
+ "n": 3,
+ "created": "2026-12-11T19:56:38+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "TikTok Headquarters.jpg",
+   "credit": "Photo: Coolcaesar, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Coolcaesar",
+    "licence": "CC BY 4.0",
+    "file": "TikTok Headquarters.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:TikTok_Headquarters.jpg",
+    "title": "TikTok Headquarters",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Senate Democrats probe how $300 million TikTok settlement funded Trump projects\n\nTikTok · Politics\n\nDemocrats call the arrangement a corrupt scheme. The White House says use of the settlement funds was vetted and legal.\n\nReported by Al Jazeera; The New York Times.\nFull article and sources: boardread.news/s/2026-12-11-1956-3\n\nSend this on if you follow TikTok or federal spending oversight.\n\n#tiktok #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html"
+ ],
+ "headlines": [
+  "Senate Democrats probe how $300 million TikTok settlement funded Trump projects"
+ ],
+ "cover": "Senate Democrats probe $300 million TikTok settlement",
+ "share_for": "if you follow TikTok or federal spending oversight",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "TikTok Headquarters.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "TikTok Headquarters.jpg",
+ "score": 9.649,
+ "figure": "$300M",
+ "company": "TikTok",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "Senate Appropriations Committee",
+  "TikTok",
+  "White House"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "Incoming Senate Appropriations leaders ask how TikTok's $300 million settlement went into a fund for Trump's DC projects.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Democrats call the arrangement a corrupt scheme. The White House says use of the settlement funds was vetted and legal.",
+ "supported": "48049946bf50",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-11T14:31:46+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-11T19:43:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html"
+ ],
+ "credit": "Photo: Coolcaesar, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "TikTok Headquarters.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Coolcaesar",
+  "licence": "CC BY 4.0",
+  "file": "TikTok Headquarters.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:TikTok_Headquarters.jpg",
+  "title": "TikTok Headquarters",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T19:56:38+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

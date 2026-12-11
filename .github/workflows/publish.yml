@@ -36,6 +36,17 @@ jobs:
           [ -z "$id" ] && exit 0
           # a successful run with no artifact (nothing to cut out, or the artifact expired) is the normal case, not an error annotation
           gh run download "$id" -n cutouts -D assets/cache 2>/dev/null || echo "no cutouts artifact on run $id; posts go out without a cut-out"
+      # The spoken scripts of the next videos come from the `narrate` workflow the same way (the "Curious" voice, aidaily/narration.py). A video
+      # whose narration is not there yet takes the ElevenLabs voice when the day has one left, else the silent design.
+      - name: Narrations from the latest narrate run
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(gh run list --workflow narrate.yml --status success --limit 1 --json databaseId --jq '.[0].databaseId')
+          [ -z "$id" ] && exit 0
+          gh run download "$id" -n narrations -D assets/cache/narration 2>/dev/null || echo "no narrations on run $id"
       # The pre-publish QA gate (growth.qa_gate): a vision judge looks once at every queued post that would go to a platform and
       # stores its verdict on the record; the Publish step below sends only what has passed. It has the model's credential and no
       # platform token, the same split as the YouTube Short step. A failure here leaves the posts unsent, never the run red.

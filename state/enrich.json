@@ -1,97 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T18:51:45+00:00",
-   "url": "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
-   "urls": [
-    "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
-    "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-09T18:51:45+00:00",
-   "url": "https://www.livemint.com/companies/apollo-ceo-warns-of-some-risks-to-ai-ecosystem-if-nvidia-steps-back-11796841387644.html",
-   "urls": [
-    "https://www.channelnewsasia.com/business/apollo-ceo-warns-some-risks-ai-ecosystem-if-nvidia-steps-back-6659081",
-    "https://www.livemint.com/companies/apollo-ceo-warns-of-some-risks-to-ai-ecosystem-if-nvidia-steps-back-11796841387644.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-09T18:51:45+00:00",
-   "url": "https://www.abc.net.au/news/2026-12-10/2027-aacta-award-nominations-tenzing-my-brilliant-career/107479414",
-   "urls": [
-    "https://www.abc.net.au/news/2026-12-10/2027-aacta-award-nominations-tenzing-my-brilliant-career/107479414",
-    "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-09T19:30:23+00:00",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027",
-   "urls": [
-    "https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066",
-    "https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027",
-    "https://www.theglobeandmail.com/business/article-bank-of-canada-interest-rate-decision-december-9-live-updates/"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-09T19:30:23+00:00",
-   "url": "https://www.techmeme.com/261209/p42#a261209p42",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access",
-    "https://www.channelnewsasia.com/business/britain-probes-meta-over-access-rival-ai-agents-whatsapp-6659006",
-    "https://www.techmeme.com/261209/p42#a261209p42"
-   ],
-   "facts": 3
-  },
-  {
-   "at": "2026-12-09T19:30:23+00:00",
-   "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-   "urls": [
-    "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
-    "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-09T19:30:23+00:00",
-   "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
-    "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-09T19:30:23+00:00",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "urls": [
-    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-09T19:30:23+00:00",
-   "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-09T19:30:23+00:00",
-   "url": "https://www.theglobeandmail.com/business/article-megaspeed-denies-chinese-ceo-accused-in-nvidia-scheme-was-its-employee/",
-   "urls": [
-    "https://www.businessinsider.com/megaspeed-denies-connection-chinese-ceo-sam-shao-nvidia-chip-scheme-2026-12",
-    "https://www.theglobeandmail.com/business/article-megaspeed-denies-chinese-ceo-accused-in-nvidia-scheme-was-its-employee/"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-09T20:01:27+00:00",
    "url": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
    "urls": [
@@ -532,29 +441,7 @@
     "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html",
     "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-resesrve.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-     "evidence": "FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-     "src": "fred:DFEDTAR",
-     "period": "2026-12-09"
-    },
-    {
-     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
-     "src": "fred:FEDFUNDS",
-     "period": "2026-11-01"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-10T18:46:31+00:00",
@@ -562,29 +449,7 @@
    "urls": [
     "https://www.smh.com.au/business/markets/asx-set-to-fall-wall-street-tumbles-on-inflation-report-20261211-p61lk7.html?ref=rss&utm_medium=rss&utm_source=rss_business"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
-     "label": "U.S. Bureau of Labor Statistics",
-     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
-     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4%",
-     "kind": "stat",
-     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
-     "src": "bls",
-     "period": "2026-11"
-    },
-    {
-     "text": "The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122.",
-     "label": "U.S. Bureau of Labor Statistics",
-     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
-     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
-     "kind": "stat",
-     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
-     "src": "bls",
-     "period": "2026-11"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-10T19:22:06+00:00",
@@ -594,8 +459,7 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlNXbFU3WWl3Q1A2c2llSFFCbTdpaVBGQl9zLVVYeGN1NFVuSlgyT1AycHhNY25ScVlqTi1LVlNTa1JJbFhSSUlUc2t5d1FTVjlEU0RKbzU5UVlpTDRXQkIzTTgzNnJqMHdXd29mLUVnVWhuWWs1Vi1Da3lhdUhTaFNNV0hkUUFxa2l2aE1JUF91RTZnUnZaRzhYYWJlN20yYldZdVA3Z2NLREgyTTFV?oc=5",
     "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-back-on-capitol-hill-for-closed-hearing-video"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-10T19:22:06+00:00",
@@ -604,8 +468,7 @@
     "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
     "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-10T20:01:58+00:00",
@@ -1240,6 +1103,67 @@
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
      "evidence": "The assessments included on-site inspections and examined their environmental performance, worker health and safety arrangements, the management of hazardous materials, and the facilities receiving the waste from the yards. The assessments concluded that both facilities meet the requirements for the listing.",
      "kind": "release"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11T19:51:42+00:00",
+   "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
+   "urls": [
+    "https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/",
+    "https://www.techmeme.com/261211/p17#a261211p17",
+    "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Netflix reported revenue of $12.87 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $11.51 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001065280 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 12874176000; year earlier 2025-07-01 to 2025-09-30 val 11510307000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001065280/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Netflix reported net income of $3.66 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $2.55 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001065280 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 3663927000; year earlier 2025-07-01 to 2025-09-30 val 2546916000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001065280/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11T19:51:42+00:00",
+   "url": "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
+   "urls": [
+    "https://www.channelnewsasia.com/business/ryanair-passenger-data-exposed-in-third-party-payment-provider-breach-6711231",
+    "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-11T19:51:42+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
+    "https://www.channelnewsasia.com/business/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-6711296"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "Quantum Computing filed an 8-K on Dec 8, 2026 under item 7.01: a Regulation FD disclosure.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1758009/000121390026127473/0001213900-26-127473-index.htm",
+     "evidence": "SEC EDGAR submissions CIK0001758009: form 8-K filed 2026-12-08 items 7.01,9.01",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/submissions/CIK0001758009.json"
     }
    ]
   }

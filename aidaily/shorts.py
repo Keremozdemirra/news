@@ -193,7 +193,7 @@ def narrator(folder, narrate=None, voice_id=None, post=None):
         return None
     if narrate is None:  # the plan's monthly credit: shorts_voice_per_day narrated Shorts a day, the rest silent
         day = f"{desk.now():%Y-%m-%d}"
-        done = sum(1 for v in _state().get("attempted", {}).values() if v.get("narrated") and (v.get("at") or "").startswith(day))
+        done = sum(1 for v in _state().get("attempted", {}).values() if v.get("narrated") and v.get("voice") != "curious" and (v.get("at") or "").startswith(day))  # our own voice costs no credit
         if done >= int(cfg("shorts_voice_per_day", 1)):
             return None
     key = voice.api_key()
@@ -706,7 +706,8 @@ def plan_jobs(st=None):
     st = st or _state()
     day = f"{desk.now():%Y-%m-%d}"
     avail = {}
-    cands = candidates()
+    from . import narration
+    cands = narration.ready_first(candidates())
     if cands:
         p = cands[0]
         for name in SF.post_structures(p, _light_story(p), facts(p, 3)):

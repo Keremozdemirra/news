@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-11-1920-1",
+ "batch": "2026-12-11-1920",
+ "n": 1,
+ "created": "2026-12-11T19:20:44+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "United States Capitol (5946373214).jpg",
+   "credit": "Photo: Rob Young from United Kingdom, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Rob Young from United Kingdom",
+    "licence": "CC BY 2.0",
+    "file": "United States Capitol (5946373214).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_%285946373214%29.jpg",
+    "title": "United States Capitol (5946373214)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Senate advances House stopgap bill ahead of midnight shutdown deadline\n\nHouse · Politics\n\nThe House already passed the temporary spending measure, and the full Senate still has to vote on it, with a final vote expected later today. A disruptive government shutdown is less likely after the vote.\n\nEarlier on BoardRead: BoardRead's 8th report on House in seven days. On 9 Dec: House votes 344-74 to fund the government through March 19.\n\nReported by Bloomberg; The Guardian.\nFull article and sources: boardread.news/s/2026-12-11-1920-1\n\nSend this on if you depend on federal government funding.\n\n#house #senate #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/senate-advances-house-stopgap-funding-bill-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/senate-advances-house-stopgap-funding-bill-video",
+  "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+  "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
+  "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+ ],
+ "headlines": [
+  "Senate advances House stopgap bill ahead of midnight shutdown deadline"
+ ],
+ "cover": "Senate advances House stopgap bill before deadline",
+ "share_for": "if you depend on federal government funding",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Politics",
+ "photo_file": "United States Capitol (5946373214).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "United States Capitol (5946373214).jpg",
+ "score": 11.633,
+ "figure": "",
+ "company": "House",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "Senate",
+  "House"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "The House already passed the temporary spending measure, and the full Senate still has to vote on it, with a final vote expected later today.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A disruptive government shutdown is less likely after the vote.",
+ "supported": "406ea68a141a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-11T17:42:50+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-11T19:03:18+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-09-1856-2/",
+  "ref": "2026-12-09-1856-2",
+  "text": "BoardRead's 8th report on House in seven days. On 9 Dec: House votes 344-74 to fund the government through March 19."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/senate-advances-house-stopgap-funding-bill-video",
+  "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+  "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
+  "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+ ],
+ "credit": "Photo: Rob Young from United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "United States Capitol (5946373214).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Rob Young from United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "United States Capitol (5946373214).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_%285946373214%29.jpg",
+  "title": "United States Capitol (5946373214)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T19:20:44+00:00",
+ "story": "",
+ "qa": {
+  "key": "d67aeb782934366cd80076ab",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T19:23:34+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0215,
+  "attempts": 1,
+  "dry": false
+ }
+}

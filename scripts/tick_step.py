@@ -168,6 +168,9 @@ class Tick:
         # never waits for it
         if self.slot % 2 == 0:
             self.start("cutouts")
+        # the next videos' narrations (narrate.yml, a macOS runner too): twice an hour; a run still speaking is not interrupted
+        if slot12 in (3, 9):
+            self.start("narrate")
         # once a night, in the first five-minute slot after 03:00 UTC: the browser checks on the site and the games
         # (webcheck.yml, full), which no push exercises when nothing changed
         if h == 3 and slot12 == 0:

@@ -1517,6 +1517,60 @@
    "why": "Aerial view of the European Commission's representation building in Sofia, the institution's own building.",
    "file": "The European Commission in Bulgaria (37850509161).jpg",
    "at": "2026-12-11T18:44:26+00:00"
+  },
+  "2a00181db76afdec55c0": {
+   "ok": true,
+   "why": "US Capitol dome with American flag; the Congress building where the Senate and House meet.",
+   "file": "United States Capitol (5946373214).jpg",
+   "at": "2026-12-11T19:19:52+00:00"
+  },
+  "c3e963ac4b607ae05013": {
+   "ok": true,
+   "why": "Portrait of Gadi Eizenkot in uniform with Israeli flag, per file title; the named person.",
+   "file": "Gadi Eizenkot (2016).jpg",
+   "at": "2026-12-11T19:20:22+00:00"
+  },
+  "26937e532896d2bec171": {
+   "ok": false,
+   "why": "Dangote Sugar Refinery plant behind fields, a different company than the petroleum refinery; subject is a small strip.",
+   "file": "Dangote Sugar Refinery Company.jpg",
+   "at": "2026-12-11T19:20:37+00:00"
+  },
+  "4fc50b5602f789bd0418": {
+   "ok": true,
+   "why": "Smiling man in blue gingham shirt and dark jacket; file title says Andy Burnham, the story's subject.",
+   "file": "Andy Burnham.jpg",
+   "at": "2026-12-11T19:22:13+00:00"
+  },
+  "28319c2c7f6f5629b28b": {
+   "ok": false,
+   "why": "Artist painting a mural on a lift inside Barclays Center; unnamed person is the main subject.",
+   "file": "2013 Parla working at Barclays Center.jpg",
+   "at": "2026-12-11T19:22:36+00:00"
+  },
+  "752632ff5abf952be85b": {
+   "ok": true,
+   "why": "Barclays Center arena exterior with its sign at dusk, the Nets' home ground named in the story.",
+   "file": "BarclayCenter-2 (48034233762).jpg",
+   "at": "2026-12-11T19:23:11+00:00"
+  },
+  "f3557280b0136c5125f5": {
+   "ok": true,
+   "why": "TikTok's own headquarters building, with visible TikTok signage, matching the company in the story.",
+   "file": "TikTok Headquarters.jpg",
+   "at": "2026-12-11T19:55:10+00:00"
+  },
+  "fe82f9342f77bef94e1f": {
+   "ok": false,
+   "why": "Close-up of a dirty rear seat in an older Nissan sedan; no Nissan cue, detail only.",
+   "file": "Nissan Sunny N16 2011 Interior - Back Seats.jpg",
+   "at": "2026-12-11T19:55:20+00:00"
+  },
+  "33cf716f850660e19593": {
+   "ok": true,
+   "why": "Ryanair Boeing 737 MAX in livery landing, the company's own aircraft, clearly visible.",
+   "file": "RYANAIR BOEING 737-8 MAX EI-HGV (52944430527).jpg",
+   "at": "2026-12-11T19:55:36+00:00"
   }
  },
  "days": {
@@ -1526,8 +1580,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 166,
-   "refused": 85,
+   "calls": 175,
+   "refused": 88,
    "error": 0
   }
  }
