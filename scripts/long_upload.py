@@ -71,8 +71,8 @@ def upload(path, meta, tok, tries=4):
 
 if __name__ == "__main__":
     video, meta, thumb = sys.argv[1:4]
-    tok = token(); vid = upload(video, json.load(open(meta)), tok)
+    tok = token(); vid = os.environ.get("THUMB_ONLY") or upload(video, json.load(open(meta)), tok)
     print("video id", vid, flush=True)
     code, _, raw = http("POST", f"{THUMB_URL}?videoId={vid}", {"Authorization": f"Bearer {tok}", "Content-Type": "image/jpeg"},
                         Path(thumb).read_bytes())
-    print("thumbnail", code, "" if code == 200 else reason(raw))
+    print("thumbnail", code, "" if code == 200 else (raw or b"")[:2000].decode(errors="replace"))  # the API error body: reason, message, domain; no tokens
