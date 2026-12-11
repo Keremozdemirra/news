@@ -23,7 +23,7 @@
  "gate_version": 4,
  "audit_version": 11,
  "render_version": 7,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
@@ -144,7 +144,7 @@
   "title": "Austan Goolsbee 2",
   "source": "wikimedia-commons"
  },
- "status": "web",
+ "status": "queued",
  "published": "2026-12-11T16:57:37+00:00",
  "story": "",
  "qa": {
@@ -171,5 +171,21 @@
    "at": "2026-12-11T18:01:17+00:00",
    "format": "link"
   }
+ },
+ "publish_after": "2026-12-11T20:00:45+00:00",
+ "slot_fill": true,
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Chicago Fed's Goolsbee says inflation is getting worse",
+  "photo_file": "Austan Goolsbee 2.jpg",
+  "credit": "Photo: US Embassy Sweden, CC BY 2.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 8.0
  }
 }

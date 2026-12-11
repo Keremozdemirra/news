@@ -142,5 +142,14 @@
   "cost_usd": 0.0195,
   "attempts": 1,
   "dry": false
+ },
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4g6rowi4a25",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4g6rowi4a25",
+   "at": "2026-12-11T20:03:25+00:00",
+   "format": "image",
+   "alt": "Ryanair says breach exposed data of 500,000 passengers"
+  }
  }
 }
