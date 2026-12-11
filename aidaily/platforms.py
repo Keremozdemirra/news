@@ -70,7 +70,7 @@ def _fit(head, detail, tail, limit, measure=len):
     def build(h, d):
         return "\n\n".join(x for x in (h, d, tail) if x)
 
-    def clip(text, room):
+    def clip(text, room, whole=False):
         if measure(text) <= room:
             return text
         # whole sentences first: a cut sentence can say something else ("rose to $3.5…" for "$3.5 billion")
@@ -79,6 +79,8 @@ def _fit(head, detail, tail, limit, measure=len):
             sents.pop()
         if measure(" ".join(sents)) <= room:
             return " ".join(sents)
+        if whole:   # the detail is whole sentences or nothing: Bluesky showed Huang's dek cut at "and says…" (10 Dec 2026)
+            return ""
         words = text.split()
         while words and measure(" ".join(words) + "…") > room:
             words.pop()
@@ -92,7 +94,7 @@ def _fit(head, detail, tail, limit, measure=len):
         return text
     room = limit - measure(build(head, "")) - 2
     if detail and room > 20:
-        text = build(head, clip(detail, room))
+        text = build(head, clip(detail, room, whole=True))
         if measure(text) <= limit:
             return text
     return build(clip(head, limit - measure(tail) - 2), "")

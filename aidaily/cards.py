@@ -359,6 +359,10 @@ def _filled(uri, left, width, kind, file_="", person="", clear=H, top=0):
             f'<img {attrs} src="{uri}" style="object-position:{pos}"></div>')
 
 
+PREMISES = re.compile(r"\b(exterior|store|storefront|shop|outlet|showroom|campus|headquarters|hq|head office|offices?|building|"
+                      r"tower|branch|plant|factory|warehouse|depot|station|mall|restaurant|hotel|casino|terminal)\b", re.I)
+
+
 def _subject_logo(story, a, title):
     """(uri, name) of the one logo a photo cover may carry, or None: the logo of the story's subject, and only when the
     picture is its own: a person of the story, or premises whose file name carries the company's name. Two logos over one
@@ -374,6 +378,10 @@ def _subject_logo(story, a, title):
         return None
     uri, name = pairs[0]
     if a.get("kind") != "person" and not (name and entities.phrase_in(name, file_)):
+        return None
+    # the company's own premises carry its own sign: a logo beside it says the name twice (Costco's store front, Amazon's
+    # Hyderabad campus under the Amazon mark, 11 Dec 2026; owner: no logo where the brand is already in the picture)
+    if a.get("kind") != "person" and PREMISES.search(file_):
         return None
     # a logo that is the name in dark letters says nothing the headline has not said: over a tower with the firm's sign,
     # under a headline that opens with its name, it was the name a third time (Morgan Stanley, the third panel of
@@ -967,20 +975,24 @@ def sharp_cover(story, a, title, dark, mode):
         width = min(W, round(dw * MAX_UPSCALE))
         top = 0
         pos_x = 0.5
-        if kind != "person" and not lettering:
-            # a wide picture set at the card's width is a strip over a black field (a 1400 x 630 Knesset photo, 10 Dec 2026): it is drawn
-            # as tall as its pixels allow, down to the words, and its sides are cropped on its subject
+        if not lettering and (kind != "person" or face):
+            # a wide picture set at the card's width is a strip over a black field (a 1400 x 630 Knesset photo, 10 Dec 2026; a 3:2
+            # portrait of Goolsbee, 11 Dec): it is drawn as tall as its pixels allow, down to the words, and its sides are cropped on
+            # its subject, a person's on the face, so the face stands mid-card rather than at the edge
             tall = min(round(dw * MAX_UPSCALE), round((clear + 120) * dw / dh))
             if tall > width:
                 width = tall
-                pos_x = float(_fill_pos(uri, kind, "", clear)[0].split()[0].rstrip("%")) / 100
+                if kind == "person":
+                    pos_x = min(max((face[0] * width - W / 2) / max(width - W, 1), 0.0), 1.0)
+                else:
+                    pos_x = float(_fill_pos(uri, kind, "", clear)[0].split()[0].rstrip("%")) / 100
         if face:
             fx, fy, fw = face
             half = 0.65 * fw * width            # half the head's height, as the gate measures it
             chin = fy * width * dh / dw + half
             if chin + CHIN_ROOM > clear:        # the head would reach the label: the photo is drawn smaller, down to 55 percent of the card
                 width = max(round(W * 0.55), round(width * (clear - CHIN_ROOM) / chin))
-            hx = (W - width) // 2 + fx * width
+            hx = round((W - width) * pos_x) + fx * width
             hy = fy * width * dh / dw
             hw = fw * width
             under = hx - hw / 2 < MX + 262 and hx + hw / 2 > MX and hy - hw * 0.65 < MY + 52   # the wordmark lies on the face
