@@ -475,10 +475,355 @@
    ],
    "status": "ok",
    "detail": ""
+  },
+  "2026-12-10-2304-1|threads|18124350278051127": {
+   "post": "2026-12-10-2304-1",
+   "platform": "threads",
+   "at": "2026-12-11T16:48:41+00:00",
+   "sent": "2026-12-11T09:12:04+00:00",
+   "findings": [
+    {
+     "code": "dead_space",
+     "detail": "an empty band 27% of the height",
+     "severity": "note",
+     "asset": "threads image 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "threads image 1",
+     "size": "640x800",
+     "bytes": 30377,
+     "signals": {
+      "white": 0.0,
+      "bottom": 1.0,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-10-2304-1|og|2026-12-10-2304-1": {
+   "post": "2026-12-10-2304-1",
+   "platform": "og",
+   "at": "2026-12-11T16:48:41+00:00",
+   "sent": "2026-12-11T09:12:04+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 94778,
+     "signals": {
+      "white": 0.037,
+      "bottom": 38.7,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-11-0605-1|telegram|195": {
+   "post": "2026-12-11-0605-1",
+   "platform": "telegram",
+   "at": "2026-12-11T16:48:41+00:00",
+   "sent": "2026-12-11T09:12:08+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "telegram photo",
+     "size": "640x800",
+     "bytes": 97356,
+     "phash_distance": 6,
+     "signals": {
+      "white": 0.027,
+      "bottom": 40.2,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-11-0605-1|og|2026-12-11-0605-1": {
+   "post": "2026-12-11-0605-1",
+   "platform": "og",
+   "at": "2026-12-11T16:48:41+00:00",
+   "sent": "2026-12-11T09:12:08+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 95730,
+     "signals": {
+      "white": 0.038,
+      "bottom": 35.9,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-10-2304-1|youtube|None": {
+   "post": "2026-12-10-2304-1",
+   "platform": "youtube",
+   "at": "2026-12-11T16:48:41+00:00",
+   "sent": "2026-12-11T09:18:47+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "youtube thumbnail",
+     "size": "405x720",
+     "bytes": 34480,
+     "signals": {
+      "white": 0.011,
+      "bottom": 60.5,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "retry",
+   "tries": 1,
+   "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
+  },
+  "2026-12-11-0306-1|instagram|18083071244722831": {
+   "post": "2026-12-11-0306-1",
+   "platform": "instagram",
+   "at": "2026-12-11T16:48:41+00:00",
+   "sent": "2026-12-11T10:01:12+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1350",
+     "bytes": 302231,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.021,
+      "bottom": 32.5,
+      "plate": 0.015,
+      "chip": false
+     },
+     "had_reference": true
+    },
+    {
+     "label": "instagram slide 2",
+     "size": "1080x1350",
+     "bytes": 213991,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.014,
+      "bottom": 11.8,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-11-0306-1|og|2026-12-11-0306-1": {
+   "post": "2026-12-11-0306-1",
+   "platform": "og",
+   "at": "2026-12-11T16:48:41+00:00",
+   "sent": "2026-12-11T10:01:12+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 83216,
+     "signals": {
+      "white": 0.03,
+      "bottom": 33.1,
+      "plate": 0.009,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-10-2304-1|telegram|196": {
+   "post": "2026-12-10-2304-1",
+   "platform": "telegram",
+   "at": "2026-12-11T16:48:41+00:00",
+   "sent": "2026-12-11T10:01:18+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
+   "detail": "telegram video thumbnail: only 256 px wide: a thumbnail, not the media"
+  },
+  "2026-12-11-0455-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4f555dt2a24": {
+   "post": "2026-12-11-0455-1",
+   "platform": "bluesky",
+   "at": "2026-12-11T16:48:41+00:00",
+   "sent": "2026-12-11T10:01:22+00:00",
+   "findings": [
+    {
+     "code": "aspect",
+     "detail": "1200x630 is not 0.80:1",
+     "severity": "note",
+     "asset": "bluesky image 1"
+    },
+    {
+     "code": "mismatch",
+     "detail": "differs from the rendered bluesky image 1 (hash distance 102 of 256)",
+     "severity": "flaw",
+     "asset": "bluesky image 1"
+    },
+    {
+     "code": "edge_ink",
+     "detail": "ink within 72 px of the left edge: 97 px at x 53 to 69, y 927 to 932 (the rendered file does not have it)",
+     "severity": "flaw",
+     "asset": "bluesky image 1"
+    },
+    {
+     "code": "edge_ink",
+     "detail": "ink within 72 px of the right edge: 315 px at x 1010 to 1028, y 1262 to 1288 (the rendered file does not have it)",
+     "severity": "flaw",
+     "asset": "bluesky image 1"
+    },
+    {
+     "code": "edge_ink",
+     "detail": "ink within 72 px of the bottom edge: 743 px at x 881 to 1028, y 1280 to 1288 (the rendered file does not have it)",
+     "severity": "flaw",
+     "asset": "bluesky image 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "bluesky image 1",
+     "size": "1200x630",
+     "bytes": 33900,
+     "phash_distance": 102,
+     "signals": {
+      "white": 0.031,
+      "bottom": 44.3,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "flaw",
+   "detail": "bluesky image 1: differs from the rendered bluesky image 1 (hash distance 102 of 256); bluesky image 1: ink within 72 px of the left edge: 97 px at x 53 to 69, y 927 to 932 (the rendered file does not have it); bluesky image 1: ink within 72 px of the right edge: 315 px at x 1010 to 1028, y 1262 to 1288 (the rendered file does not have it); bluesky image 1: ink within 72 px of the bottom edge: 743",
+   "action": "failed: delete confirmed but the copy is still readable: AppView still lists it"
+  },
+  "2026-12-11-0455-1|og|2026-12-11-0455-1": {
+   "post": "2026-12-11-0455-1",
+   "platform": "og",
+   "at": "2026-12-11T16:48:41+00:00",
+   "sent": "2026-12-11T10:01:22+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 84798,
+     "signals": {
+      "white": 0.032,
+      "bottom": 44.2,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-11-0306-1|threads|18042208706907562": {
+   "post": "2026-12-11-0306-1",
+   "platform": "threads",
+   "at": "2026-12-11T16:48:41+00:00",
+   "sent": "2026-12-11T11:02:35+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "threads image 1",
+     "size": "1080x1350",
+     "bytes": 302231,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.021,
+      "bottom": 32.5,
+      "plate": 0.015,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-11-quiz-sofar|instagram|18125232106967847": {
+   "post": "2026-12-11-quiz-sofar",
+   "platform": "instagram",
+   "at": "2026-12-11T16:48:41+00:00",
+   "sent": "2026-12-11T12:11:27+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1920",
+     "bytes": 349513,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.02,
+      "bottom": 7.2,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
   }
  },
- "open": {},
- "actions": [],
+ "open": {
+  "2026-12-11-0455-1|bluesky": {
+   "post": "2026-12-11-0455-1",
+   "platform": "bluesky",
+   "since": "2026-12-11T16:48:41+00:00",
+   "codes": [
+    "edge_ink",
+    "mismatch"
+   ],
+   "detail": "bluesky image 1: differs from the rendered bluesky image 1 (hash distance 102 of 256); bluesky image 1: ink within 72 px of the left edge: 97 px at x 53 to 69, y 927 to 932 (the rendered file does not have it); bluesky image 1: ink within 72 px of the right edge: 315 px at x 1010 to 1028, y 1262 to 1288 (the rendered file does not have it); bluesky image 1: ink within 72 px of the bottom edge: 743",
+   "state": "failed",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4f555dt2a24",
+   "action": "delete confirmed but the copy is still readable: AppView still lists it"
+  }
+ },
+ "actions": [
+  {
+   "at": "2026-12-11T16:48:41+00:00",
+   "post": "2026-12-11-0455-1",
+   "platform": "bluesky",
+   "delete": "failed",
+   "detail": "delete confirmed but the copy is still readable: AppView still lists it",
+   "resend": ""
+  }
+ ],
  "runs": [
   {
    "at": "2026-12-09T18:39:47+00:00",
@@ -497,8 +842,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "report"
+  },
+  {
+   "at": "2026-12-11T16:48:41+00:00",
+   "looked": 12,
+   "ok": 9,
+   "flaw": 1,
+   "unreadable": 2,
+   "acted": 1,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-10T07:58:51+00:00"
+ "last_run": "2026-12-11T16:48:41+00:00"
 }
