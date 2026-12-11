@@ -1601,6 +1601,12 @@
    "why": "United Nations Secretariat Building in New York, the institution's own headquarters, with flags in front.",
    "file": "United Nations headquarters 3.jpg",
    "at": "2026-12-11T21:04:20+00:00"
+  },
+  "c72286d708e0e6a774df": {
+   "ok": true,
+   "why": "U.S. Capitol building, home of the House and Senate, clear daytime view",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-11T21:12:16+00:00"
   }
  },
  "days": {
@@ -1610,7 +1616,7 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 180,
+   "calls": 181,
    "refused": 88,
    "error": 0
   }

@@ -150,6 +150,12 @@
    "at": "2026-12-11T20:03:25+00:00",
    "format": "image",
    "alt": "Ryanair says breach exposed data of 500,000 passengers"
+  },
+  "telegram": {
+   "id": "205",
+   "url": "https://t.me/boardread/205",
+   "at": "2026-12-11T21:11:30+00:00",
+   "format": "photo"
   }
  }
 }

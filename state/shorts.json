@@ -330,13 +330,14 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "figure: qa gate: other: Frame 4 repeats frame 3 almost word for word (\"THE DETAIL / Reuters says the poll covered five thousand people in six countries.\"), so the same sentence appears twice in a row.",
+ "build_error": "story: qa gate: other: A second, ghosted 'Bloomberg reports that' is drawn over the last line of the headline ('less likely after this latest vote'), so the text overlaps and is partly unreadable.",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
   "2026-12-11": {
-   "figure": 1
+   "figure": 1,
+   "story": 1
   }
  },
  "gate_skipped": {
