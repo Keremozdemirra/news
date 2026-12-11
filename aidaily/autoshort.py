@@ -21,6 +21,7 @@ from pathlib import Path
 
 from . import desk
 from . import focus as FO
+from . import narration
 from . import newsshort as N
 from . import voicedbrief as VB
 
@@ -37,12 +38,12 @@ def cfg(name, default):
 
 
 def narrated_today():
-    """Distinct stories with a voiced video made today. The Short and the trial Reel of a story share one video, so one voice counts once:
+    """Distinct stories with a video voiced on the ElevenLabs plan today (narration.py's voice is free and not counted). The Short and the trial Reel of a story share one video, so one voice counts once:
     a Short's record is keyed by the story id, a trial Reel's names its story."""
     from . import shorts
     day = f"{desk.now():%Y-%m-%d}"
-    ids = {k for k, v in shorts._state().get("attempted", {}).items() if v.get("narrated") and (v.get("at") or "").startswith(day)}
-    ids |= {r["post"] for r in desk._load(desk.STATE / "trial-reels.json", {}).get("reels", []) if r.get("narrated") and (r.get("attempted") or "").startswith(day)}
+    ids = {k for k, v in shorts._state().get("attempted", {}).items() if v.get("narrated") and v.get("voice") != narration.VOICE and (v.get("at") or "").startswith(day)}
+    ids |= {r["post"] for r in desk._load(desk.STATE / "trial-reels.json", {}).get("reels", []) if r.get("narrated") and r.get("voice") != narration.VOICE and (r.get("attempted") or "").startswith(day)}
     return len(ids)
 
 
@@ -154,7 +155,11 @@ def sentences_of(text):
     # "Senator Adam B. Schiff and ..." was cut at the initial and the beat read "Schiff and ..." (10 Dec 2026): the desk's own splitter knows better
     from .copy import sentences
     out = [s.strip() for s in sentences(text)]
-    return [s if s[-1] in ".!?" else s + "." for s in out]
+    return [_ended(s) for s in out]
+
+
+def _ended(s):
+    return s if re.search(r"[.!?][\"'\u201d\u2019)]*$", s) else s + "."
 
 
 def script_for(post, script=None, write=None):
@@ -173,11 +178,11 @@ def script_for(post, script=None, write=None):
     sents = sentences_of(text)
     if not sents:
         head = post["headlines"][0].strip()
-        sents = [head if head[-1] in ".!?" else head + "."]
+        sents = [_ended(head)]
         for sent in spoken.sentences(" ".join([post.get("dek") or "", post.get("body") or ""])):
             sent = sent.strip()
             if 4 <= len(sent.split()) and len(sent) <= 220 and _overlap(sent, head) < 0.8 and all(_overlap(sent, x) < 0.8 for x in sents):
-                sents.append(sent if sent[-1] in ".!?" else sent + ".")
+                sents.append(_ended(sent))
             if len(sents) >= 5:
                 break
     outlets = shorts.outlets_line(post)
@@ -187,7 +192,7 @@ def script_for(post, script=None, write=None):
 
 
 def callout_for(sentence):
-    """(big, small) for a number the sentence speaks, or None: "$300 million" -> "$300M", "5%" -> "5%", a year stays as it is."""
+    """(big, small) for a number the sentence speaks, or None: "$300 million" -> "$300M", "5%" -> "5%"; a year is none."""
     for m in NUMBER.finditer(sentence):
         cur, num, unit = m.group(1) or "", m.group(2), (m.group(3) or "").lower()
         digits = re.sub(r"\D", "", num)
@@ -197,7 +202,9 @@ def callout_for(sentence):
             return f"{num}%", ""
         if unit in SUFFIX:
             return f"{cur}{num}{SUFFIX[unit]}", ""
-        if cur or re.fullmatch(r"(?:19|20)\d\d", digits):
+        if re.fullmatch(r"(?:19|20)\d\d", digits) and not cur:
+            continue  # a year is a date, not a figure: "2028" stood in large type across a portrait (11 Dec 2026)
+        if cur:
             return f"{cur}{num}", ""
     return None
 
@@ -375,6 +382,12 @@ def aim(post, person, file_, path):
     return FO.for_post(dict(post, person=person or "", photo_file=file_ if person else "", focus=post.get("focus") if own else None), path)[0]
 
 
+# words every country has one of: looked up alone, "Navy" gave the Admiralty in London for a US Navy captain and "House" a living room in
+# Brazil for the US House (11 Dec 2026)
+GENERIC = {"navy", "army", "air force", "marines", "marine corps", "coast guard", "police", "treasury", "parliament", "cabinet", "senate", "house",
+           "supreme court", "democrat", "democrats", "republican", "republicans", "labour", "conservatives"}
+
+
 def gather(post, tmp, fetch=True, story_day=None, texts=()):
     """Up to MAX_PICTURES picture dicts for newsshort, in the order they should be shown: the named person first, then places, then more
     of the person. Every one passed newsshort.fetch_photo's licence read; none is a repeat."""
@@ -392,15 +405,20 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
     if post.get("person") and post["person"].lower() not in {w[2].lower() for w in wanted}:
         wanted.insert(0, ("person", (post["person"], True, post.get("person_role") or None), post["person"], 1))
     for org in dict.fromkeys([post.get("company") or "", *(post.get("orgs") or []), post.get("venue") or ""]):
-        if org and org.lower() not in {w[2].lower() for w in wanted}:
+        if org and org.lower() not in GENERIC and org.lower() not in {w[2].lower() for w in wanted}:
             wanted.append(("company", (org, False, None), org, 2))   # the first and the second-best picture of the company or place
     # the other named entities (the city, the institution, the regulator): a picture each before any code-drawn card
     from . import entities as E2
     have = {w[2].lower() for w in wanted} | {n.lower() for n, _ in people}
-    for line in [*texts, post.get("dek") or ""]:
+    outlets = [s.lower() for s in post.get("sources") or []]  # who reported it is not what it is about: "NPR" opened a Senate vote on a shelf of radios
+    for line in [*[t for t in texts if "reported the story" not in t], post.get("dek") or ""]:
         for nm in E2.headline_names(line, skip=have):
+            if nm.lower() in outlets:
+                continue
             if nm.lower() not in have and not any(nm.lower() in h or h in nm.lower() for h in have) and len(wanted) < 12:
                 have.add(nm.lower())
+                if nm.lower() in GENERIC:
+                    continue
                 if is_country(nm):   # a country's name finds whatever is called after it: "Ukraine" opened a war story on a football stadium
                     continue
                 who = surname_only(nm, " ".join([post["headlines"][0], *texts, post.get("dek") or ""]))
@@ -576,7 +594,10 @@ def card_candidates(sentences, post):
             continue
         q = QUOTED.search(text)
         if q and not quote:
-            out.append((i, "quote", q.group(1).strip(), f"\u2014 {who}" if who else ""))
+            # the name goes under the words only when this line is about that person and nobody else (a Trump quote was signed Mark Kelly, 11 Dec 2026)
+            others = [x for x, _ in named_people(text) if x.lower() != who.lower()] + re.findall(r"\b(?:President|Senator|Sen\.|Secretary|Minister|Chancellor) ([A-Z]\w+)", text)
+            mine = who and re.search(r"\b" + re.escape(who.split()[-1]) + r"\b", text) and not [x for x in others if x.split()[-1].lower() != who.split()[-1].lower()]
+            out.append((i, "quote", q.group(1).strip(), who if mine else ""))
             quote = True
         elif not fig and callout_for(text):
             out.append((i, "figure", callout_for(text)[0], ""))
@@ -719,24 +740,35 @@ def spec_for(post, pics, sentences, plan=None):
                 sentences=[dict(text=t, shots=sh) for t, sh in shots])
 
 
+# names that stand for an institution, not the place Wikidata knows them by: a Reel about the US Pentagon pinned Brussels' Pentagon (11 Dec 2026)
+NOT_A_PLACE = {"pentagon", "the pentagon", "kremlin", "the kremlin", "white house", "the white house", "downing street", "wall street", "capitol", "the capitol",
+               "capitol hill", "fleet street", "silicon valley", "the hague", "davos", "brussels", "washington"}
+
+
+def of_an_institution(name, line):
+    """True when the place only says whose an institution is ("Bank of England"). A city that opens a longer name ("London Stock Exchange") is where it is."""
+    m = re.search(r"([A-Z]\w+) (?:of|for) (?:the )?" + re.escape(name) + r"\b", line)
+    return bool(m) and m.group(1) not in ("City", "State", "Port", "Province", "Republic", "Kingdom", "Island", "Isle", "Gulf", "Strait", "Bay", "Coast")
+
+
 def map_for(post, sentences):
     """(lat, lon, label, sentence index) for the first real place the script names, or None."""
     from . import entities as E
     seen = set()
     for i, line in enumerate(sentences):
         for nm in E.headline_names(line):   # (no skip list: it would hide "London" behind "London Stock Exchange")
-            if nm in seen:
+            if nm in seen or nm.lower() in NOT_A_PLACE | GENERIC or of_an_institution(nm, line) or "reported the story" in line:
                 continue
             seen.add(nm)
             got = place_coords(nm)
-            if got:
+            if got and nm.lower() in got[2].lower():  # the entity found is the place named, not something else that answers to the word
                 return (*got, i)
             if len(seen) >= 8:
                 return None
     return None
 
 
-def make_card(tmp, kind, big, small, who=""):
+def make_card(tmp, kind, big, small):
     """A picture-slot dict for a code-drawn beat. figure: the number counts up (newsshort.figure_beat); keypoint and quote: designed type on the
     charcoal ground (newsshort.type_layer) with a kicker. The ground is drawn once per Short."""
     bg = Path(tmp) / "cardbg.png"
@@ -750,7 +782,7 @@ def make_card(tmp, kind, big, small, who=""):
     elif kind == "map":
         pic.update(map=big, credit=N.MAP_CREDIT)
     elif kind == "quote":
-        pic.update(type_text="\u201c" + big + "\u201d", kicker="THE QUOTE" + (f" \u00b7 {who.upper()}" if who else ""))
+        pic.update(type_text="\u201c" + big + "\u201d", kicker="THE QUOTE" + (f" \u00b7 {small.upper()}" if small else ""))
     else:
         pic.update(type_text=big, kicker="THE DETAIL")
     return pic
@@ -765,7 +797,7 @@ def silent_beats(post, pics, sentences, tmp):
     used = set()
 
     def add_card(kind, big, small, name):
-        pics.append(make_card(tmp, kind, big, small, post.get("person") or ""))
+        pics.append(make_card(tmp, kind, big, small))
         return len(pics) - 1
 
     black = add_card("keypoint", "", "", "ground")
@@ -826,14 +858,16 @@ def beat_keys(pics, beats, silent=None):
 def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, info=None, narrate=None, voice_id_=None, script=None,
           speak_fn=None, write=None):
     """Render a queued post as a newsshort Short. Returns (path, credit) like shorts.build; raises shorts.PostRefused when the post has
-    no usable picture at all or no copy. Voiced when voice_wanted(), else the same look silent (captions from the script or the published copy)."""
+    no usable picture at all or no copy. The voice: ElevenLabs for the stories voice_for() picks, else the story's own narration when one is ready
+    (narration.py, the "Curious" voice), else the silent design (captions from the script or the published copy)."""
     from . import shorts
     from . import voice
     if not shutil.which("ffmpeg"):
         raise RuntimeError("ffmpeg not found")
     out_mp4 = Path(out_mp4)
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
-    sentences = script_for(post, script, write)
+    own = narration.ready(post) if speak_fn is None and script is None and narrate is not False else None
+    sentences = own["sentences"] if own else script_for(post, script, write)  # both voices read the one script: a failed request has its stand-in
     if len(sentences) < 2:
         raise shorts.PostRefused("not enough published copy for a Short")
     with tempfile.TemporaryDirectory() as tmp:
@@ -851,35 +885,33 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
         key = voice.api_key() if voiced else ""
         N.VOICE_ID = voice_id_ or voice_id()
         post = dict(post, _map=map_for(post, sentences))
-        if not voiced and speak_fn is None:
-            spec = spec_for(post, pics, sentences, [(t, []) for t in sentences])
+        tries = [(speak_fn or N.speak, N.VOICE_ID)] if voiced or speak_fn is not None else []
+        tries += [(narration.speaker(own), narration.VOICE)] if own else []
+        built, photos = None, list(pics)
+        for n, (say, who) in enumerate(tries):
+            shots, card_list = plan_beats(sentences, post, photos)
+            pics = photos + [make_card(tmp, kind, big, small) for kind, big, small in card_list]
+            spec = spec_for(post, pics, sentences, shots)
+            spec["voiced"] = voiced = speak_fn is None  # a silent Short does not carry the "Voice: AI" credit
+            try:
+                built = N.build(spec, out_mp4, key, tmp=tmp / f"work{n}", speak_fn=say)
+                break
+            except Exception as e:  # noqa: BLE001  a refused or failed voice never costs the Short: the next voice, then the silent design
+                if speak_fn is not None:
+                    raise
+                print(f"autoshort: voice {who} failed: {str(e)[:160]}")
+        if built is None:
+            voiced, who = False, ""
+            spec = spec_for(post, photos, sentences, [(t, []) for t in sentences])
             spec["voiced"] = False
             spec["beats"] = silent_beats(post, spec["pics"], sentences, tmp)
             built = N.build_silent(spec, out_mp4, tmp / "silent")
             silent_path, silent_spec = True, spec["beats"]
-        else:
-            shots, card_list = plan_beats(sentences, post, pics)
-            for j, (kind, big, small) in enumerate(card_list):
-                pics.append(make_card(tmp, kind, big, small, post.get("person") or ""))
-            spec = spec_for(post, pics, sentences, shots)
-            spec["voiced"] = voiced  # a silent Short does not carry the "Voice: AI" credit
-            try:
-                built = N.build(spec, out_mp4, key, tmp=tmp / "work", speak_fn=speak_fn or N.speak)
-            except Exception as e:  # noqa: BLE001  a refused or failed voice never costs the Short: the silent design
-                if not voiced:
-                    raise
-                print(f"autoshort: voice failed, silent Short: {str(e)[:160]}")
-                voiced = False
-                spec = spec_for(post, [p for p in pics if not p.get("card")], sentences, [(t, []) for t in sentences])
-                spec["voiced"] = False
-                spec["beats"] = silent_beats(post, spec["pics"], sentences, tmp)
-                built = N.build_silent(spec, out_mp4, tmp / "silent")
-                silent_path, silent_spec = True, spec["beats"]
         keys = beat_keys(spec["pics"], built["beats"], silent_spec)  # while the temp files still exist
     used = [spec["pics"][b[2]] for b in built["beats"]]
     credits = list(dict.fromkeys(N.credit_with_edit(p["credit"], p.get("edited")) for p in used if p.get("credit")))
     if info is not None:
-        info.update(structure=structure, layout="newsshort", seconds=built["seconds"], narrated=voiced, **({"voice": N.VOICE_ID} if voiced else {}),
+        info.update(structure=structure, layout="newsshort", seconds=built["seconds"], narrated=voiced, **({"voice": who} if voiced else {}),
                     pictures=len({b[2] for b in built["beats"]}), voice_plan=plan, beats=built["beats"], beat_keys=keys, silent_build=silent_path, sentences=sentences, credits=credits,
                     files=[{"file": p.get("name", ""), "kind": p.get("kind", ""), "solo": bool(p.get("solo")), "group": bool(p.get("group"))} for p in used])
     return out_mp4, " | ".join(credits)

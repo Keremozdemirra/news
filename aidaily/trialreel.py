@@ -218,7 +218,7 @@ def with_credits(cap, info):
 def build(now=None, out=None, post=None, narrate=None):
     """Build the next story's video into media/<id>/reel.mp4 (or `out`) and record it as pending. Returns the pending record or None.
     `post` (a post dict) builds that story instead of picking one: the local samples."""
-    from . import autoshort
+    from . import autoshort, narration
     now = now or desk.now()
     st = _state()
     if st.get("pending") and not st["pending"].get("attempted"):
@@ -228,7 +228,7 @@ def build(now=None, out=None, post=None, narrate=None):
         if not ok:
             print(f"trial: not building ({why})")
             return None
-    tried = [post] if post else candidates(st, now)[:MAX_BUILD_TRIES]
+    tried = [post] if post else narration.ready_first(candidates(st, now))[:MAX_BUILD_TRIES]
     for p in tried:
         rid = f"{now:%Y-%m-%d-%H%M}-trial-{p['id']}"
         dest = Path(out) if out else desk.MEDIA / rid / "reel.mp4"
@@ -267,7 +267,7 @@ def build(now=None, out=None, post=None, narrate=None):
             print(f"trial: {p['id']} set aside: {str(e)[-200:]}")
             continue
         cap = with_credits(cap, info)
-        rec = {"id": rid, "post": p["id"], "built": now.isoformat(timespec="seconds"), "narrated": bool(info.get("narrated")), "voice_plan": info.get("voice_plan"), "caption": cap,
+        rec = {"id": rid, "post": p["id"], "built": now.isoformat(timespec="seconds"), "narrated": bool(info.get("narrated")), "voice": info.get("voice", ""), "voice_plan": info.get("voice_plan"), "caption": cap,
                "seconds": info.get("seconds"), "gate_info": {k: info[k] for k in videogate.INFO_KEYS if info.get(k) is not None}}
         if post is not None:  # a local sample leaves no state
             return rec

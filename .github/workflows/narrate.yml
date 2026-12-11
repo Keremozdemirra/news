@@ -1,0 +1,95 @@
+name: narrate
+# The "Curious" voice for the Shorts and trial Reels the ElevenLabs plan does not cover (aidaily/narration.py). The model (VoxCPM2, open weights,
+# Apache 2.0) needs a GPU: a macOS runner has one, and the repository is public, so the minutes are free. Two jobs, so that the one that runs the
+# voice model and its packages holds no secret at all: `script` writes the next stories' scripts with the model's credential, `voice` speaks them.
+# The artifact carries every narration still fresh (48 hours); publish.yml fetches the latest successful run's. Nothing waits for this workflow,
+# and it writes nothing to the repository. The tick starts it twice an hour.
+on:
+  workflow_dispatch:
+permissions: {}  # none by default; each job states what it needs
+concurrency:
+  group: narrate
+  cancel-in-progress: false
+jobs:
+  script:
+    permissions:
+      contents: read
+      actions: read   # the last run's artifact
+    if: vars.DESK_PAUSED != '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      todo: ${{ steps.plan.outputs.todo }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: The narrations so far
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p assets/cache/narration
+          id=$(gh run list --workflow narrate.yml --status success --limit 1 --json databaseId --jq '.[0].databaseId')
+          [ -z "$id" ] && exit 0
+          gh run download "$id" -n narrations -D assets/cache/narration || echo "no narrations on run $id"
+      - name: Scripts for the next stories
+        id: plan
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DESK_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          scripts/ensure-tools.sh claude
+          export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
+          scripts/media.sh pull || echo "no media: stories already built cannot be told apart"
+          python3 -m aidaily.narration plan assets/cache/narration
+          # always set: an empty list ends the run here, and the last run's artifact is handed on below
+          echo "todo=$(python3 -m aidaily.narration open assets/cache/narration)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: scripts
+          path: assets/cache/narration
+          if-no-files-found: ignore
+          retention-days: 1
+      - name: Nothing to speak, the narrations so far are handed on
+        if: steps.plan.outputs.todo == '0'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: narrations
+          path: assets/cache/narration
+          if-no-files-found: ignore
+          retention-days: 3
+  voice:
+    needs: script
+    if: needs.script.outputs.todo != '0' && needs.script.outputs.todo != ''
+    permissions:
+      contents: read
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: scripts
+          path: assets/cache/narration
+      - name: Models
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/huggingface/hub
+          key: voice-models-${{ hashFiles('aidaily/narration.py') }}
+          restore-keys: voice-models-
+      - name: Speak
+        run: |
+          python3 -m venv "$RUNNER_TEMP/voice"
+          "$RUNNER_TEMP/voice/bin/pip" install -q --require-hashes -r requirements-voice.txt
+          "$RUNNER_TEMP/voice/bin/python" -m aidaily.narration voice assets/cache/narration
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: narrations
+          path: assets/cache/narration
+          if-no-files-found: ignore
+          retention-days: 3

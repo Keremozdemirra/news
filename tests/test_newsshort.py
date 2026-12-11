@@ -345,7 +345,8 @@ class NoRepeats(unittest.TestCase):
                 mock.patch.object(N, "caption_stream", side_effect=lambda t_, w, total: captured.setdefault("w", w)), \
                 mock.patch.object(N, "assemble"), mock.patch.object(N, "cached_cutout", return_value=None):
             info = N.build(spec, Path(tmp) / "o.mp4", "k", tmp=Path(tmp) / "w", keep=True)
-        card = next(b for b in info["beats"] if b[2] == 1)
+        card = info["beats"][1]                                     # sync_cards redraws it with the words being spoken, so its index is a new one
+        self.assertNotIn(card[2], (0, 2))
         for _, a, _ in captured["w"]:
             self.assertFalse(card[0] <= a < card[1], (a, card))     # no caption word starts while the card is up
         self.assertTrue(captured["w"])                              # and the photo's lines still have theirs
@@ -357,16 +358,17 @@ class NoRepeats(unittest.TestCase):
             for a, b in zip(beats, beats[1:]):
                 self.assertNotEqual(a, b, (n_pics, lines, beats))
 
-    def test_a_story_with_one_picture_is_one_long_beat(self):
+    def test_a_story_with_one_picture_never_holds_it_past_the_limit(self):
+        """One picture over a whole narration is what the video gate refuses; the hold is cut with cards of the words being spoken."""
         info, beats, _ = self._render(1, 5)
-        self.assertEqual(len(beats), 1)
-        self.assertEqual(info["beats"][0][1], info["seconds"])
+        self.assertGreater(len(beats), 1)
+        self.assertTrue(all(b - a <= N.HOLD + 1e-6 for a, b, *_ in info["beats"]), info["beats"])
+        self.assertEqual(info["beats"][-1][1], info["seconds"])
 
     def test_the_label_shows_once_per_picture_run(self):
         info, beats, jobs = self._render(2, 6)
         straps = [j for j in jobs if j.startswith("strap")]
-        self.assertEqual(len(info["beats"]), 2)
-        self.assertEqual(len(straps), len(info["beats"]) - 1)         # the hook's label is in its credit line; every later run has one strap
+        self.assertEqual(len(straps), 1)                              # the hook's label is in its credit line; the other picture is named once, not on each return
         self.assertEqual(len([j for j in jobs if j.startswith("base")]), len(info["beats"]))
 
 

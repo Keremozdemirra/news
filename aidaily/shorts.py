@@ -706,7 +706,8 @@ def plan_jobs(st=None):
     st = st or _state()
     day = f"{desk.now():%Y-%m-%d}"
     avail = {}
-    cands = candidates()
+    from . import narration
+    cands = narration.ready_first(candidates())
     if cands:
         p = cands[0]
         for name in SF.post_structures(p, _light_story(p), facts(p, 3)):

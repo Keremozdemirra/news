@@ -39,7 +39,7 @@ class Cards(unittest.TestCase):
     def test_a_spoken_number_becomes_the_stat_card(self):
         self.assertEqual(A.callout_for("TikTok's $300 million settlement was used."), ("$300M", ""))
         self.assertEqual(A.callout_for("Rates held at 4.85 percent."), ("4.85%", ""))
-        self.assertEqual(A.callout_for("He won in 1974."), ("1974", ""))
+        self.assertIsNone(A.callout_for("He won in 1974."))  # a year is a date, not a figure
         self.assertIsNone(A.callout_for("Two federal judges blocked it on Friday."))
 
     def test_one_card_per_short_and_never_on_the_hook(self):

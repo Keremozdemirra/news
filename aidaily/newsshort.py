@@ -452,6 +452,166 @@ WORDMARK_TOP = 360  # below Instagram's own header (account name, "Original audi
 CALLOUT_SECONDS = 3.6  # a stat card stays this long after its number is spoken, not for the rest of a long beat
 
 
+HOLD = 4.7      # seconds a picture may stay; the video gate refuses 5.0 (videogate.MAX_HOLD)
+PIECE = 3.6     # the length a held beat is cut to, about
+CARD_LEAST = 2.2  # a text card up for less than this cannot be read: the picture before it stays instead
+LINKS = {"a", "an", "the", "and", "or", "but", "so", "that", "which", "who", "to", "of", "in", "on", "for", "with", "by", "at", "as", "from", "because", "if"}
+CARD_WORDS = 18  # a passage longer than this is too much type for one card
+
+
+def cut_points(t0, t1, words):
+    """The times that cut [t0, t1] into pieces of at most HOLD seconds, each on the start of a word: after a full stop first, after a comma next."""
+    if t1 - t0 <= HOLD:
+        return []
+    marks = []
+    for (a, _, _), (_, start, _) in zip(words, words[1:]):
+        if t0 + 1.2 <= start - 0.05 <= t1 - 1.2:
+            end = a.rstrip("\"'\u201d\u2019)")[-1:]
+            marks.append((start - 0.05, 0.0 if end in ".!?" else 0.5 if end in ",;:" else 1.6))
+    n = -(-int((t1 - t0) * 100) // int(HOLD * 100))
+    n = max(n, round((t1 - t0) / PIECE))
+    best = {0: {t0: (0.0, [])}}  # pieces so far -> {time reached: (cost, cuts)}
+    for k in range(1, n + 1):
+        row = {}
+        for t, c in (marks if k < n else [(t1, 0.0)]):
+            for s, (cost, cuts) in best[k - 1].items():
+                if 1.2 <= t - s <= HOLD:
+                    total = cost + c + abs(t - s - (t1 - t0) / n)
+                    if t not in row or total < row[t][0]:
+                        row[t] = (total, cuts + [t] if k < n else cuts)
+        best[k] = row
+    if t1 in best[n]:
+        return best[n][t1][1]
+    return [t0 + (t1 - t0) * k / n for k in range(1, n)]  # no words to cut on (a long pause): even pieces
+
+
+def passage(words, a, b, before=True, after=True):
+    """The words spoken between a and b, for a card: the rest of the sentence too, at an end (`before`, `after`), while it fits ("The hunt near Chennai began
+    Saturday ...", not "Chennai began Saturday ...")."""
+    def ends(w):
+        return re.sub(r"[\"'\u201d\u2019)]+$", "", w)[-1:] in (".", "!", "?")
+    inside = [i for i, (_, t, _) in enumerate(words) if a - 0.02 <= t < b - 0.02]
+    if not inside:
+        return []
+    i, j = inside[0], inside[-1]
+    for k in range(i, min(i + 4, j - 2)):  # the last words of the sentence before are not where a card starts
+        if ends(words[k][0]):
+            i = k + 1
+            break
+    k = i
+    while k > 0 and not ends(words[k - 1][0]):
+        k -= 1
+    if before and j - k < CARD_WORDS:
+        i = k
+    k = j
+    while k + 1 < len(words) and not ends(words[k][0]):
+        k += 1
+    if after and k - i < CARD_WORDS:
+        j = k
+    said = [w for w, _, _ in words[i:j + 1]]
+    bare = lambda w: w.lower().strip(",;:")  # noqa: E731
+    if said and not ends(said[-1]) and (bare(said[-1]) in LINKS or re.search(r"s['\u2019]$|['\u2019]s$", said[-1])):  # "... final rules so life insurers'" waits for its noun
+        cut = next((k for k in range(len(said) - 1, 3, -1) if bare(said[k]) in LINKS), len(said))
+        said = said[:cut]
+    return said
+
+
+def text_card(spec, tmp, text):
+    """The index of a new card: `text` large on the charcoal ground."""
+    if not (Path(tmp) / "cardbg.png").exists():
+        card_background(tmp)
+    text = text.strip().rstrip(",;:.")
+    spec["pics"].append(dict(path=Path(tmp) / "cardbg.png", credit="", fx=.5, fy=.5, face=False, z=1.0, card=True, kind="card", solo=True,
+                             type_text=text[:1].upper() + text[1:], kicker=""))
+    return len(spec["pics"]) - 1
+
+
+def sync_cards(plan, spec, words, tmp):
+    """A text card shows what the voice says while it is up (captions are off over it, so other words there read as a mistake), and two text cards
+    running are parted by a later picture that names nobody. A quote card keeps its quote while that is what is being said. A face is not shown while
+    the voice names somebody else whose picture the story has (Kelly's sentence ran under Trump's portrait, 11 Dec 2026)."""
+    pics = spec["pics"]
+    typed = lambda sh: bool(pics[sh["pic"]].get("type_text"))  # noqa: E731
+    for k in range(1, len(plan)):
+        if typed(plan[k]) and typed(plan[k - 1]):
+            for m in range(k + 1, len(plan)):
+                p = pics[plan[m]["pic"]]
+                around = [plan[x]["pic"] for x in (m - 1, m + 1) if 0 <= x < len(plan)]
+                if not p.get("card") and not p.get("who") and not (any(pics[x].get("type_text") for x in around if x != plan[k]["pic"]) and m > k + 1):
+                    keep = ("t0", "t1", "sentence", "first")
+                    one, two = plan[k], plan[m]
+                    plan[k], plan[m] = dict(two, **{x: one.get(x) for x in keep}), dict(one, **{x: two.get(x) for x in keep})
+                    break
+    for k in range(len(plan) - 1, 0, -1):
+        a, b = plan[k - 1], plan[k]
+        if typed(b) and b["t1"] - b["t0"] < CARD_LEAST and not pics[a["pic"]].get("card") and b["t1"] - a["t0"] <= HOLD:
+            a["t1"] = b["t1"]
+            del plan[k]
+    surname = lambda name: re.sub(r"\W", "", (name or "").split()[-1] if name else "").lower()  # noqa: E731
+    for k, sh in enumerate(plan[1:], start=1):
+        who = surname(pics[sh["pic"]].get("who"))
+        if not who:
+            continue
+        said = {re.sub(r"('s|\u2019s)?\W*$", "", w).lower() for w in passage(words, sh["t0"], sh["t1"], False, False)}
+        if who in said:
+            continue
+        near = {plan[x]["pic"] for x in (k - 1, k + 1) if x < len(plan)}
+        other = next((i for i, p in enumerate(pics) if surname(p.get("who")) in said - {""} and i not in near
+                      and (any(x["pic"] == i for x in plan) or not (p.get("head") and p.get("others")))), None)  # one already shown was found clear of other faces
+        if other is not None:
+            sh.update(pic=other, callout=None, again=any(x["pic"] == other for x in plan[:k]))
+            for key_ in ("fx", "fy", "z", "head", "others", "face"):
+                sh.pop(key_, None)
+    for k, sh in enumerate(plan):
+        if not typed(sh):
+            continue
+        pic = pics[sh["pic"]]
+        said = passage(words, sh["t0"], sh["t1"], before=not (k and typed(plan[k - 1])), after=not (k + 1 < len(plan) and typed(plan[k + 1])))
+        if "QUOTE" in pic.get("kicker", ""):
+            quote = {re.sub(r"\W", "", w).lower() for w in pic["type_text"].split()}
+            if len(quote & {re.sub(r"\W", "", w).lower() for w in said}) >= 0.5 * len(quote):
+                continue
+        if said:
+            sh["pic"] = text_card(spec, tmp, " ".join(said))
+    return plan
+
+
+def relieve(plan, spec, words, tmp):
+    """No picture stays past HOLD (11 Dec 2026: a voiced Reel with few pictures held one for 8.1 s and the video gate threw the video away). A beat
+    that runs longer is cut where the sentence allows. What follows on the first piece: a picture nobody used; else the passage itself, set large on
+    the charcoal ground while it is spoken; else a picture from earlier, never the one just before or just after."""
+    out, real = [], [i for i, p in enumerate(spec["pics"]) if not p.get("card")]
+    used = {sh["pic"] for sh in plan}
+
+    def clear(i):
+        p = spec["pics"][i]
+        return not name_unverified(p, p.get("head"), p.get("others", ())) and not (p.get("head") and p.get("others"))
+
+    for k, sh in enumerate(plan):
+        cuts = [sh["t0"]] + cut_points(sh["t0"], sh["t1"], words) + [sh["t1"]]
+        after = plan[k + 1]["pic"] if k + 1 < len(plan) else None
+        for j, (a, b) in enumerate(zip(cuts, cuts[1:])):
+            if j == 0:
+                out.append(dict(sh, t1=b))
+                continue
+            last = j == len(cuts) - 2
+            said = passage(words, a, b)
+            spare = next((i for i in real if i not in used and clear(i)), None)
+            seen = [x["pic"] for x in out]
+            back = [i for i in real if i != seen[-1] and not (last and i == after) and clear(i)]
+            back.sort(key=lambda i: max([n for n, x in enumerate(seen) if x == i], default=-1))
+            card_next = last and after is not None and spec["pics"][after].get("card")
+            if spare is not None:
+                pic = spare
+                used.add(pic)
+            elif back and (spec["pics"][seen[-1]].get("card") or card_next or not 3 <= len(said) <= CARD_WORDS):
+                pic = back[0]
+            else:
+                pic = text_card(spec, tmp, " ".join(said))
+            out.append({"pic": pic, "t0": a, "t1": b, "sentence": sh.get("sentence"), "first": False, "callout": None, "again": pic in seen})
+    return out
+
+
 def callout_window(sh, words, seconds):
     """(start, end) of the stat card inside its beat: from its spoken number for CALLOUT_SECONDS, never past the beat."""
     start = min(callout_start(sh, words), max(seconds - 0.5, 0.1))
@@ -750,17 +910,17 @@ silent_speak.silent = True
 
 
 def speak_all(tmp, sentences, key, speak_fn=speak):
-    """[(mp3, words, seconds)] one per sentence, sped up by TEMPO with the word timings scaled to match. Each sentence is its
+    """[(mp3, words, seconds)] one per sentence, sped up by TEMPO (or the speaker's own `tempo`) with the word timings scaled to match. Each sentence is its
     own request, so the cuts follow the thought."""
-    out = []
+    out, tempo = [], getattr(speak_fn, "tempo", TEMPO)
     for i, text in enumerate(sentences):
         mp3, words = speak_fn(text, Path(tmp) / f"v{i}.mp3", key)
         fast = Path(tmp) / f"v{i}f.mp3"
         # trailing silence is trimmed (the word timings do not move); the leading edge is left alone. A silent Short keeps its silence:
         # it is the time the captions need
         trim = "" if getattr(speak_fn, "silent", False) else ",areverse,silenceremove=start_periods=1:start_duration=0.02:start_threshold=-45dB,areverse"
-        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-af", f"atempo={TEMPO}{trim}", str(fast)])
-        out.append((fast, [(w, a / TEMPO, b / TEMPO) for w, a, b in words], mp3_seconds(fast)))
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-af", f"atempo={tempo}{trim}", str(fast)])
+        out.append((fast, [(w, a / tempo, b / tempo) for w, a, b in words], mp3_seconds(fast)))
     return out
 
 
@@ -1153,9 +1313,8 @@ def map_beat(tmp, lat, lon, label, seconds, name, rings=None):
                 f'<svg class=a style="left:0;top:0" width="{W}" height="{H}" viewBox="0 0 {W} {H}"><path d="{paths}" fill="#4b4f59" stroke="#7a808c" stroke-width="1.2" stroke-opacity=".7"/>'
                 f'<circle cx="{W / 2}" cy="{cy}" r="{ring:.1f}" fill="none" stroke="#fff" stroke-width="3" opacity=".55"/><circle cx="{W / 2}" cy="{cy}" r="16" fill="#fff"/></svg>'
                 f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
-                f'<div class=a style="left:{LEFT}px;top:1210px;width:{TEXT_W}px;font-size:30px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.7)">THE PLACE</div>'
-                f'<div class=a style="left:{LEFT}px;top:1262px;width:{TEXT_W}px;font-size:104px;font-weight:800;letter-spacing:-0.035em;line-height:1.02">{T.e(curly(label))}</div>'
-                f'<div class=a style="left:{LEFT}px;top:1560px;font-size:22px;font-weight:500;color:rgba(255,255,255,.6)">{MAP_CREDIT}</div>')
+                f'<div class=a style="left:{LEFT}px;top:960px;width:{TEXT_W}px;font-size:30px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.7)">THE PLACE</div>'
+                f'<div class=a style="left:{LEFT}px;top:1008px;width:{TEXT_W}px;font-size:96px;font-weight:800;letter-spacing:-0.035em;line-height:1.02">{T.e(curly(label))}</div>')
         png = Path(tmp) / f"{name}-f{j}.png"
         CV.shoot_layer(page(body), png, W, H)
         return png
@@ -1222,7 +1381,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     plan = split_long(shot_plan(sentences, starts, spoken, total), spec["pics"], words)
     hook_end = plan[0]["t1"]  # the headline leaves and the captions take over here, whatever the beats do after
     plan = resolve_unclear(plan, spec, tmp)
-    plan = merge_runs(plan)
+    plan = sync_cards(relieve(merge_runs(plan), spec, words, tmp), spec, words, tmp)
 
     for sh in plan:  # a head that needs ground added above it makes its picture an edited one: the credit says so first
         pic = spec["pics"][sh["pic"]]
@@ -1231,7 +1390,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     jobs = []
     for k, sh in enumerate(plan):
         pic = spec["pics"][sh["pic"]]
-        strap = shot_strap(pic, bool(sh.get('callout')))
+        strap = None if sh.get("again") else shot_strap(pic, bool(sh.get('callout')))  # a label shows once per picture
         label = " \u00b7 ".join(x for x in strap if x) + " \u00b7 " if k == 0 and strap else ""  # the headline owns the hook's lower third
         logo_note = f" \u00b7 {spec['logo']['credit']}" if k == 0 and spec.get("logo", {}).get("credit") else ""
         credit_line = label + on_screen_credit(credit_with_edit(pic["credit"], pic.get("edited"))) + logo_note + ("" if spec.get("voiced") is False else " \u00b7 Voice: AI")
@@ -1296,7 +1455,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
             timed.append((layers["headline"], 0.0, min(seconds - 0.05, starts[0] + spoken[0][2] + 0.35), 0))
             if "logo" in layers:
                 timed.append((layers["logo"], 0.0, min(seconds, 3.6), 0))
-        if shot_strap(pic, bool(sh.get('callout'))) and k > 0:
+        if f"strap{k}" in layers:
             timed.append((layers[f"strap{k}"], 0.05, seconds - 0.05, 12))
         if sh.get("callout"):
             c0, c1 = callout_window(sh, words, seconds)
