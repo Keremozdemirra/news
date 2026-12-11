@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-11-0531-1",
+ "batch": "2026-12-11-0531",
+ "n": 1,
+ "created": "2026-12-11T05:31:24+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cambodia's Teav Vannol fails to overturn $1.5 million defamation ruling\n\nTeav Vannol · Politics\n\nHe lost an appeal of the ruling party's suit, after a lower court found him guilty in July 2024.\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-11-0531-1\n\nSend this on if you follow Cambodian politics.\n\n#teavvannol #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/se-asia/cambodia-opposition-leader-loses-bid-to-overturn-us1-5-million-defamation-ruling"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/cambodia-opposition-leader-loses-bid-overturn-us15-million-defamation-ruling-6709711",
+  "https://www.straitstimes.com/asia/se-asia/cambodia-opposition-leader-loses-bid-to-overturn-us1-5-million-defamation-ruling"
+ ],
+ "headlines": [
+  "Cambodia's Teav Vannol fails to overturn $1.5 million defamation ruling"
+ ],
+ "cover": "Teav Vannol fails to overturn $1.5 million ruling",
+ "share_for": "if you follow Cambodian politics",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.656,
+ "figure": "$1.5M",
+ "company": "",
+ "ticker": null,
+ "person": "Teav Vannol",
+ "person_role": "Cambodian opposition leader",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "He lost an appeal of the ruling party's suit, after a lower court found him guilty in July 2024.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "8acb855eb7d3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-11T05:14:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-11T05:21:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 41,
+    "s": "$1.5 million",
+    "quote": "Cambodia opposition leader loses bid to overturn US$1.5 million defamation ruling.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/se-asia/cambodia-opposition-leader-loses-bid-to-overturn-us1-5-million-defamation-ruling",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/se-asia/cambodia-opposition-leader-loses-bid-to-overturn-us1-5-million-defamation-ruling",
+  "https://www.channelnewsasia.com/asia/cambodia-opposition-leader-loses-bid-overturn-us15-million-defamation-ruling-6709711"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T05:31:24+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

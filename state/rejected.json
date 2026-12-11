@@ -1,9 +1,4 @@
 {
- "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html": {
-  "at": "2026-12-10T04:32:16+00:00",
-  "n": 2,
-  "why": "repeats recent headline R4"
- },
  "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC": {
   "at": "2026-12-10T08:30:37+00:00",
   "n": 1,
@@ -37,16 +32,6 @@
  "https://www.espn.com/nfl/draft2027/story/_/id/50670168/2027-nfl-draft-questions-top-prospects-qb-risers-picks": {
   "at": "2026-12-10T09:05:16+00:00",
   "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline": {
-  "at": "2026-12-10T05:04:38+00:00",
-  "n": 1,
-  "why": "repeats recent headline R23"
- },
- "https://www.lemonde.fr/en/pixels/article/2026/12/10/cybersecurity-faces-new-threats-as-ai-makes-rapid-advances_6799967_13.html": {
-  "at": "2026-12-10T05:04:38+00:00",
-  "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/": {
@@ -457,6 +442,11 @@
  "https://www.straitstimes.com/asia/se-asia/singapore-vehicles-with-unpaid-fines-to-be-barred-from-leaving-malaysia-from-jan-4": {
   "at": "2026-12-11T04:16:15+00:00",
   "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.scmp.com/news/asia/southeast-asia/article/3377689/singapore-registered-vehicles-unpaid-fines-be-barred-leaving-malaysia": {
+  "at": "2026-12-11T05:31:11+00:00",
+  "n": 3,
   "why": "not relevant to the audience"
  }
 }

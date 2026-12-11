@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T18:07:14+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T18:45:33+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T18:47:55+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,69 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T05:30:49+00:00",
+   "checked": 7,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T05:31:53+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.skysports.com/boxing/news/12040/13621925/tyson-fury-vs-anthony-joshua-press-conference-erupts-after-coin-toss-to-decide-ringwalks-for-heavyweight-super-fight",
-   "headline": "Fury and Joshua trade bitter words at final press conference",
-   "claim": "C",
-   "text": "Fury and Joshua trade bitter words at press conference",
-   "why": "drops 'final' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T18:57:02+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno?at_medium=RSS&at_campaign=rss",
-   "headline": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
-   "claim": "H",
-   "text": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T18:57:02+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-rejects-trump-and-raises-benchmark-rate-by-25-bps-video",
-   "headline": "Fed votes 12-0 to raise its benchmark interest rate",
-   "claim": "W",
-   "text": "Borrowers face higher interest costs as policymakers plan another 50 basis points of increases in 2027.",
-   "why": "Adds borrower-cost consequence; says 'plan' where source says 'expect'.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T19:34:02+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
-   "headline": "EU poultry proposal would end killing of day-old chicks",
-   "claim": "H",
-   "text": "EU poultry proposal would end killing of day-old chicks",
-   "why": "Source excerpt mentions poultry welfare proposal, not day-old chick killing.",
-   "at": "2026-12-09T19:34:02+00:00"
-  },
-  {
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "headline": "Federal Reserve sets out its rate decision in FOMC statement",
-   "claim": "H",
-   "text": "Federal Reserve sets out its rate decision in FOMC statement",
-   "why": "Source only says an FOMC statement was issued; no decision stated.",
-   "at": "2026-12-09T19:34:02+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261209/p41#a261209p41",
-   "headline": "Anduril reportedly selected to build wingman drones for Apaches",
-   "claim": "C",
-   "text": "Anduril reportedly picked for British Apache drones",
-   "why": "Says 'British' and drops 'wingman'; H does not say British.",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T19:34:02+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261209/p41#a261209p41",
-   "headline": "Anduril reportedly selected to build wingman drones for Apaches",
-   "claim": "S1",
-   "text": "The selection of a US start-up could attract scrutiny, since the UK has promised to prioritize domestic defense suppliers.",
-   "why": "Source says 'at a time when', not causal 'since'.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T19:34:02+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
    "headline": "Federal hemp restrictions leave THC drink makers and farmers uncertain",
@@ -3749,6 +3689,65 @@
    "text": "NBA fines Grizzlies' Isaiah Stewart $60,000 for conduct toward official",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T04:55:43+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/investors-are-quietly-preparing-for-le-pen-presidency-in-france",
+   "headline": "Some investors prepare for a Le Pen presidency in France",
+   "claim": "S1",
+   "text": "France's prime minister plans to force the 2027 budget through without a vote on Friday, Le Monde in English reports.",
+   "why": "Budget vote is a different event from the Le Pen story.",
+   "verdict": "line dropped",
+   "at": "2026-12-11T05:30:49+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/cambodia-opposition-leader-loses-bid-to-overturn-us1-5-million-defamation-ruling",
+   "headline": "Cambodia's Teav Vannol fails to overturn $1.5 million defamation ruling",
+   "claim": "H",
+   "text": "He lost an appeal of the ruling party's suit, after a lower court found him guilty in July 2024.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T05:30:49+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "headline": "Oil prices slide as hopes rise for de-escalation of the Iran conflict",
+   "claim": "H",
+   "text": "Oil prices slide as hopes rise for de-escalation of the Iran conflict",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T05:30:49+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/investors-are-quietly-preparing-for-le-pen-presidency-in-france",
+   "headline": "Some investors prepare for a Le Pen presidency in France",
+   "claim": "H",
+   "text": "Her move to bring her party into the mainstream makes her look to some business leaders like a credible fix for France's economy.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T05:30:49+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/nvidia-chip-prices-jump-in-china-black-market-after-us-curbs",
+   "headline": "Black-market prices for Nvidia chips in China jump after latest US curbs",
+   "claim": "H",
+   "text": "Black-market prices for Nvidia chips in China jump after latest US curbs",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T05:30:49+00:00"
+  },
+  {
+   "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+   "headline": "Bank of Japan issues semiannual report on currency and monetary control",
+   "claim": "H",
+   "text": "Bank of Japan issues semiannual report on currency and monetary control",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T05:30:49+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
+   "headline": "Paul George says an NBA Cup win would be special for Celtics' Brad Stevens",
+   "claim": "H",
+   "text": "Paul George says an NBA Cup win would be special for Celtics' Brad Stevens",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T05:31:53+00:00"
   }
  ]
 }

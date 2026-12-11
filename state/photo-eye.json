@@ -761,6 +761,24 @@
    "why": "Bank of Japan Oita Branch building, the institution's own premises, seen from across the street",
    "file": "Bank of Japan Oita Branch.jpg",
    "at": "2026-12-11T04:55:13+00:00"
+  },
+  "eca6badf00db048bda71": {
+   "ok": true,
+   "why": "A Bank of Japan branch building (Shimonoseki), the institution's own premises, clearly visible.",
+   "file": "Bank of Japan Shimonoseki branch 230730.jpg",
+   "at": "2026-12-11T05:30:58+00:00"
+  },
+  "9ec818d2f185b11bcd1c": {
+   "ok": true,
+   "why": "S-Oil's headquarters tower in Seoul, with company sign visible at top of building",
+   "file": "S-oil Company.jpg",
+   "at": "2026-12-11T05:31:04+00:00"
+  },
+  "7ccec1a8235b5450133a": {
+   "ok": true,
+   "why": "Close-up portrait of the woman named in the story, per the file title (Marine Le Pen, 2017).",
+   "file": "Marine Le Pen (2017-03-24) 01 cropped.jpg",
+   "at": "2026-12-11T05:31:10+00:00"
   }
  },
  "days": {
@@ -770,7 +788,7 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 40,
+   "calls": 43,
    "refused": 24,
    "error": 0
   }
