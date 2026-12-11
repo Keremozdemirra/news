@@ -90,6 +90,19 @@ def post(pid, topic="Business", hours_ago=2, score=5, **kw):
 
 
 class Ramp(Env):
+    # the ramp's mechanics at a start of two; desk.json may set another start (trial_reels_start), tested on its own below
+    def setUp(self):
+        super().setUp()
+        p = mock.patch.object(TR, "start_level", return_value=2)
+        p.start()
+        self.addCleanup(p.stop)
+
+    def test_a_stored_level_under_the_start_is_raised_to_it(self):
+        """11 Dec 2026: the start went from 2 to 4 (one Reel for every Short); a lane stored at 2 must not wait days to reach it."""
+        TR._save({"reels": [], "ramp": {"level": 2, "day": "2026-12-10", "error_days": []}})
+        with mock.patch.object(TR, "start_level", return_value=4):
+            self.assertEqual(TR.ramp_level(TR._state(), at(10, day=11)), 4)
+
     def test_the_lane_starts_at_two_a_day(self):
         TR._save({"reels": []})
         st = TR._state()
