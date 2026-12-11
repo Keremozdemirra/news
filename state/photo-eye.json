@@ -1667,6 +1667,12 @@
    "why": "The US Capitol building, home of Congress, clearly matching a House and Senate spending story.",
    "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
    "at": "2026-12-11T21:23:38+00:00"
+  },
+  "93b0a9ea62d482c23a9e": {
+   "ok": true,
+   "why": "The SEC's own headquarters building in Washington, D.C., with its seal and signage visible.",
+   "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+   "at": "2026-12-11T21:41:01+00:00"
   }
  },
  "days": {
@@ -1676,7 +1682,7 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 191,
+   "calls": 192,
    "refused": 89,
    "error": 0
   }

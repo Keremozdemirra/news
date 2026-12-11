@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T09:38:44+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T10:14:04+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T10:15:09+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,52 +1187,21 @@
    "checked": 2,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T21:40:55+00:00",
+   "checked": 4,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T21:41:56+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/analysts-raise-rupee-forecasts-after-rally-fueled-by-oil-drop",
-   "headline": "Analysts raise Indian rupee forecasts",
-   "claim": "H",
-   "text": "Analysts lifted near-term rupee estimates after a rally driven by cheaper oil and record foreign buying of Indian stocks.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T08:29:15+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/football/news/12040/13621929/champions-league-last-16-qualification-and-play-offs-what-arsenal-liverpool-villa-man-city-and-man-utd-need",
-   "headline": "Liverpool is the only Premier League side in Champions League top eight",
-   "claim": "H",
-   "text": "No Premier League team won in matchweek six, and Liverpool alone sits in the top eight with two matches still to play.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T08:30:05+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-   "headline": "Colombia's president says a drone targeted his helicopter in Pasto",
-   "claim": "S2",
-   "text": "The drone, which carried explosives, crashed into a house blocks from where the president landed.",
-   "why": "NYT attributes explosives claim to president; copy states it as fact.",
-   "verdict": "line dropped",
-   "at": "2026-12-10T09:04:03+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739",
-   "headline": "European Commission proposes Product Act to replace nine laws",
-   "claim": "H",
-   "text": "European Commission proposes Product Act to replace nine laws",
-   "why": "Excerpt truncated; sources never mention nine laws replaced.",
-   "at": "2026-12-10T09:04:03+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/meta-loses-top-court-spat-over-eu-s-antitrust-document-demands",
-   "headline": "Meta loses EU top court challenge over antitrust document demands",
-   "claim": "H",
-   "text": "Meta loses EU top court challenge over antitrust document demands",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T09:04:03+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/singapore/south-korea-wong-kai-jiun-han-jun-ho-ambassador-apology-6682226",
    "headline": "Singapore ambassador accepts Han Jun-ho's apology",
@@ -3757,6 +3714,47 @@
    "text": "Florian Wirtz wins Premier League player of the month award",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T21:05:01+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+   "headline": "SEC proposes changes to Rule 10c-1a on securities loan reporting",
+   "claim": "C",
+   "text": "SEC proposes to simplify securities loan reporting",
+   "why": "adds 'simplify', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T21:40:55+00:00"
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "headline": "OpenAI introduces GPT-6.3 Astra, a new flagship model",
+   "claim": "H",
+   "text": "OpenAI introduces GPT-6.3 Astra, a new flagship model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T21:40:55+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
+   "headline": "Modi arrives in Toronto to seek trade deal with Canada",
+   "claim": "H",
+   "text": "Modi arrives in Toronto to seek trade deal with Canada",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T21:40:55+00:00"
+  },
+  {
+   "url": "https://businessday.ng/farsight/article/land-acquisition-hurdles-expose-cost-of-industrial-development-as-dangote-recalls-refinery-struggles/",
+   "headline": "Dangote recalls land and approval delays in refinery project",
+   "claim": "H",
+   "text": "Dangote recalls land and approval delays in refinery project",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T21:40:55+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/magic-johnson-denies-bid-seattle-nba-franchise-report/",
+   "headline": "Magic Johnson denies seeking investors for Seattle NBA expansion bid",
+   "claim": "H",
+   "text": "Magic Johnson denies seeking investors for Seattle NBA expansion bid",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T21:41:56+00:00"
   }
  ]
 }
