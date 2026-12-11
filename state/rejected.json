@@ -9,34 +9,9 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html": {
-  "at": "2026-12-10T13:26:12+00:00",
-  "n": 4,
-  "why": "repeats recent headline R27"
- },
  "https://www.espn.com/soccer/story/_/id/50739315/transfer-rumors-news-arsenal-nusa-vinicius-jr-leipzig-madrid": {
   "at": "2026-12-10T15:50:38+00:00",
   "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "http://www.africanews.com/2026/12/10/putin-refuses-to-give-timeline-for-end-of-ukraine-invasion/": {
-  "at": "2026-12-10T13:26:12+00:00",
-  "n": 2,
-  "why": "repeats recent headline R9"
- },
- "https://www.bbc.co.uk/news/articles/crx271lppyeqo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-10T13:26:12+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/week-14-super-bowl-stock-report-chiefs-texans/": {
-  "at": "2026-12-10T13:26:44+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/it-wouldnt-shock-me-if-for-nfl-week-14-zac-taylors-seat-heats-up-emeka-egbuka-erupts/": {
-  "at": "2026-12-10T13:26:44+00:00",
-  "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.ft.com/content/6427f904-ced8-42a2-89c0-ef2f2eb5fb17?syn-25a6b1a6=1": {
@@ -428,5 +403,30 @@
   "at": "2026-12-11T13:19:41+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-11/netanyahu-is-already-planning-his-return-to-power-in-israel": {
+  "at": "2026-12-11T13:57:28+00:00",
+  "n": 2,
+  "why": "repeats recent headline R33"
+ },
+ "https://www.theglobeandmail.com/business/article-interest-rate-hike-mortgages-canada-real-estate-news-dec-11/": {
+  "at": "2026-12-11T13:57:28+00:00",
+  "n": 1,
+  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil": {
+  "at": "2026-12-11T13:57:28+00:00",
+  "n": 1,
+  "why": "repeats recent headline R12"
+ },
+ "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-11T13:58:11+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms": {
+  "at": "2026-12-11T13:58:11+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

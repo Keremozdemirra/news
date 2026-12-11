@@ -1,8 +1,4 @@
 {
- "https://www.skysports.com/f1/news/12040/13622289/f1s-return-to-v8-engines-for-2030-season-made-official-as-fresh-details-including-overtake-mode-revealed-by-fia": {
-  "at": "2026-12-10T13:26:45+00:00",
-  "n": 1
- },
  "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html": {
   "at": "2026-12-10T14:07:10+00:00",
   "n": 3
@@ -302,5 +298,9 @@
  "https://www.channelnewsasia.com/business/turkey-opens-competition-probe-universal-sony-and-warner-over-music-platform-agreements-6710666": {
   "at": "2026-12-11T13:18:14+00:00",
   "n": 1
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss": {
+  "at": "2026-12-11T13:57:29+00:00",
+  "n": 2
  }
 }

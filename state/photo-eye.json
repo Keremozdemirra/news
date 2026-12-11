@@ -1235,6 +1235,42 @@
    "why": "Bloomberg Tower, the building of Bloomberg, the outlet named in the story.",
    "file": "Bloomberg Tower 005.jpg",
    "at": "2026-12-11T13:18:13+00:00"
+  },
+  "6f9f3dfea4c0e39a8495": {
+   "ok": false,
+   "why": "Sunny Malé street with Maldives flag and building; no cyclone, rain or flooding, so generic.",
+   "file": "Flora of Male islands, Maldives 06.jpg",
+   "at": "2026-12-11T13:56:17+00:00"
+  },
+  "ffbf3e01cd2d347e2a4b": {
+   "ok": false,
+   "why": "Palm trees and a roofed building on a sunny day; no cyclone, flooding or storm damage visible.",
+   "file": "Flora of Male islands, Maldives 11.jpg",
+   "at": "2026-12-11T13:56:21+00:00"
+  },
+  "5abd8014d892fbba4ea6": {
+   "ok": false,
+   "why": "A tree trunk with leaves in Malé; a plant that shows no cyclone or flooding.",
+   "file": "Flora of Male islands, Maldives 03.jpg",
+   "at": "2026-12-11T13:56:25+00:00"
+  },
+  "6a0bb26ccd8bbd2a23be": {
+   "ok": false,
+   "why": "Scenic view of Saint Sophia Cathedral domes and Kyiv rooftops; no bombing, generic city stand-in.",
+   "file": "Kyiv (234807751).jpeg",
+   "at": "2026-12-11T13:56:40+00:00"
+  },
+  "857c4b18595a93cb0685": {
+   "ok": false,
+   "why": "Painted tram in Kyiv from 2012; unrelated archive scene, not showing a car bomb or attack.",
+   "file": "Kyiv, Ukraine 2012 - Trolleybus.jpg",
+   "at": "2026-12-11T13:56:53+00:00"
+  },
+  "6573f2f96b5b089e8bd1": {
+   "ok": true,
+   "why": "Kyiv Passage, an archway and street scene in Kyiv, the city the story names.",
+   "file": "Kyiv Passage, Kyiv Ukraine, August 2012.jpg",
+   "at": "2026-12-11T13:57:01+00:00"
   }
  },
  "days": {
@@ -1244,8 +1280,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 119,
-   "refused": 61,
+   "calls": 125,
+   "refused": 66,
    "error": 0
   }
  }

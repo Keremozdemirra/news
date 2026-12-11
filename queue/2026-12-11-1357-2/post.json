@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-11-1357-2",
+ "batch": "2026-12-11-1357",
+ "n": 2,
+ "created": "2026-12-11T13:57:54+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Car bomb explodes in Kyiv in a new type of attack on the capital\n\nCorrespondent Dan Johnson was reporting on the car explosion when officials gave that order. The New York Times says the attack raised the question of whether Russia is using new tactics against Ukraine.\n\nReported by The New York Times; BBC.\nFull article and sources: boardread.news/s/2026-12-11-1357-2\n\nSend this on if you follow the war in Ukraine.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html"
+ ],
+ "headlines": [
+  "Car bomb explodes in Kyiv in a new type of attack on the capital"
+ ],
+ "cover": "Car bomb explodes in Kyiv in new type of attack",
+ "share_for": "if you follow the war in Ukraine",
+ "categories": [
+  "funding"
+ ],
+ "topic": "World",
+ "photo_file": "Kyiv Passage, Kyiv Ukraine, August 2012.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Kyiv Passage, Kyiv Ukraine, August 2012.jpg",
+ "score": 8.544,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Kyiv",
+ "orgs": [
+  "BBC"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The unusual sabotage attack hit Ukraine's capital, and Ukrainian officials ordered everyone at the scene to take shelter.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Correspondent Dan Johnson was reporting on the car explosion when officials gave that order. The New York Times says the attack raised the question of whether Russia is using new tactics against Ukraine.",
+ "supported": "f67337cf674a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-11T12:20:40+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-11T13:05:37+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+  "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Jorge Láscar, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Kyiv Passage, Kyiv Ukraine, August 2012.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jorge Láscar",
+  "licence": "CC BY 2.0",
+  "file": "Kyiv Passage, Kyiv Ukraine, August 2012.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kyiv_Passage%2C_Kyiv_Ukraine%2C_August_2012.jpg",
+  "title": "Kyiv Passage, Kyiv Ukraine, August 2012",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T13:57:54+00:00",
+ "story": ""
+}

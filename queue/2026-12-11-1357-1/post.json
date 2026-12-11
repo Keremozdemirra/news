@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-11-1357-1",
+ "batch": "2026-12-11-1357",
+ "n": 1,
+ "created": "2026-12-11T13:57:40+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cyclone Kaani hits Maldives, the first direct strike in nearly 150 years\n\nPersistent rain and rising seas pushed water onto the low-lying islands. Africanews reported no significant damage.\n\nReported by Africanews; The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-11-1357-1\n\nSend this on if you travel to the Maldives.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/11/cyclone-kaani-makes-rare-landfall-in-maldives-no-significant-damage-reported/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/11/cyclone-kaani-makes-rare-landfall-in-maldives-no-significant-damage-reported/",
+  "https://www.channelnewsasia.com/asia/cyclone-kaani-batter-maldives-aftermath-6710481",
+  "https://www.straitstimes.com/asia/south-asia/maldives-hit-by-cyclone-for-first-time-in-150-years"
+ ],
+ "headlines": [
+  "Cyclone Kaani hits Maldives, the first direct strike in nearly 150 years"
+ ],
+ "share_for": "if you travel to the Maldives",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.913,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Maldives islands",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Persistent rain and rising seas pushed water onto the low-lying islands.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Africanews reported no significant damage.",
+ "supported": "769066e6f3b4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews",
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-11T04:30:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-11T11:40:00+00:00"
+  ],
+  [
+   "Africanews",
+   "2026-12-11T13:20:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 63,
+    "s": "150",
+    "quote": "… hit the tourist archipelago in nearly 150 years brought flooding and gale-force …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/asia/cyclone-kaani-batter-maldives-aftermath-6710481",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/11/cyclone-kaani-makes-rare-landfall-in-maldives-no-significant-damage-reported/",
+  "https://www.channelnewsasia.com/asia/cyclone-kaani-batter-maldives-aftermath-6710481",
+  "https://www.straitstimes.com/asia/south-asia/maldives-hit-by-cyclone-for-first-time-in-150-years"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T13:57:40+00:00",
+ "story": ""
+}

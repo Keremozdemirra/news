@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T01:56:54+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T02:32:39+00:00",
-   "checked": 12,
-   "held": 8,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T02:34:08+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T13:55:47+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T13:58:11+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
-   "headline": "Senate holds out for a broader funding deal",
-   "claim": "C",
-   "text": "Senate holds out for broader deal as deadline nears",
-   "why": "adds 'as deadline nears', which the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T03:55:27+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
    "headline": "House passes bill banning Chinese cars in the U.S. for 15 years",
@@ -3754,6 +3745,15 @@
    "text": "Liverpool's Florian Wirtz wins Premier League player of the month award",
    "why": "Sources never say Wirtz plays for Liverpool.",
    "at": "2026-12-11T13:19:41+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/11/cyclone-kaani-makes-rare-landfall-in-maldives-no-significant-damage-reported/",
+   "headline": "Cyclone Kaani hits Maldives, the first direct strike in nearly 150 years",
+   "claim": "C",
+   "text": "Cyclone Kaani hits Maldives, first in nearly 150 years",
+   "why": "Drops the 'direct' qualifier present in the headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T13:55:47+00:00"
   }
  ]
 }
