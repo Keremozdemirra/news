@@ -1,0 +1,18 @@
+# Default rules, plus two line shapes that are not credentials. Both the path and the whole line must match, so any other
+# value in these files is still reported.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "qa.py content_key(): first 24 hex digits of a SHA-256 over a post's own public words and picture"
+condition = "AND"
+regexTarget = "line"
+paths = ['''^state/qa\.json$''', '''^queue/[^/]+/post\.json$''']
+regexes = ['''^\s*"key": "[0-9a-f]{24}",?\s*$''']
+
+[[allowlists]]
+description = "releases.py: the name of an economic release"
+condition = "AND"
+regexTarget = "line"
+paths = ['''^state/release-cards\.json$''']
+regexes = ['''^\s*"key": "unemployment[a-z0-9-]*",?\s*$''']
