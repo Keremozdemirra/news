@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T20:01:27+00:00",
-   "url": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
-   "urls": [
-    "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-09T21:11:36+00:00",
    "url": "https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts",
    "urls": [
@@ -476,8 +468,7 @@
    "urls": [
     "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-10T20:01:58+00:00",
@@ -485,29 +476,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Oracle reported revenue of $67.36 billion for the year ended May 31, 2026, in its 10-K filed Jun 22, 2026, against $57.40 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001341439 10-K filed 2026-06-22: 2025-06-01 to 2026-05-31 val 67357000000; year earlier 2024-06-01 to 2025-05-31 val 57399000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-05-31"
-    },
-    {
-     "text": "Oracle reported net income of $4.76 billion for the quarter ended Aug 31, 2026, in its 10-Q filed Sep 11, 2026, against $2.93 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/0001193125-26-389274-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001341439 10-Q filed 2026-09-11: 2026-06-01 to 2026-08-31 val 4760000000; year earlier 2025-06-01 to 2025-08-31 val 2927000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-08-31"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-10T20:36:42+00:00",

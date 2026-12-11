@@ -1571,6 +1571,30 @@
    "why": "Ryanair Boeing 737 MAX in livery landing, the company's own aircraft, clearly visible.",
    "file": "RYANAIR BOEING 737-8 MAX EI-HGV (52944430527).jpg",
    "at": "2026-12-11T19:55:36+00:00"
+  },
+  "a0c652f9a83aa07f7eb0": {
+   "ok": true,
+   "why": "Maryland State House dome lit at night, the state government's own building, clearly visible.",
+   "file": "Maryland State House (53257932725).jpg",
+   "at": "2026-12-11T20:29:57+00:00"
+  },
+  "ff44ec5215bc01b03649": {
+   "ok": true,
+   "why": "Office building with a large Deloitte sign on top, the company's own premises.",
+   "file": "Deloitte Building, Budapest.jpg",
+   "at": "2026-12-11T20:30:20+00:00"
+  },
+  "59a6b1efb998a33cb272": {
+   "ok": true,
+   "why": "Portrait of a smiling uniformed man, file titled as Gadi Eizenkot, the named subject.",
+   "file": "Gadi Eizenkot (2016).jpg",
+   "at": "2026-12-11T20:30:32+00:00"
+  },
+  "f07c48b87a64098a19c0": {
+   "ok": true,
+   "why": "Manchester City's home ground, the Etihad Stadium, packed with fans during a match",
+   "file": "Etihad Stadium.jpg",
+   "at": "2026-12-11T20:31:03+00:00"
   }
  },
  "days": {
@@ -1580,7 +1604,7 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 175,
+   "calls": 179,
    "refused": 88,
    "error": 0
   }

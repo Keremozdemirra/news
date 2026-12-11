@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-11-2031-2",
+ "batch": "2026-12-11-2031",
+ "n": 2,
+ "created": "2026-12-11T20:31:41+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Maryland State House (53257932725).jpg",
+   "credit": "Photo: Andrew Parlette from Elkridge,MD, US, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Andrew Parlette from Elkridge,MD, US",
+    "licence": "CC BY 2.0",
+    "file": "Maryland State House (53257932725).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Maryland_State_House_%2853257932725%29.jpg",
+    "title": "Maryland State House (53257932725)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Maryland declares state of emergency\n\nMaryland · Politics\n\nGov. Wes Moore signed the order after cyberattacks this week hit unemployment sites in Maryland and more than 20 other states. The count of affected states grew to at least 25, and some people attributed the attacks to artificial intelligence.\n\nReported by Bloomberg; The New York Times.\nFull article and sources: boardread.news/s/2026-12-11-2031-2\n\n#maryland #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states",
+  "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
+ ],
+ "headlines": [
+  "Maryland declares state of emergency"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Maryland State House (53257932725).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Maryland State House (53257932725).jpg",
+ "score": 9.139,
+ "figure": "",
+ "company": "Maryland",
+ "ticker": null,
+ "person": "",
+ "person_role": "American politician, Governor of Maryland",
+ "image_query": "Maryland State House",
+ "orgs": [
+  "Maryland"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Gov. Wes Moore signed the order after cyberattacks this week hit unemployment sites in Maryland and more than 20 other states.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The count of affected states grew to at least 25, and some people attributed the attacks to artificial intelligence.",
+ "supported": "848dad267560",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-11T19:53:47+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-11T20:15:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 110,
+    "s": "20",
+    "quote": "… after his state and more than 20 others were hit with cyberattacks …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 46,
+    "s": "25",
+    "quote": "… states affected grew to at least 25 and some attributed the attacks …",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states",
+  "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
+ ],
+ "credit": "Photo: Andrew Parlette from Elkridge,MD, US, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Maryland State House (53257932725).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Andrew Parlette from Elkridge,MD, US",
+  "licence": "CC BY 2.0",
+  "file": "Maryland State House (53257932725).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Maryland_State_House_%2853257932725%29.jpg",
+  "title": "Maryland State House (53257932725)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T20:31:41+00:00",
+ "story": "",
+ "qa": {
+  "key": "de094c238995c96ce8d99b03",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T20:31:55+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0212,
+  "attempts": 1,
+  "dry": false
+ }
+}

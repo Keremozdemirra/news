@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T08:24:38+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T09:01:09+00:00",
-   "checked": 9,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T09:02:59+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,59 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T20:29:47+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T20:31:54+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
-   "headline": "Two NFL teams can clinch playoff spots in Week 14",
-   "claim": "H",
-   "text": "Two NFL teams can clinch playoff spots in Week 14",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T06:55:48+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/",
-   "headline": "Nvidia warns of material fines",
-   "claim": "H",
-   "text": "Nvidia warns of material fines",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T07:28:41+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10965518",
-   "headline": "South Korea's bank household loans hit a record 1,208.6 trillion won",
-   "claim": "H",
-   "text": "South Korea's bank household loans hit a record 1,208.6 trillion won",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T07:28:41+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10965518",
-   "headline": "South Korea household loans hit record 1,208.6 trillion won",
-   "claim": "C",
-   "text": "Korea household loans hit record 1,208.6 trillion won",
-   "why": "drops 'South' from H's 'South Korea'",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T07:55:35+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/papua-protest-urge-indonesia-troop-withdrawal-6682791",
-   "headline": "Residents of riot-hit Papua rally for troop withdrawal",
-   "claim": "H",
-   "text": "Residents of riot-hit Papua rally for troop withdrawal",
-   "why": "Sources say 'Indonesians', not 'residents'; residency not stated.",
-   "at": "2026-12-10T07:55:35+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center",
-   "headline": "Local commission clears land use for SpaceX's $50 billion Arizona data center",
-   "claim": "C",
-   "text": "Panel clears land for SpaceX's $50 billion data center",
-   "why": "drops 'Local' and 'Arizona' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T07:55:35+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/",
    "headline": "Nvidia warns of material fines",
@@ -3757,6 +3707,58 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-11T19:54:38+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states",
+   "headline": "Maryland declares state of emergency",
+   "claim": "C",
+   "text": "Maryland declares state of emergency after cyberattacks",
+   "why": "adds 'after cyberattacks', not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T20:29:47+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/deloitte-says-us-employee-payroll-data-affected-cybersecurity-incident-6711341",
+   "headline": "Deloitte says a September cyber incident hit US payroll records",
+   "claim": "C",
+   "text": "Deloitte says cyber incident hit US payroll data",
+   "why": "drops 'September' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T20:29:47+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house",
+   "headline": "Trump asks Israel's new prime minister Gadi Eisenkot to visit White House",
+   "claim": "C",
+   "text": "Trump asks Israel's Eisenkot to visit White House",
+   "why": "drops 'new' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T20:29:47+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/us-lashes-out-at-russia-on-sudan-despite-apparent-alignment-on-uae-un-bid",
+   "headline": "US accuses Russia of obstructing stronger UN sanctions on Sudan",
+   "claim": "C",
+   "text": "US accuses Russia of obstructing UN Sudan sanctions",
+   "why": "drops 'stronger', changing what sanctions Russia obstructed",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T20:29:47+00:00"
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "headline": "OpenAI launches GPT-6.3 Astra as its new flagship model",
+   "claim": "H",
+   "text": "OpenAI launches GPT-6.3 Astra as its new flagship model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T20:29:47+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/us-lashes-out-at-russia-on-sudan-despite-apparent-alignment-on-uae-un-bid",
+   "headline": "US accuses Russia of obstructing stronger UN sanctions on Sudan",
+   "claim": "H",
+   "text": "US accuses Russia of obstructing stronger UN sanctions on Sudan",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T20:29:47+00:00"
   }
  ]
 }
