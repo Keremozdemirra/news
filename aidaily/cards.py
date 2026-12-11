@@ -359,10 +359,6 @@ def _filled(uri, left, width, kind, file_="", person="", clear=H, top=0):
             f'<img {attrs} src="{uri}" style="object-position:{pos}"></div>')
 
 
-PREMISES = re.compile(r"\b(exterior|store|storefront|shop|outlet|showroom|campus|headquarters|hq|head office|offices?|building|"
-                      r"tower|branch|plant|factory|warehouse|depot|station|mall|restaurant|hotel|casino|terminal)\b", re.I)
-
-
 def _subject_logo(story, a, title):
     """(uri, name) of the one logo a photo cover may carry, or None: the logo of the story's subject, and only when the
     picture is its own: a person of the story, or premises whose file name carries the company's name. Two logos over one
@@ -378,10 +374,6 @@ def _subject_logo(story, a, title):
         return None
     uri, name = pairs[0]
     if a.get("kind") != "person" and not (name and entities.phrase_in(name, file_)):
-        return None
-    # the company's own premises carry its own sign: a logo beside it says the name twice (Costco's store front, Amazon's
-    # Hyderabad campus under the Amazon mark, 11 Dec 2026; owner: no logo where the brand is already in the picture)
-    if a.get("kind") != "person" and PREMISES.search(file_):
         return None
     # a logo that is the name in dark letters says nothing the headline has not said: over a tower with the firm's sign,
     # under a headline that opens with its name, it was the name a third time (Morgan Stanley, the third panel of
