@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T20:36:39+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T21:08:36+00:00",
-   "checked": 7,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T21:12:05+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,49 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T08:29:34+00:00",
+   "checked": 5,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T08:30:29+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261209/p46#a261209p46",
-   "headline": "Broadcom revenue rises 97% year on year to $35.4 billion",
-   "claim": "H",
-   "text": "Broadcom revenue rises 97% year on year to $35.4 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T21:56:19+00:00"
-  },
-  {
-   "url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
-   "headline": "Exa raises $500 million at a $7 billion valuation",
-   "claim": "H",
-   "text": "Exa raises $500 million at a $7 billion valuation",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T21:56:19+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-   "headline": "US House passes bill banning Chinese vehicles through at least 2042",
-   "claim": "H",
-   "text": "US House passes bill banning Chinese vehicles through at least 2042",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T21:56:19+00:00"
-  },
-  {
-   "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
-   "headline": "UK regulator may make Meta let rival AI agents use WhatsApp",
-   "claim": "H",
-   "text": "UK regulator may make Meta let rival AI agents use WhatsApp",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T21:56:19+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/09/rubio-calls-zelensky-ungrateful-casting-a-grim-view-of-talks-on-the-russia-ukraine-war_6799861_4.html",
-   "headline": "Rubio says Zelensky is ungrateful for questioning Trump's support",
-   "claim": "H",
-   "text": "Rubio says Zelensky is ungrateful for questioning Trump's support",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T21:56:19+00:00"
-  },
   {
    "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
    "headline": "Rubio does not explicitly commit to staying at State through Trump's term",
@@ -3745,6 +3705,46 @@
    "why": "drops 'in 2026' qualifier from headline",
    "verdict": "cover dropped",
    "at": "2026-12-11T07:53:50+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
+   "headline": "Australia's prime minister to meet AI CEOs over cyberattack surge",
+   "claim": "H",
+   "text": "Australia's prime minister to meet AI CEOs over cyberattack surge",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T08:29:34+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/malaysia-says-us-blacklisted-msfusion-has-no-approval-to-operate-data-centres",
+   "headline": "Malaysia says US-blacklisted MSFusion lacks approval to run data centers",
+   "claim": "H",
+   "text": "Malaysia says US-blacklisted MSFusion lacks approval to run data centers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T08:29:34+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss",
+   "headline": "Taiwan and South Korea lead Asian sell-off, benchmarks down 5.3%",
+   "claim": "H",
+   "text": "Taiwan and South Korea lead Asian sell-off, benchmarks down 5.3%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T08:29:34+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/sify-infinit-said-to-be-in-talks-with-advent-for-pre-ipo-deal",
+   "headline": "Sify Infinit Spaces in advanced talks with Advent, people say",
+   "claim": "H",
+   "text": "Sify Infinit Spaces in advanced talks with Advent, people say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T08:29:34+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
+   "headline": "Paul George says an NBA Cup win for Brad Stevens would be special",
+   "claim": "H",
+   "text": "Paul George says an NBA Cup win for Brad Stevens would be special",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T08:30:29+00:00"
   }
  ]
 }

@@ -893,6 +893,12 @@
    "why": "Bank of Japan Matsuyama branch building entrance, per file title; the institution's own building.",
    "file": "Bank of Japan Matsuyama Branch 20260517.jpg",
    "at": "2026-12-11T06:40:40+00:00"
+  },
+  "6e8d88ac129767bf2628": {
+   "ok": false,
+   "why": "Group of ten officials in formal wear; no one identified as Andi Amran Sulaiman, 2019-2024 assembly leadership.",
+   "file": "Speaker and Deputy Speakers of the People's Consultative Assembly 2019-2024.jpg",
+   "at": "2026-12-11T08:29:44+00:00"
   }
  },
  "days": {
@@ -902,8 +908,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 62,
-   "refused": 27,
+   "calls": 63,
+   "refused": 28,
    "error": 0
   }
  }
