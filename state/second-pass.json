@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T17:32:07+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T18:05:08+00:00",
-   "checked": 7,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T18:07:14+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,50 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T04:54:40+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T04:55:43+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
-   "headline": "Commission says poultry proposal would end killing of day-old chicks",
-   "claim": "H",
-   "text": "Commission says poultry proposal would end killing of day-old chicks",
-   "why": "source excerpt does not mention chick killing",
-   "at": "2026-12-09T18:55:09+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-   "headline": "Broadcom to report earnings after a selloff driven by AI buildout concerns",
-   "claim": "C",
-   "text": "Broadcom to report earnings after AI buildout selloff",
-   "why": "drops 'driven by concerns'; 'AI buildout selloff' changes meaning",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T18:55:09+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/apollo-ceo-warns-of-some-risks-to-ai-ecosystem-if-nvidia-steps-back-11796841387644.html",
-   "headline": "Apollo CEO sees some AI risks if Nvidia steps back",
-   "claim": "H",
-   "text": "Apollo CEO sees some AI risks if Nvidia steps back",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T18:55:09+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-   "headline": "Princess Diana's revenge dress sells for a $5.8 million high bid",
-   "claim": "H",
-   "text": "Princess Diana's revenge dress sells for a $5.8 million high bid",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T18:55:09+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-   "headline": "Broadcom to report earnings after a selloff driven by AI buildout concerns",
-   "claim": "H",
-   "text": "Broadcom to report earnings after a selloff driven by AI buildout concerns",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T18:55:09+00:00"
-  },
   {
    "url": "https://www.skysports.com/boxing/news/12040/13621925/tyson-fury-vs-anthony-joshua-press-conference-erupts-after-coin-toss-to-decide-ringwalks-for-heavyweight-super-fight",
    "headline": "Fury and Joshua trade bitter words at final press conference",
@@ -3748,6 +3707,48 @@
    "text": "Bank of Japan says wage momentum is extending beyond major cities",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T04:15:18+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/nvidia-chip-prices-jump-in-china-black-market-after-us-curbs",
+   "headline": "Black-market Nvidia chip prices rise sharply in China after US curbs",
+   "claim": "C",
+   "text": "Black-market Nvidia chip prices rise sharply in China",
+   "why": "drops 'after US curbs' causal attribution from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T04:54:40+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/boj-releases-wage-survey-results-that-support-further-rate-hikes",
+   "headline": "Bank of Japan wage survey points to strong pay gains outside major cities",
+   "claim": "C",
+   "text": "Bank of Japan survey shows pay gains outside big cities",
+   "why": "drops 'strong'; 'points to' hardened to 'shows'",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T04:54:40+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "headline": "Oil prices fall on hopes of Iran war de-escalation",
+   "claim": "H",
+   "text": "Oil prices fall on hopes of Iran war de-escalation",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T04:54:40+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/nvidia-chip-prices-jump-in-china-black-market-after-us-curbs",
+   "headline": "Black-market Nvidia chip prices rise sharply in China after US curbs",
+   "claim": "H",
+   "text": "Black-market Nvidia chip prices rise sharply in China after US curbs",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T04:54:40+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50743406/grizzlies-isaiah-stewart-fined-60000-improper-conduct",
+   "headline": "NBA fines Grizzlies' Isaiah Stewart $60,000 for conduct toward official",
+   "claim": "H",
+   "text": "NBA fines Grizzlies' Isaiah Stewart $60,000 for conduct toward official",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T04:55:43+00:00"
   }
  ]
 }

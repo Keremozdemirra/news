@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-11-0455-1",
+ "batch": "2026-12-11-0455",
+ "n": 1,
+ "created": "2026-12-11T04:55:20+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bank of Japan Oita Branch.jpg",
+   "credit": "Photo: Suikotei, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Suikotei",
+    "licence": "CC BY 4.0",
+    "file": "Bank of Japan Oita Branch.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Oita_Branch.jpg",
+    "title": "Bank of Japan Oita Branch",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bank of Japan wage survey points to strong pay gains outside major cities\n\nBank of Japan · Economy\n\nCompanies outside major cities share the momentum for robust pay rises next year, the Bank of Japan said in its wage survey results. The findings bolster the case for further interest rate hikes, Bloomberg reports.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-11-0455-1\n\n#bankofjapan #centralbanks #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/boj-releases-wage-survey-results-that-support-further-rate-hikes"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/boj-releases-wage-survey-results-that-support-further-rate-hikes"
+ ],
+ "headlines": [
+  "Bank of Japan wage survey points to strong pay gains outside major cities"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Bank of Japan Oita Branch.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bank of Japan Oita Branch.jpg",
+ "score": 8.102,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Japanese yen banknotes",
+ "orgs": [
+  "Bank of Japan"
+ ],
+ "venue": "Bank of Japan",
+ "logo_names": [
+  "Bank of Japan"
+ ],
+ "dek": "Companies outside major cities share the momentum for robust pay rises next year, the Bank of Japan said in its wage survey results.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The findings bolster the case for further interest rate hikes, Bloomberg reports.",
+ "supported": "cf0d478759f7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-11T03:38:07+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/boj-releases-wage-survey-results-that-support-further-rate-hikes"
+ ],
+ "credit": "Photo: Suikotei, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Bank of Japan Oita Branch.jpg",
+ "logo_meta": [
+  {
+   "name": "Bank of Japan",
+   "file": "日本銀行ロゴ.svg",
+   "licence": "Public domain",
+   "creator": "日本銀行",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%E3%83%AD%E3%82%B4.svg",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Suikotei",
+  "licence": "CC BY 4.0",
+  "file": "Bank of Japan Oita Branch.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Oita_Branch.jpg",
+  "title": "Bank of Japan Oita Branch",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T04:55:20+00:00",
+ "story": ""
+}

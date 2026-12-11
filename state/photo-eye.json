@@ -749,6 +749,18 @@
    "why": "Generic electronics store interior with phones on display, a German MediaMarkt; unrelated to Paragon, Apple or Thailand.",
    "file": "Smartphones - MediaMarkt - HUMA Einkaufspark 2025 - 01.jpg",
    "at": "2026-12-11T04:16:14+00:00"
+  },
+  "b6f4f4011d6700ee9bac": {
+   "ok": true,
+   "why": "US Capitol dome with American flag; the House's own building, matching the story's institution.",
+   "file": "United States Capitol (5946373214).jpg",
+   "at": "2026-12-11T04:54:53+00:00"
+  },
+  "6655796816b777e27047": {
+   "ok": true,
+   "why": "Bank of Japan Oita Branch building, the institution's own premises, seen from across the street",
+   "file": "Bank of Japan Oita Branch.jpg",
+   "at": "2026-12-11T04:55:13+00:00"
   }
  },
  "days": {
@@ -758,7 +770,7 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 38,
+   "calls": 40,
    "refused": 24,
    "error": 0
   }
