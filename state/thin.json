@@ -1,24 +1,4 @@
 {
- "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html": {
-  "at": "2026-12-10T14:07:10+00:00",
-  "n": 3
- },
- "https://www.channelnewsasia.com/business/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator-6702336": {
-  "at": "2026-12-10T14:07:10+00:00",
-  "n": 1
- },
- "https://www.bloomberg.com/news/articles/2026-12-10/brazil-debuts-in-panda-bond-market-in-push-to-diversify-funding": {
-  "at": "2026-12-10T14:07:10+00:00",
-  "n": 1
- },
- "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025": {
-  "at": "2026-12-10T14:07:10+00:00",
-  "n": 1
- },
- "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html": {
-  "at": "2026-12-10T14:07:10+00:00",
-  "n": 1
- },
  "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue?traffic_source=rss": {
   "at": "2026-12-10T14:43:18+00:00",
   "n": 1
@@ -302,5 +282,13 @@
  "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss": {
   "at": "2026-12-11T13:57:29+00:00",
   "n": 2
+ },
+ "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-11T14:31:52+00:00",
+  "n": 1
+ },
+ "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": {
+  "at": "2026-12-11T14:31:52+00:00",
+  "n": 1
  }
 }

@@ -1,31 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T14:21:18+00:00",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789",
-   "urls": [
-    "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789"
-   ],
-   "facts": 3
-  },
-  {
-   "at": "2026-12-09T14:21:18+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-09/what-to-expect-from-the-fed-s-rate-decision-video",
-   "urls": [
-    "https://www.axios.com/2026/12/08/fed-rate-hike-policy-preview",
-    "https://www.bloomberg.com/news/videos/2026-12-09/what-to-expect-from-the-fed-s-rate-decision-video"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-09T14:21:18+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/inflation-replaces-fed-rate-move-as-stock-traders-biggest-worry",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-09/inflation-replaces-fed-rate-move-as-stock-traders-biggest-worry"
-   ],
-   "facts": 4
-  },
-  {
    "at": "2026-12-09T14:56:50+00:00",
    "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
    "urls": [
@@ -498,8 +473,7 @@
     "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
     "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-10T14:01:44+00:00",
@@ -508,29 +482,7 @@
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRWlyaWFoajhGQVQ5RUliVzdoSHhlblNhcUpkd19kU0dOTTlUQ1FLMVROSmF4MFB6WTVpbHZMUy1VQjYyWU8xS2laWVdIUHJNZWpNcHR1VGsyTWtLdTcyRXZJUFNVSGtKNTNBMjVJT2RUa2p5dXVhOTkwT1BoRFFjb05CM1lDTmduYXZKNjc2Z2JzVEx0bmNrdnlJZjMzWDFLcFNMNndXZw?oc=5",
     "https://www.channelnewsasia.com/business/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator-6702336"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Getty Images Holdings reported revenue of $234.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Nov 16, 2026, against $240.0 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828026074191/0001628280-26-074191-index.htm",
-     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001898496 10-Q filed 2026-11-16: 2026-07-01 to 2026-09-30 val 234029000; year earlier 2025-07-01 to 2025-09-30 val 240044000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001898496/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Getty Images Holdings reported net income of $21.6 million for the quarter ended Sep 30, 2025, in its 10-Q filed Nov 10, 2025, against a net loss of $2.5 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828025051077/0001628280-25-051077-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001898496 10-Q filed 2025-11-10: 2025-07-01 to 2025-09-30 val 21618000; year earlier 2024-07-01 to 2024-09-30 val -2527000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001898496/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2025-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-10T14:01:44+00:00",
@@ -539,8 +491,7 @@
     "https://www.channelnewsasia.com/world/us-lawmakers-grill-nvidia-ceo-jensen-huang-briefing-6696116",
     "https://www.theglobeandmail.com/world/article-nvidia-ceo-jensen-huang-us-lawmakers-classified-intelligence-briefing/"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-10T14:36:57+00:00",
@@ -1296,6 +1247,36 @@
      "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA",
      "src": "fred:A191RL1Q225SBEA",
      "period": "2026-07-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11T14:26:27+00:00",
+   "url": "https://www.theglobeandmail.com/business/article-amazon-bans-off-duty-worker-gatherings-to-thwart-union-drive-unifor/",
+   "urls": [
+    "https://www.theglobeandmail.com/business/article-amazon-bans-off-duty-worker-gatherings-to-thwart-union-drive-unifor/"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Amazon Com reported revenue of $201.94 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $180.17 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001018724 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 201944000000; year earlier 2025-07-01 to 2025-09-30 val 180169000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Amazon Com reported net income of $134.78 billion for the year ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $76.48 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001018724 10-Q filed 2026-10-30: 2025-10-01 to 2026-09-30 val 134779000000; year earlier 2024-10-01 to 2025-09-30 val 76482000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
     }
    ]
   }

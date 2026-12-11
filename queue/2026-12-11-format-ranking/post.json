@@ -1,0 +1,65 @@
+{
+ "id": "2026-12-11-format-ranking",
+ "kind": "data",
+ "format": "ranking",
+ "batch": "2026-12-11-format-ranking",
+ "n": 1,
+ "created": "2026-12-11T14:30:05+00:00",
+ "tier": "instagram",
+ "status": "queued",
+ "publish_after": "2026-12-11T14:30:05+00:00",
+ "cards": [
+  "cover.jpg",
+  "list.jpg"
+ ],
+ "caption": "The biggest 30-day moves in the markets we track, as of 11 Dec 2026\n\n1. Natural gas: +18.8%, $2.60/MMBtu on 6 Nov, $3.09/MMBtu on 8 Dec\n2. US gasoline: −16.6%, $4.153/gal on 2 Nov, $3.464/gal on 7 Dec\n3. WTI: −10.8%, $94.37/bbl on 6 Nov, $84.21/bbl on 8 Dec\n4. Brent: +3.6%, $97.83/bbl on 6 Nov, $101.36/bbl on 8 Dec\n5. EUR/USD: −3.2%, 1.1214 on 10 Nov, 1.0855 on 10 Dec\n6. GBP/USD: −3.1%, 1.3423 on 10 Nov, 1.3013 on 10 Dec\n\nSource: U.S. Energy Information Administration; ECB euro reference rates; ECB euro reference rates, cross rate calculated by BoardRead. Dates and links:\nNatural gas: U.S. Energy Information Administration, 2026-12-08, https://www.eia.gov/dnav/\nUS gasoline: U.S. Energy Information Administration, 2026-12-07, https://www.eia.gov/dnav/\nWTI: U.S. Energy Information Administration, 2026-12-08, https://www.eia.gov/dnav/\nBrent: U.S. Energy Information Administration, 2026-12-08, https://www.eia.gov/dnav/\nEUR/USD: ECB euro reference rates, 2026-12-10, https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html\nGBP/USD: ECB euro reference rates, cross rate calculated by BoardRead, 2026-12-10, https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html\n\nMoves are the change between two readings of the same series, as published. Prices are spot prices or reference rates, and none is a forecast.\n\nPhotos: ajay_suresh, CC BY 2.0, via Wikimedia Commons, edited; acediscovery, CC BY 4.0, via Wikimedia Commons, edited. Archive photos from before this event.\n\nWritten by AI from named sources.",
+ "urls": [],
+ "headlines": [
+  "The biggest 30-day moves in the markets we track, as of 11 Dec 2026"
+ ],
+ "topic": "Markets",
+ "story": "",
+ "alts": [
+  "The biggest 30-day moves in the markets we track, as of 11 Dec 2026. Number one: Natural gas, +18.8%.",
+  "1. Natural gas +18.8%; 2. US gasoline −16.6%; 3. WTI −10.8%; 4. Brent +3.6%; 5. EUR/USD −3.2%; 6. GBP/USD −3.1%."
+ ],
+ "format_sources": [
+  {
+   "publisher": "U.S. Energy Information Administration",
+   "title": "The Henry Hub spot price, the US benchmark for natural gas.",
+   "date": "2026-12-08",
+   "url": "https://www.eia.gov/dnav/"
+  },
+  {
+   "publisher": "U.S. Energy Information Administration",
+   "title": "The average US retail price of regular gasoline, weekly.",
+   "date": "2026-12-07",
+   "url": "https://www.eia.gov/dnav/"
+  },
+  {
+   "publisher": "U.S. Energy Information Administration",
+   "title": "The spot price of West Texas Intermediate, the main US oil benchmark.",
+   "date": "2026-12-08",
+   "url": "https://www.eia.gov/dnav/"
+  },
+  {
+   "publisher": "U.S. Energy Information Administration",
+   "title": "The spot price of Brent crude, the benchmark for oil sold outside the United States.",
+   "date": "2026-12-08",
+   "url": "https://www.eia.gov/dnav/"
+  },
+  {
+   "publisher": "ECB euro reference rates",
+   "title": "How many US dollars one euro buys, the ECB's daily reference rate.",
+   "date": "2026-12-10",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  },
+  {
+   "publisher": "ECB euro reference rates, cross rate calculated by BoardRead",
+   "title": "How many US dollars one pound sterling buys.",
+   "date": "2026-12-10",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  }
+ ],
+ "refs": []
+}

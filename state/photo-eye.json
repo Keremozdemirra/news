@@ -1271,6 +1271,54 @@
    "why": "Kyiv Passage, an archway and street scene in Kyiv, the city the story names.",
    "file": "Kyiv Passage, Kyiv Ukraine, August 2012.jpg",
    "at": "2026-12-11T13:57:01+00:00"
+  },
+  "e417bace4e7acaad5268": {
+   "ok": false,
+   "why": "Low-angle view of a beige office tower behind trees; generic building, no exchange signage visible.",
+   "file": "New York Mercantile Exchange 034.jpg",
+   "at": "2026-12-11T14:30:11+00:00"
+  },
+  "c77dedd12ce3a9b6775c": {
+   "ok": true,
+   "why": "Front entrance of the James Forrestal Building, the named building, with its name legible.",
+   "file": "James Forrestal Building (53839146837).jpg",
+   "at": "2026-12-11T14:30:22+00:00"
+  },
+  "08fa4b60650e4fb7a714": {
+   "ok": false,
+   "why": "Museum exhibit door labeled Radiation Laboratory; irrelevant to a markets story on 30-day moves.",
+   "file": "Rad Lab door - James V. Forrestal Building - IMG 2062.JPG",
+   "at": "2026-12-11T14:30:34+00:00"
+  },
+  "43519b47e1084e63b246": {
+   "ok": false,
+   "why": "Night view of a building's colonnade; story is market moves, so it's not clearly relevant.",
+   "file": "James V. Forrestal Building - IMG 2043.JPG",
+   "at": "2026-12-11T14:30:38+00:00"
+  },
+  "e042dc5e86d2a0b1fd6c": {
+   "ok": false,
+   "why": "Dark night view of a concrete building underside and crosswalk; unrelated to market moves story.",
+   "file": "James V. Forrestal Building - IMG 2046.JPG",
+   "at": "2026-12-11T14:30:42+00:00"
+  },
+  "6c2c3fd0d2e38968abf3": {
+   "ok": false,
+   "why": "Wooden 'Danger Active' radiation sign; unrelated to a market moves story, a generic stand-in.",
+   "file": "Radiation symbol - James V. Forrestal Building - IMG 2066.JPG",
+   "at": "2026-12-11T14:30:45+00:00"
+  },
+  "7cbd3900baa117f4c65b": {
+   "ok": true,
+   "why": "The European Central Bank's own tower in Frankfurt, seen from outside the fence.",
+   "file": "European Central Bank building, Frankfurt.jpg",
+   "at": "2026-12-11T14:31:07+00:00"
+  },
+  "e6a05ba6eb1ab53ac188": {
+   "ok": false,
+   "why": "Wide shot of a penalty kick; players tiny, a Champions League match, subject not discernible.",
+   "file": "Florian Wirtz 2024.jpg",
+   "at": "2026-12-11T14:31:41+00:00"
   }
  },
  "days": {
@@ -1280,8 +1328,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 125,
-   "refused": 66,
+   "calls": 133,
+   "refused": 72,
    "error": 0
   }
  }
