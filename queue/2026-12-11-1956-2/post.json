@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-11-1956-2",
+ "batch": "2026-12-11-1956",
+ "n": 2,
+ "created": "2026-12-11T19:56:22+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "RYANAIR BOEING 737-8 MAX EI-HGV (52944430527).jpg",
+   "credit": "Photo: simon butler from halesowen, uk, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "simon butler from halesowen, uk",
+    "licence": "CC BY 2.0",
+    "file": "RYANAIR BOEING 737-8 MAX EI-HGV (52944430527).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:RYANAIR_BOEING_737-8_MAX_EI-HGV_%2852944430527%29.jpg",
+    "title": "RYANAIR BOEING 737-8 MAX EI-HGV (52944430527)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ryanair says breach exposed data of 500,000 passengers\n\nRyanair · Business\n\nNames, booking references and contact details were exposed in the systems of Apexx, one of its third-party payment providers. Private details of 500,000 passengers were affected, the airline said in a statement.\n\nReported by The Guardian; CNA.\nFull article and sources: boardread.news/s/2026-12-11-1956-2\n\nSend this on if you fly Ryanair.\n\n#ryanair #cybersecurity #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/ryanair-passenger-data-exposed-in-third-party-payment-provider-breach-6711231",
+  "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers"
+ ],
+ "headlines": [
+  "Ryanair says breach exposed data of 500,000 passengers"
+ ],
+ "share_for": "if you fly Ryanair",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "RYANAIR BOEING 737-8 MAX EI-HGV (52944430527).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "RYANAIR BOEING 737-8 MAX EI-HGV (52944430527).jpg",
+ "score": 9.156,
+ "figure": "500,000",
+ "company": "Ryanair",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Ryanair Boeing 737",
+ "orgs": [
+  "Ryanair",
+  "Apexx"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Names, booking references and contact details were exposed in the systems of Apexx, one of its third-party payment providers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Private details of 500,000 passengers were affected, the airline said in a statement.",
+ "supported": "ce19b9dce642",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-11T18:21:54+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-11T19:46:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 36,
+    "s": "500,000",
+    "quote": "… payment platform Apexx Private details of 500,000 Ryanair passengers have been subject …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 19,
+    "s": "500,000",
+    "quote": "… payment platform Apexx Private details of 500,000 Ryanair passengers have been subject …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
+  "https://www.channelnewsasia.com/business/ryanair-passenger-data-exposed-in-third-party-payment-provider-breach-6711231"
+ ],
+ "credit": "Photo: simon butler from halesowen, uk, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "RYANAIR BOEING 737-8 MAX EI-HGV (52944430527).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "simon butler from halesowen, uk",
+  "licence": "CC BY 2.0",
+  "file": "RYANAIR BOEING 737-8 MAX EI-HGV (52944430527).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:RYANAIR_BOEING_737-8_MAX_EI-HGV_%2852944430527%29.jpg",
+  "title": "RYANAIR BOEING 737-8 MAX EI-HGV (52944430527)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T19:56:22+00:00",
+ "story": "",
+ "qa": {
+  "key": "8b77a07166a55cf9b131b95a",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T19:57:01+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0195,
+  "attempts": 1,
+  "dry": false
+ }
+}

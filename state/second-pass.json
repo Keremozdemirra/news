@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T07:52:42+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T08:23:27+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T08:24:38+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 4,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T19:54:38+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T19:57:00+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum",
-   "headline": "TSMC November sales rise 64% on AI computing demand",
-   "claim": "H",
-   "text": "TSMC November sales rise 64% on AI computing demand",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T06:53:46+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
    "headline": "Two NFL teams can clinch playoff spots in Week 14",
@@ -3756,6 +3748,15 @@
    "text": "Spurs return to the NBA Cup final",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T19:21:57+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/nissan-to-invest-1-4-billion-in-us-plants-video",
+   "headline": "Nissan says it will invest $1.4 billion in US plants",
+   "claim": "H",
+   "text": "Nissan will split the money evenly, $700 million for two Tennessee plants and $700 million for Canton, Mississippi, to build hybrid SUVs and trucks.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T19:54:38+00:00"
   }
  ]
 }

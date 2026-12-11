@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-11-1956-1",
+ "batch": "2026-12-11-1956",
+ "n": 1,
+ "created": "2026-12-11T19:56:09+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nissan says it will invest $1.4 billion in US plants\n\nNissan (TSE Tokyo: 7201) · Business\n\nNissan will split the money evenly, $700 million for two Tennessee plants and $700 million for Canton, Mississippi, to build hybrid SUVs and trucks. The upgrades are meant to support production of hybrid SUVs and trucks.\n\nReported by Bloomberg; CNBC; CNA.\nFull article and sources: boardread.news/s/2026-12-11-1956-1\n\nSend this on if you work in US auto manufacturing.\n\n#nissan #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/nissan-to-invest-1-4-billion-in-us-plants-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/nissan-to-invest-1-4-billion-in-us-plants-video",
+  "https://www.channelnewsasia.com/business/japans-nissan-invest-14-billion-in-three-us-auto-plants-6711251",
+  "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html"
+ ],
+ "headlines": [
+  "Nissan says it will invest $1.4 billion in US plants"
+ ],
+ "share_for": "if you work in US auto manufacturing",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.428,
+ "figure": "$1.4B",
+ "company": "Nissan",
+ "ticker": {
+  "exchange": "TSE Tokyo",
+  "symbol": "7201"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Nissan Canton assembly plant",
+ "orgs": [
+  "Nissan"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Nissan"
+ ],
+ "dek": "Nissan will split the money evenly, $700 million for two Tennessee plants and $700 million for Canton, Mississippi, to build hybrid SUVs and trucks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The upgrades are meant to support production of hybrid SUVs and trucks.",
+ "supported": "dea8542632c4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNBC",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-11T09:00:01+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-11T18:38:08+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-11T19:25:04+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 27,
+    "s": "$1.4 billion",
+    "quote": "Nissan to Invest $1.4 Billion in US Plants.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/nissan-to-invest-1-4-billion-in-us-plants-video",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 36,
+    "s": "$700 million",
+    "quote": "The plan allocates $700 million to two Tennessee plants and $700 million …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 78,
+    "s": "$700 million",
+    "quote": "The plan allocates $700 million to two Tennessee plants and $700 million …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Nissan says it will invest $1.4 billion in US plants",
+  "figure": "$1.4 billion",
+  "rows": [
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/nissan-to-invest-1-4-billion-in-us-plants-video",
+    "span": "Nissan to Invest $1.4 Billion in US Plants.",
+    "figure": "$1.4 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+    "span": "Nissan to invest $1.4 billion in U.S.",
+    "figure": "$1.4 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/nissan-to-invest-1-4-billion-in-us-plants-video",
+  "https://www.channelnewsasia.com/business/japans-nissan-invest-14-billion-in-three-us-auto-plants-6711251",
+  "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Nissan",
+   "file": "Nissan brand wordmark.svg",
+   "licence": "Public domain",
+   "creator": "Nissan",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nissan_brand_wordmark.svg",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-11T19:56:09+00:00",
+ "story": ""
+}

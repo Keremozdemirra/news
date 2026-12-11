@@ -19,26 +19,6 @@
   "n": 2,
   "why": "does not fit its slot"
  },
- "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/": {
-  "at": "2026-12-10T19:27:47+00:00",
-  "n": 4,
-  "why": "repeats recent headline R46"
- },
- "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1": {
-  "at": "2026-12-10T19:27:47+00:00",
-  "n": 2,
-  "why": "same event as story 3"
- },
- "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-back-on-capitol-hill-for-closed-hearing-video": {
-  "at": "2026-12-10T19:27:47+00:00",
-  "n": 1,
-  "why": "same event as story 3"
- },
- "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/": {
-  "at": "2026-12-10T19:27:47+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss": {
   "at": "2026-12-10T20:06:29+00:00",
   "n": 2,
@@ -401,6 +381,21 @@
  },
  "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/": {
   "at": "2026-12-11T19:20:39+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal": {
+  "at": "2026-12-11T19:55:54+00:00",
+  "n": 2,
+  "why": "repeats recent headline R11"
+ },
+ "https://fortune.com/2026/12/11/ai-trade-2000-2008-bubbles-recession-nvidia-data-center-debt/": {
+  "at": "2026-12-11T19:55:54+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/football/2026/dec/11/premier-league-team-news-predicted-lineups-for-weekend-action": {
+  "at": "2026-12-11T19:57:00+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

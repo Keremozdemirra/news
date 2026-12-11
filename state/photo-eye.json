@@ -1553,6 +1553,24 @@
    "why": "Barclays Center arena exterior with its sign at dusk, the Nets' home ground named in the story.",
    "file": "BarclayCenter-2 (48034233762).jpg",
    "at": "2026-12-11T19:23:11+00:00"
+  },
+  "f3557280b0136c5125f5": {
+   "ok": true,
+   "why": "TikTok's own headquarters building, with visible TikTok signage, matching the company in the story.",
+   "file": "TikTok Headquarters.jpg",
+   "at": "2026-12-11T19:55:10+00:00"
+  },
+  "fe82f9342f77bef94e1f": {
+   "ok": false,
+   "why": "Close-up of a dirty rear seat in an older Nissan sedan; no Nissan cue, detail only.",
+   "file": "Nissan Sunny N16 2011 Interior - Back Seats.jpg",
+   "at": "2026-12-11T19:55:20+00:00"
+  },
+  "33cf716f850660e19593": {
+   "ok": true,
+   "why": "Ryanair Boeing 737 MAX in livery landing, the company's own aircraft, clearly visible.",
+   "file": "RYANAIR BOEING 737-8 MAX EI-HGV (52944430527).jpg",
+   "at": "2026-12-11T19:55:36+00:00"
   }
  },
  "days": {
@@ -1562,8 +1580,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 172,
-   "refused": 87,
+   "calls": 175,
+   "refused": 88,
    "error": 0
   }
  }
