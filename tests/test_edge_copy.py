@@ -106,9 +106,14 @@ class Truncation(unittest.TestCase):
         self.assertIn("$3.5 billion in the quarter.", text)
         self.assertNotIn("…", text)
 
-    def test_a_cut_never_ends_on_a_figure_a_small_word_or_a_comma(self):
+    def test_a_detail_that_does_not_fit_whole_is_left_out_not_cut(self):
+        # a cut detail read "...and says…" on Bluesky (10 Dec 2026): the headline stands alone instead
         text = platforms._fit("Head", "Revenue at the unit, which makes chips, rose to $3.5 billion in the quarter", "Sources: x", 62)
-        last = text.split("\n\n")[1]
+        self.assertEqual(text, "Head\n\nSources: x")
+
+    def test_a_headline_cut_never_ends_on_a_figure_a_small_word_or_a_comma(self):
+        text = platforms._fit("Revenue at the unit, which makes chips, rose to $3.5 billion in the quarter", "", "Sources: x", 62)
+        last = text.split("\n\n")[0]
         self.assertTrue(last.endswith("…"), text)
         self.assertNotRegex(last, r"(\d|,|\bto|\bthe)…$")
 
