@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T20:01:10+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T20:34:47+00:00",
-   "checked": 7,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T20:36:39+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,70 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T07:53:17+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T07:53:50+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
-   "headline": "Rubio does not commit to staying at State through Trump's term",
-   "claim": "H",
-   "text": "Rubio does not commit to staying at State through Trump's term",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T21:15:17+00:00"
-  },
-  {
-   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "headline": "Bank of Canada raises overnight rate target to 2.75%",
-   "claim": "W",
-   "text": "Canadian borrowers and lenders now work with a higher benchmark overnight rate target.",
-   "why": "Sources never mention borrowers or lenders; consequence is added.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T21:56:19+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261209/p46#a261209p46",
-   "headline": "Broadcom revenue rises 97% year on year to $35.4 billion",
-   "claim": "S1",
-   "text": "Broadcom builds custom AI chips for big cloud companies and AI labs.",
-   "why": "Source says Broadcom designs chips, not builds them.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T21:56:19+00:00"
-  },
-  {
-   "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
-   "headline": "UK regulator may make Meta let rival AI agents use WhatsApp",
-   "claim": "C",
-   "text": "UK may make Meta let AI agents use WhatsApp",
-   "why": "Drops 'rival', widening the claim to all AI agents.",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T21:56:19+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/09/rubio-calls-zelensky-ungrateful-casting-a-grim-view-of-talks-on-the-russia-ukraine-war_6799861_4.html",
-   "headline": "Rubio says Zelensky is ungrateful for questioning Trump's support",
-   "claim": "C",
-   "text": "Rubio says Zelensky is ungrateful for questioning Trump",
-   "why": "Says 'questioning Trump', not 'questioning Trump's support'.",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T21:56:19+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/09/rubio-calls-zelensky-ungrateful-casting-a-grim-view-of-talks-on-the-russia-ukraine-war_6799861_4.html",
-   "headline": "Rubio says Zelensky is ungrateful for questioning Trump's support",
-   "claim": "S2",
-   "text": "Zelensky said in an interview that the Trump administration does not want Ukraine to win the war against Russia.",
-   "why": "Source says Zelensky accused the administration; copy says said.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T21:56:19+00:00"
-  },
-  {
-   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "headline": "Bank of Canada raises overnight rate target to 2.75%",
-   "claim": "H",
-   "text": "Bank of Canada raises overnight rate target to 2.75%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T21:56:19+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261209/p46#a261209p46",
    "headline": "Broadcom revenue rises 97% year on year to $35.4 billion",
@@ -3745,6 +3684,67 @@
    "text": "Benchmark Treasuries head for a third day of gains",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T07:14:57+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
+   "headline": "Australia's Albanese to meet AI CEOs over an attack attempt every six minutes",
+   "claim": "C",
+   "text": "Albanese to meet AI CEOs over cyberattack surge",
+   "why": "adds 'surge', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T07:53:17+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/malaysia-says-us-blacklisted-msfusion-has-no-approval-to-operate-data-centres",
+   "headline": "Malaysia says US-blacklisted MSFusion lacks approval to run data centers",
+   "claim": "C",
+   "text": "Malaysia says MSFusion has no data center approval",
+   "why": "drops 'US-blacklisted' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T07:53:17+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
+   "headline": "Benchmark Treasuries head for a third day of gains",
+   "claim": "C",
+   "text": "Treasuries head for third day of gains",
+   "why": "drops 'Benchmark' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T07:53:17+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
+   "headline": "Australia's Albanese to meet AI CEOs over an attack attempt every six minutes",
+   "claim": "H",
+   "text": "Australia's Albanese to meet AI CEOs over an attack attempt every six minutes",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T07:53:17+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/malaysia-says-us-blacklisted-msfusion-has-no-approval-to-operate-data-centres",
+   "headline": "Malaysia says US-blacklisted MSFusion lacks approval to run data centers",
+   "claim": "H",
+   "text": "Malaysia says US-blacklisted MSFusion lacks approval to run data centers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T07:53:17+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
+   "headline": "Benchmark Treasuries head for a third day of gains",
+   "claim": "H",
+   "text": "Losses in technology stocks pushed investors toward the safety of US government debt, lifting Treasuries.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T07:53:17+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury",
+   "headline": "Patrick Mahomes has been sacked a league-low 14 times in 2026",
+   "claim": "C",
+   "text": "Mahomes has been sacked a league-low 14 times",
+   "why": "drops 'in 2026' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T07:53:50+00:00"
   }
  ]
 }

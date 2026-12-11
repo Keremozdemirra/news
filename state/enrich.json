@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T07:46:50+00:00",
-   "url": "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966",
-   "urls": [
-    "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-09T07:46:50+00:00",
-   "url": "https://www.euronews.com/2026/12/09/trump-reportedly-urges-fed-governors-to-cut-rates-ahead-of-expected-hike",
-   "urls": [
-    "https://www.euronews.com/2026/12/09/trump-reportedly-urges-fed-governors-to-cut-rates-ahead-of-expected-hike"
-   ],
-   "facts": 4
-  },
-  {
    "at": "2026-12-09T08:21:16+00:00",
    "url": "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice",
    "urls": [
@@ -541,29 +525,7 @@
     "https://www.channelnewsasia.com/business/new-york-set-pass-amazon-delivery-worker-bill-6681861",
     "https://www.techmeme.com/261210/p4#a261210p4"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Amazon Com reported revenue of $201.94 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $180.17 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
-     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001018724 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 201944000000; year earlier 2025-07-01 to 2025-09-30 val 180169000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Amazon Com reported net income of $134.78 billion for the year ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $76.48 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001018724 10-Q filed 2026-10-30: 2025-10-01 to 2026-09-30 val 134779000000; year earlier 2024-10-01 to 2025-09-30 val 76482000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-10T09:01:47+00:00",
@@ -1402,6 +1364,37 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-11T07:51:40+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWnBqOFlHQk9PMmdnOWRRd0hNTHFfdnJzZHk1UHBxZndOMExtdlhudGtIcmFKcjV6LXBEWTVtal9QU01TTnVJQlZBWllYY0NjNzkxZlhQZm82SkVma3l1UlRCY01VeU5ta21nZUlPS1FYcDZOS09nWXBhWXVZQURKbmNNOUlJVFBWWDI0WWk0c2xfdkVpcmNkWFpfUnJ2Z2FFV0I4bjRWRE9wbGFfSklTMWoxOA?oc=5",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWnBqOFlHQk9PMmdnOWRRd0hNTHFfdnJzZHk1UHBxZndOMExtdlhudGtIcmFKcjV6LXBEWTVtal9QU01TTnVJQlZBWllYY0NjNzkxZlhQZm82SkVma3l1UlRCY01VeU5ta21nZUlPS1FYcDZOS09nWXBhWXVZQURKbmNNOUlJVFBWWDI0WWk0c2xfdkVpcmNkWFpfUnJ2Z2FFV0I4bjRWRE9wbGFfSklTMWoxOA?oc=5",
+    "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Frontier Group Holdings reported revenue of $1.35 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $886.0 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/0001670076-26-000103-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001670076 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 1355000000; year earlier 2025-07-01 to 2025-09-30 val 886000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001670076/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Frontier Group Holdings reported net loss of $104.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against a net loss of $77.0 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/0001670076-26-000103-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001670076 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val -104000000; year earlier 2025-07-01 to 2025-09-30 val -77000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001670076/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }
