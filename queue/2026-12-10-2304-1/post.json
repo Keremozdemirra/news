@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Eisenkot sworn in as Israel's prime minister after 58-50 Knesset vote\n\nKnesset, Gadi Eisenkot · Politics\n\nFormer military chief Gadi Eisenkot replaces Benjamin Netanyahu, Israel's longest-serving leader, after four years of far-right rule. Lawmakers in the Knesset backed Eisenkot's new government 58 to 50 in Thursday's confidence vote.\n\nEarlier on BoardRead: BoardRead's 3rd report on Gadi Eisenkot in seven days. On 10 Dec: Israel's Knesset votes Thursday on Eisenkot government replacing Netanyahu.\n\nReported by The Guardian; Le Monde in English; CNBC; Al Jazeera and 3 more.\nFull article and sources: boardread.news/s/2026-12-10-2304-1\n\n#knesset #eisenkot #politics\n\nWritten by AI from named newsrooms.",
+ "caption": "Eisenkot sworn in as Israel's prime minister after 58-50 Knesset vote\n\nKnesset, Gadi Eisenkot · Politics\n\nFormer military chief Gadi Eisenkot replaces Benjamin Netanyahu, Israel's longest-serving leader, after four years of far-right rule. Lawmakers in the Knesset backed Eisenkot's new government 58 to 50 in Thursday's confidence vote.\n\nEarlier on BoardRead: BoardRead's 3rd report on Gadi Eisenkot in seven days. On 10 Dec: Israel's Knesset votes Thursday on Eisenkot government replacing Netanyahu.\n\nReported by The Guardian; Le Monde in English; CNBC; Al Jazeera and 3 more.\nFull article and sources: boardread.news/s/2026-12-10-2304-1\nPhoto: Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons. Archive photo from before this event.\n\n#knesset #eisenkot #politics\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
@@ -178,8 +178,8 @@
   "title": "Knesset Israeli Parliament Building (41404889170)",
   "source": "wikimedia-commons"
  },
- "status": "queued",
- "published": "2026-12-10T23:04:48+00:00",
+ "status": "published",
+ "published": "2026-12-11T07:22:33+00:00",
  "story": "",
  "qa": {
   "key": "6a323981d305f90fa73fcc3c",
@@ -208,5 +208,24 @@
   ],
   "seconds": 8.0
  },
- "issue": 85
+ "issue": 85,
+ "photo_truth": {
+  "at": "2026-12-11T07:20:48+00:00",
+  "files": {
+   "Knesset Israeli Parliament Building (41404889170).jpg": {
+    "file": "Knesset Israeli Parliament Building (41404889170).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Gary Todd from Xinzheng, China",
+    "licence": "CC0",
+    "credit": "Photo: Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons",
+    "sha1": "441743959090f93efad417ff93cf230791e1ad49",
+    "checked_at": "2026-12-11T07:20:48+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-11T07:20:49+00:00",
+ "media_id": "17957781633343022",
+ "permalink": "https://www.instagram.com/p/DgzLm47FW8T/"
 }
