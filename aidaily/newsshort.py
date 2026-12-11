@@ -812,16 +812,17 @@ def mp3_seconds(path):
 
 
 def _post(url, headers, body, timeout=120):
-    """voice._post with the desk's certificate context (entities.CTX): a python.org build has no system roots of its own."""
+    """voice._post with the desk's certificate context (entities.CTX): a python.org build has no system roots of its own.
+    (status, body, request id): the id is what the next sentence's request names to carry the delivery on."""
     import urllib.error
     import urllib.request
     from . import entities as E
     req = urllib.request.Request(url, data=body, method="POST", headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=timeout, context=E.CTX) as r:
-            return r.status, r.read()
+            return r.status, r.read(), r.headers.get("request-id", "")
     except urllib.error.HTTPError as e:
-        return e.code, e.read()
+        return e.code, e.read(), ""
 
 
 SETTINGS = VB.SETTINGS  # eleven_v4 takes no speed setting (a request with one comes back identical): pace is in the script
@@ -859,22 +860,42 @@ def to_display(words, text, counts):
 VOICE_ID = None  # a voice id for this run (autoshort.voice_id: growth.shorts_voice_id, else voicedbrief.VOICE_ID)
 
 
-def speak(text, out_mp3, key, post=_post):
-    """(path, words) for one sentence, words as the script spells them. The cache (BOARDREAD_TTS_CACHE, a local preview setting)
-    is keyed on the voiced text, voice, model and settings, so an unchanged sentence costs no characters on a re-render."""
+def stitching(before, after, ids):
+    """The request fields that carry one delivery across sentences sent one at a time (ElevenLabs request stitching, read
+    11 Dec 2026 at elevenlabs.io/docs/api-reference/how-to-use-request-stitching): the three latest request ids, closest
+    last (eleven_v4 takes them; eleven_v3 does not), the text before as a fallback the ids override, and the next sentence.
+    Without them every sentence opened like a first line and closed on a full stop's drop (the 11 Dec audit)."""
+    from . import voice as VO
+    out = {}
+    if ids:
+        out["previous_request_ids"] = list(ids)[-3:]
+    if before:
+        out["previous_text"] = VO.spoken(respell(" ".join(before))[0])
+    if after:
+        out["next_text"] = VO.spoken(respell(after)[0])
+    return out
+
+
+def speak(text, out_mp3, key, post=_post, before=(), after="", ids=()):
+    """(path, words, request id) for one sentence, words as the script spells them. before/after: the script's sentences around it
+    and ids the earlier requests', so the voice reads it as part of one telling (stitching). The cache (BOARDREAD_TTS_CACHE, a
+    local preview setting) is keyed on the voiced text, its neighbours, voice, model and settings, so an unchanged script costs no
+    characters on a re-render."""
     import base64
     import hashlib
     import os
     from . import voice as VO
     voiced, counts = respell(text)
+    context = stitching(before, after, ids)
     cache = os.environ.get("BOARDREAD_TTS_CACHE")
-    h = hashlib.sha1(json.dumps([VO.spoken(voiced), VOICE_ID or VB.VOICE_ID, VB.MODEL, SETTINGS], sort_keys=True).encode()).hexdigest()[:20]
+    h = hashlib.sha1(json.dumps([VO.spoken(voiced), VOICE_ID or VB.VOICE_ID, VB.MODEL, SETTINGS, context.get("previous_text", ""),
+                                 context.get("next_text", "")], sort_keys=True).encode()).hexdigest()[:20]
     hit = (Path(cache) / f"ns-{h}.mp3", Path(cache) / f"ns-{h}.json") if cache else None
     if hit and hit[0].exists() and hit[1].exists():
         shutil.copy(hit[0], out_mp3)
-        return Path(out_mp3), to_display([tuple(w) for w in json.loads(hit[1].read_text())], text, counts)
-    body = json.dumps({"text": VO.spoken(voiced), "model_id": VB.MODEL, "voice_settings": SETTINGS}).encode()
-    code, raw = post(VO.TIMED.format(voice=VOICE_ID or VB.VOICE_ID), {"xi-api-key": key, "Content-Type": "application/json"}, body, 120)
+        return Path(out_mp3), to_display([tuple(w) for w in json.loads(hit[1].read_text())], text, counts), ""
+    body = json.dumps({"text": VO.spoken(voiced), "model_id": VB.MODEL, "voice_settings": SETTINGS, **context}).encode()
+    code, raw, *rid = post(VO.TIMED.format(voice=VOICE_ID or VB.VOICE_ID), {"xi-api-key": key, "Content-Type": "application/json"}, body, 120)
     try:
         got = json.loads(raw or b"{}")
     except ValueError:
@@ -888,7 +909,10 @@ def speak(text, out_mp3, key, post=_post):
         hit[0].parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(out_mp3, hit[0])
         hit[1].write_text(json.dumps(words))
-    return Path(out_mp3), to_display(words, text, counts)
+    return Path(out_mp3), to_display(words, text, counts), (rid[0] if rid else "")
+
+
+speak.stitch = True
 
 
 TEMPO = 1.1  # the voice reads about 2.4 words a second, slow for a Short; ffmpeg's atempo keeps the pitch at this size
@@ -912,9 +936,16 @@ silent_speak.silent = True
 def speak_all(tmp, sentences, key, speak_fn=speak):
     """[(mp3, words, seconds)] one per sentence, sped up by TEMPO (or the speaker's own `tempo`) with the word timings scaled to match. Each sentence is its
     own request, so the cuts follow the thought."""
-    out, tempo = [], getattr(speak_fn, "tempo", TEMPO)
+    out, tempo, ids = [], getattr(speak_fn, "tempo", TEMPO), []
     for i, text in enumerate(sentences):
-        mp3, words = speak_fn(text, Path(tmp) / f"v{i}.mp3", key)
+        if getattr(speak_fn, "stitch", False):
+            # in order, never in parallel: a request id can be named only once its audio is complete
+            mp3, words, rid = speak_fn(text, Path(tmp) / f"v{i}.mp3", key, before=sentences[:i],
+                                       after=sentences[i + 1] if i + 1 < len(sentences) else "", ids=ids)
+            if rid:
+                ids.append(rid)
+        else:
+            mp3, words = speak_fn(text, Path(tmp) / f"v{i}.mp3", key)
         fast = Path(tmp) / f"v{i}f.mp3"
         # trailing silence is trimmed (the word timings do not move); the leading edge is left alone. A silent Short keeps its silence:
         # it is the time the captions need
