@@ -617,6 +617,24 @@
    "why": "Google's own office building with the Google logo clearly visible, partly framed by trees.",
    "file": "Google Head Office Kondapur Hyderabad.jpg",
    "at": "2026-12-11T01:21:49+00:00"
+  },
+  "2df30f3889b65e7567f7": {
+   "ok": false,
+   "why": "Generic stand-in: technician crouching at server racks in a data center, unrelated to the story's subjects.",
+   "file": "Technician with laptop working on server rack at NERSC.jpg",
+   "at": "2026-12-11T01:53:04+00:00"
+  },
+  "68ed4860f20c3673ec27": {
+   "ok": false,
+   "why": "Generic Legrand server rack with reflected photographer; not Megaspeed, Nvidia servers, or the named person.",
+   "file": "Legrand S.A. server rack.jpg",
+   "at": "2026-12-11T01:53:08+00:00"
+  },
+  "783084d06d91dce36a6d": {
+   "ok": false,
+   "why": "Generic empty server racks in a corridor; not tied to Megaspeed, Shao or Nvidia.",
+   "file": "Empty server rack - IMG 3677.jpg",
+   "at": "2026-12-11T01:53:10+00:00"
   }
  },
  "days": {
@@ -626,8 +644,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 16,
-   "refused": 10,
+   "calls": 19,
+   "refused": 13,
    "error": 0
   }
  }

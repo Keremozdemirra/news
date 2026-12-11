@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T14:41:43+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T15:13:47+00:00",
-   "checked": 7,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T15:14:36+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,36 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T01:52:58+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T01:53:53+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/apollo-s-rowan-sees-the-collapse-of-a-whole-wave-of-insurers",
-   "headline": "Apollo's Marc Rowan expects a wave of insurer collapses in 2027",
-   "claim": "C",
-   "text": "Apollo's Rowan expects insurer collapses in 2027",
-   "why": "drops 'wave' scale qualifier; copy reads as ordinary collapses",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T18:23:09+00:00"
-  },
-  {
-   "url": "https://www.axios.com/2026/12/09/trump-fed-warsh-warren-democrats-senate",
-   "headline": "Biden appointees still hold a majority of Fed board",
-   "claim": "H",
-   "text": "Trump's own tactical choices gave him fewer board seats to fill than expected, which hems in Fed Chair Kevin Warsh.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T18:23:09+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-   "headline": "Hezbollah supporters block Lebanon roads in standoff with government",
-   "claim": "H",
-   "text": "Pro-Hezbollah protesters blocked roads as the standoff with the government hit a second week, raising fears of wider instability.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T18:23:09+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/dollar-steadies-ahead-expected-fed-hike-6642241",
    "headline": "Dollar steadies before expected Fed rate hike",
@@ -3749,6 +3722,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-11T01:19:43+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australia-unveils-11-billion-of-savings-to-fight-inflation",
+   "headline": "Australia plans spending cuts across programs to curb inflation",
+   "claim": "C",
+   "text": "Australia plans spending cuts to curb inflation",
+   "why": "Drops 'across programs' qualifier from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T01:52:58+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
+   "headline": "Israel's Prime Minister Eisenkot holds first cabinet meeting of new government",
+   "claim": "C",
+   "text": "Israel's Eisenkot holds first cabinet meeting",
+   "why": "Drops 'of new government' qualifier from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T01:52:58+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australia-unveils-11-billion-of-savings-to-fight-inflation",
+   "headline": "Australia plans spending cuts across programs to curb inflation",
+   "claim": "H",
+   "text": "Australia plans spending cuts across programs to curb inflation",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T01:52:58+00:00"
   }
  ]
 }
