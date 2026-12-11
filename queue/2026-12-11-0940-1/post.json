@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-11-0940-1",
+ "batch": "2026-12-11-0940",
+ "n": 1,
+ "created": "2026-12-11T09:40:18+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "The Federal Reserve Building - Washington D.C..jpg",
+   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0",
+    "file": "The Federal Reserve Building - Washington D.C..jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_Federal_Reserve_Building_-_Washington_D.C..jpg",
+    "title": "The Federal Reserve Building - Washington D.C.",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tech shares sell off further\n\nStocks in Europe opened sharply lower on Friday, with US inflation data lifting bets on further Federal Reserve rate increases.\n\nOfficial figure: The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. Source: U.S. Bureau of Labor Statistics.\n\nReported by Euronews.\nFull article and sources: boardread.news/s/2026-12-11-0940-1\n\nSend this on if you hold tech shares or trade oil.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcnM4ZVNHZXNQc2kxNVJJQk42eHAxQ2trQjhuM19rTEV1M2hpYmhUb3pJaktsbUFZVGtlNzVMeDF2cUY1WmNuZFFVcXFwTmNhdVkzbHc1SzlXU3MwUHROR3BYR2UwNG01VzZETmc4c1U2aE1VZ0xxb3NfY1B0US1RT0FIWm03N1NSaHNlenJIN1BISHVQelQyUWdDZTM?oc=5",
+  "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai"
+ ],
+ "headlines": [
+  "Tech shares sell off further"
+ ],
+ "share_for": "if you hold tech shares or trade oil",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "The Federal Reserve Building - Washington D.C..jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "The Federal Reserve Building - Washington D.C..jpg",
+ "score": 9.456,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "stock market display",
+ "orgs": [
+  "Federal Reserve"
+ ],
+ "venue": "Federal Reserve",
+ "logo_names": [],
+ "dek": "Stocks in Europe opened sharply lower on Friday, with US inflation data lifting bets on further Federal Reserve rate increases.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "2718d85523da",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Euronews"
+ ],
+ "coverage": [
+  [
+   "Euronews",
+   "2026-12-11T07:18:53+00:00"
+  ],
+  [
+   "NBC News",
+   "2026-12-11T09:31:42+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  },
+  {
+   "text": "The index was 3.7% above its level a year earlier in November 2026, when it stood at 324.122.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  },
+  {
+   "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-09"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://data.bls.gov/timeseries/CUUR0000SA0"
+ },
+ "source_urls": [
+  "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai"
+ ],
+ "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "The Federal Reserve Building - Washington D.C..jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Tony Webster",
+  "licence": "CC BY 2.0",
+  "file": "The Federal Reserve Building - Washington D.C..jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_Federal_Reserve_Building_-_Washington_D.C..jpg",
+  "title": "The Federal Reserve Building - Washington D.C.",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T09:40:18+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

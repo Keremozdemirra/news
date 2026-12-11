@@ -423,5 +423,10 @@
   "at": "2026-12-11T09:06:22+00:00",
   "n": 1,
   "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-11T09:40:13+00:00",
+  "n": 4,
+  "why": "repeats recent headline R25"
  }
 }

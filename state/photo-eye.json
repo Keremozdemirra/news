@@ -911,6 +911,18 @@
    "why": "Entrance waterfall wall with Tamil signage at Arignar Anna Zoological Park, the named place.",
    "file": "Arignar Anna Zoological Park -1- Vandalur-chennai-India.jpg",
    "at": "2026-12-11T09:05:25+00:00"
+  },
+  "69e7f16f8ca0ae5a52fa": {
+   "ok": true,
+   "why": "Federal Reserve Annex building in Washington, the institution's own building, clearly visible at dusk.",
+   "file": "The Federal Reserve Building - Washington D.C..jpg",
+   "at": "2026-12-11T09:40:03+00:00"
+  },
+  "5355b78bf2e2765be9cf": {
+   "ok": true,
+   "why": "Formal portrait of a man in suit at desk; file title identifies him as Anthony Albanese, the story's subject.",
+   "file": "Anthony Albanese portrait (re-crop).jpg",
+   "at": "2026-12-11T09:40:08+00:00"
   }
  },
  "days": {
@@ -920,7 +932,7 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 65,
+   "calls": 67,
    "refused": 28,
    "error": 0
   }

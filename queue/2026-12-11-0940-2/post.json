@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-11-0940-2",
+ "batch": "2026-12-11-0940",
+ "n": 2,
+ "created": "2026-12-11T09:40:18+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea's benchmark index falls 5.36% on AI financing fears\n\nThe Korea Composite Stock Price Index lost 286.77 points to 5,064.32 on Friday after opening nearly 4 percent lower.\n\nOfficial figure: The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026. Source: Federal Reserve Board via FRED.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-11-0940-2\n\n#koreaexchange #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10967163"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10966434",
+  "https://www.koreaherald.com/article/10967163"
+ ],
+ "headlines": [
+  "South Korea's benchmark index falls 5.36% on AI financing fears"
+ ],
+ "cover": "South Korea's index falls 5.36% on AI financing fears",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.5,
+ "figure": "5.36%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "stock market display",
+ "orgs": [
+  "Korea Exchange"
+ ],
+ "venue": "Korea Exchange",
+ "logo_names": [],
+ "dek": "The Korea Composite Stock Price Index lost 286.77 points to 5,064.32 on Friday after opening nearly 4 percent lower.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "076000be4906",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-11T09:44:09+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-09"
+  },
+  {
+   "text": "That range is up from 3.50% to 3.75%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-09"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026, the same as in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 36,
+    "s": "5.36%",
+    "quote": "… or 5.36 percent …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10967163",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 43,
+    "s": "286.77",
+    "quote": "The benchmark Korea Composite Stock Price Index fell 286.77 points …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10967163",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 100,
+    "s": "4 percent",
+    "quote": "With the benchmark index kicking off nearly 4 percent lower …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10967163",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10967163",
+  "https://www.koreaherald.com/article/10966434"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

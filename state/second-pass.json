@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T21:47:39+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T22:19:32+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T22:19:58+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,49 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T09:39:57+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T09:40:47+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261209/p46#a261209p46",
-   "headline": "Broadcom fiscal fourth-quarter revenue rises 97% year on year to $35.4 billion",
-   "claim": "H",
-   "text": "Broadcom fiscal fourth-quarter revenue rises 97% year on year to $35.4 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T22:51:54+00:00"
-  },
-  {
-   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "headline": "Bank of Canada raises its overnight rate by 25 basis points to 2.75%",
-   "claim": "H",
-   "text": "Bank of Canada raises its overnight rate by 25 basis points to 2.75%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T22:51:54+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
-   "headline": "Rubio says Zelenskyy is ungrateful, doubts quick end to Ukraine war",
-   "claim": "H",
-   "text": "Rubio says Zelenskyy is ungrateful, doubts quick end to Ukraine war",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T22:51:54+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-   "headline": "House approves bill banning Chinese car sales, which still needs the Senate",
-   "claim": "H",
-   "text": "House approves bill banning Chinese car sales, which still needs the Senate",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T22:51:54+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176",
-   "headline": "Reuters poll expects Bank of Japan to raise rates in December",
-   "claim": "H",
-   "text": "Reuters poll expects Bank of Japan to raise rates in December",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T22:51:54+00:00"
-  },
   {
    "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
    "headline": "Rubio does not commit to staying at State through Trump's term",
@@ -3743,6 +3703,50 @@
    "text": "Okomu Oil Palm projects N20.7bn profit for first quarter of 2027",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T09:04:49+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai",
+   "headline": "Tech shares sell off further",
+   "claim": "C",
+   "text": "Tech shares sell off further as AI anxiety grows",
+   "why": "adds 'as AI anxiety grows', absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T09:39:57+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai",
+   "headline": "Tech shares sell off further",
+   "claim": "S1",
+   "text": "Oil prices fell about 5% on renewed hopes that the war with Iran could end.",
+   "why": "source gives hopes of an end; copy adds 'could'",
+   "verdict": "line dropped",
+   "at": "2026-12-11T09:39:57+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
+   "headline": "Australia's Albanese to meet AI CEOs on cyberattacks",
+   "claim": "H",
+   "text": "Albanese says a cyberattack is attempted in Australia every six minutes, a rate experts link to fast advances in AI.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T09:39:57+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticises-tech-leaders-6709191",
+   "headline": "Anthropic raises its assessment of catastrophic AI risk",
+   "claim": "H",
+   "text": "Anthropic raises its assessment of catastrophic AI risk",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T09:39:57+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50743406/grizzlies-isaiah-stewart-fined-60000-improper-conduct",
+   "headline": "NBA fines Isaiah Stewart $60,000 for conduct toward an official",
+   "claim": "H",
+   "text": "The Memphis Grizzlies forward-center was penalized by the league on Thursday over his behavior toward a game official.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T09:40:47+00:00"
   }
  ]
 }
