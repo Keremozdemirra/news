@@ -182,14 +182,14 @@
  "published": "2026-12-10T23:04:48+00:00",
  "story": "",
  "qa": {
-  "key": "f284537f2670fbff03ffb18e",
+  "key": "6a323981d305f90fa73fcc3c",
   "verdict": "pass",
   "reasons": [],
-  "at": "2026-12-10T23:06:12+00:00",
+  "at": "2026-12-11T07:15:20+00:00",
   "source": "model",
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.0218,
-  "attempts": 1,
+  "cost_usd": 0.0278,
+  "attempts": 2,
   "dry": false
  },
  "publish_after": "2026-12-11T07:01:18+00:00",

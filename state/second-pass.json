@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T19:28:19+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T20:00:09+00:00",
-   "checked": 6,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T20:01:10+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T07:14:57+00:00",
+   "checked": 5,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T07:15:19+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261209/p42#a261209p42",
-   "headline": "UK CMA opens probe into Meta over blocking rival AI agents on WhatsApp",
-   "claim": "H",
-   "text": "UK CMA opens probe into Meta over blocking rival AI agents on WhatsApp",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T20:40:10+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
-   "headline": "Woolworths shuts online operations for two days after cyberattack",
-   "claim": "H",
-   "text": "The outage at Australia's biggest grocer led the government to call emergency meetings with supermarkets.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T20:40:10+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/d8547e40-3b1e-4354-93e3-ac672772afcb?syn-25a6b1a6=1",
-   "headline": "New Zealand's High Court rules government emissions plan unlawful",
-   "claim": "H",
-   "text": "The court called the plan too weak and vague in a first-of-its-kind case, and its judgment drew on rulings from the UK and Ireland.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T20:40:10+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
-   "headline": "Supreme Court unanimously clears path for subscriber's privacy suit",
-   "claim": "H",
-   "text": "Supreme Court unanimously clears path for subscriber's privacy suit",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T20:40:10+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/look-past-us-blue-wave-to-corporate-earnings-ai-demand-dbs",
-   "headline": "DBS tells investors to look past US blue wave to earnings and AI demand",
-   "claim": "H",
-   "text": "DBS tells investors to look past US blue wave to earnings and AI demand",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T20:40:10+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
-   "headline": "Woolworths shuts online shopping for two days after cyberattack",
-   "claim": "H",
-   "text": "The cyberattack hit Australia's largest grocer, and the government called emergency meetings with supermarkets in response.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T21:15:17+00:00"
-  },
   {
    "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
    "headline": "Rubio does not commit to staying at State through Trump's term",
@@ -3747,6 +3696,55 @@
    "text": "Paul George says an NBA Cup win for Brad Stevens would be special",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T06:41:14+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
+   "headline": "Australia's Albanese to meet AI CEOs",
+   "claim": "C",
+   "text": "Australia's Albanese to meet AI CEOs on cyberattacks",
+   "why": "adds 'on cyberattacks', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T07:14:57+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
+   "headline": "Australia's Albanese to meet AI CEOs",
+   "claim": "H",
+   "text": "Australia's Albanese to meet AI CEOs",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T07:14:57+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/malaysia-says-us-blacklisted-msfusion-has-no-approval-to-operate-data-centres",
+   "headline": "Malaysia says US-blacklisted MSFusion has no approval for data centers",
+   "claim": "H",
+   "text": "Malaysia says US-blacklisted MSFusion has no approval for data centers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T07:14:57+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3377698/poons-hk15m-fine-fat-bank-bonuses-5-figures-investors-are-watching-week",
+   "headline": "Hong Kong overtakes Tokyo to rank fourth among global financial centers",
+   "claim": "H",
+   "text": "Hong Kong overtakes Tokyo to rank fourth among global financial centers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T07:14:57+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "headline": "Oil prices fall on Iran war de-escalation hopes",
+   "claim": "H",
+   "text": "Oil prices fall on Iran war de-escalation hopes",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T07:14:57+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
+   "headline": "Benchmark Treasuries head for a third day of gains",
+   "claim": "H",
+   "text": "Benchmark Treasuries head for a third day of gains",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T07:14:57+00:00"
   }
  ]
 }

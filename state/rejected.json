@@ -14,11 +14,6 @@
   "n": 2,
   "why": "repeats recent headline R39"
  },
- "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates": {
-  "at": "2026-12-10T06:54:14+00:00",
-  "n": 4,
-  "why": "repeats recent headline R35"
- },
  "https://www.theverge.com/entertainment/1052942/dune-part-three-review": {
   "at": "2026-12-10T12:39:23+00:00",
   "n": 2,
@@ -43,16 +38,6 @@
   "at": "2026-12-10T13:26:12+00:00",
   "n": 4,
   "why": "repeats recent headline R27"
- },
- "https://www.espn.com/nba/story/_/id/50658808/nba-early-season-injuries-causes": {
-  "at": "2026-12-10T06:14:23+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.espn.com/nba/story/_/id/50710083/chris-paul-lakers-trade-kobe-bryant": {
-  "at": "2026-12-10T06:55:48+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.skysports.com/f1/news/12040/13621278/fernando-alonso-reveals-who-he-ranks-alongside-himself-among-f1s-top-four-drivers-following-2026-season": {
   "at": "2026-12-10T07:29:57+00:00",
@@ -451,6 +436,11 @@
  },
  "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm": {
   "at": "2026-12-11T06:05:52+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects": {
+  "at": "2026-12-11T07:15:19+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
