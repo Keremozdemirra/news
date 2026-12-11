@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T01:18:29+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T01:55:28+00:00",
-   "checked": 9,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T01:56:54+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T13:15:56+00:00",
+   "checked": 7,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T13:19:41+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
-   "headline": "Two NFL teams can clinch playoff spots in Week 14",
-   "claim": "H",
-   "text": "Two NFL teams can clinch playoff spots in Week 14",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T03:20:47+00:00"
-  },
   {
    "url": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
    "headline": "Senate holds out for a broader funding deal",
@@ -3754,6 +3746,14 @@
    "text": "Draw sets Haiti against Ghana in last-chance Women's World Cup qualifier",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T12:42:30+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss",
+   "headline": "Liverpool's Florian Wirtz wins Premier League player of the month award",
+   "claim": "H",
+   "text": "Liverpool's Florian Wirtz wins Premier League player of the month award",
+   "why": "Sources never say Wirtz plays for Liverpool.",
+   "at": "2026-12-11T13:19:41+00:00"
   }
  ]
 }

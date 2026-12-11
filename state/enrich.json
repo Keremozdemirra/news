@@ -1269,6 +1269,57 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-11T13:12:00+00:00",
+   "url": "https://www.techmeme.com/261211/p9#a261211p9",
+   "urls": [
+    "https://www.channelnewsasia.com/business/europeans-split-teslas-self-driving-tech-eu-vote-nears-6709951",
+    "https://www.techmeme.com/261211/p9#a261211p9"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $28.09 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 28046000000; year earlier 2025-07-01 to 2025-09-30 val 28095000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Tesla reported net income of $787.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.37 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 787000000; year earlier 2025-07-01 to 2025-09-30 val 1373000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11T13:12:00+00:00",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-brief-12-11-2026-video",
+   "urls": [
+    "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-brief-12-11-2026-video"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "U.S. real GDP growth at an annual rate was 4.3% for the quarter that began Jul 1, 2026, against 2.2% for the quarter that began Apr 1, 2026.",
+     "label": "U.S. Bureau of Economic Analysis via FRED",
+     "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA",
+     "evidence": "FRED A191RL1Q225SBEA: 2026-04-01 2.2; 2026-07-01 4.3",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA",
+     "src": "fred:A191RL1Q225SBEA",
+     "period": "2026-07-01"
+    }
+   ]
   }
  ]
 }

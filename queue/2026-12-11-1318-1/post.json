@@ -1,0 +1,193 @@
+{
+ "id": "2026-12-11-1318-1",
+ "batch": "2026-12-11-1318",
+ "n": 1,
+ "created": "2026-12-11T13:19:10+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Tesla Model 3 Highland Washington DC Metro Area, USA (5).jpg",
+   "credit": "Photo: OWS Photography, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "OWS Photography",
+    "licence": "CC BY 4.0",
+    "file": "Tesla Model 3 Highland Washington DC Metro Area, USA (5).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_Highland_Washington_DC_Metro_Area%2C_USA_%285%29.jpg",
+    "title": "Tesla Model 3 Highland Washington DC Metro Area, USA (5)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "number.jpg"
+ ],
+ "caption": "Survey: 52% of Europeans back Tesla's self-driving software, 33% oppose\n\nTesla · Tech\n\nThe survey of 5,000 people in six countries finds Europeans divided, with 52% in support and 33% opposed. EU countries are preparing to vote on approving the rollout of the software.\n\nReported by Reuters; CNA.\nFull article and sources: boardread.news/s/2026-12-11-1318-1\n\nSend this on if you follow Tesla or EU car rules.\n\n#tesla #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261211/p9#a261211p9"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/europeans-split-teslas-self-driving-tech-eu-vote-nears-6709951",
+  "https://www.techmeme.com/261211/p9#a261211p9"
+ ],
+ "headlines": [
+  "Survey: 52% of Europeans back Tesla's self-driving software, 33% oppose"
+ ],
+ "cover": "Survey: 52% back Tesla self-driving, 33% oppose",
+ "share_for": "if you follow Tesla or EU car rules",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "Tesla Model 3 Highland Washington DC Metro Area, USA (5).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Tesla Model 3 Highland Washington DC Metro Area, USA (5).jpg",
+ "score": 9.124,
+ "figure": "52%",
+ "company": "Tesla",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Tesla Model 3",
+ "orgs": [
+  "Tesla"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The survey of 5,000 people in six countries finds Europeans divided, with 52% in support and 33% opposed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "EU countries are preparing to vote on approving the rollout of the software.",
+ "supported": "b5121fcabb04",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-11T07:01:04+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-11T12:55:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 8,
+    "s": "52%",
+    "quote": "… 5,000 Europeans in six countries shows 52% support Tesla's self-driving software and …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261211/p9#a261211p9",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 61,
+    "s": "33%",
+    "quote": "… 52% support Tesla's self-driving software and 33% oppose, as the EU prepares …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261211/p9#a261211p9",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 14,
+    "s": "5,000",
+    "quote": "A survey of 5,000 Europeans in six countries shows 52% support Tesla's …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261211/p9#a261211p9",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 74,
+    "s": "52%",
+    "quote": "… 5,000 Europeans in six countries shows 52% support Tesla's self-driving software and …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261211/p9#a261211p9",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 93,
+    "s": "33%",
+    "quote": "… 52% support Tesla's self-driving software and 33% oppose, as the EU prepares …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261211/p9#a261211p9",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/europeans-split-teslas-self-driving-tech-eu-vote-nears-6709951"
+ ],
+ "credit": "Photo: OWS Photography, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Tesla Model 3 Highland Washington DC Metro Area, USA (5).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "OWS Photography",
+  "licence": "CC BY 4.0",
+  "file": "Tesla Model 3 Highland Washington DC Metro Area, USA (5).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_Highland_Washington_DC_Metro_Area%2C_USA_%285%29.jpg",
+  "title": "Tesla Model 3 Highland Washington DC Metro Area, USA (5)",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Survey: 52% of Europeans back Tesla's self-driving software, 33% oppose",
+  "photo_file": "Tesla Model 3 Highland Washington DC Metro Area, USA (5).jpg",
+  "credit": "Photo: OWS Photography, CC BY 4.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-12-11T13:16:15+00:00",
+ "story": "",
+ "qa": {
+  "key": "b225ca1d14d1ac1969fdb57f",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T13:19:41+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0306,
+  "attempts": 1,
+  "dry": false
+ }
+}

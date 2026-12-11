@@ -1181,6 +1181,60 @@
    "why": "Amazon warehouse interior in Swindon; irrelevant to a Fallout TV announcement, reads as generic stand-in.",
    "file": "BRS2 Amazon fulfilment centre in Swindon 2025 04.jpg",
    "at": "2026-12-11T13:04:22+00:00"
+  },
+  "f8486b715063cdf5a125": {
+   "ok": false,
+   "why": "Aerial oil slick near a California platform; suggests a spill, not Brent prices or Societe Generale.",
+   "file": "Platform Holly & oil in water.jpg",
+   "at": "2026-12-11T13:16:08+00:00"
+  },
+  "7116e50020f5fd2acccf": {
+   "ok": true,
+   "why": "North Sea offshore oil production platform, directly relevant to a Brent crude price story.",
+   "file": "Unocol Oil Production Platform P9 Horizon North Sea.jpg",
+   "at": "2026-12-11T13:16:13+00:00"
+  },
+  "e583c4d89ed2b02dc82c": {
+   "ok": true,
+   "why": "White Tesla Model 3 with logo visible, shown clearly from above on a street.",
+   "file": "Tesla Model 3 Highland Washington DC Metro Area, USA (5).jpg",
+   "at": "2026-12-11T13:16:37+00:00"
+  },
+  "8dc616dec193830605c2": {
+   "ok": true,
+   "why": "Wide view of Khreshchatyk Street, central Kyiv, with traffic; matches the story's named place.",
+   "file": "Khreshchatyk Street (8601858916).jpg",
+   "at": "2026-12-11T13:16:47+00:00"
+  },
+  "babbad9763526e0b92b0": {
+   "ok": true,
+   "why": "Aerial view of the European Commission's own representation building in Sofia, centered in frame",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-11T13:17:19+00:00"
+  },
+  "a02711fb0933a94fa43a": {
+   "ok": false,
+   "why": "A white house with garage in Universal, Indiana; unrelated to the film studios.",
+   "file": "Universal-trustee-office-in.jpg",
+   "at": "2026-12-11T13:17:28+00:00"
+  },
+  "211a9609e593ec760386": {
+   "ok": false,
+   "why": "Water tower labeled 'Universal' in Indiana town, unrelated to the Universal film studio.",
+   "file": "Universal-water-tower-in.jpg",
+   "at": "2026-12-11T13:17:32+00:00"
+  },
+  "fd29579f52e3da0b5c4d": {
+   "ok": true,
+   "why": "Warner Bros. Television headquarters building with visible sign; Warner is one of the named companies.",
+   "file": "Warner Bros Television Studios Headquarters.jpg",
+   "at": "2026-12-11T13:17:43+00:00"
+  },
+  "acc827aee5b271f9575a": {
+   "ok": true,
+   "why": "Bloomberg Tower, the building of Bloomberg, the outlet named in the story.",
+   "file": "Bloomberg Tower 005.jpg",
+   "at": "2026-12-11T13:18:13+00:00"
   }
  },
  "days": {
@@ -1190,8 +1244,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 110,
-   "refused": 58,
+   "calls": 119,
+   "refused": 61,
    "error": 0
   }
  }

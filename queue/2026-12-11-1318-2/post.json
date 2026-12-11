@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-11-1318-2",
+ "batch": "2026-12-11-1318",
+ "n": 2,
+ "created": "2026-12-11T13:19:19+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bloomberg Tower 005.jpg",
+   "credit": "Photo: Kidfly182, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kidfly182",
+    "licence": "CC BY 4.0",
+    "file": "Bloomberg Tower 005.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bloomberg_Tower_005.jpg",
+    "title": "Bloomberg Tower 005",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NewEdge Wealth CIO Dawson says 2027, 2028 earnings estimates are far too high\n\nNewEdge Wealth, Cameron Dawson · Markets\n\nNewEdge Wealth Chief Investment Officer Cameron Dawson tells Bloomberg Surveillance that 2027 and 2028 earnings estimates are far too high. She says pessimism has not yet reached the point of capitulation.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-11-1318-2\n\nSend this on if you invest in stocks or set earnings forecasts.\n\n#newedgewealth #dawson #earnings\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/earnings-estimates-far-too-high-for-2027-2028-dawson-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/earnings-estimates-far-too-high-for-2027-2028-dawson-video"
+ ],
+ "headlines": [
+  "NewEdge Wealth CIO Dawson says 2027, 2028 earnings estimates are far too high"
+ ],
+ "cover": "Dawson says 2027, 2028 earnings estimates far too high",
+ "share_for": "if you invest in stocks or set earnings forecasts",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "Bloomberg Tower 005.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Bloomberg Tower 005.jpg",
+ "score": 8.101,
+ "figure": "",
+ "company": "NewEdge Wealth",
+ "ticker": null,
+ "person": "Cameron Dawson",
+ "person_role": "American investor, NewEdge Wealth chief investment officer",
+ "image_query": "New York Stock Exchange",
+ "orgs": [
+  "NewEdge Wealth",
+  "Bloomberg"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "NewEdge Wealth Chief Investment Officer Cameron Dawson tells Bloomberg Surveillance that 2027 and 2028 earnings estimates are far too high.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Dawson says markets face a scare over growth and a scare over the AI buildout. She says pessimism has not yet reached the point of capitulation.",
+ "supported": "c5812c252310",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-11T11:57:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/earnings-estimates-far-too-high-for-2027-2028-dawson-video"
+ ],
+ "credit": "Photo: Kidfly182, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Bloomberg Tower 005.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Kidfly182",
+  "licence": "CC BY 4.0",
+  "file": "Bloomberg Tower 005.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bloomberg_Tower_005.jpg",
+  "title": "Bloomberg Tower 005",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T13:19:19+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}
