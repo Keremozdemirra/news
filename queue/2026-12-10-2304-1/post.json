@@ -245,6 +245,13 @@
    },
    "video": true,
    "format": "video"
+  },
+  "telegram": {
+   "id": "196",
+   "url": "https://t.me/boardread/196",
+   "at": "2026-12-11T10:01:18+00:00",
+   "video": true,
+   "format": "video"
   }
  }
 }

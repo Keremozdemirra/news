@@ -114,6 +114,13 @@
    "url": "https://t.me/boardread/194",
    "at": "2026-12-11T07:02:45+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4f555dt2a24",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4f555dt2a24",
+   "at": "2026-12-11T10:01:22+00:00",
+   "format": "image",
+   "alt": "Bank of Japan wage survey points to strong pay gains outside major cities"
   }
  }
 }
