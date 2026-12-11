@@ -1595,6 +1595,12 @@
    "why": "Manchester City's home ground, the Etihad Stadium, packed with fans during a match",
    "file": "Etihad Stadium.jpg",
    "at": "2026-12-11T20:31:03+00:00"
+  },
+  "be994c791f2728d405c3": {
+   "ok": true,
+   "why": "United Nations Secretariat Building in New York, the institution's own headquarters, with flags in front.",
+   "file": "United Nations headquarters 3.jpg",
+   "at": "2026-12-11T21:04:20+00:00"
   }
  },
  "days": {
@@ -1604,7 +1610,7 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 179,
+   "calls": 180,
    "refused": 88,
    "error": 0
   }

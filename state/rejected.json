@@ -19,21 +19,6 @@
   "n": 2,
   "why": "does not fit its slot"
  },
- "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss": {
-  "at": "2026-12-10T20:06:29+00:00",
-  "n": 2,
-  "why": "repeats recent headline R31"
- },
- "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits": {
-  "at": "2026-12-10T20:06:29+00:00",
-  "n": 2,
-  "why": "repeats recent headline R17"
- },
- "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed": {
-  "at": "2026-12-10T20:39:59+00:00",
-  "n": 3,
-  "why": "repeats recent headline R71"
- },
  "https://www.bloomberg.com/news/videos/2026-12-10/huang-vows-to-tight-control-of-chips-to-fight-smuggling-video": {
   "at": "2026-12-10T21:15:21+00:00",
   "n": 3,
@@ -396,6 +381,16 @@
  },
  "https://www.theguardian.com/football/2026/dec/11/premier-league-team-news-predicted-lineups-for-weekend-action": {
   "at": "2026-12-11T19:57:00+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety": {
+  "at": "2026-12-11T21:04:32+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-spurs-vs-celtics-nba-cup-final-fury-vs-joshua/": {
+  "at": "2026-12-11T21:05:01+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

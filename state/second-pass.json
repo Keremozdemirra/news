@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T09:02:59+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T09:36:23+00:00",
-   "checked": 10,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T09:38:44+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T21:03:58+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T21:05:01+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/",
-   "headline": "Nvidia warns of material fines",
-   "claim": "H",
-   "text": "Nvidia says it is reviewing some Taiwan deliveries of controlled products tied to a single customer, which could bring the fines.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T07:55:35+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
-   "headline": "Two NFL teams could clinch playoff spots in Week 14",
-   "claim": "H",
-   "text": "Two NFL teams could clinch playoff spots in Week 14",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T07:57:42+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/analysts-raise-rupee-forecasts-after-rally-fueled-by-oil-drop",
-   "headline": "Analysts raise Indian rupee forecasts",
-   "claim": "C",
-   "text": "Analysts raise rupee forecasts after oil price drop",
-   "why": "Adds 'after oil price drop', which H does not state",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T08:29:15+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/analysts-raise-rupee-forecasts-after-rally-fueled-by-oil-drop",
    "headline": "Analysts raise Indian rupee forecasts",
@@ -3759,6 +3733,30 @@
    "text": "US accuses Russia of obstructing stronger UN sanctions on Sudan",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T20:29:47+00:00"
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "headline": "OpenAI introduces GPT-6.3 Astra as its new flagship model",
+   "claim": "H",
+   "text": "OpenAI introduces GPT-6.3 Astra as its new flagship model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T21:03:58+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/news/12040/13622718/womens-world-cup-2027-draw-england-to-face-denmark-colombia-and-morocco-as-republic-of-ireland-face-usa-sweden-and-philippines",
+   "headline": "England drawn with Denmark, Colombia and Morocco at 2027 Women's World Cup",
+   "claim": "H",
+   "text": "England drawn with Denmark, Colombia and Morocco at 2027 Women's World Cup",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T21:05:01+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss",
+   "headline": "Florian Wirtz wins Premier League player of the month award",
+   "claim": "H",
+   "text": "Florian Wirtz wins Premier League player of the month award",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T21:05:01+00:00"
   }
  ]
 }
