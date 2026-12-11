@@ -5,14 +5,14 @@
  "n": 1,
  "created": "2026-12-11T17:31:42+00:00",
  "tier": "instagram",
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-11T17:31:42+00:00",
  "render_version": 7,
  "cards": [
   "chart.jpg",
   "close.jpg"
  ],
- "caption": "Markets close, 11 Dec 2026\n\nChart: USD/CNY, down 0.4% since 14 Sep 2026. 6.7084 on 14 Sep 2026, 6.6806 on 11 Dec 2026.\n\nCurrencies\nEUR/USD: 1.0820 (11 Dec), ▼ 0.0035 (0.3%)\nUSD/JPY: 161.20 (11 Dec), unchanged\nGBP/USD: 1.2957 (11 Dec), ▼ 0.0055 (0.4%)\nEUR/GBP: 0.8350 (11 Dec), ▲ 0.0009 (0.1%)\nEUR/TRY: 55.4064 (11 Dec), ▼ 0.0602 (0.1%)\n\nRates and energy\nECB deposit rate: 2.50%, unchanged since 16 Sep\nUS 2-year: 4.78% (10 Dec), unchanged\nUS 10-year: 4.93% (10 Dec), ▲ 0.01\nBrent: $101.36 (8 Dec), ▲ 6.17 (6.5%)\nWTI: $84.21 (8 Dec), ▲ 0.63 (0.8%)\nNatural gas: $3.09 (8 Dec), ▲ 0.55 (21.7%)\n\nSource: ECB, U.S. Treasury, U.S. Energy Information Administration. USD/JPY, GBP/USD, USD/CNY calculated from ECB reference rates.",
+ "caption": "Markets close, 11 Dec 2026\n\nChart: USD/CNY, down 0.4% since 14 Sep 2026. 6.7084 on 14 Sep 2026, 6.6806 on 11 Dec 2026.\n\nCurrencies\nEUR/USD: 1.0820 (11 Dec), ▼ 0.0035 (0.3%)\nUSD/JPY: 161.20 (11 Dec), unchanged\nGBP/USD: 1.2957 (11 Dec), ▼ 0.0055 (0.4%)\nEUR/GBP: 0.8350 (11 Dec), ▲ 0.0009 (0.1%)\nEUR/TRY: 55.4064 (11 Dec), ▼ 0.0602 (0.1%)\n\nRates and energy\nECB deposit rate: 2.50%, unchanged since 16 Sep\nUS 2-year: 4.78% (10 Dec), unchanged\nUS 10-year: 4.93% (10 Dec), ▲ 0.01\nBrent: $101.36 (8 Dec), ▲ 6.17 (6.5%)\nWTI: $84.21 (8 Dec), ▲ 0.63 (0.8%)\nNatural gas: $3.09 (8 Dec), ▲ 0.55 (21.7%)\n\nSource: ECB, U.S. Treasury, U.S. Energy Information Administration. USD/JPY, GBP/USD, USD/CNY calculated from ECB reference rates.\n\nWritten by AI from named newsrooms.",
  "urls": [],
  "headlines": [
   "Markets close, 11 Dec 2026"
@@ -41,5 +41,9 @@
   "Line chart of USD/CNY over three months: Down 0.4% since 14 Sep 2026, from 6.7084 · 14 Sep 2026 to 6.6806 · 11 Dec 2026.",
   "Markets close, 11 Dec 2026: EUR/USD 1.0820, ▼ 0.0035 (0.3%); USD/JPY 161.20, unchanged; GBP/USD 1.2957, ▼ 0.0055 (0.4%); EUR/GBP 0.8350, ▲ 0.0009 (0.1%); EUR/TRY 55.4064, ▼ 0.0602 (0.1%); ECB deposit rate 2.50%, unchanged; US 2-year 4.78%, unchanged; US 10-year 4.93%, ▲ 0.01; Brent $101.36, ▲ 6.17 (6.5%); WTI $84.21, ▲ 0.63 (0.8%); Natural gas $3.09, ▲ 0.55 (21.7%)."
  ],
- "issue": 88
+ "issue": 88,
+ "attempted": "2026-12-11T17:40:53+00:00",
+ "published": "2026-12-11T17:41:18+00:00",
+ "media_id": "18648257398016511",
+ "permalink": "https://www.instagram.com/p/Dg0SdhVGVc7/"
 }
