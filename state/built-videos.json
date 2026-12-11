@@ -591,5 +591,96 @@
    ],
    "silent_build": true
   }
+ },
+ "2026-12-10-2304-1": {
+  "file": "2026-12-11-0918-short-2026-12-10-2304-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-11T09:18:50+00:00",
+  "design": "d-b04cfd5c11",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 23.01,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 8.4,
+    "parts": {
+     "importance": 3.0,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 1.0,
+     "audience": 2.4
+    },
+    "threshold": 5.5,
+    "left": 2,
+    "late": false,
+    "rank": 0,
+    "voiced": true,
+    "why": "top of the day's candidates"
+   },
+   "credits": [
+    "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain",
+    "Photo: Gary Lee Todd, Ph.D., CC0, via Wikimedia Commons",
+    "Photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited | Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain | Photo: Gary Lee Todd, Ph.D., CC0, via Wikimedia Commons | Photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons. Edited | Photo: U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     4.69,
+     0
+    ],
+    [
+     4.69,
+     7.38,
+     4
+    ],
+    [
+     7.38,
+     10.76,
+     6
+    ],
+    [
+     10.76,
+     12.87,
+     1
+    ],
+    [
+     12.87,
+     14.93,
+     3
+    ],
+    [
+     14.93,
+     17.12,
+     7
+    ],
+    [
+     17.12,
+     19.31,
+     2
+    ],
+    [
+     19.31,
+     23.01,
+     5
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic4.jpg",
+    "card:(31.0, 35.0, 'Israel')",
+    "photo:pic2.jpg",
+    "photo:pic3.jpg",
+    "card:“national rupture and division.”",
+    "photo:pic1.jpg",
+    "photo:pic5.jpg"
+   ],
+   "silent_build": false
+  }
  }
 }

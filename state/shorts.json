@@ -235,6 +235,38 @@
    "media": "2026-12-10-2107-short-2026-12-10-1849-2",
    "video_id": "EdF45-e7J_k",
    "url": "https://youtube.com/shorts/EdF45-e7J_k"
+  },
+  "2026-12-10-2304-1": {
+   "at": "2026-12-11T09:18:47+00:00",
+   "headline": "Eisenkot sworn in as Israel's prime minister after 58-50 Knesset vote",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 8.4,
+    "parts": {
+     "importance": 3.0,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 1.0,
+     "audience": 2.4
+    },
+    "threshold": 5.5,
+    "left": 2,
+    "late": false,
+    "rank": 0,
+    "voiced": true,
+    "why": "top of the day's candidates"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Eisenkot becomes Israel's PM after 58-50 Knesset vote",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-11-0918-short-2026-12-10-2304-1",
+   "video_id": "ISxS12w9X8w",
+   "url": "https://youtube.com/shorts/ISxS12w9X8w"
   }
  },
  "build_date": "2026-11-28",

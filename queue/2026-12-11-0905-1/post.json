@@ -118,5 +118,22 @@
  "held": [
   "photo \"Speaker and Deputy Speakers of the People's Consultative Assembly 2019-2024.jpg\" is not a news photo of the subject",
   "voice: title case headline"
- ]
+ ],
+ "photo_truth": {
+  "at": "2026-12-11T09:10:47+00:00",
+  "files": {
+   "Speaker and Deputy Speakers of the People's Consultative Assembly 2019-2024.jpg": {
+    "file": "Speaker and Deputy Speakers of the People's Consultative Assembly 2019-2024.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "People's Consultative Assembly",
+    "licence": "Public domain",
+    "credit": "Photo: People's Consultative Assembly, Public domain, via Wikimedia Commons",
+    "sha1": "9630b6c64d9d457b9712fc0ec27afed2cbcc1abf",
+    "checked_at": "2026-12-11T09:10:47+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "reaudits": 1
 }
