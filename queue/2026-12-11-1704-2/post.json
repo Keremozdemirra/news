@@ -159,7 +159,7 @@
   "stock phrase 'unlock'"
  ],
  "photo_truth": {
-  "at": "2026-12-11T17:06:05+00:00",
+  "at": "2026-12-11T17:13:25+00:00",
   "files": {
    "IMF building HR.jpg": {
     "file": "IMF building HR.jpg",
@@ -169,10 +169,10 @@
     "licence": "Public domain",
     "credit": "Photo: International Monetary Fund, Public domain, via Wikimedia Commons",
     "sha1": "866d3919589d96faed2d8804715c96559bfd8720",
-    "checked_at": "2026-12-11T17:06:05+00:00"
+    "checked_at": "2026-12-11T17:13:25+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 1
+ "reaudits": 2
 }
