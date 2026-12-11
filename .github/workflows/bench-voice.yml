@@ -1,0 +1,29 @@
+name: bench-voice
+on:
+  push:
+    branches: [curious-voice]
+permissions:
+  contents: read
+jobs:
+  mlx:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - run: sysctl -n machdep.cpu.brand_string hw.memsize hw.ncpu; df -h / | tail -1; python3 --version; which uv whisper-cli ffmpeg || true
+      - run: python3 -m venv /tmp/v && /tmp/v/bin/pip -q install mlx-audio==0.6.4 soundfile "numpy<3"
+      - run: /tmp/v/bin/python bench_mlx.py 10
+      - run: /tmp/v/bin/python bench_mlx.py 25
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with: {name: mlx, path: "out*.wav", retention-days: 2}
+  cpu:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - run: python3 -m venv /tmp/v && /tmp/v/bin/pip -q install torch torchaudio --index-url https://download.pytorch.org/whl/cpu && /tmp/v/bin/pip -q install voxcpm soundfile
+      - run: /tmp/v/bin/python bench_cpu.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with: {name: cpu, path: "cpu*.wav", retention-days: 2}
