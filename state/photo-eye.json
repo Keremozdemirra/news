@@ -1607,6 +1607,66 @@
    "why": "U.S. Capitol building, home of the House and Senate, clear daytime view",
    "file": "U.S. Capitol east front in 2020.jpg",
    "at": "2026-12-11T21:12:16+00:00"
+  },
+  "980968c7741b1cd74817": {
+   "ok": false,
+   "why": "Brazilian home interior with wooden cupboard and religious pictures; unrelated to the US Senate or Congress.",
+   "file": "Brazil Nordest House interior.jpg",
+   "at": "2026-12-11T21:21:56+00:00"
+  },
+  "76bf2dff70c91fd2d834": {
+   "ok": true,
+   "why": "US Capitol building, east front with Senate wing and dome, the institution's own building",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-11T21:22:14+00:00"
+  },
+  "0664ab248f895f55a0e7": {
+   "ok": true,
+   "why": "US Capitol dome in Washington, the Congress building where the Senate and House sit.",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-11T21:22:25+00:00"
+  },
+  "dfc55d27a15203894015": {
+   "ok": true,
+   "why": "US Capitol building east front, the institution's own building where the Senate and House sit.",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-11T21:22:34+00:00"
+  },
+  "34f85b2afd3f51d52d7a": {
+   "ok": true,
+   "why": "The U.S. Capitol dome, home of the House and Senate, the institutions in the story.",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-11T21:22:44+00:00"
+  },
+  "9a2d33dde9aac0a915c9": {
+   "ok": true,
+   "why": "US Capitol dome with American flag, the Congress building where the House and Senate vote.",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-11T21:22:55+00:00"
+  },
+  "a556fd5b55f8c1d259d8": {
+   "ok": true,
+   "why": "The U.S. Capitol building at sunset, home of the Congress and Senate named in the story",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-11T21:23:05+00:00"
+  },
+  "24152494ad7d06b95638": {
+   "ok": true,
+   "why": "US Capitol dome at dusk, the Congress building where the Senate and House vote",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-11T21:23:16+00:00"
+  },
+  "e591322f6cf6aa975cd1": {
+   "ok": true,
+   "why": "US Capitol dome in clear daylight, the Congress building where the Senate votes.",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-11T21:23:27+00:00"
+  },
+  "5e2f2e70a9361dc91055": {
+   "ok": true,
+   "why": "The US Capitol building, home of Congress, clearly matching a House and Senate spending story.",
+   "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
+   "at": "2026-12-11T21:23:38+00:00"
   }
  },
  "days": {
@@ -1616,8 +1676,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 181,
-   "refused": 88,
+   "calls": 191,
+   "refused": 89,
    "error": 0
   }
  }

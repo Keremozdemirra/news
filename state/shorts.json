@@ -326,6 +326,35 @@
    "media": "2026-12-11-1712-short-2026-12-11-1318-1",
    "video_id": "RN6uCUBvzVs",
    "url": "https://youtube.com/shorts/RN6uCUBvzVs"
+  },
+  "2026-12-11-1920-1": {
+   "at": "2026-12-11T21:27:34+00:00",
+   "headline": "Senate advances House stopgap bill ahead of midnight shutdown deadline",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.4,
+    "parts": {
+     "importance": 3.0,
+     "audience": 2.4
+    },
+    "threshold": 3.5,
+    "left": 1,
+    "late": true,
+    "rank": 20,
+    "voiced": true,
+    "why": "late in the day, the next good story"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Senate advances House stopgap bill before deadline",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-11-2127-short-2026-12-11-1920-1",
+   "video_id": "M9tBkTP77Yo",
+   "url": "https://youtube.com/shorts/M9tBkTP77Yo"
   }
  },
  "build_date": "2026-11-28",
