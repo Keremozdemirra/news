@@ -539,6 +539,24 @@
    "why": "Distant view of Michigan Stadium with block M and Crisler Center in Ann Arbor, the story's place",
    "file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
    "at": "2026-12-11T00:16:18+00:00"
+  },
+  "8188c32ff6f863c52775": {
+   "ok": false,
+   "why": "Protest advert truck with Palantir-out poster before Victoria Tower; a poster, not the contract or company.",
+   "file": "Palantir Out of the NHS, Victoria Tower 2026-11-12.jpg",
+   "at": "2026-12-11T00:49:54+00:00"
+  },
+  "21639e68f0062ef113ea": {
+   "ok": true,
+   "why": "Government Offices Great George Street, HM Treasury's Westminster home, shown as a street view of the building.",
+   "file": "Government Offices Great George Street - Westminster.jpg",
+   "at": "2026-12-11T00:49:58+00:00"
+  },
+  "6a5a262c62e240a08531": {
+   "ok": true,
+   "why": "Government Offices Great George Street, the building that houses HM Treasury, which the story names.",
+   "file": "Government Offices on Great George Street.jpg",
+   "at": "2026-12-11T00:50:14+00:00"
   }
  },
  "days": {
@@ -548,8 +566,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 3,
-   "refused": 1,
+   "calls": 6,
+   "refused": 2,
    "error": 0
   }
  }

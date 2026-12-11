@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-11-0050-1",
+ "batch": "2026-12-11-0050",
+ "n": 1,
+ "created": "2026-12-11T00:50:09+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "HM Treasury approves £570m for Palantir's NHS data platform contract\n\nPalantir · Business\n\nThe National Audit Office found the contract now costs more than three times the original sum, past half a billion pounds. The Treasury approval came last month despite anger at Palantir's work for the Israeli military and for Donald Trump's ICE immigration crackdown.\n\nReported by The Guardian; Financial Times.\nFull article and sources: boardread.news/s/2026-12-11-0050-1\n\nSend this on if you sell to the NHS or track Palantir.\n\n#palantir #hmtreasury #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office"
+ ],
+ "links": [
+  "https://www.ft.com/content/d4fa8904-69e1-43eb-86dd-60046a0d1690?syn-25a6b1a6=1",
+  "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office"
+ ],
+ "headlines": [
+  "HM Treasury approves £570m for Palantir's NHS data platform contract"
+ ],
+ "share_for": "if you sell to the NHS or track Palantir",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.048,
+ "figure": "£570m",
+ "company": "Palantir",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "NHS hospital",
+ "orgs": [
+  "Palantir",
+  "National Audit Office",
+  "HM Treasury"
+ ],
+ "venue": "HM Treasury",
+ "logo_names": [
+  "Palantir"
+ ],
+ "dek": "The National Audit Office found the contract now costs more than three times the original sum, past half a billion pounds.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Uptake of the software has been uneven and that the benefits have been hard to quantify. The Treasury approval came last month despite anger at Palantir's work for the Israeli military and for Donald Trump's ICE immigration crackdown.",
+ "supported": "ed5d43e13228",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-11T00:01:10+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-11T00:01:41+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 21,
+    "s": "£570m",
+    "quote": "Cost of Palantir’s NHS data contract triples to £570m.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
+  "https://www.ft.com/content/d4fa8904-69e1-43eb-86dd-60046a0d1690?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Palantir",
+   "file": "Palantir Technologies logo.svg",
+   "licence": "Public domain",
+   "creator": "Palantir Technologies.\n\nThe original uploader was KarimKoueider at English Wikipedia.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Palantir_Technologies_logo.svg",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-11T00:50:09+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Government Offices Great George Street - Westminster.jpg",
+  "kind": "place",
+  "why": [
+   "photo 'Government Offices Great George Street - Westminster.jpg' shows nothing the headline or dek names",
+   "photo 'Government Offices Great George Street - Westminster.jpg' names ['uk'], which the story does not"
+  ],
+  "at": "2026-12-11T00:50:16+00:00"
+ }
+}

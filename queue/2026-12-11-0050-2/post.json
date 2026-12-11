@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-11-0050-2",
+ "batch": "2026-12-11-0050",
+ "n": 2,
+ "created": "2026-12-11T00:50:22+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Swiss National Bank holds key rate at 0% in last decision of 2026\n\nSwiss National Bank · Economy\n\nThe Swiss rate sits at zero while President Donald Trump says he wants the world's lowest interest rates. Trump argues that high interest rates stifle growth and threaten a fiscal \"disaster.\"\n\nReported by CNBC; The New York Times.\nFull article and sources: boardread.news/s/2026-12-11-0050-2\n\nSend this on if you track central banks or hold Swiss assets.\n\n#interestrates #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+  "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html"
+ ],
+ "headlines": [
+  "Swiss National Bank holds key rate at 0% in last decision of 2026"
+ ],
+ "share_for": "if you track central banks or hold Swiss assets",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.032,
+ "figure": "0%",
+ "company": "Swiss National Bank",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Swiss National Bank"
+ ],
+ "venue": "Swiss National Bank",
+ "logo_names": [
+  "Swiss National Bank"
+ ],
+ "dek": "The Swiss rate sits at zero while President Donald Trump says he wants the world's lowest interest rates.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump argues that high interest rates stifle growth and threaten a fiscal \"disaster.\" Few economists agreed with that argument.",
+ "supported": "5a0561558584",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-09T19:05:35+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-10T16:11:12+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 38,
+    "s": "0%",
+    "quote": "… held its key interest rate at 0% in its final monetary policy …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+  "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Swiss National Bank",
+   "file": "SNB-Logo-positiv-blau.svg",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SNB-Logo-positiv-blau.svg",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-11T00:50:22+00:00",
+ "story": ""
+}

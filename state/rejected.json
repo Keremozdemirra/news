@@ -49,26 +49,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-surveillance-the-fed-decides-12-9-2026-video": {
-  "at": "2026-12-09T23:52:11+00:00",
-  "n": 3,
-  "why": "repeats recent headline R13"
- },
- "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html": {
-  "at": "2026-12-09T23:52:11+00:00",
-  "n": 3,
-  "why": "same event as story 4"
- },
- "https://www.straitstimes.com/business/companies-markets/sp-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes": {
-  "at": "2026-12-09T23:52:11+00:00",
-  "n": 1,
-  "why": "repeats recent headline R27"
- },
- "https://fortune.com/2026/12/09/democrats-dont-want-to-vote-for-republican-stock-trading-ban-trump-corruption-nvidia/": {
-  "at": "2026-12-09T23:52:11+00:00",
-  "n": 1,
-  "why": "same event as story 11"
- },
  "https://www.japantimes.co.jp/business/2026/12/10/economy/fed-rate-hikes-warsh-inflation/": {
   "at": "2026-12-10T01:00:58+00:00",
   "n": 4,
@@ -503,5 +483,10 @@
   "at": "2026-12-10T23:38:06+00:00",
   "n": 2,
   "why": "repeats recent headline R3"
+ },
+ "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements": {
+  "at": "2026-12-11T00:49:44+00:00",
+  "n": 3,
+  "why": "same event as story 0"
  }
 }
