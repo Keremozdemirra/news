@@ -16,6 +16,8 @@
   "live-verify-stale",
   "qa-gate-kept",
   "quality-drift",
+  "silent-fb-stories",
+  "silent-ig-stories",
   "strong-story-held",
   "trial-unavailable",
   "videogate"
@@ -30,6 +32,6 @@
   "silent-fb-stories": "No story went out on the Page for 3 hours (last 11 Dec 12:11 UTC).",
   "live-verify-stale": "The live check has not run since 2026-12-10 07:58 UTC.",
   "qa-gate-kept": "The QA gate kept 1 post off social in the last 24 hours (web only): 2026-12-10-1741-2 'Lawmaker says FBI jobs portal hack hit at least 10': other: The cover headline reads 'Lawmaker says FBI portal hack hit at least 100,000' and stops without 'people'. It also drops 'jobs' from t.",
-  "quality-drift": "Writer quality drift on 2026-12-11: the voice gate rejects 26% of the writer's output (82 of 312) against 8% over the previous 7 days. Writers that day: {'claude-sonnet-5-5': 35}"
+  "quality-drift": "Writer quality drift on 2026-12-11: the voice gate rejects 26% of the writer's output (85 of 321) against 8% over the previous 7 days. Writers that day: {'claude-sonnet-5-5': 35}"
  }
 }

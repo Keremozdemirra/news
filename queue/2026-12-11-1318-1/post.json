@@ -228,6 +228,13 @@
    "at": "2026-12-11T14:03:17+00:00",
    "video": true,
    "format": "video"
+  },
+  "telegram": {
+   "id": "200",
+   "url": "https://t.me/boardread/200",
+   "at": "2026-12-11T15:10:58+00:00",
+   "video": true,
+   "format": "video"
   }
  }
 }
