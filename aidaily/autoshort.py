@@ -493,7 +493,35 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
             order.append(people.pop(0))
         if places:
             order.append(places.pop(0))
-    return order
+    clip = story_clip(post, tmp) if fetch else None
+    return ([clip] + order[:MAX_PICTURES - 1]) if clip else order
+
+
+CLIP_SECONDS = 24  # enough moving picture for the clip to come back two or three times without repeating a frame
+
+
+def story_clip(post, tmp):
+    """The story's own moving footage as a picture dict (path: a still of it; clip: the segment), or None. Only a clip found by
+    searching for this story (broll.discover: its subject in the clip's title, two more headline words), never the library's
+    generic B-roll: footage of something else is no better than a photo (owner, 11 Dec 2026)."""
+    from . import broll
+    try:
+        c = broll.discover(post)
+        if not c:
+            return None
+        seg = broll.fetch(c, Path(tmp) / "clip.mp4", min(CLIP_SECONDS, broll.usable(c)))
+        still = Path(tmp) / "clip.jpg"
+        N.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1", "-i", str(seg), "-frames:v", "1", "-q:v", "2", str(still)])
+    except Exception as e:  # noqa: BLE001  no footage is a normal outcome: the photos carry the Short
+        print(f"autoshort: story footage: {str(e)[:140]}")
+        return None
+    from . import footage as F
+    print(f"autoshort: story footage {c['id']} ({c['source']}, {c['date']})")
+    # the clip is the story's own, not archive B-roll: its credit drops the library's "Archive footage" label
+    return dict(path=still, clip=dict(path=seg, seconds=F.probe(str(seg))[0], id=c["id"]),
+                credit=broll.credit(c).removeprefix(broll.LABEL + ". "),
+                fx=0.5, fy=0.45, face=False, z=1.0, file="", name=c["id"], kind="footage", anchor_name=post.get("company") or post.get("person") or "",
+                footage=dict(id=c["id"], source=c["source"], page=c["page"], licence=c["licence"]))
 
 
 QUOTED = re.compile(r"[\"\u201c]([^\"\u201d]{20,140})[\"\u201d]")

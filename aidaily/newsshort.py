@@ -830,6 +830,30 @@ def beat_video(tmp, name, ph, move, seconds, layers):
     return out
 
 
+def clip_beat(tmp, name, clip, offset, seconds, base, layers, fx=0.5):
+    """One beat of the story's own footage: the clip from `offset`, cover-cropped to the frame (it moves on its own, so no camera
+    move), the base layer and the timed layers on top, exactly as beat_video lays them."""
+    from . import broll
+    out = Path(tmp) / f"{name}.mp4"
+    j = json.loads(run_bytes(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "json", str(clip["path"])]))
+    sw, sh_ = j["streams"][0]["width"], j["streams"][0]["height"]
+    n = lambda: f"-loop 1 -framerate {FPS} -t {seconds + 0.2:.3f}".split()  # noqa: E731
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{offset:.3f}", "-i", str(clip["path"])] + n() + ["-i", str(base)]
+    for png, *_ in layers:
+        cmd += n() + ["-i", str(png)]
+    bg = broll.background(sw, sh_, W, H, round(seconds + 0.2, 3), FPS, fx, src="[0:v]tpad=stop_mode=clone:stop_duration=6,", out="[win]")
+    chain = [bg, "[1:v]format=rgba[bl]",
+             "[win][bl]overlay=0:0:format=auto[b0]"]
+    last = "b0"
+    for k, (_, t0, t1, rise) in enumerate(layers):
+        fc, y = layer_chain(k + 2, f"l{k}", t0, t1, rise)
+        chain += [fc, f"[{last}][l{k}]overlay=x=0:y='{y}':format=auto:eval=frame[b{k + 1}]"]
+        last = f"b{k + 1}"
+    chain.append(f"[{last}]trim=duration={seconds:.3f},setpts=PTS-STARTPTS,fps={FPS},format=yuv420p[v]")
+    run(cmd + ["-filter_complex", ";".join(chain), "-map", "[v]", "-an", "-t", f"{seconds:.3f}"] + BM.BEAT_ENC + [str(out)])
+    return out
+
+
 def assemble(tmp, beats, captions, wav, total, out_mp4, hidden=()):
     tmp = Path(tmp)
     lst = tmp / "beats.txt"
@@ -1245,7 +1269,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     jobs.append(("headline", headline_layer(spec["headline"], spec["topic"])))
     layers = shoot_all(tmp, jobs)
 
-    prepared, beats = {}, []
+    prepared, beats, clip_at = {}, [], {}
     if spec.get("logo"):
         lg = spec["logo"]
         pic0 = spec["pics"][plan[0]["pic"]]
@@ -1301,6 +1325,13 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         if sh.get("callout"):
             c0, c1 = callout_window(sh, words, seconds)
             timed.append((layers[f"call{k}"], c0, c1, 30))
+        if pic.get("clip"):  # the story's own footage: each return to it plays on from where it left off
+            off = clip_at.get(sh["pic"], 0.0)
+            if off + seconds > pic["clip"]["seconds"] - 0.3:
+                off = 0.0
+            clip_at[sh["pic"]] = off + seconds
+            beats.append(clip_beat(tmp, f"beat{k}", pic["clip"], off, seconds, layers[f"base{k}"], timed, g("fx", 0.5)))
+            continue
         beats.append(beat_video(tmp, f"beat{k}", ph, move, seconds, timed))
 
     cap_from = hook_end - 0.05  # captions take over where the headline leaves

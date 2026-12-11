@@ -66,7 +66,8 @@ def discover(post, now=None, log=None):
         c, _ = F.match(post, now, log=log)
         if not c:
             return None
-        url = {"nasa": lambda: F.nasa_files(c)[0][0], "commons": lambda: c["url"], "archive": lambda: F.archive_file(c)}[c["source"]]()
+        url = {"nasa": lambda: F.nasa_files(c)[0][0], "commons": lambda: c["url"], "archive": lambda: F.archive_file(c),
+               "dvids": lambda: F.dvids_file(c)}[c["source"]]()
         if not url:
             return None
         dur, height = F.probe(url)
@@ -74,7 +75,8 @@ def discover(post, now=None, log=None):
             return None
         start = F.pick_start(url) if c["source"] == "nasa" else 0.0
         seconds = int(min(dur, start + 90))
-        if seconds - start < 8 or F.shows_people(url, start, min(seconds - start, 30)):
+        official = c["source"] in F.OFFICIAL  # officials at work on their government's own camera may be on screen
+        if seconds - start < 8 or (not official and F.shows_people(url, start, min(seconds - start, 30))):
             return None
     except Exception as e:  # noqa: BLE001  no footage is a normal outcome: the photo moves instead
         if log is not None:
@@ -83,7 +85,7 @@ def discover(post, now=None, log=None):
     who = re.sub(r"\s+", " ", c["creator"]).strip() if c["source"] != "nasa" else (c["creator"] if c["creator"].startswith("NASA") else "NASA")
     clip = {"id": f"{c['source']}-{re.sub(r'[^a-z0-9]+', '-', c['id'].lower()).strip('-')[:60]}", "source": c["source"], "url": url,
             "file": c["id"].removeprefix("File:"), "licence": c["licence"] if c["source"] != "archive" else "public domain",
-            "author": who, "page": c["page"], "date": c["date"].date().isoformat(), "start": start, "seconds": seconds, "people": False,
+            "author": who, "page": c["page"], "date": c["date"].date().isoformat(), "start": start, "seconds": seconds, "people": official,
             "match": ".", "dynamic": True, "for": [post["headlines"][0]], "age": c.get("age", ""), "audio": False,
             "alt": c["title"], "checked": (now or __import__("datetime").datetime.now()).date().isoformat()}
     record(clip)
@@ -94,7 +96,7 @@ def credit(clip):
     """What the licence needs, after the label. CC BY: creator, licence, source, and that it was changed."""
     who = clip.get("author") or "unknown author"
     lic = clip["licence"]
-    src = {"nasa": "NASA", "archive": "the Internet Archive"}.get(clip["source"], "Wikimedia Commons")
+    src = {"nasa": "NASA", "archive": "the Internet Archive", "dvids": "DVIDS"}.get(clip["source"], "Wikimedia Commons")
     if lic.startswith("CC0"):
         tail = f"Video: {who}, CC0, via {src}"
     elif lic.startswith("CC BY"):

@@ -42,6 +42,8 @@ THIRD_PARTY_RIGHTS = re.compile(r"courtesy|copyright|©|licensed|used with permi
 # a talking head or a meeting is not footage of an event, and it carries speaker likenesses we cannot clear
 NOT_BROLL = re.compile(r"news conference|briefing|press conference|hangout|live (?:\w+ )?(?:coverage|stream)|town hall|"
                        r"interview|podcast|trailer|promo|music|song|full replay|webcast", re.I)
+OFFICIAL = {"dvids", "nasa"}  # a government's own footage: people on screen are officials at work, not likenesses to clear
+PROMO = re.compile(r"trailer|promo|music|song|podcast|full replay", re.I)
 # Commons "public domain" is the uploader's claim; we accept it only when the credit names a US federal author
 US_GOV = re.compile(r"\bNASA\b|NOAA|U\.?S\.? (?:Navy|Army|Air Force|Marine|Coast Guard|Department|Geological|Forest|"
                     r"Fish|Space Force|Government)|United States (?:Navy|Army|Air Force|Department|Government)|"
@@ -293,15 +295,61 @@ def archive_file(c):
     return f"{ARCHIVE_API}/download/{urllib.parse.quote(c['id'])}/{urllib.parse.quote(mp4[0]['name'])}" if mp4 else ""
 
 
+# ---- DVIDS: the Department of Defense's own footage, public domain as a work of US federal employees ------------------
+# Its API needs a key; the site's RSS search does not. Search results mix photos and videos, so only /video/ links count. The page
+# names the licence and links the CloudFront MP4; a page that does not say PUBLIC DOMAIN, or says courtesy or copyright, is refused.
+DVIDS = "https://www.dvidshub.net"
+DVIDS_UA = {"User-Agent": "Mozilla/5.0 (compatible; boardread.news build; +https://boardread.news/about/)"}
+
+
+def dvids_candidates(post, now):
+    import xml.etree.ElementTree as ET
+    from email.utils import parsedate_to_datetime
+    seen = set()
+    for q in queries(post)[:3]:
+        raw = _get_ua(f"{DVIDS}/rss/search?q={urllib.parse.quote(q)}&type=video", DVIDS_UA)
+        for it in ET.fromstring(raw).iter("item"):
+            link = it.findtext("link") or ""
+            if "/video/" not in link or link in seen:
+                continue
+            seen.add(link)
+            try:
+                date = parsedate_to_datetime(it.findtext("pubDate") or "").astimezone(timezone.utc)
+            except (TypeError, ValueError):
+                date = None
+            yield {"source": "dvids", "id": link.rstrip("/").split("/video/")[1].split("/")[0], "title": it.findtext("title") or "",
+                   "desc": it.findtext("description") or "", "date": date, "creator": it.findtext("author") or "",
+                   "licence": "public domain (US Department of Defense)", "page": link}
+
+
+def _get_ua(url, headers, timeout=30):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=timeout) as r:
+        return r.read()
+
+
+def dvids_check(c):
+    m = THIRD_PARTY_RIGHTS.search(f"{c['title']} {c['desc']}")
+    return [f"third-party marker {m.group(0)!r}"] if m else []
+
+
+def dvids_file(c):
+    """The MP4 on the clip's page, or '' when the page does not mark it public domain."""
+    html = _get_ua(c["page"], DVIDS_UA).decode("utf-8", "replace")
+    if "PUBLIC DOMAIN" not in html.upper():
+        return ""
+    m = re.search(r"https://[a-z0-9]+\.cloudfront\.net/video/[^\"']+?\.mp4", html)
+    return m.group(0) if m else ""
+
+
 # ---- the match -------------------------------------------------------------------------------------------------
 
-def match(post, now=None, sources=("nasa", "commons", "archive"), log=None):
+def match(post, now=None, sources=("dvids", "nasa", "commons", "archive"), log=None):
     """The best clip for a post, or None. Returns (candidate, rejected) where rejected is a list of
     (title, reason) for the log. Never raises on a network failure: no footage is a normal outcome."""
     now = now or datetime.now(timezone.utc)
     log = log if log is not None else []
     found = []
-    gens = {"nasa": nasa_candidates, "commons": commons_candidates, "archive": archive_candidates}
+    gens = {"nasa": nasa_candidates, "commons": commons_candidates, "archive": archive_candidates, "dvids": dvids_candidates}
     for s in sources:
         try:
             cands = list(gens[s](post, now))
@@ -310,12 +358,13 @@ def match(post, now=None, sources=("nasa", "commons", "archive"), log=None):
             continue
         for c in cands:
             why = None
-            if NOT_BROLL.search(c["title"]):
+            # an official speaking is the story when the source is the government's own camera (owner, 11 Dec 2026)
+            if (PROMO if s in OFFICIAL else NOT_BROLL).search(c["title"]):
                 why = "press conference, briefing, live stream or promo, not footage of an event"
             elif not c["date"] or not age_class(c["date"], now, c.get("max_days", ARCHIVE_DAYS)):
                 why = "undated, in the future or older than three years"
             else:
-                bad = {"nasa": nasa_check, "archive": archive_check}.get(s, commons_check)(c)
+                bad = {"nasa": nasa_check, "archive": archive_check, "dvids": dvids_check}.get(s, commons_check)(c)
                 if bad:
                     why = "; ".join(bad)
                 else:
@@ -338,6 +387,8 @@ def credit(c):
     and a note that the work was changed; NASA asks to be named as the source."""
     if c["source"] == "nasa":
         return f"Video: {c['creator']}" if c["creator"].startswith("NASA") else "Video: NASA"
+    if c["source"] == "dvids":
+        return f"Video: {re.sub(r'\s+', ' ', c['creator']).strip() or 'US Department of Defense'}, DVIDS, public domain"
     if c["source"] == "archive":
         return f"Video: {re.sub(chr(32) + '+', chr(32), c['creator']).strip() or 'US federal agency'}, public domain, via the Internet Archive"
     who = re.sub(r"\s+", " ", c["creator"]).strip() or "unknown author"
@@ -386,7 +437,7 @@ def pick_start(path, scan=45):
 def overlay_meta(c):
     """What video.plan() needs to know about the clip: the on-screen label and credit, and the proof (source, licence, page)."""
     d = c["date"]
-    name = "NASA" if c["source"] == "nasa" else "Commons"
+    name = {"nasa": "NASA", "dvids": "DVIDS"}.get(c["source"], "Commons")
     tag = f"Video · {name} · {d:%-d %b}" if c["age"] == "event" else f"Archive video · {d:%b %Y}"
     return {"tag": tag, "credit": credit(c), "source": c["source"], "licence": c["licence"], "page": c["page"], "id": c["id"]}
 

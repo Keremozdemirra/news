@@ -175,7 +175,7 @@ def choose_footage(post, seconds, fetch=True):
             if v.get("footage") and v.get("at") and _dt(v["at"]) > cut]
     used += [p["video"]["footage"]["id"] for p, _ in desk.posts()
              if (p.get("video") or {}).get("footage") and (desk._stamp(p.get("created", "")) or cut) > cut]
-    clip = broll.pick(post["headlines"][0], used=used, min_seconds=min(seconds, 8), seed=post["id"])
+    clip = broll.best(post, used=used, min_seconds=min(seconds, 8), seed=post["id"])  # the story's own clip first, B-roll after
     if not clip:
         return None
     ok, why = broll.still_ok(clip)
