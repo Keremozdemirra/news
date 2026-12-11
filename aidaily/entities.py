@@ -8,6 +8,7 @@ whose metadata names a photo agency is skipped even when Commons lists it as
 free: on 2026-09-28 every TechCrunch photo of Dario Amodei on Commons said
 CC BY 2.0 while its EXIF said "2023 Getty Images".
 """
+import difflib
 import html
 import json
 import unicodedata
@@ -1411,6 +1412,7 @@ def venue_files(claims, label=""):
 # a person's own Commons category (P373) by (subject, role): fresh_photo reads it to tell a file filed under the person
 # from a namesake's. Files kept on the title alone (the name and a date, no "portrait") are checked against who they depict.
 PERSON_CATS = {}
+CAT_SPELLINGS = {}  # that category -> the other spellings its subcategories use
 RELAXED = set()
 FILE_NOISE = re.compile(r"^(?:crop(?:ped)?|edit(?:ed)?|retouched|rotated|version|v?\d+|dsc\w*|img\w*|p\d+|jpe?g|"
                         r"jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|"
@@ -1423,6 +1425,26 @@ def _bare(filename, names):
     for n in sorted((_flat(x) for x in names), key=len, reverse=True):
         t = t.replace(" " + n + " ", " ")
     return not any(not FILE_NOISE.match(w) for w in t.split())
+
+
+def _respelled(name, subcats):
+    """Other spellings of a person's name that the subcategories of their own Commons category use: the category "Gadi Eisenkot"
+    holds "Gadi Eizenkot by year" and "Portrait photographs of Gadi Eizenkot", so every portrait of him was dropped for not naming
+    him and his story ran with a building (11 Dec 2026). The same number of words, one of them identical and the rest nearly so."""
+    mine, out = _flat(name).split(), []
+    for c in subcats:
+        m = re.match(r"(?:official )?portrait(?:s| photographs?) of (.+)$", c, re.I) or re.match(r"(.+) by year$", c, re.I)
+        theirs = _flat(m.group(1)).split() if m else []
+        if len(theirs) == len(mine) >= 2 and theirs != mine and set(theirs) & set(mine) and all(
+                difflib.SequenceMatcher(None, a, b).ratio() >= 0.8 for a, b in zip(mine, theirs)):
+            out.append(m.group(1).strip())
+    return list(dict.fromkeys(out))
+
+
+def _nameless_crop(filename):
+    """A crop whose title is an archive number and no words ("160804-D-PB383-018 (28695500081) (cropped).jpg")."""
+    words = _flat(re.sub(r"\.\w{2,4}$", "", filename)).split()
+    return "cropped" in words and all(FILE_NOISE.match(w) or len(re.sub(r"\d", "", w)) <= 2 for w in words)
 
 
 def _category(cat):
@@ -1627,6 +1649,9 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
             # level never reached (Kim Jong Un: one candidate, an agency's)
             top_files, top_cats = _category(cats[0])
             main = top_files
+            more = [x for form in list(forms) for x in _respelled(form, top_cats)]
+            forms += [x for x in dict.fromkeys(more) if _flat(x) not in {_flat(y) for y in forms}]
+            CAT_SPELLINGS[cats[0]] = forms[1:]
             for c in top_cats:
                 if re.match(r"(?:official )?portrait(?:s| photographs?)\b", c, re.I) and len(portraits) < 100:
                     portraits += _category(c)[0]
@@ -1658,6 +1683,9 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
             return any(phrase_in(x, f) for x in forms)
 
         def keep(f):
+            # the portrait category is Commons' own word for who is shown; a crop in it needs no name in its title
+            if f in portraits and _nameless_crop(f):
+                return True
             # beyond the Wikidata image, only files whose names say they are a picture of the person: a crop, a portrait,
             # an official photo, or the name and nothing but dates and numbers ("Kim Jong-un (2023-09-13).jpg"). A Commons
             # category also holds protest signs, cartoons and posters about a politician, and one of those once landed
@@ -1667,7 +1695,9 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
             if FACE.search(f):
                 return True
             if _bare(f, forms):
-                RELAXED.add(f)
+                # in the portrait category Commons has already said who it shows; elsewhere the title is the only word for it
+                if f not in portraits or OLD_TITLE.search(f):
+                    RELAXED.add(f)
                 return True
             return False
         files = lead + [f for f in dict.fromkeys(portraits + main + years + searched) if f not in lead and keep(f)]
@@ -1967,13 +1997,11 @@ OLD_PORTRAIT_FROM = 2000  # a person's photo older than 2008 is the last resort;
 def _filed_under(raw_cats, cat):
     """True when one of the file's Commons categories is the person's own category, or one of its standard children
     ("Kim Jong-un in 2019", "Portraits of Kim Jong-un"): a namesake's files sit under the namesake's category."""
-    c = _flat(cat)
-    if not c:
-        return False
-    for x in (raw_cats or "").split("|"):
-        f = _flat(x)
-        if f == c or f.startswith(c + " in ") or f in (f"portraits of {c}", f"portrait photographs of {c}", f"official portraits of {c}"):
-            return True
+    for c in filter(None, (_flat(x) for x in [cat or "", *CAT_SPELLINGS.get(cat, ())])):
+        for x in (raw_cats or "").split("|"):
+            f = _flat(x)
+            if f == c or f.startswith(c + " in ") or f in (f"portraits of {c}", f"portrait photographs of {c}", f"official portraits of {c}"):
+                return True
     return False
 
 

@@ -145,6 +145,28 @@ class Person(unittest.TestCase):
         self.net.cats["Kim Jong-un"] = (["Kim Jong Il portrait.jpg"], [])
         self.assertNotIn("Kim Jong Il portrait.jpg", E.candidates("Kim Jong Un", True, role="North Korean leader"))
 
+    def test_the_spelling_of_the_persons_own_subcategories_counts_as_the_name(self):
+        # Wikidata and the story say Eisenkot, Commons files him as Eizenkot: the story ran with the Knesset's fence (11 Dec 2026)
+        N = self.net
+        N.add(item("Q9", "Gadi Eisenkot", P31=["Q5"], P373="Gadi Eisenkot", P18=["Eisenkot 2025.jpg"]), hit_for=["gadi eisenkot"],
+              description="Israeli politician")
+        crop = "160804-D-PB383-018 (28695500081) (cropped).jpg"
+        N.cats["Gadi Eisenkot"] = ([], ["Gadi Eizenkot by year", "Portrait photographs of Gadi Eizenkot", "Portraits of Hannah Eisenkot"])
+        N.cats["Portrait photographs of Gadi Eizenkot"] = ([crop, "CJCS Visit to Israel, May 2017.jpg", "Gadi Eizenkot portrait.jpg",
+                                                                  "Gadi Eizenkot (2016).jpg"], [])
+        N.cats["Gadi Eizenkot by year"] = ([], ["Gadi Eizenkot in 2024"])
+        N.cats["Gadi Eizenkot in 2024"] = (["160805-D-PB383-001 (cropped).jpg", "Gadi Eizenkot and Joseph Dunford (cropped).jpg"], [])
+        N.search["gadi eizenkot"] = ["Gadi Eizenkot 2019 official.jpg"]
+        got = E.candidates("Gadi Eisenkot", True, role="Israeli politician")
+        for good in (crop, "Gadi Eizenkot portrait.jpg", "Gadi Eizenkot 2019 official.jpg", "Gadi Eizenkot (2016).jpg"):
+            self.assertIn(good, got)
+        self.assertNotIn("Gadi Eizenkot (2016).jpg", E.RELAXED)
+        # no name and no portrait category, another person in it, or an event: not taken
+        for bad in ("160805-D-PB383-001 (cropped).jpg", "Gadi Eizenkot and Joseph Dunford (cropped).jpg", "CJCS Visit to Israel, May 2017.jpg"):
+            self.assertNotIn(bad, got)
+        self.assertTrue(E._filed_under("Gadi Eizenkot in 2024", "Gadi Eisenkot"))
+        self.assertEqual(E._respelled("Kim Jong Un", ["Kim Jong-il by year", "Portraits of Kim Jong-un"]), [])
+
     def test_files_kept_on_their_name_alone_are_marked_for_the_depicts_check(self):
         E.candidates("Kim Jong Un", True, role="North Korean leader")
         self.assertIn("Kim Jong-un (2025) 02.jpg", E.RELAXED)
