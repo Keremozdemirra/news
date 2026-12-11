@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-11-0016-1",
+ "batch": "2026-12-11-0016",
+ "n": 1,
+ "created": "2026-12-11T00:16:30+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
+   "credit": "Photo: Dwight Burdette, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Dwight Burdette",
+    "licence": "CC BY 3.0",
+    "file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Michigan_Stadium_and_Crisler_Arena%2C_Ann_Arbor%2C_Michigan.JPG",
+    "title": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Michigan is set to hire Jake Dickert from Wake Forest\n\nMichigan, Jake Dickert · Sport\n\nWake Forest coach Jake Dickert is in line to succeed Kyle Whittingham with the Wolverines. CBS Sports said Michigan is in line to take him from that team.\n\nReported by CBS Sports; ESPN.\nFull article and sources: boardread.news/s/2026-12-11-0016-1\n\nSend this on if you follow Michigan or Wake Forest football.\n\n#michigan #jakedickert #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/college-football/news/michigan-hires-jake-dickert-wolverines-football-coach-wake-forest/"
+ ],
+ "links": [
+  "https://www.cbssports.com/college-football/news/michigan-hires-jake-dickert-wolverines-football-coach-wake-forest/",
+  "https://www.cbssports.com/college-football/news/wake-forest-jake-dickert-10m-michigan/",
+  "https://www.espn.com/college-football/story/_/id/50744531/jake-dickert-michigan-wake-forest-questions"
+ ],
+ "headlines": [
+  "Michigan is set to hire Jake Dickert from Wake Forest"
+ ],
+ "share_for": "if you follow Michigan or Wake Forest football",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
+ "score": 7.931,
+ "figure": "",
+ "company": "Michigan",
+ "ticker": null,
+ "person": "Jake Dickert",
+ "person_role": "American college football coach, Wake Forest",
+ "image_query": "Michigan Stadium",
+ "orgs": [],
+ "venue": "Michigan Stadium",
+ "logo_names": [],
+ "dek": "Wake Forest coach Jake Dickert is in line to succeed Kyle Whittingham with the Wolverines.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "CBS Sports said Michigan is in line to take him from that team.",
+ "supported": "2f128998f49c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-10T20:39:41+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-10T22:42:45+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cbssports.com/college-football/news/michigan-hires-jake-dickert-wolverines-football-coach-wake-forest/",
+  "https://www.cbssports.com/college-football/news/wake-forest-jake-dickert-10m-michigan/",
+  "https://www.espn.com/college-football/story/_/id/50744531/jake-dickert-michigan-wake-forest-questions"
+ ],
+ "credit": "Photo: Dwight Burdette, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Dwight Burdette",
+  "licence": "CC BY 3.0",
+  "file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Michigan_Stadium_and_Crisler_Arena%2C_Ann_Arbor%2C_Michigan.JPG",
+  "title": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T00:16:30+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

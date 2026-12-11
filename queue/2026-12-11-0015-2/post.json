@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-11-0015-2",
+ "batch": "2026-12-11-0015",
+ "n": 2,
+ "created": "2026-12-11T00:15:13+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "North Korea says US and South Korea 'will pay dearly' over denuclearization\n\nThe warning from Pyongyang's foreign ministry followed two straight days of ballistic missile launches and called the disarmament demands a hostile act. The ministry said the calls force the country to give up its sovereignty, state and constitution.\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-11-0015-2\n\nSend this on if you do business in South Korea.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/pyongyang-warns-us-south-korea-will-pay-dearly-for-calls-to-drop-nuclear-programme"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/north-korea-nuclear-programme-warn-us-south-6709031",
+  "https://www.straitstimes.com/asia/east-asia/north-korea-says-it-will-keep-nuclear-weapons-under-any-circumstances",
+  "https://www.straitstimes.com/asia/east-asia/pyongyang-warns-us-south-korea-will-pay-dearly-for-calls-to-drop-nuclear-programme"
+ ],
+ "headlines": [
+  "North Korea says US and South Korea 'will pay dearly' over denuclearization"
+ ],
+ "cover": "North Korea says US, South Korea will pay dearly",
+ "share_for": "if you do business in South Korea",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.085,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "North Korea's foreign ministry",
+  "Korean Central News Agency"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The warning from Pyongyang's foreign ministry followed two straight days of ballistic missile launches and called the disarmament demands a hostile act.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The ministry said the calls force the country to give up its sovereignty, state and constitution.",
+ "supported": "0dbd605802d9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-10T13:02:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-10T23:28:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/pyongyang-warns-us-south-korea-will-pay-dearly-for-calls-to-drop-nuclear-programme",
+  "https://www.channelnewsasia.com/east-asia/north-korea-nuclear-programme-warn-us-south-6709031",
+  "https://www.straitstimes.com/asia/east-asia/north-korea-says-it-will-keep-nuclear-weapons-under-any-circumstances"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T00:15:13+00:00",
+ "story": ""
+}

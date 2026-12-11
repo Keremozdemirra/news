@@ -1,25 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T00:02:14+00:00",
-   "url": "https://www.cnbc.com/2026/12/08/cramer-says-higher-interest-rates-wont-fix-americas-inflation-problem.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/08/cramer-says-higher-interest-rates-wont-fix-americas-inflation-problem.html",
-    "https://www.smh.com.au/business/the-economy/how-data-centres-power-ai-and-higher-interest-rates-20261209-p61kpv.html?ref=rss&utm_medium=rss&utm_source=rss_business"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-09T00:02:14+00:00",
-   "url": "https://www.techmeme.com/261208/p58#a261208p58",
-   "urls": [
-    "https://www.ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming",
-    "https://www.techmeme.com/261208/p58#a261208p58",
-    "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-09T00:37:11+00:00",
    "url": "https://www.bloomberg.com/news/videos/2026-12-09/toomey-says-nvidia-probe-has-a-long-way-to-go-video",
    "urls": [
@@ -494,29 +475,7 @@
    "urls": [
     "https://www.straitstimes.com/business/companies-markets/sp-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-     "evidence": "FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-     "src": "fred:DFEDTAR",
-     "period": "2026-12-09"
-    },
-    {
-     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
-     "src": "fred:FEDFUNDS",
-     "period": "2026-11-01"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-10T00:21:24+00:00",
@@ -1625,6 +1584,16 @@
      "period": "2026-11"
     }
    ]
+  },
+  {
+   "at": "2026-12-11T00:12:13+00:00",
+   "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+    "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

@@ -1516,6 +1516,19 @@
    "alarms": [
     "the voice gate rejects 13% of the writer's output (56 of 436) against 5% over the previous 7 days"
    ]
+  },
+  "2026-12-11": {
+   "attempted": 11,
+   "rejected": 5,
+   "voice_rejected": 4,
+   "copied_cut": 8,
+   "rejected_by": {
+    "voice_tells": 4,
+    "other": 1
+   },
+   "models": {
+    "claude-sonnet-5-5": 11
+   }
   }
  },
  "shorts": {}

@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-11-0015-1",
+ "batch": "2026-12-11-0015",
+ "n": 1,
+ "created": "2026-12-11T00:15:09+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Don McLean, singer of American Pie, dies at 81\n\nDon McLean · Culture\n\nMcLean wrote Vincent, and American Pie became a 1971 hit.\n\nReported by Le Monde in English; Variety; BBC; The Guardian and 1 more.\nFull article and sources: boardread.news/s/2026-12-11-0015-1\n\n#donmclean #entertainment #culture\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/obituaries/article/2026/12/11/bye-bye-american-pie-singer-don-mclean-has-died-at-age-81_6800785_15.html"
+ ],
+ "links": [
+  "https://variety.com/2026/music/news/don-mclean-dead-american-pie-1236971742/",
+  "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+  "https://www.lemonde.fr/en/obituaries/article/2026/12/11/bye-bye-american-pie-singer-don-mclean-has-died-at-age-81_6800785_15.html",
+  "https://www.scmp.com/news/world/united-states-canada/article/3377656/don-mclean-who-wrote-masterpiece-eulogy-american-pie-dies-81",
+  "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie"
+ ],
+ "headlines": [
+  "Don McLean, singer of American Pie, dies at 81"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.063,
+ "figure": "81",
+ "company": "",
+ "ticker": null,
+ "person": "Don McLean",
+ "person_role": "American singer-songwriter, American Pie and Vincent",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "McLean wrote Vincent, and American Pie became a 1971 hit.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "d453b02d916d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "Variety",
+  "BBC",
+  "The Guardian",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-10T21:23:55+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-10T22:16:10+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-10T22:34:31+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-10T22:38:43+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-10T23:32:52+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 44,
+    "s": "81",
+    "quote": "Bye bye, American Pie: Singer Don McLean has died at age 81.",
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/obituaries/article/2026/12/11/bye-bye-american-pie-singer-don-mclean-has-died-at-age-81_6800785_15.html",
+    "primary": null,
+    "n": 5
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.lemonde.fr/en/obituaries/article/2026/12/11/bye-bye-american-pie-singer-don-mclean-has-died-at-age-81_6800785_15.html",
+  "https://variety.com/2026/music/news/don-mclean-dead-american-pie-1236971742/",
+  "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+  "https://www.scmp.com/news/world/united-states-canada/article/3377656/don-mclean-who-wrote-masterpiece-eulogy-american-pie-dies-81",
+  "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

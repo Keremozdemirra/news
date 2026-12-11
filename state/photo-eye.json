@@ -521,6 +521,24 @@
    "why": "Soccer player in pink Orlando Pride bib on pitch; file title identifies Alanna Kennedy, the story's subject.",
    "file": "Alanna Kennedy (28202540957).jpg",
    "at": "2026-12-10T23:39:20+00:00"
+  },
+  "bf362577bab41b950158": {
+   "ok": true,
+   "why": "Night view of the Reserve Bank of New Zealand building in Wellington, the institution's own premises.",
+   "file": "Reserve Bank of New Zealand building, Wellington.jpg",
+   "at": "2026-12-11T00:14:45+00:00"
+  },
+  "11f3619e526543882223": {
+   "ok": false,
+   "why": "Snowy car lot with semi-truck and trailer; stadium barely visible, no clear subject.",
+   "file": "Michigan Stadium and Chrysler Arena, Ann Arbor, MI, January 6, 2014.JPG",
+   "at": "2026-12-11T00:16:11+00:00"
+  },
+  "884da5fd7557923b5cb8": {
+   "ok": true,
+   "why": "Distant view of Michigan Stadium with block M and Crisler Center in Ann Arbor, the story's place",
+   "file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
+   "at": "2026-12-11T00:16:18+00:00"
   }
  },
  "days": {
@@ -528,6 +546,11 @@
    "calls": 96,
    "refused": 32,
    "error": 9
+  },
+  "2026-12-11": {
+   "calls": 3,
+   "refused": 1,
+   "error": 0
   }
  }
 }

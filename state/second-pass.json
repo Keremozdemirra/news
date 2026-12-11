@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T12:52:02+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T13:23:37+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T13:25:22+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,50 +1187,21 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T00:13:53+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T00:16:01+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-   "headline": "Broadcom is set to report earnings after an extended AI selloff",
-   "claim": "H",
-   "text": "Broadcom is set to report earnings after an extended AI selloff",
-   "why": "sources say report comes during selloff, not after",
-   "at": "2026-12-09T18:01:43+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-   "headline": "Hezbollah supporters block Lebanon roads in second week of standoff",
-   "claim": "H",
-   "text": "Hezbollah supporters block Lebanon roads in second week of standoff",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T18:01:43+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/dollar-steadies-ahead-expected-fed-hike-6642241",
-   "headline": "Dollar steadies as Fed is expected to raise rates",
-   "claim": "H",
-   "text": "Dollar steadies as Fed is expected to raise rates",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T18:01:43+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
-   "headline": "Hargreaves Lansdown cyber-attack affects potentially millions of clients",
-   "claim": "H",
-   "text": "Hargreaves Lansdown cyber-attack affects potentially millions of clients",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T18:01:43+00:00"
-  },
-  {
-   "url": "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/",
-   "headline": "Reflection Robotics launches with robot model for electronics factories",
-   "claim": "H",
-   "text": "The Seattle startup says its model can learn new precision workflows in a day, and it raised a $12 million seed round in July.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T18:01:43+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-09/lululemon-cuts-outlook-as-new-ceo-resets-expectations-video",
    "headline": "Lululemon lowers its outlook under new CEO Heidi O'Neill",
@@ -3744,6 +3703,51 @@
    "text": "Imane Khelif considered leaving boxing",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-10T23:39:03+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/obituaries/article/2026/12/11/bye-bye-american-pie-singer-don-mclean-has-died-at-age-81_6800785_15.html",
+   "headline": "Don McLean, singer of American Pie, dies at 81",
+   "claim": "S1",
+   "text": "Webster confirmed the death in a statement and described McLean as a member of the Songwriters Hall of Fame.",
+   "why": "Sources don't attribute the Hall of Fame description to Webster.",
+   "verdict": "line dropped",
+   "at": "2026-12-11T00:13:53+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+   "headline": "Australian attorney general's department hit by cyber-attack",
+   "claim": "C",
+   "text": "Attorney general's department hit by cyber-attack",
+   "why": "Drops 'Australian' qualifier from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T00:13:53+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+   "headline": "Australian attorney general's department hit by cyber-attack",
+   "claim": "H",
+   "text": "The federal department was hit as Woolworths stayed offline, part of a wave of hacks that has affected at least 15 companies across Australia.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T00:13:53+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/pyongyang-warns-us-south-korea-will-pay-dearly-for-calls-to-drop-nuclear-programme",
+   "headline": "North Korea says US and South Korea 'will pay dearly' over denuclearization",
+   "claim": "H",
+   "text": "The warning from Pyongyang's foreign ministry followed two straight days of ballistic missile launches and called the disarmament demands a hostile act.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T00:13:53+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/rbnz-urges-new-zealanders-have-second-bank-account-amid-cyber-disruption-risks-6709051",
+   "headline": "Reserve Bank of New Zealand urges customers to consider a second lender",
+   "claim": "H",
+   "text": "New Zealand's central bank says a backup bank relationship could protect people if a cyber attack or similar disruption hits their main lender.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T00:13:53+00:00"
   }
  ]
 }
