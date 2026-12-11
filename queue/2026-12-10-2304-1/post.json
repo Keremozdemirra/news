@@ -253,5 +253,26 @@
    "video": true,
    "format": "video"
   }
+ },
+ "metrics": {
+  "threads": {
+   "views": 2,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-11T23:01:34+00:00"
+  },
+  "facebook": {
+   "comments": 0,
+   "reactions": 0,
+   "at": "2026-12-11T23:01:38+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-11T23:01:41+00:00"
+  }
  }
 }
