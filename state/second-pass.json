@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T04:56:17+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T05:29:06+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T05:31:45+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,49 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T17:03:49+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T17:05:15+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/bank-of-japan-risks-fuelling-yen-weakness-as-intervention-worries-grow",
-   "headline": "Yen risks further weakness unless Bank of Japan sounds hawkish next week",
-   "claim": "H",
-   "text": "Yen risks further weakness unless Bank of Japan sounds hawkish next week",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T04:31:40+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3377506/memory-maker-rayson-hi-tech-opens-books-us137-million-hong-kong-ipo",
-   "headline": "Rayson Hi-Tech starts taking orders for a US$137 million Hong Kong IPO",
-   "claim": "H",
-   "text": "Rayson Hi-Tech starts taking orders for a US$137 million Hong Kong IPO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T04:31:40+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
-   "headline": "Iraq's media regulator bans Grand Theft Auto VI to protect children",
-   "claim": "H",
-   "text": "Iraq's media regulator bans Grand Theft Auto VI to protect children",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T04:31:40+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
-   "headline": "Two NFL teams can clinch playoff spots in Week 14",
-   "claim": "H",
-   "text": "Two NFL teams can clinch playoff spots in Week 14",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T04:33:28+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50733756/sorsby-taken-accountability-gambling-sooner",
-   "headline": "Brendan Sorsby says he should have taken accountability sooner",
-   "claim": "H",
-   "text": "Brendan Sorsby says he should have taken accountability sooner",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T04:33:28+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
    "headline": "US House passes bill banning Chinese cars for 15 years",
@@ -3753,6 +3713,50 @@
    "text": "US Senate Democrats probe Trump's use of $300 million TikTok settlement",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T16:56:13+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/11/imf-pressures-senegal-to-approve-2027-budget-to-unlock-22-billion-loan/",
+   "headline": "IMF board prepares to meet on $2.2 billion Senegal program, sources say",
+   "claim": "C",
+   "text": "IMF to meet on Senegal's $2.2 billion, sources say",
+   "why": "drops 'board' and 'prepares'; meeting stated as settled",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T17:03:49+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810",
+   "headline": "EU estimates its green bonds avoid 21.8 million tonnes of CO2 a year",
+   "claim": "C",
+   "text": "EU estimates bonds avoid 21.8 million tonnes CO2 a year",
+   "why": "drops 'green' qualifier from 'bonds'",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T17:03:49+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-senate-democrats-probe-trumps-use-300-million-tiktok-settlement-arch-6710921",
+   "headline": "Senate Democrats probe Trump's use of $300 million TikTok settlement",
+   "claim": "C",
+   "text": "Democrats probe Trump's $300 million TikTok settlement",
+   "why": "drops 'Senate', broadening who is probing",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T17:03:49+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "EU approves 22nd sanctions package against Russia",
+   "claim": "H",
+   "text": "EU approves 22nd sanctions package against Russia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T17:03:49+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
+   "headline": "Democrats seek ways to repeal Trump's tariffs",
+   "claim": "H",
+   "text": "Democrats are looking for ways to restrict the trade war, while the White House urges Congress to lock in some duties on vital industries.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T17:03:49+00:00"
   }
  ]
 }

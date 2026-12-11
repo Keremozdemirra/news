@@ -245,14 +245,14 @@
   "why": "repeats recent headline R25"
  },
  "http://www.africanews.com/2026/12/10/nobel-peace-laureate-navi-pillay-receives-prize-in-oslo-ceremony/": {
-  "at": "2026-12-11T10:56:46+00:00",
+  "at": "2026-12-11T17:04:34+00:00",
   "n": 2,
-  "why": "repeats recent headline R45"
+  "why": "repeats recent headline R64"
  },
  "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2811": {
-  "at": "2026-12-11T10:56:46+00:00",
+  "at": "2026-12-11T17:04:34+00:00",
   "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live": {
   "at": "2026-12-11T15:39:19+00:00",
@@ -396,6 +396,21 @@
  },
  "https://www.cbssports.com/nfl/news/nfl-week-14-underrated-games-steelers-jaguars-panthers-browns/": {
   "at": "2026-12-11T16:57:52+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-11T17:04:34+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-fury-vs-joshua-boxing-spurs-vs-celtics-nba-cup-final/": {
+  "at": "2026-12-11T17:05:15+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-zion-williamson-evan-mobley-julius-randle/": {
+  "at": "2026-12-11T17:05:15+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

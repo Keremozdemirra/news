@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-11-1704-2",
+ "batch": "2026-12-11-1704",
+ "n": 2,
+ "created": "2026-12-11T17:05:03+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "IMF building HR.jpg",
+   "credit": "Photo: International Monetary Fund, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "International Monetary Fund",
+    "licence": "Public domain",
+    "file": "IMF building HR.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg",
+    "title": "IMF building HR",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "IMF board prepares to meet on $2.2 billion Senegal program, sources say\n\nThe IMF expects Senegal to approve its 2027 budget to unlock the $2.2 billion, with other creditors such as the World Bank ready to help. The program could bring new funding to Senegal, a debt-ridden West African nation.\n\nReported by Africanews; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-11-1704-2\n\nSend this on if you follow Senegal's debt or IMF lending.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/11/imf-pressures-senegal-to-approve-2027-budget-to-unlock-22-billion-loan/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/11/imf-pressures-senegal-to-approve-2027-budget-to-unlock-22-billion-loan/",
+  "https://www.bloomberg.com/news/articles/2026-12-11/imf-board-to-meet-on-senegal-2-2-billion-loan-before-holidays"
+ ],
+ "headlines": [
+  "IMF board prepares to meet on $2.2 billion Senegal program, sources say"
+ ],
+ "share_for": "if you follow Senegal's debt or IMF lending",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "IMF building HR.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "IMF building HR.jpg",
+ "score": 9.07,
+ "figure": "$2.2 billion",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "IMF headquarters",
+ "orgs": [
+  "International Monetary Fund",
+  "World Bank"
+ ],
+ "venue": "International Monetary Fund",
+ "logo_names": [],
+ "dek": "The IMF expects Senegal to approve its 2027 budget to unlock the $2.2 billion, with other creditors such as the World Bank ready to help.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bloomberg reported that the IMF's executive board is preparing to meet on the program before its holiday recess, citing people familiar with the matter. The program could bring new funding to Senegal, a debt-ridden West African nation.",
+ "supported": "f6041959f73b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-11T12:18:41+00:00"
+  ],
+  [
+   "Africanews",
+   "2026-12-11T16:22:37+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 30,
+    "s": "$2.2 billion",
+    "quote": "IMF pressures Senegal to approve 2027 budget to unlock $2.2 billion loan.",
+    "outlet": "Africanews",
+    "url": "http://www.africanews.com/2026/12/11/imf-pressures-senegal-to-approve-2027-budget-to-unlock-22-billion-loan/",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 65,
+    "s": "$2.2 billion",
+    "quote": "IMF pressures Senegal to approve 2027 budget to unlock $2.2 billion loan.",
+    "outlet": "Africanews",
+    "url": "http://www.africanews.com/2026/12/11/imf-pressures-senegal-to-approve-2027-budget-to-unlock-22-billion-loan/",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "IMF board prepares to meet on $2.2 billion Senegal program, sources say",
+  "figure": "$2.2 billion",
+  "rows": [
+   {
+    "outlet": "Africanews",
+    "url": "http://www.africanews.com/2026/12/11/imf-pressures-senegal-to-approve-2027-budget-to-unlock-22-billion-loan/",
+    "span": "IMF pressures Senegal to approve 2027 budget to unlock $2.2 billion loan.",
+    "figure": "$2.2 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/imf-board-to-meet-on-senegal-2-2-billion-loan-before-holidays",
+    "span": "is preparing to meet over a $2.2 billion program for Senegal before",
+    "figure": "$2.2 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "http://www.africanews.com/2026/12/11/imf-pressures-senegal-to-approve-2027-budget-to-unlock-22-billion-loan/",
+  "https://www.bloomberg.com/news/articles/2026-12-11/imf-board-to-meet-on-senegal-2-2-billion-loan-before-holidays"
+ ],
+ "credit": "Photo: International Monetary Fund, Public domain, via Wikimedia Commons",
+ "credit_file": "IMF building HR.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "International Monetary Fund",
+  "licence": "Public domain",
+  "file": "IMF building HR.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg",
+  "title": "IMF building HR",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "stock phrase 'unlock'",
+  "stock phrase 'unlock'"
+ ]
+}

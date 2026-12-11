@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-11-1704-1",
+ "batch": "2026-12-11-1704",
+ "n": 1,
+ "created": "2026-12-11T17:04:51+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Berlaymont building in April of 2026.jpg",
+   "credit": "Photo: Johann A. J. Gutmann (Kaap bij Sneeuw), CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Johann A. J. Gutmann (Kaap bij Sneeuw)",
+    "licence": "CC0",
+    "file": "Berlaymont building in April of 2026.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_in_April_of_2026.jpg",
+    "title": "Berlaymont building in April of 2026",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU estimates its green bonds avoid 21.8 million tonnes of CO2 a year\n\nThe Commission's 2026 NGEU Green Bonds report puts avoided CO2 equivalent at 21.8 million tonnes a year, up from 14 million tonnes. The Commission said on 11 December that the report was published the previous day.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-11-1704-1\n\nSend this on if you hold EU green bonds or track climate finance.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810"
+ ],
+ "headlines": [
+  "EU estimates its green bonds avoid 21.8 million tonnes of CO2 a year"
+ ],
+ "share_for": "if you hold EU green bonds or track climate finance",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "Berlaymont building in April of 2026.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Berlaymont building in April of 2026.jpg",
+ "score": 8.021,
+ "figure": "21.8 million",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Berlaymont building",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "Berlaymont building",
+ "logo_names": [],
+ "dek": "The Commission's 2026 NGEU Green Bonds report puts avoided CO2 equivalent at 21.8 million tonnes a year, up from 14 million tonnes.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Commission said on 11 December that the report was published the previous day.",
+ "supported": "581316f8e171",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-11T09:52:35+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 35,
+    "s": "21.8 million",
+    "quote": "… Bonds are contributing to an estimated 21.8 million tonnes of CO2 equivalent …",
+    "outlet": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 77,
+    "s": "21.8 million",
+    "quote": "… Bonds are contributing to an estimated 21.8 million tonnes of CO2 equivalent …",
+    "outlet": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 113,
+    "s": "14 million",
+    "quote": "… up from 14 million tonnes the previous year.",
+    "outlet": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810"
+ ],
+ "credit": "Photo: Johann A. J. Gutmann (Kaap bij Sneeuw), CC0, via Wikimedia Commons",
+ "credit_file": "Berlaymont building in April of 2026.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Johann A. J. Gutmann (Kaap bij Sneeuw)",
+  "licence": "CC0",
+  "file": "Berlaymont building in April of 2026.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_in_April_of_2026.jpg",
+  "title": "Berlaymont building in April of 2026",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T17:04:51+00:00",
+ "story": ""
+}

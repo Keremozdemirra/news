@@ -1379,6 +1379,36 @@
    "why": "Portrait of a man in glasses and suit, file title identifies Dario Amodei, the story's subject",
    "file": "Dario Amodei in 2023 (cropped).jpg",
    "at": "2026-12-11T16:56:44+00:00"
+  },
+  "a4058241068f2a171eb6": {
+   "ok": false,
+   "why": "Man at a London Conference on Afghanistan podium; an IMF deputy director, not named in the Senegal story.",
+   "file": "International Monetary Fund Deputy Director, Adnam Mazarei (15942569221).jpg",
+   "at": "2026-12-11T17:03:54+00:00"
+  },
+  "e6883b4f15040e433259": {
+   "ok": true,
+   "why": "The IMF headquarters building in Washington, the institution's own building, clearly shown.",
+   "file": "IMF building HR.jpg",
+   "at": "2026-12-11T17:03:58+00:00"
+  },
+  "60a579a501818b5c5ae3": {
+   "ok": true,
+   "why": "The Berlaymont building, European Commission headquarters, with EU banner, matching the story's institution.",
+   "file": "Berlaymont building in April of 2026.jpg",
+   "at": "2026-12-11T17:04:12+00:00"
+  },
+  "5ad7cc0726ba519ea564": {
+   "ok": true,
+   "why": "US Capitol dome with American flag, the institution's own building, Congress named in story",
+   "file": "United States Capitol (5946373214).jpg",
+   "at": "2026-12-11T17:04:18+00:00"
+  },
+  "dd5889c1e3ee92eef8cd": {
+   "ok": true,
+   "why": "Official portrait of Donald Trump, the person named in the story, in a suit with a flag pin",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-11T17:04:32+00:00"
   }
  },
  "days": {
@@ -1388,8 +1418,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 143,
-   "refused": 75,
+   "calls": 148,
+   "refused": 76,
    "error": 0
   }
  }
