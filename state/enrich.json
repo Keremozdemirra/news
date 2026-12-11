@@ -502,8 +502,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
     "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-10T02:06:55+00:00",
@@ -512,8 +511,7 @@
     "https://www.channelnewsasia.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-6661581",
     "https://www.techmeme.com/261209/p53#a261209p53"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-10T03:16:21+00:00",
@@ -1423,6 +1421,17 @@
      "period": "2026-11-01"
     }
    ]
+  },
+  {
+   "at": "2026-12-11T02:27:05+00:00",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5",
+    "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
+    "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

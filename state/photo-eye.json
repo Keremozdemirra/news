@@ -635,6 +635,36 @@
    "why": "Generic empty server racks in a corridor; not tied to Megaspeed, Shao or Nvidia.",
    "file": "Empty server rack - IMG 3677.jpg",
    "at": "2026-12-11T01:53:10+00:00"
+  },
+  "4feb956d5be1fc735768": {
+   "ok": false,
+   "why": "Generic server racks with an unnamed technician at NERSC, unrelated to Megaspeed or Shao.",
+   "file": "Technician with laptop working on server rack at NERSC.jpg",
+   "at": "2026-12-11T02:29:56+00:00"
+  },
+  "fd3c3f9d498d10888b00": {
+   "ok": false,
+   "why": "Generic Legrand server rack with reflected photographer; not Megaspeed, Shao or Nvidia-specific.",
+   "file": "Legrand S.A. server rack.jpg",
+   "at": "2026-12-11T02:30:01+00:00"
+  },
+  "c502677e8fc333a3f175": {
+   "ok": false,
+   "why": "Generic empty server racks in a corridor with a bystander; no link to Megaspeed or Shao.",
+   "file": "Empty server rack - IMG 3677.jpg",
+   "at": "2026-12-11T02:30:05+00:00"
+  },
+  "b4fb98048091e3fbc734": {
+   "ok": false,
+   "why": "A labelled technical diagram of a submarine reactor, not a photograph; drawings are barred on current news.",
+   "file": "SUBMARINE CLOSED-LOOP NUCLEAR REACTOR.jpg",
+   "at": "2026-12-11T02:30:14+00:00"
+  },
+  "99c6c039094babc55c32": {
+   "ok": true,
+   "why": "Gothic government building on Parliament Hill, Ottawa, with Canadian flag; Canada's seat of government.",
+   "file": "Parliament Hill (Ottawa, ON, 12-17-24).jpg",
+   "at": "2026-12-11T02:30:36+00:00"
   }
  },
  "days": {
@@ -644,8 +674,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 19,
-   "refused": 13,
+   "calls": 24,
+   "refused": 17,
    "error": 0
   }
  }

@@ -14,20 +14,10 @@
   "n": 1,
   "why": "headline too long, does not fit its slot, not relevant to the audience"
  },
- "https://www.lemonde.fr/en/international/article/2026/12/09/uk-prosecutors-charge-andrew-tate-with-committing-sexual-acts-on-underage-girl_6799828_4.html": {
-  "at": "2026-12-10T01:39:23+00:00",
-  "n": 3,
-  "why": "not relevant to the audience"
- },
  "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/": {
   "at": "2026-12-10T08:29:34+00:00",
   "n": 1,
   "why": "repeats recent headline R58"
- },
- "https://www.cbssports.com/nfl/news/agents-take-a-j-brown-trey-hendrickson-costly-2026-nfl-veteran-acquisitions/": {
-  "at": "2026-12-10T01:41:27+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation": {
   "at": "2026-12-10T09:04:27+00:00",
@@ -48,26 +38,6 @@
   "at": "2026-12-10T23:04:28+00:00",
   "n": 3,
   "why": "repeats recent headline R77"
- },
- "https://www.smh.com.au/business/the-economy/not-consequential-the-fed-ignores-trump-s-message-and-lifts-interest-rates-20261210-p61lae.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
-  "at": "2026-12-10T02:11:35+00:00",
-  "n": 1,
-  "why": "repeats recent headline R21"
- },
- "https://www.channelnewsasia.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-6661581": {
-  "at": "2026-12-10T02:11:35+00:00",
-  "n": 1,
-  "why": "same event as story 1"
- },
- "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm": {
-  "at": "2026-12-10T02:11:35+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm": {
-  "at": "2026-12-10T02:11:35+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.scmp.com/news/asia/southeast-asia/article/3377505/singapore-envoy-testifies-attack-during-terrifying-malaysia-clinic-robbery": {
   "at": "2026-12-10T02:45:50+00:00",
@@ -483,5 +453,15 @@
   "at": "2026-12-11T01:21:37+00:00",
   "n": 2,
   "why": "repeats recent headline R8"
+ },
+ "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html": {
+  "at": "2026-12-11T02:30:38+00:00",
+  "n": 4,
+  "why": "the sources give the response ('pleaded not guilty'); the copy leaves it out, not relevant to the audience"
+ },
+ "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video": {
+  "at": "2026-12-11T02:30:38+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }
