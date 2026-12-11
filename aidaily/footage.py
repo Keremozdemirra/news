@@ -42,7 +42,7 @@ THIRD_PARTY_RIGHTS = re.compile(r"courtesy|copyright|©|licensed|used with permi
 # a talking head or a meeting is not footage of an event, and it carries speaker likenesses we cannot clear
 NOT_BROLL = re.compile(r"news conference|briefing|press conference|hangout|live (?:\w+ )?(?:coverage|stream)|town hall|"
                        r"interview|podcast|trailer|promo|music|song|full replay|webcast", re.I)
-OFFICIAL = {"dvids", "nasa"}  # a government's own footage: people on screen are officials at work, not likenesses to clear
+OFFICIAL = {"dvids"}  # a government's own footage: people on screen are officials at work, not likenesses to clear
 PROMO = re.compile(r"trailer|promo|music|song|podcast|full replay", re.I)
 # Commons "public domain" is the uploader's claim; we accept it only when the credit names a US federal author
 US_GOV = re.compile(r"\bNASA\b|NOAA|U\.?S\.? (?:Navy|Army|Air Force|Marine|Coast Guard|Department|Geological|Forest|"
