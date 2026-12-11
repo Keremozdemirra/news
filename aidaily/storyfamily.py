@@ -93,10 +93,12 @@ def _kicker(text, on_photo=True):
 
 def _logo_white(uri, h=120):
     """A licensed logo drawn white on the picture, no plate behind it."""
+    from . import cards
     if not uri or not T.logo_on_field(uri):
         return ""
     w, lh = T.logo_size(T._aspect(uri) if uri.endswith(".svg") else T._raster_aspect(uri), h)
-    return f'<img data-logo src="{uri}" style="display:block;width:{w}px;height:{lh}px;filter:brightness(0) invert(1) drop-shadow(0 4px 18px rgba(0,0,0,.5))">'
+    uri, white = cards.flat_white(uri)
+    return f'<img data-logo src="{uri}" style="display:block;width:{w}px;height:{lh}px;filter:{white}drop-shadow(0 4px 18px rgba(0,0,0,.5))">'
 
 
 def _rows(items, size, num_size, gap, fill=False):
@@ -212,13 +214,14 @@ def story_person(photo_uri, name, headline, credit, label):
 
 def story_today(logo_uris, label):
     """In the news today: the logos of the companies in today's headlines, white on the field, no tile behind them."""
+    from . import cards
     logo_uris = logo_uris[:9] if len(logo_uris) >= 9 else logo_uris[:6] if len(logo_uris) >= 6 else logo_uris[:4]
     n = len(logo_uris)
     cols = 2 if n <= 4 else 3
     rows = -(-n // cols)
     cells = "".join(f'<div style="display:flex;align-items:center;justify-content:center;border-top:1px solid {HAIR};padding:20px">'
-                    f'<img data-logo src="{u}" style="max-width:74%;max-height:58%;object-fit:contain;filter:brightness(0) invert(1)"></div>'
-                    for u in logo_uris)
+                    f'<img data-logo src="{u}" style="max-width:74%;max-height:58%;object-fit:contain;filter:{white}drop-shadow(0 0 0 transparent)"></div>'
+                    for u, white in map(cards.flat_white, logo_uris))
     body = (_head("In the news<br>today", 132, lh=0.98) + f'<div style="margin-top:36px;flex:1;display:grid;grid-template-columns:repeat({cols},minmax(0,1fr));'
             f'grid-template-rows:repeat({rows},1fr)">{cells}</div>')
     return stage(body, label=label, foot=T.CTA_ARTICLES, align="flex-start")

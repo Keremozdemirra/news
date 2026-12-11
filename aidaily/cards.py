@@ -547,9 +547,9 @@ def _scene_logo(story, a, title, pos, cutting, xf=None, top=0):
     # dark wall the dark parts of the mark go white (the colours it names stay); on a light wall a pale mark goes dark; a mark that
     # already contrasts with its wall is left as it is. A mark that cannot be made to contrast at this spot is not shown.
     shown, css, edited = uri, "", False
-    if lum < 0.4 and tone < 0.6:
-        shown = _white_variant(uri)
-        css, edited = ("" if shown != uri else ";filter:brightness(0) invert(1)"), True
+    if lum < 0.4:
+        shown, css = logo_on_black(uri)
+        edited = shown != uri or bool(css)
     elif lum > 0.45 and tone > 0.6:
         shown = _dark_variant(uri)
         css, edited = ("" if shown != uri else ";filter:brightness(0)"), True
@@ -557,27 +557,120 @@ def _scene_logo(story, a, title, pos, cutting, xf=None, top=0):
     return img, cut_html, _logo_credit(a, name, edited), base
 
 
+_FILL = re.compile(r"((?<![\\w-])fill\s*[:=]\s*[\"']?\s*)(#[0-9a-fA-F]{6}(?![0-9a-fA-F])|#[0-9a-fA-F]{3}(?![0-9a-fA-F])"
+                   r"|rgb\(\s*\d+\s*,\s*\d+\s*,\s*\d+\s*\)|(?:black|navy|midnightblue|darkblue|white)\b)", re.I)
+_NAMED = {"black": (0, 0, 0), "navy": (0, 0, 128), "midnightblue": (25, 25, 112), "darkblue": (0, 0, 139), "white": (255, 255, 255)}
+
+
+def _rgb(colour):
+    """The (r, g, b) of a colour as _FILL finds it."""
+    c = colour.lower()
+    if c in _NAMED:
+        return _NAMED[c]
+    if c.startswith("rgb"):
+        return tuple(min(int(v), 255) for v in re.findall(r"\d+", c))
+    h = c[1:]
+    h = "".join(x * 2 for x in h) if len(h) == 3 else h
+    return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
+
+
+def _contrast_on_black(rgb):
+    """The WCAG contrast of a colour against black, 1 to 21."""
+    lin = [v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4 for v in (c / 255 for c in rgb)]
+    return (0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2] + 0.05) / 0.05
+
+
+def _light_fills(text):
+    """An svg's text with the fills that cannot be read on black (under 3:1) set to white. Amazon's letters are #171d27, Meta's
+    #192830, Samsung's #1428a0: only pure black was turned before, and "amazon" was an orange arrow on an empty field (11 Dec 2026).
+    Two marks need care: in one of many colours (Altria's mosaic) a strong dark colour is a part of the picture and stays; white
+    details cut into a dark shape (1Password's keyhole) go black with the turn, unless the white is the mark itself on a dark plate
+    (CRH, the European Central Bank's yellow on blue), which reads on black as it is."""
+    fills = [_rgb(m.group(2)) for m in _FILL.finditer(text)]
+    many = len(set(fills)) > 4
+    dark = lambda c: _contrast_on_black(c) < 3 and not (many and max(c) - min(c) > 90)  # noqa: E731
+    darks, pale = sum(map(dark, fills)), sum(_contrast_on_black(c) > 13 for c in fills)   # white and bright yellow
+    if not darks or pale >= darks:
+        return text
+    swap = "<mask" not in text
+
+    def turn(m):
+        c = _rgb(m.group(2))
+        return m.group(1) + ("#ffffff" if dark(c) else "#000000" if swap and min(c) > 240 else m.group(2))
+    return _FILL.sub(turn, text)
+
+
+def _variant_path(path, name):
+    """Where a logo's variant is kept: beside the logo in the cache, in the cache for a logo that is a post's own file."""
+    from . import entities
+    folder = Path(path).parent
+    if folder.name == "media" or folder.parent.name == "media":
+        folder = entities.CACHE
+        folder.mkdir(parents=True, exist_ok=True)
+    return folder / name
+
+
+def _raster_shares(path):
+    """(opaque, pale, dark) shares of a raster logo: opaque of its whole frame, pale and dark of its opaque pixels. None when unreadable."""
+    import subprocess
+    try:
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf", "scale=48:48:flags=neighbor,format=rgba",
+                              "-frames:v", "1", "-f", "rawvideo", "-"], capture_output=True, timeout=30).stdout
+    except (OSError, subprocess.SubprocessError):
+        return None
+    cols = [tuple(raw[i:i + 3]) for i in range(0, len(raw) - 3, 4) if raw[i + 3] > 128] if len(raw) == 48 * 48 * 4 else []
+    if not cols:
+        return None
+    return (len(cols) / (48 * 48), sum(_contrast_on_black(c) > 13 for c in cols) / len(cols),
+            sum(_contrast_on_black(c) < 3 for c in cols) / len(cols))
+
+
+def _white_raster(path):
+    """A raster logo for a black ground, cached beside it: one that brings its own plate (nearly every pixel opaque: the Home Office's
+    crown on blue) is kept as it is, in any other the pixels that cannot be read on black go white and white details in them go
+    black. The flat white filter made a blank white square of the first kind. None when it cannot be read or written."""
+    import hashlib
+    import subprocess
+    shares = _raster_shares(path)
+    if not shares:
+        return None
+    src = Path(path)
+    out = _variant_path(path, f"{src.stem}-white-{hashlib.sha1(src.read_bytes()).hexdigest()[:8]}.png")
+    if out.exists():
+        return out
+    lum = "(0.2126*pow(r(X,Y)/255,2.2)+0.7152*pow(g(X,Y)/255,2.2)+0.0722*pow(b(X,Y)/255,2.2))"
+    turn = lambda ch: f"if(lt({lum},0.1),255,if(gt({lum},0.8)*{int(shares[2] > shares[1])},0,{ch}(X,Y)))"  # noqa: E731
+    vf = "format=rgba" + ("" if shares[0] >= 0.8 else f",geq=r='{turn('r')}':g='{turn('g')}':b='{turn('b')}':a='alpha(X,Y)'")
+    tmp = out.with_suffix(".tmp.png")
+    try:
+        done = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-vf", vf, "-frames:v", "1", str(tmp)],
+                              capture_output=True, timeout=60).returncode == 0 and tmp.exists()
+        if not done:
+            return None
+        tmp.replace(out)
+        return out
+    except (OSError, subprocess.SubprocessError):
+        return None
+
+
 def _white_variant(uri):
-    """The uri of the logo with the fill of its svg root set to white, so every part that names no colour of its own turns
-    white and the ones that do (TikTok's cyan and red, Nvidia's green) stay; the file is cached beside the logo. The uri
-    itself for a raster or an svg that cannot be read (the caller then whitens it with a filter)."""
+    """The uri of the logo for a black or dark ground: the fill of its svg root is white, so every part that names no colour of
+    its own turns white, the named colours that cannot be read on black go white too (_light_fills) and the rest (TikTok's cyan
+    and red, Nvidia's green) stay; the file is cached beside the logo. A raster is turned pixel by pixel (_white_raster). The uri
+    itself for a file that cannot be read (the caller then whitens it with a filter)."""
     import hashlib
     path = _path(uri)
     if not path.lower().endswith(".svg"):
-        return uri
+        out = _white_raster(path) if path else None
+        return out.as_uri() if out else uri
     try:
-        text = open(path, encoding="utf-8", errors="replace").read()
+        text = _light_fills(open(path, encoding="utf-8", errors="replace").read())
         root = re.search(r"<svg\b[^>]*>", text)
         if not root:
             return uri
         tag = re.sub(r"\sfill=(?:\"[^\"]*\"|'[^']*')", "", root.group(0))
         tag = tag.replace("<svg", '<svg fill="#ffffff"', 1)
-        # parts that name black themselves (Nvidia's lettering is style="fill:black") go white too; the colours stay
-        black = r"(?:black|#000(?:000)?|rgb\(\s*0\s*,\s*0\s*,\s*0\s*\))(?![0-9a-fA-F])"
-        text = re.sub(rf"(fill\s*:\s*){black}", r"\1#ffffff", text)
-        text = re.sub(rf"(fill\s*=\s*[\"']){black}", r"\1#ffffff", text)
-        root = re.search(r"<svg\b[^>]*>", text)
-        out = Path(path).with_name(f"{Path(path).stem}-white-{hashlib.sha1(text.encode()).hexdigest()[:8]}.svg")
+        out = _variant_path(path, f"{Path(path).stem}-white-{hashlib.sha1(text.encode()).hexdigest()[:8]}.svg")
         if not out.exists():
             out.write_text(text.replace(root.group(0), tag, 1), encoding="utf-8")
         return out.as_uri()
@@ -792,10 +885,33 @@ def logo_on_black(uri):
     """(uri, extra css) of a company logo shown on the black field or a dark wash: a mark of dark letters is drawn white (the svg's
     own fill where it can be set, else a filter), a pale or coloured mark as it is. The same rule the covers' logo beside a person
     follows (`_scene_logo`)."""
-    if _logo_tone(uri) >= 0.6 or T.logo_look(uri) == "light":
+    if T.logo_look(uri) == "light":
         return uri, ""
     white = _white_variant(uri)
-    return (white, "") if white != uri else (uri, ";filter:brightness(0) invert(1)")
+    if white != uri:   # whatever the mark's mean tone is: dark letters beside a pale symbol are still dark letters
+        return white, ""
+    return uri, "" if _logo_tone(uri) >= 0.6 else ";filter:brightness(0) invert(1)"
+
+
+def flat_white(uri):
+    """(uri, css filters) of a logo drawn all in white on a story. Only a mark that survives as a silhouette is flattened: one with white
+    or bright details, many colours, a gradient or a plate of its own (HSBC, SAP, Altria, the Home Office) turned into a blank
+    white shape, so it keeps its colours in the variant for black."""
+    path = _path(uri)
+    if path.lower().endswith(".svg"):
+        try:
+            text = open(path, encoding="utf-8", errors="replace").read()
+        except OSError:
+            text = ""
+        fills = {_rgb(m.group(2)) for m in _FILL.finditer(text)}
+        whole = len(fills) <= 4 and not any(_contrast_on_black(c) > 13 for c in fills) and not re.search(r"<(?:linearGradient|radialGradient|image)\b", text)
+    else:
+        shares = _raster_shares(path) if path else None
+        whole = not shares or shares[0] < 0.8 and shares[1] < 0.03 and not 0.05 < shares[2] < 0.95
+    if whole:
+        return uri, "brightness(0) invert(1) "
+    shown, css = logo_on_black(uri)
+    return shown, css.replace(";filter:", "") + (" " if css else "")
 
 
 def _dims(uri):

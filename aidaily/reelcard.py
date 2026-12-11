@@ -386,9 +386,9 @@ def logo(story, name="lower"):
     dark = 0.9 if (name == "top" and y1 < 900) else 0.5 if y1 < 560 else 0.0
     lum, tone = _tone_under(src, box) * (1 - dark), cards._logo_tone(uri)
     shown, css, edited = uri, "", False
-    if lum < 0.4 and tone < 0.6:
-        shown = cards._white_variant(uri)
-        css, edited = ("" if shown != uri else ";filter:brightness(0) invert(1)"), True
+    if lum < 0.4:
+        shown, css = cards.logo_on_black(uri)
+        edited = shown != uri or bool(css)
     elif lum > BRIGHT and tone > 0.6:
         shown = cards._dark_variant(uri)
         css, edited = ("" if shown != uri else ";filter:brightness(0)"), True

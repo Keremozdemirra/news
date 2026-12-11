@@ -328,6 +328,55 @@ class WhiteVariant(unittest.TestCase):
             self.assertEqual(cards._white_variant(png.as_uri()), png.as_uri())   # a raster is whitened by a filter instead
 
 
+class LogosReadOnBlack(unittest.TestCase):
+    """Amazon's letters (#171d27) stood on the black slide as they were and "amazon" was an orange arrow (11 Dec 2026)."""
+
+    def drawn(self, body, name="logo.svg"):
+        with tempfile.TemporaryDirectory() as tmp:
+            svg = Path(tmp) / name
+            svg.write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10">{body}</svg>')
+            uri, css = cards.logo_on_black(svg.as_uri())
+            self.assertEqual(css, "")
+            return Path(uri.removeprefix("file://")).read_text()
+
+    def test_letters_too_dark_for_black_go_white_and_bright_colours_stay(self):
+        for dark in ('fill="#171d27"', 'style="fill:#192830"', "fill='#1428a0'", 'fill="#00f"', 'style="fill:rgb(31, 31, 30)"', 'fill="navy"'):
+            text = self.drawn(f'<path {dark} d="M0 0h5v5z"/><path fill="#ff6201" d="M5 5h5v5z"/>')
+            fills = [cards._rgb(m.group(2)) for m in cards._FILL.finditer(text)]
+            self.assertTrue(all(cards._contrast_on_black(c) >= 3 for c in fills), (dark, text))
+            self.assertIn("#ff6201", text)
+
+    def test_dark_letters_beside_a_pale_symbol_are_turned_too(self):
+        text = self.drawn('<path fill="#111111" d="M0 0h5v5z"/><path fill="#222222" d="M0 0h5v5z"/><path fill="#ffe9a0" d="M5 5h5v5z"/>'
+                          '<!-- #ffffff #ffffff #ffffff #ffffff -->')
+        self.assertNotIn("#111111", text)
+
+    def test_a_white_detail_in_a_dark_shape_goes_black_and_a_white_mark_on_a_dark_plate_stays(self):
+        keyhole = self.drawn('<path fill="#1A285F" d="M0 0h9v9z"/><path fill="#1A285F" d="M0 0h1v1z"/><path fill="white" d="M2 2h1v1z"/>')
+        self.assertIn('fill="#000000" d="M2 2', keyhole)
+        plate = self.drawn('<path fill="#11113a" d="M0 0h9v9z"/><path fill="#ffffff" d="M2 2h1v1z"/>')
+        self.assertIn("#11113a", plate)
+
+    def test_a_raster_plate_is_not_whitened_into_a_blank_square(self):
+        import subprocess
+        with tempfile.TemporaryDirectory() as tmp:
+            png = Path(tmp) / "logo.png"
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "lavfi", "-i", "color=0x1d70b8:s=96x96,drawbox=30:30:30:30:white:fill,format=rgba",
+                            "-frames:v", "1", str(png)], check=True)
+            for uri, css in (cards.logo_on_black(png.as_uri()), cards.flat_white(png.as_uri())):
+                self.assertNotIn("brightness(0)", css)
+                opaque, pale, dark = cards._raster_shares(uri.removeprefix("file://"))
+                self.assertTrue(0.02 < pale < 0.3, pale)
+
+    def test_a_story_flattens_a_plain_mark_and_keeps_one_with_white_details(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            plain, hsbc = Path(tmp) / "a.svg", Path(tmp) / "b.svg"
+            plain.write_text('<svg viewBox="0 0 9 9"><path fill="#e31019" d="M0 0h5v5z"/></svg>')
+            hsbc.write_text('<svg viewBox="0 0 9 9"><path fill="#db0011" d="M0 0h5v5z"/><path fill="#ffffff" d="M1 1h2v2z"/></svg>')
+            self.assertIn("invert(1)", cards.flat_white(plain.as_uri())[1])
+            self.assertNotIn("invert(1)", cards.flat_white(hsbc.as_uri())[1])
+
+
 class CutoutCache(unittest.TestCase):
     """Cut-outs are made on a Mac (Vision) and used wherever the cover is drawn: a cut-out in the cache is found by the photo's bytes."""
 
