@@ -278,6 +278,17 @@ class Readers(unittest.TestCase):
         with self.assertRaises(L.Gone):
             L.read_bluesky(self.post, {"id": slot}, net)
 
+    def test_a_bluesky_share_image_is_not_judged_against_the_card(self):
+        """2026-12-11-0455-1: the 1200x630 share image of an image post was compared with the 4:5 card and the good copy deleted."""
+        base = "https://public.api.bsky.app/xrpc/app.bsky.feed.getPosts?uris="
+        for ratio, want in (({"width": 1200, "height": 630}, ("link", ())), ({"width": 1080, "height": 1350}, ("feed", tuple(self.post.get("cards") or ())))):
+            got = json.loads(json.dumps(fx("bluesky_images.json")))
+            got["posts"][0]["embed"]["images"][0]["aspectRatio"] = ratio
+            slot = got["posts"][0]["uri"]
+            net = L.Net(opener({**{k: v for k, v in self.net.opener.__closure__[1].cell_contents.items()}, base + __import__("urllib.parse", fromlist=["x"]).quote(slot, safe=""): json.dumps(got)}))
+            a = L.read_bluesky(self.post, {"id": slot}, net)[0]
+            self.assertEqual((a.fmt, a.ref_names), want)
+
     def test_telegram_photo_missing_post_and_text_only(self):
         self.assertEqual(L.read_telegram(self.post, {"url": "https://t.me/boardread/144"}, self.net)[0].label, "telegram photo")
         with self.assertRaises(L.Gone):
