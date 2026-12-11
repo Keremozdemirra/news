@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T23:30:22+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T00:06:48+00:00",
-   "checked": 7,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T00:08:51+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,136 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T11:32:16+00:00",
+   "checked": 10,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T11:36:11+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
-   "headline": "Hong Kong Monetary Authority lifts base rate to 4.5%",
-   "claim": "H",
-   "text": "The quarter-point move, the city's second this year, came hours after the US Federal Reserve raised its own rate.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T00:25:51+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
-   "headline": "Rubio calls Zelenskyy ungrateful",
-   "claim": "H",
-   "text": "Rubio calls Zelenskyy ungrateful",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T00:25:51+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261209/p46#a261209p46",
-   "headline": "Broadcom revenue rises 97% year on year to $35.4 billion",
-   "claim": "H",
-   "text": "AI chip sales climbed 245% to $22.3 billion, and the company's forecast for the current quarter beat estimates.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T00:25:51+00:00"
-  },
-  {
-   "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
-   "headline": "Bank of Japan reports its November corporate goods price index",
-   "claim": "H",
-   "text": "Bank of Japan reports its November corporate goods price index",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T00:25:51+00:00"
-  },
-  {
-   "url": "https://www.bangkokpost.com/business/general/3369579/ieat-jittery-over-land-sales-after-new-data-centre-rules",
-   "headline": "IEAT says new data center rules weigh on Thailand's investment outlook",
-   "claim": "H",
-   "text": "The agency fears industrial estate land sales could slow next year if investors delay or rethink their projects.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T00:25:51+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176",
-   "headline": "Reuters poll: Bank of Japan to raise rates in December, reach 2% next year",
-   "claim": "H",
-   "text": "Reuters poll: Bank of Japan to raise rates in December, reach 2% next year",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T00:25:51+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10964995",
-   "headline": "Fed raises the key rate a quarter point in a 12-0 vote",
-   "claim": "W",
-   "text": "Borrowers face higher costs on loans tied to the Fed's key rate.",
-   "why": "Sources never mention borrowers or loan costs.",
-   "verdict": "line dropped",
-   "at": "2026-12-10T01:00:33+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10964995",
-   "headline": "Fed raises the key rate a quarter point in a 12-0 vote",
-   "claim": "H",
-   "text": "Fed raises the key rate a quarter point in a 12-0 vote",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T01:00:33+00:00"
-  },
-  {
-   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "headline": "Bank of Canada raises overnight rate to 2.75%",
-   "claim": "H",
-   "text": "Bank of Canada raises overnight rate to 2.75%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T01:00:33+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
-   "headline": "Rubio calls Zelenskyy ungrateful and sees no quick end to the war",
-   "claim": "H",
-   "text": "Rubio calls Zelenskyy ungrateful and sees no quick end to the war",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T01:00:33+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176",
-   "headline": "Reuters poll sees BOJ raising rates in December",
-   "claim": "H",
-   "text": "A Reuters poll expects the BOJ to hike in December and twice more, bringing its rate to 2% next year.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T01:00:33+00:00"
-  },
-  {
-   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "headline": "Bank of Canada raises its overnight rate target by 25 basis points to 2.75%",
-   "claim": "C",
-   "text": "Bank of Canada raises rate 25 basis points to 2.75%",
-   "why": "drops 'overnight target' qualifier; 'rate' alone is ambiguous",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T01:36:54+00:00"
-  },
-  {
-   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "headline": "Bank of Canada raises its overnight rate target by 25 basis points to 2.75%",
-   "claim": "H",
-   "text": "Bank of Canada raises its overnight rate target by 25 basis points to 2.75%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T01:36:54+00:00"
-  },
-  {
-   "url": "https://siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding/",
-   "headline": "Hercules raises $41M in a Series A round led by General Catalyst",
-   "claim": "H",
-   "text": "General Catalyst led the $41M round for Hercules, which drew money from Google and Anthropic employees.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T01:36:54+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
-   "headline": "Senate holds out for a broader funding deal as Friday shutdown deadline nears",
-   "claim": "H",
-   "text": "Senate holds out for a broader funding deal as Friday shutdown deadline nears",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T01:36:54+00:00"
-  },
   {
    "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
    "headline": "Rubio calls Zelenskyy ungrateful and doubts a quick end to the Ukraine war",
@@ -3747,6 +3620,140 @@
    "text": "Brazil's electoral court certifies Lula's re-election",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T10:55:57+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/d0a07863-d3f3-4fc4-ade3-a73851109171?syn-25a6b1a6=1",
+   "headline": "Ukraine's central bank governor Pyshnyi quits over tension with Zelenskyy",
+   "claim": "C",
+   "text": "Ukraine bank governor quits over Zelenskyy tension",
+   "why": "drops 'central', so it reads as any bank's governor",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T11:32:16+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+   "headline": "IEA cuts its 2027 global oil supply forecast by 1.3 million barrels a day",
+   "claim": "C",
+   "text": "IEA cuts 2027 supply forecast 1.3 million barrels daily",
+   "why": "drops 'global', leaving forecast scope unclear",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T11:32:16+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/politics/article/2026/12/11/2027-french-presidential-election-lisnard-casts-himself-as-common-sense-candidate-floats-hard-right-measures-on-citizenship_6801115_5.html",
+   "headline": "Lisnard says he is the best antidote to extremes in France's 2027 race",
+   "claim": "C",
+   "text": "Lisnard says he is best antidote to France's extremes",
+   "why": "drops '2027 race' context; claim is no longer election-specific",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T11:32:16+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261211/p4#a261211p4",
+   "headline": "OpenAI opens a Shanghai supply chain company, its first in mainland China",
+   "claim": "C",
+   "text": "OpenAI opens its first mainland China subsidiary",
+   "why": "drops 'Shanghai' and 'supply chain' qualifiers from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T11:32:16+00:00"
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+   "headline": "PRA finalizes funded reinsurance rules for UK life insurers",
+   "claim": "C",
+   "text": "PRA finalizes funded reinsurance rules for insurers",
+   "why": "drops 'UK life', broadening scope to all insurers",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T11:32:16+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/how-drone-strikes-on-russian-ships-changed-naval-warfare-video",
+   "headline": "UFORCE CEO calls Ukraine's sea drone strike off Libya a moment",
+   "claim": "C",
+   "text": "UFORCE CEO calls Ukraine drone strike a massive moment",
+   "why": "adds 'massive', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T11:32:16+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/how-drone-strikes-on-russian-ships-changed-naval-warfare-video",
+   "headline": "UFORCE CEO calls Ukraine's sea drone strike off Libya a moment",
+   "claim": "S1",
+   "text": "Rogynskyy told Bloomberg Tech: Europe host Tom Mackenzie that the drones are combat-tested and the fleets agile.",
+   "why": "source says 'speaking to' Mackenzie; never calls him host",
+   "verdict": "line dropped",
+   "at": "2026-12-11T11:32:16+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
+   "headline": "GTA VI wins game of the year at the 2026 Game Awards",
+   "claim": "H",
+   "text": "Rockstar's game took eight awards in all, while Star Wars: Galactic Racer won best sports/racing game.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T11:32:16+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/d0a07863-d3f3-4fc4-ade3-a73851109171?syn-25a6b1a6=1",
+   "headline": "Ukraine's central bank governor Pyshnyi quits over tension with Zelenskyy",
+   "claim": "H",
+   "text": "Ukraine's central bank governor Pyshnyi quits over tension with Zelenskyy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T11:32:16+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+   "headline": "IEA cuts its 2027 global oil supply forecast by 1.3 million barrels a day",
+   "claim": "H",
+   "text": "The IEA lowered its 2027 supply outlook by 1.3 million barrels a day, citing security risks and no OPEC+ production targets.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T11:32:16+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/politics/article/2026/12/11/2027-french-presidential-election-lisnard-casts-himself-as-common-sense-candidate-floats-hard-right-measures-on-citizenship_6801115_5.html",
+   "headline": "Lisnard says he is the best antidote to extremes in France's 2027 race",
+   "claim": "H",
+   "text": "Polling third, Lisnard pitched himself as the best antidote to extremes on France 2, days before a big rally in Lyon.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T11:32:16+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261211/p4#a261211p4",
+   "headline": "OpenAI opens a Shanghai supply chain company, its first in mainland China",
+   "claim": "H",
+   "text": "OpenAI set up a Shanghai supply chain firm, its first mainland China unit, as it moves into consumer electronics.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T11:32:16+00:00"
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+   "headline": "PRA finalizes funded reinsurance rules for UK life insurers",
+   "claim": "H",
+   "text": "The Bank's regulator set final rules so life insurers' balance sheets capture the risks of funded reinsurance more fully.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T11:32:16+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/how-drone-strikes-on-russian-ships-changed-naval-warfare-video",
+   "headline": "UFORCE CEO calls Ukraine's sea drone strike off Libya a moment",
+   "claim": "H",
+   "text": "UFORCE's Oleg Rogynskyy says combat-tested sea drones are moving navies toward mixed fleets of crewed and uncrewed vessels.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T11:32:16+00:00"
+  },
+  {
+   "url": "https://www.bangkokpost.com/business/general/3370554/awr-sets-new-benchmark-with-thailands-largestever-freehold-reit-ipo",
+   "headline": "AWR's freehold REIT IPO is Thailand's largest ever",
+   "claim": "H",
+   "text": "The record listing gives investors exposure to freehold hotels and lifestyle commercial properties in Thailand.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T11:32:16+00:00"
   }
  ]
 }

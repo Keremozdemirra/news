@@ -24,31 +24,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theguardian.com/us-news/2026/dec/10/luigi-mangione-new-york-state-charges": {
-  "at": "2026-12-10T11:25:53+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html": {
-  "at": "2026-12-10T11:25:53+00:00",
-  "n": 4,
-  "why": "repeats recent headline R38"
- },
- "https://www.techmeme.com/261210/p10#a261210p10": {
-  "at": "2026-12-10T11:25:53+00:00",
-  "n": 3,
-  "why": "repeats recent headline R34"
- },
- "https://businessday.ng/companies/article/nvidia-reduces-ceos-salary-to-1-as-export-probe-raises-penalty-risks/": {
-  "at": "2026-12-10T11:25:53+00:00",
-  "n": 1,
-  "why": "repeats recent headline R32"
- },
- "https://www.espn.com/boxing/story/_/id/50721966/fury-joshua-boxing-numbers-data": {
-  "at": "2026-12-10T11:27:35+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://businessday.ng/business-economy/article/nigerias-17-percent-bond-yields-face-test-as-fed-hikes-rate/": {
   "at": "2026-12-10T12:08:13+00:00",
   "n": 1,
@@ -416,6 +391,16 @@
  },
  "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live": {
   "at": "2026-12-11T10:57:45+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-11T11:36:15+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/soccer/story/_/id/50740239/ranking-first-season-premier-league-managers": {
+  "at": "2026-12-11T11:36:15+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

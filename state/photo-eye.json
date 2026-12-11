@@ -989,6 +989,96 @@
    "why": "Group photo of many leaders at the 2025 South Africa G20; Xi is not shown and the event is a different summit.",
    "file": "G20 South Africa leaders photo 000186343.jpg",
    "at": "2026-12-11T10:57:00+00:00"
+  },
+  "5c2d919feafc85adf754": {
+   "ok": true,
+   "why": "Crude oil tanker on a waterway near an industrial port, matching the oil supply story.",
+   "file": "Crude Oil Tanker in Port Arthur, Texas.jpg",
+   "at": "2026-12-11T11:32:50+00:00"
+  },
+  "a798704a02b8b0901713": {
+   "ok": false,
+   "why": "Generic Shanghai skyline with clouds; no OpenAI link, a stand-in image for the story.",
+   "file": "Shanghai Skyline 2010 01.jpg",
+   "at": "2026-12-11T11:33:12+00:00"
+  },
+  "65141bacfa8c5572570f": {
+   "ok": false,
+   "why": "Generic night skyline of Shanghai's Pudong with a cruise boat; no OpenAI connection.",
+   "file": "Shanghai Skyline ^ \"ICBC\" Cruise - panoramio.jpg",
+   "at": "2026-12-11T11:33:18+00:00"
+  },
+  "3d4f8c2924de9de27d12": {
+   "ok": false,
+   "why": "Generic Shanghai skyline from the Bund; no OpenAI link, only a stand-in cityscape.",
+   "file": "Shanghai skyline from the bund.jpg",
+   "at": "2026-12-11T11:33:23+00:00"
+  },
+  "263a610b70bfb9d42f62": {
+   "ok": false,
+   "why": "Generic Shanghai skyline with Oriental Pearl Tower; no OpenAI link, only a stand-in.",
+   "file": "Shanghai skyline waterfront pudong 5166168 69 70.jpg",
+   "at": "2026-12-11T11:33:32+00:00"
+  },
+  "04f6b10f68cc9ec97385": {
+   "ok": false,
+   "why": "Generic Shanghai skyline of apartment towers and rooftops; no OpenAI link or relevant subject.",
+   "file": "Shanghai Skyline 2012.jpg",
+   "at": "2026-12-11T11:33:37+00:00"
+  },
+  "722943b8caa7c0ec66c0": {
+   "ok": false,
+   "why": "Generic Shanghai skyline at dusk; no OpenAI building, product, or signage shown.",
+   "file": "Shanghai skyline unsplash.jpg",
+   "at": "2026-12-11T11:33:41+00:00"
+  },
+  "2bd357496efed174a7c6": {
+   "ok": true,
+   "why": "Bank of England building at night, lit and recognisable, the institution's own premises.",
+   "file": "Bank of England building at night 2009-01-29.jpg",
+   "at": "2026-12-11T11:34:02+00:00"
+  },
+  "80d955db7a36b4ad6315": {
+   "ok": false,
+   "why": "Fugro Orca, a Fugro-branded survey drone in a Dutch port, not UFORCE or Ukraine.",
+   "file": "Fugro Orca MMSI 232034242 Unmanned Surface Vehicle (USV) (53234226391).jpg",
+   "at": "2026-12-11T11:34:25+00:00"
+  },
+  "3cd1b2a97d52ee9f280e": {
+   "ok": false,
+   "why": "Red uncrewed vessel clearly branded Fugro, a different company from UFORCE; not a Ukrainian combat drone.",
+   "file": "Fugro Orca MMSI 232034242 Unmanned Surface Vehicle (USV) (53233357917).jpg",
+   "at": "2026-12-11T11:34:32+00:00"
+  },
+  "6c3208b40ef0ef550891": {
+   "ok": false,
+   "why": "Unnamed IMF deputy director at an Afghanistan conference podium; not the story's named person or IMF head, and unrelated to Nepal.",
+   "file": "International Monetary Fund Deputy Director, Adnam Mazarei (15942569221).jpg",
+   "at": "2026-12-11T11:34:44+00:00"
+  },
+  "2399f6224d59c9bb2758": {
+   "ok": true,
+   "why": "IMF headquarters building in Washington, the institution's own building, matching the story's subject.",
+   "file": "IMF building HR.jpg",
+   "at": "2026-12-11T11:34:48+00:00"
+  },
+  "28074f0f1aa73fab65f2": {
+   "ok": false,
+   "why": "Generic Bangkok skyline along the Chao Phraya river; no AWR property or company link visible.",
+   "file": "Chao Phraya River and Bangkok skyline (267).jpg",
+   "at": "2026-12-11T11:35:03+00:00"
+  },
+  "4d1f3d8eb3bfda660c44": {
+   "ok": false,
+   "why": "Generic Bangkok skyline at sunset with a floodlight tower; not AWR's properties.",
+   "file": "Bangkok skyline at sunset, Bangkok, Thailand.jpg",
+   "at": "2026-12-11T11:35:08+00:00"
+  },
+  "afffff4c781b4130ef08": {
+   "ok": false,
+   "why": "Generic Bangkok skyline along the Chao Phraya River; no AWR property or company link visible.",
+   "file": "Chao Phraya River and Bangkok skyline (252).jpg",
+   "at": "2026-12-11T11:35:12+00:00"
   }
  },
  "days": {
@@ -998,8 +1088,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 78,
-   "refused": 37,
+   "calls": 93,
+   "refused": 49,
    "error": 0
   }
  }

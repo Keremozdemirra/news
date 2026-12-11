@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-11-1135-2",
+ "batch": "2026-12-11-1135",
+ "n": 2,
+ "created": "2026-12-11T11:35:34+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Crude Oil Tanker in Port Arthur, Texas.jpg",
+   "credit": "Photo: Quintin Soloviev, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Quintin Soloviev",
+    "licence": "CC0",
+    "file": "Crude Oil Tanker in Port Arthur, Texas.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Crude_Oil_Tanker_in_Port_Arthur%2C_Texas.jpg",
+    "title": "Crude Oil Tanker in Port Arthur, Texas",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "IEA cuts its 2027 global oil supply forecast by 1.3 million barrels a day\n\nIEA · Economy\n\nGulf attacks erased the supply recovery seen in October. Any surplus in 2027 depends on how much oil flows out of the Gulf.\n\nBoardRead check: Brent crude was $101.36 a barrel on 8 Dec 2026, against $90.16 a month earlier. Source: EIA.\n\nReported by CNBC; The National.\nFull article and sources: boardread.news/s/2026-12-11-1135-2\n\nSend this on if you follow oil markets or OPEC+.\n\n#iea #oil #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+  "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/"
+ ],
+ "headlines": [
+  "IEA cuts its 2027 global oil supply forecast by 1.3 million barrels a day"
+ ],
+ "share_for": "if you follow oil markets or OPEC+",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "Crude Oil Tanker in Port Arthur, Texas.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Crude Oil Tanker in Port Arthur, Texas.jpg",
+ "score": 9.022,
+ "figure": "1.3 million barrels per day",
+ "company": "IEA",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil tanker",
+ "orgs": [
+  "IEA",
+  "OPEC+"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The IEA lowered its 2027 supply outlook by 1.3 million barrels a day, citing security risks and no OPEC+ production targets.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Gulf attacks erased the supply recovery seen in October. Any surplus in 2027 depends on how much oil flows out of the Gulf.",
+ "supported": "2325eead7302",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The National"
+ ],
+ "coverage": [
+  [
+   "The National",
+   "2026-12-11T09:00:00+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-11T10:32:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "Brent crude was $101.36 a barrel on 8 Dec 2026, against $90.16 a month earlier.",
+  "source": "EIA",
+  "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 48,
+    "s": "1.3 million",
+    "quote": "… 2027 global oil supply forecast by 1.3 million barrels per day, citing …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 43,
+    "s": "1.3 million",
+    "quote": "… 2027 global oil supply forecast by 1.3 million barrels per day, citing …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "IEA cuts its 2027 global oil supply forecast by 1.3 million barrels a day",
+  "figure": "1.3 million",
+  "rows": [
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+    "span": "2027 global oil supply forecast by 1.3 million barrels per day",
+    "figure": "1.3 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/",
+    "span": "Agency cuts 2027 supply forecast by 1.3 million barrels per day and",
+    "figure": "1.3 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+  "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/"
+ ],
+ "credit": "Photo: Quintin Soloviev, CC0, via Wikimedia Commons",
+ "credit_file": "Crude Oil Tanker in Port Arthur, Texas.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Quintin Soloviev",
+  "licence": "CC0",
+  "file": "Crude Oil Tanker in Port Arthur, Texas.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Crude_Oil_Tanker_in_Port_Arthur%2C_Texas.jpg",
+  "title": "Crude Oil Tanker in Port Arthur, Texas",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T11:35:34+00:00",
+ "story": "",
+ "qa": {
+  "key": "a714a20ac03ab8ab59f7bdec",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T11:36:16+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.021,
+  "attempts": 1,
+  "dry": false
+ }
+}

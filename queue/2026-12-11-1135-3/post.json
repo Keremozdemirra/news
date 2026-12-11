@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-11-1135-3",
+ "batch": "2026-12-11-1135",
+ "n": 3,
+ "created": "2026-12-11T11:35:40+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lisnard says he is the best antidote to extremes in France's 2027 race\n\nDavid Lisnard · Politics\n\nPolling third, Lisnard pitched himself as the best antidote to extremes on France 2, days before a big rally in Lyon. Le Monde says he sometimes looked ill at ease but avoided the stumble his rivals had predicted.\n\nReported by Le Monde in English; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-11-1135-3\n\n#lisnard #france2 #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/politics/article/2026/12/11/2027-french-presidential-election-lisnard-casts-himself-as-common-sense-candidate-floats-hard-right-measures-on-citizenship_6801115_5.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-10/french-candidate-lisnard-says-he-s-best-antidote-to-extremes",
+  "https://www.lemonde.fr/en/politics/article/2026/12/11/2027-french-presidential-election-lisnard-casts-himself-as-common-sense-candidate-floats-hard-right-measures-on-citizenship_6801115_5.html"
+ ],
+ "headlines": [
+  "Lisnard says he is the best antidote to extremes in France's 2027 race"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.954,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "David Lisnard",
+ "person_role": "French politician, mayor of Cannes, presidential candidate",
+ "image_query": "",
+ "orgs": [
+  "France 2"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Polling third, Lisnard pitched himself as the best antidote to extremes on France 2, days before a big rally in Lyon.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lisnard presented himself as the candidate of common sense and floated hard-right measures on citizenship. Le Monde says he sometimes looked ill at ease but avoided the stumble his rivals had predicted.",
+ "supported": "ae260ea2cb6a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-10T22:11:24+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-11T10:06:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.lemonde.fr/en/politics/article/2026/12/11/2027-french-presidential-election-lisnard-casts-himself-as-common-sense-candidate-floats-hard-right-measures-on-citizenship_6801115_5.html",
+  "https://www.bloomberg.com/news/articles/2026-12-10/french-candidate-lisnard-says-he-s-best-antidote-to-extremes"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T11:35:40+00:00",
+ "story": ""
+}

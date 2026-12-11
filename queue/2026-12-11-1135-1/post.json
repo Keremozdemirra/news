@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-11-1135-1",
+ "batch": "2026-12-11-1135",
+ "n": 1,
+ "created": "2026-12-11T11:35:26+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bank of England building at night 2009-01-29.jpg",
+   "credit": "Photo: Mark Hillary, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Mark Hillary",
+    "licence": "CC BY 2.0",
+    "file": "Bank of England building at night 2009-01-29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_England_building_at_night_2009-01-29.jpg",
+    "title": "Bank of England building at night 2009-01-29",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "PRA finalizes funded reinsurance rules for UK life insurers\n\nThe Bank's regulator set final rules so life insurers' balance sheets capture the risks of funded reinsurance more fully. The regulator designed the rules to support long-term use of funded reinsurance that stays safe.\n\nReported by Bank of England.\nFull article and sources: boardread.news/s/2026-12-11-1135-1\n\nSend this on if you work at a UK life insurer.\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance"
+ ],
+ "links": [
+  "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance"
+ ],
+ "headlines": [
+  "PRA finalizes funded reinsurance rules for UK life insurers"
+ ],
+ "share_for": "if you work at a UK life insurer",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Bank of England building at night 2009-01-29.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Bank of England building at night 2009-01-29.jpg",
+ "score": 9.768,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bank of England building",
+ "orgs": [
+  "Prudential Regulation Authority"
+ ],
+ "venue": "Bank of England",
+ "logo_names": [],
+ "dek": "The Bank's regulator set final rules so life insurers' balance sheets capture the risks of funded reinsurance more fully.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The regulator designed the rules to support long-term use of funded reinsurance that stays safe.",
+ "supported": "7d5609fb778e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bank of England"
+ ],
+ "coverage": [
+  [
+   "Bank of England",
+   "2026-12-11T10:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance"
+ ],
+ "credit": "Photo: Mark Hillary, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Bank of England building at night 2009-01-29.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Mark Hillary",
+  "licence": "CC BY 2.0",
+  "file": "Bank of England building at night 2009-01-29.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_England_building_at_night_2009-01-29.jpg",
+  "title": "Bank of England building at night 2009-01-29",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T11:35:26+00:00",
+ "story": "",
+ "qa": {
+  "key": "263b61f19443882c2629f454",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T11:36:21+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0195,
+  "attempts": 1,
+  "dry": false
+ }
+}

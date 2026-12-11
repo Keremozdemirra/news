@@ -34,14 +34,14 @@
    "dry": 0
   },
   "2026-12-11": {
-   "calls": 9,
-   "pass": 9,
+   "calls": 11,
+   "pass": 11,
    "fail": 0,
    "error": 0,
    "cached": 0,
    "deterministic": 0,
-   "cost_usd": 0.1891,
-   "seconds": 42.4,
+   "cost_usd": 0.2296,
+   "seconds": 52.0,
    "dry": 0
   }
  },
@@ -625,6 +625,28 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.02,
    "seconds": 4.8
+  },
+  "a714a20ac03ab8ab59f7bdec": {
+   "key": "a714a20ac03ab8ab59f7bdec",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-11T11:36:16+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.021,
+   "seconds": 5.1
+  },
+  "263b61f19443882c2629f454": {
+   "key": "263b61f19443882c2629f454",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-11T11:36:21+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0195,
+   "seconds": 4.5
   }
  }
 }
