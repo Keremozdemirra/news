@@ -75,6 +75,9 @@ def decide(post, n_pics, used, now=None, candidates=None):
     rec = {"score": total, "parts": parts, "threshold": threshold, "left": left, "late": late}
     if left <= 0:
         return dict(rec, voiced=False, rank=None, why="the day's voices are used")
+    # owner, 11 Dec 2026: the paid voice is not rationed; every Short takes it until the month's credits run out, then the free narration
+    if desk.CONFIG.get("growth", {}).get("shorts_voice_spend"):
+        return dict(rec, voiced=True, rank=None, why="every Short is voiced while the credits last")
     others = sorted((score(p)[0] for p in (candidates if candidates is not None else pool(now)) if p.get("id") != post.get("id")), reverse=True)
     rank = sum(1 for s in others if s > total)
     rec["rank"] = rank
