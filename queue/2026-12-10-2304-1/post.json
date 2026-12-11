@@ -227,5 +227,14 @@
  },
  "attempted": "2026-12-11T07:20:49+00:00",
  "media_id": "17957781633343022",
- "permalink": "https://www.instagram.com/p/DgzLm47FW8T/"
+ "permalink": "https://www.instagram.com/p/DgzLm47FW8T/",
+ "platforms": {
+  "facebook": {
+   "id": "2417652805720605",
+   "url": "https://www.facebook.com/1508957942295455/videos/2417652805720605",
+   "at": "2026-12-11T08:11:27+00:00",
+   "video": true,
+   "format": "video"
+  }
+ }
 }
