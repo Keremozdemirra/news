@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Chicago Fed's Goolsbee says inflation is getting worse\n\nAustan Goolsbee · Economy\n\nGoolsbee spoke in a moderated Q&A at the Chicago Fed's 40th Annual Economic Outlook Symposium. Inflation is \"at best stalled out,\" he said, according to Bloomberg.\n\nOfficial figure: U.S. consumer prices in November 2026 were 3.7% above their level a year earlier. Source: U.S. Bureau of Labor Statistics.\n\nReported by CNBC; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-11-1656-4\n\nSend this on if you track the Fed or services prices.\n\n#goolsbee #inflation #economy\n\nWritten by AI from named newsrooms.",
+ "caption": "Chicago Fed's Goolsbee says inflation is getting worse\n\nAustan Goolsbee · Economy\n\nGoolsbee spoke in a moderated Q&A at the Chicago Fed's 40th Annual Economic Outlook Symposium. Inflation is \"at best stalled out,\" he said, according to Bloomberg.\n\nOfficial figure: U.S. consumer prices in November 2026 were 3.7% above their level a year earlier. Source: U.S. Bureau of Labor Statistics.\n\nReported by CNBC; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-11-1656-4\nPhoto: US Embassy Sweden, CC BY 2.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nSend this on if you track the Fed or services prices.\n\n#goolsbee #inflation #economy\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
@@ -144,8 +144,8 @@
   "title": "Austan Goolsbee 2",
   "source": "wikimedia-commons"
  },
- "status": "queued",
- "published": "2026-12-11T16:57:37+00:00",
+ "status": "published",
+ "published": "2026-12-11T20:35:13+00:00",
  "story": "",
  "qa": {
   "key": "8818f5bdcc55c07885e56ea2",
@@ -188,5 +188,24 @@
   ],
   "seconds": 8.0
  },
- "issue": 89
+ "issue": 89,
+ "photo_truth": {
+  "at": "2026-12-11T20:33:00+00:00",
+  "files": {
+   "Austan Goolsbee 2.jpg": {
+    "file": "Austan Goolsbee 2.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "US Embassy Sweden",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: US Embassy Sweden, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "111fb1efe16371bfb5c6380791668f6b86348aa5",
+    "checked_at": "2026-12-11T20:33:00+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-11T20:33:00+00:00",
+ "media_id": "18105951146455357",
+ "permalink": "https://www.instagram.com/p/Dg0mUnPitJM/"
 }
