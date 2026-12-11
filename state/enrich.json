@@ -1173,6 +1173,88 @@
      "period": "2026-12-11"
     }
    ]
+  },
+  {
+   "at": "2026-12-11T16:51:17+00:00",
+   "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "urls": [
+    "https://www.bloomberg.com/news/videos/2026-12-11/fed-s-goolsbee-says-inflation-is-at-best-stalled-out-video",
+    "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+   ],
+   "facts": 4,
+   "kept": [
+    {
+     "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-11"
+    },
+    {
+     "text": "The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-11"
+    },
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-11"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11T16:51:17+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/lisa-cook-s-lawyer-raises-new-concerns-over-white-house-hearing",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-11/lisa-cook-s-lawyer-raises-new-concerns-over-white-house-hearing",
+    "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-11"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
   }
  ]
 }

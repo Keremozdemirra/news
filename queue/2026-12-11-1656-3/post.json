@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-11-1656-3",
+ "batch": "2026-12-11-1656",
+ "n": 3,
+ "created": "2026-12-11T16:57:24+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Dario Amodei in 2023 (cropped).jpg",
+   "credit": "Photo: UK Prime Minister, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "UK Prime Minister",
+    "licence": "CC BY 2.0",
+    "file": "Dario Amodei in 2023 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_in_2023_%28cropped%29.jpg",
+    "title": "Dario Amodei in 2023 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Dario Amodei says tech CEOs have thin skin over media portrayals\n\nAnthropic, Dario Amodei · AI\n\nAmodei made the comments in an interview after Time named him Person of the Year. He told his CEO peers they are \"fair game\" and need to be grown-up about it.\n\nReported by Business Insider; Variety.\nFull article and sources: boardread.news/s/2026-12-11-1656-3\n\nSend this on if you follow Anthropic or tech leadership.\n\n#anthropic #darioamodei #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/dario-amodei-slams-thin-skin-of-tech-execs-who-attack-the-media-2026-12"
+ ],
+ "links": [
+  "https://variety.com/2026/tv/news/dario-amodei-reacts-snl-impression-1236972424/",
+  "https://www.businessinsider.com/dario-amodei-slams-thin-skin-of-tech-execs-who-attack-the-media-2026-12"
+ ],
+ "headlines": [
+  "Dario Amodei says tech CEOs have thin skin over media portrayals"
+ ],
+ "cover": "Dario Amodei says tech CEOs have thin skin",
+ "share_for": "if you follow Anthropic or tech leadership",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "Dario Amodei in 2023 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Dario Amodei in 2023 (cropped).jpg",
+ "score": 8.125,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": null,
+ "person": "Dario Amodei",
+ "person_role": "American AI executive, Anthropic CEO",
+ "image_query": "",
+ "orgs": [
+  "Anthropic",
+  "Time",
+  "Saturday Night Live"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Anthropic CEO Dario Amodei calls it dangerous when tech figures try to delegitimize the media.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Amodei made the comments in an interview after Time named him Person of the Year. Amodei said he disagrees with a trend of technology figures taking offense at their media portrayals. He told his CEO peers they are \"fair game\" and need to be grown-up about it.",
+ "supported": "835701da21fb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Business Insider",
+   "2026-12-11T15:42:03+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-11T16:34:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.businessinsider.com/dario-amodei-slams-thin-skin-of-tech-execs-who-attack-the-media-2026-12",
+  "https://variety.com/2026/tv/news/dario-amodei-reacts-snl-impression-1236972424/"
+ ],
+ "credit": "Photo: UK Prime Minister, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Dario Amodei in 2023 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "UK Prime Minister",
+  "licence": "CC BY 2.0",
+  "file": "Dario Amodei in 2023 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_in_2023_%28cropped%29.jpg",
+  "title": "Dario Amodei in 2023 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T16:57:24+00:00",
+ "story": ""
+}

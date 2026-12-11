@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T04:20:11+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T04:55:16+00:00",
-   "checked": 8,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T04:56:17+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,61 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T16:56:13+00:00",
+   "checked": 8,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T16:57:52+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.koreaherald.com/article/10965518",
-   "headline": "South Korea's bank household loans reach record high in November",
-   "claim": "C",
-   "text": "Korean bank household loans reach record high",
-   "why": "drops 'in November' timing qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T04:31:40+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/bank-of-japan-risks-fuelling-yen-weakness-as-intervention-worries-grow",
-   "headline": "Yen risks further weakness unless Bank of Japan sounds hawkish next week",
-   "claim": "C",
-   "text": "Yen risks weakening unless Bank of Japan sounds hawkish",
-   "why": "drops 'further' and 'next week' qualifiers",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T04:31:40+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/bank-of-japan-risks-fuelling-yen-weakness-as-intervention-worries-grow",
-   "headline": "Yen risks further weakness unless Bank of Japan sounds hawkish next week",
-   "claim": "S1",
-   "text": "A further slide against the dollar raises the prospect of renewed currency intervention.",
-   "why": "source hedges 'risks' and 'if BOJ fails'; copy drops both",
-   "verdict": "line dropped",
-   "at": "2026-12-10T04:31:40+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3377506/memory-maker-rayson-hi-tech-opens-books-us137-million-hong-kong-ipo",
-   "headline": "Rayson Hi-Tech starts taking orders for a US$137 million Hong Kong IPO",
-   "claim": "C",
-   "text": "Rayson Hi-Tech opens orders for US$137 million IPO",
-   "why": "drops 'Hong Kong' venue qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T04:31:40+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-   "headline": "US House votes to ban sales of Chinese cars for 15 years",
-   "claim": "H",
-   "text": "US House votes to ban sales of Chinese cars for 15 years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T04:31:40+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10965518",
-   "headline": "South Korea's bank household loans reach record high in November",
-   "claim": "H",
-   "text": "South Korea's bank household loans reach record high in November",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T04:31:40+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/bank-of-japan-risks-fuelling-yen-weakness-as-intervention-worries-grow",
    "headline": "Yen risks further weakness unless Bank of Japan sounds hawkish next week",
@@ -3755,6 +3703,56 @@
    "text": "Senate Democrats probe Trump's use of $300 million TikTok settlement for arch",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T16:17:23+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/11/jobless-gen-z-cost-billions-to-american-economy-implan-report-artifical-intelligence-impact-future-of-work/",
+   "headline": "Fewer entry-level hires in AI-exposed fields could cost US $11.1 billion a year",
+   "claim": "C",
+   "text": "Fewer entry-level hires could cost US $11.1 billion",
+   "why": "Drops 'a year' and 'AI-exposed'; reads as one-time cost.",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T16:56:13+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-senate-democrats-probe-trumps-use-300-million-tiktok-settlement-arch-6710921",
+   "headline": "US Senate Democrats probe Trump's use of $300 million TikTok settlement",
+   "claim": "C",
+   "text": "Democrats probe Trump's $300 million TikTok settlement",
+   "why": "Drops 'use of'; probe target becomes the settlement itself.",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T16:56:13+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/11/imf-pressures-senegal-to-approve-2027-budget-to-unlock-22-billion-loan/",
+   "headline": "IMF presses Senegal to approve 2027 budget to unlock $2.2 billion loan",
+   "claim": "H",
+   "text": "IMF presses Senegal to approve 2027 budget to unlock $2.2 billion loan",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T16:56:13+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/11/jobless-gen-z-cost-billions-to-american-economy-implan-report-artifical-intelligence-impact-future-of-work/",
+   "headline": "Fewer entry-level hires in AI-exposed fields could cost US $11.1 billion a year",
+   "claim": "H",
+   "text": "Fewer entry-level hires in AI-exposed fields could cost US $11.1 billion a year",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T16:56:13+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
+   "headline": "Democrats look for ways to repeal Trump's tariffs and limit trade war",
+   "claim": "H",
+   "text": "Democrats look for ways to repeal Trump's tariffs and limit trade war",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T16:56:13+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-senate-democrats-probe-trumps-use-300-million-tiktok-settlement-arch-6710921",
+   "headline": "US Senate Democrats probe Trump's use of $300 million TikTok settlement",
+   "claim": "H",
+   "text": "US Senate Democrats probe Trump's use of $300 million TikTok settlement",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T16:56:13+00:00"
   }
  ]
 }

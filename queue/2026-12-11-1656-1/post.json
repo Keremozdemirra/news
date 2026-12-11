@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-11-1656-1",
+ "batch": "2026-12-11-1656",
+ "n": 1,
+ "created": "2026-12-11T16:57:07+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Facade of the U.S. Securities and Exchange Commission headquarters, Washington, D.C.jpg",
+   "credit": "Photo: David (Flickr user: dbking), CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "David (Flickr user: dbking)",
+    "licence": "CC BY 2.0",
+    "file": "Facade of the U.S. Securities and Exchange Commission headquarters, Washington, D.C.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg",
+    "title": "Facade of the U.S. Securities and Exchange Commission headquarters, Washington, D.C",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SEC names Steven Laughton to second PCAOB board term\n\nSteven D. Laughton · Politics\n\nThe Securities and Exchange Commission appointed Steven D. Laughton, a Board Member of the Public Company Accounting Oversight Board, to another term.\n\nReported by US SEC.\nFull article and sources: boardread.news/s/2026-12-11-1656-1\n\nSend this on if you work in auditing or public company accounting.\n\n#laughton #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob"
+ ],
+ "links": [
+  "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob"
+ ],
+ "headlines": [
+  "SEC names Steven Laughton to second PCAOB board term"
+ ],
+ "share_for": "if you work in auditing or public company accounting",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "Facade of the U.S. Securities and Exchange Commission headquarters, Washington, D.C.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Facade of the U.S. Securities and Exchange Commission headquarters, Washington, D.C.jpg",
+ "score": 9.91,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Steven D. Laughton",
+ "person_role": "American accountant, PCAOB board member",
+ "image_query": "",
+ "orgs": [
+  "Securities and Exchange Commission",
+  "Public Company Accounting Oversight Board"
+ ],
+ "venue": "Public Company Accounting Oversight Board",
+ "logo_names": [],
+ "dek": "The Securities and Exchange Commission appointed Steven D. Laughton, a Board Member of the Public Company Accounting Oversight Board, to another term.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "8d48a725c45c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "US SEC"
+ ],
+ "coverage": [
+  [
+   "US SEC",
+   "2026-12-11T16:18:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob"
+ ],
+ "credit": "Photo: David (Flickr user: dbking), CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Facade of the U.S. Securities and Exchange Commission headquarters, Washington, D.C.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "David (Flickr user: dbking)",
+  "licence": "CC BY 2.0",
+  "file": "Facade of the U.S. Securities and Exchange Commission headquarters, Washington, D.C.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg",
+  "title": "Facade of the U.S. Securities and Exchange Commission headquarters, Washington, D.C",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T16:57:07+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

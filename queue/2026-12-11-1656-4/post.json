@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-11-1656-4",
+ "batch": "2026-12-11-1656",
+ "n": 4,
+ "created": "2026-12-11T16:57:37+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Austan Goolsbee 2.jpg",
+   "credit": "Photo: US Embassy Sweden, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "US Embassy Sweden",
+    "licence": "CC BY 2.0",
+    "file": "Austan Goolsbee 2.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Austan_Goolsbee_2.jpg",
+    "title": "Austan Goolsbee 2",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Chicago Fed's Goolsbee says inflation is getting worse\n\nAustan Goolsbee · Economy\n\nGoolsbee spoke in a moderated Q&A at the Chicago Fed's 40th Annual Economic Outlook Symposium. Inflation is \"at best stalled out,\" he said, according to Bloomberg.\n\nOfficial figure: U.S. consumer prices in November 2026 were 3.7% above their level a year earlier. Source: U.S. Bureau of Labor Statistics.\n\nReported by CNBC; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-11-1656-4\n\nSend this on if you track the Fed or services prices.\n\n#goolsbee #inflation #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/fed-s-goolsbee-says-inflation-is-at-best-stalled-out-video",
+  "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+ ],
+ "headlines": [
+  "Chicago Fed's Goolsbee says inflation is getting worse"
+ ],
+ "share_for": "if you track the Fed or services prices",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "Austan Goolsbee 2.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Austan Goolsbee 2.jpg",
+ "score": 9.095,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Austan Goolsbee",
+ "person_role": "American economist, Chicago Fed president",
+ "image_query": "",
+ "orgs": [
+  "Federal Reserve Bank of Chicago",
+  "Federal Reserve"
+ ],
+ "venue": "Federal Reserve Bank of Chicago",
+ "logo_names": [],
+ "dek": "Chicago Fed President Austan Goolsbee says inflation is worsening, citing services prices and items tied to the AI buildout.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Goolsbee spoke in a moderated Q&A at the Chicago Fed's 40th Annual Economic Outlook Symposium. He explained why he supported this week's interest rate increase by the Fed. He said it is definitely possible that the Fed was late in raising rates. Inflation is \"at best stalled out,\" he said, according to Bloomberg.",
+ "supported": "6df5a9d814cd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-11T15:20:33+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-11T16:23:44+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "U.S. consumer prices in November 2026 were 3.7% above their level a year earlier.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7% The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  },
+  {
+   "text": "The consumer price index stood at 336.040, down 0.4% from October's 337.511.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7% The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  },
+  {
+   "text": "The Fed's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7% The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-11"
+  },
+  {
+   "text": "The previous range was 3.75% to 4.00%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7% The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-11"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "U.S. consumer prices in November 2026 were 3.7% above their level a year earlier.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://data.bls.gov/timeseries/CUUR0000SA0"
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+  "https://www.bloomberg.com/news/videos/2026-12-11/fed-s-goolsbee-says-inflation-is-at-best-stalled-out-video"
+ ],
+ "credit": "Photo: US Embassy Sweden, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Austan Goolsbee 2.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "US Embassy Sweden",
+  "licence": "CC BY 2.0",
+  "file": "Austan Goolsbee 2.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Austan_Goolsbee_2.jpg",
+  "title": "Austan Goolsbee 2",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T16:57:37+00:00",
+ "story": "",
+ "qa": {
+  "key": "a315f367478741b30dd7a205",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T16:57:53+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0214,
+  "attempts": 1,
+  "dry": false
+ }
+}

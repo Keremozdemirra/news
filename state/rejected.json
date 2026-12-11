@@ -9,21 +9,6 @@
   "n": 3,
   "why": "repeats recent headline R33"
  },
- "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss": {
-  "at": "2026-12-10T16:25:22+00:00",
-  "n": 4,
-  "why": "repeats recent headline R19"
- },
- "https://www.cnbc.com/2026/12/10/tradeweb-stock-bond-market-volatility.html": {
-  "at": "2026-12-10T16:25:22+00:00",
-  "n": 3,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool": {
-  "at": "2026-12-10T16:26:32+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
  "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates": {
   "at": "2026-12-10T17:07:42+00:00",
   "n": 2,
@@ -387,6 +372,31 @@
  "https://www.cbssports.com/soccer/news/mls-cup-playoffs-ranking-every-potential-final-with-first-time-champion-guaranteed/": {
   "at": "2026-12-11T16:19:23+00:00",
   "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/11/software-stocks-are-breaking-from-the-pack-this-ai-winner-could-lead-the-way.html": {
+  "at": "2026-12-11T16:56:46+00:00",
+  "n": 3,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws": {
+  "at": "2026-12-11T16:56:46+00:00",
+  "n": 2,
+  "why": "repeats recent headline R14"
+ },
+ "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf": {
+  "at": "2026-12-11T16:56:46+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
+ },
+ "https://www.skysports.com/darts/live-blog/12040/13622273/world-darts-championship-live-scores-updates-highlights-as-luke-littler-headlines-opening-night-at-alexandra-palace": {
+  "at": "2026-12-11T16:57:52+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nfl/news/nfl-week-14-underrated-games-steelers-jaguars-panthers-browns/": {
+  "at": "2026-12-11T16:57:52+00:00",
+  "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
 }

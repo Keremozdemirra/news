@@ -1361,6 +1361,24 @@
    "why": "Georgian border checkpoint at Sarpi with road and vehicles; not the EU, generic stand-in.",
    "file": "Georgian border checkpoint Sarpi (Ge-Tk).jpg",
    "at": "2026-12-11T16:18:30+00:00"
+  },
+  "f07de945d9394b109ea0": {
+   "ok": true,
+   "why": "Man in suit speaking at a table; file title identifies him as Austan Goolsbee, the named subject.",
+   "file": "Austan Goolsbee 2.jpg",
+   "at": "2026-12-11T16:56:19+00:00"
+  },
+  "d0522572513ba1c8cf5d": {
+   "ok": true,
+   "why": "Glass facade of the SEC headquarters, per file title, with ornate lamp posts in front.",
+   "file": "Facade of the U.S. Securities and Exchange Commission headquarters, Washington, D.C.jpg",
+   "at": "2026-12-11T16:56:30+00:00"
+  },
+  "025130300a6a887c461c": {
+   "ok": true,
+   "why": "Portrait of a man in glasses and suit, file title identifies Dario Amodei, the story's subject",
+   "file": "Dario Amodei in 2023 (cropped).jpg",
+   "at": "2026-12-11T16:56:44+00:00"
   }
  },
  "days": {
@@ -1370,7 +1388,7 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 140,
+   "calls": 143,
    "refused": 75,
    "error": 0
   }

@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-11-1656-2",
+ "batch": "2026-12-11-1656",
+ "n": 2,
+ "created": "2026-12-11T16:57:13+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic co-founder Tom Brown to gift shares to children via Trump Accounts\n\nAnthropic (NASDAQ: ANT), Tom Brown · Business\n\nAnthropic Chief Compute Officer Tom Brown and his wife will give their personal Anthropic shares to American children. SpaceX CEO Elon Musk had pledged one share for every account, and Brown's gift is the latest addition to the project.\n\nEarlier on BoardRead: BoardRead's 5th report on Anthropic in seven days. On 1 Dec: Anthropic says Claude found weaknesses in US post-quantum encryption standards.\n\nReported by CNBC; Axios.\nFull article and sources: boardread.news/s/2026-12-11-1656-2\n\nSend this on if you follow Anthropic or Trump Accounts.\n\n#anthropic #tombrown #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
+  "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html"
+ ],
+ "headlines": [
+  "Anthropic co-founder Tom Brown to gift shares to children via Trump Accounts"
+ ],
+ "cover": "Anthropic's Tom Brown to gift shares to children",
+ "share_for": "if you follow Anthropic or Trump Accounts",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.453,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "Tom Brown",
+ "person_role": "American AI executive, Anthropic co-founder",
+ "image_query": "",
+ "orgs": [
+  "Anthropic",
+  "SpaceX"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "Anthropic Chief Compute Officer Tom Brown and his wife will give their personal Anthropic shares to American children.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Brown's announcement follows Anthropic's IPO, which Axios describes as record-breaking. SpaceX CEO Elon Musk had pledged one share for every account, and Brown's gift is the latest addition to the project.",
+ "supported": "57986b8ff162",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-11T15:47:28+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-11T16:44:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-01-0849-2/",
+  "ref": "2026-12-01-0849-2",
+  "text": "BoardRead's 5th report on Anthropic in seven days. On 1 Dec: Anthropic says Claude found weaknesses in US post-quantum encryption standards."
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+  "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-11T16:57:13+00:00",
+ "story": ""
+}
