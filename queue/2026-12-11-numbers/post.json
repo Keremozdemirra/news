@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-11-numbers",
+ "kind": "story",
+ "created": "2026-12-11T16:12:07+00:00",
+ "publish_after": "2026-12-11T16:12:07+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "The week in numbers"
+ ],
+ "refs": [
+  "2026-12-07-1416-1",
+  "2026-12-07-2043-2",
+  "2026-12-11-1318-1",
+  "2026-12-07-0821-3"
+ ],
+ "qa": {
+  "key": "6de8187a52db15c30285e1cf",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T16:19:30+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0134,
+  "attempts": 1,
+  "dry": false
+ }
+}

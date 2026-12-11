@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-11-1618-1",
+ "batch": "2026-12-11-1618",
+ "n": 1,
+ "created": "2026-12-11T16:18:51+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Stocks in Europe and Asia slump on AI fears\n\nTech shares led a new sell-off across Asia.\n\nReported by Bangkok Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-11-1618-1\n\nSend this on if you hold tech stocks or follow Fed policy.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bangkokpost.com/business/general/3370706/stocks-and-oil-slump-on-growing-ai-fears"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3370706/stocks-and-oil-slump-on-growing-ai-fears",
+  "https://www.straitstimes.com/business/companies-markets/tech-stocks-lead-fresh-rout-across-asian-markets-as-ai-fears-grow"
+ ],
+ "headlines": [
+  "Stocks in Europe and Asia slump on AI fears"
+ ],
+ "cover": "European and Asian stocks slump on AI fears",
+ "share_for": "if you hold tech stocks or follow Fed policy",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.239,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "stock exchange",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Tech shares led a new sell-off across Asia.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "435d7a493db5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bangkok Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-11T03:47:00+00:00"
+  ],
+  [
+   "Bangkok Post",
+   "2026-12-11T14:45:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bangkokpost.com/business/general/3370706/stocks-and-oil-slump-on-growing-ai-fears",
+  "https://www.straitstimes.com/business/companies-markets/tech-stocks-lead-fresh-rout-across-asian-markets-as-ai-fears-grow"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

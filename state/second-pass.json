@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T04:15:17+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T04:19:38+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T04:20:11+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T16:17:23+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T16:19:23+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
-   "headline": "Two NFL teams can clinch playoff spots in Week 14",
-   "claim": "H",
-   "text": "Two NFL teams can clinch playoff spots in Week 14",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T03:57:05+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-   "headline": "US House votes to ban sales of Chinese cars for 15 years",
-   "claim": "C",
-   "text": "US House votes to ban Chinese cars for 15 years",
-   "why": "drops 'sales of', broadening the ban's scope",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T04:31:40+00:00"
-  },
-  {
-   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "headline": "Bank of Canada raises overnight rate 25 basis points to 2.75%",
-   "claim": "C",
-   "text": "Bank of Canada raises rate 25 basis points to 2.75%",
-   "why": "drops 'overnight', the rate qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T04:31:40+00:00"
-  },
   {
    "url": "https://www.koreaherald.com/article/10965518",
    "headline": "South Korea's bank household loans reach record high in November",
@@ -3755,6 +3729,32 @@
    "text": "UN's highest court finds Myanmar responsible for genocide against Rohingya",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T15:38:33+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-senate-democrats-probe-trumps-use-300-million-tiktok-settlement-arch-6710921",
+   "headline": "Senate Democrats probe Trump's use of $300 million TikTok settlement for arch",
+   "claim": "C",
+   "text": "Democrats probe Trump's use of $300 million settlement",
+   "why": "Drops 'Senate' and 'TikTok' qualifiers the headline has.",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T16:17:23+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "headline": "Karman Industries raises $320 million for data center cooling",
+   "claim": "H",
+   "text": "The $320M round, co-led by Interlagos and Riot Ventures, values the hardware maker at $1.6B as it builds a heat processing unit.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T16:17:23+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-senate-democrats-probe-trumps-use-300-million-tiktok-settlement-arch-6710921",
+   "headline": "Senate Democrats probe Trump's use of $300 million TikTok settlement for arch",
+   "claim": "H",
+   "text": "Senate Democrats probe Trump's use of $300 million TikTok settlement for arch",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T16:17:23+00:00"
   }
  ]
 }

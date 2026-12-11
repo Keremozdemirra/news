@@ -1331,6 +1331,36 @@
    "why": "Amazon Robotics drive unit robot, branded Amazon, the company's own product.",
    "file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
    "at": "2026-12-11T15:05:02+00:00"
+  },
+  "0ff80d24ab6bc96e247a": {
+   "ok": true,
+   "why": "Aerial view of the Pentagon building, the institution named in the story.",
+   "file": "Aerial photograph of the Pentagon.jpg",
+   "at": "2026-12-11T16:17:44+00:00"
+  },
+  "60f7ae2f0fbc8f54b95b": {
+   "ok": false,
+   "why": "New York Stock Exchange street scene, a US market, on a story about Europe and Asia; pedestrian prominent.",
+   "file": "New York Stock Exchange building, 20231002 171816.jpg",
+   "at": "2026-12-11T16:17:57+00:00"
+  },
+  "227e2360ecf2b38a7306": {
+   "ok": false,
+   "why": "New York Stock Exchange facade with US flags; story is about Europe and Asia markets.",
+   "file": "New York Stock Exchange Facade 2015.jpg",
+   "at": "2026-12-11T16:18:07+00:00"
+  },
+  "d3e69ecdd0febadb9522": {
+   "ok": true,
+   "why": "Aerial view of data center rooftop cooling units, the subject of the cooling story.",
+   "file": "Data center roof.jpg",
+   "at": "2026-12-11T16:18:19+00:00"
+  },
+  "cbaf95096063bca95e8c": {
+   "ok": false,
+   "why": "Georgian border checkpoint at Sarpi with road and vehicles; not the EU, generic stand-in.",
+   "file": "Georgian border checkpoint Sarpi (Ge-Tk).jpg",
+   "at": "2026-12-11T16:18:30+00:00"
   }
  },
  "days": {
@@ -1340,8 +1370,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 135,
-   "refused": 72,
+   "calls": 140,
+   "refused": 75,
    "error": 0
   }
  }

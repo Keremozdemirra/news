@@ -525,8 +525,7 @@
    "urls": [
     "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-10T17:02:42+00:00",
@@ -1131,6 +1130,47 @@
      "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetIncomeLoss.json",
      "src": "sec",
      "period": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11T16:12:07+00:00",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+   "urls": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+   ],
+   "facts": 4,
+   "kept": [
+    {
+     "text": "Kurtis S. Wilson, a former BancFirst employee in Oklahoma City, was cited for misappropriating customer funds.",
+     "label": "Federal Reserve Board",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+     "evidence": "EST Share --> --> --> --> --> --> The Federal Reserve Board on Friday announced the execution of the following enforcement actions listed below: Consent prohibition order against Kurtis S. Wilson Former employee of BancFirst, Oklahoma City, Oklahoma Misappropriation of customer funds Consent prohibition order against Jordan Francis L.",
+     "kind": "release"
+    },
+    {
+     "text": "Jordan Francis L. Valenzuela, formerly of Bank of Hawaii in Honolulu, was cited for embezzlement by a bank employee.",
+     "label": "Federal Reserve Board",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+     "evidence": "Wilson Former employee of BancFirst, Oklahoma City, Oklahoma Misappropriation of customer funds Consent prohibition order against Jordan Francis L. Valenzuela Former employee of Bank of Hawaii, Honolulu, Hawaii Embezzlement by bank employee Consent prohibition order against Calvin W.",
+     "kind": "release"
+    },
+    {
+     "text": "Calvin W. Nelson, Jr., a former Frost Bank employee in San Antonio, Texas, was also cited for embezzlement by a bank employee.",
+     "label": "Federal Reserve Board",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+     "evidence": "Valenzuela Former employee of Bank of Hawaii, Honolulu, Hawaii Embezzlement by bank employee Consent prohibition order against Calvin W. Nelson, Jr. Former employee of Frost Bank, San Antonio, Texas Embezzlement by bank employee Additional enforcement actions can be searched for here .",
+     "kind": "release"
+    },
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-11"
     }
    ]
   }

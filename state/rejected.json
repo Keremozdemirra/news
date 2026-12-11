@@ -4,25 +4,10 @@
   "n": 3,
   "why": "repeats recent headline R77"
  },
- "https://www.espn.com/soccer/story/_/id/50739315/transfer-rumors-news-arsenal-nusa-vinicius-jr-leipzig-madrid": {
-  "at": "2026-12-10T15:50:38+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.scmp.com/news/world/russia-central-asia/article/3377637/putin-doubles-down-ukraine-war-aims-russians-ask-when-it-will-end": {
   "at": "2026-12-10T21:51:07+00:00",
   "n": 3,
   "why": "repeats recent headline R33"
- },
- "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss": {
-  "at": "2026-12-10T15:49:44+00:00",
-  "n": 3,
-  "why": "repeats recent headline R17"
- },
- "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing": {
-  "at": "2026-12-10T15:49:44+00:00",
-  "n": 1,
-  "why": "repeats recent headline R38"
  },
  "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss": {
   "at": "2026-12-10T16:25:22+00:00",
@@ -388,5 +373,20 @@
   "at": "2026-12-11T15:39:19+00:00",
   "n": 1,
   "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
+ },
+ "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm": {
+  "at": "2026-12-11T16:18:42+00:00",
+  "n": 1,
+  "why": "dek: states an allegation as fact; say who alleges it: 'The Federal Reserve Board names former employees of BancFirst, B"
+ },
+ "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-spurs-vs-celtics-nba-cup-final-fury-vs-joshua/": {
+  "at": "2026-12-11T16:19:23+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/soccer/news/mls-cup-playoffs-ranking-every-potential-final-with-first-time-champion-guaranteed/": {
+  "at": "2026-12-11T16:19:23+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-11-1618-2",
+ "batch": "2026-12-11-1618",
+ "n": 2,
+ "created": "2026-12-11T16:19:12+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Aerial photograph of the Pentagon.jpg",
+   "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "David",
+    "licence": "CC BY 2.0",
+    "file": "Aerial photograph of the Pentagon.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Pentagon.jpg",
+    "title": "Aerial photograph of the Pentagon",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Appeals court rules Pentagon cannot punish Sen. Mark Kelly over video\n\nPentagon, Mark Kelly · Politics\n\nA three-judge federal panel ruled 2-1 on Friday for Sen. Mark Kelly, a retired Navy captain and Arizona Democrat. Kelly is now considered a 2028 presidential contender.\n\nReported by Axios; The New York Times.\nFull article and sources: boardread.news/s/2026-12-11-1618-2\n\n#pentagon #markkelly #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.axios.com/2026/12/11/mark-kelly-hegseth-punish-court"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/11/mark-kelly-hegseth-punish-court",
+  "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html"
+ ],
+ "headlines": [
+  "Appeals court rules Pentagon cannot punish Sen. Mark Kelly over video"
+ ],
+ "cover": "Appeals court says Pentagon cannot punish Mark Kelly",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Aerial photograph of the Pentagon.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Aerial photograph of the Pentagon.jpg",
+ "score": 9.653,
+ "figure": "",
+ "company": "Pentagon",
+ "ticker": null,
+ "person": "Mark Kelly",
+ "person_role": "American senator from Arizona, retired Navy captain",
+ "image_query": "Pentagon building",
+ "orgs": [
+  "Pentagon"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "A three-judge federal panel ruled 2-1 on Friday for Sen. Mark Kelly, a retired Navy captain and Arizona Democrat.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The panel found Kelly's message to troops was no directive to disobey lawful orders. President Trump called it \"SEDITIOUS BEHAVIOR, punishable by DEATH.\" Kelly is now considered a 2028 presidential contender.",
+ "supported": "4548e659b01b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-11T15:59:16+00:00"
+  ],
+  [
+   "Axios",
+   "2026-12-11T16:05:30+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.axios.com/2026/12/11/mark-kelly-hegseth-punish-court",
+  "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html"
+ ],
+ "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Aerial photograph of the Pentagon.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "David",
+  "licence": "CC BY 2.0",
+  "file": "Aerial photograph of the Pentagon.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Pentagon.jpg",
+  "title": "Aerial photograph of the Pentagon",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T16:19:12+00:00",
+ "story": "",
+ "qa": {
+  "key": "056e5962a55cee81a32f00ae",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T16:19:23+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0236,
+  "attempts": 1,
+  "dry": false
+ }
+}
