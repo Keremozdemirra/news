@@ -403,14 +403,6 @@ class CutoutCache(unittest.TestCase):
             self.assertIsNone(cutout.make(ph))
 
 
-class LogoOnPremises(unittest.TestCase):
-    """The company's own building carries its sign: no logo beside it (Costco's store, Amazon's campus, owner 11 Dec 2026)."""
-
-    def test_premises_named_for_the_company_carry_no_logo_and_its_product_does(self):
-        self.assertTrue(all(cards.PREMISES.search(f) for f in ("Costco Exterior.jpg", "Amazon Hyderabad Campus.jpg", "Acme plant.jpg")))
-        self.assertFalse(any(cards.PREMISES.search(f) for f in ("Tesla Model 3.jpg", "Acme rocket on its pad.jpg")))
-
-
 class LogoVariant(unittest.TestCase):
     """The variant of a logo is chosen from the wall behind it: no pool, no box, no shadow (owner, 7 Dec 2026)."""
 
@@ -419,7 +411,7 @@ class LogoVariant(unittest.TestCase):
             logo = Path(tmp) / "mark.svg"
             logo.write_text(svg)
             ph = photo(1400, 900, tmp)
-            a = {"photo": ph.as_uri(), "file": "Acme rocket on its pad.jpg", "kind": "company", "credit": "Photo: x, CC0", "logos": [logo.as_uri()],
+            a = {"photo": ph.as_uri(), "file": "Acme plant.jpg", "kind": "company", "credit": "Photo: x, CC0", "logos": [logo.as_uri()],
                  "logo_names": ["Acme"], "logo_meta": [{"name": "Acme", "licence": "Public domain"}]}
             s = {"headline": "A new plant opens in Arizona", "company": "Acme", "topic": "Business", "_assets": a}
             with mock.patch.object(cards, "_luma_under", return_value=wall):

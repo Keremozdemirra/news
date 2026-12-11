@@ -146,7 +146,7 @@ class Frames(unittest.TestCase):
         """The full-bleed cover (no plate, no window) chooses the mark's variant from the wall behind it (cards._scene_logo): a
         near-white mark stands on a dark wall as it is, a dark one has its dark parts turned white; neither is left off, and the gate
         finds neither one lost on its ground."""
-        pages, covers = self.light_and_dark("photo", "Acme rocket on its pad.jpg")
+        pages, covers = self.light_and_dark("photo", "Acme plant.jpg")
         for name in ("light", "dark"):
             self.assertIn("data-logo", covers[name], name)
             self.assertEqual(pages[name], [], name)
