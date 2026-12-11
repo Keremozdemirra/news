@@ -30,7 +30,7 @@
   "detail.jpg",
   "number.jpg"
  ],
- "caption": "Survey: 52% of Europeans back Tesla's self-driving software, 33% oppose\n\nTesla · Tech\n\nThe survey of 5,000 people in six countries finds Europeans divided, with 52% in support and 33% opposed. EU countries are preparing to vote on approving the rollout of the software.\n\nReported by Reuters; CNA.\nFull article and sources: boardread.news/s/2026-12-11-1318-1\n\nSend this on if you follow Tesla or EU car rules.\n\n#tesla #tech #technology\n\nWritten by AI from named newsrooms.",
+ "caption": "Survey: 52% of Europeans back Tesla's self-driving software, 33% oppose\n\nTesla · Tech\n\nThe survey of 5,000 people in six countries finds Europeans divided, with 52% in support and 33% opposed. EU countries are preparing to vote on approving the rollout of the software.\n\nReported by Reuters; CNA.\nFull article and sources: boardread.news/s/2026-12-11-1318-1\nPhoto: OWS Photography, CC BY 4.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nSend this on if you follow Tesla or EU car rules.\n\n#tesla #tech #technology\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.techmeme.com/261211/p9#a261211p9"
@@ -176,7 +176,7 @@
   ],
   "seconds": 8.0
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-11T13:16:15+00:00",
  "story": "",
  "qa": {
@@ -190,5 +190,25 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 86
+ "issue": 86,
+ "photo_truth": {
+  "at": "2026-12-11T13:30:52+00:00",
+  "files": {
+   "Tesla Model 3 Highland Washington DC Metro Area, USA (5).jpg": {
+    "file": "Tesla Model 3 Highland Washington DC Metro Area, USA (5).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "OWS Photography",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: OWS Photography, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "526ea25d4f2ded9d46eb58b492e267ad9c36af10",
+    "checked_at": "2026-12-11T13:30:52+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-11T13:30:53+00:00",
+ "published": "2026-12-11T13:32:13+00:00",
+ "media_id": "18115980536237806",
+ "permalink": "https://www.instagram.com/p/Dgz18A9Aqr2/"
 }
