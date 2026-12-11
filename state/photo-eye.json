@@ -1139,6 +1139,48 @@
    "why": "OECD's own Château de la Muette interior with OECD-branded banners at the doorway",
    "file": "TICTeC 2019 - Château de la Muette 004.jpg",
    "at": "2026-12-11T12:41:11+00:00"
+  },
+  "16db0f24ed6fd7e81865": {
+   "ok": true,
+   "why": "Amazon's own office building with the Amazon sign visible, matching the company named in the story.",
+   "file": "Amazon Hyderabad Campus Telangana.jpg",
+   "at": "2026-12-11T13:03:35+00:00"
+  },
+  "e35203e912f1f038d4dc": {
+   "ok": false,
+   "why": "LACMA museum building in Los Angeles, unrelated to Amazon, Prime Video or The Game Awards; generic stand-in.",
+   "file": "Highsmithmaycompanywilshire.jpg",
+   "at": "2026-12-11T13:03:45+00:00"
+  },
+  "8b56cf4459fde67b61ed": {
+   "ok": false,
+   "why": "Man posing by Los Angeles County Museum of Art sign; unnamed person, not about Fallout or Prime Video.",
+   "file": "XVALA at the Los Angeles County Museum of Art (LACMA).jpg",
+   "at": "2026-12-11T13:03:48+00:00"
+  },
+  "42eac48220fd75475a3f": {
+   "ok": true,
+   "why": "Amazon's own office building with its sign visible, a plain but correct company picture.",
+   "file": "Amazon Hyderabad Campus Telangana India.jpg",
+   "at": "2026-12-11T13:03:56+00:00"
+  },
+  "b14a1dbb9c2fecf4828f": {
+   "ok": true,
+   "why": "Amazon's own branded sign at its Swindon fulfilment centre, clearly legible, matching the company named in the story.",
+   "file": "BRS2 Amazon fulfilment centre in Swindon 2025 01.jpg",
+   "at": "2026-12-11T13:04:07+00:00"
+  },
+  "1b36045a4b1e6988511b": {
+   "ok": false,
+   "why": "Generic warehouse interior with Flex check-in signs; story is about Fallout TV show, not logistics.",
+   "file": "Amazon Logistics Interior.jpg",
+   "at": "2026-12-11T13:04:15+00:00"
+  },
+  "115f85b9d288e92e9427": {
+   "ok": false,
+   "why": "Amazon warehouse interior in Swindon; irrelevant to a Fallout TV announcement, reads as generic stand-in.",
+   "file": "BRS2 Amazon fulfilment centre in Swindon 2025 04.jpg",
+   "at": "2026-12-11T13:04:22+00:00"
   }
  },
  "days": {
@@ -1148,8 +1190,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 103,
-   "refused": 54,
+   "calls": 110,
+   "refused": 58,
    "error": 0
   }
  }

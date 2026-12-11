@@ -267,6 +267,35 @@
    "media": "2026-12-11-0918-short-2026-12-10-2304-1",
    "video_id": "ISxS12w9X8w",
    "url": "https://youtube.com/shorts/ISxS12w9X8w"
+  },
+  "2026-12-11-0306-1": {
+   "at": "2026-12-11T13:07:48+00:00",
+   "headline": "Amazon sets Fallout season 3 for summer 2027 on Prime Video",
+   "structure": "story",
+   "voice_plan": {
+    "score": 4.67,
+    "parts": {
+     "importance": 2.43,
+     "quotes": 1.0,
+     "complexity": 0.54,
+     "audience": 0.7
+    },
+    "threshold": 7.5,
+    "left": 1,
+    "late": false,
+    "rank": 18,
+    "voiced": false,
+    "why": "score 4.67 is under the threshold 7.5"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Amazon sets Fallout season 3 for summer 2027",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-11-1307-short-2026-12-11-0306-1",
+   "video_id": "kWwaL6MFq3w",
+   "url": "https://youtube.com/shorts/kWwaL6MFq3w"
   }
  },
  "build_date": "2026-11-28",

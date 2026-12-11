@@ -682,5 +682,78 @@
    ],
    "silent_build": false
   }
+ },
+ "2026-12-11-0306-1": {
+  "file": "2026-12-11-1307-short-2026-12-11-0306-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-11T13:07:50+00:00",
+  "design": "d-b04cfd5c11",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 16.6,
+   "narrated": false,
+   "voice_plan": {
+    "score": 4.67,
+    "parts": {
+     "importance": 2.43,
+     "quotes": 1.0,
+     "complexity": 0.54,
+     "audience": 0.7
+    },
+    "threshold": 7.5,
+    "left": 1,
+    "late": false,
+    "rank": 18,
+    "voiced": false,
+    "why": "score 4.67 is under the threshold 7.5"
+   },
+   "credits": [
+    "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+    "Photo: Auledas, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons | Photo: Auledas, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     3.0,
+     0
+    ],
+    [
+     3.0,
+     5.5,
+     1
+    ],
+    [
+     5.5,
+     8.5,
+     2
+    ],
+    [
+     8.5,
+     11.0,
+     3
+    ],
+    [
+     11.0,
+     14.0,
+     4
+    ],
+    [
+     14.0,
+     16.6,
+     5
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "photo:pic2.jpg",
+    "photo:pic3.jpg",
+    "card:And IGN says the clip gives a first look at Liberty Prime.",
+    "card:end"
+   ],
+   "silent_build": true
+  }
  }
 }
