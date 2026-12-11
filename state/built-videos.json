@@ -827,5 +827,71 @@
    ],
    "silent_build": true
   }
+ },
+ "2026-12-11-1318-1": {
+  "file": "2026-12-11-1712-short-2026-12-11-1318-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-11T17:12:20+00:00",
+  "design": "d-b04cfd5c11",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 13.85,
+   "narrated": false,
+   "voice_plan": {
+    "score": 2.4,
+    "parts": {
+     "importance": 2.34,
+     "complexity": 0.86,
+     "audience": 1.7000000000000002,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 1,
+    "late": false,
+    "rank": 33,
+    "voiced": false,
+    "why": "score 2.4 is under the threshold 7.5"
+   },
+   "credits": [
+    "Photo: Windell Oskay from Sunnyvale, CA, USA, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Windell Oskay from Sunnyvale, CA, USA, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     3.0,
+     0
+    ],
+    [
+     3.0,
+     5.5,
+     1
+    ],
+    [
+     5.5,
+     8.0,
+     1
+    ],
+    [
+     8.0,
+     11.25,
+     1
+    ],
+    [
+     11.25,
+     13.85,
+     2
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:Support came in at fifty-two percent among those surveyed.",
+    "card:But thirty-three percent oppose it.",
+    "card:EU countries are preparing to vote on approving the rollout of the software.",
+    "card:end"
+   ],
+   "silent_build": true
+  }
  }
 }

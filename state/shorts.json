@@ -296,17 +296,47 @@
    "media": "2026-12-11-1307-short-2026-12-11-0306-1",
    "video_id": "kWwaL6MFq3w",
    "url": "https://youtube.com/shorts/kWwaL6MFq3w"
+  },
+  "2026-12-11-1318-1": {
+   "at": "2026-12-11T17:12:18+00:00",
+   "headline": "Survey: 52% of Europeans back Tesla's self-driving software, 33% oppose",
+   "structure": "story",
+   "voice_plan": {
+    "score": 2.4,
+    "parts": {
+     "importance": 2.34,
+     "complexity": 0.86,
+     "audience": 1.7000000000000002,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 1,
+    "late": false,
+    "rank": 33,
+    "voiced": false,
+    "why": "score 2.4 is under the threshold 7.5"
+   },
+   "layout": "newsshort",
+   "lane": "Tech & security",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Survey: 52% back Tesla self-driving, 33% oppose",
+   "recognised": 1,
+   "consequence": false,
+   "media": "2026-12-11-1712-short-2026-12-11-1318-1",
+   "video_id": "RN6uCUBvzVs",
+   "url": "https://youtube.com/shorts/RN6uCUBvzVs"
   }
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "story: title gate: title has 21 characters, not 31-50",
+ "build_error": "figure: qa gate: other: Frame 4 repeats frame 3 almost word for word (\"THE DETAIL / Reuters says the poll covered five thousand people in six countries.\"), so the same sentence appears twice in a row.",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
-  "2026-12-09": {
-   "story": 3
+  "2026-12-11": {
+   "figure": 1
   }
  },
  "gate_skipped": {
