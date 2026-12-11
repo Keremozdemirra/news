@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-11-2031-1",
+ "batch": "2026-12-11-2031",
+ "n": 1,
+ "created": "2026-12-11T20:31:27+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Deloitte says a September cyber incident hit US payroll records\n\nDeloitte · Business\n\nThe hackers reached payroll records that include personal information for some staff. Bloomberg says the company hacked was Deloitte LLP, and that the attackers got access to the records.\n\nReported by CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-11-2031-1\n\nSend this on if you work at Deloitte US.\n\n#deloitte #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/deloitte-says-us-employee-payroll-data-affected-cybersecurity-incident-6711341"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident",
+  "https://www.channelnewsasia.com/business/deloitte-says-us-employee-payroll-data-affected-cybersecurity-incident-6711341"
+ ],
+ "headlines": [
+  "Deloitte says a September cyber incident hit US payroll records"
+ ],
+ "share_for": "if you work at Deloitte US",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "Deloitte Building, Budapest.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Deloitte Building, Budapest.jpg",
+ "score": 9.114,
+ "figure": "",
+ "company": "Deloitte",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Deloitte"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Deloitte"
+ ],
+ "dek": "The hackers reached payroll records that include personal information for some staff.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bloomberg says the company hacked was Deloitte LLP, and that the attackers got access to the records.",
+ "supported": "f43db73c8924",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-11T19:03:38+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-11T20:06:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/deloitte-says-us-employee-payroll-data-affected-cybersecurity-incident-6711341",
+  "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident"
+ ],
+ "credit": "Photo: Steve Talas, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Deloitte Building, Budapest.jpg",
+ "logo_meta": [
+  {
+   "name": "Deloitte",
+   "file": "Logo of Deloitte.svg",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Logo_of_Deloitte.svg",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Steve Talas",
+  "licence": "CC BY 2.0",
+  "file": "Deloitte Building, Budapest.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Deloitte_Building%2C_Budapest.jpg",
+  "title": "Deloitte Building, Budapest",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T20:31:27+00:00",
+ "story": ""
+}
