@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-11-1016-1",
+ "batch": "2026-12-11-1016",
+ "n": 1,
+ "created": "2026-12-11T10:16:35+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [
+  "detail slide: a logo does not show on its ground"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Temasek and Universal Music launch $800 million Chinese music catalog venture\n\nTemasek · Business\n\nStrait Music is expected to start with $800 million in equity to buy catalogs from Greater China and the Chinese diaspora. Temasek and Universal Music Group unveiled the venture on Friday.\n\nReported by The Straits Times; CNA; Variety.\nFull article and sources: boardread.news/s/2026-12-11-1016-1\n\nSend this on if you own music rights or invest in catalogs.\n\n#temasek #universalmusic #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/temasek-forms-joint-venture-with-universal-music-to-invest-in-music-catalogues"
+ ],
+ "links": [
+  "https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/",
+  "https://www.channelnewsasia.com/business/temasek-universal-music-group-launch-china-venture-6709861",
+  "https://www.straitstimes.com/business/temasek-forms-joint-venture-with-universal-music-to-invest-in-music-catalogues"
+ ],
+ "headlines": [
+  "Temasek and Universal Music launch $800 million Chinese music catalog venture"
+ ],
+ "cover": "Temasek, Universal Music launch $800 million venture",
+ "share_for": "if you own music rights or invest in catalogs",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.463,
+ "figure": "$800M",
+ "company": "Temasek",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "vinyl records",
+ "orgs": [
+  "Temasek",
+  "Universal Music Group",
+  "Strait Music"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Temasek",
+  "Universal Music Group"
+ ],
+ "dek": "Strait Music is expected to start with $800 million in equity to buy catalogs from Greater China and the Chinese diaspora.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Temasek and Universal Music Group unveiled the venture on Friday.",
+ "supported": "4aebe9662b4d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-11T06:49:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-11T07:57:00+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-11T09:58:13+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 35,
+    "s": "$800 million",
+    "quote": "… venture is expected to have a proposed US$800 million in initial commitment.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/temasek-forms-joint-venture-with-universal-music-to-invest-in-music-catalogues",
+    "primary": null,
+    "n": 3
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 39,
+    "s": "$800 million",
+    "quote": "… venture is expected to have a proposed US$800 million in initial commitment.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/temasek-forms-joint-venture-with-universal-music-to-invest-in-music-catalogues",
+    "primary": null,
+    "n": 3
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Temasek and Universal Music launch $800 million Chinese music catalog venture",
+  "figure": "$800 million",
+  "rows": [
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/temasek-forms-joint-venture-with-universal-music-to-invest-in-music-catalogues",
+    "span": "The joint venture is expected to have a proposed US$800 million in",
+    "figure": "$800 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Variety",
+    "url": "https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/",
+    "span": "expected to launch with $800 million in equity",
+    "figure": "$800 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/temasek-universal-music-group-launch-china-venture-6709861",
+    "span": "Universal Music Group launch US$800 million venture to invest in Chinese music",
+    "figure": "$800 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 3,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/business/temasek-forms-joint-venture-with-universal-music-to-invest-in-music-catalogues",
+  "https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/",
+  "https://www.channelnewsasia.com/business/temasek-universal-music-group-launch-china-venture-6709861"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Temasek",
+   "file": "Temasek Holdings logo.svg",
+   "licence": "Public domain",
+   "creator": "Temasek Holdings",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Temasek_Holdings_logo.svg",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "name": "Universal Music Group",
+   "file": "Universal Music Group logo.svg",
+   "licence": "Public domain",
+   "creator": "Universal City Studios LLC",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Universal_Music_Group_logo.svg",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-11T10:16:35+00:00",
+ "story": ""
+}

@@ -923,6 +923,48 @@
    "why": "Formal portrait of a man in suit at desk; file title identifies him as Anthony Albanese, the story's subject.",
    "file": "Anthony Albanese portrait (re-crop).jpg",
    "at": "2026-12-11T09:40:08+00:00"
+  },
+  "3a42e19507d6c758d704": {
+   "ok": true,
+   "why": "US Capitol dome, the Congress building where the Senate sits, against blue sky",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-11T10:14:59+00:00"
+  },
+  "138bde820b8cfa7f195b": {
+   "ok": false,
+   "why": "Generic blank vinyl LP with yellow label; no link to Temasek, Universal or Strait Music",
+   "file": "12in-Vinyl-LP-Record-Angle.jpg",
+   "at": "2026-12-11T10:15:23+00:00"
+  },
+  "9c378bd53a90f2a354ac": {
+   "ok": false,
+   "why": "A warped vinyl record in Nevada desert gravel; generic stand-in, not tied to Temasek, UMG or Strait Music.",
+   "file": "Pahrump, Nevada - Vinyl record left to melt in the sun.jpg",
+   "at": "2026-12-11T10:15:28+00:00"
+  },
+  "49b553c41faed383cd88": {
+   "ok": true,
+   "why": "Bank of England's own building facade in London, clearly shown in daylight.",
+   "file": "Bank of England Facade.jpg",
+   "at": "2026-12-11T10:15:50+00:00"
+  },
+  "b20ab15ca5c2da70d662": {
+   "ok": false,
+   "why": "Generic Yeouido skyline across the Han River; no named company's building or sign shown.",
+   "file": "November 2019 Yeouido 02.jpg",
+   "at": "2026-12-11T10:16:08+00:00"
+  },
+  "e1241a12c59695504d22": {
+   "ok": false,
+   "why": "Generic Seoul skyline across the Han River; no company, bank or insurer shown.",
+   "file": "Yeouido September 2021.jpg",
+   "at": "2026-12-11T10:16:13+00:00"
+  },
+  "2046ebc45ee8e7655dd0": {
+   "ok": false,
+   "why": "Generic Seoul skyline with river and trees; no company, building, or subject from the story.",
+   "file": "Skyline of Yeouido, a prominent finance district in Seoul.jpg",
+   "at": "2026-12-11T10:16:17+00:00"
   }
  },
  "days": {
@@ -932,8 +974,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 67,
-   "refused": 28,
+   "calls": 74,
+   "refused": 33,
    "error": 0
   }
  }

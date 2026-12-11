@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-11-1016-2",
+ "batch": "2026-12-11-1016",
+ "n": 2,
+ "created": "2026-12-11T10:16:41+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Dome_on_Blue_Sky_day_in_April_%288614606690%29.jpg",
+    "title": "Capitol Dome on Blue Sky day in April (8614606690)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Senate schedules Friday vote on bill to avert shutdown\n\nSenate leaders set the vote for Friday on a bill that would fund the government through March. The House passed the funding measure earlier this week, and funding lapses at the end of Friday if the Senate does not approve it.\n\nReported by NPR; The New York Times.\nFull article and sources: boardread.news/s/2026-12-11-1016-2\n\n#senate #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+ ],
+ "links": [
+  "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+  "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html"
+ ],
+ "headlines": [
+  "Senate schedules Friday vote on bill to avert shutdown"
+ ],
+ "categories": [
+  "funding"
+ ],
+ "topic": "Politics",
+ "photo_file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+ "score": 9.638,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "Senate",
+  "House"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "Senate leaders set the vote for Friday on a bill that would fund the government through March.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Work on major legislation covering defense, agriculture and intelligence remained unfinished. The House passed the funding measure earlier this week, and funding lapses at the end of Friday if the Senate does not approve it.",
+ "supported": "74ed14b87646",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "NPR",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-10T23:14:58+00:00"
+  ],
+  [
+   "NPR",
+   "2026-12-11T10:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+  "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Dome_on_Blue_Sky_day_in_April_%288614606690%29.jpg",
+  "title": "Capitol Dome on Blue Sky day in April (8614606690)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T10:16:41+00:00",
+ "story": "",
+ "qa": {
+  "key": "80bf1279a5221ef812003602",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T10:17:10+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.02,
+  "attempts": 1,
+  "dry": false
+ }
+}

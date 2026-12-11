@@ -1,15 +1,4 @@
 {
- "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack": {
-  "at": "2026-12-09T23:52:11+00:00",
-  "first": "2026-12-09T23:52:11+00:00",
-  "headline": "Colombia's president says a drone attack targeted his helicopter",
-  "why": "skip topic",
-  "newsrooms": 5,
-  "score": 11.12,
-  "dek": "Colombian President Abelardo de la Espriella says the attack in Pasto killed one woman and seriously injured another person.",
-  "person": "Abelardo de la Espriella",
-  "company": ""
- },
  "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html": {
   "at": "2026-12-10T15:16:04+00:00",
   "first": "2026-12-10T00:27:36+00:00",
@@ -19,17 +8,6 @@
   "score": 10.23,
   "dek": "The -armed drone crashed into a house in Pasto, killing a woman blocks from the landing pad, and Marco Rubio voiced concern.",
   "person": "",
-  "company": ""
- },
- "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf": {
-  "at": "2026-12-10T08:29:34+00:00",
-  "first": "2026-12-10T04:32:16+00:00",
-  "headline": "Colombia's president says a drone targeted his helicopter in Pasto",
-  "why": "skip topic",
-  "newsrooms": 6,
-  "score": 10.97,
-  "dek": "Colombian President Abelardo De La Espriella says a drone attack on Wednesday killed a woman and seriously injured another person.",
-  "person": "Abelardo de la Espriella",
   "company": ""
  },
  "https://www.cnbc.com/2026/12/10/luigi-mangione-state-murder-case.html": {
@@ -63,6 +41,17 @@
   "score": 9.58,
   "dek": "McLean died Thursday of cardiac arrest from heart disease complications, his brand manager said, and he was in the Songwriters Hall of Fame.",
   "person": "Don McLean",
+  "company": ""
+ },
+ "https://www.japantimes.co.jp/news/2026/12/11/japan/punch-monkey-dies/": {
+  "at": "2026-12-11T10:11:46+00:00",
+  "first": "2026-12-11T10:11:46+00:00",
+  "headline": "Punch the viral monkey dies at the age of 1",
+  "why": "select: skip topic 'dies'",
+  "newsrooms": 4,
+  "score": 9.61,
+  "dek": "",
+  "person": "",
   "company": ""
  }
 }

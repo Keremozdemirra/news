@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T22:19:58+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T22:53:32+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T22:54:08+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T10:14:47+00:00",
+   "checked": 7,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T10:17:10+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
-   "headline": "Rubio does not commit to staying at State through Trump's term",
-   "claim": "H",
-   "text": "Rubio does not commit to staying at State through Trump's term",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T22:51:54+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/10/charlotte-caslick-australia-rugby-star-open-to-england-switch",
-   "headline": "Charlotte Caslick says she is 100% open to switching to England",
-   "claim": "H",
-   "text": "The sevens Olympic champion left rugby union for the Roosters after a minimum-wage three-month trial offer from Rugby Australia, and her mother was born in England.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T22:55:37+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-   "headline": "Colombia's president says a drone attack targeted his helicopter",
-   "claim": "S3",
-   "text": "The drone was and that the person died several blocks from the landing pad.",
-   "why": "Sentence is garbled; drone predicate missing, not a stated fact.",
-   "verdict": "line dropped",
-   "at": "2026-12-09T23:51:46+00:00"
-  },
-  {
-   "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
-   "headline": "UK's CMA investigates Meta",
-   "claim": "C",
-   "text": "UK's CMA investigates Meta over blocking AI agents",
-   "why": "Cover adds 'over blocking AI agents', absent from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T23:51:46+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/bid-to-restrict-trump-lawmakers-stock-trades-fails-in-house",
-   "headline": "House bars president and lawmakers from buying stocks",
-   "claim": "H",
-   "text": "House bars president and lawmakers from buying stocks",
-   "why": "Source says House passed a bill; headline says it bars them.",
-   "at": "2026-12-09T23:51:46+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261209/p46#a261209p46",
-   "headline": "Broadcom revenue rises 97% year on year to $35.4B",
-   "claim": "H",
-   "text": "Broadcom revenue rises 97% year on year to $35.4B",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T23:51:46+00:00"
-  },
   {
    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
    "headline": "Bank of Canada raises its rate a quarter point to 2.75%",
@@ -3747,6 +3696,55 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-11T09:40:47+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/temasek-forms-joint-venture-with-universal-music-to-invest-in-music-catalogues",
+   "headline": "Temasek and Universal Music launch $800 million Chinese music catalog venture",
+   "claim": "W",
+   "text": "Owners of Greater China music catalogs gain a new buyer backed by Temasek and Universal Music.",
+   "why": "Drops 'expected'; venture only expected to launch, not launched",
+   "verdict": "line dropped",
+   "at": "2026-12-11T10:14:47+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticises-tech-leaders-6709191",
+   "headline": "Anthropic increases its assessment of catastrophic risk from AI",
+   "claim": "H",
+   "text": "Anthropic increases its assessment of catastrophic risk from AI",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T10:14:47+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/11/brazil-lulas-re-election-formally-certified-ahead-of-january-inauguration/",
+   "headline": "Brazil's Superior Electoral Court certifies Lula's re-election",
+   "claim": "H",
+   "text": "Brazil's Superior Electoral Court certifies Lula's re-election",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T10:14:47+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/politics/article/2026/12/11/le-pen-s-appeal-hearing-set-to-happen-before-presidential-election_6801016_5.html",
+   "headline": "French court says Le Pen appeal could be heard March 4",
+   "claim": "H",
+   "text": "French court says Le Pen appeal could be heard March 4",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T10:14:47+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live",
+   "headline": "Maresca says he is very happy with 18 months at Chelsea",
+   "claim": "H",
+   "text": "Maresca says he is very happy with 18 months at Chelsea",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T10:17:10+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+   "headline": "Women's World Cup draw takes place in Rio de Janeiro on Friday",
+   "claim": "H",
+   "text": "Women's World Cup draw takes place in Rio de Janeiro on Friday",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T10:17:10+00:00"
   }
  ]
 }
