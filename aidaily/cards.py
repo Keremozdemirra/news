@@ -975,14 +975,14 @@ def sharp_cover(story, a, title, dark, mode):
         width = min(W, round(dw * MAX_UPSCALE))
         top = 0
         pos_x = 0.5
-        if not lettering:
+        if not lettering and (kind != "person" or face):
             # a wide picture set at the card's width is a strip over a black field (a 1400 x 630 Knesset photo, 10 Dec 2026; a 3:2
             # portrait of Goolsbee, 11 Dec): it is drawn as tall as its pixels allow, down to the words, and its sides are cropped on
-            # its subject: on the face when one is found, so it stands mid-card rather than at the edge
+            # its subject, a person's on the face, so the face stands mid-card rather than at the edge
             tall = min(round(dw * MAX_UPSCALE), round((clear + 120) * dw / dh))
             if tall > width:
                 width = tall
-                if face:
+                if kind == "person":
                     pos_x = min(max((face[0] * width - W / 2) / max(width - W, 1), 0.0), 1.0)
                 else:
                     pos_x = float(_fill_pos(uri, kind, "", clear)[0].split()[0].rstrip("%")) / 100
