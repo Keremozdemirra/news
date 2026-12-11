@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T14:01:45+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T14:40:12+00:00",
-   "checked": 12,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T14:41:43+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,26 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T01:19:43+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T01:22:24+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-   "headline": "Bank of England's Systemic Resilience Council meets for first time",
-   "claim": "H",
-   "text": "Bank of England's Systemic Resilience Council meets for first time",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T18:01:43+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
-   "headline": "Norwich City head coach Philippe Clement has pancreatic cancer",
-   "claim": "H",
-   "text": "The Championship club's manager has announced he will step away from the job for an extended period of medical leave.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T18:03:55+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-09/apollo-s-rowan-sees-the-collapse-of-a-whole-wave-of-insurers",
    "headline": "Apollo's Marc Rowan expects a wave of insurer collapses in 2027",
@@ -3748,6 +3731,24 @@
    "text": "Ingenia shares plunge after Avid's takeover offer falls through",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T00:49:06+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+   "headline": "Google puts two new Gemini transcription models in the Gemini app",
+   "claim": "H",
+   "text": "The Gemini Transcribe Live 1 and Gemini Transcribe 1 models claim better accuracy and let users add up to 1,000 custom terms.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T01:19:43+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/ingenia-shares-plunge-after-second-suitor-withdraws-takeover-bid",
+   "headline": "Ingenia shares drop most in more than 17 years after Avid withdraws bid",
+   "claim": "H",
+   "text": "Ingenia Communities Group fell after Avid Property Group Holdings dropped its potential takeover offer, the second suitor to pull out.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T01:19:43+00:00"
   }
  ]
 }

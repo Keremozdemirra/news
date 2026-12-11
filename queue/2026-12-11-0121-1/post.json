@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-11-0121-1",
+ "batch": "2026-12-11-0121",
+ "n": 1,
+ "created": "2026-12-11T01:21:57+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Google Head Office Kondapur Hyderabad.jpg",
+   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kavali Chandrakanth KCK",
+    "licence": "CC0",
+    "file": "Google Head Office Kondapur Hyderabad.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad.jpg",
+    "title": "Google Head Office Kondapur Hyderabad",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google puts two new Gemini transcription models in the Gemini app\n\nGoogle · AI\n\nThe Gemini Transcribe Live 1 and Gemini Transcribe 1 models claim better accuracy and let users add up to 1,000 custom terms.\n\nReported by The Verge.\nFull article and sources: boardread.news/s/2026-12-11-0121-1\n\nSend this on if you use the Gemini app for audio.\n\n#google #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+ ],
+ "links": [
+  "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+ ],
+ "headlines": [
+  "Google puts two new Gemini transcription models in the Gemini app"
+ ],
+ "cover": "Google adds two Gemini transcription models to app",
+ "share_for": "if you use the Gemini app for audio",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "Google Head Office Kondapur Hyderabad.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Google Head Office Kondapur Hyderabad.jpg",
+ "score": 10.318,
+ "figure": "",
+ "company": "Google",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "studio microphone",
+ "orgs": [
+  "Google"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Gemini Transcribe Live 1 and Gemini Transcribe 1 models claim better accuracy and let users add up to 1,000 custom terms.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "8bbd13d49d87",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge"
+ ],
+ "coverage": [
+  [
+   "HN Front Page",
+   "2026-12-10T17:17:34+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-10T19:46:23+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 106,
+    "s": "1,000",
+    "quote": "… let users add as many as 1,000 custom terms, according to Google.",
+    "outlet": "The Verge",
+    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+ ],
+ "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+ "credit_file": "Google Head Office Kondapur Hyderabad.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Kavali Chandrakanth KCK",
+  "licence": "CC0",
+  "file": "Google Head Office Kondapur Hyderabad.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad.jpg",
+  "title": "Google Head Office Kondapur Hyderabad",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T01:21:57+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

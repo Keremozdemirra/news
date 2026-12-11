@@ -7,10 +7,6 @@
   "at": "2026-12-10T01:41:27+00:00",
   "n": 2
  },
- "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176": {
-  "at": "2026-12-10T01:00:58+00:00",
-  "n": 1
- },
  "https://siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding/": {
   "at": "2026-12-10T01:39:23+00:00",
   "n": 3
@@ -274,5 +270,17 @@
  "https://www.cnbc.com/2026/12/10/fridays-big-stock-stories-whats-likely-to-move-the-market.html": {
   "at": "2026-12-11T00:49:45+00:00",
   "n": 3
+ },
+ "https://www.channelnewsasia.com/business/ercot-review-texas-data-centers-disqualifies-18-projects-6709136": {
+  "at": "2026-12-11T01:21:37+00:00",
+  "n": 2
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-11/plan-to-speed-chinese-car-ban-bill-hits-roadblock-in-us-senate": {
+  "at": "2026-12-11T01:21:37+00:00",
+  "n": 1
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-11/ingenia-shares-plunge-after-second-suitor-withdraws-takeover-bid": {
+  "at": "2026-12-11T01:21:37+00:00",
+  "n": 1
  }
 }

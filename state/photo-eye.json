@@ -557,6 +557,66 @@
    "why": "Government Offices Great George Street, the building that houses HM Treasury, which the story names.",
    "file": "Government Offices on Great George Street.jpg",
    "at": "2026-12-11T00:50:14+00:00"
+  },
+  "e51e0bee9ff8567aafaf": {
+   "ok": false,
+   "why": "Distant Google campus is a small strip amid dry grass, hills and sky.",
+   "file": "Google-headquarters.jpg",
+   "at": "2026-12-11T01:20:11+00:00"
+  },
+  "f8ae684d577e93335e10": {
+   "ok": false,
+   "why": "Generic studio microphone on a stand; no Google or Gemini link, blurred background.",
+   "file": "Close up view of a microphone set up in a recording studio.jpg",
+   "at": "2026-12-11T01:20:18+00:00"
+  },
+  "f97e08e8e7f1de478fc5": {
+   "ok": false,
+   "why": "Generic podcast studio microphone at a local community network, unrelated to Google or Gemini.",
+   "file": "Microphone in SPNN Podcast studio.jpg",
+   "at": "2026-12-11T01:20:26+00:00"
+  },
+  "1ce37e748b7ab9763b6e": {
+   "ok": false,
+   "why": "Generic aerial of a data center roof with cooling units; no Texas or ERCOT link.",
+   "file": "Data center roof.jpg",
+   "at": "2026-12-11T01:20:49+00:00"
+  },
+  "b16b8118f36318795f35": {
+   "ok": false,
+   "why": "Fisheye view of a technician at server racks at an observatory; generic stand-in, not ERCOT.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-11T01:20:57+00:00"
+  },
+  "7e7b1d4543cf99c66cf9": {
+   "ok": true,
+   "why": "US Capitol dome, the Senate's home building, clear daytime shot",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-11T01:21:09+00:00"
+  },
+  "e3505007e391b836e0fe": {
+   "ok": false,
+   "why": "Longhorn Village retirement community entrance in Austin, Texas; unrelated to Ingenia or Avid, an Australian story.",
+   "file": "Longhorn Retirement Village Entrance in Nov 2023.jpg",
+   "at": "2026-12-11T01:21:26+00:00"
+  },
+  "825a24d6a917c655771f": {
+   "ok": false,
+   "why": "A Catholic Healthcare retirement village in Waitara, not Ingenia or Avid; generic building.",
+   "file": "Catholic Retirement Village Waitara 002a.jpg",
+   "at": "2026-12-11T01:21:30+00:00"
+  },
+  "43c06156f437d9f9de40": {
+   "ok": false,
+   "why": "Retirement village sign 'The Grange' with fountain; not Ingenia or Avid, so generic stand-in.",
+   "file": "Catholic Retirement Village Waitara 001.jpg",
+   "at": "2026-12-11T01:21:36+00:00"
+  },
+  "18c1ae0c4a8366e930a0": {
+   "ok": true,
+   "why": "Google's own office building with the Google logo clearly visible, partly framed by trees.",
+   "file": "Google Head Office Kondapur Hyderabad.jpg",
+   "at": "2026-12-11T01:21:49+00:00"
   }
  },
  "days": {
@@ -566,8 +626,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 6,
-   "refused": 2,
+   "calls": 16,
+   "refused": 10,
    "error": 0
   }
  }
