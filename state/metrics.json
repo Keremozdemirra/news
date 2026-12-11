@@ -1518,17 +1518,17 @@
    ]
   },
   "2026-12-11": {
-   "attempted": 59,
-   "rejected": 37,
-   "voice_rejected": 15,
-   "copied_cut": 40,
+   "attempted": 68,
+   "rejected": 43,
+   "voice_rejected": 18,
+   "copied_cut": 45,
    "rejected_by": {
-    "voice_tells": 15,
-    "other": 20,
-    "fact_mismatch": 2
+    "voice_tells": 18,
+    "other": 22,
+    "fact_mismatch": 3
    },
    "models": {
-    "claude-sonnet-5-5": 59
+    "claude-sonnet-5-5": 68
    }
   }
  },

@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-11-0341-1",
+ "batch": "2026-12-11-0341",
+ "n": 1,
+ "created": "2026-12-11T03:41:04+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thailand's prime minister wins no-confidence vote with 346 votes\n\nAnutin Charnvirakul held off the challenge in the 499-member lower house.\n\nReported by CNA; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-11-0341-1\n\nSend this on if you do business in Thailand.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/thailand-prime-minister-anutin-wins-parliamentary-no-confidence-vote-6709446"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
+  "https://www.channelnewsasia.com/asia/thailand-prime-minister-anutin-wins-parliamentary-no-confidence-vote-6709446"
+ ],
+ "headlines": [
+  "Thailand's prime minister wins no-confidence vote with 346 votes"
+ ],
+ "share_for": "if you do business in Thailand",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.161,
+ "figure": "346",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Thai prime minister, Bhumjaithai Party leader",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Anutin Charnvirakul held off the challenge in the 499-member lower house.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "3824d6ea165c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-11T03:25:55+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-11T03:33:30+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 55,
+    "s": "346",
+    "quote": "Thai Prime Minister Anutin Charnvirakul secured 346 votes in the 499-member lower …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/asia/thailand-prime-minister-anutin-wins-parliamentary-no-confidence-vote-6709446",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 50,
+    "s": "499",
+    "quote": "… Prime Minister Anutin Charnvirakul secured 346 votes in the 499-member lower house.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/asia/thailand-prime-minister-anutin-wins-parliamentary-no-confidence-vote-6709446",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/thailand-prime-minister-anutin-wins-parliamentary-no-confidence-vote-6709446",
+  "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

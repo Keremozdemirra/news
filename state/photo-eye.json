@@ -707,6 +707,12 @@
    "why": "Mercedes-Benz Stadium exterior at night, the named place in the story, with fans outside",
    "file": "Mercedes-Benz Stadium exterior 2026.jpg",
    "at": "2026-12-11T03:08:07+00:00"
+  },
+  "a9079070b04044d47ded": {
+   "ok": true,
+   "why": "Bank of Japan's Oita branch building, the institution's own premises, seen from the street.",
+   "file": "Bank of Japan Oita Branch.jpg",
+   "at": "2026-12-11T03:40:42+00:00"
   }
  },
  "days": {
@@ -716,7 +722,7 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 31,
+   "calls": 32,
    "refused": 20,
    "error": 0
   }
