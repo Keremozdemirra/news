@@ -933,6 +933,7 @@ def build_silent(spec, out_mp4, tmp=None):
             jobs.append((f"head{k}", headline_layer(spec["headline"], spec["topic"])))
     layers = shoot_all(tmp, jobs)
     beats = []
+    clip_at = {}
     for k, b in enumerate(plan):
         pic = spec["pics"][b["pic"]]
         cv = tmp / f"scanvas{b['pic']}_{k}.png"
@@ -964,6 +965,12 @@ def build_silent(spec, out_mp4, tmp=None):
             timed.append((layers[f"strap{k}"], 0.05, seconds - 0.05, 12))
         if f"read{k}" in layers:
             timed.append((layers[f"read{k}"], 0.0, seconds + 0.3, 24))
+        if pic.get("clip"):  # the story's own footage moves on its own: each return plays on from where it left off
+            off = clip_at.get(b["pic"], 0.0)
+            off = 0.0 if off + seconds > pic["clip"]["seconds"] - 0.3 else off
+            clip_at[b["pic"]] = off + seconds
+            beats.append(clip_beat(tmp, f"sbeat{k}", pic["clip"], off, seconds, layers[f"base{k}"], timed, pic.get("fx", 0.5)))
+            continue
         beats.append(beat_video(tmp, f"sbeat{k}", {"canvas": cv, "cw": cw, "ch": ch, "base": layers[f"base{k}"]}, move, seconds, timed))
     wav = tmp / "silence.wav"
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", f"{total:.3f}", str(wav)])
