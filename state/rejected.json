@@ -39,16 +39,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-delayed-10-q-flags-possible-taiwan-fines-video": {
-  "at": "2026-12-10T03:19:48+00:00",
-  "n": 2,
-  "why": "repeats recent headline R16"
- },
- "https://www.abc.net.au/news/2026-12-10/hobart-stadium-contract-break-cost-significant-abetz-says/107482588": {
-  "at": "2026-12-10T03:19:48+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', not relevant to the audience"
- },
  "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline": {
   "at": "2026-12-10T05:04:38+00:00",
   "n": 1,
@@ -461,6 +451,11 @@
  },
  "https://www.lemonde.fr/en/history/article/2026/12/11/sword-napoleon-carried-into-battle-on-his-path-to-emperor-sells-for-3-4-million-in-paris_6800919_157.html": {
   "at": "2026-12-11T03:06:31+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.straitstimes.com/asia/se-asia/singapore-vehicles-with-unpaid-fines-to-be-barred-from-leaving-malaysia-from-jan-4": {
+  "at": "2026-12-11T04:16:15+00:00",
   "n": 2,
   "why": "not relevant to the audience"
  }

@@ -713,6 +713,42 @@
    "why": "Bank of Japan's Oita branch building, the institution's own premises, seen from the street.",
    "file": "Bank of Japan Oita Branch.jpg",
    "at": "2026-12-11T03:40:42+00:00"
+  },
+  "638ff2a1534c8180a89f": {
+   "ok": false,
+   "why": "Man at a London Conference on Afghanistan podium; the story is about IMF and Nepal.",
+   "file": "International Monetary Fund Deputy Director, Adnam Mazarei (15942569221).jpg",
+   "at": "2026-12-11T04:15:43+00:00"
+  },
+  "516b6276b32ca5f555d9": {
+   "ok": true,
+   "why": "The IMF's own headquarters building in Washington, per the Commons file title and categories.",
+   "file": "IMF building HR.jpg",
+   "at": "2026-12-11T04:15:45+00:00"
+  },
+  "0af40bb13d4e98d8e1b3": {
+   "ok": true,
+   "why": "Tokyo Stock Exchange main building with JPX sign, the institution named in the story",
+   "file": "Tokyo Stock Exchange.JPG",
+   "at": "2026-12-11T04:16:00+00:00"
+  },
+  "8693ca5a341ce78c9ebb": {
+   "ok": false,
+   "why": "Generic hand holding a Samsung phone showing app icons; not tied to Paragon, Apple, or Thailand.",
+   "file": "Smartphone Use.jpg",
+   "at": "2026-12-11T04:16:08+00:00"
+  },
+  "a3a2ba6d697d57d03a2a": {
+   "ok": false,
+   "why": "Generic stock photo of three unnamed people using smartphones at a railway station.",
+   "file": "Smartphone use at railway station.jpg",
+   "at": "2026-12-11T04:16:11+00:00"
+  },
+  "5f3d9824a7ea736d39e6": {
+   "ok": false,
+   "why": "Generic electronics store interior with phones on display, a German MediaMarkt; unrelated to Paragon, Apple or Thailand.",
+   "file": "Smartphones - MediaMarkt - HUMA Einkaufspark 2025 - 01.jpg",
+   "at": "2026-12-11T04:16:14+00:00"
   }
  },
  "days": {
@@ -722,8 +758,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 32,
-   "refused": 20,
+   "calls": 38,
+   "refused": 24,
    "error": 0
   }
  }

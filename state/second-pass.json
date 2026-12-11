@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T16:59:56+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T17:30:13+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T17:32:07+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,52 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T04:15:18+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T04:16:38+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
-   "headline": "Fed's rate plan gets harder",
-   "claim": "H",
-   "text": "Fed's rate plan gets harder",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T18:23:09+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612090594.html",
-   "headline": "Nigeria says crude-backed loans keep the government borrowing",
-   "claim": "H",
-   "text": "Finance Minister Taiwo Oyedele says much of the oil income is already pledged, so borrowing goes on despite higher revenue and output.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T18:23:09+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
-   "headline": "Iran's economy strains under war, sanctions and a Hormuz blockade",
-   "claim": "H",
-   "text": "Iran's economy strains under war, sanctions and a Hormuz blockade",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T18:23:09+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders",
-   "headline": "Asic finds debt collectors pursue Australian borrowers at their workplaces",
-   "claim": "W",
-   "text": "Borrowers behind on payments in Australia face collectors the regulator says chase some debts they cannot prove.",
-   "why": "adds 'behind on payments', not in sources",
-   "verdict": "line dropped",
-   "at": "2026-12-09T18:55:09+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders",
-   "headline": "Asic finds debt collectors pursue Australian borrowers at their workplaces",
-   "claim": "C",
-   "text": "Asic finds debt collectors pursue borrowers at work",
-   "why": "drops 'Australian' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T18:55:09+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
    "headline": "Commission says poultry proposal would end killing of day-old chicks",
@@ -3747,6 +3704,50 @@
    "text": "IMF approves $105 million for Nepal after floods",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T03:40:36+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/man-group-ai-stocks-japan/",
+   "headline": "Man Group steps up its Japan AI stock buying",
+   "claim": "C",
+   "text": "Man Group buys more Japan AI stocks after selloff",
+   "why": "adds timing detail ('after selloff') the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T04:15:18+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/thai-opposition-leader-natthaphong-targeted-by-paragon-spyware-watchdog-says",
+   "headline": "Digital rights groups say Paragon spyware hit Thai opposition leader",
+   "claim": "C",
+   "text": "Groups say Paragon spyware hit Thai opposition leader",
+   "why": "drops 'digital rights' qualifier identifying the groups",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T04:15:18+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/man-group-ai-stocks-japan/",
+   "headline": "Man Group steps up its Japan AI stock buying",
+   "claim": "H",
+   "text": "The hedge fund's Japan equities team bought AI-linked shares after November's selloff and may add more if prices drop again.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T04:15:18+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/thai-opposition-leader-natthaphong-targeted-by-paragon-spyware-watchdog-says",
+   "headline": "Digital rights groups say Paragon spyware hit Thai opposition leader",
+   "claim": "H",
+   "text": "The groups said the Israeli-made spyware enabled repeated intrusions on the leader's phone that lined up with major political events this year.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T04:15:18+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/boj-releases-wage-survey-results-that-support-further-rate-hikes",
+   "headline": "Bank of Japan says wage momentum is extending beyond major cities",
+   "claim": "H",
+   "text": "Bank of Japan says wage momentum is extending beyond major cities",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T04:15:18+00:00"
   }
  ]
 }

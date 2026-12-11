@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-11-0416-1",
+ "batch": "2026-12-11-0416",
+ "n": 1,
+ "created": "2026-12-11T04:16:24+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Brazil, Fortescue price panda bonds with coupons under 3%\n\nFortescue · Markets\n\nBoth issuers priced the bonds this week at their lowest coupons in years, while dollar-denominated borrowing costs remain elevated. Brazil and Fortescue Ltd., the Australian iron ore giant, are the latest issuers to seek cheaper Chinese financing.\n\nReported by Bloomberg; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-11-0416-1\n\nSend this on if you issue bonds or borrow in dollars.\n\n#fortescue #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/sub-3-debt-costs-for-brazil-fortescue-show-panda-bonds-appeal"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-11/sub-3-debt-costs-for-brazil-fortescue-show-panda-bonds-appeal"
+ ],
+ "headlines": [
+  "Brazil, Fortescue price panda bonds with coupons under 3%"
+ ],
+ "cover": "Brazil, Fortescue price panda bonds at coupons under 3%",
+ "share_for": "if you issue bonds or borrow in dollars",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.531,
+ "figure": "",
+ "company": "Fortescue",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "iron ore mine",
+ "orgs": [
+  "Fortescue Ltd."
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Both issuers priced the bonds this week at their lowest coupons in years, while dollar-denominated borrowing costs remain elevated.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Brazil and Fortescue Ltd., the Australian iron ore giant, are the latest issuers to seek cheaper Chinese financing.",
+ "supported": "79fc35ca2aea",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-10T23:07:06+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-11T03:20:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 55,
+    "s": "3%",
+    "quote": "Sub-3% Debt Costs for Brazil, Fortescue Show Panda Bonds’ Appeal.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/sub-3-debt-costs-for-brazil-fortescue-show-panda-bonds-appeal",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/sub-3-debt-costs-for-brazil-fortescue-show-panda-bonds-appeal",
+  "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T04:16:24+00:00",
+ "story": ""
+}
