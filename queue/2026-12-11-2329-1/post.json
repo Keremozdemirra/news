@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-11-2329-1",
+ "batch": "2026-12-11-2329",
+ "n": 1,
+ "created": "2026-12-11T23:29:04+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI introduces GPT-6.3 Astra, its new flagship model\n\nThe new flagship model is pitched at users' hardest work.\n\nReported by OpenAI Blog.\nFull article and sources: boardread.news/s/2026-12-11-2329-1\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://openai.com/index/introducing-gpt-6-3-astra"
+ ],
+ "links": [
+  "https://openai.com/index/introducing-gpt-6-3-astra",
+  "https://openai.com/index/introducing-gpt-6-3-astra/"
+ ],
+ "headlines": [
+  "OpenAI introduces GPT-6.3 Astra, its new flagship model"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 11.104,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The new flagship model is pitched at users' hardest work.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "9729583c3065",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "OpenAI Blog"
+ ],
+ "coverage": [
+  [
+   "HN Front Page",
+   "2026-12-11T18:57:48+00:00"
+  ],
+  [
+   "OpenAI Blog",
+   "2026-12-11T19:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://openai.com/index/introducing-gpt-6-3-astra",
+  "https://openai.com/index/introducing-gpt-6-3-astra/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

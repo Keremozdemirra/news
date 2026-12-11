@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T11:26:58+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T11:59:31+00:00",
-   "checked": 7,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T12:00:33+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,59 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T23:28:28+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T23:29:41+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
-   "headline": "European Parliament and Council agree on a digital euro framework",
-   "claim": "S1",
-   "text": "The Commission said the agreement was reached on Thursday.",
-   "why": "Source dates the agreement 10 Dec; never says Thursday.",
-   "verdict": "line dropped",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/10/bristol-myers-strikes-about-2-billion-deal-for-halia-therapeutics.html",
-   "headline": "Bristol Myers Squibb agrees to buy Halia Therapeutics for $1.8 billion",
-   "claim": "H",
-   "text": "Bristol Myers Squibb agrees to buy Halia Therapeutics for $1.8 billion",
-   "why": "Source says deal about $2 billion; $1.8B is cash only.",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-   "headline": "Drone aimed at Colombian president's helicopter kills a woman, he says",
-   "claim": "H",
-   "text": "Drone aimed at Colombian president's helicopter kills a woman, he says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows",
-   "headline": "ECB steps up review of banks' exposure to AI",
-   "claim": "H",
-   "text": "ECB steps up review of banks' exposure to AI",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
-  {
-   "url": "https://www.thenationalnews.com/future/technology/2026/12/10/meta-launches-muse-personal-ai-agent-in-the-uae/",
-   "headline": "Meta brings its Muse personal AI agent to the UAE",
-   "claim": "H",
-   "text": "Meta launched Muse in the UAE with local partners Careem, Carrefour, LuLu and Noon.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/blue-owl-drops-sale-stacks-asia-pacific-data-centers-bloomberg-news-reports-6696551",
-   "headline": "Blue Owl shelves Stack's Asia Pacific data center sale, Bloomberg says",
-   "claim": "H",
-   "text": "Blue Owl shelves Stack's Asia Pacific data center sale, Bloomberg says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/indian-central-bank-issues-guidelines-financial-sector-ai-adoption-6694496",
    "headline": "India's central bank issues AI guidelines for the financial sector",
@@ -3755,6 +3705,58 @@
    "text": "England drawn in Women's World Cup Group B with Denmark, Colombia, Morocco",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T22:50:40+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-polymarket-operators-to-pay-825000-osc-alleged-breach-ontario/",
+   "headline": "Polymarket operators pay $825,000",
+   "claim": "C",
+   "text": "Polymarket operators pay $825,000 over alleged breach",
+   "why": "Adds 'over alleged breach', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T23:28:28+00:00"
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "headline": "OpenAI introduces GPT-6.3 Astra, its new flagship model",
+   "claim": "H",
+   "text": "The new flagship model is pitched at users' hardest work.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T23:28:28+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
+   "headline": "Modi arrives in Toronto seeking a trade deal with Canada",
+   "claim": "H",
+   "text": "Modi arrives in Toronto seeking a trade deal with Canada",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T23:28:28+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/trump-pushes-holiday-truce-ahead-of-g20-video",
+   "headline": "Russia and Ukraine say they will back a holiday ceasefire",
+   "claim": "H",
+   "text": "Putin and Zelenskyy each spoke separately with Trump, who is backing a planned prisoner swap alongside short Christmas and New Year truces.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T23:28:28+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "headline": "Supreme Court to hear dispute over Trump's U.S. attorneys in New York, Nevada",
+   "claim": "H",
+   "text": "Supreme Court to hear dispute over Trump's U.S. attorneys in New York, Nevada",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T23:28:28+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-polymarket-operators-to-pay-825000-osc-alleged-breach-ontario/",
+   "headline": "Polymarket operators pay $825,000",
+   "claim": "H",
+   "text": "The payment settles an alleged breach of Ontario's advertising ban, after flyers for the prediction market were handed out at an April Blue Jays game.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T23:28:28+00:00"
   }
  ]
 }

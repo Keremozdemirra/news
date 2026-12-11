@@ -1715,6 +1715,18 @@
    "why": "Marine One on the White House South Lawn, the named place in the story",
    "file": "Marine One on the South Lawn of the White House.jpg",
    "at": "2026-12-11T22:49:51+00:00"
+  },
+  "0336b956d7759e668458": {
+   "ok": true,
+   "why": "Marine One helicopter on the White House South Lawn, the named place, clearly visible.",
+   "file": "Marine One on the South Lawn of the White House.jpg",
+   "at": "2026-12-11T23:28:51+00:00"
+  },
+  "47856c89ef86e0ca57c2": {
+   "ok": true,
+   "why": "Street beside Anfield stadium, Liverpool's ground, named in the story; plain but correct.",
+   "file": "Anfield Road, Liverpool (12969738395).jpg",
+   "at": "2026-12-11T23:29:54+00:00"
   }
  },
  "days": {
@@ -1724,7 +1736,7 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 199,
+   "calls": 201,
    "refused": 92,
    "error": 0
   }
