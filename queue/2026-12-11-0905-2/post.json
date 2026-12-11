@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-11-0905-2",
+ "batch": "2026-12-11-0905",
+ "n": 2,
+ "created": "2026-12-11T09:06:10+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Arignar Anna Zoological Park -1- Vandalur-chennai-India.jpg",
+   "credit": "Photo: Yercaud-elango, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Yercaud-elango",
+    "licence": "CC BY 4.0",
+    "file": "Arignar Anna Zoological Park -1- Vandalur-chennai-India.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Arignar_Anna_Zoological_Park_-1-_Vandalur-chennai-India.jpg",
+    "title": "Arignar Anna Zoological Park -1- Vandalur-chennai-India",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tiger that escaped Indian zoo dodges capture after dart hit\n\nT37, a 12-year-old male, dodged pursuers after a dart hit it, almost a week after it left Arignar Anna zoological park. The hunt near Chennai began Saturday and has drawn alarm and amusement across India.\n\nReported by The Guardian; The New York Times; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-11-0905-2\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html",
+  "https://www.straitstimes.com/asia/south-asia/escaped-tiger-in-india-dodges-capture-despite-being-shot-with-tranquilliser-dart",
+  "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart"
+ ],
+ "headlines": [
+  "Tiger that escaped Indian zoo dodges capture after dart hit"
+ ],
+ "cover": "Escaped Indian zoo tiger dodges capture after dart hit",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Arignar Anna Zoological Park -1- Vandalur-chennai-India.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Arignar Anna Zoological Park -1- Vandalur-chennai-India.jpg",
+ "score": 8.933,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bengal tiger",
+ "orgs": [
+  "Arignar Anna zoological park"
+ ],
+ "venue": "Arignar Anna Zoological Park",
+ "logo_names": [],
+ "dek": "T37, a 12-year-old male, dodged pursuers after a dart hit it, almost a week after it left Arignar Anna zoological park.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Authorities in Tamil Nadu say the tiger fled into thick forest after the dart struck it. Officials now search a 1 km radius around where it was darted. The hunt near Chennai began Saturday and has drawn alarm and amusement across India.",
+ "supported": "102bf377341a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The New York Times",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-10T16:59:26+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-11T05:55:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-11T08:36:51+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 7,
+    "s": "12",
+    "quote": "… been almost a week since the 12-year-old male tiger known as T37 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+  "https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html",
+  "https://www.straitstimes.com/asia/south-asia/escaped-tiger-in-india-dodges-capture-despite-being-shot-with-tranquilliser-dart"
+ ],
+ "credit": "Photo: Yercaud-elango, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Arignar Anna Zoological Park -1- Vandalur-chennai-India.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Yercaud-elango",
+  "licence": "CC BY 4.0",
+  "file": "Arignar Anna Zoological Park -1- Vandalur-chennai-India.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Arignar_Anna_Zoological_Park_-1-_Vandalur-chennai-India.jpg",
+  "title": "Arignar Anna Zoological Park -1- Vandalur-chennai-India",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T09:06:10+00:00",
+ "story": "",
+ "qa": {
+  "key": "1605e37daa63dd0cf8dbd2b0",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T09:06:23+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0211,
+  "attempts": 1,
+  "dry": false
+ }
+}

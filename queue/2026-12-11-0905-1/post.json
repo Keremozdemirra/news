@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-11-0905-1",
+ "batch": "2026-12-11-0905",
+ "n": 1,
+ "created": "2026-12-11T09:06:01+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Speaker and Deputy Speakers of the People's Consultative Assembly 2019-2024.jpg",
+   "credit": "Photo: People's Consultative Assembly, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "People's Consultative Assembly",
+    "licence": "Public domain",
+    "file": "Speaker and Deputy Speakers of the People's Consultative Assembly 2019-2024.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Speaker_and_Deputy_Speakers_of_the_People%27s_Consultative_Assembly_2019-2024.jpg",
+    "title": "Speaker and Deputy Speakers of the People's Consultative Assembly 2019-2024",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Indonesia elects Agriculture Minister Amran\n\nAgriculture Minister Andi Amran Sulaiman succeeds Gibran Rakabuming Raka, who resigned on Nov. 12, after the other candidate, Sugiono, withdrew. The vote took place Friday in Indonesia's People's Consultative Assembly.\n\nReported by The Straits Times; Bloomberg; South China Morning Post; CNA.\nFull article and sources: boardread.news/s/2026-12-11-0905-1\n\nSend this on if you invest in or sell to Indonesia.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/se-asia/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president-after-sugiono-withdraws"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/indonesia-picks-agriculture-minister-amran-as-prabowo-s-vice-president",
+  "https://www.channelnewsasia.com/asia/indonesia-vice-president-6683521",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3377727/indonesia-picks-prabowo-ally-amran-new-vp-amid-power-reconfiguration",
+  "https://www.straitstimes.com/asia/se-asia/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president-after-sugiono-withdraws"
+ ],
+ "headlines": [
+  "Indonesia elects Agriculture Minister Amran"
+ ],
+ "share_for": "if you invest in or sell to Indonesia",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Speaker and Deputy Speakers of the People's Consultative Assembly 2019-2024.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Speaker and Deputy Speakers of the People's Consultative Assembly 2019-2024.jpg",
+ "score": 9.574,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Indonesian agriculture minister, vice president-elect",
+ "image_query": "Indonesian parliament building",
+ "orgs": [],
+ "venue": "People's Consultative Assembly",
+ "logo_names": [],
+ "dek": "Agriculture Minister Andi Amran Sulaiman succeeds Gibran Rakabuming Raka, who resigned on Nov. 12, after the other candidate, Sugiono, withdrew.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The vote took place Friday in Indonesia's People's Consultative Assembly.",
+ "supported": "b1662665db24",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg",
+  "South China Morning Post",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-11T08:00:54+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-11T08:04:55+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-11T08:26:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-11T08:35:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/se-asia/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president-after-sugiono-withdraws",
+  "https://www.bloomberg.com/news/articles/2026-12-11/indonesia-picks-agriculture-minister-amran-as-prabowo-s-vice-president",
+  "https://www.channelnewsasia.com/asia/indonesia-vice-president-6683521",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3377727/indonesia-picks-prabowo-ally-amran-new-vp-amid-power-reconfiguration"
+ ],
+ "credit": "Photo: People's Consultative Assembly, Public domain, via Wikimedia Commons",
+ "credit_file": "Speaker and Deputy Speakers of the People's Consultative Assembly 2019-2024.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "People's Consultative Assembly",
+  "licence": "Public domain",
+  "file": "Speaker and Deputy Speakers of the People's Consultative Assembly 2019-2024.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Speaker_and_Deputy_Speakers_of_the_People%27s_Consultative_Assembly_2019-2024.jpg",
+  "title": "Speaker and Deputy Speakers of the People's Consultative Assembly 2019-2024",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo \"Speaker and Deputy Speakers of the People's Consultative Assembly 2019-2024.jpg\" is not a news photo of the subject",
+  "voice: title case headline"
+ ]
+}

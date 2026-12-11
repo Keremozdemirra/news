@@ -1,33 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T08:56:49+00:00",
-   "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-09/the-asia-trade-12-9-2026-video",
-    "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-09T08:56:49+00:00",
-   "url": "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1",
-    "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-09T08:56:49+00:00",
-   "url": "https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/",
-   "urls": [
-    "https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/",
-    "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-09T10:11:15+00:00",
    "url": "https://www.straitstimes.com/business/hong-kong-passes-tax-break-bill-in-major-boost-for-hedge-funds",
    "urls": [

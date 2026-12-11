@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T21:12:05+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T21:45:02+00:00",
-   "checked": 9,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T21:47:39+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,52 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T09:04:49+00:00",
+   "checked": 9,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T09:06:22+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
-   "headline": "Rubio does not explicitly commit to staying at State through Trump's term",
-   "claim": "H",
-   "text": "Rubio does not explicitly commit to staying at State through Trump's term",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T21:56:19+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261209/p46#a261209p46",
-   "headline": "Broadcom fiscal fourth-quarter revenue rises 97% year on year to $35.4 billion",
-   "claim": "C",
-   "text": "Broadcom quarterly revenue rises 97% to $35.4 billion",
-   "why": "drops 'year on year'; 97% could read as sequential growth",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T22:51:54+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-   "headline": "House approves bill banning Chinese car sales, which still needs the Senate",
-   "claim": "C",
-   "text": "House approves bill banning Chinese car sales",
-   "why": "drops 'still needs the Senate' qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T22:51:54+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
-   "headline": "EU Commission says poultry proposal would end chick killing",
-   "claim": "H",
-   "text": "EU Commission says poultry proposal would end chick killing",
-   "why": "Source excerpt is truncated; nothing on chick killing.",
-   "at": "2026-12-09T22:51:54+00:00"
-  },
-  {
-   "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
-   "headline": "Rubio does not commit to staying at State through Trump's term",
-   "claim": "C",
-   "text": "Rubio does not commit to staying through Trump's term",
-   "why": "drops 'at State'; now reads as any government post",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T22:51:54+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261209/p46#a261209p46",
    "headline": "Broadcom fiscal fourth-quarter revenue rises 97% year on year to $35.4 billion",
@@ -3745,6 +3702,47 @@
    "text": "Paul George says an NBA Cup win for Brad Stevens would be special",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T08:30:29+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president-after-sugiono-withdraws",
+   "headline": "Indonesia elects Agriculture Minister Amran",
+   "claim": "C",
+   "text": "Indonesia elects Amran as new vice president",
+   "why": "adds 'new vice president', which the headline omits",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T09:04:49+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/sify-infinit-said-to-be-in-talks-with-advent-for-pre-ipo-deal",
+   "headline": "Advent International is in advanced talks to invest in Sify Infinit Spaces",
+   "claim": "H",
+   "text": "Advent International is in advanced talks to invest in Sify Infinit Spaces",
+   "why": "Sources attribute talks to people familiar; headline drops that hedge.",
+   "at": "2026-12-11T09:04:49+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
+   "headline": "Australia's Albanese to meet AI CEOs on cyberattacks",
+   "claim": "H",
+   "text": "Australia's Albanese to meet AI CEOs on cyberattacks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T09:04:49+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticises-tech-leaders-6709191",
+   "headline": "Anthropic raises its view of catastrophic AI risk",
+   "claim": "H",
+   "text": "Anthropic raises its view of catastrophic AI risk",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T09:04:49+00:00"
+  },
+  {
+   "url": "https://businessday.ng/companies/article/okomu-oil-eyes-n20-7bn-q1-2027-profit-as-revenue-target-rises/",
+   "headline": "Okomu Oil Palm projects N20.7bn profit for first quarter of 2027",
+   "claim": "H",
+   "text": "Okomu Oil Palm projects N20.7bn profit for first quarter of 2027",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T09:04:49+00:00"
   }
  ]
 }

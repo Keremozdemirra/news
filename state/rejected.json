@@ -1,19 +1,4 @@
 {
- "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC": {
-  "at": "2026-12-10T08:30:37+00:00",
-  "n": 1,
-  "why": "headline too long, does not fit its slot, not relevant to the audience"
- },
- "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/": {
-  "at": "2026-12-10T08:29:34+00:00",
-  "n": 1,
-  "why": "repeats recent headline R58"
- },
- "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation": {
-  "at": "2026-12-10T09:04:27+00:00",
-  "n": 2,
-  "why": "repeats recent headline R39"
- },
  "https://www.theverge.com/entertainment/1052942/dune-part-three-review": {
   "at": "2026-12-10T12:39:23+00:00",
   "n": 2,
@@ -24,11 +9,6 @@
   "n": 3,
   "why": "repeats recent headline R77"
  },
- "https://www.espn.com/nfl/draft2027/story/_/id/50670168/2027-nfl-draft-questions-top-prospects-qb-risers-picks": {
-  "at": "2026-12-10T09:05:16+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/": {
   "at": "2026-12-10T14:07:41+00:00",
   "n": 2,
@@ -38,31 +18,6 @@
   "at": "2026-12-10T13:26:12+00:00",
   "n": 4,
   "why": "repeats recent headline R27"
- },
- "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf": {
-  "at": "2026-12-10T07:56:44+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026": {
-  "at": "2026-12-10T07:57:42+00:00",
-  "n": 1,
-  "why": "dek: drops the source's hedge ('Could we see retread coaching hires?'): 'The column asks about Bill Belichick, retread c"
- },
- "https://www.espn.com/nfl/story/_/id/50722962/ranking-nfl-head-coach-best-worst-potential-openings-2027": {
-  "at": "2026-12-10T07:57:42+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bloomberg.com/news/videos/2026-12-10/key-takeaways-from-the-fed-s-rate-hike-decision-video": {
-  "at": "2026-12-10T08:29:34+00:00",
-  "n": 4,
-  "why": "repeats recent headline R39"
- },
- "https://www.scmp.com/business/china-business/article/3377545/us-stock-trading-ban-prompts-chinese-investors-call-similar-move": {
-  "at": "2026-12-10T08:29:34+00:00",
-  "n": 1,
-  "why": "repeats recent headline R20"
  },
  "https://www.espn.com/soccer/story/_/id/50739315/transfer-rumors-news-arsenal-nusa-vinicius-jr-leipzig-madrid": {
   "at": "2026-12-10T15:50:38+00:00",
@@ -453,5 +408,20 @@
   "at": "2026-12-11T07:53:52+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss": {
+  "at": "2026-12-11T09:05:54+00:00",
+  "n": 1,
+  "why": "same event as story 3"
+ },
+ "https://www.espn.com/soccer/story/_/id/50712807/2027-women-world-cup-qualified-teams-analysis": {
+  "at": "2026-12-11T09:06:22+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
+ },
+ "https://www.espn.com/nba/story/_/id/50710083/chris-paul-lakers-trade-kobe-bryant": {
+  "at": "2026-12-11T09:06:22+00:00",
+  "n": 1,
+  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
  }
 }
