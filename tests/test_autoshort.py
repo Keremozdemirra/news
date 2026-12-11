@@ -449,6 +449,21 @@ class SharedAndCounted(unittest.TestCase):
 
 
 class Silent(unittest.TestCase):
+    def test_no_short_goes_out_silent(self):
+        """Owner, 11 Dec 2026: no silent Shorts. With no voice the build stops before any frame is made; the story keeps its place."""
+        from aidaily import newsshort as N
+        pics = [{"path": Path("p%d.jpg" % i), "credit": "Photo: X, CC0", "kind": "place", "name": "a%d.jpg" % i, "anchor_name": ""} for i in range(3)]
+        for voiced, fail in ((False, None), (True, RuntimeError("text-to-speech refused (401)"))):
+            def fake_voiced(*a, **k):
+                raise fail
+            with mock.patch.object(A, "voice_for", return_value=(voiced, {"voiced": voiced})), mock.patch.object(A, "gather", return_value=pics), \
+                    mock.patch.object(A.narration, "ready", return_value=None), mock.patch.object(N, "build", fake_voiced), \
+                    mock.patch.object(N, "build_silent", side_effect=AssertionError("built silent")), mock.patch.object(N, "card_background", return_value=Path("c.png")), \
+                    mock.patch.object(N, "end_card", return_value=Path("e.png")), mock.patch("aidaily.voice.api_key", return_value="k"):
+                with self.assertRaises(A.NoVoice):
+                    A.build(STORY_POST, "/tmp/never-written.mp4", info={}, script=" ".join(STORY))
+        self.assertFalse(issubclass(A.NoVoice, __import__("aidaily.shorts", fromlist=["x"]).PostRefused))   # a refusal would set the story aside for the day
+
     def test_a_silent_sentence_keeps_its_reading_time_through_the_pipeline(self):
         from aidaily import newsshort as N
         with tempfile.TemporaryDirectory() as t:
@@ -467,7 +482,7 @@ class Silent(unittest.TestCase):
             seen["spec"] = spec
             return {"seconds": 20.0, "beats": [(0.0, 3.0, 0)]}
         pics = [{"path": Path("p%d.jpg" % i), "credit": "Photo: X, CC0", "kind": "place", "name": "a%d.jpg" % i, "anchor_name": ""} for i in range(3)]
-        with mock.patch.object(A, "voice_for", return_value=(False, {"voiced": False})), mock.patch.object(A, "gather", return_value=pics), \
+        with mock.patch.object(A, "SILENT_OK", True), mock.patch.object(A, "voice_for", return_value=(False, {"voiced": False})), mock.patch.object(A, "gather", return_value=pics), \
                 mock.patch.object(N, "build_silent", fake_silent), mock.patch.object(N, "card_background", return_value=Path("c.png")), \
                 mock.patch.object(N, "end_card", return_value=Path("e.png")):
             info = {}
@@ -497,7 +512,7 @@ class Silent(unittest.TestCase):
             calls.append("silent")
             return {"seconds": 20.0, "beats": [(0.0, 3.0, 0)]}
         pics = [{"path": Path("p%d.jpg" % i), "credit": "Photo: X, CC0", "kind": "place", "name": "a%d.jpg" % i, "anchor_name": ""} for i in range(3)]
-        with mock.patch.object(A, "voice_for", return_value=(True, {"voiced": True})), mock.patch.object(A, "gather", return_value=pics), \
+        with mock.patch.object(A, "SILENT_OK", True), mock.patch.object(A, "voice_for", return_value=(True, {"voiced": True})), mock.patch.object(A, "gather", return_value=pics), \
                 mock.patch.object(N, "build", fake_voiced), mock.patch.object(N, "build_silent", fake_silent), mock.patch.object(N, "card_background", return_value=Path("c.png")), \
                 mock.patch.object(N, "end_card", return_value=Path("e.png")), mock.patch("aidaily.voice.api_key", return_value="k"):
             info = {}

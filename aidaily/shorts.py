@@ -925,6 +925,11 @@ def keep_copy(mp4, key):
         return ""
 
 
+def autoshort_novoice():
+    from . import autoshort
+    return autoshort.NoVoice
+
+
 def autoshort_wanted(job):
     """Every single-story Short takes the newsshort look (autoshort.py), voiced or silent (8 Dec 2026: the owner wants no old look
     uploaded). The brief, the number of the day and the last-time Short have no story of their own; the replay is rebuilt from a past Short."""
@@ -1059,6 +1064,9 @@ def run(http=_http, render=build):
                     if not short_title(post, job["claim"]):
                         raise ValueError("title gate: " + "; ".join(title_problems(title(post), post["headlines"][0])))
                 break
+            except autoshort_novoice() as e:
+                print(f"shorts: {post['id'] if post else job['structure']} waits for its voice: {e}")
+                mp4 = None
             except PostRefused as e:
                 note_refused(st, post["id"], e)
                 _save(st)
