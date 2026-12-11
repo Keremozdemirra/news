@@ -1511,6 +1511,12 @@
    "why": "Lumen Field stadium exterior in Seattle, with CenturyLink sign and parking lot in front",
    "file": "Lumen Field @ Seattle (6258750489).jpg",
    "at": "2026-12-11T18:12:04+00:00"
+  },
+  "0f8a4ac3571357fe6d30": {
+   "ok": true,
+   "why": "Aerial view of the European Commission's representation building in Sofia, the institution's own building.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-11T18:44:26+00:00"
   }
  },
  "days": {
@@ -1520,7 +1526,7 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 165,
+   "calls": 166,
    "refused": 85,
    "error": 0
   }

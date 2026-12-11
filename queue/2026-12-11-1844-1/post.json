@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-11-1844-1",
+ "batch": "2026-12-11-1844",
+ "n": 1,
+ "created": "2026-12-11T18:44:52+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU states back two Indian ship recycling facilities for the European List\n\nThe European Commission said Member States backed its proposal to put two Indian yards on the European List of ship recycling facilities. Member States gave their backing on 11 December 2026 in Brussels, the Commission said.\n\nFrom the release: The European Parliament passed a resolution objecting to the inclusion, but the Commission and Member States kept the proposal after reviewing the draft act. Source: European Commission.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-11-1844-1\n\nSend this on if you own ships or recycle them.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815"
+ ],
+ "headlines": [
+  "EU states back two Indian ship recycling facilities for the European List"
+ ],
+ "cover": "EU states back two Indian ship recycling facilities",
+ "share_for": "if you own ships or recycle them",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.548,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "ship recycling yard",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The European Commission said Member States backed its proposal to put two Indian yards on the European List of ship recycling facilities.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Member States gave their backing on 11 December 2026 in Brussels, the Commission said.",
+ "supported": "74660b996492",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-11T15:44:56+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The European Parliament passed a resolution objecting to the inclusion, but the Commission and Member States kept the proposal after reviewing the draft act.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
+   "evidence": "The European Parliament passed a resolution objecting to the inclusion, but the Commission and Member States kept the proposal after reviewing the draft act. The Commission also took into account the European Parliament's resolution objecting to the proposed inclusion. Following a review of the draft act by the European Parliament, the Commission and the Member States decided to maintain the Commission's proposal, in line with the applicable requirements. An independent external company supported the Commission's assessments, which included on-site inspections covering environmental performance, worker safety, hazardous materials management and the facilities receiving the yards' waste. The assessments included on-site inspections and examined their environmental performance, worker health and safety arrangements, the management of hazardous materials, and the facilities receiving the wa",
+   "kind": "release"
+  },
+  {
+   "text": "An independent external company supported the Commission's assessments, which included on-site inspections of environmental performance, worker safety, hazardous materials management and the facilities receiving the yards' waste.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
+   "evidence": "The European Parliament passed a resolution objecting to the inclusion, but the Commission and Member States kept the proposal after reviewing the draft act. The Commission also took into account the European Parliament's resolution objecting to the proposed inclusion. Following a review of the draft act by the European Parliament, the Commission and the Member States decided to maintain the Commission's proposal, in line with the applicable requirements. An independent external company supported the Commission's assessments, which included on-site inspections covering environmental performance, worker safety, hazardous materials management and the facilities receiving the yards' waste. The assessments included on-site inspections and examined their environmental performance, worker health and safety arrangements, the management of hazardous materials, and the facilities receiving the wa",
+   "kind": "release"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the release",
+  "text": "The European Parliament passed a resolution objecting to the inclusion, but the Commission and Member States kept the proposal after reviewing the draft act.",
+  "source": "European Commission",
+  "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815"
+ },
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T18:44:52+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "The European Commission in Bulgaria (37850509161).jpg",
+  "kind": "place",
+  "why": [
+   "photo file names Bulgaria, which the story does not name"
+  ],
+  "at": "2026-12-11T18:44:56+00:00"
+ }
+}
