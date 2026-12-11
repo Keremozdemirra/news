@@ -176,5 +176,21 @@
    "at": "2026-12-11T15:10:50+00:00",
    "format": "link"
   }
+ },
+ "metrics": {
+  "threads": {
+   "views": 5,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-11T23:01:34+00:00"
+  },
+  "facebook": {
+   "shares": 0,
+   "at": "2026-12-11T23:01:39+00:00"
+  }
  }
 }

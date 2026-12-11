@@ -1667,6 +1667,54 @@
    "why": "The US Capitol building, home of Congress, clearly matching a House and Senate spending story.",
    "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
    "at": "2026-12-11T21:23:38+00:00"
+  },
+  "93b0a9ea62d482c23a9e": {
+   "ok": true,
+   "why": "The SEC's own headquarters building in Washington, D.C., with its seal and signage visible.",
+   "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+   "at": "2026-12-11T21:41:01+00:00"
+  },
+  "18199070d5115e6abf19": {
+   "ok": false,
+   "why": "Old Senate Chamber interior in the Capitol, not the Supreme Court; wrong institution.",
+   "file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
+   "at": "2026-12-11T22:15:14+00:00"
+  },
+  "7cc553ec482336fa0219": {
+   "ok": false,
+   "why": "Old Senate Chamber interior in the Capitol, not the Supreme Court; a reader would not see the link.",
+   "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
+   "at": "2026-12-11T22:15:27+00:00"
+  },
+  "8be1565c0a71af447c89": {
+   "ok": true,
+   "why": "Supreme Court Building exterior under scaffolding with a crowd of demonstrators in front",
+   "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+   "at": "2026-12-11T22:15:31+00:00"
+  },
+  "8c44aa2c45f4d3eabc94": {
+   "ok": true,
+   "why": "Smiling man in olive blazer at SXSW 2022; file title identifies him as Magic Johnson, the story's subject.",
+   "file": "Magic Johnson at SXSW 2022 (51958828669) (cropped).jpg",
+   "at": "2026-12-11T22:17:00+00:00"
+  },
+  "1202ebf86d2256a8354f": {
+   "ok": true,
+   "why": "Exterior of T-Mobile Arena in Las Vegas, the named venue in the story",
+   "file": "T-Mobile Arena, Las Vegas (34836465501).jpg",
+   "at": "2026-12-11T22:17:08+00:00"
+  },
+  "3a02cb20f1744647b04c": {
+   "ok": false,
+   "why": "Architectural rendering of a neoclassical building, not a photo; shows no clear White House link.",
+   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+   "at": "2026-12-11T22:49:39+00:00"
+  },
+  "7667538d8b874e186ea0": {
+   "ok": true,
+   "why": "Marine One on the White House South Lawn, the named place in the story",
+   "file": "Marine One on the South Lawn of the White House.jpg",
+   "at": "2026-12-11T22:49:51+00:00"
   }
  },
  "days": {
@@ -1676,8 +1724,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 191,
-   "refused": 89,
+   "calls": 199,
+   "refused": 92,
    "error": 0
   }
  }

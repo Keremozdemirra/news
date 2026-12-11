@@ -424,8 +424,14 @@ def read_bluesky(post, slot, net, factories=None):
         emb = emb["media"]
     typ = emb.get("$type", "")
     if typ.startswith("app.bsky.embed.images"):
+        # an image post carries the article's 1200x630 share image (platforms.post_image), not the 4:5 card: judged like the link card's
+        # thumb, which is the same image. Compared with the card it differed by design, and the copy of a good post was deleted
+        # (2026-12-11-0455-1, 11 Dec 2026)
+        def share(im):
+            r = im.get("aspectRatio") or {}
+            return bool(r.get("width") and r.get("height") and r["width"] / r["height"] > 1.3)
         return [Asset(f"bluesky image {i + 1}", im.get("fullsize") or im.get("thumb"),
-                      net.get(im.get("fullsize") or im.get("thumb")), "feed", post.get("cards") or [])
+                      net.get(im.get("fullsize") or im.get("thumb")), *(("link", ()) if share(im) else ("feed", post.get("cards") or [])))
                 for i, im in enumerate(emb.get("images") or [])]
     if typ.startswith("app.bsky.embed.external"):
         thumb = (emb.get("external") or {}).get("thumb")

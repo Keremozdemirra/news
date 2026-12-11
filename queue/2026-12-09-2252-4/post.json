@@ -181,19 +181,19 @@
  },
  "metrics": {
   "threads": {
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "own_replies": 1,
-   "at": "2026-12-10T23:10:53+00:00"
+   "at": "2026-12-11T23:01:31+00:00"
   },
   "facebook": {
    "comments": 0,
    "reactions": 0,
-   "at": "2026-12-10T23:10:58+00:00"
+   "at": "2026-12-11T23:01:36+00:00"
   }
  }
 }

@@ -1,94 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T21:11:36+00:00",
-   "url": "https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts",
-   "urls": [
-    "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-    "https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts",
-    "https://www.thenationalnews.com/business/2026/12/09/uae-central-bank-raises-interest-rates-by-25-basis-points/"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-09T21:11:36+00:00",
-   "url": "https://www.theglobeandmail.com/business/article-nutrien-top-fertilizer-makers-missouri-antitrust/",
-   "urls": [
-    "https://www.theglobeandmail.com/business/article-nutrien-top-fertilizer-makers-missouri-antitrust/"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-09T21:11:36+00:00",
-   "url": "https://www.channelnewsasia.com/business/us-stocks-and-yields-fall-fed-hikes-signals-more-rate-increases-6642396",
-   "urls": [
-    "https://www.channelnewsasia.com/business/us-stocks-and-yields-fall-fed-hikes-signals-more-rate-increases-6642396"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-09T21:51:42+00:00",
-   "url": "https://www.techmeme.com/261209/p46#a261209p46",
-   "urls": [
-    "https://www.channelnewsasia.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-6660076",
-    "https://www.techmeme.com/261209/p46#a261209p46",
-    "https://www.theglobeandmail.com/business/article-broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand/"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-09T21:51:42+00:00",
-   "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
-   "urls": [
-    "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-09T22:46:26+00:00",
-   "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
-   "urls": [
-    "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
-    "https://www.straitstimes.com/business/economy/us-fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-09T22:46:26+00:00",
-   "url": "https://www.businessinsider.com/nvidia-files-delayed-10q-quarterly-report-2026-12",
-   "urls": [
-    "https://www.businessinsider.com/nvidia-files-delayed-10q-quarterly-report-2026-12"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-09T22:46:26+00:00",
-   "url": "https://www.techmeme.com/261209/p49#a261209p49",
-   "urls": [
-    "https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation/",
-    "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-    "https://www.techmeme.com/261209/p49#a261209p49"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-09T22:46:26+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/trump-accuses-fed-of-trying-to-kill-us-economy-with-rate-hike",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-09/trump-accuses-fed-of-trying-to-kill-us-economy-with-rate-hike"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-09T22:46:26+00:00",
-   "url": "https://www.thenationalnews.com/future/technology/2026/12/09/us-fed-on-alert-for-ai-cyber-criminals-kevin-warsh-says/",
-   "urls": [
-    "https://fortune.com/2026/12/09/kevin-warsh-fed-reserve-chair-rate-hike-trump-email-natalie-harp/",
-    "https://www.thenationalnews.com/future/technology/2026/12/09/us-fed-on-alert-for-ai-cyber-criminals-kevin-warsh-says/"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-09T23:46:20+00:00",
    "url": "https://www.straitstimes.com/business/companies-markets/sp-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes",
    "urls": [
@@ -494,8 +406,7 @@
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMXMzZEx5NTMyV3dmNzAzRHVhTFJ2a0N4Q2FsVmFNUEJsUDZ2eWRJRVB5YXZ3UzRTMFZ0S0xWOFNSZ3NsamtfZkkxejZNN3ZfZERMNUY1RWpnZkl1Y1FiamdXZVIyUVpteWdSaFhKQTJNT29LZW9OWDlNcjZDeDdUX0RZeno0SmZIeFE?oc=5",
     "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-10T22:21:40+00:00",
@@ -503,29 +414,7 @@
    "urls": [
     "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
-     "label": "U.S. Bureau of Labor Statistics",
-     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
-     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4%",
-     "kind": "stat",
-     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
-     "src": "bls",
-     "period": "2026-11"
-    },
-    {
-     "text": "The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122.",
-     "label": "U.S. Bureau of Labor Statistics",
-     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
-     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
-     "kind": "stat",
-     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
-     "src": "bls",
-     "period": "2026-11"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-11T00:12:13+00:00",
@@ -1132,6 +1021,87 @@
      "evidence": "SEC EDGAR submissions CIK0001758009: form 8-K filed 2026-12-08 items 7.01,9.01",
      "kind": "filing",
      "data_url": "https://data.sec.gov/submissions/CIK0001758009.json"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11T21:36:40+00:00",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+   "urls": [
+    "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
+   ],
+   "facts": 3,
+   "kept": [
+    {
+     "text": "Comments on the proposals are due 60 days after the proposing releases are published in the Federal Register.",
+     "label": "U.S. Securities and Exchange Commission",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+     "evidence": "The public comment period will remain open for 60 days following publication of the proposing releases in the Federal Register. ### Last Reviewed or Updated: Dec.",
+     "kind": "release"
+    },
+    {
+     "text": "Under the proposal, an RNSA would also publish each security's change in gross short position, in shares and as a percentage, versus the prior reporting period.",
+     "label": "U.S. Securities and Exchange Commission",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+     "evidence": "An RNSA would also be required to publish other information, including the change in gross short position by number of shares and by percentage, as compared to the information published by the RNSA for the most recent prior reporting period. The public comment period will remain open for 60 days following publication of the proposing releases in the Federal Register.",
+     "kind": "release"
+    },
+    {
+     "text": "The Rule 10c-1a changes would limit reporting to settled equity loans by RNSA member broker-dealers and require the RNSA to disclose only aggregated data.",
+     "label": "U.S. Securities and Exchange Commission",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+     "evidence": "Proposal to Amend Rule 10c-1a The proposed amendments would limit persons required to report information to an RNSA to brokers and dealers that are RNSA members, cover only settled loans of equity securities, eliminate certain data elements and reporting-agent provisions, and require that an RNSA disclose only aggregated data.",
+     "kind": "release"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11T21:36:40+00:00",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/sahm-fed-can-t-wait-for-inflation-to-fix-itself-video",
+   "urls": [
+    "https://www.bloomberg.com/news/videos/2026-12-11/sahm-fed-can-t-wait-for-inflation-to-fix-itself-video"
+   ],
+   "facts": 4,
+   "kept": [
+    {
+     "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-11"
+    },
+    {
+     "text": "The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-11"
+    },
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-11"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
     }
    ]
   }

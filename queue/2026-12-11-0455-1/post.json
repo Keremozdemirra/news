@@ -122,5 +122,11 @@
    "format": "image",
    "alt": "Bank of Japan wage survey points to strong pay gains outside major cities"
   }
+ },
+ "metrics": {
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-11T23:01:41+00:00"
+  }
  }
 }

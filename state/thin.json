@@ -1,20 +1,4 @@
 {
- "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1": {
-  "at": "2026-12-10T22:25:28+00:00",
-  "n": 1
- },
- "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss": {
-  "at": "2026-12-10T22:25:28+00:00",
-  "n": 1
- },
- "https://www.bloomberg.com/news/articles/2026-12-10/boj-watchers-expect-rate-hikes-in-both-december-and-march": {
-  "at": "2026-12-10T22:25:28+00:00",
-  "n": 1
- },
- "https://www.theguardian.com/sport/2026/dec/10/luca-cumani-legendary-horse-racing-trainer-dies-aged-77": {
-  "at": "2026-12-10T22:26:02+00:00",
-  "n": 2
- },
  "https://www.bloomberg.com/news/articles/2026-12-10/toronto-lawmakers-vote-to-ban-certain-data-centers-for-a-year": {
   "at": "2026-12-10T23:04:29+00:00",
   "n": 1
@@ -228,7 +212,7 @@
   "n": 2
  },
  "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics": {
-  "at": "2026-12-11T15:39:02+00:00",
+  "at": "2026-12-11T22:16:08+00:00",
   "n": 1
  },
  "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/": {
@@ -282,5 +266,33 @@
  "https://www.straitstimes.com/asia/us-lashes-out-at-russia-on-sudan-despite-apparent-alignment-on-uae-un-bid": {
   "at": "2026-12-11T21:04:32+00:00",
   "n": 1
+ },
+ "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html": {
+  "at": "2026-12-11T22:16:08+00:00",
+  "n": 1
+ },
+ "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html": {
+  "at": "2026-12-11T22:16:08+00:00",
+  "n": 1
+ },
+ "https://www.cbssports.com/nba/news/magic-johnson-denies-bid-seattle-nba-franchise-report/": {
+  "at": "2026-12-11T22:17:11+00:00",
+  "n": 1
+ },
+ "https://www.espn.com/nba/story/_/id/50754158/golden-knights-owner-abandons-pursuit-nba-expansion-team": {
+  "at": "2026-12-11T22:17:11+00:00",
+  "n": 1
+ },
+ "https://www.espn.com/nba/story/_/id/50752484/sources-nba-dunk-contest-champ-win-1m-topps-trading-card": {
+  "at": "2026-12-11T22:17:11+00:00",
+  "n": 1
+ },
+ "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house": {
+  "at": "2026-12-11T22:49:52+00:00",
+  "n": 2
+ },
+ "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-11T22:51:02+00:00",
+  "n": 2
  }
 }
