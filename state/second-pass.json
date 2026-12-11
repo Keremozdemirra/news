@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T10:51:44+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T11:25:20+00:00",
-   "checked": 7,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T11:26:58+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,61 +1187,21 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T22:49:12+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T22:50:40+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html",
-   "headline": "Schiff and Ocasio-Cortez propose resolution against an AI bailout",
-   "claim": "H",
-   "text": "The nonbinding measure would direct any federal response to an AI-related downturn toward workers and communities.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T10:48:33+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-   "headline": "Colombia's president says drone aimed at his helicopter killed a woman",
-   "claim": "C",
-   "text": "Colombian leader says drone aimed at him killed woman",
-   "why": "copy says drone aimed at him; sources say his helicopter",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T11:25:32+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/devid-udin-malaysia-drug-smuggling-ring-arrested-indonesia-6691826",
-   "headline": "Indonesia arrests suspected mastermind of Malaysian military drug ring",
-   "claim": "C",
-   "text": "Indonesia arrests suspected Malaysian drug mastermind",
-   "why": "drops 'military', a defining detail of the ring",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T11:25:32+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
-   "headline": "European Parliament and Council agree on a digital euro framework",
-   "claim": "H",
-   "text": "European Parliament and Council agree on a digital euro framework",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T11:25:32+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/10/bristol-myers-strikes-about-2-billion-deal-for-halia-therapeutics.html",
-   "headline": "Bristol Myers Squibb agrees to buy Halia Therapeutics for $1.8 billion",
-   "claim": "H",
-   "text": "Bristol Myers Squibb agrees to buy Halia Therapeutics for $1.8 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T11:25:32+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
-   "headline": "European Parliament and Council agree on a digital euro framework",
-   "claim": "W",
-   "text": "Cash users keep legal tender protection under the same agreement.",
-   "why": "Source covers legal-tender rules, not users keeping protection.",
-   "verdict": "line dropped",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
    "headline": "European Parliament and Council agree on a digital euro framework",
@@ -3757,6 +3705,56 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-11T22:16:55+00:00"
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "headline": "OpenAI launches GPT-6.3 Astra, a new flagship model",
+   "claim": "H",
+   "text": "OpenAI launches GPT-6.3 Astra, a new flagship model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T22:49:12+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "headline": "Supreme Court to weigh Trump's appointed prosecutors in New York and Nevada",
+   "claim": "H",
+   "text": "Supreme Court to weigh Trump's appointed prosecutors in New York and Nevada",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T22:49:12+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video",
+   "headline": "Chanel CEO Leena Nair says the company will stay privately owned",
+   "claim": "H",
+   "text": "Chanel CEO Leena Nair says the company will stay privately owned",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T22:49:12+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts",
+   "headline": "Principal locks workers out of retirement accounts for nine days",
+   "claim": "H",
+   "text": "Principal says it blocked 401(k) access after spotting suspicious activity, and it is unclear how many people are affected.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T22:49:12+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house",
+   "headline": "Trump invites Israel's new prime minister to the White House",
+   "claim": "H",
+   "text": "Trump made the offer in a call after Israel's parliament narrowly approved a new government that ousted Benjamin Netanyahu.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T22:49:12+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/news/12040/13622718/womens-world-cup-2027-draw-england-to-face-denmark-colombia-and-morocco-as-republic-of-ireland-face-usa-sweden-and-philippines",
+   "headline": "England drawn in Women's World Cup Group B with Denmark, Colombia, Morocco",
+   "claim": "H",
+   "text": "England drawn in Women's World Cup Group B with Denmark, Colombia, Morocco",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T22:50:40+00:00"
   }
  ]
 }

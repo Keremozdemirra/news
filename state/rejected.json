@@ -4,16 +4,6 @@
   "n": 3,
   "why": "repeats recent headline R77"
  },
- "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html": {
-  "at": "2026-12-10T22:25:28+00:00",
-  "n": 4,
-  "why": "repeats recent headline R15"
- },
- "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/": {
-  "at": "2026-12-10T22:25:28+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.bloomberg.com/news/videos/2026-12-10/israel-s-eisenkot-unseats-netanyahu-as-prime-minister-video": {
   "at": "2026-12-10T23:04:28+00:00",
   "n": 3,
@@ -368,5 +358,15 @@
   "at": "2026-12-11T22:16:08+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html": {
+  "at": "2026-12-11T22:49:52+00:00",
+  "n": 5,
+  "why": "repeats recent headline R58"
+ },
+ "https://www.cbssports.com/soccer/news/way-too-early-womens-world-cup-scouting-report-what-uswnt-can-expect-from-ireland-philippines-sweden/": {
+  "at": "2026-12-11T22:51:02+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
  }
 }

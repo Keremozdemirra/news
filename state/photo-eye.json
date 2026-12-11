@@ -1703,6 +1703,18 @@
    "why": "Exterior of T-Mobile Arena in Las Vegas, the named venue in the story",
    "file": "T-Mobile Arena, Las Vegas (34836465501).jpg",
    "at": "2026-12-11T22:17:08+00:00"
+  },
+  "3a02cb20f1744647b04c": {
+   "ok": false,
+   "why": "Architectural rendering of a neoclassical building, not a photo; shows no clear White House link.",
+   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+   "at": "2026-12-11T22:49:39+00:00"
+  },
+  "7667538d8b874e186ea0": {
+   "ok": true,
+   "why": "Marine One on the White House South Lawn, the named place in the story",
+   "file": "Marine One on the South Lawn of the White House.jpg",
+   "at": "2026-12-11T22:49:51+00:00"
   }
  },
  "days": {
@@ -1712,8 +1724,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 197,
-   "refused": 91,
+   "calls": 199,
+   "refused": 92,
    "error": 0
   }
  }

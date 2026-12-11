@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-11-2250-1",
+ "batch": "2026-12-11-2250",
+ "n": 1,
+ "created": "2026-12-11T22:50:08+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Principal locks workers out of retirement accounts for nine days\n\nPrincipal Financial Group (NASDAQ: PFG) · Business\n\nPrincipal says it blocked 401(k) access after spotting suspicious activity, and it is unclear how many people are affected. McCormick & Company and other employers have filed information saying their employees were affected.\n\nReported by NPR; Business Insider.\nFull article and sources: boardread.news/s/2026-12-11-2250-1\n\n#principal #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts"
+ ],
+ "links": [
+  "https://www.businessinsider.com/principal-financial-locked-out-cyber-suspicious-activity-2026-12",
+  "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts"
+ ],
+ "headlines": [
+  "Principal locks workers out of retirement accounts for nine days"
+ ],
+ "cover": "Principal locks workers out of accounts for nine days",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.033,
+ "figure": "",
+ "company": "Principal Financial Group",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "PFG"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Principal Financial Group building",
+ "orgs": [
+  "Principal Financial Group",
+  "McCormick & Company"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Principal Financial Group"
+ ],
+ "dek": "Principal says it blocked 401(k) access after spotting suspicious activity, and it is unclear how many people are affected.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "McCormick & Company and other employers have filed information saying their employees were affected.",
+ "supported": "59ff111c300b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "NPR",
+  "Business Insider"
+ ],
+ "coverage": [
+  [
+   "Business Insider",
+   "2026-12-11T17:50:23+00:00"
+  ],
+  [
+   "NPR",
+   "2026-12-11T21:56:06+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 26,
+    "s": "401",
+    "quote": "… Group said it restricted access to 401(k) accounts after noticing \"suspicious activity.\"",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/principal-financial-locked-out-cyber-suspicious-activity-2026-12",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts",
+  "https://www.businessinsider.com/principal-financial-locked-out-cyber-suspicious-activity-2026-12"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Principal Financial Group",
+   "file": "Principal Financial Group logo.svg",
+   "licence": "Public domain",
+   "creator": "Principal Financial Group, Inc.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Principal_Financial_Group_logo.svg",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-11T22:50:08+00:00",
+ "story": ""
+}
