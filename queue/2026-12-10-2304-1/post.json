@@ -23,7 +23,7 @@
  "gate_version": 4,
  "audit_version": 11,
  "render_version": 7,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
@@ -178,7 +178,7 @@
   "title": "Knesset Israeli Parliament Building (41404889170)",
   "source": "wikimedia-commons"
  },
- "status": "web",
+ "status": "queued",
  "published": "2026-12-10T23:04:48+00:00",
  "story": "",
  "qa": {
@@ -191,5 +191,21 @@
   "cost_usd": 0.0218,
   "attempts": 1,
   "dry": false
+ },
+ "publish_after": "2026-12-11T07:01:18+00:00",
+ "slot_fill": true,
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Eisenkot sworn in as Israel's prime minister after 58-50 Knesset vote",
+  "photo_file": "Knesset Israeli Parliament Building (41404889170).jpg",
+  "credit": "Photo: Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 8.0
  }
 }
