@@ -107,5 +107,20 @@
   "cost_usd": 0.0195,
   "attempts": 1,
   "dry": false
+ },
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4fegigd5s24",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4fegigd5s24",
+   "at": "2026-12-11T12:11:52+00:00",
+   "format": "image",
+   "alt": "PRA finalizes funded reinsurance rules for UK life insurers"
+  },
+  "telegram": {
+   "id": "197",
+   "url": "https://t.me/boardread/197",
+   "at": "2026-12-11T12:11:55+00:00",
+   "format": "photo"
+  }
  }
 }
