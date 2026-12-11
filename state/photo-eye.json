@@ -797,6 +797,78 @@
    "why": "Costco Wholesale store exterior with sign at dusk, the company's own store",
    "file": "Costco Exterior.jpg",
    "at": "2026-12-11T06:05:50+00:00"
+  },
+  "df135489a0aab542ec19": {
+   "ok": true,
+   "why": "Exterior of the Knesset building, the Israeli parliament named in the story.",
+   "file": "Knesset Israeli Parliament Building (41404895850).jpg",
+   "at": "2026-12-11T06:12:33+00:00"
+  },
+  "376c6c65539f4fea6a8a": {
+   "ok": false,
+   "why": "Night shot, Knesset a small distant glow behind dark foreground buildings; subject hard to make out.",
+   "file": "Knesset Building Jerusalem Avney Moreshet 421dc30c.jpg",
+   "at": "2026-12-11T06:13:14+00:00"
+  },
+  "5d9b26c76dc59fa7f04a": {
+   "ok": true,
+   "why": "Knesset building in Jerusalem, the institution named in the story, with Israeli flags.",
+   "file": "Knesset Building Jerusalem Avney Moreshet 4abb3565.jpg",
+   "at": "2026-12-11T06:13:18+00:00"
+  },
+  "a2a0ea8ee9fc8fee0d3b": {
+   "ok": true,
+   "why": "The US Capitol at night, lit and clearly visible, matching the story's Congress setting.",
+   "file": "United States Capitol Building 2.jpg",
+   "at": "2026-12-11T06:22:14+00:00"
+  },
+  "58fa3eddbe4ed74f1c44": {
+   "ok": true,
+   "why": "U.S. Capitol east front, the institution's own building, matching a story about Congress.",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-11T06:22:25+00:00"
+  },
+  "22bd5c542fa63fe2b781": {
+   "ok": true,
+   "why": "US Capitol dome and Senate wing, the institution's own building, matching the story's Congress setting",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-11T06:22:32+00:00"
+  },
+  "afc5a108235473242217": {
+   "ok": true,
+   "why": "The U.S. Capitol dome, the institution's own building, clearly visible against sky.",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-11T06:22:38+00:00"
+  },
+  "857b3325e12452b242bd": {
+   "ok": true,
+   "why": "The U.S. Capitol dome, home of Congress, where the resolution was proposed; the story's named institution.",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-11T06:22:47+00:00"
+  },
+  "934870d1d5ce687f7676": {
+   "ok": true,
+   "why": "US Capitol dome with American flag; the institution's own building, matching Congress story.",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-11T06:22:53+00:00"
+  },
+  "f7532f6b307fe12117e3": {
+   "ok": true,
+   "why": "West front of the U.S. Capitol at sunset, the institution where Congress sits.",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-11T06:22:59+00:00"
+  },
+  "3e8453be5214dcfc4d85": {
+   "ok": true,
+   "why": "The U.S. Capitol dome at dusk, the institution's own building, matching the story.",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-11T06:23:05+00:00"
+  },
+  "01edd991004c82ca98d7": {
+   "ok": true,
+   "why": "Exterior of the US Capitol dome, the institution's own building, clear daytime shot.",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-11T06:23:11+00:00"
   }
  },
  "days": {
@@ -806,8 +878,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 46,
-   "refused": 24,
+   "calls": 58,
+   "refused": 25,
    "error": 0
   }
  }

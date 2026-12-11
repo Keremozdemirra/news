@@ -1,0 +1,13 @@
+{
+ "events": [
+  {
+   "at": "2026-12-11T06:21:47+00:00",
+   "lane": "trial",
+   "post": "2026-12-10-2304-1",
+   "outcome": "set_aside",
+   "reasons": [
+    "one picture holds 8.1 s (beat 5, 15.7 to 23.8 s), more than 5 s"
+   ]
+  }
+ ]
+}

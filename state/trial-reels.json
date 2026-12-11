@@ -44,7 +44,7 @@
    "permalink": "https://www.instagram.com/reel/DgtEnuiBp7G/",
    "published": "2026-12-08T22:25:17+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-10T11:45:45+00:00"
+   "metrics_at": "2026-12-11T06:26:12+00:00"
   },
   {
    "id": "2026-12-09-0611-trial-2026-12-08-2000-2",
@@ -63,7 +63,7 @@
    "permalink": "https://www.instagram.com/reel/Dgt5-lvBlMp/",
    "published": "2026-12-09T06:11:38+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-10T11:45:45+00:00"
+   "metrics_at": "2026-12-11T06:26:12+00:00"
   },
   {
    "id": "2026-12-09-1431-trial-2026-12-09-0640-1",
@@ -132,7 +132,7 @@
    "permalink": "https://www.instagram.com/reel/Dguzottv0Y1/",
    "published": "2026-12-09T14:35:19+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-10T11:45:45+00:00"
+   "metrics_at": "2026-12-11T06:26:12+00:00"
   },
   {
    "id": "2026-12-10-0601-trial-2026-12-10-0356-1",
@@ -352,11 +352,81 @@
    "mode": "normal",
    "media_id": "18117948191272531",
    "permalink": "https://www.instagram.com/reel/DgxsBBiBr7y/",
-   "published": "2026-12-10T17:26:25+00:00"
+   "published": "2026-12-10T17:26:25+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-11T06:26:12+00:00"
+  },
+  {
+   "id": "2026-12-11-0611-trial-2026-12-10-1849-1",
+   "post": "2026-12-10-1849-1",
+   "built": "2026-12-11T06:11:57+00:00",
+   "narrated": false,
+   "voice_plan": {
+    "score": 5.14,
+    "parts": {
+     "importance": 2.59,
+     "complexity": 0.55,
+     "audience": 2.0
+    },
+    "threshold": 5.5,
+    "left": 2,
+    "late": false,
+    "rank": 17,
+    "voiced": false,
+    "why": "score 5.14 is under the threshold 5.5"
+   },
+   "caption": "Democrats propose resolution against an AI bailout\n\nSenator Adam B. Schiff and Representative Alexandria Ocasio-Cortez want any federal response to an AI downturn to center on workers. The nonbinding resolution would put Congress on record, with any federal response to an AI-related downturn focused on workers and communities.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-10-1849-1\nPhotos: Fvanhoof, CC BY 4.0, via Wikimedia Commons, edited; Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; dbking, CC BY 2.0, via Wikimedia Commons, edited; Jomar Thomas jmrthms, CC0, via Wikimedia Commons. Archive photos from before this event.\n\nSend this on if you work in AI or hold AI stocks.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+   "seconds": 17.6,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 17.6,
+    "narrated": false,
+    "beats": [
+     [
+      0.0,
+      3.0,
+      0
+     ],
+     [
+      3.0,
+      6.25,
+      1
+     ],
+     [
+      6.25,
+      10.0,
+      2
+     ],
+     [
+      10.0,
+      15.0,
+      3
+     ],
+     [
+      15.0,
+      17.6,
+      11
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "photo:pic3.jpg",
+     "card:end"
+    ],
+    "silent_build": true
+   },
+   "attempted": "2026-12-11T06:26:12+00:00",
+   "mode": "normal",
+   "media_id": "17959184436307694",
+   "permalink": "https://www.instagram.com/reel/DgzFPnVh0Au/",
+   "published": "2026-12-11T06:26:12+00:00"
   }
  ],
  "set_aside": {
-  "2026-12-08-1400-1": "2026-12-08T20:08:50+00:00"
+  "2026-12-08-1400-1": "2026-12-08T20:08:50+00:00",
+  "2026-12-10-2304-1": "2026-12-11T06:11:57+00:00"
  },
  "pending": null,
  "refused": {

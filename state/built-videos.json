@@ -523,5 +523,73 @@
    ],
    "silent_build": false
   }
+ },
+ "2026-12-10-1849-1": {
+  "file": "2026-12-11-0611-trial-2026-12-10-1849-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-11T06:26:02+00:00",
+  "design": "d-b04cfd5c11",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 17.6,
+   "narrated": false,
+   "voice_plan": {
+    "score": 5.14,
+    "parts": {
+     "importance": 2.59,
+     "complexity": 0.55,
+     "audience": 2.0
+    },
+    "threshold": 5.5,
+    "left": 2,
+    "late": false,
+    "rank": 17,
+    "voiced": false,
+    "why": "score 5.14 is under the threshold 5.5"
+   },
+   "credits": [
+    "Photo: Fvanhoof, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons"
+   ],
+   "credit": "Photo: Fvanhoof, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
+   "beats": [
+    [
+     0.0,
+     3.0,
+     0
+    ],
+    [
+     3.0,
+     6.25,
+     1
+    ],
+    [
+     6.25,
+     10.0,
+     2
+    ],
+    [
+     10.0,
+     15.0,
+     3
+    ],
+    [
+     15.0,
+     17.6,
+     11
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "photo:pic2.jpg",
+    "photo:pic3.jpg",
+    "card:end"
+   ],
+   "silent_build": true
+  }
  }
 }
