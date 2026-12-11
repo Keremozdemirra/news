@@ -159,6 +159,8 @@ def sentences_of(text):
 
 
 def _ended(s):
+    # a quote that closes on its own stop takes no second one: the Eisenkot Short read '"national rupture and division.".' (11 Dec 2026)
+    s = re.sub(r"([.!?])([\"'\u201d\u2019)]+)[.]+$", r"\1\2", s)
     return s if re.search(r"[.!?][\"'\u201d\u2019)]*$", s) else s + "."
 
 
