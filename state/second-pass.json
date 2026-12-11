@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T07:19:53+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T07:51:02+00:00",
-   "checked": 10,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T07:52:42+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,53 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T19:19:35+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T19:21:57+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-   "headline": "US House votes to ban Chinese cars for 15 years",
-   "claim": "H",
-   "text": "The House passed a bill that bars making them in the U.S.; critics say it could hurt American automakers abroad.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T06:53:46+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10965518",
-   "headline": "Korean bank household loans hit record 1,208.6 trillion won",
-   "claim": "H",
-   "text": "Korean bank household loans hit record 1,208.6 trillion won",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T06:53:46+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/tech/article/3377539/spacex-rival-galaxyspace-advances-towards-ipo-lift-amid-beijings-commercial-push",
-   "headline": "GalaxySpace completes pre-IPO tutoring for a China listing",
-   "claim": "H",
-   "text": "The Beijing satellite internet developer's filing with the securities regulator marks a key step toward a domestic listing.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T06:53:46+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/australians-fear-personal-data-is-no-longer-safe-after-wave-of-major-cyberattacks",
-   "headline": "Cyberattacks on big Australian firms shake trust in data safety",
-   "claim": "H",
-   "text": "Some Australians now avoid online shopping altogether after the attacks hit some of the country's best-known companies.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T06:53:46+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612100161.html",
-   "headline": "South Sudan presidential hopeful asks to pay election fee in cattle",
-   "claim": "H",
-   "text": "The candidate asked the National Electoral Commission to take livestock instead of cash for the presidential nomination fee.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T06:53:46+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum",
    "headline": "TSMC November sales rise 64% on AI computing demand",
@@ -3756,6 +3712,50 @@
    "text": "Amazon Bedrock puts Claude Managed Agents in preview",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T18:44:21+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/senate-advances-house-stopgap-funding-bill-video",
+   "headline": "Senate advances House stopgap bill ahead of midnight shutdown deadline",
+   "claim": "W",
+   "text": "Federal agencies and workers face a smaller chance of a shutdown at midnight.",
+   "why": "Sources never mention federal agencies or workers",
+   "verdict": "line dropped",
+   "at": "2026-12-11T19:19:35+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/senate-advances-house-stopgap-funding-bill-video",
+   "headline": "Senate advances House stopgap bill ahead of midnight shutdown deadline",
+   "claim": "H",
+   "text": "The House already passed the temporary spending measure, and the full Senate still has to vote on it, with a final vote expected later today.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T19:19:35+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/spain-balks-at-eu-bid-to-lift-sanctions-on-venezuela-s-rodriguez",
+   "headline": "Spain's incoming government opposes EU plan to drop Rodriguez sanctions",
+   "claim": "H",
+   "text": "The EU move to lift sanctions on Venezuelan leader Delcy Rodríguez is part of her wider return to normal relations abroad.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T19:19:35+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+   "headline": "Burnham discloses 54 meetings with Manchester City",
+   "claim": "H",
+   "text": "The records cover his eight years as Greater Manchester mayor and include two meetings with club chair Khaldoon al-Mubarak, one a private talk in 2021.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T19:21:57+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50744079/spurs-nba-cup-final-prize-money-revenge",
+   "headline": "Spurs return to the NBA Cup final",
+   "claim": "H",
+   "text": "Spurs return to the NBA Cup final",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T19:21:57+00:00"
   }
  ]
 }

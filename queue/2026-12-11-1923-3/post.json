@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-11-1923-3",
+ "batch": "2026-12-11-1923",
+ "n": 3,
+ "created": "2026-12-11T19:23:34+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "BarclayCenter-2 (48034233762).jpg",
+   "credit": "Photo: Ajay Suresh from New York, NY, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ajay Suresh from New York, NY, USA",
+    "licence": "CC BY 2.0",
+    "file": "BarclayCenter-2 (48034233762).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:BarclayCenter-2_%2848034233762%29.jpg",
+    "title": "BarclayCenter-2 (48034233762)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nets acquire Trey Murphy III and Jordan Poole from Pelicans\n\nBrooklyn Nets, Trey Murphy III · Sport\n\nOne first-round pick comes from New York in 2027 and is top-16 protected. The other first-round pick is the least favorable of the first-rounders that Houston, Dallas and Phoenix own in 2029.\n\nReported by The Guardian; ESPN.\nFull article and sources: boardread.news/s/2026-12-11-1923-3\n\nSend this on if you follow the Nets or the Pelicans.\n\n#brooklynnets #treymurphyiii #mergers\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/11/pelicans-trade-trey-murphy-iii-and-jordan-poole-to-nets-for-michael-porter-jr-and-terance-mann"
+ ],
+ "links": [
+  "https://www.espn.com/fantasy/basketball/story/_/id/50752383/fantasy-basketball-trade-michael-porter-trey-murphy",
+  "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks",
+  "https://www.theguardian.com/sport/2026/dec/11/pelicans-trade-trey-murphy-iii-and-jordan-poole-to-nets-for-michael-porter-jr-and-terance-mann"
+ ],
+ "headlines": [
+  "Nets acquire Trey Murphy III and Jordan Poole from Pelicans"
+ ],
+ "cover": "Nets acquire Murphy III and Poole from Pelicans",
+ "share_for": "if you follow the Nets or the Pelicans",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "BarclayCenter-2 (48034233762).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "BarclayCenter-2 (48034233762).jpg",
+ "score": 8.109,
+ "figure": "",
+ "company": "Brooklyn Nets",
+ "ticker": null,
+ "person": "Trey Murphy III",
+ "person_role": "American basketball player, New Orleans Pelicans forward",
+ "image_query": "Barclays Center",
+ "orgs": [],
+ "venue": "Barclays Center",
+ "logo_names": [],
+ "dek": "New Orleans receives Brooklyn's Michael Porter Jr. and Terance Mann plus two first-round and two second-round picks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Porter averages 20.3 points for Brooklyn this season. One first-round pick comes from New York in 2027 and is top-16 protected. The other first-round pick is the least favorable of the first-rounders that Houston, Dallas and Phoenix own in 2029.",
+ "supported": "67ff7ca9664b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-11T17:20:43+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-11T18:54:51+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 16,
+    "s": "20.3",
+    "quote": "… with New Orleans Porter Jr averaging 20.3 points for Brooklyn this season …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/11/pelicans-trade-trey-murphy-iii-and-jordan-poole-to-nets-for-michael-porter-jr-and-terance-mann",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/11/pelicans-trade-trey-murphy-iii-and-jordan-poole-to-nets-for-michael-porter-jr-and-terance-mann",
+  "https://www.espn.com/fantasy/basketball/story/_/id/50752383/fantasy-basketball-trade-michael-porter-trey-murphy",
+  "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks"
+ ],
+ "credit": "Photo: Ajay Suresh from New York, NY, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "BarclayCenter-2 (48034233762).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ajay Suresh from New York, NY, USA",
+  "licence": "CC BY 2.0",
+  "file": "BarclayCenter-2 (48034233762).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:BarclayCenter-2_%2848034233762%29.jpg",
+  "title": "BarclayCenter-2 (48034233762)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T19:23:34+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

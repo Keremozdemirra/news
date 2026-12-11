@@ -34,14 +34,14 @@
    "dry": 0
   },
   "2026-12-11": {
-   "calls": 20,
-   "pass": 19,
+   "calls": 21,
+   "pass": 20,
    "fail": 1,
    "error": 0,
    "cached": 0,
    "deterministic": 0,
-   "cost_usd": 0.4408,
-   "seconds": 99.6,
+   "cost_usd": 0.4623,
+   "seconds": 104.5,
    "dry": 0
   }
  },
@@ -752,6 +752,17 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0272,
    "seconds": 6.4
+  },
+  "d67aeb782934366cd80076ab": {
+   "key": "d67aeb782934366cd80076ab",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-11T19:23:34+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0215,
+   "seconds": 4.9
   }
  }
 }

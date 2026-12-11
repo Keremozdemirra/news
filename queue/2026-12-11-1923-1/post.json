@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-11-1923-1",
+ "batch": "2026-12-11-1923",
+ "n": 1,
+ "created": "2026-12-11T19:23:17+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia draws Spain, Argentina and Malawi in Women's World Cup group\n\nMatildas · Sport\n\nThe Matildas open the 2027 tournament in Brazil against reigning champions Spain on 26 June in Group C. The draw took place in Rio de Janeiro on Friday, which was Saturday AEDT. Malawi is the fourth team in Group C.\n\nEarlier on BoardRead: On 10 Dec: Alanna Kennedy says Fifa's $220m Women's World Cup prize pool falls short.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-11-1923-1\n\nSend this on if you follow the Matildas or the Women's World Cup.\n\n#matildas #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/11/matildas-draw-world-champions-spain-and-argentina-in-world-cup-group"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/dec/11/matildas-draw-world-champions-spain-and-argentina-in-world-cup-group"
+ ],
+ "headlines": [
+  "Australia draws Spain, Argentina and Malawi in Women's World Cup group"
+ ],
+ "cover": "Australia draws Spain, Argentina and Malawi in group",
+ "share_for": "if you follow the Matildas or the Women's World Cup",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.357,
+ "figure": "",
+ "company": "Matildas",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Matildas open the 2027 tournament in Brazil against reigning champions Spain on 26 June in Group C.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The draw took place in Rio de Janeiro on Friday, which was Saturday AEDT. Malawi is the fourth team in Group C.",
+ "supported": "b1cfd2278dac",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-11T18:24:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-10-2339-1/",
+  "ref": "2026-12-10-2339-1",
+  "text": "On 10 Dec: Alanna Kennedy says Fifa's $220m Women's World Cup prize pool falls short."
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/11/matildas-draw-world-champions-spain-and-argentina-in-world-cup-group"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T19:23:17+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
