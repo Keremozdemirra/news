@@ -28,8 +28,8 @@
   "videogate": "The video gate set aside 1 video(s) in 24 hours; latest trial 2026-12-10-2304-1: one picture holds 8.1 s (beat 5, 15.7 to 23.8 s), more than 5 s",
   "big-story-dropped": "Big story dropped and nothing on it is out: Internet-famous monkey Punch dies aged one (4 newsrooms, dropped as: select: skip topic 'dies'); Punch the viral monkey dies at the age of 1 (4 newsrooms, dropped as: select: skip topic 'dies'); Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan (4 newsrooms, dropped as: select: skip topic 'dies').",
   "strong-story-held": "9 strong stories are held and nothing on the story is out: 2026-12-11-0015-1 (10.1) 'Don McLean, singer of American Pie, dies at 81': site page held back: empty body; 2026-12-09-1934-1 (9.7) 'Fed votes 12-0 to raise its benchmark interest rate': headline number 0 is not in the dek or report; headline number 12 is not in the dek or report; 2026-12-10-1016-1 (9.6) 'DeepSeek targets $250 billion valuation in Shanghai IPO, sources say': photo 'Shanghai skyline.jpg' shows nothing the headline or dek names; photo could not be dropped: its card was not redrawn (visual gate on n; and 6 more.",
-  "silent-ig-stories": "No story went out on Instagram for 3 hours (last 11 Dec 12:11 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 3 hours (last 11 Dec 12:11 UTC).",
+  "silent-ig-stories": "No story went out on Instagram for 4 hours (last 11 Dec 12:11 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 4 hours (last 11 Dec 12:11 UTC).",
   "live-verify-stale": "The live check has not run since 2026-12-10 07:58 UTC.",
   "qa-gate-kept": "The QA gate kept 1 post off social in the last 24 hours (web only): 2026-12-10-1741-2 'Lawmaker says FBI jobs portal hack hit at least 10': other: The cover headline reads 'Lawmaker says FBI portal hack hit at least 100,000' and stops without 'people'. It also drops 'jobs' from t.",
   "quality-drift": "Writer quality drift on 2026-12-11: the voice gate rejects 27% of the writer's output (90 of 332) against 8% over the previous 7 days. Writers that day: {'claude-sonnet-5-5': 35}"
