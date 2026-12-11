@@ -14,31 +14,6 @@
   "n": 3,
   "why": "repeats recent headline R33"
  },
- "https://www.scmp.com/news/hong-kong/health-environment/article/3377638/hong-kong-parlour-raided-200-vials-seized-after-scmp-probe-illicit-injections": {
-  "at": "2026-12-10T15:16:03+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.bloomberg.com/news/videos/2026-12-10/blackrock-s-rieder-on-fed-rate-hike-inflation-ai-capex-video": {
-  "at": "2026-12-10T15:16:03+00:00",
-  "n": 1,
-  "why": "repeats recent headline R57"
- },
- "https://www.bloomberg.com/news/videos/2026-12-10/inflation-is-coming-down-slowly-says-jpm-s-kelly-video": {
-  "at": "2026-12-10T15:16:03+00:00",
-  "n": 1,
-  "why": "repeats recent headline R3"
- },
- "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html": {
-  "at": "2026-12-10T15:16:03+00:00",
-  "n": 1,
-  "why": "repeats recent headline R4"
- },
- "https://www.cbssports.com/nfl/news/2026-nfl-trade-deadline-winners-best-additions-jeffery-simmons-kirk-cousins/": {
-  "at": "2026-12-10T15:17:19+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss": {
   "at": "2026-12-10T15:49:44+00:00",
   "n": 3,
@@ -310,8 +285,8 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live": {
-  "at": "2026-12-11T10:57:45+00:00",
-  "n": 1,
+  "at": "2026-12-11T15:39:19+00:00",
+  "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss": {
@@ -408,5 +383,10 @@
   "at": "2026-12-11T15:05:41+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027": {
+  "at": "2026-12-11T15:39:19+00:00",
+  "n": 1,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  }
 }

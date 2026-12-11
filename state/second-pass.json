@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T03:39:35+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T04:13:58+00:00",
-   "checked": 8,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T04:15:17+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,42 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T15:38:33+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T15:39:19+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "headline": "Bank of Canada raises rate 25 basis points to 2.75%",
-   "claim": "H",
-   "text": "Bank of Canada raises rate 25 basis points to 2.75%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T03:55:27+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
-   "headline": "Senate holds out for a broader funding deal",
-   "claim": "H",
-   "text": "The House passed a narrow bill to fund the government through March, and money runs out at the end of Friday as the Senate balks.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T03:55:27+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3377506/memory-maker-rayson-hi-tech-opens-books-us137-million-hong-kong-ipo",
-   "headline": "Rayson Hi-Tech seeks $137 million in Hong Kong IPO",
-   "claim": "H",
-   "text": "Rayson Hi-Tech seeks $137 million in Hong Kong IPO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T03:55:27+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
-   "headline": "Iraq bans Grand Theft Auto VI",
-   "claim": "H",
-   "text": "Iraq bans Grand Theft Auto VI",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T03:55:27+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
    "headline": "Two NFL teams can clinch playoff spots in Week 14",
@@ -3754,6 +3721,40 @@
    "text": "Unifor says Amazon bans off-duty worker gatherings to block union drive",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T14:29:59+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
+   "headline": "Democrats press KPMG on a Treasury account of Venezuelan oil revenue",
+   "claim": "H",
+   "text": "The accounting firm has been monitoring the Treasury account, which holds money collected from Venezuela's exports of natural resources.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T15:38:33+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+   "headline": "SEC small business advocate sends 2026 capital-raising report to Congress",
+   "claim": "H",
+   "text": "The report from the office is a data-rich resource on how small businesses raise capital, delivered to lawmakers as a staff document.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T15:38:33+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-senate-democrats-probe-trump-use-300-million-tiktok-settlement-arch-6710921",
+   "headline": "Senate Democrats question Trump over $300 million TikTok settlement for arch",
+   "claim": "H",
+   "text": "Senate Democrats question Trump over $300 million TikTok settlement for arch",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T15:38:33+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf",
+   "headline": "UN's highest court finds Myanmar responsible for genocide against Rohingya",
+   "claim": "H",
+   "text": "UN's highest court finds Myanmar responsible for genocide against Rohingya",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T15:38:33+00:00"
   }
  ]
 }
