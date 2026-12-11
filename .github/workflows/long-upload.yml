@@ -1,0 +1,33 @@
+# One long BoardRead video per push to a long-upload/* branch: the video, metadata and thumbnail come from a draft
+# release named after the branch. Uses the Shorts credential (youtube.upload only); no other secret.
+name: long-upload
+on:
+  push:
+    branches: ['long-upload/**']
+    paths: ['.github/workflows/long-upload.yml', 'scripts/long_upload.py']
+permissions:
+  contents: write  # read the draft release's assets
+concurrency: long-upload
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch the video
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          tag="${GITHUB_REF_NAME//\//-}"  # a draft release keeps this tag_name without creating the tag
+          mkdir in
+          gh api "repos/$GITHUB_REPOSITORY/releases" --paginate --jq ".[] | select(.tag_name==\"$tag\") | .assets[] | [.id, .name] | @tsv" |
+            while IFS=$'\t' read -r id name; do
+              curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/octet-stream" -o "in/$name" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/releases/assets/$id"
+            done
+          ls -la in
+          test -s in/video.mp4 && test -s in/yt_meta.json && test -s in/thumbnail.jpg
+      - name: upload
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 scripts/long_upload.py in/video.mp4 in/yt_meta.json in/thumbnail.jpg
