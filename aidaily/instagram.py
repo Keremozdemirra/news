@@ -41,6 +41,8 @@ class VideoRejected(IGError):
 
 
 ALT_REJECTED = re.compile(r"alt_text|invalid parameter|\(#100\)", re.I)
+# Meta documents no error for a refused is_ai_generated, so a generic invalid-parameter answer earns the retry too
+AI_REJECTED = re.compile(r"is_ai_generated|invalid parameter|\(#100\)", re.I)
 
 
 class Client:
@@ -161,7 +163,19 @@ class Client:
         rows = self.call("GET", f"{self.user_id}/content_publishing_limit", {"fields": "quota_usage,config"}).get("data", [])
         return rows[0] if rows else {}
 
-    def reel(self, video_url, caption, share_to_feed=True, trial="", sleep=time.sleep, cover_url=None, trial_only=False):
+    def _reel_container(self, params):
+        """A Reel container. A refused AI label is an extra, not a reason to lose the Reel: the container is made once
+        more without it, and why stays in self.ai_label_refused for the caller to record."""
+        try:
+            return self.call("POST", f"{self.user_id}/media", params)["id"]
+        except IGError as e:
+            if "is_ai_generated" not in params or not AI_REJECTED.search(str(e)):
+                raise
+            got = self.call("POST", f"{self.user_id}/media", {k: v for k, v in params.items() if k != "is_ai_generated"})["id"]
+            self.ai_label_refused = str(e)[:300]
+            return got
+
+    def reel(self, video_url, caption, share_to_feed=True, trial="", sleep=time.sleep, cover_url=None, trial_only=False, ai_generated=False):
         """A Reel from a public MP4. Returns (media_id, permalink). share_to_feed true shows it on the grid and
         in Feed as well as the Reels tab. trial ("MANUAL" or "SS_PERFORMANCE", the graduation_strategy) makes it a
         trial Reel shown to non-followers first; an account that cannot post trial Reels gets a normal one, since the
@@ -170,13 +184,17 @@ class Client:
         moov first, H.264 or HEVC, AAC up to 48 kHz, 23-60 fps, 3 s to 15 min, 9:16 recommended) are in
         https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media
         and the trial_params section of the content-publishing guide. Video is processed on Meta's side, so the
-        wait is longer than for an image."""
+        wait is longer than for an image. ai_generated sends is_ai_generated=true, Instagram's "AI info" label (on the
+        container; changelog 2026-06-22): since 2026-12-02 Meta keeps unlabeled realistic AI audio out of recommendations."""
+        self.ai_label_refused = ""
         params = {"media_type": "REELS", "video_url": video_url, "caption": caption,
                   "share_to_feed": "true" if share_to_feed else "false"}
         if cover_url:
             params["cover_url"] = cover_url
+        if ai_generated:
+            params["is_ai_generated"] = "true"
         try:
-            c = self.call("POST", f"{self.user_id}/media", {**params, **({"trial_params": json.dumps({"graduation_strategy": trial})} if trial else {})})["id"]
+            c = self._reel_container({**params, **({"trial_params": json.dumps({"graduation_strategy": trial})} if trial else {})})
         except IGError as e:
             # Meta does not document the refusal an account gets when it cannot post trial Reels, so any refusal
             # of a trial container earns one try as a normal Reel
@@ -185,7 +203,7 @@ class Client:
             if trial_only:  # the trial lane: no fallback to a normal Reel, ever
                 raise TrialRefused(str(e)) from None
             try:
-                c = self.call("POST", f"{self.user_id}/media", params)["id"]
+                c = self._reel_container(params)
             except IGError as e2:
                 raise VideoRejected(str(e2)) from None
         self._video_ready(c, sleep)
