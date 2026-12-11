@@ -170,6 +170,16 @@
    "url": "https://bsky.app/profile/boardread.news/post/3n4fxxcgjgh2t",
    "at": "2026-12-11T18:01:17+00:00",
    "format": "link"
+  },
+  "threads": {
+   "id": "18147227698618091",
+   "url": "https://www.threads.com/@boardread/post/Dg0wPvNzUIL",
+   "at": "2026-12-11T22:02:37+00:00",
+   "reply": {
+    "id": "17960704359336538"
+   },
+   "video": true,
+   "format": "video"
   }
  },
  "publish_after": "2026-12-11T20:00:45+00:00",
