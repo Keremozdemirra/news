@@ -325,7 +325,7 @@
   "why": "not relevant to the audience"
  },
  "https://www.scmp.com/news/asia/southeast-asia/article/3377689/singapore-registered-vehicles-unpaid-fines-be-barred-leaving-malaysia": {
-  "at": "2026-12-11T05:31:11+00:00",
+  "at": "2026-12-11T12:06:42+00:00",
   "n": 3,
   "why": "not relevant to the audience"
  },
@@ -403,5 +403,30 @@
   "at": "2026-12-11T11:36:15+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns": {
+  "at": "2026-12-11T12:06:42+00:00",
+  "n": 3,
+  "why": "repeats recent headline R50"
+ },
+ "https://www.channelnewsasia.com/asia/cyclone-kaani-leaves-bettering-maldives-6710481": {
+  "at": "2026-12-11T12:06:42+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss": {
+  "at": "2026-12-11T12:06:42+00:00",
+  "n": 2,
+  "why": "repeats recent headline R28"
+ },
+ "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss": {
+  "at": "2026-12-11T12:06:42+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cbssports.com/betting/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-vikings-vs-patriots-nfl-thursday-night-football/": {
+  "at": "2026-12-11T12:07:29+00:00",
+  "n": 1,
+  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
  }
 }

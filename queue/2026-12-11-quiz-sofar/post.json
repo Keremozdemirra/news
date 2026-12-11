@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-11-quiz-sofar",
+ "kind": "story",
+ "created": "2026-12-11T12:01:48+00:00",
+ "publish_after": "2026-12-11T12:01:48+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Also today"
+ ],
+ "refs": [
+  "2026-12-11-1135-1",
+  "2026-12-11-1016-2",
+  "2026-12-11-1135-2",
+  "2026-12-11-0905-2"
+ ],
+ "photo_of": "2026-12-11-1135-1",
+ "qa": {
+  "key": "852938b3c2fffdd4d4883b25",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T12:07:30+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0153,
+  "attempts": 1,
+  "dry": false
+ }
+}

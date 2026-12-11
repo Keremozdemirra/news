@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-11-1206-1",
+ "batch": "2026-12-11-1206",
+ "n": 1,
+ "created": "2026-12-11T12:06:56+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "France's Lecornu survives two no-confidence votes on 2027 budget\n\nSébastien Lecornu · Politics\n\nLecornu then moved to push the budget through parliament, which could expose his government to fresh threats, and Marine Le Pen's far right keeps threatening to topple it.\n\nEarlier on BoardRead: On 8 Dec: French Prime Minister Lecornu pushes part of 2027 budget without vote.\n\nReported by South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-11-1206-1\n\n#lecornu #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/europe/article/3377771/frances-government-survives-first-no-confidence-vote"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/french-premier-survives-no-confidence-vote-with-more-to-come",
+  "https://www.scmp.com/news/world/europe/article/3377771/frances-government-survives-first-no-confidence-vote"
+ ],
+ "headlines": [
+  "France's Lecornu survives two no-confidence votes on 2027 budget"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.033,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sébastien Lecornu",
+ "person_role": "French prime minister",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Lecornu then moved to push the budget through parliament, which could expose his government to fresh threats, and Marine Le Pen's far right keeps threatening to topple it.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "d661b1e00c05",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-11T10:36:56+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-11T11:10:52+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-08-2146-1/",
+  "ref": "2026-12-08-2146-1",
+  "text": "On 8 Dec: French Prime Minister Lecornu pushes part of 2027 budget without vote."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/world/europe/article/3377771/frances-government-survives-first-no-confidence-vote",
+  "https://www.bloomberg.com/news/articles/2026-12-11/french-premier-survives-no-confidence-vote-with-more-to-come"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T12:06:56+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

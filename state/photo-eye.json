@@ -1079,6 +1079,36 @@
    "why": "Generic Bangkok skyline along the Chao Phraya River; no AWR property or company link visible.",
    "file": "Chao Phraya River and Bangkok skyline (252).jpg",
    "at": "2026-12-11T11:35:12+00:00"
+  },
+  "bebf5f67997f63e2034c": {
+   "ok": true,
+   "why": "National Bank of Ukraine's own building in Kyiv, with a street crowd in front.",
+   "file": "National Bank of Ukraine Building (Kiev) , 8-12-2013.JPG",
+   "at": "2026-12-11T12:06:16+00:00"
+  },
+  "4d7e92f43bddf4a46998": {
+   "ok": true,
+   "why": "S-Oil's own headquarters tower in Seoul, with the company's Korean sign near the top.",
+   "file": "S-oil Company.jpg",
+   "at": "2026-12-11T12:06:24+00:00"
+  },
+  "df35be5c483275e9a3af": {
+   "ok": false,
+   "why": "Glass of beer in a brewery hall; no clear link to hemp THC drinks ban.",
+   "file": "Hemp-beer 2022 amandine-andre.jpg",
+   "at": "2026-12-11T12:06:33+00:00"
+  },
+  "a7ae659cbb0bd9e67619": {
+   "ok": false,
+   "why": "Close-up of frayed plant fibres among grass; unclear subject, doesn't show THC products or drinks.",
+   "file": "Hemp fiber.jpg",
+   "at": "2026-12-11T12:06:37+00:00"
+  },
+  "ee8c7a084a8fdc6a6c9b": {
+   "ok": false,
+   "why": "Old black-and-white archival botanical drawing of a cannabis plant, on current news.",
+   "file": "Cannabis Indica, Indian hemp. Wellcome L0007336.jpg",
+   "at": "2026-12-11T12:06:42+00:00"
   }
  },
  "days": {
@@ -1088,8 +1118,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 93,
-   "refused": 49,
+   "calls": 98,
+   "refused": 52,
    "error": 0
   }
  }

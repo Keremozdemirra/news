@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T00:08:51+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T00:40:39+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T00:42:31+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,112 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T12:05:58+00:00",
+   "checked": 9,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T12:07:29+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
-   "headline": "Rubio calls Zelenskyy ungrateful and doubts a quick end to the Ukraine war",
-   "claim": "H",
-   "text": "Rubio called Zelenskyy ungrateful for saying Washington does not want Ukraine to win, and said the war is not near its end.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T01:36:54+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html",
-   "headline": "House passes bill to limit stock trading by Congress, president and justices",
-   "claim": "H",
-   "text": "The House passed a bipartisan ban on officials buying shares of public companies, while a second, broader proposal fell short.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T01:36:54+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-   "headline": "Colombia's president says a drone aimed at his helicopter kills a woman",
-   "claim": "C",
-   "text": "Colombia's president says drone aimed at him kills one",
-   "why": "Cover says drone aimed at him; headline says his helicopter.",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T02:11:05+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-   "headline": "Colombia's president says a drone aimed at his helicopter kills a woman",
-   "claim": "H",
-   "text": "Colombia's president says a drone aimed at his helicopter kills a woman",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T02:11:05+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
-   "headline": "Nscale pauses construction of $45bn Anthropic data center",
-   "claim": "H",
-   "text": "The UK start-up is scrambling to secure financing for the West Virginia project, its flagship site meant to support Anthropic.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T02:11:05+00:00"
-  },
-  {
-   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "headline": "Bank of Canada raises its overnight rate 25 basis points to 2.75%",
-   "claim": "H",
-   "text": "Bank of Canada raises its overnight rate 25 basis points to 2.75%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T02:11:05+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
-   "headline": "Woolworths website and apps stay offline",
-   "claim": "C",
-   "text": "Woolworths website and apps stay offline after breach",
-   "why": "adds 'after breach', a cause the headline doesn't state",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T02:44:57+00:00"
-  },
-  {
-   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "headline": "Bank of Canada lifts its overnight rate target 25 basis points to 2.75%",
-   "claim": "H",
-   "text": "Bank of Canada lifts its overnight rate target 25 basis points to 2.75%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T02:44:57+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3377506/memory-maker-rayson-hi-tech-opens-books-us137-million-hong-kong-ipo",
-   "headline": "Rayson Hi-Tech starts taking orders for US$137 million Hong Kong IPO",
-   "claim": "H",
-   "text": "Rayson Hi-Tech starts taking orders for US$137 million Hong Kong IPO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T02:44:57+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10965411",
-   "headline": "Gaon Cable lifts LSCUS 2027 revenue target to 2 trillion won",
-   "claim": "H",
-   "text": "The US unit should bring in about 870 billion won this year, nearly double its 2025 result, as AI data center spending lifts demand for bus ducts.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T02:44:57+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
-   "headline": "Two NFL teams can clinch playoff berths in Week 14",
-   "claim": "H",
-   "text": "Two NFL teams can clinch playoff berths in Week 14",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T02:46:49+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-   "headline": "More Australian kids use eight of ten platforms than before social media ban",
-   "claim": "W",
-   "text": "Platforms with Australian users face fines when children keep using their services after the ban.",
-   "why": "Sources don't state fines for continued child use.",
-   "verdict": "line dropped",
-   "at": "2026-12-10T03:19:40+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
    "headline": "US House passes bill to ban Chinese cars for 15 years",
@@ -3754,6 +3651,108 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-11T11:32:16+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3377771/frances-government-survives-first-no-confidence-vote",
+   "headline": "France's Lecornu survives two no-confidence votes on 2027 budget",
+   "claim": "C",
+   "text": "France's Lecornu survives two no-confidence votes",
+   "why": "Drops 'on 2027 budget', a limiting qualifier of the votes",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T12:05:58+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3377771/frances-government-survives-first-no-confidence-vote",
+   "headline": "France's Lecornu survives two no-confidence votes on 2027 budget",
+   "claim": "S1",
+   "text": "Further no-confidence votes are ahead.",
+   "why": "Sources say threats and uncertain next steps, not confirmed votes",
+   "verdict": "line dropped",
+   "at": "2026-12-11T12:05:58+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/chinese-lithium-miners-ask-zimbabwe-to-delay-upcoming-export-ban",
+   "headline": "Chinese lithium miners ask Zimbabwe to delay export ban by nine months",
+   "claim": "C",
+   "text": "Chinese lithium miners ask Zimbabwe to delay export ban",
+   "why": "Drops 'by nine months', a duration qualifier of the request",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T12:05:58+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3377771/frances-government-survives-first-no-confidence-vote",
+   "headline": "France's Lecornu survives two no-confidence votes on 2027 budget",
+   "claim": "H",
+   "text": "Lecornu then moved to push the budget through parliament, which could expose his government to fresh threats, and Marine Le Pen's far right keeps threatening to topple it.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T12:05:58+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10966867",
+   "headline": "S-Oil signs 28.47 trillion won fuel supply deal with Aramco unit",
+   "claim": "H",
+   "text": "The five-year contract starts Jan. 1, 2027, replaces a 2022 agreement, and mainly covers gasoline, jet fuel and diesel.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T12:05:58+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+   "headline": "A federal ban on products with hemp-derived THC takes effect",
+   "claim": "H",
+   "text": "The ban closes a loophole that let a large market for cannabis drinks and edibles grow across several generations of customers.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T12:05:58+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812",
+   "headline": "Commission welcomes Parliament and Council deal on Business Wallets",
+   "claim": "H",
+   "text": "Commission welcomes Parliament and Council deal on Business Wallets",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T12:05:58+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/earnings-estimates-far-too-high-for-2027-2028-dawson-video",
+   "headline": "NewEdge's Dawson says 2027 and 2028 earnings estimates are far too high",
+   "claim": "H",
+   "text": "NewEdge's Dawson says 2027 and 2028 earnings estimates are far too high",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T12:05:58+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/chinese-lithium-miners-ask-zimbabwe-to-delay-upcoming-export-ban",
+   "headline": "Chinese lithium miners ask Zimbabwe to delay export ban by nine months",
+   "claim": "H",
+   "text": "Chinese lithium miners ask Zimbabwe to delay export ban by nine months",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T12:05:58+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/india-ipo-fundraising-hits-record-for-third-straight-year",
+   "headline": "India IPOs raise a record 1.97 trillion rupees ($21.3 billion) this year",
+   "claim": "H",
+   "text": "India IPOs raise a record 1.97 trillion rupees ($21.3 billion) this year",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T12:05:58+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-6710486",
+   "headline": "OECD says early AI use lifts productivity",
+   "claim": "H",
+   "text": "OECD says early AI use lifts productivity",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T12:05:58+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
+   "headline": "Paul George says NBA Cup win would be special for Celtics' Brad Stevens",
+   "claim": "H",
+   "text": "Paul George says NBA Cup win would be special for Celtics' Brad Stevens",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T12:07:29+00:00"
   }
  ]
 }
