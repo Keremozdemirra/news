@@ -1319,6 +1319,12 @@
    "why": "Wide shot of a penalty kick; players tiny, a Champions League match, subject not discernible.",
    "file": "Florian Wirtz 2024.jpg",
    "at": "2026-12-11T14:31:41+00:00"
+  },
+  "6a673ed4232426c70386": {
+   "ok": true,
+   "why": "Facade of the Bank of England building, the institution the story concerns.",
+   "file": "Bank of England Facade.jpg",
+   "at": "2026-12-11T14:35:01+00:00"
   }
  },
  "days": {
@@ -1328,7 +1334,7 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 133,
+   "calls": 134,
    "refused": 72,
    "error": 0
   }

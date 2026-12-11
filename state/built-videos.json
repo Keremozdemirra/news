@@ -755,5 +755,77 @@
    ],
    "silent_build": true
   }
+ },
+ "2026-12-11-1135-1": {
+  "file": "2026-12-11-1434-trial-2026-12-11-1135-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-11T14:37:09+00:00",
+  "design": "d-b04cfd5c11",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 17.15,
+   "narrated": false,
+   "voice_plan": {
+    "score": 1.93,
+    "parts": {
+     "importance": 2.83,
+     "audience": 1.6,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 1,
+    "late": false,
+    "rank": 34,
+    "voiced": false,
+    "why": "score 1.93 is under the threshold 7.5"
+   },
+   "credits": [
+    "Photo: Michael, Public domain, via Wikimedia Commons",
+    "Map: Natural Earth, public domain"
+   ],
+   "credit": "Photo: Michael, Public domain, via Wikimedia Commons | Map: Natural Earth, public domain",
+   "beats": [
+    [
+     0.0,
+     3.0,
+     0
+    ],
+    [
+     3.0,
+     5.75,
+     1
+    ],
+    [
+     5.75,
+     9.25,
+     1
+    ],
+    [
+     9.25,
+     12.05,
+     2
+    ],
+    [
+     12.05,
+     14.55,
+     1
+    ],
+    [
+     14.55,
+     17.15,
+     3
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:Insurers' balance sheets will have to capture those risks more fully.",
+    "card:The Bank of England says the regulator designed the rules to support long-term use.",
+    "card:(53.0, -1.0, 'England')",
+    "card:But that use of funded reinsurance has to stay safe.",
+    "card:end"
+   ],
+   "silent_build": true
+  }
  }
 }
