@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R4"
  },
- "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-10T02:46:49+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC": {
   "at": "2026-12-10T08:30:37+00:00",
   "n": 1,
@@ -38,11 +33,6 @@
   "at": "2026-12-10T23:04:28+00:00",
   "n": 3,
   "why": "repeats recent headline R77"
- },
- "https://www.scmp.com/news/asia/southeast-asia/article/3377505/singapore-envoy-testifies-attack-during-terrifying-malaysia-clinic-robbery": {
-  "at": "2026-12-10T02:45:50+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
  },
  "https://www.espn.com/nfl/draft2027/story/_/id/50670168/2027-nfl-draft-questions-top-prospects-qb-risers-picks": {
   "at": "2026-12-10T09:05:16+00:00",
@@ -461,6 +451,16 @@
  },
  "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video": {
   "at": "2026-12-11T02:30:38+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss": {
+  "at": "2026-12-11T03:06:31+00:00",
+  "n": 2,
+  "why": "repeats recent headline R17"
+ },
+ "https://www.lemonde.fr/en/history/article/2026/12/11/sword-napoleon-carried-into-battle-on-his-path-to-emperor-sells-for-3-4-million-in-paris_6800919_157.html": {
+  "at": "2026-12-11T03:06:31+00:00",
   "n": 2,
   "why": "not relevant to the audience"
  }

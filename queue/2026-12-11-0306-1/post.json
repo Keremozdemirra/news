@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-11-0306-1",
+ "batch": "2026-12-11-0306",
+ "n": 1,
+ "created": "2026-12-11T03:06:51+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Amazon Hyderabad Campus.jpg",
+   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kavali Chandrakanth KCK",
+    "licence": "CC0",
+    "file": "Amazon Hyderabad Campus.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Amazon_Hyderabad_Campus.jpg",
+    "title": "Amazon Hyderabad Campus",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Amazon sets Fallout season 3 for summer 2027 on Prime Video\n\nAmazon (NASDAQ: AMZN) · Culture\n\nPrime Video showed a teaser at The Game Awards in Los Angeles on Thursday, with the third season due next summer. IGN says it gives a first look at Liberty Prime.\n\nReported by The Verge; IGN; Variety.\nFull article and sources: boardread.news/s/2026-12-11-0306-1\n\nSend this on if you follow streaming or video game franchises.\n\n#amazon #primevideo #entertainment\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video"
+ ],
+ "links": [
+  "https://variety.com/2026/tv/news/fallout-season-3-teaser-release-summer-2027-1236971984/",
+  "https://www.ign.com/articles/fallout-season-3-gets-summer-2027-release-and-first-look-liberty-prime",
+  "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video"
+ ],
+ "headlines": [
+  "Amazon sets Fallout season 3 for summer 2027 on Prime Video"
+ ],
+ "cover": "Amazon sets Fallout season 3 for summer 2027",
+ "share_for": "if you follow streaming or video game franchises",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Culture",
+ "photo_file": "Amazon Hyderabad Campus.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Amazon Hyderabad Campus.jpg",
+ "score": 9.235,
+ "figure": "",
+ "company": "Amazon",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "AMZN"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Fallout 4",
+ "orgs": [
+  "Amazon",
+  "Prime Video",
+  "The Game Awards"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Amazon"
+ ],
+ "dek": "Prime Video showed a teaser at The Game Awards in Los Angeles on Thursday, with the third season due next summer.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The clip runs under a minute and shows the main cast of characters. IGN says it gives a first look at Liberty Prime. The series is based on a hit video game.",
+ "supported": "c795a87e7ee4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "IGN",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "IGN",
+   "2026-12-11T01:49:49+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-11T01:51:05+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-11T02:38:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
+  "https://variety.com/2026/tv/news/fallout-season-3-teaser-release-summer-2027-1236971984/",
+  "https://www.ign.com/articles/fallout-season-3-gets-summer-2027-release-and-first-look-liberty-prime"
+ ],
+ "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+ "credit_file": "Amazon Hyderabad Campus.jpg",
+ "logo_meta": [
+  {
+   "name": "Amazon",
+   "file": "Amazon 2024.svg",
+   "licence": "Public domain",
+   "creator": "Amazon.com, Inc., Koto, and NaN (typeface creator)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Kavali Chandrakanth KCK",
+  "licence": "CC0",
+  "file": "Amazon Hyderabad Campus.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Amazon_Hyderabad_Campus.jpg",
+  "title": "Amazon Hyderabad Campus",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T03:06:51+00:00",
+ "story": "",
+ "qa": {
+  "key": "4d8ea2b8927712971c38cf2f",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T03:08:10+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0197,
+  "attempts": 1,
+  "dry": false
+ }
+}

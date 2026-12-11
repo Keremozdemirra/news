@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-11-0307-1",
+ "batch": "2026-12-11-0307",
+ "n": 1,
+ "created": "2026-12-11T03:08:00+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Atlanta City hires Bev Yanez as first head coach\n\nAtlanta City FC, Bev Yanez · Sport\n\nBev Yanez, head coach of Racing Louisville since 2024, takes the job at the NWSL expansion side, which confirmed the hire Thursday. Atlanta City joins the NWSL in 2028 as the league's 17th franchise.\n\nReported by ESPN; The Guardian.\nFull article and sources: boardread.news/s/2026-12-11-0307-1\n\nSend this on if you follow the NWSL or Racing Louisville.\n\n#atlantacityfc #bevyanez #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50744030/atlanta-city-fc-bev-yanez-nwsl-head-coach-racing-louisville"
+ ],
+ "links": [
+  "https://www.espn.com/soccer/story/_/id/50744030/atlanta-city-fc-bev-yanez-nwsl-head-coach-racing-louisville",
+  "https://www.theguardian.com/football/2026/dec/10/atlanta-city-nwsl-bev-yanez-head-coach"
+ ],
+ "headlines": [
+  "Atlanta City hires Bev Yanez as first head coach"
+ ],
+ "share_for": "if you follow the NWSL or Racing Louisville",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.018,
+ "figure": "",
+ "company": "Atlanta City FC",
+ "ticker": null,
+ "person": "Bev Yanez",
+ "person_role": "American soccer coach, formerly Racing Louisville head coach",
+ "image_query": "Mercedes-Benz Stadium",
+ "orgs": [],
+ "venue": "Mercedes-Benz Stadium",
+ "logo_names": [],
+ "dek": "Bev Yanez, head coach of Racing Louisville since 2024, takes the job at the NWSL expansion side, which confirmed the hire Thursday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Atlanta City joins the NWSL in 2028 as the league's 17th franchise. The Blank family owns the club, and Yanez works under Mauricio Culebro in Atlanta. Racing Louisville announced Yanez's departure Thursday without naming a destination.",
+ "supported": "da6f824858d9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-10T18:01:08+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-11T02:06:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50744030/atlanta-city-fc-bev-yanez-nwsl-head-coach-racing-louisville",
+  "https://www.theguardian.com/football/2026/dec/10/atlanta-city-nwsl-bev-yanez-head-coach"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T03:08:00+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Mercedes Benz Stadium time lapse capture 2017-08-13.jpg",
+  "kind": "place",
+  "why": [
+   "photo file names Mercedes, a team the article does not name"
+  ],
+  "at": "2026-12-11T03:08:10+00:00"
+ },
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

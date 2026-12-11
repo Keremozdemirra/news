@@ -665,6 +665,48 @@
    "why": "Gothic government building on Parliament Hill, Ottawa, with Canadian flag; Canada's seat of government.",
    "file": "Parliament Hill (Ottawa, ON, 12-17-24).jpg",
    "at": "2026-12-11T02:30:36+00:00"
+  },
+  "88b5834940fb3a290155": {
+   "ok": true,
+   "why": "Exterior of the Bank of Japan's Oita branch building, an institution's own building.",
+   "file": "Bank of Japan Oita Branch.jpg",
+   "at": "2026-12-11T03:04:52+00:00"
+  },
+  "49cb12d245c7ade7ccd0": {
+   "ok": false,
+   "why": "Amazon Robotics warehouse drive unit; story is about Fallout TV show, so the image is an unrelated stand-in.",
+   "file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+   "at": "2026-12-11T03:05:20+00:00"
+  },
+  "3b09a4f11bf2b5321b4f": {
+   "ok": false,
+   "why": "Two unnamed cosplayers in Fallout costumes at a 2016 convention; not Prime Video's show or event.",
+   "file": "Fallout 4 (24686747151).jpg",
+   "at": "2026-12-11T03:06:12+00:00"
+  },
+  "889842f637a367814910": {
+   "ok": false,
+   "why": "Unnamed cosplayer at a 2016 Anime LA convention, not the show, Amazon or Prime Video.",
+   "file": "Fallout 4 (24662397382).jpg",
+   "at": "2026-12-11T03:06:29+00:00"
+  },
+  "e49fbc49695cfdbbb217": {
+   "ok": true,
+   "why": "Amazon's own building with visible Amazon sign, Hyderabad campus; company named in story",
+   "file": "Amazon Hyderabad Campus.jpg",
+   "at": "2026-12-11T03:06:44+00:00"
+  },
+  "c7873511f6b805ac5cd1": {
+   "ok": true,
+   "why": "Aerial view of Mercedes-Benz Stadium in Atlanta, named in the story, with logo visible.",
+   "file": "Mercedes Benz Stadium time lapse capture 2017-08-13.jpg",
+   "at": "2026-12-11T03:07:51+00:00"
+  },
+  "f04afde82ae6c1b9f3b2": {
+   "ok": true,
+   "why": "Mercedes-Benz Stadium exterior at night, the named place in the story, with fans outside",
+   "file": "Mercedes-Benz Stadium exterior 2026.jpg",
+   "at": "2026-12-11T03:08:07+00:00"
   }
  },
  "days": {
@@ -674,8 +716,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 24,
-   "refused": 17,
+   "calls": 31,
+   "refused": 20,
    "error": 0
   }
  }

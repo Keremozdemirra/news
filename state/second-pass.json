@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T15:50:46+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T16:24:38+00:00",
-   "checked": 12,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T16:25:50+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T03:04:39+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T03:07:28+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-   "headline": "Broadcom set to report earnings as selloff extends",
-   "claim": "H",
-   "text": "Broadcom set to report earnings as selloff extends",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T18:23:09+00:00"
-  },
   {
    "url": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
    "headline": "Cloudflare says it operates normally after hack claims",
@@ -3748,6 +3740,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-11T02:29:15+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings",
+   "headline": "Records show Megaspeed dealt with indicted Chinese businessman Shuwei Shao",
+   "claim": "H",
+   "text": "Records show Megaspeed dealt with indicted Chinese businessman Shuwei Shao",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T03:04:39+00:00"
   }
  ]
 }
