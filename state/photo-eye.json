@@ -869,6 +869,30 @@
    "why": "Exterior of the US Capitol dome, the institution's own building, clear daytime shot.",
    "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
    "at": "2026-12-11T06:23:11+00:00"
+  },
+  "66f638b8889f9b28fcfb": {
+   "ok": false,
+   "why": "Bank of Japan Shimonoseki branch, a regional branch building, not the head office the story concerns.",
+   "file": "Bank of Japan Shimonoseki branch 230730.jpg",
+   "at": "2026-12-11T06:40:08+00:00"
+  },
+  "4bcda4558a081f75cf97": {
+   "ok": true,
+   "why": "Bank of Japan's own branch building (Matsumoto), concrete facade with entrance canopy, clearly visible.",
+   "file": "Bank of Japan(Matsumoto branch).jpg",
+   "at": "2026-12-11T06:40:13+00:00"
+  },
+  "2e068cf7974d68dafd8e": {
+   "ok": false,
+   "why": "Bank of Japan Kobe Branch building, a regional branch rather than the headquarters the story concerns.",
+   "file": "Bank of Japan Kobe Branch.jpg",
+   "at": "2026-12-11T06:40:34+00:00"
+  },
+  "bdd6c1860b5097c652b4": {
+   "ok": true,
+   "why": "Bank of Japan Matsuyama branch building entrance, per file title; the institution's own building.",
+   "file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+   "at": "2026-12-11T06:40:40+00:00"
   }
  },
  "days": {
@@ -878,8 +902,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 58,
-   "refused": 25,
+   "calls": 62,
+   "refused": 27,
    "error": 0
   }
  }

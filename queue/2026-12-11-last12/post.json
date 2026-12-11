@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-11-last12",
+ "kind": "story",
+ "created": "2026-12-11T06:36:48+00:00",
+ "publish_after": "2026-12-11T06:36:48+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Last 12 hours"
+ ],
+ "refs": [
+  "2026-12-10-2304-1",
+  "2026-12-10-1849-1",
+  "2026-12-11-0306-1"
+ ],
+ "photo_of": "2026-12-10-2304-1",
+ "qa": {
+  "key": "c044581b0b42749a5156db56",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T06:41:16+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0151,
+  "attempts": 1,
+  "dry": false
+ }
+}

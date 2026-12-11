@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T19:20:58+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T19:27:52+00:00",
-   "checked": 3,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T19:28:19+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T06:39:59+00:00",
+   "checked": 4,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T06:41:14+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-   "headline": "Rubio warns a future Venezuelan government against undoing U.S. oil deals",
-   "claim": "C",
-   "text": "Rubio warns Venezuela against undoing U.S. oil deals",
-   "why": "drops 'future'; warning aimed at Venezuela, not future government",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T20:03:47+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-   "headline": "Federal limits on hemp THC products leave drinks, brewers and farmers in limbo",
-   "claim": "H",
-   "text": "Federal limits on hemp THC products leave drinks, brewers and farmers in limbo",
-   "why": "sources say restrictions only \"if they take effect\"",
-   "at": "2026-12-09T20:03:47+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-   "headline": "Rubio warns a future Venezuelan government against undoing U.S. oil deals",
-   "claim": "H",
-   "text": "Rubio defended the oil agreements as a mistake to reverse, and said Venezuela cannot put off elections forever while it rebuilds its economy.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T20:03:47+00:00"
-  },
-  {
-   "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
-   "headline": "Rubio does not rule out a White House bid",
-   "claim": "H",
-   "text": "Rubio does not rule out a White House bid",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T20:03:47+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
-   "headline": "Supreme Court unanimously clears path for subscriber's privacy suit",
-   "claim": "C",
-   "text": "Supreme Court clears path for subscriber's privacy suit",
-   "why": "drops 'unanimously' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-09T20:40:10+00:00"
-  },
-  {
-   "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
-   "headline": "Rubio says he loves his job but does not commit to staying at State",
-   "claim": "H",
-   "text": "Rubio says he loves his job but does not commit to staying at State",
-   "why": "source says not explicitly committed through term's end, not at all",
-   "at": "2026-12-09T20:40:10+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261209/p42#a261209p42",
    "headline": "UK CMA opens probe into Meta over blocking rival AI agents on WhatsApp",
@@ -3748,6 +3697,56 @@
    "text": "Paul George says an NBA Cup win for Brad Stevens would be special",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T06:06:27+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/malaysia-says-us-blacklisted-msfusion-has-no-approval-to-operate-data-centres",
+   "headline": "Malaysia says US-blacklisted MSFusion has no approval for data centers",
+   "claim": "C",
+   "text": "Malaysia says MSFusion has no data center approval",
+   "why": "drops 'US-blacklisted' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T06:39:59+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
+   "headline": "Benchmark Treasuries head for a third day of gains",
+   "claim": "C",
+   "text": "Treasuries head for a third day of gains",
+   "why": "drops 'Benchmark' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T06:39:59+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/malaysia-says-us-blacklisted-msfusion-has-no-approval-to-operate-data-centres",
+   "headline": "Malaysia says US-blacklisted MSFusion has no approval for data centers",
+   "claim": "H",
+   "text": "Malaysia says US-blacklisted MSFusion has no approval for data centers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T06:39:59+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "headline": "Oil prices fall on political shifts in US and Israel",
+   "claim": "H",
+   "text": "Oil prices fall on political shifts in US and Israel",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T06:39:59+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
+   "headline": "Benchmark Treasuries head for a third day of gains",
+   "claim": "H",
+   "text": "Benchmark Treasuries head for a third day of gains",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T06:39:59+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
+   "headline": "Paul George says an NBA Cup win for Brad Stevens would be special",
+   "claim": "H",
+   "text": "Paul George says an NBA Cup win for Brad Stevens would be special",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T06:41:14+00:00"
   }
  ]
 }

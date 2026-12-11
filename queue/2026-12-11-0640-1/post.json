@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-11-0640-1",
+ "batch": "2026-12-11-0640",
+ "n": 1,
+ "created": "2026-12-11T06:40:29+00:00",
+ "layout": "photo",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "All but one of 54 economists expect a Bank of Japan hike Dec. 18\n\nBank of Japan · Economy\n\nThe poll of 54 economists shows a quarter-point rise expected for the benchmark rate, followed by another increase in March. Forecasters have raised their estimates of how high the Bank of Japan will take borrowing costs in the current policy cycle.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-11-0640-1\n\nSend this on if you borrow in yen or invest in Japan.\n\n#bankofjapan #centralbanks #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-10/boj-watchers-expect-rate-hikes-in-both-december-and-march",
+  "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/"
+ ],
+ "headlines": [
+  "All but one of 54 economists expect a Bank of Japan hike Dec. 18"
+ ],
+ "share_for": "if you borrow in yen or invest in Japan",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Economy",
+ "photo_file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+ "score": 9.096,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bank of Japan headquarters",
+ "orgs": [
+  "Bank of Japan"
+ ],
+ "venue": "Bank of Japan",
+ "logo_names": [
+  "Bank of Japan"
+ ],
+ "dek": "The poll of 54 economists shows a quarter-point rise expected for the benchmark rate, followed by another increase in March.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Forecasters have raised their estimates of how high the Bank of Japan will take borrowing costs in the current policy cycle.",
+ "supported": "7719dbdbf5cb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-10T21:00:00+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-11T02:47:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 15,
+    "s": "54",
+    "quote": "All but one of 54 economists surveyed said the BOJ will raise …",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 12,
+    "s": "54",
+    "quote": "All but one of 54 economists surveyed said the BOJ will raise …",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/",
+  "https://www.bloomberg.com/news/articles/2026-12-10/boj-watchers-expect-rate-hikes-in-both-december-and-march"
+ ],
+ "credit": "Photo: CT-May, CC0, via Wikimedia Commons",
+ "credit_file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+ "logo_meta": [
+  {
+   "name": "Bank of Japan",
+   "file": "日本銀行ロゴ.svg",
+   "licence": "Public domain",
+   "creator": "日本銀行",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%E3%83%AD%E3%82%B4.svg",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "photo_meta": {
+  "creator": "CT-May",
+  "licence": "CC0",
+  "file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Matsuyama_Branch_20260517.jpg",
+  "title": "Bank of Japan Matsuyama Branch 20260517",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T06:40:29+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "Bank of Japan(Matsumoto branch).jpg",
+  "now": "Bank of Japan Matsuyama Branch 20260517.jpg",
+  "at": "2026-12-11T06:40:47+00:00"
+ }
+}
