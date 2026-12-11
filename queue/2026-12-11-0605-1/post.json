@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-11-0605-1",
+ "batch": "2026-12-11-0605",
+ "n": 1,
+ "created": "2026-12-11T06:06:01+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Costco Exterior.jpg",
+   "credit": "Photo: Ambrosia LaFluer, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ambrosia LaFluer",
+    "licence": "CC BY 2.0",
+    "file": "Costco Exterior.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Costco_Exterior.jpg",
+    "title": "Costco Exterior",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Costco CEO says tech outages sent more shoppers to stores\n\nCostco (NASDAQ: COST), Ron Vachris · Business\n\nVachris said the panic buying came in late October and early November. The extra traffic may have helped lift November sales, which rose 11.9% year over year.\n\nReported by Business Insider; CNBC.\nFull article and sources: boardread.news/s/2026-12-11-0605-1\n\nSend this on if you sell to Costco or invest in retail.\n\n#costco #ronvachris #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/costco-shoppers-essentials-massage-chairs-tech-outages-2026-12"
+ ],
+ "links": [
+  "https://www.businessinsider.com/costco-shoppers-essentials-massage-chairs-tech-outages-2026-12",
+  "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html"
+ ],
+ "headlines": [
+  "Costco CEO says tech outages sent more shoppers to stores"
+ ],
+ "share_for": "if you sell to Costco or invest in retail",
+ "categories": [
+  "research"
+ ],
+ "topic": "Business",
+ "photo_file": "Costco Exterior.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Costco Exterior.jpg",
+ "score": 8.073,
+ "figure": "",
+ "company": "Costco",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "COST"
+ },
+ "person": "Ron Vachris",
+ "person_role": "American retail executive, Costco CEO",
+ "image_query": "Costco warehouse",
+ "orgs": [
+  "Costco"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Costco"
+ ],
+ "dek": "Costco CEO Ron Vachris said panic buying raised store traffic during the outages, and some shoppers bought items they had not planned.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Shoppers stocked up on toilet paper and water, and some picked up $1,300 massage chairs. Vachris said the panic buying came in late October and early November. The extra traffic may have helped lift November sales, which rose 11.9% year over year.",
+ "supported": "6d6fd72f6533",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-11T00:56:16+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-11T05:26:18+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 66,
+    "s": "$1,300",
+    "quote": "… sent shoppers scrambling for toilet paper, water — and $1,300 massage chairs.",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/costco-shoppers-essentials-massage-chairs-tech-outages-2026-12",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 226,
+    "s": "11.9%",
+    "quote": "… which were up 11.9% year over year.",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/costco-shoppers-essentials-massage-chairs-tech-outages-2026-12",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.businessinsider.com/costco-shoppers-essentials-massage-chairs-tech-outages-2026-12",
+  "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html"
+ ],
+ "credit": "Photo: Ambrosia LaFluer, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Costco Exterior.jpg",
+ "logo_meta": [
+  {
+   "name": "Costco",
+   "file": "Costco Wholesale logo 2010-10-26.svg",
+   "licence": "Public domain",
+   "creator": "Costco Wholesale",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Costco_Wholesale_logo_2010-10-26.svg",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Ambrosia LaFluer",
+  "licence": "CC BY 2.0",
+  "file": "Costco Exterior.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Costco_Exterior.jpg",
+  "title": "Costco Exterior",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T06:06:01+00:00",
+ "story": ""
+}

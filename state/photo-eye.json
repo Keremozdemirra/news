@@ -779,6 +779,24 @@
    "why": "Close-up portrait of the woman named in the story, per the file title (Marine Le Pen, 2017).",
    "file": "Marine Le Pen (2017-03-24) 01 cropped.jpg",
    "at": "2026-12-11T05:31:10+00:00"
+  },
+  "7c533d1ceb1f5cf837a9": {
+   "ok": true,
+   "why": "A Bank of Japan branch building (Shimonoseki), the institution's own premises, though a regional branch.",
+   "file": "Bank of Japan Shimonoseki branch 230730.jpg",
+   "at": "2026-12-11T06:05:17+00:00"
+  },
+  "8fd54faa1291e73982e2": {
+   "ok": true,
+   "why": "Federal Reserve building facade in Washington with eagle sculpture and inscription, the institution's own building",
+   "file": "The Federal Reserve - Washington DC.jpg",
+   "at": "2026-12-11T06:05:39+00:00"
+  },
+  "c51a5ae2f8be6939c70f": {
+   "ok": true,
+   "why": "Costco Wholesale store exterior with sign at dusk, the company's own store",
+   "file": "Costco Exterior.jpg",
+   "at": "2026-12-11T06:05:50+00:00"
   }
  },
  "days": {
@@ -788,7 +806,7 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 43,
+   "calls": 46,
    "refused": 24,
    "error": 0
   }

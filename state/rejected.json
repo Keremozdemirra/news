@@ -44,11 +44,6 @@
   "n": 4,
   "why": "repeats recent headline R27"
  },
- "https://www.straitstimes.com/business/companies-markets/market-on-the-move-singapore-banks-slip-after-fed-rate-hike-but-close-higher-by-noon": {
-  "at": "2026-12-10T05:38:29+00:00",
-  "n": 1,
-  "why": "repeats recent headline R33"
- },
  "https://www.espn.com/nba/story/_/id/50658808/nba-early-season-injuries-causes": {
   "at": "2026-12-10T06:14:23+00:00",
   "n": 1,
@@ -448,5 +443,15 @@
   "at": "2026-12-11T05:31:11+00:00",
   "n": 3,
   "why": "not relevant to the audience"
+ },
+ "http://www.africanews.com/2026/12/11/uk-blocks-visas-for-eritreans-over-deportation-dispute/": {
+  "at": "2026-12-11T06:05:52+00:00",
+  "n": 2,
+  "why": "repeats recent headline R37"
+ },
+ "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm": {
+  "at": "2026-12-11T06:05:52+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-08T18:47:55+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-08T19:19:40+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-08T19:20:58+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,34 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T06:05:07+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T06:06:27+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-   "headline": "Federal hemp restrictions leave THC drink makers and farmers uncertain",
-   "claim": "H",
-   "text": "Federal hemp restrictions leave THC drink makers and farmers uncertain",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T19:34:02+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live",
-   "headline": "Arsenal leave William Saliba out of Real Madrid Champions League match",
-   "claim": "H",
-   "text": "Mikel Arteta called it a tough decision, saying Saliba has been out for so long, as Arsenal chase a repeat of last year's 3-0 win over Real.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-09T19:35:46+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno?at_medium=RSS&at_campaign=rss",
-   "headline": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
-   "claim": "H",
-   "text": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-09T19:35:46+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
    "headline": "Rubio warns a future Venezuelan government against undoing U.S. oil deals",
@@ -3748,6 +3723,31 @@
    "text": "Paul George says an NBA Cup win would be special for Celtics' Brad Stevens",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T05:31:53+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/costco-shoppers-essentials-massage-chairs-tech-outages-2026-12",
+   "headline": "Costco CEO says tech outages sent more shoppers to stores",
+   "claim": "C",
+   "text": "Costco CEO says tech outages sent shoppers to stores",
+   "why": "drops qualifier 'more' the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T06:05:07+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/malaysia-says-us-blacklisted-msfusion-has-no-approval-to-operate-data-centres",
+   "headline": "Malaysia says MSFusion, on a US blacklist, has no data center approval",
+   "claim": "H",
+   "text": "Malaysia says MSFusion, on a US blacklist, has no data center approval",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T06:05:07+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
+   "headline": "Paul George says an NBA Cup win for Brad Stevens would be special",
+   "claim": "H",
+   "text": "Paul George says an NBA Cup win for Brad Stevens would be special",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T06:06:27+00:00"
   }
  ]
 }
