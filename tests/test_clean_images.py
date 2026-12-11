@@ -2,9 +2,11 @@
 drawn on a post's picture or video; the caption carries them."""
 import re
 import sys
+import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
@@ -69,6 +71,14 @@ class OtherPlatforms(unittest.TestCase):
             "body": "Acme said on Monday it will cut 500 jobs in Ohio.", "topic": "Business", "sources": ["Reuters"], "photo_file": "a.jpg",
             "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons"}
     LINE = "Archive photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, edited."
+
+    def setUp(self):
+        # threads_text claims the day's reply line in state/threads-reply-line.json: a scratch state, never the repository's
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        p = mock.patch.object(desk, "STATE", Path(tmp.name))
+        p.start()
+        self.addCleanup(p.stop)
 
     def texts(self, post):
         return {"threads": platforms.threads_text(post), "telegram": platforms.telegram_caption(post), "facebook": platforms.facebook_text(post),
