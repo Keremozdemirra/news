@@ -4,45 +4,10 @@
   "n": 3,
   "why": "repeats recent headline R77"
  },
- "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/": {
-  "at": "2026-12-10T14:07:41+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.espn.com/soccer/story/_/id/50739315/transfer-rumors-news-arsenal-nusa-vinicius-jr-leipzig-madrid": {
   "at": "2026-12-10T15:50:38+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.ft.com/content/6427f904-ced8-42a2-89c0-ef2f2eb5fb17?syn-25a6b1a6=1": {
-  "at": "2026-12-10T14:07:09+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theglobeandmail.com/world/article-nvidia-ceo-jensen-huang-us-lawmakers-classified-intelligence-briefing/": {
-  "at": "2026-12-10T14:07:09+00:00",
-  "n": 2,
-  "why": "repeats recent headline R1"
- },
- "https://www.bloomberg.com/news/features/2026-12-10/google-smart-glasses-review-worthy-ray-ban-meta-rival-but-still-controversial": {
-  "at": "2026-12-10T14:07:09+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.theguardian.com/sport/2026/dec/10/luca-cumani-legendary-horse-racing-trainer-dies-aged-77": {
-  "at": "2026-12-10T14:07:41+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.koreaherald.com/article/10965709": {
-  "at": "2026-12-10T14:43:17+00:00",
-  "n": 2,
-  "why": "repeats recent headline R53"
- },
- "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html": {
-  "at": "2026-12-10T14:43:17+00:00",
-  "n": 3,
-  "why": "repeats recent headline R53"
  },
  "https://www.scmp.com/news/world/russia-central-asia/article/3377637/putin-doubles-down-ukraine-war-aims-russians-ask-when-it-will-end": {
   "at": "2026-12-10T21:51:07+00:00",
@@ -370,9 +335,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss": {
-  "at": "2026-12-11T12:06:42+00:00",
-  "n": 2,
-  "why": "repeats recent headline R28"
+  "at": "2026-12-11T15:05:23+00:00",
+  "n": 3,
+  "why": "repeats recent headline R35"
  },
  "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss": {
   "at": "2026-12-11T12:06:42+00:00",
@@ -428,5 +393,20 @@
   "at": "2026-12-11T13:58:11+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well?traffic_source=rss": {
+  "at": "2026-12-11T15:05:23+00:00",
+  "n": 2,
+  "why": "repeats recent headline R70"
+ },
+ "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis": {
+  "at": "2026-12-11T15:05:41+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion": {
+  "at": "2026-12-11T15:05:41+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -1325,6 +1325,12 @@
    "why": "Facade of the Bank of England building, the institution the story concerns.",
    "file": "Bank of England Facade.jpg",
    "at": "2026-12-11T14:35:01+00:00"
+  },
+  "b56d34ced2b4f943f720": {
+   "ok": true,
+   "why": "Amazon Robotics drive unit robot, branded Amazon, the company's own product.",
+   "file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+   "at": "2026-12-11T15:05:02+00:00"
   }
  },
  "days": {
@@ -1334,7 +1340,7 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 134,
+   "calls": 135,
    "refused": 72,
    "error": 0
   }
