@@ -885,6 +885,15 @@ def beat_keys(pics, beats, silent=None):
     return out
 
 
+# no Short goes out silent (owner, 11 Dec 2026: "sessiz short olmayacak"): a story whose voice is not ready yet waits for the
+# narrate workflow (twice an hour) and keeps its place; the silent design stays for local previews and its tests only
+SILENT_OK = False
+
+
+class NoVoice(RuntimeError):
+    """The story has no voice yet. Not a refusal: the lanes try the next story and come back to this one once its narration is spoken."""
+
+
 def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, info=None, narrate=None, voice_id_=None, script=None,
           speak_fn=None, write=None):
     """Render a queued post as a newsshort Short. Returns (path, credit) like shorts.build; raises shorts.PostRefused when the post has
@@ -931,6 +940,8 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
                     raise
                 print(f"autoshort: voice {who} failed: {str(e)[:160]}")
         if built is None:
+            if not SILENT_OK:
+                raise NoVoice(f"{post.get('id', '')}: no voice ready (no narration yet and no paid voice for it)")
             voiced, who = False, ""
             spec = spec_for(post, photos, sentences, [(t, []) for t in sentences])
             spec["voiced"] = False

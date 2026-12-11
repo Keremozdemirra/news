@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-11-2141-1",
+ "batch": "2026-12-11-2141",
+ "n": 1,
+ "created": "2026-12-11T21:41:11+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SEC proposes changes to Rule 10c-1a on securities loan reporting\n\nThe SEC says the amendments would cut burdens and streamline reporting of securities loans and short positions.\n\nFrom the release: Comments are due 60 days after the Federal Register publishes the proposing releases. Source: U.S. Securities and Exchange Commission.\n\nReported by US SEC.\nFull article and sources: boardread.news/s/2026-12-11-2141-1\n\nSend this on if you report securities loans or short positions.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
+ ],
+ "links": [
+  "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
+ ],
+ "headlines": [
+  "SEC proposes changes to Rule 10c-1a on securities loan reporting"
+ ],
+ "share_for": "if you report securities loans or short positions",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+ "score": 8.596,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "SEC headquarters Washington",
+ "orgs": [
+  "Securities and Exchange Commission"
+ ],
+ "venue": "U.S. Securities and Exchange Commission",
+ "logo_names": [],
+ "dek": "The SEC says the amendments would cut burdens and streamline reporting of securities loans and short positions.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "d1e1d3befd29",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "US SEC"
+ ],
+ "coverage": [
+  [
+   "US SEC",
+   "2026-12-11T19:00:00+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Comments are due 60 days after the Federal Register publishes the proposing releases.",
+   "label": "U.S. Securities and Exchange Commission",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+   "evidence": "Comments on the proposals are due 60 days after the proposing releases are published in the Federal Register. The public comment period will remain open for 60 days following publication of the proposing releases in the Federal Register. ### Last Reviewed or Updated: Dec. Under the proposal, an RNSA would also publish each security's change in gross short position, in shares and as a percentage, versus the prior reporting period. An RNSA would also be required to publish other information, including the change in gross short position by number of shares and by percentage, as compared to the information published by the RNSA for the most recent prior reporting period. The public comment period will remain open for 60 days following publication of the proposing releases in the Federal Register. The Rule 10c-1a changes would limit reporting to settled equity loans by RNSA member broker-deal",
+   "kind": "release"
+  },
+  {
+   "text": "Reporting would cover only settled equity loans made by broker-dealers that are members of the association.",
+   "label": "U.S. Securities and Exchange Commission",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+   "evidence": "Comments on the proposals are due 60 days after the proposing releases are published in the Federal Register. The public comment period will remain open for 60 days following publication of the proposing releases in the Federal Register. ### Last Reviewed or Updated: Dec. Under the proposal, an RNSA would also publish each security's change in gross short position, in shares and as a percentage, versus the prior reporting period. An RNSA would also be required to publish other information, including the change in gross short position by number of shares and by percentage, as compared to the information published by the RNSA for the most recent prior reporting period. The public comment period will remain open for 60 days following publication of the proposing releases in the Federal Register. The Rule 10c-1a changes would limit reporting to settled equity loans by RNSA member broker-deal",
+   "kind": "release"
+  },
+  {
+   "text": "The association would disclose only aggregated data.",
+   "label": "U.S. Securities and Exchange Commission",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+   "evidence": "Comments on the proposals are due 60 days after the proposing releases are published in the Federal Register. The public comment period will remain open for 60 days following publication of the proposing releases in the Federal Register. ### Last Reviewed or Updated: Dec. Under the proposal, an RNSA would also publish each security's change in gross short position, in shares and as a percentage, versus the prior reporting period. An RNSA would also be required to publish other information, including the change in gross short position by number of shares and by percentage, as compared to the information published by the RNSA for the most recent prior reporting period. The public comment period will remain open for 60 days following publication of the proposing releases in the Federal Register. The Rule 10c-1a changes would limit reporting to settled equity loans by RNSA member broker-deal",
+   "kind": "release"
+  },
+  {
+   "text": "For each security, the association would publish how its gross short position moved since the prior reporting period, in shares and in percent.",
+   "label": "U.S. Securities and Exchange Commission",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+   "evidence": "Comments on the proposals are due 60 days after the proposing releases are published in the Federal Register. The public comment period will remain open for 60 days following publication of the proposing releases in the Federal Register. ### Last Reviewed or Updated: Dec. Under the proposal, an RNSA would also publish each security's change in gross short position, in shares and as a percentage, versus the prior reporting period. An RNSA would also be required to publish other information, including the change in gross short position by number of shares and by percentage, as compared to the information published by the RNSA for the most recent prior reporting period. The public comment period will remain open for 60 days following publication of the proposing releases in the Federal Register. The Rule 10c-1a changes would limit reporting to settled equity loans by RNSA member broker-deal",
+   "kind": "release"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the release",
+  "text": "Comments are due 60 days after the Federal Register publishes the proposing releases.",
+  "source": "U.S. Securities and Exchange Commission",
+  "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
+ },
+ "source_urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
+ ],
+ "credit": "Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "ajay_suresh",
+  "licence": "CC BY 4.0",
+  "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:United_States_Securities_and_Exchange_Commission_%28SEC%29_%2855266859043%29.jpg",
+  "title": "United States Securities and Exchange Commission (SEC) (55266859043)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

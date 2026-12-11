@@ -260,6 +260,11 @@ def build(now=None, out=None, post=None, narrate=None):
                 raise ValueError(f"qa gate: {why}")
             if fresh and not out:
                 autoshort.register(p["id"], f"{rid}/reel.mp4", info)
+        except autoshort.NoVoice as e:
+            if post is not None:
+                raise
+            print(f"trial: {p['id']} waits for its voice: {e}")   # not set aside: its narration is spoken within the hour
+            continue
         except Exception as e:  # noqa: BLE001  one story failing never stops the lane: set aside, the next is tried
             if post is not None:
                 raise
