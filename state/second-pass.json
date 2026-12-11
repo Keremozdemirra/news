@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T06:40:45+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T07:17:28+00:00",
-   "checked": 11,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T07:19:53+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,50 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T18:44:21+00:00",
+   "checked": 5,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T18:46:10+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-   "headline": "US House votes to ban Chinese cars for 15 years",
-   "claim": "H",
-   "text": "US House votes to ban Chinese cars for 15 years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T05:38:29+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10965518",
-   "headline": "South Korea's bank household loans hit a record 1,208.6 trillion won",
-   "claim": "H",
-   "text": "South Korea's bank household loans hit a record 1,208.6 trillion won",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T05:38:29+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum",
-   "headline": "TSMC November sales rise 64%",
-   "claim": "H",
-   "text": "TSMC November sales rise 64%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T06:13:08+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
-   "headline": "NFL could see its first playoff clinches in Week 14",
-   "claim": "H",
-   "text": "NFL could see its first playoff clinches in Week 14",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T06:14:23+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/australians-fear-personal-data-is-no-longer-safe-after-wave-of-major-cyberattacks",
-   "headline": "Cyberattacks on big Australian firms shake trust in data safety",
-   "claim": "W",
-   "text": "Online retailers in Australia lose sales from shoppers who avoid buying online.",
-   "why": "Source says some people avoid online shopping; no retailer sales loss stated",
-   "verdict": "line dropped",
-   "at": "2026-12-10T06:53:46+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
    "headline": "US House votes to ban Chinese cars for 15 years",
@@ -3756,6 +3715,47 @@
    "text": "Anthropic's Claude Managed Agents enter preview on Amazon Bedrock",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T18:09:27+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/spain-balks-at-eu-bid-to-lift-sanctions-on-venezuela-s-rodriguez",
+   "headline": "Spain's incoming government opposes EU bid to drop Rodriguez sanctions",
+   "claim": "C",
+   "text": "Spain opposes EU plan to lift Rodriguez sanctions",
+   "why": "drops 'incoming government' qualifier, names only Spain",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T18:44:21+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/spain-balks-at-eu-bid-to-lift-sanctions-on-venezuela-s-rodriguez",
+   "headline": "Spain's incoming government opposes EU bid to drop Rodriguez sanctions",
+   "claim": "H",
+   "text": "Spain's incoming government opposes EU bid to drop Rodriguez sanctions",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T18:44:21+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/sports/2026/12/11/uk-watchdog-opens-probe-into-bdo-audits-of-manchester-city?traffic_source=rss",
+   "headline": "Financial Reporting Council investigates BDO audits of Manchester City",
+   "claim": "H",
+   "text": "Financial Reporting Council investigates BDO audits of Manchester City",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T18:44:21+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "EU approves 22nd sanctions package over Russia's war in Ukraine",
+   "claim": "H",
+   "text": "EU approves 22nd sanctions package over Russia's war in Ukraine",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T18:44:21+00:00"
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "headline": "Amazon Bedrock puts Claude Managed Agents in preview",
+   "claim": "H",
+   "text": "Amazon Bedrock puts Claude Managed Agents in preview",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T18:44:21+00:00"
   }
  ]
 }

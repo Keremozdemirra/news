@@ -9,16 +9,6 @@
   "n": 3,
   "why": "repeats recent headline R33"
  },
- "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1": {
-  "at": "2026-12-10T18:13:38+00:00",
-  "n": 2,
-  "why": "repeats recent headline R66"
- },
- "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html": {
-  "at": "2026-12-10T18:13:38+00:00",
-  "n": 1,
-  "why": "repeats recent headline R42"
- },
  "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html": {
   "at": "2026-12-10T22:25:28+00:00",
   "n": 4,
@@ -320,9 +310,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027": {
-  "at": "2026-12-11T15:39:19+00:00",
-  "n": 1,
-  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
+  "at": "2026-12-11T18:46:10+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm": {
   "at": "2026-12-11T16:18:42+00:00",
@@ -393,5 +383,25 @@
   "at": "2026-12-11T17:39:24+00:00",
   "n": 1,
   "why": "does not fit its slot"
+ },
+ "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html": {
+  "at": "2026-12-11T18:44:38+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/": {
+  "at": "2026-12-11T18:44:38+00:00",
+  "n": 2,
+  "why": "repeats recent headline R10"
+ },
+ "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/": {
+  "at": "2026-12-11T18:46:10+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026": {
+  "at": "2026-12-11T18:46:10+00:00",
+  "n": 1,
+  "why": "dek: drops the source's hedge ('Could we see retread coaching hires?'): \"ESPN's column asks about retread coaching hires"
  }
 }

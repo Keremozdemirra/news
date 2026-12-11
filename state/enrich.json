@@ -1,26 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T18:18:39+00:00",
-   "url": "https://www.axios.com/2026/12/09/trump-fed-warsh-warren-democrats-senate",
-   "urls": [
-    "https://www.axios.com/2026/12/09/trump-fed-warsh-warren-democrats-senate",
-    "https://www.bloomberg.com/news/articles/2026-12-09/can-trump-influence-the-federal-reserve-and-interest-rates"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-09T18:18:39+00:00",
-   "url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
-   "urls": [
-    "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
-    "https://www.bloomberg.com/news/videos/2026-12-09/megaspeed-says-shuwei-shao-never-worked-for-company-video",
-    "https://www.straitstimes.com/business/megaspeed-says-it-never-authorised-chinese-businessman-shuwei-shao-to-act-on-its-behalf",
-    "https://www.techmeme.com/261209/p28#a261209p28"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-09T18:51:45+00:00",
    "url": "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
    "urls": [
@@ -543,49 +523,7 @@
    "urls": [
     "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
    ],
-   "facts": 4,
-   "kept": [
-    {
-     "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
-     "label": "U.S. Bureau of Labor Statistics",
-     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
-     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4%",
-     "kind": "stat",
-     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
-     "src": "bls",
-     "period": "2026-11"
-    },
-    {
-     "text": "The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122.",
-     "label": "U.S. Bureau of Labor Statistics",
-     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
-     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
-     "kind": "stat",
-     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
-     "src": "bls",
-     "period": "2026-11"
-    },
-    {
-     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-     "evidence": "FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-     "src": "fred:DFEDTAR",
-     "period": "2026-12-09"
-    },
-    {
-     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
-     "src": "fred:FEDFUNDS",
-     "period": "2026-11-01"
-    }
-   ]
+   "facts": 4
   },
   {
    "at": "2026-12-10T18:46:31+00:00",
@@ -1248,6 +1186,60 @@
      "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
      "src": "fred:FEDFUNDS",
      "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11T18:41:37+00:00",
+   "url": "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-11"
+    },
+    {
+     "text": "The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-11"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11T18:41:37+00:00",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
+   "urls": [
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The European Parliament passed a resolution objecting to the inclusion, but the Commission and Member States kept the proposal after reviewing the draft act.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
+     "evidence": "The Commission also took into account the European Parliament's resolution objecting to the proposed inclusion. Following a review of the draft act by the European Parliament, the Commission and the Member States decided to maintain the Commission's proposal, in line with the applicable requirements.",
+     "kind": "release"
+    },
+    {
+     "text": "An independent external company supported the Commission's assessments, which included on-site inspections covering environmental performance, worker safety, hazardous materials management and the facilities receiving the yards' waste.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
+     "evidence": "The assessments included on-site inspections and examined their environmental performance, worker health and safety arrangements, the management of hazardous materials, and the facilities receiving the waste from the yards. The assessments concluded that both facilities meet the requirements for the listing.",
+     "kind": "release"
     }
    ]
   }
