@@ -11,7 +11,8 @@
   "qa-gate-kept",
   "quality-drift",
   "strong-story-held",
-  "trial-unavailable"
+  "trial-unavailable",
+  "videogate"
  ],
  "clear_since": null,
  "active": {
