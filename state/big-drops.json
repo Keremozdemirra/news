@@ -64,5 +64,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-11T12:36:58+00:00",
+  "first": "2026-12-11T12:36:58+00:00",
+  "headline": "Internet-famous monkey Punch dies aged one",
+  "why": "select: skip topic 'dies'",
+  "newsrooms": 4,
+  "score": 9.63,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }

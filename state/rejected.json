@@ -1,9 +1,4 @@
 {
- "https://www.theverge.com/entertainment/1052942/dune-part-three-review": {
-  "at": "2026-12-10T12:39:23+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.koreaherald.com/article/10964995": {
   "at": "2026-12-10T23:04:28+00:00",
   "n": 3,
@@ -22,21 +17,6 @@
  "https://www.espn.com/soccer/story/_/id/50739315/transfer-rumors-news-arsenal-nusa-vinicius-jr-leipzig-madrid": {
   "at": "2026-12-10T15:50:38+00:00",
   "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://businessday.ng/business-economy/article/nigerias-17-percent-bond-yields-face-test-as-fed-hikes-rate/": {
-  "at": "2026-12-10T12:08:13+00:00",
-  "n": 1,
-  "why": "repeats recent headline R48"
- },
- "https://www.lemonde.fr/en/economy/article/2026/12/10/eu-agrees-to-create-a-digital-euro-to-reduce-reliance-on-us-payment-giants_6800224_19.html": {
-  "at": "2026-12-10T12:08:13+00:00",
-  "n": 2,
-  "why": "same event as story 1"
- },
- "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window": {
-  "at": "2026-12-10T12:40:22+00:00",
-  "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
  "http://www.africanews.com/2026/12/10/putin-refuses-to-give-timeline-for-end-of-ukraine-invasion/": {
@@ -428,5 +408,20 @@
   "at": "2026-12-11T12:07:29+00:00",
   "n": 1,
   "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
+ },
+ "https://www.scmp.com/news/hong-kong/health-environment/article/3377756/hong-kong-plans-restrict-family-doctor-title-those-who-meet-standards": {
+  "at": "2026-12-11T12:41:13+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/asia/cyclone-kaani-batter-maldives-aftermath-6710481": {
+  "at": "2026-12-11T12:41:13+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-11/blackrock-sees-buyers-strike-not-panic-behind-stock-selloff": {
+  "at": "2026-12-11T12:41:13+00:00",
+  "n": 1,
+  "why": "repeats recent headline R11"
  }
 }

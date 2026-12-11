@@ -1109,6 +1109,36 @@
    "why": "Old black-and-white archival botanical drawing of a cannabis plant, on current news.",
    "file": "Cannabis Indica, Indian hemp. Wellcome L0007336.jpg",
    "at": "2026-12-11T12:06:42+00:00"
+  },
+  "fe7b529a7241f06b38db": {
+   "ok": true,
+   "why": "Airbnb's headquarters atrium in San Francisco, the company's own building, per file title.",
+   "file": "Airbnb HQ (39902444911).jpg",
+   "at": "2026-12-11T12:40:21+00:00"
+  },
+  "181330d84b09829524a9": {
+   "ok": false,
+   "why": "Aerial view of Sofia streets with the EC delegation building; a local office, not the institutions.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-11T12:40:28+00:00"
+  },
+  "ee70406637e0cfe32bfb": {
+   "ok": true,
+   "why": "Berlaymont building, the European Commission's headquarters in Brussels, with EU banner; the institution's own building.",
+   "file": "Berlaymont building in April of 2026.jpg",
+   "at": "2026-12-11T12:40:33+00:00"
+  },
+  "5554c0d96733256a11b9": {
+   "ok": false,
+   "why": "Glass AI-themed art installation in a hall; generic, no clear OECD identification, person small.",
+   "file": "TICTeC 2019 - Château de la Muette 007.jpg",
+   "at": "2026-12-11T12:41:07+00:00"
+  },
+  "6c6ca3a2aae958336fcc": {
+   "ok": true,
+   "why": "OECD's own Château de la Muette interior with OECD-branded banners at the doorway",
+   "file": "TICTeC 2019 - Château de la Muette 004.jpg",
+   "at": "2026-12-11T12:41:11+00:00"
   }
  },
  "days": {
@@ -1118,8 +1148,8 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 98,
-   "refused": 52,
+   "calls": 103,
+   "refused": 54,
    "error": 0
   }
  }

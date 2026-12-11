@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-11-1241-1",
+ "batch": "2026-12-11-1241",
+ "n": 1,
+ "created": "2026-12-11T12:41:24+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Grand Theft Auto VI wins eight Game Awards, including game of the year\n\nRockstar's game took eight categories at the Game Awards 2026, and the livestream drew around 1.7 million viewers. The ceremony ran at the Peacock Theater in downtown Los Angeles.\n\nReported by The Guardian; Engadget; IGN; Polygon.\nFull article and sources: boardread.news/s/2026-12-11-1241-1\n\nSend this on if you work in games or entertainment.\n\n#entertainment #culture #media\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins"
+ ],
+ "links": [
+  "https://www.engadget.com/2341735/the-game-awards-2026-live-blog/",
+  "https://www.ign.com/articles/gta-6-wins-best-game-direction-at-the-game-awards-2026",
+  "https://www.ign.com/articles/people-still-want-great-single-player-experiences-says-rockstars-rob-nelson-as-gta-6-wins-goty-at-the-game-awards-2026",
+  "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/",
+  "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins"
+ ],
+ "headlines": [
+  "Grand Theft Auto VI wins eight Game Awards, including game of the year"
+ ],
+ "cover": "Grand Theft Auto VI wins eight Game Awards",
+ "share_for": "if you work in games or entertainment",
+ "categories": [
+  "news"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.424,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Grand Theft Auto VI",
+ "orgs": [
+  "Rockstar",
+  "Rockstar North"
+ ],
+ "venue": "Peacock Theater",
+ "logo_names": [],
+ "dek": "Rockstar's game took eight categories at the Game Awards 2026, and the livestream drew around 1.7 million viewers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Rob Nelson, head of development at Rockstar North, thanked the entire Grand Theft Auto community as the game won Best Game Direction. Star Wars: Galactic Racer took best sports/racing game. The ceremony ran at the Peacock Theater in downtown Los Angeles.",
+ "supported": "056f78594c70",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Engadget",
+  "IGN",
+  "Polygon"
+ ],
+ "coverage": [
+  [
+   "Engadget",
+   "2026-12-10T15:00:00+00:00"
+  ],
+  [
+   "IGN",
+   "2026-12-11T03:47:43+00:00"
+  ],
+  [
+   "Polygon",
+   "2026-12-11T04:15:34+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-11T11:14:40+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 94,
+    "s": "1.7 million",
+    "quote": "… in downtown Los Angeles and live streamed to around 1.7 million viewers",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
+  "https://www.engadget.com/2341735/the-game-awards-2026-live-blog/",
+  "https://www.ign.com/articles/gta-6-wins-best-game-direction-at-the-game-awards-2026",
+  "https://www.ign.com/articles/people-still-want-great-single-player-experiences-says-rockstars-rob-nelson-as-gta-6-wins-goty-at-the-game-awards-2026",
+  "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T12:41:24+00:00",
+ "story": ""
+}

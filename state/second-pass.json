@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T00:42:31+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T01:17:18+00:00",
-   "checked": 7,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T01:18:29+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,41 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T12:40:01+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T12:42:30+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-   "headline": "US House passes bill to ban Chinese cars for 15 years",
-   "claim": "H",
-   "text": "US House passes bill to ban Chinese cars for 15 years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T03:19:40+00:00"
-  },
-  {
-   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-   "headline": "Bank of Canada raises its overnight rate 25 basis points to 2.75%",
-   "claim": "H",
-   "text": "Bank of Canada raises its overnight rate 25 basis points to 2.75%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T03:19:40+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3377506/memory-maker-rayson-hi-tech-opens-books-us137-million-hong-kong-ipo",
-   "headline": "Rayson Hi-Tech opens books for Hong Kong IPO worth US$137 million",
-   "claim": "H",
-   "text": "Rayson Hi-Tech opens books for Hong Kong IPO worth US$137 million",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T03:19:40+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-   "headline": "US stock futures point lower",
-   "claim": "H",
-   "text": "US stock futures point lower",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T03:19:40+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
    "headline": "Two NFL teams can clinch playoff spots in Week 14",
@@ -3753,6 +3721,39 @@
    "text": "Paul George says NBA Cup win would be special for Celtics' Brad Stevens",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T12:07:29+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812",
+   "headline": "Commission welcomes political deal on European Business Wallets",
+   "claim": "C",
+   "text": "Commission welcomes deal on European Business Wallets",
+   "why": "drops 'political' qualifier from 'political agreement'",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T12:40:01+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "headline": "Car explosion kills four in central Kyiv, police and mayor say",
+   "claim": "H",
+   "text": "Car explosion kills four in central Kyiv, police and mayor say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T12:40:01+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/earnings-estimates-far-too-high-for-2027-2028-dawson-video",
+   "headline": "NewEdge's Dawson says 2027 and 2028 earnings estimates are far too high",
+   "claim": "H",
+   "text": "NewEdge's Dawson says 2027 and 2028 earnings estimates are far too high",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T12:40:01+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50742927/haiti-ghana-women-world-cup-last-chance-qualifier",
+   "headline": "Draw sets Haiti against Ghana in last-chance Women's World Cup qualifier",
+   "claim": "H",
+   "text": "Draw sets Haiti against Ghana in last-chance Women's World Cup qualifier",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T12:42:30+00:00"
   }
  ]
 }

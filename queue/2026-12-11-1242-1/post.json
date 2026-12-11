@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-11-1242-1",
+ "batch": "2026-12-11-1242",
+ "n": 1,
+ "created": "2026-12-11T12:42:53+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Union urges Fifa candidates to reassess Saudi World Cup rights risks\n\nFifa · Sport\n\nThe Building and Woodworker’s International and the Sports and Rights Alliance say candidates should commit to a human rights reassessment. Saudi Arabia won the 2034 World Cup in an uncontested vote two years ago, in an accelerated process.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-11-1242-1\n\n#fifa #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/11/fifa-hopefuls-should-reassess-human-rights-risk-of-saudi-world-cup-says-trade-union"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/dec/11/fifa-hopefuls-should-reassess-human-rights-risk-of-saudi-world-cup-says-trade-union"
+ ],
+ "headlines": [
+  "Union urges Fifa candidates to reassess Saudi World Cup rights risks"
+ ],
+ "cover": "Union urges Fifa candidates to reassess Saudi risks",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.399,
+ "figure": "",
+ "company": "Fifa",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Building and Woodworker’s International and the Sports and Rights Alliance say candidates should commit to a human rights reassessment.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Saudi Arabia won the 2034 World Cup in an uncontested vote two years ago, in an accelerated process. The union works with Fifa in the buildup to the tournament, and an open letter calls on a fund to provide remedy to workers.",
+ "supported": "565b205652cb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-11T12:00:04+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/11/fifa-hopefuls-should-reassess-human-rights-risk-of-saudi-world-cup-says-trade-union"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-11T12:42:53+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
