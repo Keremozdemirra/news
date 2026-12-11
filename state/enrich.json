@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T21:51:42+00:00",
-   "url": "https://www.techmeme.com/261209/p46#a261209p46",
-   "urls": [
-    "https://www.channelnewsasia.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-6660076",
-    "https://www.techmeme.com/261209/p46#a261209p46",
-    "https://www.theglobeandmail.com/business/article-broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand/"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-09T21:51:42+00:00",
-   "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
-   "urls": [
-    "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-09T22:46:26+00:00",
    "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
    "urls": [
@@ -468,8 +450,7 @@
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMXMzZEx5NTMyV3dmNzAzRHVhTFJ2a0N4Q2FsVmFNUEJsUDZ2eWRJRVB5YXZ3UzRTMFZ0S0xWOFNSZ3NsamtfZkkxejZNN3ZfZERMNUY1RWpnZkl1Y1FiamdXZVIyUVpteWdSaFhKQTJNT29LZW9OWDlNcjZDeDdUX0RZeno0SmZIeFE?oc=5",
     "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-10T22:21:40+00:00",

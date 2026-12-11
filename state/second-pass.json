@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T10:15:09+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T10:49:39+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T10:51:44+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,76 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T22:15:04+00:00",
+   "checked": 7,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T22:16:55+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/singapore/south-korea-wong-kai-jiun-han-jun-ho-ambassador-apology-6682226",
-   "headline": "Singapore ambassador accepts Han Jun-ho's apology",
-   "claim": "H",
-   "text": "Ambassador Wong Kai Jiun said the nominee's earlier remarks do not match how he views Singapore and its people now.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T09:04:03+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
-   "headline": "Two NFL teams can clinch a playoff spot in Week 14",
-   "claim": "H",
-   "text": "Two NFL teams can clinch a playoff spot in Week 14",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T09:05:14+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739",
-   "headline": "European Commission proposes European Product Act to replace nine laws",
-   "claim": "H",
-   "text": "European Commission proposes European Product Act to replace nine laws",
-   "why": "Source excerpt doesn't mention replacing nine laws.",
-   "at": "2026-12-10T09:37:01+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
-   "headline": "European Parliament and Council agree on a digital euro framework",
-   "claim": "H",
-   "text": "European Parliament and Council agree on a digital euro framework",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T10:15:47+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
-   "headline": "Ukraine war spreads into European waters, killing at least 40 civilians",
-   "claim": "H",
-   "text": "Drone strikes in the Black Sea are putting merchant ships and their crews at risk, which tests NATO.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T10:15:47+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
-   "headline": "Two NFL teams can clinch playoff spots in Week 14",
-   "claim": "H",
-   "text": "Two NFL teams can clinch playoff spots in Week 14",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T10:17:19+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
-   "headline": "European Parliament and Council agree framework for a digital euro",
-   "claim": "H",
-   "text": "European Parliament and Council agree framework for a digital euro",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T10:48:33+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612100297.html",
-   "headline": "Ethiopian Airlines to manage Air Mozambique for 10 years",
-   "claim": "H",
-   "text": "The airline's chief executive says Ethiopian will take no ownership stake in the Mozambican state carrier, which the transport minister announced.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T10:48:33+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html",
    "headline": "Schiff and Ocasio-Cortez propose resolution against an AI bailout",
@@ -3755,6 +3688,75 @@
    "text": "Magic Johnson denies seeking investors for Seattle NBA expansion bid",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T21:41:56+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "headline": "Supreme Court to weigh Trump-appointed prosecutors in New York, Nevada",
+   "claim": "C",
+   "text": "Supreme Court to weigh Trump's prosecutor appointments",
+   "why": "Broadens to all appointments; drops New York and Nevada limit.",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T22:15:04+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+   "headline": "SEC small business office issues 2026 report on capital-raising",
+   "claim": "C",
+   "text": "SEC small business office issues capital-raising report",
+   "why": "Drops '2026' qualifier from the report.",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T22:15:04+00:00"
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "headline": "OpenAI introduces GPT-6.3 Astra, its new flagship model",
+   "claim": "H",
+   "text": "OpenAI introduces GPT-6.3 Astra, its new flagship model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T22:15:04+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
+   "headline": "Modi arrives in Toronto to seek trade deal with Canada",
+   "claim": "H",
+   "text": "Modi arrives in Toronto to seek trade deal with Canada",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T22:15:04+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts",
+   "headline": "Principal Financial Group keeps retirement accounts locked for nine days",
+   "claim": "H",
+   "text": "Principal Financial Group keeps retirement accounts locked for nine days",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T22:15:04+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "headline": "Supreme Court to weigh Trump-appointed prosecutors in New York, Nevada",
+   "claim": "H",
+   "text": "The ruling could decide whether the administration can keep appointees without Senate approval running U.S. attorneys' offices.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T22:15:04+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
+   "headline": "More inflation data and AI earnings are due next week",
+   "claim": "H",
+   "text": "Investors hope the reports lift stocks after a rough week of selling that dimmed hopes for a year-end rally.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T22:15:04+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50752484/sources-nba-dunk-contest-champ-win-1m-topps-trading-card",
+   "headline": "NBA dunk contest winner to receive $1 million Topps card, sources say",
+   "claim": "H",
+   "text": "Fanatics Studios, the league's new event producer, will hand over a one-of-one card at All-Star Weekend in Phoenix this February.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T22:16:55+00:00"
   }
  ]
 }

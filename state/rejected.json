@@ -4,40 +4,10 @@
   "n": 3,
   "why": "repeats recent headline R77"
  },
- "https://www.scmp.com/news/world/russia-central-asia/article/3377637/putin-doubles-down-ukraine-war-aims-russians-ask-when-it-will-end": {
-  "at": "2026-12-10T21:51:07+00:00",
-  "n": 3,
-  "why": "repeats recent headline R33"
- },
  "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html": {
   "at": "2026-12-10T22:25:28+00:00",
   "n": 4,
   "why": "repeats recent headline R15"
- },
- "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html": {
-  "at": "2026-12-10T21:51:07+00:00",
-  "n": 2,
-  "why": "same event as story 3"
- },
- "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/": {
-  "at": "2026-12-10T21:51:07+00:00",
-  "n": 2,
-  "why": "repeats recent headline R24"
- },
- "https://www.bloomberg.com/news/videos/2026-12-10/google-s-new-smart-glasses-are-worthy-rival-to-meta-s-video": {
-  "at": "2026-12-10T21:51:07+00:00",
-  "n": 1,
-  "why": "x_post: points back 'They', does not fit its slot"
- },
- "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel": {
-  "at": "2026-12-10T21:51:07+00:00",
-  "n": 1,
-  "why": "same event as story 7"
- },
- "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-vikings-vs-patriots-nfl-thursday-night-football/": {
-  "at": "2026-12-10T21:51:48+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/": {
   "at": "2026-12-10T22:25:28+00:00",
@@ -393,5 +363,10 @@
   "at": "2026-12-11T21:41:09+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://businessday.ng/farsight/article/land-acquisition-hurdles-expose-cost-of-industrial-development-as-dangote-recalls-refinery-struggles/": {
+  "at": "2026-12-11T22:16:08+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
