@@ -179,7 +179,9 @@ def content_key(post, extra=""):
              post.get("caption", ""), post.get("photo_file", ""), post.get("layout", ""), str(post.get("render_version", "")),
              str(post.get("restyled", "")), ",".join(post.get("cards") or []), post.get("story", ""), video.get("file", ""),
              json.dumps(post.get("photo_dropped") or "", sort_keys=True), extra]
-    return hashlib.sha256("\x1f".join(parts).encode()).hexdigest()[:24]
+    # a field present as null (a quiz's layout: None, 12 Dec 2026) failed the join, and every caller of social_allowed with it:
+    # the Telegram quiz and the scheduled stories stopped for 23 runs. A missing value hashes as an empty one.
+    return hashlib.sha256("\x1f".join("" if x is None else str(x) for x in parts).encode()).hexdigest()[:24]
 
 
 def settled(post):

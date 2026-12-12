@@ -2176,7 +2176,10 @@ def _web_photo_post(p):
     can show it even when its score sits under social_min_score or its card fell back to a type layout. 30 Nov 10:32
     to 1 Dec 09:00 the feed stalled, the web tier kept publishing photo stories, and last12 and number built nothing.
     Every other social rule (sport, withdrawn, event cap) still applies."""
-    return social_allowed({**p, "layout": None}) and bool(_photo(p)[0])
+    # the layout is set aside for the no-visual rule only; the QA verdict is read on the post as drawn, since a verdict is keyed
+    # on its layout and a copy with layout None never matched it (12 Dec 2026: a final "fail" would have been read as unjudged)
+    from . import qa as QA
+    return social_allowed({**p, "layout": None}) and not QA.block(p) and bool(_photo(p)[0])
 
 
 def _queue_story(pid, html, title, delay=0, **extra):

@@ -163,6 +163,11 @@ class Judge(unittest.TestCase):
         self.assertNotEqual(qa.content_key(post()), qa.content_key(post(render_version=6)))
         self.assertEqual(qa.content_key(post()), qa.content_key(post()))
 
+    def test_a_null_field_hashes_and_does_not_break_the_send_paths(self):
+        """12 Dec 2026: a post read with layout None made the join fail; the Telegram quiz and scheduled stories stopped for 23 runs."""
+        self.assertEqual(qa.content_key(post(layout=None)), qa.content_key(post(layout="")))
+        qa.content_key(post(dek=None, caption=None, photo_file=None, story=None))
+
 
 class Review(unittest.TestCase):
     def setUp(self):
