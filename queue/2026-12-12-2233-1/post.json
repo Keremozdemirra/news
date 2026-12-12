@@ -193,6 +193,13 @@
    },
    "video": true,
    "format": "video"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4j2covtbk2g",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4j2covtbk2g",
+   "at": "2026-12-12T23:21:26+00:00",
+   "video": true,
+   "format": "video"
   }
  },
  "metrics": {
