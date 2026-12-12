@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T02:11:05+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T02:12:38+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T02:44:57+00:00",
    "checked": 6,
    "held": 2,
@@ -1199,33 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T13:18:39+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T13:19:29+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261210/p31#a261210p31",
-   "headline": "IBM expects $30 billion in annual quantum revenue potential within a decade",
-   "claim": "H",
-   "text": "IBM expects $30 billion in annual quantum revenue potential within a decade",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T16:25:22+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-company-tells-rbi-it-will-list-within-180-days-of-shareholder-approval-amid-tata-trusts-opposition-11796918332516.html",
-   "headline": "Tata Sons tells RBI it will complete its IPO within 180 days of approval",
-   "claim": "H",
-   "text": "Tata Sons tells RBI it will complete its IPO within 180 days of approval",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T16:25:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/skyroot-ceo-recalls-modi-s-call-for-weekly-launches",
-   "headline": "Skyroot CEO Pawan Kumar Chandana recalls Modi's call for weekly launches",
-   "claim": "H",
-   "text": "Skyroot CEO Pawan Kumar Chandana recalls Modi's call for weekly launches",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T16:25:22+00:00"
-  },
   {
    "url": "https://www.espn.com/college-football/story/_/id/50742166/baylor-dj-lagway-enter-transfer-portal-miss-bowl-game",
    "headline": "Baylor QB DJ Lagway plans to enter transfer portal, will skip Texas Bowl",
@@ -3764,6 +3740,33 @@
    "why": "drops 'self-' from 'self-exile', a qualifier the headline has",
    "verdict": "cover dropped",
    "at": "2026-12-12T12:42:14+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
+   "headline": "China summons GM and other US automakers over House connected-vehicle bill",
+   "claim": "H",
+   "text": "Beijing told the U.S. to stop citing national security to curb trade after the House passed the bill unanimously, which would keep Chinese cars out until at least 2042.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T13:18:39+00:00"
+  },
+  {
+   "url": "https://businessday.ng/energy/oilandgas/article/nuprc-cuts-field-development-plan-approval-timeline-to-90-days/",
+   "headline": "Nigeria's upstream regulator cuts field plan approval time to 90 days",
+   "claim": "H",
+   "text": "The Nigerian Upstream Petroleum Regulatory Commission says the faster timeline applies to Field Development Plans, which operators must file to develop a field.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T13:18:39+00:00"
+  },
+  {
+   "url": "https://businessday.ng/companies/article/africa-re-reports-143-4m-nine-months-profit/",
+   "headline": "Africa Re reports $143.4 million profit for nine months",
+   "claim": "H",
+   "text": "Net profit at the reinsurer rose 10.1 percent, and its insurance revenue passed the $1 billion mark.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T13:18:39+00:00"
   }
  ]
 }

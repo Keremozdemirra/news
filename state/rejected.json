@@ -303,5 +303,15 @@
   "at": "2026-12-12T12:43:10+00:00",
   "n": 2,
   "why": "dek: numbers not in source ['12', '45'], x_post: numbers not in source ['12', '45'], headline: title case headline, does"
+ },
+ "https://www.scmp.com/news/hong-kong/society/article/3377844/body-found-locked-toilet-cubicle-after-3-days-investigation-launched": {
+  "at": "2026-12-12T13:19:13+00:00",
+  "n": 1,
+  "why": "an allegation with no response from the accused in any source: held, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-12T13:19:29+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

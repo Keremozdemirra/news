@@ -1919,6 +1919,18 @@
    "why": "Maryland State House in Annapolis with Maryland flags, the state's own institution building.",
    "file": "Annapolis, Maryland - view of Maryland State House from Francis Street 2013.jpg",
    "at": "2026-12-12T12:51:44+00:00"
+  },
+  "7e3589bc7abf38538845": {
+   "ok": true,
+   "why": "US Capitol dome, home of the House of Representatives, the institution in the story",
+   "file": "Flickr - USCapitol - Capitol Dome.jpg",
+   "at": "2026-12-12T13:18:50+00:00"
+  },
+  "fd8ef63cddea437220ae": {
+   "ok": false,
+   "why": "North Sea oil platform, a different region than Nigeria's upstream story.",
+   "file": "Unocol Oil Production Platform P9 Horizon North Sea.jpg",
+   "at": "2026-12-12T13:19:12+00:00"
   }
  },
  "days": {
@@ -1933,8 +1945,8 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 32,
-   "refused": 14,
+   "calls": 34,
+   "refused": 15,
    "error": 0
   }
  }
