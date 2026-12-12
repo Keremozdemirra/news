@@ -1578,6 +1578,11 @@ def figure_ok(fig, seen):
 ABBR = re.compile(r"(?:^|\s)(?:Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|Mr|Mrs|Ms|Dr|St|Gov|Sen|Rep|Gen|Lt|"
                   r"Col|Corp|Inc|Ltd|No|vs|[A-Z]\.[A-Z]|U\.S|U\.K|U\.N|[A-Z])\.$")
 
+# "at 11 a.m. CET on Saturday" is one sentence: split at "a.m.", the dek of 2026-12-12-1242-1 became "CET on Saturday, local
+# media reported." and the Belgian PM's resignation, a 9 on the score, was held from Instagram as a broken fragment
+CLOCK_END = re.compile(r"\b[ap]\.m\.$", re.I)
+ZONE_START = re.compile(r"(?:[A-Z]{1,2}[SD]?T|CEST|AEST|AEDT|local time|Eastern|Pacific|Central|Mountain|Greenwich)\b")
+
 
 def sentences(text):
     out = []
@@ -1586,7 +1591,7 @@ def sentences(text):
     for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9$€£\"“‘'])|(?<=[.!?][\"”’])\s+(?=[A-Z0-9$€£\"“‘'])", text or ""):
         if not x.strip():
             continue
-        if out and ABBR.search(out[-1]):
+        if out and (ABBR.search(out[-1]) or (CLOCK_END.search(out[-1]) and ZONE_START.match(x))):
             out[-1] += " " + x
         else:
             out.append(x)

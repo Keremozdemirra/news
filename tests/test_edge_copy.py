@@ -89,6 +89,10 @@ class Sentences(unittest.TestCase):
     def test_middle_initial_is_not_a_sentence_end(self):
         self.assertEqual(copy.sentences("John F. Kennedy was shot. The nation mourned."),
                          ["John F. Kennedy was shot.", "The nation mourned."])
+        # 12 Dec 2026, 2026-12-12-1242-1: split at "a.m.", the dek became "CET on Saturday, local media reported."
+        self.assertEqual(copy.sentences("He resigns at 11 a.m. CET on Saturday, media reported. The king agreed."),
+                         ["He resigns at 11 a.m. CET on Saturday, media reported.", "The king agreed."])
+        self.assertEqual(copy.sentences("The vote is at 9 a.m. The PM left."), ["The vote is at 9 a.m.", "The PM left."])
 
     def test_sentence_ending_inside_a_quote(self):
         text = 'He said "we will win." The team then left the stadium early.'
