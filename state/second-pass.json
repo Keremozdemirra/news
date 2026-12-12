@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T18:23:09+00:00",
-   "checked": 12,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T18:26:14+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T18:55:09+00:00",
    "checked": 7,
    "held": 4,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T06:42:29+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T06:43:19+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261210/p21#a261210p21",
-   "headline": "Black Forest Labs buys Swiss robotics startup Mimic for a nine-figure sum",
-   "claim": "H",
-   "text": "The deal creates a robotics division with over 60 specialists that plans to sell complete robot systems, hardware included, to industrial customers.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T14:41:13+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html",
-   "headline": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
-   "claim": "H",
-   "text": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T14:41:13+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/china-says-it-will-aim-for-more-balanced-trade-as-another-trump-xi-meet-looms",
    "headline": "China pledges more balanced trade before Xi meets Trump next week",
@@ -3764,6 +3747,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T06:13:17+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/people-queue-at-japanese-zoo-to-pay-respects-to-baby-monkey-punch",
+   "headline": "Viral baby macaque Punch dies at a Japanese zoo aged one",
+   "claim": "H",
+   "text": "Viral baby macaque Punch dies at a Japanese zoo aged one",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T06:42:29+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo?at_medium=RSS&at_campaign=rss",
+   "headline": "Arsenal beat Everton in Women's Super League with four goals",
+   "claim": "C",
+   "text": "Arsenal beat Everton with four goals",
+   "why": "drops 'in Women's Super League' qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T06:43:19+00:00"
   }
  ]
 }
