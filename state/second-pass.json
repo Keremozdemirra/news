@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T03:57:05+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T04:31:40+00:00",
-   "checked": 10,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T04:33:28+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,27 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T15:42:42+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T15:43:19+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-company-tells-rbi-it-will-list-within-180-days-of-shareholder-approval-amid-tata-trusts-opposition-11796918332516.html",
-   "headline": "Tata Sons tells RBI it will list within 180 days of shareholder approval",
-   "claim": "H",
-   "text": "Tata Trusts' opposition, a Bombay High Court case and limits on Sir Ratan Tata Trust's activities could still push the listing back.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T17:05:44+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry",
-   "headline": "Trump asks White House lawyers to review the pardon industry",
-   "claim": "C",
-   "text": "Trump asks his lawyers to review pardon industry",
-   "why": "says 'his lawyers', not White House lawyers",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T17:40:36+00:00"
-  },
   {
    "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry",
    "headline": "Trump asks White House lawyers to review the pardon industry",
@@ -3767,6 +3749,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T14:31:37+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+   "headline": "Gaza baby delivered by emergency caesarean after strike kills his parents",
+   "claim": "C",
+   "text": "Gaza baby born by caesarean after strike kills parents",
+   "why": "drops 'emergency' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T15:42:42+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+   "headline": "Gaza baby delivered by emergency caesarean after strike kills his parents",
+   "claim": "S1",
+   "text": "The BBC said the latest attacks shattered the cautious optimism that greeted Israel's new Prime Minister Gadi Eisenkot.",
+   "why": "describes broader attacks and PM arrival, not the headline's strike",
+   "verdict": "line dropped",
+   "at": "2026-12-12T15:42:42+00:00"
   }
  ]
 }

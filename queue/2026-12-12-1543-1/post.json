@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-12-1543-1",
+ "batch": "2026-12-12-1543",
+ "n": 1,
+ "created": "2026-12-12T15:43:43+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kimi Antonelli collects his F1 drivers' trophy in Shanghai\n\nFIA, Kimi Antonelli · Sport\n\nFour-time champion Max Verstappen was not at the FIA gala where Antonelli received the award. Antonelli was formally crowned 2026 world champion at the end-of-year FIA Awards.\n\nReported by ESPN; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-12-1543-1\n\n#fia #antonelli #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/f1/story/_/id/50752394/kimi-antonelli-formula-1-championship-fia-max-verstappen"
+ ],
+ "links": [
+  "https://www.espn.com/f1/story/_/id/50752394/kimi-antonelli-formula-1-championship-fia-max-verstappen",
+  "https://www.skysports.com/f1/news/12040/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned"
+ ],
+ "headlines": [
+  "Kimi Antonelli collects his F1 drivers' trophy in Shanghai"
+ ],
+ "cover": "Antonelli collects his F1 drivers' trophy in Shanghai",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.614,
+ "figure": "",
+ "company": "FIA",
+ "ticker": null,
+ "person": "Kimi Antonelli",
+ "person_role": "Italian Formula 1 driver, Mercedes, 2026 world champion",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Four-time champion Max Verstappen was not at the FIA gala where Antonelli received the award.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Antonelli was formally crowned 2026 world champion at the end-of-year FIA Awards. The trophy he received is the Drivers' Championship prize, his first in Formula 1.",
+ "supported": "56c553fb0e05",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-12T15:00:00+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-12T15:21:13+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/f1/story/_/id/50752394/kimi-antonelli-formula-1-championship-fia-max-verstappen",
+  "https://www.skysports.com/f1/news/12040/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-12T15:43:43+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

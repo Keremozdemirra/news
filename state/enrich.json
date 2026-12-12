@@ -1,31 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T15:11:45+00:00",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
-   "urls": [
-    "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-10T15:11:45+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/blackrock-s-rieder-on-fed-rate-hike-inflation-ai-capex-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-10/blackrock-s-rieder-on-fed-rate-hike-inflation-ai-capex-video",
-    "https://www.bloomberg.com/news/videos/2026-12-10/fed-hike-won-t-create-stress-in-the-system-rick-rieder-video"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-10T15:11:45+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/inflation-is-coming-down-slowly-says-jpm-s-kelly-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-10/inflation-is-coming-down-slowly-says-jpm-s-kelly-video"
-   ],
-   "facts": 4
-  },
-  {
    "at": "2026-12-10T15:47:02+00:00",
    "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
    "urls": [
