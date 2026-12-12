@@ -230,6 +230,7 @@ def build(now=None, out=None, post=None, narrate=None):
             print(f"trial: not building ({why})")
             return None
     tried = [post] if post else narration.ready_first(candidates(st, now))[:MAX_BUILD_TRIES]
+    failed = False
     for p in tried:
         rid = f"{now:%Y-%m-%d-%H%M}-trial-{p['id']}"
         dest = Path(out) if out else desk.MEDIA / rid / "reel.mp4"
@@ -269,6 +270,7 @@ def build(now=None, out=None, post=None, narrate=None):
         except Exception as e:  # noqa: BLE001  one story failing never stops the lane: set aside, the next is tried
             if post is not None:
                 raise
+            failed = True
             st.setdefault("set_aside", {})[p["id"]] = now.isoformat(timespec="seconds")
             print(f"trial: {p['id']} set aside: {str(e)[-200:]}")
             continue
@@ -281,6 +283,11 @@ def build(now=None, out=None, post=None, narrate=None):
         _save(st)
         print(f"trial: built {rid} ({'voiced' if rec['narrated'] else 'silent'})")
         return rec
+    if not failed:
+        # nothing to build (no candidate, or one waiting for its voice) is no failed build: counted, six empty ticks on 12 Dec
+        # 2026 shut the lane for the rest of the day before any story with a picture had come in
+        print(f"trial: nothing to build this tick ({len(tried)} waiting for a voice)" if tried else "trial: no candidate this tick")
+        return None
     f = st.get("failed_ticks") or {}
     st["failed_ticks"] = {"day": f"{now:%Y-%m-%d}", "n": (f.get("n", 0) if f.get("day") == f"{now:%Y-%m-%d}" else 0) + 1}
     _save(st)

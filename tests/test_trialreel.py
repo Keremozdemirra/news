@@ -281,6 +281,13 @@ class Building(Env):
             self.assertIsNone(TR.build(at(8, 30)))
         self.assertEqual(TR._state()["failed_ticks"]["n"], 1)
 
+    def test_a_tick_with_nothing_to_build_is_not_a_failed_build(self):
+        """12 Dec 2026: six ticks with no candidate shut the lane for the day ("builds failed repeatedly today")."""
+        self.state()
+        with self._posts(), mock.patch.object(desk, "MEDIA", Path(self.tmp) / "m"):
+            self.assertIsNone(TR.build(at(8, 30)))
+        self.assertFalse(TR._state().get("failed_ticks"))
+
     def test_a_video_the_judge_fails_gives_way_to_the_next_story(self):
         self.state()
         from aidaily import autoshort, qa
