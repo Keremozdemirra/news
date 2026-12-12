@@ -1,0 +1,267 @@
+{
+ "note": "Hand-checked own accounts of story subjects (aidaily/footage.py own_entries). Add an entry only after opening the account and reading what it is.",
+ "entries": [
+  {
+   "label": "The White House",
+   "aliases": [
+    "White House",
+    "Trump",
+    "Vance",
+    "Leavitt"
+   ],
+   "bluesky": "whitehouse-47.bsky.social",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/whitehouse-47.bsky.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "European Commission",
+   "aliases": [
+    "European Commission",
+    "EU Commission",
+    "von der Leyen"
+   ],
+   "bluesky": "ec.europa.eu",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/ec.europa.eu",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Teresa Ribera, European Commission",
+   "aliases": [
+    "Teresa Ribera",
+    "Ribera"
+   ],
+   "bluesky": "teresaribera.ec.europa.eu",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/teresaribera.ec.europa.eu",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Kaja Kallas",
+   "aliases": [
+    "Kaja Kallas",
+    "Kallas"
+   ],
+   "bluesky": "kajakallas.bsky.social",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/kajakallas.bsky.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "European Parliament",
+   "aliases": [
+    "European Parliament",
+    "MEPs",
+    "Metsola"
+   ],
+   "bluesky": "europarl.europa.eu",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/europarl.europa.eu",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Council of the EU",
+   "aliases": [
+    "EU Council",
+    "Council of the EU",
+    "European Council"
+   ],
+   "bluesky": "consilium.europa.eu",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/consilium.europa.eu",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "European Central Bank",
+   "aliases": [
+    "ECB",
+    "European Central Bank"
+   ],
+   "bluesky": "ecb.europa.eu",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/ecb.europa.eu",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Christine Lagarde, ECB",
+   "aliases": [
+    "Lagarde"
+   ],
+   "bluesky": "lagarde.ecb.europa.eu",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/lagarde.ecb.europa.eu",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Federal Reserve",
+   "aliases": [
+    "Federal Reserve",
+    "Fed",
+    "Powell",
+    "Warsh",
+    "FOMC"
+   ],
+   "bluesky": "federalreserve.gov",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/federalreserve.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "US Department of War",
+   "aliases": [
+    "Pentagon",
+    "Department of War",
+    "Hegseth",
+    "Department of Defense"
+   ],
+   "bluesky": "deptofwar.bsky.social",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/deptofwar.bsky.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "World Health Organization",
+   "aliases": [
+    "World Health Organization",
+    "WHO",
+    "Tedros"
+   ],
+   "bluesky": "who.int",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/who.int",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "FAO",
+   "aliases": [
+    "FAO",
+    "Food and Agriculture Organization"
+   ],
+   "bluesky": "fao.org",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/fao.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "UNICEF",
+   "aliases": [
+    "UNICEF"
+   ],
+   "bluesky": "unicef.org",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/unicef.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "UNHCR",
+   "aliases": [
+    "UNHCR"
+   ],
+   "bluesky": "unhcr.org",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/unhcr.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "World Food Programme",
+   "aliases": [
+    "World Food Programme",
+    "WFP"
+   ],
+   "bluesky": "wfp.org",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/wfp.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "European Space Agency",
+   "aliases": [
+    "ESA",
+    "European Space Agency"
+   ],
+   "bluesky": "esa.int",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/esa.int",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "International Energy Agency",
+   "aliases": [
+    "IEA",
+    "International Energy Agency"
+   ],
+   "bluesky": "iea.org",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/iea.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "CERN",
+   "aliases": [
+    "CERN"
+   ],
+   "bluesky": "cern.bsky.social",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/cern.bsky.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Mark Carney",
+   "aliases": [
+    "Carney"
+   ],
+   "bluesky": "mark-carney.bsky.social",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/mark-carney.bsky.social",
+   "note": "Bluesky verification badge: valid; self-described 'Prime Minister of Canada'"
+  },
+  {
+   "label": "Google",
+   "aliases": [
+    "Google",
+    "Alphabet"
+   ],
+   "bluesky": "newsfromgoogle.bsky.social",
+   "checked": "2026-12-12",
+   "page": "https://bsky.app/profile/newsfromgoogle.bsky.social",
+   "note": "Bluesky verification badge: valid; 'Official source for the latest news and updates from across Google'"
+  },
+  {
+   "label": "Israel Defense Forces",
+   "aliases": [
+    "IDF",
+    "Israel Defense Forces"
+   ],
+   "telegram": "idf_telegram",
+   "confirmed": false,
+   "checked": "2026-12-12",
+   "page": "https://t.me/s/idf_telegram",
+   "note": "preview serves some MP4s; officialness not confirmed from the institution's own site (its site answered 403 or carried no link), so unused until a person confirms"
+  },
+  {
+   "label": "Israel Ministry of Foreign Affairs",
+   "aliases": [
+    "Israeli foreign ministry",
+    "Israel's foreign ministry"
+   ],
+   "telegram": "IsraelMFA",
+   "confirmed": false,
+   "checked": "2026-12-12",
+   "page": "https://t.me/s/IsraelMFA",
+   "note": "preview serves some MP4s; officialness not confirmed from the institution's own site (its site answered 403 or carried no link), so unused until a person confirms"
+  },
+  {
+   "label": "Volodymyr Zelensky",
+   "aliases": [
+    "Zelensky",
+    "Zelenskiy"
+   ],
+   "telegram": "V_Zelenskiy_official",
+   "confirmed": false,
+   "checked": "2026-12-12",
+   "page": "https://t.me/s/V_Zelenskiy_official",
+   "note": "preview serves some MP4s; officialness not confirmed from the institution's own site (its site answered 403 or carried no link), so unused until a person confirms"
+  }
+ ]
+}

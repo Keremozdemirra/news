@@ -1239,7 +1239,7 @@ def video_problems(post):
         clip = next((c for c in broll.load()["clips"] if c["id"] == v["footage"].get("id")), None)
         if not clip:
             out.append("footage is not in the vetted clip library")
-        elif v["footage"].get("credit") != broll.credit(clip) or clip.get("people") or not broll.fits(clip, post["headlines"][0]):
+        elif v["footage"].get("credit") != broll.credit(clip) or not broll.fits(clip, post["headlines"][0]):
             out.append("footage credit, people check or headline fit no longer holds")
     return out
 

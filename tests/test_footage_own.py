@@ -1,0 +1,170 @@
+"""Footage from official sources and from a subject's own accounts: everything offline, the network faked."""
+import subprocess
+import unittest
+from datetime import datetime, timezone
+from unittest import mock
+
+from aidaily import broll, footage as F
+
+NOW = datetime(2026, 12, 12, 12, 0, tzinfo=timezone.utc)
+
+
+def post(head, person="", company=""):
+    return {"headlines": [head], "person": person, "company": company}
+
+
+def ec_item(ref="I-1", title="Visit of Kaja Kallas to Kyiv", summary="Kaja Kallas meets Ukrainian officials in Kyiv", start="2026-12-11T10:00:00.000Z",
+            holders=("European Union",), scopes=(), embargo=" ", downloadable=True):
+    return {"reference": ref, "titles": [{"language": "FR", "content": "x"}, {"language": "EN", "content": f"<p>{title}</p>"}],
+            "summaries": [{"language": "EN", "content": f"<p>{summary}</p>"}], "startDateTime": start, "timestamp": start,
+            "copyright": {"holders": [{"language": "EN", "content": h} for h in holders], "scopes": list(scopes)}, "embargo": embargo,
+            "isDownloadable": downloadable,
+            "solrVideoFiles": [{"type": "H264_720", "url": "https://vod.example/720.mp4"}, {"type": "H264_1080", "url": "https://vod.example/1080.mp4"}]}
+
+
+def bsky_item(text, rkey="3abc", created="2026-12-11T09:00:00.000Z", repost=False, video=True):
+    it = {"post": {"uri": f"at://did:plc:x/app.bsky.feed.post/{rkey}", "record": {"text": text, "createdAt": created}, "indexedAt": created,
+                   "embed": {"$type": "app.bsky.embed.video#view" if video else "app.bsky.embed.images#view", "playlist": "https://video.bsky.app/p.m3u8"}}}
+    if repost:
+        it["reason"] = {"$type": "app.bsky.feed.defs#reasonRepost"}
+    return it
+
+
+class EcAv(unittest.TestCase):
+    def run_match(self, items, p):
+        with mock.patch.object(F, "_json", return_value={"items": items}):
+            return F.match(p, NOW, sources=("ecav",))
+
+    def test_an_eu_owned_video_of_the_story_matches_with_its_mp4_and_a_cc_by_credit(self):
+        c, _ = self.run_match([ec_item()], post("Kallas visits Kyiv to meet Ukrainian officials", person="Kaja Kallas"))
+        self.assertEqual((c["source"], c["url"], c["age"]), ("ecav", "https://vod.example/1080.mp4", "event"))
+        self.assertIn("CC BY 4.0", F.credit(c))
+        self.assertTrue(c["page"].endswith("/I-1"))
+
+    def test_a_third_party_holder_a_scope_or_an_embargo_is_refused(self):
+        p = post("Kallas visits Kyiv to meet Ukrainian officials", person="Kaja Kallas")
+        for bad in (ec_item(holders=("European Union", "Getty")), ec_item(scopes=("music",)), ec_item(embargo="20261231 00:00:00"),
+                    ec_item(downloadable=False)):
+            c, log = self.run_match([bad], p)
+            self.assertIsNone(c, log)
+
+    def test_a_briefing_is_footage_when_the_source_is_official(self):
+        c, _ = self.run_match([ec_item(title="Press conference by Kaja Kallas on Kyiv")], post("Kallas visits Kyiv to meet Ukrainian officials", person="Kaja Kallas"))
+        self.assertIsNotNone(c)
+
+
+class Bluesky(unittest.TestCase):
+    P = post("Waller says he read and deleted Trump's email urging lower rates", person="Christopher Waller")
+
+    def run_match(self, items, p, now=NOW):
+        with mock.patch.object(F, "_json", return_value={"feed": items}):
+            return F.match(p, now, sources=("bluesky",))
+
+    def test_the_subjects_own_post_sharing_two_headline_words_matches(self):
+        p = post("Trump says tariffs on steel and aluminium will rise", person="Donald Trump")
+        c, log = self.run_match([bsky_item("President Trump signs order: tariffs on steel and aluminium rise")], p)
+        self.assertEqual((c["source"], c["creator"]), ("bluesky", "The White House"))
+        self.assertEqual(c["url"], "https://video.bsky.app/p.m3u8")
+        self.assertEqual(c["page"], "https://bsky.app/profile/whitehouse-47.bsky.social/post/3abc")
+        self.assertEqual(F.credit(c), "Video: The White House, on Bluesky")
+
+    def test_one_shared_word_a_repost_a_photo_or_an_old_post_is_no_match(self):
+        p = post("Trump says tariffs on steel and aluminium will rise", person="Donald Trump")
+        text = "President Trump signs order: tariffs on steel and aluminium rise"
+        self.assertIsNone(self.run_match([bsky_item("Trump tariffs")], p)[0])
+        self.assertIsNone(self.run_match([bsky_item(text, repost=True)], p)[0])
+        self.assertIsNone(self.run_match([bsky_item(text, video=False)], p)[0])
+        c, log = self.run_match([bsky_item(text, created="2026-11-20T09:00:00.000Z")], p)
+        self.assertIsNone(c)
+        self.assertIn("older than a week", log[0][1])
+
+    def test_a_story_that_names_no_registered_subject_searches_nothing(self):
+        with mock.patch.object(F, "_json", side_effect=AssertionError("no request expected")):
+            self.assertIsNone(F.match(post("Thailand's prime minister wins no-confidence vote"), NOW, sources=("bluesky",))[0])
+
+    def test_short_aliases_match_case_sensitively(self):
+        self.assertEqual([e["label"] for e in F.own_entries(post("Fed holds rates"))], ["Federal Reserve"])
+        self.assertEqual(F.own_entries(post("The company was fed up with delays")), [])
+        self.assertEqual(F.own_entries(post("WHO warns of flu wave")) [0]["label"], "World Health Organization")
+        self.assertEqual(F.own_entries(post("Who wins the cup")), [])
+
+
+class Telegram(unittest.TestCase):
+    PAGE = ('<div class="tgme_widget_message_wrap"><div data-post="idf_telegram/7"><div class="tgme_widget_message_text">IDF strikes '
+            'weapons depot near Rafah border</div><video src="https://cdn.example/v.mp4?token=a&amp;b=1"></video>'
+            '<time datetime="2026-12-12T08:00:00+00:00"></time></div></div>')
+
+    def test_an_unconfirmed_channel_is_never_read(self):
+        with mock.patch.object(F, "_get_ua", side_effect=AssertionError("no request expected")):
+            self.assertIsNone(F.match(post("IDF strikes weapons depot near Rafah border"), NOW, sources=("telegram",))[0])
+
+    def test_a_confirmed_channel_gives_its_inline_mp4(self):
+        entry = {"label": "Israel Defense Forces", "aliases": ["IDF"], "telegram": "idf_telegram", "confirmed": True}
+        with mock.patch.object(F, "own_entries", return_value=[entry]), mock.patch.object(F, "_get_ua", return_value=self.PAGE.encode()):
+            c, _ = F.match(post("IDF strikes weapons depot near Rafah border"), NOW, sources=("telegram",))
+        self.assertEqual((c["url"], c["page"]), ("https://cdn.example/v.mp4?token=a&b=1", "https://t.me/idf_telegram/7"))
+
+
+class Plumbing(unittest.TestCase):
+    def test_registry_entries_are_hand_checked(self):
+        import json
+        for e in json.loads(F.OWN_FILE.read_text())["entries"]:
+            self.assertTrue(e["page"].startswith("https://") and e["checked"] and e["aliases"] and e["label"], e)
+            self.assertTrue(e.get("bluesky") or (e.get("telegram") and e.get("confirmed") is False), e)
+
+    def test_dvids_search_falls_back_to_curl_when_python_has_no_ca_file(self):
+        with mock.patch("urllib.request.urlopen", side_effect=OSError("CERTIFICATE_VERIFY_FAILED")), \
+                mock.patch.object(subprocess, "run", return_value=mock.Mock(stdout=b"<rss/>")) as run:
+            self.assertEqual(F._get_ua("https://www.dvidshub.net/rss/search?q=x", F.DVIDS_UA), b"<rss/>")
+        self.assertEqual(run.call_args[0][0][0], "curl")
+
+    def test_a_date_with_no_month_is_a_year_not_a_crash(self):
+        self.assertEqual(F._dt("2023-00-00").year, 2023)
+        self.assertEqual(F._dt("2023-05-06").month, 5)
+
+    def test_the_reasons_for_a_date_refusal_are_told_apart(self):
+        c = {"source": "nasa", "id": "a", "title": "Roman Space Telescope mirror test", "desc": "", "date": datetime(2010, 1, 1, tzinfo=timezone.utc),
+             "center": "GSFC", "creator": "NASA", "licence": "x", "page": "p"}
+        with mock.patch.object(F, "nasa_candidates", return_value=[c]):
+            _, log = F.match(post("Roman Space Telescope mirror test completes"), NOW, sources=("nasa",))
+        self.assertIn("older than 3 years", log[0][1])
+
+    def test_a_federal_uploader_on_commons_may_show_an_official_speaking(self):
+        base = {"source": "commons", "id": "File:a", "title": "President Trump press conference on tariffs", "desc": "", "date": NOW,
+                "credit": "Own work", "licence": "CC0", "restrictions": "", "url": "u", "page": "p"}
+        p = post("Trump holds press conference on tariffs", person="Donald Trump")
+        for creator, expect in (("The White House", True), ("Some Blogger", False)):
+            with mock.patch.object(F, "commons_candidates", return_value=[dict(base, creator=creator)]):
+                self.assertEqual(F.match(p, NOW, sources=("commons",))[0] is not None, expect, creator)
+
+    def test_a_surname_in_the_clip_title_names_the_story_person(self):
+        ok, _ = F.relevance(post("Appeals court rules Pentagon cannot punish Sen. Mark Kelly over video", person="Mark Kelly"),
+                            "Sen. Kelly speaks on court ruling over Pentagon video", "")
+        self.assertTrue(ok)
+        ok, _ = F.relevance(post("Appeals court rules Pentagon cannot punish Sen. Mark Kelly over video", person="Mark Kelly"),
+                            "Pentagon court ruling over video", "")
+        self.assertFalse(ok)
+
+    def test_hls_length_is_summed_from_the_largest_variant(self):
+        master = b"#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=100\nlow.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=900\nhigh.m3u8\n"
+        media = b"#EXTM3U\n#EXTINF:4.0,\na.ts\n#EXTINF:3.5,\nb.ts\n"
+        with mock.patch.object(F, "_get", side_effect=lambda u: master if u.endswith("playlist.m3u8") else media if u.endswith("high.m3u8") else b""):
+            self.assertEqual(F.hls_seconds("https://v.example/x/playlist.m3u8"), 7.5)
+
+
+class Discover(unittest.TestCase):
+    def test_an_official_own_post_becomes_a_clip_with_its_people_allowed_and_no_archive_label(self):
+        c = {"source": "bluesky", "id": "whitehouse-47.bsky.social/3abc", "title": "t", "desc": "", "date": NOW, "creator": "The White House",
+             "licence": "the account's own post", "url": "https://video.bsky.app/p.m3u8", "page": "https://bsky.app/x", "age": "event"}
+        p = post("Trump signs order on tariffs")
+        with mock.patch.object(F, "match", return_value=(c, [])), mock.patch.object(F, "probe", return_value=(20.0, 1280)), \
+                mock.patch.object(F, "shows_people", side_effect=AssertionError("official camera: no face check")), mock.patch.object(broll, "record") as rec:
+            clip = broll.discover(p, now=NOW)
+        self.assertEqual((clip["url"], clip["people"], clip["seconds"]), ("https://video.bsky.app/p.m3u8", True, 20))
+        self.assertEqual(broll.credit(clip), "Video: The White House, on Bluesky")
+        self.assertTrue(broll.fits(clip, "Trump signs order on tariffs"))  # the audit's check: an official's people do not fail it
+        rec.assert_called_once()
+
+
+if __name__ == "__main__":
+    unittest.main()
