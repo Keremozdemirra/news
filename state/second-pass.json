@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T13:49:47+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T14:25:43+00:00",
-   "checked": 10,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T14:27:57+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,33 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T01:47:40+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T01:49:08+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
-   "headline": "Europe could soon ban AI from firing workers",
-   "claim": "H",
-   "text": "Europe could soon ban AI from firing workers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T13:25:45+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-   "headline": "UK Home Office suspends visas for all Eritreans, a first for any country",
-   "claim": "H",
-   "text": "UK Home Office suspends visas for all Eritreans, a first for any country",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T13:25:45+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html",
-   "headline": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
-   "claim": "H",
-   "text": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T13:25:45+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows",
    "headline": "ECB steps up review of banks' AI exposure",
@@ -3760,6 +3736,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T01:12:53+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
+   "headline": "Modi arrives in Toronto to seek trade deal with Canada",
+   "claim": "H",
+   "text": "He and Prime Minister Mark Carney are expected to sign nearly a dozen agreements, among them a provisional trade pact and defense and security deals.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T01:47:40+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+   "headline": "Eritrea condemns UK's visa ban on all its nationals",
+   "claim": "H",
+   "text": "Eritrea condemns UK's visa ban on all its nationals",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T01:47:40+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/2027-fifa-womens-world-cup-schedule-date-kickoff-times-every-match-brazil/",
+   "headline": "FIFA releases full schedule for 2027 Women's World Cup in Brazil",
+   "claim": "H",
+   "text": "The schedule lists dates and kickoff times for every match of the tournament, which will be played in Brazil in 2027.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T01:49:08+00:00"
   }
  ]
 }

@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-12-0148-1",
+ "batch": "2026-12-12-0148",
+ "n": 1,
+ "created": "2026-12-12T01:48:26+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Toronto skyline 2025.jpg",
+   "credit": "Photo: Erik Drost, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Erik Drost",
+    "licence": "CC BY 4.0",
+    "file": "Toronto skyline 2025.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Toronto_skyline_2025.jpg",
+    "title": "Toronto skyline 2025",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Modi arrives in Toronto to seek trade deal with Canada\n\nNarendra Modi · Politics\n\nHe and Prime Minister Mark Carney are expected to sign nearly a dozen agreements, among them a provisional trade pact and defense and security deals. India and Canada seek closer cooperation on trade, energy and defense after years of diplomatic tensions.\n\nReported by Bloomberg; CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-12-0148-1\n\nSend this on if you do business with India or Canada.\n\n#modi #trade #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
+  "https://www.channelnewsasia.com/asia/india-modi-canada-visit-mark-carney-trade-deal-6710086",
+  "https://www.straitstimes.com/asia/modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests"
+ ],
+ "headlines": [
+  "Modi arrives in Toronto to seek trade deal with Canada"
+ ],
+ "share_for": "if you do business with India or Canada",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "Toronto skyline 2025.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Toronto skyline 2025.jpg",
+ "score": 9.615,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Narendra Modi",
+ "person_role": "Indian politician, Prime Minister of India",
+ "image_query": "Toronto skyline",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "He and Prime Minister Mark Carney are expected to sign nearly a dozen agreements, among them a provisional trade pact and defense and security deals.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "India and Canada seek closer cooperation on trade, energy and defense after years of diplomatic tensions.",
+ "supported": "3520ecc4a7f0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-11T09:13:42+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-11T11:06:58+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-11T21:06:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
+  "https://www.channelnewsasia.com/asia/india-modi-canada-visit-mark-carney-trade-deal-6710086",
+  "https://www.straitstimes.com/asia/modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests"
+ ],
+ "credit": "Photo: Erik Drost, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Toronto skyline 2025.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Erik Drost",
+  "licence": "CC BY 4.0",
+  "file": "Toronto skyline 2025.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Toronto_skyline_2025.jpg",
+  "title": "Toronto skyline 2025",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-12T01:48:26+00:00",
+ "story": "",
+ "qa": {
+  "key": "64a69cb571055277a8975673",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-12T01:49:46+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0205,
+  "attempts": 1,
+  "dry": false
+ }
+}

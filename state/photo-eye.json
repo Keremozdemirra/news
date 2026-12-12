@@ -1769,6 +1769,24 @@
    "why": "Supreme Court Building exterior with scaffolding and a crowd, the institution's own building",
    "file": "Flickr - USCapitol - Supreme Court Building.jpg",
    "at": "2026-12-12T01:13:27+00:00"
+  },
+  "7e7f1228d8ed2ec93804": {
+   "ok": true,
+   "why": "Toronto skyline with the CN Tower, the city named in the headline.",
+   "file": "Toronto skyline 2025.jpg",
+   "at": "2026-12-12T01:48:06+00:00"
+  },
+  "9fa0b54b7827c5ddc959": {
+   "ok": true,
+   "why": "Exterior of Hinkle Fieldhouse, the venue named in the story, with a sign visible.",
+   "file": "Hinkle Fieldhouse Exterior.jpg",
+   "at": "2026-12-12T01:49:19+00:00"
+  },
+  "4395397991e5470f236f": {
+   "ok": true,
+   "why": "Smiling boxer with London 2012 medal in GB kit; file title names Anthony Joshua.",
+   "file": "Anthony Joshua.jpg",
+   "at": "2026-12-12T01:49:42+00:00"
   }
  },
  "days": {
@@ -1783,7 +1801,7 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 7,
+   "calls": 10,
    "refused": 3,
    "error": 0
   }
