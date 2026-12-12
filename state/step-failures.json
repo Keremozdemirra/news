@@ -8,6 +8,14 @@
    "message": "GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A8AyK855nQmDEinbUzyPQBs\"}}",
    "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/news/news/aidaily/desk.py\", line 5932, in _publish\n    live = client.recent_media()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/news/news/aidaily/instagram.py\", line 145, in recent_media\n    return self.call(\"GET\", f\"{self.user_id}/media\",\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/news/news/aidaily/instagram.py\", line 66, in call\n    raise IGError(self._scrub(f\"{method} {path}: HTTP {e.code}: {body[:400]}\")) from None\naidaily.instagram.IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A8AyK855nQmDEinbUzyPQBs\"}}\n",
    "ok_at": "2026-12-08T11:06:51.383650+00:00"
+  },
+  "telegram quiz": {
+   "first_at": "2026-12-12T13:14:17.428489+00:00",
+   "at": "2026-12-12T13:14:17.428489+00:00",
+   "count": 1,
+   "error_class": "TypeError",
+   "message": "sequence item 6: expected str instance, NoneType found",
+   "trace": "nd bool(_photo(p)[0])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/news/news/aidaily/desk.py\", line 426, in social_allowed\n    return not social_block(item)\n               ^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/news/news/aidaily/desk.py\", line 409, in social_block\n    return QA.block(item)\n           ^^^^^^^^^^^^^^\n  File \"/home/runner/work/news/news/aidaily/qa.py\", line 207, in block\n    fresh = bool(q) and q.get(\"key\") == content_key(post)\n                                        ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/news/news/aidaily/qa.py\", line 182, in content_key\n    return hashlib.sha256(\"\\x1f\".join(parts).encode()).hexdigest()[:24]\n                          ^^^^^^^^^^^^^^^^^^\nTypeError: sequence item 6: expected str instance, NoneType found\n"
   }
  }
 }
