@@ -183,6 +183,32 @@
    "at": "2026-12-12T22:51:15+00:00",
    "video": true,
    "format": "video"
+  },
+  "threads": {
+   "id": "18134759431874957",
+   "url": "https://www.threads.com/@boardread/post/Dg3b3ahIUdb",
+   "at": "2026-12-12T23:02:11+00:00",
+   "reply": {
+    "id": "18102602651691165"
+   },
+   "video": true,
+   "format": "video"
+  }
+ },
+ "metrics": {
+  "threads": {
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-12T23:02:17+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-12T23:02:24+00:00"
   }
  }
 }
