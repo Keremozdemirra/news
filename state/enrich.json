@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T12:36:53+00:00",
-   "url": "https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-10T13:21:33+00:00",
    "url": "https://www.bloomberg.com/news/videos/2026-12-10/carlyle-sees-one-more-hike-and-clear-guidance-from-fed-video",
    "urls": [
@@ -311,8 +303,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/11/airbnb-jpmorgan-upgrade-2027.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-11T12:36:58+00:00",
@@ -320,8 +311,7 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-11/blackrock-sees-buyers-strike-not-panic-behind-stock-selloff"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-11T13:12:00+00:00",

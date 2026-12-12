@@ -1901,6 +1901,12 @@
    "why": "Man in McLaren-branded hoodie at a table; file title identifies Lando Norris, the story's subject.",
    "file": "Lando Norris Formula 1 Driver (49379469418) (cropped) (cropped).jpg",
    "at": "2026-12-12T11:32:55+00:00"
+  },
+  "3936d36aeff7172a9279": {
+   "ok": true,
+   "why": "Head-and-shoulders portrait of man in navy suit, file title identifies him as Bart De Wever, the story's subject",
+   "file": "Belgian Prime Minister Bart De Wever (head + shoulders).jpg",
+   "at": "2026-12-12T12:42:21+00:00"
   }
  },
  "days": {
@@ -1915,7 +1921,7 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 29,
+   "calls": 30,
    "refused": 13,
    "error": 0
   }

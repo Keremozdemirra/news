@@ -45,14 +45,14 @@
    "dry": 0
   },
   "2026-12-12": {
-   "calls": 3,
+   "calls": 5,
    "pass": 3,
-   "fail": 0,
+   "fail": 2,
    "error": 0,
    "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.0763,
-   "seconds": 18.0,
+   "cost_usd": 0.1174,
+   "seconds": 27.5,
    "dry": 0
   }
  },
@@ -879,6 +879,40 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0289,
    "seconds": 7.0
+  },
+  "9fc5ddbce3eb7bc159fdfb56": {
+   "key": "9fc5ddbce3eb7bc159fdfb56",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "detail",
+     "detail": "The text starts mid-sentence with 'CET on Saturday, local media reported.' The time or lead-in is missing, so it reads as a broken fragment. The caption repeats it."
+    }
+   ],
+   "at": "2026-12-12T12:43:11+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0205,
+   "seconds": 4.7
+  },
+  "4fc92ccfff261ae2d7ad8423": {
+   "key": "4fc92ccfff261ae2d7ad8423",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "detail",
+     "detail": "The slide and the caption open with the fragment 'CET on Saturday, local media reported.' The time before 'CET' is missing, so the sentence reads as cut off and makes no sense on its own."
+    }
+   ],
+   "at": "2026-12-12T12:43:23+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0206,
+   "seconds": 4.8
   }
  }
 }

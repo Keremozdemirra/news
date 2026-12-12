@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T01:36:54+00:00",
-   "checked": 10,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T01:41:05+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T02:11:05+00:00",
    "checked": 3,
    "held": 2,
@@ -1199,17 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T12:42:14+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T12:43:10+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/b36a36d9-2772-4ee0-89f5-2f24d55889f6?syn-25a6b1a6=1",
-   "headline": "Canada plans to create its first foreign spy agency, Carney says",
-   "claim": "H",
-   "text": "Canada plans to create its first foreign spy agency, Carney says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T16:25:22+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261210/p31#a261210p31",
    "headline": "IBM expects $30 billion in annual quantum revenue potential within a decade",
@@ -3763,6 +3755,15 @@
    "why": "sources place the penalty at the race; 'after the race' is added",
    "verdict": "line dropped",
    "at": "2026-12-12T11:32:51+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain?traffic_source=rss",
+   "headline": "Carles Puigdemont lands in Spain after nine years of self-exile",
+   "claim": "C",
+   "text": "Puigdemont lands in Spain after nine years in exile",
+   "why": "drops 'self-' from 'self-exile', a qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T12:42:14+00:00"
   }
  ]
 }

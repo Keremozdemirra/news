@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-12-1242-1",
+ "batch": "2026-12-12-1242",
+ "n": 1,
+ "created": "2026-12-12T12:42:51+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Belgian Prime Minister Bart De Wever (head + shoulders).jpg",
+   "credit": "Photo: Dati Bendo, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Dati Bendo",
+    "licence": "CC BY 4.0",
+    "file": "Belgian Prime Minister Bart De Wever (head + shoulders).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Belgian_Prime_Minister_Bart_De_Wever_%28head_%2B_shoulders%29.jpg",
+    "title": "Belgian Prime Minister Bart De Wever (head + shoulders)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Belgian PM De Wever set to resign, media report\n\nBart De Wever · Politics\n\nCET on Saturday, local media reported. The resignation would be that of his whole government, Politico Europe reported.\n\nReported by Bloomberg; Politico Europe.\nFull article and sources: boardread.news/s/2026-12-12-1242-1\n\n#bartdewever #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-12/belgian-prime-minister-bart-de-wever-set-to-resign-media-report"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-12/belgian-prime-minister-bart-de-wever-set-to-resign-media-report",
+  "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "Belgian PM De Wever set to resign, media report"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Belgian Prime Minister Bart De Wever (head + shoulders).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Belgian Prime Minister Bart De Wever (head + shoulders).jpg",
+ "score": 9.011,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Bart De Wever",
+ "person_role": "Belgian politician, Prime Minister of Belgium",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "CET on Saturday, local media reported.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The resignation would be that of his whole government, Politico Europe reported.",
+ "supported": "ebc0cddbc92e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Politico Europe"
+ ],
+ "coverage": [
+  [
+   "Politico Europe",
+   "2026-12-12T11:32:43+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-12T11:42:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-12/belgian-prime-minister-bart-de-wever-set-to-resign-media-report",
+  "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "Photo: Dati Bendo, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Belgian Prime Minister Bart De Wever (head + shoulders).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Dati Bendo",
+  "licence": "CC BY 4.0",
+  "file": "Belgian Prime Minister Bart De Wever (head + shoulders).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Belgian_Prime_Minister_Bart_De_Wever_%28head_%2B_shoulders%29.jpg",
+  "title": "Belgian Prime Minister Bart De Wever (head + shoulders)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "story": "",
+ "qa": {
+  "key": "4fc92ccfff261ae2d7ad8423",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "other",
+    "frame": "detail",
+    "detail": "The slide and the caption open with the fragment 'CET on Saturday, local media reported.' The time before 'CET' is missing, so the sentence reads as cut off and makes no sense on its own."
+   }
+  ],
+  "at": "2026-12-12T12:43:23+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0206,
+  "attempts": 2,
+  "dry": false,
+  "redrawn": "drawn again in the current look",
+  "final": true
+ },
+ "restyled": "2026-12-12T12:43:23+00:00",
+ "published": "2026-12-12T12:42:51+00:00",
+ "web_at": "2026-12-12T12:43:28+00:00",
+ "web_reason": "qa gate: other: The slide and the caption open with the fragment 'CET on Saturday, local media reported.' The time before 'CET' is missing, so the sentence reads as cut off and makes no sense on its own."
+}
