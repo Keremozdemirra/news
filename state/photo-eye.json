@@ -1907,6 +1907,18 @@
    "why": "Head-and-shoulders portrait of man in navy suit, file title identifies him as Bart De Wever, the story's subject",
    "file": "Belgian Prime Minister Bart De Wever (head + shoulders).jpg",
    "at": "2026-12-12T12:42:21+00:00"
+  },
+  "2d3c4933c0bd7a078baf": {
+   "ok": false,
+   "why": "Group posing with certificates at a State House ceremony; unnamed people, unrelated to cyberattack emergency story.",
+   "file": "Solomon-promoted-honored at Maryland State House.jpg",
+   "at": "2026-12-12T12:51:42+00:00"
+  },
+  "b7e6410d45f756921570": {
+   "ok": true,
+   "why": "Maryland State House in Annapolis with Maryland flags, the state's own institution building.",
+   "file": "Annapolis, Maryland - view of Maryland State House from Francis Street 2013.jpg",
+   "at": "2026-12-12T12:51:44+00:00"
   }
  },
  "days": {
@@ -1921,8 +1933,8 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 30,
-   "refused": 13,
+   "calls": 32,
+   "refused": 14,
    "error": 0
   }
  }
