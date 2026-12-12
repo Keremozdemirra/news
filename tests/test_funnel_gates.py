@@ -209,6 +209,13 @@ class RewriteThin(unittest.TestCase):
         self.assertEqual(len(prompts), copy.REWRITE_TRIES)
         self.assertEqual(s["dek"], "The pendant records voice notes.")
 
+    def test_a_story_over_the_rewrite_floor_is_sent_back_though_not_strong(self):
+        """11-12 Dec 2026: 38 thin stories dropped in 20 hours, only strong ones were ever rewritten."""
+        mid = dict(self.story(), score=desk.REWRITE_FLOOR + 0.2, outlets=["The Verge"], newsrooms=["The Verge"])
+        calls = []
+        desk.rewrite_thin([mid], ask=lambda p: calls.append(p) or [])
+        self.assertTrue(calls)
+
     def test_a_weak_story_is_not_sent_back_and_a_failed_call_is_quiet(self):
         weak = dict(self.story(), score=6.0, outlets=["The Verge"], newsrooms=["The Verge"])
         self.assertEqual(desk.rewrite_thin([weak], ask=lambda p: 1 / 0), [])

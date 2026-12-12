@@ -3527,6 +3527,9 @@ _NOT_A_PERSON = re.compile(r"\b(?:Bank|Army|Forces?|Police|Ministry|Group|Corp|I
 
 STRONG_SCORE, STRONG_NEWSROOMS = 9.0, 3  # a story this big is never dropped for a thin report (pick), never held for one (audit)
 REWRITE_MAX = 8  # stories sent back to the writer in one run
+# a story under the strong bar gets the rewrite too from this score: only strong ones did, and pick() dropped 38 thin
+# stories in 20 hours of 11-12 Dec 2026, "Trump signs bill funding most US agencies through March 19" among them
+REWRITE_FLOOR = 8.0
 
 
 def _real_newsrooms(s):
@@ -3554,7 +3557,8 @@ def strong_post(post):
 def rewrite_thin(chosen, ask=None):
     """One more writer call for the strong stories whose first draft is too thin (copy.rewrite_thin), best first. A failed
     call changes nothing: pick() still keeps a strong story that has a dek."""
-    todo = sorted((s for s in chosen if s.get("copy_status") == "ok" and strong(s) and copy.thin(s)),
+    todo = sorted((s for s in chosen if s.get("copy_status") == "ok" and (strong(s) or (s.get("score") or 0) >= REWRITE_FLOOR)
+                   and copy.thin(s)),
                   key=lambda s: -(s.get("score") or 0))[:REWRITE_MAX]
     if not todo:
         return []
