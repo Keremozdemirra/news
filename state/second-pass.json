@@ -1,72 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T02:11:05+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T02:12:38+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T02:44:57+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T02:46:49+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T03:19:40+00:00",
-   "checked": 5,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T03:20:47+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T03:55:27+00:00",
-   "checked": 8,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T03:57:05+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T04:31:40+00:00",
-   "checked": 10,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T04:33:28+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T05:04:13+00:00",
-   "checked": 10,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T05:05:38+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,121 +1133,75 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T13:18:39+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T13:19:29+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T13:51:48+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T13:52:31+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T14:31:37+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T15:06:33+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T15:06:49+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T15:42:42+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T15:43:19+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T16:17:14+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T16:52:17+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261210/p31#a261210p31",
-   "headline": "IBM expects $30 billion in annual quantum revenue potential within a decade",
-   "claim": "H",
-   "text": "IBM expects $30 billion in annual quantum revenue potential within a decade",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T16:25:22+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-company-tells-rbi-it-will-list-within-180-days-of-shareholder-approval-amid-tata-trusts-opposition-11796918332516.html",
-   "headline": "Tata Sons tells RBI it will complete its IPO within 180 days of approval",
-   "claim": "H",
-   "text": "Tata Sons tells RBI it will complete its IPO within 180 days of approval",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T16:25:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/skyroot-ceo-recalls-modi-s-call-for-weekly-launches",
-   "headline": "Skyroot CEO Pawan Kumar Chandana recalls Modi's call for weekly launches",
-   "claim": "H",
-   "text": "Skyroot CEO Pawan Kumar Chandana recalls Modi's call for weekly launches",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T16:25:22+00:00"
-  },
-  {
-   "url": "https://www.espn.com/college-football/story/_/id/50742166/baylor-dj-lagway-enter-transfer-portal-miss-bowl-game",
-   "headline": "Baylor QB DJ Lagway plans to enter transfer portal, will skip Texas Bowl",
-   "claim": "H",
-   "text": "The former five-star recruit would be changing schools for the third time, after starting at Florida and a career year at Baylor.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T16:26:19+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
-   "headline": "FCC Chair Carr expects more China tech products on Covered List",
-   "claim": "S2",
-   "text": "Reuters reported earlier that the additions will continue into next year.",
-   "why": "source says Carr is planning; copy says additions will continue",
-   "verdict": "line dropped",
-   "at": "2026-12-10T17:05:44+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-company-tells-rbi-it-will-list-within-180-days-of-shareholder-approval-amid-tata-trusts-opposition-11796918332516.html",
-   "headline": "Tata Sons tells RBI it will list within 180 days of shareholder approval",
-   "claim": "C",
-   "text": "Tata Sons sets 180-day listing window after approval",
-   "why": "'sets' window replaces telling RBI; drops RBI disclosure",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T17:05:44+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/stocks-fall-on-ai-financing-jitters-video",
-   "headline": "Peter Tchir says AI financing concerns return as stocks fall",
-   "claim": "H",
-   "text": "Peter Tchir says AI financing concerns return as stocks fall",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T17:05:44+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-company-tells-rbi-it-will-list-within-180-days-of-shareholder-approval-amid-tata-trusts-opposition-11796918332516.html",
-   "headline": "Tata Sons tells RBI it will list within 180 days of shareholder approval",
-   "claim": "H",
-   "text": "Tata Trusts' opposition, a Bombay High Court case and limits on Sir Ratan Tata Trust's activities could still push the listing back.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T17:05:44+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry",
-   "headline": "Trump asks White House lawyers to review the pardon industry",
-   "claim": "C",
-   "text": "Trump asks his lawyers to review pardon industry",
-   "why": "says 'his lawyers', not White House lawyers",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T17:40:36+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry",
-   "headline": "Trump asks White House lawyers to review the pardon industry",
-   "claim": "S1",
-   "text": "In the industry, convicted or incarcerated people pay brokers large sums in the hope of winning clemency from the president.",
-   "why": "source says 'can pay'; copy states it as fact",
-   "verdict": "line dropped",
-   "at": "2026-12-10T17:40:36+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-   "headline": "IBM sees quantum revenue potential of $30 billion a year within a decade",
-   "claim": "C",
-   "text": "IBM sees $30 billion annual quantum revenue potential",
-   "why": "drops 'within a decade' timeframe",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T17:40:36+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-targets-criminal-use-of-cryptoassets-in-fresh-sanctions-push",
-   "headline": "UK starts a crackdown on criminals' use of cryptoassets to enforce sanctions",
-   "claim": "C",
-   "text": "UK starts crypto crackdown to enforce sanctions",
-   "why": "'crypto crackdown' drops that it targets criminals' use",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T17:40:36+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/stocks-fall-on-ai-financing-jitters-video",
-   "headline": "Stocks fall on AI financing worries and the risk of more Fed hikes",
-   "claim": "H",
-   "text": "Stocks fall on AI financing worries and the risk of more Fed hikes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T17:40:36+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-targets-criminal-use-of-cryptoassets-in-fresh-sanctions-push",
    "headline": "UK starts a crackdown on criminals' use of cryptoassets to enforce sanctions",
@@ -3764,6 +3652,121 @@
    "why": "drops 'self-' from 'self-exile', a qualifier the headline has",
    "verdict": "cover dropped",
    "at": "2026-12-12T12:42:14+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
+   "headline": "China summons GM and other US automakers over House connected-vehicle bill",
+   "claim": "H",
+   "text": "Beijing told the U.S. to stop citing national security to curb trade after the House passed the bill unanimously, which would keep Chinese cars out until at least 2042.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T13:18:39+00:00"
+  },
+  {
+   "url": "https://businessday.ng/energy/oilandgas/article/nuprc-cuts-field-development-plan-approval-timeline-to-90-days/",
+   "headline": "Nigeria's upstream regulator cuts field plan approval time to 90 days",
+   "claim": "H",
+   "text": "The Nigerian Upstream Petroleum Regulatory Commission says the faster timeline applies to Field Development Plans, which operators must file to develop a field.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T13:18:39+00:00"
+  },
+  {
+   "url": "https://businessday.ng/companies/article/africa-re-reports-143-4m-nine-months-profit/",
+   "headline": "Africa Re reports $143.4 million profit for nine months",
+   "claim": "H",
+   "text": "Net profit at the reinsurer rose 10.1 percent, and its insurance revenue passed the $1 billion mark.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T13:18:39+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "headline": "Kalshi's block trades concentrate in sports contracts, CNBC analysis finds",
+   "claim": "H",
+   "text": "Kalshi's block trades concentrate in sports contracts, CNBC analysis finds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T13:51:48+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
+   "headline": "Van Dijk is a major doubt for Liverpool against Leeds",
+   "claim": "H",
+   "text": "A knee injury kept the defender out of Thursday's training, and Gravenberch, Mac Allister and Barcola are unavailable for the Leeds game.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T13:52:31+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "headline": "A large share of Kalshi block trades involve sports contracts, CNBC finds",
+   "claim": "C",
+   "text": "Kalshi block trades concentrate in sports contracts",
+   "why": "drops 'large share' qualifier and CNBC attribution",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T14:31:37+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "headline": "A large share of Kalshi block trades involve sports contracts, CNBC finds",
+   "claim": "H",
+   "text": "Institutions use the platform to hedge risks tied to specific events, and the analysis turned up election contracts among the large trades.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T14:31:37+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+   "headline": "Gaza baby delivered by emergency caesarean after strike kills his parents",
+   "claim": "C",
+   "text": "Gaza baby born by caesarean after strike kills parents",
+   "why": "drops 'emergency' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T15:42:42+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+   "headline": "Gaza baby delivered by emergency caesarean after strike kills his parents",
+   "claim": "S1",
+   "text": "The BBC said the latest attacks shattered the cautious optimism that greeted Israel's new Prime Minister Gadi Eisenkot.",
+   "why": "describes broader attacks and PM arrival, not the headline's strike",
+   "verdict": "line dropped",
+   "at": "2026-12-12T15:42:42+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1",
+   "headline": "Belgium's king accepts Prime Minister Bart De Wever's resignation",
+   "claim": "W",
+   "text": "Belgians are left without a government while the budget deadlock stays unbroken.",
+   "why": "Sources say deadlock failed to break; 'stays unbroken' predicts continuation.",
+   "verdict": "line dropped",
+   "at": "2026-12-12T16:17:14+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+   "headline": "Doctors in Gaza deliver baby from mother killed in Israeli strike",
+   "claim": "H",
+   "text": "Doctors in Gaza deliver baby from mother killed in Israeli strike",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T16:17:14+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+   "headline": "Gaza baby born by emergency caesarean",
+   "claim": "C",
+   "text": "Gaza baby delivered after Israeli strike kills parents",
+   "why": "adds parents' deaths, which H does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T16:52:17+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "headline": "Kalshi block trades concentrate in sports contracts",
+   "claim": "H",
+   "text": "A CNBC analysis found that most large Kalshi block trades were sports bets, with institutions using the platform to hedge risks tied to specific events.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T16:52:17+00:00"
   }
  ]
 }

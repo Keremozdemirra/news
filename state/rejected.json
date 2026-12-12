@@ -14,11 +14,6 @@
   "n": 1,
   "why": "repeats recent headline R27"
  },
- "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live": {
-  "at": "2026-12-11T15:39:19+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-11T17:39:24+00:00",
   "n": 1,
@@ -29,73 +24,8 @@
   "n": 3,
   "why": "repeats recent headline R65"
  },
- "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss": {
-  "at": "2026-12-11T15:05:23+00:00",
-  "n": 3,
-  "why": "repeats recent headline R35"
- },
- "https://www.skysports.com/football/news/12040/13621543/hibernian-vs-rangers-who-will-win-the-league-cup-final-at-hampden-park-as-first-silverware-of-season-up-for-grabs": {
-  "at": "2026-12-11T13:19:41+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bloomberg.com/news/articles/2026-12-11/netanyahu-is-already-planning-his-return-to-power-in-israel": {
-  "at": "2026-12-11T13:57:28+00:00",
-  "n": 2,
-  "why": "repeats recent headline R33"
- },
- "https://www.theglobeandmail.com/business/article-interest-rate-hike-mortgages-canada-real-estate-news-dec-11/": {
-  "at": "2026-12-11T13:57:28+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
- },
- "https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil": {
-  "at": "2026-12-11T13:57:28+00:00",
-  "n": 1,
-  "why": "repeats recent headline R12"
- },
- "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-11T13:58:11+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms": {
-  "at": "2026-12-11T13:58:11+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well?traffic_source=rss": {
-  "at": "2026-12-11T15:05:23+00:00",
-  "n": 2,
-  "why": "repeats recent headline R70"
- },
- "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis": {
-  "at": "2026-12-11T15:05:41+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion": {
-  "at": "2026-12-11T15:05:41+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027": {
   "at": "2026-12-11T18:46:10+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm": {
-  "at": "2026-12-11T16:18:42+00:00",
-  "n": 1,
-  "why": "dek: states an allegation as fact; say who alleges it: 'The Federal Reserve Board names former employees of BancFirst, B"
- },
- "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-spurs-vs-celtics-nba-cup-final-fury-vs-joshua/": {
-  "at": "2026-12-11T16:19:23+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/soccer/news/mls-cup-playoffs-ranking-every-potential-final-with-first-time-champion-guaranteed/": {
-  "at": "2026-12-11T16:19:23+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -275,12 +205,12 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html": {
-  "at": "2026-12-12T07:17:26+00:00",
+  "at": "2026-12-12T13:51:48+00:00",
   "n": 3,
-  "why": "repeats recent headline R42"
+  "why": "repeats recent headline R47"
  },
  "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html": {
-  "at": "2026-12-12T10:23:37+00:00",
+  "at": "2026-12-12T16:52:25+00:00",
   "n": 3,
   "why": "not relevant to the audience"
  },
@@ -303,5 +233,20 @@
   "at": "2026-12-12T12:43:10+00:00",
   "n": 2,
   "why": "dek: numbers not in source ['12', '45'], x_post: numbers not in source ['12', '45'], headline: title case headline, does"
+ },
+ "https://www.scmp.com/news/hong-kong/society/article/3377844/body-found-locked-toilet-cubicle-after-3-days-investigation-launched": {
+  "at": "2026-12-12T13:19:13+00:00",
+  "n": 1,
+  "why": "an allegation with no response from the accused in any source: held, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-12T13:19:29+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html": {
+  "at": "2026-12-12T13:51:48+00:00",
+  "n": 3,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

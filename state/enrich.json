@@ -1,92 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T13:21:33+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/carlyle-sees-one-more-hike-and-clear-guidance-from-fed-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-10/carlyle-sees-one-more-hike-and-clear-guidance-from-fed-video"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-10T14:01:44+00:00",
-   "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-    "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-10T14:01:44+00:00",
-   "url": "https://www.channelnewsasia.com/business/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator-6702336",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRWlyaWFoajhGQVQ5RUliVzdoSHhlblNhcUpkd19kU0dOTTlUQ1FLMVROSmF4MFB6WTVpbHZMUy1VQjYyWU8xS2laWVdIUHJNZWpNcHR1VGsyTWtLdTcyRXZJUFNVSGtKNTNBMjVJT2RUa2p5dXVhOTkwT1BoRFFjb05CM1lDTmduYXZKNjc2Z2JzVEx0bmNrdnlJZjMzWDFLcFNMNndXZw?oc=5",
-    "https://www.channelnewsasia.com/business/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator-6702336"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-10T14:01:44+00:00",
-   "url": "https://www.theglobeandmail.com/world/article-nvidia-ceo-jensen-huang-us-lawmakers-classified-intelligence-briefing/",
-   "urls": [
-    "https://www.channelnewsasia.com/world/us-lawmakers-grill-nvidia-ceo-jensen-huang-briefing-6696116",
-    "https://www.theglobeandmail.com/world/article-nvidia-ceo-jensen-huang-us-lawmakers-classified-intelligence-briefing/"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-10T14:36:57+00:00",
-   "url": "https://www.koreaherald.com/article/10965709",
-   "urls": [
-    "https://fortune.com/2026/12/10/the-fed-latest-rate-hike-puts-cfo-2027-budgets-to-the-test/",
-    "https://www.koreaherald.com/article/10965709"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-10T14:36:57+00:00",
-   "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-10/trump-says-warsh-doesn-t-want-to-take-on-fed-board-over-rates",
-    "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-10T15:11:45+00:00",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
-   "urls": [
-    "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-10T15:11:45+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/blackrock-s-rieder-on-fed-rate-hike-inflation-ai-capex-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-10/blackrock-s-rieder-on-fed-rate-hike-inflation-ai-capex-video",
-    "https://www.bloomberg.com/news/videos/2026-12-10/fed-hike-won-t-create-stress-in-the-system-rick-rieder-video"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-10T15:11:45+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/inflation-is-coming-down-slowly-says-jpm-s-kelly-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-10/inflation-is-coming-down-slowly-says-jpm-s-kelly-video"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-10T15:47:02+00:00",
-   "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
-   "urls": [
-    "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-10T17:02:42+00:00",
    "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-ceo-to-be-grilled-by-congress-behind-closed-doors-video",
    "urls": [
@@ -320,29 +234,7 @@
     "https://www.channelnewsasia.com/business/europeans-split-teslas-self-driving-tech-eu-vote-nears-6709951",
     "https://www.techmeme.com/261211/p9#a261211p9"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $28.09 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 28046000000; year earlier 2025-07-01 to 2025-09-30 val 28095000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Tesla reported net income of $787.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.37 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 787000000; year earlier 2025-07-01 to 2025-09-30 val 1373000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-11T13:12:00+00:00",
@@ -350,19 +242,7 @@
    "urls": [
     "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-brief-12-11-2026-video"
    ],
-   "facts": 1,
-   "kept": [
-    {
-     "text": "U.S. real GDP growth at an annual rate was 4.3% for the quarter that began Jul 1, 2026, against 2.2% for the quarter that began Apr 1, 2026.",
-     "label": "U.S. Bureau of Economic Analysis via FRED",
-     "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA",
-     "evidence": "FRED A191RL1Q225SBEA: 2026-04-01 2.2; 2026-07-01 4.3",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA",
-     "src": "fred:A191RL1Q225SBEA",
-     "period": "2026-07-01"
-    }
-   ]
+   "facts": 1
   },
   {
    "at": "2026-12-11T14:26:27+00:00",
@@ -370,29 +250,7 @@
    "urls": [
     "https://www.theglobeandmail.com/business/article-amazon-bans-off-duty-worker-gatherings-to-thwart-union-drive-unifor/"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Amazon Com reported revenue of $201.94 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $180.17 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
-     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001018724 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 201944000000; year earlier 2025-07-01 to 2025-09-30 val 180169000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Amazon Com reported net income of $134.78 billion for the year ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $76.48 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001018724 10-Q filed 2026-10-30: 2025-10-01 to 2026-09-30 val 134779000000; year earlier 2024-10-01 to 2025-09-30 val 76482000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-11T16:12:07+00:00",
@@ -400,40 +258,7 @@
    "urls": [
     "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
    ],
-   "facts": 4,
-   "kept": [
-    {
-     "text": "Kurtis S. Wilson, a former BancFirst employee in Oklahoma City, was cited for misappropriating customer funds.",
-     "label": "Federal Reserve Board",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-     "evidence": "EST Share --> --> --> --> --> --> The Federal Reserve Board on Friday announced the execution of the following enforcement actions listed below: Consent prohibition order against Kurtis S. Wilson Former employee of BancFirst, Oklahoma City, Oklahoma Misappropriation of customer funds Consent prohibition order against Jordan Francis L.",
-     "kind": "release"
-    },
-    {
-     "text": "Jordan Francis L. Valenzuela, formerly of Bank of Hawaii in Honolulu, was cited for embezzlement by a bank employee.",
-     "label": "Federal Reserve Board",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-     "evidence": "Wilson Former employee of BancFirst, Oklahoma City, Oklahoma Misappropriation of customer funds Consent prohibition order against Jordan Francis L. Valenzuela Former employee of Bank of Hawaii, Honolulu, Hawaii Embezzlement by bank employee Consent prohibition order against Calvin W.",
-     "kind": "release"
-    },
-    {
-     "text": "Calvin W. Nelson, Jr., a former Frost Bank employee in San Antonio, Texas, was also cited for embezzlement by a bank employee.",
-     "label": "Federal Reserve Board",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-     "evidence": "Valenzuela Former employee of Bank of Hawaii, Honolulu, Hawaii Embezzlement by bank employee Consent prohibition order against Calvin W. Nelson, Jr. Former employee of Frost Bank, San Antonio, Texas Embezzlement by bank employee Additional enforcement actions can be searched for here .",
-     "kind": "release"
-    },
-    {
-     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-     "evidence": "FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-     "src": "fred:DFEDTAR",
-     "period": "2026-12-11"
-    }
-   ]
+   "facts": 4
   },
   {
    "at": "2026-12-11T16:51:17+00:00",

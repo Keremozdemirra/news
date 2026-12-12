@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-12-1652-1",
+ "batch": "2026-12-12-1652",
+ "n": 1,
+ "created": "2026-12-12T16:52:40+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kalshi block trades concentrate in sports contracts\n\nKalshi · Markets\n\nA CNBC analysis found that most large Kalshi block trades were sports bets, with institutions using the platform to hedge risks tied to specific events.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-12-1652-1\n\nSend this on if you trade event contracts or hedge event risk.\n\n#kalshi #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html"
+ ],
+ "headlines": [
+  "Kalshi block trades concentrate in sports contracts"
+ ],
+ "share_for": "if you trade event contracts or hedge event risk",
+ "categories": [
+  "news"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.109,
+ "figure": "",
+ "company": "Kalshi",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Kalshi"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Kalshi"
+ ],
+ "dek": "A CNBC analysis found that most large Kalshi block trades were sports bets, with institutions using the platform to hedge risks tied to specific events.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "602fd0b3836a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-12T16:28:45+00:00"
+  ],
+  [
+   "CNBC Investing",
+   "2026-12-12T16:28:45+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Kalshi",
+   "file": "Kalshi logo.jpg",
+   "licence": "Public domain",
+   "creator": "Kalshi",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kalshi_logo.jpg",
+   "retrieved": "2026-12-12"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-12T16:52:40+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

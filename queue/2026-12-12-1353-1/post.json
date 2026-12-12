@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-12-1353-1",
+ "batch": "2026-12-12-1353",
+ "n": 1,
+ "created": "2026-12-12T13:53:39+00:00",
+ "layout": "photo",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Celtics beat Spurs 94-84 to win the NBA Cup\n\nBoston Celtics, Jayson Tatum · Sport\n\nTatum grabbed 18 rebounds. Victor Wembanyama scored 30 points for the Spurs in his second straight Cup final loss.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-12-1353-1\n\nSend this on if you follow the Celtics or the Spurs.\n\n#bostonceltics #jaysontatum #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/12/celtics-spurs-nba-cup-final-victor-wembanyama-jayson-tatum"
+ ],
+ "links": [
+  "https://www.theguardian.com/sport/2026/dec/12/celtics-spurs-nba-cup-final-victor-wembanyama-jayson-tatum"
+ ],
+ "headlines": [
+  "Celtics beat Spurs 94-84 to win the NBA Cup"
+ ],
+ "share_for": "if you follow the Celtics or the Spurs",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Hinkle Fieldhouse Exterior.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Hinkle Fieldhouse Exterior.jpg",
+ "score": 8.442,
+ "figure": "94-84",
+ "company": "Boston Celtics",
+ "ticker": null,
+ "person": "Jayson Tatum",
+ "person_role": "American basketball player, Boston Celtics forward",
+ "image_query": "Hinkle Fieldhouse",
+ "orgs": [],
+ "venue": "Hinkle Fieldhouse",
+ "logo_names": [],
+ "dek": "Boston beat the Spurs 94-84 at Hinkle Fieldhouse, and Tatum was named MVP.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Tatum grabbed 18 rebounds. Victor Wembanyama scored 30 points for the Spurs in his second straight Cup final loss.",
+ "supported": "4fbcd79bf633",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-12T13:30:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 19,
+    "s": "94",
+    "quote": "Boston beat Spurs 94-84 at Hinkle Fieldhouse Wemby scores 30 in second …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/12/celtics-spurs-nba-cup-final-victor-wembanyama-jayson-tatum",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 22,
+    "s": "94",
+    "quote": "Boston beat Spurs 94-84 at Hinkle Fieldhouse Wemby scores 30 in second …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/12/celtics-spurs-nba-cup-final-victor-wembanyama-jayson-tatum",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 14,
+    "s": "18",
+    "quote": "… straight Cup final loss Tatum grabs 18 rebounds and is named MVP …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/12/celtics-spurs-nba-cup-final-victor-wembanyama-jayson-tatum",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 52,
+    "s": "30",
+    "quote": "… 94-84 at Hinkle Fieldhouse Wemby scores 30 in second straight Cup final …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/12/celtics-spurs-nba-cup-final-victor-wembanyama-jayson-tatum",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/12/celtics-spurs-nba-cup-final-victor-wembanyama-jayson-tatum"
+ ],
+ "credit": "Photo: JKBrooks85, Public domain, via Wikimedia Commons",
+ "credit_file": "Hinkle Fieldhouse Exterior.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "JKBrooks85",
+  "licence": "Public domain",
+  "file": "Hinkle Fieldhouse Exterior.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Hinkle_Fieldhouse_Exterior.jpg",
+  "title": "Hinkle Fieldhouse Exterior",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-12T13:53:39+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "Jayson Tatum (cropped).jpg",
+  "now": "Hinkle Fieldhouse Exterior.jpg",
+  "at": "2026-12-12T13:53:52+00:00"
+ },
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
