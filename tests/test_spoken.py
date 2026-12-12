@@ -148,5 +148,16 @@ class SpokenNews(unittest.TestCase):
         self.assertIn("read back: broken", prompts[2])
 
 
+class FirstLine(unittest.TestCase):
+    def test_the_first_sentence_may_not_restate_the_headline_on_screen(self):
+        """12 Dec 2026, JQrErfKcp5I: the first spoken line repeated the headline the viewer was reading."""
+        from aidaily import spoken
+        h = "Modi arrives in Toronto to seek trade deal with Canada"
+        said = lambda first: [p for p in spoken.gate(first + " The rest follows here.", ["x"], first, headline=h) if "restates the headline" in p]
+        self.assertTrue(said("Modi arrived in Toronto seeking a trade deal with Canada."))
+        self.assertFalse(said("Indian Prime Minister Narendra Modi landed in Toronto on Friday."))
+        self.assertFalse([p for p in spoken.gate("Modi arrived in Toronto seeking a trade deal with Canada.", ["x"], "x") if "restates the headline" in p])
+
+
 if __name__ == "__main__":
     unittest.main()

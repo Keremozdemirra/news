@@ -224,7 +224,7 @@ def number_gaps(script, published, extra=""):
     return gaps
 
 
-def gate(script, facts, published, extra="", outlets=()):
+def gate(script, facts, published, extra="", outlets=(), headline=""):
     """The problems with a script, empty when it may be voiced. published: every word the script may stand on.
     extra: text whose numbers the script may use too (the conversions of the published sums). outlets: the story's
     newsrooms, which may not be hung on the end of a sentence (a person's ", Carney said." may)."""
@@ -250,6 +250,12 @@ def gate(script, facts, published, extra="", outlets=()):
         if len(a.split()) == len(b.split()) >= 7:  # a flat run of equal sentences is the cadence of a template
             problems.append(f"two sentences of {len(a.split())} words side by side: {b[:60]}")
             break
+    if headline and sents:
+        # the headline is on screen while the first line is spoken: saying it again is the first three seconds wasted
+        # (12 Dec 2026, JQrErfKcp5I: the model ignored the prompt's rule, so the gate holds it)
+        w = content_words(sents[0])
+        if len(w) >= 3 and len(w & content_words(headline)) / len(w) >= REPEAT:
+            problems.append(f"the first sentence restates the headline on screen: {sents[0][:60]}")
     for i, sent in enumerate(sents[1:], start=1):
         w = content_words(sent)
         for prev in sents[:i]:
@@ -359,7 +365,8 @@ def write(post, ask=None, tries=5, variant=None):
         except ValueError:
             got = {}
         script, facts = (got.get("script") or "").strip(), got.get("facts") or []
-        problems = gate(script, facts, published_text(post), extra=conversions(published_text(post)), outlets=post.get("sources") or ())
+        problems = gate(script, facts, published_text(post), extra=conversions(published_text(post)), outlets=post.get("sources") or (),
+                        headline=post["headlines"][0])
         if not problems:
             problems = read_back(script, published_text(post), ask)
         if not problems:
