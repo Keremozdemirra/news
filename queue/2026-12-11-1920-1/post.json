@@ -138,6 +138,12 @@
    "reply": {
     "id": "18124701710043179"
    }
+  },
+  "telegram": {
+   "id": "210",
+   "url": "https://t.me/boardread/210",
+   "at": "2026-12-12T07:01:39+00:00",
+   "format": "photo"
   }
  },
  "metrics": {
