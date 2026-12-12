@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T04:33:28+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T05:04:13+00:00",
    "checked": 10,
    "held": 3,
@@ -1199,27 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T16:17:14+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry",
-   "headline": "Trump asks White House lawyers to review the pardon industry",
-   "claim": "S1",
-   "text": "In the industry, convicted or incarcerated people pay brokers large sums in the hope of winning clemency from the president.",
-   "why": "source says 'can pay'; copy states it as fact",
-   "verdict": "line dropped",
-   "at": "2026-12-10T17:40:36+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-   "headline": "IBM sees quantum revenue potential of $30 billion a year within a decade",
-   "claim": "C",
-   "text": "IBM sees $30 billion annual quantum revenue potential",
-   "why": "drops 'within a decade' timeframe",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T17:40:36+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-targets-criminal-use-of-cryptoassets-in-fresh-sanctions-push",
    "headline": "UK starts a crackdown on criminals' use of cryptoassets to enforce sanctions",
@@ -3767,6 +3749,23 @@
    "why": "describes broader attacks and PM arrival, not the headline's strike",
    "verdict": "line dropped",
    "at": "2026-12-12T15:42:42+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1",
+   "headline": "Belgium's king accepts Prime Minister Bart De Wever's resignation",
+   "claim": "W",
+   "text": "Belgians are left without a government while the budget deadlock stays unbroken.",
+   "why": "Sources say deadlock failed to break; 'stays unbroken' predicts continuation.",
+   "verdict": "line dropped",
+   "at": "2026-12-12T16:17:14+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+   "headline": "Doctors in Gaza deliver baby from mother killed in Israeli strike",
+   "claim": "H",
+   "text": "Doctors in Gaza deliver baby from mother killed in Israeli strike",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T16:17:14+00:00"
   }
  ]
 }
