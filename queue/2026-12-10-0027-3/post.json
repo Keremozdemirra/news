@@ -105,6 +105,24 @@
  "story": "",
  "held": [
   "photo 'Capitol Carillonneur (14115208616).jpg' shows nothing the headline or dek names",
-  "photo could not be dropped: its card was not redrawn (visual gate on card: empty band 16% of the canvas deep)"
- ]
+  "photo could not be dropped: its card was not redrawn (visual gate on card: font not loaded: Libre Franklin)"
+ ],
+ "reaudits": 1,
+ "reaudit_gate": 11,
+ "photo_truth": {
+  "at": "2026-12-12T10:51:40+00:00",
+  "files": {
+   "Capitol Carillonneur (14115208616).jpg": {
+    "file": "Capitol Carillonneur (14115208616).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+    "sha1": "3b51e6884cfca32f3a182b37c889701a023f8485",
+    "checked_at": "2026-12-12T10:51:40+00:00"
+   }
+  },
+  "drawn_sha256": "1d387ccb3e058d4691dc4a41c07c30404206ce6465710fe729d94485a60b3b78"
+ }
 }
