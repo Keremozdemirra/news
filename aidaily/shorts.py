@@ -930,6 +930,47 @@ def upload(path, meta, token, http=_http, tries=3):
     raise Rejected("upload did not finish after retries")
 
 
+PLAYLIST_URL = "https://www.googleapis.com/youtube/v3/playlists"
+PLAYLIST_ITEMS_URL = "https://www.googleapis.com/youtube/v3/playlistItems"
+PLAYLIST_STRUCTURES = {"brief": "Daily brief", "data": "Markets data", "replay": "Replay"}
+
+
+def playlist_name(post, job):
+    """The Short's playlist: its lane (desk.LANES), else its topic, else what the Short is (a brief, a data Short)."""
+    kind = PLAYLIST_STRUCTURES.get((job or {}).get("structure"))
+    name = kind or (desk.lane(post) or post.get("topic") if post else "") or "News"
+    return f"BoardRead · {name}"
+
+
+def add_to_playlist(vid, name, token, http=_http):
+    """Put the uploaded video in its playlist, made public on first use and its id kept in state/yt-playlists.json.
+    Owner, 12 Dec 2026: every upload field filled by the uploader. Needs the youtube.force-ssl permission
+    (scripts/youtube_token.py); with the upload-only token the answer is a 403 and the upload stands as it is.
+    Returns the playlist id, or the reason it was not added."""
+    path = desk.STATE / "yt-playlists.json"
+    ids = desk._load(path, {})
+    auth = {"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8"}
+    try:
+        pid = ids.get(name)
+        if not pid:
+            body = {"snippet": {"title": name[:150], "description": f"{name}: every BoardRead Short in it, newest first. "
+                                "Written by AI from the sources each video lists.", "defaultLanguage": "en"},
+                    "status": {"privacyStatus": "public"}}
+            code, _, raw = http("POST", f"{PLAYLIST_URL}?part=snippet,status", auth, json.dumps(body).encode(), timeout=60)
+            if code != 200:
+                return f"not added: playlist not made ({code}: {_reason(raw)})"
+            pid = json.loads(raw)["id"]
+            ids[name] = pid
+            desk._save(path, ids)
+        item = {"snippet": {"playlistId": pid, "position": 0, "resourceId": {"kind": "youtube#video", "videoId": vid}}}
+        code, _, raw = http("POST", f"{PLAYLIST_ITEMS_URL}?part=snippet", auth, json.dumps(item).encode(), timeout=60)
+        if code != 200:
+            return f"not added ({code}: {_reason(raw)})"
+        return pid
+    except Exception as e:  # noqa: BLE001  the video is up; a playlist failure never turns it into a failed upload
+        return f"not added: {type(e).__name__}: {str(e)[:120]}"
+
+
 def _reason(raw):
     try:
         err = json.loads(raw).get("error", {})
@@ -1157,6 +1198,7 @@ def run(http=_http, render=build):
             print(f"shorts: {job['key']} failed, not retried: {rec['error'][:200]}")
             return None
     rec.update(video_id=vid, url=f"https://youtube.com/shorts/{vid}")
+    rec["playlist"] = add_to_playlist(vid, playlist_name(post, job), token, http)
     _save(st)
-    print(f"shorts: uploaded {job['key']} ({info['structure']}) as {rec['url']}")
+    print(f"shorts: uploaded {job['key']} ({info['structure']}) as {rec['url']}; playlist: {rec['playlist']}")
     return vid

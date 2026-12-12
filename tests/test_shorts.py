@@ -398,6 +398,38 @@ class OutletsLine(unittest.TestCase):
         self.assertEqual(SH.outlets_line({}), "")
 
 
+class Playlist(unittest.TestCase):
+    """Owner, 12 Dec 2026: every upload field filled by the uploader, playlists too."""
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.p = mock.patch.object(desk, "STATE", self.tmp)
+        self.p.start()
+
+    def tearDown(self):
+        self.p.stop()
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def test_the_first_short_makes_the_playlist_the_next_reuses_it(self):
+        calls = []
+
+        def http(method, url, headers=None, body=None, timeout=0):
+            calls.append(url)
+            return 200, {}, json.dumps({"id": "PL1" if "playlists?" in url else "item"}).encode()
+        self.assertEqual(SH.add_to_playlist("v1", "BoardRead · Markets", "t", http), "PL1")
+        self.assertEqual(SH.add_to_playlist("v2", "BoardRead · Markets", "t", http), "PL1")
+        self.assertEqual(sum("playlists?" in u for u in calls), 1)
+        self.assertEqual(sum("playlistItems" in u for u in calls), 2)
+
+    def test_an_upload_only_token_leaves_the_upload_standing(self):
+        got = SH.add_to_playlist("v1", "BoardRead · Markets", "t", lambda *a, **k: (403, {}, b'{"error": {"message": "insufficient"}}'))
+        self.assertTrue(got.startswith("not added"))
+
+    def test_names(self):
+        self.assertEqual(SH.playlist_name({"topic": "Markets", "headlines": ["Oil falls"]}, {"structure": "story"}), "BoardRead · Markets")
+        self.assertEqual(SH.playlist_name(None, {"structure": "brief"}), "BoardRead · Daily brief")
+
+
 class Tags(unittest.TestCase):
     def test_topic_tags_from_the_story_each_once_within_youtube_s_limits(self):
         """Owner, 12 Dec 2026: 8 to 12 topic tags, filled by the uploader."""
