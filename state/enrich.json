@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T14:36:57+00:00",
-   "url": "https://www.koreaherald.com/article/10965709",
-   "urls": [
-    "https://fortune.com/2026/12/10/the-fed-latest-rate-hike-puts-cfo-2027-budgets-to-the-test/",
-    "https://www.koreaherald.com/article/10965709"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-10T14:36:57+00:00",
-   "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-10/trump-says-warsh-doesn-t-want-to-take-on-fed-board-over-rates",
-    "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-10T15:11:45+00:00",
    "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
    "urls": [
