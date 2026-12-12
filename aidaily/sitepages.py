@@ -283,7 +283,7 @@ def company_logo(out, slug, posts, name=""):
     return ""
 
 
-def company_page(name, slug, rows, logo, base="c"):
+def company_page(name, slug, rows, logo, base="c", credit=""):
     items = "".join(f'<li><time datetime="{S.iso(p["published"])}">{S.day_label(S.day_of(p["published"]))}</time>'
                     f'<a href="{S.href(p)}"><span class="h-m">{E(p["headlines"][0])}</span><span class="dek">{E(p.get("dek", ""))}</span>'
                     f'{S.meta(E(S.topic(p)), S.cover(p))}</a></li>' for p in rows)
@@ -294,7 +294,7 @@ def company_page(name, slug, rows, logo, base="c"):
     if logo:
         head = head.replace('<div class="pagehead">', f'<div class="pagehead"><img class="cologo" src="{logo}" alt="" height="56">', 1)
     return (head + f'<div class="prose wide"><ol class="timeline">{items}</ol>'
-            f'<p class="meta"><a href="{S.BASE}/{base}/{slug}/feed.xml">Follow {E(name)} by RSS</a></p></div>')
+            f'<p class="meta"><a href="{S.BASE}/{base}/{slug}/feed.xml">Follow {E(name)} by RSS</a></p>{credit}</div>')
 
 
 def feed_for(out, shown_rows, path, title, link):
@@ -407,8 +407,11 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
             old = S.old_slug(name)
             if old and old != slug:
                 moved(out, f"/{base}/{old}/", f"/{base}/{slug}/")
+    from . import pagecards
     for slug, (name, rows) in cos.items():
-        S.put(out, f"/c/{slug}/", S.page(f"{name} · BoardRead", company_page(name, slug, rows, company_logo(out, slug, rows, name)),
+        logo = company_logo(out, slug, rows, name)
+        credit = pagecards.entity(out, "c", slug, name, rows, logo) or ""
+        S.put(out, f"/c/{slug}/", S.page(f"{name} · BoardRead", company_page(name, slug, rows, logo, credit=credit),
                                          f"Every BoardRead article about {name}, newest first.", f"/c/{slug}/",
                                          feed=(f"boardread. {name}", f"/c/{slug}/feed.xml"), noindex=len(rows) < S.MIN_HUB))
         feed_for(out, rows, f"/c/{slug}/", f"boardread. {name}", f"{S.SITE}/c/{slug}/")
@@ -416,7 +419,8 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
             sm.append((f"{S.SITE}/c/{slug}/", S.iso(rows[0]["published"])))
     # E039: a page per person in two or more articles, out of the index until it holds MIN_HUB of them, like a company's
     for slug, (name, rows) in (ppl or {}).items():
-        S.put(out, f"/p/{slug}/", S.page(f"{name} · BoardRead", company_page(name, slug, rows, "", base="p"),
+        credit = pagecards.entity(out, "p", slug, name, rows) or ""
+        S.put(out, f"/p/{slug}/", S.page(f"{name} · BoardRead", company_page(name, slug, rows, "", base="p", credit=credit),
                                          f"Every BoardRead article that names {name}, newest first.", f"/p/{slug}/",
                                          feed=(f"boardread. {name}", f"/p/{slug}/feed.xml"), noindex=len(rows) < S.MIN_HUB))
         feed_for(out, rows, f"/p/{slug}/", f"boardread. {name}", f"{S.SITE}/p/{slug}/")

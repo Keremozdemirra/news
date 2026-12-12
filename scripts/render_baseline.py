@@ -262,6 +262,22 @@ def cards(work):
     pick = datacard.pick(mk, "2026-12-01")
     if pick:
         add("og-number-of-the-day", "og image", datacard.image_html(pick, "2026-12-01", site.ASSETS / "fonts"), datacard.W, datacard.H)
+
+    # ---- the share cards of the pages that are not articles (pagecards.py): a page's own words, a ranking, a company beside
+    # its logo, a subject's photo full bleed, an upright portrait set whole at the right
+    from aidaily import focus
+    from aidaily import pagecards as PC
+    shot = lambda f, face: {"size": focus.jpeg_size(photos / f), "focus": (0.5, 0.4), "face": face, "head": 0.0}  # noqa: E731
+    for name, fragment in (
+            ("words", PC.text_html("Markets", "Equities, rates, currencies and commodities.", address="boardread.news/t/markets")),
+            ("question", PC.text_html("What is the ECB deposit facility rate?", "The rate banks earn on money left overnight at the ECB.",
+                                      address="boardread.news/explain/ecb-deposit-rate")),
+            ("ranking", PC.text_html("The most valuable private AI companies", "Read 1 Dec 2026", rows=[("Northwind", "$1.25T"), ("Southwind", "$190B"), ("Eastwind", "$48B")],
+                                     address="boardread.news/rankings/private-ai")),
+            ("company-logo", PC.text_html("Northwind", "Every BoardRead article about Northwind, newest first.", logo=lg, address="boardread.news/c/northwind")),
+            ("photo", PC.photo_html("Northwind", photos / "harbour.jpg", shot("harbour.jpg", False))),
+            ("portrait", PC.photo_html("Ada Lovelace", photos / "portrait.jpg", shot("portrait.jpg", True)))):
+        add(f"og-page-{name}", "og image", PC.sheet_html([fragment]), PC.W, PC.H)
     return out
 
 

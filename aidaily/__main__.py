@@ -517,7 +517,7 @@ def main(argv=None):
             return 0
     if args.cmd == "site":
         from . import site, status
-        out = site.build()
+        out = site.build(page_cards=True)
         try:
             status.write(out / "status")
         except Exception as e:  # noqa: BLE001  the news pages ship even if the status page cannot be made

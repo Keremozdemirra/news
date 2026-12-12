@@ -301,7 +301,7 @@ class Inventory(unittest.TestCase):
 
     def test_every_module_that_shoots_pages_is_drawn_or_explained(self):
         drawn = {"cards.py", "templates.py", "covers.py", "reelcard.py", "datacard.py", "site.py", "play.py", "shorts.py",
-                 "storycover.py", "storyfamily.py", "feedlayouts.py", "formats/fullbleed.py"}
+                 "storycover.py", "storyfamily.py", "feedlayouts.py", "formats/fullbleed.py", "pagecards.py"}
         shooters = set()
         for f in (ROOT / "aidaily").glob("*.py"):
             text = f.read_text()

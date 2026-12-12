@@ -18,6 +18,8 @@ an origin with a path (https://keremozdemir.de/news) puts everything under that 
   /about/ /standards/ /contact/ /impressum/ /privacy/ /404.html
   /feed.xml /weekly.xml /sitemap.xml /news-sitemap.xml /robots.txt
   /og/<id>.jpg           the 1200x630 link-preview image of an article, cut from its photo at build time
+  /og/page-<key>-<hash>.jpg  the link-preview image of a page that is not an article (aidaily/pagecards.py), and
+                         /og/page-cards.json, the list of them the next build may copy instead of drawing
 """
 import hashlib
 import html
@@ -631,6 +633,9 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
     styles and scripts name extra files of assets/ (views, paper, play / paper, play) loaded only by the pages that use them.
     ads: a page that may carry Google ads (the front page and articles); it does only while growth.adsense is on."""
     url = SITE + (canonical or path)  # canonical: a page that repeats another one (/paper/) points at the original
+    if image is None:  # a page that brings no image of its own gets its share card (pagecards.py) while a build runs
+        from . import pagecards
+        image = pagecards.plan(canonical or path, title, desc)
     img = ORIGIN + (image or DEFAULT_OG)
     tall = 675 if (image or "").startswith(f"{BASE}/og/card-") else OG_H  # the number of the day is 16:9 (datacard.H)
     og_dims = f'<meta property="og:image:width" content="{OG_W}"><meta property="og:image:height" content="{tall}">\n' \
@@ -1969,12 +1974,19 @@ def most_covered_block(shown, cos, n=5):
 from . import views  # noqa: E402 (imports this module, so only once it is loaded)
 
 
-def build(out=desk.HERE / "_site"):
+def build(out=desk.HERE / "_site", page_cards=False):
+    """Write the whole site into `out`. page_cards: also draw the share cards of the pages that are not articles
+    (pagecards.py). The command line asks for them; a test that builds a site does not, so it starts no browser for them
+    and its pages keep the default image."""
     out = Path(out)
     if out.exists():
         shutil.rmtree(out)
     for d in ("img", "og", "assets"):
         (out / d).mkdir(parents=True)
+    from . import pagecards
+    pagecards.stop()  # nothing planned by a build that died half way
+    if page_cards:
+        pagecards.start(out)  # planned as the pages are written, drawn at the end
     shutil.copytree(ASSETS / "fonts", out / "fonts")  # Libre Franklin and its OFL licence
     for f in ASSET_FILES:
         if (ASSETS / f).exists():
@@ -2105,6 +2117,7 @@ def build(out=desk.HERE / "_site"):
     issues = []
     for wk in sorted(weeks, reverse=True):
         top = sorted(weeks[wk], key=shared, reverse=True)[:10]
+        pagecards.register(f"/week/{wk}/", "Top 10", f"Week {wk[-2:]}, {wk[:4]}")   # the page's own heading and the line under it
         put(out, f"/week/{wk}/", page(f"Top 10 · {wk} · BoardRead", top_list(top, "Top 10", f"Week {wk[-2:]}, {wk[:4]}. Ranked by shares and saves, then news value.", "week"),
                                       f"The top ten stories of week {wk[-2:]}, {wk[:4]}.", f"/week/{wk}/", active="week"))
         sm.append((f"{SITE}/week/{wk}/", iso(max(p["published"] for p in weeks[wk]))))
@@ -2134,7 +2147,10 @@ def build(out=desk.HERE / "_site"):
     # E040: the explainers, from the series the build already holds; evergreen, so the sitemap gives them no date
     put(out, "/explain/", page("Explainers · BoardRead", explainers.index(BASE), "The official numbers behind the news: what each one is and who publishes it.", "/explain/"))
     sm.append((SITE + "/explain/", ""))
-    for slug, (q, *_rest) in explainers.EXPLAINERS.items():
+    for slug, (q, key, _words, text, *_rest) in explainers.EXPLAINERS.items():
+        # the card says what the number is, as the page does under its heading (the description would only repeat the
+        # question): the series' own sentence, or the explainer's first where the number is not one series
+        pagecards.register(f"/explain/{slug}/", q, markets.SERIES[key][4] if key in markets.SERIES else pagecards.first_sentence(text))
         put(out, f"/explain/{slug}/", page(f"{q} · BoardRead", explainers.page(slug, MARKETS, news, BASE, SITE), q, f"/explain/{slug}/"))
         sm.append((f"{SITE}/explain/{slug}/", ""))
     from . import rankingspage  # the data behind the ranking carousels (formats/ranking.py), one page each
@@ -2183,6 +2199,9 @@ def build(out=desk.HERE / "_site"):
         (out / "ads.txt").write_text(f"google.com, {desk.CONFIG['adsense_pub']}, DIRECT, f08c47fec0942fa0\n")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/news-sitemap.xml\n")
     (out / ".nojekyll").write_text("")
+    if page_cards:
+        made, lost, copied = pagecards.finish()
+        print(f"site: {made} page cards, {copied} of them copied from the live site" + (f"; {lost} more show the default image" if lost else ""))
     print(f"site: {len(shown)} articles, {len(weeks)} weeks -> {out}")
     size_report(out)
     return out

@@ -77,7 +77,12 @@ def build(out, sm, m):
     items = datasets(m)
     if not items:
         return 0
+    from . import pagecards
     for slug, ds, rows in items:
+        # the card: the title and the first three rows; the day the figures were read, unless the title already carries it
+        read = _day(ds["read"])
+        pagecards.register(f"/rankings/{slug}/", ds["title"], "" if read in ds["title"] else f"Figures read {read}",
+                           rows=[(r["name"], _figure(r, ds)) for r in rows])
         S.put(out, f"/rankings/{slug}/", S.page(f"{ds['title']} · BoardRead", page(slug, ds, rows),
                                                 f"{ds['title']}. {len(rows)} entries with their sources.", f"/rankings/{slug}/"))
         sm.append((f"{S.SITE}/rankings/{slug}/", ds["read"]))
