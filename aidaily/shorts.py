@@ -496,10 +496,31 @@ def metadata(post, credit, claim="", narrated=False):
     """The videos resource for insert. containsSyntheticMedia is set although the pictures are real: the text is
     written by AI, and the flag is the conservative choice (YouTube says it does not limit reach,
     support.google.com/youtube/answer/14328491)."""
-    tags = [x for x in (desk.lane(post), post.get("series", ""), post.get("topic"), "business news", "news") if x]
     return {"snippet": {"title": short_title(post, claim) or title(post), "description": description(post, credit, narrated), "categoryId": NEWS_CATEGORY,
-                        "tags": tags, "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+                        "tags": tags(post), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": _status()}
+
+
+TAGS_MAX, TAGS_CHARS = 12, 450  # YouTube takes 500 characters of tags in all, a tag with a space counting its quotes
+
+
+def tags(post):
+    """Topic tags from what the story names: the person, the company, the place, the other organisations, the topic,
+    the series, then the plain news tags, to at most TAGS_MAX (owner, 12 Dec 2026: 8 to 12 topic tags, filled by the
+    uploader, never by hand). Each once, case folded."""
+    names = [post.get("person"), post.get("company"), post.get("venue"), *(post.get("orgs") or [])[:4],
+             post.get("topic"), desk.lane(post), post.get("series"), "news", "business news", "world news", "BoardRead"]
+    out, seen = [], set()
+    for x in names:
+        x = re.sub(r"[<>,]", "", str(x or "")).strip()[:60]
+        if len(x) < 2 or x.lower() in seen:
+            continue
+        cost = len(x) + (2 if " " in x else 0) + 1
+        if len(out) >= TAGS_MAX or sum(len(t) + (2 if " " in t else 0) + 1 for t in out) + cost > TAGS_CHARS:
+            break
+        out.append(x)
+        seen.add(x.lower())
+    return out
 
 
 def _status():

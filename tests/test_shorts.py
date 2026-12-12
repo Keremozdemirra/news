@@ -398,5 +398,17 @@ class OutletsLine(unittest.TestCase):
         self.assertEqual(SH.outlets_line({}), "")
 
 
+class Tags(unittest.TestCase):
+    def test_topic_tags_from_the_story_each_once_within_youtube_s_limits(self):
+        """Owner, 12 Dec 2026: 8 to 12 topic tags, filled by the uploader."""
+        post = {"person": "Narendra Modi", "company": "", "venue": "Toronto", "orgs": ["Canada", "India", "canada"],
+                "topic": "Politics", "headlines": ["Modi arrives in Toronto"]}
+        got = SH.tags(post)
+        self.assertEqual(got[:5], ["Narendra Modi", "Toronto", "Canada", "India", "Politics"])
+        self.assertTrue(8 <= len(got) <= SH.TAGS_MAX)
+        self.assertEqual(len({t.lower() for t in got}), len(got))
+        self.assertLessEqual(sum(len(t) + (2 if " " in t else 0) + 1 for t in got), 500)
+
+
 if __name__ == "__main__":
     unittest.main()
