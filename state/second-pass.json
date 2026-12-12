@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T15:03:17+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T15:34:41+00:00",
-   "checked": 10,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T15:36:14+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T03:06:44+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T03:07:37+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
-   "headline": "Turkey's central bank holds interest rates",
-   "claim": "W",
-   "text": "Borrowers in Turkey face unchanged borrowing costs after last month's increase.",
-   "why": "sources give policy rate, not borrowers' actual costs",
-   "verdict": "line dropped",
-   "at": "2026-12-10T14:06:23+00:00"
-  },
   {
    "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
    "headline": "Turkey's central bank holds interest rates",
@@ -3764,6 +3755,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T02:35:00+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/news/12040/13622718/womens-world-cup-2027-draw-england-to-face-denmark-colombia-and-morocco-as-republic-of-ireland-face-usa-sweden-and-philippines",
+   "headline": "England drawn with Denmark, Colombia and Morocco at 2027 Women's World Cup",
+   "claim": "H",
+   "text": "England drawn with Denmark, Colombia and Morocco at 2027 Women's World Cup",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T03:07:37+00:00"
   }
  ]
 }

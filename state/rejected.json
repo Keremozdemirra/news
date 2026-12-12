@@ -1,14 +1,4 @@
 {
- "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss": {
-  "at": "2026-12-11T03:06:31+00:00",
-  "n": 2,
-  "why": "repeats recent headline R17"
- },
- "https://www.lemonde.fr/en/history/article/2026/12/11/sword-napoleon-carried-into-battle-on-his-path-to-emperor-sells-for-3-4-million-in-paris_6800919_157.html": {
-  "at": "2026-12-11T03:06:31+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.straitstimes.com/asia/se-asia/singapore-vehicles-with-unpaid-fines-to-be-barred-from-leaving-malaysia-from-jan-4": {
   "at": "2026-12-11T04:16:15+00:00",
   "n": 2,
@@ -290,7 +280,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/football/2026/dec/11/premier-league-team-news-predicted-lineups-for-weekend-action": {
-  "at": "2026-12-11T19:57:00+00:00",
+  "at": "2026-12-12T03:07:37+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -358,5 +348,10 @@
   "at": "2026-12-12T02:35:02+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/politics/xi-china-fourth-term-purges-analysis/": {
+  "at": "2026-12-12T03:06:47+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }
