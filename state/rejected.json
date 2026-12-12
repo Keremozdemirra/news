@@ -1,9 +1,4 @@
 {
- "https://businessday.ng/world/article/meet-gadi-eisenkot-the-ex-general-who-ended-netanyahus-19-year-political-dominance/": {
-  "at": "2026-12-10T23:38:06+00:00",
-  "n": 2,
-  "why": "repeats recent headline R3"
- },
  "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements": {
   "at": "2026-12-11T00:49:44+00:00",
   "n": 3,
@@ -358,5 +353,10 @@
   "at": "2026-12-11T22:51:02+00:00",
   "n": 1,
   "why": "does not fit its slot"
+ },
+ "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-spurs-vs-celtics-nba-cup-final-fury-vs-joshua-friday/": {
+  "at": "2026-12-12T00:39:33+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

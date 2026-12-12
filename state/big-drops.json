@@ -1,48 +1,4 @@
 {
- "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html": {
-  "at": "2026-12-10T15:16:04+00:00",
-  "first": "2026-12-10T00:27:36+00:00",
-  "headline": "Colombian president says drone targeted helicopter, killing a woman",
-  "why": "skip topic",
-  "newsrooms": 5,
-  "score": 10.23,
-  "dek": "The -armed drone crashed into a house in Pasto, killing a woman blocks from the landing pad, and Marco Rubio voiced concern.",
-  "person": "",
-  "company": ""
- },
- "https://www.cnbc.com/2026/12/10/luigi-mangione-state-murder-case.html": {
-  "at": "2026-12-10T17:36:41+00:00",
-  "first": "2026-12-10T16:22:29+00:00",
-  "headline": "Mangione's state murder case may proceed despite federal plea, judge rules",
-  "why": "select: skip topic 'murder'",
-  "newsrooms": 3,
-  "score": 10.27,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.bloomberg.com/news/videos/2026-12-10/mangione-faces-ny-trial-despite-federal-guilty-plea-video": {
-  "at": "2026-12-10T20:36:42+00:00",
-  "first": "2026-12-10T20:01:58+00:00",
-  "headline": "Mangione Must Face NY Murder Trial Despite Federal Guilty Plea",
-  "why": "select: skip topic 'Murder'",
-  "newsrooms": 3,
-  "score": 10.35,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.scmp.com/news/world/united-states-canada/article/3377656/don-mclean-who-wrote-masterpiece-eulogy-american-pie-dies-81": {
-  "at": "2026-12-10T23:04:29+00:00",
-  "first": "2026-12-10T23:04:29+00:00",
-  "headline": "Don McLean, singer of American Pie, dies at 81",
-  "why": "skip topic",
-  "newsrooms": 4,
-  "score": 9.58,
-  "dek": "McLean died Thursday of cardiac arrest from heart disease complications, his brand manager said, and he was in the Songwriters Hall of Fame.",
-  "person": "Don McLean",
-  "company": ""
- },
  "https://www.japantimes.co.jp/news/2026/12/11/japan/punch-monkey-dies/": {
   "at": "2026-12-11T10:11:46+00:00",
   "first": "2026-12-11T10:11:46+00:00",
@@ -72,6 +28,17 @@
   "why": "select: skip topic 'dies'",
   "newsrooms": 4,
   "score": 9.63,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss": {
+  "at": "2026-12-12T00:36:31+00:00",
+  "first": "2026-12-12T00:36:31+00:00",
+  "headline": "Punch the monkey dies in Japanese zoo",
+  "why": "select: skip topic 'dies'",
+  "newsrooms": 4,
+  "score": 8.91,
   "dek": "",
   "person": "",
   "company": ""

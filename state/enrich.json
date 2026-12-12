@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T00:21:24+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
-    "https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-10T00:56:43+00:00",
    "url": "https://www.koreaherald.com/article/10964995",
    "urls": [
@@ -415,8 +406,7 @@
     "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
     "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-11T01:17:14+00:00",
