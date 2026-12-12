@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T05:04:13+00:00",
-   "checked": 10,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T05:05:38+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,26 +1193,15 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T16:52:17+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-targets-criminal-use-of-cryptoassets-in-fresh-sanctions-push",
-   "headline": "UK starts a crackdown on criminals' use of cryptoassets to enforce sanctions",
-   "claim": "C",
-   "text": "UK starts crypto crackdown to enforce sanctions",
-   "why": "'crypto crackdown' drops that it targets criminals' use",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T17:40:36+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/stocks-fall-on-ai-financing-jitters-video",
-   "headline": "Stocks fall on AI financing worries and the risk of more Fed hikes",
-   "claim": "H",
-   "text": "Stocks fall on AI financing worries and the risk of more Fed hikes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T17:40:36+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-targets-criminal-use-of-cryptoassets-in-fresh-sanctions-push",
    "headline": "UK starts a crackdown on criminals' use of cryptoassets to enforce sanctions",
@@ -3766,6 +3749,24 @@
    "text": "Doctors in Gaza deliver baby from mother killed in Israeli strike",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-12T16:17:14+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+   "headline": "Gaza baby born by emergency caesarean",
+   "claim": "C",
+   "text": "Gaza baby delivered after Israeli strike kills parents",
+   "why": "adds parents' deaths, which H does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T16:52:17+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "headline": "Kalshi block trades concentrate in sports contracts",
+   "claim": "H",
+   "text": "A CNBC analysis found that most large Kalshi block trades were sports bets, with institutions using the platform to hedge risks tied to specific events.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T16:52:17+00:00"
   }
  ]
 }
