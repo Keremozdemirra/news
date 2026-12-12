@@ -1614,6 +1614,20 @@
    "models": {
     "claude-sonnet-5-5": 513
    }
+  },
+  "2026-12-12": {
+   "attempted": 8,
+   "rejected": 6,
+   "voice_rejected": 3,
+   "copied_cut": 3,
+   "rejected_by": {
+    "voice_tells": 3,
+    "fact_mismatch": 1,
+    "other": 2
+   },
+   "models": {
+    "claude-sonnet-5-5": 8
+   }
   }
  },
  "shorts": {}

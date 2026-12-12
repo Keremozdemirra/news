@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-12-0004-1",
+ "batch": "2026-12-12-0004",
+ "n": 1,
+ "created": "2026-12-12T00:05:17+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Arteta demands more from a faltering Arsenal side\n\nArsenal, Mikel Arteta · Sport\n\nArteta says the high standards at Arsenal are a monster the club made, while Liverpool's Iraola called his side's Chelsea display a red flag. Liverpool head coach Iraola did not like what he saw from his team and says the display at Chelsea was a red flag.\n\nEarlier on BoardRead: BoardRead's 4th report on Arsenal in seven days. On 2 Dec: Arteta says Arsenal are owed calls after Gyokeres handball backlash.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-12-0004-1\n\nSend this on if you follow Arsenal or Liverpool.\n\n#arsenal #mikelarteta #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers"
+ ],
+ "headlines": [
+  "Arteta demands more from a faltering Arsenal side"
+ ],
+ "share_for": "if you follow Arsenal or Liverpool",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Mikel Arteta 1 (6141592619).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Mikel Arteta 1 (6141592619).jpg",
+ "score": 7.556,
+ "figure": "",
+ "company": "Arsenal",
+ "ticker": null,
+ "person": "Mikel Arteta",
+ "person_role": "Spanish football manager, Arsenal manager",
+ "image_query": "Emirates Stadium",
+ "orgs": [],
+ "venue": "Emirates Stadium",
+ "logo_names": [],
+ "dek": "Arteta says the high standards at Arsenal are a monster the club made, while Liverpool's Iraola called his side's Chelsea display a red flag.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Liverpool head coach Iraola did not like what he saw from his team and says the display at Chelsea was a red flag.",
+ "supported": "c6b32ffb014e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-11T17:13:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-02-0020-1/",
+  "ref": "2026-12-02-0020-1",
+  "text": "BoardRead's 4th report on Arsenal in seven days. On 2 Dec: Arteta says Arsenal are owed calls after Gyokeres handball backlash."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers"
+ ],
+ "credit": "Photo: Ronnie Macdonald from Chelmsford, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Mikel Arteta 1 (6141592619).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ronnie Macdonald from Chelmsford, United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "Mikel Arteta 1 (6141592619).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Mikel_Arteta_1_%286141592619%29.jpg",
+  "title": "Mikel Arteta 1 (6141592619)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-12T00:05:17+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

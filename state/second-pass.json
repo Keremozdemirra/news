@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T12:00:33+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T12:35:39+00:00",
-   "checked": 8,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T12:39:11+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,43 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T00:03:00+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T00:04:41+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/indian-central-bank-issues-guidelines-financial-sector-ai-adoption-6694496",
-   "headline": "India's central bank issues AI guidelines for the financial sector",
-   "claim": "H",
-   "text": "India's central bank issues AI guidelines for the financial sector",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/doors-close-on-myanmar-after-genocide-ruling",
-   "headline": "UN's top court orders Myanmar to facilitate safe return of Rohingya",
-   "claim": "H",
-   "text": "The court told Myanmar to pay compensation, in a genocide ruling over the displaced Rohingya.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/10/ian-robertson-scotland-former-bbc-rugby-union-commentator-dies-aged-81",
-   "headline": "Former BBC rugby commentator Ian Robertson dies at 81",
-   "claim": "H",
-   "text": "Former BBC rugby commentator Ian Robertson dies at 81",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T12:09:27+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/society/japan-same-sex-marriage-hopes/",
-   "headline": "Japan high courts find gay marriage ban unconstitutional in five of six rulings",
-   "claim": "C",
-   "text": "Japan courts find gay marriage ban unconstitutional",
-   "why": "Drops 'five of six' qualifier, implying all courts ruled unconstitutional.",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T12:38:56+00:00"
-  },
   {
    "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
    "headline": "UK suspends visas for all Eritreans, a first for the Home Office",
@@ -3757,6 +3723,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-11T23:28:28+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
+   "headline": "Modi begins first Canada visit in more than a decade",
+   "claim": "H",
+   "text": "Modi begins first Canada visit in more than a decade",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T00:03:00+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "headline": "Supreme Court to weigh Trump-appointed prosecutors in New York and Nevada",
+   "claim": "H",
+   "text": "Supreme Court to weigh Trump-appointed prosecutors in New York and Nevada",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T00:03:00+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops-6709266",
+   "headline": "Wall Street closes mostly higher",
+   "claim": "H",
+   "text": "Stocks ended mostly higher and bonds gained as oil prices dropped.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T00:03:00+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
+   "headline": "Arteta demands more from a faltering Arsenal side",
+   "claim": "H",
+   "text": "Arteta says the high standards at Arsenal are a monster the club made, while Liverpool's Iraola called his side's Chelsea display a red flag.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T00:04:41+00:00"
   }
  ]
 }

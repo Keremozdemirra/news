@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T23:46:20+00:00",
-   "url": "https://www.straitstimes.com/business/companies-markets/sp-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes",
-   "urls": [
-    "https://www.straitstimes.com/business/companies-markets/sp-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-10T00:21:24+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
    "urls": [
