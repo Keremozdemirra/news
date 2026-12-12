@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-12-1353-2",
+ "batch": "2026-12-12-1353",
+ "n": 2,
+ "created": "2026-12-12T13:54:01+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Arsenal beat Everton in Women's Super League with four goals\n\nArsenal, Alessia Russo · Sport\n\nArsenal won away at Everton, scoring four, in their first match after Renee Slegers. Taylor Hinds scored an individual goal before Alessia Russo added a double.\n\nEarlier on BoardRead: BoardRead's 5th report on Arsenal in seven days. On 9 Dec: Arsenal leave William Saliba out of Real Madrid Champions League match.\n\nReported by BBC Sport; The Guardian.\nFull article and sources: boardread.news/s/2026-12-12-1353-2\n\nSend this on if you follow Arsenal or Everton.\n\n#arsenal #russo #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/11/womens-super-league-arsenal-melissa-clarke-reed-everton-tottenham-charlton"
+ ],
+ "headlines": [
+  "Arsenal beat Everton in Women's Super League with four goals"
+ ],
+ "share_for": "if you follow Arsenal or Everton",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.142,
+ "figure": "",
+ "company": "Arsenal",
+ "ticker": null,
+ "person": "Alessia Russo",
+ "person_role": "English footballer, Arsenal Women forward",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Arsenal won away at Everton, scoring four, in their first match after Renee Slegers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Taylor Hinds scored an individual goal before Alessia Russo added a double.",
+ "supported": "bc8b9c85a55c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-11T21:42:21+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-12T06:18:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-09-1936-1/",
+  "ref": "2026-12-09-1936-1",
+  "text": "BoardRead's 5th report on Arsenal in seven days. On 9 Dec: Arsenal leave William Saliba out of Real Madrid Champions League match."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/11/womens-super-league-arsenal-melissa-clarke-reed-everton-tottenham-charlton"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-12T13:54:01+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Alessia Russo 2023.jpg",
+  "kind": "person",
+  "why": [
+   "photo of Alessia Russo, whom the cover headline does not name"
+  ],
+  "at": "2026-12-12T13:54:15+00:00"
+ },
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

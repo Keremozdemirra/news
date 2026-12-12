@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T02:44:57+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T02:46:49+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T03:19:40+00:00",
    "checked": 5,
    "held": 4,
@@ -1199,27 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T13:51:48+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T13:52:31+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/college-football/story/_/id/50742166/baylor-dj-lagway-enter-transfer-portal-miss-bowl-game",
-   "headline": "Baylor QB DJ Lagway plans to enter transfer portal, will skip Texas Bowl",
-   "claim": "H",
-   "text": "The former five-star recruit would be changing schools for the third time, after starting at Florida and a career year at Baylor.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T16:26:19+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
-   "headline": "FCC Chair Carr expects more China tech products on Covered List",
-   "claim": "S2",
-   "text": "Reuters reported earlier that the additions will continue into next year.",
-   "why": "source says Carr is planning; copy says additions will continue",
-   "verdict": "line dropped",
-   "at": "2026-12-10T17:05:44+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/tata-sons-ipo-company-tells-rbi-it-will-list-within-180-days-of-shareholder-approval-amid-tata-trusts-opposition-11796918332516.html",
    "headline": "Tata Sons tells RBI it will list within 180 days of shareholder approval",
@@ -3767,6 +3749,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T13:18:39+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "headline": "Kalshi's block trades concentrate in sports contracts, CNBC analysis finds",
+   "claim": "H",
+   "text": "Kalshi's block trades concentrate in sports contracts, CNBC analysis finds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T13:51:48+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
+   "headline": "Van Dijk is a major doubt for Liverpool against Leeds",
+   "claim": "H",
+   "text": "A knee injury kept the defender out of Thursday's training, and Gravenberch, Mac Allister and Barcola are unavailable for the Leeds game.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T13:52:31+00:00"
   }
  ]
 }

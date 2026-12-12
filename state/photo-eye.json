@@ -1931,6 +1931,36 @@
    "why": "North Sea oil platform, a different region than Nigeria's upstream story.",
    "file": "Unocol Oil Production Platform P9 Horizon North Sea.jpg",
    "at": "2026-12-12T13:19:12+00:00"
+  },
+  "5d6f0d8de29bafbf8632": {
+   "ok": true,
+   "why": "Anfield Road beside Liverpool's stadium stand, with hoardings; the named ground and place",
+   "file": "Anfield Road, Liverpool (12969738395).jpg",
+   "at": "2026-12-12T13:52:43+00:00"
+  },
+  "14b33b947f2e38e36f81": {
+   "ok": true,
+   "why": "Basketball player in white Celtics #0 jersey dribbling; file title names Jayson Tatum, the story's subject.",
+   "file": "Jayson Tatum (cropped).jpg",
+   "at": "2026-12-12T13:53:17+00:00"
+  },
+  "3483d4b4808e27347423": {
+   "ok": true,
+   "why": "Portrait of Alessia Russo per file title, smiling in a Manchester United training jacket.",
+   "file": "Alessia Russo 2023.jpg",
+   "at": "2026-12-12T13:53:28+00:00"
+  },
+  "49813803f7b20d1be7bc": {
+   "ok": true,
+   "why": "Exterior of Hinkle Fieldhouse, the game venue named in the story, sign visible, with parked cars.",
+   "file": "Hinkle Fieldhouse Exterior.jpg",
+   "at": "2026-12-12T13:53:46+00:00"
+  },
+  "6a85e897024964eeb33e": {
+   "ok": false,
+   "why": "Brick Central Park Arsenal building in New York, unrelated to Arsenal football club.",
+   "file": "Central Park Arsenal jeh.JPG",
+   "at": "2026-12-12T13:54:08+00:00"
   }
  },
  "days": {
@@ -1945,8 +1975,8 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 34,
-   "refused": 15,
+   "calls": 39,
+   "refused": 16,
    "error": 0
   }
  }

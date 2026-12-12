@@ -1,26 +1,4 @@
 {
- "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan": {
-  "at": "2026-12-11T12:01:49+00:00",
-  "first": "2026-12-11T10:51:36+00:00",
-  "headline": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
-  "why": "select: skip topic 'dies'",
-  "newsrooms": 4,
-  "score": 9.41,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-11T12:36:58+00:00",
-  "first": "2026-12-11T12:36:58+00:00",
-  "headline": "Internet-famous monkey Punch dies aged one",
-  "why": "select: skip topic 'dies'",
-  "newsrooms": 4,
-  "score": 9.63,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss": {
   "at": "2026-12-12T01:46:38+00:00",
   "first": "2026-12-12T00:36:31+00:00",
@@ -33,12 +11,12 @@
   "company": ""
  },
  "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates": {
-  "at": "2026-12-12T10:56:30+00:00",
+  "at": "2026-12-12T13:51:16+00:00",
   "first": "2026-12-12T10:56:30+00:00",
-  "headline": "Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
-  "why": "select: skip topic 'injured'",
-  "newsrooms": 5,
-  "score": 10.15,
+  "headline": "Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live",
+  "why": "select: skip topic 'dead'",
+  "newsrooms": 4,
+  "score": 9.6,
   "dek": "",
   "person": "",
   "company": ""
