@@ -1757,6 +1757,18 @@
    "why": "Exterior of Bryant-Denny Stadium, Alabama's home ground, with fans walking toward it.",
    "file": "Bryant-Denny Stadium by Highsmith 01.jpg",
    "at": "2026-12-12T00:39:32+00:00"
+  },
+  "62cff8903f69a3943136": {
+   "ok": false,
+   "why": "Supreme Court of Canada building in Ottawa, not the U.S. Supreme Court.",
+   "file": "Supreme Court of Canada Facade.jpg",
+   "at": "2026-12-12T01:13:11+00:00"
+  },
+  "df363c9d9cde0ab4b7aa": {
+   "ok": true,
+   "why": "Supreme Court Building exterior with scaffolding and a crowd, the institution's own building",
+   "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+   "at": "2026-12-12T01:13:27+00:00"
   }
  },
  "days": {
@@ -1771,8 +1783,8 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 5,
-   "refused": 2,
+   "calls": 7,
+   "refused": 3,
    "error": 0
   }
  }

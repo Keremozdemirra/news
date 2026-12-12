@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T13:18:41+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T13:49:06+00:00",
-   "checked": 10,
-   "held": 8,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T13:49:47+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T01:12:53+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T01:14:18+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-   "headline": "Colombia's president says drone aimed at his helicopter killed a woman",
-   "claim": "H",
-   "text": "Colombia's president says drone aimed at his helicopter killed a woman",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T13:25:45+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
    "headline": "Europe could soon ban AI from firing workers",
@@ -3759,6 +3751,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T00:39:18+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "headline": "Supreme Court to weigh dispute over Trump-appointed prosecutors",
+   "claim": "H",
+   "text": "The justices will hear a fight over Trump's use of unconfirmed appointees to run U.S. attorneys' offices in New York and Nevada.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T01:12:53+00:00"
   }
  ]
 }

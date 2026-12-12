@@ -1,9 +1,4 @@
 {
- "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements": {
-  "at": "2026-12-11T00:49:44+00:00",
-  "n": 3,
-  "why": "same event as story 0"
- },
  "https://www.scmp.com/news/asia/southeast-asia/article/3377662/cancer-stricken-man-thanks-singapore-judge-leniency-over-vietjet-flight-theft": {
   "at": "2026-12-11T01:21:37+00:00",
   "n": 1,
@@ -357,6 +352,11 @@
  "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-spurs-vs-celtics-nba-cup-final-fury-vs-joshua-friday/": {
   "at": "2026-12-12T00:39:33+00:00",
   "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-for-fury-vs-joshua-boxing-spurs-vs-celtics-nba-cup-final/": {
+  "at": "2026-12-12T01:14:18+00:00",
+  "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
 }
