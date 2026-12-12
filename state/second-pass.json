@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T20:03:47+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T20:05:22+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T20:40:10+00:00",
    "checked": 8,
    "held": 4,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T08:31:47+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T08:32:12+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/article-dollarama-results-outlook-third-quarter-december-2026/",
-   "headline": "Dollarama raises full-year outlook",
-   "claim": "C",
-   "text": "Dollarama raises full-year outlook after profit rise",
-   "why": "Adds 'after profit rise' that headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T15:14:44+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-   "headline": "Colombian president says drone targeted helicopter, killing a woman",
-   "claim": "H",
-   "text": "The -armed drone crashed into a house in Pasto, killing a woman blocks from the landing pad, and Marco Rubio voiced concern.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T15:14:44+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/delhi-hc-overturns-part-of-vedanta-award-in-barmer-oil-block-dispute-11796911346719.html",
    "headline": "Delhi High Court sets aside part of Vedanta award",
@@ -3763,6 +3745,22 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T07:52:46+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3377705/why-niger-targeting-chinas-cnpc-sanctions-us5-billion-oil-stand",
+   "headline": "Niger's junta sanctions China's CNPC in $5 billion oil dispute",
+   "claim": "H",
+   "text": "Niger's junta sanctions China's CNPC in $5 billion oil dispute",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T08:31:47+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/nba-cup-final-hinkle-fieldhouse-indianapolis-indiana-celtics-spurs/",
+   "headline": "NBA Cup final moves from Las Vegas to Hinkle Fieldhouse in Indianapolis",
+   "claim": "H",
+   "text": "NBA Cup final moves from Las Vegas to Hinkle Fieldhouse in Indianapolis",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T08:32:12+00:00"
   }
  ]
 }
