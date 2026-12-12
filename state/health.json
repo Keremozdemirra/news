@@ -5,15 +5,13 @@
   "missed-instagram-slot": "2026-12-12T08:21:31+00:00",
   "strong-story-held": "2026-12-07T09:10:55+00:00",
   "silent-ig-stories": "2026-12-12T09:33:00+00:00",
-  "silent-fb-stories": "2026-12-12T09:33:00+00:00",
-  "live-verify-flaw": "2026-12-11T16:49:02+00:00",
-  "quality-drift": "2026-12-12T09:22:07+00:00"
+  "live-verify-flaw": "2026-12-11T16:49:02+00:00"
  },
  "issue": 65,
  "reported": [
   "live-verify-flaw",
   "missed-instagram-slot",
-  "quality-drift",
+  "silent-ig-stories",
   "strong-story-held",
   "trial-unavailable"
  ],
@@ -24,8 +22,6 @@
   "missed-instagram-slot": "Instagram feed slot 07:00 UTC passed with no feed post.",
   "strong-story-held": "8 strong stories are held and nothing on the story is out: 2026-12-11-2329-1 (11.1) 'OpenAI introduces GPT-6.3 Astra, its new flagship model': site page held back: empty body; 2026-12-11-0015-1 (10.1) 'Don McLean, singer of American Pie, dies at 81': site page held back: empty body; 2026-12-11-0905-1 (9.6) 'Indonesia elects Agriculture Minister Amran': photo \"Speaker and Deputy Speakers of the People's Consultative Assembly 2019-2024.jpg\" is not a news photo of the subject; voice: title cas; and 5 more.",
   "silent-ig-stories": "No story went out on Instagram for 4 hours (last 12 Dec 06:15 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 4 hours (last 12 Dec 06:15 UTC).",
-  "live-verify-flaw": "The live check found 1 copy on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-11-0455-1 on bluesky (edge_ink, mismatch, failed): delete confirmed but the copy is still readable: AppView still lists it. Trace: state/liveverify.json.",
-  "quality-drift": "Writer quality drift on 2026-12-12: the voice gate rejects 24% of the writer's output (23 of 96) against 12% over the previous 7 days. Writers that day: {'claude-sonnet-5-5': 14}"
+  "live-verify-flaw": "The live check found 1 copy on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-11-0455-1 on bluesky (edge_ink, mismatch, failed): delete confirmed but the copy is still readable: AppView still lists it. Trace: state/liveverify.json."
  }
 }
