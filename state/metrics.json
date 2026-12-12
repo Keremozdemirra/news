@@ -1024,6 +1024,89 @@
    "notes": {
     "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
    }
+  },
+  "2026-12-11": {
+   "at": "2026-12-11T23:01:43+00:00",
+   "platforms": {
+    "instagram": {
+     "posts": 6,
+     "followers": 17,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "threads": {
+     "posts": 8,
+     "followers": 2,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 20,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "facebook": {
+     "posts": 2,
+     "followers": null,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "bluesky": {
+     "posts": 8,
+     "followers": 10,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0
+    },
+    "telegram": {
+     "posts": 10,
+     "followers": 3,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 10,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "youtube": {
+     "posts": 4,
+     "narrated": 2,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "followers": null
+    }
+   },
+   "photo_repeat_share": 0.0,
+   "errors": {
+    "instagram": {
+     "count": 1,
+     "first": "instagram insights refused on https://graph.facebook.com: the token needs instagram_manage_insights (Instagram API with Unified/Facebook Login, graph.facebook.com), and the Instagram account must be a",
+     "refused": true
+    },
+    "facebook": {
+     "count": 1,
+     "first": "facebook followers: Meta answered {\"followers_count\": 0, \"fan_count\": 0} for the Page, which cannot be right for a Page that posts; the Page token may lack pages_read_engagement"
+    },
+    "youtube": {
+     "count": 2,
+     "first": "youtube videos: HTTP 400 · code 400 · API key not valid. Please pass a valid API key."
+    }
+   },
+   "notes": {
+    "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
+   }
   }
  },
  "writer": {
@@ -1518,18 +1601,69 @@
    ]
   },
   "2026-12-11": {
-   "attempted": 504,
-   "rejected": 351,
-   "voice_rejected": 131,
-   "copied_cut": 258,
+   "attempted": 513,
+   "rejected": 356,
+   "voice_rejected": 134,
+   "copied_cut": 263,
    "rejected_by": {
-    "voice_tells": 131,
-    "other": 186,
-    "fact_mismatch": 34,
+    "voice_tells": 134,
+    "other": 188,
+    "fact_mismatch": 35,
     "headline_copy": 6
    },
    "models": {
-    "claude-sonnet-5-5": 504
+    "claude-sonnet-5-5": 513
+   },
+   "posts": 64,
+   "held": 8,
+   "holds": {
+    "thin": 0,
+    "no_dek": 0,
+    "voice_tells": 2,
+    "gaps": 0,
+    "fact_mismatch": 0,
+    "copied_run": 0,
+    "headline_copy": 0
+   },
+   "shares": {
+    "thin": 0.0,
+    "no_dek": 0.0,
+    "voice_tells": 0.0312,
+    "gaps": 0.0,
+    "fact_mismatch": 0.0,
+    "copied_run": 0.0,
+    "headline_copy": 0.0
+   },
+   "median_report_words": 17.0,
+   "baseline": {
+    "posts": 364,
+    "shares": {
+     "thin": 0.0,
+     "no_dek": 0.0,
+     "voice_tells": 0.0055,
+     "gaps": 0.0,
+     "fact_mismatch": 0.0,
+     "copied_run": 0.0,
+     "headline_copy": 0.0
+    },
+    "median_report_words": 19.0
+   },
+   "alarms": [
+    "the voice gate rejects 26% of the writer's output (134 of 513) against 8% over the previous 7 days"
+   ]
+  },
+  "2026-12-12": {
+   "attempted": 18,
+   "rejected": 13,
+   "voice_rejected": 5,
+   "copied_cut": 8,
+   "rejected_by": {
+    "voice_tells": 5,
+    "fact_mismatch": 1,
+    "other": 7
+   },
+   "models": {
+    "claude-sonnet-5-5": 18
    }
   }
  },

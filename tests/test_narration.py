@@ -117,9 +117,11 @@ class Rotation(unittest.TestCase):
 
 
 class Credits(unittest.TestCase):
-    def test_a_tenth_left_and_room_for_the_script_or_silent(self):
+    def test_spent_to_the_end_while_the_script_fits(self):
+        """Owner, 11 Dec 2026: no reserve; the month's characters are spent while this script still fits (700 here)."""
         self.assertTrue(VO.credits_ok(SECRET, get=lambda: {"character_limit": 40000, "character_count": 7000}))
-        self.assertFalse(VO.credits_ok(SECRET, get=lambda: {"character_limit": 40000, "character_count": 36500}))
+        self.assertTrue(VO.credits_ok(SECRET, get=lambda: {"character_limit": 40000, "character_count": 36500}))
+        self.assertFalse(VO.credits_ok(SECRET, get=lambda: {"character_limit": 40000, "character_count": 39500}))
         self.assertTrue(VO.credits_ok(SECRET, get=lambda: 1 / 0))  # unreadable: the voice request decides
 
     def test_the_narrator_respects_the_guard_and_names_its_voice(self):

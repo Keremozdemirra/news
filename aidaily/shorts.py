@@ -609,7 +609,22 @@ def candidates():
         top = rows[:OWN_POOL]
         with_el = [p for p in top if ownshort.element(p)]
         rows = with_el + [p for p in top if p not in with_el] + rows[OWN_POOL:]
-    return rows
+    # a big story just in goes first, whatever the order above (owner, 11 Dec 2026)
+    return [p for p in rows if urgent(p)] + [p for p in rows if not urgent(p)]
+
+
+# Owner, 11 Dec 2026: an important story should not wait for the next window or the three-hour spacing. Fresh and scoring at least
+# growth.shorts_urgent_score on the voice selector's scale (7.8 was about one story a day over 4 to 11 Dec), it goes now: outside the
+# windows, after URGENT_SPACING minutes from the last Short, and up to URGENT_EXTRA over the day's count.
+URGENT_SPACING, URGENT_EXTRA = 60, 2
+
+
+def urgent(post):
+    from . import voiceplan
+    when = _dt(post.get("published")) if post.get("published") else None
+    if not when or when < desk.now() - timedelta(hours=float(cfg("shorts_urgent_hours", 3))):
+        return False
+    return voiceplan.score(post, 6)[0] >= float(cfg("shorts_urgent_score", 7.8))
 
 
 OWN_POOL = 3  # the element breaks ties among this many best candidates
@@ -803,13 +818,15 @@ def due():
     if desk.paused():
         return False, "paused"
     st = _state()
-    if not in_window():
+    first = (candidates() or [None])[0]
+    rush = bool(first and urgent(first))
+    if not in_window() and not rush:
         return False, "outside the posting windows"
-    if today_count(st) >= per_day():
+    if today_count(st) >= min(per_day() + (URGENT_EXTRA if rush else 0), HARD_CAP):
         return False, "daily cap reached"
     last = max((v.get("at", "") for v in st.get("attempted", {}).values()), default="")
     # the spacing floor plus a fixed 0..30 minutes drawn from the last upload, so Shorts do not land on a beat
-    wait = int(cfg("shorts_spacing_minutes", 180)) + desk.zlib.crc32(last.encode()) % 31 if last else 0
+    wait = (URGENT_SPACING if rush else int(cfg("shorts_spacing_minutes", 180)) + desk.zlib.crc32(last.encode()) % 31) if last else 0
     if last and _dt(last) > desk.now() - timedelta(minutes=wait):
         return False, "spacing"
     if not plan_next(st):

@@ -37,6 +37,16 @@ class Decide(unittest.TestCase):
         p = mock.patch.object(VP, "cap", return_value=2)
         p.start()
         self.addCleanup(p.stop)
+        # the selector's own rules, with the owner's spend switch off; the switch has its own test below
+        g = mock.patch.dict(desk.CONFIG, {"growth": {**desk.CONFIG.get("growth", {}), "shorts_voice_spend": False}})
+        g.start()
+        self.addCleanup(g.stop)
+
+    def test_with_the_spend_switch_every_short_takes_the_voice_until_the_day_cap(self):
+        """Owner, 11 Dec 2026: use the paid voice to the end of the credits, the free narration after."""
+        with mock.patch.dict(desk.CONFIG, {"growth": {**desk.CONFIG.get("growth", {}), "shorts_voice_spend": True}}):
+            self.assertTrue(VP.decide(NICHE, 6, 0, at(10), [BIG, MID, NICHE])["voiced"])
+            self.assertFalse(VP.decide(NICHE, 6, 2, at(10), [BIG])["voiced"])     # cap 2 here: used up
 
     def test_the_top_story_of_the_day_takes_a_voice_and_a_low_one_goes_silent(self):
         pool = [BIG, MID, NICHE]

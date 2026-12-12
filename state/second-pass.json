@@ -1,42 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T11:26:58+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T11:59:31+00:00",
-   "checked": 7,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T12:00:33+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T12:35:39+00:00",
-   "checked": 8,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T12:39:11+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T13:17:02+00:00",
-   "checked": 11,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T13:18:41+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,142 +1163,45 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T23:28:28+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-11T23:29:41+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T00:03:00+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T00:04:41+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T00:37:46+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T00:39:18+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481",
-   "headline": "European Parliament and Council agree on a digital euro framework",
-   "claim": "S1",
-   "text": "The Commission said the agreement was reached on Thursday.",
-   "why": "Source dates the agreement 10 Dec; never says Thursday.",
-   "verdict": "line dropped",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/10/bristol-myers-strikes-about-2-billion-deal-for-halia-therapeutics.html",
-   "headline": "Bristol Myers Squibb agrees to buy Halia Therapeutics for $1.8 billion",
-   "claim": "H",
-   "text": "Bristol Myers Squibb agrees to buy Halia Therapeutics for $1.8 billion",
-   "why": "Source says deal about $2 billion; $1.8B is cash only.",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-   "headline": "Drone aimed at Colombian president's helicopter kills a woman, he says",
-   "claim": "H",
-   "text": "Drone aimed at Colombian president's helicopter kills a woman, he says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows",
-   "headline": "ECB steps up review of banks' exposure to AI",
-   "claim": "H",
-   "text": "ECB steps up review of banks' exposure to AI",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
-  {
-   "url": "https://www.thenationalnews.com/future/technology/2026/12/10/meta-launches-muse-personal-ai-agent-in-the-uae/",
-   "headline": "Meta brings its Muse personal AI agent to the UAE",
-   "claim": "H",
-   "text": "Meta launched Muse in the UAE with local partners Careem, Carrefour, LuLu and Noon.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/blue-owl-drops-sale-stacks-asia-pacific-data-centers-bloomberg-news-reports-6696551",
-   "headline": "Blue Owl shelves Stack's Asia Pacific data center sale, Bloomberg says",
-   "claim": "H",
-   "text": "Blue Owl shelves Stack's Asia Pacific data center sale, Bloomberg says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/indian-central-bank-issues-guidelines-financial-sector-ai-adoption-6694496",
-   "headline": "India's central bank issues AI guidelines for the financial sector",
-   "claim": "H",
-   "text": "India's central bank issues AI guidelines for the financial sector",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/doors-close-on-myanmar-after-genocide-ruling",
-   "headline": "UN's top court orders Myanmar to facilitate safe return of Rohingya",
-   "claim": "H",
-   "text": "The court told Myanmar to pay compensation, in a genocide ruling over the displaced Rohingya.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T12:06:18+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/10/ian-robertson-scotland-former-bbc-rugby-union-commentator-dies-aged-81",
-   "headline": "Former BBC rugby commentator Ian Robertson dies at 81",
-   "claim": "H",
-   "text": "Former BBC rugby commentator Ian Robertson dies at 81",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T12:09:27+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/society/japan-same-sex-marriage-hopes/",
-   "headline": "Japan high courts find gay marriage ban unconstitutional in five of six rulings",
-   "claim": "C",
-   "text": "Japan courts find gay marriage ban unconstitutional",
-   "why": "Drops 'five of six' qualifier, implying all courts ruled unconstitutional.",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T12:38:56+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-   "headline": "UK suspends visas for all Eritreans, a first for the Home Office",
-   "claim": "H",
-   "text": "UK suspends visas for all Eritreans, a first for the Home Office",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T12:38:56+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html",
-   "headline": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
-   "claim": "H",
-   "text": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T12:38:56+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows",
-   "headline": "ECB widens its review of banks' exposure to the AI industry",
-   "claim": "H",
-   "text": "ECB widens its review of banks' exposure to the AI industry",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T12:38:56+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
-   "headline": "Europe could soon ban dismissals decided by AI",
-   "claim": "H",
-   "text": "Europe could soon ban dismissals decided by AI",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T12:38:56+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/10/leah-williamson-world-cup-2027-draw-ionesses-brazil",
-   "headline": "Leah Williamson says she wanted another World Cup",
-   "claim": "H",
-   "text": "The England captain missed the 2023 tournament injured, and the Lionesses learn their group opponents at Friday's draw in Rio.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T12:39:50+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
-   "headline": "NFL teams could clinch first playoff spots in Week 14",
-   "claim": "H",
-   "text": "NFL teams could clinch first playoff spots in Week 14",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T12:39:50+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
    "headline": "Colombia's president says drone aimed at his helicopter killed a woman",
@@ -3755,6 +3622,143 @@
    "text": "England drawn in Women's World Cup Group B with Denmark, Colombia, Morocco",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-11T22:50:40+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-polymarket-operators-to-pay-825000-osc-alleged-breach-ontario/",
+   "headline": "Polymarket operators pay $825,000",
+   "claim": "C",
+   "text": "Polymarket operators pay $825,000 over alleged breach",
+   "why": "Adds 'over alleged breach', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-11T23:28:28+00:00"
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "headline": "OpenAI introduces GPT-6.3 Astra, its new flagship model",
+   "claim": "H",
+   "text": "The new flagship model is pitched at users' hardest work.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T23:28:28+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
+   "headline": "Modi arrives in Toronto seeking a trade deal with Canada",
+   "claim": "H",
+   "text": "Modi arrives in Toronto seeking a trade deal with Canada",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T23:28:28+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/trump-pushes-holiday-truce-ahead-of-g20-video",
+   "headline": "Russia and Ukraine say they will back a holiday ceasefire",
+   "claim": "H",
+   "text": "Putin and Zelenskyy each spoke separately with Trump, who is backing a planned prisoner swap alongside short Christmas and New Year truces.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T23:28:28+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "headline": "Supreme Court to hear dispute over Trump's U.S. attorneys in New York, Nevada",
+   "claim": "H",
+   "text": "Supreme Court to hear dispute over Trump's U.S. attorneys in New York, Nevada",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-11T23:28:28+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-polymarket-operators-to-pay-825000-osc-alleged-breach-ontario/",
+   "headline": "Polymarket operators pay $825,000",
+   "claim": "H",
+   "text": "The payment settles an alleged breach of Ontario's advertising ban, after flyers for the prediction market were handed out at an April Blue Jays game.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-11T23:28:28+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
+   "headline": "Modi begins first Canada visit in more than a decade",
+   "claim": "H",
+   "text": "Modi begins first Canada visit in more than a decade",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T00:03:00+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "headline": "Supreme Court to weigh Trump-appointed prosecutors in New York and Nevada",
+   "claim": "H",
+   "text": "Supreme Court to weigh Trump-appointed prosecutors in New York and Nevada",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T00:03:00+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops-6709266",
+   "headline": "Wall Street closes mostly higher",
+   "claim": "H",
+   "text": "Stocks ended mostly higher and bonds gained as oil prices dropped.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T00:03:00+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
+   "headline": "Arteta demands more from a faltering Arsenal side",
+   "claim": "H",
+   "text": "Arteta says the high standards at Arsenal are a monster the club made, while Liverpool's Iraola called his side's Chelsea display a red flag.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T00:04:41+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "headline": "Supreme Court to weigh Trump-appointed prosecutors in New York and Nevada",
+   "claim": "C",
+   "text": "Supreme Court to weigh Trump-appointed prosecutors",
+   "why": "drops 'in New York and Nevada', broadening the claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T00:37:46+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
+   "headline": "Modi arrives in Toronto to seek trade deal with Canada",
+   "claim": "H",
+   "text": "Modi arrives in Toronto to seek trade deal with Canada",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T00:37:46+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "headline": "Supreme Court to weigh Trump-appointed prosecutors in New York and Nevada",
+   "claim": "H",
+   "text": "Supreme Court to weigh Trump-appointed prosecutors in New York and Nevada",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T00:37:46+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/2027-fifa-womens-world-cup-schedule-date-kickoff-times-every-match-brazil/",
+   "headline": "FIFA releases full schedule for 2027 Women's World Cup in Brazil",
+   "claim": "C",
+   "text": "FIFA releases 2027 Women's World Cup schedule",
+   "why": "drops 'full' from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T00:39:18+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/2027-fifa-womens-world-cup-schedule-date-kickoff-times-every-match-brazil/",
+   "headline": "FIFA releases full schedule for 2027 Women's World Cup in Brazil",
+   "claim": "H",
+   "text": "FIFA releases full schedule for 2027 Women's World Cup in Brazil",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T00:39:18+00:00"
+  },
+  {
+   "url": "https://www.espn.com/college-football/story/_/id/50755445/sources-alabama-targets-lsu-charlie-weis-jr-oc-job",
+   "headline": "Alabama hires LSU's Charlie Weis Jr. as offensive coordinator",
+   "claim": "H",
+   "text": "Weis Jr. has called plays for Lane Kiffin at three programs, and Alabama fired Ryan Grubb earlier this week.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T00:39:18+00:00"
   }
  ]
 }

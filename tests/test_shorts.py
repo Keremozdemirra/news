@@ -160,6 +160,15 @@ class Choice(Tmp):
         with mock.patch.dict(desk.CONFIG["growth"], {"shorts": False}):
             self.assertEqual(SH.due(), (False, "switch off"))
 
+    def test_a_big_fresh_story_skips_the_window_and_the_spacing(self):
+        """Owner, 11 Dec 2026: an important story goes now, not at the next window."""
+        self.good()
+        with mock.patch.object(SH, "in_window", return_value=False):
+            with mock.patch.object(SH, "urgent", return_value=False):
+                self.assertEqual(SH.due(), (False, "outside the posting windows"))
+            with mock.patch.object(SH, "urgent", return_value=True):
+                self.assertEqual(SH.due(), (True, ""))
+
     def test_candidates_follow_the_social_bar_and_licence(self):
         self.good("ok")
         self.good("sa", credit="Photo: X, CC BY-SA 4.0, via Wikimedia Commons", headlines=["Other one"])

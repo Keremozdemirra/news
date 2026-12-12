@@ -85,7 +85,8 @@ def ramp_level(st, now):
         d += timedelta(days=1)
     r["day"] = today
     r["error_days"] = [x for x in r["error_days"] if x >= f"{now - timedelta(days=10):%Y-%m-%d}"]
-    return min(int(r["level"]), ceiling())
+    # never under the start: a level stored before the start was raised (2 to 4 on 11 Dec 2026, one Reel for every Short) keeps it
+    return min(max(int(r["level"]), start_level()), ceiling())
 
 
 def mark_error(st, now, why=""):

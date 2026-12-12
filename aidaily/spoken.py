@@ -20,11 +20,19 @@ PROMPT = """You've just read this story and you're telling a friend about it, ou
 Use ONLY the facts in PUBLISHED; add nothing, guess nothing.
 
 How it should sound:
-- Open on the thing that happened, in your own words, with one concrete detail (a number, a name, a place).
-- Mix sentence lengths: a short one, then a longer one. Start one sentence with "And" or "But" if it fits.
-- Fold the source in once, lightly ("France's stats office says", "according to Bloomberg" is fine once).
+- The headline is on screen while you start. Open on the thing that happened in your own words, in twelve words or fewer,
+  with one concrete detail (a number, a name, a place). No later sentence says it again.
+- Mix sentence lengths: a short one, then a longer one.
+- "But" only for a real contrast and "And" only for a real addition; never as a habit.
+- Name who says a thing only where it is a claim or a figure someone stands behind, inside that sentence ("a US official
+  says", "a Reuters survey found"), once at most. Never hang a newsroom's name on the end of a sentence (", CNA reports.").
+- Never voice how the news was gathered: who was or was not allowed to speak, who was told, who gave a count, who declined
+  to comment. That is a reporter's note, not news.
 - Each sentence tells the listener something new. Never repeat or sum up a point already made, not even at the end.
-- End on the most interesting concrete fact, or on why it matters to someone if PUBLISHED says why.
+- End on what happens next (a vote, a date, a deadline, a decision) when PUBLISHED says it; otherwise on the consequence
+  for someone named. Never end on an aside.
+- Every sentence is complete, correct English a newsreader would say as written, and keeps PUBLISHED's exact meaning
+  (whose share a percentage is, who did what to whom).
 - 45 to 60 words, four or five sentences.
 
 Words: plain, specific verbs ("shrank", "jumped", "cut"), not "made more profit" or "saw growth".
@@ -73,6 +81,13 @@ STOCK = ["in a significant development", "in a major development", "this comes a
          "reported the figure", "the figure was reported", "according to the report", "the data shows", "the figure shows",
          "the numbers show", "the data show", "made more profit", "saw growth", "so the new figure", "which means"]
 BANNED = HUMANIZER + SLOPCHECK + STOCK
+# how the copy was sourced, which a listener does not need (SB7X5QSACKE ended on "That official wasn't authorized to speak
+# publicly." and said "A U.S. official gave that count.", 10 Dec 2026)
+REPORTING = re.compile(r"(?i)\b(?:(?:not|n't|wasn't|weren't) (?:been )?authori[sz]ed to (?:speak|discuss|comment)|condition of anonymity|"
+                       r"declined to comment|did(?: not|n't) (?:immediately )?respond to (?:a )?requests?|gave (?:that|the|this) (?:count|figure|number)|"
+                       r"(?:spoke|speaking) (?:on|under) condition|who described (?:that|the) meeting)\b")
+# ", CNA reports." / ", the Guardian reports." at the end of a sentence: the source as an afterthought (8-11 Dec 2026)
+TRAILING_SOURCE = re.compile(r",[\"\u201d]?\s+(?:the |The )?([A-Z][\w.&'-]*(?: (?:[A-Z][\w.&'-]*|in|of|and|de|du)){0,4}) (?:reports|reported|says|said)[.!]?[\"\u201d]?$")
 CONTRAST = re.compile(r"\bnot (?:just|only|merely)\b[^.]{1,60}\bbut\b|\bit'?s not [^.]{1,40}\. it'?s\b|"
                       r"[\w%)\"'],\s+not\s+(?!(?:yet|all|be|to|have|has|had|do|does|did|been|being|for|until|before|after|including|"
                       r"counting|least|long|even|every|one|a single|any|enough|available|known|immediately|clear|sure|because|since|"
@@ -209,9 +224,10 @@ def number_gaps(script, published, extra=""):
     return gaps
 
 
-def gate(script, facts, published, extra=""):
+def gate(script, facts, published, extra="", outlets=()):
     """The problems with a script, empty when it may be voiced. published: every word the script may stand on.
-    extra: text whose numbers the script may use too (the conversions of the published sums)."""
+    extra: text whose numbers the script may use too (the conversions of the published sums). outlets: the story's
+    newsrooms, which may not be hung on the end of a sentence (a person's ", Carney said." may)."""
     problems = []
     low = " " + _norm(script) + " "
     words = script.split()
@@ -244,6 +260,12 @@ def gate(script, facts, published, extra=""):
         if re.match(r"(?i)(?:it'?s |this is )?(?:according to|reported by|the figures? (?:came|come)|that'?s (?:from|according))\b", sent) \
                 or re.fullmatch(r"(?i)[A-Z][\w' ]{0,40} (?:says|said|reported|reports)(?: (?:it|this|so|that))?\.", sent):
             problems.append(f"a source credited in a sentence of its own: {sent[:60]}")
+    for sent in sents:
+        if REPORTING.search(sent):
+            problems.append(f"a reporter's note read as news: {sent[:60]}")
+        m = TRAILING_SOURCE.search(sent)
+        if m and _norm(m.group(1)).removeprefix("the ") in {_norm(o).removeprefix("the ") for o in outlets}:
+            problems.append(f"a newsroom hung on the end of a sentence: {sent[-50:]}")
     for m in re.finditer(r"(?i)(?:^|(?<=[\s,]))(\w+ )?point (?:one|two|three|four|five|six|seven|eight|nine)\b", script):
         if not m.group(1) or m.group(1).strip().lower() not in NUMBER_WORDS:
             problems.append(f"say 'zero point': {m.group(0).strip()!r}")
@@ -337,7 +359,9 @@ def write(post, ask=None, tries=5, variant=None):
         except ValueError:
             got = {}
         script, facts = (got.get("script") or "").strip(), got.get("facts") or []
-        problems = gate(script, facts, published_text(post), extra=conversions(published_text(post)))
+        problems = gate(script, facts, published_text(post), extra=conversions(published_text(post)), outlets=post.get("sources") or ())
+        if not problems:
+            problems = read_back(script, published_text(post), ask)
         if not problems:
             return script, []
         prompt += "\nYour last draft failed these checks; write it again:\n- " + "\n- ".join(problems) + "\n"
@@ -346,6 +370,40 @@ def write(post, ask=None, tries=5, variant=None):
         # on every Short of the day otherwise (8 Dec: 63 words against 62). Accuracy findings are never waived.
         return script, []
     return script, problems
+
+
+CHECK = """A newsreader will read SCRIPT aloud as a short news video. PUBLISHED is the only copy it may rest on.
+List every sentence of SCRIPT that
+- is not complete, grammatical English a newsreader would say exactly as written, or
+- says something PUBLISHED does not (a different actor, a share of a different group, a cause or a link PUBLISHED does not
+  draw), or
+- is a note on how the news was gathered rather than news.
+List only errors: a sentence a listener would hear as broken, or would come away believing something PUBLISHED does not say.
+Style, word choice and a pronoun whose referent a listener gets right are not errors.
+Return JSON only: {{"bad": [{{"sentence": "...", "why": "..."}}]}} with an empty list when every sentence is fine.
+
+SCRIPT:
+{script}
+
+PUBLISHED:
+{published}
+"""
+
+
+def read_back(script, published, ask):
+    """The second reading the rules cannot do: grammar and meaning. SB7X5QSACKE (10 Dec 2026) went out saying "And an
+    official in an affected state, says the U.S. Department of Labor, was told Wednesday." and a draft of the Tesla survey
+    said "thirty-three percent of them are against it" of the supporters. A reply without a list passes: the check is a
+    second pair of eyes, not a gate that can stop every voice when the model answers off format."""
+    raw = ask(CHECK.format(script=script, published=published))
+    m = re.search(r"\{.*\}", raw or "", re.S)
+    try:
+        bad = (json.loads(m.group(0)) if m else {}).get("bad")
+    except ValueError:
+        return []
+    if not isinstance(bad, list):
+        return []
+    return [f"read back: {str(b.get('why', ''))[:80]}: {str(b.get('sentence', ''))[:60]}" for b in bad if isinstance(b, dict)]
 
 
 def _near_miss(problem):

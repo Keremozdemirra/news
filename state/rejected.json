@@ -1,19 +1,4 @@
 {
- "https://www.koreaherald.com/article/10964995": {
-  "at": "2026-12-10T23:04:28+00:00",
-  "n": 3,
-  "why": "repeats recent headline R77"
- },
- "https://www.bloomberg.com/news/videos/2026-12-10/israel-s-eisenkot-unseats-netanyahu-as-prime-minister-video": {
-  "at": "2026-12-10T23:04:28+00:00",
-  "n": 3,
-  "why": "same event as story 0"
- },
- "https://businessday.ng/world/article/meet-gadi-eisenkot-the-ex-general-who-ended-netanyahus-19-year-political-dominance/": {
-  "at": "2026-12-10T23:38:06+00:00",
-  "n": 2,
-  "why": "repeats recent headline R3"
- },
  "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements": {
   "at": "2026-12-11T00:49:44+00:00",
   "n": 3,
@@ -115,9 +100,9 @@
   "why": "repeats recent headline R64"
  },
  "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2811": {
-  "at": "2026-12-11T17:04:34+00:00",
+  "at": "2026-12-11T23:28:54+00:00",
   "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
+  "why": "repeats recent headline R19"
  },
  "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live": {
   "at": "2026-12-11T15:39:19+00:00",
@@ -368,5 +353,10 @@
   "at": "2026-12-11T22:51:02+00:00",
   "n": 1,
   "why": "does not fit its slot"
+ },
+ "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-spurs-vs-celtics-nba-cup-final-fury-vs-joshua-friday/": {
+  "at": "2026-12-12T00:39:33+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

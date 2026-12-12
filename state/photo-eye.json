@@ -1715,6 +1715,48 @@
    "why": "Marine One on the White House South Lawn, the named place in the story",
    "file": "Marine One on the South Lawn of the White House.jpg",
    "at": "2026-12-11T22:49:51+00:00"
+  },
+  "0336b956d7759e668458": {
+   "ok": true,
+   "why": "Marine One helicopter on the White House South Lawn, the named place, clearly visible.",
+   "file": "Marine One on the South Lawn of the White House.jpg",
+   "at": "2026-12-11T23:28:51+00:00"
+  },
+  "47856c89ef86e0ca57c2": {
+   "ok": true,
+   "why": "Street beside Anfield stadium, Liverpool's ground, named in the story; plain but correct.",
+   "file": "Anfield Road, Liverpool (12969738395).jpg",
+   "at": "2026-12-11T23:29:54+00:00"
+  },
+  "27ddbed7e079f0ab397f": {
+   "ok": false,
+   "why": "CIA anniversary medallion in a case, an obscure commemorative object, not the NYSE building or trading.",
+   "file": "Medallion commemorating observance of CIA's 65 anniversary at the New York Stock Exchange - Flickr - The Central Intelligence Agency.jpg",
+   "at": "2026-12-12T00:03:09+00:00"
+  },
+  "033fbb87bd1a50974f77": {
+   "ok": true,
+   "why": "New York Stock Exchange building facade with columns and flags, the institution's own building",
+   "file": "New York Stock Exchange (10197531115).jpg",
+   "at": "2026-12-12T00:03:14+00:00"
+  },
+  "b19a8ece26dd6accc3fe": {
+   "ok": true,
+   "why": "Arsenal player taking a corner at the Emirates, matching file title Mikel Arteta",
+   "file": "Mikel Arteta 1 (6141592619).jpg",
+   "at": "2026-12-12T00:04:50+00:00"
+  },
+  "7df0384e43b21ea54a95": {
+   "ok": false,
+   "why": "Fisheye shot of generic data center server racks with a technician, unrelated to OpenAI.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-12T00:38:00+00:00"
+  },
+  "f54ab40cc2f60d1f7475": {
+   "ok": true,
+   "why": "Exterior of Bryant-Denny Stadium, Alabama's home ground, with fans walking toward it.",
+   "file": "Bryant-Denny Stadium by Highsmith 01.jpg",
+   "at": "2026-12-12T00:39:32+00:00"
   }
  },
  "days": {
@@ -1724,8 +1766,13 @@
    "error": 9
   },
   "2026-12-11": {
-   "calls": 199,
+   "calls": 201,
    "refused": 92,
+   "error": 0
+  },
+  "2026-12-12": {
+   "calls": 5,
+   "refused": 2,
    "error": 0
   }
  }
