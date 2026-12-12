@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T09:04:03+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T09:05:14+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,17 +1193,15 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T21:52:01+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
-   "headline": "SEC moves to ease Wall Street record-keeping rules on messaging apps",
-   "claim": "H",
-   "text": "SEC moves to ease Wall Street record-keeping rules on messaging apps",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T20:05:22+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-10/looking-for-clear-answers-from-lutnick-on-nvidia-budd-video",
    "headline": "Sen. Budd wants clear answers from Lutnick on Nvidia export controls",
@@ -3764,6 +3756,15 @@
    "text": "Nepal beat Jersey by three wickets in World Cup qualifier",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-12T21:17:47+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50762482/man-city-chelsea-premier-league",
+   "headline": "Levi Colwill own goal gives Manchester City 3-3 draw with Chelsea",
+   "claim": "S1",
+   "text": "Manchester City hosted Chelsea in a Premier League match at Etihad Stadium.",
+   "why": "Sources give venue, not that City were hosts.",
+   "verdict": "line dropped",
+   "at": "2026-12-12T21:52:01+00:00"
   }
  ]
 }

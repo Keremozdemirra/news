@@ -2033,6 +2033,12 @@
    "why": "Official portrait of the president named in the story, in a suit with flag pin.",
    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
    "at": "2026-12-12T21:16:54+00:00"
+  },
+  "ec3fb9a66def6fd29c20": {
+   "ok": true,
+   "why": "Wide view of a packed Etihad Stadium during a match, Manchester City's home ground.",
+   "file": "Etihad Stadium.jpg",
+   "at": "2026-12-12T21:52:22+00:00"
   }
  },
  "days": {
@@ -2047,7 +2053,7 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 51,
+   "calls": 52,
    "refused": 19,
    "error": 0
   }
