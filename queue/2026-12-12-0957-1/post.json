@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-12-0957-1",
+ "batch": "2026-12-12-0957",
+ "n": 1,
+ "created": "2026-12-12T09:57:41+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia's East Coast Rail Link makes its first trip\n\nEast Coast Rail Link · Business\n\nThe China-financed, US$18 billion line, once cancelled, will first run between Gombak near Kuala Lumpur and Kota Bharu in Kelantan. The Straits Times calls the project Malaysia's first major railway construction since independence.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-12-0957-1\n\nSend this on if you track China-financed rail in Malaysia.\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/malaysia-east-coast-rail-link-begin-operations-6711826"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/malaysia-east-coast-rail-link-begin-operations-6711826",
+  "https://www.straitstimes.com/asia/se-asia/malaysias-new-china-financed-railway-east-coast-rail-link-launches-maiden-journey"
+ ],
+ "headlines": [
+  "Malaysia's East Coast Rail Link makes its first trip"
+ ],
+ "share_for": "if you track China-financed rail in Malaysia",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.017,
+ "figure": "$18B",
+ "company": "East Coast Rail Link",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "East Coast Rail Link train",
+ "orgs": [
+  "East Coast Rail Link"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The China-financed, US$18 billion line, once cancelled, will first run between Gombak near Kuala Lumpur and Kota Bharu in Kelantan.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Straits Times calls the project Malaysia's first major railway construction since independence.",
+ "supported": "4567b58c9db4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-12T08:00:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-12T08:59:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 23,
+    "s": "18 billion",
+    "quote": "Once cancelled, Malaysia's US$18 billion East Coast Rail Link takes maiden trip.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/asia/malaysia-east-coast-rail-link-begin-operations-6711826",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/malaysia-east-coast-rail-link-begin-operations-6711826",
+  "https://www.straitstimes.com/asia/se-asia/malaysias-new-china-financed-railway-east-coast-rail-link-launches-maiden-journey"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-12T09:57:41+00:00",
+ "story": ""
+}
