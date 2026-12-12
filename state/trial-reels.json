@@ -44,7 +44,7 @@
    "permalink": "https://www.instagram.com/reel/DgtEnuiBp7G/",
    "published": "2026-12-08T22:25:17+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-11T14:37:16+00:00"
+   "metrics_at": "2026-12-12T06:07:32+00:00"
   },
   {
    "id": "2026-12-09-0611-trial-2026-12-08-2000-2",
@@ -132,7 +132,7 @@
    "permalink": "https://www.instagram.com/reel/Dguzottv0Y1/",
    "published": "2026-12-09T14:35:19+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-11T06:26:12+00:00"
+   "metrics_at": "2026-12-12T06:07:32+00:00"
   },
   {
    "id": "2026-12-10-0601-trial-2026-12-10-0356-1",
@@ -354,7 +354,7 @@
    "permalink": "https://www.instagram.com/reel/DgxsBBiBr7y/",
    "published": "2026-12-10T17:26:25+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-11T06:26:12+00:00"
+   "metrics_at": "2026-12-12T06:07:32+00:00"
   },
   {
    "id": "2026-12-11-0611-trial-2026-12-10-1849-1",
@@ -496,7 +496,88 @@
    "mode": "normal",
    "media_id": "18065143736582039",
    "permalink": "https://www.instagram.com/reel/Dgz9dSEKHbX/",
-   "published": "2026-12-11T14:37:16+00:00"
+   "published": "2026-12-11T14:37:16+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-12T06:07:32+00:00"
+  },
+  {
+   "id": "2026-12-12-0602-trial-2026-12-11-1920-1",
+   "post": "2026-12-11-1920-1",
+   "built": "2026-12-12T06:02:06+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.4,
+    "parts": {
+     "importance": 3.0,
+     "audience": 2.4
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Senate advances House stopgap bill ahead of midnight shutdown deadline\n\nHouse · Politics\n\nThe House already passed the temporary spending measure, and the full Senate still has to vote on it, with a final vote expected later today. A disruptive government shutdown is less likely after the vote.\n\nEarlier on BoardRead: BoardRead's 8th report on House in seven days. On 9 Dec: House votes 344-74 to fund the government through March 19.\n\nReported by Bloomberg; The Guardian.\nFull article and sources: boardread.news/s/2026-12-11-1920-1\nPhotos: Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; dbking, CC BY 2.0, via Wikimedia Commons, edited; Jomar Thomas jmrthms, CC0, via Wikimedia Commons; CaptMikey9, CC BY 2.0, via Wikimedia Commons, edited; Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons, edited; USCapitol, Public domain, via Wikimedia Commons. Archive photos from before this event. Voice: AI.\n\nSend this on if you depend on federal government funding.\n\n#house #senate #politics\n\nWritten by AI from named newsrooms.",
+   "seconds": 18.37,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 18.37,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.48,
+      0
+     ],
+     [
+      2.48,
+      5.39,
+      1
+     ],
+     [
+      5.39,
+      7.31,
+      2
+     ],
+     [
+      7.31,
+      9.75,
+      3
+     ],
+     [
+      9.75,
+      12.4,
+      4
+     ],
+     [
+      12.4,
+      15.31,
+      5
+     ],
+     [
+      15.31,
+      18.37,
+      6
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "photo:pic3.jpg",
+     "photo:pic4.jpg",
+     "photo:pic5.jpg",
+     "photo:pic6.jpg"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-12T06:07:32+00:00",
+   "mode": "normal",
+   "media_id": "17950567881364005",
+   "permalink": "https://www.instagram.com/reel/Dg1n5vkB1_S/",
+   "published": "2026-12-12T06:07:32+00:00"
   }
  ],
  "set_aside": {
