@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T08:29:15+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T08:30:05+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T09:04:03+00:00",
    "checked": 5,
    "held": 2,
@@ -1199,27 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T21:16:40+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T21:17:47+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/looking-for-clear-answers-from-lutnick-on-nvidia-budd-video",
-   "headline": "Sen. Budd wants clear answers from Lutnick on Nvidia export controls",
-   "claim": "S2",
-   "text": "Budd talked about congressional measures to prevent a government shutdown.",
-   "why": "Shutdown remarks concern a different event than the Lutnick headline",
-   "verdict": "line dropped",
-   "at": "2026-12-10T20:05:22+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-federal-crime-taskforce-us-cities",
-   "headline": "Trump signs order seeking harsher sentences for minors after subway killing",
-   "claim": "S4",
-   "text": "Trump says a recent call with Chinese leader Xi Jinping covered travel for the family of a Chinese chef killed in a subway beating.",
-   "why": "Xi call is a different event from the order",
-   "verdict": "line dropped",
-   "at": "2026-12-10T20:05:22+00:00"
-  },
   {
    "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
    "headline": "SEC moves to ease Wall Street record-keeping rules on messaging apps",
@@ -3765,6 +3747,23 @@
    "text": "White House says Trump will sign Vietnam trade deal at G20 Monday",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-12T20:41:35+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o?at_medium=RSS&at_campaign=rss",
+   "headline": "Nepal beat Jersey by three wickets in World Cup qualifier",
+   "claim": "C",
+   "text": "Nepal beat Jersey by three wickets in qualifier",
+   "why": "drops 'World Cup' from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T21:17:47+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o?at_medium=RSS&at_campaign=rss",
+   "headline": "Nepal beat Jersey by three wickets in World Cup qualifier",
+   "claim": "H",
+   "text": "Nepal beat Jersey by three wickets in World Cup qualifier",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T21:17:47+00:00"
   }
  ]
 }
