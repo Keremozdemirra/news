@@ -30,5 +30,4 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          THUMB_ONLY: _K-2YNIDfj0  # canada-spies is uploaded; this run only retries its thumbnail
         run: python3 scripts/long_upload.py in/video.mp4 in/yt_meta.json in/thumbnail.jpg
