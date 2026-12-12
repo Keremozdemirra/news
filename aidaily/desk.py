@@ -5274,6 +5274,9 @@ def nothing_sent_report(names, before):
                 why["below its score floor" if name in WEB_SOCIAL + ("facebook",) else "site-only story"] += 1
             elif p.get("status") == "web" and name == "facebook" and not facebook_needs_web():
                 why["site-only story (the Page is at its minimum)"] += 1
+            elif p.get("status") == "published" and _stamp(p["published"]) + timedelta(minutes=mirror_delay(name, p)) > t:
+                # 12 Dec 2026: an Instagram post inside its mirror delay read as "eligible, not picked" and looked like a fault
+                why["waiting its delay after Instagram"] += 1
             else:
                 why["eligible, not picked this run"] += 1
         out[name] = dict(why)
