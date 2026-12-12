@@ -1,9 +1,4 @@
 {
- "https://www.straitstimes.com/asia/se-asia/singapore-vehicles-with-unpaid-fines-to-be-barred-from-leaving-malaysia-from-jan-4": {
-  "at": "2026-12-11T04:16:15+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.scmp.com/news/asia/southeast-asia/article/3377689/singapore-registered-vehicles-unpaid-fines-be-barred-leaving-malaysia": {
   "at": "2026-12-11T18:10:38+00:00",
   "n": 3,
@@ -353,5 +348,15 @@
   "at": "2026-12-12T03:06:47+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.straitstimes.com/asia/east-asia/xis-trump-card-play-nice-with-donald-trump-and-tune-out-washington": {
+  "at": "2026-12-12T04:17:00+00:00",
+  "n": 2,
+  "why": "repeats recent headline R43"
+ },
+ "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers": {
+  "at": "2026-12-12T04:17:21+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
