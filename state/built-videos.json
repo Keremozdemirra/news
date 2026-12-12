@@ -981,5 +981,78 @@
    ],
    "silent_build": false
   }
+ },
+ "2026-12-11-2031-2": {
+  "file": "2026-12-12-1251-trial-2026-12-11-2031-2/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-12T12:55:01+00:00",
+  "design": "d-6318850348",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 18.19,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.75,
+    "parts": {
+     "importance": 2.35,
+     "audience": 2.4,
+     "pictures": -1.0
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: aparlette, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: m01229, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: aparlette, CC BY 2.0, via Wikimedia Commons. Edited | Photo: m01229, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     3.06,
+     0
+    ],
+    [
+     3.06,
+     5.78,
+     1
+    ],
+    [
+     5.78,
+     8.18,
+     4
+    ],
+    [
+     8.18,
+     11.02,
+     1
+    ],
+    [
+     11.02,
+     14.59,
+     5
+    ],
+    [
+     14.59,
+     18.19,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "card:Wes Moore signed the order",
+    "photo:pic1.jpg",
+    "card:And Bloomberg reports the count has grown to at least twenty-five",
+    "photo:pic0.jpg"
+   ],
+   "silent_build": false
+  }
  }
 }

@@ -44,7 +44,7 @@
    "permalink": "https://www.instagram.com/reel/DgtEnuiBp7G/",
    "published": "2026-12-08T22:25:17+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-12T06:07:32+00:00"
+   "metrics_at": "2026-12-12T12:55:09+00:00"
   },
   {
    "id": "2026-12-09-0611-trial-2026-12-08-2000-2",
@@ -132,7 +132,7 @@
    "permalink": "https://www.instagram.com/reel/Dguzottv0Y1/",
    "published": "2026-12-09T14:35:19+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-12T06:07:32+00:00"
+   "metrics_at": "2026-12-12T12:55:09+00:00"
   },
   {
    "id": "2026-12-10-0601-trial-2026-12-10-0356-1",
@@ -354,7 +354,7 @@
    "permalink": "https://www.instagram.com/reel/DgxsBBiBr7y/",
    "published": "2026-12-10T17:26:25+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-12T06:07:32+00:00"
+   "metrics_at": "2026-12-12T12:55:09+00:00"
   },
   {
    "id": "2026-12-11-0611-trial-2026-12-10-1849-1",
@@ -654,12 +654,89 @@
    "mode": "normal",
    "media_id": "18203889235390798",
    "permalink": "https://www.instagram.com/reel/Dg1_TEAv7qN/",
-   "published": "2026-12-12T09:31:59+00:00"
+   "published": "2026-12-12T09:31:59+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-12T12:55:09+00:00"
+  },
+  {
+   "id": "2026-12-12-1251-trial-2026-12-11-2031-2",
+   "post": "2026-12-11-2031-2",
+   "built": "2026-12-12T12:51:22+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.75,
+    "parts": {
+     "importance": 2.35,
+     "audience": 2.4,
+     "pictures": -1.0
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Maryland declares state of emergency\n\nMaryland · Politics\n\nGov. Wes Moore signed the order after cyberattacks this week hit unemployment sites in Maryland and more than 20 other states. The count of affected states grew to at least 25, and some people attributed the attacks to artificial intelligence.\n\nReported by Bloomberg; The New York Times.\nFull article and sources: boardread.news/s/2026-12-11-2031-2\nPhotos: aparlette, CC BY 2.0, via Wikimedia Commons, edited; m01229, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\n#maryland #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 18.19,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 18.19,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.06,
+      0
+     ],
+     [
+      3.06,
+      5.78,
+      1
+     ],
+     [
+      5.78,
+      8.18,
+      4
+     ],
+     [
+      8.18,
+      11.02,
+      1
+     ],
+     [
+      11.02,
+      14.59,
+      5
+     ],
+     [
+      14.59,
+      18.19,
+      0
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "card:Wes Moore signed the order",
+     "photo:pic1.jpg",
+     "card:And Bloomberg reports the count has grown to at least twenty-five",
+     "photo:pic0.jpg"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-12T12:55:09+00:00",
+   "mode": "normal",
+   "media_id": "18109176746343850",
+   "permalink": "https://www.instagram.com/reel/Dg2WjEuvDrG/",
+   "published": "2026-12-12T12:55:09+00:00"
   }
  ],
  "set_aside": {
   "2026-12-08-1400-1": "2026-12-08T20:08:50+00:00",
-  "2026-12-10-2304-1": "2026-12-11T06:11:57+00:00"
+  "2026-12-10-2304-1": "2026-12-11T06:11:57+00:00",
+  "2026-12-11-1956-2": "2026-12-12T12:51:22+00:00"
  },
  "pending": null,
  "refused": {
