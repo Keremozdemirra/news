@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T15:36:14+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T16:16:21+00:00",
    "checked": 6,
    "held": 2,
@@ -1199,18 +1193,15 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T03:42:40+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
-   "headline": "Turkey's central bank holds interest rates",
-   "claim": "C",
-   "text": "Turkey's central bank holds rates after reserves drop",
-   "why": "adds 'after reserves drop', which H does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T14:06:23+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/article-dollarama-results-outlook-third-quarter-december-2026/",
    "headline": "Dollarama raises full-year outlook",
@@ -3763,6 +3754,15 @@
    "text": "England drawn with Denmark, Colombia and Morocco at 2027 Women's World Cup",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-12T03:07:37+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/2027-fifa-womens-world-cup-schedule-date-kickoff-times-every-match-brazil/",
+   "headline": "FIFA releases the full schedule for the 2027 Women's World Cup in Brazil",
+   "claim": "H",
+   "text": "The schedule lists dates and kickoff times for every match, and Zanara has been unveiled as the tournament's mascot.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T03:42:40+00:00"
   }
  ]
 }

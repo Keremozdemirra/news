@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-12-0343-1",
+ "batch": "2026-12-12-0343",
+ "n": 1,
+ "created": "2026-12-12T03:43:29+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "FIFA releases the full schedule for the 2027 Women's World Cup in Brazil\n\nFIFA Women's World Cup · Sport\n\nThe schedule lists dates and kickoff times for every match, and Zanara has been unveiled as the tournament's mascot.\n\nReported by CBS Sports; ESPN.\nFull article and sources: boardread.news/s/2026-12-12-0343-1\n\nSend this on if you plan to travel to Brazil for the tournament.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/soccer/news/2027-fifa-womens-world-cup-schedule-date-kickoff-times-every-match-brazil/"
+ ],
+ "links": [
+  "https://www.cbssports.com/soccer/news/2027-fifa-womens-world-cup-schedule-date-kickoff-times-every-match-brazil/",
+  "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027"
+ ],
+ "headlines": [
+  "FIFA releases the full schedule for the 2027 Women's World Cup in Brazil"
+ ],
+ "share_for": "if you plan to travel to Brazil for the tournament",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.176,
+ "figure": "",
+ "company": "FIFA Women's World Cup",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The schedule lists dates and kickoff times for every match, and Zanara has been unveiled as the tournament's mascot.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "b4849be5db49",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-11T23:52:15+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-12T00:27:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cbssports.com/soccer/news/2027-fifa-womens-world-cup-schedule-date-kickoff-times-every-match-brazil/",
+  "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-12T03:43:29+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
