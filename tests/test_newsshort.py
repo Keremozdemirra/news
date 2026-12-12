@@ -642,9 +642,6 @@ class Voice(unittest.TestCase):
         self.assertIn("\u2019", N.headline_layer("It's here", "World"))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 class MotionFrames(unittest.TestCase):
     def test_a_moving_card_draws_one_frame_per_video_frame(self):
         """Owner, 12 Dec 2026: the Toronto map zoom stepped (14 drawings over 2 s at 30 fps). Every moving card draws count*FPS frames."""
@@ -655,3 +652,26 @@ class MotionFrames(unittest.TestCase):
         src = inspect.getsource(N)
         self.assertNotRegex(src, r"steps(, count)? = 14\b")
 
+
+class SamePlace(unittest.TestCase):
+    def test_pictures_of_one_place_in_a_row_become_one_beat(self):
+        """Owner, 12 Dec 2026: four Capitol photos in a row, each at its own scale, read as the building zooming in and out."""
+        from aidaily import newsshort as N
+        pics = [{"place": "United States Senate"}, {"place": "United States Senate"}, {"who": "Chuck Schumer", "place": "United States Senate"},
+                {"place": "United States Senate"}]
+        plan = [{"pic": 0, "t0": 0, "t1": 2.5}, {"pic": 1, "t0": 2.5, "t1": 5.0}, {"pic": 2, "t0": 5.0, "t1": 7.0}, {"pic": 3, "t0": 7.0, "t1": 9.0}]
+        out = N.merge_runs(plan, pics)
+        self.assertEqual([(s["pic"], s["t0"], s["t1"]) for s in out], [(0, 0, 5.0), (2, 5.0, 7.0), (3, 7.0, 9.0)])
+        self.assertEqual(len(N.merge_runs(plan)), 4)  # without the pictures, only the same picture merges
+
+    def test_a_run_of_one_place_stays_within_the_cap(self):
+        from aidaily import newsshort as N
+        pics = [{"place": "Capitol"}] * 4
+        plan = [{"pic": i, "t0": 2.5 * i, "t1": 2.5 * (i + 1)} for i in range(4)]
+        out = N.merge_runs(plan, pics)
+        self.assertTrue(all(s["t1"] - s["t0"] <= N.SAME_PLACE_MAX for s in out))
+        self.assertEqual(len(out), 2)
+
+
+if __name__ == "__main__":
+    unittest.main()

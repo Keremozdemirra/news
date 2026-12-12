@@ -355,9 +355,10 @@ class Voice(unittest.TestCase):
                 mock.patch.object(voice, "credits_ok", return_value=False), mock.patch.object(A, "cfg", return_value=2), \
                 mock.patch.object(shorts, "_state", return_value={"attempted": {}}), mock.patch.object(A.desk, "STATE", Path(t)):
             self.assertFalse(A.voice_wanted())
-        with mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
+        # an empty state folder: the live trial-reels.json counts today's voiced Reels and filled the cap on a busy day (12 Dec 2026)
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
                 mock.patch.object(voice, "credits_ok", return_value=True), mock.patch.object(A, "cfg", return_value=2), \
-                mock.patch.object(shorts, "_state", return_value={"attempted": {}}):
+                mock.patch.object(shorts, "_state", return_value={"attempted": {}}), mock.patch.object(A.desk, "STATE", Path(t)):
             self.assertTrue(A.voice_wanted())
 
     def test_the_plan_s_daily_cap_stops_the_voice_not_the_short(self):
