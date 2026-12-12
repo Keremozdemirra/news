@@ -4,21 +4,6 @@
   "n": 3,
   "why": "not relevant to the audience"
  },
- "http://www.africanews.com/2026/12/11/uk-blocks-visas-for-eritreans-over-deportation-dispute/": {
-  "at": "2026-12-11T06:05:52+00:00",
-  "n": 2,
-  "why": "repeats recent headline R37"
- },
- "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm": {
-  "at": "2026-12-11T06:05:52+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects": {
-  "at": "2026-12-11T07:15:19+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWnBqOFlHQk9PMmdnOWRRd0hNTHFfdnJzZHk1UHBxZndOMExtdlhudGtIcmFKcjV6LXBEWTVtal9QU01TTnVJQlZBWllYY0NjNzkxZlhQZm82SkVma3l1UlRCY01VeU5ta21nZUlPS1FYcDZOS09nWXBhWXVZQURKbmNNOUlJVFBWWDI0WWk0c2xfdkVpcmNkWFpfUnJ2Z2FFV0I4bjRWRE9wbGFfSklTMWoxOA?oc=5": {
   "at": "2026-12-11T07:53:31+00:00",
   "n": 3,
@@ -320,7 +305,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-for-fury-vs-joshua-boxing-spurs-vs-celtics-nba-cup-final/": {
-  "at": "2026-12-12T01:14:18+00:00",
+  "at": "2026-12-12T07:17:48+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -358,5 +343,10 @@
   "at": "2026-12-12T04:17:21+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html": {
+  "at": "2026-12-12T07:17:26+00:00",
+  "n": 3,
+  "why": "repeats recent headline R42"
  }
 }
