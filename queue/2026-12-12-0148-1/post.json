@@ -119,5 +119,14 @@
   "cost_usd": 0.0205,
   "attempts": 1,
   "dry": false
+ },
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4hgwb27iv2t",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4hgwb27iv2t",
+   "at": "2026-12-12T08:01:48+00:00",
+   "format": "image",
+   "alt": "Modi arrives in Toronto to seek trade deal with Canada"
+  }
  }
 }
