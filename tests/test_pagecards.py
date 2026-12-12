@@ -779,6 +779,7 @@ class Built(Features):
 
     def setUp(self):
         super().setUp()
+        self.addCleanup(PC.stop)   # a build that died half way must not leave the next test's pages with cards
         self.plain = self.out
         stub = lambda *a: a[-1].write_bytes(b"jpg") or True  # noqa: E731
 

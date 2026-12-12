@@ -52,9 +52,12 @@ PER_SHEET = 12          # 7,560 px of page: well inside what one Chrome screensh
 ROWS = 3                # a ranking's rows on its card: three read at the size a preview is shown
 LOOK = 1                # part of every card's name: raise it when a card changes in a way its name cannot see (a font file)
 MANIFEST = "page-cards.json"   # in og/: the names that hold a real drawing, which the next build may copy
-FETCH_SECONDS = 15      # all the time a build spends asking the live site for its cards; what is left then is drawn
-DRAW_SECONDS = 30       # no sheet is started after this long: the first build with these cards may need a second one to finish them
-SHEET_SECONDS = 20      # one Chrome start at most; a sheet of twelve took 3 to 5 s on the desk's Mac
+# The three limits add up to the most these cards can cost a build, 40 s: of the nine builds between 22:35 and 00:25 UTC
+# on 11 and 12 Dec 2026, seven took 8.2 to 9.0 of the job's 10 minutes and two were cancelled at the limit. A build that
+# copies its cards spends about 2 s here.
+FETCH_SECONDS = 10      # all the time a build spends asking the live site for its cards; what is left then is drawn
+DRAW_SECONDS = 15       # no sheet is started after this long: the first build with these cards may need a second one to finish them
+SHEET_SECONDS = 15      # one Chrome start at most; a sheet of twelve took 3 to 5 s on the desk's Mac
 WORKERS = 6             # as many as the article cards' pool (site.build)
 
 _STATE = {"out": None, "jobs": {}, "specs": {}}
