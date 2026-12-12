@@ -414,6 +414,8 @@ def read_back(script, published, ask):
 
 
 def _near_miss(problem):
+    if problem.startswith("the first sentence restates the headline"):
+        return True  # asked for again on every retry, but a Short is never held for it: the line is true, only wasted
     m = re.match(r"(\d+) words, not", problem)
     if m:
         return MIN_WORDS - 6 <= int(m.group(1)) <= MAX_WORDS + 6
