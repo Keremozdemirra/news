@@ -423,6 +423,14 @@ def _plus_tag(text, tag, limit=300, cash=""):
     return text, facets
 
 
+BLUESKY_AI_LINE = "Written by AI."
+
+
+def bluesky_ai_line():
+    """The short AI line while the caption AI-line switch is on (owner, 12 Dec 2026: short form on Bluesky)."""
+    return BLUESKY_AI_LINE if desk.ai_line() else ""
+
+
 def bluesky_text(post):
     """(text, facets) for a link-card post. The card under the post shows the headline as its title and the dek as
     its description, so the text says neither: it gives the next fact, then one topic tag (roadmap 2026-11-27:
@@ -431,7 +439,10 @@ def bluesky_text(post):
     field, so the card's title and description are the text alternative."""
     from . import contribution
     claim, credit = bluesky_claim(post), photo_credit(post)
-    foot = f"\n\n{credit}" if credit else ""
+    # owner, 12 Dec 2026: the AI line goes in the post itself, short form (EU AI Act Art. 50(4)-(5): at first exposure,
+    # not only in the bio); it sits in the foot, so the budgets below trim the claim, never the label
+    lines = [x for x in (bluesky_ai_line(), credit) if x]
+    foot = "\n\n" + "\n".join(lines) if lines else ""
     # what BoardRead added: its label says whose line it is, so it need not name the subject. Under the cover's claim it is
     # the second line; with no claim of its own it stands alone, the card's title being the headline
     added = contribution.line(post)
@@ -474,7 +485,7 @@ def bluesky_video_text(post):
     graphemes, the headline kept whole before the sentence."""
     url = story_page(post, "bluesky")
     credit = photo_credit(post)
-    tail = (f"{credit}\n" if credit else "") + f"Sources: {url}"   # the address stays last: its link facet is counted from the end
+    tail = (f"{bluesky_ai_line()}\n" if bluesky_ai_line() else "") + (f"{credit}\n" if credit else "") + f"Sources: {url}"   # the address stays last: its link facet is counted from the end
     dek = post.get("dek") or ""
     # the dek's first sentence, never one from the middle of the article; the headline stays whole
     extra = [x for x in _sentences(dek) if _standalone(x) and not _same_line(x, _head(post))][:1]

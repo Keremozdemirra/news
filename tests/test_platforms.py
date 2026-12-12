@@ -167,7 +167,7 @@ class Text(Env):
         t = platforms.threads_text(post(dek="\U0001F600" * 200, body=""))
         self.assertLessEqual(len(t.encode()), 500)
 
-    def test_the_ai_line_comes_only_from_the_switch_and_never_on_bluesky(self):
+    def test_the_ai_line_comes_only_from_the_switch_and_short_on_bluesky(self):
         # since 2026-11-27 the switch (growth.caption_ai_line) decides; a stale queued caption never leaks into the text
         p = post(caption="x\n\nReported by CNBC. Written by AI.")
         with mock.patch.dict(desk.CONFIG, {"growth": {**desk.CONFIG.get("growth", {}), "caption_ai_line": False}}):
@@ -175,7 +175,9 @@ class Text(Env):
                          platforms.facebook_text(p), platforms.facebook_link_text(p), platforms.threads_reply_text(p)):
                 self.assertNotRegex(text, DISCLOSURE)
         with mock.patch.dict(desk.CONFIG, {"growth": {**desk.CONFIG.get("growth", {}), "caption_ai_line": True}}):
-            self.assertNotRegex(platforms.bluesky_text(p)[0], DISCLOSURE)  # Bluesky: the bot label and the bio
+            # owner, 12 Dec 2026: Bluesky carries the short line in the post (EU AI Act Art. 50(4)-(5)), once
+            self.assertEqual(platforms.bluesky_text(p)[0].count("Written by AI."), 1)
+            self.assertIn("Written by AI.\n", platforms.bluesky_video_text(p)[0])
             self.assertEqual(platforms.telegram_caption(p).count("Written by AI"), 1)
 
     def test_every_caption_carries_the_ai_line_kerem_2026_11_27(self):
@@ -216,7 +218,9 @@ class Text(Env):
     def test_bluesky_text_is_the_claim_and_never_the_dek_or_a_body_sentence_and_carries_one_tag(self):
         p = post(headlines=["Denny's shares rise after Jensen Huang's return"])
         t, facets = platforms.bluesky_text(p)
-        claim, credit, tag = t.split("\n\n")
+        claim, foot, tag = t.split("\n\n")
+        ai, credit = foot.split("\n") if "\n" in foot else ("", foot)
+        self.assertIn(ai, ("", "Written by AI."))  # follows growth.caption_ai_line
         self.assertEqual(credit, "Archive photo: A, CC BY 4.0, edited.")
         self.assertEqual(claim, "Denny's shares rise after Jensen Huang's return")  # no cover of its own: the headline
         self.assertNotIn("reinstalled a plaque", t)  # the card's description already says it
