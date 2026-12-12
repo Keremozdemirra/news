@@ -11,8 +11,8 @@
   },
   "telegram quiz": {
    "first_at": "2026-12-12T13:14:17.428489+00:00",
-   "at": "2026-12-12T13:41:34.691724+00:00",
-   "count": 4,
+   "at": "2026-12-12T14:11:06.187238+00:00",
+   "count": 5,
    "error_class": "TypeError",
    "message": "sequence item 6: expected str instance, NoneType found",
    "trace": "nd bool(_photo(p)[0])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/news/news/aidaily/desk.py\", line 426, in social_allowed\n    return not social_block(item)\n               ^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/news/news/aidaily/desk.py\", line 409, in social_block\n    return QA.block(item)\n           ^^^^^^^^^^^^^^\n  File \"/home/runner/work/news/news/aidaily/qa.py\", line 207, in block\n    fresh = bool(q) and q.get(\"key\") == content_key(post)\n                                        ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/news/news/aidaily/qa.py\", line 182, in content_key\n    return hashlib.sha256(\"\\x1f\".join(parts).encode()).hexdigest()[:24]\n                          ^^^^^^^^^^^^^^^^^^\nTypeError: sequence item 6: expected str instance, NoneType found\n"
