@@ -2003,6 +2003,18 @@
    "why": "Official portrait of Trump, the named person in the story, in a suit with flag pin.",
    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
    "at": "2026-12-12T18:54:23+00:00"
+  },
+  "59ee4f9b7c326c52bcc2": {
+   "ok": true,
+   "why": "Exterior of the Royal Palace of Brussels, a named place in the story, with hedged gardens.",
+   "file": "Royal Palace @ Brussels (8177451835).jpg",
+   "at": "2026-12-12T19:33:39+00:00"
+  },
+  "32c0495f8c830f687414": {
+   "ok": false,
+   "why": "Architectural rendering of a neoclassical building, a proposed ballroom design, not a photograph of current events.",
+   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+   "at": "2026-12-12T19:33:50+00:00"
   }
  },
  "days": {
@@ -2017,8 +2029,8 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 46,
-   "refused": 18,
+   "calls": 48,
+   "refused": 19,
    "error": 0
   }
  }

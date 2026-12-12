@@ -4,36 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R27"
  },
- "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027": {
-  "at": "2026-12-11T18:46:10+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html": {
-  "at": "2026-12-11T18:44:38+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/": {
-  "at": "2026-12-11T18:44:38+00:00",
-  "n": 2,
-  "why": "repeats recent headline R10"
- },
- "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/": {
-  "at": "2026-12-11T18:46:10+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026": {
-  "at": "2026-12-11T18:46:10+00:00",
-  "n": 1,
-  "why": "dek: drops the source's hedge ('Could we see retread coaching hires?'): \"ESPN's column asks about retread coaching hires"
- },
- "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/": {
-  "at": "2026-12-11T19:20:39+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal": {
   "at": "2026-12-11T19:55:54+00:00",
   "n": 2,
@@ -135,8 +105,8 @@
   "why": "repeats recent headline R47"
  },
  "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html": {
-  "at": "2026-12-12T16:52:25+00:00",
-  "n": 3,
+  "at": "2026-12-12T19:33:58+00:00",
+  "n": 4,
   "why": "not relevant to the audience"
  },
  "http://www.africanews.com/2026/12/12/anthony-joshua-beats-tyson-fury-to-claim-wba-super-heavyweight-title/": {
@@ -185,8 +155,18 @@
   "why": "not relevant to the audience"
  },
  "https://www.theguardian.com/football/live/2026/dec/12/manchester-city-v-chelsea-premier-league-live-score-updates": {
-  "at": "2026-12-12T18:16:49+00:00",
+  "at": "2026-12-12T19:35:14+00:00",
+  "n": 2,
+  "why": "headline: title case headline, not relevant to the audience"
+ },
+ "https://www.espn.com/olympics/story/_/id/50761902/us-world-cup-sliders-earn-3-luge-golds-another-bobsled": {
+  "at": "2026-12-12T19:35:14+00:00",
   "n": 1,
-  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
+  "why": "not relevant to the audience"
+ },
+ "https://www.theguardian.com/sport/2026/dec/12/mao-shimada-grand-prix-final-japan-podium-sweep": {
+  "at": "2026-12-12T19:35:14+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

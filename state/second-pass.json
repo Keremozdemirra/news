@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T06:53:46+00:00",
-   "checked": 7,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T06:55:48+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T07:28:41+00:00",
    "checked": 6,
    "held": 2,
@@ -1199,35 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T19:33:12+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T19:35:01+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
-   "headline": "UK appeals court rejects Getty Images' copyright appeal against Stability AI",
-   "claim": "C",
-   "text": "UK court rejects Getty appeal against Stability AI",
-   "why": "drops 'appeals' from court; headline says appeals court",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T19:25:28+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261210/p39#a261210p39",
-   "headline": "Sources: Air Force limits Platform One after startup flags Chinese code",
-   "claim": "C",
-   "text": "Sources: Air Force limits Platform One after code flag",
-   "why": "drops 'Chinese' from flagged code; headline specifies it",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T19:25:28+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
-   "headline": "UK appeals court rejects Getty Images' copyright appeal against Stability AI",
-   "claim": "H",
-   "text": "UK appeals court rejects Getty Images' copyright appeal against Stability AI",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T19:25:28+00:00"
-  },
   {
    "url": "https://www.espn.com/soccer/story/_/id/50742237/var-alternative-efl-trophy-trial",
    "headline": "EFL confirms managers can challenge referee calls in Trophy trial",
@@ -3765,6 +3739,33 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T18:54:56+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/12/germans-hold-mass-protests-against-far-right_6802171_4.html",
+   "headline": "Organizers say 130,000 protest far right in more than 40 German cities",
+   "claim": "C",
+   "text": "Organizers say 130,000 protest far right across Germany",
+   "why": "drops 'more than 40 cities'; adds 'across Germany' scope",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T19:33:12+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/12/germans-hold-mass-protests-against-far-right_6802171_4.html",
+   "headline": "Organizers say 130,000 protest far right in more than 40 German cities",
+   "claim": "H",
+   "text": "Police counted over 20,000 marchers in Hamburg and 8,000 in Berlin, days after the AfD took charge in a small eastern state.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T19:33:12+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says",
+   "headline": "US and Vietnam to sign trade deal at G-20, White House says",
+   "claim": "H",
+   "text": "US officials said negotiators are making progress on a similar agreement with India.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T19:33:12+00:00"
   }
  ]
 }

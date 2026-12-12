@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-12-1935-1",
+ "batch": "2026-12-12-1935",
+ "n": 1,
+ "created": "2026-12-12T19:35:38+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "England Women plan a single base camp for the Women's World Cup in Brazil\n\nEngland · Sport\n\nEngland Women will stay at one venue and fly to matches next summer, the travel plan Thomas Tuchel's 2026 World Cup campaign used. A Football Association delegation stayed in Brazil after Friday's draw to visit hotels and training facilities.\n\nEarlier on BoardRead: BoardRead's 5th report on England in seven days. On 11 Dec: England drawn with Denmark, Colombia and Morocco for 2027 Women's World Cup.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-12-1935-1\n\nSend this on if you follow England at the Women's World Cup.\n\n#england #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil"
+ ],
+ "headlines": [
+  "England Women plan a single base camp for the Women's World Cup in Brazil"
+ ],
+ "cover": "England Women plan single Brazil base for World Cup",
+ "share_for": "if you follow England at the Women's World Cup",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.021,
+ "figure": "",
+ "company": "England",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Maracanã Stadium",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "England Women will stay at one venue and fly to matches next summer, the travel plan Thomas Tuchel's 2026 World Cup campaign used.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A Football Association delegation stayed in Brazil after Friday's draw to visit hotels and training facilities.",
+ "supported": "9a7084744ae2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-12T16:23:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-11-1812-1/",
+  "ref": "2026-12-11-1812-1",
+  "text": "BoardRead's 5th report on England in seven days. On 11 Dec: England drawn with Denmark, Colombia and Morocco for 2027 Women's World Cup."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-12T19:35:38+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

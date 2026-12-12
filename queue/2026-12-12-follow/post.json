@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-12-follow",
+ "kind": "story",
+ "created": "2026-12-12T19:31:47+00:00",
+ "publish_after": "2026-12-12T19:31:47+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Follow"
+ ],
+ "user_tags": [
+  {
+   "username": "boardread",
+   "x": 0.5,
+   "y": 0.5
+  }
+ ],
+ "qa": {
+  "key": "39cb721b5d5417a3bac05749",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-12T19:35:38+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0119,
+  "attempts": 1,
+  "dry": false
+ }
+}

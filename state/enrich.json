@@ -1,25 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T19:22:06+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-back-on-capitol-hill-for-closed-hearing-video",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRzViV3RTOW5MNUtHNl9SSExsWXdPZl9UREhIQ3N5bmdVSHZKLUsxYzBoOWJCYk5CalR1SDAzYzhRVnNJZFAzd3lveTFXN2tLaWtCUUNkUDltanhyUFJ6dEZpQVpKSGFvVzFIUEQ3ZXhhQ2hYak9lellqWjkwTW9HWEo2cDgzRjI5SDMtdnp4bkpSOGhQQ2p0ODFXSXdJemRpMjhBdjNn?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlNXbFU3WWl3Q1A2c2llSFFCbTdpaVBGQl9zLVVYeGN1NFVuSlgyT1AycHhNY25ScVlqTi1LVlNTa1JJbFhSSUlUc2t5d1FTVjlEU0RKbzU5UVlpTDRXQkIzTTgzNnJqMHdXd29mLUVnVWhuWWs1Vi1Da3lhdUhTaFNNV0hkUUFxa2l2aE1JUF91RTZnUnZaRzhYYWJlN20yYldZdVA3Z2NLREgyTTFV?oc=5",
-    "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-back-on-capitol-hill-for-closed-hearing-video"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-10T19:22:06+00:00",
-   "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-    "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-10T20:01:58+00:00",
    "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
    "urls": [
