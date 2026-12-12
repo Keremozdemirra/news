@@ -32,7 +32,7 @@
  "active": {
   "trial-unavailable": "Trial unavailable, posting normal Reels: Meta refused trial_params since 2026-12-08T20:14 UTC (POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission fo). Trial Reels need roughly 200 followers. The lane tries trial again on 2026-12-15T22:25 UTC and returns to it when accepted.",
   "silent-facebook": "Facebook has sent 1 of its 2 posts today (due by 19:00 UTC).",
-  "silent-instagram": "Instagram has sent nothing for 13 hours (last at 11 Dec 20:35 UTC).",
+  "silent-instagram": "Instagram has sent nothing for 14 hours (last at 11 Dec 20:35 UTC).",
   "silent-threads": "Threads has sent nothing for 11 hours (last at 12 Dec 09:02 UTC).",
   "silent-bluesky": "Bluesky has sent nothing for 12 hours (last at 12 Dec 08:01 UTC).",
   "silent-telegram": "Telegram has sent nothing for 11 hours (last at 12 Dec 09:02 UTC).",
