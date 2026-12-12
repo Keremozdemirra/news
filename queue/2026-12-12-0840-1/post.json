@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-12-0840-1",
+ "batch": "2026-12-12-0840",
+ "n": 1,
+ "created": "2026-12-12T08:41:06+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Gotye sues Doechii for $10 million over Anxiety sample\n\nGotye · Culture\n\nSinger-songwriter Gotye says his 2011 song was never properly licensed and that he has received no money for the sample. Gotye, whose real name is Wouter De Backer, filed the $10 million copyright suit against the rapper over her song Anxiety.\n\nReported by BBC; Variety.\nFull article and sources: boardread.news/s/2026-12-12-0840-1\n\nSend this on if you work in music licensing.\n\n#gotye #entertainment #culture\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/",
+  "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "Gotye sues Doechii for $10 million over Anxiety sample"
+ ],
+ "share_for": "if you work in music licensing",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.515,
+ "figure": "$10M",
+ "company": "",
+ "ticker": null,
+ "person": "Gotye",
+ "person_role": "Belgian-Australian singer-songwriter, Wouter De Backer",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Singer-songwriter Gotye says his 2011 song was never properly licensed and that he has received no money for the sample.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Gotye, whose real name is Wouter De Backer, filed the $10 million copyright suit against the rapper over her song Anxiety. Anxiety samples his hit Somebody That I Used to Know. Billboard first reported the suit.",
+ "supported": "b63e15e304d1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-11T21:01:00+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-12T07:42:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 23,
+    "s": "$10 million",
+    "quote": "Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to …",
+    "outlet": "Variety",
+    "url": "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 54,
+    "s": "$10 million",
+    "quote": "Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to …",
+    "outlet": "Variety",
+    "url": "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+  "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-12T08:41:06+00:00",
+ "story": ""
+}

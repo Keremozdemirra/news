@@ -1841,6 +1841,12 @@
    "why": "Exterior of T-Mobile Arena in Las Vegas, the place named in the story",
    "file": "T-Mobile Arena, Las Vegas (34836465501).jpg",
    "at": "2026-12-12T07:53:44+00:00"
+  },
+  "72c5741a32fb3b98619c": {
+   "ok": true,
+   "why": "CNPC's own headquarters building in Beijing, a tower complex beside a tree-lined road.",
+   "file": "中国石油总部.jpg",
+   "at": "2026-12-12T08:40:46+00:00"
   }
  },
  "days": {
@@ -1855,7 +1861,7 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 19,
+   "calls": 20,
    "refused": 7,
    "error": 0
   }
