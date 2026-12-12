@@ -303,6 +303,23 @@ def framing(story, layout):
     return "plate" if fade_room(story, a, T.cover_title(story))[1] else "window"
 
 
+TOP_WASH = "top:0;height:280px;background:linear-gradient(to bottom,rgba(0,0,0,.68),rgba(0,0,0,.34) 40%,rgba(0,0,0,0))"
+# the deeper wash a bright sky or a white building takes under "boardread.": 4 of 6 photo cards that fell to pure type over
+# 10-12 Dec 2026 failed only on the wordmark's contrast (the Supreme Court's pale sky, 2.4:1), and the photo was lost for it
+TOP_WASH_DEEP = "top:0;height:360px;background:linear-gradient(to bottom,rgba(0,0,0,.85),rgba(0,0,0,.55) 45%,rgba(0,0,0,0))"
+
+
+def deepen_top(page):
+    """The page with the deeper top wash, or None when it has no top wash to deepen."""
+    return page.replace(TOP_WASH, TOP_WASH_DEEP) if TOP_WASH in page else None
+
+
+def mark_only(problems):
+    """True when every problem is the wordmark's contrast: the one the deeper top wash cures."""
+    from . import templates as T
+    return bool(problems) and all(p.startswith("low contrast") and p.endswith(repr(T.BRAND["name"])) for p in problems)
+
+
 WORDMARK = (MX, MY, MX + 262, MY + 52)   # where "boardread." stands (52 px, weight 800)
 HEADROOMS = (112, 150)                   # how far a photo is let down when its head would lie under the wordmark
 

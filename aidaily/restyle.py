@@ -126,7 +126,7 @@ def redraw(post, path, desk=None, R=None, scratch=False):
     8 Dec 2026: "no card.jpg to replace" left a render-4 card to go out). The post's own photo is fetched again from Commons
     through the licence gate (entities.stored_photo); when that fails, the picker looks for another (covers.cover_photo) and
     the record takes it; with none, the post is not redrawn."""
-    from . import desk as D, entities as E, feedlayouts as FL, render as R_
+    from . import cards as CD, desk as D, entities as E, feedlayouts as FL, render as R_
     desk, R = desk or D, R or R_
     pid = post["id"]
     img = desk.MEDIA / pid
@@ -185,6 +185,10 @@ def redraw(post, path, desk=None, R=None, scratch=False):
             png = tmp / f"{name}.png"
             R.shoot(page, png, 1080, 1350)
             problems = desk._gate(page, png, story if name == "card" else None, layout if name == "card" else "", "")
+            if name == "card" and CD.mark_only(problems) and CD.deepen_top(page):
+                page = CD.deepen_top(page)  # a bright sky under the wordmark: the deeper top wash (desk._card does the same)
+                R.shoot(page, png, 1080, 1350)
+                problems = desk._gate(page, png, story, layout, "")
             if name == "detail" and detail_text_args and any(x.startswith("empty band") for x in problems):
                 # a short report leaves the slide half white: it is set again, grown until the slide is full, as the queue step does
                 # (a post whose photo was dropped was held for this: "visual gate on detail: empty band 18%", 8 Dec 2026)

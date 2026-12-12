@@ -3694,6 +3694,16 @@ def _card(img, m, s, prev):
         # Gating that repeat for variety sent every photo story to pure type and so off Instagram from 30 Nov 10:32.
         problems = _gate(page, png, s, lay, prev if lay != prev else "")
         from . import cards
+        if cards.mark_only(problems) and cards.deepen_top(page):
+            # a bright sky under "boardread.": the same card with the deeper top wash before the photo is given up
+            page2 = cards.deepen_top(page)
+            R.shoot(page2, png, 1080, 1350)
+            again = _gate(page2, png, s, lay, prev if lay != prev else "")
+            print(f"{img.name}: wordmark contrast on {lay}; deeper top wash: {'; '.join(again)[:120] or 'passes'}")
+            if not again:
+                page, problems = page2, []
+            else:
+                R.shoot(page, png, 1080, 1350)
         if problems and cards.framing(s, lay) == "plate" and cards.visual(s, lay) == "photo":
             # the photo fills the card and its plate did not pass (a face the finder missed under it, most often): the
             # same photo in its window, with nothing on it, before any other layout is tried
