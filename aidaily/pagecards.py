@@ -58,7 +58,16 @@ MANIFEST = "page-cards.json"   # in og/: the names that hold a real drawing, whi
 FETCH_SECONDS = 10      # all the time a build spends asking the live site for its cards; what is left then is drawn
 DRAW_SECONDS = 15       # no sheet is started after this long: the first build with these cards may need a second one to finish them
 SHEET_SECONDS = 15      # one Chrome start at most; a sheet of twelve took 3 to 5 s on the desk's Mac
-WORKERS = 6             # as many as the article cards' pool (site.build)
+
+
+def _workers(cores):
+    """Sheets drawn at once: half the cores, six at most (the article cards' pool in site.build). The site job's runner
+    has four, and six sheets at once would share them: a sheet that outruns SHEET_SECONDS draws nothing. On the desk's
+    Mac a sheet took 1.3 s with three at once and 2.8 s with six, and all 147 cards 6 to 7 s either way (12 Dec 2026)."""
+    return max(1, min(6, (cores or 2) // 2))
+
+
+WORKERS = _workers(os.cpu_count())
 
 _STATE = {"out": None, "jobs": {}, "specs": {}}
 

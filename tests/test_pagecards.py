@@ -574,6 +574,26 @@ class Finish(Planning):
         self.assertEqual(self.listed(), [])
         self.assertEqual(len(names), 3)
 
+    def test_half_the_cores_draw_sheets_at_once_and_never_more_than_six(self):
+        # the site job's runner has four cores: six sheets at once share them there, and one that outruns its time draws nothing
+        self.assertEqual([PC._workers(n) for n in (None, 1, 2, 4, 8, 18, 64)], [1, 1, 1, 2, 4, 6, 6])
+        self.assertEqual(PC.WORKERS, PC._workers(os.cpu_count()))
+        self.plan_three()
+        now, most, lock = [0], [0], threading.Lock()
+
+        def draw(group, fragments, og):
+            with lock:
+                now[0] += 1
+                most[0] = max(most[0], now[0])
+            time.sleep(0.05)
+            for n in group:
+                (og / n).write_bytes(b"jpg")
+            with lock:
+                now[0] -= 1
+        with mock.patch.object(PC, "PER_SHEET", 1), mock.patch.object(PC, "WORKERS", 1), mock.patch.object(PC, "_sheet", side_effect=draw):
+            self.assertEqual(PC.finish(), (3, 0, 0))
+        self.assertEqual(most[0], 1)
+
     @unittest.skipUnless(Image, "needs Pillow")
     def test_a_cut_that_stops_half_way_leaves_none_of_its_sheet(self):
         names = self.plan_three()
