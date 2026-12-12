@@ -1979,6 +1979,30 @@
    "why": "Official presidential portrait of Trump, the person named in the story, in a blue suit with a red tie.",
    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
    "at": "2026-12-12T16:18:21+00:00"
+  },
+  "fd930725b959e920178d": {
+   "ok": true,
+   "why": "Exterior of the Royal Palace of Brussels with Belgian flag, the named place in the story.",
+   "file": "Royal Palace of Brussels right (2026).jpg",
+   "at": "2026-12-12T18:53:22+00:00"
+  },
+  "0b0c09a38829ee7c91e5": {
+   "ok": false,
+   "why": "Fisheye view of a technician among server racks; generic data center stand-in, cluttered, unrelated to the Fed.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-12T18:53:52+00:00"
+  },
+  "aec0143e6118daecac6b": {
+   "ok": false,
+   "why": "Architectural rendering of the White House ballroom, not a photograph; wrong for current news",
+   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+   "at": "2026-12-12T18:54:15+00:00"
+  },
+  "99b8609b092262c0d758": {
+   "ok": true,
+   "why": "Official portrait of Trump, the named person in the story, in a suit with flag pin.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-12T18:54:23+00:00"
   }
  },
  "days": {
@@ -1993,8 +2017,8 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 42,
-   "refused": 16,
+   "calls": 46,
+   "refused": 18,
    "error": 0
   }
  }

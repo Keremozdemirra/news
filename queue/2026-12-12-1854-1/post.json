@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-12-1854-1",
+ "batch": "2026-12-12-1854",
+ "n": 1,
+ "created": "2026-12-12T18:54:29+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Fortune says AI debt financing is drying up\n\nWider credit spreads are making financing pricier, which Fortune says could soon force a slowdown in AI capital spending as the Fed raised its rate range.\n\nOfficial figure: The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026. Source: Federal Reserve Board via FRED.\n\nReported by Fortune.\nFull article and sources: boardread.news/s/2026-12-12-1854-1\n\nSend this on if you invest in AI companies or their debt.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/"
+ ],
+ "headlines": [
+  "Fortune says AI debt financing is drying up"
+ ],
+ "cover": "Fortune says AI debt financing is drying up",
+ "share_for": "if you invest in AI companies or their debt",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.179,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [],
+ "venue": "Federal Reserve",
+ "logo_names": [],
+ "dek": "Wider credit spreads are making financing pricier, which Fortune says could soon force a slowdown in AI capital spending as the Fed raised its rate range.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "62682a6a80ad",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Fortune"
+ ],
+ "coverage": [
+  [
+   "Fortune",
+   "2026-12-12T16:49:00+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-12 4.00; DFEDTARU 2026-12-12 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-12"
+  },
+  {
+   "text": "The range was 3.75% to 4.00% before that date.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-12 4.00; DFEDTARU 2026-12-12 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-12"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026, the same as in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-12 4.00; DFEDTARU 2026-12-12 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "source_urls": [
+  "https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
