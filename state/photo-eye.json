@@ -2015,6 +2015,18 @@
    "why": "Architectural rendering of a neoclassical building, a proposed ballroom design, not a photograph of current events.",
    "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
    "at": "2026-12-12T19:33:50+00:00"
+  },
+  "153b9c565d7514ce03c7": {
+   "ok": true,
+   "why": "Official portrait of Donald Trump, the named subject of the story, in a suit with flag pin.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-12T20:07:15+00:00"
+  },
+  "f9ab6b47c309e80a0d1e": {
+   "ok": true,
+   "why": "Anfield Road beside Liverpool's stadium wall; the named ground, plain but correct.",
+   "file": "Anfield Road, Liverpool (12969738395).jpg",
+   "at": "2026-12-12T20:08:13+00:00"
   }
  },
  "days": {
@@ -2029,7 +2041,7 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 48,
+   "calls": 50,
    "refused": 19,
    "error": 0
   }

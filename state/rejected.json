@@ -4,16 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R27"
  },
- "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal": {
-  "at": "2026-12-11T19:55:54+00:00",
-  "n": 2,
-  "why": "repeats recent headline R11"
- },
- "https://fortune.com/2026/12/11/ai-trade-2000-2008-bubbles-recession-nvidia-data-center-debt/": {
-  "at": "2026-12-11T19:55:54+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.theguardian.com/football/2026/dec/11/premier-league-team-news-predicted-lineups-for-weekend-action": {
   "at": "2026-12-12T03:07:37+00:00",
   "n": 1,
@@ -100,9 +90,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html": {
-  "at": "2026-12-12T13:51:48+00:00",
+  "at": "2026-12-12T20:07:17+00:00",
   "n": 3,
-  "why": "repeats recent headline R47"
+  "why": "repeats recent headline R52"
  },
  "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html": {
   "at": "2026-12-12T19:33:58+00:00",
@@ -168,5 +158,10 @@
   "at": "2026-12-12T19:35:14+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.cbssports.com/nba/news/nba-expansion-seattle-supersonics-las-vegas-adam-silver/": {
+  "at": "2026-12-12T20:08:17+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

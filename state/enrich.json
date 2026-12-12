@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T20:01:58+00:00",
-   "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-10T20:01:58+00:00",
-   "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-10T20:36:42+00:00",
    "url": "https://www.techmeme.com/261210/p45#a261210p45",
    "urls": [
@@ -233,29 +217,7 @@
     "https://www.techmeme.com/261211/p17#a261211p17",
     "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Netflix reported revenue of $12.87 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $11.51 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001065280 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 12874176000; year earlier 2025-07-01 to 2025-09-30 val 11510307000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001065280/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Netflix reported net income of $3.66 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $2.55 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001065280 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 3663927000; year earlier 2025-07-01 to 2025-09-30 val 2546916000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001065280/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-11T19:51:42+00:00",
@@ -264,8 +226,7 @@
     "https://www.channelnewsasia.com/business/ryanair-passenger-data-exposed-in-third-party-payment-provider-breach-6711231",
     "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-11T19:51:42+00:00",
@@ -274,17 +235,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
     "https://www.channelnewsasia.com/business/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-6711296"
    ],
-   "facts": 1,
-   "kept": [
-    {
-     "text": "Quantum Computing filed an 8-K on Dec 8, 2026 under item 7.01: a Regulation FD disclosure.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1758009/000121390026127473/0001213900-26-127473-index.htm",
-     "evidence": "SEC EDGAR submissions CIK0001758009: form 8-K filed 2026-12-08 items 7.01,9.01",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/submissions/CIK0001758009.json"
-    }
-   ]
+   "facts": 1
   },
   {
    "at": "2026-12-11T21:36:40+00:00",
