@@ -3,28 +3,14 @@
  "batch": "2026-12-09-1727",
  "n": 1,
  "created": "2026-12-09T17:27:10+00:00",
- "layout": "photo",
- "photos": [
-  {
-   "file": "Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg",
-   "credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Harrison Keely",
-    "licence": "CC BY 4.0",
-    "file": "Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Volkswagen_Chattanooga_Assembly_Plant_in_Tennessee_04.jpg",
-    "title": "Volkswagen Chattanooga Assembly Plant in Tennessee 04",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "layout": "type",
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 9,
- "render_version": 6,
+ "render_version": 7,
  "tier": "web",
- "visual": "photo+",
+ "visual": "none",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -46,10 +32,10 @@
   "news"
  ],
  "topic": "Business",
- "photo_file": "Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg",
- "photo_kind": "company",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg",
+ "photo_alt_file": "",
  "score": 9.08,
  "figure": "",
  "company": "Volkswagen",
@@ -106,25 +92,13 @@
   "https://www.straitstimes.com/business/companies-markets/volkswagen-offers-70000-bonuses-to-step-up-layoffs",
   "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html"
  ],
- "credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "Harrison Keely",
-  "licence": "CC BY 4.0",
-  "file": "Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Volkswagen_Chattanooga_Assembly_Plant_in_Tennessee_04.jpg",
-  "title": "Volkswagen Chattanooga Assembly Plant in Tennessee 04",
-  "source": "wikimedia-commons"
- },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "photo 'Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg' does not show athletics",
-  "photo could not be dropped: its card was not redrawn (visual gate on card: ink within 72 px of the left edge: 67 px at x 66 to 69, y 900 to 919)"
- ],
  "photo_truth": {
-  "at": "2026-12-09T20:43:02+00:00",
+  "at": "2026-12-12T09:41:39+00:00",
   "files": {
    "Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg": {
     "file": "Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg",
@@ -134,10 +108,22 @@
     "licence": "CC BY 4.0",
     "credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons",
     "sha1": "b73942ea529a0ea87233855a6ddb0bc1cd3cdfae",
-    "checked_at": "2026-12-09T20:43:02+00:00"
+    "checked_at": "2026-12-12T09:41:39+00:00"
    }
   },
   "drawn_sha256": "f39d4d87940743e0bea856e4cb81e5d0a612bdf63012c69e37325f03edef3076"
  },
- "reaudits": 1
+ "reaudits": 1,
+ "reaudit_gate": 11,
+ "photo_dropped": {
+  "file": "Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg' does not show athletics"
+  ],
+  "at": "2026-12-12T09:41:48+00:00"
+ },
+ "reaudited": "2026-12-12T09:41:21+00:00",
+ "released_late": true,
+ "published": "2026-12-09T17:27:10+00:00"
 }
