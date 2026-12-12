@@ -1787,6 +1787,18 @@
    "why": "Smiling boxer with London 2012 medal in GB kit; file title names Anthony Joshua.",
    "file": "Anthony Joshua.jpg",
    "at": "2026-12-12T01:49:42+00:00"
+  },
+  "262db143acf1a229c8ac": {
+   "ok": false,
+   "why": "Man at a podium before a 'London Conference on Afghanistan' backdrop; an unnamed IMF deputy, not the IMF head.",
+   "file": "International Monetary Fund Deputy Director, Adnam Mazarei (15942569221).jpg",
+   "at": "2026-12-12T02:34:07+00:00"
+  },
+  "2d65236e343b0118450d": {
+   "ok": false,
+   "why": "Dim photo of a 1946 typed document in a museum display case, archival and hard to read",
+   "file": "Articles of Agreement of the International Monetary Fund.jpg",
+   "at": "2026-12-12T02:34:10+00:00"
   }
  },
  "days": {
@@ -1801,8 +1813,8 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 10,
-   "refused": 3,
+   "calls": 12,
+   "refused": 5,
    "error": 0
   }
  }

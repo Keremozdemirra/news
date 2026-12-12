@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-12-0234-1",
+ "batch": "2026-12-12-0234",
+ "n": 1,
+ "created": "2026-12-12T02:34:22+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Navy officer says Malaysia's migrant convoy arrives in Myanmar\n\nThe ships left Lumut Naval Base on Nov 7, the second sea repatriation of Myanmar migrants by Malaysia, which has drawn concern about their safety.\n\nReported by The Straits Times; The Japan Times; CNA.\nFull article and sources: boardread.news/s/2026-12-12-0234-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/se-asia/1500-migrants-sent-back-by-malaysia-arrive-in-myanmar-navy-officer"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/malaysia-repatriate-myanmar-migrants-rohingya-concerns-6711626",
+  "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/migrants-malaysia-myanmar/",
+  "https://www.straitstimes.com/asia/se-asia/1500-migrants-sent-back-by-malaysia-arrive-in-myanmar-navy-officer"
+ ],
+ "headlines": [
+  "Navy officer says Malaysia's migrant convoy arrives in Myanmar"
+ ],
+ "cover": "Navy officer says Malaysia's migrants reach Myanmar",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.913,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Lumut Naval Base",
+ "orgs": [
+  "Lumut Naval Base"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The ships left Lumut Naval Base on Nov 7, the second sea repatriation of Myanmar migrants by Malaysia, which has drawn concern about their safety.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "f6f5d9994aef",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "The Japan Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-12T01:17:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-12T01:54:22+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-12T02:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/se-asia/1500-migrants-sent-back-by-malaysia-arrive-in-myanmar-navy-officer",
+  "https://www.channelnewsasia.com/asia/malaysia-repatriate-myanmar-migrants-rohingya-concerns-6711626",
+  "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/migrants-malaysia-myanmar/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

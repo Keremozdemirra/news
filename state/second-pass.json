@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T14:27:57+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T15:00:16+00:00",
-   "checked": 11,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T15:03:17+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,33 +1187,21 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T02:33:49+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T02:35:00+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows",
-   "headline": "ECB steps up review of banks' AI exposure",
-   "claim": "H",
-   "text": "ECB steps up review of banks' AI exposure",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T13:25:45+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/carlyle-sees-one-more-hike-and-clear-guidance-from-fed-video",
-   "headline": "Carlyle's Jason Thomas expects one more Fed hike",
-   "claim": "H",
-   "text": "Carlyle's Jason Thomas expects one more Fed hike",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T13:25:45+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-dollarama-results-outlook-third-quarter-december-2026/",
-   "headline": "Dollarama raises full-year forecast after third-quarter growth",
-   "claim": "H",
-   "text": "Dollarama raises full-year forecast after third-quarter growth",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T13:25:45+00:00"
-  },
   {
    "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
    "headline": "Turkey's central bank holds interest rates",
@@ -3762,6 +3738,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T01:49:08+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/1500-migrants-sent-back-by-malaysia-arrive-in-myanmar-navy-officer",
+   "headline": "Navy officer says Malaysia's migrant convoy arrives in Myanmar",
+   "claim": "H",
+   "text": "The ships left Lumut Naval Base on Nov 7, the second sea repatriation of Myanmar migrants by Malaysia, which has drawn concern about their safety.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T02:33:49+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/openai-will-not-reveal-hardware-device-in-2026-planned-fortune-reports-6711646",
+   "headline": "OpenAI delays first look at its hardware device to 2027",
+   "claim": "H",
+   "text": "OpenAI delays first look at its hardware device to 2027",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T02:33:49+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
+   "headline": "NBA admits a missed call at the end of Lakers' loss to Jazz",
+   "claim": "H",
+   "text": "Utah won on a 3-pointer just before the final buzzer, and the league says officials missed a key call on that closing stretch.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T02:35:00+00:00"
   }
  ]
 }

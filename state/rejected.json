@@ -1,24 +1,4 @@
 {
- "https://www.scmp.com/news/asia/southeast-asia/article/3377662/cancer-stricken-man-thanks-singapore-judge-leniency-over-vietjet-flight-theft": {
-  "at": "2026-12-11T01:21:37+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss": {
-  "at": "2026-12-11T01:21:37+00:00",
-  "n": 2,
-  "why": "repeats recent headline R8"
- },
- "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html": {
-  "at": "2026-12-11T02:30:38+00:00",
-  "n": 4,
-  "why": "the sources give the response ('pleaded not guilty'); the copy leaves it out, not relevant to the audience"
- },
- "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video": {
-  "at": "2026-12-11T02:30:38+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss": {
   "at": "2026-12-11T03:06:31+00:00",
   "n": 2,
@@ -356,6 +336,26 @@
  },
  "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-for-fury-vs-joshua-boxing-spurs-vs-celtics-nba-cup-final/": {
   "at": "2026-12-12T01:14:18+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.livemint.com/companies/news/principal-401-k-outage-why-american-express-mccormick-employees-cant-access-retirement-savings-11797038540968.html": {
+  "at": "2026-12-12T02:34:13+00:00",
+  "n": 4,
+  "why": "repeats recent headline R6"
+ },
+ "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii": {
+  "at": "2026-12-12T02:34:13+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.lemonde.fr/en/opinion/article/2026/12/12/eisenkot-s-election-gives-israel-s-liberal-camp-newfound-hope_6801808_23.html": {
+  "at": "2026-12-12T02:34:13+00:00",
+  "n": 1,
+  "why": "repeats recent headline R64"
+ },
+ "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights": {
+  "at": "2026-12-12T02:35:02+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
