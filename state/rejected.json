@@ -4,26 +4,6 @@
   "n": 3,
   "why": "not relevant to the audience"
  },
- "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss": {
-  "at": "2026-12-11T09:05:54+00:00",
-  "n": 1,
-  "why": "same event as story 3"
- },
- "https://www.espn.com/soccer/story/_/id/50712807/2027-women-world-cup-qualified-teams-analysis": {
-  "at": "2026-12-11T09:06:22+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
- "https://www.espn.com/nba/story/_/id/50710083/chris-paul-lakers-trade-kobe-bryant": {
-  "at": "2026-12-11T09:06:22+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
- },
- "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-11T09:40:13+00:00",
-  "n": 4,
-  "why": "repeats recent headline R25"
- },
  "http://www.africanews.com/2026/12/10/nobel-peace-laureate-navi-pillay-receives-prize-in-oslo-ceremony/": {
   "at": "2026-12-11T17:04:34+00:00",
   "n": 2,
@@ -333,5 +313,10 @@
   "at": "2026-12-12T07:17:26+00:00",
   "n": 3,
   "why": "repeats recent headline R42"
+ },
+ "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html": {
+  "at": "2026-12-12T10:23:37+00:00",
+  "n": 3,
+  "why": "not relevant to the audience"
  }
 }

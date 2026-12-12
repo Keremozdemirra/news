@@ -1871,6 +1871,30 @@
    "why": "Irving Oil refinery in Saint John, Canada, not Niger's Soraz refinery or CNPC.",
    "file": "Irving Oil Refinery - Saint John, NB.jpg",
    "at": "2026-12-12T09:12:22+00:00"
+  },
+  "8d2694fc08f176cbdf7c": {
+   "ok": false,
+   "why": "Irving Oil refinery in Saint John, Canada; not Niger or the Chinese-operated firms named.",
+   "file": "Irving Oil Refinery - Saint John, NB.jpg",
+   "at": "2026-12-12T10:22:47+00:00"
+  },
+  "1cb4221f01a749b1d18b": {
+   "ok": false,
+   "why": "Man at a London Conference on Afghanistan podium; an IMF deputy director the story doesn't name.",
+   "file": "International Monetary Fund Deputy Director, Adnam Mazarei (15942569221).jpg",
+   "at": "2026-12-12T10:23:06+00:00"
+  },
+  "60c53edabc4fcf156d4a": {
+   "ok": false,
+   "why": "Dim museum photo of a typewritten 1946 IMF Articles of Agreement; archival document, hard to read.",
+   "file": "Articles of Agreement of the International Monetary Fund.jpg",
+   "at": "2026-12-12T10:23:10+00:00"
+  },
+  "2f442d9da0a0f7bab582": {
+   "ok": true,
+   "why": "Official portrait of the president, who is named in the story, per the file title.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-12T10:23:35+00:00"
   }
  },
  "days": {
@@ -1885,8 +1909,8 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 24,
-   "refused": 10,
+   "calls": 28,
+   "refused": 13,
    "error": 0
   }
  }

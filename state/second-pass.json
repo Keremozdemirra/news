@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T22:51:54+00:00",
-   "checked": 11,
-   "held": 7,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T22:55:37+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T23:51:46+00:00",
    "checked": 11,
    "held": 8,
@@ -1199,36 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T10:22:39+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T10:24:00+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-recommendation/",
-   "headline": "NBA committee reportedly backs $13 billion Las Vegas expansion bid",
-   "claim": "H",
-   "text": "Walmart heiress Nancy Walton Laurie leads the bid, which goes next to the league's board of governors for a vote on approval.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T15:17:16+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
-   "headline": "Final Basel rules give Wall Street banks a $60bn capital boost",
-   "claim": "H",
-   "text": "The final rules ease capital requirements for the big US lenders after they pressed regulators to loosen the proposed standards, a major win for the industry.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T15:49:08+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team",
-   "headline": "NBA expansion committee backs Laurie's $13 billion Las Vegas bid, sources say",
-   "claim": "S1",
-   "text": "The expansion committee's recommendation goes to the league's board of governors.",
-   "why": "source says 'reportedly'; copy states it as fact",
-   "verdict": "line dropped",
-   "at": "2026-12-10T15:50:38+00:00"
-  },
   {
    "url": "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team",
    "headline": "NBA expansion committee backs Laurie's $13 billion Las Vegas bid, sources say",
@@ -3760,6 +3733,33 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T09:57:06+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+   "headline": "Trump puts more allies who need no Senate confirmation in key agencies",
+   "claim": "C",
+   "text": "Trump puts more unconfirmed allies in key agencies",
+   "why": "\"unconfirmed\" implies pending confirmation; headline says none needed.",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T10:22:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3377705/why-niger-targeting-chinas-cnpc-sanctions-us5-billion-oil-stand",
+   "headline": "Niger accuses CNPC of failing to repatriate about $5 billion",
+   "claim": "H",
+   "text": "Niger's military rulers name CNPC, the Soraz refinery operator and the West African pipeline firm Wapco, after years of Chinese oilfield work.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T10:22:39+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+   "headline": "Trump puts more allies who need no Senate confirmation in key agencies",
+   "claim": "H",
+   "text": "The appointees help push the president's second-term agenda at agencies where the civilian workforce has shrunk.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T10:22:39+00:00"
   }
  ]
 }
