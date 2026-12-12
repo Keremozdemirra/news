@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T06:13:08+00:00",
-   "checked": 6,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T06:14:23+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T06:53:46+00:00",
    "checked": 7,
    "held": 2,
@@ -1199,26 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T18:53:00+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T18:54:56+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/london-mayor-sadiq-khan-considers-fourth-term-leading-uk-capital",
-   "headline": "London Mayor Sadiq Khan considers a fourth term",
-   "claim": "H",
-   "text": "London Mayor Sadiq Khan considers a fourth term",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T18:49:22+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-   "headline": "Nvidia's Huang apologizes to Congress over affair with suspected Chinese spy",
-   "claim": "C",
-   "text": "Nvidia's Huang apologizes to Congress over affair",
-   "why": "drops 'suspected' hedge on spy claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T19:25:28+00:00"
-  },
   {
    "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
    "headline": "UK appeals court rejects Getty Images' copyright appeal against Stability AI",
@@ -3764,6 +3747,24 @@
    "text": "Trump to sign Vietnam trade deal at G20 summit, US officials say",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-12T18:16:39+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/",
+   "headline": "Fortune says AI debt financing is drying up",
+   "claim": "H",
+   "text": "Wider credit spreads are making financing pricier, which Fortune says could soon force a slowdown in AI capital spending as the Fed raised its rate range.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T18:53:00+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+   "headline": "England Women to base at a single venue for Women's World Cup",
+   "claim": "H",
+   "text": "The team will fly to matches from one camp, likely near Rio de Janeiro, as Tuchel's men did, after FA staff toured hotels in Brazil.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T18:54:56+00:00"
   }
  ]
 }

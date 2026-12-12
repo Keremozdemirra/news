@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T18:46:31+00:00",
-   "url": "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html",
-    "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-resesrve.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-10T18:46:31+00:00",
-   "url": "https://www.smh.com.au/business/markets/asx-set-to-fall-wall-street-tumbles-on-inflation-report-20261211-p61lk7.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "urls": [
-    "https://www.smh.com.au/business/markets/asx-set-to-fall-wall-street-tumbles-on-inflation-report-20261211-p61lk7.html?ref=rss&utm_medium=rss&utm_source=rss_business"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-10T19:22:06+00:00",
    "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-back-on-capitol-hill-for-closed-hearing-video",
    "urls": [
@@ -251,29 +234,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
-     "label": "U.S. Bureau of Labor Statistics",
-     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
-     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4%",
-     "kind": "stat",
-     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
-     "src": "bls",
-     "period": "2026-11"
-    },
-    {
-     "text": "The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122.",
-     "label": "U.S. Bureau of Labor Statistics",
-     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
-     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
-     "kind": "stat",
-     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
-     "src": "bls",
-     "period": "2026-11"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-11T18:41:37+00:00",
@@ -281,23 +242,7 @@
    "urls": [
     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The European Parliament passed a resolution objecting to the inclusion, but the Commission and Member States kept the proposal after reviewing the draft act.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
-     "evidence": "The Commission also took into account the European Parliament's resolution objecting to the proposed inclusion. Following a review of the draft act by the European Parliament, the Commission and the Member States decided to maintain the Commission's proposal, in line with the applicable requirements.",
-     "kind": "release"
-    },
-    {
-     "text": "An independent external company supported the Commission's assessments, which included on-site inspections covering environmental performance, worker safety, hazardous materials management and the facilities receiving the yards' waste.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
-     "evidence": "The assessments included on-site inspections and examined their environmental performance, worker health and safety arrangements, the management of hazardous materials, and the facilities receiving the waste from the yards. The assessments concluded that both facilities meet the requirements for the listing.",
-     "kind": "release"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-11T19:51:42+00:00",
