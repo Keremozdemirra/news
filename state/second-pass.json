@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T17:25:53+00:00",
-   "checked": 9,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T17:28:39+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T18:01:43+00:00",
    "checked": 12,
    "held": 7,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T05:32:54+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T05:34:27+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
-   "headline": "US inflation holds steady at 3.7% in November",
-   "claim": "H",
-   "text": "US inflation holds steady at 3.7% in November",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T14:06:23+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
-   "headline": "Europe could soon ban AI from firing workers",
-   "claim": "H",
-   "text": "A law professor at IE University says keeping machines out of such decisions is only a bare minimum of decency for workers.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T14:06:23+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html",
    "headline": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
@@ -3761,6 +3744,24 @@
    "text": "OpenAI releases GPT-6.3 Astra with day-long persistent mode",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-12T04:53:21+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+   "headline": "OpenAI releases GPT-6.3 Astra with a persistent mode for day-long tasks",
+   "claim": "S2",
+   "text": "Latent Space calls it smarter, 3x cheaper per task and strong at 3D rendering.",
+   "why": "source says 'incredible' at 3D rendering, copy says 'strong'",
+   "verdict": "line dropped",
+   "at": "2026-12-12T05:32:54+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/hong-kong/transport/article/3377819/cathay-helps-probe-how-teen-boarded-south-africa-hong-kong-flight-without-checks",
+   "headline": "Cathay Pacific helps probe how a 16-year-old boarded a Hong Kong flight",
+   "claim": "H",
+   "text": "The teen skipped required immigration checks in Johannesburg on December 5 and was sent back to South Africa once the plane landed in Hong Kong.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T05:32:54+00:00"
   }
  ]
 }

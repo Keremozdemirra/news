@@ -1817,6 +1817,12 @@
    "why": "Exterior of Alexandra Palace, the named venue of the darts championship.",
    "file": "Alexandra Palace (2025).jpg",
    "at": "2026-12-12T04:54:55+00:00"
+  },
+  "8554f89b0bc7e6f1a111": {
+   "ok": false,
+   "why": "Fisheye shot of a technician at generic server racks at an observatory; unrelated to OpenAI.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-12T05:33:20+00:00"
   }
  },
  "days": {
@@ -1831,8 +1837,8 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 15,
-   "refused": 5,
+   "calls": 16,
+   "refused": 6,
    "error": 0
   }
  }

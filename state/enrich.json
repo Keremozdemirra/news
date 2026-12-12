@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T05:01:13+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLXUxYWNSeGtVT25Hd0dIQzZpM2pKRDJaN1pQNzI4eHgyUnNiRnkwUHpEekJHTnNudVd1c2dQTUNJNXNEUkozRk1jNDVvcy1TSWlqSkkyWjVFYXpXS3FUUzRYV1NqSXlLeWE3TEh0QTZlaFB3LWoydVgwamRoRV9LNC1YT01JVmJudnJZekQxVno0U01BQUVjQ3ZCR1RMaGQ3Vy1LTWlId21zTmd2SS1ucmNFbmNmZFU?oc=5",
-    "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-10T05:36:28+00:00",
    "url": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html",
    "urls": [
@@ -354,8 +345,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs",
     "https://www.straitstimes.com/business/nvidia-chip-prices-jump-in-china-black-market-after-us-curbs"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-11T05:26:26+00:00",
@@ -363,8 +353,7 @@
    "urls": [
     "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-11T06:01:49+00:00",
@@ -989,6 +978,15 @@
      "period": "2026-07-01"
     }
    ]
+  },
+  {
+   "at": "2026-12-12T05:31:24+00:00",
+   "url": "https://www.livemint.com/companies/people/nvidias-china-chip-smuggling-probe-how-jensen-huang-s-trump-ties-allegedly-slowed-us-investigations-11797049662831.html",
+   "urls": [
+    "https://www.livemint.com/companies/people/nvidias-china-chip-smuggling-probe-how-jensen-huang-s-trump-ties-allegedly-slowed-us-investigations-11797049662831.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }
