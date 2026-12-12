@@ -4,7 +4,8 @@ import json
 import os
 import unittest
 import urllib.parse
-from datetime import timedelta
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
 from unittest import mock
 
 from aidaily import desk, insights, platforms
@@ -430,6 +431,171 @@ class ChannelText(unittest.TestCase):
         with mock.patch.dict(desk.CONFIG, {"threads_topic_tags": {"Markets": "Stock Market"}}):
             self.assertEqual(platforms.threads_tag(self.p()), "Stock Market")
         self.assertEqual(platforms.threads_tag(self.p()), "markets")
+
+
+FEED = Path(__file__).resolve().parent / "fixtures" / "youtube_shorts_feed.xml"  # the channel's Shorts feed, 2026-12-12 00:15 UTC
+UTC = timezone.utc
+
+
+class YouTubeFeedViews(Tmp):
+    """Q02 (2026-12-12): YT_API_KEY has answered "API key not valid" since 1 Dec, so no Short had a view count."""
+    class Key:
+        def __init__(self, videos=None, followers=None):
+            self._v, self._f = videos, followers
+
+        def videos(self, ids):
+            if isinstance(self._v, Exception):
+                raise self._v
+            return self._v or {}
+
+        def followers(self):
+            return self._f
+
+    class Feed:
+        calls = 0
+
+        def __init__(self, got):
+            self.got = got
+
+        def videos(self):
+            type(self).calls += 1
+            if isinstance(self.got, Exception):
+                raise self.got
+            return self.got
+
+    def no_key(self):
+        raise LookupError("YT_API_KEY")
+
+    def stats(self, key=None, feed=None, on=True):
+        desk.STATE.mkdir(parents=True, exist_ok=True)
+        (desk.STATE / "shorts.json").write_text(json.dumps({"attempted": {
+            "a": {"video_id": "IpbTPkoJNPk", "at": "2026-12-10T13:15:28+00:00"},
+            "b": {"video_id": "gone", "at": "2026-11-20T10:00:00+00:00"}}}))
+        self.Feed.calls = 0
+        factories = {"youtube": key or self.no_key,
+                     "youtube_feed": lambda: self.Feed(insights.feed_views(FEED.read_bytes()) if feed is None else feed)}
+        with mock.patch.dict(desk.CONFIG["growth"], {"yt_feed_stats": on}):
+            return insights.youtube_stats(factories)
+
+    def test_the_saved_feed_gives_every_short_its_public_count(self):
+        got = insights.feed_views(FEED.read_bytes())
+        self.assertEqual(len(got), 15)
+        self.assertEqual(got["IpbTPkoJNPk"], {"views": 328})  # player data read 0 for it on 2026-12-11
+        self.assertEqual(got["M9tBkTP77Yo"], {"views": 443})
+
+    def test_an_entry_without_a_count_is_left_out_not_zero(self):
+        xml = FEED.read_text().replace('<media:statistics views="443"/>', "", 1)
+        xml = xml.replace('<media:statistics views="140"/>', '<media:statistics views=""/>', 1)
+        got = insights.feed_views(xml.encode())
+        self.assertEqual(len(got), 13)
+        self.assertNotIn("M9tBkTP77Yo", got)
+        self.assertNotIn("RN6uCUBvzVs", got)
+
+    def test_the_reader_asks_the_shorts_playlist_of_the_configured_channel(self):
+        seen = []
+
+        def opener(req, timeout, context):
+            seen.append(req.full_url)
+            return io.BytesIO(FEED.read_bytes())
+        got = insights.YouTubeFeed(opener=opener).videos()
+        self.assertEqual(seen, ["https://www.youtube.com/feeds/videos.xml?playlist_id=UUSHc4otElytGqmLbyfVMq_eTA"])
+        self.assertEqual(got["IpbTPkoJNPk"]["views"], 328)
+        with mock.patch.dict(desk.CONFIG, {"accounts": [{"name": "YouTube", "url": "https://www.youtube.com/@boardread"}]}):
+            with self.assertRaises(LookupError):
+                insights.YouTubeFeed(opener=opener)
+
+    def test_no_key_reads_the_feed_once_and_keeps_only_our_shorts(self):
+        out, extra = self.stats()
+        self.assertEqual(out, {"IpbTPkoJNPk": {"views": 328, "source": "feed"}})  # "gone" has left the feed: no entry
+        self.assertEqual(extra, {"source": "feed"})  # a missing key was never an error, and the feed has no subscribers
+        self.assertEqual(self.Feed.calls, 1)
+
+    def test_a_refused_key_falls_back_and_its_error_stays(self):
+        out, extra = self.stats(key=lambda: self.Key(videos=RuntimeError("youtube videos: HTTP 400 API key not valid"), followers=7))
+        self.assertEqual(out["IpbTPkoJNPk"], {"views": 328, "source": "feed"})
+        self.assertEqual((extra["source"], extra["followers"]), ("feed", 7))
+        self.assertEqual(extra["youtube"], {"count": 1, "first": "youtube videos: HTTP 400 API key not valid"})
+
+    def test_a_working_key_never_reads_the_feed(self):
+        out, extra = self.stats(key=lambda: self.Key(videos={"IpbTPkoJNPk": {"views": 330}}, followers=7))
+        self.assertEqual(out, {"IpbTPkoJNPk": {"views": 330, "source": "api"}})
+        self.assertEqual(extra, {"source": "api", "followers": 7})
+        self.assertEqual(self.Feed.calls, 0)
+
+    def test_switched_off_nothing_is_read_without_a_key(self):
+        self.assertEqual(self.stats(on=False), ({}, {}))
+        self.assertEqual(self.Feed.calls, 0)
+
+    def test_a_failing_feed_is_an_error_not_a_zero(self):
+        out, extra = self.stats(feed=RuntimeError("youtube feed: HTTP 404"))
+        self.assertEqual(out, {})
+        self.assertNotIn("source", extra)
+        self.assertEqual(extra["youtube"]["first"], "youtube feed: HTTP 404")
+
+    def test_the_daily_row_says_where_the_views_came_from(self):
+        desk.STATE.mkdir(parents=True, exist_ok=True)
+        (desk.STATE / "shorts.json").write_text(json.dumps({"attempted": {"a": {"video_id": "v1", "at": "2026-12-02T10:00:00+00:00"}}}))
+
+        def offline():
+            raise LookupError("not in this test")
+        with mock.patch.object(insights, "youtube_stats", lambda: ({"v1": {"views": 40, "source": "feed"}}, {"source": "feed"})), \
+                mock.patch.dict(os.environ, {"BUTTONDOWN_API_KEY": ""}):
+            insights.daily({"bluesky": offline}, "2026-12-02")
+        yt = json.loads((desk.STATE / "metrics.json").read_text())["days"]["2026-12-02"]["platforms"]["youtube"]
+        self.assertEqual((yt["views"], yt["source"]), (40, "feed"))
+
+
+class ShortsCheckpoints(unittest.TestCase):
+    NOW = datetime(2026, 12, 12, 23, 30, tzinfo=UTC)
+
+    def run_(self, log, youtube, hours_ago, now=None):
+        at = ((now or self.NOW) - timedelta(hours=hours_ago)).isoformat(timespec="seconds")
+        with mock.patch.object(desk, "now", lambda: now or self.NOW):
+            return insights.shorts_views(log, youtube, {"attempted": {"a": {"video_id": "v", "at": at}}})
+
+    def test_a_short_absent_from_the_feed_or_at_zero_gets_no_row(self):
+        self.assertEqual(self.run_({}, {}, 30), {})
+        self.assertEqual(self.run_({}, {"v": {"views": 0, "source": "api"}}, 30), {})
+        self.assertEqual(self.run_({}, {"v": {"likes": 3}}, 30), {})
+
+    def test_each_checkpoint_is_kept_once_with_its_age_and_source(self):
+        log = self.run_({}, {"v": {"views": 120, "source": "feed"}}, 30)
+        self.assertEqual((log["v"]["views_24h"], log["v"]["read"]["views_24h"]), (120, {"hours": 30, "source": "feed"}))
+        self.assertNotIn("views_48h", log["v"])
+        log = self.run_(log, {"v": {"views": 300, "source": "feed"}}, 54, self.NOW + timedelta(days=1))
+        log = self.run_(log, {"v": {"views": 410, "source": "api"}}, 78, self.NOW + timedelta(days=2))
+        self.assertEqual([log["v"][k] for k in ("views_24h", "views_48h", "views_72h")], [120, 300, 410])
+        self.assertEqual(log["v"]["read"]["views_72h"], {"hours": 78, "source": "api"})
+        log = self.run_(log, {"v": {"views": 999, "source": "feed"}}, 102, self.NOW + timedelta(days=3))
+        self.assertEqual(log["v"]["views_72h"], 410)  # set once
+
+    def test_a_first_read_of_an_old_short_is_not_stored_as_its_early_count(self):
+        log = self.run_({}, {"v": {"views": 900, "source": "feed"}}, 120)
+        self.assertNotIn("views_24h", log["v"])
+        self.assertNotIn("views_72h", log["v"])
+        self.assertEqual(log["v"]["views_48h"], 900)  # 48 h keeps the rule state/metrics.json was written under
+
+    def test_at_the_configured_pace_the_72h_read_finds_all_but_the_first_short_of_a_day(self):
+        # The feed lists 15 Shorts and the row is read once a day at desk.METRICS_HOUR. At 4 a day the day's first Short
+        # is 16th by its 72 h read; at 5 a day most Shorts are, and this fails so the pace and the read are looked at.
+        real = json.loads((Path(__file__).resolve().parent.parent / "desk.json").read_text())["growth"]
+        per_day, windows = real["shorts_per_day"], real["shorts_windows"]
+        first, span = windows[0][0], windows[-1][1] - windows[0][0]
+        start = datetime(2026, 12, 1, tzinfo=UTC)
+        uploads = [(start + timedelta(days=d, hours=first + k * span / per_day, minutes=10), f"d{d}k{k}")
+                   for d in range(7) for k in range(per_day)]
+        st = {"attempted": {vid: {"video_id": vid, "at": at.isoformat()} for at, vid in uploads}}
+        log = {}
+        for d in range(7):
+            read = start + timedelta(days=d, hours=desk.METRICS_HOUR, minutes=30)
+            feed = {vid: {"views": 100, "source": "feed"} for at, vid in sorted(uploads, reverse=True) if at <= read}
+            feed = dict(list(feed.items())[:15])
+            with mock.patch.object(desk, "now", lambda read=read: read):
+                log = insights.shorts_views(log, feed, st)
+        for d in range(3):  # days whose Shorts all passed 72 h by the last read
+            missed = [k for k in range(per_day) if "views_72h" not in log.get(f"d{d}k{k}", {})]
+            self.assertIn(missed, ([], [0]), f"{per_day} Shorts a day: day {d} Shorts {missed} left the feed before 72 h")
+            self.assertTrue(all("views_24h" in log[f"d{d}k{k}"] for k in range(per_day)))
 
 
 if __name__ == "__main__":

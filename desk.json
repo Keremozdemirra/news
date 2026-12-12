@@ -112,7 +112,8 @@
     },
     {
       "name": "YouTube",
-      "url": "https://www.youtube.com/@boardread"
+      "url": "https://www.youtube.com/@boardread",
+      "channel_id": "UCc4otElytGqmLbyfVMq_eTA"
     }
   ],
   "source_replies": [
@@ -309,6 +310,7 @@
     "trial_reels": true,
     "trial_reels_per_day": 8, "trial_reels_start": 4,
     "meta_ai_label": true,
+    "yt_feed_stats": true,
     "shorts_voice_model": "eleven_v4",
     "voiced_video": false,
     "threads_question": false,
