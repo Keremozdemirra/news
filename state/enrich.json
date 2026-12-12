@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T18:11:40+00:00",
-   "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
-   ],
-   "facts": 4
-  },
-  {
    "at": "2026-12-10T18:46:31+00:00",
    "url": "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html",
    "urls": [

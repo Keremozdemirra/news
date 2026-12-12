@@ -1,18 +1,8 @@
 {
- "https://www.scmp.com/news/asia/southeast-asia/article/3377689/singapore-registered-vehicles-unpaid-fines-be-barred-leaving-malaysia": {
-  "at": "2026-12-11T18:10:38+00:00",
-  "n": 3,
-  "why": "not relevant to the audience"
- },
  "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2811": {
   "at": "2026-12-12T05:33:22+00:00",
   "n": 1,
   "why": "repeats recent headline R27"
- },
- "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns": {
-  "at": "2026-12-11T18:10:38+00:00",
-  "n": 3,
-  "why": "repeats recent headline R65"
  },
  "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027": {
   "at": "2026-12-11T18:46:10+00:00",
@@ -188,5 +178,15 @@
   "at": "2026-12-12T17:42:46+00:00",
   "n": 2,
   "why": "repeats recent headline R17"
+ },
+ "https://www.lemonde.fr/en/obituaries/article/2026/12/12/world-s-oldest-person-ethel-caterham-dies-at-117_6802105_15.html": {
+  "at": "2026-12-12T18:16:39+00:00",
+  "n": 4,
+  "why": "not relevant to the audience"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/12/manchester-city-v-chelsea-premier-league-live-score-updates": {
+  "at": "2026-12-12T18:16:49+00:00",
+  "n": 1,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  }
 }
