@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T21:15:17+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T21:16:08+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T21:56:19+00:00",
    "checked": 9,
    "held": 7,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T09:12:16+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T09:12:47+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/news/delhi-hc-overturns-part-of-vedanta-award-in-barmer-oil-block-dispute-11796911346719.html",
-   "headline": "Delhi High Court sets aside part of Vedanta award",
-   "claim": "H",
-   "text": "The court found the arbitration tribunal posed the wrong question when it asked whether the contract expressly barred exploration after the set period.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T15:14:44+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/article-dollarama-results-outlook-third-quarter-december-2026/",
    "headline": "Dollarama raises full-year outlook",
@@ -3761,6 +3752,14 @@
    "text": "NBA Cup final moves from Las Vegas to Hinkle Fieldhouse in Indianapolis",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-12T08:32:12+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/malaysia-east-coast-rail-link-begin-operations-6711826",
+   "headline": "Malaysia's $18 billion East Coast Rail Link makes its first trip",
+   "claim": "H",
+   "text": "Malaysia's $18 billion East Coast Rail Link makes its first trip",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T09:12:16+00:00"
   }
  ]
 }

@@ -1865,6 +1865,12 @@
    "why": "CN Tower and Air Canada Centre, recognisable Toronto landmarks, matching the story's named city.",
    "file": "Air Canada Centre and CN Tower from Bay St.jpg",
    "at": "2026-12-12T09:03:19+00:00"
+  },
+  "7b19e69b94064503a4ce": {
+   "ok": false,
+   "why": "Irving Oil refinery in Saint John, Canada, not Niger's Soraz refinery or CNPC.",
+   "file": "Irving Oil Refinery - Saint John, NB.jpg",
+   "at": "2026-12-12T09:12:22+00:00"
   }
  },
  "days": {
@@ -1879,8 +1885,8 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 23,
-   "refused": 9,
+   "calls": 24,
+   "refused": 10,
    "error": 0
   }
  }
