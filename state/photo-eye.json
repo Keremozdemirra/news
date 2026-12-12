@@ -2051,6 +2051,54 @@
    "why": "Interior of the Etihad Stadium during a match, the story's ground, pitch and crowd visible.",
    "file": "Etihad Stadium.jpg",
    "at": "2026-12-12T22:34:38+00:00"
+  },
+  "11900110d095fe063b8b": {
+   "ok": true,
+   "why": "Smiling man in suit and blue tie; file title names Trump in the Oval Office.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "at": "2026-12-12T22:43:26+00:00"
+  },
+  "288b7e3a9fbfac11cc69": {
+   "ok": true,
+   "why": "Smiling man in suit and blue tie, file title names Donald Trump in the Oval Office, matching the story.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "at": "2026-12-12T22:43:35+00:00"
+  },
+  "d576978b1a7a7e60fdb4": {
+   "ok": true,
+   "why": "U.S. Capitol east front, the Congress building where the Senate passed the bill.",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-12T22:43:52+00:00"
+  },
+  "a0dc464a2c188f3bfe56": {
+   "ok": true,
+   "why": "US Capitol, Senate side and dome; the institution's own building, relevant to the Senate vote.",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-12T22:44:04+00:00"
+  },
+  "60c21e2f2ef5c4f11d84": {
+   "ok": true,
+   "why": "US Capitol dome in Washington, where Congress passed the stopgap spending bill",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-12T22:44:16+00:00"
+  },
+  "5bb2a619f6e44f858a6c": {
+   "ok": true,
+   "why": "US Capitol east front, home of Congress; the Senate passed the bill there.",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-12T22:44:28+00:00"
+  },
+  "9e55b9bb8b9f8bc110ad": {
+   "ok": true,
+   "why": "U.S. Capitol dome, the Senate's own building, matching the Congress stopgap bill story",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-12T22:44:40+00:00"
+  },
+  "9f1ff4ed2112a64d32ea": {
+   "ok": true,
+   "why": "US Capitol dome with American flag; the Senate's own building, relevant to the Senate-passed bill.",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-12T22:44:52+00:00"
   }
  },
  "days": {
@@ -2065,7 +2113,7 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 54,
+   "calls": 62,
    "refused": 19,
    "error": 0
   }

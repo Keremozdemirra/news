@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Trump signs stopgap bill funding many agencies through mid-March\n\nDonald Trump · Politics\n\nThe Senate passed the measure hours before a midnight deadline, and it puts no limits on the Iran war, which Democrats had hoped to target. Trump said on Saturday, \"there'll be no shutdown.\"\n\nEarlier on BoardRead: BoardRead's 17th report on Donald Trump in seven days. On 7 Dec: Trump says shutdown would force US troop withdrawals overseas.\n\nReported by CNBC; Bloomberg; The Japan Times; The New York Times and 3 more.\nFull article and sources: boardread.news/s/2026-12-12-2233-1\n\nComment SOURCE and we'll DM the links.\nSend this on if you work with US federal agencies.\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+ "caption": "Trump signs stopgap bill funding many agencies through mid-March\n\nDonald Trump · Politics\n\nThe Senate passed the measure hours before a midnight deadline, and it puts no limits on the Iran war, which Democrats had hoped to target. Trump said on Saturday, \"there'll be no shutdown.\"\n\nEarlier on BoardRead: BoardRead's 17th report on Donald Trump in seven days. On 7 Dec: Trump says shutdown would force US troop withdrawals overseas.\n\nReported by CNBC; Bloomberg; The Japan Times; The New York Times and 3 more.\nFull article and sources: boardread.news/s/2026-12-12-2233-1\nPhoto: USCapitol, Public domain, via Wikimedia Commons. Archive photo from before this event.\n\nComment SOURCE and we'll DM the links.\nSend this on if you work with US federal agencies.\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
  "source_cta": true,
  "urls": [
   "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
@@ -141,7 +141,7 @@
   "title": "Flickr - USCapitol - Capitol Dome",
   "source": "wikimedia-commons"
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-12T22:33:39+00:00",
  "story": "",
  "qa": {
@@ -155,5 +155,25 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 90
+ "issue": 90,
+ "photo_truth": {
+  "at": "2026-12-12T22:40:48+00:00",
+  "files": {
+   "Flickr - USCapitol - Capitol Dome.jpg": {
+    "file": "Flickr - USCapitol - Capitol Dome.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+    "sha1": "8d54ab8915e258df49b1af8c105ada22939e6d77",
+    "checked_at": "2026-12-12T22:40:48+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-12T22:40:49+00:00",
+ "published": "2026-12-12T22:41:38+00:00",
+ "media_id": "18347264047276917",
+ "permalink": "https://www.instagram.com/p/Dg3ZoW-DHSM/"
 }

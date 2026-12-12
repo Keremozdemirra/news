@@ -386,6 +386,39 @@
    "media": "2026-12-12-0907-short-2026-12-12-0148-1",
    "video_id": "JQrErfKcp5I",
    "url": "https://youtube.com/shorts/JQrErfKcp5I"
+  },
+  "2026-12-12-2233-1": {
+   "at": "2026-12-12T22:49:06+00:00",
+   "headline": "Trump signs stopgap bill funding many agencies through mid-March",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 8.5,
+    "parts": {
+     "importance": 3.0,
+     "breaking": 1.5,
+     "people": 1.0,
+     "quotes": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 9,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Trump signs stopgap bill funding many agencies through mid-March",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-12-2249-short-2026-12-12-2233-1",
+   "video_id": "TkD_t-DMN68",
+   "url": "https://youtube.com/shorts/TkD_t-DMN68",
+   "playlist": "not added: playlist not made (403: insufficientPermissions)"
   }
  },
  "build_date": "2026-11-28",
