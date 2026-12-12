@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T19:34:02+00:00",
-   "checked": 9,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T19:35:46+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T20:03:47+00:00",
    "checked": 5,
    "held": 2,
@@ -1199,18 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T07:52:46+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T07:53:39+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue?traffic_source=rss",
-   "headline": "Qatar aims for a wider 2027 budget deficit",
-   "claim": "H",
-   "text": "The finance minister says the Iran war has cut revenue and calls the past year the hardest for public finances in decades.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T14:41:13+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/article-dollarama-results-outlook-third-quarter-december-2026/",
    "headline": "Dollarama raises full-year outlook",
@@ -3763,6 +3754,15 @@
    "text": "Punch, viral baby macaque, dies at a Japanese zoo aged one",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-12T07:17:26+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/people-queue-at-japanese-zoo-to-pay-respects-to-baby-monkey-punch",
+   "headline": "Punch, the viral baby macaque, dies at a Japanese zoo aged one",
+   "claim": "H",
+   "text": "Punch died after an intestinal infection diagnosed Dec 9, and visitors lined up at the zoo to pay their respects to the macaque.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T07:52:46+00:00"
   }
  ]
 }

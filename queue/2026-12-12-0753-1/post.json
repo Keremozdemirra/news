@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-12-0753-1",
+ "batch": "2026-12-12-0753",
+ "n": 1,
+ "created": "2026-12-12T07:53:17+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Blast at Serbian explosives factory injures hundreds, authorities say\n\nPrva Iskra-Namenska Proizvodnja · World\n\nHundreds of people were hurt in the early Saturday explosion near Belgrade, which damaged homes, authorities say. The blast tore through an industrial area that houses the defense industry facility of Prva Iskra-Namenska Proizvodnja.\n\nReported by The Guardian; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-12-0753-1\n\nSend this on if you live near Belgrade.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+  "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+ ],
+ "headlines": [
+  "Blast at Serbian explosives factory injures hundreds, authorities say"
+ ],
+ "cover": "Serbian factory blast injures hundreds, authorities say",
+ "share_for": "if you live near Belgrade",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.152,
+ "figure": "",
+ "company": "Prva Iskra-Namenska Proizvodnja",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "explosives factory",
+ "orgs": [
+  "Prva Iskra-Namenska Proizvodnja"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Hundreds of people were hurt in the early Saturday explosion near Belgrade, which damaged homes, authorities say.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The blast tore through an industrial area that houses the defense industry facility of Prva Iskra-Namenska Proizvodnja. The explosion could be heard for several kilometers. Firefighters are working to stop the fire from spreading.",
+ "supported": "9f56c3b81a6a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-12T06:51:55+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-12T07:45:14+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+  "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-12T07:53:17+00:00",
+ "story": ""
+}
