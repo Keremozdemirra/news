@@ -4,20 +4,10 @@
   "n": 3,
   "why": "not relevant to the audience"
  },
- "http://www.africanews.com/2026/12/10/nobel-peace-laureate-navi-pillay-receives-prize-in-oslo-ceremony/": {
-  "at": "2026-12-11T17:04:34+00:00",
-  "n": 2,
-  "why": "repeats recent headline R64"
- },
  "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2811": {
   "at": "2026-12-12T05:33:22+00:00",
   "n": 1,
   "why": "repeats recent headline R27"
- },
- "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-11T17:39:24+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns": {
   "at": "2026-12-11T18:10:38+00:00",
@@ -28,61 +18,6 @@
   "at": "2026-12-11T18:46:10+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cnbc.com/2026/12/11/software-stocks-are-breaking-from-the-pack-this-ai-winner-could-lead-the-way.html": {
-  "at": "2026-12-11T16:56:46+00:00",
-  "n": 3,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws": {
-  "at": "2026-12-11T16:56:46+00:00",
-  "n": 2,
-  "why": "repeats recent headline R14"
- },
- "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf": {
-  "at": "2026-12-11T16:56:46+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
- "https://www.skysports.com/darts/live-blog/12040/13622273/world-darts-championship-live-scores-updates-highlights-as-luke-littler-headlines-opening-night-at-alexandra-palace": {
-  "at": "2026-12-11T16:57:52+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/nfl-week-14-underrated-games-steelers-jaguars-panthers-browns/": {
-  "at": "2026-12-11T16:57:52+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-11T17:04:34+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-fury-vs-joshua-boxing-spurs-vs-celtics-nba-cup-final/": {
-  "at": "2026-12-11T17:05:15+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-zion-williamson-evan-mobley-julius-randle/": {
-  "at": "2026-12-11T17:05:15+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss": {
-  "at": "2026-12-11T17:38:08+00:00",
-  "n": 2,
-  "why": "repeats recent headline R41"
- },
- "https://fortune.com/2026/12/11/warren-buffett-coca-cola-coke-habit-berkshire-hathaway/": {
-  "at": "2026-12-11T17:38:08+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers": {
-  "at": "2026-12-11T17:39:24+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
  },
  "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html": {
   "at": "2026-12-11T18:44:38+00:00",
@@ -248,5 +183,10 @@
   "at": "2026-12-12T13:51:48+00:00",
   "n": 3,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": {
+  "at": "2026-12-12T17:42:46+00:00",
+  "n": 2,
+  "why": "repeats recent headline R17"
  }
 }
