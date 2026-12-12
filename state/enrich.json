@@ -1,31 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T00:56:43+00:00",
-   "url": "https://www.koreaherald.com/article/10964995",
-   "urls": [
-    "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-    "https://www.koreaherald.com/article/10964995"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-10T00:56:43+00:00",
-   "url": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
-   "urls": [
-    "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-10T00:56:43+00:00",
-   "url": "https://www.koreaherald.com/article/10965039",
-   "urls": [
-    "https://www.koreaherald.com/article/10965039"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-10T01:31:50+00:00",
    "url": "https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/",
    "urls": [
