@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T07:55:35+00:00",
-   "checked": 6,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T07:57:42+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T08:29:15+00:00",
    "checked": 4,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T20:41:35+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T20:42:01+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50742237/var-alternative-efl-trophy-trial",
-   "headline": "EFL confirms managers can challenge referee calls in Trophy trial",
-   "claim": "C",
-   "text": "EFL confirms managers can challenge calls in Trophy",
-   "why": "drops 'trial', implying the change is permanent rather than piloted",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T19:28:18+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-10/looking-for-clear-answers-from-lutnick-on-nvidia-budd-video",
    "headline": "Sen. Budd wants clear answers from Lutnick on Nvidia export controls",
@@ -3766,6 +3757,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T19:33:12+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+   "headline": "White House says Trump will sign Vietnam trade deal at G20 Monday",
+   "claim": "H",
+   "text": "White House says Trump will sign Vietnam trade deal at G20 Monday",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T20:41:35+00:00"
   }
  ]
 }

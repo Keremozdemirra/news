@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T20:36:42+00:00",
-   "url": "https://www.techmeme.com/261210/p45#a261210p45",
-   "urls": [
-    "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
-    "https://www.techmeme.com/261210/p45#a261210p45"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-10T21:46:41+00:00",
    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
    "urls": [
