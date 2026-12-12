@@ -1233,6 +1233,12 @@ def _sequence_video(tmp, pngs, count, seconds, name):
     return out
 
 
+def _motion_steps(count):
+    """One drawn frame per output frame while a card moves. 14 drawn frames over 2 s held each for about four video frames at 30 fps,
+    and the map zoom read as stepping (owner, 12 Dec 2026, Toronto Short JQrErfKcp5I)."""
+    return max(2, round(count * FPS))
+
+
 def _ease(i, n):
     return 1 - (1 - (i + 1) / n) ** 3
 
@@ -1277,7 +1283,8 @@ def bars_beat(tmp, a, b, seconds, name, labels=("BEFORE", "NOW"), kicker="THE CH
     na, nb = _number(a), _number(b)
     if not na or not nb or max(na, nb) <= 0:
         return None
-    steps, count = 14, min(1.4, max(seconds - 0.8, 0.5))
+    count = min(1.4, max(seconds - 0.8, 0.5))
+    steps = _motion_steps(count)
     x0 = LEFT + (TEXT_W - (2 * BAR_W + BAR_GAP)) // 2
     top_h = BAR_BASE - BAR_TOP
     change = change_line(a, b)
@@ -1328,7 +1335,8 @@ def map_beat(tmp, lat, lon, label, seconds, name, rings=None):
     name under it. Natural Earth land, white Libre Franklin on the charcoal ground. Returns an MP4 of `seconds`."""
     import math
     rings = rings or land_rings()
-    steps, count = 14, min(2.0, max(seconds - 0.8, 0.6))
+    count = min(2.0, max(seconds - 0.8, 0.6))
+    steps = _motion_steps(count)
     cy = 860
 
     def frame(j):
@@ -1356,8 +1364,8 @@ def figure_beat(tmp, big, small, seconds, name):
     """A figure card as motion: the number counts up from zero (eased, about a second), then holds; the wordmark and a kicker and one line under it.
     Returns an MP4 of exactly `seconds`. A figure that is not a plain number is shown whole."""
     m = FIGURE.match(big)
-    steps = 14
     count = min(1.2, max(seconds - 0.8, 0.4))
+    steps = _motion_steps(count)
     values = []
     for i in range(steps):
         if m:

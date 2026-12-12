@@ -644,3 +644,14 @@ class Voice(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class MotionFrames(unittest.TestCase):
+    def test_a_moving_card_draws_one_frame_per_video_frame(self):
+        """Owner, 12 Dec 2026: the Toronto map zoom stepped (14 drawings over 2 s at 30 fps). Every moving card draws count*FPS frames."""
+        from aidaily import newsshort as N
+        for count in (0.5, 1.2, 1.4, 2.0):
+            self.assertEqual(N._motion_steps(count), round(count * N.FPS))
+        import inspect
+        src = inspect.getsource(N)
+        self.assertNotRegex(src, r"steps(, count)? = 14\b")
+
