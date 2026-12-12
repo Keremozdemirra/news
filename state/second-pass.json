@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T09:05:14+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T09:37:01+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T10:15:47+00:00",
    "checked": 6,
    "held": 1,
@@ -1199,25 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T22:33:04+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T22:34:33+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/looking-for-clear-answers-from-lutnick-on-nvidia-budd-video",
-   "headline": "Sen. Budd wants clear answers from Lutnick on Nvidia export controls",
-   "claim": "H",
-   "text": "Sen. Budd wants clear answers from Lutnick on Nvidia export controls",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T20:05:22+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
-   "headline": "Oracle stock could recover as AI financing worries ease",
-   "claim": "H",
-   "text": "Oracle stock could recover as AI financing worries ease",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T20:05:22+00:00"
-  },
   {
    "url": "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12",
    "headline": "OpenAI hires investor relations staff for IPO, with pay of $325,000",
@@ -3765,6 +3749,24 @@
    "why": "Sources give venue, not that City were hosts.",
    "verdict": "line dropped",
    "at": "2026-12-12T21:52:01+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+   "headline": "Trump signs stopgap bill funding many agencies through mid-March",
+   "claim": "C",
+   "text": "Trump signs stopgap bill funding many agencies",
+   "why": "drops the 'through mid-March' period the headline states",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T22:33:04+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+   "headline": "Trump signs stopgap bill funding many agencies through mid-March",
+   "claim": "H",
+   "text": "The Senate passed the measure hours before a midnight deadline, and it puts no limits on the Iran war, which Democrats had hoped to target.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T22:33:04+00:00"
   }
  ]
 }

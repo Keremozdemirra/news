@@ -2039,6 +2039,18 @@
    "why": "Wide view of a packed Etihad Stadium during a match, Manchester City's home ground.",
    "file": "Etihad Stadium.jpg",
    "at": "2026-12-12T21:52:22+00:00"
+  },
+  "303193f792cc97224696": {
+   "ok": true,
+   "why": "US Capitol dome, the Congress building where the Senate passed the bill; institution's own building",
+   "file": "Flickr - USCapitol - Capitol Dome.jpg",
+   "at": "2026-12-12T22:33:14+00:00"
+  },
+  "395ddb292dceb75d4524": {
+   "ok": true,
+   "why": "Interior of the Etihad Stadium during a match, the story's ground, pitch and crowd visible.",
+   "file": "Etihad Stadium.jpg",
+   "at": "2026-12-12T22:34:38+00:00"
   }
  },
  "days": {
@@ -2053,7 +2065,7 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 52,
+   "calls": 54,
    "refused": 19,
    "error": 0
   }

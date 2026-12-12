@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-12-2234-2",
+ "batch": "2026-12-12-2234",
+ "n": 2,
+ "created": "2026-12-12T22:35:12+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 19% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "USMNT plays Jamaica in Sunday friendly with young players\n\nUSMNT · Sport\n\nSteve Cherundolo balances dual roles as the USMNT roster features players earning their first opportunities. The USMNT aims to use the Jamaica friendly to build toward the 2028 Olympics.\n\nReported by CBS Sports.\nFull article and sources: boardread.news/s/2026-12-12-2234-2\n\nSend this on if you follow the USMNT.\n\n#usmnt #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/soccer/news/steve-cherundolo-balances-dual-roles-usmnt-jamaica-friendly-2028-olympics/"
+ ],
+ "links": [
+  "https://www.cbssports.com/soccer/news/steve-cherundolo-balances-dual-roles-usmnt-jamaica-friendly-2028-olympics/"
+ ],
+ "headlines": [
+  "USMNT plays Jamaica in Sunday friendly with young players"
+ ],
+ "share_for": "if you follow the USMNT",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.414,
+ "figure": "",
+ "company": "USMNT",
+ "ticker": null,
+ "person": "",
+ "person_role": "American soccer coach, US men's national team staff",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Steve Cherundolo balances dual roles as the USMNT roster features players earning their first opportunities.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The USMNT aims to use the Jamaica friendly to build toward the 2028 Olympics.",
+ "supported": "a377f13abf5c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-12T22:00:23+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cbssports.com/soccer/news/steve-cherundolo-balances-dual-roles-usmnt-jamaica-friendly-2028-olympics/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-12T22:35:12+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

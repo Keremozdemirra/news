@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-12-2234-1",
+ "batch": "2026-12-12-2234",
+ "n": 1,
+ "created": "2026-12-12T22:35:04+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Etihad Stadium.jpg",
+   "credit": "Photo: Cléria De Souza, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Cléria De Souza",
+    "licence": "CC BY 2.0",
+    "file": "Etihad Stadium.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium.jpg",
+    "title": "Etihad Stadium",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Manchester City draw 3-3 with Chelsea at the Etihad\n\nManchester City, Cole Palmer · Sport\n\nChelsea's Cole Palmer put the visitors 3-2 up at the Etihad, and both teams led at some point in the match. An own goal and VAR drama followed Palmer's goal, and the match finished 3-3.\n\nReported by CBS Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-12-2234-1\n\nSend this on if you follow Manchester City or Chelsea.\n\n#manchestercity #colepalmer #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/soccer/news/manchester-city-and-chelseas-3-3-draw-highlights-flaws-in-top-half-of-premier-league-table/"
+ ],
+ "links": [
+  "https://www.cbssports.com/soccer/news/manchester-city-and-chelseas-3-3-draw-highlights-flaws-in-top-half-of-premier-league-table/",
+  "https://www.theguardian.com/football/live/2026/dec/12/chelsea-v-london-city-lionesses-womens-super-league-live",
+  "https://www.theguardian.com/football/live/2026/dec/12/manchester-city-v-chelsea-premier-league-live-score-updates"
+ ],
+ "headlines": [
+  "Manchester City draw 3-3 with Chelsea at the Etihad"
+ ],
+ "share_for": "if you follow Manchester City or Chelsea",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Etihad Stadium.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Etihad Stadium.jpg",
+ "score": 9.358,
+ "figure": "3-3",
+ "company": "Manchester City",
+ "ticker": null,
+ "person": "Cole Palmer",
+ "person_role": "English footballer, Chelsea attacking midfielder",
+ "image_query": "Etihad Stadium",
+ "orgs": [],
+ "venue": "Etihad Stadium",
+ "logo_names": [],
+ "dek": "Chelsea's Cole Palmer put the visitors 3-2 up at the Etihad, and both teams led at some point in the match.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "An own goal and VAR drama followed Palmer's goal, and the match finished 3-3.",
+ "supported": "c7ec7554935d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-12T14:59:34+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-12T20:32:54+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cbssports.com/soccer/news/manchester-city-and-chelseas-3-3-draw-highlights-flaws-in-top-half-of-premier-league-table/",
+  "https://www.theguardian.com/football/live/2026/dec/12/chelsea-v-london-city-lionesses-womens-super-league-live",
+  "https://www.theguardian.com/football/live/2026/dec/12/manchester-city-v-chelsea-premier-league-live-score-updates"
+ ],
+ "credit": "Photo: Cléria De Souza, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Etihad Stadium.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Cléria De Souza",
+  "licence": "CC BY 2.0",
+  "file": "Etihad Stadium.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium.jpg",
+  "title": "Etihad Stadium",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-12T22:35:04+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
