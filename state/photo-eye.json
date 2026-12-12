@@ -2099,6 +2099,24 @@
    "why": "US Capitol dome with American flag; the Senate's own building, relevant to the Senate-passed bill.",
    "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
    "at": "2026-12-12T22:44:52+00:00"
+  },
+  "48487998d31b8af9a39b": {
+   "ok": false,
+   "why": "Cherry blossoms, strollers and sculpture with distant Capitol dome; no link to Ocasio-Cortez, NPR or the Senate bid.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-12T23:06:46+00:00"
+  },
+  "2e0cc307bf68167d3398": {
+   "ok": true,
+   "why": "U.S. Capitol east front, home of the Senate named in the story",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-12T23:06:57+00:00"
+  },
+  "ddfe12f739fb1113cad5": {
+   "ok": true,
+   "why": "Night view of La Rosaleda stadium pitch with teams lined up, the match venue",
+   "file": "Estado de la Rosaleda (Málaga C.F.).jpg",
+   "at": "2026-12-12T23:08:05+00:00"
   }
  },
  "days": {
@@ -2113,8 +2131,8 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 62,
-   "refused": 19,
+   "calls": 65,
+   "refused": 20,
    "error": 0
   }
  }

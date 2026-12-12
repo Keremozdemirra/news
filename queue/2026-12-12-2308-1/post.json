@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-12-2308-1",
+ "batch": "2026-12-12-2308",
+ "n": 1,
+ "created": "2026-12-12T23:08:15+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Estado de la Rosaleda (Málaga C.F.).jpg",
+   "credit": "Photo: Hidalgismael, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Hidalgismael",
+    "licence": "CC0",
+    "file": "Estado de la Rosaleda (Málaga C.F.).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg",
+    "title": "Estado de la Rosaleda (Málaga C.F.)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Barcelona beat Malaga 6-0 to go 11 points clear in La Liga\n\nBarcelona · Sport\n\nRaphinha scored for Hansi Flick's side. Real Madrid, second in La Liga, host Osasuna on Sunday.\n\nEarlier on BoardRead: On 29 Nov: Raphinha scores three as Barcelona beat Deportivo 5-1.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-12-2308-1\n\nSend this on if you follow Barcelona or Real Madrid.\n\n#barcelona #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg"
+ ],
+ "headlines": [
+  "Barcelona beat Malaga 6-0 to go 11 points clear in La Liga"
+ ],
+ "cover": "Barcelona beat Malaga 6-0, go 11 points clear",
+ "share_for": "if you follow Barcelona or Real Madrid",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Estado de la Rosaleda (Málaga C.F.).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Estado de la Rosaleda (Málaga C.F.).jpg",
+ "score": 8.074,
+ "figure": "6-0",
+ "company": "Barcelona",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Estadio La Rosaleda",
+ "orgs": [],
+ "venue": "La Rosaleda Stadium",
+ "logo_names": [],
+ "dek": "Fermín López and Gabriel Jesus scored twice each in the 6-0 win at bottom club Malaga, leaving Barcelona 11 points ahead of Real Madrid.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Raphinha scored for Hansi Flick's side. Real Madrid, second in La Liga, host Osasuna on Sunday.",
+ "supported": "9ca4f9233708",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-12T20:42:26+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-12T22:31:06+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-11-29-2037-1/",
+  "ref": "2026-11-29-2037-1",
+  "text": "On 29 Nov: Raphinha scores three as Barcelona beat Deportivo 5-1."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 32,
+    "s": "11",
+    "quote": "… Barcelona thrashed Málaga 6-0 to move 11 points clear at the top …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 105,
+    "s": "11",
+    "quote": "… Barcelona thrashed Málaga 6-0 to move 11 points clear at the top …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
+  "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Hidalgismael, CC0, via Wikimedia Commons",
+ "credit_file": "Estado de la Rosaleda (Málaga C.F.).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Hidalgismael",
+  "licence": "CC0",
+  "file": "Estado de la Rosaleda (Málaga C.F.).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg",
+  "title": "Estado de la Rosaleda (Málaga C.F.)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-12T23:08:15+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
