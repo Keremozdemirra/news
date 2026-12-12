@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T23:51:46+00:00",
-   "checked": 11,
-   "held": 8,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T23:53:22+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T00:25:51+00:00",
    "checked": 11,
    "held": 5,
@@ -1199,25 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T10:57:10+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T10:57:59+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team",
-   "headline": "NBA expansion committee backs Laurie's $13 billion Las Vegas bid, sources say",
-   "claim": "H",
-   "text": "NBA expansion committee backs Laurie's $13 billion Las Vegas bid, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T15:50:38+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
-   "headline": "Porto win at Anfield to end a 57-year wait",
-   "claim": "H",
-   "text": "Porto win at Anfield to end a 57-year wait",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T15:50:38+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261210/p31#a261210p31",
    "headline": "IBM expects $30 billion in annual quantum revenue potential within a decade",
@@ -3760,6 +3744,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T10:22:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3377705/why-niger-targeting-chinas-cnpc-sanctions-us5-billion-oil-stand",
+   "headline": "Niger accuses CNPC of failing to repatriate about $5 billion",
+   "claim": "H",
+   "text": "The junta names refinery operator Soraz and pipeline firm Wapco, after the 2023 ouster of the president brought expulsions, tax demands and rebel attacks.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T10:57:10+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o?at_medium=RSS&at_campaign=rss",
+   "headline": "Nepal win by three wickets against Jersey in 2027 World Cup qualifying",
+   "claim": "C",
+   "text": "Nepal beat Jersey by three wickets in qualifying",
+   "why": "drops '2027 World Cup' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T10:57:59+00:00"
   }
  ]
 }
