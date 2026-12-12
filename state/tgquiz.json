@@ -1,8 +1,8 @@
 {
- "date": "2026-12-11",
- "attempted": "2026-12-11T13:32:23+00:00",
+ "date": "2026-12-12",
+ "attempted": "2026-12-12T19:01:33+00:00",
  "pair": [
-  "2026-12-11-1318-1"
+  "2026-12-11-1956-2"
  ],
  "history": [
   {
@@ -46,22 +46,16 @@
    "pair": [
     "2026-12-11-1318-1"
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "pair": [
+    "2026-12-11-1956-2"
+   ]
   }
  ],
- "reveal": "<b>Answer: Tesla</b>\nSurvey: 52% of Europeans back Tesla&#x27;s self-driving software, 33% oppose (<a href=\"https://boardread.news/s/2026-12-11-1318-1/\">source</a>)\n\nPlay today's games: <a href=\"https://boardread.news/play/\">https://boardread.news/play/</a>",
- "id": "199",
- "url": "https://t.me/boardread/199",
- "at": "2026-12-11T13:32:23+00:00",
- "reveal_attempted": "2026-12-11T19:02:21+00:00",
- "votes": {
-  "total": 0,
-  "options": [
-   0,
-   0,
-   0,
-   0
-  ]
- },
- "revealed": "204",
- "revealed_at": "2026-12-11T19:02:21+00:00"
+ "reveal": "<b>Answer: Ryanair</b>\nRyanair says breach exposed data of 500,000 passengers (<a href=\"https://boardread.news/s/2026-12-11-1956-2/\">source</a>)\n\nPlay today's games: <a href=\"https://boardread.news/play/\">https://boardread.news/play/</a>",
+ "id": "212",
+ "url": "https://t.me/boardread/212",
+ "at": "2026-12-12T19:01:34+00:00"
 }
