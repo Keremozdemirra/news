@@ -1847,6 +1847,24 @@
    "why": "CNPC's own headquarters building in Beijing, a tower complex beside a tree-lined road.",
    "file": "中国石油总部.jpg",
    "at": "2026-12-12T08:40:46+00:00"
+  },
+  "b200da54777ea9964e0f": {
+   "ok": false,
+   "why": "Empty Scotiabank Arena concourse in Toronto; no link to Modi's visit or trade talks.",
+   "file": "Scotiabank Arena Entrance to PATH 2021.jpeg",
+   "at": "2026-12-12T09:03:06+00:00"
+  },
+  "6889bfdb00162e5d5b82": {
+   "ok": false,
+   "why": "Scotiabank Arena exterior with an Iron Maiden concert ad; no link to Modi or the trade deal.",
+   "file": "Scotiabank Arena Exterior.jpg",
+   "at": "2026-12-12T09:03:13+00:00"
+  },
+  "6c44b531ab805e597c80": {
+   "ok": true,
+   "why": "CN Tower and Air Canada Centre, recognisable Toronto landmarks, matching the story's named city.",
+   "file": "Air Canada Centre and CN Tower from Bay St.jpg",
+   "at": "2026-12-12T09:03:19+00:00"
   }
  },
  "days": {
@@ -1861,8 +1879,8 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 20,
-   "refused": 7,
+   "calls": 23,
+   "refused": 9,
    "error": 0
   }
  }

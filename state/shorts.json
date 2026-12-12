@@ -355,6 +355,37 @@
    "media": "2026-12-11-2127-short-2026-12-11-1920-1",
    "video_id": "M9tBkTP77Yo",
    "url": "https://youtube.com/shorts/M9tBkTP77Yo"
+  },
+  "2026-12-12-0148-1": {
+   "at": "2026-12-12T09:07:12+00:00",
+   "headline": "Modi arrives in Toronto to seek trade deal with Canada",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.22,
+    "parts": {
+     "importance": 2.71,
+     "people": 1.0,
+     "complexity": 0.51,
+     "audience": 2.0
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Modi arrives in Toronto to seek trade deal",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-12-0907-short-2026-12-12-0148-1",
+   "video_id": "JQrErfKcp5I",
+   "url": "https://youtube.com/shorts/JQrErfKcp5I"
   }
  },
  "build_date": "2026-11-28",

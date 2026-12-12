@@ -905,5 +905,81 @@
    ],
    "silent_build": false
   }
+ },
+ "2026-12-12-0148-1": {
+  "file": "2026-12-12-0907-short-2026-12-12-0148-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-12T09:07:14+00:00",
+  "design": "d-60888c48e6",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 20.41,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.22,
+    "parts": {
+     "importance": 2.71,
+     "people": 1.0,
+     "complexity": 0.51,
+     "audience": 2.0
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Secondarywaltz, Public domain, via Wikimedia Commons",
+    "Map: Natural Earth, public domain",
+    "Photo: Policy Exchange, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Jasonhargrove, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Secondarywaltz, Public domain, via Wikimedia Commons | Map: Natural Earth, public domain | Photo: Policy Exchange, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jasonhargrove, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     3.98,
+     1
+    ],
+    [
+     3.98,
+     6.17,
+     3
+    ],
+    [
+     6.17,
+     8.78,
+     2
+    ],
+    [
+     8.78,
+     13.15,
+     0
+    ],
+    [
+     13.15,
+     16.43,
+     2
+    ],
+    [
+     16.43,
+     20.41,
+     5
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic1.jpg",
+    "card:(43.670277777778, -79.386666666667, 'Toronto')",
+    "photo:pic2.jpg",
+    "photo:pic0.jpg",
+    "photo:pic2.jpg",
+    "card:The two countries want closer cooperation on trade, energy and defense after years of diplomatic tensions"
+   ],
+   "silent_build": false
+  }
  }
 }

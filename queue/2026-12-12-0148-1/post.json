@@ -127,6 +127,21 @@
    "at": "2026-12-12T08:01:48+00:00",
    "format": "image",
    "alt": "Modi arrives in Toronto to seek trade deal with Canada"
+  },
+  "threads": {
+   "id": "17869126275692366",
+   "url": "https://www.threads.com/@boardread/post/Dg17xgxlpTV",
+   "at": "2026-12-12T09:02:33+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18354900502266124"
+   }
+  },
+  "telegram": {
+   "id": "211",
+   "url": "https://t.me/boardread/211",
+   "at": "2026-12-12T09:02:36+00:00",
+   "format": "photo"
   }
  }
 }
