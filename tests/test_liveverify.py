@@ -517,5 +517,22 @@ class Wiring(unittest.TestCase):
         self.assertFalse(L.cfg()["youtube_delete"])
 
 
+class SettleFailed(unittest.TestCase):
+    def test_a_failed_delete_that_went_through_later_is_closed(self):
+        """11 Dec 2026: 2026-12-11-0455-1 stayed on the health page a day and a half after Bluesky dropped the record."""
+        from datetime import datetime, timezone
+        from aidaily import liveverify as LV
+        st = {"open": {"P1|bluesky": {"post": "P1", "platform": "bluesky", "state": "failed",
+                                      "action": "delete confirmed but the copy is still readable: AppView still lists it"},
+                       "P2|bluesky": {"post": "P2", "platform": "bluesky", "state": "failed",
+                                      "action": "delete confirmed but the copy is still readable: AppView still lists it"}}}
+        rows = [({"id": "P1", "platforms": {"bluesky": {"id": "at://a/1"}}}, None),
+                ({"id": "P2", "platforms": {"bluesky": {"id": "at://a/2"}}}, None)]
+        LV.settle_failed(st, datetime(2026, 12, 12, tzinfo=timezone.utc), rows,
+                         gone=lambda name, pid, url: ("gone", "AppView lists no post") if pid.endswith("1") else ("up", "listed"))
+        self.assertEqual(list(st["open"]), ["P2|bluesky"])
+        self.assertEqual(st["actions"][0]["delete"], "settled")
+
+
 if __name__ == "__main__":
     unittest.main()
