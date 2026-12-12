@@ -1,14 +1,6 @@
 {
- "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss": {
-  "at": "2026-12-11T13:57:29+00:00",
-  "n": 2
- },
  "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-11T23:29:55+00:00",
-  "n": 1
- },
- "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": {
-  "at": "2026-12-11T14:31:52+00:00",
   "n": 1
  },
  "https://www.theglobeandmail.com/business/article-amazon-bans-off-duty-worker-gatherings-to-thwart-union-drive-unifor/": {
@@ -190,5 +182,9 @@
  "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates": {
   "at": "2026-12-12T13:53:05+00:00",
   "n": 2
+ },
+ "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html": {
+  "at": "2026-12-12T14:31:52+00:00",
+  "n": 3
  }
 }

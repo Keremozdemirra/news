@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T03:19:40+00:00",
-   "checked": 5,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T03:20:47+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,26 +1193,15 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T14:31:37+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-company-tells-rbi-it-will-list-within-180-days-of-shareholder-approval-amid-tata-trusts-opposition-11796918332516.html",
-   "headline": "Tata Sons tells RBI it will list within 180 days of shareholder approval",
-   "claim": "C",
-   "text": "Tata Sons sets 180-day listing window after approval",
-   "why": "'sets' window replaces telling RBI; drops RBI disclosure",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T17:05:44+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/stocks-fall-on-ai-financing-jitters-video",
-   "headline": "Peter Tchir says AI financing concerns return as stocks fall",
-   "claim": "H",
-   "text": "Peter Tchir says AI financing concerns return as stocks fall",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T17:05:44+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/tata-sons-ipo-company-tells-rbi-it-will-list-within-180-days-of-shareholder-approval-amid-tata-trusts-opposition-11796918332516.html",
    "headline": "Tata Sons tells RBI it will list within 180 days of shareholder approval",
@@ -3766,6 +3749,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T13:52:31+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "headline": "A large share of Kalshi block trades involve sports contracts, CNBC finds",
+   "claim": "C",
+   "text": "Kalshi block trades concentrate in sports contracts",
+   "why": "drops 'large share' qualifier and CNBC attribution",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T14:31:37+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "headline": "A large share of Kalshi block trades involve sports contracts, CNBC finds",
+   "claim": "H",
+   "text": "Institutions use the platform to hedge risks tied to specific events, and the analysis turned up election contracts among the large trades.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T14:31:37+00:00"
   }
  ]
 }
