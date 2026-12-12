@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T05:36:28+00:00",
-   "url": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html",
-   "urls": [
-    "https://www.channelnewsasia.com/business/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack-6671601",
-    "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html"
-   ],
-   "facts": 1
-  },
-  {
-   "at": "2026-12-10T05:36:28+00:00",
-   "url": "https://www.straitstimes.com/business/companies-markets/market-on-the-move-singapore-banks-slip-after-fed-rate-hike-but-close-higher-by-noon",
-   "urls": [
-    "https://www.straitstimes.com/business/companies-markets/market-on-the-move-singapore-banks-slip-after-fed-rate-hike-but-close-higher-by-noon"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-10T07:26:22+00:00",
    "url": "https://www.channelnewsasia.com/business/new-york-set-pass-amazon-delivery-worker-bill-6681861",
    "urls": [
@@ -362,8 +345,7 @@
     "https://www.businessinsider.com/costco-shoppers-essentials-massage-chairs-tech-outages-2026-12",
     "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-11T07:51:40+00:00",
@@ -987,6 +969,61 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-12T06:10:29+00:00",
+   "url": "https://www.straitstimes.com/asia/east-asia/people-queue-at-japanese-zoo-to-pay-respects-to-baby-monkey-punch",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+    "https://www.channelnewsasia.com/east-asia/baby-monkey-punch-dies-japan-zoo-6710141",
+    "https://www.straitstimes.com/asia/east-asia/people-queue-at-japanese-zoo-to-pay-respects-to-baby-monkey-punch"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-12T06:10:29+00:00",
+   "url": "https://www.techmeme.com/261212/p2#a261212p2",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+    "https://www.channelnewsasia.com/business/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-reports-6711736",
+    "https://www.techmeme.com/261212/p2#a261212p2"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-12T06:10:29+00:00",
+   "url": "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-waller-says-he-read-trump-s-email-deleted-it",
+    "https://www.bloomberg.com/news/videos/2026-12-11/waller-i-got-trump-s-email-and-deleted-it-video",
+    "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
+    "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-11"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
   }
  ]
 }

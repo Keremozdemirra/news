@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-12-0612-1",
+ "batch": "2026-12-12-0612",
+ "n": 1,
+ "created": "2026-12-12T06:12:46+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Fed Governor Waller says he read and deleted Trump's email urging lower rates\n\nChristopher Waller · Economy\n\nWaller said in Miami he read the email and deleted it, while Trump calls the Fed's rate policy insane and blames it for the stock sell-off.\n\nOfficial figure: The Fed's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026. Source: Federal Reserve Board via FRED.\n\nReported by The Globe and Mail; Bloomberg; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-12-0612-1\n\n#waller #interestrates #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-waller-says-he-read-trump-s-email-deleted-it",
+  "https://www.bloomberg.com/news/videos/2026-12-11/waller-i-got-trump-s-email-and-deleted-it-video",
+  "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
+  "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/"
+ ],
+ "headlines": [
+  "Fed Governor Waller says he read and deleted Trump's email urging lower rates"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Economy",
+ "photo_file": "The Federal Reserve - Washington DC.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "The Federal Reserve - Washington DC.jpg",
+ "score": 8.058,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Christopher Waller",
+ "person_role": "American economist, Federal Reserve Board governor",
+ "image_query": "Eccles Building",
+ "orgs": [
+  "Federal Reserve",
+  "Bloomberg"
+ ],
+ "venue": "Marriner S. Eccles Federal Reserve Board Building",
+ "logo_names": [],
+ "dek": "Waller said in Miami he read the email and deleted it, while Trump calls the Fed's rate policy insane and blames it for the stock sell-off.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "5974e3539e8a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "Bloomberg",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-11T19:35:49+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-11T20:18:15+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-11T20:32:55+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Fed's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-11"
+  },
+  {
+   "text": "The target range was 3.75% to 4.00% before that date.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-11"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026, the same as in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Fed's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "source_urls": [
+  "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/",
+  "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-waller-says-he-read-trump-s-email-deleted-it",
+  "https://www.bloomberg.com/news/videos/2026-12-11/waller-i-got-trump-s-email-and-deleted-it-video",
+  "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it"
+ ],
+ "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "The Federal Reserve - Washington DC.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Tony Webster",
+  "licence": "CC BY 2.0",
+  "file": "The Federal Reserve - Washington DC.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_Federal_Reserve_-_Washington_DC.jpg",
+  "title": "The Federal Reserve - Washington DC",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

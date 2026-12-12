@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T18:01:43+00:00",
-   "checked": 12,
-   "held": 7,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T18:03:55+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T18:23:09+00:00",
    "checked": 12,
    "held": 3,
@@ -1199,60 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T06:12:21+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T06:13:17+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html",
-   "headline": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
-   "claim": "H",
-   "text": "Goldman Sachs downgrades Target to sell, cuts price target to $138",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T14:06:23+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
-   "headline": "Saudi-led coalition launches strikes on Yemen, Houthi media say",
-   "claim": "H",
-   "text": "The reported strikes came a day after the Houthis hit Riyadh's Kingdom Tower, an attack that injured 13 people, Saudi civil defense said.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T14:06:23+00:00"
-  },
-  {
-   "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
-   "headline": "Real US consumer spending rises 2.6% in 2025, BEA says",
-   "claim": "H",
-   "text": "Spending grew in 47 states and D.C., from 5.6% in Florida to a 0.1% drop in Nebraska and Utah, while South Dakota was flat.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T14:06:23+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-dollarama-results-outlook-third-quarter-december-2026/",
-   "headline": "Dollarama raises full-year outlook",
-   "claim": "H",
-   "text": "Dollarama raises full-year outlook",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T14:06:23+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261210/p21#a261210p21",
-   "headline": "Black Forest Labs buys Swiss robotics startup Mimic for a nine-figure sum",
-   "claim": "W",
-   "text": "Industrial customers gain a new supplier of complete robotic systems, hardware included.",
-   "why": "Source says team plans to deliver; copy states it as settled.",
-   "verdict": "line dropped",
-   "at": "2026-12-10T14:41:13+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-   "headline": "Colombia's president says drone aimed at his helicopter killed a woman",
-   "claim": "H",
-   "text": "Colombia's president says drone aimed at his helicopter killed a woman",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T14:41:13+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261210/p21#a261210p21",
    "headline": "Black Forest Labs buys Swiss robotics startup Mimic for a nine-figure sum",
@@ -3762,6 +3711,59 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T05:32:54+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261212/p2#a261212p2",
+   "headline": "SoftBank sold SkyVault over possible Megaspeed ties, sources tell WSJ",
+   "claim": "C",
+   "text": "SoftBank sold SkyVault over possible Megaspeed ties",
+   "why": "drops 'sources tell WSJ' attribution hedge",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T06:12:21+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/",
+   "headline": "Fed Governor Waller says he read and deleted Trump's email urging lower rates",
+   "claim": "S3",
+   "text": "Waller spoke with Bloomberg's Peggy Collins at the event.",
+   "why": "Source says he spoke to Collins; doesn't place it at event",
+   "verdict": "line dropped",
+   "at": "2026-12-12T06:12:21+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/people-queue-at-japanese-zoo-to-pay-respects-to-baby-monkey-punch",
+   "headline": "Punch, the viral baby macaque, dies at a Japanese zoo aged one",
+   "claim": "H",
+   "text": "Punch died after a Dec 9 diagnosis of balantidiasis, an intestinal infection, and people queued at the zoo to pay their respects.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T06:12:21+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261212/p2#a261212p2",
+   "headline": "SoftBank sold SkyVault over possible Megaspeed ties, sources tell WSJ",
+   "claim": "H",
+   "text": "SoftBank sold SkyVault over possible Megaspeed ties, sources tell WSJ",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T06:12:21+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/",
+   "headline": "Fed Governor Waller says he read and deleted Trump's email urging lower rates",
+   "claim": "H",
+   "text": "Waller said in Miami he read the email and deleted it, while Trump calls the Fed's rate policy insane and blames it for the stock sell-off.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T06:12:21+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50758195/celtics-jayson-tatum-says-no-nba-cup-banner-td-garden",
+   "headline": "Jayson Tatum opposes a Celtics banner for the NBA Cup title",
+   "claim": "H",
+   "text": "Tatum said the TD Garden rafters are for retired numbers and league titles, so he wants no banner for the Cup win.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-12T06:13:17+00:00"
   }
  ]
 }
