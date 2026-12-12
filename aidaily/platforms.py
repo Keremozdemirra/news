@@ -653,11 +653,50 @@ def _images(post):
     return [desk.media_url(post["id"], c) for c in post["cards"]]
 
 
+SHORT_HOURS = 24  # a story's Short goes to a platform that has not carried the story yet, while the story is this fresh
+
+
+def short_for(post):
+    """The story's narrated Short (the YouTube Short, or the Instagram Reel built from it) as a video for this platform,
+    or None. Only a video that went out: one YouTube took (shorts.json has its video id) or one Instagram published
+    (trial-reels.json has its media id), so it has passed the video gate and the QA judge. The 9:16 file on the media
+    branch, its first key frame as the cover (the story's thumbnail when the lane kept none). Owner, 12 Dec 2026: the
+    Shorts went to YouTube and Instagram only, never to Telegram, Bluesky, Threads or Facebook."""
+    if not desk.growth("short_crosspost"):
+        return None
+    pid = post.get("id", "")
+    rec = desk._load(desk.STATE / "built-videos.json", {}).get(pid)
+    if not rec or "/" not in rec.get("file", ""):
+        return None
+    try:
+        if desk.now() - datetime.fromisoformat(rec["at"]) > timedelta(hours=SHORT_HOURS):
+            return None
+    except (KeyError, ValueError):
+        return None
+    folder, name = rec["file"].rsplit("/", 1)
+    if rec.get("lane") == "short":
+        out = bool(((desk._load(desk.STATE / "shorts.json", {}).get("attempted") or {}).get(pid) or {}).get("video_id"))
+        cover = desk.media_url(folder, "frame1.jpg")
+    else:
+        out = any(r.get("post") == pid and r.get("id") == folder and r.get("media_id")
+                  for r in desk._load(desk.STATE / "trial-reels.json", {}).get("reels") or [])
+        cover = desk.media_url(pid, "thumb.jpg")
+    if not out:
+        return None
+    return {"url": desk.video_url(folder, name), "cover": cover, "height": 1920, "short": True}
+
+
 def video_for(post, name):
-    """The post's video card for this platform, or None (the stills go). The same record and checks Instagram uses
-    (desk.video_problems): the post's own licensed photo, the file that passed the spec when it was rendered."""
+    """The video this platform gets for the post, or None (the stills go): the story's narrated Short when one went out
+    (short_for), else the post's video card. The card's record and checks are Instagram's (desk.video_problems): the
+    post's own licensed photo, the file that passed the spec when it was rendered."""
+    if not desk.video_cfg("on") or not (desk.video_cfg("platforms") or {}).get(name):
+        return None
+    short = short_for(post)
+    if short:
+        return short
     v = post.get("video")
-    if not v or not desk.video_cfg("on") or not (desk.video_cfg("platforms") or {}).get(name) or desk.video_problems(post):
+    if not v or desk.video_problems(post):
         return None
     return {"url": desk.video_url(post["id"], v["file"]), "cover": desk.media_url(post["id"], v["cover"]),
             "height": CV_HEIGHT.get(v.get("shape"), 1350)}

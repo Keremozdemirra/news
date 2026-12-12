@@ -921,5 +921,47 @@ class Isolation(Env):
         self.assertEqual(bsky.sent, 1)
 
 
+class ShortCrosspost(unittest.TestCase):
+    """Owner, 12 Dec 2026: the narrated Shorts went to YouTube and Instagram only."""
+
+    def setUp(self):
+        from unittest import mock
+        from aidaily import desk, platforms
+        self.desk, self.P = desk, platforms
+        self.tmp = Path(tempfile.mkdtemp())
+        self.at = desk.now().isoformat(timespec="seconds")
+        self.patches = [mock.patch.object(desk, "STATE", self.tmp), mock.patch.object(desk, "growth", lambda k, *a: True)]
+        for p in self.patches:
+            p.start()
+
+    def tearDown(self):
+        for p in self.patches:
+            p.stop()
+
+    def reg(self, lane, folder, name, **extra):
+        self.desk._save(self.tmp / "built-videos.json", {"S1": {"file": f"{folder}/{name}", "lane": lane, "at": self.at}})
+        for k, v in extra.items():
+            self.desk._save(self.tmp / k, v)
+
+    def test_a_short_youtube_took_goes_as_the_platform_s_video(self):
+        self.reg("short", "D-short-S1", "short.mp4", **{"shorts.json": {"attempted": {"S1": {"video_id": "abc"}}}})
+        v = self.P.short_for({"id": "S1"})
+        self.assertTrue(v["url"].endswith("D-short-S1/short.mp4"))
+        self.assertTrue(v["cover"].endswith("D-short-S1/frame1.jpg"))
+        self.assertEqual(v["height"], 1920)
+
+    def test_a_reel_instagram_published_goes_too(self):
+        self.reg("trial", "D-trial-S1", "reel.mp4", **{"trial-reels.json": {"reels": [{"id": "D-trial-S1", "post": "S1", "media_id": "9"}]}})
+        self.assertTrue(self.P.short_for({"id": "S1"})["url"].endswith("D-trial-S1/reel.mp4"))
+
+    def test_a_video_that_never_went_out_or_is_stale_is_not_sent(self):
+        self.reg("short", "D-short-S1", "short.mp4", **{"shorts.json": {"attempted": {"S1": {}}}})
+        self.assertIsNone(self.P.short_for({"id": "S1"}))
+        self.at = (self.desk.now() - timedelta(hours=self.P.SHORT_HOURS + 1)).isoformat(timespec="seconds")
+        self.reg("short", "D-short-S1", "short.mp4", **{"shorts.json": {"attempted": {"S1": {"video_id": "abc"}}}})
+        self.assertIsNone(self.P.short_for({"id": "S1"}))
+        self.assertIsNone(self.P.short_for({"id": "other"}))
+
+
 if __name__ == "__main__":
     unittest.main()
