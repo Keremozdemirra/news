@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-12-1132-1",
+ "batch": "2026-12-12-1132",
+ "n": 1,
+ "created": "2026-12-12T11:32:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Fans lay flowers at Japanese zoo\n\nFans brought flowers and fruit to the zoo in Ichikawa, near Tokyo, on Saturday. Punch's mother abandoned him.\n\nReported by Al Jazeera; CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-12-1132-1\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
+  "https://www.channelnewsasia.com/east-asia/japan-punch-monkey-death-fans-mourn-zoo-6711856",
+  "https://www.straitstimes.com/asia/japan-fans-mourn-death-of-punch-the-lonely-monkey-with-flowers"
+ ],
+ "headlines": [
+  "Fans lay flowers at Japanese zoo"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.924,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Japanese macaque",
+ "orgs": [
+  "IKEA"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Fans brought flowers and fruit to the zoo in Ichikawa, near Tokyo, on Saturday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Punch's mother abandoned him. People around the world followed his search for companionship with a soft toy, and tearful fans were among those at the zoo.",
+ "supported": "6ea54e517281",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-12T08:10:38+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-12T08:20:01+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-12T11:03:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
+  "https://www.channelnewsasia.com/east-asia/japan-punch-monkey-death-fans-mourn-zoo-6711856",
+  "https://www.straitstimes.com/asia/japan-fans-mourn-death-of-punch-the-lonely-monkey-with-flowers"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "sources lead with a death the headline and dek never state"
+ ]
+}

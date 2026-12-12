@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T00:25:51+00:00",
-   "checked": 11,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T00:28:42+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T01:00:33+00:00",
    "checked": 6,
    "held": 3,
@@ -1199,35 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T11:31:54+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T11:32:51+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261210/p31#a261210p31",
-   "headline": "IBM expects $30 billion in annual quantum revenue potential within a decade",
-   "claim": "C",
-   "text": "IBM expects $30B quantum revenue potential in a decade",
-   "why": "drops 'annual' from the $30B revenue figure",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T16:25:22+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-company-tells-rbi-it-will-list-within-180-days-of-shareholder-approval-amid-tata-trusts-opposition-11796918332516.html",
-   "headline": "Tata Sons tells RBI it will complete its IPO within 180 days of approval",
-   "claim": "C",
-   "text": "Tata Sons IPO to complete within 180 days of approval",
-   "why": "drops 'tells RBI' attribution, stating company pledge as fact",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T16:25:22+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261210/p21#a261210p21",
-   "headline": "Black Forest Labs buys Swiss robotics startup Mimic for a nine-figure sum",
-   "claim": "H",
-   "text": "Black Forest Labs buys Swiss robotics startup Mimic for a nine-figure sum",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T16:25:22+00:00"
-  },
   {
    "url": "https://www.ft.com/content/b36a36d9-2772-4ee0-89f5-2f24d55889f6?syn-25a6b1a6=1",
    "headline": "Canada plans to create its first foreign spy agency, Carney says",
@@ -3762,6 +3736,33 @@
    "why": "drops '2027 World Cup' qualifier from headline",
    "verdict": "cover dropped",
    "at": "2026-12-12T10:57:59+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
+   "headline": "Fans lay flowers at Japanese zoo",
+   "claim": "C",
+   "text": "Fans lay flowers after death of Punch the macaque",
+   "why": "adds Punch's death, which the headline does not state",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T11:31:54+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+   "headline": "FIA upholds Norris time penalty from Abu Dhabi Grand Prix",
+   "claim": "C",
+   "text": "FIA upholds Norris penalty from Abu Dhabi Grand Prix",
+   "why": "drops 'time' from 'time penalty' in the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-12T11:32:51+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+   "headline": "FIA upholds Norris time penalty from Abu Dhabi Grand Prix",
+   "claim": "S1",
+   "text": "McLaren made the bid to overturn the time penalty after the season-ending race in Abu Dhabi.",
+   "why": "sources place the penalty at the race; 'after the race' is added",
+   "verdict": "line dropped",
+   "at": "2026-12-12T11:32:51+00:00"
   }
  ]
 }

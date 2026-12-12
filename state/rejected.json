@@ -323,5 +323,10 @@
   "at": "2026-12-12T10:57:35+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sounds/play/m0035gzk?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-12T11:32:56+00:00",
+  "n": 3,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

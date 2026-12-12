@@ -1895,6 +1895,12 @@
    "why": "Official portrait of the president, who is named in the story, per the file title.",
    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
    "at": "2026-12-12T10:23:35+00:00"
+  },
+  "24eaa2746bf702e98f20": {
+   "ok": true,
+   "why": "Man in McLaren-branded hoodie at a table; file title identifies Lando Norris, the story's subject.",
+   "file": "Lando Norris Formula 1 Driver (49379469418) (cropped) (cropped).jpg",
+   "at": "2026-12-12T11:32:55+00:00"
   }
  },
  "days": {
@@ -1909,7 +1915,7 @@
    "error": 0
   },
   "2026-12-12": {
-   "calls": 28,
+   "calls": 29,
    "refused": 13,
    "error": 0
   }

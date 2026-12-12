@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T11:21:56+00:00",
-   "url": "https://businessday.ng/companies/article/nvidia-reduces-ceos-salary-to-1-as-export-probe-raises-penalty-risks/",
-   "urls": [
-    "https://businessday.ng/companies/article/nvidia-reduces-ceos-salary-to-1-as-export-probe-raises-penalty-risks/"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-10T11:21:56+00:00",
-   "url": "https://www.techmeme.com/261210/p10#a261210p10",
-   "urls": [
-    "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
-    "https://www.techmeme.com/261210/p10#a261210p10"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-10T12:01:31+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows",
    "urls": [

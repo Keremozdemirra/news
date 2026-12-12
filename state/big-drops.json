@@ -42,5 +42,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "https://www.lemonde.fr/en/international/article/2026/12/12/hundreds-injured-many-feared-dead-after-blasts-at-serbian-factory_6801907_4.html": {
+  "at": "2026-12-12T11:31:37+00:00",
+  "first": "2026-12-12T11:31:37+00:00",
+  "headline": "Hundreds injured, many feared dead after blasts at Serbian factory",
+  "why": "select: skip topic 'injured'",
+  "newsrooms": 6,
+  "score": 10.59,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }
