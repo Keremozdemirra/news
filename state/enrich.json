@@ -1,31 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T12:01:31+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-10T12:01:31+00:00",
-   "url": "https://businessday.ng/business-economy/article/nigerias-17-percent-bond-yields-face-test-as-fed-hikes-rate/",
-   "urls": [
-    "https://businessday.ng/business-economy/article/nigerias-17-percent-bond-yields-face-test-as-fed-hikes-rate/"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-10T12:01:31+00:00",
-   "url": "https://www.lemonde.fr/en/economy/article/2026/12/10/eu-agrees-to-create-a-digital-euro-to-reduce-reliance-on-us-payment-giants_6800224_19.html",
-   "urls": [
-    "https://www.euronews.com/2026/12/10/eu-agrees-on-deal-to-create-a-digital-version-of-the-euro",
-    "https://www.lemonde.fr/en/economy/article/2026/12/10/eu-agrees-to-create-a-digital-euro-to-reduce-reliance-on-us-payment-giants_6800224_19.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-10T12:36:53+00:00",
    "url": "https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html",
    "urls": [
