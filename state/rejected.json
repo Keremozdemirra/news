@@ -305,14 +305,14 @@
   "why": "not relevant to the audience"
  },
  "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html": {
-  "at": "2026-12-11T22:49:52+00:00",
+  "at": "2026-12-12T04:53:47+00:00",
   "n": 5,
-  "why": "repeats recent headline R58"
+  "why": "repeats recent headline R66"
  },
  "https://www.cbssports.com/soccer/news/way-too-early-womens-world-cup-scouting-report-what-uswnt-can-expect-from-ireland-philippines-sweden/": {
-  "at": "2026-12-11T22:51:02+00:00",
+  "at": "2026-12-12T04:54:43+00:00",
   "n": 1,
-  "why": "does not fit its slot"
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  },
  "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-spurs-vs-celtics-nba-cup-final-fury-vs-joshua-friday/": {
   "at": "2026-12-12T00:39:33+00:00",

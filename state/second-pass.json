@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-09T16:49:16+00:00",
-   "checked": 8,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-09T16:52:56+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-09T17:25:53+00:00",
    "checked": 9,
    "held": 5,
@@ -1199,27 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T04:53:21+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-12T04:54:25+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/article-dollarama-results-outlook-third-quarter-december-2026/",
-   "headline": "Dollarama raises full-year outlook",
-   "claim": "C",
-   "text": "Dollarama raises outlook as sales and profit climb",
-   "why": "adds 'as sales and profit climb', which H does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T14:06:23+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-   "headline": "Colombia's president says a drone targeted his helicopter, killing a woman",
-   "claim": "H",
-   "text": "President Abelardo De La Espriella called it a terrorist attack in Pasto; the drone hit a house blocks from where the helicopter was to land.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T14:06:23+00:00"
-  },
   {
    "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
    "headline": "US inflation holds steady at 3.7% in November",
@@ -3763,6 +3745,22 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T03:42:40+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/hong-kong/transport/article/3377819/cathay-helps-probe-how-teen-boarded-south-africa-hong-kong-flight-without-checks",
+   "headline": "Cathay Pacific helps probe how a 16-year-old boarded without immigration checks",
+   "claim": "S1",
+   "text": "Airports Company South Africa and the Border Management Authority said in a statement on Friday that they are investigating the incident at Johannesburg's O.R. Tambo International Airport.",
+   "why": "source says 'were investigating' as of Friday; copy says 'are'",
+   "at": "2026-12-12T04:53:21+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+   "headline": "OpenAI releases GPT-6.3 Astra with day-long persistent mode",
+   "claim": "H",
+   "text": "OpenAI releases GPT-6.3 Astra with day-long persistent mode",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-12T04:53:21+00:00"
   }
  ]
 }
