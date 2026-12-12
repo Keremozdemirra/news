@@ -507,7 +507,9 @@ class Wiring(unittest.TestCase):
         y = (Path(__file__).parent.parent / ".github" / "workflows" / "liveverify.yml").read_text()
         self.assertIn("python3 -m aidaily live-verify", y)
         self.assertNotIn("YT_", y)
-        self.assertIn("group: desk", y)
+        # its own group (12 Dec 2026): in "desk" the five-minute runs replaced its pending run and it ran about twice a day
+        self.assertIn("group: liveverify", y)
+        self.assertNotRegex(y, r"(?m)^  group: desk$")
 
     def test_the_switch_and_the_hold_are_configured(self):
         self.assertTrue(desk.growth("live_verify"))

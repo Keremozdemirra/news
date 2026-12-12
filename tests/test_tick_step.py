@@ -542,7 +542,7 @@ class DeskGroupHold(unittest.TestCase):
     def test_every_desk_group_job_has_a_timeout_of_at_most_15_minutes(self):
         jobs = self.jobs()
         self.assertEqual(set(jobs), {"benchmark", "corrections", "crosspost", "daily", "delete", "engage", "feeds", "publish",
-                                     "liveverify", "sourcewatch", "story-now", "weekly", "withdraw"})
+                                     "sourcewatch", "story-now", "weekly", "withdraw"})
         for name, t in jobs.items():
             self.assertLessEqual(t, 15, name)
 
