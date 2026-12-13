@@ -281,6 +281,16 @@
      "period": "2026-11-01"
     }
    ]
+  },
+  {
+   "at": "2026-12-13T11:31:19+00:00",
+   "url": "https://www.livemint.com/companies/news/astrazeneca-nears-10-bn-rare-disease-biotecrhythm-deal-heres-what-report-says-about-takeover-offer-payment-term-11797157131296.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html",
+    "https://www.livemint.com/companies/news/astrazeneca-nears-10-bn-rare-disease-biotecrhythm-deal-heres-what-report-says-about-takeover-offer-payment-term-11797157131296.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

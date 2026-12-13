@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-13-1134-1",
+ "batch": "2026-12-13-1134",
+ "n": 1,
+ "created": "2026-12-13T11:34:27+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Landscape Falkland Islands.jpg",
+   "credit": "Photo: amanderson2, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "amanderson2",
+    "licence": "CC BY 2.0",
+    "file": "Landscape Falkland Islands.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Landscape_Falkland_Islands.jpg",
+    "title": "Landscape Falkland Islands",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Argentina moves to replace its ambassador to Chile over Falklands shipping row\n\nTensions rose after a private shipping company planned to carry goods to the disputed Falkland Islands, prompting Buenos Aires to act on its envoy in Santiago.\n\nReported by Buenos Aires Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-13-1134-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.batimes.com.ar/news/latin-america/argentina-recalls-top-chile-diplomat-amid-shipping-spat.phtml"
+ ],
+ "links": [
+  "https://www.batimes.com.ar/news/latin-america/argentina-recalls-top-chile-diplomat-amid-shipping-spat.phtml",
+  "https://www.bloomberg.com/news/articles/2026-12-12/argentina-recalls-chile-ambassador-amid-falklands-shipping-spat"
+ ],
+ "headlines": [
+  "Argentina moves to replace its ambassador to Chile over Falklands shipping row"
+ ],
+ "cover": "Argentina moves to replace its ambassador to Chile",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Landscape Falkland Islands.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Landscape Falkland Islands.jpg",
+ "score": 9.121,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Falkland Islands",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Tensions rose after a private shipping company planned to carry goods to the disputed Falkland Islands, prompting Buenos Aires to act on its envoy in Santiago.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "8984c8bdff2c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Buenos Aires Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-12T16:52:47+00:00"
+  ],
+  [
+   "Buenos Aires Times",
+   "2026-12-13T11:13:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.batimes.com.ar/news/latin-america/argentina-recalls-top-chile-diplomat-amid-shipping-spat.phtml",
+  "https://www.bloomberg.com/news/articles/2026-12-12/argentina-recalls-chile-ambassador-amid-falklands-shipping-spat"
+ ],
+ "credit": "Photo: amanderson2, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Landscape Falkland Islands.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "amanderson2",
+  "licence": "CC BY 2.0",
+  "file": "Landscape Falkland Islands.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Landscape_Falkland_Islands.jpg",
+  "title": "Landscape Falkland Islands",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-13T11:34:27+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
