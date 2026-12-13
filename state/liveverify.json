@@ -1162,12 +1162,12 @@
   "2026-12-13-week|og|2026-12-13-week": {
    "post": "2026-12-13-week",
    "platform": "og",
-   "at": "2026-12-13T17:35:43+00:00",
+   "at": "2026-12-13T18:06:02+00:00",
    "sent": "2026-12-13T16:21:04+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-13-today|instagram|18122433493810889": {
@@ -1197,13 +1197,154 @@
   "2026-12-13-today|og|2026-12-13-today": {
    "post": "2026-12-13-today",
    "platform": "og",
-   "at": "2026-12-13T17:35:43+00:00",
+   "at": "2026-12-13T18:06:02+00:00",
    "sent": "2026-12-13T17:11:00+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 1,
+   "tries": 2,
    "detail": "the article page is not on the site yet"
+  },
+  "2026-12-13-1704-1|instagram|18134211961873998": {
+   "post": "2026-12-13-1704-1",
+   "platform": "instagram",
+   "at": "2026-12-13T18:06:02+00:00",
+   "sent": "2026-12-13T17:32:56+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "640x800",
+     "bytes": 32422,
+     "signals": {
+      "white": 0.02,
+      "bottom": 34.4,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    },
+    {
+     "label": "instagram slide 2",
+     "size": "1080x1350",
+     "bytes": 148624,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.036,
+      "bottom": 9.2,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-13-1704-1|og|2026-12-13-1704-1": {
+   "post": "2026-12-13-1704-1",
+   "platform": "og",
+   "at": "2026-12-13T18:06:02+00:00",
+   "sent": "2026-12-13T17:32:56+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 82901,
+     "signals": {
+      "white": 0.032,
+      "bottom": 38.1,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-13-1704-1|youtube|None": {
+   "post": "2026-12-13-1704-1",
+   "platform": "youtube",
+   "at": "2026-12-13T18:06:02+00:00",
+   "sent": "2026-12-13T17:37:26+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "youtube thumbnail",
+     "size": "405x720",
+     "bytes": 58399,
+     "signals": {
+      "white": 0.008,
+      "bottom": 15.3,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "retry",
+   "tries": 1,
+   "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
+  },
+  "2026-12-13-1704-1|telegram|220": {
+   "post": "2026-12-13-1704-1",
+   "platform": "telegram",
+   "at": "2026-12-13T18:06:02+00:00",
+   "sent": "2026-12-13T17:43:08+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
+   "detail": "telegram video thumbnail: only 180 px wide: a thumbnail, not the media"
+  },
+  "2026-12-13-1740-1|threads|18124358150081903": {
+   "post": "2026-12-13-1740-1",
+   "platform": "threads",
+   "at": "2026-12-13T18:06:02+00:00",
+   "sent": "2026-12-13T17:44:23+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "threads image 1",
+     "size": "1080x1350",
+     "bytes": 212787,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.025,
+      "bottom": 43.0,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-13-1740-1|og|2026-12-13-1740-1": {
+   "post": "2026-12-13-1740-1",
+   "platform": "og",
+   "at": "2026-12-13T18:06:02+00:00",
+   "sent": "2026-12-13T17:44:23+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 107738,
+     "signals": {
+      "white": 0.028,
+      "bottom": 36.9,
+      "plate": 0.044,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
   }
  },
  "open": {},
@@ -1225,15 +1366,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-13T00:31:57+00:00",
-   "looked": 9,
-   "ok": 5,
-   "flaw": 0,
-   "unreadable": 4,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-13T09:05:41+00:00",
    "looked": 4,
@@ -1404,8 +1536,17 @@
    "unreadable": 2,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-13T18:06:02+00:00",
+   "looked": 8,
+   "ok": 4,
+   "flaw": 0,
+   "unreadable": 4,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-13T17:35:43+00:00"
+ "last_run": "2026-12-13T18:06:02+00:00"
 }
