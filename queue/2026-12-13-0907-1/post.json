@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-13-0907-1",
+ "batch": "2026-12-13-0907",
+ "n": 1,
+ "created": "2026-12-13T09:07:43+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Perth Stadium goal posts 2018 (crop).jpg",
+   "credit": "Photo: Evad37, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Evad37",
+    "licence": "CC0",
+    "file": "Perth Stadium goal posts 2018 (crop).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Perth_Stadium_goal_posts_2018_%28crop%29.jpg",
+    "title": "Perth Stadium goal posts 2018 (crop)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia draw first Test against New Zealand in Perth\n\nPat Cummins · Sport\n\nCaptain Pat Cummins and wicketkeeper Alex Carey shared a seventh-wicket stand on day five to secure the draw for the hosts. Sky Sports called the seventh-wicket stand vital to Australia holding on in their opening Test against New Zealand.\n\nReported by BBC Sport; Sky Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-13-0907-1\n\nSend this on if you follow Australia or New Zealand cricket.\n\n#patcummins #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/cricket/news/12040/13623256/australia-vs-new-zealand-pat-cummins-and-alex-carey-fight-back-to-seal-draw-in-first-test-as-will-orourke-takes-five-wickets",
+  "https://www.theguardian.com/sport/live/2026/dec/13/australia-v-new-zealand-first-test-day-five-cricket-optus-stadium-perth-live-updates"
+ ],
+ "headlines": [
+  "Australia draw first Test against New Zealand in Perth"
+ ],
+ "share_for": "if you follow Australia or New Zealand cricket",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Perth Stadium goal posts 2018 (crop).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Perth Stadium goal posts 2018 (crop).jpg",
+ "score": 8.987,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Pat Cummins",
+ "person_role": "Australian cricketer, Australia Test captain",
+ "image_query": "Perth Stadium",
+ "orgs": [],
+ "venue": "Perth Stadium",
+ "logo_names": [],
+ "dek": "Captain Pat Cummins and wicketkeeper Alex Carey shared a seventh-wicket stand on day five to secure the draw for the hosts.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Cummins stood firm on a slow final day in Perth. Sky Sports called the seventh-wicket stand vital to Australia holding on in their opening Test against New Zealand.",
+ "supported": "023420495e7a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-13T07:12:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-13T08:51:05+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-13T09:01:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/cricket/news/12040/13623256/australia-vs-new-zealand-pat-cummins-and-alex-carey-fight-back-to-seal-draw-in-first-test-as-will-orourke-takes-five-wickets",
+  "https://www.theguardian.com/sport/live/2026/dec/13/australia-v-new-zealand-first-test-day-five-cricket-optus-stadium-perth-live-updates"
+ ],
+ "credit": "Photo: Evad37, CC0, via Wikimedia Commons",
+ "credit_file": "Perth Stadium goal posts 2018 (crop).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Evad37",
+  "licence": "CC0",
+  "file": "Perth Stadium goal posts 2018 (crop).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Perth_Stadium_goal_posts_2018_%28crop%29.jpg",
+  "title": "Perth Stadium goal posts 2018 (crop)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-13T09:07:43+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

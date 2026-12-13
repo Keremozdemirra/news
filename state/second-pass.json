@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T18:14:19+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T18:49:22+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T18:50:26+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T09:06:44+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T09:07:04+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/israel-s-eisenkot-unseats-netanyahu-as-prime-minister-video",
-   "headline": "Gadi Eisenkot replaces Benjamin Netanyahu",
-   "claim": "C",
-   "text": "Eisenkot replaces Netanyahu as Israel's prime minister",
-   "why": "copy says 'replaces'; cover headline drops nothing, but dek/report absent—verify",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T22:24:08+00:00"
-  },
   {
    "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
    "headline": "US stocks fall Thursday, with the S&P down 2.9%",
@@ -3772,6 +3763,14 @@
    "why": "source has 'would be available'; copy adds 'still'",
    "verdict": "line dropped",
    "at": "2026-12-13T07:21:34+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html",
+   "headline": "Google may have paused its work with AI data labeler Mercor",
+   "claim": "H",
+   "text": "Google may have paused its work with AI data labeler Mercor",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T09:06:44+00:00"
   }
  ]
 }

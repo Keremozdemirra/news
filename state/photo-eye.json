@@ -2219,6 +2219,12 @@
    "why": "Woolworths Food store in Johannesburg, South Africa, a different company from the Australian Woolworths in the story.",
    "file": "Woolworths Johannesburg.jpg",
    "at": "2026-12-13T07:22:06+00:00"
+  },
+  "2f5c1aa2582a5396700b": {
+   "ok": true,
+   "why": "Perth Stadium stands and Australian rules goal posts, the story's named venue",
+   "file": "Perth Stadium goal posts 2018 (crop).jpg",
+   "at": "2026-12-13T09:07:28+00:00"
   }
  },
  "days": {
@@ -2238,7 +2244,7 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 17,
+   "calls": 18,
    "refused": 8,
    "error": 0
   }
