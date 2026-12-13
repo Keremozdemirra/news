@@ -529,6 +529,11 @@ def story_clip(post, tmp):
         c = broll.discover(post)
         if not c:
             return None
+        if c.get("age") != "event":
+            # an older clip is footage of another day (a 2025 bill signing under a 2026 stopgap story, 13 Dec 2026) and the
+            # Short draws no "Archive video" tag on it: only the event's own week of footage plays as the story's own
+            print(f"autoshort: story footage {c['id']} is archive ({c.get('date')}), photos carry the Short")
+            return None
         seg = broll.fetch(c, Path(tmp) / "clip.mp4", min(CLIP_SECONDS, broll.usable(c)))
         still = Path(tmp) / "clip.jpg"
         N.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1", "-i", str(seg), "-frames:v", "1", "-q:v", "2", str(still)])

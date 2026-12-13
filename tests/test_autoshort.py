@@ -538,3 +538,19 @@ class RunPath(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class StoryClipAge(unittest.TestCase):
+    """13 Dec 2026: a 2025 bill-signing clip matched a 2026 stopgap story; a Short draws no archive tag, so only event clips play."""
+
+    def test_archive_clip_is_refused(self):
+        clip = {"id": "commons-x", "age": "archive", "date": "2025-07-04", "source": "commons"}
+        with mock.patch("aidaily.broll.discover", return_value=clip), mock.patch("aidaily.broll.fetch") as fetch:
+            self.assertIsNone(A.story_clip({"headlines": ["Trump signs stopgap bill"]}, tempfile.mkdtemp()))
+            fetch.assert_not_called()
+
+    def test_event_clip_is_fetched(self):
+        clip = {"id": "bluesky-x", "age": "event", "date": "2026-12-10", "source": "bluesky"}
+        with mock.patch("aidaily.broll.discover", return_value=clip), mock.patch("aidaily.broll.fetch", side_effect=RuntimeError("stop")) as fetch:
+            self.assertIsNone(A.story_clip({"headlines": ["Carney says Canada will launch a spy agency"]}, tempfile.mkdtemp()))
+            fetch.assert_called_once()
