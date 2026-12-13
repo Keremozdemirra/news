@@ -925,23 +925,203 @@
    ],
    "status": "ok",
    "detail": ""
-  }
- },
- "open": {
-  "2026-12-11-0455-1|bluesky": {
-   "post": "2026-12-11-0455-1",
-   "platform": "bluesky",
-   "since": "2026-12-11T16:48:41+00:00",
-   "codes": [
-    "edge_ink",
-    "mismatch"
+  },
+  "2026-12-12-follow|instagram|18071833193626005": {
+   "post": "2026-12-12-follow",
+   "platform": "instagram",
+   "at": "2026-12-13T00:31:57+00:00",
+   "sent": "2026-12-12T19:51:02+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1920",
+     "bytes": 111078,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.02,
+      "bottom": 12.0,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
    ],
-   "detail": "bluesky image 1: differs from the rendered bluesky image 1 (hash distance 102 of 256); bluesky image 1: ink within 72 px of the left edge: 97 px at x 53 to 69, y 927 to 932 (the rendered file does not have it); bluesky image 1: ink within 72 px of the right edge: 315 px at x 1010 to 1028, y 1262 to 1288 (the rendered file does not have it); bluesky image 1: ink within 72 px of the bottom edge: 743",
-   "state": "failed",
-   "url": "https://bsky.app/profile/boardread.news/post/3n4f555dt2a24",
-   "action": "delete confirmed but the copy is still readable: AppView still lists it"
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-12-follow|og|2026-12-12-follow": {
+   "post": "2026-12-12-follow",
+   "platform": "og",
+   "at": "2026-12-13T00:31:57+00:00",
+   "sent": "2026-12-12T19:51:02+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
+   "detail": "the article page is not on the site yet"
+  },
+  "2026-12-12-2233-1|instagram|18347264047276917": {
+   "post": "2026-12-12-2233-1",
+   "platform": "instagram",
+   "at": "2026-12-13T00:31:57+00:00",
+   "sent": "2026-12-12T22:41:38+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1350",
+     "bytes": 300920,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.03,
+      "bottom": 155.6,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    },
+    {
+     "label": "instagram slide 2",
+     "size": "1080x1350",
+     "bytes": 343407,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.019,
+      "bottom": 17.9,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-12-2233-1|og|2026-12-12-2233-1": {
+   "post": "2026-12-12-2233-1",
+   "platform": "og",
+   "at": "2026-12-13T00:31:57+00:00",
+   "sent": "2026-12-12T22:41:38+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 72323,
+     "signals": {
+      "white": 0.03,
+      "bottom": 43.4,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-12-2233-1|youtube|None": {
+   "post": "2026-12-12-2233-1",
+   "platform": "youtube",
+   "at": "2026-12-13T00:31:57+00:00",
+   "sent": "2026-12-12T22:49:06+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "youtube thumbnail",
+     "size": "405x720",
+     "bytes": 57302,
+     "signals": {
+      "white": 0.002,
+      "bottom": 18.2,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "retry",
+   "tries": 1,
+   "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
+  },
+  "2026-12-12-2233-1|telegram|214": {
+   "post": "2026-12-12-2233-1",
+   "platform": "telegram",
+   "at": "2026-12-13T00:31:57+00:00",
+   "sent": "2026-12-12T22:51:15+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
+   "detail": "telegram video thumbnail: only 180 px wide: a thumbnail, not the media"
+  },
+  "2026-12-12-2233-1|threads|18134759431874957": {
+   "post": "2026-12-12-2233-1",
+   "platform": "threads",
+   "at": "2026-12-13T00:31:57+00:00",
+   "sent": "2026-12-12T23:02:11+00:00",
+   "findings": [
+    {
+     "code": "aspect",
+     "detail": "640x1136 is not 0.80:1",
+     "severity": "note",
+     "asset": "threads image 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "threads image 1",
+     "size": "640x1136",
+     "bytes": 45951,
+     "signals": {
+      "white": 0.026,
+      "bottom": 11.7,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-12-2233-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4j2covtbk2g": {
+   "post": "2026-12-12-2233-1",
+   "platform": "bluesky",
+   "at": "2026-12-13T00:31:57+00:00",
+   "sent": "2026-12-12T23:21:26+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "bluesky video thumbnail",
+     "size": "1080x1920",
+     "bytes": 71833,
+     "signals": {
+      "white": 0.027,
+      "bottom": 11.4,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-12-2233-1|facebook|2655330398262458": {
+   "post": "2026-12-12-2233-1",
+   "platform": "facebook",
+   "at": "2026-12-13T00:31:57+00:00",
+   "sent": "2026-12-12T23:50:57+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
+   "detail": "facebook GET post: HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (full_picture)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"APni"
   }
  },
+ "open": {},
  "actions": [
   {
    "at": "2026-12-11T16:48:41+00:00",
@@ -950,6 +1130,13 @@
    "delete": "failed",
    "detail": "delete confirmed but the copy is still readable: AppView still lists it",
    "resend": ""
+  },
+  {
+   "at": "2026-12-13T00:31:57+00:00",
+   "post": "2026-12-11-0455-1",
+   "platform": "bluesky",
+   "delete": "settled",
+   "detail": "AppView lists no post"
   }
  ],
  "runs": [
@@ -988,8 +1175,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-13T00:31:57+00:00",
+   "looked": 9,
+   "ok": 5,
+   "flaw": 0,
+   "unreadable": 4,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-12T08:33:50+00:00"
+ "last_run": "2026-12-13T00:31:57+00:00"
 }
