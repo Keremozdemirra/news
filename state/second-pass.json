@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T23:39:03+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T00:13:53+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T00:16:01+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T16:28:00+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T16:30:39+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/australia-unveils-11-billion-of-savings-to-fight-inflation",
-   "headline": "Australia plans spending cuts across programs to curb inflation",
-   "claim": "C",
-   "text": "Australia plans spending cuts to curb inflation",
-   "why": "Drops 'across programs' qualifier from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T01:52:58+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
-   "headline": "Israel's Prime Minister Eisenkot holds first cabinet meeting of new government",
-   "claim": "C",
-   "text": "Israel's Eisenkot holds first cabinet meeting",
-   "why": "Drops 'of new government' qualifier from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T01:52:58+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/australia-unveils-11-billion-of-savings-to-fight-inflation",
-   "headline": "Australia plans spending cuts across programs to curb inflation",
-   "claim": "H",
-   "text": "Australia plans spending cuts across programs to curb inflation",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T01:52:58+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-canadian-executives-india-carney-modi-prepare-to-finalize-trade-deal/",
-   "headline": "Canada and India prepare to finalize trade deal 16 years in the making",
-   "claim": "H",
-   "text": "Canadian executives are looking to India as the deal is expected to widen market access for exporters and deepen investment between the two countries.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T02:29:15+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings",
    "headline": "Records show Megaspeed dealt with indicted Chinese businessman Shuwei Shao",
@@ -3768,6 +3733,39 @@
    "why": "adds 'after Ondas request', which the H headline does not say",
    "verdict": "cover dropped",
    "at": "2026-12-13T15:58:44+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-13/vance-s-globalism-remarks-set-tone-for-g20-summit-video",
+   "headline": "Vance says the era of globalism is over ahead of Miami G20",
+   "claim": "S1",
+   "text": "Vance said, \"We are in a new economic paradigm.\"",
+   "why": "source quote reads 'new economic era, a new economic paradigm'",
+   "verdict": "line dropped",
+   "at": "2026-12-13T16:28:00+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
+   "claim": "H",
+   "text": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T16:28:00+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
+   "headline": "US-China AI dialogue stalls ahead of Xi-Trump meeting in Miami",
+   "claim": "H",
+   "text": "US-China AI dialogue stalls ahead of Xi-Trump meeting in Miami",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T16:28:00+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "headline": "Sunderland's O'Nien says it felt like scoring in a World Cup final",
+   "claim": "H",
+   "text": "Sunderland's O'Nien says it felt like scoring in a World Cup final",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T16:30:39+00:00"
   }
  ]
 }

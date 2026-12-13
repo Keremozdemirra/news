@@ -1,0 +1,26 @@
+{
+ "clips": [
+  {
+   "id": "bluesky-mancity-com-3n4gaiz3ds22n",
+   "source": "bluesky",
+   "url": "https://video.bsky.app/watch/did%3Aplc%3Azi55hvfbtohpdx7y35viqqma/bafkreie33v6uie5eozy376cdpgsjtparf6mcyjyqrcaf4xsrajpmzfahji/playlist.m3u8",
+   "file": "mancity.com/3n4gaiz3ds22n",
+   "licence": "the account's own post",
+   "author": "Manchester City",
+   "page": "https://bsky.app/profile/mancity.com/post/3n4gaiz3ds22n",
+   "date": "2026-12-11",
+   "start": 0.0,
+   "seconds": 30,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Man City's appeal over 114 Premier League breaches starts Monday"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "Our last Premier League meeting with Chelsea was a good one \ud83d\ude2e\u200d\ud83d\udca8",
+   "checked": "2026-12-13"
+  }
+ ]
+}
