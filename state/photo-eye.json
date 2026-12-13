@@ -2159,6 +2159,12 @@
    "why": "G20 South Africa 2025 group photo with banner; story is the Miami summit, and Xi is not singled out.",
    "file": "G20 South Africa leaders photo 000186343.jpg",
    "at": "2026-12-13T05:03:22+00:00"
+  },
+  "6fa2410ba1f178458a7a": {
+   "ok": true,
+   "why": "ANA's own office building with its logo sign, in Beijing",
+   "file": "ANABeijingOffice.JPG",
+   "at": "2026-12-13T05:37:17+00:00"
   }
  },
  "days": {
@@ -2178,7 +2184,7 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 7,
+   "calls": 8,
    "refused": 3,
    "error": 0
   }

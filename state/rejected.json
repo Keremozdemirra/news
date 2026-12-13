@@ -1,9 +1,4 @@
 {
- "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2811": {
-  "at": "2026-12-12T05:33:22+00:00",
-  "n": 1,
-  "why": "repeats recent headline R27"
- },
  "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-for-fury-vs-joshua-boxing-spurs-vs-celtics-nba-cup-final/": {
   "at": "2026-12-12T07:17:48+00:00",
   "n": 1,
@@ -116,6 +111,11 @@
  },
  "https://www.channelnewsasia.com/asia/bangkok-air-pollution-exceeds-safe-limits-in-nine-districts-could-worsen-in-coming-week-6712726": {
   "at": "2026-12-13T05:03:08+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/asia/bangkok-air-pollution-exceeds-safe-limits-in-10-districts-could-worsen-in-coming-week-6712726": {
+  "at": "2026-12-13T05:37:33+00:00",
   "n": 2,
   "why": "not relevant to the audience"
  }

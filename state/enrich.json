@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T05:26:26+00:00",
-   "url": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities",
-   "urls": [
-    "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-11T06:01:49+00:00",
    "url": "https://www.businessinsider.com/costco-shoppers-essentials-massage-chairs-tech-outages-2026-12",
    "urls": [
@@ -204,8 +196,7 @@
    "urls": [
     "https://www.livemint.com/companies/people/nvidias-china-chip-smuggling-probe-how-jensen-huang-s-trump-ties-allegedly-slowed-us-investigations-11797049662831.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-12T06:10:29+00:00",

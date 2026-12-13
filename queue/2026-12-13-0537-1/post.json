@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-13-0537-1",
+ "batch": "2026-12-13-0537",
+ "n": 1,
+ "created": "2026-12-13T05:37:45+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "All Nippon Airways suspends member services after cyberattack attempt\n\nAll Nippon Airways · Business\n\nANA said Sunday that flights ran as normal, while online reservations were among the services it suspended. The ANA Mileage Club website disruption began the morning of Dec 12.\n\nReported by Bangkok Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-13-0537-1\n\nSend this on if you use ANA's Mileage Club or online booking.\n\n#allnipponairways #cybersecurity #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bangkokpost.com/business/general/3371670/ana-suspends-member-services-after-cyberattack-attempt-flights-unaffected"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3371670/ana-suspends-member-services-after-cyberattack-attempt-flights-unaffected",
+  "https://www.straitstimes.com/asia/east-asia/all-nippon-airways-suspends-member-services-after-cyberattack-attempt-flights-unaffected"
+ ],
+ "headlines": [
+  "All Nippon Airways suspends member services after cyberattack attempt"
+ ],
+ "cover": "ANA suspends member services after cyberattack attempt",
+ "share_for": "if you use ANA's Mileage Club or online booking",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.101,
+ "figure": "",
+ "company": "All Nippon Airways",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "All Nippon Airways aircraft",
+ "orgs": [
+  "All Nippon Airways"
+ ],
+ "venue": "",
+ "logo_names": [
+  "All Nippon Airways"
+ ],
+ "dek": "ANA said Sunday that flights ran as normal, while online reservations were among the services it suspended.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The ANA Mileage Club website disruption began the morning of Dec 12. ANA detected an unauthorized attempt to enter its systems.",
+ "supported": "554de67d2bb5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bangkok Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-13T02:59:00+00:00"
+  ],
+  [
+   "Bangkok Post",
+   "2026-12-13T05:11:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bangkokpost.com/business/general/3371670/ana-suspends-member-services-after-cyberattack-attempt-flights-unaffected",
+  "https://www.straitstimes.com/asia/east-asia/all-nippon-airways-suspends-member-services-after-cyberattack-attempt-flights-unaffected"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "All Nippon Airways",
+   "file": "All Nippon Airways Logo.svg",
+   "licence": "Public domain",
+   "creator": "All Nippon Airways Co., Ltd.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:All_Nippon_Airways_Logo.svg",
+   "retrieved": "2026-12-13"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-13T05:37:45+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "ANABeijingOffice.JPG",
+  "kind": "company",
+  "why": [
+   "photo 'ANABeijingOffice.JPG' shows nothing the headline or dek names",
+   "photo 'ANABeijingOffice.JPG' does not name the company the story is about"
+  ],
+  "at": "2026-12-13T05:37:52+00:00"
+ }
+}

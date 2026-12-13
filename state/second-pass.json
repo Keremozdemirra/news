@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T15:14:44+00:00",
-   "checked": 6,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T15:17:16+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T15:49:08+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T05:37:09+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T05:38:15+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
-   "headline": "Oracle shares could recover as Wall Street warms to its AI financing plans",
-   "claim": "H",
-   "text": "Oracle shares could recover as Wall Street warms to its AI financing plans",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T21:14:51+00:00"
-  },
   {
    "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
    "headline": "SEC moves to ease Wall Street record-keeping rules",
@@ -3771,6 +3763,14 @@
    "text": "USWNT is drawn with Sweden in Group H at the Women's World Cup",
    "why": "sources place USWNT, Ireland and Philippines in Group H; none names Sweden in it",
    "at": "2026-12-13T05:04:02+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html",
+   "headline": "Google may have paused work with data labeler Mercor",
+   "claim": "H",
+   "text": "Google may have paused work with data labeler Mercor",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T05:37:09+00:00"
   }
  ]
 }
