@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T16:25:22+00:00",
-   "checked": 5,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T16:26:19+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T17:05:44+00:00",
    "checked": 6,
    "held": 1,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T06:47:27+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T06:48:08+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
-   "headline": "Oracle stock could rise",
-   "claim": "H",
-   "text": "Oracle stock could rise",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T21:50:43+00:00"
-  },
   {
    "url": "https://www.scmp.com/news/world/europe/article/3377654/frances-marine-le-pen-says-she-will-not-speak-english-if-she-wins-presidency",
    "headline": "Marine Le Pen abandons efforts to learn English",
@@ -3771,6 +3763,15 @@
    "text": "Dmitry Bivol outpoints Callum Smith comfortably",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-13T06:12:10+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+   "headline": "US deports Cuban migrant to Central African Republic",
+   "claim": "H",
+   "text": "The man was sent to a country he has no ties to under the Trump administration's third country deportation program.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T06:47:27+00:00"
   }
  ]
 }
