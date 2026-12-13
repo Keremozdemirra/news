@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T20:39:36+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T20:40:49+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,36 +1193,15 @@
    "checked": 4,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T12:42:26+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/obituaries/article/2026/12/11/bye-bye-american-pie-singer-don-mclean-has-died-at-age-81_6800785_15.html",
-   "headline": "Don McLean, singer of American Pie, dies at 81",
-   "claim": "S1",
-   "text": "Webster confirmed the death in a statement and described McLean as a member of the Songwriters Hall of Fame.",
-   "why": "Sources don't attribute the Hall of Fame description to Webster.",
-   "verdict": "line dropped",
-   "at": "2026-12-11T00:13:53+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-   "headline": "Australian attorney general's department hit by cyber-attack",
-   "claim": "C",
-   "text": "Attorney general's department hit by cyber-attack",
-   "why": "Drops 'Australian' qualifier from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T00:13:53+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-   "headline": "Australian attorney general's department hit by cyber-attack",
-   "claim": "H",
-   "text": "The federal department was hit as Woolworths stayed offline, part of a wave of hacks that has affected at least 15 companies across Australia.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T00:13:53+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/east-asia/pyongyang-warns-us-south-korea-will-pay-dearly-for-calls-to-drop-nuclear-programme",
    "headline": "North Korea says US and South Korea 'will pay dearly' over denuclearization",
@@ -3770,6 +3743,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-13T12:08:02+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+   "headline": "Republicans win both Louisiana House runoffs, the last of the midterms",
+   "claim": "H",
+   "text": "Both seats stayed Republican after November's all-party ballots produced no majority winner, and Trump carried each district by over 30 points in 2024.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T12:42:26+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban",
+   "headline": "CBI urges UK government to broker talks on zero-hours contract ban",
+   "claim": "H",
+   "text": "CBI chief Rain Newton-Smith says a recent youth jobs report shows the urgency of getting Labour's new rules right, as unions and business clash.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T12:42:26+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10967964",
+   "headline": "Nearly 1 in 3 South Korean workers fear job cuts within a year",
+   "claim": "H",
+   "text": "Nearly 1 in 3 South Korean workers fear job cuts within a year",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T12:42:26+00:00"
   }
  ]
 }

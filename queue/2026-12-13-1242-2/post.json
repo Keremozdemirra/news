@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-13-1242-2",
+ "batch": "2026-12-13-1242",
+ "n": 2,
+ "created": "2026-12-13T12:43:00+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "CBI urges UK government to broker talks on zero-hours contract ban\n\nCBI chief Rain Newton-Smith says a recent youth jobs report shows the urgency of getting Labour's new rules right, as unions and business clash. Labour is under pressure over an 'hours threshold' in the forthcoming rules.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-13-1242-2\n\nSend this on if you employ zero-hours staff in Britain.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban"
+ ],
+ "links": [
+  "https://www.theguardian.com/uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban"
+ ],
+ "headlines": [
+  "CBI urges UK government to broker talks on zero-hours contract ban"
+ ],
+ "cover": "CBI urges government to broker zero-hours ban talks",
+ "share_for": "if you employ zero-hours staff in Britain",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.405,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "British business leader, CBI chief executive",
+ "image_query": "",
+ "orgs": [
+  "Confederation of British Industry",
+  "Labour"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "CBI chief Rain Newton-Smith says a recent youth jobs report shows the urgency of getting Labour's new rules right, as unions and business clash.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Labour is under pressure over an 'hours threshold' in the forthcoming rules.",
+ "supported": "0c160fdd4a71",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-13T12:06:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-13T12:43:00+00:00",
+ "story": ""
+}

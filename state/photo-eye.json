@@ -2291,6 +2291,12 @@
    "why": "Formal portrait of the president, per file title, whose administration the story names.",
    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
    "at": "2026-12-13T12:09:55+00:00"
+  },
+  "418a2a2256c836a101a0": {
+   "ok": true,
+   "why": "United States Capitol east front with dome, the institution's own building, clear daytime view",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-13T12:42:41+00:00"
   }
  },
  "days": {
@@ -2310,7 +2316,7 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 29,
+   "calls": 30,
    "refused": 15,
    "error": 0
   }
