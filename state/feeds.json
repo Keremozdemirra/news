@@ -1,6 +1,6 @@
 {
  "latest": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "feeds": {
    "EconSky": {
     "page": "https://bsky.app/profile/paulgp.com/feed/aaabqfmu2zuck",
@@ -34,21 +34,21 @@
     "page": "https://bsky.app/profile/did:plc:xqzu2eazvxb5fohoc4nap33y/feed/aaab5ctu4u4fc",
     "uri": "at://did:plc:xqzu2eazvxb5fohoc4nap33y/app.bsky.feed.generator/aaab5ctu4u4fc",
     "likes": 76,
-    "read": 100,
+    "read": 99,
     "boardread_posts": []
    },
    "aendra News": {
     "page": "https://bsky.app/profile/aendra.com/feed/verified-news",
     "uri": "at://did:plc:kkf4naxqmweop7dv4l2iqqf5/app.bsky.feed.generator/verified-news",
-    "likes": 24010,
-    "read": 100,
+    "likes": 24011,
+    "read": 99,
     "boardread_posts": []
    },
    "Trending Finance": {
     "page": "https://bsky.app/profile/did:plc:t26pw5zbvjkx5z5eo3axomoc/feed/trending-finance",
     "uri": "at://did:plc:t26pw5zbvjkx5z5eo3axomoc/app.bsky.feed.generator/trending-finance",
     "likes": 51,
-    "read": 99,
+    "read": 93,
     "boardread_posts": []
    },
    "Finance": {
@@ -67,7 +67,7 @@
     "page": "https://bsky.app/profile/did:plc:t26pw5zbvjkx5z5eo3axomoc/feed/stock-market",
     "uri": "at://did:plc:t26pw5zbvjkx5z5eo3axomoc/app.bsky.feed.generator/stock-market",
     "likes": 57,
-    "read": 99,
+    "read": 71,
     "boardread_posts": []
    }
   }
@@ -134,6 +134,11 @@
   },
   {
    "date": "2026-12-12",
+   "feeds_read": 9,
+   "feeds_with_boardread": []
+  },
+  {
+   "date": "2026-12-13",
    "feeds_read": 9,
    "feeds_with_boardread": []
   }
