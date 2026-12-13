@@ -1,76 +1,4 @@
 {
- "2026-12-10-1326-1": {
-  "file": "2026-12-10-1726-short-2026-12-10-1326-1/short.mp4",
-  "lane": "short",
-  "at": "2026-12-10T17:26:05+00:00",
-  "design": "d-d2f4c19104",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 18.1,
-   "narrated": false,
-   "voice_plan": {
-    "score": 5.58,
-    "parts": {
-     "importance": 2.18,
-     "people": 1.0,
-     "audience": 2.4
-    },
-    "threshold": 7.5,
-    "left": 1,
-    "late": false,
-    "rank": 23,
-    "voiced": false,
-    "why": "score 5.58 is under the threshold 7.5"
-   },
-   "credits": [
-    "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: willbuckner, CC BY 2.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons. Edited | Photo: willbuckner, CC BY 2.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     3.0,
-     0
-    ],
-    [
-     3.0,
-     7.25,
-     1
-    ],
-    [
-     7.25,
-     9.75,
-     2
-    ],
-    [
-     9.75,
-     13.0,
-     3
-    ],
-    [
-     13.0,
-     15.5,
-     4
-    ],
-    [
-     15.5,
-     18.1,
-     7
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
-    "photo:pic2.jpg",
-    "photo:pic3.jpg",
-    "photo:pic4.jpg",
-    "card:end"
-   ],
-   "silent_build": true
-  }
- },
  "2026-12-10-1849-2": {
   "file": "2026-12-10-2107-short-2026-12-10-1849-2/short.mp4",
   "lane": "short",
@@ -1116,6 +1044,162 @@
     "photo:pic5.jpg",
     "photo:pic6.jpg",
     "photo:pic7.jpg"
+   ],
+   "silent_build": false
+  }
+ },
+ "2026-12-13-1704-1": {
+  "file": "2026-12-13-1737-short-2026-12-13-1704-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-13T17:37:28+00:00",
+  "design": "d-0897b3b042",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 19.93,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.35,
+    "parts": {
+     "importance": 2.35,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Thomas Bresson, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: jlm2017.fr, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Thomas Bresson, CC BY 4.0, via Wikimedia Commons. Edited | Photo: jlm2017.fr, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     4.09,
+     0
+    ],
+    [
+     4.09,
+     6.79,
+     6
+    ],
+    [
+     6.79,
+     9.92,
+     1
+    ],
+    [
+     9.92,
+     12.92,
+     7
+    ],
+    [
+     12.92,
+     16.61,
+     2
+    ],
+    [
+     16.61,
+     19.93,
+     8
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:The Green Party announced the vote on Sunday",
+    "photo:pic1.jpg",
+    "card:Tondelier is backing Melenchon with one aim, which is to defeat the far right in the presidential race",
+    "photo:pic2.jpg",
+    "card:Al Jazeera and Bloomberg reported the story"
+   ],
+   "silent_build": false
+  }
+ },
+ "2026-12-13-1740-1": {
+  "file": "2026-12-13-1745-trial-2026-12-13-1740-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-13T17:50:04+00:00",
+  "design": "d-0897b3b042",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 23.82,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.38,
+    "parts": {
+     "importance": 1.83,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.55,
+     "audience": 2.0
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: shaula haitner, CC BY 2.5, via Wikimedia Commons. Edited",
+    "Photo: israeltourism, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited | Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited | Photo: shaula haitner, CC BY 2.5, via Wikimedia Commons. Edited | Photo: israeltourism, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     4.4,
+     0
+    ],
+    [
+     4.4,
+     7.42,
+     7
+    ],
+    [
+     7.42,
+     10.21,
+     2
+    ],
+    [
+     10.21,
+     13.31,
+     8
+    ],
+    [
+     13.31,
+     16.55,
+     1
+    ],
+    [
+     16.55,
+     19.54,
+     9
+    ],
+    [
+     19.54,
+     23.82,
+     3
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:Prime Minister Gadi Eisenkot campaigned on delivering an independent inquiry into October seventh",
+    "photo:pic1.jpg",
+    "card:Former Prime Minister Benjamin Netanyahu resisted such an inquiry even as the public demanded one",
+    "photo:pic2.jpg",
+    "card:The cabinet is set to approve the commission on Monday",
+    "photo:pic3.jpg"
    ],
    "silent_build": false
   }

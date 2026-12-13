@@ -132,7 +132,7 @@
    "permalink": "https://www.instagram.com/reel/Dguzottv0Y1/",
    "published": "2026-12-09T14:35:19+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-12T12:55:09+00:00"
+   "metrics_at": "2026-12-13T17:50:12+00:00"
   },
   {
    "id": "2026-12-10-0601-trial-2026-12-10-0356-1",
@@ -354,7 +354,7 @@
    "permalink": "https://www.instagram.com/reel/DgxsBBiBr7y/",
    "published": "2026-12-10T17:26:25+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-12T12:55:09+00:00"
+   "metrics_at": "2026-12-13T17:50:12+00:00"
   },
   {
    "id": "2026-12-11-0611-trial-2026-12-10-1849-1",
@@ -656,7 +656,7 @@
    "permalink": "https://www.instagram.com/reel/Dg1_TEAv7qN/",
    "published": "2026-12-12T09:31:59+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-12T12:55:09+00:00"
+   "metrics_at": "2026-12-13T17:50:12+00:00"
   },
   {
    "id": "2026-12-12-1251-trial-2026-12-11-2031-2",
@@ -905,7 +905,9 @@
    "mode": "normal",
    "media_id": "18019697861986713",
    "permalink": "https://www.instagram.com/reel/Dg4gHKnh4ND/",
-   "published": "2026-12-13T08:57:09+00:00"
+   "published": "2026-12-13T08:57:09+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-13T17:50:12+00:00"
   },
   {
    "id": "2026-12-13-1453-trial-2026-12-13-1447-1",
@@ -989,6 +991,88 @@
    },
    "attempted": "2026-12-13T14:59:40+00:00",
    "error": "container 17877870177692173: ERROR"
+  },
+  {
+   "id": "2026-12-13-1745-trial-2026-12-13-1740-1",
+   "post": "2026-12-13-1740-1",
+   "built": "2026-12-13T17:45:07+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.38,
+    "parts": {
+     "importance": 1.83,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.55,
+     "audience": 2.0
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Eisenkot says cabinet will approve October 7 inquiry on Monday\n\nGadi Eisenkot · Politics\n\nIsraeli Prime Minister Gadi Eisenkot told Chief Justice Isaac Amit the cabinet would approve a state commission, his office said. Former Prime Minister Benjamin Netanyahu resisted such an inquiry despite public demand.\n\nEarlier on BoardRead: BoardRead's 7th report on Gadi Eisenkot in seven days. On 10 Dec: Eisenkot sworn in as Israel's prime minister after 58-50 Knesset vote.\n\nReported by South China Morning Post; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-13-1740-1\nPhotos: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons, edited; U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons, edited; shaula haitner, CC BY 2.5, via Wikimedia Commons, edited; israeltourism, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\n#eisenkot #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 23.82,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 23.82,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.4,
+      0
+     ],
+     [
+      4.4,
+      7.42,
+      7
+     ],
+     [
+      7.42,
+      10.21,
+      2
+     ],
+     [
+      10.21,
+      13.31,
+      8
+     ],
+     [
+      13.31,
+      16.55,
+      1
+     ],
+     [
+      16.55,
+      19.54,
+      9
+     ],
+     [
+      19.54,
+      23.82,
+      3
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:Prime Minister Gadi Eisenkot campaigned on delivering an independent inquiry into October seventh",
+     "photo:pic1.jpg",
+     "card:Former Prime Minister Benjamin Netanyahu resisted such an inquiry even as the public demanded one",
+     "photo:pic2.jpg",
+     "card:The cabinet is set to approve the commission on Monday",
+     "photo:pic3.jpg"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-13T17:50:12+00:00",
+   "mode": "normal",
+   "media_id": "18107189912377399",
+   "permalink": "https://www.instagram.com/reel/Dg5dJn8OTGW/",
+   "published": "2026-12-13T17:50:12+00:00"
   }
  ],
  "set_aside": {

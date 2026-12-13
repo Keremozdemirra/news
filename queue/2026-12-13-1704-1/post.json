@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "French Greens back Melenchon for the presidency\n\nJean-Luc Melenchon · Politics\n\nThe Green Party announced the vote on Sunday. Tondelier is backing Melenchon with the aim of defeating the far right.\n\nReported by Al Jazeera; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-13-1704-1\n\n#melenchon #politics #government\n\nWritten by AI from named newsrooms.",
+ "caption": "French Greens back Melenchon for the presidency\n\nJean-Luc Melenchon · Politics\n\nThe Green Party announced the vote on Sunday. Tondelier is backing Melenchon with the aim of defeating the far right.\n\nReported by Al Jazeera; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-13-1704-1\nPhoto: Thomas Bresson, CC BY 4.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\n#melenchon #politics #government\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss"
@@ -114,7 +114,7 @@
   ],
   "seconds": 8.0
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-13T17:03:17+00:00",
  "story": "",
  "qa": {
@@ -128,5 +128,34 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 91
+ "issue": 91,
+ "photo_truth": {
+  "at": "2026-12-13T17:31:09+00:00",
+  "files": {
+   "Jean-Luc Mélenchon 2022 (cropped).jpg": {
+    "file": "Jean-Luc Mélenchon 2022 (cropped).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Thomas Bresson",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: Thomas Bresson, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "78b158f230ce0ca6aa4acc4d2fdde3ac8559b669",
+    "checked_at": "2026-12-13T17:31:09+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-13T17:31:10+00:00",
+ "published": "2026-12-13T17:32:56+00:00",
+ "media_id": "18134211961873998",
+ "permalink": "https://www.instagram.com/p/Dg5bDKVGbuc/",
+ "platforms": {
+  "telegram": {
+   "id": "220",
+   "url": "https://t.me/boardread/220",
+   "at": "2026-12-13T17:43:08+00:00",
+   "video": true,
+   "format": "video"
+  }
+ }
 }
