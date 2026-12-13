@@ -1,9 +1,4 @@
 {
- "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-for-fury-vs-joshua-boxing-spurs-vs-celtics-nba-cup-final/": {
-  "at": "2026-12-12T07:17:48+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.livemint.com/companies/news/principal-401-k-outage-why-american-express-mccormick-employees-cant-access-retirement-savings-11797038540968.html": {
   "at": "2026-12-12T08:40:47+00:00",
   "n": 4,
@@ -116,6 +111,16 @@
  },
  "https://www.channelnewsasia.com/asia/bangkok-air-pollution-exceeds-safe-limits-in-10-districts-could-worsen-in-coming-week-6712726": {
   "at": "2026-12-13T05:37:33+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss": {
+  "at": "2026-12-13T08:32:32+00:00",
+  "n": 2,
+  "why": "repeats recent headline R11"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/13/japan/missing-plane-wing-ehime/": {
+  "at": "2026-12-13T08:32:32+00:00",
   "n": 2,
   "why": "not relevant to the audience"
  }
