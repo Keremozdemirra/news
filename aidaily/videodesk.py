@@ -10,10 +10,15 @@ NASA, the same licence checks (own_check, dvids_check, ecav_check, nasa_check), 
 720 p, and a length footage.clip_ok accepts. Agency and TV clips, YouTube, Rumble and X are not sources here.
 """
 import json
+import os
 import re
+import shutil
+import subprocess
+import tempfile
 import time
 import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 from datetime import datetime, timedelta, timezone
 
 from . import footage as F
@@ -285,18 +290,200 @@ def rank(c, rows):
     return score, why, (m[1].get("id") if m else None)
 
 
+# ---- gate 2: news value ------------------------------------------------------------------------------------------------
+# Most of a scan's picks were governors' promos, ceremonies and bands. A video counts as news only when
+#   (a) it confirms a story in the queue, or
+#   (b) its text has a shorts.STAKES or shorts.CONSEQUENCE hit (not on training or ceremony words) AND names a head of state or
+#       government (listed person, or a title such as president, prime minister) or a major institution,
+# and in case (b) no promo word is in it. A queue match stands even with a promo word: the queue story is the evidence.
+PROMO_WORDS = re.compile(
+    r"\b(?:announc\w+ (?:a |the |our |new )?(?:program|programme|initiative|grants?|campaign|partnership|plan)|proud to|honou?red to|excited to|"
+    r"thrilled|celebrat\w+|happy (?:holidays?|new year|thanksgiving)|merry|holidays?|christmas|hanukkah|diwali|ceremon\w+|ribbon|"
+    r"band|choir|concert|tour|visit(?:ed|ing)? (?:to )?(?:a |the )?(?:school|class|library|museum|farm)|"
+    r"school|students?|anniversary|tributes?|thank(?:ful| you)|congratulat\w+|honou?rs?|awards?|parade|festival|"
+    r"sign up|apply (?:now|today)|register|toy drive|food drive|small business saturday)\b", re.I)
+
+
+def _entity(c):
+    """(label, kind) of the head of state or government, or the institution, the video names; None when none."""
+    from . import people
+    text = f"{c['title']} {c['desc']}"
+    t = people.norm(f"{text} {c['creator']}")
+    for n, g in _listed_people().items():
+        last = n.split()[-1]
+        if g in ("heads of government", "US administration") and (n in t or (len(last) >= 5 and re.search(rf"\b{last.title()}\b", f"{text} {c['creator']}"))):
+            return n, "person"
+    m = HEAD_TITLES.search(text)
+    if m and m.group(0).lower() != "governor":
+        return m.group(0), "title"
+    m = INSTITUTION.search(f"{text} {c['creator']}")
+    return (m.group(0), "institution") if m else None
+
+
+def news_value(c, rows):
+    """(passes, reason): the floor a video must clear before it may feed a Short. See the comment above for the rule."""
+    from . import shorts
+    m = queue_match(c, rows)
+    # two shared words are enough for a ranking hint but not for the floor ("brazil", "world" tied a cotton clip to the Women's World Cup):
+    # the floor wants three, or two with the account's own subject in the headline ("Carney": india, trade)
+    if m and (len(m[0]) >= 3 or F.words(" ".join(c.get("aliases") or [])) & F.words(m[1]["headlines"][0])):
+        return True, f"confirms queue story {m[1].get('id')}"
+    text = f"{c['title']} {c['desc']}"
+    promo = PROMO_WORDS.search(text)
+    if promo:
+        return False, f"promo word {promo.group(0)!r} and no queue story"
+    hit = shorts.STAKES.search(text) or shorts.CONSEQUENCE.search(text)
+    if not hit or (ROUTINE.search(text) and not shorts.CONSEQUENCE.search(text)):
+        return False, "no stakes or consequence word and no queue story"
+    who = _entity(c)
+    if not who:
+        return False, f"{hit.group(0)!r} but no head of state or government or major institution named"
+    return True, f"{hit.group(0)!r} with {who[0]}"
+
+
+# ---- gate 1: a broadcaster's marks on the picture -----------------------------------------------------------------------
+# TV footage is a red line, and any official account can re-post it: Sen. Warren's clip of 13 Dec 2026 carried C-SPAN's LIVE bug and
+# chyron. The account's licence covers what the account shot, not what a network shot.
+# Two looks, both on stills of the segment itself: tesseract reads the corners and the lower third (deterministic, no cost), and where
+# PHOTO_EYE is on, the model that judges photos (photoeye's switch, qa.ask_vision, the same pinned model and scrubbed CLI) is asked
+# about logos, bugs, chyrons and tickers that text reading cannot see. A look that cannot run is a refusal for the accounts of
+# Bluesky and Telegram; governments' own libraries (DVIDS, NASA, the EC) are not TV re-posts and skip it.
+SELF_PRODUCED = ("dvids", "nasa", "ecav")
+OVERLAY_STILLS = 5
+BROADCASTERS = re.compile(
+    r"c-?\s?span|fox\s?(?:news|business)|nbc\s?news|abc\s?news|cbs\s?news|newshour|sky\s?news|al[\s-]?jazeera|france\s?24|euronews|"
+    r"dw\s?news|rt\s?(?:news|international)|tagesschau|cbc\s?news|global\s?news|newsmax|bloomberg\s?(?:tv|television)|cnbc|reuters\s?tv|"
+    r"times\s?now|news\s?18|msnow", re.I)
+# a short logo read from a picture is noise in any other case: only the capitals a logo is set in count
+BROADCASTER_CAPS = re.compile(r"\b(?:CNN|BBC|PBS|MSNBC|CBC|ITV|ZDF|NHK|CGTN|NDTV|WION)\b")
+CHYRON = re.compile(r"(?i:breaking\s?news|developing\s?story|news\s?alert|special\s?report)|\bJUST IN\b|\bLIVE (?:FROM|COVERAGE|UPDATES)\b|\bWATCH LIVE\b")
+# the bug is set in capitals, alone or at the start of a line of the strap ("LIVE" beside a show name); a lower-case "live" is speech
+LIVE_BUG = re.compile(r"^\W{0,3}(?:LIVE|EN VIVO|EN DIRECT|CANLI)\b")
+SHOWS = re.compile(r"chris\s?hayes|rachel\s?maddow|morning\s?joe|anderson\s?cooper|situation\s?room|meet\s?the\s?press|face\s?the\s?nation|"
+                   r"hannity|ingraham|tucker\s?carlson|lawrence\s?o.?donnell|amanpour|newsnight|kaitlan\s?collins|jake\s?tapper|"
+                   r"fareed\s?zakaria|state\s?of\s?the\s?union|kasie\s?hunt|jen\s?psaki|the\s?daily\s?show", re.I)
+
+OVERLAY_PROMPT = """These are {n} still frames from one short video that a government office or an official posted. Decide whether the video is
+broadcast television footage, or a re-post of it, rather than the office's own recording.
+
+Say tv: true when any frame clearly shows a broadcaster's on-screen marks:
+- a LIVE bug or a "BREAKING NEWS" banner
+- a channel logo or network watermark in a corner (C-SPAN, CNN, Fox, MSNBC, NBC, ABC, CBS, PBS, BBC, Sky, Al Jazeera, DW, France 24, a national broadcaster)
+- a lower-third chyron with a news graphic, or a news ticker along the bottom
+- a news-studio frame, a split-screen with an anchor, or a "reporting from" strip
+Say tv: false for a government's own logo or watermark, its own captions and name strap, a plain podium or press-room camera without
+network graphics, subtitles, and a social account's handle or an "official" strip.
+
+Reply with JSON only: {{"tv": true or false, "why": "<the mark you saw and where, under 15 words>"}}"""
+
+
+def _stills(url, start, seconds, out_dir, n=OVERLAY_STILLS):
+    """Up to n JPEG stills spread over the segment, 1280 px wide (a corner logo must stay readable)."""
+    out = []
+    for i in range(n):
+        at = start + seconds * (i + 0.5) / n
+        f = Path(out_dir) / f"s{i}.jpg"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{at:.2f}", "-i", str(url), "-frames:v", "1", "-vf", "scale=1280:-2",
+                        "-q:v", "3", str(f)], capture_output=True, timeout=120)
+        if f.exists() and f.stat().st_size:
+            out.append(f)
+    return out
+
+
+def _ocr(path, region, runner=subprocess.run):
+    """The words tesseract reads in a part of the still (fractions x0, y0, x1, y1), cut and doubled in size by ffmpeg; '' when it cannot read."""
+    x0, y0, x1, y1 = region
+    crop = Path(path).with_suffix(f".{x0:.2f}-{y0:.2f}.png")
+    r = runner(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-vf",
+                f"crop=iw*{x1 - x0}:ih*{y1 - y0}:iw*{x0}:ih*{y0},scale=iw*2:-1,format=gray", str(crop)], capture_output=True, timeout=60)
+    if r.returncode != 0 or not crop.exists():
+        return ""
+    r = runner(["tesseract", str(crop), "-", "--psm", "11"], capture_output=True, text=True, timeout=60)
+    return r.stdout or ""
+
+
+# where a broadcaster puts things: the four corners (bug, logo), the lower third and the strip beneath it (chyron, ticker), the top band
+OCR_CORNERS = ((0, 0, 0.3, 0.2), (0.7, 0, 1, 0.2), (0, 0.8, 0.3, 1), (0.7, 0.8, 1, 1))
+OCR_BANDS = ((0, 0.62, 1, 1), (0, 0, 1, 0.2))
+
+
+def overlay_by_text(stills, ocr=_ocr):
+    """(hit, reason) from reading the stills. A network's name or a news banner in any still; a capitalised 'LIVE' in a corner or the lower third of two stills."""
+    live = 0
+    for f in stills:
+        corners = [ocr(f, r) for r in OCR_CORNERS]
+        bands = [ocr(f, r) for r in OCR_BANDS]
+        text = " ".join(corners + bands)
+        m = BROADCASTERS.search(text) or BROADCASTER_CAPS.search(text) or CHYRON.search(text) or SHOWS.search(text)
+        if m:
+            return True, f"text on screen: {re.sub(r'\s+', ' ', m.group(0)).strip()!r}"
+        if any(LIVE_BUG.match(line.strip()) for blk in corners + bands for line in blk.splitlines() if line.strip()):
+            live += 1
+    return (True, "a LIVE bug in 2 or more stills") if live >= 2 else (False, "")
+
+
+def overlay_by_eye(stills, runner=subprocess.run):
+    """(hit, reason) from the picture model; raises when there is no readable answer."""
+    from . import copy, qa
+    text, _ = qa.ask_vision(OVERLAY_PROMPT.format(n=len(stills)), [qa.small(f, 800) for f in stills], runner, copy.MODEL)
+    m = re.search(r"\{.*\}", text, re.S)
+    j = json.loads(m.group(0)) if m else {}
+    if not isinstance(j.get("tv"), bool):
+        raise ValueError("no answer in the reply")
+    return j["tv"], str(j.get("why") or "")[:160]
+
+
+def eye_enabled():
+    from . import photoeye
+    return photoeye.enabled()
+
+
+def broadcast_overlay(url, start=0.0, seconds=30.0, source="bluesky", runner=subprocess.run, ocr=_ocr):
+    """(True, reason) when the segment shows a broadcaster's marks, or when it cannot be checked and the source is an account that
+    could be re-posting TV (Bluesky, Telegram, anything but a government's own library). (False, reason) when it is clean.
+    Never raises."""
+    if source in SELF_PRODUCED:
+        return False, "a government's own library: not checked"
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            stills = _stills(url, start, seconds, tmp)
+            if len(stills) < 3:
+                return True, f"could not check: {len(stills)} of {OVERLAY_STILLS} stills readable"
+            ran = []
+            if shutil.which("tesseract"):
+                hit, why = overlay_by_text(stills, ocr)
+                if hit:
+                    return True, why
+                ran.append("text")
+            if eye_enabled():
+                try:
+                    hit, why = overlay_by_eye(stills, runner)
+                except Exception as e:  # noqa: BLE001  the eye is on and could not look: the clip does not go
+                    return True, f"could not check: the picture model failed ({type(e).__name__}: {str(e)[:80]})"
+                if hit:
+                    return True, f"picture model: {why}"
+                ran.append("eye")
+            if not ran:
+                return True, "could not check: no tesseract and the picture model is off"
+            return False, "clean (" + " + ".join(ran) + f", {len(stills)} stills)"
+    except Exception as e:  # noqa: BLE001
+        return True, f"could not check: {type(e).__name__}: {str(e)[:80]}"
+
+
 # ---- the scan --------------------------------------------------------------------------------------------------------
 
 def _key(c):
     return re.sub(r"[^a-z0-9]+", "", c["title"].lower())[:80] or c["id"]
 
 
-def scan(now, hours=24, log=None, posts=None, sources=None):
+def scan(now, hours=24, log=None, posts=None, sources=None, news=True, overlay=True):
     """Every usable official video posted in the last `hours`, best first. Each carries source, account, title, desc, page, file, date,
     licence, seconds, height, score, why, queue (the confirmed queue story's id or None). `log` collects (what, reason) for every
-    refusal and every source that failed; a failing source is a note, never an exception. Reads only: nothing is written or posted."""
+    refusal and every source that failed; a failing source is a note, never an exception. Reads only: nothing is written or posted.
+    The news floor (`news`) and the broadcaster-overlay check (`overlay`) run last, on what passed every cheaper check."""
     log = log if log is not None else []
     since = now - timedelta(hours=hours)
+    rows = story_rows(now, posts)
     seen, found = set(), []
     for name in sources or SOURCES:
         try:
@@ -330,8 +517,18 @@ def scan(now, hours=24, log=None, posts=None, sources=None):
                 log.append((label, "; ".join(bad)))
                 continue
             c.update(account=c["creator"], seconds=round(dur, 1), height=height)
+            if news:
+                ok, why = news_value(c, rows)
+                if not ok:
+                    log.append((label, "below the news floor: " + why))
+                    continue
+            if overlay:
+                hit, why = broadcast_overlay(c["file"], 0.0, min(dur, 30.0), name)
+                if hit:
+                    log.append((label, "broadcaster overlay: " + why))
+                    continue
+                c["overlay"] = why
             found.append(c)
-    rows = story_rows(now, posts)
     for c in found:
         c["score"], c["why"], c["queue"] = rank(c, rows)
     found.sort(key=lambda c: (-c["score"], -c["date"].timestamp()))

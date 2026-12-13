@@ -98,11 +98,13 @@ class Library(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         for c in clips:
             fed = c.get("tier") == "pd-federal"  # the US federal tier (pdclips.py) is checked in test_pdclips: it has a url, not a Commons path
-            for k in (("url", "terms") if fed else ("file", "path")) + ("source", "licence", "author", "page", "match", "seconds", "checked"):
+            dyn = bool(c.get("dynamic"))  # discover() clips (state/footage_found.json: official accounts, DVIDS, NASA) carry a url, not a Commons path
+            for k in (("url", "terms") if fed else ("url", "file") if dyn else ("file", "path")) + ("source", "licence", "author", "page", "match", "seconds", "checked"):
                 self.assertTrue(c.get(k) not in (None, ""), f"{c['id']}: {k}")
-            if not fed:
+            if not fed and not dyn:
                 self.assertRegex(c["licence"], r"^(CC0|CC BY \d\.\d|Public domain)$", c["id"])
-            self.assertFalse(c.get("people"), c["id"])
+            if not (dyn and c["source"] in __import__("aidaily.footage", fromlist=["x"]).OFFICIAL):  # an official's own camera may show people (fits())
+                self.assertFalse(c.get("people"), c["id"])
             self.assertGreaterEqual(c["seconds"] - c.get("start", 0), 8, c["id"])
 
 
@@ -190,6 +192,22 @@ class Found(unittest.TestCase):
         self.assertTrue(broll.fits(clip, self.POST["headlines"][0]))
         self.assertFalse(broll.fits(clip, "Another story about NASA"))
         self.assertEqual(broll.pick(self.POST["headlines"][0])["id"], clip["id"])
+
+    def test_an_account_clip_with_a_broadcasters_marks_is_dropped_and_government_footage_is_not_checked(self):
+        from aidaily import footage as F, videodesk
+        own = dict(self.CAND, source="bluesky", id="acct/1", url="https://v/x.m3u8", own=True, creator="Senator X", licence="the account's own post")
+        for verdict, want in (((True, "text on screen: 'C-SPAN'"), False), ((False, "clean"), True)):
+            with mock.patch.object(videodesk, "broadcast_overlay", return_value=verdict) as ov:
+                log = []
+                with mock.patch.object(F, "match", return_value=(dict(own), [])), mock.patch.object(F, "probe", return_value=(60.0, 1080)), \
+                        mock.patch.object(F, "shows_people", return_value=False):
+                    clip = broll.discover(self.POST, log=log)
+                self.assertEqual(clip is not None, want)
+                self.assertEqual(ov.call_args.args[3], "bluesky")
+                if not want:
+                    self.assertIn("broadcaster overlay", log[0][1])
+        with mock.patch.object(videodesk, "broadcast_overlay", side_effect=AssertionError("nasa is not checked")):
+            self.assertIsNotNone(self.discover())
 
     def test_a_face_a_short_file_or_low_resolution_means_no_clip(self):
         self.assertIsNone(self.discover(people=True))

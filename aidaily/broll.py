@@ -78,6 +78,13 @@ def discover(post, now=None, log=None):
         official = c["source"] in F.OFFICIAL  # officials at work on their government's own camera may be on screen
         if seconds - start < 8 or (not official and F.shows_people(url, start, min(seconds - start, 30))):
             return None
+        if c["source"] in ("bluesky", "telegram"):  # an official account may re-post TV; the clip is judged on its own stills
+            from . import videodesk
+            tv, why = videodesk.broadcast_overlay(url, start, min(seconds - start, 30), c["source"])
+            if tv:
+                if log is not None:
+                    log.append(("discover", f"broadcaster overlay: {why}"))
+                return None
     except Exception as e:  # noqa: BLE001  no footage is a normal outcome: the photo moves instead
         if log is not None:
             log.append(("discover", f"failed: {str(e)[:80]}"))

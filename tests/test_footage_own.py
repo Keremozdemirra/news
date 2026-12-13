@@ -185,7 +185,8 @@ class Discover(unittest.TestCase):
              "licence": "the account's own post", "url": "https://video.bsky.app/p.m3u8", "page": "https://bsky.app/x", "age": "event"}
         p = post("Trump signs order on tariffs")
         with mock.patch.object(F, "match", return_value=(c, [])), mock.patch.object(F, "probe", return_value=(20.0, 1280)), \
-                mock.patch.object(F, "shows_people", side_effect=AssertionError("official camera: no face check")), mock.patch.object(broll, "record") as rec:
+                mock.patch.object(F, "shows_people", side_effect=AssertionError("official camera: no face check")), mock.patch.object(broll, "record") as rec, \
+                mock.patch("aidaily.videodesk.broadcast_overlay", return_value=(False, "clean")):
             clip = broll.discover(p, now=NOW)
         self.assertEqual((clip["url"], clip["people"], clip["seconds"]), ("https://video.bsky.app/p.m3u8", True, 20))
         self.assertEqual(broll.credit(clip), "Video: The White House, on Bluesky")
