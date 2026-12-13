@@ -1120,5 +1120,88 @@
    ],
    "silent_build": false
   }
+ },
+ "2026-12-13-1740-1": {
+  "file": "2026-12-13-1745-trial-2026-12-13-1740-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-13T17:50:04+00:00",
+  "design": "d-0897b3b042",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 23.82,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.38,
+    "parts": {
+     "importance": 1.83,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.55,
+     "audience": 2.0
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: shaula haitner, CC BY 2.5, via Wikimedia Commons. Edited",
+    "Photo: israeltourism, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited | Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited | Photo: shaula haitner, CC BY 2.5, via Wikimedia Commons. Edited | Photo: israeltourism, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     4.4,
+     0
+    ],
+    [
+     4.4,
+     7.42,
+     7
+    ],
+    [
+     7.42,
+     10.21,
+     2
+    ],
+    [
+     10.21,
+     13.31,
+     8
+    ],
+    [
+     13.31,
+     16.55,
+     1
+    ],
+    [
+     16.55,
+     19.54,
+     9
+    ],
+    [
+     19.54,
+     23.82,
+     3
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:Prime Minister Gadi Eisenkot campaigned on delivering an independent inquiry into October seventh",
+    "photo:pic1.jpg",
+    "card:Former Prime Minister Benjamin Netanyahu resisted such an inquiry even as the public demanded one",
+    "photo:pic2.jpg",
+    "card:The cabinet is set to approve the commission on Monday",
+    "photo:pic3.jpg"
+   ],
+   "silent_build": false
+  }
  }
 }
