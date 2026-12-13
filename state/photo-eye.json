@@ -2165,6 +2165,42 @@
    "why": "ANA's own office building with its logo sign, in Beijing",
    "file": "ANABeijingOffice.JPG",
    "at": "2026-12-13T05:37:17+00:00"
+  },
+  "78514eb247d29c7c009d": {
+   "ok": false,
+   "why": "Group photo of many G20 leaders at South Africa 2025 summit; story is about Miami G20.",
+   "file": "G20 South Africa leaders photo 000186343.jpg",
+   "at": "2026-12-13T06:01:58+00:00"
+  },
+  "564a580b617358d2c3c4": {
+   "ok": false,
+   "why": "Shenzhen Stock Exchange tower; the story is a Trump–Xi dinner in Miami, so it's unrelated.",
+   "file": "Shenzhen Stock Exchange 2014.jpg",
+   "at": "2026-12-13T06:02:14+00:00"
+  },
+  "1239763133af8059f782": {
+   "ok": false,
+   "why": "Bear sculpture outside Shenzhen Stock Exchange; story is about Trump-Xi dinner in Miami, not relevant.",
+   "file": "Bear sculpture outside Shenzhen Stock Exchange, around the cow sculpture 1 (40984980445).jpg",
+   "at": "2026-12-13T06:02:19+00:00"
+  },
+  "1142c2afe99b6c08eca3": {
+   "ok": false,
+   "why": "Bear sculpture outside Shenzhen Stock Exchange; unrelated to Trump, Xi, G20 or Miami dinner.",
+   "file": "Bear sculpture outside Shenzhen Stock Exchange, around the cow sculpture 2 (28014364148).jpg",
+   "at": "2026-12-13T06:02:23+00:00"
+  },
+  "2a4af89b76e5bf5bb437": {
+   "ok": true,
+   "why": "Smiling man in suit and blue tie, file title names Donald Trump, the story's subject.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "at": "2026-12-13T06:02:33+00:00"
+  },
+  "d0427d2b79b1b0c0d211": {
+   "ok": true,
+   "why": "Smiling man in suit and blue tie, file title names Donald Trump, the story's subject",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "at": "2026-12-13T06:02:38+00:00"
   }
  },
  "days": {
@@ -2184,8 +2220,8 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 8,
-   "refused": 3,
+   "calls": 14,
+   "refused": 7,
    "error": 0
   }
  }
