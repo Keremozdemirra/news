@@ -123,5 +123,10 @@
   "at": "2026-12-13T09:43:17+00:00",
   "n": 2,
   "why": "does not fit its slot"
+ },
+ "https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html": {
+  "at": "2026-12-13T10:22:06+00:00",
+  "n": 3,
+  "why": "repeats recent headline R38"
  }
 }

@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T19:25:28+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T19:28:18+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1193,15 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T10:22:06+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/boj-watchers-expect-rate-hikes-in-both-december-and-march",
-   "headline": "Analysts widely expect Bank of Japan to raise rates in December and March",
-   "claim": "C",
-   "text": "Analysts expect Bank of Japan hikes in December, March",
-   "why": "cover drops 'widely expect' hedge the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T22:24:08+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
    "headline": "Oracle shares could rebound",
@@ -3770,6 +3761,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-13T09:42:53+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html",
+   "headline": "Google may have paused work with data labeler Mercor",
+   "claim": "H",
+   "text": "Google may have paused work with data labeler Mercor",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T10:22:06+00:00"
   }
  ]
 }
