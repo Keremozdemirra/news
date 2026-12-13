@@ -1,43 +1,8 @@
 {
- "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html": {
-  "at": "2026-12-12T20:07:17+00:00",
-  "n": 3,
-  "why": "repeats recent headline R52"
- },
  "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html": {
   "at": "2026-12-13T02:06:17+00:00",
   "n": 4,
   "why": "not relevant to the audience"
- },
- "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": {
-  "at": "2026-12-12T17:42:46+00:00",
-  "n": 2,
-  "why": "repeats recent headline R17"
- },
- "https://www.lemonde.fr/en/obituaries/article/2026/12/12/world-s-oldest-person-ethel-caterham-dies-at-117_6802105_15.html": {
-  "at": "2026-12-12T18:16:39+00:00",
-  "n": 4,
-  "why": "not relevant to the audience"
- },
- "https://www.theguardian.com/football/live/2026/dec/12/manchester-city-v-chelsea-premier-league-live-score-updates": {
-  "at": "2026-12-12T19:35:14+00:00",
-  "n": 2,
-  "why": "headline: title case headline, not relevant to the audience"
- },
- "https://www.espn.com/olympics/story/_/id/50761902/us-world-cup-sliders-earn-3-luge-golds-another-bobsled": {
-  "at": "2026-12-12T19:35:14+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.theguardian.com/sport/2026/dec/12/mao-shimada-grand-prix-final-japan-podium-sweep": {
-  "at": "2026-12-12T19:35:14+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.cbssports.com/nba/news/nba-expansion-seattle-supersonics-las-vegas-adam-silver/": {
-  "at": "2026-12-12T20:08:17+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/sport/2026/dec/12/us-luge-bobsled-world-cup-four-golds-pyeongchang-igls": {
   "at": "2026-12-12T20:42:01+00:00",
@@ -133,5 +98,10 @@
   "at": "2026-12-13T17:06:40+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/13/crystal-palace-v-manchester-united-premier-league-live": {
+  "at": "2026-12-13T20:38:50+00:00",
+  "n": 1,
+  "why": "headline: numbers not in source ['30', '7'], dek: numbers not in source ['30', '7'], x_post: numbers not in source ['30'"
  }
 }

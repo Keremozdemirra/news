@@ -2543,6 +2543,18 @@
    "why": "Crowd at Gaza border fence with razor wire, matching the story's Gaza violence.",
    "file": "Palestinians drag ripped down border fence in Gaza.jpg",
    "at": "2026-12-13T20:02:59+00:00"
+  },
+  "3ed5dfcceda8c670e750": {
+   "ok": false,
+   "why": "Offshore oil platform in the North Sea, not Nigeria; wrong country for the story.",
+   "file": "Unocol Oil Production Platform P9 Horizon North Sea.jpg",
+   "at": "2026-12-13T20:38:28+00:00"
+  },
+  "92e8816a239b9c98abc8": {
+   "ok": true,
+   "why": "US Treasury Building, the institution's own building, clearly shown with its colonnade.",
+   "file": "United States Treasury Building (2).jpg",
+   "at": "2026-12-13T20:38:36+00:00"
   }
  },
  "days": {
@@ -2562,8 +2574,8 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 71,
-   "refused": 27,
+   "calls": 73,
+   "refused": 28,
    "error": 0
   }
  }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T03:41:20+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T04:15:18+00:00",
-   "checked": 6,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T04:16:38+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,51 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T20:38:06+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T20:38:50+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
-   "headline": "Paul George says an NBA Cup win would be special for Celtics' Brad Stevens",
-   "claim": "H",
-   "text": "Paul George says an NBA Cup win would be special for Celtics' Brad Stevens",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T05:31:53+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/costco-shoppers-essentials-massage-chairs-tech-outages-2026-12",
-   "headline": "Costco CEO says tech outages sent more shoppers to stores",
-   "claim": "C",
-   "text": "Costco CEO says tech outages sent shoppers to stores",
-   "why": "drops qualifier 'more' the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T06:05:07+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/malaysia-says-us-blacklisted-msfusion-has-no-approval-to-operate-data-centres",
-   "headline": "Malaysia says MSFusion, on a US blacklist, has no data center approval",
-   "claim": "H",
-   "text": "Malaysia says MSFusion, on a US blacklist, has no data center approval",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T06:05:07+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
-   "headline": "Paul George says an NBA Cup win for Brad Stevens would be special",
-   "claim": "H",
-   "text": "Paul George says an NBA Cup win for Brad Stevens would be special",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T06:06:27+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/malaysia-says-us-blacklisted-msfusion-has-no-approval-to-operate-data-centres",
-   "headline": "Malaysia says US-blacklisted MSFusion has no approval for data centers",
-   "claim": "C",
-   "text": "Malaysia says MSFusion has no data center approval",
-   "why": "drops 'US-blacklisted' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T06:39:59+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
    "headline": "Benchmark Treasuries head for a third day of gains",
@@ -3767,6 +3725,50 @@
    "text": "Arsenal beat Bournemouth 4-1 to go six points clear",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-13T20:03:17+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "headline": "Strikes kill 10 in Gaza on Eisenkot's first full day, medical sources say",
+   "claim": "C",
+   "text": "Gaza strikes kill 10, medical sources say",
+   "why": "drops 'on Eisenkot's first full day' timing",
+   "verdict": "cover dropped",
+   "at": "2026-12-13T20:38:06+00:00"
+  },
+  {
+   "url": "https://businessday.ng/energy/oilandgas/article/nuprc-hails-stable-operations-across-asset-as-oil-production-hit-1-72mbpd-in-november/",
+   "headline": "Nigeria's November oil output hits 1.72 million barrels a day",
+   "claim": "C",
+   "text": "Nigeria's oil output hits 1.72 million barrels a day",
+   "why": "drops 'November' timing of the output figure",
+   "verdict": "cover dropped",
+   "at": "2026-12-13T20:38:06+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "headline": "Strikes kill 10 in Gaza on Eisenkot's first full day, medical sources say",
+   "claim": "H",
+   "text": "Strikes kill 10 in Gaza on Eisenkot's first full day, medical sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T20:38:06+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "headline": "Anthropic survey of 490,074 Claude users finds AI safety is top request",
+   "claim": "H",
+   "text": "The company asked users how AI has changed their lives and what they want from it, covering both Claude and Claude Code users.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T20:38:06+00:00"
+  },
+  {
+   "url": "https://businessday.ng/energy/oilandgas/article/nuprc-hails-stable-operations-across-asset-as-oil-production-hit-1-72mbpd-in-november/",
+   "headline": "Nigeria's November oil output hits 1.72 million barrels a day",
+   "claim": "H",
+   "text": "The upstream regulator praised operators for keeping operations steady across oil and gas assets during the month.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T20:38:06+00:00"
   }
  ]
 }

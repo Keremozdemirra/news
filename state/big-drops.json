@@ -1,15 +1,4 @@
 {
- "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates": {
-  "at": "2026-12-12T18:51:18+00:00",
-  "first": "2026-12-12T10:56:30+00:00",
-  "headline": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
-  "why": "select: skip topic 'dead'",
-  "newsrooms": 4,
-  "score": 9.51,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1": {
   "at": "2026-12-12T20:41:12+00:00",
   "first": "2026-12-12T16:51:04+00:00",
@@ -72,6 +61,17 @@
   "why": "select: skip topic 'Death'",
   "newsrooms": 4,
   "score": 9.57,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-13T20:36:22+00:00",
+  "first": "2026-12-13T20:36:22+00:00",
+  "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
+  "why": "select: skip topic 'death'",
+  "newsrooms": 4,
+  "score": 9.58,
   "dek": "",
   "person": "",
   "company": ""
