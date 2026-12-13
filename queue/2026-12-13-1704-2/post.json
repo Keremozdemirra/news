@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-13-1704-2",
+ "batch": "2026-12-13-1704",
+ "n": 2,
+ "created": "2026-12-13T17:05:20+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Lee Majors (35394887774).jpg",
+   "credit": "Photo: Super Festivals from Ft. Lauderdale, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Super Festivals from Ft. Lauderdale, USA",
+    "licence": "CC BY 2.0",
+    "file": "Lee Majors (35394887774).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lee_Majors_%2835394887774%29.jpg",
+    "title": "Lee Majors (35394887774)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lee Majors, star of The Fall Guy, dies at 87\n\nLee Majors · Culture\n\nFaith Majors released the statement on Sunday morning and said they shared nearly 32 years. Majors rose to fame on television between the 1960s and 1980s.\n\nReported by BBC; Variety; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-13-1704-2\n\n#leemajors #entertainment #culture\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/",
+  "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+  "https://www.scmp.com/news/world/united-states-canada/article/3377912/lee-majors-star-six-million-dollar-man-and-fall-guy-dies-87"
+ ],
+ "headlines": [
+  "Lee Majors, star of The Fall Guy, dies at 87"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Culture",
+ "photo_file": "Lee Majors (35394887774).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Lee Majors (35394887774).jpg",
+ "score": 8.95,
+ "figure": "87",
+ "company": "",
+ "ticker": null,
+ "person": "Lee Majors",
+ "person_role": "American actor, The Six Million Dollar Man and The Fall Guy",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Lee Majors, who starred in The Six Million Dollar Man, died Saturday at 87, his wife, Faith, said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Faith Majors released the statement on Sunday morning and said they shared nearly 32 years. She said, \"I will cherish those years forever.\" Majors rose to fame on television between the 1960s and 1980s. Early in his career he starred in The Big Valley.",
+ "supported": "dc2fd2610b3a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Variety",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-13T14:14:04+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-13T16:30:32+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-13T16:43:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 42,
+    "s": "87",
+    "quote": "TV actor Lee Majors dies aged 87.",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 3
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 72,
+    "s": "87",
+    "quote": "TV actor Lee Majors dies aged 87.",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 3
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 82,
+    "s": "32",
+    "quote": "“Lee and I shared nearly 32 years and I will always be …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3377912/lee-majors-star-six-million-dollar-man-and-fall-guy-dies-87",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+  "https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/",
+  "https://www.scmp.com/news/world/united-states-canada/article/3377912/lee-majors-star-six-million-dollar-man-and-fall-guy-dies-87"
+ ],
+ "credit": "Photo: Super Festivals from Ft. Lauderdale, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Lee Majors (35394887774).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Super Festivals from Ft. Lauderdale, USA",
+  "licence": "CC BY 2.0",
+  "file": "Lee Majors (35394887774).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Lee_Majors_%2835394887774%29.jpg",
+  "title": "Lee Majors (35394887774)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "Culture label on a story with no culture in it"
+ ]
+}

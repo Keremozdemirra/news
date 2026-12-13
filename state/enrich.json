@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T16:51:17+00:00",
-   "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-11/fed-s-goolsbee-says-inflation-is-at-best-stalled-out-video",
-    "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-11T16:51:17+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/lisa-cook-s-lawyer-raises-new-concerns-over-white-house-hearing",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-11/lisa-cook-s-lawyer-raises-new-concerns-over-white-house-hearing",
-    "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-11T17:31:58+00:00",
    "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-video",
    "urls": [
