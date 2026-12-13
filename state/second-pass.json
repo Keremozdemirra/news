@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T01:22:24+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T01:52:58+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T01:53:53+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,68 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T18:12:14+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T18:13:44+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/thai-opposition-leader-natthaphong-targeted-by-paragon-spyware-watchdog-says",
-   "headline": "Digital rights groups say Paragon spyware hit Thai opposition leader",
-   "claim": "H",
-   "text": "The groups said the Israeli-made spyware enabled repeated intrusions on the leader's phone that lined up with major political events this year.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T04:15:18+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/boj-releases-wage-survey-results-that-support-further-rate-hikes",
-   "headline": "Bank of Japan says wage momentum is extending beyond major cities",
-   "claim": "H",
-   "text": "Bank of Japan says wage momentum is extending beyond major cities",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T04:15:18+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/nvidia-chip-prices-jump-in-china-black-market-after-us-curbs",
-   "headline": "Black-market Nvidia chip prices rise sharply in China after US curbs",
-   "claim": "C",
-   "text": "Black-market Nvidia chip prices rise sharply in China",
-   "why": "drops 'after US curbs' causal attribution from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T04:54:40+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/boj-releases-wage-survey-results-that-support-further-rate-hikes",
-   "headline": "Bank of Japan wage survey points to strong pay gains outside major cities",
-   "claim": "C",
-   "text": "Bank of Japan survey shows pay gains outside big cities",
-   "why": "drops 'strong'; 'points to' hardened to 'shows'",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T04:54:40+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "headline": "Oil prices fall on hopes of Iran war de-escalation",
-   "claim": "H",
-   "text": "Oil prices fall on hopes of Iran war de-escalation",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T04:54:40+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/nvidia-chip-prices-jump-in-china-black-market-after-us-curbs",
-   "headline": "Black-market Nvidia chip prices rise sharply in China after US curbs",
-   "claim": "H",
-   "text": "Black-market Nvidia chip prices rise sharply in China after US curbs",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T04:54:40+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50743406/grizzlies-isaiah-stewart-fined-60000-improper-conduct",
-   "headline": "NBA fines Grizzlies' Isaiah Stewart $60,000 for conduct toward official",
-   "claim": "H",
-   "text": "NBA fines Grizzlies' Isaiah Stewart $60,000 for conduct toward official",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T04:55:43+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/investors-are-quietly-preparing-for-le-pen-presidency-in-france",
    "headline": "Some investors prepare for a Le Pen presidency in France",
@@ -3765,6 +3706,67 @@
    "text": "Arsenal beat Bournemouth 4-1 to open a six-point lead",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-13T17:41:42+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
+   "claim": "C",
+   "text": "Israeli strikes kill 10 in Gaza, Eisenkot's first day",
+   "why": "drops 'full' from 'first full day'",
+   "verdict": "cover dropped",
+   "at": "2026-12-13T18:12:14+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
+   "claim": "S1",
+   "text": "Al Jazeera says creeping berms have locked 65 percent of the Gaza Strip off limits.",
+   "why": "berm sentence is a different event than the strike headline",
+   "verdict": "line dropped",
+   "at": "2026-12-13T18:12:14+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
+   "claim": "H",
+   "text": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T18:12:14+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-13/eisenkot-seeks-to-reset-eu-ties-wants-sanctions-motions-voided",
+   "headline": "Eisenkot urges EU to shelve motions to sanction Israel",
+   "claim": "H",
+   "text": "The prime minister pledged to reboot relations with the bloc, as he asked Brussels to drop the proposed penalties against the Jewish state.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T18:12:14+00:00"
+  },
+  {
+   "url": "https://www.telegraph.co.uk/football/2026/12/13/arsenal-vs-bournemouth-live-score-latest-premier-league/",
+   "headline": "Arsenal beat Bournemouth 4-1 to go six points clear",
+   "claim": "S1",
+   "text": "The Telegraph says Arsenal went from a 'crisis' to the top, with Odegaard as the architect.",
+   "why": "Telegraph says six points clear, not 'to the top'",
+   "verdict": "line dropped",
+   "at": "2026-12-13T18:13:44+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/live/2026/dec/13/bbc-sports-personality-of-the-year-2026-live",
+   "headline": "BBC opens vote for Sports Personality of the Year with six contenders",
+   "claim": "H",
+   "text": "Alex Scott, Gaby Logan and Claire Balding introduced the contenders, and viewers can vote on the Team of the Year award too.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T18:13:44+00:00"
+  },
+  {
+   "url": "https://www.telegraph.co.uk/football/2026/12/13/arsenal-vs-bournemouth-live-score-latest-premier-league/",
+   "headline": "Arsenal beat Bournemouth 4-1 to go six points clear",
+   "claim": "H",
+   "text": "Arsenal beat Bournemouth 4-1 to go six points clear",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T18:13:44+00:00"
   }
  ]
 }

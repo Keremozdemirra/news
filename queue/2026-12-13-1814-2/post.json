@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-13-1814-2",
+ "batch": "2026-12-13-1814",
+ "n": 2,
+ "created": "2026-12-13T18:14:52+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "2012 Olympic Football - Hampden Park (1) (8136030837).jpg",
+   "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel from Glasgow, United Kingdom",
+    "licence": "CC BY 2.0",
+    "file": "2012 Olympic Football - Hampden Park (1) (8136030837).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2012_Olympic_Football_-_Hampden_Park_%281%29_%288136030837%29.jpg",
+    "title": "2012 Olympic Football - Hampden Park (1) (8136030837)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Rangers beat 10-man Hibernian 3-1 in Scottish League Cup final\n\nRangers · Sport\n\nRangers manager Derek McInnes ended a three-year trophy wait against Hibernian, who began the day bottom of Scotland's top flight. Rangers won 3-1 at Hampden Park after Hibernian went down to 10 men.\n\nReported by The Guardian; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-13-1814-2\n\nSend this on if you follow Rangers or Hibernian.\n\n#rangers #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/13/hibernian-rangers-scottish-league-cup-final-match-report"
+ ],
+ "links": [
+  "https://www.skysports.com/football/hibernian-vs-rangers/report/578395",
+  "https://www.theguardian.com/football/2026/dec/13/hibernian-rangers-scottish-league-cup-final-match-report"
+ ],
+ "headlines": [
+  "Rangers beat 10-man Hibernian 3-1 in Scottish League Cup final"
+ ],
+ "cover": "Rangers beat 10-man Hibernian 3-1 in League Cup final",
+ "share_for": "if you follow Rangers or Hibernian",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "2012 Olympic Football - Hampden Park (1) (8136030837).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "2012 Olympic Football - Hampden Park (1) (8136030837).jpg",
+ "score": 8.018,
+ "figure": "3-1",
+ "company": "Rangers",
+ "ticker": null,
+ "person": "",
+ "person_role": "Scottish football manager, Rangers manager",
+ "image_query": "Hampden Park",
+ "orgs": [],
+ "venue": "Hampden Park",
+ "logo_names": [],
+ "dek": "Rangers manager Derek McInnes ended a three-year trophy wait against Hibernian, who began the day bottom of Scotland's top flight.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Rangers won 3-1 at Hampden Park after Hibernian went down to 10 men. The Guardian called Rangers the better side and worthy winners.",
+ "supported": "0a57fb6b0264",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-13T16:50:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-13T17:15:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/13/hibernian-rangers-scottish-league-cup-final-match-report",
+  "https://www.skysports.com/football/hibernian-vs-rangers/report/578395"
+ ],
+ "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "2012 Olympic Football - Hampden Park (1) (8136030837).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel from Glasgow, United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "2012 Olympic Football - Hampden Park (1) (8136030837).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:2012_Olympic_Football_-_Hampden_Park_%281%29_%288136030837%29.jpg",
+  "title": "2012 Olympic Football - Hampden Park (1) (8136030837)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-13T18:14:52+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
