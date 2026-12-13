@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T23:06:10+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T23:37:50+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T23:39:03+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,27 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T15:57:27+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T15:58:44+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-   "headline": "Google puts two new Gemini transcription models in the Gemini app",
-   "claim": "H",
-   "text": "The Gemini Transcribe Live 1 and Gemini Transcribe 1 models claim better accuracy and let users add up to 1,000 custom terms.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T01:19:43+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/ingenia-shares-plunge-after-second-suitor-withdraws-takeover-bid",
-   "headline": "Ingenia shares drop most in more than 17 years after Avid withdraws bid",
-   "claim": "H",
-   "text": "Ingenia Communities Group fell after Avid Property Group Holdings dropped its potential takeover offer, the second suitor to pull out.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T01:19:43+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/australianz/australia-unveils-11-billion-of-savings-to-fight-inflation",
    "headline": "Australia plans spending cuts across programs to curb inflation",
@@ -3768,6 +3750,24 @@
    "text": "Gassama gives Rangers an early lead",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-13T15:23:07+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-13/vance-s-globalism-remarks-set-tone-for-g20-summit-video",
+   "headline": "Vance says era of globalism is over in speech before Miami G20 summit",
+   "claim": "H",
+   "text": "Speaking to business leaders in Miami on Saturday, the vice president described a new economic paradigm for how Washington will approach the world's largest economies.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T15:57:27+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas",
+   "headline": "Aston Martin F1 staff leave",
+   "claim": "C",
+   "text": "Aston Martin F1 staff leave after Ondas request",
+   "why": "adds 'after Ondas request', which the H headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-13T15:58:44+00:00"
   }
  ]
 }
