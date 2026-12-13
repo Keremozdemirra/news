@@ -4,11 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R27"
  },
- "https://www.theguardian.com/football/2026/dec/11/premier-league-team-news-predicted-lineups-for-weekend-action": {
-  "at": "2026-12-12T03:07:37+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html": {
   "at": "2026-12-12T04:53:47+00:00",
   "n": 5,
@@ -28,26 +23,6 @@
   "at": "2026-12-12T08:40:47+00:00",
   "n": 4,
   "why": "repeats recent headline R12"
- },
- "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii": {
-  "at": "2026-12-12T02:34:13+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.lemonde.fr/en/opinion/article/2026/12/12/eisenkot-s-election-gives-israel-s-liberal-camp-newfound-hope_6801808_23.html": {
-  "at": "2026-12-12T02:34:13+00:00",
-  "n": 1,
-  "why": "repeats recent headline R64"
- },
- "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights": {
-  "at": "2026-12-12T02:35:02+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/politics/xi-china-fourth-term-purges-analysis/": {
-  "at": "2026-12-12T03:06:47+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
  },
  "https://www.straitstimes.com/asia/east-asia/xis-trump-card-play-nice-with-donald-trump-and-tune-out-washington": {
   "at": "2026-12-12T04:17:00+00:00",
@@ -153,5 +128,10 @@
   "at": "2026-12-12T21:52:26+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss": {
+  "at": "2026-12-13T03:51:38+00:00",
+  "n": 3,
+  "why": "repeats recent headline R4"
  }
 }

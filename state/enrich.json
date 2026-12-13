@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T03:36:52+00:00",
-   "url": "https://www.koreaherald.com/article/10964995",
-   "urls": [
-    "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-    "https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts",
-    "https://www.koreaherald.com/article/10964995"
-   ],
-   "facts": 4
-  },
-  {
    "at": "2026-12-11T04:51:58+00:00",
    "url": "https://www.straitstimes.com/business/nvidia-chip-prices-jump-in-china-black-market-after-us-curbs",
    "urls": [

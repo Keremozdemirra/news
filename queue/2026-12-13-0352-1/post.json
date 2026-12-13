@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-13-0352-1",
+ "batch": "2026-12-13-0352",
+ "n": 1,
+ "created": "2026-12-13T03:52:37+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US sliders win four World Cup golds in luge and bobsled\n\nAmericans won all three luge races in Pyeongchang and the women's monobob in Austria, finishing Saturday with six medals across two venues. Love-Powell led a US one-two in monobob.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-13-0352-1\n\nSend this on if you follow US luge and bobsled.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/12/us-luge-bobsled-world-cup-four-golds-pyeongchang-igls"
+ ],
+ "links": [
+  "https://www.theguardian.com/sport/2026/dec/12/us-luge-bobsled-world-cup-four-golds-pyeongchang-igls"
+ ],
+ "headlines": [
+  "US sliders win four World Cup golds in luge and bobsled"
+ ],
+ "share_for": "if you follow US luge and bobsled",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.375,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Americans won all three luge races in Pyeongchang and the women's monobob in Austria, finishing Saturday with six medals across two venues.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The luge golds came in women's doubles, men's doubles and women's singles. Love-Powell led a US one-two in monobob.",
+ "supported": "e7fd7a9b4183",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-12T19:23:10+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/12/us-luge-bobsled-world-cup-four-golds-pyeongchang-igls"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-13T03:52:37+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

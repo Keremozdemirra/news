@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T13:25:45+00:00",
-   "checked": 9,
-   "held": 7,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T13:26:42+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T14:06:23+00:00",
    "checked": 12,
    "held": 3,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T03:51:30+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T03:52:20+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
-   "headline": "Oracle shares could recover as Wall Street warms to its AI financing plans",
-   "claim": "C",
-   "text": "Oracle stock could recover as AI financing worries ease",
-   "why": "Adds easing worries; headline says Wall Street warms to plans",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T21:14:51+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12",
-   "headline": "OpenAI posts IPO team jobs paying $325,000 ahead of expected 2027 listing",
-   "claim": "C",
-   "text": "OpenAI posts IPO team jobs paying $325,000",
-   "why": "Drops hedged 'expected' 2027 IPO timing from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T21:14:51+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
    "headline": "House stalls defense act that carries chip export controls",
@@ -3770,6 +3752,24 @@
    "why": "Source says 'were diverting'; copy says 'are diverting'; period shifts.",
    "verdict": "line dropped",
    "at": "2026-12-13T03:16:33+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/",
+   "headline": "Thousands rally in Tel Aviv for and against Eisenkot's new government",
+   "claim": "C",
+   "text": "Tel Aviv rallies for and against Eisenkot government",
+   "why": "drops 'Thousands' and 'new' the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-13T03:51:30+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/",
+   "headline": "Thousands rally in Tel Aviv for and against Eisenkot's new government",
+   "claim": "H",
+   "text": "Ousted leader Benjamin Netanyahu released a video urging his backers to speak up as both crowds gathered on the new premier's second full day.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T03:51:30+00:00"
   }
  ]
 }
