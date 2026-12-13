@@ -127,6 +127,22 @@
    "url": "https://t.me/boardread/221",
    "at": "2026-12-13T19:02:35+00:00",
    "format": "photo"
+  },
+  "threads": {
+   "id": "18235886776334759",
+   "url": "https://www.threads.com/@boardread/post/Dg5tZZngazB",
+   "at": "2026-12-13T20:13:58+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "17915243916305222"
+   }
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4laci77uw2g",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4laci77uw2g",
+   "at": "2026-12-13T20:14:01+00:00",
+   "format": "image",
+   "alt": "Trump plans to meet Israel's Eisenkot at Mar-a-Lago next week"
   }
  }
 }
