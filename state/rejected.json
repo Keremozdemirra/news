@@ -4,16 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R27"
  },
- "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html": {
-  "at": "2026-12-12T04:53:47+00:00",
-  "n": 5,
-  "why": "repeats recent headline R66"
- },
- "https://www.cbssports.com/soccer/news/way-too-early-womens-world-cup-scouting-report-what-uswnt-can-expect-from-ireland-philippines-sweden/": {
-  "at": "2026-12-12T04:54:43+00:00",
-  "n": 1,
-  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
- },
  "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-for-fury-vs-joshua-boxing-spurs-vs-celtics-nba-cup-final/": {
   "at": "2026-12-12T07:17:48+00:00",
   "n": 1,
@@ -23,16 +13,6 @@
   "at": "2026-12-12T08:40:47+00:00",
   "n": 4,
   "why": "repeats recent headline R12"
- },
- "https://www.straitstimes.com/asia/east-asia/xis-trump-card-play-nice-with-donald-trump-and-tune-out-washington": {
-  "at": "2026-12-12T04:17:00+00:00",
-  "n": 2,
-  "why": "repeats recent headline R43"
- },
- "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers": {
-  "at": "2026-12-12T04:17:21+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html": {
   "at": "2026-12-12T20:07:17+00:00",
@@ -133,5 +113,10 @@
   "at": "2026-12-13T03:51:38+00:00",
   "n": 3,
   "why": "repeats recent headline R4"
+ },
+ "https://www.channelnewsasia.com/asia/bangkok-air-pollution-exceeds-safe-limits-in-nine-districts-could-worsen-in-coming-week-6712726": {
+  "at": "2026-12-13T05:03:08+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

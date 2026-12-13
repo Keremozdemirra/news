@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T14:41:13+00:00",
-   "checked": 10,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T14:45:57+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T15:14:44+00:00",
    "checked": 6,
    "held": 0,
@@ -1199,25 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T05:02:46+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T05:04:02+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-   "headline": "House stalls defense act that carries chip export controls",
-   "claim": "H",
-   "text": "House stalls defense act that carries chip export controls",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T21:14:51+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
-   "headline": "SEC aims to unwind Wall Street's messaging app record-keeping restrictions",
-   "claim": "H",
-   "text": "SEC aims to unwind Wall Street's messaging app record-keeping restrictions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T21:14:51+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
    "headline": "Oracle shares could recover as Wall Street warms to its AI financing plans",
@@ -3770,6 +3754,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-13T03:51:30+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/wisetechs-white-says-plan-in-place-but-he-s-not-retiring-soon-11797136454701.html",
+   "headline": "WiseTech founder Richard White says he has no plans to retire soon",
+   "claim": "H",
+   "text": "The billionaire WiseTech Global founder says a succession plan exists, though he intends to stay on for a long while yet.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T05:02:46+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50758980/uswnt-women-world-cup-draw-group-usa-sweden",
+   "headline": "USWNT is drawn with Sweden in Group H at the Women's World Cup",
+   "claim": "H",
+   "text": "USWNT is drawn with Sweden in Group H at the Women's World Cup",
+   "why": "sources place USWNT, Ireland and Philippines in Group H; none names Sweden in it",
+   "at": "2026-12-13T05:04:02+00:00"
   }
  ]
 }
