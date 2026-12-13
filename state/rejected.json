@@ -110,9 +110,9 @@
   "why": "repeats recent headline R13"
  },
  "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live": {
-  "at": "2026-12-13T13:57:57+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
+  "at": "2026-12-13T14:18:54+00:00",
+  "n": 3,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-13T13:57:57+00:00",

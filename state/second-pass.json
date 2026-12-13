@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T21:50:43+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T21:51:48+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T22:24:08+00:00",
    "checked": 6,
    "held": 1,
@@ -1199,17 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T14:17:12+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T14:18:54+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.polygon.com/the-game-awards-2026-all-winners/",
-   "headline": "Grand Theft Auto VI is among the winners at The Game Awards 2026",
-   "claim": "H",
-   "text": "Grand Theft Auto VI is among the winners at The Game Awards 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T00:49:06+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/ingenia-shares-plunge-after-second-suitor-withdraws-takeover-bid",
    "headline": "Ingenia shares plunge after Avid's takeover offer falls through",
@@ -3767,6 +3759,15 @@
    "text": "Celestica's $700.8 million of sold receivables help turn cash flow positive",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-13T13:57:27+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
+   "headline": "Celestica has $700.8 million of sold receivables",
+   "claim": "H",
+   "text": "Those factored receivables, outstanding at the end of Q3, gave the contract manufacturer a sizable lift to cash flow, CNBC says investors should weigh.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T14:17:12+00:00"
   }
  ]
 }

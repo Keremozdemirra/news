@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-13-1418-1",
+ "batch": "2026-12-13-1418",
+ "n": 1,
+ "created": "2026-12-13T14:18:29+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pope Leo names seven new cardinals, his first\n\nThe Vatican ceremony to install them is set for February 22. Cardinals hold the top ranks of a church with 1.4 billion members and will one day choose Leo's successor.\n\nReported by Le Monde in English; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-13-1418-1\n\nSend this on if you follow the Vatican or Catholic Church leadership.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/13/pope-announces-appointment-of-seven-new-cardinals_6802534_4.html"
+ ],
+ "links": [
+  "https://www.lemonde.fr/en/international/article/2026/12/13/pope-announces-appointment-of-seven-new-cardinals_6802534_4.html",
+  "https://www.scmp.com/news/world/europe/article/3377904/pope-leo-appoint-first-7-cardinals-his-papacy-including-new-york-archbishop"
+ ],
+ "headlines": [
+  "Pope Leo names seven new cardinals, his first"
+ ],
+ "share_for": "if you follow the Vatican or Catholic Church leadership",
+ "categories": [
+  "launch"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.45,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "American-born pope, head of the Catholic Church",
+ "image_query": "St. Peter's Square",
+ "orgs": [
+  "Vatican",
+  "College of Cardinals"
+ ],
+ "venue": "St. Peter's Square",
+ "logo_names": [],
+ "dek": "Pope Leo XIV announced seven new members of the College of Cardinals on Sunday, including Paris Archbishop Laurent Ulrich.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "New York Archbishop Ronald Hicks is among the seven. Leo made the announcement during the weekly noon prayer with pilgrims in St. Peter's Square. The Vatican ceremony to install them is set for February 22. Cardinals hold the top ranks of a church with 1.4 billion members and will one day choose Leo's successor.",
+ "supported": "b2539b00ac5e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-13T12:51:08+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-13T14:08:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/13/pope-announces-appointment-of-seven-new-cardinals_6802534_4.html",
+  "https://www.scmp.com/news/world/europe/article/3377904/pope-leo-appoint-first-7-cardinals-his-papacy-including-new-york-archbishop"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-13T14:18:29+00:00",
+ "story": ""
+}
