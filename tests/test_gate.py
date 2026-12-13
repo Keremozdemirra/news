@@ -266,5 +266,38 @@ class Queue(unittest.TestCase):
         self.assertEqual(FL.photo_fit(s), "low")
 
 
+class StoryLeadFallback(unittest.TestCase):
+    """13 Dec 2026: the wordmark on JD Vance's forehead held the whole "Last 12 hours" frame."""
+
+    def run_queue(self, gates, plain=True):
+        from aidaily import desk
+        tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, tmp, True)
+        shot = []
+        html = desk._with_plain("<photo>", (lambda: "<type>") if plain else None, {"lead_photo": "x.jpg" if plain else ""})
+        with mock.patch.object(desk, "QUEUE", tmp / "q"), mock.patch.object(desk, "MEDIA", tmp / "m"), \
+             mock.patch.object(desk, "posts", return_value=[]), \
+             mock.patch.object(desk.R, "shoot", side_effect=lambda h, png, w, hh: shot.append(h)), \
+             mock.patch.object(desk.R, "jpeg"), mock.patch.object(Path, "unlink"), \
+             mock.patch.object(desk, "_gate", side_effect=gates):
+            path = desk._queue_story("2026-12-13-last12", html, "Last 12 hours", refs=[], photo_of="P1")
+        return desk._load(path, {}), shot
+
+    def test_a_refused_lead_photo_goes_as_type(self):
+        post, shot = self.run_queue([["type over the face"], []])
+        self.assertEqual(shot, ["<photo>", "<type>"])
+        self.assertEqual(post["status"], "queued")
+        self.assertNotIn("photo_of", post)
+
+    def test_type_that_fails_too_is_held(self):
+        post, _ = self.run_queue([["type over the face"], ["text off the canvas"]])
+        self.assertEqual(post["status"], "held")
+        self.assertIn("visual gate: text off the canvas", post["held"])
+
+    def test_a_frame_with_no_photo_is_held_as_before(self):
+        post, shot = self.run_queue([["text off the canvas"]], plain=False)
+        self.assertEqual((post["status"], shot), ("held", ["<photo>"]))
+
+
 if __name__ == "__main__":
     unittest.main()

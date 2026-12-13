@@ -2182,6 +2182,18 @@ def _web_photo_post(p):
     return social_allowed({**p, "layout": None}) and not QA.block(p) and bool(_photo(p)[0])
 
 
+class _Framed(str):
+    """A story frame's html that knows its type-only twin (plain), for when its lead photo is refused."""
+    plain = None
+
+
+def _with_plain(html, plain, lead):
+    """html, carrying the same list as type alone when a photo leads it (lead_photo)."""
+    out = _Framed(html)
+    out.plain = plain if lead.get("lead_photo") else None
+    return out
+
+
 def _queue_story(pid, html, title, delay=0, **extra):
     if (QUEUE / pid / "post.json").exists():
         # a story file is also the record of its send: rewritten as "queued", it went out again and the first send's ids
@@ -2210,6 +2222,16 @@ def _queue_story(pid, html, title, delay=0, **extra):
     png = img / "story.png"
     R.shoot(html, png, 1080, 1920)
     problems = _gate(html, png, None, "", "", fmt="story")
+    if problems and getattr(html, "plain", None):
+        # a list frame led by a photo the type lands on (13 Dec 2026: the wordmark on JD Vance's forehead held the
+        # morning's "Last 12 hours"): the same list as type alone goes instead of nothing
+        plain = html.plain()
+        R.shoot(plain, png, 1080, 1920)
+        again = _gate(plain, png, None, "", "", fmt="story")
+        print(f"{pid}: lead photo refused ({'; '.join(problems)[:160]}); as type: {'; '.join(again) or 'passes'}")
+        problems = again
+        if not again:
+            extra.pop("photo_of", None)
     R.jpeg(png)
     png.unlink()
     when = (now() + timedelta(minutes=delay)).isoformat(timespec="seconds")
@@ -2570,7 +2592,7 @@ def _s_last12(day, label, pid=None, skip=()):
     if len(top) < 3:
         return []
     top, lead = _led(top)
-    return [_queue_story(pid or f"{day}-last12", R.T.story_list("Last 12<br>hours", [_head(p) for p in top], label, kicker="Last 12 hours", **lead), "Last 12 hours",
+    return [_queue_story(pid or f"{day}-last12", _with_plain(R.T.story_list("Last 12<br>hours", [_head(p) for p in top], label, kicker="Last 12 hours", **lead), lambda: R.T.story_list("Last 12<br>hours", [_head(p) for p in top], label, kicker="Last 12 hours"), lead), "Last 12 hours",
                          refs=[p["id"] for p in top], **_photo_of(top, lead))]
 
 
@@ -2849,7 +2871,7 @@ def _s_board(day, label):
     topic = max(rows)[2]
     top = _pick(sorted(by[topic], key=lambda p: -_score(p)), 4)
     top, lead = _led(top)
-    return [_queue_story(f"{day}-board", R.T.story_list(f"{topic}<br>this week", [_head(p) for p in top], label, kicker=topic, **lead),
+    return [_queue_story(f"{day}-board", _with_plain(R.T.story_list(f"{topic}<br>this week", [_head(p) for p in top], label, kicker=topic, **lead), lambda: R.T.story_list(f"{topic}<br>this week", [_head(p) for p in top], label, kicker=topic), lead),
                          f"{topic} this week", refs=[p["id"] for p in top], topic=topic, **_photo_of(top, lead))]
 
 
@@ -2858,7 +2880,7 @@ def _s_top5(day, slot, label):
     if len(top) < 3:
         return []
     top, lead = _led(top)
-    return [_queue_story(f"{day}-{slot}", R.T.story_list(f"Today's<br>top {len(top)}", [_head(p) for p in top], label, kicker=f"Top {len(top)}", **lead),
+    return [_queue_story(f"{day}-{slot}", _with_plain(R.T.story_list(f"Today's<br>top {len(top)}", [_head(p) for p in top], label, kicker=f"Top {len(top)}", **lead), lambda: R.T.story_list(f"Today's<br>top {len(top)}", [_head(p) for p in top], label, kicker=f"Top {len(top)}"), lead),
                          f"Today's top {len(top)}", refs=[p["id"] for p in top], **_photo_of(top, lead))]
 
 
@@ -2900,7 +2922,7 @@ def _s_ranked(day, slot, label):
         return []
     title = f"Most {'shared' if metric == 'shares' else 'saved'}<br>this week"
     rows, lead = _led(rows[:3], ranked=True)
-    return [_queue_story(f"{day}-{slot}", R.T.story_list(title, [_head(p) for p in rows[:3]], label, kicker=f"Most {'shared' if metric == 'shares' else 'saved'}", **lead),
+    return [_queue_story(f"{day}-{slot}", _with_plain(R.T.story_list(title, [_head(p) for p in rows[:3]], label, kicker=f"Most {'shared' if metric == 'shares' else 'saved'}", **lead), lambda: R.T.story_list(title, [_head(p) for p in rows[:3]], label, kicker=f"Most {'shared' if metric == 'shares' else 'saved'}"), lead),
                          f"Most {metric if metric == 'saved' else 'shared'} this week", refs=[p["id"] for p in rows[:3]], **_photo_of(rows[:3], lead))]
 
 
@@ -2933,7 +2955,7 @@ def _s_sofar(day, slot, label):
     # frame, "Also today", so the reader does not see the same title twice in an hour
     again = _sofar_recent(day, now())
     title, kicker = ("Also<br>today", "Also today") if again else ("So far<br>today", "So far today")
-    return [_queue_story(f"{day}-{slot}-sofar", R.T.story_list(title, [_head(p) for p in top], label, kicker=kicker, **lead),
+    return [_queue_story(f"{day}-{slot}-sofar", _with_plain(R.T.story_list(title, [_head(p) for p in top], label, kicker=kicker, **lead), lambda: R.T.story_list(title, [_head(p) for p in top], label, kicker=kicker), lead),
                          "Also today" if again else "So far today",
                          refs=[p["id"] for p in top], **_photo_of(top, lead))]
 
