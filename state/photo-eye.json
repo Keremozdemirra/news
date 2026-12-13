@@ -2573,6 +2573,18 @@
    "why": "Official portrait of Andy Burnham, the named subject, in suit and glasses against grey backdrop.",
    "file": "Official portrait of Andy Burnham MP 2026 (cropped).jpg",
    "at": "2026-12-13T21:28:22+00:00"
+  },
+  "c3330dd98ce58788bf4e": {
+   "ok": true,
+   "why": "Samsung store storefront with signage in a shopping mall; company's own store",
+   "file": "GD 廣東 Guangdong 中山 Zhongshan 東區 Dong District 長江路 ChangJiang Road 孫文東路 SunWen Eest Road 富逸城 Top Park Shopping Mall shop Samsung Store September 2024 R12S 03.jpg",
+   "at": "2026-12-13T22:03:02+00:00"
+  },
+  "47f24c94debca4f3dbd3": {
+   "ok": true,
+   "why": "Wide view of Coventry Building Society Arena pitch and crowd at dusk, the match venue.",
+   "file": "Coventry Building Society Arena november 2025.jpg",
+   "at": "2026-12-13T22:03:37+00:00"
   }
  },
  "days": {
@@ -2592,7 +2604,7 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 76,
+   "calls": 78,
    "refused": 28,
    "error": 0
   }

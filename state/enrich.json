@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T21:36:40+00:00",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
-   "urls": [
-    "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
-   ],
-   "facts": 3
-  },
-  {
-   "at": "2026-12-11T21:36:40+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/sahm-fed-can-t-wait-for-inflation-to-fix-itself-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-11/sahm-fed-can-t-wait-for-inflation-to-fix-itself-video"
-   ],
-   "facts": 4
-  },
-  {
    "at": "2026-12-12T04:51:22+00:00",
    "url": "https://www.straitstimes.com/business/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-dec-21",
    "urls": [

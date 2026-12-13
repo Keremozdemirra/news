@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T04:55:43+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T05:30:49+00:00",
-   "checked": 7,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T05:31:53+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,58 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T22:02:40+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T22:03:30+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
-   "headline": "Paul George says an NBA Cup win for Brad Stevens would be special",
-   "claim": "H",
-   "text": "Paul George says an NBA Cup win for Brad Stevens would be special",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T06:41:14+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
-   "headline": "Australia's Albanese to meet AI CEOs",
-   "claim": "C",
-   "text": "Australia's Albanese to meet AI CEOs on cyberattacks",
-   "why": "adds 'on cyberattacks', which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T07:14:57+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
-   "headline": "Australia's Albanese to meet AI CEOs",
-   "claim": "H",
-   "text": "Australia's Albanese to meet AI CEOs",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T07:14:57+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/malaysia-says-us-blacklisted-msfusion-has-no-approval-to-operate-data-centres",
-   "headline": "Malaysia says US-blacklisted MSFusion has no approval for data centers",
-   "claim": "H",
-   "text": "Malaysia says US-blacklisted MSFusion has no approval for data centers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T07:14:57+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/markets/article/3377698/poons-hk15m-fine-fat-bank-bonuses-5-figures-investors-are-watching-week",
-   "headline": "Hong Kong overtakes Tokyo to rank fourth among global financial centers",
-   "claim": "H",
-   "text": "Hong Kong overtakes Tokyo to rank fourth among global financial centers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T07:14:57+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "headline": "Oil prices fall on Iran war de-escalation hopes",
-   "claim": "H",
-   "text": "Oil prices fall on Iran war de-escalation hopes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T07:14:57+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
    "headline": "Benchmark Treasuries head for a third day of gains",
@@ -3770,6 +3721,58 @@
    "why": "Source says he lost his mind during timeout, not that the punch was then",
    "verdict": "line dropped",
    "at": "2026-12-13T21:29:00+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "Burnham says he would confront Putin on G20 video call",
+   "claim": "S1",
+   "text": "Burnham told reporters his plan holds despite the UK's policy of not engaging with Russia.",
+   "why": "source conditional on Putin appearing; 'plan holds' unsourced",
+   "verdict": "line dropped",
+   "at": "2026-12-13T22:02:40+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
+   "claim": "C",
+   "text": "Strikes kill 10 in Gaza on Eisenkot's first day",
+   "why": "drops 'Israeli' and 'full' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-13T22:02:40+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261213/p19#a261213p19",
+   "headline": "Samsung considers $226 million investment in AI chip startup Rebellions",
+   "claim": "S1",
+   "text": "Industry sources cited by Yonhap said the plan was still under consideration, and Bloomberg relayed the account on Sunday.",
+   "why": "Yonhap reported Sunday; Bloomberg's relay day isn't stated",
+   "verdict": "line dropped",
+   "at": "2026-12-13T22:02:40+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "Burnham says he would confront Putin on G20 video call",
+   "claim": "H",
+   "text": "Burnham says he would confront Putin on G20 video call",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T22:02:40+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
+   "claim": "H",
+   "text": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T22:02:40+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
+   "headline": "Aston Villa beat Coventry 6-0",
+   "claim": "C",
+   "text": "Aston Villa beat Coventry 6-0, Jackson scores three",
+   "why": "Adds Jackson scoring three, which the headline does not say.",
+   "verdict": "cover dropped",
+   "at": "2026-12-13T22:03:30+00:00"
   }
  ]
 }
