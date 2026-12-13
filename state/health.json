@@ -21,7 +21,7 @@
   "trial-unavailable": "Trial unavailable, posting normal Reels: Meta refused trial_params since 2026-12-08T20:14 UTC (POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission fo). Trial Reels need roughly 200 followers. The lane tries trial again on 2026-12-15T22:25 UTC and returns to it when accepted.",
   "silent-instagram": "Instagram has sent nothing for 4 hours (last at 13 Dec 17:32 UTC).",
   "missed-instagram-slot": "Instagram feed slot 20:00 UTC passed with no feed post.",
-  "big-story-dropped": "Big story dropped and nothing on it is out: Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as i (4 newsrooms, dropped as: select: skip topic 'Death'); Serbia explosion death toll rises to 14 as thousands still displaced (4 newsrooms, dropped as: select: skip topic 'death').",
+  "big-story-dropped": "Big story dropped and nothing on it is out: Serbia explosion death toll rises to 14 as thousands still displaced (4 newsrooms, dropped as: select: skip topic 'death').",
   "strong-story-held": "7 strong stories are held and nothing on the story is out: 2026-12-11-2329-1 (11.1) 'OpenAI introduces GPT-6.3 Astra, its new flagship model': site page held back: empty body; 2026-12-13-1628-1 (9.5) \"Man City's appeal over 114 Premier League breaches starts Monday\": no visual: the cover shows no picture; 2026-12-13-0611-1 (9.2) 'India says messaging apps must link new accounts to SIM cards from Jan': site page held back: empty body; and 4 more.",
   "live-verify-unreadable": "7 platform copies could not be read back in 4 tries (e.g. 2026-12-13-chart|og|2026-12-13-chart); nothing was verified or deleted for them."
  }
