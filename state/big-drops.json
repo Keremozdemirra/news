@@ -10,17 +10,6 @@
   "person": "",
   "company": ""
  },
- "https://www.lemonde.fr/en/international/article/2026/12/12/hundreds-injured-many-feared-dead-after-blasts-at-serbian-factory_6801907_4.html": {
-  "at": "2026-12-12T11:31:37+00:00",
-  "first": "2026-12-12T11:31:37+00:00",
-  "headline": "Hundreds injured, many feared dead after blasts at Serbian factory",
-  "why": "select: skip topic 'injured'",
-  "newsrooms": 6,
-  "score": 10.59,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1": {
   "at": "2026-12-12T20:41:12+00:00",
   "first": "2026-12-12T16:51:04+00:00",
@@ -55,12 +44,23 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area": {
-  "at": "2026-12-13T11:31:19+00:00",
+  "at": "2026-12-13T12:06:21+00:00",
   "first": "2026-12-13T01:31:38+00:00",
   "headline": "Huge blast at Serbian explosives factory kills at least 11 people",
   "why": "select: skip topic 'kills at least 11'",
   "newsrooms": 4,
-  "score": 8.35,
+  "score": 8.29,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13": {
+  "at": "2026-12-13T12:06:21+00:00",
+  "first": "2026-12-13T12:06:21+00:00",
+  "headline": "Death toll in Serbia explosives factory blast rises to 13",
+  "why": "select: skip topic 'Death'",
+  "newsrooms": 4,
+  "score": 9.62,
   "dek": "",
   "person": "",
   "company": ""
