@@ -2141,6 +2141,12 @@
    "why": "Portrait of the man named in the file title, Donald Trump, the story's subject, in suit and blue tie.",
    "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
    "at": "2026-12-13T02:42:57+00:00"
+  },
+  "4f430c43d4862f96335c": {
+   "ok": true,
+   "why": "Woolworths headquarters building with 'more savings every day' logo, the company's own building.",
+   "file": "Woolworths HQ - panoramio.jpg",
+   "at": "2026-12-13T03:16:42+00:00"
   }
  },
  "days": {
@@ -2160,7 +2166,7 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 4,
+   "calls": 5,
    "refused": 2,
    "error": 0
   }
