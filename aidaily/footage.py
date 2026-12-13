@@ -424,7 +424,11 @@ def own_relevance(post, c):
     """(ok, why): the story names the account's subject (that is why the entry was picked), and the post's text shares at least two
     other words of the headline."""
     alias_words = words(" ".join(c["aliases"]))
-    hits = sorted((words(post["headlines"][0]) - alias_words - words(" ".join(subjects(post)))) & words(f"{c['title']} {c['desc']}"))
+    # only the account's own subject is struck from the evidence: "Carney" or "Donald Trump" in a Carney or White House post proves
+    # nothing. The story's OTHER named subjects do: a Carney post naming "India" is evidence for "Canada and India agree ..." (13 Dec
+    # 2026: the post of the trade deal itself was refused for sharing 1 word, because India counted as a subject and was struck)
+    same = [s for s in subjects(post) if words(s) & alias_words]
+    hits = sorted((words(post["headlines"][0]) - alias_words - words(" ".join(same))) & words(f"{c['title']} {c['desc']}"))
     if len(hits) < 2:
         return False, f"own post of {c['creator']} shares only {len(hits)} headline word(s) ({hits})"
     return True, f"own post of {c['creator']}, words {hits}"

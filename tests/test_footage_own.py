@@ -89,6 +89,32 @@ class Bluesky(unittest.TestCase):
         self.assertEqual(F.own_entries(post("Who wins the cup")), [])
 
 
+class GovernmentNamedByCountry(unittest.TestCase):
+    """13 Dec 2026: the post of the Canada-India trade deal was Carney's own, and the story never says 'Carney'."""
+    DEAL = "Canada and India agree to cut or end tariffs on more than 95% of trade"
+    TEXT = "Canada and India have successfully concluded negotiations on a new free trade agreement"
+
+    def run_match(self, items, p):
+        with mock.patch.object(F, "_json", return_value={"feed": items}):
+            return F.match(p, NOW, sources=("bluesky",))[0]
+
+    def test_a_story_that_names_the_country_finds_the_prime_ministers_account(self):
+        self.assertEqual([e["label"] for e in F.own_entries(post(self.DEAL))], ["Mark Carney"])
+
+    def test_the_other_named_subject_in_the_post_is_evidence(self):
+        c = self.run_match([bsky_item(self.TEXT)], post(self.DEAL))
+        self.assertEqual((c["source"], c["age"]), ("bluesky", "event"))
+        self.assertIn("india", c["why"])
+
+    def test_the_accounts_own_subject_alone_is_still_no_evidence(self):
+        self.assertIsNone(self.run_match([bsky_item("Canada is already the best connected economy in the world")], post(self.DEAL)))
+        self.assertIsNone(self.run_match([bsky_item("Prime Minister Carney meets Canada's mayors about housing")],
+                                         post("Carney says Canada will launch a foreign spy agency", person="Mark Carney")))
+
+    def test_a_post_about_another_event_is_still_refused(self):
+        self.assertIsNone(self.run_match([bsky_item("India and Canada: our students and families keep this friendship alive")], post(self.DEAL)))
+
+
 class Telegram(unittest.TestCase):
     PAGE = ('<div class="tgme_widget_message_wrap"><div data-post="idf_telegram/7"><div class="tgme_widget_message_text">IDF strikes '
             'weapons depot near Rafah border</div><video src="https://cdn.example/v.mp4?token=a&amp;b=1"></video>'
