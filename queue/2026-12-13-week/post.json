@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-13-week",
+ "kind": "story",
+ "created": "2026-12-13T15:56:18+00:00",
+ "publish_after": "2026-12-13T15:56:18+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Top of the week"
+ ],
+ "refs": [
+  "2026-12-12-2233-1",
+  "2026-12-11-1920-1",
+  "2026-12-10-2304-1",
+  "2026-12-08-1400-1",
+  "2026-12-07-0748-3"
+ ],
+ "qa": {
+  "key": "b92d1486859a24ba08299a82",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-13T15:58:48+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0135,
+  "attempts": 1,
+  "dry": false
+ }
+}
