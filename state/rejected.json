@@ -9,31 +9,6 @@
   "n": 4,
   "why": "not relevant to the audience"
  },
- "https://www.channelnewsasia.com/business/openai-chatgpt-gpt-astra-new-ai-model-6711276": {
-  "at": "2026-12-12T12:42:34+00:00",
-  "n": 1,
-  "why": "repeats recent headline R5"
- },
- "https://www.theguardian.com/football/live/2026/dec/12/chelsea-v-london-city-lionesses-womens-super-league-live": {
-  "at": "2026-12-12T12:43:10+00:00",
-  "n": 2,
-  "why": "dek: numbers not in source ['12', '45'], x_post: numbers not in source ['12', '45'], headline: title case headline, does"
- },
- "https://www.scmp.com/news/hong-kong/society/article/3377844/body-found-locked-toilet-cubicle-after-3-days-investigation-launched": {
-  "at": "2026-12-12T13:19:13+00:00",
-  "n": 1,
-  "why": "an allegation with no response from the accused in any source: held, not relevant to the audience"
- },
- "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-12T13:19:29+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html": {
-  "at": "2026-12-12T13:51:48+00:00",
-  "n": 3,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": {
   "at": "2026-12-12T17:42:46+00:00",
   "n": 2,
@@ -118,5 +93,30 @@
   "at": "2026-12-13T10:22:06+00:00",
   "n": 3,
   "why": "repeats recent headline R38"
+ },
+ "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html": {
+  "at": "2026-12-13T13:57:27+00:00",
+  "n": 3,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html": {
+  "at": "2026-12-13T13:57:27+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-13/israel-s-new-government-faces-netanyahu-protests-video": {
+  "at": "2026-12-13T13:57:27+00:00",
+  "n": 2,
+  "why": "repeats recent headline R13"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live": {
+  "at": "2026-12-13T13:57:57+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-13T13:57:57+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

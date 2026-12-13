@@ -258,6 +258,55 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-13T13:56:17+00:00",
+   "url": "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html",
+    "https://www.livemint.com/companies/news/goldman-sachs-weighs-10-per-cent-cut-in-junior-banker-hiring-as-ai-boosts-productivity-what-it-means-11797158129061.html"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-13T13:56:17+00:00",
+   "url": "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-13T13:56:17+00:00",
+   "url": "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Celestica reported revenue of $5.83 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 26, 2026, against $3.19 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000050/0001030894-26-000050-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001030894 10-Q filed 2026-10-26: 2026-07-01 to 2026-09-30 val 5829700000; year earlier 2025-07-01 to 2025-09-30 val 3194000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001030894/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Celestica reported net income of $397.2 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 26, 2026, against $267.8 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000050/0001030894-26-000050-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001030894 10-Q filed 2026-10-26: 2026-07-01 to 2026-09-30 val 397200000; year earlier 2025-07-01 to 2025-09-30 val 267800000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001030894/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }
