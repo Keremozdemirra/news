@@ -536,10 +536,6 @@ class RunPath(unittest.TestCase):
                 A.build(POST, "/tmp/never.mp4", script="One sentence here. Another sentence here.")
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class StoryClipAge(unittest.TestCase):
     """13 Dec 2026: a 2025 bill-signing clip matched a 2026 stopgap story; a Short draws no archive tag, so only event clips play."""
 
@@ -554,3 +550,7 @@ class StoryClipAge(unittest.TestCase):
         with mock.patch("aidaily.broll.discover", return_value=clip), mock.patch("aidaily.broll.fetch", side_effect=RuntimeError("stop")) as fetch:
             self.assertIsNone(A.story_clip({"headlines": ["Carney says Canada will launch a spy agency"]}, tempfile.mkdtemp()))
             fetch.assert_called_once()
+
+
+if __name__ == "__main__":
+    unittest.main()
