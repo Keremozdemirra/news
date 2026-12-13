@@ -419,6 +419,37 @@
    "video_id": "TkD_t-DMN68",
    "url": "https://youtube.com/shorts/TkD_t-DMN68",
    "playlist": "not added: playlist not made (403: insufficientPermissions)"
+  },
+  "2026-12-13-1704-1": {
+   "at": "2026-12-13T17:37:26+00:00",
+   "headline": "French Greens back Melenchon for the presidency",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.35,
+    "parts": {
+     "importance": 2.35,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "French Greens back Melenchon for the presidency",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-13-1737-short-2026-12-13-1704-1",
+   "video_id": "HsrBp-SoK2o",
+   "url": "https://youtube.com/shorts/HsrBp-SoK2o",
+   "playlist": "not added: playlist not made (403: insufficientPermissions)"
   }
  },
  "build_date": "2026-11-28",
