@@ -1,34 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T19:51:42+00:00",
-   "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
-   "urls": [
-    "https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/",
-    "https://www.techmeme.com/261211/p17#a261211p17",
-    "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-11T19:51:42+00:00",
-   "url": "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
-   "urls": [
-    "https://www.channelnewsasia.com/business/ryanair-passenger-data-exposed-in-third-party-payment-provider-breach-6711231",
-    "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-11T19:51:42+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
-    "https://www.channelnewsasia.com/business/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-6711296"
-   ],
-   "facts": 1
-  },
-  {
    "at": "2026-12-11T21:36:40+00:00",
    "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
    "urls": [

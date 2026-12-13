@@ -2537,6 +2537,12 @@
    "why": "Single portrait of Donald Trump per file title, who is named in the story and is U.S. president.",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
    "at": "2026-12-13T19:32:25+00:00"
+  },
+  "2ab76f25b54688ec20fe": {
+   "ok": true,
+   "why": "Crowd at Gaza border fence with razor wire, matching the story's Gaza violence.",
+   "file": "Palestinians drag ripped down border fence in Gaza.jpg",
+   "at": "2026-12-13T20:02:59+00:00"
   }
  },
  "days": {
@@ -2556,7 +2562,7 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 70,
+   "calls": 71,
    "refused": 27,
    "error": 0
   }

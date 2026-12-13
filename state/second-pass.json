@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T03:07:28+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T03:40:36+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T03:41:20+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,25 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T20:02:46+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T20:03:17+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/nvidia-chip-prices-jump-in-china-black-market-after-us-curbs",
-   "headline": "Black-market prices for Nvidia chips in China jump after latest US curbs",
-   "claim": "H",
-   "text": "Black-market prices for Nvidia chips in China jump after latest US curbs",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T05:30:49+00:00"
-  },
-  {
-   "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
-   "headline": "Bank of Japan issues semiannual report on currency and monetary control",
-   "claim": "H",
-   "text": "Bank of Japan issues semiannual report on currency and monetary control",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T05:30:49+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
    "headline": "Paul George says an NBA Cup win would be special for Celtics' Brad Stevens",
@@ -3766,6 +3750,23 @@
    "why": "Sources report only first-day strikes; 'continued' and 'stays' are predictions.",
    "verdict": "line dropped",
    "at": "2026-12-13T19:26:52+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-13/uk-in-discussion-with-nato-to-relax-defense-spending-rules",
+   "headline": "UK talks with NATO allies on counting private investment as defense spending",
+   "claim": "C",
+   "text": "UK in talks with NATO on private defense investment",
+   "why": "'private defense investment' differs from counting private investment as spending",
+   "verdict": "cover dropped",
+   "at": "2026-12-13T20:02:46+00:00"
+  },
+  {
+   "url": "https://www.telegraph.co.uk/football/2026/12/13/arsenal-vs-bournemouth-live-score-latest-premier-league/",
+   "headline": "Arsenal beat Bournemouth 4-1 to go six points clear",
+   "claim": "H",
+   "text": "Arsenal beat Bournemouth 4-1 to go six points clear",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T20:03:17+00:00"
   }
  ]
 }

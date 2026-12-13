@@ -1,20 +1,4 @@
 {
- "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss": {
-  "at": "2026-12-12T18:54:26+00:00",
-  "n": 2
- },
- "https://www.straitstimes.com/asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says": {
-  "at": "2026-12-12T18:54:26+00:00",
-  "n": 1
- },
- "https://www.lemonde.fr/en/international/article/2026/12/12/germans-hold-mass-protests-against-far-right_6802171_4.html": {
-  "at": "2026-12-12T19:33:58+00:00",
-  "n": 2
- },
- "https://www.straitstimes.com/asia/se-asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says": {
-  "at": "2026-12-12T19:33:58+00:00",
-  "n": 1
- },
  "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss": {
   "at": "2026-12-12T20:07:17+00:00",
   "n": 2
@@ -89,6 +73,10 @@
  },
  "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules": {
   "at": "2026-12-13T18:48:59+00:00",
+  "n": 1
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-13/uk-in-discussion-with-nato-to-relax-defense-spending-rules": {
+  "at": "2026-12-13T20:03:06+00:00",
   "n": 1
  }
 }

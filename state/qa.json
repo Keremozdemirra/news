@@ -60,7 +60,7 @@
    "pass": 10,
    "fail": 0,
    "error": 0,
-   "cached": 2,
+   "cached": 3,
    "deterministic": 0,
    "cost_usd": 0.2512,
    "seconds": 58.4,
