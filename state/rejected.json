@@ -1,9 +1,4 @@
 {
- "https://www.livemint.com/companies/news/principal-401-k-outage-why-american-express-mccormick-employees-cant-access-retirement-savings-11797038540968.html": {
-  "at": "2026-12-12T08:40:47+00:00",
-  "n": 4,
-  "why": "repeats recent headline R12"
- },
  "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html": {
   "at": "2026-12-12T20:07:17+00:00",
   "n": 3,
@@ -123,5 +118,10 @@
   "at": "2026-12-13T08:32:32+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/13/world/putin-capture-destroy-ukraine/": {
+  "at": "2026-12-13T09:43:17+00:00",
+  "n": 2,
+  "why": "does not fit its slot"
  }
 }

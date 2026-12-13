@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T18:50:26+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T19:25:28+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,36 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T09:42:53+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-   "headline": "US stocks fall Thursday, with the S&P down 2.9%",
-   "claim": "S1",
-   "text": "Investors appeared particularly rattled by that news.",
-   "why": "source does not say investors appeared rattled by that news",
-   "verdict": "line dropped",
-   "at": "2026-12-10T22:24:08+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
-   "headline": "SEC aims to loosen Wall Street messaging app limits",
-   "claim": "W",
-   "text": "Wall Street firms face fewer record-keeping limits on messaging apps.",
-   "why": "sources say SEC aims to ease rules, not that firms face fewer limits",
-   "verdict": "line dropped",
-   "at": "2026-12-10T22:24:08+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss",
-   "headline": "US Muslim group demands federal investigation into emailed mosque threats",
-   "claim": "C",
-   "text": "US Muslim group demands federal probe of mosque threats",
-   "why": "cover drops 'demands federal investigation' detail? no—see note",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T22:24:08+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/boj-watchers-expect-rate-hikes-in-both-december-and-march",
    "headline": "Analysts widely expect Bank of Japan to raise rates in December and March",
@@ -3771,6 +3744,32 @@
    "text": "Google may have paused its work with AI data labeler Mercor",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-13T09:06:44+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/13/tech/ai-bust-threat-xi-china-us/",
+   "headline": "China's leadership warns of AI investment bust risk",
+   "claim": "S1",
+   "text": "Donald Trump's confidence in AI has held through market selloffs, scandals and voter anger at data centers.",
+   "why": "Trump's AI confidence is a different event from the China warnings.",
+   "verdict": "line dropped",
+   "at": "2026-12-13T09:42:53+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html",
+   "headline": "Google may have paused its work with data labeler Mercor",
+   "claim": "H",
+   "text": "Google may have paused its work with data labeler Mercor",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T09:42:53+00:00"
+  },
+  {
+   "url": "https://www.thenationalnews.com/business/banking/2026/12/13/saudis-kingdom-holding-signs-initial-pact-to-buy-17-of-riyad-bank-from-pif-for-38bn/",
+   "headline": "Kingdom Holding signs initial pact to buy 17% of Riyad Bank",
+   "claim": "H",
+   "text": "Prince Alwaleed Bin Talal's firm would pay the Public Investment Fund 14.3 billion riyals ($3.8 billion) for the stake in the Saudi lender.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T09:42:53+00:00"
   }
  ]
 }

@@ -2225,6 +2225,24 @@
    "why": "Perth Stadium stands and Australian rules goal posts, the story's named venue",
    "file": "Perth Stadium goal posts 2018 (crop).jpg",
    "at": "2026-12-13T09:07:28+00:00"
+  },
+  "815feb7bf0083989b4a1": {
+   "ok": false,
+   "why": "Fisheye view of a technician among server racks at an observatory; generic stand-in, not China.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-13T09:42:58+00:00"
+  },
+  "d979cb0d3df2cc5cb3a4": {
+   "ok": false,
+   "why": "Riyadh skyline with a large flagpole and dirt foreground; PIF Tower is incidental, so it reads as a generic skyline.",
+   "file": "Public Investment Fund Tower 20260128 2.jpg",
+   "at": "2026-12-13T09:43:09+00:00"
+  },
+  "d0bbb88cb123cfb15d5e": {
+   "ok": true,
+   "why": "Public Investment Fund Tower, the story's seller, stands central in Riyadh's KAFD skyline.",
+   "file": "Public Investment Fund Tower 20260128 1.jpg",
+   "at": "2026-12-13T09:43:16+00:00"
   }
  },
  "days": {
@@ -2244,8 +2262,8 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 18,
-   "refused": 8,
+   "calls": 21,
+   "refused": 10,
    "error": 0
   }
  }
