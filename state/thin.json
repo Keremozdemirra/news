@@ -1,20 +1,4 @@
 {
- "https://www.thenationalnews.com/business/2026/12/12/egypt-unlocks-another-23-billion-imf-loan-after-restoring-economic-stability/": {
-  "at": "2026-12-12T10:23:38+00:00",
-  "n": 2
- },
- "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html": {
-  "at": "2026-12-12T10:23:38+00:00",
-  "n": 1
- },
- "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-12T10:58:06+00:00",
-  "n": 1
- },
- "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-12T11:32:56+00:00",
-  "n": 2
- },
  "https://www.aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain?traffic_source=rss": {
   "at": "2026-12-12T12:42:34+00:00",
   "n": 2
@@ -126,5 +110,9 @@
  "https://www.thenationalnews.com/business/banking/2026/12/13/saudis-kingdom-holding-signs-initial-pact-to-buy-17-of-riyad-bank-from-pif-for-38bn/": {
   "at": "2026-12-13T09:43:17+00:00",
   "n": 2
+ },
+ "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech": {
+  "at": "2026-12-13T11:34:10+00:00",
+  "n": 1
  }
 }

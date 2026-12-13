@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T20:05:22+00:00",
-   "checked": 6,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T20:07:00+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,52 +1193,15 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T11:33:22+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
-   "headline": "Von der Leyen says she won't seek a third term at the European Commission",
-   "claim": "C",
-   "text": "Von der Leyen says she won't seek third term",
-   "why": "drops 'at the European Commission', leaving which term unspecified",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T23:03:44+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261210/p51#a261210p51",
-   "headline": "Cyber director nominee Kirsten Davies backs reporting of rogue AI incidents",
-   "claim": "S3",
-   "text": "Davies said threats to the United States are at their greatest level in history, CNBC reported.",
-   "why": "source says 'threat level', not 'threats to the United States'",
-   "verdict": "line dropped",
-   "at": "2026-12-10T23:03:44+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3377656/don-mclean-who-wrote-masterpiece-eulogy-american-pie-dies-81",
-   "headline": "Don McLean, singer of American Pie, dies at 81",
-   "claim": "H",
-   "text": "McLean died Thursday of cardiac arrest from heart disease complications, his brand manager said, and he was in the Songwriters Hall of Fame.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T23:03:44+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o?at_medium=RSS&at_campaign=rss",
-   "headline": "Imane Khelif considered leaving boxing",
-   "claim": "H",
-   "text": "Imane Khelif considered leaving boxing",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T23:06:10+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
-   "headline": "Porto win at Anfield",
-   "claim": "H",
-   "text": "Porto win at Anfield",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T23:06:10+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/east-asia/north-korea-nuclear-programme-warn-us-south-6709031",
    "headline": "North Korea says its nuclear program is irreversible",
@@ -3769,6 +3726,49 @@
    "text": "Google may have paused work with AI data labeler Mercor",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-13T10:56:44+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
+   "headline": "China summons GM and other US carmakers",
+   "claim": "C",
+   "text": "China summons GM and other US carmakers over bill",
+   "why": "adds 'over bill', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-13T11:33:22+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/latin-america/argentina-recalls-top-chile-diplomat-amid-shipping-spat.phtml",
+   "headline": "Argentina moves to replace its ambassador to Chile over Falklands shipping row",
+   "claim": "H",
+   "text": "Tensions rose after a private shipping company planned to carry goods to the disputed Falkland Islands, prompting Buenos Aires to act on its envoy in Santiago.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T11:33:22+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/astrazeneca-nears-10-bn-rare-disease-biotecrhythm-deal-heres-what-report-says-about-takeover-offer-payment-term-11797157131296.html",
+   "headline": "AstraZeneca nears deal to buy Rhythm Pharmaceuticals for about $10 billion",
+   "claim": "H",
+   "text": "AstraZeneca nears deal to buy Rhythm Pharmaceuticals for about $10 billion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T11:33:22+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
+   "headline": "China summons GM and other US carmakers",
+   "claim": "H",
+   "text": "Beijing objects to the Connected Vehicle Security Act of 2026, which would bar Chinese-linked vehicles, and urged the companies to help keep global trade stable.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T11:33:22+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10967964",
+   "headline": "Nearly 1 in 3 South Korean workers say they could face job cuts within a year",
+   "claim": "H",
+   "text": "Nearly 1 in 3 South Korean workers say they could face job cuts within a year",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T11:33:22+00:00"
   }
  ]
 }
