@@ -110,7 +110,8 @@ class Plumbing(unittest.TestCase):
         import json
         for e in json.loads(F.OWN_FILE.read_text())["entries"]:
             self.assertTrue(e["page"].startswith("https://") and e["checked"] and e["aliases"] and e["label"], e)
-            self.assertTrue(e.get("bluesky") or (e.get("telegram") and e.get("confirmed") is False), e)
+            # a channel counts only when the institution's own site links it, and that site is the recorded page
+            self.assertTrue(e.get("bluesky") or (e.get("telegram") and (e.get("confirmed") is False or (e["confirmed"] is True and "t.me" not in e["page"]))), e)
 
     def test_dvids_search_falls_back_to_curl_when_python_has_no_ca_file(self):
         with mock.patch("urllib.request.urlopen", side_effect=OSError("CERTIFICATE_VERIFY_FAILED")), \

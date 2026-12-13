@@ -262,6 +262,1260 @@
    "checked": "2026-12-12",
    "page": "https://t.me/s/V_Zelenskiy_official",
    "note": "preview serves some MP4s; officialness not confirmed from the institution's own site (its site answered 403 or carried no link), so unused until a person confirms"
+  },
+  {
+   "label": "UN Environment Programme",
+   "aliases": [
+    "UNEP",
+    "UN Environment Programme"
+   ],
+   "bluesky": "unep.org",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/unep.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "UNRWA",
+   "aliases": [
+    "UNRWA"
+   ],
+   "bluesky": "unrwa.org",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/unrwa.org",
+   "note": "no badge; the handle is the institution's own domain, so the domain proves control"
+  },
+  {
+   "label": "UN Office for the Coordination of Humanitarian Affairs",
+   "aliases": [
+    "OCHA",
+    "UN humanitarian office"
+   ],
+   "bluesky": "unocha.org",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/unocha.org",
+   "note": "no badge; the handle is the institution's own domain, so the domain proves control"
+  },
+  {
+   "label": "International Labour Organization",
+   "aliases": [
+    "ILO",
+    "International Labour Organization"
+   ],
+   "bluesky": "ilo.org",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/ilo.org",
+   "note": "no badge; the handle is the institution's own domain, so the domain proves control"
+  },
+  {
+   "label": "UNAIDS",
+   "aliases": [
+    "UNAIDS"
+   ],
+   "bluesky": "unaids.org",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/unaids.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "International Committee of the Red Cross",
+   "aliases": [
+    "ICRC",
+    "International Committee of the Red Cross"
+   ],
+   "bluesky": "icrc.org",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/icrc.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Medecins Sans Frontieres",
+   "aliases": [
+    "Doctors Without Borders",
+    "Médecins Sans Frontières",
+    "MSF"
+   ],
+   "bluesky": "msf.org",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/msf.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Human Rights Watch",
+   "aliases": [
+    "Human Rights Watch"
+   ],
+   "bluesky": "hrw.org",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/hrw.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "World Trade Organization",
+   "aliases": [
+    "WTO",
+    "World Trade Organization"
+   ],
+   "bluesky": "wto.org",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/wto.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Interpol",
+   "aliases": [
+    "Interpol"
+   ],
+   "bluesky": "interpol.int",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/interpol.int",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Council of Europe",
+   "aliases": [
+    "Council of Europe"
+   ],
+   "bluesky": "coe.int",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/coe.int",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "ECDC",
+   "aliases": [
+    "ECDC"
+   ],
+   "bluesky": "ecdc.europa.eu",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/ecdc.europa.eu",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "European Environment Agency",
+   "aliases": [
+    "European Environment Agency"
+   ],
+   "bluesky": "eea.europa.eu",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/eea.europa.eu",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "EFSA",
+   "aliases": [
+    "EFSA",
+    "European Food Safety Authority"
+   ],
+   "bluesky": "efsa.europa.eu",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/efsa.europa.eu",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "European Medicines Agency",
+   "aliases": [
+    "European Medicines Agency",
+    "EMA"
+   ],
+   "bluesky": "ema.europa.eu",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/ema.europa.eu",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "European Banking Authority",
+   "aliases": [
+    "European Banking Authority",
+    "EBA"
+   ],
+   "bluesky": "eba.europa.eu",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/eba.europa.eu",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Europol",
+   "aliases": [
+    "Europol"
+   ],
+   "bluesky": "europol.europa.eu",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/europol.europa.eu",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "European Investment Bank",
+   "aliases": [
+    "European Investment Bank",
+    "EIB"
+   ],
+   "bluesky": "eib.org",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/eib.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Court of Justice of the EU",
+   "aliases": [
+    "EU Court of Justice",
+    "Court of Justice of the EU",
+    "CJEU"
+   ],
+   "bluesky": "eucourtofjustice.bsky.social",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/eucourtofjustice.bsky.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Antonio Costa, European Council",
+   "aliases": [
+    "Antonio Costa"
+   ],
+   "bluesky": "eucopresident.consilium.europa.eu",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/eucopresident.consilium.europa.eu",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Roberta Metsola, European Parliament",
+   "aliases": [
+    "Roberta Metsola"
+   ],
+   "bluesky": "president.europarl.europa.eu",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/president.europarl.europa.eu",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "ECMWF",
+   "aliases": [
+    "ECMWF"
+   ],
+   "bluesky": "ecmwf.int",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/ecmwf.int",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "European Southern Observatory",
+   "aliases": [
+    "ESO",
+    "European Southern Observatory"
+   ],
+   "bluesky": "eso.org",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/eso.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "EUMETSAT",
+   "aliases": [
+    "EUMETSAT"
+   ],
+   "bluesky": "eumetsat.int",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/eumetsat.int",
+   "note": "no badge; the handle is the institution's own domain, so the domain proves control"
+  },
+  {
+   "label": "Space Telescope Science Institute",
+   "aliases": [
+    "Space Telescope Science Institute",
+    "STScI"
+   ],
+   "bluesky": "stsci.edu",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/stsci.edu",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Met Office",
+   "aliases": [
+    "Met Office"
+   ],
+   "bluesky": "metoffice.gov.uk",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/metoffice.gov.uk",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "National Weather Service",
+   "aliases": [
+    "National Weather Service"
+   ],
+   "bluesky": "nws.noaa.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/nws.noaa.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "New York Fed",
+   "aliases": [
+    "New York Fed"
+   ],
+   "bluesky": "newyorkfed.org",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/newyorkfed.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Government Accountability Office",
+   "aliases": [
+    "GAO",
+    "Government Accountability Office"
+   ],
+   "bluesky": "gao.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/gao.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "US Department of Labor",
+   "aliases": [
+    "Labor Department",
+    "Department of Labor",
+    "Labor Secretary"
+   ],
+   "bluesky": "dol.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/dol.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "US Consumer Product Safety Commission",
+   "aliases": [
+    "CPSC",
+    "Consumer Product Safety Commission"
+   ],
+   "bluesky": "cpsc.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/cpsc.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Library of Congress",
+   "aliases": [
+    "Library of Congress"
+   ],
+   "bluesky": "librarycongress.bsky.social",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/librarycongress.bsky.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Bank of Canada",
+   "aliases": [
+    "Bank of Canada"
+   ],
+   "bluesky": "bankofcanada.ca",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/bankofcanada.ca",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Deutsche Bundesbank",
+   "aliases": [
+    "Bundesbank"
+   ],
+   "bluesky": "bundesbank.de",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/bundesbank.de",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "German Environment Ministry",
+   "aliases": [
+    "German environment ministry"
+   ],
+   "bluesky": "umweltministerium.de",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/umweltministerium.de",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "German Air Force",
+   "aliases": [
+    "German Air Force",
+    "Luftwaffe"
+   ],
+   "bluesky": "luftwaffe.bundeswehr.de",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/luftwaffe.bundeswehr.de",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Bundeswehr Joint Operations Command",
+   "aliases": [
+    "Bundeswehr"
+   ],
+   "bluesky": "opfuekdo.bundeswehr.de",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/opfuekdo.bundeswehr.de",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Robert Koch Institute",
+   "aliases": [
+    "Robert Koch Institute"
+   ],
+   "bluesky": "rki.de",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/rki.de",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "UK Parliament",
+   "aliases": [
+    "UK Parliament"
+   ],
+   "bluesky": "ukparliament.parliament.uk",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/ukparliament.parliament.uk",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "House of Commons",
+   "aliases": [
+    "House of Commons"
+   ],
+   "bluesky": "houseofcommons.parliament.uk",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/houseofcommons.parliament.uk",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "House of Lords",
+   "aliases": [
+    "House of Lords"
+   ],
+   "bluesky": "houseoflords.parliament.uk",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/houseoflords.parliament.uk",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Speaker of the House of Commons",
+   "aliases": [
+    "Lindsay Hoyle"
+   ],
+   "bluesky": "commonsspeaker.parliament.uk",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/commonsspeaker.parliament.uk",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Mayor of London",
+   "aliases": [
+    "Sadiq Khan",
+    "Mayor of London"
+   ],
+   "bluesky": "london.gov.uk",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/london.gov.uk",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "National Cyber Security Centre",
+   "aliases": [
+    "NCSC",
+    "National Cyber Security Centre"
+   ],
+   "bluesky": "ncsc.gov.uk",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/ncsc.gov.uk",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "National Audit Office",
+   "aliases": [
+    "National Audit Office"
+   ],
+   "bluesky": "nao.org.uk",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/nao.org.uk",
+   "note": "no badge; the handle is the institution's own domain, so the domain proves control"
+  },
+  {
+   "label": "UK Health Security Agency",
+   "aliases": [
+    "UKHSA",
+    "UK Health Security Agency"
+   ],
+   "bluesky": "ukhsa.bsky.social",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/ukhsa.bsky.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Austrian Parliament",
+   "aliases": [
+    "Austrian Parliament"
+   ],
+   "bluesky": "parlament.gv.at",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/parlament.gv.at",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Zohran Mamdani, Mayor of New York",
+   "aliases": [
+    "Zohran Mamdani",
+    "Mamdani",
+    "New York City Hall"
+   ],
+   "bluesky": "mayor.nyc.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/mayor.nyc.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "New York City Council",
+   "aliases": [
+    "New York City Council",
+    "NYC Council"
+   ],
+   "bluesky": "council.nyc.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/council.nyc.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Gavin Newsom",
+   "aliases": [
+    "Gavin Newsom",
+    "Newsom"
+   ],
+   "bluesky": "governor.ca.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/governor.ca.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Michelle Wu",
+   "aliases": [
+    "Michelle Wu"
+   ],
+   "bluesky": "mayorwu.boston.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/mayorwu.boston.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Karen Bass",
+   "aliases": [
+    "Karen Bass"
+   ],
+   "bluesky": "mayor.lacity.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/mayor.lacity.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Tim Walz",
+   "aliases": [
+    "Tim Walz",
+    "Walz"
+   ],
+   "bluesky": "governorwalz.mn.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/governorwalz.mn.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "JB Pritzker",
+   "aliases": [
+    "JB Pritzker",
+    "Pritzker"
+   ],
+   "bluesky": "govpritzker.illinois.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/govpritzker.illinois.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Wes Moore",
+   "aliases": [
+    "Wes Moore"
+   ],
+   "bluesky": "govwesmoore.bsky.social",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/govwesmoore.bsky.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Andy Beshear",
+   "aliases": [
+    "Andy Beshear",
+    "Beshear"
+   ],
+   "bluesky": "govandybeshear.bsky.social",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/govandybeshear.bsky.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Josh Shapiro",
+   "aliases": [
+    "Josh Shapiro"
+   ],
+   "bluesky": "governor.pa.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/governor.pa.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Tony Evers",
+   "aliases": [
+    "Tony Evers"
+   ],
+   "bluesky": "govevers.wisconsin.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/govevers.wisconsin.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Elizabeth Warren",
+   "aliases": [
+    "Elizabeth Warren",
+    "Sen. Warren"
+   ],
+   "bluesky": "warren.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/warren.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Chuck Schumer",
+   "aliases": [
+    "Chuck Schumer",
+    "Schumer"
+   ],
+   "bluesky": "schumer.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/schumer.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Adam Schiff",
+   "aliases": [
+    "Adam Schiff",
+    "Schiff"
+   ],
+   "bluesky": "schiff.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/schiff.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Chris Van Hollen",
+   "aliases": [
+    "Chris Van Hollen",
+    "Van Hollen"
+   ],
+   "bluesky": "vanhollen.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/vanhollen.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Ed Markey",
+   "aliases": [
+    "Ed Markey",
+    "Markey"
+   ],
+   "bluesky": "markey.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/markey.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Tim Kaine",
+   "aliases": [
+    "Tim Kaine"
+   ],
+   "bluesky": "kaine.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/kaine.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Martin Heinrich",
+   "aliases": [
+    "Martin Heinrich"
+   ],
+   "bluesky": "heinrich.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/heinrich.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Elissa Slotkin",
+   "aliases": [
+    "Elissa Slotkin",
+    "Slotkin"
+   ],
+   "bluesky": "slotkin.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/slotkin.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Michael Bennet",
+   "aliases": [
+    "Michael Bennet"
+   ],
+   "bluesky": "bennet.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/bennet.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Raphael Warnock",
+   "aliases": [
+    "Raphael Warnock",
+    "Warnock"
+   ],
+   "bluesky": "warnock.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/warnock.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Jon Ossoff",
+   "aliases": [
+    "Jon Ossoff",
+    "Ossoff"
+   ],
+   "bluesky": "ossoff.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/ossoff.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Ruben Gallego",
+   "aliases": [
+    "Ruben Gallego",
+    "Gallego"
+   ],
+   "bluesky": "gallego.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/gallego.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Richard Blumenthal",
+   "aliases": [
+    "Richard Blumenthal",
+    "Blumenthal"
+   ],
+   "bluesky": "blumenthal.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/blumenthal.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Jack Reed",
+   "aliases": [
+    "Jack Reed"
+   ],
+   "bluesky": "reed.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/reed.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Jeff Merkley",
+   "aliases": [
+    "Jeff Merkley",
+    "Merkley"
+   ],
+   "bluesky": "merkley.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/merkley.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Chris Coons",
+   "aliases": [
+    "Chris Coons"
+   ],
+   "bluesky": "coons.senate.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/coons.senate.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Mark Warner",
+   "aliases": [
+    "Mark Warner"
+   ],
+   "bluesky": "markwarner.bsky.social",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/markwarner.bsky.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Chris Murphy",
+   "aliases": [
+    "Chris Murphy"
+   ],
+   "bluesky": "chrismurphyct.bsky.social",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/chrismurphyct.bsky.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Hakeem Jeffries",
+   "aliases": [
+    "Hakeem Jeffries",
+    "Jeffries"
+   ],
+   "bluesky": "hakeem-jeffries.bsky.social",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/hakeem-jeffries.bsky.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Jamie Raskin",
+   "aliases": [
+    "Jamie Raskin",
+    "Raskin"
+   ],
+   "bluesky": "raskin.house.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/raskin.house.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Alexandria Ocasio-Cortez",
+   "aliases": [
+    "Alexandria Ocasio-Cortez",
+    "Ocasio-Cortez"
+   ],
+   "bluesky": "ocasio-cortez.house.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/ocasio-cortez.house.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Jasmine Crockett",
+   "aliases": [
+    "Jasmine Crockett"
+   ],
+   "bluesky": "crockett.house.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/crockett.house.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Nancy Pelosi",
+   "aliases": [
+    "Nancy Pelosi",
+    "Pelosi"
+   ],
+   "bluesky": "pelosi.house.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/pelosi.house.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Ro Khanna",
+   "aliases": [
+    "Ro Khanna"
+   ],
+   "bluesky": "khanna.house.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/khanna.house.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Ayanna Pressley",
+   "aliases": [
+    "Ayanna Pressley"
+   ],
+   "bluesky": "pressley.house.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/pressley.house.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Rosa DeLauro",
+   "aliases": [
+    "Rosa DeLauro",
+    "DeLauro"
+   ],
+   "bluesky": "delauro.house.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/delauro.house.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Joe Neguse",
+   "aliases": [
+    "Joe Neguse"
+   ],
+   "bluesky": "neguse.house.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/neguse.house.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Mike Quigley",
+   "aliases": [
+    "Mike Quigley"
+   ],
+   "bluesky": "quigley.house.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/quigley.house.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Maxwell Frost",
+   "aliases": [
+    "Maxwell Frost"
+   ],
+   "bluesky": "frost.house.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/frost.house.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Debbie Wasserman Schultz",
+   "aliases": [
+    "Debbie Wasserman Schultz"
+   ],
+   "bluesky": "wassermanschultz.house.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/wassermanschultz.house.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Bobby Scott",
+   "aliases": [
+    "Bobby Scott"
+   ],
+   "bluesky": "bobbyscott.house.gov",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/bobbyscott.house.gov",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Democratic National Committee",
+   "aliases": [
+    "DNC",
+    "Democratic National Committee"
+   ],
+   "bluesky": "democrats.org",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/democrats.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "WNBA",
+   "aliases": [
+    "WNBA"
+   ],
+   "bluesky": "wnba.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/wnba.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "NBA",
+   "aliases": [
+    "NBA"
+   ],
+   "bluesky": "nba.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/nba.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "National Women's Soccer League",
+   "aliases": [
+    "NWSL"
+   ],
+   "bluesky": "nwslsoccer.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/nwslsoccer.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "US women's national soccer team",
+   "aliases": [
+    "USWNT"
+   ],
+   "bluesky": "uswnt.ussoccer.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/uswnt.ussoccer.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "US men's national soccer team",
+   "aliases": [
+    "USMNT"
+   ],
+   "bluesky": "usmnt.ussoccer.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/usmnt.ussoccer.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Professional Women's Hockey League",
+   "aliases": [
+    "PWHL"
+   ],
+   "bluesky": "thepwhl.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/thepwhl.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "New York Mets",
+   "aliases": [
+    "Mets"
+   ],
+   "bluesky": "mets.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/mets.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Boston Red Sox",
+   "aliases": [
+    "Red Sox"
+   ],
+   "bluesky": "redsox.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/redsox.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Seattle Sounders",
+   "aliases": [
+    "Sounders"
+   ],
+   "bluesky": "soundersfc.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/soundersfc.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Manchester City",
+   "aliases": [
+    "Manchester City",
+    "Man City"
+   ],
+   "bluesky": "mancity.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/mancity.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Newcastle United",
+   "aliases": [
+    "Newcastle United"
+   ],
+   "bluesky": "newcastleunited.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/newcastleunited.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "FC St. Pauli",
+   "aliases": [
+    "St. Pauli"
+   ],
+   "bluesky": "fcstpauli.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/fcstpauli.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "PlayStation",
+   "aliases": [
+    "PlayStation"
+   ],
+   "bluesky": "playstation.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/playstation.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Valve",
+   "aliases": [
+    "Valve Corporation"
+   ],
+   "bluesky": "valvesoftware.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/valvesoftware.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Unity",
+   "aliases": [
+    "Unity Software"
+   ],
+   "bluesky": "unity.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/unity.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "SAP",
+   "aliases": [
+    "SAP"
+   ],
+   "bluesky": "sap.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/sap.com",
+   "note": "no badge; the handle is the institution's own domain, so the domain proves control"
+  },
+  {
+   "label": "GSK",
+   "aliases": [
+    "GSK"
+   ],
+   "bluesky": "gsk.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/gsk.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Mozilla",
+   "aliases": [
+    "Mozilla"
+   ],
+   "bluesky": "mozilla.org",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/mozilla.org",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "GitHub",
+   "aliases": [
+    "GitHub"
+   ],
+   "bluesky": "github.com",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/github.com",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Cloudflare",
+   "aliases": [
+    "Cloudflare"
+   ],
+   "bluesky": "cloudflare.social",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/cloudflare.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Octopus Energy",
+   "aliases": [
+    "Octopus Energy"
+   ],
+   "bluesky": "octopus.energy",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/octopus.energy",
+   "note": "no badge; the handle is the institution's own domain, so the domain proves control"
+  },
+  {
+   "label": "United24",
+   "aliases": [
+    "United24"
+   ],
+   "bluesky": "u24.gov.ua",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/u24.gov.ua",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "CNES",
+   "aliases": [
+    "CNES",
+    "French space agency"
+   ],
+   "bluesky": "cnes.fr",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/cnes.fr",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "French Air and Space Force",
+   "aliases": [
+    "French Air and Space Force"
+   ],
+   "bluesky": "armee-air-espace.bsky.social",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/armee-air-espace.bsky.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "EU Agency for the Space Programme",
+   "aliases": [
+    "EUSPA"
+   ],
+   "bluesky": "euspa.bsky.social",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/euspa.bsky.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Dutch Ministry of Foreign Affairs",
+   "aliases": [
+    "Dutch foreign ministry"
+   ],
+   "bluesky": "netherlandsmfa.bsky.social",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/netherlandsmfa.bsky.social",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Banco de Portugal",
+   "aliases": [
+    "Banco de Portugal"
+   ],
+   "bluesky": "bportugal.pt",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/bportugal.pt",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Austrian Federal President",
+   "aliases": [
+    "Van der Bellen"
+   ],
+   "bluesky": "bundespraesident.at",
+   "checked": "2026-12-13",
+   "page": "https://bsky.app/profile/bundespraesident.at",
+   "note": "Bluesky verification badge: valid"
+  },
+  {
+   "label": "Ministry of Internal Affairs of Ukraine",
+   "aliases": [
+    "Ukraine's interior ministry",
+    "Ukrainian interior ministry",
+    "Ukraine's Interior Ministry"
+   ],
+   "telegram": "mvs_ukraine",
+   "confirmed": true,
+   "checked": "2026-12-13",
+   "page": "https://www.mvs.gov.ua",
+   "note": "the ministry's own site links to t.me/mvs_ukraine (read 2026-12-13); the preview serves small MP4s"
+  },
+  {
+   "label": "Verkhovna Rada of Ukraine",
+   "aliases": [
+    "Verkhovna Rada",
+    "Ukraine's parliament"
+   ],
+   "telegram": "verkhovnaradaukrainy",
+   "confirmed": true,
+   "checked": "2026-12-13",
+   "page": "https://www.rada.gov.ua",
+   "note": "the parliament's own site links to t.me/verkhovnaradaukrainy (read 2026-12-13); no video in the preview on that day"
   }
  ]
 }
