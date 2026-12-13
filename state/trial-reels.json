@@ -44,7 +44,7 @@
    "permalink": "https://www.instagram.com/reel/DgtEnuiBp7G/",
    "published": "2026-12-08T22:25:17+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-12T12:55:09+00:00"
+   "metrics_at": "2026-12-13T08:57:09+00:00"
   },
   {
    "id": "2026-12-09-0611-trial-2026-12-08-2000-2",
@@ -423,7 +423,7 @@
    "permalink": "https://www.instagram.com/reel/DgzFPnVh0Au/",
    "published": "2026-12-11T06:26:12+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-12T09:31:59+00:00"
+   "metrics_at": "2026-12-13T08:57:09+00:00"
   },
   {
    "id": "2026-12-11-1434-trial-2026-12-11-1135-1",
@@ -579,7 +579,7 @@
    "permalink": "https://www.instagram.com/reel/Dg1n5vkB1_S/",
    "published": "2026-12-12T06:07:32+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-12T09:31:59+00:00"
+   "metrics_at": "2026-12-13T08:57:09+00:00"
   },
   {
    "id": "2026-12-12-0931-trial-2026-12-12-0148-1",
@@ -814,7 +814,98 @@
    "mode": "normal",
    "media_id": "18106902929562647",
    "permalink": "https://www.instagram.com/reel/Dg4Mm1qB6Ae/",
-   "published": "2026-12-13T06:06:46+00:00"
+   "published": "2026-12-13T06:06:46+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-13T08:57:09+00:00"
+  },
+  {
+   "id": "2026-12-13-0851-trial-2026-12-13-0722-1",
+   "post": "2026-12-13-0722-1",
+   "built": "2026-12-13T08:51:23+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.46,
+    "parts": {
+     "importance": 1.55,
+     "breaking": 1.5,
+     "quotes": 1.0,
+     "complexity": 0.91,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Woolworths warns of pre-Christmas produce gaps after cyber-attacks\n\nWoolworths · Business\n\nSouth-east Queensland, Adelaide and inner Melbourne are the worst-hit areas for supply disruptions. Woolworths says its Queensland stores have the biggest gaps in key grocery and food items, and Victoria, South Australia and the Northern Territory are affected.\n\nEarlier on BoardRead: BoardRead's 3rd report on Woolworths in seven days. On 8 Dec: Woolworths shuts online shopping after second cyberattack in days.\n\nReported by The Guardian; The Sydney Morning Herald.\nFull article and sources: boardread.news/s/2026-12-13-0722-1\nPhotos: Maxim75, CC0, via Wikimedia Commons; Map: Natural Earth, public domain. Archive photos from before this event. Voice: AI.\n\nSend this on if you shop at Woolworths or supply it.\n\n#woolworths #business #companies\n\nWritten by AI from named newsrooms.",
+   "seconds": 27.81,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 27.81,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.24,
+      0
+     ],
+     [
+      3.24,
+      6.57,
+      5
+     ],
+     [
+      6.57,
+      9.88,
+      1
+     ],
+     [
+      9.88,
+      13.38,
+      0
+     ],
+     [
+      13.38,
+      16.82,
+      6
+     ],
+     [
+      16.82,
+      20.19,
+      0
+     ],
+     [
+      20.19,
+      24.0,
+      7
+     ],
+     [
+      24.0,
+      27.81,
+      0
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:Empty shelves hit some Woolworths stores across Australia this weekend after cyber-attacks disrupted supplies",
+     "card:(-25.0, 133.0, 'Australia')",
+     "photo:pic0.jpg",
+     "card:Woolworths says Queensland has the biggest gaps in grocery and food items. Victoria",
+     "photo:pic0.jpg",
+     "card:Pork farmers are sending their supplies to other retail partners instead",
+     "photo:pic0.jpg"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-13T08:57:09+00:00",
+   "mode": "normal",
+   "media_id": "18019697861986713",
+   "permalink": "https://www.instagram.com/reel/Dg4gHKnh4ND/",
+   "published": "2026-12-13T08:57:09+00:00"
   }
  ],
  "set_aside": {
