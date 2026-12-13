@@ -906,6 +906,89 @@
    "media_id": "18019697861986713",
    "permalink": "https://www.instagram.com/reel/Dg4gHKnh4ND/",
    "published": "2026-12-13T08:57:09+00:00"
+  },
+  {
+   "id": "2026-12-13-1453-trial-2026-12-13-1447-1",
+   "post": "2026-12-13-1447-1",
+   "built": "2026-12-13T14:53:06+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.76,
+    "parts": {
+     "importance": 1.76,
+     "quotes": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Google may have paused its work with AI data labeler Mercor\n\nMercor · Business\n\nMercor was founded in 2023 by cofounders described as among the world's youngest self-made billionaires. TechCrunch says the apparent pause looks unrelated to the accusations about Mercor's business in China.\n\nReported by Mint; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-13-1447-1\nPhotos: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons; Håkan Dahlström from Malmö, Sweden, CC BY 2.0, via Wikimedia Commons, edited; Gianluca Cogoli, CC BY 3.0, via Wikimedia Commons, edited; el ui, CC BY 3.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you work with Mercor or Google.\n\n#mercor #google #business\n\nWritten by AI from named newsrooms.",
+   "seconds": 22.36,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 22.36,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.86,
+      0
+     ],
+     [
+      3.86,
+      6.46,
+      1
+     ],
+     [
+      6.46,
+      8.59,
+      2
+     ],
+     [
+      8.59,
+      11.14,
+      3
+     ],
+     [
+      11.14,
+      13.36,
+      4
+     ],
+     [
+      13.36,
+      16.49,
+      5
+     ],
+     [
+      16.49,
+      19.31,
+      6
+     ],
+     [
+      19.31,
+      22.36,
+      7
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "photo:pic3.jpg",
+     "photo:pic4.jpg",
+     "photo:pic5.jpg",
+     "photo:pic6.jpg",
+     "photo:pic7.jpg"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-13T14:59:40+00:00",
+   "error": "container 17877870177692173: ERROR"
   }
  ],
  "set_aside": {
@@ -920,14 +1003,15 @@
   "why": "POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"The Instagram account does not meet the trial reel follower requirement to create trial "
  },
  "ramp": {
-  "level": 2,
+  "level": 4,
   "day": "2026-12-08",
   "error_days": [
    "2026-12-08",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-13"
   ],
-  "reset_at": "2026-12-10T06:07:25+00:00",
-  "reset_why": "container 17877139233692173: ERROR"
+  "reset_at": "2026-12-13T14:59:40+00:00",
+  "reset_why": "container 17877870177692173: ERROR"
  },
  "failed_ticks": {
   "day": "2026-12-12",
