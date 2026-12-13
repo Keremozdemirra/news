@@ -44,7 +44,7 @@
    "permalink": "https://www.instagram.com/reel/DgtEnuiBp7G/",
    "published": "2026-12-08T22:25:17+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-13T08:57:09+00:00"
+   "metrics_at": "2026-12-13T21:17:34+00:00"
   },
   {
    "id": "2026-12-09-0611-trial-2026-12-08-2000-2",
@@ -423,7 +423,7 @@
    "permalink": "https://www.instagram.com/reel/DgzFPnVh0Au/",
    "published": "2026-12-11T06:26:12+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-13T08:57:09+00:00"
+   "metrics_at": "2026-12-13T21:17:34+00:00"
   },
   {
    "id": "2026-12-11-1434-trial-2026-12-11-1135-1",
@@ -732,7 +732,7 @@
    "permalink": "https://www.instagram.com/reel/Dg2WjEuvDrG/",
    "published": "2026-12-12T12:55:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-13T06:06:46+00:00"
+   "metrics_at": "2026-12-13T21:17:34+00:00"
   },
   {
    "id": "2026-12-13-0601-trial-2026-12-13-0242-2",
@@ -1160,7 +1160,90 @@
    "mode": "normal",
    "media_id": "17915474100667148",
    "permalink": "https://www.instagram.com/reel/Dg5pcxJTRJk/",
-   "published": "2026-12-13T19:36:57+00:00"
+   "published": "2026-12-13T19:36:57+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-13T21:17:34+00:00"
+  },
+  {
+   "id": "2026-12-13-2113-trial-2026-12-13-1849-2",
+   "post": "2026-12-13-1849-2",
+   "built": "2026-12-13T21:13:02+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.02,
+    "parts": {
+     "importance": 1.95,
+     "people": 1.0,
+     "complexity": 0.67,
+     "audience": 2.4
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Lutnick to testify on claims he let chips reach China\n\nNvidia, Howard Lutnick · Politics\n\nLutnick is due before the Senate banking committee on Thursday, where members of both parties are expected to question him closely. Thom Tillis of North Carolina is a prominent Republican on the committee.\n\nEarlier on BoardRead: BoardRead's 13th report on Nvidia in seven days. On 10 Dec: Nvidia's Huang apologizes to Congress over affair with suspected Chinese spy.\n\nReported by The Guardian; NPR.\nFull article and sources: boardread.news/s/2026-12-13-1849-2\nPhotos: North Carolina General Assembly, Public domain, via Wikimedia Commons; Map: Natural Earth, public domain; Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; United States Senate Photography, Public domain, via Wikimedia Commons; willbuckner, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you hold Nvidia or sell AI chips.\n\n#nvidia #lutnick #semiconductors\n\nWritten by AI from named newsrooms.",
+   "seconds": 25.02,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 25.02,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.79,
+      0
+     ],
+     [
+      3.79,
+      7.85,
+      4
+     ],
+     [
+      7.85,
+      11.31,
+      3
+     ],
+     [
+      11.31,
+      14.62,
+      2
+     ],
+     [
+      14.62,
+      17.99,
+      7
+     ],
+     [
+      17.99,
+      21.66,
+      1
+     ],
+     [
+      21.66,
+      25.02,
+      8
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:(35.844722222222224, 103.45194444444445, \"People's Republic of China\")",
+     "photo:pic2.jpg",
+     "photo:pic3.jpg",
+     "card:On that committee, sits among the senators who will question him",
+     "photo:pic1.jpg",
+     "card:The Guardian and NPR reported the story"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-13T21:17:34+00:00",
+   "mode": "normal",
+   "media_id": "18028344170717164",
+   "permalink": "https://www.instagram.com/reel/Dg502HHNW4D/",
+   "published": "2026-12-13T21:17:34+00:00"
   }
  ],
  "set_aside": {

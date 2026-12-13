@@ -2555,6 +2555,18 @@
    "why": "US Treasury Building, the institution's own building, clearly shown with its colonnade.",
    "file": "United States Treasury Building (2).jpg",
    "at": "2026-12-13T20:38:36+00:00"
+  },
+  "c5856e098ce236844e8c": {
+   "ok": true,
+   "why": "Nvidia's own company sign at its Scott Blvd headquarters, clearly legible",
+   "file": "Nvidia sign.jpg",
+   "at": "2026-12-13T21:13:23+00:00"
+  },
+  "01078ce07118662aace9": {
+   "ok": true,
+   "why": "U.S. Capitol east front, the institution's own building; Congress is central to the story.",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-13T21:13:35+00:00"
   }
  },
  "days": {
@@ -2574,7 +2586,7 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 73,
+   "calls": 75,
    "refused": 28,
    "error": 0
   }

@@ -450,6 +450,37 @@
    "video_id": "HsrBp-SoK2o",
    "url": "https://youtube.com/shorts/HsrBp-SoK2o",
    "playlist": "not added: playlist not made (403: insufficientPermissions)"
+  },
+  "2026-12-13-1849-1": {
+   "at": "2026-12-13T21:12:50+00:00",
+   "headline": "Trump plans to meet Israel's Eisenkot at Mar-a-Lago next week",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.36,
+    "parts": {
+     "importance": 2.36,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Trump plans to meet Eisenkot at Mar-a-Lago next week",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-13-2112-short-2026-12-13-1849-1",
+   "video_id": "_JqHdHcfF94",
+   "url": "https://youtube.com/shorts/_JqHdHcfF94",
+   "playlist": "not added: playlist not made (403: insufficientPermissions)"
   }
  },
  "build_date": "2026-11-28",
