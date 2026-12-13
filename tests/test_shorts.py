@@ -446,5 +446,26 @@ class Tags(unittest.TestCase):
         self.assertLessEqual(sum(len(t) + (2 if " " in t else 0) + 1 for t in got), 500)
 
 
+class FootageFirst(unittest.TestCase):
+    """Kerem, 13 Dec 2026: a story with footage of its own event goes ahead of a higher-ranked one without."""
+
+    def setUp(self):
+        SH._CLIPS.clear()
+
+    def test_off_outside_the_live_step(self):
+        with mock.patch.dict("os.environ", {}, clear=False), mock.patch("aidaily.broll.discover") as d:
+            __import__("os").environ.pop("SHORTS_FOOTAGE_FIRST", None)
+            self.assertFalse(SH.event_clip({"id": "a", "headlines": ["x"]}))
+            d.assert_not_called()
+
+    def test_event_clip_counts_archive_does_not(self):
+        clips = {"a": {"age": "event"}, "b": {"age": "archive"}}
+        with mock.patch.dict("os.environ", {"SHORTS_FOOTAGE_FIRST": "1"}), \
+                mock.patch("aidaily.broll.discover", side_effect=lambda p: clips.get(p["id"])):
+            self.assertTrue(SH.event_clip({"id": "a", "headlines": ["x"]}))
+            self.assertFalse(SH.event_clip({"id": "b", "headlines": ["y"]}))
+            self.assertFalse(SH.event_clip({"id": "c", "headlines": ["z"]}))
+
+
 if __name__ == "__main__":
     unittest.main()

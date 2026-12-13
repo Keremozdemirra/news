@@ -630,8 +630,32 @@ def candidates():
         top = rows[:OWN_POOL]
         with_el = [p for p in top if ownshort.element(p)]
         rows = with_el + [p for p in top if p not in with_el] + rows[OWN_POOL:]
+    # footage first (Kerem, 13 Dec 2026): among the top few, a story with real footage of its own event this week goes first.
+    # Official sources cover about 2 in 30 stories, so the clip has to choose the story, not the other way round
+    top = rows[:FOOTAGE_POOL]
+    with_clip = [p for p in top if event_clip(p)]
+    rows = with_clip + [p for p in top if p not in with_clip] + rows[FOOTAGE_POOL:]
     # a big story just in goes first, whatever the order above (owner, 11 Dec 2026)
     return [p for p in rows if urgent(p)] + [p for p in rows if not urgent(p)]
+
+
+FOOTAGE_POOL = 6  # each look is several source searches; six keeps a run under about two minutes
+_CLIPS = {}
+
+
+def event_clip(post):
+    """True when broll.discover finds footage of this story's own event (age 'event', 7 days). Only on the live Short step,
+    which sets SHORTS_FOOTAGE_FIRST=1 (publish.yml): the search goes to the network, and tests and previews must not."""
+    if os.environ.get("SHORTS_FOOTAGE_FIRST") != "1":
+        return False
+    if post["id"] not in _CLIPS:
+        from . import broll
+        try:
+            c = broll.discover(post)
+        except Exception:  # noqa: BLE001  no footage is a normal outcome
+            c = None
+        _CLIPS[post["id"]] = bool(c and c.get("age") == "event")
+    return _CLIPS[post["id"]]
 
 
 # Owner, 11 Dec 2026: an important story should not wait for the next window or the three-hour spacing. Fresh and scoring at least
