@@ -2495,6 +2495,30 @@
    "why": "Hampden Park pitch and stands, the named venue, with staff on the grass at an Olympic match.",
    "file": "2012 Olympic Football - Hampden Park (1) (8136030837).jpg",
    "at": "2026-12-13T18:14:02+00:00"
+  },
+  "943d4700c1632d5b1727": {
+   "ok": true,
+   "why": "Nvidia G80 GPU chip, the company's own product, relevant to story on AI chips.",
+   "file": "NVIDIA G80 GPU Core.jpg",
+   "at": "2026-12-13T18:48:46+00:00"
+  },
+  "6f984b545402ba208b44": {
+   "ok": true,
+   "why": "Smiling man in jacket, a portrait titled Brad Smith - Microsoft, the person the story names.",
+   "file": "Brad Smith - Microsoft - 01.jpg",
+   "at": "2026-12-13T18:48:54+00:00"
+  },
+  "625502618fc5ad0702e7": {
+   "ok": false,
+   "why": "Uniformed Israeli officer in beret; file title names no one, so identity as Eisenkot can't be confirmed.",
+   "file": "160804-D-PB383-018 (28695500081) (cropped).jpg",
+   "at": "2026-12-13T18:49:16+00:00"
+  },
+  "f296fcd17419889ac1c7": {
+   "ok": true,
+   "why": "Portrait of Donald Trump per file title, who is named in the story as meeting Eisenkot.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "at": "2026-12-13T18:49:25+00:00"
   }
  },
  "days": {
@@ -2514,8 +2538,8 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 63,
-   "refused": 26,
+   "calls": 67,
+   "refused": 27,
    "error": 0
   }
  }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T01:53:53+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T02:29:15+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T02:31:11+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T18:47:59+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T18:50:17+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/investors-are-quietly-preparing-for-le-pen-presidency-in-france",
-   "headline": "Some investors prepare for a Le Pen presidency in France",
-   "claim": "S1",
-   "text": "France's prime minister plans to force the 2027 budget through without a vote on Friday, Le Monde in English reports.",
-   "why": "Budget vote is a different event from the Le Pen story.",
-   "verdict": "line dropped",
-   "at": "2026-12-11T05:30:49+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/cambodia-opposition-leader-loses-bid-to-overturn-us1-5-million-defamation-ruling",
-   "headline": "Cambodia's Teav Vannol fails to overturn $1.5 million defamation ruling",
-   "claim": "H",
-   "text": "He lost an appeal of the ruling party's suit, after a lower court found him guilty in July 2024.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T05:30:49+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "headline": "Oil prices slide as hopes rise for de-escalation of the Iran conflict",
-   "claim": "H",
-   "text": "Oil prices slide as hopes rise for de-escalation of the Iran conflict",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T05:30:49+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/investors-are-quietly-preparing-for-le-pen-presidency-in-france",
    "headline": "Some investors prepare for a Le Pen presidency in France",
@@ -3767,6 +3741,31 @@
    "text": "Arsenal beat Bournemouth 4-1 to go six points clear",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-13T18:13:44+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day as PM",
+   "claim": "H",
+   "text": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day as PM",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T18:47:59+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules",
+   "headline": "Microsoft's Brad Smith urges Congress to speed up AI regulation",
+   "claim": "H",
+   "text": "Smith asked the incoming Democratic-led Congress for legal guardrails so Americans can trust that AI will be used for good.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T18:47:59+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/live/2026/dec/13/nfl-week-14-bengals-v-chiefs-lions-v-titans-and-more-live",
+   "headline": "Panthers lead Saints 7-0 early in NFL Week 14",
+   "claim": "H",
+   "text": "Panthers lead Saints 7-0 early in NFL Week 14",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T18:50:17+00:00"
   }
  ]
 }

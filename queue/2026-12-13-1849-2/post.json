@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-13-1849-2",
+ "batch": "2026-12-13-1849",
+ "n": 2,
+ "created": "2026-12-13T18:49:54+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "NVIDIA G80 GPU Core.jpg",
+   "credit": "Photo: Hyins, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Hyins",
+    "licence": "Public domain",
+    "file": "NVIDIA G80 GPU Core.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:NVIDIA_G80_GPU_Core.jpg",
+    "title": "NVIDIA G80 GPU Core",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lutnick to testify on claims he let chips reach China\n\nNvidia, Howard Lutnick · Politics\n\nLutnick is due before the Senate banking committee on Thursday, where members of both parties are expected to question him closely. Thom Tillis of North Carolina is a prominent Republican on the committee.\n\nEarlier on BoardRead: BoardRead's 13th report on Nvidia in seven days. On 10 Dec: Nvidia's Huang apologizes to Congress over affair with suspected Chinese spy.\n\nReported by The Guardian; NPR.\nFull article and sources: boardread.news/s/2026-12-13-1849-2\n\nSend this on if you hold Nvidia or sell AI chips.\n\n#nvidia #lutnick #semiconductors\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/13/nvidia-scandal-howard-lutnick"
+ ],
+ "links": [
+  "https://www.npr.org/2026/12/13/nx-s1-6071941/former-commerce-secretary-says-u-s-is-risking-its-ai-lead-over-nvidia",
+  "https://www.theguardian.com/us-news/2026/dec/13/nvidia-scandal-howard-lutnick"
+ ],
+ "headlines": [
+  "Lutnick to testify on claims he let chips reach China"
+ ],
+ "share_for": "if you hold Nvidia or sell AI chips",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "NVIDIA G80 GPU Core.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "NVIDIA G80 GPU Core.jpg",
+ "score": 8.603,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "Howard Lutnick",
+ "person_role": "American businessman, United States Secretary of Commerce",
+ "image_query": "Nvidia GPU",
+ "orgs": [
+  "Nvidia",
+  "Senate banking committee"
+ ],
+ "venue": "United States Senate Committee on Banking, Housing, and Urban Affairs",
+ "logo_names": [],
+ "dek": "Members of Congress, including Republicans, say Commerce Secretary Howard Lutnick allowed sophisticated AI chips to reach China.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lutnick is due before the Senate banking committee on Thursday, where members of both parties are expected to question him closely. Thom Tillis of North Carolina is a prominent Republican on the committee.",
+ "supported": "45616487e910",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "NPR"
+ ],
+ "coverage": [
+  [
+   "NPR",
+   "2026-12-13T12:15:47+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-13T18:22:10+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-10-1927-1/",
+  "ref": "2026-12-10-1927-1",
+  "text": "BoardRead's 13th report on Nvidia in seven days. On 10 Dec: Nvidia's Huang apologizes to Congress over affair with suspected Chinese spy."
+ },
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/13/nvidia-scandal-howard-lutnick",
+  "https://www.npr.org/2026/12/13/nx-s1-6071941/former-commerce-secretary-says-u-s-is-risking-its-ai-lead-over-nvidia"
+ ],
+ "credit": "Photo: Hyins, Public domain, via Wikimedia Commons",
+ "credit_file": "NVIDIA G80 GPU Core.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Hyins",
+  "licence": "Public domain",
+  "file": "NVIDIA G80 GPU Core.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:NVIDIA_G80_GPU_Core.jpg",
+  "title": "NVIDIA G80 GPU Core",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-13T18:49:54+00:00",
+ "story": ""
+}
