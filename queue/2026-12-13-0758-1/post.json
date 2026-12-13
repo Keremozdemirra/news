@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-13-0758-1",
+ "batch": "2026-12-13-0758",
+ "n": 1,
+ "created": "2026-12-13T07:58:26+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hrgovic urges Tyson Fury to retire after loss to Anthony Joshua\n\nFilip Hrgovic · Sport\n\nFilip Hrgovic says Tyson Fury should retire after Anthony Joshua beat him in a heavyweight fight. Joshua says he does not think Fury should retire after the defeat.\n\nReported by Sky Sports; ESPN.\nFull article and sources: boardread.news/s/2026-12-13-0758-1\n\nSend this on if you follow heavyweight boxing.\n\n#hrgovic #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/boxing/news/12040/13622934/filip-hrgovic-urges-tyson-fury-to-retire-for-real-after-underwhelming-performance-against-anthony-joshua"
+ ],
+ "links": [
+  "https://www.espn.com/boxing/story/_/id/50757992/anthony-joshua-tyson-fury-retire",
+  "https://www.skysports.com/boxing/news/12040/13622934/filip-hrgovic-urges-tyson-fury-to-retire-for-real-after-underwhelming-performance-against-anthony-joshua"
+ ],
+ "headlines": [
+  "Hrgovic urges Tyson Fury to retire after loss to Anthony Joshua"
+ ],
+ "cover": "Hrgovic urges Fury to retire after loss to Joshua",
+ "share_for": "if you follow heavyweight boxing",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.017,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Filip Hrgovic",
+ "person_role": "Croatian heavyweight boxer",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Filip Hrgovic says Tyson Fury should retire after Anthony Joshua beat him in a heavyweight fight.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Joshua says he does not think Fury should retire after the defeat.",
+ "supported": "5e4fda3051bd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-12T15:20:49+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-13T07:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.skysports.com/boxing/news/12040/13622934/filip-hrgovic-urges-tyson-fury-to-retire-for-real-after-underwhelming-performance-against-anthony-joshua",
+  "https://www.espn.com/boxing/story/_/id/50757992/anthony-joshua-tyson-fury-retire"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-13T07:58:26+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
