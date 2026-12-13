@@ -138,6 +138,10 @@ class Original(unittest.TestCase):
     def test_the_lane_weighting(self):
         self.assertTrue(SH.favoured(post(topic="AI", headlines=["OpenAI cuts prices for its API"], dek="")))
         self.assertFalse(SH.favoured(post(topic="Politics", headlines=["Spain holds snap election"], dek="")))
+        # 13 Dec 2026 retention: a change of power or a breach holds viewers
+        self.assertTrue(SH.favoured(post(topic="World", headlines=["Eisenkot becomes Israel's PM after 58-52 vote"], dek="")))
+        self.assertTrue(SH.favoured(post(topic="Tech", headlines=["Hackers breach US Air Force's cloud"], dek="")))
+        self.assertFalse(SH.favoured(post(topic="World", headlines=["Japan's cherry blossom season starts early"], dek="")))
 
 
 class Choice(Tmp):

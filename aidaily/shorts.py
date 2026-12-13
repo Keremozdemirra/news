@@ -703,11 +703,21 @@ def original(post):
     return bool(BASELINE.search(text)) or len(set(FIGURE.findall(text))) >= 2
 
 
+# YouTube Studio, 28 days to 13 Dec 2026: the Shorts that held viewers were a change of power or a breach (Eisenkot
+# becomes Israel's PM: 91% of the Short watched on average; hackers breach the US Air Force: 70%; Canada's spy agency:
+# 62%), while a company's routine move lost two thirds of its viewers at 0:03 (Nvidia compliance roles: 35%)
+STAKES = re.compile(r"\b(?:becomes|elected|wins|ousted|resigns?|quits|fired|sworn in|coup|impeach\w*|breach\w*|hack\w*|"
+                    r"spy|spies|espionage|attack\w*|strikes?|war|ceasefire|invad\w*|sanction\w*|arrest\w*|indict\w*|"
+                    r"launch(?:es)? a foreign)\b", re.I)
+
+
 def favoured(post):
-    """Tech, AI or policy news with a business consequence (the lane research of 2026-11-30)."""
+    """Tech, AI, policy or world news with a consequence or a change of power, a breach or a conflict (lane research of
+    2026-11-30; YouTube retention of 13 Dec 2026, STAKES)."""
     lane_ = desk.lane(post)
     head_ = post["headlines"][0] + " " + post.get("dek", "")
-    return (lane_ == "Tech & security" or post.get("topic") in ("AI", "Tech", "Politics")) and bool(CONSEQUENCE.search(head_))
+    return ((lane_ == "Tech & security" or post.get("topic") in ("AI", "Tech", "Politics", "World"))
+            and bool(CONSEQUENCE.search(head_) or STAKES.search(head_)))
 
 
 def brief_pool():
