@@ -10,6 +10,7 @@
  "issue": 65,
  "reported": [
   "big-story-dropped",
+  "live-verify-stale",
   "qa-gate-kept",
   "silent-fb-stories",
   "strong-story-held",
