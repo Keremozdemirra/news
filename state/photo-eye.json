@@ -2309,6 +2309,18 @@
    "why": "Generic panelized circuit boards, not tied to Celestica or its receivables story; stock stand-in.",
    "file": "Printed Circuit Boards in a sheet.jpg",
    "at": "2026-12-13T14:18:02+00:00"
+  },
+  "472332dd0de20ef97608": {
+   "ok": false,
+   "why": "Distant Google campus is a thin strip between dry grass and sky; hard to read.",
+   "file": "Google-headquarters.jpg",
+   "at": "2026-12-13T14:47:40+00:00"
+  },
+  "7061a2d7f3ef193c3689": {
+   "ok": true,
+   "why": "Google's own building with its logo visible, matching the company named in the story.",
+   "file": "Google Head Office Kondapur Hyderabad.jpg",
+   "at": "2026-12-13T14:47:55+00:00"
   }
  },
  "days": {
@@ -2328,8 +2340,8 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 32,
-   "refused": 17,
+   "calls": 34,
+   "refused": 18,
    "error": 0
   }
  }
