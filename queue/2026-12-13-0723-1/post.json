@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-13-0723-1",
+ "batch": "2026-12-13-0723",
+ "n": 1,
+ "created": "2026-12-13T07:23:26+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Diego Lopes knocks out Charles Oliveira in 58 seconds at UFC 335\n\nUFC, Diego Lopes · Sport\n\nDiego Lopes finished champion Charles Oliveira inside one minute in Las Vegas to win the BMF title. UFC 335 was the final UFC event of 2026, held on Saturday.\n\nReported by BBC Sport; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-13-0723-1\n\nSend this on if you follow UFC title fights.\n\n#ufc #diegolopes #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo?at_medium=RSS&at_campaign=rss",
+  "https://www.cbssports.com/ufc/news/ufc-335-predictions-expert-picks-odds/"
+ ],
+ "headlines": [
+  "Diego Lopes knocks out Charles Oliveira in 58 seconds at UFC 335"
+ ],
+ "cover": "Diego Lopes knocks out Charles Oliveira in 58 seconds",
+ "share_for": "if you follow UFC title fights",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.102,
+ "figure": "58 seconds",
+ "company": "UFC",
+ "ticker": null,
+ "person": "Diego Lopes",
+ "person_role": "Brazilian mixed martial artist, UFC fighter",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Diego Lopes finished champion Charles Oliveira inside one minute in Las Vegas to win the BMF title.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lopes delivered a career-best performance in the fight. UFC 335 was the final UFC event of 2026, held on Saturday.",
+ "supported": "46e1b982f290",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-13T02:30:47+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-13T06:56:33+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 43,
+    "s": "58",
+    "quote": "Lopes knocks out Oliveira in 58 seconds to win BMF title.",
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 61,
+    "s": "335",
+    "quote": "… seconds and win the BMF title at UFC 335 in Las Vegas.",
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo?at_medium=RSS&at_campaign=rss",
+  "https://www.cbssports.com/ufc/news/ufc-335-predictions-expert-picks-odds/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-13T07:23:26+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
