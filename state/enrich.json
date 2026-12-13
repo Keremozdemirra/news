@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T06:01:49+00:00",
-   "url": "https://www.businessinsider.com/costco-shoppers-essentials-massage-chairs-tech-outages-2026-12",
-   "urls": [
-    "https://www.businessinsider.com/costco-shoppers-essentials-massage-chairs-tech-outages-2026-12",
-    "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-11T07:51:40+00:00",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWnBqOFlHQk9PMmdnOWRRd0hNTHFfdnJzZHk1UHBxZndOMExtdlhudGtIcmFKcjV6LXBEWTVtal9QU01TTnVJQlZBWllYY0NjNzkxZlhQZm82SkVma3l1UlRCY01VeU5ta21nZUlPS1FYcDZOS09nWXBhWXVZQURKbmNNOUlJVFBWWDI0WWk0c2xfdkVpcmNkWFpfUnJ2Z2FFV0I4bjRWRE9wbGFfSklTMWoxOA?oc=5",
    "urls": [
@@ -206,8 +197,7 @@
     "https://www.channelnewsasia.com/east-asia/baby-monkey-punch-dies-japan-zoo-6710141",
     "https://www.straitstimes.com/asia/east-asia/people-queue-at-japanese-zoo-to-pay-respects-to-baby-monkey-punch"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-12T06:10:29+00:00",
@@ -217,8 +207,7 @@
     "https://www.channelnewsasia.com/business/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-reports-6711736",
     "https://www.techmeme.com/261212/p2#a261212p2"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-12T06:10:29+00:00",
@@ -229,29 +218,7 @@
     "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
     "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-     "evidence": "FRED DFEDTARL 2026-12-11 4.00; DFEDTARU 2026-12-11 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-     "src": "fred:DFEDTAR",
-     "period": "2026-12-11"
-    },
-    {
-     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
-     "src": "fred:FEDFUNDS",
-     "period": "2026-11-01"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-12T17:41:03+00:00",

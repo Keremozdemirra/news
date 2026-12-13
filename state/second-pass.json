@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T15:49:08+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T15:50:38+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T16:25:22+00:00",
    "checked": 5,
    "held": 5,
@@ -1199,17 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T06:11:36+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T06:12:10+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
-   "headline": "SEC moves to ease Wall Street record-keeping rules",
-   "claim": "H",
-   "text": "SEC moves to ease Wall Street record-keeping rules",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T21:50:43+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
    "headline": "Oracle stock could rise",
@@ -3771,6 +3763,14 @@
    "text": "Google may have paused work with data labeler Mercor",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-13T05:37:09+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo?at_medium=RSS&at_campaign=rss",
+   "headline": "Dmitry Bivol outpoints Callum Smith comfortably",
+   "claim": "H",
+   "text": "Dmitry Bivol outpoints Callum Smith comfortably",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T06:12:10+00:00"
   }
  ]
 }

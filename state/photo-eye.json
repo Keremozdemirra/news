@@ -2201,6 +2201,12 @@
    "why": "Smiling man in suit and blue tie, file title names Donald Trump, the story's subject",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
    "at": "2026-12-13T06:02:38+00:00"
+  },
+  "baade25dbd55c50db20b": {
+   "ok": true,
+   "why": "Close-up of a SIM card, the very item the SIM-linking rule concerns.",
+   "file": "30C3 Congress Sim card.jpg",
+   "at": "2026-12-13T06:11:43+00:00"
   }
  },
  "days": {
@@ -2220,7 +2226,7 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 14,
+   "calls": 15,
    "refused": 7,
    "error": 0
   }

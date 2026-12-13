@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-13-0611-1",
+ "batch": "2026-12-13-0611",
+ "n": 1,
+ "created": "2026-12-13T06:11:46+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "India says messaging apps must link new accounts to SIM cards from January 1\n\nWhatsApp · Politics\n\nIndia announced the SIM-linking requirement for apps like WhatsApp on Saturday.\n\nReported by Reuters; CNA.\nFull article and sources: boardread.news/s/2026-12-13-0611-1\n\nSend this on if you build messaging apps or use WhatsApp in India.\n\n#whatsapp #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261213/p1#a261213p1"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-in-new-setback-6712096",
+  "https://www.techmeme.com/261213/p1#a261213p1"
+ ],
+ "headlines": [
+  "India says messaging apps must link new accounts to SIM cards from January 1"
+ ],
+ "share_for": "if you build messaging apps or use WhatsApp in India",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "30C3 Congress Sim card.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "30C3 Congress Sim card.jpg",
+ "score": 9.154,
+ "figure": "",
+ "company": "WhatsApp",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "SIM card",
+ "orgs": [
+  "WhatsApp"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "India announced the SIM-linking requirement for apps like WhatsApp on Saturday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "8b70ab55c6d5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-12T14:32:47+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-13T06:05:04+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-in-new-setback-6712096"
+ ],
+ "credit": "Photo: Ubahnverleih, CC0, via Wikimedia Commons",
+ "credit_file": "30C3 Congress Sim card.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ubahnverleih",
+  "licence": "CC0",
+  "file": "30C3 Congress Sim card.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:30C3_Congress_Sim_card.jpg",
+  "title": "30C3 Congress Sim card",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
