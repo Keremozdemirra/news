@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T22:25:59+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-10T23:03:44+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T23:06:10+00:00",
    "checked": 2,
    "held": 2,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T15:21:51+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T15:23:07+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/ingenia-shares-plunge-after-second-suitor-withdraws-takeover-bid",
-   "headline": "Ingenia shares plunge after Avid's takeover offer falls through",
-   "claim": "H",
-   "text": "Ingenia shares plunge after Avid's takeover offer falls through",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T00:49:06+00:00"
-  },
   {
    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
    "headline": "Google puts two new Gemini transcription models in the Gemini app",
@@ -3768,6 +3760,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-13T14:17:12+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/hibernian-vs-rangers/live/578395",
+   "headline": "Gassama gives Rangers an early lead",
+   "claim": "H",
+   "text": "Gassama gives Rangers an early lead",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T15:23:07+00:00"
   }
  ]
 }

@@ -299,6 +299,26 @@
      "period": "2026-09-30"
     }
    ]
+  },
+  {
+   "at": "2026-12-13T15:21:10+00:00",
+   "url": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+   "urls": [
+    "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "The Office for National Statistics puts annual consumer price inflation at 3.6% for October 2026, against 3.5% in September 2026.",
+     "label": "UK Office for National Statistics",
+     "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23",
+     "evidence": "ONS D7G7 CPI ANNUAL RATE 00: ALL ITEMS 2015=100: 2026 SEP 3.5; 2026 OCT 3.6; updated 2026-11-18T00:00:00.000Z",
+     "kind": "stat",
+     "data_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23/data",
+     "src": "ons",
+     "period": "2026-10"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-13-chart",
+ "kind": "story",
+ "created": "2026-12-13T15:21:10+00:00",
+ "publish_after": "2026-12-13T15:21:10+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Chart: EUR/USD"
+ ],
+ "series": "eurusd",
+ "chart_last": {
+  "date": "2026-12-11",
+  "value": 1.082
+ },
+ "qa": {
+  "key": "e88a9ac5e66e74632ca062bc",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-13T15:23:51+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0141,
+  "attempts": 1,
+  "dry": false
+ }
+}

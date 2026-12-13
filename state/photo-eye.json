@@ -2387,6 +2387,24 @@
    "why": "A stone bust on a stand in a garden; not Mercor or Google-identifiable.",
    "file": "Googleplex - panoramio (3).jpg",
    "at": "2026-12-13T14:54:43+00:00"
+  },
+  "d709cc317145b62dacbd": {
+   "ok": false,
+   "why": "A dress with Tetris block pattern on a mannequin; unrelated to Tracebit, AWS or AI agents.",
+   "file": "Tetris Dress.jpg",
+   "at": "2026-12-13T15:22:07+00:00"
+  },
+  "05ccc03a01e8987f49d1": {
+   "ok": false,
+   "why": "A Tetris-style lamp of glowing colored blocks; generic stand-in, not Tracebit, AWS or the experiment.",
+   "file": "Tetris lamp.jpg",
+   "at": "2026-12-13T15:22:13+00:00"
+  },
+  "452b2af3d70571a2113a": {
+   "ok": false,
+   "why": "Man in white cap and sunglasses holding a microphone on stage; unrelated to Tracebit, AWS or AI agents.",
+   "file": "Gameboy Tetris (2022) (cropped).jpg",
+   "at": "2026-12-13T15:22:18+00:00"
   }
  },
  "days": {
@@ -2406,8 +2424,8 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 45,
-   "refused": 21,
+   "calls": 48,
+   "refused": 24,
    "error": 0
   }
  }
