@@ -2261,6 +2261,36 @@
    "why": "Derelict brick building with a 'Dangerous Building' sign; unrelated to GM, a generic stand-in.",
    "file": "Madelvic Car Factory Production Block.jpg",
    "at": "2026-12-13T11:34:09+00:00"
+  },
+  "2708ee08f8d922b8ee8a": {
+   "ok": true,
+   "why": "Felled trees on East Potomac golf course, the named place and subject of the story.",
+   "file": "Felled trees on East Potomac Golf Links 2026-10-20 12-57-50.jpg",
+   "at": "2026-12-13T12:08:09+00:00"
+  },
+  "60f3473d6d2e9a672672": {
+   "ok": false,
+   "why": "Picnic tables and a playground in a park; not the golf course the story covers.",
+   "file": "Picnic tables and playground East Potomac Park Washington DC 2026-10-30 11-23-42.jpg",
+   "at": "2026-12-13T12:09:46+00:00"
+  },
+  "6f0350df6e54207e882e": {
+   "ok": false,
+   "why": "Cyclists on a tree-lined park road; not the golf course, and the subject is small.",
+   "file": "Bicycles in East Potomac Park 2026-10-20 13-07-36.jpg",
+   "at": "2026-12-13T12:09:49+00:00"
+  },
+  "5985bbebd8cdde93f873": {
+   "ok": false,
+   "why": "Close-up of tree leaves and branches; a plant detail, not the golf course or story subject.",
+   "file": "Populus heterophylla foliage, East Potomac Park (2x3).jpg",
+   "at": "2026-12-13T12:09:51+00:00"
+  },
+  "783e128e65e227adbeb1": {
+   "ok": true,
+   "why": "Formal portrait of the president, per file title, whose administration the story names.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-13T12:09:55+00:00"
   }
  },
  "days": {
@@ -2280,8 +2310,8 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 24,
-   "refused": 12,
+   "calls": 29,
+   "refused": 15,
    "error": 0
   }
  }

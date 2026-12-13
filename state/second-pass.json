@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T20:07:00+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T20:39:36+00:00",
    "checked": 5,
    "held": 3,
@@ -1199,34 +1193,15 @@
    "checked": 4,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T12:08:02+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/north-korea-nuclear-programme-warn-us-south-6709031",
-   "headline": "North Korea says its nuclear program is irreversible",
-   "claim": "H",
-   "text": "North Korea says its nuclear program is irreversible",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T23:37:50+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o?at_medium=RSS&at_campaign=rss",
-   "headline": "Imane Khelif considered leaving boxing",
-   "claim": "C",
-   "text": "Imane Khelif considered leaving boxing after Paris row",
-   "why": "adds 'after Paris row', which the headline doesn't say",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T23:39:03+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o?at_medium=RSS&at_campaign=rss",
-   "headline": "Imane Khelif considered leaving boxing",
-   "claim": "H",
-   "text": "Imane Khelif considered leaving boxing",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T23:39:03+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/obituaries/article/2026/12/11/bye-bye-american-pie-singer-don-mclean-has-died-at-age-81_6800785_15.html",
    "headline": "Don McLean, singer of American Pie, dies at 81",
@@ -3769,6 +3744,32 @@
    "text": "Nearly 1 in 3 South Korean workers say they could face job cuts within a year",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-13T11:33:22+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/astrazeneca-nears-10-bn-rare-disease-biotecrhythm-deal-heres-what-report-says-about-takeover-offer-payment-term-11797157131296.html",
+   "headline": "AstraZeneca nears roughly $10 billion deal for Rhythm Pharmaceuticals",
+   "claim": "H",
+   "text": "Talks now involve a sweetened price over the $10 billion October offer, and the deal would add rare-disease drugs such as Imcivree to AstraZeneca's lineup.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T12:08:02+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10967964",
+   "headline": "Survey: 32.8% of South Korean workers see layoff risk within a year",
+   "claim": "H",
+   "text": "Survey: 32.8% of South Korean workers see layoff risk within a year",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T12:08:02+00:00"
+  },
+  {
+   "url": "https://www.politico.com/news/2026/12/13/2028-democrats-digital-clip-social-media-01208173",
+   "headline": "Democratic 2028 hopefuls expand their digital operations",
+   "claim": "H",
+   "text": "Campaigns are courting digital talent, opening a new front in the shadow primary for the party's presidential nomination.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T12:08:02+00:00"
   }
  ]
 }
