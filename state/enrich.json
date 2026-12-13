@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T01:17:14+00:00",
-   "url": "https://www.koreaherald.com/article/10966434",
-   "urls": [
-    "https://www.koreaherald.com/article/10965039",
-    "https://www.koreaherald.com/article/10966434"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-11T02:27:05+00:00",
    "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
    "urls": [
