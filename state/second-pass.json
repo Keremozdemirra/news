@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T19:28:18+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T20:05:22+00:00",
    "checked": 6,
    "held": 4,
@@ -1199,26 +1193,15 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T10:56:44+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
-   "headline": "Oracle shares could rebound",
-   "claim": "H",
-   "text": "Oracle shares could rebound",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-10T22:24:08+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/10/luca-cumani-legendary-horse-racing-trainer-dies-aged-77",
-   "headline": "Luca Cumani, Flat racing trainer, dies at 77",
-   "claim": "H",
-   "text": "His family announced the death on Thursday, and Frankie Dettori and others in racing paid tribute to one of the postwar era's finest trainers.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-10T22:25:59+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
    "headline": "Von der Leyen says she won't seek a third term at the European Commission",
@@ -3769,6 +3752,23 @@
    "text": "Google may have paused work with data labeler Mercor",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-13T10:22:06+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html",
+   "headline": "Google may have paused work with AI data labeler Mercor",
+   "claim": "S1",
+   "text": "TechCrunch calls the apparent pause unrelated to accusations about Mercor's China business.",
+   "why": "Source says 'ostensibly unrelated'; copy drops that hedge.",
+   "verdict": "line dropped",
+   "at": "2026-12-13T10:56:44+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html",
+   "headline": "Google may have paused work with AI data labeler Mercor",
+   "claim": "H",
+   "text": "Google may have paused work with AI data labeler Mercor",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T10:56:44+00:00"
   }
  ]
 }
