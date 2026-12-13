@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T11:27:25+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T12:06:18+00:00",
    "checked": 10,
    "held": 5,
@@ -1199,18 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T01:00:57+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12",
-   "headline": "OpenAI posts two investor relations roles ahead of expected 2027 IPO",
-   "claim": "C",
-   "text": "OpenAI posts two investor relations roles ahead of IPO",
-   "why": "drops the 'expected' hedge on the 2027 IPO timing",
-   "verdict": "cover dropped",
-   "at": "2026-12-10T20:39:36+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
    "headline": "Oracle shares could rebound",
@@ -3768,6 +3759,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-12T23:06:34+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/sports/2026/12/13/soccer/kozo-tashima-fifa-future/",
+   "headline": "Kozo Tashima says FIFA's future is at stake in the upcoming election",
+   "claim": "H",
+   "text": "Kozo Tashima says FIFA's future is at stake in the upcoming election",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T01:00:57+00:00"
   }
  ]
 }
