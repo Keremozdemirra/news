@@ -1203,5 +1203,94 @@
    ],
    "silent_build": false
   }
+ },
+ "2026-12-13-1849-1": {
+  "file": "2026-12-13-1931-trial-2026-12-13-1849-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-13T19:36:48+00:00",
+  "design": "d-0897b3b042",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 20.09,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.36,
+    "parts": {
+     "importance": 2.36,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 7,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
+    "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain",
+    "Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Daniel Torok, Public domain, via Wikimedia Commons | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited | Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain | Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.84,
+     0
+    ],
+    [
+     2.84,
+     5.81,
+     1
+    ],
+    [
+     5.81,
+     7.68,
+     3
+    ],
+    [
+     7.68,
+     9.43,
+     4
+    ],
+    [
+     9.43,
+     11.48,
+     5
+    ],
+    [
+     11.48,
+     14.21,
+     6
+    ],
+    [
+     14.21,
+     16.91,
+     8
+    ],
+    [
+     16.91,
+     20.09,
+     2
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "photo:pic3.jpg",
+    "photo:pic4.jpg",
+    "photo:pic5.jpg",
+    "card:(31.0, 35.0, 'Israel')",
+    "card:Trump is also weighing fresh strikes on Iran's nuclear program and other strategic sites",
+    "photo:pic2.jpg"
+   ],
+   "silent_build": false
+  }
  }
 }

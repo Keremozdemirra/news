@@ -2519,6 +2519,24 @@
    "why": "Portrait of Donald Trump per file title, who is named in the story as meeting Eisenkot.",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
    "at": "2026-12-13T18:49:25+00:00"
+  },
+  "be732fc57da560be2d59": {
+   "ok": true,
+   "why": "Smiling uniformed man with Israeli flag; file title names Gadi Eizenkot, the story's subject.",
+   "file": "Gadi Eizenkot (2016).jpg",
+   "at": "2026-12-13T19:32:05+00:00"
+  },
+  "6e1d8395abba75717edd": {
+   "ok": true,
+   "why": "Close portrait of Donald Trump per file title, named in the headline as meeting host.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-13T19:32:13+00:00"
+  },
+  "0691c286db681fe04f78": {
+   "ok": true,
+   "why": "Single portrait of Donald Trump per file title, who is named in the story and is U.S. president.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "at": "2026-12-13T19:32:25+00:00"
   }
  },
  "days": {
@@ -2538,7 +2556,7 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 67,
+   "calls": 70,
    "refused": 27,
    "error": 0
   }

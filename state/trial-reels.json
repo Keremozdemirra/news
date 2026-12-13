@@ -63,7 +63,7 @@
    "permalink": "https://www.instagram.com/reel/Dgt5-lvBlMp/",
    "published": "2026-12-09T06:11:38+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-13T06:06:46+00:00"
+   "metrics_at": "2026-12-13T19:36:57+00:00"
   },
   {
    "id": "2026-12-09-1431-trial-2026-12-09-0640-1",
@@ -279,7 +279,7 @@
    "permalink": "https://www.instagram.com/reel/DgxFF3fIPbc/",
    "published": "2026-12-10T11:45:45+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-13T06:06:46+00:00"
+   "metrics_at": "2026-12-13T19:36:57+00:00"
   },
   {
    "id": "2026-12-10-1726-trial-2026-12-10-1326-1",
@@ -498,7 +498,7 @@
    "permalink": "https://www.instagram.com/reel/Dgz9dSEKHbX/",
    "published": "2026-12-11T14:37:16+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-13T06:06:46+00:00"
+   "metrics_at": "2026-12-13T19:36:57+00:00"
   },
   {
    "id": "2026-12-12-0602-trial-2026-12-11-1920-1",
@@ -1072,7 +1072,95 @@
    "mode": "normal",
    "media_id": "18107189912377399",
    "permalink": "https://www.instagram.com/reel/Dg5dJn8OTGW/",
-   "published": "2026-12-13T17:50:12+00:00"
+   "published": "2026-12-13T17:50:12+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-13T19:36:57+00:00"
+  },
+  {
+   "id": "2026-12-13-1931-trial-2026-12-13-1849-1",
+   "post": "2026-12-13-1849-1",
+   "built": "2026-12-13T19:31:50+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.36,
+    "parts": {
+     "importance": 2.36,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 7,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Trump plans to meet Israel's Eisenkot at Mar-a-Lago next week\n\nGadi Eisenkot · Politics\n\nIsraeli Prime Minister Gadi Eisenkot would hold his first meeting with President Donald Trump, U.S. and Israeli officials say. Trump is weighing renewed strikes on Iran's nuclear program and other strategic sites.\n\nEarlier on BoardRead: BoardRead's 8th report on Gadi Eisenkot in seven days. On 10 Dec: Eisenkot sworn in as Israel's prime minister after 58-50 Knesset vote.\n\nReported by Axios; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-13-1849-1\nPhotos: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons, edited; Daniel Torok, Public domain, via Wikimedia Commons; Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons, edited; Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons, edited; Map: Natural Earth, public domain; U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you follow the Iran war.\n\n#eisenkot #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 20.09,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 20.09,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.84,
+      0
+     ],
+     [
+      2.84,
+      5.81,
+      1
+     ],
+     [
+      5.81,
+      7.68,
+      3
+     ],
+     [
+      7.68,
+      9.43,
+      4
+     ],
+     [
+      9.43,
+      11.48,
+      5
+     ],
+     [
+      11.48,
+      14.21,
+      6
+     ],
+     [
+      14.21,
+      16.91,
+      8
+     ],
+     [
+      16.91,
+      20.09,
+      2
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic3.jpg",
+     "photo:pic4.jpg",
+     "photo:pic5.jpg",
+     "card:(31.0, 35.0, 'Israel')",
+     "card:Trump is also weighing fresh strikes on Iran's nuclear program and other strategic sites",
+     "photo:pic2.jpg"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-13T19:36:57+00:00",
+   "mode": "normal",
+   "media_id": "17915474100667148",
+   "permalink": "https://www.instagram.com/reel/Dg5pcxJTRJk/",
+   "published": "2026-12-13T19:36:57+00:00"
   }
  ],
  "set_aside": {
