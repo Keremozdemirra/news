@@ -21,7 +21,7 @@
   "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/49135129776)). The desk keeps running that code.",
   "silent-instagram": "Instagram has sent nothing for 9 hours (last at 12 Dec 22:41 UTC).",
   "big-story-dropped": "Big story dropped and nothing on it is out: Death toll in Serbia explosives factory blast rises to 13 (4 newsrooms, dropped as: select: skip topic 'Death').",
-  "strong-story-held": "7 strong stories are held and nothing on the story is out: 2026-12-11-2329-1 (11.1) 'OpenAI introduces GPT-6.3 Astra, its new flagship model': site page held back: empty body; 2026-12-13-0611-1 (9.2) 'India says messaging apps must link new accounts to SIM cards from Jan': site page held back: empty body; 2026-12-11-1704-2 (9.1) 'IMF board prepares to meet on $2.2 billion Senegal program, sources sa': stock phrase 'unlock'; stock phrase 'unlock'; and 4 more.",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 16:51 UTC)."
+  "strong-story-held": "6 strong stories are held and nothing on the story is out: 2026-12-11-2329-1 (11.1) 'OpenAI introduces GPT-6.3 Astra, its new flagship model': site page held back: empty body; 2026-12-13-0611-1 (9.2) 'India says messaging apps must link new accounts to SIM cards from Jan': site page held back: empty body; 2026-12-12-1132-1 (8.9) 'Fans lay flowers at Japanese zoo': sources lead with a death the headline and dek never state; and 3 more.",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 17:05 UTC)."
  }
 }
