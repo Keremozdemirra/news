@@ -2459,6 +2459,18 @@
    "why": "Portrait of a smiling man in glasses and suit; file title names Mélenchon, the story's subject.",
    "file": "Jean Luc Mélenchon en mai 2026- 55261894422 (cropped).jpg",
    "at": "2026-12-13T17:34:50+00:00"
+  },
+  "b5d96d2df2779eb44532": {
+   "ok": false,
+   "why": "Uniformed Israeli officer in beret; file title doesn't name him, so he can't be tied to the story.",
+   "file": "160804-D-PB383-018 (28695500081) (cropped).jpg",
+   "at": "2026-12-13T17:40:40+00:00"
+  },
+  "8854e3eb5734e4a6f1c8": {
+   "ok": true,
+   "why": "Smiling man in Israeli army uniform before Israeli flag; file title names Gadi Eizenkot, the story's subject.",
+   "file": "Gadi Eizenkot (2016).jpg",
+   "at": "2026-12-13T17:40:44+00:00"
   }
  },
  "days": {
@@ -2478,8 +2490,8 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 57,
-   "refused": 25,
+   "calls": 59,
+   "refused": 26,
    "error": 0
   }
  }
