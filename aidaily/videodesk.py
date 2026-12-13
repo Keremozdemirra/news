@@ -48,7 +48,7 @@ def _ts(s):
 # ---- sources: each yields footage-shaped candidates posted at or after `since` -----------------------------------
 
 def _entries():
-    return json.loads(F.OWN_FILE.read_text())["entries"]
+    return F.own_video_entries()
 
 
 def _bluesky_one(e, since):

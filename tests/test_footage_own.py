@@ -193,5 +193,16 @@ class Discover(unittest.TestCase):
         rec.assert_called_once()
 
 
+class TvReposters(unittest.TestCase):
+    """13 Dec 2026: a senator's Bluesky clip was C-SPAN footage; Congress accounts give no footage."""
+
+    def test_congress_accounts_give_no_footage(self):
+        from aidaily import footage as F
+        handles = [e.get("bluesky") or "" for e in F.own_video_entries()]
+        self.assertFalse([h for h in handles if h.endswith((".senate.gov", ".house.gov"))])
+        self.assertIn("whitehouse-47.bsky.social", handles)
+        self.assertFalse(F.own_entries({"headlines": ["Elizabeth Warren presses Lutnick on tariffs"]}))
+
+
 if __name__ == "__main__":
     unittest.main()

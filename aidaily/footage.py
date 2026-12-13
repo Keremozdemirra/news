@@ -410,11 +410,21 @@ OWN_FILE = Path(__file__).with_name("own_channels.json")
 BSKY = "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_with_video&limit=30&actor="
 
 
+# Members of Congress re-post C-SPAN and network clips (a LIVE bug and chyron on Sen. Warren's Lutnick clip, 13 Dec 2026):
+# TV footage, which BoardRead does not use, and nothing in the post's metadata shows it. Their accounts give no footage
+# until a frame check can see a broadcaster's overlay.
+TV_REPOSTERS = re.compile(r"\.(?:senate|house)\.gov$", re.I)
+
+
+def own_video_entries():
+    return [e for e in json.loads(OWN_FILE.read_text())["entries"] if not TV_REPOSTERS.search(e.get("bluesky") or "")]
+
+
 def own_entries(post):
     """The registry entries whose alias the story names (headline, company or person). Aliases of 4 letters or fewer match case-sensitively."""
     text = " ".join([post["headlines"][0], post.get("company") or "", post.get("person") or ""])
     out = []
-    for e in json.loads(OWN_FILE.read_text())["entries"]:
+    for e in own_video_entries():
         if any(re.search(rf"(?<![A-Za-z]){re.escape(a)}(?![A-Za-z])", text, 0 if len(a) <= 4 else re.I) for a in e["aliases"]):
             out.append(e)
     return out
