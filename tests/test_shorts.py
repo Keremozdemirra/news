@@ -451,6 +451,28 @@ class FootageFirst(unittest.TestCase):
 
     def setUp(self):
         SH._CLIPS.clear()
+        p = mock.patch("aidaily.videodesk.load_picks", return_value={})
+        p.start()
+        self.addCleanup(p.stop)
+
+    def test_a_desk_confirmed_story_has_an_event_clip_without_a_search(self):
+        with mock.patch.dict("os.environ", {"SHORTS_FOOTAGE_FIRST": "1"}), mock.patch("aidaily.videodesk.pick", return_value={"id": "c"}), \
+                mock.patch("aidaily.broll.discover") as d:
+            self.assertTrue(SH.event_clip({"id": "a", "headlines": ["x"]}))
+            d.assert_not_called()
+
+    def test_a_desk_confirmed_story_without_a_photo_is_a_candidate_even_when_old(self):
+        from datetime import datetime, timedelta, timezone
+        now = datetime(2026, 12, 13, 19, 0, tzinfo=timezone.utc)
+        post = {"id": "p1", "status": "web", "headlines": ["Canada and India agree to cut tariffs"], "score": 9, "photo_file": "", "credit": "",
+                "published": (now - timedelta(hours=17)).isoformat()}
+        blocked = lambda p: iter(["no visual: the cover shows no picture"])  # noqa: E731
+        for picks, want in (({"p1": {"id": "c"}}, ["p1"]), ({}, [])):
+            with mock.patch.object(SH.desk, "posts", return_value=[(post, None)]), mock.patch.object(SH, "_state", return_value={}), \
+                    mock.patch.object(SH.desk, "now", return_value=now), mock.patch.object(SH.desk, "social_blocks", side_effect=blocked), \
+                    mock.patch.object(SH, "facts", return_value=["A fact."]), mock.patch("aidaily.videodesk.load_picks", return_value=picks), \
+                    mock.patch.object(SH.ownshort, "element", return_value=None), mock.patch.object(SH, "urgent", return_value=False):
+                self.assertEqual([p["id"] for p in SH.candidates()], want)
 
     def test_off_outside_the_live_step(self):
         with mock.patch.dict("os.environ", {}, clear=False), mock.patch("aidaily.broll.discover") as d:

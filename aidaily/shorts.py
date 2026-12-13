@@ -586,6 +586,13 @@ def used_stories(st):
     return ids, heads
 
 
+def _only_no_visual(post):
+    """True when the one thing keeping a post off the platforms is that its cover shows no picture (a desk clip is the picture), and the
+    judge has not failed it for good."""
+    q = post.get("qa") or {}
+    return all(r.startswith("no visual:") for r in desk.social_blocks(post)) and not (q.get("verdict") == "fail" and q.get("final"))
+
+
 def candidates():
     """Posts that may become a Short now, best first."""
     st = _state()
@@ -595,20 +602,27 @@ def candidates():
     refused = (st.get("refused") or {}).get(f"{desk.now():%Y-%m-%d}") or {}
     rows = []
     for p, _ in desk.posts():
-        if p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST or not desk.video_allowed(p):
+        if p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST:
+            continue
+        # a story a video-desk clip confirms needs no photo and stays fresh as long as the clip does (the desk's window is 24 hours): the
+        # clip is its picture (videodesk.py, step 2b; 13 Dec 2026: the Carney trade-deal story was 16 hours old, had no photo, so the site
+        # filed it under "no visual: the cover shows no picture", and the Prime Minister had posted his own video of the signing)
+        from . import videodesk
+        on_desk = bool(videodesk.pick(p))
+        if not desk.video_allowed(p) and not (on_desk and _only_no_visual(p)):
             continue
         if p["id"] in refused:
             continue
         if p["id"] in tried or _norm(p["headlines"][0]) in seen or (p.get("score") or 0) < floor:
             continue
         when = _dt(p.get("published")) if p.get("published") else None
-        if not when or when < since:
+        if not when or when < (min(since, desk.now() - timedelta(hours=videodesk.WINDOW_HOURS)) if on_desk else since):
             continue
-        if not p.get("photo_file") or not V.photo_ok({"credit": p.get("credit", "")}) or not facts(p):
+        if not facts(p) or not (on_desk or (p.get("photo_file") and V.photo_ok({"credit": p.get("credit", "")}))):
             continue
         # a picture of the story or a clip, or a story big enough to carry its type (Kerem, 2026-11-29)
         # (or a named person or company: build() then looks for their own licensed photo, and makes no Short without one)
-        if not desk.visual_of(p) and p.get("visual") != "exempt" and not (p.get("person") or p.get("company")):
+        if not on_desk and not desk.visual_of(p) and p.get("visual") != "exempt" and not (p.get("person") or p.get("company")):
             continue
         # something of our own on every Short (YouTube's originality rule): a chart, a timeline or the newsrooms' own facts,
         # drawn by ownshort.py (E042). The earlier figure-and-baseline gate (original()) stacked on top of it and left
@@ -632,9 +646,12 @@ def candidates():
         rows = with_el + [p for p in top if p not in with_el] + rows[OWN_POOL:]
     # footage first (Kerem, 13 Dec 2026): among the top few, a story with real footage of its own event this week goes first.
     # Official sources cover about 2 in 30 stories, so the clip has to choose the story, not the other way round
-    top = rows[:FOOTAGE_POOL]
-    with_clip = [p for p in top if event_clip(p)]
-    rows = with_clip + [p for p in top if p not in with_clip] + rows[FOOTAGE_POOL:]
+    # a story a video-desk clip confirms (videodesk.py, step 2b) goes first wherever it stands: the clip is the news
+    from . import videodesk
+    confirmed = [p for p in rows if videodesk.pick(p)]
+    top = [p for p in rows[:FOOTAGE_POOL] if p not in confirmed]
+    with_clip = confirmed + [p for p in top if event_clip(p)]
+    rows = with_clip + [p for p in top if p not in with_clip] + [p for p in rows[FOOTAGE_POOL:] if p not in confirmed]
     # a big story just in goes first, whatever the order above (owner, 11 Dec 2026)
     return [p for p in rows if urgent(p)] + [p for p in rows if not urgent(p)]
 
@@ -648,6 +665,9 @@ def event_clip(post):
     which sets SHORTS_FOOTAGE_FIRST=1 (publish.yml): the search goes to the network, and tests and previews must not."""
     if os.environ.get("SHORTS_FOOTAGE_FIRST") != "1":
         return False
+    from . import videodesk
+    if videodesk.pick(post):  # a video-desk clip confirms this story: no search
+        return True
     if post["id"] not in _CLIPS:
         from . import broll
         try:

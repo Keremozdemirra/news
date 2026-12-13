@@ -70,7 +70,7 @@ def _bluesky_one(e, since):
         rkey = p["uri"].rsplit("/", 1)[-1]
         out.append({"source": "bluesky", "id": f"{e['bluesky']}/{rkey}", "title": rec.get("text", ""), "desc": "", "date": date,
                     "creator": e["label"], "licence": "the account's own post", "url": emb["playlist"], "own": True,
-                    "aliases": e["aliases"], "page": f"https://bsky.app/profile/{e['bluesky']}/post/{rkey}"})
+                    "aliases": e["aliases"], "page": f"https://bsky.app/profile/{e['bluesky']}/post/{rkey}", "langs": rec.get("langs") or []})
     return out
 
 
@@ -564,3 +564,149 @@ def report(found, log, hours=24, top=15):
     lines.append(f"refused or failed: {len(log)}")
     lines += [f"  {w[:70]}: {r[:110]}" for w, r in log[:40]]
     return "\n".join(lines) + "\n"
+
+
+# ---- step 2b: a desk clip becomes a Short ------------------------------------------------------------------------------
+# Route A: a gated clip that confirms a story we published is that story's own footage. shorts.candidates() ranks the story first
+# (event_clip) and autoshort.story_clip plays this exact clip, with no second search. Route B: a gated clip no story of ours confirms is
+# never turned into a story from its post text; it is written to footage_orphans.json for the desk to consider. Network work happens
+# only when SHORTS_FOOTAGE_FIRST=1 (the live Short step); everywhere else load_picks() is empty.
+WINDOW_HOURS = 24  # how far back load_picks looks for a clip
+SEGMENT_SECONDS = 24  # autoshort.CLIP_SECONDS: the overlay check runs on the exact seconds the Short plays
+SKIP_HEAD = 3.0  # an account's video opens on a slate, a logo or a fade often enough that its first seconds are never the news
+MIN_SEGMENT = 10.0
+SCAN_SPAN = 150.0  # seconds of a long clip searched for a moving window; a meeting's opening minutes decide it
+ENGLISH = set("the of and to in a is for on that with as by at from this will has have are was be an it its after over new says said "
+              "who his her their agree agrees signs meets talks trade president minister prime".split())
+_PICKS, _LOADED = {}, [False]
+
+
+def _english(c):
+    """True when the video's own post is in English: the account's language tag when it has one, else the share of common English words."""
+    langs = [str(x).lower() for x in c.get("langs") or []]
+    if langs:
+        return any(x.startswith("en") for x in langs)
+    w = re.findall(r"[a-z\u00c0-\u024f]+", f"{c['title']} {c['desc']}".lower())
+    return bool(w) and sum(1 for x in w if x in ENGLISH) / len(w) >= 0.2
+
+
+def collapse_twins(found):
+    """One video of a bilingual pair: the same account, the same length (to the second) on the same day. The English post stays; of two
+    in the same language the better-ranked (found is best first) stays."""
+    best = {}
+    for c in found:
+        k = (c["creator"], round(c.get("seconds") or 0), c["date"].date())
+        cur = best.get(k)
+        if cur is None or (_english(c) and not _english(cur)):
+            best[k] = c
+    keep = {id(c) for c in best.values()}
+    return [c for c in found if id(c) in keep]
+
+
+def _motion(url, start, span, runner=subprocess.run):
+    """([(t, scene score)], [(black from, black to)]) over [start, start + span], sampled at 2 fps and 160 px wide. t counts in clip seconds."""
+    with tempfile.TemporaryDirectory() as tmp:
+        meta = Path(tmp) / "m.txt"
+        r = runner(["ffmpeg", "-hide_banner", "-ss", f"{start:.2f}", "-t", f"{span:.2f}", "-i", str(url), "-an", "-vf",
+                    f"fps=2,scale=160:-2,blackdetect=d=0.4:pix_th=0.1,select='gte(scene,0)',metadata=print:key=lavfi.scene_score:file={meta}",
+                    "-f", "null", "-"], capture_output=True, text=True, timeout=400)
+        text = meta.read_text() if meta.exists() else ""
+    scores = [(start + float(t), float(v)) for t, v in re.findall(r"pts_time:([\d.]+)\s+lavfi\.scene_score=([\d.]+)", text)]
+    black = [(start + float(a), start + float(b)) for a, b in re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", r.stderr or "")]
+    return scores, black
+
+
+def choose_segment(url, dur, source, runner=subprocess.run, pick_start=None, motion=_motion):
+    """(start, length) of the seconds a Short plays from a clip. NASA clips open on a slate: footage.pick_start. Any other clip skips its first
+    SKIP_HEAD seconds; a clip longer than one segment gets the window of SEGMENT_SECONDS with the most motion (mean scene score) and no
+    black. A clip that cannot be scanned starts where the skip leaves it."""
+    start = (pick_start or F.pick_start)(url) if source == "nasa" else (SKIP_HEAD if dur - SKIP_HEAD >= MIN_SEGMENT else 0.0)
+    if dur - start <= SEGMENT_SECONDS + 2:
+        return float(int(start)), min(float(SEGMENT_SECONDS), dur - int(start) - 0.5)
+    try:
+        scores, black = motion(url, start, min(dur - start, SCAN_SPAN), runner)
+    except Exception:  # noqa: BLE001
+        scores, black = [], []
+    best, top = float(int(start)), None
+    t = start
+    while scores and t + SEGMENT_SECONDS <= start + min(dur - start, SCAN_SPAN) + 0.01:
+        inside = [v for u, v in scores if t <= u < t + SEGMENT_SECONDS]
+        dark = sum(max(0.0, min(b, t + SEGMENT_SECONDS) - max(a, t)) for a, b in black)
+        key = (dark <= 0.4, -dark if dark > 0.4 else 0.0, sum(inside) / len(inside) if inside else 0.0)
+        if top is None or key > top:
+            best, top = float(int(t)), key
+        t += 1.0
+    return best, float(SEGMENT_SECONDS)
+
+
+def to_clip(c, post, start, length):
+    """The desk video in broll's clip shape, so broll.fetch and broll.credit take it as they take a discovered clip."""
+    who = re.sub(r"\s+", " ", c["creator"]).strip() if c["source"] != "nasa" else (c["creator"] if c["creator"].startswith("NASA") else "NASA")
+    return {"id": f"{c['source']}-{re.sub(r'[^a-z0-9]+', '-', c['id'].lower()).strip('-')[:60]}", "source": c["source"], "url": c["file"],
+            "file": c["id"], "licence": c["licence"], "author": who, "page": c["page"], "date": c["date"].date().isoformat(),
+            "start": start, "seconds": int(start + length), "people": c["source"] in F.OFFICIAL, "match": ".", "dynamic": True,
+            "for": [post["headlines"][0]], "age": "event", "audio": False, "alt": c["title"], "desk": True}
+
+
+def _orphans_path():
+    from . import desk
+    return desk.STATE / "footage_orphans.json"
+
+
+def log_orphans(rows, now):
+    """Footage without a story: gated clips that no story of ours confirms, kept (newest 200) for the desk to consider."""
+    if not rows:
+        return
+    path = _orphans_path()
+    try:
+        old = json.loads(path.read_text()).get("clips", [])
+    except (OSError, ValueError):
+        old = []
+    have = {o["id"] for o in old}
+    new = [{"id": c["id"], "source": c["source"], "account": c.get("account") or c["creator"], "title": re.sub(r"\s+", " ", c["title"])[:200],
+            "page": c["page"], "date": c["date"].isoformat(), "seconds": c.get("seconds"), "score": c.get("score"), "seen": now.isoformat(timespec="seconds")}
+           for c in rows if c["id"] not in have]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({"clips": (old + new)[-200:]}, indent=1) + "\n")
+
+
+def load_picks(now=None, posts=None, scan_fn=None, segment_fn=None, overlay_fn=None):
+    """{story id: clip}: for each published story a gated desk clip confirms, the clip to play, cut and checked for a broadcaster's marks on
+    the exact segment. Runs once per process, only with SHORTS_FOOTAGE_FIRST=1; never raises."""
+    if os.environ.get("SHORTS_FOOTAGE_FIRST") != "1" or _LOADED[0]:
+        return _PICKS
+    _LOADED[0] = True
+    now = now or datetime.now(timezone.utc)
+    log = []
+    try:
+        if posts is None:
+            from . import desk
+            posts = [p for p, _ in desk.posts()]
+        posts = [p for p in posts if p.get("status") in ("published", "web")]  # the facts come from a story published on our site
+        found = (scan_fn or scan)(now, WINDOW_HOURS, log, posts=posts)
+        by_id = {p["id"]: p for p in posts}
+        orphans = []
+        for c in collapse_twins(found):
+            sid, post = c.get("queue"), by_id.get(c.get("queue"))
+            if not post:
+                orphans.append(c)
+                continue
+            if sid in _PICKS:
+                continue
+            start, length = (segment_fn or choose_segment)(c["file"], c["seconds"], c["source"])
+            tv, why = (overlay_fn or broadcast_overlay)(c["file"], start, length, c["source"])
+            if tv:
+                print(f"videodesk: {c['id']} for {sid} dropped, broadcaster overlay on the segment: {why}")
+                continue
+            _PICKS[sid] = to_clip(c, post, start, length)
+            print(f"videodesk: {sid} has its own clip {_PICKS[sid]['id']} from {start:.0f} s ({c['source']}, {c['date']:%d %b %H:%M}Z)")
+        log_orphans(orphans, now)
+        print(f"videodesk: {len(found)} gated clip(s), {len(_PICKS)} confirm a published story, {len(orphans)} footage without a story")
+    except Exception as e:  # noqa: BLE001  the desk failing costs the clip, never the Short
+        print(f"videodesk: picks failed: {str(e)[:160]}")
+    return _PICKS
+
+
+def pick(post):
+    """The desk clip that confirms this story (broll shape), or None. Empty outside the live Short step."""
+    return load_picks().get(post.get("id"))

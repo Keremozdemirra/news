@@ -552,5 +552,26 @@ class StoryClipAge(unittest.TestCase):
             fetch.assert_called_once()
 
 
+class DeskClipCarriesTheShort(unittest.TestCase):
+    SENT = ["Canada and India agree to cut tariffs on most trade.", "Narendra Modi called the agreement a historic milestone.",
+            "Prime Minister Mark Carney said tariffs would be reduced or eliminated.", "The two sides concluded talks in ten months."]
+
+    def pics(self, desk):
+        clip = {"anchor_name": "", "clip": {"seconds": 24}, "footage": {"id": "c", "desk": desk}}
+        return [clip] + [{"anchor_name": ""} for _ in range(3)]
+
+    def test_the_clip_plays_on_every_other_beat_when_the_desk_found_it(self):
+        shots, _ = A.plan_beats(self.SENT, {"headlines": [""], "dek": ""}, self.pics(True))
+        flat = [s["pic"] for _, sh in shots for s in sh]
+        self.assertEqual(flat[0], 0)
+        self.assertTrue(all(p == 0 for p in flat[::2]))
+        self.assertGreaterEqual(flat.count(0), len(flat) // 2)
+
+    def test_a_searched_clip_keeps_the_old_plan(self):
+        shots, _ = A.plan_beats(self.SENT, {"headlines": [""], "dek": ""}, self.pics(False))
+        flat = [s["pic"] for _, sh in shots for s in sh]
+        self.assertEqual(flat.count(0), 1)
+
+
 if __name__ == "__main__":
     unittest.main()

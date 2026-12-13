@@ -524,9 +524,14 @@ def story_clip(post, tmp):
     """The story's own moving footage as a picture dict (path: a still of it; clip: the segment), or None. Only a clip found by
     searching for this story (broll.discover: its subject in the clip's title, two more headline words), never the library's
     generic B-roll: footage of something else is no better than a photo (owner, 11 Dec 2026)."""
-    from . import broll
+    from . import broll, videodesk
     try:
-        c = broll.discover(post)
+        # a video-desk clip that confirmed this story is its footage: that exact clip, no second search (videodesk.load_picks)
+        c = videodesk.pick(post)
+        if c:
+            broll.record(c)
+        else:
+            c = broll.discover(post)
         if not c:
             return None
         if c.get("age") != "event":
@@ -546,7 +551,7 @@ def story_clip(post, tmp):
     return dict(path=still, clip=dict(path=seg, seconds=F.probe(str(seg))[0], id=c["id"]),
                 credit=broll.credit(c).removeprefix(broll.LABEL + ". "),
                 fx=0.5, fy=0.45, face=False, z=1.0, file="", name=c["id"], kind="footage", anchor_name=post.get("company") or post.get("person") or "",
-                footage=dict(id=c["id"], source=c["source"], page=c["page"], licence=c["licence"]))
+                footage=dict(id=c["id"], source=c["source"], page=c["page"], licence=c["licence"], desk=bool(c.get("desk"))))
 
 
 QUOTED = re.compile(r"[\"\u201c]([^\"\u201d]{20,140})[\"\u201d]")
@@ -759,6 +764,15 @@ def plan_beats(sentences, post, pics):
                 shots[0]["callout"] = c
                 figure_done = True
         out.append((text, shots))
+    if pics and pics[0].get("clip") and (pics[0].get("footage") or {}).get("desk"):
+        # the video desk's clip is the news (13 Dec 2026): it plays on every other beat from the first, each return playing on from where it
+        # left off, not once for the hook and then photographs. A card beat, and a beat that carries a callout, stay.
+        k = 0
+        for _, shots in out:
+            for sh in shots:
+                if k % 2 == 0 and sh["pic"] < n and not sh.get("callout"):
+                    sh["pic"] = 0
+                k += 1
     return out, cards
 
 
