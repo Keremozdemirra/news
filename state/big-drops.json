@@ -1,15 +1,4 @@
 {
- "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss": {
-  "at": "2026-12-12T01:46:38+00:00",
-  "first": "2026-12-12T00:36:31+00:00",
-  "headline": "Punch the monkey dies in Japanese zoo",
-  "why": "select: skip topic 'dies'",
-  "newsrooms": 4,
-  "score": 8.77,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates": {
   "at": "2026-12-12T18:51:18+00:00",
   "first": "2026-12-12T10:56:30+00:00",
@@ -55,23 +44,23 @@
   "company": ""
  },
  "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html": {
-  "at": "2026-12-13T01:31:38+00:00",
+  "at": "2026-12-13T02:06:03+00:00",
   "first": "2026-12-12T23:06:12+00:00",
   "headline": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
   "why": "select: skip topic 'Kill at Least 11'",
   "newsrooms": 4,
-  "score": 8.81,
+  "score": 8.74,
   "dek": "",
   "person": "",
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area": {
-  "at": "2026-12-13T01:31:38+00:00",
+  "at": "2026-12-13T02:06:03+00:00",
   "first": "2026-12-13T01:31:38+00:00",
   "headline": "Huge blast at Serbian explosives factory kills at least 11 people",
   "why": "select: skip topic 'kills at least 11'",
   "newsrooms": 4,
-  "score": 9.61,
+  "score": 9.51,
   "dek": "",
   "person": "",
   "company": ""
