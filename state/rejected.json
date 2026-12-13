@@ -4,26 +4,6 @@
   "n": 4,
   "why": "not relevant to the audience"
  },
- "https://www.theguardian.com/sport/2026/dec/12/us-luge-bobsled-world-cup-four-golds-pyeongchang-igls": {
-  "at": "2026-12-12T20:42:01+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/nfl-week-14-anytime-td-best-bets-anthony-richardson-josh-allen/": {
-  "at": "2026-12-12T20:42:01+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bbc.co.uk/sport/cricket/articles/cw3dg3zr1j8go?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-12T21:17:47+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.espn.com/nfl/story/_/id/50734997/cornerback-scores-new-coverage-metrics-stats-positioning": {
-  "at": "2026-12-12T21:52:26+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss": {
   "at": "2026-12-13T03:51:38+00:00",
   "n": 3,
@@ -103,5 +83,10 @@
   "at": "2026-12-13T20:38:50+00:00",
   "n": 1,
   "why": "headline: numbers not in source ['30', '7'], dek: numbers not in source ['30', '7'], x_post: numbers not in source ['30'"
+ },
+ "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-bills-packers-nfl-week-14-sunday-night-football/": {
+  "at": "2026-12-13T22:38:40+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

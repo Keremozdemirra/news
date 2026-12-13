@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T05:31:53+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T06:05:07+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T06:06:27+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T22:37:55+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T22:38:15+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
-   "headline": "Benchmark Treasuries head for a third day of gains",
-   "claim": "H",
-   "text": "Benchmark Treasuries head for a third day of gains",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T07:14:57+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
-   "headline": "Australia's Albanese to meet AI CEOs over an attack attempt every six minutes",
-   "claim": "C",
-   "text": "Albanese to meet AI CEOs over cyberattack surge",
-   "why": "adds 'surge', which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T07:53:17+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/se-asia/malaysia-says-us-blacklisted-msfusion-has-no-approval-to-operate-data-centres",
    "headline": "Malaysia says US-blacklisted MSFusion lacks approval to run data centers",
@@ -3773,6 +3756,22 @@
    "why": "Adds Jackson scoring three, which the headline does not say.",
    "verdict": "cover dropped",
    "at": "2026-12-13T22:03:30+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day in office",
+   "claim": "H",
+   "text": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day in office",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T22:37:55+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/dbs-ocbc-and-uob-shares-face-test-with-fed-rate-hike-deposit-competition",
+   "headline": "Fed rate hike and deposit competition test DBS, OCBC and UOB shares",
+   "claim": "H",
+   "text": "Fed rate hike and deposit competition test DBS, OCBC and UOB shares",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T22:37:55+00:00"
   }
  ]
 }
