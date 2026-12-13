@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T13:12:00+00:00",
-   "url": "https://www.techmeme.com/261211/p9#a261211p9",
-   "urls": [
-    "https://www.channelnewsasia.com/business/europeans-split-teslas-self-driving-tech-eu-vote-nears-6709951",
-    "https://www.techmeme.com/261211/p9#a261211p9"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-11T13:12:00+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-brief-12-11-2026-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-brief-12-11-2026-video"
-   ],
-   "facts": 1
-  },
-  {
    "at": "2026-12-11T14:26:27+00:00",
    "url": "https://www.theglobeandmail.com/business/article-amazon-bans-off-duty-worker-gatherings-to-thwart-union-drive-unifor/",
    "urls": [

@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-10T20:40:49+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-10T21:14:51+00:00",
    "checked": 4,
    "held": 3,
@@ -1199,27 +1193,15 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T13:22:06+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/pyongyang-warns-us-south-korea-will-pay-dearly-for-calls-to-drop-nuclear-programme",
-   "headline": "North Korea says US and South Korea 'will pay dearly' over denuclearization",
-   "claim": "H",
-   "text": "The warning from Pyongyang's foreign ministry followed two straight days of ballistic missile launches and called the disarmament demands a hostile act.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T00:13:53+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/rbnz-urges-new-zealanders-have-second-bank-account-amid-cyber-disruption-risks-6709051",
-   "headline": "Reserve Bank of New Zealand urges customers to consider a second lender",
-   "claim": "H",
-   "text": "New Zealand's central bank says a backup bank relationship could protect people if a cyber attack or similar disruption hits their main lender.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T00:13:53+00:00"
-  },
   {
    "url": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
    "headline": "HM Treasury approves £570m for Palantir's NHS data platform contract",
@@ -3769,6 +3751,23 @@
    "text": "Nearly 1 in 3 South Korean workers fear job cuts within a year",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-13T12:42:26+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10967964",
+   "headline": "32.8% of South Korean workers see job cut risk within a year",
+   "claim": "C",
+   "text": "32.8% of South Korean workers see job cut risk",
+   "why": "drops 'within a year' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-13T13:22:06+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html",
+   "headline": "Google may have paused work with data labeler Mercor",
+   "claim": "H",
+   "text": "Google may have paused work with data labeler Mercor",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T13:22:06+00:00"
   }
  ]
 }
