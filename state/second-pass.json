@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T04:16:38+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T04:54:40+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T04:55:43+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,42 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T21:28:06+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T21:29:00+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
-   "headline": "Benchmark Treasuries head for a third day of gains",
-   "claim": "C",
-   "text": "Treasuries head for a third day of gains",
-   "why": "drops 'Benchmark' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T06:39:59+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/malaysia-says-us-blacklisted-msfusion-has-no-approval-to-operate-data-centres",
-   "headline": "Malaysia says US-blacklisted MSFusion has no approval for data centers",
-   "claim": "H",
-   "text": "Malaysia says US-blacklisted MSFusion has no approval for data centers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T06:39:59+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "headline": "Oil prices fall on political shifts in US and Israel",
-   "claim": "H",
-   "text": "Oil prices fall on political shifts in US and Israel",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T06:39:59+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
-   "headline": "Benchmark Treasuries head for a third day of gains",
-   "claim": "H",
-   "text": "Benchmark Treasuries head for a third day of gains",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T06:39:59+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
    "headline": "Paul George says an NBA Cup win for Brad Stevens would be special",
@@ -3769,6 +3736,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-13T20:38:06+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss",
+   "headline": "Lisnard draws 15,000 people to his first presidential rally in Lyon",
+   "claim": "W",
+   "text": "Right-leaning French voters have another candidate drawing large crowds ahead of next spring's election.",
+   "why": "Sources don't say other candidates draw crowds; 'another' is added.",
+   "verdict": "line dropped",
+   "at": "2026-12-13T21:28:06+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day as PM",
+   "claim": "H",
+   "text": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day as PM",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T21:28:06+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss",
+   "headline": "Lisnard draws 15,000 people to his first presidential rally in Lyon",
+   "claim": "H",
+   "text": "Lisnard draws 15,000 people to his first presidential rally in Lyon",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T21:28:06+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches",
+   "headline": "Lions safety Chuck Clark is ejected",
+   "claim": "S1",
+   "text": "Clark threw the punch during a timeout in the second quarter.",
+   "why": "Source says he lost his mind during timeout, not that the punch was then",
+   "verdict": "line dropped",
+   "at": "2026-12-13T21:29:00+00:00"
   }
  ]
 }

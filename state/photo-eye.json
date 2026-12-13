@@ -2567,6 +2567,12 @@
    "why": "U.S. Capitol east front, the institution's own building; Congress is central to the story.",
    "file": "U.S. Capitol east front in 2020.jpg",
    "at": "2026-12-13T21:13:35+00:00"
+  },
+  "297a6e07208840045a1a": {
+   "ok": true,
+   "why": "Official portrait of Andy Burnham, the named subject, in suit and glasses against grey backdrop.",
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped).jpg",
+   "at": "2026-12-13T21:28:22+00:00"
   }
  },
  "days": {
@@ -2586,7 +2592,7 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 75,
+   "calls": 76,
    "refused": 28,
    "error": 0
   }
