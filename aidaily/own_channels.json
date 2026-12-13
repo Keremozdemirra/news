@@ -233,13 +233,16 @@
    "label": "Israel Defense Forces",
    "aliases": [
     "IDF",
-    "Israel Defense Forces"
+    "Israel Defense Forces",
+    "Israeli military",
+    "Israel's military"
    ],
    "telegram": "idf_telegram",
-   "confirmed": false,
-   "checked": "2026-12-12",
+   "confirmed": true,
+   "checked": "2026-12-13",
    "page": "https://t.me/s/idf_telegram",
-   "note": "preview serves some MP4s; officialness not confirmed from the institution's own site (its site answered 403 or carried no link), so unused until a person confirms"
+   "note": "Telegram verification badge shown on the t.me/s/idf_telegram preview (read 2026-12-13); the channel's own description is titled \"IDF - the official channel\" (Hebrew); preview serves MP4s",
+   "verified": true
   },
   {
    "label": "Israel Ministry of Foreign Affairs",
@@ -249,9 +252,9 @@
    ],
    "telegram": "IsraelMFA",
    "confirmed": false,
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "page": "https://t.me/s/IsraelMFA",
-   "note": "preview serves some MP4s; officialness not confirmed from the institution's own site (its site answered 403 or carried no link), so unused until a person confirms"
+   "note": "verified and official, but its last post is from 2021-06-29 (read 2026-12-13): nothing to give, kept unconfirmed"
   },
   {
    "label": "Volodymyr Zelensky",
@@ -260,10 +263,11 @@
     "Zelenskiy"
    ],
    "telegram": "V_Zelenskiy_official",
-   "confirmed": false,
-   "checked": "2026-12-12",
+   "confirmed": true,
+   "checked": "2026-12-13",
    "page": "https://t.me/s/V_Zelenskiy_official",
-   "note": "preview serves some MP4s; officialness not confirmed from the institution's own site (its site answered 403 or carried no link), so unused until a person confirms"
+   "note": "Telegram verification badge shown on the t.me/s/V_Zelenskiy_official preview (read 2026-12-13); the channel's own description reads \"The official channel of the President of Ukraine\"; preview serves MP4s for smaller videos",
+   "verified": true
   },
   {
    "label": "UN Environment Programme",
@@ -1518,6 +1522,164 @@
    "checked": "2026-12-13",
    "page": "https://www.rada.gov.ua",
    "note": "the parliament's own site links to t.me/verkhovnaradaukrainy (read 2026-12-13); no video in the preview on that day"
+  },
+  {
+   "label": "Israel Defense Forces (English)",
+   "aliases": [
+    "IDF",
+    "Israel Defense Forces",
+    "Israeli military"
+   ],
+   "telegram": "IDFofficial",
+   "confirmed": true,
+   "verified": true,
+   "checked": "2026-12-13",
+   "page": "https://t.me/s/IDFofficial",
+   "note": "Telegram verification badge shown on the t.me/s/IDFofficial preview (read 2026-12-13); the channel's own description reads \"Official Telegram channel of the Israel Defense Forces\" and links idf.il/en"
+  },
+  {
+   "label": "State of Israel (foreign ministry, English)",
+   "aliases": [
+    "Israeli foreign ministry",
+    "Israel's foreign ministry"
+   ],
+   "telegram": "StateofIsraelOfficial",
+   "confirmed": true,
+   "verified": true,
+   "checked": "2026-12-13",
+   "page": "https://t.me/s/StateofIsraelOfficial",
+   "note": "Telegram verification badge on the t.me/s/StateofIsraelOfficial preview (read 2026-12-13); the Israel Ministry of Foreign Affairs' own Farsi channel (t.me/IsraelinFarsi) names it as its English channel. Its posts must be the ministry's, so a clip is judged on its frames"
+  },
+  {
+   "label": "Ministry of Defence of Ukraine",
+   "aliases": [
+    "Ukraine's Defense Ministry",
+    "Ukrainian Defense Ministry",
+    "Ukraine's defence ministry",
+    "Ukrainian defence ministry",
+    "Ukraine's Ministry of Defense"
+   ],
+   "telegram": "ministry_of_defense_ua",
+   "confirmed": true,
+   "verified": true,
+   "checked": "2026-12-13",
+   "page": "https://t.me/s/ministry_of_defense_ua",
+   "note": "Telegram verification badge shown on the t.me/s/ministry_of_defense_ua preview (read 2026-12-13); the channel's own description lists mod.gov.ua and army.gov.ua as its sites; mod.gov.ua is script-rendered, so no link back could be read"
+  },
+  {
+   "label": "General Staff of the Armed Forces of Ukraine",
+   "aliases": [
+    "Ukraine's General Staff",
+    "Ukrainian General Staff",
+    "General Staff of Ukraine"
+   ],
+   "telegram": "GeneralStaffZSU",
+   "confirmed": true,
+   "verified": true,
+   "checked": "2026-12-13",
+   "page": "https://t.me/s/GeneralStaffZSU",
+   "note": "Telegram verification badge shown on the t.me/s/GeneralStaffZSU preview (read 2026-12-13); the channel's own description reads \"Our official pages\" (Facebook GeneralStaff.ua, X GeneralStaffUA)"
+  },
+  {
+   "label": "Unmanned Systems Forces of Ukraine",
+   "aliases": [
+    "Unmanned Systems Forces",
+    "Ukraine's drone forces",
+    "Ukrainian drone forces"
+   ],
+   "telegram": "usf_army",
+   "confirmed": true,
+   "checked": "2026-12-13",
+   "page": "https://usforces.army",
+   "note": "the Forces' own site usforces.army links to t.me/usf_army (read 2026-12-13); the channel's description reads \"Official channel of the Unmanned Systems Forces\""
+  },
+  {
+   "label": "Ministry of Foreign Affairs of Ukraine",
+   "aliases": [
+    "Ukraine's foreign ministry",
+    "Ukrainian foreign ministry",
+    "Ukraine's Foreign Ministry",
+    "Sybiha"
+   ],
+   "telegram": "ukraine_mfa",
+   "confirmed": true,
+   "verified": true,
+   "checked": "2026-12-13",
+   "page": "https://t.me/s/ukraine_mfa",
+   "note": "Telegram verification badge shown on the t.me/s/ukraine_mfa preview (read 2026-12-13); the channel's own description reads \"Ministry of Foreign Affairs of Ukraine, official channel\""
+  },
+  {
+   "label": "State Emergency Service of Ukraine",
+   "aliases": [
+    "Ukraine's State Emergency Service",
+    "Ukrainian rescuers"
+   ],
+   "telegram": "dsns_telegram",
+   "confirmed": true,
+   "verified": true,
+   "checked": "2026-12-13",
+   "page": "https://t.me/s/dsns_telegram",
+   "note": "Telegram verification badge shown on the t.me/s/dsns_telegram preview (read 2026-12-13); the channel's own description describes the service's own work"
+  },
+  {
+   "label": "Ministry of Defence of the Russian Federation",
+   "aliases": [
+    "Russian Defense Ministry",
+    "Russia's Defense Ministry",
+    "Russian Defence Ministry",
+    "Russia's Defence Ministry",
+    "Russian Ministry of Defense"
+   ],
+   "telegram": "mod_russia",
+   "confirmed": true,
+   "verified": true,
+   "checked": "2026-12-13",
+   "page": "https://t.me/s/mod_russia",
+   "note": "Telegram verification badge shown on the t.me/s/mod_russia preview (read 2026-12-13); the channel's own description reads \"Official channel of the Russian Ministry of Defence\" and links its English and French channels"
+  },
+  {
+   "label": "Ministry of Defence of the Russian Federation (English)",
+   "aliases": [
+    "Russian Defense Ministry",
+    "Russia's Defense Ministry",
+    "Russian Defence Ministry",
+    "Russia's Defence Ministry",
+    "Russian Ministry of Defense"
+   ],
+   "telegram": "mod_russia_en",
+   "confirmed": true,
+   "verified": true,
+   "checked": "2026-12-13",
+   "page": "https://t.me/s/mod_russia_en",
+   "note": "Telegram verification badge shown on the t.me/s/mod_russia_en preview (read 2026-12-13); the channel's own description reads \"Ministry of Defence of the Russian Federation\" and links mod_russia"
+  },
+  {
+   "label": "Ministry of Foreign Affairs of Russia",
+   "aliases": [
+    "Russian Foreign Ministry",
+    "Russia's Foreign Ministry",
+    "Lavrov",
+    "Zakharova"
+   ],
+   "telegram": "MID_Russia",
+   "confirmed": true,
+   "verified": true,
+   "checked": "2026-12-13",
+   "page": "https://t.me/s/MID_Russia",
+   "note": "Telegram verification badge shown on the t.me/s/MID_Russia preview (read 2026-12-13); the channel's own description reads \"Official news channel of the Russian MFA\" and links mid.ru"
+  },
+  {
+   "label": "Kremlin (Telegram)",
+   "aliases": [
+    "Kremlin",
+    "Putin"
+   ],
+   "telegram": "news_kremlin",
+   "confirmed": true,
+   "verified": true,
+   "checked": "2026-12-13",
+   "page": "http://kremlin.ru/",
+   "note": "the Kremlin's own site kremlin.ru links to t.me/news_kremlin (read 2026-12-13); Telegram verification badge on the preview"
   }
  ]
 }

@@ -131,13 +131,38 @@ class Telegram(unittest.TestCase):
         self.assertEqual((c["url"], c["page"]), ("https://cdn.example/v.mp4?token=a&b=1", "https://t.me/idf_telegram/7"))
 
 
+class TelegramRegistry(unittest.TestCase):
+    def entries(self):
+        import json
+        return [e for e in json.loads(F.OWN_FILE.read_text())["entries"] if e.get("telegram")]
+
+    def test_every_confirmed_channel_has_a_proof_and_a_date(self):
+        for e in self.entries():
+            if e.get("confirmed"):
+                self.assertRegex(e["checked"], r"^\d{4}-\d{2}-\d{2}$")
+                self.assertTrue(e["note"] and e["aliases"], e)
+
+    def test_no_channel_is_listed_twice_under_one_name(self):
+        names = [e["telegram"].lower() for e in self.entries()]
+        self.assertEqual(len(names), len(set(names)))
+
+    def test_a_story_naming_an_added_ministry_finds_its_channel(self):
+        found = {e["telegram"] for e in F.own_entries(post("Russian Defense Ministry says forces took a village"))}
+        self.assertTrue({"mod_russia", "mod_russia_en"} <= found)
+
+
 class Plumbing(unittest.TestCase):
     def test_registry_entries_are_hand_checked(self):
         import json
         for e in json.loads(F.OWN_FILE.read_text())["entries"]:
-            self.assertTrue(e["page"].startswith("https://") and e["checked"] and e["aliases"] and e["label"], e)
-            # a channel counts only when the institution's own site links it, and that site is the recorded page
-            self.assertTrue(e.get("bluesky") or (e.get("telegram") and (e.get("confirmed") is False or (e["confirmed"] is True and "t.me" not in e["page"]))), e)
+            self.assertTrue(e["page"].startswith(("https://", "http://kremlin.ru")) and  # kremlin.ru answered over http only (13 Dec 2026)
+                             e["checked"] and e["aliases"] and e["label"], e)
+            # a channel counts only when the institution's own site links it (that site is the recorded page) or Telegram itself
+            # marks it verified (the badge on the t.me/s preview is the recorded page)
+            if e.get("telegram") and e.get("confirmed"):
+                self.assertTrue("t.me" not in e["page"] or (e.get("verified") is True and e["page"] == f"https://t.me/s/{e['telegram']}"), e)
+            else:
+                self.assertTrue(e.get("bluesky") or (e.get("telegram") and e.get("confirmed") is False), e)
 
     def test_dvids_search_falls_back_to_curl_when_python_has_no_ca_file(self):
         with mock.patch("urllib.request.urlopen", side_effect=OSError("CERTIFICATE_VERIFY_FAILED")), \

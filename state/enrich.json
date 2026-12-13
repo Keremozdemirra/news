@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T18:41:37+00:00",
-   "url": "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-11T18:41:37+00:00",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
-   "urls": [
-    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-11T19:51:42+00:00",
    "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
    "urls": [
@@ -263,6 +247,46 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-13T18:46:31+00:00",
+   "url": "https://www.theguardian.com/us-news/2026/dec/13/nvidia-scandal-howard-lutnick",
+   "urls": [
+    "https://www.npr.org/2026/12/13/nx-s1-6071941/former-commerce-secretary-says-u-s-is-risking-its-ai-lead-over-nvidia",
+    "https://www.theguardian.com/us-news/2026/dec/13/nvidia-scandal-howard-lutnick"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-13T18:46:31+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Microsoft reported revenue of $92.28 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $77.67 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000789019 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 92279000000; year earlier 2025-07-01 to 2025-09-30 val 77673000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Microsoft reported net income of $36.63 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $27.75 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0000789019 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 36629000000; year earlier 2025-07-01 to 2025-09-30 val 27747000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }
