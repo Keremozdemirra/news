@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T06:41:14+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T07:14:57+00:00",
-   "checked": 5,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T07:15:19+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,34 +1187,21 @@
    "checked": 3,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T23:48:38+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T23:50:22+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury",
-   "headline": "Patrick Mahomes has been sacked a league-low 14 times in 2026",
-   "claim": "C",
-   "text": "Mahomes has been sacked a league-low 14 times",
-   "why": "drops 'in 2026' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T07:53:50+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
-   "headline": "Australia's prime minister to meet AI CEOs over cyberattack surge",
-   "claim": "H",
-   "text": "Australia's prime minister to meet AI CEOs over cyberattack surge",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T08:29:34+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/malaysia-says-us-blacklisted-msfusion-has-no-approval-to-operate-data-centres",
-   "headline": "Malaysia says US-blacklisted MSFusion lacks approval to run data centers",
-   "claim": "H",
-   "text": "Malaysia says US-blacklisted MSFusion lacks approval to run data centers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T08:29:34+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss",
    "headline": "Taiwan and South Korea lead Asian sell-off, benchmarks down 5.3%",
@@ -3771,6 +3746,32 @@
    "text": "Burnham says he met City before the Premier League open letter",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-13T23:14:13+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
+   "headline": "US stock futures rise",
+   "claim": "C",
+   "text": "Stock futures rise as tech looks to extend rebound",
+   "why": "adds tech rebound claim absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-13T23:48:38+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/dbs-ocbc-and-uob-shares-face-test-with-fed-rate-hike-deposit-competition",
+   "headline": "DBS, OCBC and UOB shares face test with Fed rate hike",
+   "claim": "H",
+   "text": "DBS, OCBC and UOB shares face test with Fed rate hike",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-13T23:48:38+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks",
+   "headline": "Australia's Albanese tells AI executives humans must control AI",
+   "claim": "H",
+   "text": "He made the point in talks on Sunday as a wave of cyberattacks hit major Australian companies.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-13T23:48:38+00:00"
   }
  ]
 }

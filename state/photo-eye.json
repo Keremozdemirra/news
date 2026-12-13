@@ -2603,6 +2603,30 @@
    "why": "Formal portrait of a man in glasses and suit, titled as official portrait of Andy Burnham, the story's subject.",
    "file": "Official portrait of Andy Burnham MP 2026 (cropped).jpg",
    "at": "2026-12-13T23:12:48+00:00"
+  },
+  "5cebc8bd084da563aada": {
+   "ok": true,
+   "why": "Aerial view of a data center roof with cooling units, the very subject of the story.",
+   "file": "Data center roof.jpg",
+   "at": "2026-12-13T23:48:42+00:00"
+  },
+  "ab2b030a74cd274ba038": {
+   "ok": true,
+   "why": "Formal portrait of a suited man at a desk; file title identifies Anthony Albanese, the story's subject.",
+   "file": "Anthony Albanese portrait (re-crop).jpg",
+   "at": "2026-12-13T23:48:57+00:00"
+  },
+  "3ab6c69ed1868df241d0": {
+   "ok": true,
+   "why": "Arsenal dressing room at Emirates Stadium, shirts hanging under 'We are the Arsenal' banner",
+   "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+   "at": "2026-12-13T23:50:35+00:00"
+  },
+  "c2e6e64655726404306b": {
+   "ok": true,
+   "why": "Candid portrait of man in cap and headphones, labelled as Mateta; foreground person only partial.",
+   "file": "Jean-Philippe Mateta (cropped).jpg",
+   "at": "2026-12-13T23:50:41+00:00"
   }
  },
  "days": {
@@ -2622,7 +2646,7 @@
    "error": 0
   },
   "2026-12-13": {
-   "calls": 81,
+   "calls": 85,
    "refused": 29,
    "error": 0
   }
