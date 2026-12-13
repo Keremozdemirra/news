@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-13-1628-2",
+ "batch": "2026-12-13-1628",
+ "n": 2,
+ "created": "2026-12-13T16:30:04+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Vance says the era of globalism is over ahead of Miami G20\n\nG20, JD Vance · Politics\n\nUS Vice President JD Vance told a Business Roundtable gathering in Miami on Saturday that globalization's time has passed. Uncertainty surrounds US energy investments in Venezuela under the Trump administration's strategy toward Venezuela and Cuba.\n\nEarlier on BoardRead: BoardRead's 5th report on G20 in seven days. On 13 Dec: Xi leaves Beijing for the G20 summit in Miami.\n\nReported by Bloomberg; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-13-1628-2\n\n#g20 #jdvance #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-13/vance-s-globalism-remarks-set-tone-for-g20-summit-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-13/vance-s-globalism-remarks-set-tone-for-g20-summit-video",
+  "https://www.scmp.com/news/us/politics/article/3377859/globalism-over-vance-says-vice-president-sets-tone-us-hosting-g20"
+ ],
+ "headlines": [
+  "Vance says the era of globalism is over ahead of Miami G20"
+ ],
+ "cover": "Vance says the era of globalism is over",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Undated Portrait of JD Vance.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Undated Portrait of JD Vance.jpg",
+ "score": 8.044,
+ "figure": "",
+ "company": "G20",
+ "ticker": null,
+ "person": "JD Vance",
+ "person_role": "American politician, US Vice President",
+ "image_query": "Miami skyline",
+ "orgs": [
+  "Business Roundtable",
+  "G20"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "US Vice President JD Vance told a Business Roundtable gathering in Miami on Saturday that globalization's time has passed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Uncertainty surrounds US energy investments in Venezuela under the Trump administration's strategy toward Venezuela and Cuba.",
+ "supported": "a089f618fb68",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-13T01:55:43+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-13T15:40:17+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-13-0503-1/",
+  "ref": "2026-12-13-0503-1",
+  "text": "BoardRead's 5th report on G20 in seven days. On 13 Dec: Xi leaves Beijing for the G20 summit in Miami."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-13/vance-s-globalism-remarks-set-tone-for-g20-summit-video",
+  "https://www.scmp.com/news/us/politics/article/3377859/globalism-over-vance-says-vice-president-sets-tone-us-hosting-g20"
+ ],
+ "credit": "Photo: GOP, Public domain, via Wikimedia Commons",
+ "credit_file": "Undated Portrait of JD Vance.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "GOP",
+  "licence": "Public domain",
+  "file": "Undated Portrait of JD Vance.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Undated_Portrait_of_JD_Vance.jpg",
+  "title": "Undated Portrait of JD Vance",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-13T16:30:05+00:00",
+ "story": ""
+}

@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-13-1628-1",
+ "batch": "2026-12-13-1628",
+ "n": 1,
+ "created": "2026-12-13T16:29:34+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 18% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "footage",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Man City's appeal over 114 Premier League breaches starts Monday\n\nPremier League · Business\n\nUnder standard directions, the hearing can run for five days at most. A ruling would then follow within 30 days.\n\nReported by BusinessDay Nigeria; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-13-1628-1\n\nSend this on if you follow Premier League club finances.\n\n#premierleague #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://businessday.ng/sports/article/man-city-appeal-against-114-premier-league-breaches-begins-monday/"
+ ],
+ "links": [
+  "https://businessday.ng/sports/article/man-city-appeal-against-114-premier-league-breaches-begins-monday/",
+  "https://www.aljazeera.com/sports/2026/12/13/man-citys-appeal-over-breaches-of-financial-rules-to-begin-on-monday?traffic_source=rss"
+ ],
+ "headlines": [
+  "Man City's appeal over 114 Premier League breaches starts Monday"
+ ],
+ "cover": "Man City appeal over 114 breaches starts Monday",
+ "share_for": "if you follow Premier League club finances",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.499,
+ "figure": "",
+ "company": "Premier League",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Etihad Stadium",
+ "orgs": [
+  "Manchester City",
+  "Premier League"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "An independent commission found the club broke the league's financial rules, and the hearing opens this week.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Under standard directions, the hearing can run for five days at most. A ruling would then follow within 30 days.",
+ "supported": "a3ce66a2bbba",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BusinessDay Nigeria",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-13T15:05:12+00:00"
+  ],
+  [
+   "BusinessDay Nigeria",
+   "2026-12-13T15:23:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 23,
+    "s": "114",
+    "quote": "Man City appeal against 114 Premier League breaches begins Monday.",
+    "outlet": "BusinessDay Nigeria",
+    "url": "https://businessday.ng/sports/article/man-city-appeal-against-114-premier-league-breaches-begins-monday/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 104,
+    "s": "30",
+    "quote": "… no more than five days with a decision coming within 30 days.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/sports/2026/12/13/man-citys-appeal-over-breaches-of-financial-rules-to-begin-on-monday?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://businessday.ng/sports/article/man-city-appeal-against-114-premier-league-breaches-begins-monday/",
+  "https://www.aljazeera.com/sports/2026/12/13/man-citys-appeal-over-breaches-of-financial-rules-to-begin-on-monday?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "video_held": [
+  "photo licence does not allow an edited video"
+ ],
+ "status": "held",
+ "publish_after": "2026-12-13T16:23:54+00:00",
+ "story": "",
+ "held": [
+  "no visual: the cover shows no picture"
+ ],
+ "reaudits": 1
+}
