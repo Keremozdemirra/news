@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-13-0052-1",
+ "batch": "2026-12-13-0052",
+ "n": 1,
+ "created": "2026-12-13T00:52:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "JD Vance wants companies to give workers stock\n\nJD Vance · Politics\n\nVance warns against socialism and says executives should not be the only ones who get stock. Vance says ownership should go to workers on the line, at the counter and driving the trucks.\n\nReported by Fortune.\nFull article and sources: boardread.news/s/2026-12-13-0052-1\n\n#jdvance #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://fortune.com/2026/12/12/jd-vance-socialism-wealth-wages-workers-ownership-stakes-stock-trump-accounts/"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/12/jd-vance-socialism-wealth-wages-workers-ownership-stakes-stock-trump-accounts/",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTlUzR2Rfdkh2UWRlUGFmYTAyRzE5NHd1MExuNWdGazVGTy1FMHVzVV9QTVluaGxTWTAyMU9IRm1kcXA5cFJtdG43aGRYMU1QQ3JEd3BVTHhQSVNqU19iRC1qV3laS0E0TjdVaVkyc3BwZ2tueTUxZVJFckVTdjBMS0poSUdHMzhoSUl2Um5lMlZTOE5BYVFF?oc=5"
+ ],
+ "headlines": [
+  "JD Vance wants companies to give workers stock"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Politics",
+ "photo_file": "Undated Portrait of JD Vance (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Undated Portrait of JD Vance (cropped).jpg",
+ "score": 8.441,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "JD Vance",
+ "person_role": "American politician, Vice President of the United States",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Vance warns against socialism and says executives should not be the only ones who get stock.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Vance says ownership should go to workers on the line, at the counter and driving the trucks.",
+ "supported": "8e8673756869",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Fortune"
+ ],
+ "coverage": [
+  [
+   "Fortune",
+   "2026-12-12T23:39:00+00:00"
+  ],
+  [
+   "WSJ",
+   "2026-12-13T00:41:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://fortune.com/2026/12/12/jd-vance-socialism-wealth-wages-workers-ownership-stakes-stock-trump-accounts/"
+ ],
+ "credit": "Photo: GOP, Public domain, via Wikimedia Commons",
+ "credit_file": "Undated Portrait of JD Vance (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "GOP",
+  "licence": "Public domain",
+  "file": "Undated Portrait of JD Vance (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Undated_Portrait_of_JD_Vance_%28cropped%29.jpg",
+  "title": "Undated Portrait of JD Vance (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-13T00:52:23+00:00",
+ "story": ""
+}

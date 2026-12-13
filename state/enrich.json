@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T00:12:13+00:00",
-   "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-    "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-11T01:17:14+00:00",
    "url": "https://www.koreaherald.com/article/10966434",
    "urls": [
