@@ -3,28 +3,14 @@
  "batch": "2026-12-10-0027",
  "n": 3,
  "created": "2026-12-10T00:28:21+00:00",
- "layout": "photo",
- "photos": [
-  {
-   "file": "Capitol Carillonneur (14115208616).jpg",
-   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "USCapitol",
-    "licence": "Public domain",
-    "file": "Capitol Carillonneur (14115208616).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Carillonneur_%2814115208616%29.jpg",
-    "title": "Capitol Carillonneur (14115208616)",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "layout": "type",
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 9,
- "render_version": 6,
+ "render_version": 7,
  "tier": "web",
- "visual": "photo+",
+ "visual": "none",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -46,10 +32,10 @@
   "policy"
  ],
  "topic": "Politics",
- "photo_file": "Capitol Carillonneur (14115208616).jpg",
- "photo_kind": "place",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "Capitol Carillonneur (14115208616).jpg",
+ "photo_alt_file": "",
  "score": 9.493,
  "figure": "",
  "company": "",
@@ -90,27 +76,15 @@
   "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations",
   "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111"
  ],
- "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
- "credit_file": "Capitol Carillonneur (14115208616).jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "USCapitol",
-  "licence": "Public domain",
-  "file": "Capitol Carillonneur (14115208616).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Carillonneur_%2814115208616%29.jpg",
-  "title": "Capitol Carillonneur (14115208616)",
-  "source": "wikimedia-commons"
- },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "photo 'Capitol Carillonneur (14115208616).jpg' shows nothing the headline or dek names",
-  "photo could not be dropped: its card was not redrawn (visual gate on card: font not loaded: Libre Franklin)"
- ],
- "reaudits": 1,
+ "reaudits": 2,
  "reaudit_gate": 11,
  "photo_truth": {
-  "at": "2026-12-12T10:51:40+00:00",
+  "at": "2026-12-13T11:01:29+00:00",
   "files": {
    "Capitol Carillonneur (14115208616).jpg": {
     "file": "Capitol Carillonneur (14115208616).jpg",
@@ -120,9 +94,20 @@
     "licence": "Public domain",
     "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
     "sha1": "3b51e6884cfca32f3a182b37c889701a023f8485",
-    "checked_at": "2026-12-12T10:51:40+00:00"
+    "checked_at": "2026-12-13T11:01:29+00:00"
    }
   },
   "drawn_sha256": "1d387ccb3e058d4691dc4a41c07c30404206ce6465710fe729d94485a60b3b78"
- }
+ },
+ "photo_dropped": {
+  "file": "Capitol Carillonneur (14115208616).jpg",
+  "kind": "place",
+  "why": [
+   "photo 'Capitol Carillonneur (14115208616).jpg' shows nothing the headline or dek names"
+  ],
+  "at": "2026-12-13T11:01:37+00:00"
+ },
+ "reaudited": "2026-12-13T11:01:19+00:00",
+ "released_late": true,
+ "published": "2026-12-10T00:28:21+00:00"
 }
