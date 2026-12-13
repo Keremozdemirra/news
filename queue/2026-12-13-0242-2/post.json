@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-13-0242-2",
+ "batch": "2026-12-13-0242",
+ "n": 2,
+ "created": "2026-12-13T02:43:19+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+    "licence": "CC BY 2.5",
+    "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped_%28trimmed%29.jpg",
+    "title": "Donald Trump (29273256122) - Cropped (trimmed)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump to host Xi for dinner at his golf club during G20 in Miami\n\nG20, Donald Trump · Politics\n\nUS President Donald Trump will dine with Chinese President Xi Jinping on the G20 sidelines in Miami, with no major announcements expected. Anna Kelly, the White House principal deputy press secretary, said on Saturday: \"Just like at Shenzhen, we are not expecting any announcements from this event.\"\n\nEarlier on BoardRead: BoardRead's 3rd report on G20 in seven days. On 11 Dec: China says Xi will attend G20, gives no word on trade truce.\n\nReported by The Japan Times; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-13-0242-2\n\n#g20 #donaldtrump #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-xi-dinner-golf-club/"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-xi-dinner-golf-club/",
+  "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says"
+ ],
+ "headlines": [
+  "Trump to host Xi for dinner at his golf club during G20 in Miami"
+ ],
+ "cover": "Trump to host Xi dinner at his golf club",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "score": 8.02,
+ "figure": "",
+ "company": "G20",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American president, Republican, 47th US president",
+ "image_query": "golf course",
+ "orgs": [
+  "White House",
+  "G20"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "US President Donald Trump will dine with Chinese President Xi Jinping on the G20 sidelines in Miami, with no major announcements expected.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Anna Kelly, the White House principal deputy press secretary, said on Saturday: \"Just like at Shenzhen, we are not expecting any announcements from this event.\"",
+ "supported": "85fb89ddde41",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-12T16:24:59+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-13T01:46:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-11-1057-3/",
+  "ref": "2026-12-11-1057-3",
+  "text": "BoardRead's 3rd report on G20 in seven days. On 11 Dec: China says Xi will attend G20, gives no word on trade truce."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-xi-dinner-golf-club/",
+  "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says"
+ ],
+ "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+ "credit_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+  "licence": "CC BY 2.5",
+  "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped_%28trimmed%29.jpg",
+  "title": "Donald Trump (29273256122) - Cropped (trimmed)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-13T02:43:19+00:00",
+ "story": ""
+}
