@@ -600,5 +600,12 @@ class EveryWorkflowParses(unittest.TestCase):
             self.assertTrue(doc.get("name"), f.name)
 
 
+class LiveVerifyTicked(unittest.TestCase):
+    def test_the_live_check_starts_twice_an_hour_from_the_tick(self):
+        """12-13 Dec 2026: its own cron fired about twice a day."""
+        hits = [m for m in range(0, 60, 5) if "liveverify" in at(f"2026-12-13 10:{m:02d}", Fake())[1]]
+        self.assertEqual(len(hits), 2)
+
+
 if __name__ == "__main__":
     unittest.main()

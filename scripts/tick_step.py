@@ -171,6 +171,10 @@ class Tick:
         # the next videos' narrations (narrate.yml, a macOS runner too): twice an hour; a run still speaking is not interrupted
         if slot12 in (3, 9):
             self.start("narrate")
+        # the live check (liveverify.yml) twice an hour: its own cron fired about twice a day (12-13 Dec 2026), and the health
+        # page then reported it stale. Its own concurrency group, so a waiting desk run is never replaced
+        if slot12 in (1, 7):
+            self.start("liveverify")
         # once a night, in the first five-minute slot after 03:00 UTC: the browser checks on the site and the games
         # (webcheck.yml, full), which no push exercises when nothing changed
         if h == 3 and slot12 == 0:
