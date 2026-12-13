@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T02:31:11+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T03:04:39+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T03:07:28+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T19:26:52+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-13T19:27:52+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/investors-are-quietly-preparing-for-le-pen-presidency-in-france",
-   "headline": "Some investors prepare for a Le Pen presidency in France",
-   "claim": "H",
-   "text": "Her move to bring her party into the mainstream makes her look to some business leaders like a credible fix for France's economy.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T05:30:49+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/nvidia-chip-prices-jump-in-china-black-market-after-us-curbs",
    "headline": "Black-market prices for Nvidia chips in China jump after latest US curbs",
@@ -3766,6 +3757,15 @@
    "text": "Panthers lead Saints 7-0 early in NFL Week 14",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-13T18:50:17+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "headline": "Gaza strikes kill 10 Palestinians as Eisenkot begins as Israel's PM",
+   "claim": "W",
+   "text": "Palestinians in Gaza face continued strikes under the new government while most of the territory stays off limits.",
+   "why": "Sources report only first-day strikes; 'continued' and 'stays' are predictions.",
+   "verdict": "line dropped",
+   "at": "2026-12-13T19:26:52+00:00"
   }
  ]
 }
