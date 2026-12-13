@@ -67,18 +67,18 @@ def discover(post, now=None, log=None):
         if not c:
             return None
         url = {"nasa": lambda: F.nasa_files(c)[0][0], "commons": lambda: c["url"], "archive": lambda: F.archive_file(c),
-               "dvids": lambda: F.dvids_file(c)}.get(c["source"], lambda: c["url"])()  # ecav, bluesky, telegram carry their file in the candidate
+               "dvids": lambda: F.dvids_file(c), "kremlin": lambda: F.kremlin_file(c)}.get(c["source"], lambda: c["url"])()  # ecav, bluesky, telegram carry their file in the candidate
         if not url:
             return None
         dur, height = F.probe(url)
-        if not F.MIN_SECONDS + 2 <= dur <= F.MAX_SECONDS or height < 720:
+        if not F.MIN_SECONDS + 2 <= dur <= c.get("max_seconds", F.MAX_SECONDS) or height < 720:
             return None
         start = F.pick_start(url) if c["source"] == "nasa" else 0.0
         seconds = int(min(dur, start + 90))
         official = c["source"] in F.OFFICIAL  # officials at work on their government's own camera may be on screen
         if seconds - start < 8 or (not official and F.shows_people(url, start, min(seconds - start, 30))):
             return None
-        if c["source"] in ("bluesky", "telegram"):  # an official account may re-post TV; the clip is judged on its own stills
+        if c["source"] in ("bluesky", "telegram", "kremlin"):  # an official account (or a feed that carries a channel's bug) may re-post TV; the clip is judged on its own stills
             from . import videodesk
             tv, why = videodesk.broadcast_overlay(url, start, min(seconds - start, 30), c["source"])
             if tv:
@@ -104,12 +104,14 @@ def credit(clip):
     who = clip.get("author") or "unknown author"
     lic = clip["licence"]
     src = {"nasa": "NASA", "archive": "the Internet Archive", "dvids": "DVIDS", "ecav": "the European Commission Audiovisual Service",
-           "bluesky": "Bluesky", "telegram": "Telegram"}.get(clip["source"], "Wikimedia Commons")
+           "kremlin": "kremlin.ru", "bluesky": "Bluesky", "telegram": "Telegram"}.get(clip["source"], "Wikimedia Commons")
     event = clip.get("age") == "event"  # footage of the event itself is no "archive footage from before"
     label = "" if event else f"{LABEL}. "
     if clip["source"] in ("bluesky", "telegram"):
         return f"{label}Video: {who}, on {src}"
-    if lic.startswith("CC0"):
+    if clip["source"] == "kremlin":  # CC BY 4.0 asks for a reference to the source, the licence and a note of the change
+        tail = "Video: kremlin.ru, CC BY 4.0. Edited"
+    elif lic.startswith("CC0"):
         tail = f"Video: {who}, CC0, via {src}"
     elif lic.startswith("CC BY"):
         tail = f"Video: {who}, {lic}, via {src}. Edited"

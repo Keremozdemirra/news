@@ -43,7 +43,7 @@ THIRD_PARTY_RIGHTS = re.compile(r"courtesy|copyright|©|licensed|used with permi
 # a talking head or a meeting is not footage of an event, and it carries speaker likenesses we cannot clear
 NOT_BROLL = re.compile(r"news conference|briefing|press conference|hangout|live (?:\w+ )?(?:coverage|stream)|town hall|"
                        r"interview|podcast|trailer|promo|music|song|full replay|webcast", re.I)
-OFFICIAL = {"dvids", "ecav", "bluesky", "telegram"}  # a government's own footage: people on screen are officials at work, not likenesses to clear
+OFFICIAL = {"dvids", "ecav", "kremlin", "bluesky", "telegram"}  # a government's own footage: people on screen are officials at work, not likenesses to clear
 PROMO = re.compile(r"trailer|promo|music|song|podcast|full replay", re.I)
 # Commons "public domain" is the uploader's claim; we accept it only when the credit names a US federal author
 US_GOV = re.compile(r"\bNASA\b|NOAA|U\.?S\.? (?:Navy|Army|Air Force|Marine|Coast Guard|Department|Geological|Forest|"
@@ -399,6 +399,76 @@ def ecav_check(c):
     return out
 
 
+# ---- kremlin.ru: the Russian presidency's own videos, CC BY 4.0 ---------------------------------------------------------
+# Licence read 2026-12-13 on the site's footer (every page) and https://en.kremlin.ru/about/copyrights : "All content on this site is
+# licensed under Creative Commons Attribution 4.0 International." with the condition that "any reproduction or broadcasting of the
+# website's materials must contain a reference to the original source". The same page excludes photographs of RIA Novosti and TASS
+# "when such photographs are posted ... with an indication of the agency and author": a video credited to an agency is refused.
+# The owner approved the site's photos on 2 Dec 2026 (they come in through Commons under the same CC BY 4.0).
+# The site answers plain HTTP (its https address timed out from the desk's network on 13 Dec 2026), has no login and no bot wall, and its
+# robots.txt disallows only /search, so the site search is not used: the list /multimedia/video (newest first) is. The list gives
+# date (a day, no time of day), title and length; the item page holds the MP4 on static.kremlin.ru.
+KREMLIN = "http://en.kremlin.ru"
+KREMLIN_ALIASES = ["Putin", "Vladimir Putin", "Kremlin", "Russian President", "President of Russia"]
+KREMLIN_MAX_SECONDS = 2 * 3600  # its videos are whole meetings and speeches; one cut of 90 s is taken from the file
+KREMLIN_AGENCY = re.compile(r"\bTASS\b|RIA Novosti|Rossiya Segodnya|Sputnik|Channel One|Pervyy|Rossiya[- ]?(?:1|24)|VGTRK|\bRT\b|NTV|"
+                            r"Zvezda|Reuters|\bAP\b|AFP|Getty", re.I)
+_PAGES = {}
+
+
+def _page(url, ttl=600):
+    """A page read at most once in `ttl` seconds: match() runs per story and the list is the same for every one."""
+    import time
+    at, body = _PAGES.get(url, (0, None))
+    if body is None or time.time() - at > ttl:
+        body = _get_ua(url, UA).decode("utf-8", "replace")
+        _PAGES[url] = (time.time(), body)
+    return body
+
+
+def kremlin_list(pages=1):
+    """The newest videos on the site's list: [{id, title, page, date (noon UTC of the day), length}]. Newest first."""
+    import html as H
+    out = []
+    for n in range(1, pages + 1):
+        body = _page(f"{KREMLIN}/multimedia/video" + (f"/page/{n}" if n > 1 else ""))
+        for b in re.split(r'(?=<div class="media media_[a-z]+ media__video")', body)[1:]:
+            ref, when = re.search(r'href="(/events/[a-z/-]*?/(\d+)/videos)"', b), re.search(r'datetime="(\d{4}-\d\d-\d\d)"', b)
+            title = re.search(r'media__title[^>]*>\s*<a[^>]*>([^<]*)', b)
+            if not (ref and when and title):
+                continue
+            length = re.search(r"Video, ([^<]*)<", b)
+            out.append({"id": ref.group(2), "title": re.sub(r"\s+", " ", H.unescape(title.group(1))).strip(), "page": KREMLIN + ref.group(1),
+                        "date": datetime.fromisoformat(when.group(1)).replace(hour=12, tzinfo=timezone.utc), "length": length.group(1).strip() if length else ""})
+    return out
+
+
+def kremlin_candidates(post, now):
+    text = " ".join([post["headlines"][0], post.get("company") or "", post.get("person") or ""])
+    if not any(re.search(rf"(?<![A-Za-z]){re.escape(a)}(?![A-Za-z])", text, re.I) for a in KREMLIN_ALIASES):
+        return  # the site's own videos are the president's: only a story that names him or his office
+    for v in kremlin_list():
+        yield {"source": "kremlin", "id": v["id"], "title": v["title"], "desc": "", "date": min(v["date"], now), "creator": "kremlin.ru",
+               "licence": "CC BY 4.0", "page": v["page"], "own": True, "aliases": KREMLIN_ALIASES, "max_seconds": KREMLIN_MAX_SECONDS}
+
+
+def kremlin_check(c):
+    m = KREMLIN_AGENCY.search(c["title"])
+    return [f"agency or TV marker {m.group(0)!r}"] if m else []
+
+
+def kremlin_file(c):
+    """The MP4 on the item's page, or '' when the page does not carry the licence statement or credits an agency."""
+    html = _page(c["page"])
+    if "Creative Commons Attribution 4.0" not in html:
+        return ""
+    body = html[html.find('class="media__container'):] if 'class="media__container' in html else html
+    if KREMLIN_AGENCY.search(re.sub(r"<[^>]+>", " ", body[:6000])):
+        return ""
+    srcs = re.findall(r'<source[^>]+src="(http://static\.kremlin\.ru/media/[^"]+?\.mp4)"', html)
+    return next((u for u in srcs if "/video_high/" in u), srcs[0] if srcs else "")
+
+
 # ---- an account's own posts: Bluesky and Telegram -------------------------------------------------------------------
 # aidaily/own_channels.json is a hand-checked list: for each subject (an institution, a company, a leader) the account that IS the
 # subject, the page it was checked on and when. A story gets a clip from such an account only when the story names the subject and
@@ -485,15 +555,15 @@ def telegram_candidates(post, now):
 
 # ---- the match -------------------------------------------------------------------------------------------------
 
-def match(post, now=None, sources=("dvids", "ecav", "bluesky", "telegram", "nasa", "commons", "archive"), log=None):
+def match(post, now=None, sources=("dvids", "ecav", "kremlin", "bluesky", "telegram", "nasa", "commons", "archive"), log=None):
     """The best clip for a post, or None. Returns (candidate, rejected) where rejected is a list of
     (title, reason) for the log. Never raises on a network failure: no footage is a normal outcome."""
     now = now or datetime.now(timezone.utc)
     log = log if log is not None else []
     found = []
     gens = {"nasa": nasa_candidates, "commons": commons_candidates, "archive": archive_candidates, "dvids": dvids_candidates,
-            "ecav": ecav_candidates, "bluesky": bluesky_candidates, "telegram": telegram_candidates}
-    checks = {"nasa": nasa_check, "archive": archive_check, "dvids": dvids_check, "ecav": ecav_check, "bluesky": own_check, "telegram": own_check}
+            "ecav": ecav_candidates, "kremlin": kremlin_candidates, "bluesky": bluesky_candidates, "telegram": telegram_candidates}
+    checks = {"nasa": nasa_check, "archive": archive_check, "dvids": dvids_check, "ecav": ecav_check, "kremlin": kremlin_check, "bluesky": own_check, "telegram": own_check}
     for s in sources:
         try:
             cands = list(gens[s](post, now))
@@ -543,6 +613,8 @@ def credit(c):
         return f"Video: {re.sub(chr(32) + '+', chr(32), c['creator']).strip() or 'US federal agency'}, public domain, via the Internet Archive"
     if c["source"] == "ecav":
         return "Video: \u00a9 European Union, " + f"{c['date']:%Y}, CC BY 4.0, via the European Commission Audiovisual Service. Cropped and edited."
+    if c["source"] == "kremlin":  # CC BY 4.0: the source, the licence and a note that it was changed
+        return "Video: kremlin.ru, CC BY 4.0. Cropped and edited."
     if c["source"] in ("bluesky", "telegram"):
         return f"Video: {c['creator']}, on {c['source'].capitalize()}"
     who = re.sub(r"\s+", " ", c["creator"]).strip() or "unknown author"
@@ -591,7 +663,7 @@ def pick_start(path, scan=45):
 def overlay_meta(c):
     """What video.plan() needs to know about the clip: the on-screen label and credit, and the proof (source, licence, page)."""
     d = c["date"]
-    name = {"nasa": "NASA", "dvids": "DVIDS", "ecav": "EU", "bluesky": c.get("creator", "Official"), "telegram": c.get("creator", "Official")}.get(c["source"], "Commons")
+    name = {"nasa": "NASA", "dvids": "DVIDS", "ecav": "EU", "kremlin": "Kremlin", "bluesky": c.get("creator", "Official"), "telegram": c.get("creator", "Official")}.get(c["source"], "Commons")
     tag = f"Video · {name} · {d:%-d %b}" if c["age"] == "event" else f"Archive video · {d:%b %Y}"
     return {"tag": tag, "credit": credit(c), "source": c["source"], "licence": c["licence"], "page": c["page"], "id": c["id"]}
 

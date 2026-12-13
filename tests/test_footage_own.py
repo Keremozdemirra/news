@@ -1,7 +1,7 @@
 """Footage from official sources and from a subject's own accounts: everything offline, the network faked."""
 import subprocess
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from unittest import mock
 
 from aidaily import broll, footage as F
@@ -203,6 +203,89 @@ class TvReposters(unittest.TestCase):
         self.assertFalse([h for h in handles if h.endswith((".senate.gov", ".house.gov"))])
         self.assertIn("whitehouse-47.bsky.social", handles)
         self.assertFalse(F.own_entries({"headlines": ["Elizabeth Warren presses Lutnick on tariffs"]}))
+
+
+LIST = """<div class="entry-content lister-page">
+<div class="media media_wide media__video" data-id="81600" itemscope="itemscope"><div class="media__top"><a href="/events/president/news/81600/videos" class="media__linkread"></a>
+<h2 class="media__title" itemprop="name"><a
+   href="/events/president/news/81600/videos">Meeting with Prime Minister of\xa0India Narendra Modi</a></h2>
+<div class="media__meta"><time class="media__published" datetime="2026-12-12" itemprop="datePublished">December 12, 2026</time><div class="media__data"><i class="icon_play"></i> Video, 12 mins</div></div></div></div>
+<div class="media media_narrow media__video" data-id="81601"><div class="media__top"><a href="/events/president/news/81601/videos" class="media__linkread"></a>
+<h2 class="media__title"><a href="/events/president/news/81601/videos">Old speech</a></h2>
+<time class="media__published" datetime="2026-10-01">October 1, 2026</time></div></div></div>"""
+ITEM = """<p>All content on this site is licensed under</p><a rel="license">Creative Commons Attribution 4.0 International</a>
+<div class="media__container media__container_video"><video><source type="video/mp4" src="http://static.kremlin.ru/media/events/video/en/video_low/aa.mp4" />
+<source type="video/mp4" src="http://static.kremlin.ru/media/events/video/en/video_high/bb.mp4" /></video></div>"""
+
+
+class Kremlin(unittest.TestCase):
+    """kremlin.ru: CC BY 4.0 on every page (read 13 Dec 2026); its own camera, so people on screen are officials at work."""
+
+    def setUp(self):
+        F._PAGES.clear()
+        self.addCleanup(F._PAGES.clear)
+
+    def pages(self, item=ITEM):
+        return lambda url, headers, timeout=30: (LIST if url.endswith("/multimedia/video") else item).encode()
+
+    def match(self, p):
+        with mock.patch.object(F, "_get_ua", side_effect=self.pages()):
+            return F.match(p, NOW, sources=("kremlin",))
+
+    def test_the_list_gives_id_title_page_and_day(self):
+        with mock.patch.object(F, "_get_ua", side_effect=self.pages()):
+            items = F.kremlin_list()
+        self.assertEqual([i["id"] for i in items], ["81600", "81601"])
+        self.assertEqual(items[0]["title"], "Meeting with Prime Minister of India Narendra Modi")
+        self.assertEqual(items[0]["page"], "http://en.kremlin.ru/events/president/news/81600/videos")
+
+    def test_a_story_naming_putin_matches_a_fresh_video_of_the_same_event(self):
+        c, _ = self.match(post("Putin meets Indian Prime Minister Modi in Moscow", person="Vladimir Putin"))
+        self.assertEqual((c["source"], c["licence"], c["age"], c["page"]), ("kremlin", "CC BY 4.0", "event", "http://en.kremlin.ru/events/president/news/81600/videos"))
+        self.assertIn("kremlin", F.OFFICIAL)
+        self.assertEqual(F.credit(c), "Video: kremlin.ru, CC BY 4.0. Cropped and edited.")
+        self.assertEqual(F.overlay_meta(c)["tag"], "Video \u00b7 Kremlin \u00b7 12 Dec")
+
+    def test_a_story_that_does_not_name_the_president_gets_nothing_and_no_page_is_read(self):
+        with mock.patch.object(F, "_get_ua", side_effect=AssertionError("read")):
+            c, _ = F.match(post("Modi visits Moscow for a trade summit"), NOW, sources=("kremlin",))
+        self.assertIsNone(c)
+
+    def test_an_old_item_is_not_the_event(self):
+        c, log = self.match(post("Putin gives old speech to the nation", person="Vladimir Putin"))
+        self.assertIsNone(c)
+        self.assertTrue(any("older than a week" in why for _, why in log), log)
+
+    def test_the_file_is_the_high_quality_mp4_on_the_items_page(self):
+        with mock.patch.object(F, "_get_ua", side_effect=self.pages()):
+            self.assertEqual(F.kremlin_file({"page": "http://en.kremlin.ru/events/president/news/81600/videos"}),
+                             "http://static.kremlin.ru/media/events/video/en/video_high/bb.mp4")
+
+    def test_a_page_without_the_licence_statement_or_with_an_agency_credit_gives_no_file(self):
+        c = {"page": "http://en.kremlin.ru/events/president/news/81600/videos"}
+        for html in (ITEM.replace("Creative Commons Attribution 4.0", "All rights"),
+                     ITEM.replace('<video>', '<p>Video: TASS</p><video>')):
+            F._PAGES.clear()
+            with mock.patch.object(F, "_get_ua", side_effect=self.pages(html)):
+                self.assertEqual(F.kremlin_file(c), "")
+
+    def test_an_agency_title_is_refused(self):
+        self.assertTrue(F.kremlin_check({"title": "Footage by TASS: Putin at the plant"}))
+        self.assertFalse(F.kremlin_check({"title": "Meeting with the Prime Minister of India"}))
+
+    def test_broll_credit_names_source_licence_and_the_edit(self):
+        clip = {"source": "kremlin", "licence": "CC BY 4.0", "author": "kremlin.ru", "age": "event"}
+        self.assertEqual(broll.credit(clip), "Video: kremlin.ru, CC BY 4.0. Edited")
+
+    def test_videodesk_lists_only_the_window_and_checks_the_file_by_the_items_page(self):
+        from aidaily import videodesk as V
+        with mock.patch.object(F, "_get_ua", side_effect=self.pages()):
+            got = list(V.kremlin_recent(NOW, NOW - timedelta(hours=48), []))
+            self.assertEqual([g["id"] for g in got], ["81600"])
+            self.assertEqual(V.file_url(got[0]), "http://static.kremlin.ru/media/events/video/en/video_high/bb.mp4")
+        self.assertIs(V.CHECKS["kremlin"], F.kremlin_check)
+        self.assertIn("kremlin", V.SOURCES)
+        self.assertNotIn("kremlin", V.SELF_PRODUCED)  # it is checked for a channel's bug like the accounts are
 
 
 if __name__ == "__main__":

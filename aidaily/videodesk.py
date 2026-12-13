@@ -163,8 +163,21 @@ def nasa_recent(now, since, log):
             yield c
 
 
-SOURCES = {"bluesky": bluesky_recent, "telegram": telegram_recent, "dvids": dvids_recent, "ecav": ecav_recent, "nasa": nasa_recent}
-CHECKS = {"nasa": F.nasa_check, "dvids": F.dvids_check, "ecav": F.ecav_check, "bluesky": F.own_check, "telegram": F.own_check}
+def kremlin_recent(now, since, log):
+    try:
+        items = F.kremlin_list(pages=2)
+    except Exception as ex:  # noqa: BLE001
+        log.append(("kremlin", f"list failed: {str(ex)[:60]}"))
+        return
+    for v in items:
+        if v["date"] < since:
+            continue
+        yield {"source": "kremlin", "id": v["id"], "title": v["title"], "desc": "", "date": min(v["date"], now), "creator": "kremlin.ru",
+               "licence": "CC BY 4.0", "page": v["page"], "max_seconds": F.KREMLIN_MAX_SECONDS}
+
+
+SOURCES = {"bluesky": bluesky_recent, "telegram": telegram_recent, "dvids": dvids_recent, "ecav": ecav_recent, "kremlin": kremlin_recent, "nasa": nasa_recent}
+CHECKS = {"nasa": F.nasa_check, "dvids": F.dvids_check, "ecav": F.ecav_check, "kremlin": F.kremlin_check, "bluesky": F.own_check, "telegram": F.own_check}
 
 
 # ---- the file check: the same one footage.match and clip_ok apply ---------------------------------------------------
@@ -174,6 +187,8 @@ def file_url(c):
     if c["source"] == "dvids":
         time.sleep(DVIDS_PAUSE)
         return F.dvids_file(c)
+    if c["source"] == "kremlin":
+        return F.kremlin_file(c)
     if c["source"] == "nasa":
         return (F.nasa_files(c) or [("", "")])[0][0]
     return c.get("url") or ""
@@ -187,8 +202,9 @@ def file_problems(c):
     c["file"] = url
     dur, height = F.probe(url)
     out = []
-    if not F.MIN_SECONDS + 2 <= dur <= F.MAX_SECONDS:
-        out.append(f"duration {dur:.0f} s outside {F.MIN_SECONDS + 2} to {F.MAX_SECONDS} s")
+    top = c.get("max_seconds", F.MAX_SECONDS)
+    if not F.MIN_SECONDS + 2 <= dur <= top:
+        out.append(f"duration {dur:.0f} s outside {F.MIN_SECONDS + 2} to {top} s")
     if height < 720:
         out.append(f"only {height} p")
     return out, dur, height
