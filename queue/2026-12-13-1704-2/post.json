@@ -148,7 +148,7 @@
   "Culture label on a story with no culture in it"
  ],
  "photo_truth": {
-  "at": "2026-12-13T17:10:58+00:00",
+  "at": "2026-12-13T17:21:12+00:00",
   "files": {
    "Lee Majors (35394887774).jpg": {
     "file": "Lee Majors (35394887774).jpg",
@@ -158,10 +158,10 @@
     "licence": "CC BY 2.0",
     "credit": "Photo: Super Festivals from Ft. Lauderdale, USA, CC BY 2.0, via Wikimedia Commons",
     "sha1": "d9883af9d1b2259081014f14c5ee437d81087ac9",
-    "checked_at": "2026-12-13T17:10:58+00:00"
+    "checked_at": "2026-12-13T17:21:12+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 1
+ "reaudits": 2
 }
