@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-13-2312-1",
+ "batch": "2026-12-13-2312",
+ "n": 1,
+ "created": "2026-12-13T23:13:22+00:00",
+ "layout": "split",
+ "photos": [
+  {
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped).jpg",
+   "credit": "Photo: House of Commons, CC BY 3.0, via Wikimedia Commons",
+   "name": "Andy Burnham",
+   "meta": {
+    "creator": "House of Commons",
+    "licence": "CC BY 3.0",
+    "file": "Official portrait of Andy Burnham MP 2026 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Andy_Burnham_MP_2026_%28cropped%29.jpg",
+    "title": "Official portrait of Andy Burnham MP 2026 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  },
+  {
+   "file": "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "credit": "Photo: The Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+   "name": "Vladimir Putin",
+   "meta": {
+    "creator": "The Presidential Press and Information Office",
+    "licence": "CC BY 4.0",
+    "file": "Vladimir Putin 17-11-2021 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_17-11-2021_%28cropped%29.jpg",
+    "title": "Vladimir Putin 17-11-2021 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Burnham says he will confront Putin if he joins G20 by video\n\nG20, Andy Burnham · Politics\n\nThe prime minister says he will stay in the room and press the Russian leader for a ceasefire, which could set up a clash with Trump. Putin has a proposed video link appearance at the summit in Miami.\n\nEarlier on BoardRead: On 1 Dec: UK Prime Minister Burnham calls for global AI guardrails.\n\nReported by Politico Europe; Bloomberg; The Guardian.\nFull article and sources: boardread.news/s/2026-12-13-2312-1\n\n#g20 #andyburnham #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-13/burnham-will-confront-putin-at-g20-and-risk-showdown-with-trump",
+  "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit"
+ ],
+ "headlines": [
+  "Burnham says he will confront Putin if he joins G20 by video"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Official portrait of Andy Burnham MP 2026 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Official portrait of Andy Burnham MP 2026 (cropped).jpg",
+ "score": 8.515,
+ "figure": "",
+ "company": "G20",
+ "ticker": null,
+ "person": "Andy Burnham",
+ "person_role": "British politician, UK prime minister, Labour leader",
+ "image_query": "",
+ "orgs": [
+  "G20"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The prime minister says he will stay in the room and press the Russian leader for a ceasefire, which could set up a clash with Trump.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Putin has a proposed video link appearance at the summit in Miami.",
+ "supported": "57d09a5a8e98",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Politico Europe",
+  "Bloomberg",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-13T20:00:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-13T20:00:12+00:00"
+  ],
+  [
+   "Politico Europe",
+   "2026-12-13T20:01:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-01-0959-3/",
+  "ref": "2026-12-01-0959-3",
+  "text": "On 1 Dec: UK Prime Minister Burnham calls for global AI guardrails."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.bloomberg.com/news/articles/2026-12-13/burnham-will-confront-putin-at-g20-and-risk-showdown-with-trump",
+  "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit"
+ ],
+ "credit": "Photo: House of Commons, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Official portrait of Andy Burnham MP 2026 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "House of Commons",
+  "licence": "CC BY 3.0",
+  "file": "Official portrait of Andy Burnham MP 2026 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Andy_Burnham_MP_2026_%28cropped%29.jpg",
+  "title": "Official portrait of Andy Burnham MP 2026 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-13T23:13:22+00:00",
+ "story": ""
+}

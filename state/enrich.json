@@ -231,6 +231,30 @@
      "period": "2026-11-01"
     }
    ]
+  },
+  {
+   "at": "2026-12-13T23:11:24+00:00",
+   "url": "https://www.axios.com/2026/12/13/unions-democrats-data-centers",
+   "urls": [
+    "https://www.axios.com/2026/12/13/unions-democrats-data-centers"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The release says over 100 local communities have enacted data center moratoriums and 12 states are advancing statewide moratorium proposals.",
+     "label": "Senator Bernie Sanders",
+     "url": "https://www.sanders.senate.gov/press-releases/news-sanders-ocasio-cortez-announce-ai-data-center-moratorium-act/",
+     "evidence": "More than 100 local communities around the country have enacted moratoriums on data centers and 12 states are pushing forward with statewide moratorium proposals.",
+     "kind": "release"
+    },
+    {
+     "text": "The moratorium would last until safeguards ensure AI is safe, its economic gains benefit workers, and it does not raise electricity or utility prices.",
+     "label": "Senator Bernie Sanders",
+     "url": "https://www.sanders.senate.gov/press-releases/news-sanders-ocasio-cortez-announce-ai-data-center-moratorium-act/",
+     "evidence": "AI does not increase electricity or utility prices, harm communities or destroy the environment. Additionally, this bill will stop a global race to see which country is the first to eliminate hundreds of millions of jobs, or the first to build an AI that destroys the planet.",
+     "kind": "release"
+    }
+   ]
   }
  ]
 }
