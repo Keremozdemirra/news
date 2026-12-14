@@ -32,8 +32,7 @@
     "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html",
     "https://www.livemint.com/companies/news/goldman-sachs-weighs-10-per-cent-cut-in-junior-banker-hiring-as-ai-boosts-productivity-what-it-means-11797158129061.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-13T13:56:17+00:00",
@@ -41,8 +40,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-13T13:56:17+00:00",
@@ -50,29 +48,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Celestica reported revenue of $5.83 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 26, 2026, against $3.19 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000050/0001030894-26-000050-index.htm",
-     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001030894 10-Q filed 2026-10-26: 2026-07-01 to 2026-09-30 val 5829700000; year earlier 2025-07-01 to 2025-09-30 val 3194000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001030894/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Celestica reported net income of $397.2 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 26, 2026, against $267.8 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000050/0001030894-26-000050-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001030894 10-Q filed 2026-10-26: 2026-07-01 to 2026-09-30 val 397200000; year earlier 2025-07-01 to 2025-09-30 val 267800000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001030894/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-13T15:21:10+00:00",
@@ -370,6 +346,76 @@
    "urls": [
     "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
     "https://www.ft.com/content/ae7c9005-435a-445a-8f85-6f9682b3294c?syn-25a6b1a6=1"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-14T13:29:25+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-14 4.00; DFEDTARU 2026-12-14 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-14"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-14T13:29:25+00:00",
+   "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-14/can-trump-fire-fed-governor-lisa-cook-what-to-know-about-the-hearing",
+    "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-14 4.00; DFEDTARU 2026-12-14 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-14"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-14T14:02:31+00:00",
+   "url": "https://www.cnbc.com/2026/12/14/apple-to-gain-as-resilient-iphone-demand-overcomes-sluggish-smartphone-sales.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/14/apple-to-gain-as-resilient-iphone-demand-overcomes-sluggish-smartphone-sales.html"
    ],
    "facts": 0,
    "kept": []

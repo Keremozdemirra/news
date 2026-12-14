@@ -1,28 +1,6 @@
 {
  "clips": [
   {
-   "id": "bluesky-mancity-com-3n4gaiz3ds22n",
-   "source": "bluesky",
-   "url": "https://video.bsky.app/watch/did%3Aplc%3Azi55hvfbtohpdx7y35viqqma/bafkreie33v6uie5eozy376cdpgsjtparf6mcyjyqrcaf4xsrajpmzfahji/playlist.m3u8",
-   "file": "mancity.com/3n4gaiz3ds22n",
-   "licence": "the account's own post",
-   "author": "Manchester City",
-   "page": "https://bsky.app/profile/mancity.com/post/3n4gaiz3ds22n",
-   "date": "2026-12-11",
-   "start": 0.0,
-   "seconds": 30,
-   "people": true,
-   "match": ".",
-   "dynamic": true,
-   "for": [
-    "Man City's appeal over 114 Premier League breaches starts Monday"
-   ],
-   "age": "event",
-   "audio": false,
-   "alt": "Our last Premier League meeting with Chelsea was a good one \ud83d\ude2e\u200d\ud83d\udca8",
-   "checked": "2026-12-13"
-  },
-  {
    "id": "ecav-i-298430",
    "source": "ecav",
    "url": "https://vod.prd.commavservices.eu/10/298430/01a23b9c-b8f3-7688-8b46-a048caa3419c/1080p-qaa.mp4?latest=0011639963",
@@ -66,6 +44,29 @@
    "alt": "European Commission President Ursula von der LEYEN and European Council President Ant\u00f3nio COSTA at the G20 Heads of State and Government Leaders\u2019 Summit in Miami, USA: Trilateral meeting Ursula von de",
    "desk": true,
    "checked": "2026-12-13"
+  },
+  {
+   "id": "bluesky-mancity-com-3n4gaiz3ds22n",
+   "source": "bluesky",
+   "url": "https://video.bsky.app/watch/did%3Aplc%3Azi55hvfbtohpdx7y35viqqma/bafkreie33v6uie5eozy376cdpgsjtparf6mcyjyqrcaf4xsrajpmzfahji/playlist.m3u8",
+   "file": "mancity.com/3n4gaiz3ds22n",
+   "licence": "the account's own post",
+   "author": "Manchester City",
+   "page": "https://bsky.app/profile/mancity.com/post/3n4gaiz3ds22n",
+   "date": "2026-12-11",
+   "start": 0.0,
+   "seconds": 30,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Man City's appeal over 114 Premier League breaches starts Monday",
+    "Manchester City begin appeal against Premier League financial rules verdict"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "Our last Premier League meeting with Chelsea was a good one \ud83d\ude2e\u200d\ud83d\udca8",
+   "checked": "2026-12-14"
   }
  ]
 }

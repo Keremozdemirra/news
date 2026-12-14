@@ -1715,12 +1715,12 @@
   "2026-12-14-whois-sofar|og|2026-12-14-whois-sofar": {
    "post": "2026-12-14-whois-sofar",
    "platform": "og",
-   "at": "2026-12-14T13:06:08+00:00",
+   "at": "2026-12-14T13:35:43+00:00",
    "sent": "2026-12-14T12:12:31+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 2,
+   "tries": 3,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-14-0358-1|facebook|1508957942295455_122111939295564316": {
@@ -1913,6 +1913,122 @@
    ],
    "status": "ok",
    "detail": ""
+  },
+  "2026-12-14-1049-3|instagram|17948295930369040": {
+   "post": "2026-12-14-1049-3",
+   "platform": "instagram",
+   "at": "2026-12-14T13:35:43+00:00",
+   "sent": "2026-12-14T13:02:08+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "640x800",
+     "bytes": 41775,
+     "signals": {
+      "white": 0.071,
+      "bottom": 43.2,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    },
+    {
+     "label": "instagram slide 2",
+     "size": "1080x1350",
+     "bytes": 364680,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.018,
+      "bottom": 24.0,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-14-1049-3|og|2026-12-14-1049-3": {
+   "post": "2026-12-14-1049-3",
+   "platform": "og",
+   "at": "2026-12-14T13:35:43+00:00",
+   "sent": "2026-12-14T13:02:08+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
+   "detail": "the article page is not on the site yet"
+  },
+  "2026-12-14-0716-1|telegram|228": {
+   "post": "2026-12-14-0716-1",
+   "platform": "telegram",
+   "at": "2026-12-14T13:35:43+00:00",
+   "sent": "2026-12-14T13:02:25+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
+   "detail": "telegram video thumbnail: only 180 px wide: a thumbnail, not the media"
+  },
+  "2026-12-14-0716-1|og|2026-12-14-0716-1": {
+   "post": "2026-12-14-0716-1",
+   "platform": "og",
+   "at": "2026-12-14T13:35:43+00:00",
+   "sent": "2026-12-14T13:02:25+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 78457,
+     "signals": {
+      "white": 0.036,
+      "bottom": 37.5,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-14-0358-1|youtube|None": {
+   "post": "2026-12-14-0358-1",
+   "platform": "youtube",
+   "at": "2026-12-14T13:35:43+00:00",
+   "sent": "2026-12-14T13:16:11+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
+   "detail": "HTTP 403 for www.youtube.com"
+  },
+  "2026-12-14-0952-1|threads|18206377159378133": {
+   "post": "2026-12-14-0952-1",
+   "platform": "threads",
+   "at": "2026-12-14T13:35:43+00:00",
+   "sent": "2026-12-14T13:21:40+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "threads image 1",
+     "size": "1080x1350",
+     "bytes": 242644,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.035,
+      "bottom": 40.6,
+      "plate": 0.004,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
   }
  },
  "open": {},
@@ -1942,15 +2058,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-14T04:06:00+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-14T04:35:55+00:00",
    "looked": 0,
@@ -2121,8 +2228,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-14T13:35:43+00:00",
+   "looked": 7,
+   "ok": 3,
+   "flaw": 0,
+   "unreadable": 4,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-14T13:06:08+00:00"
+ "last_run": "2026-12-14T13:35:43+00:00"
 }
