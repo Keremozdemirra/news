@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T08:30:29+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T09:04:49+00:00",
-   "checked": 9,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T09:06:22+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,34 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T01:37:53+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T01:39:44+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
-   "headline": "Paul George says an NBA Cup win for Brad Stevens would be special",
-   "claim": "H",
-   "text": "Paul George says an NBA Cup win for Brad Stevens would be special",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T08:30:29+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president-after-sugiono-withdraws",
-   "headline": "Indonesia elects Agriculture Minister Amran",
-   "claim": "C",
-   "text": "Indonesia elects Amran as new vice president",
-   "why": "adds 'new vice president', which the headline omits",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T09:04:49+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/sify-infinit-said-to-be-in-talks-with-advent-for-pre-ipo-deal",
-   "headline": "Advent International is in advanced talks to invest in Sify Infinit Spaces",
-   "claim": "H",
-   "text": "Advent International is in advanced talks to invest in Sify Infinit Spaces",
-   "why": "Sources attribute talks to people familiar; headline drops that hedge.",
-   "at": "2026-12-11T09:04:49+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
    "headline": "Australia's Albanese to meet AI CEOs on cyberattacks",
@@ -3773,6 +3748,32 @@
    "why": "drops 'on the sidelines of the G20' qualifier from headline",
    "verdict": "cover dropped",
    "at": "2026-12-14T01:02:43+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+   "headline": "Canada's Paul Martin, who ended the federal deficit, dies at 88",
+   "claim": "H",
+   "text": "Martin helped found the G20 and, as prime minister from 2003, saw same-sex marriage legalized nationwide in 2005; his sons announced his death.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T01:37:53+00:00"
+  },
+  {
+   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+   "headline": "Bank of Japan's December Tankan comes with summary and outline",
+   "claim": "H",
+   "text": "Bank of Japan's December Tankan comes with summary and outline",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T01:37:53+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50768834/sources-mike-tomlin-contract-sought-nfl-teams",
+   "headline": "Mike Tomlin turns down Michigan, sources say",
+   "claim": "H",
+   "text": "Tomlin has shown no interest in coaching again, and any NFL team that wants him may have to wait for his Steelers contract to run out.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T01:39:44+00:00"
   }
  ]
 }

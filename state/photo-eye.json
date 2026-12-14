@@ -2663,6 +2663,30 @@
    "why": "Exterior of a Bank of Japan branch building, the institution's own premises.",
    "file": "Bank of Japan Shimonoseki branch 230730.jpg",
    "at": "2026-12-14T01:03:04+00:00"
+  },
+  "344118e3c913311f68e5": {
+   "ok": true,
+   "why": "Headshot of an older man, file title identifies him as Paul Martin, the story's subject.",
+   "file": "Paul Martin in 2011 crop (headshot).jpg",
+   "at": "2026-12-14T01:38:01+00:00"
+  },
+  "5bd98f9627a3f32212f7": {
+   "ok": false,
+   "why": "Portrait of Pam Bondi, a US official; story is about Bondi Beach, Australia, so only the name matches.",
+   "file": "Pam Bondi official photo (cropped).jpg",
+   "at": "2026-12-14T01:38:18+00:00"
+  },
+  "eaa4d3161a7f1f5f4dec": {
+   "ok": true,
+   "why": "Smiling woman with dark wavy hair in black top; file title identifies her as Nithya Raman",
+   "file": "Nithya Raman, 2022.jpg",
+   "at": "2026-12-14T01:38:45+00:00"
+  },
+  "57dceb119b14d3c558dc": {
+   "ok": true,
+   "why": "Acrisure Stadium, the Steelers' home ground, with sign visible, named in the story.",
+   "file": "Acrisure Stadium with Fort Pitt Bridge in foreground, Pittsburgh, 2024-05-27.jpg",
+   "at": "2026-12-14T01:40:04+00:00"
   }
  },
  "days": {
@@ -2687,8 +2711,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 6,
-   "refused": 2,
+   "calls": 10,
+   "refused": 3,
    "error": 0
   }
  }
