@@ -3437,6 +3437,30 @@
    "why": "Aerial view of Meta's (Facebook's) Menlo Park campus buildings, per file title.",
    "file": "Facebook Campus, Menlo Park, CA.jpg",
    "at": "2026-12-14T16:07:31+00:00"
+  },
+  "c85f8f5fe66da897cc6b": {
+   "ok": true,
+   "why": "Tall dark office tower, file title says ASML headquarters Veldhoven, the company named in the story.",
+   "file": "ASML headquarters Veldhoven.jpg",
+   "at": "2026-12-14T16:17:06+00:00"
+  },
+  "aa099efabdc8ff2d1948": {
+   "ok": false,
+   "why": "Photo of a Dutch Wikipedia front page screen; generic stand-in, unrelated to Jetten, ASML or chips.",
+   "file": "Dutch Wikipedia frontpage of 9 May 2012.jpg",
+   "at": "2026-12-14T16:17:15+00:00"
+  },
+  "6356354456d094de0b4d": {
+   "ok": true,
+   "why": "Smiling man in suit and blue tie, titled as Trump, who is named in the story.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "at": "2026-12-14T16:17:43+00:00"
+  },
+  "91f05148a8b608bd632c": {
+   "ok": true,
+   "why": "Per the file title, Donald Trump in the Oval Office; the story names him as lobbying target.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "at": "2026-12-14T16:17:55+00:00"
   }
  },
  "days": {
@@ -3461,8 +3485,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 135,
-   "refused": 55,
+   "calls": 139,
+   "refused": 56,
    "error": 0
   }
  }
