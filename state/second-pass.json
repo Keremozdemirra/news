@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T15:39:19+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T16:17:23+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T16:19:23+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,42 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T08:24:17+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T08:26:22+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/lisa-cook-s-lawyer-raises-new-concerns-over-white-house-hearing",
-   "headline": "Lisa Cook's lawyer questions fairness of Monday White House hearing",
-   "claim": "H",
-   "text": "Lisa Cook's lawyer questions fairness of Monday White House hearing",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T17:36:48+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/11/fed-chair-kevin-warsh-massive-revolt-lunch-rate-hikes-family-fight-forward-guidance/",
-   "headline": "Fed Chair Kevin Warsh's colleagues revolt over lunch, Fortune says",
-   "claim": "H",
-   "text": "Warsh says he learned from the pushback and let the full hour run for lunch the next day, taking a lesson from staff.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T17:36:48+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "EU approves 22nd sanctions package on Russian athletes, ex-fighters, crypto",
-   "claim": "H",
-   "text": "EU approves 22nd sanctions package on Russian athletes, ex-fighters, crypto",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T17:36:48+00:00"
-  },
-  {
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-   "headline": "AWS opens preview of Claude Managed Agents on Bedrock",
-   "claim": "H",
-   "text": "AWS opens preview of Claude Managed Agents on Bedrock",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T17:36:48+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/spain-balks-at-eu-bid-to-lift-sanctions-on-venezuela-s-rodriguez",
    "headline": "Spain's incoming government opposes EU plan to lift Rodríguez sanctions",
@@ -3773,6 +3740,40 @@
    "text": "49ers become first NFL team to clinch a playoff spot",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T07:53:37+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/",
+   "headline": "Trading houses including Itochu and Mitsubishi explore Tepco power bids",
+   "claim": "C",
+   "text": "Itochu and Mitsubishi explore Tepco power bids",
+   "why": "drops 'including', implying only Itochu and Mitsubishi explore bids",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T08:24:17+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/",
+   "headline": "Trading houses including Itochu and Mitsubishi explore Tepco power bids",
+   "claim": "H",
+   "text": "Trading houses including Itochu and Mitsubishi explore Tepco power bids",
+   "why": "sources say trading houses explore teaming with bidders, not bids",
+   "at": "2026-12-14T08:24:17+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+   "headline": "Oil climbs off four-month lows on Houthi attack fears",
+   "claim": "H",
+   "text": "Oil climbs off four-month lows on Houthi attack fears",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T08:24:17+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
+   "headline": "Beauden Barrett agrees two-year deal to join Bristol Bears",
+   "claim": "S4",
+   "text": "Pat Lam said: \"To bring Beauden to our club is .\"",
+   "why": "Quote omits 'massive'; source reads 'is massive'.",
+   "verdict": "line dropped",
+   "at": "2026-12-14T08:26:22+00:00"
   }
  ]
 }

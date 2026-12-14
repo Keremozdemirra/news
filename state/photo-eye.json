@@ -3065,6 +3065,42 @@
    "why": "Seating plan sign of Selhurst Park, the stadium named in the story",
    "file": "Selhurst Park.JPG",
    "at": "2026-12-14T07:53:42+00:00"
+  },
+  "fe8f972a6071424359d7": {
+   "ok": false,
+   "why": "Generic Seoul skyline across the Han River; no link to the AI service story.",
+   "file": "Han River Seoul skyline Pixabay 1214950.jpg",
+   "at": "2026-12-14T08:24:53+00:00"
+  },
+  "768afc712feb05bf99f7": {
+   "ok": false,
+   "why": "Generic Seoul skyline with jet skis on the Han River; no link to the AI story.",
+   "file": "여의도에서 서울의 스카이 라인 Seoul Skyline from Hangang Park - panoramio.jpg",
+   "at": "2026-12-14T08:24:56+00:00"
+  },
+  "ffa04eb645e7ca53188f": {
+   "ok": false,
+   "why": "Night skyline of Seoul with Lotte World Tower; generic city stand-in, not tied to the AI story.",
+   "file": "Seoul Skyline Night 2018.jpg",
+   "at": "2026-12-14T08:24:58+00:00"
+  },
+  "66f029fd251f7a653e56": {
+   "ok": false,
+   "why": "Generic Seoul skyline of Yeouido towers across a river; not the ministry, companies or event.",
+   "file": "Skyline of Yeouido, a prominent finance district in Seoul.jpg",
+   "at": "2026-12-14T08:25:06+00:00"
+  },
+  "61bfceafb6fffd9aa365": {
+   "ok": true,
+   "why": "Volkswagen's own plant with its sign clearly visible, matching the company in the story.",
+   "file": "Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg",
+   "at": "2026-12-14T08:25:22+00:00"
+  },
+  "5a8d83eab39b9e601052": {
+   "ok": true,
+   "why": "Volkswagen's own plant building with its name visible above the entrance, under a clear sky.",
+   "file": "Volkswagen Chattanooga Assembly Plant in Tennessee 01.jpg",
+   "at": "2026-12-14T08:25:45+00:00"
   }
  },
  "days": {
@@ -3089,8 +3125,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 73,
-   "refused": 36,
+   "calls": 79,
+   "refused": 40,
    "error": 0
   }
  }

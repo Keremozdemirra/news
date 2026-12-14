@@ -143,5 +143,15 @@
   "at": "2026-12-14T07:52:25+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx": {
+  "at": "2026-12-14T08:25:09+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nfl/story/_/id/50705161/top-10-super-bowl-catches-history": {
+  "at": "2026-12-14T08:26:28+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
