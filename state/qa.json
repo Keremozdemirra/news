@@ -67,14 +67,14 @@
    "dry": 0
   },
   "2026-12-14": {
-   "calls": 1,
-   "pass": 1,
-   "fail": 0,
+   "calls": 3,
+   "pass": 2,
+   "fail": 1,
    "error": 0,
    "cached": 0,
    "deterministic": 0,
-   "cost_usd": 0.0226,
-   "seconds": 6.0,
+   "cost_usd": 0.0807,
+   "seconds": 20.7,
    "dry": 0
   }
  },
@@ -1122,6 +1122,39 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0226,
    "seconds": 6.0
+  },
+  "b941f36cd3e5c88f79f7db55": {
+   "key": "b941f36cd3e5c88f79f7db55",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "video frame3",
+     "detail": "The on-screen line reads 'rescheduling The airline has adjusted' with the words out of order, so the sentence is garbled and doesn't read as a sentence."
+    },
+    {
+     "code": "other",
+     "frame": "video frame4",
+     "detail": "The same garbled line 'rescheduling The airline has adjusted' repeats over an unrelated building photo, so it still doesn't read as a sentence."
+    }
+   ],
+   "at": "2026-12-14T06:19:05+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0283,
+   "seconds": 6.3
+  },
+  "3bed34aee071f82842177165": {
+   "key": "3bed34aee071f82842177165",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-14T06:23:01+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0298,
+   "seconds": 8.4
   }
  }
 }

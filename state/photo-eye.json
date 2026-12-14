@@ -2843,6 +2843,60 @@
    "why": "Portrait of a man in glasses and navy suit; file title identifies Dario Amodei, the story's subject",
    "file": "Dario Amodei in 2023 (cropped).jpg",
    "at": "2026-12-14T05:53:55+00:00"
+  },
+  "5989ead0ba25dded6039": {
+   "ok": true,
+   "why": "Aerial view of Microsoft's West Campus, the company's own buildings, named in the story.",
+   "file": "Aerial Microsoft West Campus August 2009.jpg",
+   "at": "2026-12-14T06:14:58+00:00"
+  },
+  "9203c6b0f055c245b0a6": {
+   "ok": true,
+   "why": "Microsoft's own campus building, per the file title, in snow; Microsoft is named in the story.",
+   "file": "Microsoft campus, ice and slush.jpg",
+   "at": "2026-12-14T06:15:10+00:00"
+  },
+  "3e7775c0bb584af717b2": {
+   "ok": true,
+   "why": "Microsoft's own campus building (Building 17 entrance), glass and brick facade with steps, per file title.",
+   "file": "Microsoft building 17 front door.jpg",
+   "at": "2026-12-14T06:15:17+00:00"
+  },
+  "55b7e19813780827872c": {
+   "ok": true,
+   "why": "Studio portrait of a smiling woman; file title names Ursula von der Leyen, the story's subject.",
+   "file": "Ursula von der Leyen 2024.jpg",
+   "at": "2026-12-14T06:19:49+00:00"
+  },
+  "f9c5455e603abe14ea96": {
+   "ok": true,
+   "why": "Official portrait of Ursula von der Leyen, named in story, smiling before EU flag",
+   "file": "Official Portrait of Ursula von der Leyen.jpg",
+   "at": "2026-12-14T06:19:56+00:00"
+  },
+  "1042f40e14007bcaf53a": {
+   "ok": true,
+   "why": "Official portrait of Ursula von der Leyen, the named subject, per the file title.",
+   "file": "Official Portrait of Ursula von der Leyen (cropped 3).jpg",
+   "at": "2026-12-14T06:20:02+00:00"
+  },
+  "90469cef9b8b2617037d": {
+   "ok": true,
+   "why": "Close-up smiling portrait of a woman in white blouse, file titled as von der Leyen's official portrait",
+   "file": "Official Portrait of Ursula von der Leyen (cropped).jpg",
+   "at": "2026-12-14T06:20:08+00:00"
+  },
+  "468dfdc699454b0df3f5": {
+   "ok": true,
+   "why": "Portrait of a smiling woman in a pink blazer; file title names von der Leyen, the story's subject.",
+   "file": "Ursula von der Leyen 2024 (3x4 cropped).jpg",
+   "at": "2026-12-14T06:20:15+00:00"
+  },
+  "fa4c26fc63553ebd95d6": {
+   "ok": true,
+   "why": "Plain studio portrait, file title identifies Ursula von der Leyen, who is named in the story.",
+   "file": "Ursula von der Leyen 2024 v2 (cropped).jpg",
+   "at": "2026-12-14T06:20:21+00:00"
   }
  },
  "days": {
@@ -2867,7 +2921,7 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 36,
+   "calls": 45,
    "refused": 18,
    "error": 0
   }
