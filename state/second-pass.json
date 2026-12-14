@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T17:39:12+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T18:09:27+00:00",
-   "checked": 7,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T18:11:54+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,42 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T11:31:23+00:00",
+   "checked": 8,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T11:33:03+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "headline": "OpenAI introduces GPT-6.3 Astra as its new flagship model",
-   "claim": "H",
-   "text": "OpenAI introduces GPT-6.3 Astra as its new flagship model",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T21:03:58+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/football/news/12040/13622718/womens-world-cup-2027-draw-england-to-face-denmark-colombia-and-morocco-as-republic-of-ireland-face-usa-sweden-and-philippines",
-   "headline": "England drawn with Denmark, Colombia and Morocco at 2027 Women's World Cup",
-   "claim": "H",
-   "text": "England drawn with Denmark, Colombia and Morocco at 2027 Women's World Cup",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T21:05:01+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss",
-   "headline": "Florian Wirtz wins Premier League player of the month award",
-   "claim": "H",
-   "text": "Florian Wirtz wins Premier League player of the month award",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T21:05:01+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
-   "headline": "SEC proposes changes to Rule 10c-1a on securities loan reporting",
-   "claim": "C",
-   "text": "SEC proposes to simplify securities loan reporting",
-   "why": "adds 'simplify', which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T21:40:55+00:00"
-  },
   {
    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
    "headline": "OpenAI introduces GPT-6.3 Astra, a new flagship model",
@@ -3778,6 +3745,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-14T10:46:56+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/thai-airways-set-to-appoint-its-first-female-ceo-local-media-report",
+   "headline": "Thai Airways set to name first female CEO, local media report",
+   "claim": "C",
+   "text": "Thai Airways set to name first female CEO",
+   "why": "drops 'local media report' attribution",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T11:31:23+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10968790",
+   "headline": "Koramco Asset to buy Maison Glad Jeju for 220 billion won ($166.6 million)",
+   "claim": "H",
+   "text": "The hotel deal from DL Group affiliate Glad Hotels fits a plan to grow lodging assets to 5 trillion won within five years.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T11:31:23+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
+   "headline": "Israeli arms firms sign 54 foreign arrangements in 18 countries since 2023",
+   "claim": "H",
+   "text": "Israeli arms firms sign 54 foreign arrangements in 18 countries since 2023",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T11:31:23+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-eyes-openai-ipo-after-us-listings-hit-258-billion-record",
+   "headline": "US IPO volume hits record $258 billion",
+   "claim": "H",
+   "text": "US IPO volume hits record $258 billion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T11:31:23+00:00"
   }
  ]
 }

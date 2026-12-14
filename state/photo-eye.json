@@ -3149,6 +3149,42 @@
    "why": "Ferrari's own headquarters building with prancing horse logo, matching the story's company.",
    "file": "GESTIONE SPORTIVA FERRARI (36309430764).jpg",
    "at": "2026-12-14T10:50:59+00:00"
+  },
+  "53152aca51f81849669c": {
+   "ok": true,
+   "why": "Aerial view of Microsoft's Redmond campus, the company's own buildings, matching the story.",
+   "file": "Aerial Microsoft West Campus August 2009.jpg",
+   "at": "2026-12-14T11:31:44+00:00"
+  },
+  "935fcb47e2855d948d99": {
+   "ok": true,
+   "why": "Thai Airways Airbus A340 on a tarmac, the company's own aircraft with logo",
+   "file": "Thai Airways International Airbus A340-642 HS-TNF \"Mae Hong Son\" (23980433714).jpg",
+   "at": "2026-12-14T11:31:57+00:00"
+  },
+  "b0ab94e2099419d61a9e": {
+   "ok": true,
+   "why": "Exterior of the Jeju City hotel, now Maison Glad Jeju (formerly Ramada Plaza), the building being sold.",
+   "file": "Ramada Plaza Jeju Hotel.JPG",
+   "at": "2026-12-14T11:32:05+00:00"
+  },
+  "4fddbb7bfeee22961a06": {
+   "ok": false,
+   "why": "Aerial view of the Commission's Sofia office among city rooftops, not Brussels headquarters; no clear link.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-14T11:32:16+00:00"
+  },
+  "8b9c38106e1ce61002f4": {
+   "ok": true,
+   "why": "The Berlaymont building in Brussels, the European Commission's headquarters, with EU flags.",
+   "file": "Berlaymont building in Brussels.jpg",
+   "at": "2026-12-14T11:32:24+00:00"
+  },
+  "df25a5bc3536ffe9f425": {
+   "ok": true,
+   "why": "A Walmart sign on a pole, the company named in the story.",
+   "file": "Walmart sign - Quincy, FL.jpg",
+   "at": "2026-12-14T11:32:37+00:00"
   }
  },
  "days": {
@@ -3173,8 +3209,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 87,
-   "refused": 40,
+   "calls": 93,
+   "refused": 41,
    "error": 0
   }
  }
