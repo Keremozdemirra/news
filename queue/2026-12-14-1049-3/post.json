@@ -156,5 +156,13 @@
  },
  "attempted": "2026-12-14T13:00:54+00:00",
  "media_id": "17948295930369040",
- "permalink": "https://www.instagram.com/p/Dg7g2uPlT_A/"
+ "permalink": "https://www.instagram.com/p/Dg7g2uPlT_A/",
+ "platforms": {
+  "threads": {
+   "id": "18111791744357661",
+   "url": "https://www.threads.com/@boardread/post/Dg7TO4ZFWaf",
+   "at": "2026-12-14T14:17:13+00:00",
+   "found_live": true
+  }
+ }
 }
