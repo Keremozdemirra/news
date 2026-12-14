@@ -216,12 +216,8 @@
   ]
  ],
  "ig_publishing_limit": {
-  "at": "2026-12-14T04:40:46+00:00",
-  "quota_usage": 10,
-  "config": {
-   "quota_total": 100,
-   "quota_duration": 86400
-  }
+  "at": "2026-12-14T05:40:55+00:00",
+  "error": "GET 17841480765165673/content_publishing_limit: HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"code\":1,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ad"
  },
  "app": {
   "call_count": 4,
