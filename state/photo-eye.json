@@ -3593,6 +3593,18 @@
    "why": "Berlaymont building lit in French tricolour after Paris attack; unrelated to Kallas, Zelenskyy or the G20 summit.",
    "file": "Berlaymont building lit in French colours after 2015 Paris attack (2).jpg",
    "at": "2026-12-14T17:38:55+00:00"
+  },
+  "665525ea86516928b1e2": {
+   "ok": true,
+   "why": "Thai Airways Airbus A340 on tarmac, the company's own aircraft with logo clearly visible",
+   "file": "Thai Airways International Airbus A340-642 HS-TNF \"Mae Hong Son\" (23980433714).jpg",
+   "at": "2026-12-14T17:56:26+00:00"
+  },
+  "af81a50d178e5585ad49": {
+   "ok": true,
+   "why": "Wall Street with the NYSE building and flag, the place named in the headline and relevant to IPO listings.",
+   "file": "Wall Street (55314253740).jpg",
+   "at": "2026-12-14T17:57:03+00:00"
   }
  },
  "days": {
@@ -3617,7 +3629,7 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 161,
+   "calls": 163,
    "refused": 66,
    "error": 0
   }
