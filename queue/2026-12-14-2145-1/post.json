@@ -1,0 +1,201 @@
+{
+ "id": "2026-12-14-2145-1",
+ "batch": "2026-12-14-2145",
+ "n": 1,
+ "created": "2026-12-14T21:45:55+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Oracle Campus in Austin 2018.jpg",
+   "credit": "Photo: DronePhotographer, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "DronePhotographer",
+    "licence": "CC0",
+    "file": "Oracle Campus in Austin 2018.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Oracle_Campus_in_Austin_2018.jpg",
+    "title": "Oracle Campus in Austin 2018",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Oracle forecasts third-quarter revenue growth of 36% to 40%\n\nOracle (NYSE: ORCL) · Business\n\nOracle puts third-quarter revenue at $23.38 billion to $24.07 billion, above estimates, as demand for its AI cloud holds up. Oracle reported cloud growth above analyst estimates, and Bloomberg says that points to progress on big data center builds for customers such as OpenAI.\n\nReported by The Globe and Mail; Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-14-2145-1\n\nSend this on if you hold Oracle or sell cloud services.\n\n#oracle #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/business/article-oracle-forecasts-third-quarter-revenue-above-estimates-as-ai-cloud/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand",
+  "https://www.channelnewsasia.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-6716081",
+  "https://www.theglobeandmail.com/business/article-oracle-forecasts-third-quarter-revenue-above-estimates-as-ai-cloud/"
+ ],
+ "headlines": [
+  "Oracle forecasts third-quarter revenue growth of 36% to 40%"
+ ],
+ "cover": "Oracle forecasts third-quarter revenue up 36% to 40%",
+ "share_for": "if you hold Oracle or sell cloud services",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "Oracle Campus in Austin 2018.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Oracle Campus in Austin 2018.jpg",
+ "score": 10.26,
+ "figure": "",
+ "company": "Oracle",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "ORCL"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Oracle",
+  "OpenAI"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Oracle"
+ ],
+ "dek": "Oracle puts third-quarter revenue at $23.38 billion to $24.07 billion, above estimates, as demand for its AI cloud holds up.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Oracle reported cloud growth above analyst estimates, and Bloomberg says that points to progress on big data center builds for customers such as OpenAI.",
+ "supported": "4a48844a2827",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-14T21:09:11+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-14T21:13:03+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-14T21:24:57+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Revenue for the year ended May 31, 2026 was $67.36 billion, up from $57.40 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm",
+   "evidence": "Oracle reported revenue of $67.36 billion for the year ended May 31, 2026, in its 10-K filed Jun 22, 2026, against $57.40 billion a year earlier. SEC EDGAR Revenues CIK0001341439 10-K filed 2026-06-22: 2025-06-01 to 2026-05-31 val 67357000000; year earlier 2024-06-01 to 2025-05-31 val 57399000000 Oracle reported net income of $4.76 billion for the quarter ended Aug 31, 2026, in its 10-Q filed Sep 11, 2026, against $2.93 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001341439 10-Q filed 2026-09-11: 2026-06-01 to 2026-08-31 val 4760000000; year earlier 2025-06-01 to 2025-08-31 val 2927000000 Oracle filed an 8-K on Dec 14, 2026 under items 2.02, 8.01: results of operations, other events. SEC EDGAR submissions CIK0001341439: form 8-K filed 2026-12-14 items 2.02,8.01,9.01",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-05-31"
+  },
+  {
+   "text": "Net income for the quarter ended Aug 31, 2026 was $4.76 billion, compared with $2.93 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/0001193125-26-389274-index.htm",
+   "evidence": "Oracle reported revenue of $67.36 billion for the year ended May 31, 2026, in its 10-K filed Jun 22, 2026, against $57.40 billion a year earlier. SEC EDGAR Revenues CIK0001341439 10-K filed 2026-06-22: 2025-06-01 to 2026-05-31 val 67357000000; year earlier 2024-06-01 to 2025-05-31 val 57399000000 Oracle reported net income of $4.76 billion for the quarter ended Aug 31, 2026, in its 10-Q filed Sep 11, 2026, against $2.93 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001341439 10-Q filed 2026-09-11: 2026-06-01 to 2026-08-31 val 4760000000; year earlier 2025-06-01 to 2025-08-31 val 2927000000 Oracle filed an 8-K on Dec 14, 2026 under items 2.02, 8.01: results of operations, other events. SEC EDGAR submissions CIK0001341439: form 8-K filed 2026-12-14 items 2.02,8.01,9.01",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-08-31"
+  }
+ ],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 49,
+    "s": "36%",
+    "quote": "Company forecast third-quarter revenue growth of 36 per cent to 40 per …",
+    "outlet": "The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/business/article-oracle-forecasts-third-quarter-revenue-above-estimates-as-ai-cloud/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 56,
+    "s": "40%",
+    "quote": "… growth of 36 per cent to 40 per cent, or US$23.38-billion to …",
+    "outlet": "The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/business/article-oracle-forecasts-third-quarter-revenue-above-estimates-as-ai-cloud/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theglobeandmail.com/business/article-oracle-forecasts-third-quarter-revenue-above-estimates-as-ai-cloud/",
+  "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand",
+  "https://www.channelnewsasia.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-6716081"
+ ],
+ "credit": "Photo: DronePhotographer, CC0, via Wikimedia Commons",
+ "credit_file": "Oracle Campus in Austin 2018.jpg",
+ "logo_meta": [
+  {
+   "name": "Oracle",
+   "file": "Oracle logo.svg",
+   "licence": "Public domain",
+   "creator": "Oracle Corporation",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Oracle_logo.svg",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "photo_meta": {
+  "creator": "DronePhotographer",
+  "licence": "CC0",
+  "file": "Oracle Campus in Austin 2018.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Oracle_Campus_in_Austin_2018.jpg",
+  "title": "Oracle Campus in Austin 2018",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Oracle forecasts third-quarter revenue growth of 36% to 40%",
+  "photo_file": "Oracle Campus in Austin 2018.jpg",
+  "credit": "Photo: DronePhotographer, CC0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-12-14T21:43:09+00:00",
+ "story": "",
+ "qa": {
+  "key": "6bef1aceb1092bc85fefc9ae",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-14T21:48:17+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0285,
+  "attempts": 1,
+  "dry": false
+ }
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T01:12:53+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T01:14:18+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T01:47:40+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T21:42:14+00:00",
+   "checked": 7,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T21:47:22+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
-   "headline": "Trump puts more allies who need no Senate confirmation in key agencies",
-   "claim": "H",
-   "text": "The appointees help push the president's second-term agenda at agencies where the civilian workforce has shrunk.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T10:22:39+00:00"
-  },
   {
    "url": "https://www.scmp.com/news/china/diplomacy/article/3377705/why-niger-targeting-chinas-cnpc-sanctions-us5-billion-oil-stand",
    "headline": "Niger accuses CNPC of failing to repatriate about $5 billion",
@@ -3783,6 +3774,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-14T21:06:30+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2832",
+   "headline": "EU and Japan leaders reaffirm strategic relationship at G20 in Miami",
+   "claim": "H",
+   "text": "Ursula von der Leyen and Sanae Takaichi met on the sidelines of the Miami summit and issued a joint statement on their ties.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T21:42:14+00:00"
   }
  ]
 }

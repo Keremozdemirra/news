@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-14-2145-2",
+ "batch": "2026-12-14-2145",
+ "n": 2,
+ "created": "2026-12-14T21:46:12+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Anders Eidesvik",
+    "licence": "CC BY 4.0",
+    "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_008_%28cropped%29.jpg",
+    "title": "Jensen huang stanford 2026-04-30 008 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia's Jensen Huang skips Trump's G20 dinner, sources say\n\nNvidia (NASDAQ: NVDA), Jensen Huang · Business\n\nNvidia Chief Executive Jensen Huang was invited to the Monday dinner but could not attend because of business, a source says. The Monday dinner with President Donald Trump takes place at his Mar-a-Lago resort during the G20 summit.\n\nEarlier on BoardRead: BoardRead's 4th report on Jensen Huang in seven days. On 10 Dec: Jensen Huang to appear before House Intelligence Committee on Thursday.\n\nReported by Washington Examiner; South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-14-2145-2\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261214/p48#a261214p48"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/nvidia-s-huang-will-not-attend-dinner-with-trump-at-g20-summit",
+  "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again",
+  "https://www.techmeme.com/261214/p48#a261214p48"
+ ],
+ "headlines": [
+  "Nvidia's Jensen Huang skips Trump's G20 dinner, sources say"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+ "score": 8.933,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "Jensen Huang",
+ "person_role": "Taiwanese-American CEO of Nvidia",
+ "image_query": "Mar-a-Lago",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "Nvidia Chief Executive Jensen Huang was invited to the Monday dinner but could not attend because of business, a source says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Monday dinner with President Donald Trump takes place at his Mar-a-Lago resort during the G20 summit.",
+ "supported": "eb9b14cb72b3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Washington Examiner",
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-14T13:41:32+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-14T19:51:52+00:00"
+  ],
+  [
+   "Washington Examiner",
+   "2026-12-14T21:15:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-10-1326-1/",
+  "ref": "2026-12-10-1326-1",
+  "text": "BoardRead's 4th report on Jensen Huang in seven days. On 10 Dec: Jensen Huang to appear before House Intelligence Committee on Thursday."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/nvidia-s-huang-will-not-attend-dinner-with-trump-at-g20-summit",
+  "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again"
+ ],
+ "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Anders Eidesvik",
+  "licence": "CC BY 4.0",
+  "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_008_%28cropped%29.jpg",
+  "title": "Jensen huang stanford 2026-04-30 008 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T21:46:12+00:00",
+ "story": "",
+ "qa": {
+  "key": "1b5cb8f0cf29c2e5dcd14373",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-14T21:48:13+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0208,
+  "attempts": 1,
+  "dry": false
+ }
+}
