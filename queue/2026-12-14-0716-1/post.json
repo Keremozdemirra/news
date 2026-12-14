@@ -108,6 +108,14 @@
    "at": "2026-12-14T13:02:25+00:00",
    "video": true,
    "format": "video"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4n4dtdpnc2x",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4n4dtdpnc2x",
+   "at": "2026-12-14T14:08:31+00:00",
+   "format": "image",
+   "alt": "China lifts trade restrictions on Sindlhauser Materials, an ASML supplier",
+   "video_error": "bluesky video: fetch image: HTTP 403: Package size exceeded the configured limit of 50 MB. Try https://github.com/Keremozdemirra/news/tree/522f0f2fc52a98c838608cfac22e3aeda6429bc4/2026-12-14-1237-trial-2026-12-14-0716-1/reel.mp4 instead."
   }
  }
 }
