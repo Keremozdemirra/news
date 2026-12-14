@@ -47,6 +47,8 @@ def found():
 
 
 def record(clip):
+    # every library clip carries the day it was checked (test_broll.Library); a caller that left it out is stamped today
+    clip = dict(clip, checked=clip.get("checked") or __import__("datetime").date.today().isoformat())
     clips = [c for c in found() if c["id"] != clip["id"]]
     prior = next((c for c in found() if c["id"] == clip["id"]), None)
     if prior:

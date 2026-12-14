@@ -241,5 +241,17 @@ class Overlay(unittest.TestCase):
         self.assertEqual(len(found), 1)
 
 
+class DeskClipShape(unittest.TestCase):
+    def test_a_desk_clip_carries_every_key_the_clip_library_requires(self):
+        # broll.record files the desk clip in state/footage_found.json, which test_broll.Library holds to these keys (14 Dec 2026: "checked"
+        # was missing, so the first live desk clip would have turned main's check red)
+        from datetime import datetime, timezone
+        c = {"source": "ecav", "creator": "European Commission", "id": "I-299408", "file": "https://example.org/v.mp4", "licence": "CC BY 4.0",
+             "page": "https://audiovisual.ec.europa.eu/en/video/I-299408", "date": datetime(2026, 12, 13, 23, 37, tzinfo=timezone.utc), "title": "Meeting"}
+        clip = V.to_clip(c, {"headlines": ["Von der Leyen meets Xi"]}, 3.0, 21.0)
+        for k in ("url", "file", "source", "licence", "author", "page", "match", "seconds", "checked"):
+            self.assertTrue(clip.get(k) not in (None, ""), k)
+
+
 if __name__ == "__main__":
     unittest.main()
