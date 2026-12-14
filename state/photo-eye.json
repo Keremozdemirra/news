@@ -3695,6 +3695,54 @@
    "why": "Chinese storefront with a ChatGPT LED sign; a generic street scene, not OpenAI's.",
    "file": "An online service store that provides ChatGPT services.jpg",
    "at": "2026-12-14T20:02:20+00:00"
+  },
+  "fad4465c75e70bebad5c": {
+   "ok": false,
+   "why": "Aerial of Facebook's Menlo Park campus, a different company (Meta) than the Google-focused story.",
+   "file": "Facebook Campus, Menlo Park, CA.jpg",
+   "at": "2026-12-14T20:30:36+00:00"
+  },
+  "43060a18308206f5ec5c": {
+   "ok": false,
+   "why": "Generic hand holding a Samsung phone showing an app grid; no Google, Gemini or Meta link.",
+   "file": "Smartphone Use.jpg",
+   "at": "2026-12-14T20:30:44+00:00"
+  },
+  "4e25cef4c807a9d26900": {
+   "ok": false,
+   "why": "Three strangers using phones at a railway station; generic stand-in, no Google, Gemini or Meta product visible.",
+   "file": "Smartphone use at railway station.jpg",
+   "at": "2026-12-14T20:30:49+00:00"
+  },
+  "8febc744867b07cd6fe4": {
+   "ok": false,
+   "why": "Generic electronics store interior with shoppers; MediaMarkt, not Google, Meta or OpenAI.",
+   "file": "Smartphones - MediaMarkt - HUMA Einkaufspark 2025 - 07.jpg",
+   "at": "2026-12-14T20:30:54+00:00"
+  },
+  "72db11fc73dfe6cd60ee": {
+   "ok": true,
+   "why": "Apple Park Wellness Center's wooden canopy and deck, a building owned by Apple, the story's company.",
+   "file": "Apple Park Wellness Center.jpg",
+   "at": "2026-12-14T20:31:26+00:00"
+  },
+  "934300f37a89e3c006b8": {
+   "ok": true,
+   "why": "Nasdaq MarketSite tower in Times Square with the Nasdaq sign, the institution's own building.",
+   "file": "Nasdaq MarketSite (51494550508).jpg",
+   "at": "2026-12-14T20:31:37+00:00"
+  },
+  "e42b631431ab029af8c6": {
+   "ok": true,
+   "why": "Close portrait of an elder in a green feather headdress, identified by file title as Raoni Metuktire",
+   "file": "05.06.2023 - Cerimônia por ocasião do Dia Mundial do Meio Ambiente (52953972909).jpg",
+   "at": "2026-12-14T20:31:42+00:00"
+  },
+  "65a160a169e8c9551712": {
+   "ok": true,
+   "why": "Apple's headquarters building with flags out front, per the file title; the company's own building.",
+   "file": "Apple Headquarters - panoramio.jpg",
+   "at": "2026-12-14T20:34:19+00:00"
   }
  },
  "days": {
@@ -3719,8 +3767,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 178,
-   "refused": 73,
+   "calls": 186,
+   "refused": 77,
    "error": 0
   }
  }

@@ -1,8 +1,4 @@
 {
- "https://www.bloomberg.com/news/articles/2026-12-13/uk-in-discussion-with-nato-to-relax-defense-spending-rules": {
-  "at": "2026-12-13T20:03:06+00:00",
-  "n": 1
- },
  "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": {
   "at": "2026-12-13T20:38:37+00:00",
   "n": 2
@@ -262,5 +258,9 @@
  "https://businessday.ng/news-2/article/nigeria-transits-non-oil-export-permits-processing-to-national-single-window/": {
   "at": "2026-12-14T20:01:56+00:00",
   "n": 1
+ },
+ "https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html": {
+  "at": "2026-12-14T20:31:45+00:00",
+  "n": 2
  }
 }

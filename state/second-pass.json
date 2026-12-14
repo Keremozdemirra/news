@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T00:03:00+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T00:04:41+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T00:37:46+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T20:30:09+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T20:34:50+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/people-queue-at-japanese-zoo-to-pay-respects-to-baby-monkey-punch",
-   "headline": "Punch, viral baby macaque, dies at a Japanese zoo aged one",
-   "claim": "H",
-   "text": "Punch, viral baby macaque, dies at a Japanese zoo aged one",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T07:17:26+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/east-asia/people-queue-at-japanese-zoo-to-pay-respects-to-baby-monkey-punch",
    "headline": "Punch, the viral baby macaque, dies at a Japanese zoo aged one",
@@ -3780,6 +3772,15 @@
    "text": "NFL investigates league-wide coaches' headset outage in Week 14, report says",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T20:04:06+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/americas/article/3378063/amazon-chief-raoni-metuktire-fierce-defender-indigenous-lands-dies-94",
+   "headline": "Amazonian chief Raoni Metuktire dies in Brazil at an estimated 94",
+   "claim": "H",
+   "text": "The Raoni Institute announced the Kayapó leader's death on Monday after cancer care, and he was born before his people had regular Western contact.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T20:30:09+00:00"
   }
  ]
 }
