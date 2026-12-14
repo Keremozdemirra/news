@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-14-2302-2",
+ "batch": "2026-12-14-2302",
+ "n": 2,
+ "created": "2026-12-14T23:02:55+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Brazil's Indigenous leader Raoni Metuktire dies\n\nRaoni Metuktire · World\n\nMebêngôkre elder Raoni Metuktire died, the institute bearing his name said Monday; his age was estimated at 89 or 94. Metuktire resisted encroachment on Indigenous lands, at times violently, and fought deforestation.\n\nReported by DW; South China Morning Post; The Guardian.\nFull article and sources: boardread.news/s/2026-12-14-2302-2\n\n#metuktire #raoniinstitute #worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf"
+ ],
+ "links": [
+  "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
+  "https://www.scmp.com/news/world/americas/article/3378063/amazon-chief-raoni-metuktire-fierce-defender-indigenous-lands-dies-94",
+  "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil"
+ ],
+ "headlines": [
+  "Brazil's Indigenous leader Raoni Metuktire dies"
+ ],
+ "share_for": "if you follow Brazil or Amazon deforestation",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "05.06.2023 - Cerimônia por ocasião do Dia Mundial do Meio Ambiente (52953972909).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "05.06.2023 - Cerimônia por ocasião do Dia Mundial do Meio Ambiente (52953972909).jpg",
+ "score": 8.769,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Raoni Metuktire",
+ "person_role": "Brazilian Kayapó chief, Amazon Indigenous leader",
+ "image_query": "Amazon rainforest",
+ "orgs": [
+  "Raoni Institute"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Mebêngôkre elder Raoni Metuktire died, the institute bearing his name said Monday; his age was estimated at 89 or 94.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Metuktire resisted encroachment on Indigenous lands, at times violently, and fought deforestation.",
+ "supported": "8ab54d856bf5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "DW",
+  "South China Morning Post",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-14T19:33:25+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-14T20:12:46+00:00"
+  ],
+  [
+   "DW",
+   "2026-12-14T21:34:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 108,
+    "s": "89",
+    "quote": "… whose age was estimated at 89 or 94 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 114,
+    "s": "94",
+    "quote": "Amazon chief Raoni Metuktire, fierce defender of indigenous lands, dies at 94.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/americas/article/3378063/amazon-chief-raoni-metuktire-fierce-defender-indigenous-lands-dies-94",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
+  "https://www.scmp.com/news/world/americas/article/3378063/amazon-chief-raoni-metuktire-fierce-defender-indigenous-lands-dies-94",
+  "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil"
+ ],
+ "credit": "Photo: Palácio do Planalto from Brasilia, Brasil, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "05.06.2023 - Cerimônia por ocasião do Dia Mundial do Meio Ambiente (52953972909).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Palácio do Planalto from Brasilia, Brasil",
+  "licence": "CC BY 2.0",
+  "file": "05.06.2023 - Cerimônia por ocasião do Dia Mundial do Meio Ambiente (52953972909).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:05.06.2023_-_Cerim%C3%B4nia_por_ocasi%C3%A3o_do_Dia_Mundial_do_Meio_Ambiente_%2852953972909%29.jpg",
+  "title": "05.06.2023 - Cerimônia por ocasião do Dia Mundial do Meio Ambiente (52953972909)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T23:02:55+00:00",
+ "story": ""
+}

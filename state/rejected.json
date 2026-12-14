@@ -1,9 +1,4 @@
 {
- "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-bills-packers-nfl-week-14-sunday-night-football/": {
-  "at": "2026-12-13T22:38:40+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bloomberg.com/news/videos/2026-12-14/carney-modi-seal-trade-and-defense-pacts-video": {
   "at": "2026-12-14T00:28:29+00:00",
   "n": 3,
@@ -233,5 +228,15 @@
   "at": "2026-12-14T22:25:17+00:00",
   "n": 1,
   "why": "repeats recent headline R59"
+ },
+ "https://www.businessinsider.com/warren-buffett-will-employee-payments-2026-12": {
+  "at": "2026-12-14T23:02:17+00:00",
+  "n": 2,
+  "why": "repeats recent headline R24"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-14/oracle-credit-risk-gauge-eases-after-revenue-tops-estimates": {
+  "at": "2026-12-14T23:02:17+00:00",
+  "n": 1,
+  "why": "repeats recent headline R7"
  }
 }

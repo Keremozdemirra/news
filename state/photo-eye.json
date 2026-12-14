@@ -3845,6 +3845,24 @@
    "why": "Official portrait of Donald Trump, the person the story is about, per file title.",
    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
    "at": "2026-12-14T22:26:18+00:00"
+  },
+  "15555ac3a30edac6ca9b": {
+   "ok": true,
+   "why": "Office building with Cloudflare sign on its roof, the company's own premises in Lisbon.",
+   "file": "Cloudflare and EY Office Complex – Modern Architecture in Alcântara, Lisbon (54708346011).jpg",
+   "at": "2026-12-14T23:01:59+00:00"
+  },
+  "1fdedd5e655c0194301b": {
+   "ok": true,
+   "why": "Close portrait of an elder in green feather headdress; file title names Raoni Metuktire's 2023 event.",
+   "file": "05.06.2023 - Cerimônia por ocasião do Dia Mundial do Meio Ambiente (52953972909).jpg",
+   "at": "2026-12-14T23:02:15+00:00"
+  },
+  "b5cb6c1084558686aa02": {
+   "ok": false,
+   "why": "A carved wooden tree-trunk sculpture on grass; no tennis, player or tournament content visible.",
+   "file": "AUS Melbourne, Central Business District, Melbourne Park 016.jpg",
+   "at": "2026-12-14T23:03:46+00:00"
   }
  },
  "days": {
@@ -3869,8 +3887,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 203,
-   "refused": 83,
+   "calls": 206,
+   "refused": 84,
    "error": 0
   }
  }

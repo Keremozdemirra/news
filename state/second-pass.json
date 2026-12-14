@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T02:33:49+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T02:35:00+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T03:06:44+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,45 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T23:01:49+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T23:03:35+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
-   "headline": "FIA upholds Norris time penalty from Abu Dhabi Grand Prix",
-   "claim": "C",
-   "text": "FIA upholds Norris penalty from Abu Dhabi Grand Prix",
-   "why": "drops 'time' from 'time penalty' in the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-12T11:32:51+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
-   "headline": "FIA upholds Norris time penalty from Abu Dhabi Grand Prix",
-   "claim": "S1",
-   "text": "McLaren made the bid to overturn the time penalty after the season-ending race in Abu Dhabi.",
-   "why": "sources place the penalty at the race; 'after the race' is added",
-   "verdict": "line dropped",
-   "at": "2026-12-12T11:32:51+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain?traffic_source=rss",
-   "headline": "Carles Puigdemont lands in Spain after nine years of self-exile",
-   "claim": "C",
-   "text": "Puigdemont lands in Spain after nine years in exile",
-   "why": "drops 'self-' from 'self-exile', a qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-12T12:42:14+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
-   "headline": "China summons GM and other US automakers over House connected-vehicle bill",
-   "claim": "H",
-   "text": "Beijing told the U.S. to stop citing national security to curb trade after the House passed the bill unanimously, which would keep Chinese cars out until at least 2042.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T13:18:39+00:00"
-  },
   {
    "url": "https://businessday.ng/energy/oilandgas/article/nuprc-cuts-field-development-plan-approval-timeline-to-90-days/",
    "headline": "Nigeria's upstream regulator cuts field plan approval time to 90 days",
@@ -3781,6 +3745,42 @@
    "text": "Don Garber says Netflix's World Cup rights show a disruptive media period",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T22:27:16+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
+   "headline": "Brazil's Indigenous leader Raoni Metuktire dies",
+   "claim": "S2",
+   "text": "Three months later he was hospitalized with low blood pressure.",
+   "why": "Hospitalisation is a different event from headline's death.",
+   "verdict": "line dropped",
+   "at": "2026-12-14T23:01:49+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-6716156",
+   "headline": "Cloudflare signs seven-year deal worth more than $8.6 billion with AI company",
+   "claim": "H",
+   "text": "The agreement with a US-based AI firm is the first time Cloudflare has set aside hardware capacity for one customer, and it lifted its revenue outlook.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T23:01:49+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
+   "headline": "Don Garber says Netflix World Cup rights show a disruptive media era",
+   "claim": "C",
+   "text": "Garber says Netflix World Cup deal is disruptive",
+   "why": "Says the deal itself is disruptive; H says it shows an era.",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T23:03:35+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
+   "headline": "Don Garber says Netflix World Cup rights show a disruptive media era",
+   "claim": "H",
+   "text": "The MLS commissioner, leaving after 27 years, hinted the league could stay with Apple TV when it sets its next media deal.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T23:03:35+00:00"
   }
  ]
 }
