@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-14-2002-2",
+ "batch": "2026-12-14-2002",
+ "n": 2,
+ "created": "2026-12-14T20:03:24+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK competition regulator orders Meta to keep rival AI agents on WhatsApp\n\nMeta · Politics\n\nThe regulator said on Monday it imposed the order. The regulator is probing whether Meta favors its own AI tools on WhatsApp.\n\nReported by Bloomberg; Reuters.\nFull article and sources: boardread.news/s/2026-12-14-2002-2\n\nSend this on if you build AI agents that use WhatsApp.\n\n#meta #metaplatforms #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk",
+  "https://www.techmeme.com/261214/p41#a261214p41"
+ ],
+ "headlines": [
+  "UK competition regulator orders Meta to keep rival AI agents on WhatsApp"
+ ],
+ "share_for": "if you build AI agents that use WhatsApp",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.577,
+ "figure": "",
+ "company": "Meta",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Meta Platforms headquarters",
+ "orgs": [
+  "Meta",
+  "Meta Platforms",
+  "WhatsApp"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Meta"
+ ],
+ "dek": "The regulator said on Monday it imposed the order.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The regulator is probing whether Meta favors its own AI tools on WhatsApp.",
+ "supported": "cbe6d1d996bf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Reuters"
+ ],
+ "coverage": [
+  [
+   "Reuters",
+   "2026-12-14T18:50:01+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-14T19:22:07+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Meta",
+   "file": "Meta Platforms Inc. logo.svg",
+   "licence": "Public domain",
+   "creator": "Meta Platforms",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-14T20:03:24+00:00",
+ "story": ""
+}

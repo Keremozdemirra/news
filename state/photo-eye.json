@@ -3653,6 +3653,48 @@
    "why": "TikTok headquarters building with visible TikTok signage, matching the story's named partner company.",
    "file": "TikTok Headquarters.jpg",
    "at": "2026-12-14T19:23:48+00:00"
+  },
+  "f4fddebe85c591df364c": {
+   "ok": false,
+   "why": "Generic Apple MacBook Pro keyboard, a stand-in that shows nothing from OpenAI or ChatGPT.",
+   "file": "MacBook Pro Keyboard.jpg",
+   "at": "2026-12-14T20:00:42+00:00"
+  },
+  "460c4bb5c2e5a40fdc23": {
+   "ok": false,
+   "why": "Generic MacBook Pro keyboard: an Apple product, with nothing showing OpenAI or ChatGPT.",
+   "file": "US keyboard on MacBook Pro 15-inch 2018.jpg",
+   "at": "2026-12-14T20:00:51+00:00"
+  },
+  "2bf97222d04f0ffa5565": {
+   "ok": false,
+   "why": "Closed, scratched MacBook Pro lid with Apple logo; Apple's product, not OpenAI's, and generic.",
+   "file": "Front of a MacBook Pro.jpg",
+   "at": "2026-12-14T20:00:58+00:00"
+  },
+  "3b54537aec51dcaeb971": {
+   "ok": true,
+   "why": "Close portrait of an elder in a green feather headdress, matching the file title for Raoni Metuktire.",
+   "file": "05.06.2023 - Cerimônia por ocasião do Dia Mundial do Meio Ambiente (52953972909).jpg",
+   "at": "2026-12-14T20:01:04+00:00"
+  },
+  "ed66b8a48cdbf7bf820f": {
+   "ok": false,
+   "why": "Covered wooden walkway with glass wall and shrubs; no Apple Watch or product, reader sees no link.",
+   "file": "Apple Park Wellness Center.jpg",
+   "at": "2026-12-14T20:01:30+00:00"
+  },
+  "d29383c5cc2c168127c7": {
+   "ok": false,
+   "why": "Generic stacked shipping containers, SITC-branded, location unknown; no link to Nigeria or the Single Window",
+   "file": "SITC and other shipping-containers.jpg",
+   "at": "2026-12-14T20:01:44+00:00"
+  },
+  "81f325f70464198359e6": {
+   "ok": false,
+   "why": "Chinese storefront with a ChatGPT LED sign; a generic street scene, not OpenAI's.",
+   "file": "An online service store that provides ChatGPT services.jpg",
+   "at": "2026-12-14T20:02:20+00:00"
   }
  },
  "days": {
@@ -3677,8 +3719,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 171,
-   "refused": 67,
+   "calls": 178,
+   "refused": 73,
    "error": 0
   }
  }

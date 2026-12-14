@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T23:28:28+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T23:29:41+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T00:03:00+00:00",
    "checked": 3,
    "held": 2,
@@ -1199,60 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T19:59:27+00:00",
+   "checked": 6,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T20:04:06+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261212/p2#a261212p2",
-   "headline": "SoftBank sold SkyVault over possible Megaspeed ties, sources tell WSJ",
-   "claim": "H",
-   "text": "SoftBank sold SkyVault over possible Megaspeed ties, sources tell WSJ",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T06:12:21+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/",
-   "headline": "Fed Governor Waller says he read and deleted Trump's email urging lower rates",
-   "claim": "H",
-   "text": "Waller said in Miami he read the email and deleted it, while Trump calls the Fed's rate policy insane and blames it for the stock sell-off.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T06:12:21+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50758195/celtics-jayson-tatum-says-no-nba-cup-banner-td-garden",
-   "headline": "Jayson Tatum opposes a Celtics banner for the NBA Cup title",
-   "claim": "H",
-   "text": "Tatum said the TD Garden rafters are for retired numbers and league titles, so he wants no banner for the Cup win.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T06:13:17+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/people-queue-at-japanese-zoo-to-pay-respects-to-baby-monkey-punch",
-   "headline": "Viral baby macaque Punch dies at a Japanese zoo aged one",
-   "claim": "H",
-   "text": "Viral baby macaque Punch dies at a Japanese zoo aged one",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T06:42:29+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo?at_medium=RSS&at_campaign=rss",
-   "headline": "Arsenal beat Everton in Women's Super League with four goals",
-   "claim": "C",
-   "text": "Arsenal beat Everton with four goals",
-   "why": "drops 'in Women's Super League' qualifier from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-12T06:43:19+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/people/nvidias-china-chip-smuggling-probe-how-jensen-huang-s-trump-ties-allegedly-slowed-us-investigations-11797049662831.html",
-   "headline": "Report alleges Huang's Trump ties made Commerce cautious on Nvidia probe",
-   "claim": "H",
-   "text": "Report alleges Huang's Trump ties made Commerce cautious on Nvidia probe",
-   "why": "source says 'partly because', headline drops 'partly', overstating cause",
-   "at": "2026-12-12T07:17:26+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/east-asia/people-queue-at-japanese-zoo-to-pay-respects-to-baby-monkey-punch",
    "headline": "Punch, viral baby macaque, dies at a Japanese zoo aged one",
@@ -3778,6 +3727,59 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-14T19:22:07+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/technology/article-ai-hacking-wave-nasa-department-of-energy-government-agencies/",
+   "headline": "New wave of AI hacks hits U.S. space, energy and patent agencies",
+   "claim": "C",
+   "text": "AI hacks hit U.S. space, energy and patent agencies",
+   "why": "drops 'New wave' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T19:59:27+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk",
+   "headline": "UK competition regulator orders Meta to keep rival AI agents on WhatsApp",
+   "claim": "C",
+   "text": "UK orders Meta to keep rival AI agents on WhatsApp",
+   "why": "attributes order to UK, not the competition regulator",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T19:59:27+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/nigeria-transits-non-oil-export-permits-processing-to-national-single-window/",
+   "headline": "Nigeria moves non-oil export permit processing to National Single Window",
+   "claim": "C",
+   "text": "Nigeria moves non-oil export permits to single window",
+   "why": "drops 'processing'; says permits themselves move, not their processing",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T19:59:27+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+   "headline": "Apple delays AI listening features for Apple Watch",
+   "claim": "H",
+   "text": "Apple pushed back the Apple Watch listening tools, which were sold at launch as a way to help people recall details of their conversations, to address feedback.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T19:59:27+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-investigating-outage-coaches-headsets-week-14-report/",
+   "headline": "NFL investigates league-wide coaches' headset outage in Week 14, report says",
+   "claim": "C",
+   "text": "NFL investigates coaches' headset outage, report says",
+   "why": "drops headline's 'league-wide' qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T20:04:06+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-investigating-outage-coaches-headsets-week-14-report/",
+   "headline": "NFL investigates league-wide coaches' headset outage in Week 14, report says",
+   "claim": "H",
+   "text": "NFL investigates league-wide coaches' headset outage in Week 14, report says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T20:04:06+00:00"
   }
  ]
 }

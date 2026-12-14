@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-14-2002-1",
+ "batch": "2026-12-14-2002",
+ "n": 1,
+ "created": "2026-12-14T20:03:10+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI says its Skydive upgrade lets ChatGPT control your computer\n\nOpenAI · AI\n\nThe macOS app upgrade runs on OpenAI's new GPT-6.1 Terra model and, the company says, works in a fraction of a human's time. Engadget says Skydive lets the chatbot respond to commands nearly instantaneously while users tell it what to do.\n\nEarlier on BoardRead: BoardRead's 7th report on OpenAI in seven days. On 12 Dec: OpenAI releases GPT-6.3 Astra with a persistent mode for day-long tasks.\n\nReported by The Verge; Engadget.\nFull article and sources: boardread.news/s/2026-12-14-2002-1\n\nSend this on if you use ChatGPT on a Mac.\n\n#openai #chatgpt #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+ ],
+ "links": [
+  "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+  "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+ ],
+ "headlines": [
+  "OpenAI says its Skydive upgrade lets ChatGPT control your computer"
+ ],
+ "cover": "OpenAI says Skydive lets ChatGPT control your computer",
+ "share_for": "if you use ChatGPT on a Mac",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.11,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "MacBook Pro",
+ "orgs": [
+  "OpenAI",
+  "ChatGPT"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The macOS app upgrade runs on OpenAI's new GPT-6.1 Terra model and, the company says, works in a fraction of a human's time.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "OpenAI is rolling out the upgrade and calls the faster interface Skydive. Skydive can click through apps. Engadget says Skydive lets the chatbot respond to commands nearly instantaneously while users tell it what to do.",
+ "supported": "2b21a803de1c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "Engadget"
+ ],
+ "coverage": [
+  [
+   "Engadget",
+   "2026-12-14T19:00:00+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-14T19:34:24+00:00"
+  ]
+ ],
+ "consequence": "Mac users of ChatGPT can hand tasks in other apps to the chatbot.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-12-0533-2/",
+  "ref": "2026-12-12-0533-2",
+  "text": "BoardRead's 7th report on OpenAI in seven days. On 12 Dec: OpenAI releases GPT-6.3 Astra with a persistent mode for day-long tasks."
+ },
+ "source_urls": [
+  "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+  "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T20:03:10+00:00",
+ "story": ""
+}

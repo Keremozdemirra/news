@@ -1919,17 +1919,17 @@
    "alarms": []
   },
   "2026-12-14": {
-   "attempted": 317,
-   "rejected": 169,
-   "voice_rejected": 38,
-   "copied_cut": 125,
+   "attempted": 328,
+   "rejected": 174,
+   "voice_rejected": 39,
+   "copied_cut": 131,
    "rejected_by": {
-    "other": 131,
-    "voice_tells": 38,
+    "other": 135,
+    "voice_tells": 39,
     "headline_copy": 1
    },
    "models": {
-    "claude-sonnet-5-5": 317
+    "claude-sonnet-5-5": 328
    }
   }
  },
