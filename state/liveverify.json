@@ -2476,13 +2476,25 @@
   "2026-12-14-1924-5|og|2026-12-14-1924-5": {
    "post": "2026-12-14-1924-5",
    "platform": "og",
-   "at": "2026-12-14T19:35:38+00:00",
+   "at": "2026-12-14T20:05:50+00:00",
    "sent": "2026-12-14T19:28:10+00:00",
    "findings": [],
-   "assets": [],
-   "status": "retry",
-   "tries": 1,
-   "detail": "the article page is not on the site yet"
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 73229,
+     "signals": {
+      "white": 0.027,
+      "bottom": 34.7,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
   },
   "2026-12-14-1757-1|telegram|231": {
    "post": "2026-12-14-1757-1",
@@ -2536,15 +2548,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-14T10:06:08+00:00",
-   "looked": 4,
-   "ok": 3,
-   "flaw": 0,
-   "unreadable": 1,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-14T10:35:40+00:00",
    "looked": 1,
@@ -2715,8 +2718,17 @@
    "unreadable": 3,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-14T20:05:50+00:00",
+   "looked": 1,
+   "ok": 1,
+   "flaw": 0,
+   "unreadable": 0,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-14T19:35:38+00:00"
+ "last_run": "2026-12-14T20:05:50+00:00"
 }
