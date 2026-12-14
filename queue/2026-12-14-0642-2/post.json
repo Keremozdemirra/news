@@ -157,5 +157,17 @@
     "found": true
    }
   }
+ },
+ "metrics": {
+  "threads": {
+   "views": 9,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-14T23:05:19+00:00"
+  }
  }
 }

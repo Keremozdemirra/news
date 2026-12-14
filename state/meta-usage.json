@@ -1,35 +1,18 @@
 {
  "buc": {
-  "17841480765165673": [
+  "29123320047338956": [
    {
-    "type": "instagram",
+    "type": "threads",
     "call_count": 1,
     "total_cputime": 1,
     "total_time": 1,
     "estimated_time_to_regain_access": 0
    }
-  ],
-  "1438204532703867": [
-   {
-    "type": "instagram",
-    "call_count": 1,
-    "total_cputime": 2,
-    "total_time": 2,
-    "estimated_time_to_regain_access": 0
-   }
   ]
  },
- "updated": "2026-12-14T22:27:50+00:00",
- "max_pct": 2,
+ "updated": "2026-12-14T23:05:27+00:00",
+ "max_pct": 17,
  "history": [
-  [
-   "2026-12-13T17:21+00:00",
-   1
-  ],
-  [
-   "2026-12-13T17:51+00:00",
-   7
-  ],
   [
    "2026-12-13T18:25+00:00",
    1
@@ -213,6 +196,14 @@
   [
    "2026-12-14T22:27+00:00",
    2
+  ],
+  [
+   "2026-12-14T23:05+00:00",
+   1
+  ],
+  [
+   "2026-12-14T23:05+00:00",
+   17
   ]
  ],
  "ig_publishing_limit": {
@@ -224,8 +215,8 @@
   }
  },
  "app": {
-  "call_count": 4,
+  "call_count": 13,
   "total_cputime": 0,
-  "total_time": 7
+  "total_time": 17
  }
 }
