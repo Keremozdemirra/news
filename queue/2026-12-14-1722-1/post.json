@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-14-1722-1",
+ "batch": "2026-12-14-1722",
+ "n": 1,
+ "created": "2026-12-14T17:23:09+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Warren Buffett's will sets aside $3 million for his assistant\n\nWarren Buffett · Business\n\nBillionaire Warren Buffett's will gives assistant Debbie Bosanek $3 million and longtime Chief Financial Officer Marc Hamburg $2 million. Around two dozen employees receive at least $100,000.\n\nReported by The Straits Times; Mint; The Globe and Mail.\nFull article and sources: boardread.news/s/2026-12-14-1722-1\n\n#buffett #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq-11797265742845.html",
+  "https://www.straitstimes.com/business/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq",
+  "https://www.theglobeandmail.com/world/article-warren-buffett-will/"
+ ],
+ "headlines": [
+  "Warren Buffett's will sets aside $3 million for his assistant"
+ ],
+ "cover": "Buffett's will sets aside $3 million for assistant",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg",
+ "score": 8.985,
+ "figure": "$3M",
+ "company": "",
+ "ticker": null,
+ "person": "Warren Buffett",
+ "person_role": "American investor, Berkshire Hathaway chairman",
+ "image_query": "Omaha skyline",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Billionaire Warren Buffett's will gives assistant Debbie Bosanek $3 million and longtime Chief Financial Officer Marc Hamburg $2 million.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The will sets aside money for all longtime employees at the Omaha headquarters. Around two dozen employees receive at least $100,000.",
+ "supported": "abe2a167c182",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Mint",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-14T16:29:02+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-14T16:59:44+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-14T17:11:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 33,
+    "s": "$3 million",
+    "quote": "Buffett’s assistant Debbie Bosanek will receive US$3 million and longtime Chief Financial …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 65,
+    "s": "$3 million",
+    "quote": "Buffett’s assistant Debbie Bosanek will receive US$3 million and longtime Chief Financial …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 126,
+    "s": "$2 million",
+    "quote": "… million and longtime Chief Financial Officer Marc Hamburg will get US$2 million.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 124,
+    "s": "$100,000",
+    "quote": "Around two dozen employees will receive at least US$100,000",
+    "outlet": "The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/world/article-warren-buffett-will/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.straitstimes.com/business/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq",
+  "https://www.livemint.com/companies/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq-11797265742845.html",
+  "https://www.theglobeandmail.com/world/article-warren-buffett-will/"
+ ],
+ "credit": "Photo: USA International Trade Administration, Public domain, via Wikimedia Commons",
+ "credit_file": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USA International Trade Administration",
+  "licence": "Public domain",
+  "file": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg",
+  "title": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T17:23:09+00:00",
+ "story": ""
+}

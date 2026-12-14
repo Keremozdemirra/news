@@ -517,6 +517,91 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-14T17:17:40+00:00",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+   "urls": [
+    "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The budget cut is the PCAOB's second consecutive annual reduction.",
+     "label": "U.S. Securities and Exchange Commission",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+     "evidence": "The 2027 budget reflects a 3.4% ($12.2 million) decrease from the prior year and the second straight year of budget reductions for the PCAOB.",
+     "kind": "release"
+    },
+    {
+     "text": "Under the Sarbanes-Oxley Act, the SEC oversees the PCAOB, including yearly review and approval of its budget and accounting support fee.",
+     "label": "U.S. Securities and Exchange Commission",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+     "evidence": "\u201cThis year\u2019s budget is reflective of a renewed focus on transparency, stakeholder engagement, and modernization that should enable the PCAOB to meet the challenges of the evolving business and technological environment.\u201d The Sarbanes-Oxley Act of 2002, which established the PCAOB, provides the Commission with oversight responsibility over the PCAOB. This includes annual review and approval of the PCAOB\u2019s budget and accounting support fee. ### Last Reviewed or Updated: Dec.",
+     "kind": "release"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-14T17:17:40+00:00",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-14/ecb-picks-bird-and-river-design-for-new-euro-area-banknotes",
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.",
+     "label": "European Central Bank",
+     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV",
+     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-12-14T15:22:35.790+00:00",
+     "kind": "stat",
+     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=2&format=jsondata",
+     "src": "ecb",
+     "period": "2026-09-16"
+    },
+    {
+     "text": "The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026.",
+     "label": "European Central Bank",
+     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
+     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
+     "kind": "stat",
+     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?lastNObservations=2&format=jsondata",
+     "src": "ecb",
+     "period": "2026-09-16"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-14T17:17:40+00:00",
+   "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
+   "urls": [
+    "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Microsoft reported revenue of $92.28 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $77.67 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000789019 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 92279000000; year earlier 2025-07-01 to 2025-09-30 val 77673000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Microsoft reported net income of $36.63 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $27.75 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0000789019 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 36629000000; year earlier 2025-07-01 to 2025-09-30 val 27747000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }

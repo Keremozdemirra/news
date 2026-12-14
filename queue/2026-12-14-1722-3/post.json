@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-14-1722-3",
+ "batch": "2026-12-14-1722",
+ "n": 3,
+ "created": "2026-12-14T17:23:37+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU countries agree new Russia sanctions on crypto and payment firms\n\nEU countries agreed measures on banks, the military-industrial complex and Moscow's answer to Starlink. A senior EU official described the agreement on Monday, Dec 14, in Brussels.\n\nReported by Reuters; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-14-1722-3\n\nSend this on if you handle payments or crypto tied to Russia.\n\n#crypto #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261214/p30#a261214p30"
+ ],
+ "links": [
+  "https://www.straitstimes.com/asia/eu-states-agree-on-new-sanctions-against-russia-target-moscows-answer-to-starlink",
+  "https://www.techmeme.com/261214/p30#a261214p30"
+ ],
+ "headlines": [
+  "EU countries agree new Russia sanctions on crypto and payment firms"
+ ],
+ "share_for": "if you handle payments or crypto tied to Russia",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.625,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Starlink satellites",
+ "orgs": [
+  "European Union",
+  "Rassvet"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "EU countries agreed measures on banks, the military-industrial complex and Moscow's answer to Starlink.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A senior EU official described the agreement on Monday, Dec 14, in Brussels.",
+ "supported": "6383f6b2fba4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-14T16:11:38+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-14T17:00:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/eu-states-agree-on-new-sanctions-against-russia-target-moscows-answer-to-starlink"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T17:23:37+00:00",
+ "story": ""
+}

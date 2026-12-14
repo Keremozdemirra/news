@@ -3461,6 +3461,78 @@
    "why": "Per the file title, Donald Trump in the Oval Office; the story names him as lobbying target.",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
    "at": "2026-12-14T16:17:55+00:00"
+  },
+  "dc225e7459e31062400d": {
+   "ok": true,
+   "why": "The SEC's own headquarters building in Washington, D.C., with its seal and name on the facade.",
+   "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+   "at": "2026-12-14T17:21:12+00:00"
+  },
+  "2434fe91bfdc8a714980": {
+   "ok": false,
+   "why": "Star trails with Starlink satellite streaks, a different company from Rassvet or the EU sanctions.",
+   "file": "Starlink Satellites Overhead.jpg",
+   "at": "2026-12-14T17:21:23+00:00"
+  },
+  "7ea339f29ed2537cb3cf": {
+   "ok": false,
+   "why": "Astronomical image of Starlink satellite trails, a different company from Rassvet; hard to read.",
+   "file": "Starlink Satellites Imaged from CTIO.jpg",
+   "at": "2026-12-14T17:21:27+00:00"
+  },
+  "fba6388f04c1cdcb1f7a": {
+   "ok": false,
+   "why": "Dark night sky with star and satellite trails and a tree; Starlink, not Rassvet or the EU.",
+   "file": "Tiangong space station and Starlink satellites over M.B Gonnet - BugWarp.jpg",
+   "at": "2026-12-14T17:21:30+00:00"
+  },
+  "6967eb1d748574f53f13": {
+   "ok": true,
+   "why": "The European Central Bank's own skyscraper in Frankfurt, seen from below, clearly framed.",
+   "file": "European Central Bank building, Frankfurt.jpg",
+   "at": "2026-12-14T17:21:43+00:00"
+  },
+  "ff82c478eebce8bcc2ee": {
+   "ok": false,
+   "why": "Generic Omaha skyline with towers; no Buffett, Berkshire sign or building identifiable as the subject.",
+   "file": "Omaha Skyline viewed from Harrah's, August 2026.jpg",
+   "at": "2026-12-14T17:21:52+00:00"
+  },
+  "575cbf8453b468f982b3": {
+   "ok": false,
+   "why": "Generic downtown Omaha street and skyline view; no Buffett, no Berkshire building or sign.",
+   "file": "Downtown Omaha Skyline-02.jpg",
+   "at": "2026-12-14T17:21:55+00:00"
+  },
+  "d8eae40446c98799b278": {
+   "ok": false,
+   "why": "Generic downtown Omaha skyline street scene; no Buffett, no Berkshire sign or building identifiable.",
+   "file": "Downtown Omaha Skyline-02 .jpg",
+   "at": "2026-12-14T17:21:59+00:00"
+  },
+  "c0ac6f1e943bf175c1e2": {
+   "ok": true,
+   "why": "NASA Headquarters building with red NASA sign and Mary W. Jackson plaque; NASA is named in story.",
+   "file": "NASA Headquarters (53839146142).jpg",
+   "at": "2026-12-14T17:22:19+00:00"
+  },
+  "c1ea549fd17512b9ffce": {
+   "ok": true,
+   "why": "Portrait of an elderly man in glasses and pinstripe suit, file title names Warren Buffett.",
+   "file": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg",
+   "at": "2026-12-14T17:22:44+00:00"
+  },
+  "953ff1dfa5b84076298c": {
+   "ok": true,
+   "why": "The SEC's own headquarters building, with 'U.S. Securities and Exchange Commission' lettering and seal visible.",
+   "file": "US Security and Exchange Commission Office photo Don Ramey Logan.jpg",
+   "at": "2026-12-14T17:23:26+00:00"
+  },
+  "3f011e813a198d949b6e": {
+   "ok": true,
+   "why": "ECB's euro sign sculpture with star, in front of Frankfurt towers near the ECB",
+   "file": "European Central Bank, Frankfurt, Germany (6620592883).jpg",
+   "at": "2026-12-14T17:23:47+00:00"
   }
  },
  "days": {
@@ -3485,8 +3557,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 139,
-   "refused": 56,
+   "calls": 151,
+   "refused": 62,
    "error": 0
   }
  }

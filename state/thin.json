@@ -230,5 +230,13 @@
  "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss": {
   "at": "2026-12-14T16:40:14+00:00",
   "n": 1
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-14/french-premier-survives-no-confidence-vote-in-boost-for-budget": {
+  "at": "2026-12-14T17:22:33+00:00",
+  "n": 2
+ },
+ "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/": {
+  "at": "2026-12-14T17:22:33+00:00",
+  "n": 2
  }
 }
