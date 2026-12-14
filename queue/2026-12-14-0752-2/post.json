@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-14-0752-2",
+ "batch": "2026-12-14-0752",
+ "n": 2,
+ "created": "2026-12-14T07:52:58+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK accuses Russia's FSB of cyber-attack on energy sector\n\nAndy Burnham · Politics\n\nPrime Minister Andy Burnham said Britain will sanction FSB Centre 16 over the attempted targeting of the energy sector in June. The hacking group is state-sponsored and linked to Russian intelligence.\n\nEarlier on BoardRead: BoardRead's 3rd report on Andy Burnham in seven days. On 13 Dec: Burnham says he will confront Putin if he joins G20 by video.\n\nReported by The Guardian; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-14-0752-2\n\nSend this on if you work in UK energy or security.\n\n#andyburnham #energy #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/uk-accuses-russia-s-fsb-of-cyberattack-on-energy-sector",
+  "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+ ],
+ "headlines": [
+  "UK accuses Russia's FSB of cyber-attack on energy sector"
+ ],
+ "cover": "UK accuses Russia's FSB of energy cyber-attack",
+ "share_for": "if you work in UK energy or security",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.044,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Andy Burnham",
+ "person_role": "British prime minister, Labour leader",
+ "image_query": "power station",
+ "orgs": [
+  "FSB Centre 16",
+  "Federal Security Service"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Prime Minister Andy Burnham said Britain will sanction FSB Centre 16 over the attempted targeting of the energy sector in June.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The hacking group is state-sponsored and linked to Russian intelligence. London has not previously attributed an attack of this kind to the Kremlin.",
+ "supported": "49720e07f05d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-14T07:00:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-14T07:00:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-13-2312-1/",
+  "ref": "2026-12-13-2312-1",
+  "text": "BoardRead's 3rd report on Andy Burnham in seven days. On 13 Dec: Burnham says he will confront Putin if he joins G20 by video."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 66,
+    "s": "16",
+    "quote": "… linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+  "https://www.bloomberg.com/news/articles/2026-12-14/uk-accuses-russia-s-fsb-of-cyberattack-on-energy-sector"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T07:52:58+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4) 2.jpg",
+  "kind": "person",
+  "why": [
+   "photo of Andy Burnham, whom the cover headline does not name"
+  ],
+  "at": "2026-12-14T07:53:04+00:00"
+ }
+}

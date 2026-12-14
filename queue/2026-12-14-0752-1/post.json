@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-14-0752-1",
+ "batch": "2026-12-14-0752",
+ "n": 1,
+ "created": "2026-12-14T07:52:50+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea appoints Han Jun-ho interior minister despite Singapore remark\n\nHan Jun-ho · Politics\n\nPresident Lee Jae Myung formally approved the appointment on Monday; Han is a former television news anchor. Han made the remark about Singapore in 2011 and apologized as public sentiment turned against his nomination.\n\nReported by South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-14-0752-1\n\n#hanjunho #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/east-asia/article/3377973/south-korea-appoints-ministerial-pick-who-called-singapore-home-dirtiest-races"
+ ],
+ "links": [
+  "https://www.scmp.com/news/asia/east-asia/article/3377973/south-korea-appoints-ministerial-pick-who-called-singapore-home-dirtiest-races",
+  "https://www.straitstimes.com/asia/east-asia/south-korea-appoints-minister-despite-dirtiest-races-remark"
+ ],
+ "headlines": [
+  "South Korea appoints Han Jun-ho interior minister despite Singapore remark"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.09,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Han Jun-ho",
+ "person_role": "South Korean former TV news anchor, interior minister",
+ "image_query": "Seoul skyline",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "President Lee Jae Myung formally approved the appointment on Monday; Han is a former television news anchor.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Han made the remark about Singapore in 2011 and apologized as public sentiment turned against his nomination.",
+ "supported": "d4448afa0492",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-14T06:38:46+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-14T07:17:22+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/asia/east-asia/article/3377973/south-korea-appoints-ministerial-pick-who-called-singapore-home-dirtiest-races",
+  "https://www.straitstimes.com/asia/east-asia/south-korea-appoints-minister-despite-dirtiest-races-remark"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T07:52:50+00:00",
+ "story": ""
+}

@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-14-0753-1",
+ "batch": "2026-12-14-0753",
+ "n": 1,
+ "created": "2026-12-14T07:53:54+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Selhurst Park.JPG",
+   "credit": "Photo: Pafcool2, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Pafcool2",
+    "licence": "Public domain",
+    "file": "Selhurst Park.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Selhurst_Park.JPG",
+    "title": "Selhurst Park",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pochettino says Man Utd are good enough to stay up after 2-1 loss at Palace\n\nManchester United, Mauricio Pochettino · Sport\n\nManchester United head coach Mauricio Pochettino spoke after a 2-1 defeat at Selhurst Park left his side level on points with Palace. Jean-Philippe Mateta scored twice for Crystal Palace, who sit bottom of the Premier League.\n\nReported by Sky Sports; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-14-0753-1\n\nSend this on if you follow Manchester United or Crystal Palace.\n\n#manchesterunited #pochettino #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/football/news/12040/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/crystal-palace-vs-manchester-united/report/559587",
+  "https://www.skysports.com/football/news/12040/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat"
+ ],
+ "headlines": [
+  "Pochettino says Man Utd are good enough to stay up after 2-1 loss at Palace"
+ ],
+ "cover": "Pochettino says Man Utd good enough to stay up",
+ "share_for": "if you follow Manchester United or Crystal Palace",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Selhurst Park.JPG",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Selhurst Park.JPG",
+ "score": 7.975,
+ "figure": "2-1",
+ "company": "Manchester United",
+ "ticker": null,
+ "person": "Mauricio Pochettino",
+ "person_role": "Argentine football manager, Manchester United head coach",
+ "image_query": "Selhurst Park",
+ "orgs": [],
+ "venue": "Selhurst Park",
+ "logo_names": [],
+ "dek": "Manchester United head coach Mauricio Pochettino spoke after a 2-1 defeat at Selhurst Park left his side level on points with Palace.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Jean-Philippe Mateta scored twice for Crystal Palace, who sit bottom of the Premier League. Manchester United remain in the relegation zone. Pochettino insisted his squad is good enough to avoid relegation.",
+ "supported": "4d31872f282b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-13T21:00:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-13T21:37:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.skysports.com/football/news/12040/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat",
+  "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/crystal-palace-vs-manchester-united/report/559587"
+ ],
+ "credit": "Photo: Pafcool2, Public domain, via Wikimedia Commons",
+ "credit_file": "Selhurst Park.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Pafcool2",
+  "licence": "Public domain",
+  "file": "Selhurst Park.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Selhurst_Park.JPG",
+  "title": "Selhurst Park",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T07:53:54+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

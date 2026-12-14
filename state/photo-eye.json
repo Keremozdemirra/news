@@ -2975,6 +2975,96 @@
    "why": "Interior of the Australian Securities Exchange with ASX signage and boards, the institution's own building.",
    "file": "Australian Securities Exchange entrance (cropped).jpg",
    "at": "2026-12-14T07:16:30+00:00"
+  },
+  "49f63aab4d29bba9c976": {
+   "ok": false,
+   "why": "Generic Seoul skyline across the Han River; no connection to Han Jun-ho or the story.",
+   "file": "Han River Seoul skyline Pixabay 1214950.jpg",
+   "at": "2026-12-14T07:51:06+00:00"
+  },
+  "1597f2be418843348ea4": {
+   "ok": false,
+   "why": "Generic Seoul skyline with Han River and jet skis; not Han Jun-ho or the story.",
+   "file": "여의도에서 서울의 스카이 라인 Seoul Skyline from Hangang Park - panoramio.jpg",
+   "at": "2026-12-14T07:51:09+00:00"
+  },
+  "fb09d6897402b3331c88": {
+   "ok": false,
+   "why": "Generic Seoul skyline of Yeouido finance district; not the named person or a relevant place.",
+   "file": "Skyline of Yeouido, a prominent finance district in Seoul.jpg",
+   "at": "2026-12-14T07:51:12+00:00"
+  },
+  "b8c8410a9df687ecf7b0": {
+   "ok": true,
+   "why": "Bunnings Warehouse store exterior with sign, a company named in the story",
+   "file": "Bunnings Warehouse Dunedin, 12 Dec 2025.jpg",
+   "at": "2026-12-14T07:51:37+00:00"
+  },
+  "d328f8b2a6dc919ef6a3": {
+   "ok": false,
+   "why": "Generic Seoul skyline across the Han River; no company, ministry or AI link.",
+   "file": "Han River Seoul skyline Pixabay 1214950.jpg",
+   "at": "2026-12-14T07:51:48+00:00"
+  },
+  "f2380b885dd1a7d85f0d": {
+   "ok": false,
+   "why": "Generic Seoul skyline with Han River and jet skis; no link to SK Telecom, KT or Kakao.",
+   "file": "여의도에서 서울의 스카이 라인 Seoul Skyline from Hangang Park - panoramio.jpg",
+   "at": "2026-12-14T07:51:50+00:00"
+  },
+  "ef136a32f35c04236702": {
+   "ok": false,
+   "why": "Generic night skyline of Seoul with Lotte World Tower; not tied to SK Telecom, KT or Kakao.",
+   "file": "Seoul Skyline Night 2018.jpg",
+   "at": "2026-12-14T07:51:53+00:00"
+  },
+  "b56da5c49b4441fb2253": {
+   "ok": false,
+   "why": "Generic Seoul skyline across a river; no company, product, or AI subject shown.",
+   "file": "Skyline of Yeouido, a prominent finance district in Seoul.jpg",
+   "at": "2026-12-14T07:52:00+00:00"
+  },
+  "f1647ade3265b8ad64b0": {
+   "ok": false,
+   "why": "New York Stock Exchange facade with flags; story is about Anthropic and NYC budget, generic stand-in.",
+   "file": "Wide-Angle New York Stock Exchange (51680640260).jpg",
+   "at": "2026-12-14T07:52:14+00:00"
+  },
+  "58358f75a5af713e4866": {
+   "ok": false,
+   "why": "Black-and-white upward view of Wall Street buildings; generic skyscraper stand-in, not Anthropic or the city budget.",
+   "file": "New York Stock Exchange - Wall Street, New York, NY, USA - August 19, 2015 03.jpg",
+   "at": "2026-12-14T07:52:18+00:00"
+  },
+  "bc6b519b7bc7f8c52668": {
+   "ok": false,
+   "why": "Black-and-white, tilted upward view of NYSE and Wall Street; generic stand-in, not Anthropic or the budget story.",
+   "file": "New York Stock Exchange - Wall Street, New York, NY, USA - August 19, 2015 01.jpg",
+   "at": "2026-12-14T07:52:22+00:00"
+  },
+  "0c65e8cf4d2d6cdc20b0": {
+   "ok": false,
+   "why": "Wall Street buildings, tilted upward view; story is about Anthropic and NYC budget, generic stand-in",
+   "file": "New York Stock Exchange - Wall Street, New York, NY, USA - August 19, 2015 02.jpg",
+   "at": "2026-12-14T07:52:25+00:00"
+  },
+  "590accb9289bf7bcecee": {
+   "ok": true,
+   "why": "Official portrait of Andy Burnham, the prime minister named in the story, per file title.",
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4) 2.jpg",
+   "at": "2026-12-14T07:52:44+00:00"
+  },
+  "6f966caa80fe20a3b16f": {
+   "ok": true,
+   "why": "Official portrait of Andy Burnham, the Prime Minister named in the story, per file title",
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped).jpg",
+   "at": "2026-12-14T07:53:01+00:00"
+  },
+  "b916f7ef4f53fca73ad6": {
+   "ok": true,
+   "why": "Seating plan sign of Selhurst Park, the stadium named in the story",
+   "file": "Selhurst Park.JPG",
+   "at": "2026-12-14T07:53:42+00:00"
   }
  },
  "days": {
@@ -2999,8 +3089,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 58,
-   "refused": 25,
+   "calls": 73,
+   "refused": 36,
    "error": 0
   }
  }
