@@ -2819,6 +2819,24 @@
    "why": "Portrait of the named person, Dario Amodei, per file title: smiling man, glasses, navy suit.",
    "file": "Dario Amodei in 2023 (cropped).jpg",
    "at": "2026-12-14T05:13:38+00:00"
+  },
+  "cb376111c7e0d2e2bc6a": {
+   "ok": true,
+   "why": "345 Park Avenue tower, Blackstone's New York headquarters, shot from street level.",
+   "file": "345 Park Avenue (55283843769).jpg",
+   "at": "2026-12-14T05:23:56+00:00"
+  },
+  "809619d892bf32619063": {
+   "ok": false,
+   "why": "Offshore oil platform, but the file title identifies it as a North Sea platform, not Nigeria's.",
+   "file": "Unocol Oil Production Platform P9 Horizon North Sea.jpg",
+   "at": "2026-12-14T05:24:19+00:00"
+  },
+  "6344091988b52da7a682": {
+   "ok": true,
+   "why": "Portrait of a man in glasses and navy suit, file titled as Dario Amodei, the CEO named in story",
+   "file": "Dario Amodei in 2023 (cropped).jpg",
+   "at": "2026-12-14T05:24:26+00:00"
   }
  },
  "days": {
@@ -2843,8 +2861,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 32,
-   "refused": 17,
+   "calls": 35,
+   "refused": 18,
    "error": 0
   }
  }

@@ -118,5 +118,10 @@
   "at": "2026-12-14T05:13:42+00:00",
   "n": 2,
   "why": "repeats recent headline R37"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-14/the-asia-trade-12-14-2026-video": {
+  "at": "2026-12-14T05:24:27+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

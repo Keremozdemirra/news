@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T12:42:30+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T13:15:56+00:00",
-   "checked": 7,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T13:19:41+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,54 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T05:23:45+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T05:24:47+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/news/world/europe/article/3377771/frances-government-survives-first-no-confidence-vote",
-   "headline": "France's Lecornu survives two no-confidence votes on 2027 budget",
-   "claim": "S1",
-   "text": "Further no-confidence votes are ahead.",
-   "why": "Sources say threats and uncertain next steps, not confirmed votes",
-   "verdict": "line dropped",
-   "at": "2026-12-11T12:05:58+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/chinese-lithium-miners-ask-zimbabwe-to-delay-upcoming-export-ban",
-   "headline": "Chinese lithium miners ask Zimbabwe to delay export ban by nine months",
-   "claim": "C",
-   "text": "Chinese lithium miners ask Zimbabwe to delay export ban",
-   "why": "Drops 'by nine months', a duration qualifier of the request",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T12:05:58+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/europe/article/3377771/frances-government-survives-first-no-confidence-vote",
-   "headline": "France's Lecornu survives two no-confidence votes on 2027 budget",
-   "claim": "H",
-   "text": "Lecornu then moved to push the budget through parliament, which could expose his government to fresh threats, and Marine Le Pen's far right keeps threatening to topple it.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T12:05:58+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10966867",
-   "headline": "S-Oil signs 28.47 trillion won fuel supply deal with Aramco unit",
-   "claim": "H",
-   "text": "The five-year contract starts Jan. 1, 2027, replaces a 2022 agreement, and mainly covers gasoline, jet fuel and diesel.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T12:05:58+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
-   "headline": "A federal ban on products with hemp-derived THC takes effect",
-   "claim": "H",
-   "text": "The ban closes a loophole that let a large market for cannabis drinks and edibles grow across several generations of customers.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T12:05:58+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812",
    "headline": "Commission welcomes Parliament and Council deal on Business Wallets",
@@ -3772,6 +3727,50 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/who-is-gaurav-jindal-meet-the-former-bcg-partner-joining-blackstone-s-ai-push-in-asia-11797223070462.html",
+   "headline": "Blackstone hires BCG partner Gaurav Jindal for a new AI role in Asia",
+   "claim": "S1",
+   "text": "Blackstone created the position for him.",
+   "why": "source says role newly created, not that Blackstone created it",
+   "verdict": "line dropped",
+   "at": "2026-12-14T05:23:45+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+   "headline": "Oil rises from four-month lows on fear of more Houthi attacks",
+   "claim": "H",
+   "text": "Oil rises from four-month lows on fear of more Houthi attacks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T05:23:45+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/who-is-gaurav-jindal-meet-the-former-bcg-partner-joining-blackstone-s-ai-push-in-asia-11797223070462.html",
+   "headline": "Blackstone hires BCG partner Gaurav Jindal for a new AI role in Asia",
+   "claim": "H",
+   "text": "The newly created post will have Jindal help Blackstone's portfolio companies across Asia adopt AI and improve productivity, Bloomberg and Mint report.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T05:23:45+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612140066.html",
+   "headline": "Nigeria's oil, condensate output hits 1.716 million bpd",
+   "claim": "H",
+   "text": "Nigeria's regulator says average November crude and condensate production reached 1.716 million barrels per day.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T05:23:45+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
+   "headline": "Anthropic CEO says it has no model too risky to release",
+   "claim": "H",
+   "text": "Dario Amodei said Anthropic still weighs the risks of increasingly powerful AI systems, but none of its models is too dangerous or unpredictable to release.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T05:23:45+00:00"
   }
  ]
 }
