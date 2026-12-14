@@ -117,6 +117,15 @@
    "url": "https://t.me/boardread/227",
    "at": "2026-12-14T12:12:58+00:00",
    "found_live": true
+  },
+  "threads": {
+   "id": "18206377159378133",
+   "url": "https://www.threads.com/@boardread/post/Dg7jEVJkTNE",
+   "at": "2026-12-14T13:21:40+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18136976288307220"
+   }
   }
  }
 }
