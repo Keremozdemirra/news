@@ -3,7 +3,7 @@
  "kind": "story",
  "created": "2026-12-14T09:00:54+00:00",
  "publish_after": "2026-12-14T09:00:54+00:00",
- "status": "queued",
+ "status": "published",
  "story": "story.jpg",
  "render_version": 7,
  "urls": [],
@@ -28,5 +28,8 @@
   "cost_usd": 0.0146,
   "attempts": 1,
   "dry": false
- }
+ },
+ "attempted": "2026-12-14T09:26:41+00:00",
+ "published": "2026-12-14T09:26:41+00:00",
+ "media_id": "17888607867693066"
 }

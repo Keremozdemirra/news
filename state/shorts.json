@@ -485,13 +485,12 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "story: qa gate: other: A second, ghosted 'Bloomberg reports that' is drawn over the last line of the headline ('less likely after this latest vote'), so the text overlaps and is partly unreadable.",
+ "build_error": "story: qa gate: other: The on-screen text reads 'rescheduling The airline has adjusted', a garbled fragment that repeats 'rescheduling' from the previous frame and runs two sentences together.",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
-  "2026-12-11": {
-   "figure": 1,
+  "2026-12-14": {
    "story": 1
   }
  },
