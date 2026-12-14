@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-14-2105-1",
+ "batch": "2026-12-14-2105",
+ "n": 1,
+ "created": "2026-12-14T21:05:55+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "James Comey official portrait.jpg",
+   "credit": "Photo: Federal Bureau of Investigation, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Federal Bureau of Investigation",
+    "licence": "Public domain",
+    "file": "James Comey official portrait.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:James_Comey_official_portrait.jpg",
+    "title": "James Comey official portrait",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Judge dismisses new Justice Department case against Comey as too late\n\nJames Comey · Politics\n\nJudge Trevor McFadden ruled prosecutors filed after the statute of limitations ran out, in a case over sharing defense information with a reporter in 2016.\n\nReported by CNBC; Axios; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-14-2105-1\n\nSend this on if you follow Justice Department prosecutions.\n\n#jamescomey #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
+  "https://www.bloomberg.com/news/articles/2026-12-14/judge-tosses-doj-criminal-case-against-former-fbi-chief-comey",
+  "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
+ ],
+ "headlines": [
+  "Judge dismisses new Justice Department case against Comey as too late"
+ ],
+ "share_for": "if you follow Justice Department prosecutions",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "James Comey official portrait.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "James Comey official portrait.jpg",
+ "score": 9.989,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "James Comey",
+ "person_role": "American lawyer, former FBI Director",
+ "image_query": "federal courthouse",
+ "orgs": [
+  "Justice Department",
+  "FBI"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Judge Trevor McFadden ruled prosecutors filed after the statute of limitations ran out, in a case over sharing defense information with a reporter in 2016.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "5692d54f7f52",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Axios",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-14T20:40:57+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-14T20:43:17+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-14T20:57:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+  "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
+  "https://www.bloomberg.com/news/articles/2026-12-14/judge-tosses-doj-criminal-case-against-former-fbi-chief-comey"
+ ],
+ "credit": "Photo: Federal Bureau of Investigation, Public domain, via Wikimedia Commons",
+ "credit_file": "James Comey official portrait.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Federal Bureau of Investigation",
+  "licence": "Public domain",
+  "file": "James Comey official portrait.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:James_Comey_official_portrait.jpg",
+  "title": "James Comey official portrait",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T21:05:55+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

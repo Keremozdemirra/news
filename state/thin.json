@@ -1,16 +1,4 @@
 {
- "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": {
-  "at": "2026-12-13T20:38:37+00:00",
-  "n": 2
- },
- "https://businessday.ng/energy/oilandgas/article/nuprc-hails-stable-operations-across-asset-as-oil-production-hit-1-72mbpd-in-november/": {
-  "at": "2026-12-13T20:38:37+00:00",
-  "n": 1
- },
- "https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus": {
-  "at": "2026-12-13T20:38:37+00:00",
-  "n": 1
- },
  "https://www.espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches": {
   "at": "2026-12-13T21:29:04+00:00",
   "n": 2
@@ -262,5 +250,13 @@
  "https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html": {
   "at": "2026-12-14T20:31:45+00:00",
   "n": 2
+ },
+ "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": {
+  "at": "2026-12-14T21:05:15+00:00",
+  "n": 3
+ },
+ "https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html": {
+  "at": "2026-12-14T21:05:15+00:00",
+  "n": 1
  }
 }

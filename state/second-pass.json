@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T00:37:46+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T00:39:18+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T01:12:53+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,69 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T21:03:59+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T21:06:30+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/people-queue-at-japanese-zoo-to-pay-respects-to-baby-monkey-punch",
-   "headline": "Punch, the viral baby macaque, dies at a Japanese zoo aged one",
-   "claim": "H",
-   "text": "Punch died after an intestinal infection diagnosed Dec 9, and visitors lined up at the zoo to pay their respects to the macaque.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T07:52:46+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3377705/why-niger-targeting-chinas-cnpc-sanctions-us5-billion-oil-stand",
-   "headline": "Niger's junta sanctions China's CNPC in $5 billion oil dispute",
-   "claim": "H",
-   "text": "Niger's junta sanctions China's CNPC in $5 billion oil dispute",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T08:31:47+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nba/news/nba-cup-final-hinkle-fieldhouse-indianapolis-indiana-celtics-spurs/",
-   "headline": "NBA Cup final moves from Las Vegas to Hinkle Fieldhouse in Indianapolis",
-   "claim": "H",
-   "text": "NBA Cup final moves from Las Vegas to Hinkle Fieldhouse in Indianapolis",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T08:32:12+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/malaysia-east-coast-rail-link-begin-operations-6711826",
-   "headline": "Malaysia's $18 billion East Coast Rail Link makes its first trip",
-   "claim": "H",
-   "text": "Malaysia's $18 billion East Coast Rail Link makes its first trip",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T09:12:16+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/malaysia-east-coast-rail-link-begin-operations-6711826",
-   "headline": "Malaysia's East Coast Rail Link makes its first trip",
-   "claim": "H",
-   "text": "The China-financed, US$18 billion line, once cancelled, will first run between Gombak near Kuala Lumpur and Kota Bharu in Kelantan.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T09:57:06+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
-   "headline": "Trump puts more allies who need no Senate confirmation in key agencies",
-   "claim": "C",
-   "text": "Trump puts more unconfirmed allies in key agencies",
-   "why": "\"unconfirmed\" implies pending confirmation; headline says none needed.",
-   "verdict": "cover dropped",
-   "at": "2026-12-12T10:22:39+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3377705/why-niger-targeting-chinas-cnpc-sanctions-us5-billion-oil-stand",
-   "headline": "Niger accuses CNPC of failing to repatriate about $5 billion",
-   "claim": "H",
-   "text": "Niger's military rulers name CNPC, the Soraz refinery operator and the West African pipeline firm Wapco, after years of Chinese oilfield work.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T10:22:39+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
    "headline": "Trump puts more allies who need no Senate confirmation in key agencies",
@@ -3781,6 +3721,68 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-14T20:30:09+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+   "headline": "Judge dismisses new Justice Department case against Comey as too late",
+   "claim": "C",
+   "text": "Judge dismisses Justice Department case against Comey",
+   "why": "drops 'new' and 'as too late' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T21:03:59+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+   "headline": "Judge dismisses new Justice Department case against Comey as too late",
+   "claim": "S1",
+   "text": "The Justice Department has failed in several earlier attempts to prosecute him.",
+   "why": "source says 'repeated' attempts; 'several' describes Trump foes",
+   "verdict": "line dropped",
+   "at": "2026-12-14T21:03:59+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+   "headline": "Judge dismisses new Justice Department case against Comey as too late",
+   "claim": "H",
+   "text": "Judge Trevor McFadden ruled prosecutors filed after the statute of limitations ran out, in a case over sharing defense information with a reporter in 2016.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T21:03:59+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "headline": "Perplexity raises new funding at $35 billion valuation, CEO says",
+   "claim": "H",
+   "text": "Chief Executive Aravind Srinivas disclosed the round for the AI search startup, and Nvidia took part in the funding.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T21:03:59+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2832",
+   "headline": "Von der Leyen and Japan's Takaichi reaffirm strategic relationship at G20",
+   "claim": "H",
+   "text": "Von der Leyen and Japan's Takaichi reaffirm strategic relationship at G20",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T21:03:59+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html",
+   "headline": "Congress votes to allow civil supersonic flights across the U.S.",
+   "claim": "H",
+   "text": "The bill tells the FAA to write noise-based standards for faster-than-sound civil flights, though passengers may wait years to board one.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T21:03:59+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents",
+   "headline": "Two of 35 Fifa council members read the World Cup sell-off documents",
+   "claim": "H",
+   "text": "Fifa let members see the confidential files only at its Zurich headquarters after they signed a non-disclosure agreement, following Uefa lobbying.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T21:06:30+00:00"
   }
  ]
 }

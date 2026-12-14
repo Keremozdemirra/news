@@ -3743,6 +3743,30 @@
    "why": "Apple's headquarters building with flags out front, per the file title; the company's own building.",
    "file": "Apple Headquarters - panoramio.jpg",
    "at": "2026-12-14T20:34:19+00:00"
+  },
+  "cbb8bca9311aa026473a": {
+   "ok": true,
+   "why": "Nvidia's own sign with logo at its Scott Blvd headquarters; Nvidia is named in the story.",
+   "file": "Nvidia sign.jpg",
+   "at": "2026-12-14T21:04:45+00:00"
+  },
+  "13b3a454c6bce0a93896": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers dominate; the Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-14T21:05:03+00:00"
+  },
+  "af83d1a666903baf0698": {
+   "ok": true,
+   "why": "U.S. Capitol east front, the institution's own building; Congress is named in the story.",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-14T21:05:14+00:00"
+  },
+  "ae2583a02e626bb57bdd": {
+   "ok": true,
+   "why": "Formal official portrait of a man before a US flag, file titled as James Comey's portrait",
+   "file": "James Comey official portrait.jpg",
+   "at": "2026-12-14T21:05:43+00:00"
   }
  },
  "days": {
@@ -3767,8 +3791,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 186,
-   "refused": 77,
+   "calls": 190,
+   "refused": 78,
    "error": 0
   }
  }
