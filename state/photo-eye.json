@@ -3533,6 +3533,66 @@
    "why": "ECB's euro sign sculpture with star, in front of Frankfurt towers near the ECB",
    "file": "European Central Bank, Frankfurt, Germany (6620592883).jpg",
    "at": "2026-12-14T17:23:47+00:00"
+  },
+  "7e22913bef7d415b846f": {
+   "ok": false,
+   "why": "G20 leaders' group photo banner reads South Africa 2025, not Miami; Kallas and Zelenskyy not identifiable.",
+   "file": "G20 South Africa leaders photo 000186343.jpg",
+   "at": "2026-12-14T17:37:31+00:00"
+  },
+  "0cbbb7ad133ac1242801": {
+   "ok": true,
+   "why": "Berlaymont building, European Commission headquarters, the EU institution Kallas serves as vice-president.",
+   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+   "at": "2026-12-14T17:37:42+00:00"
+  },
+  "00a06789958d9707f2e4": {
+   "ok": true,
+   "why": "Head-and-shoulders portrait of a woman, file title names Kaja Kallas, the story's subject.",
+   "file": "RE Kaja Kallas (cropped).jpg",
+   "at": "2026-12-14T17:37:48+00:00"
+  },
+  "88170b641fe71341834f": {
+   "ok": false,
+   "why": "Berlaymont building (European Commission HQ) with EU flags; story is about Kallas and G20 Miami, generic stand-in.",
+   "file": "Berlaymont building 2022.jpg",
+   "at": "2026-12-14T17:37:57+00:00"
+  },
+  "a41477d66df1a3941a8e": {
+   "ok": true,
+   "why": "The Berlaymont building in Brussels, the European Commission's seat, where Kallas serves as Vice-President, with EU flags.",
+   "file": "Berlaymont building Brussels.jpg",
+   "at": "2026-12-14T17:38:04+00:00"
+  },
+  "9cf81c4054e3baab1ff9": {
+   "ok": true,
+   "why": "Berlaymont, European Commission headquarters, the institution Kallas represents as EU foreign policy chief.",
+   "file": "Berlaymont building in April of 2026.jpg",
+   "at": "2026-12-14T17:38:19+00:00"
+  },
+  "fa986a7908e50d1a90c2": {
+   "ok": true,
+   "why": "Close-up portrait of a woman, file title identifies her as Kaja Kallas, the story's subject.",
+   "file": "Kaja Kallas (36784407542) (cropped).jpg",
+   "at": "2026-12-14T17:38:24+00:00"
+  },
+  "6dcb7a990c96cadb7ee0": {
+   "ok": true,
+   "why": "Berlaymont, European Commission headquarters in Brussels, with EU flags; Kallas is an EU Commission vice-president.",
+   "file": "Berlaymont building in Brussels.jpg",
+   "at": "2026-12-14T17:38:37+00:00"
+  },
+  "fef94533b629b5f4a9ab": {
+   "ok": false,
+   "why": "Berlaymont building lit in French colours after 2015 Paris attack; old, unrelated to Kallas, G20 Miami story.",
+   "file": "Berlaymont building lit in French colours after 2015 Paris attack (1).jpg",
+   "at": "2026-12-14T17:38:50+00:00"
+  },
+  "b399895c8db10313bf70": {
+   "ok": false,
+   "why": "Berlaymont building lit in French tricolour after Paris attack; unrelated to Kallas, Zelenskyy or the G20 summit.",
+   "file": "Berlaymont building lit in French colours after 2015 Paris attack (2).jpg",
+   "at": "2026-12-14T17:38:55+00:00"
   }
  },
  "days": {
@@ -3557,8 +3617,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 151,
-   "refused": 62,
+   "calls": 161,
+   "refused": 66,
    "error": 0
   }
  }

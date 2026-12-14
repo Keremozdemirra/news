@@ -513,6 +513,39 @@
    "video_id": "r_LqqB4F4yU",
    "url": "https://youtube.com/shorts/r_LqqB4F4yU",
    "playlist": "not added: playlist not made (403: insufficientPermissions)"
+  },
+  "2026-12-14-1049-3": {
+   "at": "2026-12-14T17:42:51+00:00",
+   "headline": "Kallas says Ukraine's president should join the G20 in Miami",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 7.7,
+    "parts": {
+     "importance": 2.73,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.57,
+     "audience": 2.4
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Kallas says Ukraine's president should join the G20 in Miami",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-14-1742-short-2026-12-14-1049-3",
+   "video_id": "hPOhG6NeHmU",
+   "url": "https://youtube.com/shorts/hPOhG6NeHmU",
+   "playlist": "not added: playlist not made (403: insufficientPermissions)"
   }
  },
  "build_date": "2026-11-28",
