@@ -1,76 +1,4 @@
 {
- "2026-12-11-1135-1": {
-  "file": "2026-12-11-1434-trial-2026-12-11-1135-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-11T14:37:09+00:00",
-  "design": "d-b04cfd5c11",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 17.15,
-   "narrated": false,
-   "voice_plan": {
-    "score": 1.93,
-    "parts": {
-     "importance": 2.83,
-     "audience": 1.6,
-     "pictures": -2.5
-    },
-    "threshold": 7.5,
-    "left": 1,
-    "late": false,
-    "rank": 34,
-    "voiced": false,
-    "why": "score 1.93 is under the threshold 7.5"
-   },
-   "credits": [
-    "Photo: Michael, Public domain, via Wikimedia Commons",
-    "Map: Natural Earth, public domain"
-   ],
-   "credit": "Photo: Michael, Public domain, via Wikimedia Commons | Map: Natural Earth, public domain",
-   "beats": [
-    [
-     0.0,
-     3.0,
-     0
-    ],
-    [
-     3.0,
-     5.75,
-     1
-    ],
-    [
-     5.75,
-     9.25,
-     1
-    ],
-    [
-     9.25,
-     12.05,
-     2
-    ],
-    [
-     12.05,
-     14.55,
-     1
-    ],
-    [
-     14.55,
-     17.15,
-     3
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:Insurers' balance sheets will have to capture those risks more fully.",
-    "card:The Bank of England says the regulator designed the rules to support long-term use.",
-    "card:(53.0, -1.0, 'England')",
-    "card:But that use of funded reinsurance has to stay safe.",
-    "card:end"
-   ],
-   "silent_build": true
-  }
- },
  "2026-12-11-1318-1": {
   "file": "2026-12-11-1712-short-2026-12-11-1318-1/short.mp4",
   "lane": "short",
@@ -1279,6 +1207,94 @@
     "photo:pic3.jpg",
     "photo:pic1.jpg",
     "card:CNBC and Mint reported the story"
+   ],
+   "silent_build": false
+  }
+ },
+ "2026-12-14-1526-5": {
+  "file": "2026-12-14-1616-trial-2026-12-14-1526-5/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-14T16:25:36+00:00",
+  "design": "d-cb0f4ec037",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 21.34,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.86,
+    "parts": {
+     "importance": 1.86,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: A ansems, Public domain, via Wikimedia Commons",
+    "Photo: Martijn Beekman, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain",
+    "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: A ansems, Public domain, via Wikimedia Commons | Photo: Martijn Beekman, CC BY 4.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain | Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.33,
+     1
+    ],
+    [
+     2.33,
+     4.97,
+     0
+    ],
+    [
+     4.97,
+     9.61,
+     6
+    ],
+    [
+     9.61,
+     12.23,
+     8
+    ],
+    [
+     12.23,
+     14.8,
+     4
+    ],
+    [
+     14.8,
+     16.55,
+     0
+    ],
+    [
+     16.55,
+     18.37,
+     3
+    ],
+    [
+     18.37,
+     21.34,
+     5
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic1.jpg",
+    "photo:pic0.jpg",
+    "card:(35.844722222222224, 103.45194444444445, \"People's Republic of China\")",
+    "card:European chip suppliers in general could be hit too, even though China is the target",
+    "photo:pic4.jpg",
+    "photo:pic0.jpg",
+    "photo:pic3.jpg",
+    "photo:pic5.jpg"
    ],
    "silent_build": false
   }
