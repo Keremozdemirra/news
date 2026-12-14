@@ -3353,6 +3353,30 @@
    "why": "Interior of the Etihad Stadium, Manchester City's home ground, with blue seats and pitch.",
    "file": "Etihad Stadium (16025238054).jpg",
    "at": "2026-12-14T13:37:33+00:00"
+  },
+  "eac3f5be63c8ee9e18fc": {
+   "ok": true,
+   "why": "Close-up of a fuel nozzle in a car's tank, matching the gasoline-price story.",
+   "file": "Gas Pump - Gas Station - Iowa Road Trip.jpg",
+   "at": "2026-12-14T14:04:37+00:00"
+  },
+  "29dc283d5e559e9ec1a4": {
+   "ok": false,
+   "why": "Wooden covered walkway and garden; no Apple sign, product or recognisable building, so readers see no link.",
+   "file": "Apple Park Wellness Center.jpg",
+   "at": "2026-12-14T14:05:14+00:00"
+  },
+  "076bc73fbb5b5927d409": {
+   "ok": true,
+   "why": "Three Apple iPhone models (original, 3G, 4), the company's own product, clearly visible.",
+   "file": "Original iPhone - iPhone 3G - iPhone 4 - Flickr - Yutaka Tsutano.jpg",
+   "at": "2026-12-14T14:05:21+00:00"
+  },
+  "436c5fb25be2507dd69b": {
+   "ok": true,
+   "why": "Highway overhead sign reading 'Sand Hill Rd 1 Mile' on I-280, the named place",
+   "file": "Sand Hill Road - 1 Mile.jpg",
+   "at": "2026-12-14T14:05:57+00:00"
   }
  },
  "days": {
@@ -3377,8 +3401,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 121,
-   "refused": 51,
+   "calls": 125,
+   "refused": 52,
    "error": 0
   }
  }

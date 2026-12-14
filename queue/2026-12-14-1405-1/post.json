@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-14-1405-1",
+ "batch": "2026-12-14-1405",
+ "n": 1,
+ "created": "2026-12-14T14:05:46+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ada merges with Dialpad in AI customer service deal\n\nAda · AI\n\nTogether, the two companies have US$500 million in revenue. Ada is a startup in Toronto, and Dialpad is a communications company in Silicon Valley.\n\nReported by The Globe and Mail.\nFull article and sources: boardread.news/s/2026-12-14-1405-1\n\nSend this on if you sell or buy AI customer service software.\n\n#ada #dialpad #dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/business/technology/article-dialpad-merger-ada-accelerating-ai-customer-service-potential-ipo/"
+ ],
+ "links": [
+  "https://www.theglobeandmail.com/business/technology/article-dialpad-merger-ada-accelerating-ai-customer-service-potential-ipo/"
+ ],
+ "headlines": [
+  "Ada merges with Dialpad in AI customer service deal"
+ ],
+ "share_for": "if you sell or buy AI customer service software",
+ "categories": [
+  "markets"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.132,
+ "figure": "",
+ "company": "Ada",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Ada",
+  "Dialpad"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Together, the two companies have US$500 million in revenue.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ada is a startup in Toronto, and Dialpad is a communications company in Silicon Valley.",
+ "supported": "8f04c66a8ff3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "The Globe and Mail",
+   "2026-12-14T13:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theglobeandmail.com/business/technology/article-dialpad-merger-ada-accelerating-ai-customer-service-potential-ipo/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T14:05:46+00:00",
+ "story": ""
+}
