@@ -2687,6 +2687,18 @@
    "why": "Acrisure Stadium, the Steelers' home ground, with sign visible, named in the story.",
    "file": "Acrisure Stadium with Fort Pitt Bridge in foreground, Pittsburgh, 2024-05-27.jpg",
    "at": "2026-12-14T01:40:04+00:00"
+  },
+  "d4dc5293a307b186a4d4": {
+   "ok": false,
+   "why": "Architectural rendering of a White House ballroom building; not Grenell, and a rendering on current news.",
+   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+   "at": "2026-12-14T02:13:06+00:00"
+  },
+  "23941054796961589ca6": {
+   "ok": true,
+   "why": "The White House north side, the institution named in the story, with lawn and trees.",
+   "file": "White House side view (2024).jpg",
+   "at": "2026-12-14T02:13:11+00:00"
   }
  },
  "days": {
@@ -2711,8 +2723,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 10,
-   "refused": 3,
+   "calls": 12,
+   "refused": 4,
    "error": 0
   }
  }

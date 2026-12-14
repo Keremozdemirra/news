@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T09:06:22+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T09:39:57+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T09:40:47+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T02:13:01+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T02:13:34+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
-   "headline": "Australia's Albanese to meet AI CEOs on cyberattacks",
-   "claim": "H",
-   "text": "Australia's Albanese to meet AI CEOs on cyberattacks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T09:04:49+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticises-tech-leaders-6709191",
    "headline": "Anthropic raises its view of catastrophic AI risk",
@@ -3774,6 +3766,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-14T01:39:44+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/australia-antisemitism-bondi-shootings/",
+   "headline": "Australia says it will end antisemitism a year",
+   "claim": "H",
+   "text": "Australia says it will end antisemitism a year",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T02:13:01+00:00"
   }
  ]
 }

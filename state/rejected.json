@@ -1,9 +1,4 @@
 {
- "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html": {
-  "at": "2026-12-13T02:06:17+00:00",
-  "n": 4,
-  "why": "not relevant to the audience"
- },
  "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss": {
   "at": "2026-12-13T03:51:38+00:00",
   "n": 3,
@@ -113,5 +108,10 @@
   "at": "2026-12-14T01:40:05+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nfl/story/_/id/50773100/week-14-nfl-trolls": {
+  "at": "2026-12-14T02:13:34+00:00",
+  "n": 1,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  }
 }
