@@ -294,6 +294,21 @@ class Run(Choice):
         self.assertIn("a", SH._state()["refused"][f"{desk.now():%Y-%m-%d}"])     # set aside for today, the run did not stop
         self.assertNotIn("attempted", SH._state())                                # nothing was marked or uploaded
 
+    def test_no_new_story_is_started_once_the_run_has_spent_its_time(self):
+        # 14 Dec 2026: refused stories tried one after another took the step to 14 minutes and the publish job was cut before Commit
+        for i, score in enumerate((12.0, 11.0)):
+            self.good(f"p{i}", headlines=[f"Distinct headline number {i} about a different event"], score=score)
+        built = []
+
+        def render(p, out, **kw):
+            built.append(p["id"])
+            raise SH.PostRefused("no photo or footage of the story: no Short")
+        clock = iter([0.0] + [SH.NEXT_TRY_WITHIN + 1.0] * 50)
+        with mock.patch.dict("os.environ", ENV), mock.patch.object(CV, "audit_file", return_value=[]), \
+                mock.patch.object(SH, "plain_ok", return_value=True), mock.patch.object(SH.time, "monotonic", lambda: next(clock)):
+            self.assertIsNone(SH.run(Fake(), render=render))
+        self.assertEqual(built, ["p0"])
+
     def test_failed_upload_is_never_retried(self):
         self.good()
         f = Fake(put=[(400, {}, b'{"error": {"message": "bad"}}')])

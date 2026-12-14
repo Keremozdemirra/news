@@ -25,6 +25,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -1111,6 +1112,11 @@ def qa_gate(job, post, mp4):
     return _judge_down(f"the judge could not look: {v.get('error', '')[:120]}") if v["verdict"] == "error" else ""
 
 
+# a new story's build starts only this many seconds into the run: one build takes up to about 5 minutes, and the publish job,
+# which holds the shared desk group, is cut at 15
+NEXT_TRY_WITHIN = 300
+
+
 def run(http=_http, render=build):
     """Make and upload one Short when due. Returns the video id or None. Never raises: a failed Short is logged and
     counted, never fatal to the publish run."""
@@ -1119,6 +1125,7 @@ def run(http=_http, render=build):
         print(f"shorts: not now ({why})")
         return None
     QA_FAILS["n"] = 0
+    started = time.monotonic()
     st = _state()
     jobs = plan_jobs(st)
     day = f"{desk.now():%Y-%m-%d}"
@@ -1137,7 +1144,12 @@ def run(http=_http, render=build):
         # is tried, the plain single-story Short last; failures are counted per structure (a refused brief at 00:00
         # stopped every Short on 28 Nov when they were counted per day)
         mp4 = job = None
-        for job in jobs:
+        for n, job in enumerate(jobs):
+            if n and time.monotonic() - started > NEXT_TRY_WITHIN:
+                # 14 Dec 2026: refused stories tried one after another took the step to 14 minutes, the publish job hit its 15-minute
+                # limit, and the run was cut before its Commit step; the next story waits for the next run instead
+                print(f"shorts: {int(time.monotonic() - started)} s spent, the next story is tried next run")
+                break
             post, info, clip = job.get("post"), {"structure": job["structure"]}, None
             if post and post["id"] in ((st.get("refused") or {}).get(day) or {}):
                 continue  # another structure of this story was refused a moment ago: it fails the same way
