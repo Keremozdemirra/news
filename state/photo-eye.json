@@ -2627,6 +2627,30 @@
    "why": "Candid portrait of man in cap and headphones, labelled as Mateta; foreground person only partial.",
    "file": "Jean-Philippe Mateta (cropped).jpg",
    "at": "2026-12-13T23:50:41+00:00"
+  },
+  "7458aa339a5c9300efc2": {
+   "ok": false,
+   "why": "Washington DC DNC headquarters building and street; story is about Philadelphia's arena, a different place.",
+   "file": "Democratic National Committee Headquarters in Washington, D.C. 02.jpg",
+   "at": "2026-12-14T00:27:51+00:00"
+  },
+  "b9846efe9f1e223a62c2": {
+   "ok": false,
+   "why": "Beige office building in Washington, D.C.; story is about Philadelphia's Xfinity Mobile Arena.",
+   "file": "Democratic National Committee Headquarters in Washington, D.C. 01.jpg",
+   "at": "2026-12-14T00:27:56+00:00"
+  },
+  "dee9d2bb149e2be86012": {
+   "ok": true,
+   "why": "Formal portrait of a man in suit at desk; file title names Albanese, the story's subject.",
+   "file": "Anthony Albanese portrait (re-crop).jpg",
+   "at": "2026-12-14T00:28:28+00:00"
+  },
+  "e1300357a11cac9cb4be": {
+   "ok": true,
+   "why": "Woman in red dress being interviewed at Academy of Country Music Awards; file title identifies Lindsey Vonn.",
+   "file": "Lindsey Vonn April 2010 7.jpg",
+   "at": "2026-12-14T00:29:52+00:00"
   }
  },
  "days": {
@@ -2648,6 +2672,11 @@
   "2026-12-13": {
    "calls": 85,
    "refused": 29,
+   "error": 0
+  },
+  "2026-12-14": {
+   "calls": 4,
+   "refused": 2,
    "error": 0
   }
  }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T07:15:19+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T07:53:17+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T07:53:50+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T00:27:42+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T00:29:42+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss",
-   "headline": "Taiwan and South Korea lead Asian sell-off, benchmarks down 5.3%",
-   "claim": "H",
-   "text": "Taiwan and South Korea lead Asian sell-off, benchmarks down 5.3%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T08:29:34+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/sify-infinit-said-to-be-in-talks-with-advent-for-pre-ipo-deal",
    "headline": "Sify Infinit Spaces in advanced talks with Advent, people say",
@@ -3772,6 +3764,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-13T23:48:38+00:00"
+  },
+  {
+   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+   "headline": "Bank of Japan posts December Tankan summary and outline",
+   "claim": "H",
+   "text": "Bank of Japan posts December Tankan summary and outline",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T00:27:42+00:00"
   }
  ]
 }

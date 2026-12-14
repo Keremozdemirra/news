@@ -88,5 +88,15 @@
   "at": "2026-12-13T22:38:40+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-14/carney-modi-seal-trade-and-defense-pacts-video": {
+  "at": "2026-12-14T00:28:29+00:00",
+  "n": 3,
+  "why": "repeats recent headline R30"
+ },
+ "https://www.espn.com/mens-college-basketball/story/_/id/50774852/lsu-first-win-vs-no-1-06-beating-houston": {
+  "at": "2026-12-14T00:29:54+00:00",
+  "n": 2,
+  "why": "x_post: points back 'It', not relevant to the audience"
  }
 }

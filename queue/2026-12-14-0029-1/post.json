@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-14-0029-1",
+ "batch": "2026-12-14-0029",
+ "n": 1,
+ "created": "2026-12-14T00:30:11+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Lindsey Vonn April 2010 7.jpg",
+   "credit": "Photo: Keith HInkle, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Keith HInkle",
+    "licence": "CC BY 2.0",
+    "file": "Lindsey Vonn April 2010 7.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lindsey_Vonn_April_2010_7.jpg",
+    "title": "Lindsey Vonn April 2010 7",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lindsey Vonn has cancerous cells removed from her eyelid in surgery\n\nLindsey Vonn · Sport\n\nVonn shared the news in a social media post on Sunday, saying the cells were under her eyelid. The American skiing great had the operation to take them out.\n\nReported by ESPN; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-14-0029-1\n\nSend this on if you follow Lindsey Vonn's skiing career.\n\n#lindseyvonn #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/olympics/skiing/story/_/id/50773925/olympian-lindsey-vonn-cancer-cells-removed-eyelid"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/articles/cm0qjx1978wyo?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/olympics/skiing/story/_/id/50773925/olympian-lindsey-vonn-cancer-cells-removed-eyelid"
+ ],
+ "headlines": [
+  "Lindsey Vonn has cancerous cells removed from her eyelid in surgery"
+ ],
+ "cover": "Lindsey Vonn has cancerous cells removed from eyelid",
+ "share_for": "if you follow Lindsey Vonn's skiing career",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Lindsey Vonn April 2010 7.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Lindsey Vonn April 2010 7.jpg",
+ "score": 8.156,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Lindsey Vonn",
+ "person_role": "American alpine ski racer, Olympic champion",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Vonn shared the news in a social media post on Sunday, saying the cells were under her eyelid.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Doctors found the cancerous cells in a mole. The American skiing great had the operation to take them out.",
+ "supported": "9dd4202e4e17",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-13T20:17:33+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-14T00:21:37+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/olympics/skiing/story/_/id/50773925/olympian-lindsey-vonn-cancer-cells-removed-eyelid",
+  "https://www.bbc.co.uk/sport/articles/cm0qjx1978wyo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Keith HInkle, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Lindsey Vonn April 2010 7.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Keith HInkle",
+  "licence": "CC BY 2.0",
+  "file": "Lindsey Vonn April 2010 7.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Lindsey_Vonn_April_2010_7.jpg",
+  "title": "Lindsey Vonn April 2010 7",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T00:30:11+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
