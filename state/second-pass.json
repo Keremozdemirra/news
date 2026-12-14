@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T09:40:47+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T10:14:47+00:00",
-   "checked": 7,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T10:17:10+00:00",
    "checked": 2,
    "held": 2,
@@ -1199,43 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T02:47:36+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T02:48:49+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticises-tech-leaders-6709191",
-   "headline": "Anthropic raises its view of catastrophic AI risk",
-   "claim": "H",
-   "text": "Anthropic raises its view of catastrophic AI risk",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T09:04:49+00:00"
-  },
-  {
-   "url": "https://businessday.ng/companies/article/okomu-oil-eyes-n20-7bn-q1-2027-profit-as-revenue-target-rises/",
-   "headline": "Okomu Oil Palm projects N20.7bn profit for first quarter of 2027",
-   "claim": "H",
-   "text": "Okomu Oil Palm projects N20.7bn profit for first quarter of 2027",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T09:04:49+00:00"
-  },
-  {
-   "url": "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai",
-   "headline": "Tech shares sell off further",
-   "claim": "C",
-   "text": "Tech shares sell off further as AI anxiety grows",
-   "why": "adds 'as AI anxiety grows', absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T09:39:57+00:00"
-  },
-  {
-   "url": "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai",
-   "headline": "Tech shares sell off further",
-   "claim": "S1",
-   "text": "Oil prices fell about 5% on renewed hopes that the war with Iran could end.",
-   "why": "source gives hopes of an end; copy adds 'could'",
-   "verdict": "line dropped",
-   "at": "2026-12-11T09:39:57+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
    "headline": "Australia's Albanese to meet AI CEOs on cyberattacks",
@@ -3774,6 +3740,40 @@
    "text": "Australia says it will end antisemitism a year",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T02:13:01+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+   "headline": "Oil rebounds from four-month lows on Houthi attack fears",
+   "claim": "C",
+   "text": "Oil rebounds from four-month lows on Houthi fears",
+   "why": "drops 'attack' from headline, making the fear vaguer",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T02:47:36+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+   "headline": "Oil rebounds from four-month lows on Houthi attack fears",
+   "claim": "H",
+   "text": "Oil rebounds from four-month lows on Houthi attack fears",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T02:47:36+00:00"
+  },
+  {
+   "url": "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case",
+   "headline": "White House counsel's office cannot verify Grenell pay-for-play claim",
+   "claim": "H",
+   "text": "The finding clears Ric Grenell, whom Alina Habba accused in October over a $17.6 million payment tied to a Houston defense firm.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T02:47:36+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/scorigami-raiders-chargers-final-score-nfl-history/",
+   "headline": "Raiders-Chargers ends with an NFL final score never seen before",
+   "claim": "H",
+   "text": "Raiders-Chargers ends with an NFL final score never seen before",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T02:48:49+00:00"
   }
  ]
 }

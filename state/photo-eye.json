@@ -2699,6 +2699,24 @@
    "why": "The White House north side, the institution named in the story, with lawn and trees.",
    "file": "White House side view (2024).jpg",
    "at": "2026-12-14T02:13:11+00:00"
+  },
+  "a3c954f80cbead7477ca": {
+   "ok": false,
+   "why": "Architectural rendering of the White House ballroom, not a photo; it doesn't show Grenell or the story's subject.",
+   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+   "at": "2026-12-14T02:47:41+00:00"
+  },
+  "345bddb1af9c2ed99594": {
+   "ok": true,
+   "why": "The White House north side, the institution named in the story, clearly visible.",
+   "file": "White House side view (2024).jpg",
+   "at": "2026-12-14T02:47:47+00:00"
+  },
+  "908e825f297669335ab5": {
+   "ok": true,
+   "why": "Bank of Japan's own branch building exterior, the institution's building in Shimonoseki",
+   "file": "Bank of Japan Shimonoseki branch 230730.jpg",
+   "at": "2026-12-14T02:47:54+00:00"
   }
  },
  "days": {
@@ -2723,8 +2741,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 12,
-   "refused": 4,
+   "calls": 15,
+   "refused": 5,
    "error": 0
   }
  }
