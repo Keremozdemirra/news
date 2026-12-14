@@ -154,6 +154,10 @@ class Client:
     def permalink(self, media_id):
         return self.call("GET", media_id, {"fields": "permalink"}).get("permalink", "")
 
+    def live_stories(self):
+        """The stories up on the account now (the last 24 hours), each with its id and time."""
+        return self.call("GET", f"{self.user_id}/stories", {"fields": "id,timestamp,permalink"}).get("data", [])
+
     def recent_media(self, limit=25):
         """The account's newest feed posts, newest first. The duplicate check reads this before every publish."""
         return self.call("GET", f"{self.user_id}/media",

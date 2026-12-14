@@ -5588,6 +5588,30 @@ def _answer_state(post):
     return None
 
 
+def stray_stories(client=None):
+    """Names every story live on Instagram that this desk did not send. On 14 Dec 2026 the account showed two
+    "Also today" frames while the queue had sent one, and eight stories against six sent: something else posts
+    stories to the account. Recorded in state/stray-stories.json and printed; never deletes, never raises."""
+    try:
+        if client is None:
+            from .instagram import Client
+            client = Client()
+        live = [s for s in client.live_stories() if isinstance(s, dict) and s.get("id")]
+    except Exception as e:  # noqa: BLE001  a read that fails must not hold the run
+        print(f"instagram stories not readable for the stray check: {str(e)[:160]}")
+        return []
+    sent = {str(p.get("media_id")) for p, _ in posts() if p.get("media_id")}
+    known = _load(STATE / "stray-stories.json", {})
+    new = [s for s in live if str(s.get("id")) not in sent and str(s.get("id")) not in known]
+    for s in new:
+        known[str(s["id"])] = {"timestamp": s.get("timestamp", ""), "permalink": s.get("permalink", ""),
+                               "seen": now().isoformat(timespec="seconds")}
+        print(f"instagram story {s['id']} at {s.get('timestamp', '')} was not sent by this desk ({s.get('permalink', '')})")
+    if new:
+        _save(STATE / "stray-stories.json", known)
+    return new
+
+
 def expire_stale_stories():
     """A story is for its hour. One still queued after story_max_age_hours (an Instagram cooldown, the daily limit)
     is dropped, never sent late; so is an answer whose question did not go out."""
@@ -6271,6 +6295,9 @@ def _publish(client, dry):
     if blocked:
         print(f"Instagram cooldown until {blocked:%Y-%m-%d %H:%M} UTC: nothing published")
         return 0
+
+    if not dry:
+        stray_stories(client)
 
     ramp()
 

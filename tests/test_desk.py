@@ -243,6 +243,54 @@ class Publish(Tmp):
         self.assertEqual(json.loads((desk.QUEUE / "a" / "post.json").read_text())["status"], "failed")
 
 
+class StrayStories(Tmp):
+    """14 Dec 2026: two "Also today" frames were live while the desk had sent one."""
+
+    class IG:
+        def __init__(self, live):
+            self.live = live
+
+        def live_stories(self):
+            return self.live
+
+    def test_a_live_story_the_desk_did_not_send_is_recorded_once(self):
+        desk._save(desk.QUEUE / "s1" / "post.json", {"id": "s1", "kind": "story", "status": "published", "media_id": "111"})
+        ig = self.IG([{"id": "111", "timestamp": "t1"}, {"id": "222", "timestamp": "t2", "permalink": "p2"}])
+        got = desk.stray_stories(ig)
+        self.assertEqual([s["id"] for s in got], ["222"])
+        known = json.loads((desk.STATE / "stray-stories.json").read_text())
+        self.assertEqual(list(known), ["222"])
+        self.assertEqual(known["222"]["timestamp"], "t2")
+        self.assertEqual(desk.stray_stories(ig), [])  # named once, not every run
+
+    def test_an_unreadable_account_holds_nothing(self):
+        class Broken:
+            def live_stories(self):
+                raise RuntimeError("HTTP 500")
+        self.assertEqual(desk.stray_stories(Broken()), [])
+        self.assertFalse((desk.STATE / "stray-stories.json").exists())
+
+    def test_the_client_asks_for_the_stories_edge(self):
+        seen = {}
+
+        class R:
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+            def read(self):
+                return b'{"data": [{"id": "9", "timestamp": "t"}]}'
+
+        def opener(req, timeout, context):
+            seen["url"] = req.full_url
+            return R()
+        got = instagram.Client(token="T", user_id="77", opener=opener).live_stories()
+        self.assertEqual(got, [{"id": "9", "timestamp": "t"}])
+        self.assertIn("/77/stories?", seen["url"])
+
+
 class Duplicates(Tmp):
     """The 2026-11-26 incident: Instagram answered media_publish with a block error but posted anyway, and a
     lost status commit made the next run post the same thing again."""
