@@ -20,6 +20,7 @@ import subprocess
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 
 UA = {"User-Agent": "boardread.news build (+https://boardread.news/about/)"}
 NASA_API = "https://images-api.nasa.gov"
@@ -42,7 +43,7 @@ THIRD_PARTY_RIGHTS = re.compile(r"courtesy|copyright|©|licensed|used with permi
 # a talking head or a meeting is not footage of an event, and it carries speaker likenesses we cannot clear
 NOT_BROLL = re.compile(r"news conference|briefing|press conference|hangout|live (?:\w+ )?(?:coverage|stream)|town hall|"
                        r"interview|podcast|trailer|promo|music|song|full replay|webcast", re.I)
-OFFICIAL = {"dvids"}  # a government's own footage: people on screen are officials at work, not likenesses to clear
+OFFICIAL = {"dvids", "ecav", "kremlin", "bluesky", "telegram"}  # a government's own footage: people on screen are officials at work, not likenesses to clear
 PROMO = re.compile(r"trailer|promo|music|song|podcast|full replay", re.I)
 # Commons "public domain" is the uploader's claim; we accept it only when the credit names a US federal author
 US_GOV = re.compile(r"\bNASA\b|NOAA|U\.?S\.? (?:Navy|Army|Air Force|Marine|Coast Guard|Department|Geological|Forest|"
@@ -120,6 +121,10 @@ def relevance(post, title, desc):
     # the subject must be in the clip's TITLE: a name that only turns up in a long description matched an actress's biography to a
     # football headline and a lunar charter to a bond sale (the 1-8 Dec measurement, 8 Dec 2026)
     subs = [s for s in named if squash(s) in squash(title)]
+    if not subs:  # the story's person under another form of the name: "Sen. Kelly", "President Trump" (surname of 4+ letters, whole word)
+        who = (post.get("person") or "").split()
+        if len(who) >= 2 and len(who[-1]) >= 4 and who[-1].lower() not in GENERIC and re.search(rf"\b{re.escape(who[-1])}\b", title, re.I):
+            subs = [post["person"]]
     if not subs:
         return False, "no named subject of the story appears in the clip's title"
     head_words = words(post["headlines"][0]) - words(" ".join(subjects(post)))
@@ -140,7 +145,10 @@ def _dt(s):
     s = (s or "").strip()
     m = re.search(r"(\d{4})-(\d{2})-(\d{2})", s)
     if m:
-        return datetime(int(m[1]), int(m[2]), int(m[3]), tzinfo=timezone.utc)
+        try:
+            return datetime(int(m[1]), int(m[2]), int(m[3]), tzinfo=timezone.utc)
+        except ValueError:  # "2023-00-00": a year with no month is a year (measured: 10 of 102 stories died on it)
+            return datetime(int(m[1]), 7, 1, tzinfo=timezone.utc)
     m = re.search(r"(\d{1,2}) (\w+) (\d{4})", s)
     if m:
         try:
@@ -323,8 +331,12 @@ def dvids_candidates(post, now):
 
 
 def _get_ua(url, headers, timeout=30):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=timeout) as r:
-        return r.read()
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=timeout) as r:
+            return r.read()
+    except OSError:  # as _get: a CA file that lacks an intermediate certificate; every DVIDS search failed on it (measured 12 Dec 2026)
+        return subprocess.run(["curl", "-gfsS", "--compressed", "--max-time", str(timeout), "-A", headers["User-Agent"], url],
+                              check=True, capture_output=True, timeout=timeout + 5).stdout
 
 
 def dvids_check(c):
@@ -341,15 +353,217 @@ def dvids_file(c):
     return m.group(0) if m else ""
 
 
+# ---- European Commission Audiovisual Service -----------------------------------------------------------------------
+# Terms read 2026-12-12 at https://audiovisual.ec.europa.eu/en/terms-of-use : "Unless otherwise indicated (e.g. in individual copyright
+# notices), content owned by the EU on this website is licensed under the Creative Commons Attribution 4.0 International License
+# (CC BY 4.0). This means that reuse is allowed provided appropriate credit is given and changes made are clearly indicated."
+# The portal is a JavaScript app; its own public JSON gateway (the one the page calls from the browser, no key, no login) lists the
+# videos with plain MP4 links on vod.prd.commavservices.eu. Only items whose copyright holder is the EU alone are used: the terms
+# do not cover material owned by a third party.
+ECAV_API = "https://8hwk2cyeyb.execute-api.eu-west-1.amazonaws.com/parrotfish-prod/media/search"
+ECAV_PAGE = "https://audiovisual.ec.europa.eu/en/video/"
+
+
+def _lang(items, key="content"):
+    items = items or []
+    return next((i[key] for i in items if i.get("language") == "EN"), items[0][key] if items else "")
+
+
+def ecav_candidates(post, now):
+    seen = set()
+    for q in queries(post)[:3]:
+        d = _json(f"{ECAV_API}?mediaType=VIDEO&size=20&keywords={urllib.parse.quote(q)}")
+        for it in d.get("items") or []:
+            if it["reference"] in seen:
+                continue
+            seen.add(it["reference"])
+            files = {f["type"]: f["url"] for f in it.get("solrVideoFiles") or []}
+            holders = [h.get("content") for h in (it.get("copyright") or {}).get("holders") or [] if h.get("language") == "EN"]
+            title, summary = _strip(_lang(it.get("titles"))), _strip(_lang(it.get("summaries")))
+            yield {"source": "ecav", "id": it["reference"], "title": f"{title}: {summary}"[:200], "desc": summary,
+                   "date": _dt(it.get("startDateTime")) or _dt(it.get("timestamp")), "creator": "European Union",
+                   "licence": "CC BY 4.0", "url": files.get("H264_1080") or files.get("H264_720") or "", "max_days": 2 * EVENT_DAYS,  # archive-quality matches on a long summary were junk
+                   "holders": holders, "scopes": (it.get("copyright") or {}).get("scopes") or [],
+                   "embargo": (it.get("embargo") or "").strip(), "downloadable": bool(it.get("isDownloadable")),
+                   "page": ECAV_PAGE + it["reference"]}
+
+
+def ecav_check(c):
+    out = []
+    if c["holders"] != ["European Union"] or c["scopes"]:
+        out.append(f"copyright is not the EU's alone ({c['holders']}, {c['scopes']})")
+    if not c["downloadable"] or not c["url"]:
+        out.append("no downloadable MP4")
+    if c["embargo"]:
+        out.append("embargoed")
+    return out
+
+
+# ---- kremlin.ru: the Russian presidency's own videos, CC BY 4.0 ---------------------------------------------------------
+# Licence read 2026-12-13 on the site's footer (every page) and https://en.kremlin.ru/about/copyrights : "All content on this site is
+# licensed under Creative Commons Attribution 4.0 International." with the condition that "any reproduction or broadcasting of the
+# website's materials must contain a reference to the original source". The same page excludes photographs of RIA Novosti and TASS
+# "when such photographs are posted ... with an indication of the agency and author": a video credited to an agency is refused.
+# The owner approved the site's photos on 2 Dec 2026 (they come in through Commons under the same CC BY 4.0).
+# The site answers plain HTTP (its https address timed out from the desk's network on 13 Dec 2026), has no login and no bot wall, and its
+# robots.txt disallows only /search, so the site search is not used: the list /multimedia/video (newest first) is. The list gives
+# date (a day, no time of day), title and length; the item page holds the MP4 on static.kremlin.ru.
+KREMLIN = "http://en.kremlin.ru"
+KREMLIN_ALIASES = ["Putin", "Vladimir Putin", "Kremlin", "Russian President", "President of Russia"]
+KREMLIN_MAX_SECONDS = 2 * 3600  # its videos are whole meetings and speeches; one cut of 90 s is taken from the file
+KREMLIN_AGENCY = re.compile(r"\bTASS\b|RIA Novosti|Rossiya Segodnya|Sputnik|Channel One|Pervyy|Rossiya[- ]?(?:1|24)|VGTRK|\bRT\b|NTV|"
+                            r"Zvezda|Reuters|\bAP\b|AFP|Getty", re.I)
+_PAGES = {}
+
+
+def _page(url, ttl=600):
+    """A page read at most once in `ttl` seconds: match() runs per story and the list is the same for every one."""
+    import time
+    at, body = _PAGES.get(url, (0, None))
+    if body is None or time.time() - at > ttl:
+        body = _get_ua(url, UA).decode("utf-8", "replace")
+        _PAGES[url] = (time.time(), body)
+    return body
+
+
+def kremlin_list(pages=1):
+    """The newest videos on the site's list: [{id, title, page, date (noon UTC of the day), length}]. Newest first."""
+    import html as H
+    out = []
+    for n in range(1, pages + 1):
+        body = _page(f"{KREMLIN}/multimedia/video" + (f"/page/{n}" if n > 1 else ""))
+        for b in re.split(r'(?=<div class="media media_[a-z]+ media__video")', body)[1:]:
+            ref, when = re.search(r'href="(/events/[a-z/-]*?/(\d+)/videos)"', b), re.search(r'datetime="(\d{4}-\d\d-\d\d)"', b)
+            title = re.search(r'media__title[^>]*>\s*<a[^>]*>([^<]*)', b)
+            if not (ref and when and title):
+                continue
+            length = re.search(r"Video, ([^<]*)<", b)
+            out.append({"id": ref.group(2), "title": re.sub(r"\s+", " ", H.unescape(title.group(1))).strip(), "page": KREMLIN + ref.group(1),
+                        "date": datetime.fromisoformat(when.group(1)).replace(hour=12, tzinfo=timezone.utc), "length": length.group(1).strip() if length else ""})
+    return out
+
+
+def kremlin_candidates(post, now):
+    text = " ".join([post["headlines"][0], post.get("company") or "", post.get("person") or ""])
+    if not any(re.search(rf"(?<![A-Za-z]){re.escape(a)}(?![A-Za-z])", text, re.I) for a in KREMLIN_ALIASES):
+        return  # the site's own videos are the president's: only a story that names him or his office
+    for v in kremlin_list():
+        yield {"source": "kremlin", "id": v["id"], "title": v["title"], "desc": "", "date": min(v["date"], now), "creator": "kremlin.ru",
+               "licence": "CC BY 4.0", "page": v["page"], "own": True, "aliases": KREMLIN_ALIASES, "max_seconds": KREMLIN_MAX_SECONDS}
+
+
+def kremlin_check(c):
+    m = KREMLIN_AGENCY.search(c["title"])
+    return [f"agency or TV marker {m.group(0)!r}"] if m else []
+
+
+def kremlin_file(c):
+    """The MP4 on the item's page, or '' when the page does not carry the licence statement or credits an agency."""
+    html = _page(c["page"])
+    if "Creative Commons Attribution 4.0" not in html:
+        return ""
+    body = html[html.find('class="media__container'):] if 'class="media__container' in html else html
+    if KREMLIN_AGENCY.search(re.sub(r"<[^>]+>", " ", body[:6000])):
+        return ""
+    srcs = re.findall(r'<source[^>]+src="(http://static\.kremlin\.ru/media/[^"]+?\.mp4)"', html)
+    return next((u for u in srcs if "/video_high/" in u), srcs[0] if srcs else "")
+
+
+# ---- an account's own posts: Bluesky and Telegram -------------------------------------------------------------------
+# aidaily/own_channels.json is a hand-checked list: for each subject (an institution, a company, a leader) the account that IS the
+# subject, the page it was checked on and when. A story gets a clip from such an account only when the story names the subject and
+# the post's own text shares two more headline words (own_relevance); an account's post older than a week is not the event.
+# Owner (12 Dec 2026): a subject's own post, with credit, is open; agency and TV clips stay closed.
+# Bluesky: the AT Protocol's public AppView (public.api.bsky.app) answers without login; the video is the post's HLS playlist.
+# Telegram: the public preview t.me/s/<channel> carries a direct MP4 for the smaller videos only; a channel counts only when `confirmed`.
+OWN_FILE = Path(__file__).with_name("own_channels.json")
+BSKY = "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_with_video&limit=30&actor="
+
+
+# Members of Congress re-post C-SPAN and network clips (a LIVE bug and chyron on Sen. Warren's Lutnick clip, 13 Dec 2026):
+# TV footage, which BoardRead does not use, and nothing in the post's metadata shows it. Their accounts give no footage
+# until a frame check can see a broadcaster's overlay.
+TV_REPOSTERS = re.compile(r"\.(?:senate|house)\.gov$", re.I)
+
+
+def own_video_entries():
+    return [e for e in json.loads(OWN_FILE.read_text())["entries"] if not TV_REPOSTERS.search(e.get("bluesky") or "")]
+
+
+def own_entries(post):
+    """The registry entries whose alias the story names (headline, company or person). Aliases of 4 letters or fewer match case-sensitively."""
+    text = " ".join([post["headlines"][0], post.get("company") or "", post.get("person") or ""])
+    out = []
+    for e in own_video_entries():
+        if any(re.search(rf"(?<![A-Za-z]){re.escape(a)}(?![A-Za-z])", text, 0 if len(a) <= 4 else re.I) for a in e["aliases"]):
+            out.append(e)
+    return out
+
+
+def own_relevance(post, c):
+    """(ok, why): the story names the account's subject (that is why the entry was picked), and the post's text shares at least two
+    other words of the headline."""
+    alias_words = words(" ".join(c["aliases"]))
+    # only the account's own subject is struck from the evidence: "Carney" or "Donald Trump" in a Carney or White House post proves
+    # nothing. The story's OTHER named subjects do: a Carney post naming "India" is evidence for "Canada and India agree ..." (13 Dec
+    # 2026: the post of the trade deal itself was refused for sharing 1 word, because India counted as a subject and was struck)
+    same = [s for s in subjects(post) if words(s) & alias_words]
+    hits = sorted((words(post["headlines"][0]) - alias_words - words(" ".join(same))) & words(f"{c['title']} {c['desc']}"))
+    if len(hits) < 2:
+        return False, f"own post of {c['creator']} shares only {len(hits)} headline word(s) ({hits})"
+    return True, f"own post of {c['creator']}, words {hits}"
+
+
+def bluesky_candidates(post, now):
+    for e in own_entries(post):
+        if not e.get("bluesky"):
+            continue
+        for item in _json(BSKY + urllib.parse.quote(e["bluesky"])).get("feed") or []:
+            p = item["post"]
+            emb = p.get("embed") or {}
+            if item.get("reason") or emb.get("$type") != "app.bsky.embed.video#view" or not emb.get("playlist"):
+                continue  # a repost is someone else's video
+            text = (p.get("record") or {}).get("text", "")
+            yield {"source": "bluesky", "id": f"{e['bluesky']}/{p['uri'].rsplit('/', 1)[-1]}", "title": text, "desc": "",
+                   "date": _dt((p.get("record") or {}).get("createdAt") or p.get("indexedAt")), "creator": e["label"],
+                   "licence": "the account's own post", "url": emb["playlist"], "own": True, "aliases": e["aliases"],
+                   "page": f"https://bsky.app/profile/{e['bluesky']}/post/{p['uri'].rsplit('/', 1)[-1]}"}
+
+
+def own_check(c):
+    """An account's own post carries its own rights; a post that says someone else holds them (a courtesy line) is refused."""
+    m = THIRD_PARTY_RIGHTS.search(c["title"])
+    return [f"third-party marker {m.group(0)!r}"] if m else []
+
+
+def telegram_candidates(post, now):
+    for e in own_entries(post):
+        if not (e.get("telegram") and e.get("confirmed")):
+            continue
+        html = _get_ua(f"https://t.me/s/{e['telegram']}", UA).decode("utf-8", "replace")
+        for block in html.split("tgme_widget_message_wrap")[1:]:
+            vid = re.search(r'<video[^>]* src="([^"]+)"', block)
+            ref = re.search(r'data-post="([^"]+)"', block)
+            when = re.search(r'<time[^>]*datetime="([^"]+)"', block)
+            if not (vid and ref and when):
+                continue
+            text = re.search(r'tgme_widget_message_text[^>]*>(.*?)</div>', block, re.S)
+            yield {"source": "telegram", "id": ref.group(1), "title": _strip(text.group(1)) if text else "", "desc": "",
+                   "date": _dt(when.group(1)), "creator": e["label"], "licence": "the account's own post",
+                   "url": vid.group(1).replace("&amp;", "&"), "own": True, "aliases": e["aliases"], "page": f"https://t.me/{ref.group(1)}"}
+
+
 # ---- the match -------------------------------------------------------------------------------------------------
 
-def match(post, now=None, sources=("dvids", "nasa", "commons", "archive"), log=None):
+def match(post, now=None, sources=("dvids", "ecav", "kremlin", "bluesky", "telegram", "nasa", "commons", "archive"), log=None):
     """The best clip for a post, or None. Returns (candidate, rejected) where rejected is a list of
     (title, reason) for the log. Never raises on a network failure: no footage is a normal outcome."""
     now = now or datetime.now(timezone.utc)
     log = log if log is not None else []
     found = []
-    gens = {"nasa": nasa_candidates, "commons": commons_candidates, "archive": archive_candidates, "dvids": dvids_candidates}
+    gens = {"nasa": nasa_candidates, "commons": commons_candidates, "archive": archive_candidates, "dvids": dvids_candidates,
+            "ecav": ecav_candidates, "kremlin": kremlin_candidates, "bluesky": bluesky_candidates, "telegram": telegram_candidates}
+    checks = {"nasa": nasa_check, "archive": archive_check, "dvids": dvids_check, "ecav": ecav_check, "kremlin": kremlin_check, "bluesky": own_check, "telegram": own_check}
     for s in sources:
         try:
             cands = list(gens[s](post, now))
@@ -358,17 +572,23 @@ def match(post, now=None, sources=("dvids", "nasa", "commons", "archive"), log=N
             continue
         for c in cands:
             why = None
-            # an official speaking is the story when the source is the government's own camera (owner, 11 Dec 2026)
-            if (PROMO if s in OFFICIAL else NOT_BROLL).search(c["title"]):
+            # an official speaking is the story when the footage is the government's own camera (owner, 11 Dec 2026): the source
+            # is official, or the Commons uploader names a US federal author
+            official = s in OFFICIAL or (s == "commons" and US_GOV.search(f"{c['creator']} {c['credit']}"))
+            if (PROMO if official else NOT_BROLL).search(c["title"]):
                 why = "press conference, briefing, live stream or promo, not footage of an event"
-            elif not c["date"] or not age_class(c["date"], now, c.get("max_days", ARCHIVE_DAYS)):
-                why = "undated, in the future or older than three years"
+            elif not c["date"] or c["date"] > now + timedelta(days=1):
+                why = "undated or in the future"
+            elif not age_class(c["date"], now, c.get("max_days", ARCHIVE_DAYS)):
+                why = f"older than {c.get('max_days', ARCHIVE_DAYS) // 365} years"
+            elif c.get("own") and (now - c["date"]).days > EVENT_DAYS:
+                why = "an account's own post older than a week is not the event"
             else:
-                bad = {"nasa": nasa_check, "archive": archive_check, "dvids": dvids_check}.get(s, commons_check)(c)
+                bad = checks.get(s, commons_check)(c)
                 if bad:
                     why = "; ".join(bad)
                 else:
-                    ok, r = relevance(post, c["title"], _strip(c["desc"]))
+                    ok, r = own_relevance(post, c) if c.get("own") else relevance(post, c["title"], _strip(c["desc"]))
                     if not ok:
                         why = r
                     else:
@@ -391,6 +611,12 @@ def credit(c):
         return f"Video: {re.sub(r'\s+', ' ', c['creator']).strip() or 'US Department of Defense'}, DVIDS, public domain"
     if c["source"] == "archive":
         return f"Video: {re.sub(chr(32) + '+', chr(32), c['creator']).strip() or 'US federal agency'}, public domain, via the Internet Archive"
+    if c["source"] == "ecav":
+        return "Video: \u00a9 European Union, " + f"{c['date']:%Y}, CC BY 4.0, via the European Commission Audiovisual Service. Cropped and edited."
+    if c["source"] == "kremlin":  # CC BY 4.0: the source, the licence and a note that it was changed
+        return "Video: kremlin.ru, CC BY 4.0. Cropped and edited."
+    if c["source"] in ("bluesky", "telegram"):
+        return f"Video: {c['creator']}, on {c['source'].capitalize()}"
     who = re.sub(r"\s+", " ", c["creator"]).strip() or "unknown author"
     if c["licence"].startswith("CC0"):
         return "Video: Wikimedia Commons, CC0"
@@ -437,17 +663,29 @@ def pick_start(path, scan=45):
 def overlay_meta(c):
     """What video.plan() needs to know about the clip: the on-screen label and credit, and the proof (source, licence, page)."""
     d = c["date"]
-    name = {"nasa": "NASA", "dvids": "DVIDS"}.get(c["source"], "Commons")
+    name = {"nasa": "NASA", "dvids": "DVIDS", "ecav": "EU", "kremlin": "Kremlin", "bluesky": c.get("creator", "Official"), "telegram": c.get("creator", "Official")}.get(c["source"], "Commons")
     tag = f"Video · {name} · {d:%-d %b}" if c["age"] == "event" else f"Archive video · {d:%b %Y}"
     return {"tag": tag, "credit": credit(c), "source": c["source"], "licence": c["licence"], "page": c["page"], "id": c["id"]}
 
 
+def hls_seconds(url):
+    """Length of an HLS stream, summed from the playlist of its largest variant (ffprobe reports none for Bluesky's)."""
+    text = _get(url).decode("utf-8", "replace")
+    if "#EXT-X-STREAM-INF" in text:
+        best = max(((int(m.group(1)), m.group(2)) for m in re.finditer(r"BANDWIDTH=(\d+)[^\n]*\n(\S+)", text)), default=None)
+        return hls_seconds(urllib.parse.urljoin(url, best[1])) if best else 0.0
+    return sum(float(x) for x in re.findall(r"#EXTINF:([\d.]+)", text))
+
+
 def probe(url):
-    """(duration s, height px) of a clip, read from its address."""
+    """(duration s, height px) of a clip, read from its address: the tallest picture of an adaptive stream, its length from the playlist."""
     j = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", str(url)],
                                   capture_output=True, text=True, timeout=120).stdout or "{}")
-    v = next((s for s in j.get("streams", []) if s.get("codec_type") == "video"), {})
-    return float((j.get("format") or {}).get("duration") or 0), int(v.get("height") or 0)
+    heights = [int(s.get("height") or 0) for s in j.get("streams", []) if s.get("codec_type") == "video"]
+    dur = float((j.get("format") or {}).get("duration") or 0)
+    if not dur and ".m3u8" in str(url):
+        dur = hls_seconds(str(url))
+    return dur, max(heights, default=0)
 
 
 def shows_people(url, start, seconds, frames=5):

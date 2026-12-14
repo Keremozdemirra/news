@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-11-2329-2",
+ "batch": "2026-12-11-2329",
+ "n": 2,
+ "created": "2026-12-11T23:29:18+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Russia and Ukraine say they will back a holiday ceasefire\n\nPutin and Zelenskyy each spoke separately with Trump, who is backing a planned prisoner swap alongside short Christmas and New Year truces.\n\nReported by Bloomberg; BBC.\nFull article and sources: boardread.news/s/2026-12-11-2329-2\n\nSend this on if you follow the war in Ukraine.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/trump-pushes-holiday-truce-ahead-of-g20-video"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/videos/2026-12-11/trump-pushes-holiday-truce-ahead-of-g20-video"
+ ],
+ "headlines": [
+  "Russia and Ukraine say they will back a holiday ceasefire"
+ ],
+ "cover": "Russia and Ukraine say they back a holiday ceasefire",
+ "share_for": "if you follow the war in Ukraine",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Marine One on the South Lawn of the White House.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Marine One on the South Lawn of the White House.jpg",
+ "score": 9.055,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "President of the United States",
+ "image_query": "",
+ "orgs": [
+  "White House"
+ ],
+ "venue": "White House",
+ "logo_names": [],
+ "dek": "Putin and Zelenskyy each spoke separately with Trump, who is backing a planned prisoner swap alongside short Christmas and New Year truces.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "00ece54689f8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-11T22:08:16+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-11T22:43:42+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-11/trump-pushes-holiday-truce-ahead-of-g20-video",
+  "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Dan McCue, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Marine One on the South Lawn of the White House.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Dan McCue",
+  "licence": "CC BY 4.0",
+  "file": "Marine One on the South Lawn of the White House.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Marine_One_on_the_South_Lawn_of_the_White_House.jpg",
+  "title": "Marine One on the South Lawn of the White House",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-11T23:29:18+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

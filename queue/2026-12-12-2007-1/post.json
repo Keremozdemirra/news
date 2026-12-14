@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-12-2007-1",
+ "batch": "2026-12-12-2007",
+ "n": 1,
+ "created": "2026-12-12T20:07:33+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Israel's Eisenkot names Ron Prosor ambassador to the United States\n\nRon Prosor · Politics\n\nIsraeli Prime Minister Gadi Eisenkot chose Ron Prosor, currently Israel's ambassador to Germany, for the Washington post on Saturday. Prosor takes the post as President Donald Trump enters his final two years in office and Democrats take control of Congress.\n\nReported by Axios; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-12-2007-1\n\n#ronprosor #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.axios.com/2026/12/12/eisenkot-ron-prosor-israel-ambassador-us"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
+  "https://www.axios.com/2026/12/12/eisenkot-ron-prosor-israel-ambassador-us"
+ ],
+ "headlines": [
+  "Israel's Eisenkot names Ron Prosor ambassador to the United States"
+ ],
+ "cover": "Eisenkot names Ron Prosor ambassador to US",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.07,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Ron Prosor",
+ "person_role": "Israeli diplomat, ambassador to Germany",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Israeli Prime Minister Gadi Eisenkot chose Ron Prosor, currently Israel's ambassador to Germany, for the Washington post on Saturday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Israeli officials say Eisenkot and new Foreign Minister Yair Lapid made the decision jointly. Prosor takes the post as President Donald Trump enters his final two years in office and Democrats take control of Congress.",
+ "supported": "699d6746973b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-12T18:28:55+00:00"
+  ],
+  [
+   "Axios",
+   "2026-12-12T19:29:10+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.axios.com/2026/12/12/eisenkot-ron-prosor-israel-ambassador-us",
+  "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-12T20:07:33+00:00",
+ "story": ""
+}

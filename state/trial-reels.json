@@ -44,7 +44,7 @@
    "permalink": "https://www.instagram.com/reel/DgtEnuiBp7G/",
    "published": "2026-12-08T22:25:17+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-11T14:37:16+00:00"
+   "metrics_at": "2026-12-14T19:53:06+00:00"
   },
   {
    "id": "2026-12-09-0611-trial-2026-12-08-2000-2",
@@ -63,7 +63,7 @@
    "permalink": "https://www.instagram.com/reel/Dgt5-lvBlMp/",
    "published": "2026-12-09T06:11:38+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-11T14:37:16+00:00"
+   "metrics_at": "2026-12-14T16:25:47+00:00"
   },
   {
    "id": "2026-12-09-1431-trial-2026-12-09-0640-1",
@@ -132,7 +132,7 @@
    "permalink": "https://www.instagram.com/reel/Dguzottv0Y1/",
    "published": "2026-12-09T14:35:19+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-11T06:26:12+00:00"
+   "metrics_at": "2026-12-14T06:23:20+00:00"
   },
   {
    "id": "2026-12-10-0601-trial-2026-12-10-0356-1",
@@ -279,7 +279,7 @@
    "permalink": "https://www.instagram.com/reel/DgxFF3fIPbc/",
    "published": "2026-12-10T11:45:45+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-11T14:37:16+00:00"
+   "metrics_at": "2026-12-14T16:25:47+00:00"
   },
   {
    "id": "2026-12-10-1726-trial-2026-12-10-1326-1",
@@ -354,7 +354,7 @@
    "permalink": "https://www.instagram.com/reel/DgxsBBiBr7y/",
    "published": "2026-12-10T17:26:25+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-11T06:26:12+00:00"
+   "metrics_at": "2026-12-14T12:45:09+00:00"
   },
   {
    "id": "2026-12-11-0611-trial-2026-12-10-1849-1",
@@ -423,7 +423,7 @@
    "permalink": "https://www.instagram.com/reel/DgzFPnVh0Au/",
    "published": "2026-12-11T06:26:12+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-11T14:37:16+00:00"
+   "metrics_at": "2026-12-14T19:53:06+00:00"
   },
   {
    "id": "2026-12-11-1434-trial-2026-12-11-1135-1",
@@ -496,12 +496,1105 @@
    "mode": "normal",
    "media_id": "18065143736582039",
    "permalink": "https://www.instagram.com/reel/Dgz9dSEKHbX/",
-   "published": "2026-12-11T14:37:16+00:00"
+   "published": "2026-12-11T14:37:16+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-14T16:25:47+00:00"
+  },
+  {
+   "id": "2026-12-12-0602-trial-2026-12-11-1920-1",
+   "post": "2026-12-11-1920-1",
+   "built": "2026-12-12T06:02:06+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.4,
+    "parts": {
+     "importance": 3.0,
+     "audience": 2.4
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Senate advances House stopgap bill ahead of midnight shutdown deadline\n\nHouse · Politics\n\nThe House already passed the temporary spending measure, and the full Senate still has to vote on it, with a final vote expected later today. A disruptive government shutdown is less likely after the vote.\n\nEarlier on BoardRead: BoardRead's 8th report on House in seven days. On 9 Dec: House votes 344-74 to fund the government through March 19.\n\nReported by Bloomberg; The Guardian.\nFull article and sources: boardread.news/s/2026-12-11-1920-1\nPhotos: Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; dbking, CC BY 2.0, via Wikimedia Commons, edited; Jomar Thomas jmrthms, CC0, via Wikimedia Commons; CaptMikey9, CC BY 2.0, via Wikimedia Commons, edited; Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons, edited; USCapitol, Public domain, via Wikimedia Commons. Archive photos from before this event. Voice: AI.\n\nSend this on if you depend on federal government funding.\n\n#house #senate #politics\n\nWritten by AI from named newsrooms.",
+   "seconds": 18.37,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 18.37,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.48,
+      0
+     ],
+     [
+      2.48,
+      5.39,
+      1
+     ],
+     [
+      5.39,
+      7.31,
+      2
+     ],
+     [
+      7.31,
+      9.75,
+      3
+     ],
+     [
+      9.75,
+      12.4,
+      4
+     ],
+     [
+      12.4,
+      15.31,
+      5
+     ],
+     [
+      15.31,
+      18.37,
+      6
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "photo:pic3.jpg",
+     "photo:pic4.jpg",
+     "photo:pic5.jpg",
+     "photo:pic6.jpg"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-12T06:07:32+00:00",
+   "mode": "normal",
+   "media_id": "17950567881364005",
+   "permalink": "https://www.instagram.com/reel/Dg1n5vkB1_S/",
+   "published": "2026-12-12T06:07:32+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-14T06:23:20+00:00"
+  },
+  {
+   "id": "2026-12-12-0931-trial-2026-12-12-0148-1",
+   "post": "2026-12-12-0148-1",
+   "built": "2026-12-12T09:31:47+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.22,
+    "parts": {
+     "importance": 2.71,
+     "people": 1.0,
+     "complexity": 0.51,
+     "audience": 2.0
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Modi arrives in Toronto to seek trade deal with Canada\n\nNarendra Modi · Politics\n\nHe and Prime Minister Mark Carney are expected to sign nearly a dozen agreements, among them a provisional trade pact and defense and security deals. India and Canada seek closer cooperation on trade, energy and defense after years of diplomatic tensions.\n\nReported by Bloomberg; CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-12-0148-1\nPhotos: Secondarywaltz, Public domain, via Wikimedia Commons; Map: Natural Earth, public domain; Policy Exchange, CC BY 2.0, via Wikimedia Commons, edited; Jasonhargrove, CC BY 4.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you do business with India or Canada.\n\n#modi #trade #politics\n\nWritten by AI from named newsrooms.",
+   "seconds": 20.41,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 20.41,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.98,
+      1
+     ],
+     [
+      3.98,
+      6.17,
+      3
+     ],
+     [
+      6.17,
+      8.78,
+      2
+     ],
+     [
+      8.78,
+      13.15,
+      0
+     ],
+     [
+      13.15,
+      16.43,
+      2
+     ],
+     [
+      16.43,
+      20.41,
+      5
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic1.jpg",
+     "card:(43.670277777778, -79.386666666667, 'Toronto')",
+     "photo:pic2.jpg",
+     "photo:pic0.jpg",
+     "photo:pic2.jpg",
+     "card:The two countries want closer cooperation on trade, energy and defense after years of diplomatic tensions"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-12T09:31:59+00:00",
+   "mode": "normal",
+   "media_id": "18203889235390798",
+   "permalink": "https://www.instagram.com/reel/Dg1_TEAv7qN/",
+   "published": "2026-12-12T09:31:59+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-14T12:45:09+00:00"
+  },
+  {
+   "id": "2026-12-12-1251-trial-2026-12-11-2031-2",
+   "post": "2026-12-11-2031-2",
+   "built": "2026-12-12T12:51:22+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.75,
+    "parts": {
+     "importance": 2.35,
+     "audience": 2.4,
+     "pictures": -1.0
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Maryland declares state of emergency\n\nMaryland · Politics\n\nGov. Wes Moore signed the order after cyberattacks this week hit unemployment sites in Maryland and more than 20 other states. The count of affected states grew to at least 25, and some people attributed the attacks to artificial intelligence.\n\nReported by Bloomberg; The New York Times.\nFull article and sources: boardread.news/s/2026-12-11-2031-2\nPhotos: aparlette, CC BY 2.0, via Wikimedia Commons, edited; m01229, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\n#maryland #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 18.19,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 18.19,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.06,
+      0
+     ],
+     [
+      3.06,
+      5.78,
+      1
+     ],
+     [
+      5.78,
+      8.18,
+      4
+     ],
+     [
+      8.18,
+      11.02,
+      1
+     ],
+     [
+      11.02,
+      14.59,
+      5
+     ],
+     [
+      14.59,
+      18.19,
+      0
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "card:Wes Moore signed the order",
+     "photo:pic1.jpg",
+     "card:And Bloomberg reports the count has grown to at least twenty-five",
+     "photo:pic0.jpg"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-12T12:55:09+00:00",
+   "mode": "normal",
+   "media_id": "18109176746343850",
+   "permalink": "https://www.instagram.com/reel/Dg2WjEuvDrG/",
+   "published": "2026-12-12T12:55:09+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-13T21:17:34+00:00"
+  },
+  {
+   "id": "2026-12-13-0601-trial-2026-12-13-0242-2",
+   "post": "2026-12-13-0242-2",
+   "built": "2026-12-13T06:01:41+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.51,
+    "parts": {
+     "importance": 1.51,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.6,
+     "audience": 2.4
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Trump to host Xi for dinner at his golf club during G20 in Miami\n\nG20, Donald Trump · Politics\n\nUS President Donald Trump will dine with Chinese President Xi Jinping on the G20 sidelines in Miami, with no major announcements expected. Anna Kelly, the White House principal deputy press secretary, said on Saturday: \"Just like at Shenzhen, we are not expecting any announcements from this event.\"\n\nEarlier on BoardRead: BoardRead's 3rd report on G20 in seven days. On 11 Dec: China says Xi will attend G20, gives no word on trade truce.\n\nReported by The Japan Times; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-13-0242-2\nPhotos: presidencia.gob.ec, Public domain, via Wikimedia Commons; Daniel Torok, Public domain, via Wikimedia Commons; Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons, edited; Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons, edited; Map: Natural Earth, public domain. Archive photos from before this event. Voice: AI.\n\n#g20 #donaldtrump #politics\n\nWritten by AI from named newsrooms.",
+   "seconds": 19.96,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 19.96,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      1.64,
+      0
+     ],
+     [
+      1.64,
+      3.38,
+      1
+     ],
+     [
+      3.38,
+      5.93,
+      2
+     ],
+     [
+      5.93,
+      8.24,
+      3
+     ],
+     [
+      8.24,
+      11.85,
+      4
+     ],
+     [
+      11.85,
+      15.47,
+      5
+     ],
+     [
+      15.47,
+      19.96,
+      7
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "photo:pic3.jpg",
+     "photo:pic4.jpg",
+     "card:(25.774166666666666, -80.19361111111111, 'Miami')",
+     "card:The Japan Times and South China Morning Post reported the story"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-13T06:06:46+00:00",
+   "mode": "normal",
+   "media_id": "18106902929562647",
+   "permalink": "https://www.instagram.com/reel/Dg4Mm1qB6Ae/",
+   "published": "2026-12-13T06:06:46+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-14T06:23:20+00:00"
+  },
+  {
+   "id": "2026-12-13-0851-trial-2026-12-13-0722-1",
+   "post": "2026-12-13-0722-1",
+   "built": "2026-12-13T08:51:23+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.46,
+    "parts": {
+     "importance": 1.55,
+     "breaking": 1.5,
+     "quotes": 1.0,
+     "complexity": 0.91,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Woolworths warns of pre-Christmas produce gaps after cyber-attacks\n\nWoolworths · Business\n\nSouth-east Queensland, Adelaide and inner Melbourne are the worst-hit areas for supply disruptions. Woolworths says its Queensland stores have the biggest gaps in key grocery and food items, and Victoria, South Australia and the Northern Territory are affected.\n\nEarlier on BoardRead: BoardRead's 3rd report on Woolworths in seven days. On 8 Dec: Woolworths shuts online shopping after second cyberattack in days.\n\nReported by The Guardian; The Sydney Morning Herald.\nFull article and sources: boardread.news/s/2026-12-13-0722-1\nPhotos: Maxim75, CC0, via Wikimedia Commons; Map: Natural Earth, public domain. Archive photos from before this event. Voice: AI.\n\nSend this on if you shop at Woolworths or supply it.\n\n#woolworths #business #companies\n\nWritten by AI from named newsrooms.",
+   "seconds": 27.81,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 27.81,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.24,
+      0
+     ],
+     [
+      3.24,
+      6.57,
+      5
+     ],
+     [
+      6.57,
+      9.88,
+      1
+     ],
+     [
+      9.88,
+      13.38,
+      0
+     ],
+     [
+      13.38,
+      16.82,
+      6
+     ],
+     [
+      16.82,
+      20.19,
+      0
+     ],
+     [
+      20.19,
+      24.0,
+      7
+     ],
+     [
+      24.0,
+      27.81,
+      0
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:Empty shelves hit some Woolworths stores across Australia this weekend after cyber-attacks disrupted supplies",
+     "card:(-25.0, 133.0, 'Australia')",
+     "photo:pic0.jpg",
+     "card:Woolworths says Queensland has the biggest gaps in grocery and food items. Victoria",
+     "photo:pic0.jpg",
+     "card:Pork farmers are sending their supplies to other retail partners instead",
+     "photo:pic0.jpg"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-13T08:57:09+00:00",
+   "mode": "normal",
+   "media_id": "18019697861986713",
+   "permalink": "https://www.instagram.com/reel/Dg4gHKnh4ND/",
+   "published": "2026-12-13T08:57:09+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-14T12:45:09+00:00"
+  },
+  {
+   "id": "2026-12-13-1453-trial-2026-12-13-1447-1",
+   "post": "2026-12-13-1447-1",
+   "built": "2026-12-13T14:53:06+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.76,
+    "parts": {
+     "importance": 1.76,
+     "quotes": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Google may have paused its work with AI data labeler Mercor\n\nMercor · Business\n\nMercor was founded in 2023 by cofounders described as among the world's youngest self-made billionaires. TechCrunch says the apparent pause looks unrelated to the accusations about Mercor's business in China.\n\nReported by Mint; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-13-1447-1\nPhotos: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons; Håkan Dahlström from Malmö, Sweden, CC BY 2.0, via Wikimedia Commons, edited; Gianluca Cogoli, CC BY 3.0, via Wikimedia Commons, edited; el ui, CC BY 3.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you work with Mercor or Google.\n\n#mercor #google #business\n\nWritten by AI from named newsrooms.",
+   "seconds": 22.36,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 22.36,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.86,
+      0
+     ],
+     [
+      3.86,
+      6.46,
+      1
+     ],
+     [
+      6.46,
+      8.59,
+      2
+     ],
+     [
+      8.59,
+      11.14,
+      3
+     ],
+     [
+      11.14,
+      13.36,
+      4
+     ],
+     [
+      13.36,
+      16.49,
+      5
+     ],
+     [
+      16.49,
+      19.31,
+      6
+     ],
+     [
+      19.31,
+      22.36,
+      7
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "photo:pic3.jpg",
+     "photo:pic4.jpg",
+     "photo:pic5.jpg",
+     "photo:pic6.jpg",
+     "photo:pic7.jpg"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-13T14:59:40+00:00",
+   "error": "container 17877870177692173: ERROR"
+  },
+  {
+   "id": "2026-12-13-1745-trial-2026-12-13-1740-1",
+   "post": "2026-12-13-1740-1",
+   "built": "2026-12-13T17:45:07+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.38,
+    "parts": {
+     "importance": 1.83,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.55,
+     "audience": 2.0
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Eisenkot says cabinet will approve October 7 inquiry on Monday\n\nGadi Eisenkot · Politics\n\nIsraeli Prime Minister Gadi Eisenkot told Chief Justice Isaac Amit the cabinet would approve a state commission, his office said. Former Prime Minister Benjamin Netanyahu resisted such an inquiry despite public demand.\n\nEarlier on BoardRead: BoardRead's 7th report on Gadi Eisenkot in seven days. On 10 Dec: Eisenkot sworn in as Israel's prime minister after 58-50 Knesset vote.\n\nReported by South China Morning Post; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-13-1740-1\nPhotos: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons, edited; U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons, edited; shaula haitner, CC BY 2.5, via Wikimedia Commons, edited; israeltourism, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\n#eisenkot #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 23.82,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 23.82,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.4,
+      0
+     ],
+     [
+      4.4,
+      7.42,
+      7
+     ],
+     [
+      7.42,
+      10.21,
+      2
+     ],
+     [
+      10.21,
+      13.31,
+      8
+     ],
+     [
+      13.31,
+      16.55,
+      1
+     ],
+     [
+      16.55,
+      19.54,
+      9
+     ],
+     [
+      19.54,
+      23.82,
+      3
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:Prime Minister Gadi Eisenkot campaigned on delivering an independent inquiry into October seventh",
+     "photo:pic1.jpg",
+     "card:Former Prime Minister Benjamin Netanyahu resisted such an inquiry even as the public demanded one",
+     "photo:pic2.jpg",
+     "card:The cabinet is set to approve the commission on Monday",
+     "photo:pic3.jpg"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-13T17:50:12+00:00",
+   "mode": "normal",
+   "media_id": "18107189912377399",
+   "permalink": "https://www.instagram.com/reel/Dg5dJn8OTGW/",
+   "published": "2026-12-13T17:50:12+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-14T19:53:06+00:00"
+  },
+  {
+   "id": "2026-12-13-1931-trial-2026-12-13-1849-1",
+   "post": "2026-12-13-1849-1",
+   "built": "2026-12-13T19:31:50+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.36,
+    "parts": {
+     "importance": 2.36,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 7,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Trump plans to meet Israel's Eisenkot at Mar-a-Lago next week\n\nGadi Eisenkot · Politics\n\nIsraeli Prime Minister Gadi Eisenkot would hold his first meeting with President Donald Trump, U.S. and Israeli officials say. Trump is weighing renewed strikes on Iran's nuclear program and other strategic sites.\n\nEarlier on BoardRead: BoardRead's 8th report on Gadi Eisenkot in seven days. On 10 Dec: Eisenkot sworn in as Israel's prime minister after 58-50 Knesset vote.\n\nReported by Axios; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-13-1849-1\nPhotos: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons, edited; Daniel Torok, Public domain, via Wikimedia Commons; Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons, edited; Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons, edited; Map: Natural Earth, public domain; U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you follow the Iran war.\n\n#eisenkot #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 20.09,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 20.09,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.84,
+      0
+     ],
+     [
+      2.84,
+      5.81,
+      1
+     ],
+     [
+      5.81,
+      7.68,
+      3
+     ],
+     [
+      7.68,
+      9.43,
+      4
+     ],
+     [
+      9.43,
+      11.48,
+      5
+     ],
+     [
+      11.48,
+      14.21,
+      6
+     ],
+     [
+      14.21,
+      16.91,
+      8
+     ],
+     [
+      16.91,
+      20.09,
+      2
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic3.jpg",
+     "photo:pic4.jpg",
+     "photo:pic5.jpg",
+     "card:(31.0, 35.0, 'Israel')",
+     "card:Trump is also weighing fresh strikes on Iran's nuclear program and other strategic sites",
+     "photo:pic2.jpg"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-13T19:36:57+00:00",
+   "mode": "normal",
+   "media_id": "17915474100667148",
+   "permalink": "https://www.instagram.com/reel/Dg5pcxJTRJk/",
+   "published": "2026-12-13T19:36:57+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-13T21:17:34+00:00"
+  },
+  {
+   "id": "2026-12-13-2113-trial-2026-12-13-1849-2",
+   "post": "2026-12-13-1849-2",
+   "built": "2026-12-13T21:13:02+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.02,
+    "parts": {
+     "importance": 1.95,
+     "people": 1.0,
+     "complexity": 0.67,
+     "audience": 2.4
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Lutnick to testify on claims he let chips reach China\n\nNvidia, Howard Lutnick · Politics\n\nLutnick is due before the Senate banking committee on Thursday, where members of both parties are expected to question him closely. Thom Tillis of North Carolina is a prominent Republican on the committee.\n\nEarlier on BoardRead: BoardRead's 13th report on Nvidia in seven days. On 10 Dec: Nvidia's Huang apologizes to Congress over affair with suspected Chinese spy.\n\nReported by The Guardian; NPR.\nFull article and sources: boardread.news/s/2026-12-13-1849-2\nPhotos: North Carolina General Assembly, Public domain, via Wikimedia Commons; Map: Natural Earth, public domain; Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; United States Senate Photography, Public domain, via Wikimedia Commons; willbuckner, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you hold Nvidia or sell AI chips.\n\n#nvidia #lutnick #semiconductors\n\nWritten by AI from named newsrooms.",
+   "seconds": 25.02,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 25.02,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.79,
+      0
+     ],
+     [
+      3.79,
+      7.85,
+      4
+     ],
+     [
+      7.85,
+      11.31,
+      3
+     ],
+     [
+      11.31,
+      14.62,
+      2
+     ],
+     [
+      14.62,
+      17.99,
+      7
+     ],
+     [
+      17.99,
+      21.66,
+      1
+     ],
+     [
+      21.66,
+      25.02,
+      8
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:(35.844722222222224, 103.45194444444445, \"People's Republic of China\")",
+     "photo:pic2.jpg",
+     "photo:pic3.jpg",
+     "card:On that committee, sits among the senators who will question him",
+     "photo:pic1.jpg",
+     "card:The Guardian and NPR reported the story"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-13T21:17:34+00:00",
+   "mode": "normal",
+   "media_id": "18028344170717164",
+   "permalink": "https://www.instagram.com/reel/Dg502HHNW4D/",
+   "published": "2026-12-13T21:17:34+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-14T06:23:20+00:00"
+  },
+  {
+   "id": "2026-12-14-0614-trial-2026-12-14-0103-1",
+   "post": "2026-12-14-0103-1",
+   "built": "2026-12-14T06:14:48+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.03,
+    "parts": {
+     "importance": 2.03,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Von der Leyen and Costa meet Xi Jinping on the sidelines of the G20 in Miami\n\nUrsula von der Leyen · Politics\n\nEuropean Commission President Ursula von der Leyen and European Council President António Costa met President Xi on 13 December. The European Commission dated its joint read-out of the meeting 14 December 2026 in Brussels.\n\nEarlier on BoardRead: On 10 Dec: Von der Leyen says she won't seek a third term at the European Commission.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-14-0103-1\nPhotos: presidencia.gob.ec, Public domain, via Wikimedia Commons; European Parliament, CC BY 4.0, via Wikimedia Commons, edited; Etienne Ansotte, © European Union, 2021, CC BY 4.0, via Wikimedia Commons, edited; More pictures and videos: connect@epp.eu, CC BY 2.0, via Wikimedia Commons, edited; Etienne Ansotte, CC BY 4.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\n#leyen #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 17.8,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 17.8,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      1.97,
+      1
+     ],
+     [
+      1.97,
+      3.98,
+      0
+     ],
+     [
+      3.98,
+      6.6,
+      2
+     ],
+     [
+      6.6,
+      9.3,
+      3
+     ],
+     [
+      9.3,
+      11.52,
+      4
+     ],
+     [
+      11.52,
+      13.7,
+      5
+     ],
+     [
+      13.7,
+      15.52,
+      6
+     ],
+     [
+      15.52,
+      17.8,
+      7
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic1.jpg",
+     "photo:pic0.jpg",
+     "photo:pic2.jpg",
+     "photo:pic3.jpg",
+     "photo:pic4.jpg",
+     "photo:pic5.jpg",
+     "photo:pic6.jpg",
+     "photo:pic7.jpg"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-14T06:23:20+00:00",
+   "mode": "normal",
+   "media_id": "18658371805023568",
+   "permalink": "https://www.instagram.com/reel/Dg6zTm_i0Yx/",
+   "published": "2026-12-14T06:23:20+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-14T12:45:09+00:00"
+  },
+  {
+   "id": "2026-12-14-1237-trial-2026-12-14-0716-1",
+   "post": "2026-12-14-0716-1",
+   "built": "2026-12-14T12:37:31+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 2.67,
+    "parts": {
+     "importance": 1.77,
+     "quotes": 1.0,
+     "audience": 2.4,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "China lifts trade restrictions on Sindlhauser Materials, an ASML supplier\n\nSindlhauser Materials · Economy\n\nSindlhauser, based in Germany, was added to China's export control list in July, which restricted its access to rare earths. China lifted the restrictions on Sindlhauser Materials GmbH, a small company in the supply chain of ASML Holding NV.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-14-0716-1\nPhoto: A ansems, Public domain, via Wikimedia Commons. Archive photo from before this event. Voice: AI.\n\nSend this on if you supply ASML or depend on rare earths.\n\n#asml #trade #economy\n\nWritten by AI from named newsrooms.",
+   "seconds": 20.24,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 20.24,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.55,
+      0
+     ],
+     [
+      2.55,
+      5.34,
+      4
+     ],
+     [
+      5.34,
+      9.85,
+      0
+     ],
+     [
+      9.85,
+      14.54,
+      5
+     ],
+     [
+      14.54,
+      17.74,
+      0
+     ],
+     [
+      17.74,
+      20.24,
+      6
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:China has lifted its trade restrictions on Sindlhauser Materials, a German company",
+     "photo:pic0.jpg",
+     "card:China had added it to its export control list in July",
+     "photo:pic0.jpg",
+     "card:Bloomberg reported the story"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-14T12:45:09+00:00",
+   "mode": "normal",
+   "media_id": "18129749794925154",
+   "permalink": "https://www.instagram.com/reel/Dg7e_weIobc/",
+   "published": "2026-12-14T12:45:09+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-14T16:25:47+00:00"
+  },
+  {
+   "id": "2026-12-14-1616-trial-2026-12-14-1526-5",
+   "post": "2026-12-14-1526-5",
+   "built": "2026-12-14T16:16:54+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.86,
+    "parts": {
+     "importance": 1.86,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Dutch leader Jetten to lobby Trump to block chip export control bill\n\nRob Jetten · Politics\n\nThe bill targets China's access to advanced chipmaking technology, but it could hurt European suppliers such as ASML. European chip suppliers, including Dutch company ASML, could face major problems under the legislation.\n\nReported by Politico Europe.\nFull article and sources: boardread.news/s/2026-12-14-1526-5\nPhotos: A ansems, Public domain, via Wikimedia Commons; Martijn Beekman, CC BY 4.0, via Wikimedia Commons, edited; Map: Natural Earth, public domain; Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons, edited; Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you supply chipmaking equipment in Europe.\n\n#robjetten #semiconductors #politics\n\nWritten by AI from named newsrooms.",
+   "seconds": 21.34,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 21.34,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.33,
+      1
+     ],
+     [
+      2.33,
+      4.97,
+      0
+     ],
+     [
+      4.97,
+      9.61,
+      6
+     ],
+     [
+      9.61,
+      12.23,
+      8
+     ],
+     [
+      12.23,
+      14.8,
+      4
+     ],
+     [
+      14.8,
+      16.55,
+      0
+     ],
+     [
+      16.55,
+      18.37,
+      3
+     ],
+     [
+      18.37,
+      21.34,
+      5
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic1.jpg",
+     "photo:pic0.jpg",
+     "card:(35.844722222222224, 103.45194444444445, \"People's Republic of China\")",
+     "card:European chip suppliers in general could be hit too, even though China is the target",
+     "photo:pic4.jpg",
+     "photo:pic0.jpg",
+     "photo:pic3.jpg",
+     "photo:pic5.jpg"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-14T16:25:47+00:00",
+   "mode": "normal",
+   "media_id": "18122119673088784",
+   "permalink": "https://www.instagram.com/reel/Dg74VRLiVWF/",
+   "published": "2026-12-14T16:25:47+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-14T19:53:06+00:00"
+  },
+  {
+   "id": "2026-12-14-1952-trial-2026-12-13-1849-1",
+   "post": "2026-12-13-1849-1",
+   "built": "2026-12-14T19:52:53+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.36,
+    "parts": {
+     "importance": 2.36,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Trump plans to meet Israel's Eisenkot at Mar-a-Lago next week\n\nGadi Eisenkot · Politics\n\nIsraeli Prime Minister Gadi Eisenkot would hold his first meeting with President Donald Trump, U.S. and Israeli officials say. Trump is weighing renewed strikes on Iran's nuclear program and other strategic sites.\n\nEarlier on BoardRead: BoardRead's 8th report on Gadi Eisenkot in seven days. On 10 Dec: Eisenkot sworn in as Israel's prime minister after 58-50 Knesset vote.\n\nReported by Axios; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-13-1849-1\nPhotos: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons, edited; Daniel Torok, Public domain, via Wikimedia Commons; U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons, edited; Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons, edited; Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons, edited; Map: Natural Earth, public domain. Archive photos from before this event. Voice: AI.\n\nSend this on if you follow the Iran war.\n\n#eisenkot #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 20.14,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 20.14,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.91,
+      0
+     ],
+     [
+      2.91,
+      5.81,
+      1
+     ],
+     [
+      5.81,
+      7.68,
+      2
+     ],
+     [
+      7.68,
+      9.43,
+      3
+     ],
+     [
+      9.43,
+      11.43,
+      4
+     ],
+     [
+      11.43,
+      14.23,
+      5
+     ],
+     [
+      14.23,
+      16.96,
+      6
+     ],
+     [
+      16.96,
+      20.14,
+      8
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "photo:pic3.jpg",
+     "photo:pic4.jpg",
+     "photo:pic5.jpg",
+     "card:(31.0, 35.0, 'Israel')",
+     "card:Axios and Bloomberg reported the story"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-14T19:53:06+00:00",
+   "mode": "normal",
+   "media_id": "17968026321233428",
+   "permalink": "https://www.instagram.com/reel/Dg8P93IsVA7/",
+   "published": "2026-12-14T19:53:06+00:00"
   }
  ],
  "set_aside": {
   "2026-12-08-1400-1": "2026-12-08T20:08:50+00:00",
-  "2026-12-10-2304-1": "2026-12-11T06:11:57+00:00"
+  "2026-12-10-2304-1": "2026-12-11T06:11:57+00:00",
+  "2026-12-11-1956-2": "2026-12-12T12:51:22+00:00",
+  "2026-12-14-0358-1": "2026-12-14T06:14:48+00:00",
+  "2026-12-14-0642-2": "2026-12-14T12:17:11+00:00",
+  "2026-12-13-2312-1": "2026-12-14T12:17:11+00:00",
+  "2026-12-14-0952-1": "2026-12-14T12:17:11+00:00"
  },
  "pending": null,
  "refused": {
@@ -510,18 +1603,19 @@
   "why": "POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"The Instagram account does not meet the trial reel follower requirement to create trial "
  },
  "ramp": {
-  "level": 2,
+  "level": 4,
   "day": "2026-12-08",
   "error_days": [
    "2026-12-08",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-13"
   ],
-  "reset_at": "2026-12-10T06:07:25+00:00",
-  "reset_why": "container 17877139233692173: ERROR"
+  "reset_at": "2026-12-13T14:59:40+00:00",
+  "reset_why": "container 17877870177692173: ERROR"
  },
  "failed_ticks": {
-  "day": "2026-12-08",
-  "n": 3
+  "day": "2026-12-14",
+  "n": 1
  },
  "mode": "normal",
  "trial_probe": {

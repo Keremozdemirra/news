@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-14-1607-1",
+ "batch": "2026-12-14-1607",
+ "n": 1,
+ "created": "2026-12-14T16:07:28+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Meta planned to buy up to 20 million books to train AI, documents show\n\nMeta · AI\n\nUnsealed court documents describe Project Vellum, a plan to acquire and scan the books within months. Meta said in a statement to Politico: \"Courts have found this practice to be fair use.\"\n\nReported by 404 Media; Politico; Business Insider.\nFull article and sources: boardread.news/s/2026-12-14-1607-1\n\nSend this on if you write books or build AI models.\n\n#meta #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+ ],
+ "links": [
+  "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+  "https://www.businessinsider.com/meta-project-vellum-ai-training-books-without-paying-authors-2026-12",
+  "https://www.techmeme.com/261214/p19#a261214p19"
+ ],
+ "headlines": [
+  "Meta planned to buy up to 20 million books to train AI, documents show"
+ ],
+ "share_for": "if you write books or build AI models",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.968,
+ "figure": "",
+ "company": "Meta",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "book scanner",
+ "orgs": [
+  "Meta",
+  "Politico"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Meta"
+ ],
+ "dek": "Unsealed court documents describe Project Vellum, a plan to acquire and scan the books within months.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Project Vellum involved buying physical books, cutting off their spines and scanning the text to train Meta's AI. The presentations describe hiring a large team of contractors to scan and destroy books. Meta executives then developed a plan to make industrial-scale purchases instead. Meta said in a statement to Politico: \"Courts have found this practice to be fair use.\"",
+ "supported": "e1fcd78dd424",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "404 Media",
+  "Politico",
+  "Business Insider"
+ ],
+ "coverage": [
+  [
+   "Politico",
+   "2026-12-14T12:15:01+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-14T15:32:38+00:00"
+  ],
+  [
+   "404 Media",
+   "2026-12-14T15:51:10+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 26,
+    "s": "20 million",
+    "quote": "… to acquire and scan up to 20 million books within months, per …",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/meta-project-vellum-ai-training-books-without-paying-authors-2026-12",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+  "https://www.businessinsider.com/meta-project-vellum-ai-training-books-without-paying-authors-2026-12"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Meta",
+   "file": "Meta Platforms Inc. logo.svg",
+   "licence": "Public domain",
+   "creator": "Meta Platforms",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-14T16:07:28+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Facebook Offices Menlo Park California (34183281176).jpg",
+  "kind": "company",
+  "why": [
+   "photo file names California, which the story does not name"
+  ],
+  "at": "2026-12-14T16:07:35+00:00"
+ }
+}

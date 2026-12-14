@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-14-1526-4",
+ "batch": "2026-12-14-1526",
+ "n": 4,
+ "created": "2026-12-14T15:27:39+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "St. Louis Fed's Musalem says a few more rate hikes are needed\n\nAlberto Musalem · Economy\n\nFederal Reserve Bank of St. Louis President Alberto Musalem spoke to CNBC on Monday with a hawkish tone on inflation. He said further increases are needed to return inflation to the Fed's 2% target in a timely way.\n\nOfficial figure: The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511, Bureau of Labor Statistics data shows. Source: U.S. Bureau of Labor Statistics.\n\nReported by CNBC; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-14-1526-4\n\nSend this on if you follow Fed rate policy.\n\n#musalem #interestrates #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices",
+  "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+ ],
+ "headlines": [
+  "St. Louis Fed's Musalem says a few more rate hikes are needed"
+ ],
+ "cover": "Musalem says a few more rate hikes needed",
+ "share_for": "if you follow Fed rate policy",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.033,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Alberto Musalem",
+ "person_role": "American economist, St. Louis Fed president",
+ "image_query": "Federal Reserve Building",
+ "orgs": [
+  "Federal Reserve Bank of St. Louis",
+  "CNBC"
+ ],
+ "venue": "Federal Reserve Bank of St. Louis",
+ "logo_names": [],
+ "dek": "Federal Reserve Bank of St. Louis President Alberto Musalem spoke to CNBC on Monday with a hawkish tone on inflation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Musalem said interest rates still stimulate the economy, Bloomberg reported. He said further increases are needed to return inflation to the Fed's 2% target in a timely way.",
+ "supported": "5bc3e22cbba8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-14T13:40:30+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-14T14:31:33+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511, Bureau of Labor Statistics data shows.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7% The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-14 4.00; DFEDTARU 2026-12-14 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  },
+  {
+   "text": "Consumer prices in November 2026 were 3.7% above their level a year earlier, at 336.040 against 324.122.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7% The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-14 4.00; DFEDTARU 2026-12-14 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  },
+  {
+   "text": "The Fed's federal funds target range has stood at 4.00% to 4.25% since Dec 10, 2026, up from 3.75% to 4.00%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7% The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-14 4.00; DFEDTARU 2026-12-14 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-14"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511, Bureau of Labor Statistics data shows.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://data.bls.gov/timeseries/CUUR0000SA0"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 147,
+    "s": "2%",
+    "quote": "… inflation back to the central bank’s 2% target in a timely manner.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+  "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T15:27:39+00:00",
+ "story": ""
+}

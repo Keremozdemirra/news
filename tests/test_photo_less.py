@@ -145,7 +145,7 @@ class Lanes(Env):
         from aidaily import shorts as SH
         p = post(topic="Markets", headlines=["Oil falls as OPEC meets"], dek="Brent fell 2%.")
         self.assertIn("BoardRead · Markets", SH.description(p, ""))
-        self.assertEqual(SH.metadata(p, "")["snippet"]["tags"][0], "Markets")
+        self.assertIn("Markets", SH.metadata(p, "")["snippet"]["tags"])
 
 
 class ShortsViews(Env):

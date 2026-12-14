@@ -47,6 +47,8 @@ def found():
 
 
 def record(clip):
+    # every library clip carries the day it was checked (test_broll.Library); a caller that left it out is stamped today
+    clip = dict(clip, checked=clip.get("checked") or __import__("datetime").date.today().isoformat())
     clips = [c for c in found() if c["id"] != clip["id"]]
     prior = next((c for c in found() if c["id"] == clip["id"]), None)
     if prior:
@@ -67,17 +69,24 @@ def discover(post, now=None, log=None):
         if not c:
             return None
         url = {"nasa": lambda: F.nasa_files(c)[0][0], "commons": lambda: c["url"], "archive": lambda: F.archive_file(c),
-               "dvids": lambda: F.dvids_file(c)}[c["source"]]()
+               "dvids": lambda: F.dvids_file(c), "kremlin": lambda: F.kremlin_file(c)}.get(c["source"], lambda: c["url"])()  # ecav, bluesky, telegram carry their file in the candidate
         if not url:
             return None
         dur, height = F.probe(url)
-        if not F.MIN_SECONDS + 2 <= dur <= F.MAX_SECONDS or height < 720:
+        if not F.MIN_SECONDS + 2 <= dur <= c.get("max_seconds", F.MAX_SECONDS) or height < 720:
             return None
         start = F.pick_start(url) if c["source"] == "nasa" else 0.0
         seconds = int(min(dur, start + 90))
         official = c["source"] in F.OFFICIAL  # officials at work on their government's own camera may be on screen
         if seconds - start < 8 or (not official and F.shows_people(url, start, min(seconds - start, 30))):
             return None
+        if c["source"] in ("bluesky", "telegram", "kremlin"):  # an official account (or a feed that carries a channel's bug) may re-post TV; the clip is judged on its own stills
+            from . import videodesk
+            tv, why = videodesk.broadcast_overlay(url, start, min(seconds - start, 30), c["source"])
+            if tv:
+                if log is not None:
+                    log.append(("discover", f"broadcaster overlay: {why}"))
+                return None
     except Exception as e:  # noqa: BLE001  no footage is a normal outcome: the photo moves instead
         if log is not None:
             log.append(("discover", f"failed: {str(e)[:80]}"))
@@ -96,18 +105,26 @@ def credit(clip):
     """What the licence needs, after the label. CC BY: creator, licence, source, and that it was changed."""
     who = clip.get("author") or "unknown author"
     lic = clip["licence"]
-    src = {"nasa": "NASA", "archive": "the Internet Archive", "dvids": "DVIDS"}.get(clip["source"], "Wikimedia Commons")
-    if lic.startswith("CC0"):
+    src = {"nasa": "NASA", "archive": "the Internet Archive", "dvids": "DVIDS", "ecav": "the European Commission Audiovisual Service",
+           "kremlin": "kremlin.ru", "bluesky": "Bluesky", "telegram": "Telegram"}.get(clip["source"], "Wikimedia Commons")
+    event = clip.get("age") == "event"  # footage of the event itself is no "archive footage from before"
+    label = "" if event else f"{LABEL}. "
+    if clip["source"] in ("bluesky", "telegram"):
+        return f"{label}Video: {who}, on {src}"
+    if clip["source"] == "kremlin":  # CC BY 4.0 asks for a reference to the source, the licence and a note of the change
+        tail = "Video: kremlin.ru, CC BY 4.0. Edited"
+    elif lic.startswith("CC0"):
         tail = f"Video: {who}, CC0, via {src}"
     elif lic.startswith("CC BY"):
         tail = f"Video: {who}, {lic}, via {src}. Edited"
     else:
         tail = f"Video: {who}, public domain, via {src}"
-    return f"{LABEL}. {tail}"
+    return f"{label}{tail}"
 
 
 def fits(clip, headline, min_seconds=0):
-    if clip.get("people"):
+    from . import footage as F
+    if clip.get("people") and clip.get("source") not in F.OFFICIAL:  # an official's own camera is the one place people may be on screen
         return False
     if clip.get("dynamic"):   # found for these headlines by discover(): the search was the fit
         return headline in clip.get("for", []) and (not min_seconds or clip.get("seconds", 0) - clip.get("start", 0) >= min_seconds)  # identifiable people stay out unless a clip is the story's own subject, which this library never is

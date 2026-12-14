@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-12-0533-2",
+ "batch": "2026-12-12-0533",
+ "n": 2,
+ "created": "2026-12-12T05:33:57+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI releases GPT-6.3 Astra with a persistent mode for day-long tasks\n\nOpenAI · AI\n\nThe newsletter ties the launch to OpenAI's 11th birthday. OpenAI's kernel benchmark makes a good case for giving Codex the whole day, the newsletter says.\n\nEarlier on BoardRead: BoardRead's 8th report on OpenAI in seven days. On 9 Dec: OpenAI works to stop rogue AI agents in training.\n\nReported by The Decoder; Latent Space.\nFull article and sources: boardread.news/s/2026-12-12-0533-2\n\nSend this on if you build on OpenAI or Anthropic models.\n\n#openai #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+ ],
+ "links": [
+  "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+  "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+ ],
+ "headlines": [
+  "OpenAI releases GPT-6.3 Astra with a persistent mode for day-long tasks"
+ ],
+ "cover": "OpenAI releases GPT-6.3 Astra with persistent mode",
+ "share_for": "if you build on OpenAI or Anthropic models",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.306,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "OpenAI",
+  "Anthropic",
+  "Artificial Analysis"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The model processes audio and video directly without transcripts, and its persistent mode lets it work alone for more than a day.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "OpenAI released the model less than a month after its predecessor. The newsletter ties the launch to OpenAI's 11th birthday. OpenAI's kernel benchmark makes a good case for giving Codex the whole day, the newsletter says.",
+ "supported": "db6750ee764f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Decoder",
+  "Latent Space"
+ ],
+ "coverage": [
+  [
+   "The Decoder",
+   "2026-12-11T20:45:53+00:00"
+  ],
+  [
+   "Latent Space",
+   "2026-12-12T04:30:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-09-0233-1/",
+  "ref": "2026-12-09-0233-1",
+  "text": "BoardRead's 8th report on OpenAI in seven days. On 9 Dec: OpenAI works to stop rogue AI agents in training."
+ },
+ "source_urls": [
+  "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+  "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-12T05:33:57+00:00",
+ "story": ""
+}

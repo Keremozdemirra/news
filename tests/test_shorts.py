@@ -138,6 +138,10 @@ class Original(unittest.TestCase):
     def test_the_lane_weighting(self):
         self.assertTrue(SH.favoured(post(topic="AI", headlines=["OpenAI cuts prices for its API"], dek="")))
         self.assertFalse(SH.favoured(post(topic="Politics", headlines=["Spain holds snap election"], dek="")))
+        # 13 Dec 2026 retention: a change of power or a breach holds viewers
+        self.assertTrue(SH.favoured(post(topic="World", headlines=["Eisenkot becomes Israel's PM after 58-52 vote"], dek="")))
+        self.assertTrue(SH.favoured(post(topic="Tech", headlines=["Hackers breach US Air Force's cloud"], dek="")))
+        self.assertFalse(SH.favoured(post(topic="World", headlines=["Japan's cherry blossom season starts early"], dek="")))
 
 
 class Choice(Tmp):
@@ -159,6 +163,15 @@ class Choice(Tmp):
         self.assertEqual(SH.due(), (True, ""))
         with mock.patch.dict(desk.CONFIG["growth"], {"shorts": False}):
             self.assertEqual(SH.due(), (False, "switch off"))
+
+    def test_a_big_fresh_story_skips_the_window_and_the_spacing(self):
+        """Owner, 11 Dec 2026: an important story goes now, not at the next window."""
+        self.good()
+        with mock.patch.object(SH, "in_window", return_value=False):
+            with mock.patch.object(SH, "urgent", return_value=False):
+                self.assertEqual(SH.due(), (False, "outside the posting windows"))
+            with mock.patch.object(SH, "urgent", return_value=True):
+                self.assertEqual(SH.due(), (True, ""))
 
     def test_candidates_follow_the_social_bar_and_licence(self):
         self.good("ok")
@@ -281,6 +294,21 @@ class Run(Choice):
         self.assertIn("a", SH._state()["refused"][f"{desk.now():%Y-%m-%d}"])     # set aside for today, the run did not stop
         self.assertNotIn("attempted", SH._state())                                # nothing was marked or uploaded
 
+    def test_no_new_story_is_started_once_the_run_has_spent_its_time(self):
+        # 14 Dec 2026: refused stories tried one after another took the step to 14 minutes and the publish job was cut before Commit
+        for i, score in enumerate((12.0, 11.0)):
+            self.good(f"p{i}", headlines=[f"Distinct headline number {i} about a different event"], score=score)
+        built = []
+
+        def render(p, out, **kw):
+            built.append(p["id"])
+            raise SH.PostRefused("no photo or footage of the story: no Short")
+        clock = iter([0.0] + [SH.NEXT_TRY_WITHIN + 1.0] * 50)
+        with mock.patch.dict("os.environ", ENV), mock.patch.object(CV, "audit_file", return_value=[]), \
+                mock.patch.object(SH, "plain_ok", return_value=True), mock.patch.object(SH.time, "monotonic", lambda: next(clock)):
+            self.assertIsNone(SH.run(Fake(), render=render))
+        self.assertEqual(built, ["p0"])
+
     def test_failed_upload_is_never_retried(self):
         self.good()
         f = Fake(put=[(400, {}, b'{"error": {"message": "bad"}}')])
@@ -387,6 +415,93 @@ class OutletsLine(unittest.TestCase):
         self.assertEqual(SH.outlets_line({"sources": ["A", "B", "C", "D"]}), "A, B, C and D")
         self.assertEqual(SH.outlets_line({"sources": ["A"]}), "A")
         self.assertEqual(SH.outlets_line({}), "")
+
+
+class Playlist(unittest.TestCase):
+    """Owner, 12 Dec 2026: every upload field filled by the uploader, playlists too."""
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.p = mock.patch.object(desk, "STATE", self.tmp)
+        self.p.start()
+
+    def tearDown(self):
+        self.p.stop()
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def test_the_first_short_makes_the_playlist_the_next_reuses_it(self):
+        calls = []
+
+        def http(method, url, headers=None, body=None, timeout=0):
+            calls.append(url)
+            return 200, {}, json.dumps({"id": "PL1" if "playlists?" in url else "item"}).encode()
+        self.assertEqual(SH.add_to_playlist("v1", "BoardRead · Markets", "t", http), "PL1")
+        self.assertEqual(SH.add_to_playlist("v2", "BoardRead · Markets", "t", http), "PL1")
+        self.assertEqual(sum("playlists?" in u for u in calls), 1)
+        self.assertEqual(sum("playlistItems" in u for u in calls), 2)
+
+    def test_an_upload_only_token_leaves_the_upload_standing(self):
+        got = SH.add_to_playlist("v1", "BoardRead · Markets", "t", lambda *a, **k: (403, {}, b'{"error": {"message": "insufficient"}}'))
+        self.assertTrue(got.startswith("not added"))
+
+    def test_names(self):
+        self.assertEqual(SH.playlist_name({"topic": "Markets", "headlines": ["Oil falls"]}, {"structure": "story"}), "BoardRead · Markets")
+        self.assertEqual(SH.playlist_name(None, {"structure": "brief"}), "BoardRead · Daily brief")
+
+
+class Tags(unittest.TestCase):
+    def test_topic_tags_from_the_story_each_once_within_youtube_s_limits(self):
+        """Owner, 12 Dec 2026: 8 to 12 topic tags, filled by the uploader."""
+        post = {"person": "Narendra Modi", "company": "", "venue": "Toronto", "orgs": ["Canada", "India", "canada"],
+                "topic": "Politics", "headlines": ["Modi arrives in Toronto"]}
+        got = SH.tags(post)
+        self.assertEqual(got[:5], ["Narendra Modi", "Toronto", "Canada", "India", "Politics"])
+        self.assertTrue(8 <= len(got) <= SH.TAGS_MAX)
+        self.assertEqual(len({t.lower() for t in got}), len(got))
+        self.assertLessEqual(sum(len(t) + (2 if " " in t else 0) + 1 for t in got), 500)
+
+
+class FootageFirst(unittest.TestCase):
+    """Kerem, 13 Dec 2026: a story with footage of its own event goes ahead of a higher-ranked one without."""
+
+    def setUp(self):
+        SH._CLIPS.clear()
+        p = mock.patch("aidaily.videodesk.load_picks", return_value={})
+        p.start()
+        self.addCleanup(p.stop)
+
+    def test_a_desk_confirmed_story_has_an_event_clip_without_a_search(self):
+        with mock.patch.dict("os.environ", {"SHORTS_FOOTAGE_FIRST": "1"}), mock.patch("aidaily.videodesk.pick", return_value={"id": "c"}), \
+                mock.patch("aidaily.broll.discover") as d:
+            self.assertTrue(SH.event_clip({"id": "a", "headlines": ["x"]}))
+            d.assert_not_called()
+
+    def test_a_desk_confirmed_story_without_a_photo_is_a_candidate_even_when_old(self):
+        from datetime import datetime, timedelta, timezone
+        now = datetime(2026, 12, 13, 19, 0, tzinfo=timezone.utc)
+        post = {"id": "p1", "status": "web", "headlines": ["Canada and India agree to cut tariffs"], "score": 9, "photo_file": "", "credit": "",
+                "published": (now - timedelta(hours=17)).isoformat()}
+        blocked = lambda p: iter(["no visual: the cover shows no picture"])  # noqa: E731
+        for picks, want in (({"p1": {"id": "c"}}, ["p1"]), ({}, [])):
+            with mock.patch.object(SH.desk, "posts", return_value=[(post, None)]), mock.patch.object(SH, "_state", return_value={}), \
+                    mock.patch.object(SH.desk, "now", return_value=now), mock.patch.object(SH.desk, "social_blocks", side_effect=blocked), \
+                    mock.patch.object(SH, "facts", return_value=["A fact."]), mock.patch("aidaily.videodesk.load_picks", return_value=picks), \
+                    mock.patch.object(SH.ownshort, "element", return_value=None), mock.patch.object(SH, "urgent", return_value=False):
+                self.assertEqual([p["id"] for p in SH.candidates()], want)
+
+    def test_off_outside_the_live_step(self):
+        with mock.patch.dict("os.environ", {}, clear=False), mock.patch("aidaily.broll.discover") as d:
+            __import__("os").environ.pop("SHORTS_FOOTAGE_FIRST", None)
+            self.assertFalse(SH.event_clip({"id": "a", "headlines": ["x"]}))
+            d.assert_not_called()
+
+    def test_event_clip_counts_archive_does_not(self):
+        clips = {"a": {"age": "event"}, "b": {"age": "archive"}}
+        with mock.patch.dict("os.environ", {"SHORTS_FOOTAGE_FIRST": "1"}), \
+                mock.patch("aidaily.broll.discover", side_effect=lambda p: clips.get(p["id"])):
+            self.assertTrue(SH.event_clip({"id": "a", "headlines": ["x"]}))
+            self.assertFalse(SH.event_clip({"id": "b", "headlines": ["y"]}))
+            self.assertFalse(SH.event_clip({"id": "c", "headlines": ["z"]}))
 
 
 if __name__ == "__main__":

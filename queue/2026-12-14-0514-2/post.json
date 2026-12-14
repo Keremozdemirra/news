@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-14-0514-2",
+ "batch": "2026-12-14-0514",
+ "n": 2,
+ "created": "2026-12-14T05:14:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU Foreign Affairs Council looks set to approve 22nd Russia sanctions package\n\nForeign Affairs Council · Politics\n\nThe Council is poised to approve the 22nd package today, but a ban on Russian tourists is still unsettled and Denmark wants visas halted. A ban on Russian tourists entering the bloc remains a thorny issue.\n\nReported by Politico Europe.\nFull article and sources: boardread.news/s/2026-12-14-0514-2\n\nSend this on if you do business with Russia.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "links": [
+  "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "EU Foreign Affairs Council looks set to approve 22nd Russia sanctions package"
+ ],
+ "share_for": "if you do business with Russia",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.495,
+ "figure": "",
+ "company": "Foreign Affairs Council",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Foreign Affairs Council"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Council is poised to approve the 22nd package today, but a ban on Russian tourists is still unsettled and Denmark wants visas halted.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A ban on Russian tourists entering the bloc remains a thorny issue.",
+ "supported": "f63a2649ef19",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Politico Europe"
+ ],
+ "coverage": [
+  [
+   "Politico Europe",
+   "2026-12-14T05:05:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T05:14:23+00:00",
+ "story": ""
+}

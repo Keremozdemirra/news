@@ -1,0 +1,143 @@
+{
+ "id": "2026-12-12-0038-1",
+ "batch": "2026-12-12-0038",
+ "n": 1,
+ "created": "2026-12-12T00:38:39+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI misses enterprise sales target by 42%, WSJ says\n\nOpenAI · AI\n\nLeaked financials show OpenAI trailing fourth-quarter targets in nearly every segment in November, the Wall Street Journal reported. OpenAI is 42% behind its fourth-quarter revenue goal for its business product.\n\nEarlier on BoardRead: BoardRead's 7th report on OpenAI in seven days. On 10 Dec: OpenAI posts IPO team jobs paying $325,000 ahead of expected 2027 listing.\n\nReported by Bloomberg; The Wall Street Journal.\nFull article and sources: boardread.news/s/2026-12-12-0038-1\n\nSend this on if you invest in or compete with OpenAI.\n\n#openai #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+  "https://www.techmeme.com/261211/p38#a261211p38"
+ ],
+ "headlines": [
+  "OpenAI misses enterprise sales target by 42%, WSJ says"
+ ],
+ "share_for": "if you invest in or compete with OpenAI",
+ "categories": [
+  "markets"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.355,
+ "figure": "42%",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "OpenAI",
+  "Wall Street Journal"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Leaked financials show OpenAI trailing fourth-quarter targets in nearly every segment in November, the Wall Street Journal reported.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "OpenAI is 42% behind its fourth-quarter revenue goal for its business product.",
+ "supported": "87b1f2746d7d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Wall Street Journal"
+ ],
+ "coverage": [
+  [
+   "Wall Street Journal",
+   "2026-12-11T23:48:35+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-11T23:53:57+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-10-2115-1/",
+  "ref": "2026-12-10-2115-1",
+  "text": "BoardRead's 7th report on OpenAI in seven days. On 10 Dec: OpenAI posts IPO team jobs paying $325,000 ahead of expected 2027 listing."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 41,
+    "s": "42%",
+    "quote": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 10,
+    "s": "42%",
+    "quote": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "OpenAI misses enterprise sales target by 42%, WSJ says",
+  "figure": "42%",
+  "rows": [
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+    "span": "including missing its enterprise product’s sales target by 42%",
+    "figure": "42%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Wall Street Journal",
+    "url": "https://www.techmeme.com/261211/p38#a261211p38",
+    "span": "goal for its business product by 42% — Executives acknowledge poor reception",
+    "figure": "42%",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-12T00:38:39+00:00",
+ "story": ""
+}

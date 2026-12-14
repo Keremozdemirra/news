@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-13-1447-1",
+ "batch": "2026-12-13-1447",
+ "n": 1,
+ "created": "2026-12-13T14:48:05+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Google Head Office Kondapur Hyderabad.jpg",
+   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kavali Chandrakanth KCK",
+    "licence": "CC0",
+    "file": "Google Head Office Kondapur Hyderabad.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad.jpg",
+    "title": "Google Head Office Kondapur Hyderabad",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google may have paused its work with AI data labeler Mercor\n\nMercor · Business\n\nMercor was founded in 2023 by cofounders described as among the world's youngest self-made billionaires. TechCrunch says the apparent pause looks unrelated to the accusations about Mercor's business in China.\n\nReported by Mint; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-13-1447-1\n\nSend this on if you work with Mercor or Google.\n\n#mercor #google #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+  "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html"
+ ],
+ "headlines": [
+  "Google may have paused its work with AI data labeler Mercor"
+ ],
+ "cover": "Google may have paused work with Mercor",
+ "share_for": "if you work with Mercor or Google",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "Google Head Office Kondapur Hyderabad.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Google Head Office Kondapur Hyderabad.jpg",
+ "score": 8.348,
+ "figure": "",
+ "company": "Mercor",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Googleplex",
+ "orgs": [
+  "Mercor",
+  "Google"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Mercor was founded in 2023 by cofounders described as among the world's youngest self-made billionaires.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "TechCrunch says the apparent pause looks unrelated to the accusations about Mercor's business in China.",
+ "supported": "2dc359656b17",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-12T20:50:56+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-13T04:18:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html",
+  "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+ ],
+ "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+ "credit_file": "Google Head Office Kondapur Hyderabad.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Kavali Chandrakanth KCK",
+  "licence": "CC0",
+  "file": "Google Head Office Kondapur Hyderabad.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad.jpg",
+  "title": "Google Head Office Kondapur Hyderabad",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-13T14:48:05+00:00",
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "18125370173585924",
+   "url": "https://www.threads.com/@boardread/post/Dg5Io7inC_a",
+   "at": "2026-12-13T14:52:48+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "17943859359407656"
+   }
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4koe73iqz2g",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4koe73iqz2g",
+   "at": "2026-12-13T14:52:51+00:00",
+   "format": "link"
+  },
+  "telegram": {
+   "id": "219",
+   "url": "https://t.me/boardread/219",
+   "at": "2026-12-13T14:52:54+00:00",
+   "format": "photo"
+  },
+  "facebook": {
+   "id": "1508957942295455_122111655243564316",
+   "url": "https://www.facebook.com/1508957942295455_122111655243564316",
+   "at": "2026-12-13T15:11:46+00:00",
+   "format": "photo"
+  }
+ },
+ "metrics": {
+  "threads": {
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-14T06:00:50+00:00"
+  },
+  "facebook": {
+   "shares": 0,
+   "at": "2026-12-14T06:02:15+00:00"
+  },
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-14T06:02:15+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-14T06:02:23+00:00"
+  }
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-14-0952-1",
+ "batch": "2026-12-14-0952",
+ "n": 1,
+ "created": "2026-12-14T09:52:26+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Headquarter of ITOCHU Corporation 2.JPG",
+   "credit": "Photo: Tokumeigakarinoaoshima, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tokumeigakarinoaoshima",
+    "licence": "CC0",
+    "file": "Headquarter of ITOCHU Corporation 2.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Headquarter_of_ITOCHU_Corporation_2.JPG",
+    "title": "Headquarter of ITOCHU Corporation 2",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Itochu and Mitsubishi explore teaming up on Tepco power business bids\n\nTepco · Business\n\nSeveral trading houses are exploring ties with groups seeking a majority stake in Tepco's non-nuclear power businesses. Berkshire-backed Itochu and Mitsubishi are among the trading houses interested in the deal.\n\nReported by The Japan Times; CNA.\nFull article and sources: boardread.news/s/2026-12-14-0952-1\n\n#tepco #itochu #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/berkshire-backed-itochu-mitsubishi-among-trading-houses-interested-in-tepco-deal-sources-say-6714551",
+  "https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/"
+ ],
+ "headlines": [
+  "Itochu and Mitsubishi explore teaming up on Tepco power business bids"
+ ],
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "Headquarter of ITOCHU Corporation 2.JPG",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Headquarter of ITOCHU Corporation 2.JPG",
+ "score": 8.361,
+ "figure": "",
+ "company": "Tepco",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "thermal power plant",
+ "orgs": [
+  "Tepco",
+  "Itochu",
+  "Mitsubishi"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Several trading houses are exploring ties with groups seeking a majority stake in Tepco's non-nuclear power businesses.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Berkshire-backed Itochu and Mitsubishi are among the trading houses interested in the deal.",
+ "supported": "8d06afc6f4f6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-14T07:08:35+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-14T07:49:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/",
+  "https://www.channelnewsasia.com/business/berkshire-backed-itochu-mitsubishi-among-trading-houses-interested-in-tepco-deal-sources-say-6714551"
+ ],
+ "credit": "Photo: Tokumeigakarinoaoshima, CC0, via Wikimedia Commons",
+ "credit_file": "Headquarter of ITOCHU Corporation 2.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Tokumeigakarinoaoshima",
+  "licence": "CC0",
+  "file": "Headquarter of ITOCHU Corporation 2.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Headquarter_of_ITOCHU_Corporation_2.JPG",
+  "title": "Headquarter of ITOCHU Corporation 2",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T09:52:26+00:00",
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4mp4e755z2s",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4mp4e755z2s",
+   "at": "2026-12-14T12:12:56+00:00",
+   "found_live": true
+  },
+  "telegram": {
+   "id": "227",
+   "url": "https://t.me/boardread/227",
+   "at": "2026-12-14T12:12:58+00:00",
+   "found_live": true
+  },
+  "threads": {
+   "id": "18206377159378133",
+   "url": "https://www.threads.com/@boardread/post/Dg7jEVJkTNE",
+   "at": "2026-12-14T13:21:40+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18136976288307220"
+   }
+  }
+ }
+}

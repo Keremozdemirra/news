@@ -138,6 +138,28 @@
    "reply": {
     "id": "18124701710043179"
    }
+  },
+  "telegram": {
+   "id": "210",
+   "url": "https://t.me/boardread/210",
+   "at": "2026-12-12T07:01:39+00:00",
+   "format": "photo"
+  }
+ },
+ "metrics": {
+  "threads": {
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-14T06:00:47+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-14T06:02:23+00:00"
   }
  }
 }

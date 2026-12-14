@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-13-1928-1",
+ "batch": "2026-12-13-1928",
+ "n": 1,
+ "created": "2026-12-13T19:28:18+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Panthers lead Saints 7-0 early in the first quarter of NFL week 14\n\nA 16-yard touchdown pass from B Young to T Tremble puts the Panthers ahead at 10:51 of the first quarter, per the live updates. R Sanders has a 33 yard rush in the updates, and CJ Stroud completes a six-yard pass to X Hutchinson.\n\nReported by The Guardian; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-13-1928-1\n\nSend this on if you follow the Saints or Panthers.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/live/2026/dec/13/nfl-week-14-bengals-v-chiefs-lions-v-titans-and-more-live"
+ ],
+ "links": [
+  "https://www.skysports.com/nfl/live-blog/12040/13623427/chiefs-vs-bengals-live-updates-touchdowns-result-highlights-as-patrick-mahomes-kansas-city-chiefs-face-joe-burrows-cincinnati-bengals",
+  "https://www.theguardian.com/sport/live/2026/dec/13/nfl-week-14-bengals-v-chiefs-lions-v-titans-and-more-live"
+ ],
+ "headlines": [
+  "Panthers lead Saints 7-0 early in the first quarter of NFL week 14"
+ ],
+ "share_for": "if you follow the Saints or Panthers",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.654,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "A 16-yard touchdown pass from B Young to T Tremble puts the Panthers ahead at 10:51 of the first quarter, per the live updates.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "R Sanders has a 33 yard rush in the updates, and CJ Stroud completes a six-yard pass to X Hutchinson. Week 14 coverage lists Bengals v Chiefs and Lions v Titans, with kick-offs from 6 p.m. GMT.",
+ "supported": "ea969fae6a34",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-13T17:30:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-13T19:20:22+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 2,
+    "s": "16",
+    "quote": "… B Young to T Tremble for 16 yards R Sanders 33 yard …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/13/nfl-week-14-bengals-v-chiefs-lions-v-titans-and-more-live",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 81,
+    "s": "51",
+    "quote": "… 51 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/13/nfl-week-14-bengals-v-chiefs-lions-v-titans-and-more-live",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 16,
+    "s": "33",
+    "quote": "… Tremble for 16 yards R Sanders 33 yard rush CJ Stroud to …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/13/nfl-week-14-bengals-v-chiefs-lions-v-titans-and-more-live",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/live/2026/dec/13/nfl-week-14-bengals-v-chiefs-lions-v-titans-and-more-live",
+  "https://www.skysports.com/nfl/live-blog/12040/13623427/chiefs-vs-bengals-live-updates-touchdowns-result-highlights-as-patrick-mahomes-kansas-city-chiefs-face-joe-burrows-cincinnati-bengals"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-13T19:28:18+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

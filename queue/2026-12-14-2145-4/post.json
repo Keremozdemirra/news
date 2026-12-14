@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-14-2145-4",
+ "batch": "2026-12-14-2145",
+ "n": 4,
+ "created": "2026-12-14T21:46:25+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU approves sanctions regime against migrant smuggling, organised crime\n\nThe Council approved the regime on 14 December 2026, and the Commission welcomed the decision in a Brussels press release. President von der Leyen announced the plan in her 2025 State of the Union speech.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-14-2145-4\n\nSend this on if you work on EU sanctions or border policy.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820"
+ ],
+ "headlines": [
+  "EU approves sanctions regime against migrant smuggling, organised crime"
+ ],
+ "cover": "EU approves sanctions regime on migrant smuggling",
+ "share_for": "if you work on EU sanctions or border policy",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.441,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Berlaymont building",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The Council approved the regime on 14 December 2026, and the Commission welcomed the decision in a Brussels press release.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "President von der Leyen announced the plan in her 2025 State of the Union speech.",
+ "supported": "cd0a6a06d70b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-14T08:27:30+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T21:46:25+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "The European Commission in Bulgaria (37850509161).jpg",
+  "kind": "place",
+  "why": [
+   "photo file names Bulgaria, which the story does not name"
+  ],
+  "at": "2026-12-14T21:46:33+00:00"
+ }
+}

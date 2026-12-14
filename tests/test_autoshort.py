@@ -355,9 +355,10 @@ class Voice(unittest.TestCase):
                 mock.patch.object(voice, "credits_ok", return_value=False), mock.patch.object(A, "cfg", return_value=2), \
                 mock.patch.object(shorts, "_state", return_value={"attempted": {}}), mock.patch.object(A.desk, "STATE", Path(t)):
             self.assertFalse(A.voice_wanted())
-        with mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
+        # an empty state folder: the live trial-reels.json counts today's voiced Reels and filled the cap on a busy day (12 Dec 2026)
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
                 mock.patch.object(voice, "credits_ok", return_value=True), mock.patch.object(A, "cfg", return_value=2), \
-                mock.patch.object(shorts, "_state", return_value={"attempted": {}}):
+                mock.patch.object(shorts, "_state", return_value={"attempted": {}}), mock.patch.object(A.desk, "STATE", Path(t)):
             self.assertTrue(A.voice_wanted())
 
     def test_the_plan_s_daily_cap_stops_the_voice_not_the_short(self):
@@ -449,6 +450,21 @@ class SharedAndCounted(unittest.TestCase):
 
 
 class Silent(unittest.TestCase):
+    def test_no_short_goes_out_silent(self):
+        """Owner, 11 Dec 2026: no silent Shorts. With no voice the build stops before any frame is made; the story keeps its place."""
+        from aidaily import newsshort as N
+        pics = [{"path": Path("p%d.jpg" % i), "credit": "Photo: X, CC0", "kind": "place", "name": "a%d.jpg" % i, "anchor_name": ""} for i in range(3)]
+        for voiced, fail in ((False, None), (True, RuntimeError("text-to-speech refused (401)"))):
+            def fake_voiced(*a, **k):
+                raise fail
+            with mock.patch.object(A, "voice_for", return_value=(voiced, {"voiced": voiced})), mock.patch.object(A, "gather", return_value=pics), \
+                    mock.patch.object(A.narration, "ready", return_value=None), mock.patch.object(N, "build", fake_voiced), \
+                    mock.patch.object(N, "build_silent", side_effect=AssertionError("built silent")), mock.patch.object(N, "card_background", return_value=Path("c.png")), \
+                    mock.patch.object(N, "end_card", return_value=Path("e.png")), mock.patch("aidaily.voice.api_key", return_value="k"):
+                with self.assertRaises(A.NoVoice):
+                    A.build(STORY_POST, "/tmp/never-written.mp4", info={}, script=" ".join(STORY))
+        self.assertFalse(issubclass(A.NoVoice, __import__("aidaily.shorts", fromlist=["x"]).PostRefused))   # a refusal would set the story aside for the day
+
     def test_a_silent_sentence_keeps_its_reading_time_through_the_pipeline(self):
         from aidaily import newsshort as N
         with tempfile.TemporaryDirectory() as t:
@@ -467,7 +483,7 @@ class Silent(unittest.TestCase):
             seen["spec"] = spec
             return {"seconds": 20.0, "beats": [(0.0, 3.0, 0)]}
         pics = [{"path": Path("p%d.jpg" % i), "credit": "Photo: X, CC0", "kind": "place", "name": "a%d.jpg" % i, "anchor_name": ""} for i in range(3)]
-        with mock.patch.object(A, "voice_for", return_value=(False, {"voiced": False})), mock.patch.object(A, "gather", return_value=pics), \
+        with mock.patch.object(A, "SILENT_OK", True), mock.patch.object(A, "voice_for", return_value=(False, {"voiced": False})), mock.patch.object(A, "gather", return_value=pics), \
                 mock.patch.object(N, "build_silent", fake_silent), mock.patch.object(N, "card_background", return_value=Path("c.png")), \
                 mock.patch.object(N, "end_card", return_value=Path("e.png")):
             info = {}
@@ -497,7 +513,7 @@ class Silent(unittest.TestCase):
             calls.append("silent")
             return {"seconds": 20.0, "beats": [(0.0, 3.0, 0)]}
         pics = [{"path": Path("p%d.jpg" % i), "credit": "Photo: X, CC0", "kind": "place", "name": "a%d.jpg" % i, "anchor_name": ""} for i in range(3)]
-        with mock.patch.object(A, "voice_for", return_value=(True, {"voiced": True})), mock.patch.object(A, "gather", return_value=pics), \
+        with mock.patch.object(A, "SILENT_OK", True), mock.patch.object(A, "voice_for", return_value=(True, {"voiced": True})), mock.patch.object(A, "gather", return_value=pics), \
                 mock.patch.object(N, "build", fake_voiced), mock.patch.object(N, "build_silent", fake_silent), mock.patch.object(N, "card_background", return_value=Path("c.png")), \
                 mock.patch.object(N, "end_card", return_value=Path("e.png")), mock.patch("aidaily.voice.api_key", return_value="k"):
             info = {}
@@ -518,6 +534,43 @@ class RunPath(unittest.TestCase):
                 mock.patch.object(A, "voice_wanted", return_value=False):
             with self.assertRaises(shorts.PostRefused):
                 A.build(POST, "/tmp/never.mp4", script="One sentence here. Another sentence here.")
+
+
+class StoryClipAge(unittest.TestCase):
+    """13 Dec 2026: a 2025 bill-signing clip matched a 2026 stopgap story; a Short draws no archive tag, so only event clips play."""
+
+    def test_archive_clip_is_refused(self):
+        clip = {"id": "commons-x", "age": "archive", "date": "2025-07-04", "source": "commons"}
+        with mock.patch("aidaily.broll.discover", return_value=clip), mock.patch("aidaily.broll.fetch") as fetch:
+            self.assertIsNone(A.story_clip({"headlines": ["Trump signs stopgap bill"]}, tempfile.mkdtemp()))
+            fetch.assert_not_called()
+
+    def test_event_clip_is_fetched(self):
+        clip = {"id": "bluesky-x", "age": "event", "date": "2026-12-10", "source": "bluesky"}
+        with mock.patch("aidaily.broll.discover", return_value=clip), mock.patch("aidaily.broll.fetch", side_effect=RuntimeError("stop")) as fetch:
+            self.assertIsNone(A.story_clip({"headlines": ["Carney says Canada will launch a spy agency"]}, tempfile.mkdtemp()))
+            fetch.assert_called_once()
+
+
+class DeskClipCarriesTheShort(unittest.TestCase):
+    SENT = ["Canada and India agree to cut tariffs on most trade.", "Narendra Modi called the agreement a historic milestone.",
+            "Prime Minister Mark Carney said tariffs would be reduced or eliminated.", "The two sides concluded talks in ten months."]
+
+    def pics(self, desk):
+        clip = {"anchor_name": "", "clip": {"seconds": 24}, "footage": {"id": "c", "desk": desk}}
+        return [clip] + [{"anchor_name": ""} for _ in range(3)]
+
+    def test_the_clip_plays_on_every_other_beat_when_the_desk_found_it(self):
+        shots, _ = A.plan_beats(self.SENT, {"headlines": [""], "dek": ""}, self.pics(True))
+        flat = [s["pic"] for _, sh in shots for s in sh]
+        self.assertEqual(flat[0], 0)
+        self.assertTrue(all(p == 0 for p in flat[::2]))
+        self.assertGreaterEqual(flat.count(0), len(flat) // 2)
+
+    def test_a_searched_clip_keeps_the_old_plan(self):
+        shots, _ = A.plan_beats(self.SENT, {"headlines": [""], "dek": ""}, self.pics(False))
+        flat = [s["pic"] for _, sh in shots for s in sh]
+        self.assertEqual(flat.count(0), 1)
 
 
 if __name__ == "__main__":

@@ -1,200 +1,72 @@
 {
- "2026-12-08-0845-5": {
-  "file": "2026-12-08-2008-trial-2026-12-08-0845-5/reel.mp4",
+ "2026-12-11-1920-1": {
+  "file": "2026-12-12-0602-trial-2026-12-11-1920-1/reel.mp4",
   "lane": "trial",
-  "at": "2026-12-08T20:13:54+00:00",
+  "at": "2026-12-12T06:07:24+00:00",
+  "design": "d-60888c48e6",
   "info": {
    "structure": "story",
    "layout": "newsshort",
-   "seconds": 20.92,
+   "seconds": 18.37,
    "narrated": true,
    "voice": "CpGtoGY8SdJ5zkY4HAjX",
    "voice_plan": {
-    "score": 4.72,
+    "score": 5.4,
     "parts": {
-     "importance": 2.32,
+     "importance": 3.0,
      "audience": 2.4
     },
-    "threshold": 3.5,
-    "left": 1,
-    "late": true,
-    "rank": 21,
-    "voiced": true,
-    "why": "late in the day, the next good story"
-   },
-   "credits": [
-    "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
-    "Photo: Auledas, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: Yourusernamewillbepublic2, CC0, via Wikimedia Commons"
-   ],
-   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons | Photo: Auledas, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Yourusernamewillbepublic2, CC0, via Wikimedia Commons"
-  }
- },
- "2026-12-08-1806-1": {
-  "file": "2026-12-08-2221-trial-2026-12-08-1806-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-08T22:25:09+00:00",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 18.29,
-   "narrated": false,
-   "voice_plan": {
-    "voiced": false,
-    "why": "voice gate: off, no key, the day's voices used or no credits"
-   },
-   "credits": [
-    "Photo: Jim Porter from Houston, usa, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: WhisperToMe, CC0, via Wikimedia Commons"
-   ],
-   "credit": "Photo: Jim Porter from Houston, usa, CC BY 2.0, via Wikimedia Commons. Edited | Photo: WhisperToMe, CC0, via Wikimedia Commons"
-  }
- },
- "2026-12-08-2000-2": {
-  "file": "2026-12-08-2232-short-2026-12-08-2000-2/short.mp4",
-  "lane": "short",
-  "at": "2026-12-08T22:32:33+00:00",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 20.78,
-   "narrated": false,
-   "voice_plan": {
-    "voiced": false,
-    "why": "voice gate: off, no key, the day's voices used or no credits"
-   },
-   "credits": [
-    "Photo: Paul Trafford, CC BY 2.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Paul Trafford, CC BY 2.0, via Wikimedia Commons. Edited"
-  }
- },
- "2026-12-09-0640-1": {
-  "file": "2026-12-09-1431-trial-2026-12-09-0640-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-09T14:35:13+00:00",
-  "design": "d-a8facb91ca",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 17.1,
-   "narrated": false,
-   "voice_plan": {
-    "score": 5.69,
-    "parts": {
-     "importance": 3.0,
-     "complexity": 0.69,
-     "audience": 2.0
-    },
     "threshold": 5.5,
-    "left": 2,
+    "left": 12,
     "late": false,
-    "rank": 11,
-    "voiced": false,
-    "why": "11 bigger stories today for the 2 voice(s) left"
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
    },
    "credits": [
-    "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: Dwong33, CC0, via Wikimedia Commons",
-    "Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: Seoul Institute, CC BY 4.0, via Wikimedia Commons. Edited"
+    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
+    "Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: USCapitol, Public domain, via Wikimedia Commons"
    ],
-   "credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Dwong33, CC0, via Wikimedia Commons | Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Seoul Institute, CC BY 4.0, via Wikimedia Commons. Edited",
+   "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons | Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited | Photo: USCapitol, Public domain, via Wikimedia Commons",
    "beats": [
     [
      0.0,
-     3.0,
+     2.48,
      0
     ],
     [
-     3.0,
-     6.25,
+     2.48,
+     5.39,
      1
     ],
     [
-     6.25,
-     10.5,
+     5.39,
+     7.31,
      2
     ],
     [
-     10.5,
-     14.5,
+     7.31,
+     9.75,
      3
     ],
     [
-     14.5,
-     17.1,
-     5
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
-    "photo:pic2.jpg",
-    "photo:pic3.jpg",
-    "card:end"
-   ],
-   "silent_build": true
-  }
- },
- "2026-12-10-0356-1": {
-  "file": "2026-12-10-0913-short-2026-12-10-0356-1/short.mp4",
-  "lane": "short",
-  "at": "2026-12-10T09:13:15+00:00",
-  "design": "d-a8facb91ca",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 18.92,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 7.38,
-    "parts": {
-     "importance": 3.0,
-     "breaking": 1.5,
-     "quotes": 1.0,
-     "complexity": 0.58,
-     "audience": 1.3
-    },
-    "threshold": 5.5,
-    "left": 2,
-    "late": false,
-    "rank": 1,
-    "voiced": true,
-    "why": "top of the day's candidates"
-   },
-   "credit": "Photo: US Department of Labor, CC BY 2.0, via Wikimedia Commons. Edited | Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons. Edited | Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     3.79,
-     0
-    ],
-    [
-     3.79,
-     7.93,
-     1
-    ],
-    [
-     7.93,
-     10.11,
-     2
-    ],
-    [
-     10.11,
-     12.69,
-     3
-    ],
-    [
-     12.69,
-     15.35,
+     9.75,
+     12.4,
      4
     ],
     [
-     15.35,
-     18.92,
+     12.4,
+     15.31,
      5
+    ],
+    [
+     15.31,
+     18.37,
+     6
     ]
    ],
    "beat_keys": [
@@ -203,209 +75,315 @@
     "photo:pic2.jpg",
     "photo:pic3.jpg",
     "photo:pic4.jpg",
-    "photo:pic5.jpg"
+    "photo:pic5.jpg",
+    "photo:pic6.jpg"
    ],
    "silent_build": false
   }
  },
- "2026-12-10-0904-1": {
-  "file": "2026-12-10-1141-trial-2026-12-10-0904-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-10T11:45:36+00:00",
-  "design": "d-a8facb91ca",
+ "2026-12-12-0148-1": {
+  "file": "2026-12-12-0907-short-2026-12-12-0148-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-12T09:07:14+00:00",
+  "design": "d-60888c48e6",
   "info": {
    "structure": "story",
    "layout": "newsshort",
-   "seconds": 16.4,
-   "narrated": false,
+   "seconds": 20.41,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
    "voice_plan": {
-    "score": 5.01,
+    "score": 6.22,
     "parts": {
-     "importance": 2.01,
+     "importance": 2.71,
      "people": 1.0,
+     "complexity": 0.51,
      "audience": 2.0
     },
     "threshold": 7.5,
-    "left": 1,
+    "left": 11,
     "late": false,
-    "rank": 26,
-    "voiced": false,
-    "why": "score 5.01 is under the threshold 7.5"
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
    },
    "credits": [
-    "Photo: Gary Lee Todd, Ph.D., CC0, via Wikimedia Commons",
-    "Photo: Shlomo Spitzer (שלמה שפיצר), CC BY 2.5, via Wikimedia Commons. Edited",
-    "Map: Natural Earth, public domain"
+    "Photo: Secondarywaltz, Public domain, via Wikimedia Commons",
+    "Map: Natural Earth, public domain",
+    "Photo: Policy Exchange, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Jasonhargrove, CC BY 4.0, via Wikimedia Commons. Edited"
    ],
-   "credit": "Photo: Gary Lee Todd, Ph.D., CC0, via Wikimedia Commons | Photo: Shlomo Spitzer (שלמה שפיצר), CC BY 2.5, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
+   "credit": "Photo: Secondarywaltz, Public domain, via Wikimedia Commons | Map: Natural Earth, public domain | Photo: Policy Exchange, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jasonhargrove, CC BY 4.0, via Wikimedia Commons. Edited",
    "beats": [
     [
      0.0,
-     3.0,
-     0
-    ],
-    [
-     3.0,
-     5.5,
+     3.98,
      1
     ],
     [
-     5.5,
-     8.5,
-     2
-    ],
-    [
-     8.5,
-     11.0,
+     3.98,
+     6.17,
      3
     ],
     [
-     11.0,
-     13.8,
+     6.17,
+     8.78,
+     2
+    ],
+    [
+     8.78,
+     13.15,
+     0
+    ],
+    [
+     13.15,
+     16.43,
+     2
+    ],
+    [
+     16.43,
+     20.41,
+     5
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic1.jpg",
+    "card:(43.670277777778, -79.386666666667, 'Toronto')",
+    "photo:pic2.jpg",
+    "photo:pic0.jpg",
+    "photo:pic2.jpg",
+    "card:The two countries want closer cooperation on trade, energy and defense after years of diplomatic tensions"
+   ],
+   "silent_build": false
+  }
+ },
+ "2026-12-11-2031-2": {
+  "file": "2026-12-12-1251-trial-2026-12-11-2031-2/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-12T12:55:01+00:00",
+  "design": "d-6318850348",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 18.19,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.75,
+    "parts": {
+     "importance": 2.35,
+     "audience": 2.4,
+     "pictures": -1.0
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: aparlette, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: m01229, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: aparlette, CC BY 2.0, via Wikimedia Commons. Edited | Photo: m01229, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     3.06,
+     0
+    ],
+    [
+     3.06,
+     5.78,
+     1
+    ],
+    [
+     5.78,
+     8.18,
      4
     ],
     [
-     13.8,
-     16.4,
+     8.18,
+     11.02,
+     1
+    ],
+    [
+     11.02,
+     14.59,
+     5
+    ],
+    [
+     14.59,
+     18.19,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "card:Wes Moore signed the order",
+    "photo:pic1.jpg",
+    "card:And Bloomberg reports the count has grown to at least twenty-five",
+    "photo:pic0.jpg"
+   ],
+   "silent_build": false
+  }
+ },
+ "2026-12-12-2233-1": {
+  "file": "2026-12-12-2249-short-2026-12-12-2233-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-12T22:49:08+00:00",
+  "design": "d-6318850348",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 18.61,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 8.5,
+    "parts": {
+     "importance": 3.0,
+     "breaking": 1.5,
+     "people": 1.0,
+     "quotes": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 9,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
+    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons"
+   ],
+   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited | Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
+   "beats": [
+    [
+     0.0,
+     2.4,
+     0
+    ],
+    [
+     2.4,
+     4.74,
+     2
+    ],
+    [
+     4.74,
+     7.91,
+     1
+    ],
+    [
+     7.91,
+     10.61,
+     3
+    ],
+    [
+     10.61,
+     13.81,
+     4
+    ],
+    [
+     13.81,
+     15.92,
+     6
+    ],
+    [
+     15.92,
+     18.61,
      5
     ]
    ],
    "beat_keys": [
     "photo:pic0.jpg",
     "photo:pic1.jpg",
-    "photo:pic2.jpg",
-    "card:That would end the run of Israel's longest-serving prime minister.",
-    "card:(31.0, 35.0, 'Israel')",
-    "card:end"
-   ],
-   "silent_build": true
-  }
- },
- "2026-12-10-1208-1": {
-  "file": "2026-12-10-1315-short-2026-12-10-1208-1/short.mp4",
-  "lane": "short",
-  "at": "2026-12-10T13:15:07+00:00",
-  "design": "d-b587db39af",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 17.1,
-   "narrated": false,
-   "voice_plan": {
-    "score": 7.1,
-    "parts": {
-     "importance": 3.0,
-     "quotes": 1.0,
-     "complexity": 0.7,
-     "audience": 2.4
-    },
-    "threshold": 7.5,
-    "left": 1,
-    "late": false,
-    "rank": 2,
-    "voiced": false,
-    "why": "score 7.1 is under the threshold 7.5"
-   },
-   "credits": [
-    "Photo: fdecomite, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: corno.fulgur75, CC BY 2.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: fdecomite, CC BY 2.0, via Wikimedia Commons. Edited | Photo: corno.fulgur75, CC BY 2.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     3.0,
-     0
-    ],
-    [
-     3.0,
-     7.25,
-     1
-    ],
-    [
-     7.25,
-     10.0,
-     2
-    ],
-    [
-     10.0,
-     14.5,
-     3
-    ],
-    [
-     14.5,
-     17.1,
-     11
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
+    "photo:pic4.jpg",
+    "photo:pic5.jpg",
     "photo:pic2.jpg",
     "photo:pic3.jpg",
-    "card:end"
+    "photo:pic6.jpg"
    ],
-   "silent_build": true
+   "silent_build": false
   }
  },
- "2026-12-10-1326-1": {
-  "file": "2026-12-10-1726-short-2026-12-10-1326-1/short.mp4",
-  "lane": "short",
-  "at": "2026-12-10T17:26:05+00:00",
-  "design": "d-d2f4c19104",
+ "2026-12-13-0242-2": {
+  "file": "2026-12-13-0601-trial-2026-12-13-0242-2/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-13T06:06:36+00:00",
+  "design": "d-6318850348",
   "info": {
    "structure": "story",
    "layout": "newsshort",
-   "seconds": 18.1,
-   "narrated": false,
+   "seconds": 19.96,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
    "voice_plan": {
-    "score": 5.58,
+    "score": 6.51,
     "parts": {
-     "importance": 2.18,
+     "importance": 1.51,
      "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.6,
      "audience": 2.4
     },
-    "threshold": 7.5,
-    "left": 1,
+    "threshold": 5.5,
+    "left": 12,
     "late": false,
-    "rank": 23,
-    "voiced": false,
-    "why": "score 5.58 is under the threshold 7.5"
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
    },
    "credits": [
-    "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: willbuckner, CC BY 2.0, via Wikimedia Commons. Edited"
+    "Photo: presidencia.gob.ec, Public domain, via Wikimedia Commons",
+    "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
+    "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain"
    ],
-   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons. Edited | Photo: willbuckner, CC BY 2.0, via Wikimedia Commons. Edited",
+   "credit": "Photo: presidencia.gob.ec, Public domain, via Wikimedia Commons | Photo: Daniel Torok, Public domain, via Wikimedia Commons | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited | Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
    "beats": [
     [
      0.0,
-     3.0,
+     1.64,
      0
     ],
     [
-     3.0,
-     7.25,
+     1.64,
+     3.38,
      1
     ],
     [
-     7.25,
-     9.75,
+     3.38,
+     5.93,
      2
     ],
     [
-     9.75,
-     13.0,
+     5.93,
+     8.24,
      3
     ],
     [
-     13.0,
-     15.5,
+     8.24,
+     11.85,
      4
     ],
     [
-     15.5,
-     18.1,
+     11.85,
+     15.47,
+     5
+    ],
+    [
+     15.47,
+     19.96,
      7
     ]
    ],
@@ -415,98 +393,172 @@
     "photo:pic2.jpg",
     "photo:pic3.jpg",
     "photo:pic4.jpg",
-    "card:end"
+    "card:(25.774166666666666, -80.19361111111111, 'Miami')",
+    "card:The Japan Times and South China Morning Post reported the story"
    ],
-   "silent_build": true
+   "silent_build": false
   }
  },
- "2026-12-10-1849-2": {
-  "file": "2026-12-10-2107-short-2026-12-10-1849-2/short.mp4",
-  "lane": "short",
-  "at": "2026-12-10T21:07:49+00:00",
-  "design": "d-b04cfd5c11",
+ "2026-12-13-0722-1": {
+  "file": "2026-12-13-0851-trial-2026-12-13-0722-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-13T08:57:00+00:00",
+  "design": "d-6318850348",
   "info": {
    "structure": "story",
    "layout": "newsshort",
-   "seconds": 28.63,
+   "seconds": 27.81,
    "narrated": true,
    "voice": "CpGtoGY8SdJ5zkY4HAjX",
    "voice_plan": {
-    "score": 7.24,
+    "score": 4.46,
     "parts": {
-     "importance": 2.42,
-     "people": 1.0,
+     "importance": 1.55,
+     "breaking": 1.5,
      "quotes": 1.0,
-     "complexity": 0.82,
-     "audience": 2.0
+     "complexity": 0.91,
+     "audience": 2.0,
+     "pictures": -2.5
     },
-    "threshold": 3.5,
-    "left": 1,
-    "late": true,
-    "rank": 3,
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
     "voiced": true,
-    "why": "late in the day, the next good story"
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
    },
    "credits": [
-    "Photo: Jasonhargrove, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: Policy Exchange, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Prime Minister of Canada, CC BY 3.0, via Wikimedia Commons. Edited",
-    "Photo: UK Prime Minister, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Simon Dawson / Number 10, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Lukasz Kobus, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: CarletonU, Faculty of Public and Global Affairs, CC BY 3.0, via Wikimedia Commons. Edited"
+    "Photo: Maxim75, CC0, via Wikimedia Commons",
+    "Map: Natural Earth, public domain"
    ],
-   "credit": "Photo: Jasonhargrove, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Policy Exchange, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Prime Minister of Canada, CC BY 3.0, via Wikimedia Commons. Edited | Photo: UK Prime Minister, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Simon Dawson / Number 10, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Lukasz Kobus, CC BY 4.0, via Wikimedia Commons. Edited | Photo: CarletonU, Faculty of Public and Global Affairs, CC BY 3.0, via Wikimedia Commons. Edited",
+   "credit": "Photo: Maxim75, CC0, via Wikimedia Commons | Map: Natural Earth, public domain",
    "beats": [
     [
      0.0,
-     1.68,
+     3.24,
      0
     ],
     [
-     1.68,
-     3.67,
-     1
-    ],
-    [
-     3.67,
-     7.31,
-     2
-    ],
-    [
-     7.31,
-     11.02,
-     3
-    ],
-    [
-     11.02,
-     14.23,
-     4
-    ],
-    [
-     14.23,
-     17.67,
+     3.24,
+     6.57,
      5
     ],
     [
-     17.67,
-     20.55,
+     6.57,
+     9.88,
+     1
+    ],
+    [
+     9.88,
+     13.38,
+     0
+    ],
+    [
+     13.38,
+     16.82,
      6
     ],
     [
-     20.55,
-     23.36,
+     16.82,
+     20.19,
+     0
+    ],
+    [
+     20.19,
+     24.0,
      7
     ],
     [
-     23.36,
-     25.58,
-     8
+     24.0,
+     27.81,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:Empty shelves hit some Woolworths stores across Australia this weekend after cyber-attacks disrupted supplies",
+    "card:(-25.0, 133.0, 'Australia')",
+    "photo:pic0.jpg",
+    "card:Woolworths says Queensland has the biggest gaps in grocery and food items. Victoria",
+    "photo:pic0.jpg",
+    "card:Pork farmers are sending their supplies to other retail partners instead",
+    "photo:pic0.jpg"
+   ],
+   "silent_build": false
+  }
+ },
+ "2026-12-13-1447-1": {
+  "file": "2026-12-13-1453-trial-2026-12-13-1447-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-13T14:59:30+00:00",
+  "design": "d-0897b3b042",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 22.36,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.76,
+    "parts": {
+     "importance": 1.76,
+     "quotes": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+    "Photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Gianluca Cogoli, CC BY 3.0, via Wikimedia Commons. Edited",
+    "Photo: el ui, CC BY 3.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons | Photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Gianluca Cogoli, CC BY 3.0, via Wikimedia Commons. Edited | Photo: el ui, CC BY 3.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     3.86,
+     0
     ],
     [
-     25.58,
-     28.63,
-     9
+     3.86,
+     6.46,
+     1
+    ],
+    [
+     6.46,
+     8.59,
+     2
+    ],
+    [
+     8.59,
+     11.14,
+     3
+    ],
+    [
+     11.14,
+     13.36,
+     4
+    ],
+    [
+     13.36,
+     16.49,
+     5
+    ],
+    [
+     16.49,
+     19.31,
+     6
+    ],
+    [
+     19.31,
+     22.36,
+     7
     ]
    ],
    "beat_keys": [
@@ -517,381 +569,836 @@
     "photo:pic4.jpg",
     "photo:pic5.jpg",
     "photo:pic6.jpg",
-    "photo:pic7.jpg",
-    "photo:pic8.jpg",
-    "photo:pic9.jpg"
+    "photo:pic7.jpg"
    ],
    "silent_build": false
   }
  },
- "2026-12-10-1849-1": {
-  "file": "2026-12-11-0611-trial-2026-12-10-1849-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-11T06:26:02+00:00",
-  "design": "d-b04cfd5c11",
+ "2026-12-13-1704-1": {
+  "file": "2026-12-13-1737-short-2026-12-13-1704-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-13T17:37:28+00:00",
+  "design": "d-0897b3b042",
   "info": {
    "structure": "story",
    "layout": "newsshort",
-   "seconds": 17.6,
-   "narrated": false,
+   "seconds": 19.93,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
    "voice_plan": {
-    "score": 5.14,
+    "score": 5.35,
     "parts": {
-     "importance": 2.59,
-     "complexity": 0.55,
+     "importance": 2.35,
+     "people": 1.0,
      "audience": 2.0
     },
-    "threshold": 5.5,
-    "left": 2,
+    "threshold": 11.5,
+    "left": 9,
     "late": false,
-    "rank": 17,
-    "voiced": false,
-    "why": "score 5.14 is under the threshold 5.5"
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
    },
    "credits": [
-    "Photo: Fvanhoof, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons"
+    "Photo: Thomas Bresson, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: jlm2017.fr, CC BY 4.0, via Wikimedia Commons. Edited"
    ],
-   "credit": "Photo: Fvanhoof, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
+   "credit": "Photo: Thomas Bresson, CC BY 4.0, via Wikimedia Commons. Edited | Photo: jlm2017.fr, CC BY 4.0, via Wikimedia Commons. Edited",
    "beats": [
     [
      0.0,
-     3.0,
+     4.09,
      0
     ],
     [
-     3.0,
-     6.25,
+     4.09,
+     6.79,
+     6
+    ],
+    [
+     6.79,
+     9.92,
      1
     ],
     [
-     6.25,
-     10.0,
+     9.92,
+     12.92,
+     7
+    ],
+    [
+     12.92,
+     16.61,
      2
     ],
     [
-     10.0,
-     15.0,
-     3
-    ],
-    [
-     15.0,
-     17.6,
-     11
+     16.61,
+     19.93,
+     8
     ]
    ],
    "beat_keys": [
     "photo:pic0.jpg",
+    "card:The Green Party announced the vote on Sunday",
     "photo:pic1.jpg",
+    "card:Tondelier is backing Melenchon with one aim, which is to defeat the far right in the presidential race",
     "photo:pic2.jpg",
-    "photo:pic3.jpg",
-    "card:end"
+    "card:Al Jazeera and Bloomberg reported the story"
    ],
-   "silent_build": true
+   "silent_build": false
   }
  },
- "2026-12-10-2304-1": {
-  "file": "2026-12-11-0918-short-2026-12-10-2304-1/short.mp4",
-  "lane": "short",
-  "at": "2026-12-11T09:18:50+00:00",
-  "design": "d-b04cfd5c11",
+ "2026-12-13-1740-1": {
+  "file": "2026-12-13-1745-trial-2026-12-13-1740-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-13T17:50:04+00:00",
+  "design": "d-0897b3b042",
   "info": {
    "structure": "story",
    "layout": "newsshort",
-   "seconds": 23.01,
+   "seconds": 23.82,
    "narrated": true,
    "voice": "CpGtoGY8SdJ5zkY4HAjX",
    "voice_plan": {
-    "score": 8.4,
+    "score": 6.38,
     "parts": {
-     "importance": 3.0,
+     "importance": 1.83,
      "people": 1.0,
      "quotes": 1.0,
-     "complexity": 1.0,
-     "audience": 2.4
+     "complexity": 0.55,
+     "audience": 2.0
     },
-    "threshold": 5.5,
-    "left": 2,
+    "threshold": 13.5,
+    "left": 8,
     "late": false,
-    "rank": 0,
     "voiced": true,
-    "why": "top of the day's candidates"
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
    },
    "credits": [
     "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited",
     "Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Map: Natural Earth, public domain",
-    "Photo: Gary Lee Todd, Ph.D., CC0, via Wikimedia Commons",
-    "Photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense, CC BY 2.0, via Wikimedia Commons. Edited"
+    "Photo: shaula haitner, CC BY 2.5, via Wikimedia Commons. Edited",
+    "Photo: israeltourism, CC BY 2.0, via Wikimedia Commons. Edited"
    ],
-   "credit": "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited | Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain | Photo: Gary Lee Todd, Ph.D., CC0, via Wikimedia Commons | Photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons. Edited | Photo: U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense, CC BY 2.0, via Wikimedia Commons. Edited",
+   "credit": "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited | Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited | Photo: shaula haitner, CC BY 2.5, via Wikimedia Commons. Edited | Photo: israeltourism, CC BY 2.0, via Wikimedia Commons. Edited",
    "beats": [
     [
      0.0,
-     4.69,
+     4.4,
      0
     ],
     [
-     4.69,
-     7.38,
-     4
-    ],
-    [
-     7.38,
-     10.76,
-     6
-    ],
-    [
-     10.76,
-     12.87,
-     1
-    ],
-    [
-     12.87,
-     14.93,
-     3
-    ],
-    [
-     14.93,
-     17.12,
+     4.4,
+     7.42,
      7
     ],
     [
-     17.12,
-     19.31,
+     7.42,
+     10.21,
      2
     ],
     [
-     19.31,
-     23.01,
-     5
+     10.21,
+     13.31,
+     8
+    ],
+    [
+     13.31,
+     16.55,
+     1
+    ],
+    [
+     16.55,
+     19.54,
+     9
+    ],
+    [
+     19.54,
+     23.82,
+     3
     ]
    ],
    "beat_keys": [
     "photo:pic0.jpg",
-    "photo:pic4.jpg",
-    "card:(31.0, 35.0, 'Israel')",
+    "card:Prime Minister Gadi Eisenkot campaigned on delivering an independent inquiry into October seventh",
+    "photo:pic1.jpg",
+    "card:Former Prime Minister Benjamin Netanyahu resisted such an inquiry even as the public demanded one",
+    "photo:pic2.jpg",
+    "card:The cabinet is set to approve the commission on Monday",
+    "photo:pic3.jpg"
+   ],
+   "silent_build": false
+  }
+ },
+ "2026-12-13-1849-1": {
+  "file": "2026-12-13-2112-short-2026-12-13-1849-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-13T21:12:52+00:00",
+  "design": "d-cb0f4ec037",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 20.14,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.36,
+    "parts": {
+     "importance": 2.36,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+    "Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
+    "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain"
+   ],
+   "credit": "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Daniel Torok, Public domain, via Wikimedia Commons | Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited | Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
+   "beats": [
+    [
+     0.0,
+     2.91,
+     0
+    ],
+    [
+     2.91,
+     5.81,
+     1
+    ],
+    [
+     5.81,
+     7.68,
+     2
+    ],
+    [
+     7.68,
+     9.43,
+     3
+    ],
+    [
+     9.43,
+     11.43,
+     4
+    ],
+    [
+     11.43,
+     14.23,
+     5
+    ],
+    [
+     14.23,
+     16.96,
+     6
+    ],
+    [
+     16.96,
+     20.14,
+     8
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
     "photo:pic2.jpg",
     "photo:pic3.jpg",
-    "card:“national rupture and division.”",
+    "photo:pic4.jpg",
+    "photo:pic5.jpg",
+    "card:(31.0, 35.0, 'Israel')",
+    "card:Axios and Bloomberg reported the story"
+   ],
+   "silent_build": false
+  }
+ },
+ "2026-12-13-1849-2": {
+  "file": "2026-12-13-2113-trial-2026-12-13-1849-2/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-13T21:17:27+00:00",
+  "design": "d-cb0f4ec037",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 25.02,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.02,
+    "parts": {
+     "importance": 1.95,
+     "people": 1.0,
+     "complexity": 0.67,
+     "audience": 2.4
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: North Carolina General Assembly, Public domain, via Wikimedia Commons",
+    "Map: Natural Earth, public domain",
+    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: United States Senate Photography, Public domain, via Wikimedia Commons",
+    "Photo: willbuckner, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: North Carolina General Assembly, Public domain, via Wikimedia Commons | Map: Natural Earth, public domain | Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: United States Senate Photography, Public domain, via Wikimedia Commons | Photo: willbuckner, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     3.79,
+     0
+    ],
+    [
+     3.79,
+     7.85,
+     4
+    ],
+    [
+     7.85,
+     11.31,
+     3
+    ],
+    [
+     11.31,
+     14.62,
+     2
+    ],
+    [
+     14.62,
+     17.99,
+     7
+    ],
+    [
+     17.99,
+     21.66,
+     1
+    ],
+    [
+     21.66,
+     25.02,
+     8
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:(35.844722222222224, 103.45194444444445, \"People's Republic of China\")",
+    "photo:pic2.jpg",
+    "photo:pic3.jpg",
+    "card:On that committee, sits among the senators who will question him",
     "photo:pic1.jpg",
+    "card:The Guardian and NPR reported the story"
+   ],
+   "silent_build": false
+  }
+ },
+ "2026-12-14-0103-1": {
+  "file": "2026-12-14-0614-trial-2026-12-14-0103-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-14T06:23:10+00:00",
+  "design": "d-cb0f4ec037",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 17.8,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.03,
+    "parts": {
+     "importance": 2.03,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: presidencia.gob.ec, Public domain, via Wikimedia Commons",
+    "Photo: European Parliament, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Etienne Ansotte, © European Union, 2021, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: More pictures and videos: connect@epp.eu, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Etienne Ansotte, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: presidencia.gob.ec, Public domain, via Wikimedia Commons | Photo: European Parliament, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Etienne Ansotte, © European Union, 2021, CC BY 4.0, via Wikimedia Commons. Edited | Photo: More pictures and videos: connect@epp.eu, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Etienne Ansotte, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     1.97,
+     1
+    ],
+    [
+     1.97,
+     3.98,
+     0
+    ],
+    [
+     3.98,
+     6.6,
+     2
+    ],
+    [
+     6.6,
+     9.3,
+     3
+    ],
+    [
+     9.3,
+     11.52,
+     4
+    ],
+    [
+     11.52,
+     13.7,
+     5
+    ],
+    [
+     13.7,
+     15.52,
+     6
+    ],
+    [
+     15.52,
+     17.8,
+     7
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic1.jpg",
+    "photo:pic0.jpg",
+    "photo:pic2.jpg",
+    "photo:pic3.jpg",
+    "photo:pic4.jpg",
+    "photo:pic5.jpg",
+    "photo:pic6.jpg",
+    "photo:pic7.jpg"
+   ],
+   "silent_build": false
+  }
+ },
+ "2026-12-14-0716-1": {
+  "file": "2026-12-14-1237-trial-2026-12-14-0716-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-14T12:44:58+00:00",
+  "design": "d-cb0f4ec037",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 20.24,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 2.67,
+    "parts": {
+     "importance": 1.77,
+     "quotes": 1.0,
+     "audience": 2.4,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: A ansems, Public domain, via Wikimedia Commons"
+   ],
+   "credit": "Photo: A ansems, Public domain, via Wikimedia Commons",
+   "beats": [
+    [
+     0.0,
+     2.55,
+     0
+    ],
+    [
+     2.55,
+     5.34,
+     4
+    ],
+    [
+     5.34,
+     9.85,
+     0
+    ],
+    [
+     9.85,
+     14.54,
+     5
+    ],
+    [
+     14.54,
+     17.74,
+     0
+    ],
+    [
+     17.74,
+     20.24,
+     6
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:China has lifted its trade restrictions on Sindlhauser Materials, a German company",
+    "photo:pic0.jpg",
+    "card:China had added it to its export control list in July",
+    "photo:pic0.jpg",
+    "card:Bloomberg reported the story"
+   ],
+   "silent_build": false
+  }
+ },
+ "2026-12-14-0358-1": {
+  "file": "2026-12-14-1316-short-2026-12-14-0358-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-14T13:16:13+00:00",
+  "design": "d-cb0f4ec037",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 22.03,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.88,
+    "parts": {
+     "importance": 2.3,
+     "complexity": 0.58,
+     "audience": 2.0
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: User:Jer.dv, Public domain, via Wikimedia Commons",
+    "Map: Natural Earth, public domain",
+    "Photo: Jeff Wilcox from Seattle, WA, USA, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Derrick Coetzee, Public domain, via Wikimedia Commons",
+    "Photo: Jelson25, Public domain, via Wikimedia Commons"
+   ],
+   "credit": "Photo: User:Jer.dv, Public domain, via Wikimedia Commons | Map: Natural Earth, public domain | Photo: Jeff Wilcox from Seattle, WA, USA, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Derrick Coetzee, Public domain, via Wikimedia Commons | Photo: Jelson25, Public domain, via Wikimedia Commons",
+   "beats": [
+    [
+     0.0,
+     4.17,
+     0
+    ],
+    [
+     4.17,
+     6.3,
+     4
+    ],
+    [
+     6.3,
+     9.35,
+     2
+    ],
+    [
+     9.35,
+     11.9,
+     7
+    ],
+    [
+     11.9,
+     14.35,
+     3
+    ],
+    [
+     14.35,
+     18.69,
+     1
+    ],
+    [
+     18.69,
+     22.03,
+     8
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:(22.8, 83.0, 'India')",
+    "photo:pic2.jpg",
+    "card:Travelers can take a refund or free rescheduling after the outage disrupted flight operations",
+    "photo:pic3.jpg",
+    "photo:pic1.jpg",
+    "card:CNBC and Mint reported the story"
+   ],
+   "silent_build": false
+  }
+ },
+ "2026-12-14-1526-5": {
+  "file": "2026-12-14-1616-trial-2026-12-14-1526-5/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-14T16:25:36+00:00",
+  "design": "d-cb0f4ec037",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 21.34,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.86,
+    "parts": {
+     "importance": 1.86,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: A ansems, Public domain, via Wikimedia Commons",
+    "Photo: Martijn Beekman, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain",
+    "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: A ansems, Public domain, via Wikimedia Commons | Photo: Martijn Beekman, CC BY 4.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain | Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.33,
+     1
+    ],
+    [
+     2.33,
+     4.97,
+     0
+    ],
+    [
+     4.97,
+     9.61,
+     6
+    ],
+    [
+     9.61,
+     12.23,
+     8
+    ],
+    [
+     12.23,
+     14.8,
+     4
+    ],
+    [
+     14.8,
+     16.55,
+     0
+    ],
+    [
+     16.55,
+     18.37,
+     3
+    ],
+    [
+     18.37,
+     21.34,
+     5
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic1.jpg",
+    "photo:pic0.jpg",
+    "card:(35.844722222222224, 103.45194444444445, \"People's Republic of China\")",
+    "card:European chip suppliers in general could be hit too, even though China is the target",
+    "photo:pic4.jpg",
+    "photo:pic0.jpg",
+    "photo:pic3.jpg",
     "photo:pic5.jpg"
    ],
    "silent_build": false
   }
  },
- "2026-12-11-0306-1": {
-  "file": "2026-12-11-1307-short-2026-12-11-0306-1/short.mp4",
+ "2026-12-14-1049-3": {
+  "file": "2026-12-14-1742-short-2026-12-14-1049-3/short.mp4",
   "lane": "short",
-  "at": "2026-12-11T13:07:50+00:00",
-  "design": "d-b04cfd5c11",
+  "at": "2026-12-14T17:42:53+00:00",
+  "design": "d-cb0f4ec037",
   "info": {
    "structure": "story",
    "layout": "newsshort",
-   "seconds": 16.6,
-   "narrated": false,
+   "seconds": 23.4,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
    "voice_plan": {
-    "score": 4.67,
+    "score": 7.7,
     "parts": {
-     "importance": 2.43,
+     "importance": 2.73,
+     "people": 1.0,
      "quotes": 1.0,
-     "complexity": 0.54,
-     "audience": 0.7
+     "complexity": 0.57,
+     "audience": 2.4
     },
-    "threshold": 7.5,
-    "left": 1,
+    "threshold": 13.5,
+    "left": 8,
     "late": false,
-    "rank": 18,
-    "voiced": false,
-    "why": "score 4.67 is under the threshold 7.5"
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
    },
    "credits": [
-    "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
-    "Photo: Auledas, CC BY 4.0, via Wikimedia Commons. Edited"
+    "Photo: Aurore Martignoni / European Union, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Albert Truuväärt, CC BY 3.0, via Wikimedia Commons. Edited",
+    "Photo: EU2017EE Estonian Presidency, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain",
+    "Photo: Trougnouf (Benoit Brummer), CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: KenSwe72, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Johann A. J. Gutmann (Kaap bij Sneeuw), CC0, via Wikimedia Commons"
    ],
-   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons | Photo: Auledas, CC BY 4.0, via Wikimedia Commons. Edited",
+   "credit": "Photo: Aurore Martignoni / European Union, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Albert Truuväärt, CC BY 3.0, via Wikimedia Commons. Edited | Photo: EU2017EE Estonian Presidency, CC BY 2.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain | Photo: Trougnouf (Benoit Brummer), CC BY 4.0, via Wikimedia Commons. Edited | Photo: KenSwe72, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Johann A. J. Gutmann (Kaap bij Sneeuw), CC0, via Wikimedia Commons",
    "beats": [
     [
      0.0,
-     3.0,
+     2.4,
      0
     ],
     [
-     3.0,
-     5.5,
-     1
-    ],
-    [
-     5.5,
-     8.5,
+     2.4,
+     4.84,
      2
     ],
     [
-     8.5,
-     11.0,
-     3
-    ],
-    [
-     11.0,
-     14.0,
+     4.84,
+     9.38,
      4
     ],
     [
-     14.0,
-     16.6,
+     9.38,
+     12.07,
+     6
+    ],
+    [
+     12.07,
+     15.32,
+     8
+    ],
+    [
+     15.32,
+     17.43,
+     1
+    ],
+    [
+     17.43,
+     19.65,
+     3
+    ],
+    [
+     19.65,
+     23.4,
      5
     ]
    ],
    "beat_keys": [
     "photo:pic0.jpg",
-    "photo:pic1.jpg",
     "photo:pic2.jpg",
+    "photo:pic5.jpg",
+    "card:(49.0, 32.0, 'Ukraine')",
+    "card:Finnish minister Elina Valtonen backed the new sanctions, which include bans on Russian athletes",
+    "photo:pic1.jpg",
     "photo:pic3.jpg",
-    "card:And IGN says the clip gives a first look at Liberty Prime.",
-    "card:end"
+    "photo:pic4.jpg"
    ],
-   "silent_build": true
+   "silent_build": false
   }
  },
- "2026-12-11-1135-1": {
-  "file": "2026-12-11-1434-trial-2026-12-11-1135-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-11T14:37:09+00:00",
-  "design": "d-b04cfd5c11",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 17.15,
-   "narrated": false,
-   "voice_plan": {
-    "score": 1.93,
-    "parts": {
-     "importance": 2.83,
-     "audience": 1.6,
-     "pictures": -2.5
-    },
-    "threshold": 7.5,
-    "left": 1,
-    "late": false,
-    "rank": 34,
-    "voiced": false,
-    "why": "score 1.93 is under the threshold 7.5"
-   },
-   "credits": [
-    "Photo: Michael, Public domain, via Wikimedia Commons",
-    "Map: Natural Earth, public domain"
-   ],
-   "credit": "Photo: Michael, Public domain, via Wikimedia Commons | Map: Natural Earth, public domain",
-   "beats": [
-    [
-     0.0,
-     3.0,
-     0
-    ],
-    [
-     3.0,
-     5.75,
-     1
-    ],
-    [
-     5.75,
-     9.25,
-     1
-    ],
-    [
-     9.25,
-     12.05,
-     2
-    ],
-    [
-     12.05,
-     14.55,
-     1
-    ],
-    [
-     14.55,
-     17.15,
-     3
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:Insurers' balance sheets will have to capture those risks more fully.",
-    "card:The Bank of England says the regulator designed the rules to support long-term use.",
-    "card:(53.0, -1.0, 'England')",
-    "card:But that use of funded reinsurance has to stay safe.",
-    "card:end"
-   ],
-   "silent_build": true
-  }
- },
- "2026-12-11-1318-1": {
-  "file": "2026-12-11-1712-short-2026-12-11-1318-1/short.mp4",
+ "2026-12-14-0138-1": {
+  "file": "2026-12-14-2206-short-2026-12-14-0138-1/short.mp4",
   "lane": "short",
-  "at": "2026-12-11T17:12:20+00:00",
-  "design": "d-b04cfd5c11",
+  "at": "2026-12-14T22:06:41+00:00",
+  "design": "d-cb0f4ec037",
   "info": {
    "structure": "story",
    "layout": "newsshort",
-   "seconds": 13.85,
-   "narrated": false,
+   "seconds": 19.57,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
    "voice_plan": {
-    "score": 2.4,
+    "score": 7.71,
     "parts": {
-     "importance": 2.34,
-     "complexity": 0.86,
-     "audience": 1.7000000000000002,
-     "pictures": -2.5
+     "importance": 2.23,
+     "breaking": 1.5,
+     "people": 1.0,
+     "complexity": 0.98,
+     "audience": 2.0
     },
-    "threshold": 7.5,
-    "left": 1,
-    "late": false,
-    "rank": 33,
-    "voiced": false,
-    "why": "score 2.4 is under the threshold 7.5"
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
    },
    "credits": [
-    "Photo: Windell Oskay from Sunnyvale, CA, USA, CC BY 2.0, via Wikimedia Commons. Edited"
+    "Video: Mark Carney, on Bluesky",
+    "Map: Natural Earth, public domain",
+    "Photo: Andrew Rusk, CC BY 2.0, via Wikimedia Commons. Edited"
    ],
-   "credit": "Photo: Windell Oskay from Sunnyvale, CA, USA, CC BY 2.0, via Wikimedia Commons. Edited",
+   "credit": "Video: Mark Carney, on Bluesky | Map: Natural Earth, public domain | Photo: Andrew Rusk, CC BY 2.0, via Wikimedia Commons. Edited",
    "beats": [
     [
      0.0,
-     3.0,
+     4.61,
      0
     ],
     [
-     3.0,
-     5.5,
+     4.61,
+     7.03,
+     3
+    ],
+    [
+     7.03,
+     10.45,
      1
     ],
     [
-     5.5,
-     8.0,
-     1
+     10.45,
+     13.62,
+     6
     ],
     [
-     8.0,
-     11.25,
-     1
-    ],
-    [
-     11.25,
-     13.85,
+     13.62,
+     16.65,
      2
+    ],
+    [
+     16.65,
+     19.57,
+     7
     ]
    ],
    "beat_keys": [
+    "photo:clip.jpg",
+    "card:(56.0, -109.0, 'Canada')",
     "photo:pic0.jpg",
-    "card:Support came in at fifty-two percent among those surveyed.",
-    "card:But thirty-three percent oppose it.",
-    "card:EU countries are preparing to vote on approving the rollout of the software.",
-    "card:end"
+    "card:As prime minister from 2003, he saw same-sex marriage legalized nationwide in 2005",
+    "photo:pic1.jpg",
+    "card:The son of a prominent politician, he also worked to raise living standards of Indigenous people"
    ],
-   "silent_build": true
+   "silent_build": false
   }
  }
 }

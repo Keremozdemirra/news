@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-14-1722-4",
+ "batch": "2026-12-14-1722",
+ "n": 4,
+ "created": "2026-12-14T17:23:44+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "ECB puts birds and rivers on its next euro banknotes\n\nThe next generation of banknotes will show wallcreepers and kingfishers in place of generic gates and bridges.\n\nOfficial figure: The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.\n\nReported by European Central Bank; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-14-1722-4\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+ ],
+ "links": [
+  "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+  "https://www.bloomberg.com/news/articles/2026-12-14/ecb-picks-bird-and-river-design-for-new-euro-area-banknotes"
+ ],
+ "headlines": [
+  "ECB puts birds and rivers on its next euro banknotes"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.569,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "euro banknotes",
+ "orgs": [
+  "European Central Bank"
+ ],
+ "venue": "European Central Bank",
+ "logo_names": [],
+ "dek": "The next generation of banknotes will show wallcreepers and kingfishers in place of generic gates and bridges.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "d99997f438e9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Central Bank",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "European Central Bank",
+   "2026-12-14T16:40:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-14T16:40:24+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.",
+   "label": "European Central Bank",
+   "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV",
+   "evidence": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-12-14T15:22:35.790+00:00 The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
+   "kind": "stat",
+   "src": "ecb",
+   "period": "2026-09-16"
+  },
+  {
+   "text": "Its deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026.",
+   "label": "European Central Bank",
+   "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
+   "evidence": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-12-14T15:22:35.790+00:00 The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
+   "kind": "stat",
+   "src": "ecb",
+   "period": "2026-09-16"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.",
+  "source": "European Central Bank",
+  "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV"
+ },
+ "source_urls": [
+  "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+  "https://www.bloomberg.com/news/articles/2026-12-14/ecb-picks-bird-and-river-design-for-new-euro-area-banknotes"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T17:23:44+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "European Central Bank building, Frankfurt.jpg",
+  "kind": "place",
+  "why": [
+   "photo file names Frankfurt, which the story does not name"
+  ],
+  "at": "2026-12-14T17:23:52+00:00"
+ },
+ "web_reason": "copy check: no report under the dek"
+}

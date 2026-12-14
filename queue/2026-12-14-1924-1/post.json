@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-14-1924-1",
+ "batch": "2026-12-14-1924",
+ "n": 1,
+ "created": "2026-12-14T19:24:28+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump Media shareholders approve merger with fusion firm TAE Technologies\n\nTAE Technologies · Business\n\nThe deal with the privately held company is expected to formally close by the end of the week, as Trump Media faces financial strain. Trump Media, the parent of Truth Social, is under financial strain, the New York Times reported.\n\nReported by Bloomberg; The New York Times; Mint; CNA.\nFull article and sources: boardread.news/s/2026-12-14-1924-1\n\nSend this on if you hold Trump Media shares.\n\n#tae #trumpmedia #mergers\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/trump-media-shareholders-approve-merger-with-nuclear-fusion-firm"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/trump-media-shareholders-approve-merger-with-nuclear-fusion-firm",
+  "https://www.channelnewsasia.com/business/trump-media-shareholders-approve-fusion-energy-merger-sources-say-6715866",
+  "https://www.livemint.com/companies/trump-media-shareholders-approve-fusion-energy-merger-sources-say-11797273242059.html",
+  "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
+  "https://www.techmeme.com/261214/p37#a261214p37"
+ ],
+ "headlines": [
+  "Trump Media shareholders approve merger with fusion firm TAE Technologies"
+ ],
+ "share_for": "if you hold Trump Media shares",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 11.121,
+ "figure": "",
+ "company": "TAE Technologies",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "nuclear fusion reactor",
+ "orgs": [
+  "Trump Media & Technology Group Corp.",
+  "TAE Technologies",
+  "Truth Social"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The deal with the privately held company is expected to formally close by the end of the week, as Trump Media faces financial strain.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump Media, the parent of Truth Social, is under financial strain, the New York Times reported.",
+ "supported": "ed3b2a83c657",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The New York Times",
+  "Mint",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "New York Times",
+   "2026-12-14T17:55:12+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-14T18:29:54+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-14T18:34:01+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-14T18:36:45+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-14T19:00:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/trump-media-shareholders-approve-merger-with-nuclear-fusion-firm",
+  "https://www.channelnewsasia.com/business/trump-media-shareholders-approve-fusion-energy-merger-sources-say-6715866",
+  "https://www.livemint.com/companies/trump-media-shareholders-approve-fusion-energy-merger-sources-say-11797273242059.html",
+  "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T19:24:28+00:00",
+ "story": ""
+}

@@ -1,0 +1,203 @@
+{
+ "id": "2026-12-14-1924-2",
+ "batch": "2026-12-14-1924",
+ "n": 2,
+ "created": "2026-12-14T19:24:36+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "BP sells its North Sea business to Serica Energy for up to $3.6bn\n\nBP (NYSE: BP) · Business\n\nBP will exit UK waters after more than 60 years, with Serica Energy paying as much as $3.6bn (£2.7bn) for its oil and gas fields. BP expects to close the transaction by the end of next year.\n\nReported by The Guardian; CNBC; BBC.\nFull article and sources: boardread.news/s/2026-12-14-1924-2\n\n#sericaenergy #energy #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+  "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy"
+ ],
+ "headlines": [
+  "BP sells its North Sea business to Serica Energy for up to $3.6bn"
+ ],
+ "cover": "BP sells North Sea business for up to $3.6bn",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.141,
+ "figure": "",
+ "company": "BP",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "BP"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "North Sea oil platform",
+ "orgs": [
+  "BP",
+  "Serica Energy"
+ ],
+ "venue": "",
+ "logo_names": [
+  "BP"
+ ],
+ "dek": "BP will exit UK waters after more than 60 years, with Serica Energy paying as much as $3.6bn (£2.7bn) for its oil and gas fields.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "BP expects to close the transaction by the end of next year. Serica Energy is a smaller British rival of BP.",
+ "supported": "06228fd52531",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "CNBC",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-14T12:13:32+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-14T12:31:22+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-14T18:19:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 59,
+    "s": "$3.6bn",
+    "quote": "BP announces $3.6bn deal to exit North Sea after more than 60 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+    "primary": null,
+    "n": 3
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 86,
+    "s": "$3.6bn",
+    "quote": "… Serica Energy for as much as $3.6bn (£2.7bn) as part of a …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 94,
+    "s": "£2.7bn",
+    "quote": "… £2.7bn …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "BP sells its North Sea business to Serica Energy for up to $3.6bn",
+  "figure": "$3.6bn",
+  "rows": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+    "span": "Serica Energy for as much as $3.6bn (£2.7bn) as part of a",
+    "figure": "$3.6bn",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+    "span": "BP agrees to $3.6 billion deal to exit North Sea production after",
+    "figure": "$3.6bn",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+    "span": "BP agrees $3.6bn deal to exit North Sea after 60 years.",
+    "figure": "$3.6bn",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 3,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+  "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "BP",
+   "file": "Bp textlogo.svg",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bp_textlogo.svg",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-14T19:24:36+00:00",
+ "story": "",
+ "qa": {
+  "key": "20f69d4c710a629ab1bfcd25",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "wrong_subject",
+    "frame": "card",
+    "detail": "The Commons title names a 'Unocol' platform (P9 Horizon), a different operator from BP, so the photo is tied to another entity than the story's, and the caption carries no archive-photo line."
+   }
+  ],
+  "at": "2026-12-14T19:25:32+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0241,
+  "attempts": 1,
+  "dry": false,
+  "redrawn": "photo dropped",
+  "final": true
+ },
+ "photo_dropped": {
+  "file": "Unocol Oil Production Platform P9 Horizon North Sea.jpg",
+  "kind": "place",
+  "why": [
+   "qa gate: wrong_subject: The Commons title names a 'Unocol' platform (P9 Horizon), a different operator from BP, so the photo is tied to another entity than the story's, and the caption carries no archive-photo line."
+  ],
+  "at": "2026-12-14T19:25:47+00:00"
+ }
+}

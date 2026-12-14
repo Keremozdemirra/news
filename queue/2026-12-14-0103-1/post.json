@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-14-0103-1",
+ "batch": "2026-12-14-0103",
+ "n": 1,
+ "created": "2026-12-14T01:03:23+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Official Portrait of Ursula von der Leyen (cropped) (2).jpg",
+   "credit": "Photo: Etienne Ansotte, © European Union, 2021, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Etienne Ansotte, © European Union, 2021",
+    "licence": "CC BY 4.0",
+    "file": "Official Portrait of Ursula von der Leyen (cropped) (2).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_Ursula_von_der_Leyen_%28cropped%29_%282%29.jpg",
+    "title": "Official Portrait of Ursula von der Leyen (cropped) (2)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Von der Leyen and Costa meet Xi Jinping on the sidelines of the G20 in Miami\n\nUrsula von der Leyen · Politics\n\nEuropean Commission President Ursula von der Leyen and European Council President António Costa met President Xi on 13 December. The European Commission dated its joint read-out of the meeting 14 December 2026 in Brussels.\n\nEarlier on BoardRead: On 10 Dec: Von der Leyen says she won't seek a third term at the European Commission.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-14-0103-1\n\n#leyen #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818"
+ ],
+ "headlines": [
+  "Von der Leyen and Costa meet Xi Jinping on the sidelines of the G20 in Miami"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "Official Portrait of Ursula von der Leyen (cropped) (2).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Official Portrait of Ursula von der Leyen (cropped) (2).jpg",
+ "score": 8.706,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Ursula von der Leyen",
+ "person_role": "German politician, European Commission President",
+ "image_query": "Berlaymont building",
+ "orgs": [
+  "European Commission",
+  "European Council"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "European Commission President Ursula von der Leyen and European Council President António Costa met President Xi on 13 December.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The European Commission dated its joint read-out of the meeting 14 December 2026 in Brussels.",
+ "supported": "f1264ac9a39f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-13T23:09:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-10-2304-2/",
+  "ref": "2026-12-10-2304-2",
+  "text": "On 10 Dec: Von der Leyen says she won't seek a third term at the European Commission."
+ },
+ "short": true,
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818"
+ ],
+ "credit": "Photo: Etienne Ansotte, © European Union, 2021, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Official Portrait of Ursula von der Leyen (cropped) (2).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Etienne Ansotte, © European Union, 2021",
+  "licence": "CC BY 4.0",
+  "file": "Official Portrait of Ursula von der Leyen (cropped) (2).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_Ursula_von_der_Leyen_%28cropped%29_%282%29.jpg",
+  "title": "Official Portrait of Ursula von der Leyen (cropped) (2)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T01:03:24+00:00",
+ "story": ""
+}

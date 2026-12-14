@@ -6,7 +6,8 @@ hidden; Google's sign-in page opens in the browser and sends its answer back to 
 127.0.0.1, on a free port). The refresh token, the client ID and the client secret are handed to `gh secret set` on
 stdin: nothing is printed, written to disk, or put on a command line.
 
-The permission asked for is youtube.upload alone: upload videos, nothing else (no reading, deleting or comments).
+The permissions asked for: youtube.upload (upload videos) and youtube.force-ssl (file each Short in its playlist).
+force-ssl is broad (it can edit and delete videos); the uploader uses it for playlists only.
 
     python3 scripts/youtube_token.py
 """
@@ -28,7 +29,9 @@ import webbrowser
 
 AUTH = "https://accounts.google.com/o/oauth2/v2/auth"
 TOKEN = "https://oauth2.googleapis.com/token"
-SCOPE = "https://www.googleapis.com/auth/youtube.upload"
+# upload, and force-ssl for the playlists the uploader files each Short in (owner, 12 Dec 2026: every upload field
+# filled by the uploader). force-ssl also covers comments; nothing here posts one
+SCOPE = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl"
 REPO = "Keremozdemirra/news"
 # python.org builds on macOS ship without CA certificates; the system bundle works everywhere here
 CTX = ssl.create_default_context(cafile="/etc/ssl/cert.pem" if os.path.exists("/etc/ssl/cert.pem") else None)
@@ -102,12 +105,12 @@ def main():
                        "redirect_uri": redirect, "grant_type": "authorization_code", "code_verifier": verifier})
     if not tok.get("refresh_token"):
         sys.exit("Google sent no refresh token; remove the app's access at myaccount.google.com/permissions and run again")
-    if set(tok.get("scope", "").split()) != {SCOPE}:
+    if set(tok.get("scope", "").split()) != set(SCOPE.split()):
         sys.exit(f"unexpected permissions granted: {tok.get('scope')!r}; nothing was stored")
     secret("YT_CLIENT_ID", client_id)
     secret("YT_CLIENT_SECRET", client_secret)
     secret("YT_REFRESH_TOKEN", tok["refresh_token"])
-    print("done: YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN are set on GitHub (upload permission only).")
+    print("done: YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN are set on GitHub (upload and playlist permission).")
     print('Uploads start when desk.json growth "shorts" is true.')
 
 

@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-14-0642-1",
+ "batch": "2026-12-14-0642",
+ "n": 1,
+ "created": "2026-12-14T06:43:14+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "footage",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Instagram, Facebook and WhatsApp go down for thousands of Meta users\n\nMeta · Tech\n\nInstagram, Facebook, Muse and WhatsApp were down for US users from around 11:36 p.m. ET on Sunday, Reuters reported. Australian users began reporting problems shortly before 3 p.m. AEST.\n\nReported by CNBC; CNA; Reuters; The Guardian.\nFull article and sources: boardread.news/s/2026-12-14-0642-1\n\nSend this on if you rely on Instagram or WhatsApp.\n\n#meta #instagram #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/world/meta-facebook-instagram-whatsapp-down-service-outage-6714266",
+  "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+  "https://www.techmeme.com/261214/p2#a261214p2",
+  "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+ ],
+ "headlines": [
+  "Instagram, Facebook and WhatsApp go down for thousands of Meta users"
+ ],
+ "cover": "Instagram, Facebook and WhatsApp down for thousands",
+ "share_for": "if you rely on Instagram or WhatsApp",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.614,
+ "figure": "",
+ "company": "Meta",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Meta headquarters",
+ "orgs": [
+  "Meta",
+  "Instagram",
+  "WhatsApp"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Meta",
+  "Instagram",
+  "WhatsApp"
+ ],
+ "dek": "Downdetector logged reports from users in the US and Australia, and WhatsApp could not send images.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Instagram, Facebook, Muse and WhatsApp were down for US users from around 11:36 p.m. ET on Sunday, Reuters reported. Australian users began reporting problems shortly before 3 p.m. AEST. Instagram profiles refreshed into what a new user would see.",
+ "supported": "8626f448699a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "CNA",
+  "Reuters",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-14T04:59:00+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-14T05:35:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-14T06:19:29+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-14T06:25:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 74,
+    "s": "11",
+    "quote": "… and WhatsApp have been down since around 11 …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261214/p2#a261214p2",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 77,
+    "s": "36",
+    "quote": "… 36pm ET …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261214/p2#a261214p2",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+  "https://www.channelnewsasia.com/world/meta-facebook-instagram-whatsapp-down-service-outage-6714266",
+  "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Meta",
+   "file": "Meta Platforms Inc. logo.svg",
+   "licence": "Public domain",
+   "creator": "Meta Platforms",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "name": "Instagram",
+   "file": "Instagram logo 2022.svg",
+   "licence": "Public domain",
+   "creator": "Instagram",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Instagram_logo_2022.svg",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "name": "WhatsApp",
+   "file": "WhatsApp Logo green.svg",
+   "licence": "Public domain",
+   "creator": "WhatsApp",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:WhatsApp_Logo_green.svg",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "video_held": [
+  "photo licence does not allow an edited video"
+ ],
+ "status": "web",
+ "published": "2026-12-14T06:43:14+00:00",
+ "story": ""
+}

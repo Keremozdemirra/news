@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-14-1336-1",
+ "batch": "2026-12-14-1336",
+ "n": 1,
+ "created": "2026-12-14T13:36:28+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU sanctions Iran Guards cyber unit over French supermarket fridge hacks\n\nThe EU names three commanders and says the Shahid Kaveh unit disrupted refrigeration at 700 French supermarkets. The EU imposed the sanctions on Monday.\n\nReported by South China Morning Post; Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-14-1336-1\n\nSend this on if you run supermarkets or industrial control systems.\n\n#cybersecurity #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/europe/article/3378043/eu-sanctions-iran-cyber-unit-over-france-fridge-sabotage"
+ ],
+ "links": [
+  "https://www.lemonde.fr/en/international/article/2026/12/14/eu-sanctions-iran-guards-over-fridge-hacks-in-france-and-other-countries_6803326_4.html",
+  "https://www.scmp.com/news/world/europe/article/3378043/eu-sanctions-iran-cyber-unit-over-france-fridge-sabotage"
+ ],
+ "headlines": [
+  "EU sanctions Iran Guards cyber unit over French supermarket fridge hacks"
+ ],
+ "cover": "EU sanctions Iran Guards unit over fridge hacks",
+ "share_for": "if you run supermarkets or industrial control systems",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.65,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "supermarket refrigerator",
+ "orgs": [
+  "Revolutionary Guards",
+  "Shahid Kaveh"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The EU names three commanders and says the Shahid Kaveh unit disrupted refrigeration at 700 French supermarkets.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The EU imposed the sanctions on Monday. In France, the EU says, the unit's activity included attacks on small hydroelectric installations.",
+ "supported": "576fff86d4f5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "Le Monde in English",
+   "2026-12-14T12:40:17+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-14T13:22:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 88,
+    "s": "700",
+    "quote": "… recent disruption of refrigeration systems at 700 supermarkets and attacks against small …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/europe/article/3378043/eu-sanctions-iran-cyber-unit-over-france-fridge-sabotage",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/world/europe/article/3378043/eu-sanctions-iran-cyber-unit-over-france-fridge-sabotage",
+  "https://www.lemonde.fr/en/international/article/2026/12/14/eu-sanctions-iran-guards-over-fridge-hacks-in-france-and-other-countries_6803326_4.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T13:36:28+00:00",
+ "story": ""
+}

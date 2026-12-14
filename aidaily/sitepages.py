@@ -283,7 +283,7 @@ def company_logo(out, slug, posts, name=""):
     return ""
 
 
-def company_page(name, slug, rows, logo, base="c"):
+def company_page(name, slug, rows, logo, base="c", credit=""):
     items = "".join(f'<li><time datetime="{S.iso(p["published"])}">{S.day_label(S.day_of(p["published"]))}</time>'
                     f'<a href="{S.href(p)}"><span class="h-m">{E(p["headlines"][0])}</span><span class="dek">{E(p.get("dek", ""))}</span>'
                     f'{S.meta(E(S.topic(p)), S.cover(p))}</a></li>' for p in rows)
@@ -294,7 +294,7 @@ def company_page(name, slug, rows, logo, base="c"):
     if logo:
         head = head.replace('<div class="pagehead">', f'<div class="pagehead"><img class="cologo" src="{logo}" alt="" height="56">', 1)
     return (head + f'<div class="prose wide"><ol class="timeline">{items}</ol>'
-            f'<p class="meta"><a href="{S.BASE}/{base}/{slug}/feed.xml">Follow {E(name)} by RSS</a></p></div>')
+            f'<p class="meta"><a href="{S.BASE}/{base}/{slug}/feed.xml">Follow {E(name)} by RSS</a></p>{credit}</div>')
 
 
 def hub_desc(name, rows):
@@ -438,12 +438,15 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
     # A company or person page is titled "<name> news", the words people search with, and carries its list as a CollectionPage
     # with an ItemList, as the topic and brief pages do. E039: a page per person in two or more articles; both kinds stay out of
     # the index until they hold MIN_HUB articles.
+    from . import pagecards
     for base, group, logo_of in (("c", cos, lambda slug, rows, name: company_logo(out, slug, rows, name)),
                                  ("p", ppl or {}, lambda *_: "")):
         for slug, (name, rows) in group.items():
             path = f"/{base}/{slug}/"
             desc = hub_desc(name, rows)
-            S.put(out, path, S.page(f"{name} news · BoardRead", company_page(name, slug, rows, logo_of(slug, rows, name), base=base),
+            logo = logo_of(slug, rows, name)
+            credit = pagecards.entity(out, base, slug, name, rows, logo) or ""
+            S.put(out, path, S.page(f"{name} news · BoardRead", company_page(name, slug, rows, logo, base=base, credit=credit),
                                     desc, path, feed=(f"boardread. {name}", f"{path}feed.xml"), noindex=len(rows) < S.MIN_HUB,
                                     ld=S.collection_ld(f"{name} news", desc, path, rows[:S.PER])))
             feed_for(out, rows, path, f"boardread. {name}", f"{S.SITE}{path}")

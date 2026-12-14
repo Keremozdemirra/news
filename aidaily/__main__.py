@@ -243,6 +243,11 @@ def main(argv=None):
     sh.add_argument("post", nargs="?", help="render: the queue id")
     sh.add_argument("out", nargs="?", help="render: the MP4 to write")
     sh.add_argument("--auto", action="store_true", help="render: the autoshort look (voiced, picture-led) as `run` builds it when narration is on; never uploads")
+    vd = sub.add_parser("videodesk", help="the video desk (read-only): scan the official videos of the last hours, ranked by news value")
+    vd.add_argument("stage", choices=["scan"])
+    vd.add_argument("--hours", type=int, default=24)
+    vd.add_argument("--top", type=int, default=15)
+    vd.add_argument("--out", default="", help="also write the report to this file")
     tr = sub.add_parser("trial", help="Instagram trial Reels (switch growth.trial_reels): stage due, build or send; render a sample locally")
     tr.add_argument("stage", choices=["due", "build", "send", "render"])
     tr.add_argument("post", nargs="?", help="render: the queue id")
@@ -517,7 +522,7 @@ def main(argv=None):
             return 0
     if args.cmd == "site":
         from . import site, status
-        out = site.build()
+        out = site.build(page_cards=True)
         try:
             status.write(out / "status")
         except Exception as e:  # noqa: BLE001  the news pages ship even if the status page cannot be made
@@ -550,6 +555,15 @@ def main(argv=None):
             if not r["passed"]:
                 print(f"  {r['id']} held: {'; '.join(r['problems'])[:200] or r['status']}")
         return 1 if report["errored"] else 0
+    if args.cmd == "videodesk":
+        from . import desk, videodesk
+        log = []
+        found = videodesk.scan(desk.now(), args.hours, log)
+        text = videodesk.report(found, log, args.hours, args.top)
+        print(text, end="")
+        if args.out:
+            Path(args.out).write_text(text)
+        return 0
     if args.cmd == "drift":
         from . import desk, drift
         rows = [p for p, _ in desk.posts()]

@@ -234,3 +234,20 @@ class WriterRejectionLog(Base):
         self.assertEqual(got[0], "copy rejected [thin]: Chip maker cuts jobs: report too thin (0 sentences)")
         self.assertEqual(got[1], "copy rejected [other]: Bank raises rates: something no check names | second reason")
         self.assertEqual(rejection_lines([]), [])
+class MirrorDelayLabel(unittest.TestCase):
+    def test_a_post_inside_its_mirror_delay_is_not_called_unpicked(self):
+        """12 Dec 2026: three platforms reported 'eligible, not picked' while each waited its delay after Instagram."""
+        from datetime import datetime, timezone
+        from unittest import mock
+        from aidaily import desk
+        t = datetime(2026, 12, 12, 22, 51, tzinfo=timezone.utc)
+        post = {"id": "2026-12-12-2233-1", "status": "published", "published": "2026-12-12T22:41:38+00:00", "score": 12.4,
+                "headlines": ["Trump signs stopgap bill"], "topic": "Politics", "platforms": {}}
+        with mock.patch.object(desk, "now", return_value=t), mock.patch.object(desk, "posts", return_value=[(post, None)]), \
+             mock.patch.object(desk, "social_allowed", return_value=True), mock.patch.object(desk, "_last_sent", return_value=None), \
+             mock.patch.object(desk, "platform_cooldown", return_value=None), mock.patch.object(desk, "platform_room", return_value=1), \
+             mock.patch.object(desk, "platform_skip", return_value=""), mock.patch.dict(desk.CONFIG["platforms"], {"bluesky": True}):
+            got = desk.nothing_sent_report(["bluesky"], {"bluesky": None})
+        self.assertEqual(got["bluesky"], {"waiting its delay after Instagram": 1})
+
+

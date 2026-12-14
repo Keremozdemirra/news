@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-14-0138-2",
+ "batch": "2026-12-14-0138",
+ "n": 2,
+ "created": "2026-12-14T01:39:17+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Nithya Raman, 2022.jpg",
+   "credit": "Photo: Nithya Raman, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Nithya Raman",
+    "licence": "Public domain",
+    "file": "Nithya Raman, 2022.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nithya_Raman%2C_2022.jpg",
+    "title": "Nithya Raman, 2022",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nithya Raman is sworn in as the 44th mayor of Los Angeles\n\nNithya Raman · Politics\n\nNithya Raman, a democratic socialist city councilor who beat incumbent Democrat Karen Bass, took the oath on Sunday. Her inaugural address touched on affordable housing and sidewalk repairs, and urged Angelenos to set aside cynicism.\n\nReported by The Guardian; Variety.\nFull article and sources: boardread.news/s/2026-12-14-0138-2\n\nSend this on if you live or work in Los Angeles.\n\n#nithyaraman #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in"
+ ],
+ "links": [
+  "https://variety.com/2026/politics/news/nithya-raman-los-angeles-cynicism-1236973623/",
+  "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in"
+ ],
+ "headlines": [
+  "Nithya Raman is sworn in as the 44th mayor of Los Angeles"
+ ],
+ "cover": "Nithya Raman sworn in as Los Angeles mayor",
+ "share_for": "if you live or work in Los Angeles",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Nithya Raman, 2022.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Nithya Raman, 2022.jpg",
+ "score": 8.126,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Nithya Raman",
+ "person_role": "American politician, Los Angeles mayor, former city councilor",
+ "image_query": "Los Angeles City Hall",
+ "orgs": [],
+ "venue": "Los Angeles City Hall",
+ "logo_names": [],
+ "dek": "Nithya Raman, a democratic socialist city councilor who beat incumbent Democrat Karen Bass, took the oath on Sunday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Raman's twin children administered the oath. Raman says her priorities are homelessness, housing costs and public safety. Her inaugural address touched on affordable housing and sidewalk repairs, and urged Angelenos to set aside cynicism.",
+ "supported": "b7d424a419c6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-14T00:40:02+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-14T01:20:35+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
+  "https://variety.com/2026/politics/news/nithya-raman-los-angeles-cynicism-1236973623/"
+ ],
+ "credit": "Photo: Nithya Raman, Public domain, via Wikimedia Commons",
+ "credit_file": "Nithya Raman, 2022.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Nithya Raman",
+  "licence": "Public domain",
+  "file": "Nithya Raman, 2022.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Nithya_Raman%2C_2022.jpg",
+  "title": "Nithya Raman, 2022",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T01:39:17+00:00",
+ "story": ""
+}

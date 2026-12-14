@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-14-0028-1",
+ "batch": "2026-12-14-0028",
+ "n": 1,
+ "created": "2026-12-14T00:28:58+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Democrats pick Philadelphia to host 2028 national convention\n\nThe Democratic National Committee announced the choice on Sunday, with the event set for Aug. 7-10, 2028, at Xfinity Mobile Arena. Philadelphia last held the Democratic convention in 2016.\n\nReported by The Guardian; Politico; Bloomberg; The New York Times.\nFull article and sources: boardread.news/s/2026-12-14-0028-1\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-13/democats-pick-philadelphia-to-host-2028-national-convention",
+  "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
+  "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114",
+  "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028"
+ ],
+ "headlines": [
+  "Democrats pick Philadelphia to host 2028 national convention"
+ ],
+ "cover": "Democrats pick Philadelphia for 2028 convention",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.558,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Xfinity Mobile Arena",
+ "orgs": [
+  "Democratic National Committee",
+  "Xfinity Mobile Arena"
+ ],
+ "venue": "Xfinity Mobile Arena",
+ "logo_names": [],
+ "dek": "The Democratic National Committee announced the choice on Sunday, with the event set for Aug. 7-10, 2028, at Xfinity Mobile Arena.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The party's presidential nominee will formally accept the nomination at the event. Philadelphia last held the Democratic convention in 2016. The city sits in Pennsylvania, a key battleground state.",
+ "supported": "ce2c23bb6ccd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Politico",
+  "Bloomberg",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "Politico",
+   "2026-12-13T22:38:31+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-13T22:56:12+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-13T23:21:12+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-13T23:55:24+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028",
+  "https://www.bloomberg.com/news/articles/2026-12-13/democats-pick-philadelphia-to-host-2028-national-convention",
+  "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
+  "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T00:28:58+00:00",
+ "story": ""
+}

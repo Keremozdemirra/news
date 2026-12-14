@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-12-2117-1",
+ "batch": "2026-12-12-2117",
+ "n": 1,
+ "created": "2026-12-12T21:17:21+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel Torok",
+    "licence": "Public domain",
+    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg",
+    "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "White House says Trump will sign Vietnam trade deal at G20\n\nDonald Trump · Economy\n\nThe signing is set for Monday at the G20 summit in Florida, where Trump is expected to meet China's Xi.\n\nEarlier on BoardRead: BoardRead's 16th report on Donald Trump in seven days. On 7 Dec: NYT says TikTok's $300 million settlement was used for Trump's D.C. projects.\n\nReported by CNBC; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-12-2117-1\n\nSend this on if you export to Vietnam or India.\n\n#donaldtrump #whitehouse #trade\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+  "https://www.straitstimes.com/asia/se-asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says"
+ ],
+ "headlines": [
+  "White House says Trump will sign Vietnam trade deal at G20"
+ ],
+ "cover": "White House says Trump to sign Vietnam trade deal",
+ "share_for": "if you export to Vietnam or India",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "score": 9.04,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American politician, US president",
+ "image_query": "",
+ "orgs": [
+  "White House"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The signing is set for Monday at the G20 summit in Florida, where Trump is expected to meet China's Xi.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "f3bd0cc19a66",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-12T18:13:33+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-12T20:28:14+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-07-0821-3/",
+  "ref": "2026-12-07-0821-3",
+  "text": "BoardRead's 16th report on Donald Trump in seven days. On 7 Dec: NYT says TikTok's $300 million settlement was used for Trump's D.C. projects."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+  "https://www.straitstimes.com/asia/se-asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says"
+ ],
+ "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+ "credit_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel Torok",
+  "licence": "Public domain",
+  "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg",
+  "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-12T21:17:21+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-13-1740-1",
+ "batch": "2026-12-13-1740",
+ "n": 1,
+ "created": "2026-12-13T17:40:53+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Gadi Eizenkot (2016).jpg",
+   "credit": "Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "U.S. Embassy Tel Aviv",
+    "licence": "CC BY 2.0",
+    "file": "Gadi Eizenkot (2016).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Gadi_Eizenkot_%282016%29.jpg",
+    "title": "Gadi Eizenkot (2016)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Eisenkot says cabinet will approve October 7 inquiry on Monday\n\nGadi Eisenkot · Politics\n\nIsraeli Prime Minister Gadi Eisenkot told Chief Justice Isaac Amit the cabinet would approve a state commission, his office said. Former Prime Minister Benjamin Netanyahu resisted such an inquiry despite public demand.\n\nEarlier on BoardRead: BoardRead's 7th report on Gadi Eisenkot in seven days. On 10 Dec: Eisenkot sworn in as Israel's prime minister after 58-50 Knesset vote.\n\nReported by South China Morning Post; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-13-1740-1\n\n#eisenkot #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/middle-east/article/3377914/israeli-pm-gadi-eisenkot-announces-inquiry-october-7-security-failures"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+  "https://www.scmp.com/news/world/middle-east/article/3377914/israeli-pm-gadi-eisenkot-announces-inquiry-october-7-security-failures"
+ ],
+ "headlines": [
+  "Eisenkot says cabinet will approve October 7 inquiry on Monday"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "Gadi Eizenkot (2016).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Gadi Eizenkot (2016).jpg",
+ "score": 8.435,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Gadi Eisenkot",
+ "person_role": "Israeli politician, prime minister, former military chief",
+ "image_query": "Supreme Court of Israel building",
+ "orgs": [
+  "Hamas"
+ ],
+ "venue": "Supreme Court of Israel",
+ "logo_names": [],
+ "dek": "Israeli Prime Minister Gadi Eisenkot told Chief Justice Isaac Amit the cabinet would approve a state commission, his office said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Eisenkot campaigned on delivering an independent inquiry. Former Prime Minister Benjamin Netanyahu resisted such an inquiry despite public demand.",
+ "supported": "69218165a4a4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-13T14:13:37+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-13T17:26:19+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-10-2304-1/",
+  "ref": "2026-12-10-2304-1",
+  "text": "BoardRead's 7th report on Gadi Eisenkot in seven days. On 10 Dec: Eisenkot sworn in as Israel's prime minister after 58-50 Knesset vote."
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/world/middle-east/article/3377914/israeli-pm-gadi-eisenkot-announces-inquiry-october-7-security-failures",
+  "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss"
+ ],
+ "credit": "Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Gadi Eizenkot (2016).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "U.S. Embassy Tel Aviv",
+  "licence": "CC BY 2.0",
+  "file": "Gadi Eizenkot (2016).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Gadi_Eizenkot_%282016%29.jpg",
+  "title": "Gadi Eizenkot (2016)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-13T17:40:54+00:00",
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "18124358150081903",
+   "url": "https://www.threads.com/@boardread/post/Dg5cSSlGPaW",
+   "at": "2026-12-13T17:44:23+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18140346130709064"
+   }
+  }
+ },
+ "metrics": {
+  "threads": {
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-14T06:00:52+00:00"
+  }
+ }
+}

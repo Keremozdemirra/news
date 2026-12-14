@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-14-1051-1",
+ "batch": "2026-12-14-1051",
+ "n": 1,
+ "created": "2026-12-14T10:51:17+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "GESTIONE SPORTIVA FERRARI (36309430764).jpg",
+   "credit": "Photo: nimame, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "nimame",
+    "licence": "CC BY 2.0",
+    "file": "GESTIONE SPORTIVA FERRARI (36309430764).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:GESTIONE_SPORTIVA_FERRARI_%2836309430764%29.jpg",
+    "title": "GESTIONE SPORTIVA FERRARI (36309430764)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Frederic Vasseur resigns as Ferrari team principal\n\nFerrari, Frederic Vasseur · Sport\n\nFrenchman Frederic Vasseur, 58, steps down as Ferrari team principal with immediate effect after a season of clashes between his two drivers. Vasseur, who had been team principal since the start of 2023, gave personal reasons for leaving in a statement.\n\nEarlier on BoardRead: On 3 Dec: Lewis Hamilton says he gave Ferrari a plan for racing Charles Leclerc.\n\nReported by BBC Sport; The Guardian.\nFull article and sources: boardread.news/s/2026-12-14-1051-1\n\n#ferrari #vasseur #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down"
+ ],
+ "headlines": [
+  "Frederic Vasseur resigns as Ferrari team principal"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "GESTIONE SPORTIVA FERRARI (36309430764).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "GESTIONE SPORTIVA FERRARI (36309430764).jpg",
+ "score": 8.08,
+ "figure": "",
+ "company": "Ferrari",
+ "ticker": null,
+ "person": "Frederic Vasseur",
+ "person_role": "French motorsport executive, Ferrari Formula 1 team principal",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Frenchman Frederic Vasseur, 58, steps down as Ferrari team principal with immediate effect after a season of clashes between his two drivers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Vasseur, who had been team principal since the start of 2023, gave personal reasons for leaving in a statement.",
+ "supported": "016314deb964",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-14T09:30:59+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-14T10:08:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-03-2006-1/",
+  "ref": "2026-12-03-2006-1",
+  "text": "On 3 Dec: Lewis Hamilton says he gave Ferrari a plan for racing Charles Leclerc."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 28,
+    "s": "58",
+    "quote": "In a statement the 58-year-old Frenchman …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down"
+ ],
+ "credit": "Photo: nimame, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "GESTIONE SPORTIVA FERRARI (36309430764).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "nimame",
+  "licence": "CC BY 2.0",
+  "file": "GESTIONE SPORTIVA FERRARI (36309430764).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:GESTIONE_SPORTIVA_FERRARI_%2836309430764%29.jpg",
+  "title": "GESTIONE SPORTIVA FERRARI (36309430764)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T10:51:17+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

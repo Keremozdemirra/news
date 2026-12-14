@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-14-whois-sofar",
+ "kind": "story",
+ "created": "2026-12-14T11:27:19+00:00",
+ "publish_after": "2026-12-14T11:27:19+00:00",
+ "status": "published",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Also today"
+ ],
+ "refs": [
+  "2026-12-14-1049-3",
+  "2026-12-14-0952-1",
+  "2026-12-14-1049-4",
+  "2026-12-14-0028-2"
+ ],
+ "qa": {
+  "key": "852938b3c2fffdd4d4883b25",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T12:07:30+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0153,
+  "attempts": 1,
+  "dry": false
+ },
+ "attempted": "2026-12-14T12:12:31+00:00",
+ "published": "2026-12-14T12:12:31+00:00",
+ "media_id": "18142675945731306",
+ "fb_story": {
+  "id": "1816292593009286",
+  "url": "https://www.facebook.com/1816292593009286",
+  "at": "2026-12-14T13:02:18+00:00"
+ }
+}

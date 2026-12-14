@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-13-1208-1",
+ "batch": "2026-12-13-1208",
+ "n": 1,
+ "created": "2026-12-13T12:08:52+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "AstraZeneca nears roughly $10 billion deal for Rhythm Pharmaceuticals\n\nAstraZeneca · Business\n\nTalks now involve a sweetened price over the $10 billion October offer, and the deal would add rare-disease drugs such as Imcivree to AstraZeneca's lineup. A newspaper report says Rhythm's products, among them the obesity drug Imcivree, would join AstraZeneca's rare-disease lineup if the deal goes through.\n\nReported by Mint; CNBC.\nFull article and sources: boardread.news/s/2026-12-13-1208-1\n\nSend this on if you hold Rhythm shares or follow obesity drugs.\n\n#astrazeneca #dealmaking #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/astrazeneca-nears-10-bn-rare-disease-biotecrhythm-deal-heres-what-report-says-about-takeover-offer-payment-term-11797157131296.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html",
+  "https://www.livemint.com/companies/news/astrazeneca-nears-10-bn-rare-disease-biotecrhythm-deal-heres-what-report-says-about-takeover-offer-payment-term-11797157131296.html"
+ ],
+ "headlines": [
+  "AstraZeneca nears roughly $10 billion deal for Rhythm Pharmaceuticals"
+ ],
+ "cover": "AstraZeneca nears roughly $10 billion Rhythm deal",
+ "share_for": "if you hold Rhythm shares or follow obesity drugs",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.486,
+ "figure": "",
+ "company": "AstraZeneca",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "AstraZeneca headquarters",
+ "orgs": [
+  "AstraZeneca",
+  "Rhythm Pharmaceuticals"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Talks now involve a sweetened price over the $10 billion October offer, and the deal would add rare-disease drugs such as Imcivree to AstraZeneca's lineup.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A newspaper report says Rhythm's products, among them the obesity drug Imcivree, would join AstraZeneca's rare-disease lineup if the deal goes through.",
+ "supported": "f0b4b1985c6b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-13T08:50:28+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-13T10:57:58+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 26,
+    "s": "$10 billion",
+    "quote": "AstraZeneca’s $10 billion bet on biotech firm Rhythm …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/astrazeneca-nears-10-bn-rare-disease-biotecrhythm-deal-heres-what-report-says-about-takeover-offer-payment-term-11797157131296.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 45,
+    "s": "$10 billion",
+    "quote": "AstraZeneca’s $10 billion bet on biotech firm Rhythm …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/astrazeneca-nears-10-bn-rare-disease-biotecrhythm-deal-heres-what-report-says-about-takeover-offer-payment-term-11797157131296.html",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "AstraZeneca nears roughly $10 billion deal for Rhythm Pharmaceuticals",
+  "figure": "$10 billion",
+  "rows": [
+   {
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/astrazeneca-nears-10-bn-rare-disease-biotecrhythm-deal-heres-what-report-says-about-takeover-offer-payment-term-11797157131296.html",
+    "span": "AstraZeneca is nearing a roughly $10 billion acquisition of Rhythm Pharmaceuticals",
+    "figure": "$10 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html",
+    "span": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion",
+    "figure": "$10 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/news/astrazeneca-nears-10-bn-rare-disease-biotecrhythm-deal-heres-what-report-says-about-takeover-offer-payment-term-11797157131296.html",
+  "https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-13T12:08:52+00:00",
+ "story": ""
+}

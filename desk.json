@@ -112,7 +112,8 @@
     },
     {
       "name": "YouTube",
-      "url": "https://www.youtube.com/@boardread"
+      "url": "https://www.youtube.com/@boardread",
+      "channel_id": "UCc4otElytGqmLbyfVMq_eTA"
     }
   ],
   "source_replies": [
@@ -263,6 +264,7 @@
     "europe_lane": false,
     "revisions": true,
     "telegram_quiz": true,
+    "short_crosspost": true,
     "telegram_quiz_hour": 13,
     "telegram_quiz_reveal_hour": 19,
     "so_what": true,
@@ -305,9 +307,11 @@
     "today_card": true,
     "shorts_voice": true,
     "shorts_voice_id": "",
-    "shorts_voice_per_day": 2,
+    "shorts_voice_per_day": 12, "shorts_voice_spend": true,
     "trial_reels": true,
-    "trial_reels_per_day": 8,
+    "trial_reels_per_day": 8, "trial_reels_start": 4,
+    "meta_ai_label": true,
+    "yt_feed_stats": true,
     "shorts_voice_model": "eleven_v4",
     "voiced_video": false,
     "threads_question": false,

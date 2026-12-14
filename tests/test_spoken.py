@@ -99,5 +99,65 @@ class NearMiss(unittest.TestCase):
             self.assertTrue(spoken.write(post, ask=lambda p: '{"script": "A script.", "facts": []}')[1])
 
 
+
+class SpokenNews(unittest.TestCase):
+    """11 Dec 2026 audit of the last ten Shorts: reporters' notes read aloud, newsrooms hung on sentence ends, a broken
+    sentence and a percentage of the wrong group, all passed by the gate."""
+    PUB = ("AI attacks hit at least 17 states' unemployment systems, US official says. An official in an affected state said "
+           "the US Department of Labor was told of the attacks at a meeting with states Wednesday. The official was not "
+           "authorized to speak publicly. Associated Press CNA")
+
+    def test_a_reporters_note_fails(self):
+        for note in ("That official wasn't authorized to speak publicly.", "A US official gave that count.",
+                     "The bank declined to comment.", "He spoke on condition of anonymity."):
+            self.assertTrue(spoken.REPORTING.search(note), note)
+        self.assertFalse(spoken.REPORTING.search("The official said the attacks began on December fourth."))
+
+    def test_a_newsroom_on_the_end_of_a_sentence_fails_a_person_does_not(self):
+        script = ("AI-enabled attacks have hit unemployment systems in at least seventeen states. The Labor Department heard "
+                  "about them at a meeting with states on Wednesday, CNA reports. An official in one affected state described "
+                  "that meeting, and the attacks are still being looked at by the states.")
+        probs = spoken.gate(script, ["at a meeting with states Wednesday"], self.PUB, outlets=["CNA", "Associated Press"])
+        self.assertTrue(any("newsroom hung" in p for p in probs), probs)
+        probs = spoken.gate(script.replace(", CNA reports.", ", the official said."), ["at a meeting with states Wednesday"],
+                            self.PUB, outlets=["CNA", "Associated Press"])
+        self.assertFalse(any("newsroom hung" in p for p in probs), probs)
+
+    def test_the_read_back_turns_listed_sentences_into_findings(self):
+        found = spoken.read_back("x", "y", lambda p: '{"bad": [{"sentence": "Thirty-three percent of them oppose it.", '
+                                                     '"why": "a share of the supporters, not of those polled"}]}')
+        self.assertEqual(len(found), 1)
+        self.assertIn("share of the supporters", found[0])
+        self.assertEqual(spoken.read_back("x", "y", lambda p: '{"bad": []}'), [])
+        self.assertEqual(spoken.read_back("x", "y", lambda p: "no json"), [])  # off format: a second pair of eyes, not a stop
+
+    def test_a_read_back_finding_sends_the_draft_back(self):
+        replies = iter(['{"script": "%s", "facts": ["%s"]}' % (GOOD.replace(", Le Monde in English reports.", "."), FACTS[0]),
+                        '{"bad": [{"sentence": "x", "why": "broken"}]}',
+                        '{"script": "%s", "facts": ["%s"]}' % (GOOD.replace(", Le Monde in English reports.", "."), FACTS[0]),
+                        '{"bad": []}'])
+        prompts = []
+
+        def ask(p):
+            prompts.append(p)
+            return next(replies)
+        script, probs = spoken.write({"headlines": ["France enters recession after GDP falls 0.2% in third quarter"],
+                                      "dek": PUB, "body": "", "sources": ["Le Monde in English"]}, ask=ask)
+        self.assertEqual(probs, [])
+        self.assertEqual(len(prompts), 4)
+        self.assertIn("read back: broken", prompts[2])
+
+
+class FirstLine(unittest.TestCase):
+    def test_the_first_sentence_may_not_restate_the_headline_on_screen(self):
+        """12 Dec 2026, JQrErfKcp5I: the first spoken line repeated the headline the viewer was reading."""
+        from aidaily import spoken
+        h = "Modi arrives in Toronto to seek trade deal with Canada"
+        said = lambda first: [p for p in spoken.gate(first + " The rest follows here.", ["x"], first, headline=h) if "restates the headline" in p]
+        self.assertTrue(said("Modi arrived in Toronto seeking a trade deal with Canada."))
+        self.assertFalse(said("Indian Prime Minister Narendra Modi landed in Toronto on Friday."))
+        self.assertFalse([p for p in spoken.gate("Modi arrived in Toronto seeking a trade deal with Canada.", ["x"], "x") if "restates the headline" in p])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-14-0138-1",
+ "batch": "2026-12-14-0138",
+ "n": 1,
+ "created": "2026-12-14T01:39:06+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Canada's Paul Martin, who ended the federal deficit, dies at 88\n\nPaul Martin · Politics\n\nMartin helped found the G20 and, as prime minister from 2003, saw same-sex marriage legalized nationwide in 2005; his sons announced his death. The son of a prominent politician, Martin worked to raise living standards of Indigenous people.\n\nReported by Al Jazeera; South China Morning Post; The New York Times.\nFull article and sources: boardread.news/s/2026-12-14-0138-1\n\n#paulmartin #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
+  "https://www.scmp.com/news/world/united-states-canada/article/3377921/former-canadian-prime-minister-paul-martin-dies-88"
+ ],
+ "headlines": [
+  "Canada's Paul Martin, who ended the federal deficit, dies at 88"
+ ],
+ "cover": "Canada's Paul Martin dies at 88",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Paul Martin in 2011 crop (headshot).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Paul Martin in 2011 crop (headshot).jpg",
+ "score": 8.975,
+ "figure": "88",
+ "company": "",
+ "ticker": null,
+ "person": "Paul Martin",
+ "person_role": "Canadian politician, former prime minister of Canada",
+ "image_query": "Parliament Hill Ottawa",
+ "orgs": [
+  "Group of 20"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Martin helped found the G20 and, as prime minister from 2003, saw same-sex marriage legalized nationwide in 2005; his sons announced his death.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The son of a prominent politician, Martin worked to raise living standards of Indigenous people.",
+ "supported": "ae15c17a2951",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "South China Morning Post",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-13T22:28:21+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-14T00:39:37+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-14T01:27:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 61,
+    "s": "88",
+    "quote": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+    "primary": null,
+    "n": 3
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
+  "https://www.scmp.com/news/world/united-states-canada/article/3377921/former-canadian-prime-minister-paul-martin-dies-88"
+ ],
+ "credit": "Photo: Andrew Rusk, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Paul Martin in 2011 crop (headshot).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Andrew Rusk",
+  "licence": "CC BY 2.0",
+  "file": "Paul Martin in 2011 crop (headshot).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Paul_Martin_in_2011_crop_%28headshot%29.jpg",
+  "title": "Paul Martin in 2011 crop (headshot)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T01:39:06+00:00",
+ "story": ""
+}

@@ -184,6 +184,38 @@ class RewriteThin(unittest.TestCase):
         s, got = self.run_rewrite({"dek": "", "report": ""})
         self.assertEqual((got, s["dek"]), ([], ""))
 
+    def test_a_refused_draft_is_asked_for_again_with_the_reason(self):
+        """11-12 Dec 2026: one call rewrote 9 of 15 thin strong stories; the rest went to the site with an empty body."""
+        s, prompts = self.story(), []
+        drafts = [{"dek": "The pendant ships in spring and sold 40,000 units.", "report": ""},
+                  {"dek": "The pendant ships in spring and records voice notes.",
+                   "report": "The clip-on device is priced at $299 and wears on clothing."}]
+
+        def ask(prompt):
+            prompts.append(prompt)
+            return [dict(drafts[len(prompts) - 1], id=0)]
+        self.assertEqual(desk.rewrite_thin([s], ask=ask), ["https://x/1"])
+        self.assertEqual(len(prompts), 2)
+        self.assertIn("refused", prompts[1])
+        self.assertIn("$299", s["linkedin_post"])
+
+    def test_a_short_dek_with_no_report_is_tried_again_and_kept_only_as_a_fallback(self):
+        s, prompts = self.story(), []
+
+        def ask(prompt):
+            prompts.append(prompt)
+            return [{"id": 0, "dek": "The pendant records voice notes.", "report": ""}]
+        self.assertEqual(desk.rewrite_thin([s], ask=ask), [])
+        self.assertEqual(len(prompts), copy.REWRITE_TRIES)
+        self.assertEqual(s["dek"], "The pendant records voice notes.")
+
+    def test_a_story_over_the_rewrite_floor_is_sent_back_though_not_strong(self):
+        """11-12 Dec 2026: 38 thin stories dropped in 20 hours, only strong ones were ever rewritten."""
+        mid = dict(self.story(), score=desk.REWRITE_FLOOR + 0.2, outlets=["The Verge"], newsrooms=["The Verge"])
+        calls = []
+        desk.rewrite_thin([mid], ask=lambda p: calls.append(p) or [])
+        self.assertTrue(calls)
+
     def test_a_weak_story_is_not_sent_back_and_a_failed_call_is_quiet(self):
         weak = dict(self.story(), score=6.0, outlets=["The Verge"], newsrooms=["The Verge"])
         self.assertEqual(desk.rewrite_thin([weak], ask=lambda p: 1 / 0), [])

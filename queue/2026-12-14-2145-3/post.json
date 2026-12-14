@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-14-2145-3",
+ "batch": "2026-12-14-2145",
+ "n": 3,
+ "created": "2026-12-14T21:46:20+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic lets Claude build custom widgets for iOS and Android home screens\n\nAnthropic (NASDAQ: ANT) · AI\n\nAnthropic says users on Pro, Max and Ultra plans can ask Claude for custom widgets, now in beta. Engadget says how useful the beta is may vary with the usage limits of a user's plan.\n\nEarlier on BoardRead: BoardRead's 8th report on Anthropic in seven days. On 9 Dec: Anthropic bars Claude from encryption-cracking research.\n\nReported by Engadget; Claude.\nFull article and sources: boardread.news/s/2026-12-14-2145-3\n\nSend this on if you pay for a Claude plan.\n\n#anthropic #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/"
+ ],
+ "links": [
+  "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+  "https://www.techmeme.com/261214/p38#a261214p38"
+ ],
+ "headlines": [
+  "Anthropic lets Claude build custom widgets for iOS and Android home screens"
+ ],
+ "cover": "Anthropic lets Claude build custom home screen widgets",
+ "share_for": "if you pay for a Claude plan",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.422,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "iPhone",
+ "orgs": [
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "Anthropic says users on Pro, Max and Ultra plans can ask Claude for custom widgets, now in beta.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Engadget says how useful the beta is may vary with the usage limits of a user's plan.",
+ "supported": "04cd215dcab3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "Claude"
+ ],
+ "coverage": [
+  [
+   "Claude",
+   "2026-12-14T18:10:00+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-14T21:21:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-09-0531-1/",
+  "ref": "2026-12-09-0531-1",
+  "text": "BoardRead's 8th report on Anthropic in seven days. On 9 Dec: Anthropic bars Claude from encryption-cracking research."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-14T21:46:20+00:00",
+ "story": ""
+}

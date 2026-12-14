@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-14-1526-5",
+ "batch": "2026-12-14-1526",
+ "n": 5,
+ "created": "2026-12-14T15:27:56+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Rob Jetten D66 (cropped).jpg",
+   "credit": "Photo: Martijn Beekman, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Martijn Beekman",
+    "licence": "CC BY 4.0",
+    "file": "Rob Jetten D66 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Rob_Jetten_D66_%28cropped%29.jpg",
+    "title": "Rob Jetten D66 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Dutch leader Jetten to lobby Trump to block chip export control bill\n\nRob Jetten · Politics\n\nThe bill targets China's access to advanced chipmaking technology, but it could hurt European suppliers such as ASML. European chip suppliers, including Dutch company ASML, could face major problems under the legislation.\n\nReported by Politico Europe.\nFull article and sources: boardread.news/s/2026-12-14-1526-5\n\nSend this on if you supply chipmaking equipment in Europe.\n\n#robjetten #semiconductors #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.politico.eu/article/dutch-pm-to-ask-trump-for-help-blocking-the-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "links": [
+  "https://www.politico.eu/article/dutch-pm-to-ask-trump-for-help-blocking-the-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "Dutch leader Jetten to lobby Trump to block chip export control bill"
+ ],
+ "cover": "Jetten to lobby Trump to block chip export bill",
+ "share_for": "if you supply chipmaking equipment in Europe",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Rob Jetten D66 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Rob Jetten D66 (cropped).jpg",
+ "score": 8.479,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Rob Jetten",
+ "person_role": "Dutch politician, prime minister of the Netherlands",
+ "image_query": "ASML lithography machine",
+ "orgs": [
+  "ASML"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The bill targets China's access to advanced chipmaking technology, but it could hurt European suppliers such as ASML.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "European chip suppliers, including Dutch company ASML, could face major problems under the legislation.",
+ "supported": "3c6cab374acc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Politico Europe"
+ ],
+ "coverage": [
+  [
+   "Politico Europe",
+   "2026-12-14T15:14:31+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.politico.eu/article/dutch-pm-to-ask-trump-for-help-blocking-the-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "Photo: Martijn Beekman, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Rob Jetten D66 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Martijn Beekman",
+  "licence": "CC BY 4.0",
+  "file": "Rob Jetten D66 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Rob_Jetten_D66_%28cropped%29.jpg",
+  "title": "Rob Jetten D66 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T15:27:56+00:00",
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "18121426694274024",
+   "url": "https://www.threads.com/@boardread/post/Dg72kZglkNy",
+   "at": "2026-12-14T16:12:34+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "17924714994530854"
+   }
+  }
+ }
+}

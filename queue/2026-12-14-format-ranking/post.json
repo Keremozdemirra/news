@@ -1,0 +1,64 @@
+{
+ "id": "2026-12-14-format-ranking",
+ "kind": "data",
+ "format": "ranking",
+ "batch": "2026-12-14-format-ranking",
+ "n": 1,
+ "created": "2026-12-14T14:05:50+00:00",
+ "tier": "instagram",
+ "status": "published",
+ "publish_after": "2026-12-14T14:05:50+00:00",
+ "cards": [
+  "cover.jpg",
+  "list.jpg"
+ ],
+ "caption": "The most valuable private AI companies, by their latest priced round\n\n1. OpenAI: $1.25T (reported), first $11B of a new round\n2. Databricks: $190B, $5B round, led by Coatue\n3. Cognition: $48B, $2B Series E\n4. Sierra: $30B, $1.75B Series F\n5. Mistral AI: €21B+, €3B Series D, in euros\n\nSource: Reuters; Databricks; Cognition; Sierra; TechCrunch. Dates and links:\nOpenAI: Reuters, 2026-11-06, https://money.usnews.com/investing/news/articles/2026-11-06/openai-secures-11-billion-funding-at-1-25-trillion-valuation-bloomberg-news-reports\nDatabricks: Databricks, 2026-08-13, https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales\nCognition: Cognition, 2026-09-08, https://cognition.com/blog/series-e\nSierra: Sierra, 2026-11-23, https://sierra.ai/blog/series-f-30b\nMistral AI: TechCrunch, 2026-09-08, https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/\n\nA valuation is the price set in the latest funding round. Reported figures come from press reports the company has not confirmed. Euro figures are not converted.\n\nPhoto: Aaron Parecki, CC BY 2.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nWritten by AI from named sources.\n\nWritten by AI from named newsrooms.",
+ "urls": [],
+ "headlines": [
+  "The most valuable private AI companies, by their latest priced round"
+ ],
+ "topic": "Ranking",
+ "story": "",
+ "alts": [
+  "The most valuable private AI companies, by their latest priced round. Number one: OpenAI, $1.25T.",
+  "1. OpenAI $1.25T; 2. Databricks $190B; 3. Cognition $48B; 4. Sierra $30B; 5. Mistral AI €21B+."
+ ],
+ "format_sources": [
+  {
+   "publisher": "Reuters",
+   "title": "OpenAI gets $11 billion funding at $1.25 trillion valuation, source says",
+   "date": "2026-11-06",
+   "url": "https://money.usnews.com/investing/news/articles/2026-11-06/openai-secures-11-billion-funding-at-1-25-trillion-valuation-bloomberg-news-reports"
+  },
+  {
+   "publisher": "Databricks",
+   "title": "Databricks grows >80% YoY, surpasses $7B revenue run-rate",
+   "date": "2026-08-13",
+   "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales"
+  },
+  {
+   "publisher": "Cognition",
+   "title": "Do it all with Devin: Announcing our Series E",
+   "date": "2026-09-08",
+   "url": "https://cognition.com/blog/series-e"
+  },
+  {
+   "publisher": "Sierra",
+   "title": "Building the digital front door (Series F)",
+   "date": "2026-11-23",
+   "url": "https://sierra.ai/blog/series-f-30b"
+  },
+  {
+   "publisher": "TechCrunch",
+   "title": "Mistral raises €3B as sovereign AI becomes big business",
+   "date": "2026-09-08",
+   "url": "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/"
+  }
+ ],
+ "refs": [],
+ "issue": 95,
+ "attempted": "2026-12-14T14:07:28+00:00",
+ "published": "2026-12-14T14:08:19+00:00",
+ "media_id": "17935185600431130",
+ "permalink": "https://www.instagram.com/p/Dg7oadBIJCo/"
+}

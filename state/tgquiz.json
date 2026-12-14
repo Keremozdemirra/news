@@ -1,8 +1,8 @@
 {
- "date": "2026-12-11",
- "attempted": "2026-12-11T13:32:23+00:00",
+ "date": "2026-12-14",
+ "attempted": "2026-12-14T20:12:47+00:00",
  "pair": [
-  "2026-12-11-1318-1"
+  "2026-12-14-1049-4"
  ],
  "history": [
   {
@@ -46,13 +46,25 @@
    "pair": [
     "2026-12-11-1318-1"
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "pair": [
+    "2026-12-11-1956-2"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "pair": [
+    "2026-12-14-1049-4"
+   ]
   }
  ],
- "reveal": "<b>Answer: Tesla</b>\nSurvey: 52% of Europeans back Tesla&#x27;s self-driving software, 33% oppose (<a href=\"https://boardread.news/s/2026-12-11-1318-1/\">source</a>)\n\nPlay today's games: <a href=\"https://boardread.news/play/\">https://boardread.news/play/</a>",
- "id": "199",
- "url": "https://t.me/boardread/199",
- "at": "2026-12-11T13:32:23+00:00",
- "reveal_attempted": "2026-12-11T19:02:21+00:00",
+ "reveal": "<b>Answer: $500</b>\nStartups pay doctors $500 an hour to build AI clones of themselves (<a href=\"https://boardread.news/s/2026-12-14-1049-4/\">source</a>)\n\nPlay today's games: <a href=\"https://boardread.news/play/\">https://boardread.news/play/</a>",
+ "id": "233",
+ "url": "https://t.me/boardread/233",
+ "at": "2026-12-14T20:12:48+00:00",
+ "reveal_attempted": "2026-12-14T20:23:28+00:00",
  "votes": {
   "total": 0,
   "options": [
@@ -62,6 +74,6 @@
    0
   ]
  },
- "revealed": "204",
- "revealed_at": "2026-12-11T19:02:21+00:00"
+ "revealed": "234",
+ "revealed_at": "2026-12-14T20:23:29+00:00"
 }

@@ -278,6 +278,17 @@ class Readers(unittest.TestCase):
         with self.assertRaises(L.Gone):
             L.read_bluesky(self.post, {"id": slot}, net)
 
+    def test_a_bluesky_share_image_is_not_judged_against_the_card(self):
+        """2026-12-11-0455-1: the 1200x630 share image of an image post was compared with the 4:5 card and the good copy deleted."""
+        base = "https://public.api.bsky.app/xrpc/app.bsky.feed.getPosts?uris="
+        for ratio, want in (({"width": 1200, "height": 630}, ("link", ())), ({"width": 1080, "height": 1350}, ("feed", tuple(self.post.get("cards") or ())))):
+            got = json.loads(json.dumps(fx("bluesky_images.json")))
+            got["posts"][0]["embed"]["images"][0]["aspectRatio"] = ratio
+            slot = got["posts"][0]["uri"]
+            net = L.Net(opener({**{k: v for k, v in self.net.opener.__closure__[1].cell_contents.items()}, base + __import__("urllib.parse", fromlist=["x"]).quote(slot, safe=""): json.dumps(got)}))
+            a = L.read_bluesky(self.post, {"id": slot}, net)[0]
+            self.assertEqual((a.fmt, a.ref_names), want)
+
     def test_telegram_photo_missing_post_and_text_only(self):
         self.assertEqual(L.read_telegram(self.post, {"url": "https://t.me/boardread/144"}, self.net)[0].label, "telegram photo")
         with self.assertRaises(L.Gone):
@@ -496,12 +507,31 @@ class Wiring(unittest.TestCase):
         y = (Path(__file__).parent.parent / ".github" / "workflows" / "liveverify.yml").read_text()
         self.assertIn("python3 -m aidaily live-verify", y)
         self.assertNotIn("YT_", y)
-        self.assertIn("group: desk", y)
+        # its own group (12 Dec 2026): in "desk" the five-minute runs replaced its pending run and it ran about twice a day
+        self.assertIn("group: liveverify", y)
+        self.assertNotRegex(y, r"(?m)^  group: desk$")
 
     def test_the_switch_and_the_hold_are_configured(self):
         self.assertTrue(desk.growth("live_verify"))
         self.assertEqual(L.cfg()["report_hours"], 24)
         self.assertFalse(L.cfg()["youtube_delete"])
+
+
+class SettleFailed(unittest.TestCase):
+    def test_a_failed_delete_that_went_through_later_is_closed(self):
+        """11 Dec 2026: 2026-12-11-0455-1 stayed on the health page a day and a half after Bluesky dropped the record."""
+        from datetime import datetime, timezone
+        from aidaily import liveverify as LV
+        st = {"open": {"P1|bluesky": {"post": "P1", "platform": "bluesky", "state": "failed",
+                                      "action": "delete confirmed but the copy is still readable: AppView still lists it"},
+                       "P2|bluesky": {"post": "P2", "platform": "bluesky", "state": "failed",
+                                      "action": "delete confirmed but the copy is still readable: AppView still lists it"}}}
+        rows = [({"id": "P1", "platforms": {"bluesky": {"id": "at://a/1"}}}, None),
+                ({"id": "P2", "platforms": {"bluesky": {"id": "at://a/2"}}}, None)]
+        LV.settle_failed(st, datetime(2026, 12, 12, tzinfo=timezone.utc), rows,
+                         gone=lambda name, pid, url: ("gone", "AppView lists no post") if pid.endswith("1") else ("up", "listed"))
+        self.assertEqual(list(st["open"]), ["P2|bluesky"])
+        self.assertEqual(st["actions"][0]["delete"], "settled")
 
 
 if __name__ == "__main__":

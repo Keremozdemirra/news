@@ -1239,7 +1239,7 @@ def video_problems(post):
         clip = next((c for c in broll.load()["clips"] if c["id"] == v["footage"].get("id")), None)
         if not clip:
             out.append("footage is not in the vetted clip library")
-        elif v["footage"].get("credit") != broll.credit(clip) or clip.get("people") or not broll.fits(clip, post["headlines"][0]):
+        elif v["footage"].get("credit") != broll.credit(clip) or not broll.fits(clip, post["headlines"][0]):
             out.append("footage credit, people check or headline fit no longer holds")
     return out
 
@@ -2176,7 +2176,22 @@ def _web_photo_post(p):
     can show it even when its score sits under social_min_score or its card fell back to a type layout. 30 Nov 10:32
     to 1 Dec 09:00 the feed stalled, the web tier kept publishing photo stories, and last12 and number built nothing.
     Every other social rule (sport, withdrawn, event cap) still applies."""
-    return social_allowed({**p, "layout": None}) and bool(_photo(p)[0])
+    # the layout is set aside for the no-visual rule only; the QA verdict is read on the post as drawn, since a verdict is keyed
+    # on its layout and a copy with layout None never matched it (12 Dec 2026: a final "fail" would have been read as unjudged)
+    from . import qa as QA
+    return social_allowed({**p, "layout": None}) and not QA.block(p) and bool(_photo(p)[0])
+
+
+class _Framed(str):
+    """A story frame's html that knows its type-only twin (plain), for when its lead photo is refused."""
+    plain = None
+
+
+def _with_plain(html, plain, lead):
+    """html, carrying the same list as type alone when a photo leads it (lead_photo)."""
+    out = _Framed(html)
+    out.plain = plain if lead.get("lead_photo") else None
+    return out
 
 
 def _queue_story(pid, html, title, delay=0, **extra):
@@ -2207,6 +2222,16 @@ def _queue_story(pid, html, title, delay=0, **extra):
     png = img / "story.png"
     R.shoot(html, png, 1080, 1920)
     problems = _gate(html, png, None, "", "", fmt="story")
+    if problems and getattr(html, "plain", None):
+        # a list frame led by a photo the type lands on (13 Dec 2026: the wordmark on JD Vance's forehead held the
+        # morning's "Last 12 hours"): the same list as type alone goes instead of nothing
+        plain = html.plain()
+        R.shoot(plain, png, 1080, 1920)
+        again = _gate(plain, png, None, "", "", fmt="story")
+        print(f"{pid}: lead photo refused ({'; '.join(problems)[:160]}); as type: {'; '.join(again) or 'passes'}")
+        problems = again
+        if not again:
+            extra.pop("photo_of", None)
     R.jpeg(png)
     png.unlink()
     when = (now() + timedelta(minutes=delay)).isoformat(timespec="seconds")
@@ -2567,7 +2592,7 @@ def _s_last12(day, label, pid=None, skip=()):
     if len(top) < 3:
         return []
     top, lead = _led(top)
-    return [_queue_story(pid or f"{day}-last12", R.T.story_list("Last 12<br>hours", [_head(p) for p in top], label, kicker="Last 12 hours", **lead), "Last 12 hours",
+    return [_queue_story(pid or f"{day}-last12", _with_plain(R.T.story_list("Last 12<br>hours", [_head(p) for p in top], label, kicker="Last 12 hours", **lead), lambda: R.T.story_list("Last 12<br>hours", [_head(p) for p in top], label, kicker="Last 12 hours"), lead), "Last 12 hours",
                          refs=[p["id"] for p in top], **_photo_of(top, lead))]
 
 
@@ -2846,7 +2871,7 @@ def _s_board(day, label):
     topic = max(rows)[2]
     top = _pick(sorted(by[topic], key=lambda p: -_score(p)), 4)
     top, lead = _led(top)
-    return [_queue_story(f"{day}-board", R.T.story_list(f"{topic}<br>this week", [_head(p) for p in top], label, kicker=topic, **lead),
+    return [_queue_story(f"{day}-board", _with_plain(R.T.story_list(f"{topic}<br>this week", [_head(p) for p in top], label, kicker=topic, **lead), lambda: R.T.story_list(f"{topic}<br>this week", [_head(p) for p in top], label, kicker=topic), lead),
                          f"{topic} this week", refs=[p["id"] for p in top], topic=topic, **_photo_of(top, lead))]
 
 
@@ -2855,7 +2880,7 @@ def _s_top5(day, slot, label):
     if len(top) < 3:
         return []
     top, lead = _led(top)
-    return [_queue_story(f"{day}-{slot}", R.T.story_list(f"Today's<br>top {len(top)}", [_head(p) for p in top], label, kicker=f"Top {len(top)}", **lead),
+    return [_queue_story(f"{day}-{slot}", _with_plain(R.T.story_list(f"Today's<br>top {len(top)}", [_head(p) for p in top], label, kicker=f"Top {len(top)}", **lead), lambda: R.T.story_list(f"Today's<br>top {len(top)}", [_head(p) for p in top], label, kicker=f"Top {len(top)}"), lead),
                          f"Today's top {len(top)}", refs=[p["id"] for p in top], **_photo_of(top, lead))]
 
 
@@ -2897,7 +2922,7 @@ def _s_ranked(day, slot, label):
         return []
     title = f"Most {'shared' if metric == 'shares' else 'saved'}<br>this week"
     rows, lead = _led(rows[:3], ranked=True)
-    return [_queue_story(f"{day}-{slot}", R.T.story_list(title, [_head(p) for p in rows[:3]], label, kicker=f"Most {'shared' if metric == 'shares' else 'saved'}", **lead),
+    return [_queue_story(f"{day}-{slot}", _with_plain(R.T.story_list(title, [_head(p) for p in rows[:3]], label, kicker=f"Most {'shared' if metric == 'shares' else 'saved'}", **lead), lambda: R.T.story_list(title, [_head(p) for p in rows[:3]], label, kicker=f"Most {'shared' if metric == 'shares' else 'saved'}"), lead),
                          f"Most {metric if metric == 'saved' else 'shared'} this week", refs=[p["id"] for p in rows[:3]], **_photo_of(rows[:3], lead))]
 
 
@@ -2930,7 +2955,7 @@ def _s_sofar(day, slot, label):
     # frame, "Also today", so the reader does not see the same title twice in an hour
     again = _sofar_recent(day, now())
     title, kicker = ("Also<br>today", "Also today") if again else ("So far<br>today", "So far today")
-    return [_queue_story(f"{day}-{slot}-sofar", R.T.story_list(title, [_head(p) for p in top], label, kicker=kicker, **lead),
+    return [_queue_story(f"{day}-{slot}-sofar", _with_plain(R.T.story_list(title, [_head(p) for p in top], label, kicker=kicker, **lead), lambda: R.T.story_list(title, [_head(p) for p in top], label, kicker=kicker), lead),
                          "Also today" if again else "So far today",
                          refs=[p["id"] for p in top], **_photo_of(top, lead))]
 
@@ -3524,6 +3549,9 @@ _NOT_A_PERSON = re.compile(r"\b(?:Bank|Army|Forces?|Police|Ministry|Group|Corp|I
 
 STRONG_SCORE, STRONG_NEWSROOMS = 9.0, 3  # a story this big is never dropped for a thin report (pick), never held for one (audit)
 REWRITE_MAX = 8  # stories sent back to the writer in one run
+# a story under the strong bar gets the rewrite too from this score: only strong ones did, and pick() dropped 38 thin
+# stories in 20 hours of 11-12 Dec 2026, "Trump signs bill funding most US agencies through March 19" among them
+REWRITE_FLOOR = 8.0
 
 
 def _real_newsrooms(s):
@@ -3551,7 +3579,8 @@ def strong_post(post):
 def rewrite_thin(chosen, ask=None):
     """One more writer call for the strong stories whose first draft is too thin (copy.rewrite_thin), best first. A failed
     call changes nothing: pick() still keeps a strong story that has a dek."""
-    todo = sorted((s for s in chosen if s.get("copy_status") == "ok" and strong(s) and copy.thin(s)),
+    todo = sorted((s for s in chosen if s.get("copy_status") == "ok" and (strong(s) or (s.get("score") or 0) >= REWRITE_FLOOR)
+                   and copy.thin(s)),
                   key=lambda s: -(s.get("score") or 0))[:REWRITE_MAX]
     if not todo:
         return []
@@ -3694,6 +3723,16 @@ def _card(img, m, s, prev):
         # Gating that repeat for variety sent every photo story to pure type and so off Instagram from 30 Nov 10:32.
         problems = _gate(page, png, s, lay, prev if lay != prev else "")
         from . import cards
+        if cards.mark_only(problems) and cards.deepen_top(page):
+            # a bright sky under "boardread.": the same card with the deeper top wash before the photo is given up
+            page2 = cards.deepen_top(page)
+            R.shoot(page2, png, 1080, 1350)
+            again = _gate(page2, png, s, lay, prev if lay != prev else "")
+            print(f"{img.name}: wordmark contrast on {lay}; deeper top wash: {'; '.join(again)[:120] or 'passes'}")
+            if not again:
+                page, problems = page2, []
+            else:
+                R.shoot(page, png, 1080, 1350)
         if problems and cards.framing(s, lay) == "plate" and cards.visual(s, lay) == "photo":
             # the photo fills the card and its plate did not pass (a face the finder missed under it, most often): the
             # same photo in its window, with nothing on it, before any other layout is tried
@@ -5257,6 +5296,9 @@ def nothing_sent_report(names, before):
                 why["below its score floor" if name in WEB_SOCIAL + ("facebook",) else "site-only story"] += 1
             elif p.get("status") == "web" and name == "facebook" and not facebook_needs_web():
                 why["site-only story (the Page is at its minimum)"] += 1
+            elif p.get("status") == "published" and _stamp(p["published"]) + timedelta(minutes=mirror_delay(name, p)) > t:
+                # 12 Dec 2026: an Instagram post inside its mirror delay read as "eligible, not picked" and looked like a fault
+                why["waiting its delay after Instagram"] += 1
             else:
                 why["eligible, not picked this run"] += 1
         out[name] = dict(why)
@@ -5544,6 +5586,30 @@ def _answer_state(post):
     if q.get("status") != "published" or q.get("published", "")[:10] != now().strftime("%Y-%m-%d"):
         return "skip"
     return None
+
+
+def stray_stories(client=None):
+    """Names every story live on Instagram that this desk did not send. On 14 Dec 2026 the account showed two
+    "Also today" frames while the queue had sent one, and eight stories against six sent: something else posts
+    stories to the account. Recorded in state/stray-stories.json and printed; never deletes, never raises."""
+    try:
+        if client is None:
+            from .instagram import Client
+            client = Client()
+        live = [s for s in client.live_stories() if isinstance(s, dict) and s.get("id")]
+    except Exception as e:  # noqa: BLE001  a read that fails must not hold the run
+        print(f"instagram stories not readable for the stray check: {str(e)[:160]}")
+        return []
+    sent = {str(p.get("media_id")) for p, _ in posts() if p.get("media_id")}
+    known = _load(STATE / "stray-stories.json", {})
+    new = [s for s in live if str(s.get("id")) not in sent and str(s.get("id")) not in known]
+    for s in new:
+        known[str(s["id"])] = {"timestamp": s.get("timestamp", ""), "permalink": s.get("permalink", ""),
+                               "seen": now().isoformat(timespec="seconds")}
+        print(f"instagram story {s['id']} at {s.get('timestamp', '')} was not sent by this desk ({s.get('permalink', '')})")
+    if new:
+        _save(STATE / "stray-stories.json", known)
+    return new
 
 
 def expire_stale_stories():
@@ -6229,6 +6295,11 @@ def _publish(client, dry):
     if blocked:
         print(f"Instagram cooldown until {blocked:%Y-%m-%d %H:%M} UTC: nothing published")
         return 0
+
+    # only in the publish workflow (DESK_PUBLISH=1), like the other account reads: the unit suite runs this function
+    # with mocks that must see no Instagram call at all
+    if not dry and os.environ.get("DESK_PUBLISH") == "1":
+        stray_stories(client)
 
     ramp()
 

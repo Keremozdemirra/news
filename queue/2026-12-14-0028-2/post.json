@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-14-0028-2",
+ "batch": "2026-12-14-0028",
+ "n": 2,
+ "created": "2026-12-14T00:29:10+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Anthony Albanese portrait (re-crop).jpg",
+   "credit": "Photo: Australian Government, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Australian Government",
+    "licence": "CC BY 4.0",
+    "file": "Anthony Albanese portrait (re-crop).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Anthony_Albanese_portrait_%28re-crop%29.jpg",
+    "title": "Anthony Albanese portrait (re-crop)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Albanese asks AI companies to help protect Australia from AI threats\n\nAnthony Albanese · AI\n\nAlbanese urged that humans keep control of AI while a wave of cyberattacks is under way. Albanese said the companies' help is meant to shield businesses and society in Australia from new risks tied to AI.\n\nReported by The Straits Times.\nFull article and sources: boardread.news/s/2026-12-14-0028-2\n\nSend this on if you run a business in Australia.\n\n#albanese #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/australianz/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY2RhRTRrMkZ6VVdpNE9BR09tTnpYNFl1dFZ2NHNic0dZVVozQjhlaDkwVVJXV3hwSlJfV0xzYzJ4RF9udlJONFBub3BIUmdqUkV1bk15Vks5MnI3ZTBESG9Gb2JuZHZpUi0tNnpHbnhZZEoxYzR2Y3g1ZEMtb2hwb3FVRm1XbXl5MGVuOGx2clFJdGxyOWRFMEc1bDBhWDBwc1o1NGhFRHlpZE9UWkxjMElRZUZNYXpGbGIxN3hlZEl0WVRQZTRMZ085NA?oc=5",
+  "https://www.straitstimes.com/asia/australianz/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks"
+ ],
+ "headlines": [
+  "Albanese asks AI companies to help protect Australia from AI threats"
+ ],
+ "cover": "Albanese asks AI companies for help on AI threats",
+ "share_for": "if you run a business in Australia",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "Anthony Albanese portrait (re-crop).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Anthony Albanese portrait (re-crop).jpg",
+ "score": 8.023,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Anthony Albanese",
+ "person_role": "Australian prime minister",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Albanese urged that humans keep control of AI while a wave of cyberattacks is under way.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Albanese said the companies' help is meant to shield businesses and society in Australia from new risks tied to AI.",
+ "supported": "20b17d10b3a5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "U.S. News & World Report",
+   "2026-12-13T23:29:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-13T23:32:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/australianz/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks"
+ ],
+ "credit": "Photo: Australian Government, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Anthony Albanese portrait (re-crop).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Australian Government",
+  "licence": "CC BY 4.0",
+  "file": "Anthony Albanese portrait (re-crop).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Anthony_Albanese_portrait_%28re-crop%29.jpg",
+  "title": "Anthony Albanese portrait (re-crop)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T00:29:10+00:00",
+ "story": ""
+}

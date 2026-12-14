@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-14-2148-1",
+ "batch": "2026-12-14-2148",
+ "n": 1,
+ "created": "2026-12-14T21:48:13+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Michigan Stadium Entry (8295130075).jpg",
+   "credit": "Photo: Ajay Suresh from New York, NY, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ajay Suresh from New York, NY, USA",
+    "licence": "CC BY 2.0",
+    "file": "Michigan Stadium Entry (8295130075).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Michigan_Stadium_Entry_%288295130075%29.jpg",
+    "title": "Michigan Stadium Entry (8295130075)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Wake Forest's Currie expects several assistants to follow Dickert to Michigan\n\nWake Forest, Jake Dickert · Sport\n\nWake Forest athletic director John Currie believes several assistants will join Jake Dickert once the Demon Deacons finish their CFP run. Offensive coordinator Rob Ezell is among the Wake Forest staffers expected to make the move to Ann Arbor, CBS Sports reports.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-14-2148-1\n\nSend this on if you follow Wake Forest or Michigan football.\n\n#wakeforest #jakedickert #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/college-football/story/_/id/50782429/wake-forest-assistant-coaches-expected-join-dickert-cfp"
+ ],
+ "links": [
+  "https://www.cbssports.com/college-football/news/rob-ezell-jake-dickert-michigan-coaching-staff-wake-forest-exodus/",
+  "https://www.espn.com/college-football/story/_/id/50782429/wake-forest-assistant-coaches-expected-join-dickert-cfp"
+ ],
+ "headlines": [
+  "Wake Forest's Currie expects several assistants to follow Dickert to Michigan"
+ ],
+ "cover": "Currie expects several assistants to follow Dickert",
+ "share_for": "if you follow Wake Forest or Michigan football",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Michigan Stadium Entry (8295130075).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Michigan Stadium Entry (8295130075).jpg",
+ "score": 8.123,
+ "figure": "",
+ "company": "Wake Forest",
+ "ticker": null,
+ "person": "Jake Dickert",
+ "person_role": "American college football coach, Michigan head coach",
+ "image_query": "Michigan Stadium",
+ "orgs": [],
+ "venue": "Michigan Stadium",
+ "logo_names": [],
+ "dek": "Wake Forest athletic director John Currie believes several assistants will join Jake Dickert once the Demon Deacons finish their CFP run.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Offensive coordinator Rob Ezell is among the Wake Forest staffers expected to make the move to Ann Arbor, CBS Sports reports. Dickert will bring one of the country's rising offensive coordinators with him.",
+ "supported": "d27b4ffc3087",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-14T17:37:07+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-14T21:22:36+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/college-football/story/_/id/50782429/wake-forest-assistant-coaches-expected-join-dickert-cfp",
+  "https://www.cbssports.com/college-football/news/rob-ezell-jake-dickert-michigan-coaching-staff-wake-forest-exodus/"
+ ],
+ "credit": "Photo: Ajay Suresh from New York, NY, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Michigan Stadium Entry (8295130075).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ajay Suresh from New York, NY, USA",
+  "licence": "CC BY 2.0",
+  "file": "Michigan Stadium Entry (8295130075).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Michigan_Stadium_Entry_%288295130075%29.jpg",
+  "title": "Michigan Stadium Entry (8295130075)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T21:48:13+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

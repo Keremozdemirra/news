@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-14-1757-1",
+ "batch": "2026-12-14-1757",
+ "n": 1,
+ "created": "2026-12-14T17:57:46+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Wall Street (55314253740).jpg",
+   "credit": "Photo: Ajay Suresh, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ajay Suresh",
+    "licence": "CC BY 4.0",
+    "file": "Wall Street (55314253740).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wall_Street_%2855314253740%29.jpg",
+    "title": "Wall Street (55314253740)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Wall Street self-regulator warns brokers on small foreign IPOs\n\nThe regulator's report tells firms to tighten due diligence and anti-money laundering controls on these listings. Broker-dealers that help small foreign companies list on US exchanges need to ensure proper supervision.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-14-1757-1\n\n#ipo #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-regulator-warns-broker-dealers-of-microcap-ipo"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-regulator-warns-broker-dealers-of-microcap-ipo"
+ ],
+ "headlines": [
+  "Wall Street self-regulator warns brokers on small foreign IPOs"
+ ],
+ "cover": "Self-regulator warns brokers on small foreign IPOs",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "Wall Street (55314253740).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Wall Street (55314253740).jpg",
+ "score": 8.424,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "New York Stock Exchange",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The regulator's report tells firms to tighten due diligence and anti-money laundering controls on these listings.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Broker-dealers that help small foreign companies list on US exchanges need to ensure proper supervision.",
+ "supported": "9490a7bd8d0a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-14T17:24:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-regulator-warns-broker-dealers-of-microcap-ipo"
+ ],
+ "credit": "Photo: Ajay Suresh, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Wall Street (55314253740).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ajay Suresh",
+  "licence": "CC BY 4.0",
+  "file": "Wall Street (55314253740).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Wall_Street_%2855314253740%29.jpg",
+  "title": "Wall Street (55314253740)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T17:57:46+00:00",
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4njduvcvt2g",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4njduvcvt2g",
+   "at": "2026-12-14T18:01:11+00:00",
+   "format": "link"
+  },
+  "telegram": {
+   "id": "231",
+   "url": "https://t.me/boardread/231",
+   "at": "2026-12-14T19:28:13+00:00",
+   "format": "photo"
+  }
+ }
+}

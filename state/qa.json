@@ -34,14 +34,47 @@
    "dry": 0
   },
   "2026-12-11": {
-   "calls": 25,
-   "pass": 24,
-   "fail": 1,
+   "calls": 27,
+   "pass": 25,
+   "fail": 2,
    "error": 0,
-   "cached": 0,
+   "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.5422,
-   "seconds": 125.3,
+   "cost_usd": 0.5948,
+   "seconds": 136.5,
+   "dry": 0
+  },
+  "2026-12-12": {
+   "calls": 9,
+   "pass": 7,
+   "fail": 2,
+   "error": 0,
+   "cached": 2,
+   "deterministic": 0,
+   "cost_usd": 0.2039,
+   "seconds": 45.4,
+   "dry": 0
+  },
+  "2026-12-13": {
+   "calls": 12,
+   "pass": 12,
+   "fail": 0,
+   "error": 0,
+   "cached": 3,
+   "deterministic": 0,
+   "cost_usd": 0.3091,
+   "seconds": 72.5,
+   "dry": 0
+  },
+  "2026-12-14": {
+   "calls": 19,
+   "pass": 13,
+   "fail": 6,
+   "error": 0,
+   "cached": 7,
+   "deterministic": 0,
+   "cost_usd": 0.4896,
+   "seconds": 115.5,
    "dry": 0
   }
  },
@@ -807,6 +840,532 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0212,
    "seconds": 5.7
+  },
+  "f3e9d89f4349544b9c6b01f5": {
+   "key": "f3e9d89f4349544b9c6b01f5",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "short frame5",
+     "detail": "A second, ghosted 'Bloomberg reports that' is drawn over the last line of the headline ('less likely after this latest vote'), so the text overlaps and is partly unreadable."
+    }
+   ],
+   "at": "2026-12-11T21:14:39+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.026,
+   "seconds": 5.4
+  },
+  "d66024c42d170d9c0b05dc95": {
+   "key": "d66024c42d170d9c0b05dc95",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-11T21:27:28+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0266,
+   "seconds": 5.8
+  },
+  "64a69cb571055277a8975673": {
+   "key": "64a69cb571055277a8975673",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-12T01:49:46+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0205,
+   "seconds": 5.1
+  },
+  "2f77df82780d5425db738c24": {
+   "key": "2f77df82780d5425db738c24",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-12T06:07:17+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0269,
+   "seconds": 5.9
+  },
+  "aa618f47a26a6545a213bd02": {
+   "key": "aa618f47a26a6545a213bd02",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-12T09:07:04+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0289,
+   "seconds": 7.0
+  },
+  "9fc5ddbce3eb7bc159fdfb56": {
+   "key": "9fc5ddbce3eb7bc159fdfb56",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "detail",
+     "detail": "The text starts mid-sentence with 'CET on Saturday, local media reported.' The time or lead-in is missing, so it reads as a broken fragment. The caption repeats it."
+    }
+   ],
+   "at": "2026-12-12T12:43:11+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0205,
+   "seconds": 4.7
+  },
+  "4fc92ccfff261ae2d7ad8423": {
+   "key": "4fc92ccfff261ae2d7ad8423",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "detail",
+     "detail": "The slide and the caption open with the fragment 'CET on Saturday, local media reported.' The time before 'CET' is missing, so the sentence reads as cut off and makes no sense on its own."
+    }
+   ],
+   "at": "2026-12-12T12:43:23+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0206,
+   "seconds": 4.8
+  },
+  "db3dba258aacc596e2a7eddb": {
+   "key": "db3dba258aacc596e2a7eddb",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-12T12:54:56+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0251,
+   "seconds": 4.2
+  },
+  "39cb721b5d5417a3bac05749": {
+   "key": "39cb721b5d5417a3bac05749",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-12T19:35:38+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0119,
+   "seconds": 1.6
+  },
+  "db338b165559eb1029a95e08": {
+   "key": "db338b165559eb1029a95e08",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-12T22:35:12+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0202,
+   "seconds": 4.1
+  },
+  "6023220b9e232657b5072f19": {
+   "key": "6023220b9e232657b5072f19",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-12T22:48:57+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0293,
+   "seconds": 8.0
+  },
+  "7fcf9c1e9cb1bb2c84cb2249": {
+   "key": "7fcf9c1e9cb1bb2c84cb2249",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-13T06:06:27+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0294,
+   "seconds": 7.5
+  },
+  "910c80c69be6ca7d40d36994": {
+   "key": "910c80c69be6ca7d40d36994",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-13T08:56:53+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.027,
+   "seconds": 6.0
+  },
+  "a04b07a7e0ea8d54ab330ef0": {
+   "key": "a04b07a7e0ea8d54ab330ef0",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-13T14:59:24+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0271,
+   "seconds": 5.7
+  },
+  "e88a9ac5e66e74632ca062bc": {
+   "key": "e88a9ac5e66e74632ca062bc",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-13T15:23:51+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0141,
+   "seconds": 3.1
+  },
+  "b92d1486859a24ba08299a82": {
+   "key": "b92d1486859a24ba08299a82",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-13T15:58:48+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0135,
+   "seconds": 2.8
+  },
+  "94763feb7546b6e467e3935f": {
+   "key": "94763feb7546b6e467e3935f",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-13T17:06:41+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0293,
+   "seconds": 6.3
+  },
+  "fece1018138e4ce253ec4ea2": {
+   "key": "fece1018138e4ce253ec4ea2",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-13T17:37:20+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0264,
+   "seconds": 5.4
+  },
+  "4b7483816a9cddb7f8a45ea7": {
+   "key": "4b7483816a9cddb7f8a45ea7",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-13T17:49:57+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0283,
+   "seconds": 5.8
+  },
+  "4159f3b73cc8118e322c2e0d": {
+   "key": "4159f3b73cc8118e322c2e0d",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-13T18:50:18+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0223,
+   "seconds": 5.4
+  },
+  "5a719811408b697ce2c5c760": {
+   "key": "5a719811408b697ce2c5c760",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-13T19:36:36+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0338,
+   "seconds": 10.4
+  },
+  "f6926e584a12f5775a283f12": {
+   "key": "f6926e584a12f5775a283f12",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-13T21:12:42+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0293,
+   "seconds": 7.5
+  },
+  "04b4bcfdf794ca7fe54fd862": {
+   "key": "04b4bcfdf794ca7fe54fd862",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-13T21:17:20+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0286,
+   "seconds": 6.6
+  },
+  "7e8f8be10272d94e3d8a1384": {
+   "key": "7e8f8be10272d94e3d8a1384",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-14T03:59:22+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0226,
+   "seconds": 6.0
+  },
+  "b941f36cd3e5c88f79f7db55": {
+   "key": "b941f36cd3e5c88f79f7db55",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "video frame3",
+     "detail": "The on-screen line reads 'rescheduling The airline has adjusted' with the words out of order, so the sentence is garbled and doesn't read as a sentence."
+    },
+    {
+     "code": "other",
+     "frame": "video frame4",
+     "detail": "The same garbled line 'rescheduling The airline has adjusted' repeats over an unrelated building photo, so it still doesn't read as a sentence."
+    }
+   ],
+   "at": "2026-12-14T06:19:05+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0283,
+   "seconds": 6.3
+  },
+  "3bed34aee071f82842177165": {
+   "key": "3bed34aee071f82842177165",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-14T06:23:01+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0298,
+   "seconds": 8.4
+  },
+  "68de2fe1682b4ab53e4e859f": {
+   "key": "68de2fe1682b4ab53e4e859f",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-14T06:43:38+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0222,
+   "seconds": 5.8
+  },
+  "fc674d9831deb9f2f8e0457e": {
+   "key": "fc674d9831deb9f2f8e0457e",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "short frame4",
+     "detail": "The on-screen text reads 'rescheduling The airline has adjusted', a garbled fragment that repeats 'rescheduling' from the previous frame and runs two sentences together."
+    }
+   ],
+   "at": "2026-12-14T09:43:20+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0259,
+   "seconds": 4.9
+  },
+  "16c5c5beea0ecbfe18ff5f1f": {
+   "key": "16c5c5beea0ecbfe18ff5f1f",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "short frame3",
+     "detail": "The on-screen text is garbled: 'rescheduling after the outage It advises' starts mid-sentence, runs two sentences together and has a stray capital 'It'."
+    },
+    {
+     "code": "other",
+     "frame": "short frame5",
+     "detail": "The sentence is cut off: 'travelers to check flight status before' never reaches 'heading to the airport', and no later frame finishes it."
+    }
+   ],
+   "at": "2026-12-14T10:06:39+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.031,
+   "seconds": 8.5
+  },
+  "127616cf12b4c4133fa6ed27": {
+   "key": "127616cf12b4c4133fa6ed27",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-14T10:51:17+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0209,
+   "seconds": 4.5
+  },
+  "83dc6f7e909bf821d03a9b3a": {
+   "key": "83dc6f7e909bf821d03a9b3a",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "video frame1",
+     "detail": "The cover photo shows a G20 leaders' line-up in front of a large 'SOUTH AFR...' sign, but the story is about the G20 summit in Miami, so a visible South African place name is on a Miami story."
+    }
+   ],
+   "at": "2026-12-14T12:25:11+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0298,
+   "seconds": 7.2
+  },
+  "0b5e3338e77c986c43d39c93": {
+   "key": "0b5e3338e77c986c43d39c93",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "video frame4",
+     "detail": "The frame shows a Mitsubishi Motors North America sign, a different company from Mitsubishi Corp, the trading house in the story, and it sits under the line about Itochu."
+    }
+   ],
+   "at": "2026-12-14T12:29:12+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0271,
+   "seconds": 5.1
+  },
+  "f65b60faa03c1eb8b25684a4": {
+   "key": "f65b60faa03c1eb8b25684a4",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-14T12:30:52+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0209,
+   "seconds": 4.8
+  },
+  "656d7179e7816eae1856f1e4": {
+   "key": "656d7179e7816eae1856f1e4",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-14T12:44:52+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0267,
+   "seconds": 5.3
+  },
+  "7d8dc1bde2afb3761be346de": {
+   "key": "7d8dc1bde2afb3761be346de",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-14T13:16:02+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.03,
+   "seconds": 8.2
+  },
+  "79010f294ac856874d0c81e5": {
+   "key": "79010f294ac856874d0c81e5",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-14T16:07:48+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0146,
+   "seconds": 2.6
+  },
+  "587952c52de5889be57fee7c": {
+   "key": "587952c52de5889be57fee7c",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-14T16:25:29+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0274,
+   "seconds": 6.0
+  },
+  "c746a4c873e3bac1bff6ed87": {
+   "key": "c746a4c873e3bac1bff6ed87",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-14T17:42:44+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.028,
+   "seconds": 6.4
+  },
+  "00245d5cec7fe295978de796": {
+   "key": "00245d5cec7fe295978de796",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "card",
+     "detail": "The Commons title names a 'Unocol' platform (P9 Horizon), a different operator from BP, so the photo is tied to another entity than the story's, and the caption carries no archive-photo line."
+    }
+   ],
+   "at": "2026-12-14T19:25:32+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0241,
+   "seconds": 7.1
+  },
+  "1b5cb8f0cf29c2e5dcd14373": {
+   "key": "1b5cb8f0cf29c2e5dcd14373",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-14T21:48:13+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0208,
+   "seconds": 4.2
+  },
+  "6bef1aceb1092bc85fefc9ae": {
+   "key": "6bef1aceb1092bc85fefc9ae",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-14T21:48:17+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0285,
+   "seconds": 5.0
+  },
+  "297b535b45b88f6b42cda415": {
+   "key": "297b535b45b88f6b42cda415",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-14T22:06:29+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.031,
+   "seconds": 9.2
   }
  }
 }

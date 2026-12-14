@@ -424,8 +424,14 @@ def read_bluesky(post, slot, net, factories=None):
         emb = emb["media"]
     typ = emb.get("$type", "")
     if typ.startswith("app.bsky.embed.images"):
+        # an image post carries the article's 1200x630 share image (platforms.post_image), not the 4:5 card: judged like the link card's
+        # thumb, which is the same image. Compared with the card it differed by design, and the copy of a good post was deleted
+        # (2026-12-11-0455-1, 11 Dec 2026)
+        def share(im):
+            r = im.get("aspectRatio") or {}
+            return bool(r.get("width") and r.get("height") and r["width"] / r["height"] > 1.3)
         return [Asset(f"bluesky image {i + 1}", im.get("fullsize") or im.get("thumb"),
-                      net.get(im.get("fullsize") or im.get("thumb")), "feed", post.get("cards") or [])
+                      net.get(im.get("fullsize") or im.get("thumb")), *(("link", ()) if share(im) else ("feed", post.get("cards") or [])))
                 for i, im in enumerate(emb.get("images") or [])]
     if typ.startswith("app.bsky.embed.external"):
         thumb = (emb.get("external") or {}).get("thumb")
@@ -819,6 +825,7 @@ def run(dry=False, factories=None, net=None, t=None, rows=None, only=None):
         st["checked"][key] = rec
         if status == "flaw":
             print(f"live verify: FLAW {post['id']} {platform}: {rec['detail'][:220]} [{rec['action']}]")
+    settle_failed(st, t, rows)
     _prune(st, t, c)
     st["runs"] = (st.get("runs") or [])[-19:] + [{"at": t.isoformat(timespec="seconds"), **{k: summary[k] for k in ("looked", "ok", "flaw", "unreadable", "acted")},
                                                    "mode": summary["mode"]}]
@@ -827,6 +834,31 @@ def run(dry=False, factories=None, net=None, t=None, rows=None, only=None):
     print(f"live verify ({summary['mode']}): {summary['looked']} copies read, {summary['ok']} ok, {summary['flaw']} flawed, "
           f"{summary['unreadable']} unreadable, {summary['acted']} acted on")
     return summary
+
+
+def settle_failed(st, t, rows, gone=None):
+    """Close a failed delete that has since gone through. A platform can confirm a delete while its read side still
+    serves the copy for a while (Bluesky's AppView, 11 Dec 2026: 2026-12-11-0455-1 stayed "failed" and on the health
+    page for a day and a half after the record was gone). Each run asks again; only an answer of "gone" closes it."""
+    from . import withdraw
+    gone = gone or withdraw.verify_gone
+    by_id = {p.get("id"): p for p, *_ in ((r if isinstance(r, tuple) else (r,)) for r in rows)}
+    for key, v in list(st.get("open", {}).items()):
+        if v.get("state") != "failed" or "still readable" not in (v.get("action") or ""):
+            continue
+        slot = ((by_id.get(v["post"]) or {}).get("platforms") or {}).get(v["platform"]) or {}
+        pid = str(slot.get("id") or "")
+        if not pid:
+            continue
+        try:
+            verdict, detail = gone(v["platform"], pid, slot.get("url", ""))
+        except Exception:  # noqa: BLE001  asked again next run
+            continue
+        if verdict == "gone":
+            st["open"].pop(key)
+            st.setdefault("actions", []).append({"at": t.isoformat(timespec="seconds"), "post": v["post"], "platform": v["platform"],
+                                                 "delete": "settled", "detail": detail[:200]})
+            print(f"live verify: {v['post']} {v['platform']}: the earlier delete went through ({detail[:80]})")
 
 
 def _prune(st, t, c):

@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-14-0248-1",
+ "batch": "2026-12-14-0248",
+ "n": 1,
+ "created": "2026-12-14T02:49:05+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bengals post their most impressive win of the season in NFL Week 14\n\nCincinnati found offensive balance in a marquee win Sunday that CBS Sports ranks as its most impressive of the season. The Rams fell apart, CBS Sports says in its Week 14 losers list.\n\nReported by CBS Sports.\nFull article and sources: boardread.news/s/2026-12-14-0248-1\n\nSend this on if you follow the Bengals or the Rams.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nfl/news/nfl-week-14-winners-losers-bengals-offensive-balance-victory-ravens-keep-crumbling/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/nfl-week-14-winners-losers-bengals-offensive-balance-victory-ravens-keep-crumbling/"
+ ],
+ "headlines": [
+  "Bengals post their most impressive win of the season in NFL Week 14"
+ ],
+ "cover": "Bengals post their most impressive win of the season",
+ "share_for": "if you follow the Bengals or the Rams",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.203,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Cincinnati found offensive balance in a marquee win Sunday that CBS Sports ranks as its most impressive of the season.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Rams fell apart, CBS Sports says in its Week 14 losers list. Baltimore suffered another collapse.",
+ "supported": "18eed31dc3cd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-14T00:53:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cbssports.com/nfl/news/nfl-week-14-winners-losers-bengals-offensive-balance-victory-ravens-keep-crumbling/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T02:49:05+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

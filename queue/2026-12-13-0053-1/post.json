@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-13-0053-1",
+ "batch": "2026-12-13-0053",
+ "n": 1,
+ "created": "2026-12-13T00:53:08+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Woad and Fitzpatrick shoot 64 to lead Grant Thornton Invitational\n\nGrant Thornton Invitational, Lottie Woad · Sport\n\nThe English pair played their closing seven holes seven strokes under par, matching the foursomes record. Alex Fitzpatrick and Lottie Woad finished eight under par for the round.\n\nReported by Sky Sports; ESPN.\nFull article and sources: boardread.news/s/2026-12-13-0053-1\n\nSend this on if you follow the Grant Thornton Invitational.\n\n#lottiewoad #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/golf/news/12040/13623053/grant-thornton-invitational-lottie-woad-and-alex-fitzpatrick-tie-foursomes-record-to-take-three-shot-lead-in-mixed-team-event"
+ ],
+ "links": [
+  "https://www.espn.com/golf/story/_/id/50764210/lottie-woad-alex-fitzpatrick-tie-grant-thornton-foursomes-mark",
+  "https://www.skysports.com/golf/news/12040/13623053/grant-thornton-invitational-lottie-woad-and-alex-fitzpatrick-tie-foursomes-record-to-take-three-shot-lead-in-mixed-team-event"
+ ],
+ "headlines": [
+  "Woad and Fitzpatrick shoot 64 to lead Grant Thornton Invitational"
+ ],
+ "cover": "Woad and Fitzpatrick shoot 64 to lead Grant Thornton",
+ "share_for": "if you follow the Grant Thornton Invitational",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.411,
+ "figure": "64",
+ "company": "Grant Thornton Invitational",
+ "ticker": null,
+ "person": "Lottie Woad",
+ "person_role": "English professional golfer",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The English pair played their closing seven holes seven strokes under par, matching the foursomes record.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Alex Fitzpatrick and Lottie Woad finished eight under par for the round.",
+ "supported": "e9dd4dedd4e3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-12T22:45:33+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-12T23:14:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 27,
+    "s": "64",
+    "quote": "… the foursomes record with an eight-under 64 and open up a three-shot …",
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/golf/news/12040/13623053/grant-thornton-invitational-lottie-woad-and-alex-fitzpatrick-tie-foursomes-record-to-take-three-shot-lead-in-mixed-team-event",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.skysports.com/golf/news/12040/13623053/grant-thornton-invitational-lottie-woad-and-alex-fitzpatrick-tie-foursomes-record-to-take-three-shot-lead-in-mixed-team-event",
+  "https://www.espn.com/golf/story/_/id/50764210/lottie-woad-alex-fitzpatrick-tie-grant-thornton-foursomes-mark"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-13T00:53:08+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

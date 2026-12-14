@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-12-0113-1",
+ "batch": "2026-12-12-0113",
+ "n": 1,
+ "created": "2026-12-12T01:13:59+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Supreme Court to weigh dispute over Trump-appointed prosecutors\n\nThe justices will hear a fight over Trump's use of unconfirmed appointees to run U.S. attorneys' offices in New York and Nevada. A ruling could affect the Trump administration's use of appointees who lack Senate approval to run U.S. attorneys' offices.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-12-0113-1\n\nSend this on if you follow the courts or federal prosecutors.\n\n#supremecourt #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
+ ],
+ "headlines": [
+  "Supreme Court to weigh dispute over Trump-appointed prosecutors"
+ ],
+ "cover": "Supreme Court to weigh Trump's prosecutor appointments",
+ "share_for": "if you follow the courts or federal prosecutors",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Flickr - USCapitol - Supreme Court Building.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Flickr - USCapitol - Supreme Court Building.jpg",
+ "score": 8.428,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Supreme Court building",
+ "orgs": [
+  "Supreme Court"
+ ],
+ "venue": "Supreme Court of the United States",
+ "logo_names": [],
+ "dek": "The justices will hear a fight over Trump's use of unconfirmed appointees to run U.S. attorneys' offices in New York and Nevada.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A ruling could affect the Trump administration's use of appointees who lack Senate approval to run U.S. attorneys' offices.",
+ "supported": "fe669044fbcf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-12T00:45:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Flickr - USCapitol - Supreme Court Building.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Supreme_Court_Building.jpg",
+  "title": "Flickr - USCapitol - Supreme Court Building",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-12T01:13:59+00:00",
+ "story": ""
+}

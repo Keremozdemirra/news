@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-13-0503-1",
+ "batch": "2026-12-13-0503",
+ "n": 1,
+ "created": "2026-12-13T05:03:32+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Xi leaves Beijing for the G20 summit in Miami\n\nG20 · Politics\n\nChinese President Xi Jinping left Beijing on Sunday with Foreign Minister Wang Yi, Vice-Premier He Lifeng and Cai Qi, Xinhua says. Trump said Russian President Vladimir Putin will join the two-day summit virtually.\n\nEarlier on BoardRead: BoardRead's 4th report on G20 in seven days. On 11 Dec: China says Xi will attend G20, gives no word on trade truce.\n\nReported by South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-13-0503-1\n\n#g20 #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy",
+  "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom"
+ ],
+ "headlines": [
+  "Xi leaves Beijing for the G20 summit in Miami"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.135,
+ "figure": "",
+ "company": "G20",
+ "ticker": null,
+ "person": "",
+ "person_role": "Chinese President, Communist Party general secretary",
+ "image_query": "",
+ "orgs": [
+  "G20",
+  "Xinhua"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Chinese President Xi Jinping left Beijing on Sunday with Foreign Minister Wang Yi, Vice-Premier He Lifeng and Cai Qi, Xinhua says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump said Russian President Vladimir Putin will join the two-day summit virtually.",
+ "supported": "375c56660c38",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-13T02:54:44+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-13T04:49:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-11-1057-3/",
+  "ref": "2026-12-11-1057-3",
+  "text": "BoardRead's 4th report on G20 in seven days. On 11 Dec: China says Xi will attend G20, gives no word on trade truce."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom",
+  "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-13T05:03:32+00:00",
+ "story": ""
+}

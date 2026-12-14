@@ -542,7 +542,7 @@ class DeskGroupHold(unittest.TestCase):
     def test_every_desk_group_job_has_a_timeout_of_at_most_15_minutes(self):
         jobs = self.jobs()
         self.assertEqual(set(jobs), {"benchmark", "corrections", "crosspost", "daily", "delete", "engage", "feeds", "publish",
-                                     "liveverify", "sourcewatch", "story-now", "weekly", "withdraw"})
+                                     "sourcewatch", "story-now", "weekly", "withdraw"})
         for name, t in jobs.items():
             self.assertLessEqual(t, 15, name)
 
@@ -598,6 +598,22 @@ class EveryWorkflowParses(unittest.TestCase):
             doc = yaml.safe_load(f.read_text())
             self.assertIn("jobs", doc, f.name)
             self.assertTrue(doc.get("name"), f.name)
+
+
+class LiveVerifyTicked(unittest.TestCase):
+    def test_the_live_check_starts_twice_an_hour_from_the_tick(self):
+        """12-13 Dec 2026: its own cron fired about twice a day."""
+        hits = [m for m in range(0, 60, 5) if "liveverify" in at(f"2026-12-13 10:{m:02d}", Fake())[1]]
+        self.assertEqual(len(hits), 2)
+
+
+class UploadRecordedAtOnce(unittest.TestCase):
+    """14 Dec 2026: a run cut by the job limit after the Short upload and before Commit sent the same Short twice."""
+
+    def test_short_and_trial_reel_commit_right_after_sending(self):
+        text = (FLOWS / "publish.yml").read_text()
+        self.assertRegex(text, r"aidaily shorts run\n(?:\s+#.*\n)*\s+scripts/commit\.sh ")
+        self.assertRegex(text, r"aidaily trial send\n(?:\s+#.*\n)*\s+scripts/commit\.sh ")
 
 
 if __name__ == "__main__":

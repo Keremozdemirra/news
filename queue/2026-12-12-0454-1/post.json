@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-12-0454-1",
+ "batch": "2026-12-12-0454",
+ "n": 1,
+ "created": "2026-12-12T04:55:03+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Alexandra Palace (2025).jpg",
+   "credit": "Photo: Robert-brook, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Robert-brook",
+    "licence": "CC0",
+    "file": "Alexandra Palace (2025).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Alexandra_Palace_%282025%29.jpg",
+    "title": "Alexandra Palace (2025)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Littler beats Kist 3-0 to open World Darts Championship defense\n\nPaddy Power World Darts Championship, Luke Littler · Sport\n\nTwo-time reigning champion Luke Littler won 3-0 against Christian Kist at Alexandra Palace in his first match of the tournament. Littler began the defense of his PDC title with a comfortable win.\n\nReported by BBC Sport; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-12-0454-1\n\nSend this on if you follow darts or the PDC World Championship.\n\n#lukelittler #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/darts/news/12040/13622805/world-darts-championship-2027-luke-littler-opens-title-defence-with-dominant-win-over-christian-kist"
+ ],
+ "headlines": [
+  "Littler beats Kist 3-0 to open World Darts Championship defense"
+ ],
+ "cover": "Littler beats Kist 3-0 to open title defense",
+ "share_for": "if you follow darts or the PDC World Championship",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Alexandra Palace (2025).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Alexandra Palace (2025).jpg",
+ "score": 7.321,
+ "figure": "3-0",
+ "company": "Paddy Power World Darts Championship",
+ "ticker": null,
+ "person": "Luke Littler",
+ "person_role": "English darts player, two-time PDC world champion",
+ "image_query": "Alexandra Palace",
+ "orgs": [],
+ "venue": "Alexandra Palace",
+ "logo_names": [],
+ "dek": "Two-time reigning champion Luke Littler won 3-0 against Christian Kist at Alexandra Palace in his first match of the tournament.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Littler began the defense of his PDC title with a comfortable win.",
+ "supported": "b3c18ad1378e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-11T21:53:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-11T22:52:14+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/darts/news/12040/13622805/world-darts-championship-2027-luke-littler-opens-title-defence-with-dominant-win-over-christian-kist"
+ ],
+ "credit": "Photo: Robert-brook, CC0, via Wikimedia Commons",
+ "credit_file": "Alexandra Palace (2025).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Robert-brook",
+  "licence": "CC0",
+  "file": "Alexandra Palace (2025).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Alexandra_Palace_%282025%29.jpg",
+  "title": "Alexandra Palace (2025)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-12T04:55:03+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

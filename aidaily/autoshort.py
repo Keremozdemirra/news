@@ -524,10 +524,20 @@ def story_clip(post, tmp):
     """The story's own moving footage as a picture dict (path: a still of it; clip: the segment), or None. Only a clip found by
     searching for this story (broll.discover: its subject in the clip's title, two more headline words), never the library's
     generic B-roll: footage of something else is no better than a photo (owner, 11 Dec 2026)."""
-    from . import broll
+    from . import broll, videodesk
     try:
-        c = broll.discover(post)
+        # a video-desk clip that confirmed this story is its footage: that exact clip, no second search (videodesk.load_picks)
+        c = videodesk.pick(post)
+        if c:
+            broll.record(c)
+        else:
+            c = broll.discover(post)
         if not c:
+            return None
+        if c.get("age") != "event":
+            # an older clip is footage of another day (a 2025 bill signing under a 2026 stopgap story, 13 Dec 2026) and the
+            # Short draws no "Archive video" tag on it: only the event's own week of footage plays as the story's own
+            print(f"autoshort: story footage {c['id']} is archive ({c.get('date')}), photos carry the Short")
             return None
         seg = broll.fetch(c, Path(tmp) / "clip.mp4", min(CLIP_SECONDS, broll.usable(c)))
         still = Path(tmp) / "clip.jpg"
@@ -541,7 +551,7 @@ def story_clip(post, tmp):
     return dict(path=still, clip=dict(path=seg, seconds=F.probe(str(seg))[0], id=c["id"]),
                 credit=broll.credit(c).removeprefix(broll.LABEL + ". "),
                 fx=0.5, fy=0.45, face=False, z=1.0, file="", name=c["id"], kind="footage", anchor_name=post.get("company") or post.get("person") or "",
-                footage=dict(id=c["id"], source=c["source"], page=c["page"], licence=c["licence"]))
+                footage=dict(id=c["id"], source=c["source"], page=c["page"], licence=c["licence"], desk=bool(c.get("desk"))))
 
 
 QUOTED = re.compile(r"[\"\u201c]([^\"\u201d]{20,140})[\"\u201d]")
@@ -754,6 +764,15 @@ def plan_beats(sentences, post, pics):
                 shots[0]["callout"] = c
                 figure_done = True
         out.append((text, shots))
+    if pics and pics[0].get("clip") and (pics[0].get("footage") or {}).get("desk"):
+        # the video desk's clip is the news (13 Dec 2026): it plays on every other beat from the first, each return playing on from where it
+        # left off, not once for the hook and then photographs. A card beat, and a beat that carries a callout, stay.
+        k = 0
+        for _, shots in out:
+            for sh in shots:
+                if k % 2 == 0 and sh["pic"] < n and not sh.get("callout"):
+                    sh["pic"] = 0
+                k += 1
     return out, cards
 
 
@@ -885,6 +904,15 @@ def beat_keys(pics, beats, silent=None):
     return out
 
 
+# no Short goes out silent (owner, 11 Dec 2026: "sessiz short olmayacak"): a story whose voice is not ready yet waits for the
+# narrate workflow (twice an hour) and keeps its place; the silent design stays for local previews and its tests only
+SILENT_OK = False
+
+
+class NoVoice(RuntimeError):
+    """The story has no voice yet. Not a refusal: the lanes try the next story and come back to this one once its narration is spoken."""
+
+
 def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, info=None, narrate=None, voice_id_=None, script=None,
           speak_fn=None, write=None):
     """Render a queued post as a newsshort Short. Returns (path, credit) like shorts.build; raises shorts.PostRefused when the post has
@@ -931,6 +959,8 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
                     raise
                 print(f"autoshort: voice {who} failed: {str(e)[:160]}")
         if built is None:
+            if not SILENT_OK:
+                raise NoVoice(f"{post.get('id', '')}: no voice ready (no narration yet and no paid voice for it)")
             voiced, who = False, ""
             spec = spec_for(post, photos, sentences, [(t, []) for t in sentences])
             spec["voiced"] = False

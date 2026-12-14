@@ -1,0 +1,240 @@
+{
+ "id": "2026-12-12-2233-1",
+ "batch": "2026-12-12-2233",
+ "n": 1,
+ "created": "2026-12-12T22:33:53+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Flickr - USCapitol - Capitol Dome.jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Flickr - USCapitol - Capitol Dome.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Capitol_Dome.jpg",
+    "title": "Flickr - USCapitol - Capitol Dome",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump signs stopgap bill funding many agencies through mid-March\n\nDonald Trump · Politics\n\nThe Senate passed the measure hours before a midnight deadline, and it puts no limits on the Iran war, which Democrats had hoped to target. Trump said on Saturday, \"there'll be no shutdown.\"\n\nEarlier on BoardRead: BoardRead's 17th report on Donald Trump in seven days. On 7 Dec: Trump says shutdown would force US troop withdrawals overseas.\n\nReported by CNBC; Bloomberg; The Japan Times; The New York Times and 3 more.\nFull article and sources: boardread.news/s/2026-12-12-2233-1\nPhoto: USCapitol, Public domain, via Wikimedia Commons. Archive photo from before this event.\n\nComment SOURCE and we'll DM the links.\nSend this on if you work with US federal agencies.\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": true,
+ "urls": [
+  "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-12/senate-passes-bill-to-avert-shutdown-delaying-fight-on-iran-war",
+  "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+  "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
+  "https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/",
+  "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+  "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
+ ],
+ "headlines": [
+  "Trump signs stopgap bill funding many agencies through mid-March"
+ ],
+ "share_for": "if you work with US federal agencies",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Politics",
+ "photo_file": "Flickr - USCapitol - Capitol Dome.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Flickr - USCapitol - Capitol Dome.jpg",
+ "score": 12.419,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American president, 47th President of the United States",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "Senate",
+  "White House"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "The Senate passed the measure hours before a midnight deadline, and it puts no limits on the Iran war, which Democrats had hoped to target.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The package places no restrictions on the war with Iran. Trump said on Saturday, \"there'll be no shutdown.\"",
+ "supported": "7d77ef81fd08",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Bloomberg",
+  "The Japan Times",
+  "The New York Times",
+  "NPR",
+  "Financial Times",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-12T01:58:21+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-12T02:15:00+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-12T02:20:17+00:00"
+  ],
+  [
+   "NPR",
+   "2026-12-12T12:40:42+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-12T18:07:16+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-12T18:35:31+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-12T22:01:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-07-2043-5/",
+  "ref": "2026-12-07-2043-5",
+  "text": "BoardRead's 17th report on Donald Trump in seven days. On 7 Dec: Trump says shutdown would force US troop withdrawals overseas."
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+  "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-12/senate-passes-bill-to-avert-shutdown-delaying-fight-on-iran-war",
+  "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
+  "https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Flickr - USCapitol - Capitol Dome.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Flickr - USCapitol - Capitol Dome.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Capitol_Dome.jpg",
+  "title": "Flickr - USCapitol - Capitol Dome",
+  "source": "wikimedia-commons"
+ },
+ "status": "published",
+ "publish_after": "2026-12-12T22:33:39+00:00",
+ "story": "",
+ "qa": {
+  "key": "db338b165559eb1029a95e08",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-12T22:35:12+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0202,
+  "attempts": 1,
+  "dry": false
+ },
+ "issue": 90,
+ "photo_truth": {
+  "at": "2026-12-12T22:40:48+00:00",
+  "files": {
+   "Flickr - USCapitol - Capitol Dome.jpg": {
+    "file": "Flickr - USCapitol - Capitol Dome.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+    "sha1": "8d54ab8915e258df49b1af8c105ada22939e6d77",
+    "checked_at": "2026-12-12T22:40:48+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-12T22:40:49+00:00",
+ "published": "2026-12-12T22:41:38+00:00",
+ "media_id": "18347264047276917",
+ "permalink": "https://www.instagram.com/p/Dg3ZoW-DHSM/",
+ "platforms": {
+  "telegram": {
+   "id": "214",
+   "url": "https://t.me/boardread/214",
+   "at": "2026-12-12T22:51:15+00:00",
+   "video": true,
+   "format": "video"
+  },
+  "threads": {
+   "id": "18134759431874957",
+   "url": "https://www.threads.com/@boardread/post/Dg3b3ahIUdb",
+   "at": "2026-12-12T23:02:11+00:00",
+   "reply": {
+    "id": "18102602651691165"
+   },
+   "video": true,
+   "format": "video"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4j2covtbk2g",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4j2covtbk2g",
+   "at": "2026-12-12T23:21:26+00:00",
+   "video": true,
+   "format": "video"
+  },
+  "facebook": {
+   "id": "2655330398262458",
+   "url": "https://www.facebook.com/1508957942295455/videos/2655330398262458",
+   "at": "2026-12-12T23:50:57+00:00",
+   "video": true,
+   "format": "video"
+  }
+ },
+ "metrics": {
+  "threads": {
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-14T06:00:48+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-14T06:02:23+00:00"
+  },
+  "facebook": {
+   "comments": 0,
+   "reactions": 0,
+   "at": "2026-12-14T06:02:04+00:00"
+  },
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-14T06:02:15+00:00"
+  }
+ }
+}

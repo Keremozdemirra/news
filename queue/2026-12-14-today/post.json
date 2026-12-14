@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-14-today",
+ "kind": "story",
+ "created": "2026-12-14T16:03:18+00:00",
+ "publish_after": "2026-12-14T16:03:18+00:00",
+ "status": "published",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Today on BoardRead: Von der Leyen and Costa meet Xi Jinping on the sidelines of the G20 in Miami; Kallas says Ukraine's president should join the G20 in Miami; IndiGo cancels hundreds of flights during Microsoft outage; Australia vows to stamp out antisemitism a year after Bondi shootings"
+ ],
+ "refs": [
+  "2026-12-14-0103-1",
+  "2026-12-14-1049-3",
+  "2026-12-14-0358-1",
+  "2026-12-14-0642-2"
+ ],
+ "qa": {
+  "key": "79010f294ac856874d0c81e5",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-14T16:07:48+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0146,
+  "attempts": 1,
+  "dry": false
+ },
+ "attempted": "2026-12-14T16:10:52+00:00",
+ "published": "2026-12-14T16:10:52+00:00",
+ "media_id": "18111325337633317",
+ "fb_story": {
+  "id": "1926375782063256",
+  "url": "https://www.facebook.com/1926375782063256",
+  "at": "2026-12-14T16:11:15+00:00"
+ }
+}

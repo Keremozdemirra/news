@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-12-0343-2",
+ "batch": "2026-12-12-0343",
+ "n": 2,
+ "created": "2026-12-12T03:43:36+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Adam Silver says NBA governors meet next week on expansion\n\nNBA, Adam Silver · Sport\n\nNBA commissioner Adam Silver said Friday the board will discuss possible Las Vegas and Seattle teams before a vote on a new franchise. Silver said he anticipates a vote to approve a franchise or franchises in the \"relatively near term.\"\n\nEarlier on BoardRead: BoardRead's 3rd report on NBA in seven days. On 10 Dec: NBA expansion committee recommends $13 billion Las Vegas bid, sources say.\n\nReported by ESPN.\nFull article and sources: boardread.news/s/2026-12-12-0343-2\n\nSend this on if you follow NBA expansion in Las Vegas or Seattle.\n\n#nba #adamsilver #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term"
+ ],
+ "links": [
+  "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term"
+ ],
+ "headlines": [
+  "Adam Silver says NBA governors meet next week on expansion"
+ ],
+ "cover": "Silver says NBA governors meet next week on expansion",
+ "share_for": "if you follow NBA expansion in Las Vegas or Seattle",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.387,
+ "figure": "",
+ "company": "NBA",
+ "ticker": null,
+ "person": "Adam Silver",
+ "person_role": "American lawyer, NBA commissioner",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "NBA commissioner Adam Silver said Friday the board will discuss possible Las Vegas and Seattle teams before a vote on a new franchise.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Silver said he anticipates a vote to approve a franchise or franchises in the \"relatively near term.\"",
+ "supported": "5f4a68cbe5b3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-12T02:14:06+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-10-1626-1/",
+  "ref": "2026-12-10-1626-1",
+  "text": "BoardRead's 3rd report on NBA in seven days. On 10 Dec: NBA expansion committee recommends $13 billion Las Vegas bid, sources say."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-12T03:43:36+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

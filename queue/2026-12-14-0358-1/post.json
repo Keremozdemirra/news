@@ -1,0 +1,205 @@
+{
+ "id": "2026-12-14-0358-1",
+ "batch": "2026-12-14-0358",
+ "n": 1,
+ "created": "2026-12-14T03:58:50+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "IndiGo A320 Interior.jpg",
+   "credit": "Photo: User:Jer.dv, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "User:Jer.dv",
+    "licence": "Public domain",
+    "file": "IndiGo A320 Interior.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:IndiGo_A320_Interior.jpg",
+    "title": "IndiGo A320 Interior",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "IndiGo cancels hundreds of flights during Microsoft outage\n\nIndiGo · Business\n\nIndia's largest airline offers refunds or free rescheduling after the global Azure outage disrupted its flight operations. Mint puts the cancellations at 250 flights.\n\nReported by CNBC; Mint.\nFull article and sources: boardread.news/s/2026-12-14-0358-1\nPhoto: User:Jer.dv, Public domain, via Wikimedia Commons. Archive photo from before this event.\n\nSend this on if you fly IndiGo or run on Microsoft Azure.\n\n#indigo #microsoft #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+  "https://www.livemint.com/companies/news/indigo-reschedules-flights-offers-refunds-after-flight-operations-impacted-amid-global-microsoft-azure-outage-details-11797210848570.html"
+ ],
+ "headlines": [
+  "IndiGo cancels hundreds of flights during Microsoft outage"
+ ],
+ "share_for": "if you fly IndiGo or run on Microsoft Azure",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "IndiGo A320 Interior.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "IndiGo A320 Interior.jpg",
+ "score": 9.064,
+ "figure": "",
+ "company": "IndiGo",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "IndiGo aircraft",
+ "orgs": [
+  "IndiGo",
+  "Microsoft"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "India's largest airline offers refunds or free rescheduling after the global Azure outage disrupted its flight operations.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mint puts the cancellations at 250 flights. IndiGo has adjusted its flight schedules. The airline advises travelers to check flight status before heading to the airport.",
+ "supported": "83e5d040e449",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-14T01:26:19+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-14T03:17:35+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 31,
+    "s": "250",
+    "quote": "IndiGo cancels 250 flights …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/indigo-reschedules-flights-offers-refunds-after-flight-operations-impacted-amid-global-microsoft-azure-outage-details-11797210848570.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+  "https://www.livemint.com/companies/news/indigo-reschedules-flights-offers-refunds-after-flight-operations-impacted-amid-global-microsoft-azure-outage-details-11797210848570.html"
+ ],
+ "credit": "Photo: User:Jer.dv, Public domain, via Wikimedia Commons",
+ "credit_file": "IndiGo A320 Interior.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "User:Jer.dv",
+  "licence": "Public domain",
+  "file": "IndiGo A320 Interior.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:IndiGo_A320_Interior.jpg",
+  "title": "IndiGo A320 Interior",
+  "source": "wikimedia-commons"
+ },
+ "status": "published",
+ "published": "2026-12-14T07:21:08+00:00",
+ "story": "",
+ "qa": {
+  "key": "7e8f8be10272d94e3d8a1384",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-14T03:59:22+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0226,
+  "attempts": 1,
+  "dry": false
+ },
+ "publish_after": "2026-12-14T07:01:10+00:00",
+ "slot_fill": true,
+ "issue": 93,
+ "photo_truth": {
+  "at": "2026-12-14T07:20:45+00:00",
+  "files": {
+   "IndiGo A320 Interior.jpg": {
+    "file": "IndiGo A320 Interior.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "User:Jer.dv",
+    "licence": "Public domain",
+    "credit": "Photo: User:Jer.dv, Public domain, via Wikimedia Commons",
+    "sha1": "0f478c1ec3d614d0de537e4e663f5d3669f38ffc",
+    "checked_at": "2026-12-14T07:20:45+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-14T07:20:45+00:00",
+ "media_id": "17925713328463413",
+ "permalink": "https://www.instagram.com/p/Dg6530nDviv/",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4mif3b6ed2r",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4mif3b6ed2r",
+   "at": "2026-12-14T08:11:18+00:00",
+   "format": "link"
+  },
+  "threads": {
+   "id": "18085800224772867",
+   "url": "https://www.threads.com/@boardread/post/Dg7F_Vfkaau",
+   "at": "2026-12-14T09:26:53+00:00",
+   "found_live": true,
+   "reply_tries": 1,
+   "reply_at": "2026-12-14T09:54:30+00:00",
+   "reply": {
+    "id": "18289881961292448",
+    "found": true
+   }
+  },
+  "telegram": {
+   "id": "226",
+   "url": "https://t.me/boardread/226",
+   "at": "2026-12-14T09:26:56+00:00",
+   "found_live": true
+  },
+  "facebook": {
+   "id": "1508957942295455_122111986491564316",
+   "url": "https://www.facebook.com/1508957942295455_122111986491564316",
+   "at": "2026-12-14T12:36:02+00:00",
+   "format": "link"
+  }
+ },
+ "live_verify": {
+  "replaced": {
+   "facebook": [
+    {
+     "id": "1508957942295455_122111939295564316",
+     "url": "https://www.facebook.com/122099251899564316/posts/122111939295564316",
+     "at": "2026-12-14T12:12:41+00:00",
+     "found_live": true,
+     "removed": "2026-12-14T12:35:48+00:00",
+     "removal": "unconfirmed"
+    }
+   ]
+  },
+  "resent": {
+   "facebook": 1
+  }
+ }
+}

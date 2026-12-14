@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-14-1722-2",
+ "batch": "2026-12-14-1722",
+ "n": 2,
+ "created": "2026-12-14T17:23:22+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SEC approves $349.9 million 2027 budget for PCAOB\n\nThe board's budget is its second consecutive annual cut, and the SEC approved the related accounting support fee. The Public Company Accounting Oversight Board's 2027 budget totals $349.9 million.\n\nFrom the release: The budget cut is the PCAOB's second consecutive annual reduction. Source: U.S. Securities and Exchange Commission.\n\nReported by US SEC.\nFull article and sources: boardread.news/s/2026-12-14-1722-2\n\nSend this on if you work in auditing or public company accounting.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
+ ],
+ "links": [
+  "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
+ ],
+ "headlines": [
+  "SEC approves $349.9 million 2027 budget for PCAOB"
+ ],
+ "share_for": "if you work in auditing or public company accounting",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.912,
+ "figure": "$349.9M",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Public Company Accounting Oversight Board"
+ ],
+ "venue": "U.S. Securities and Exchange Commission",
+ "logo_names": [],
+ "dek": "The board's budget is its second consecutive annual cut, and the SEC approved the related accounting support fee.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Public Company Accounting Oversight Board's 2027 budget totals $349.9 million.",
+ "supported": "b26e64119635",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "US SEC"
+ ],
+ "coverage": [
+  [
+   "US SEC",
+   "2026-12-14T16:45:00+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The budget cut is the PCAOB's second consecutive annual reduction.",
+   "label": "U.S. Securities and Exchange Commission",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+   "evidence": "The 2027 budget reflects a 3.4% ($12.2 million) decrease from the prior year and the second straight year of budget reductions for the PCAOB.",
+   "kind": "release"
+  },
+  {
+   "text": "Under the Sarbanes-Oxley Act, the SEC oversees the PCAOB, including yearly review and approval of its budget and accounting support fee.",
+   "label": "U.S. Securities and Exchange Commission",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+   "evidence": "“This year’s budget is reflective of a renewed focus on transparency, stakeholder engagement, and modernization that should enable the PCAOB to meet the challenges of the evolving business and technological environment.” The Sarbanes-Oxley Act of 2002, which established the PCAOB, provides the Commission with oversight responsibility over the PCAOB. This includes annual review and approval of the PCAOB’s budget and accounting support fee. ### Last Reviewed or Updated: Dec.",
+   "kind": "release"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the release",
+  "text": "The budget cut is the PCAOB's second consecutive annual reduction.",
+  "source": "U.S. Securities and Exchange Commission",
+  "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 13,
+    "s": "$349.9 million",
+    "quote": "… and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million.",
+    "outlet": "US SEC",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 67,
+    "s": "$349.9 million",
+    "quote": "… and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million.",
+    "outlet": "US SEC",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T17:23:22+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+  "kind": "place",
+  "why": [
+   "photo file names Exchange Commission, which the story does not name"
+  ],
+  "at": "2026-12-14T17:23:31+00:00"
+ }
+}

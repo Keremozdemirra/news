@@ -258,5 +258,22 @@ class DetailFoot(unittest.TestCase):
         self.assertIn('data-floor="24"', T.detail(self.STORY, "A report.", ["BBC"]))
 
 
+class WordmarkWash(unittest.TestCase):
+    def test_a_wordmark_contrast_failure_alone_gets_the_deeper_wash(self):
+        """10-12 Dec 2026: 4 of 6 photo cards lost their photo only for 'boardread.' on a pale sky (Supreme Court, 2.4:1)."""
+        from aidaily import cards
+        self.assertTrue(cards.mark_only(["low contrast 2.4:1 at 52 px: 'boardread.'"]))
+        self.assertFalse(cards.mark_only(["low contrast 2.4:1 at 52 px: 'boardread.'", "a face the card does not name: X"]))
+        self.assertFalse(cards.mark_only(["low contrast 3.1:1 at 30 px: 'POLITICS'"]))
+        self.assertFalse(cards.mark_only([]))
+        self.assertIn(cards.TOP_WASH_DEEP, cards.deepen_top('<div style="' + cards.TOP_WASH + '"></div>'))
+        self.assertIsNone(cards.deepen_top("<div></div>"))
+
+    def test_the_card_washes_are_the_shared_string(self):
+        from pathlib import Path
+        from aidaily import cards
+        self.assertEqual(Path(cards.__file__).read_text().count(cards.TOP_WASH[20:]), 3)
+
+
 if __name__ == "__main__":
     unittest.main()

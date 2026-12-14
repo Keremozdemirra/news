@@ -1,402 +1,237 @@
 {
- "https://www.koreaherald.com/article/10964995": {
-  "at": "2026-12-10T23:04:28+00:00",
-  "n": 3,
-  "why": "repeats recent headline R77"
- },
- "https://www.scmp.com/news/world/russia-central-asia/article/3377637/putin-doubles-down-ukraine-war-aims-russians-ask-when-it-will-end": {
-  "at": "2026-12-10T21:51:07+00:00",
-  "n": 3,
-  "why": "repeats recent headline R33"
- },
- "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html": {
-  "at": "2026-12-10T22:25:28+00:00",
-  "n": 4,
-  "why": "repeats recent headline R15"
- },
- "https://www.theguardian.com/football/live/2026/dec/10/milan-sunderland-bournemouth-viktoria-plzen-europa-league-live": {
-  "at": "2026-12-10T21:15:51+00:00",
-  "n": 2,
-  "why": "does not fit its slot"
- },
- "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss": {
-  "at": "2026-12-10T20:06:29+00:00",
-  "n": 2,
-  "why": "repeats recent headline R31"
- },
- "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits": {
-  "at": "2026-12-10T20:06:29+00:00",
-  "n": 2,
-  "why": "repeats recent headline R17"
- },
- "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed": {
-  "at": "2026-12-10T20:39:59+00:00",
-  "n": 3,
-  "why": "repeats recent headline R71"
- },
- "https://www.bloomberg.com/news/videos/2026-12-10/huang-vows-to-tight-control-of-chips-to-fight-smuggling-video": {
-  "at": "2026-12-10T21:15:21+00:00",
-  "n": 3,
-  "why": "repeats recent headline R23"
- },
- "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html": {
-  "at": "2026-12-10T21:51:07+00:00",
-  "n": 2,
-  "why": "same event as story 3"
- },
- "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/": {
-  "at": "2026-12-10T21:51:07+00:00",
-  "n": 2,
-  "why": "repeats recent headline R24"
- },
- "https://www.bloomberg.com/news/videos/2026-12-10/google-s-new-smart-glasses-are-worthy-rival-to-meta-s-video": {
-  "at": "2026-12-10T21:51:07+00:00",
-  "n": 1,
-  "why": "x_post: points back 'They', does not fit its slot"
- },
- "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel": {
-  "at": "2026-12-10T21:51:07+00:00",
-  "n": 1,
-  "why": "same event as story 7"
- },
- "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-vikings-vs-patriots-nfl-thursday-night-football/": {
-  "at": "2026-12-10T21:51:48+00:00",
+ "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-bills-packers-nfl-week-14-sunday-night-football/": {
+  "at": "2026-12-13T22:38:40+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/": {
-  "at": "2026-12-10T22:25:28+00:00",
+ "https://www.bloomberg.com/news/videos/2026-12-14/carney-modi-seal-trade-and-defense-pacts-video": {
+  "at": "2026-12-14T00:28:29+00:00",
+  "n": 3,
+  "why": "repeats recent headline R30"
+ },
+ "https://www.espn.com/mens-college-basketball/story/_/id/50774852/lsu-first-win-vs-no-1-06-beating-houston": {
+  "at": "2026-12-14T00:29:54+00:00",
+  "n": 2,
+  "why": "x_post: points back 'It', not relevant to the audience"
+ },
+ "https://www.abc.net.au/news/2026-12-14/kimberley-power-cuts-prepaid-systems-rising-temepratures/107470550": {
+  "at": "2026-12-14T01:03:05+00:00",
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.bloomberg.com/news/videos/2026-12-10/israel-s-eisenkot-unseats-netanyahu-as-prime-minister-video": {
-  "at": "2026-12-10T23:04:28+00:00",
-  "n": 3,
-  "why": "same event as story 0"
- },
- "https://businessday.ng/world/article/meet-gadi-eisenkot-the-ex-general-who-ended-netanyahus-19-year-political-dominance/": {
-  "at": "2026-12-10T23:38:06+00:00",
-  "n": 2,
-  "why": "repeats recent headline R3"
- },
- "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements": {
-  "at": "2026-12-11T00:49:44+00:00",
-  "n": 3,
-  "why": "same event as story 0"
- },
- "https://www.scmp.com/news/asia/southeast-asia/article/3377662/cancer-stricken-man-thanks-singapore-judge-leniency-over-vietjet-flight-theft": {
-  "at": "2026-12-11T01:21:37+00:00",
+ "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-bills-packers-nfl-week-14-sunday-night-football/": {
+  "at": "2026-12-14T07:16:50+00:00",
   "n": 1,
-  "why": "not relevant to the audience"
+  "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss": {
-  "at": "2026-12-11T01:21:37+00:00",
-  "n": 2,
-  "why": "repeats recent headline R8"
+ "https://www.cbssports.com/nfl/news/nfl-week-14-overreactions-demeco-ryans-toast-chiefs-frauds-two-end-of-season-honors/": {
+  "at": "2026-12-14T01:40:05+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html": {
-  "at": "2026-12-11T02:30:38+00:00",
-  "n": 4,
-  "why": "the sources give the response ('pleaded not guilty'); the copy leaves it out, not relevant to the audience"
+ "https://www.espn.com/nfl/story/_/id/50773100/week-14-nfl-trolls": {
+  "at": "2026-12-14T02:13:34+00:00",
+  "n": 1,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  },
- "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video": {
-  "at": "2026-12-11T02:30:38+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
+ "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis": {
+  "at": "2026-12-14T03:59:21+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss": {
-  "at": "2026-12-11T03:06:31+00:00",
-  "n": 2,
-  "why": "repeats recent headline R17"
+ "https://businessday.ng/opinion/article/cybersecurity-in-the-age-of-artificial-intelligence/": {
+  "at": "2026-12-14T04:34:09+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.lemonde.fr/en/history/article/2026/12/11/sword-napoleon-carried-into-battle-on-his-path-to-emperor-sells-for-3-4-million-in-paris_6800919_157.html": {
-  "at": "2026-12-11T03:06:31+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.straitstimes.com/asia/se-asia/singapore-vehicles-with-unpaid-fines-to-be-barred-from-leaving-malaysia-from-jan-4": {
-  "at": "2026-12-11T04:16:15+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.scmp.com/news/asia/southeast-asia/article/3377689/singapore-registered-vehicles-unpaid-fines-be-barred-leaving-malaysia": {
-  "at": "2026-12-11T18:10:38+00:00",
-  "n": 3,
-  "why": "not relevant to the audience"
- },
- "http://www.africanews.com/2026/12/11/uk-blocks-visas-for-eritreans-over-deportation-dispute/": {
-  "at": "2026-12-11T06:05:52+00:00",
+ "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses": {
+  "at": "2026-12-14T05:13:42+00:00",
   "n": 2,
   "why": "repeats recent headline R37"
  },
- "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm": {
-  "at": "2026-12-11T06:05:52+00:00",
+ "https://www.bloomberg.com/news/videos/2026-12-14/the-asia-trade-12-14-2026-video": {
+  "at": "2026-12-14T05:24:27+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects": {
-  "at": "2026-12-11T07:15:19+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWnBqOFlHQk9PMmdnOWRRd0hNTHFfdnJzZHk1UHBxZndOMExtdlhudGtIcmFKcjV6LXBEWTVtal9QU01TTnVJQlZBWllYY0NjNzkxZlhQZm82SkVma3l1UlRCY01VeU5ta21nZUlPS1FYcDZOS09nWXBhWXVZQURKbmNNOUlJVFBWWDI0WWk0c2xfdkVpcmNkWFpfUnJ2Z2FFV0I4bjRWRE9wbGFfSklTMWoxOA?oc=5": {
-  "at": "2026-12-11T07:53:31+00:00",
+ "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html": {
+  "at": "2026-12-14T06:42:31+00:00",
   "n": 3,
-  "why": "repeats recent headline R24"
+  "why": "report: drops the source's hedge ('Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% c"
  },
- "https://www.scmp.com/business/markets/article/3377698/poons-hk15m-fine-fat-bank-bonuses-5-figures-investors-are-watching-week": {
-  "at": "2026-12-11T07:53:31+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
- "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl": {
-  "at": "2026-12-11T07:53:52+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss": {
-  "at": "2026-12-11T09:05:54+00:00",
-  "n": 1,
-  "why": "same event as story 3"
- },
- "https://www.espn.com/soccer/story/_/id/50712807/2027-women-world-cup-qualified-teams-analysis": {
-  "at": "2026-12-11T09:06:22+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
- "https://www.espn.com/nba/story/_/id/50710083/chris-paul-lakers-trade-kobe-bryant": {
-  "at": "2026-12-11T09:06:22+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
- },
- "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-11T09:40:13+00:00",
-  "n": 4,
-  "why": "repeats recent headline R25"
- },
- "http://www.africanews.com/2026/12/10/nobel-peace-laureate-navi-pillay-receives-prize-in-oslo-ceremony/": {
-  "at": "2026-12-11T17:04:34+00:00",
+ "https://www.bloomberg.com/news/videos/2026-12-14/right-wing-protest-rocks-tel-aviv-video": {
+  "at": "2026-12-14T06:42:31+00:00",
   "n": 2,
-  "why": "repeats recent headline R64"
+  "why": "repeats recent headline R43"
  },
- "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2811": {
-  "at": "2026-12-11T17:04:34+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
+ "https://www.bloomberg.com/news/videos/2026-12-14/anti-government-protest-rocks-tel-aviv-video": {
+  "at": "2026-12-14T07:16:31+00:00",
+  "n": 2,
+  "why": "repeats recent headline R45"
  },
- "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live": {
-  "at": "2026-12-11T15:39:19+00:00",
+ "https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e?syn-25a6b1a6=1": {
+  "at": "2026-12-14T07:52:25+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-11T17:39:24+00:00",
+ "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx": {
+  "at": "2026-12-14T08:25:09+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.espn.com/soccer/story/_/id/50740239/ranking-first-season-premier-league-managers": {
-  "at": "2026-12-11T11:36:15+00:00",
+ "https://www.espn.com/nfl/story/_/id/50705161/top-10-super-bowl-catches-history": {
+  "at": "2026-12-14T08:26:28+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns": {
-  "at": "2026-12-11T18:10:38+00:00",
-  "n": 3,
-  "why": "repeats recent headline R65"
- },
- "https://www.channelnewsasia.com/asia/cyclone-kaani-leaves-bettering-maldives-6710481": {
-  "at": "2026-12-11T12:06:42+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss": {
-  "at": "2026-12-11T15:05:23+00:00",
-  "n": 3,
-  "why": "repeats recent headline R35"
- },
- "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss": {
-  "at": "2026-12-11T12:06:42+00:00",
+ "https://www.koreaherald.com/article/10968849": {
+  "at": "2026-12-14T09:52:02+00:00",
   "n": 1,
-  "why": "not relevant to the audience"
+  "why": "repeats recent headline R3"
  },
- "https://www.cbssports.com/betting/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-vikings-vs-patriots-nfl-thursday-night-football/": {
-  "at": "2026-12-11T12:07:29+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
- },
- "https://www.scmp.com/news/hong-kong/health-environment/article/3377756/hong-kong-plans-restrict-family-doctor-title-those-who-meet-standards": {
-  "at": "2026-12-11T12:41:13+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.channelnewsasia.com/asia/cyclone-kaani-batter-maldives-aftermath-6710481": {
-  "at": "2026-12-11T12:41:13+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.bloomberg.com/news/articles/2026-12-11/blackrock-sees-buyers-strike-not-panic-behind-stock-selloff": {
-  "at": "2026-12-11T12:41:13+00:00",
+ "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates": {
+  "at": "2026-12-14T09:52:02+00:00",
   "n": 1,
   "why": "repeats recent headline R11"
  },
- "https://www.skysports.com/football/news/12040/13621543/hibernian-vs-rangers-who-will-win-the-league-cup-final-at-hampden-park-as-first-silverware-of-season-up-for-grabs": {
-  "at": "2026-12-11T13:19:41+00:00",
+ "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html": {
+  "at": "2026-12-14T09:52:02+00:00",
   "n": 2,
+  "why": "repeats recent headline R22"
+ },
+ "https://businessday.ng/opinion/article/nigerias-2026-oil-licensing-round-why-financial-weaknesses-and-poor-preparation-could-eliminate-bidders/": {
+  "at": "2026-12-14T09:52:02+00:00",
+  "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bloomberg.com/news/articles/2026-12-11/netanyahu-is-already-planning-his-return-to-power-in-israel": {
-  "at": "2026-12-11T13:57:28+00:00",
+ "https://www.businessinsider.com/how-turned-sneaker-reselling-hobby-into-6-figure-business-2026-12": {
+  "at": "2026-12-14T10:49:18+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.skysports.com/nfl/news/12040/13623563/bo-nix-stole-patrick-mahomes-dark-magic-jamarr-chase-still-hates-the-kansas-city-chiefs-and-shedeur-sanders-does-it-again-nfl-sunday-review": {
+  "at": "2026-12-14T10:51:01+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2821": {
+  "at": "2026-12-14T18:30:29+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-14/eisenkot-orders-oct-7-probe-in-step-to-reverse-netanyahu-agenda": {
+  "at": "2026-12-14T11:32:38+00:00",
+  "n": 1,
+  "why": "same event as story 0"
+ },
+ "https://businessday.ng/politics/article/sowore-court-fixes-december-16-for-ruling-on-dss-bid-to-close-defence/": {
+  "at": "2026-12-14T12:55:47+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html": {
+  "at": "2026-12-14T13:36:02+00:00",
   "n": 2,
-  "why": "repeats recent headline R33"
+  "why": "same event as story 4"
  },
- "https://www.theglobeandmail.com/business/article-interest-rate-hike-mortgages-canada-real-estate-news-dec-11/": {
-  "at": "2026-12-11T13:57:28+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
+ "https://www.ft.com/content/02fd7bbc-1f9b-44e2-98cb-f05f175e0c90?syn-25a6b1a6=1": {
+  "at": "2026-12-14T13:36:02+00:00",
+  "n": 2,
+  "why": "headline: drops the source's hedge ('How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran'): \"Analysts s"
  },
- "https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil": {
-  "at": "2026-12-11T13:57:28+00:00",
+ "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html": {
+  "at": "2026-12-14T14:55:47+00:00",
+  "n": 3,
+  "why": "repeats recent headline R45"
+ },
+ "https://www.politico.eu/article/italy-and-others-resist-danish-push-to-ban-russian-tourists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
+  "at": "2026-12-14T14:55:47+00:00",
   "n": 1,
+  "why": "repeats recent headline R29"
+ },
+ "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-14T21:05:15+00:00",
+  "n": 1,
+  "why": "repeats recent headline R29"
+ },
+ "https://businessday.ng/companies/article/citn-seeks-greater-role-for-licensed-tax-professionals-in-revenue-administration/": {
+  "at": "2026-12-14T14:55:47+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1": {
+  "at": "2026-12-14T16:06:30+00:00",
+  "n": 4,
   "why": "repeats recent headline R12"
  },
- "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-11T13:58:11+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms": {
-  "at": "2026-12-11T13:58:11+00:00",
+ "https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker": {
+  "at": "2026-12-14T16:06:30+00:00",
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well?traffic_source=rss": {
-  "at": "2026-12-11T15:05:23+00:00",
+ "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates": {
+  "at": "2026-12-14T17:22:33+00:00",
   "n": 2,
-  "why": "repeats recent headline R70"
+  "why": "repeats recent headline R15"
  },
- "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis": {
-  "at": "2026-12-11T15:05:41+00:00",
+ "https://www.theglobeandmail.com/world/article-white-house-says-no-active-criminal-investigation-fed-lisa-cook/": {
+  "at": "2026-12-14T18:30:29+00:00",
   "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "repeats recent headline R18"
  },
- "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion": {
-  "at": "2026-12-11T15:05:41+00:00",
+ "https://www.lemonde.fr/en/france/article/2026/12/14/lupin-actor-omar-sy-fined-for-insulting-train-employee-over-refusing-to-muzzle-his-dog_6803623_7.html": {
+  "at": "2026-12-14T18:30:29+00:00",
   "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "not relevant to the audience"
  },
- "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027": {
-  "at": "2026-12-11T18:46:10+00:00",
+ "https://www.bloomberg.com/news/videos/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins": {
+  "at": "2026-12-14T19:23:49+00:00",
   "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "repeats recent headline R23"
  },
- "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm": {
-  "at": "2026-12-11T16:18:42+00:00",
-  "n": 1,
-  "why": "dek: states an allegation as fact; say who alleges it: 'The Federal Reserve Board names former employees of BancFirst, B"
- },
- "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-spurs-vs-celtics-nba-cup-final-fury-vs-joshua/": {
-  "at": "2026-12-11T16:19:23+00:00",
+ "https://www.cnbc.com/2026/12/14/mark-mahaney-2027-internet-stock-picks.html": {
+  "at": "2026-12-14T19:23:49+00:00",
   "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "not relevant to the audience"
  },
- "https://www.cbssports.com/soccer/news/mls-cup-playoffs-ranking-every-potential-final-with-first-time-champion-guaranteed/": {
-  "at": "2026-12-11T16:19:23+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cnbc.com/2026/12/11/software-stocks-are-breaking-from-the-pack-this-ai-winner-could-lead-the-way.html": {
-  "at": "2026-12-11T16:56:46+00:00",
-  "n": 3,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws": {
-  "at": "2026-12-11T16:56:46+00:00",
-  "n": 2,
-  "why": "repeats recent headline R14"
- },
- "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf": {
-  "at": "2026-12-11T16:56:46+00:00",
+ "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2830": {
+  "at": "2026-12-14T19:23:49+00:00",
   "n": 1,
-  "why": "does not fit its slot"
+  "why": "repeats recent headline R23"
  },
- "https://www.skysports.com/darts/live-blog/12040/13622273/world-darts-championship-live-scores-updates-highlights-as-luke-littler-headlines-opening-night-at-alexandra-palace": {
-  "at": "2026-12-11T16:57:52+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/nfl-week-14-underrated-games-steelers-jaguars-panthers-browns/": {
-  "at": "2026-12-11T16:57:52+00:00",
+ "https://www.lemonde.fr/en/religions/article/2026/12/14/us-supreme-court-refuses-to-hear-challenge-to-ten-commandments-display-in-public-schools_6803690_63.html": {
+  "at": "2026-12-14T19:23:49+00:00",
   "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-11T17:04:34+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-fury-vs-joshua-boxing-spurs-vs-celtics-nba-cup-final/": {
-  "at": "2026-12-11T17:05:15+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-zion-williamson-evan-mobley-julius-randle/": {
-  "at": "2026-12-11T17:05:15+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss": {
-  "at": "2026-12-11T17:38:08+00:00",
-  "n": 2,
-  "why": "repeats recent headline R41"
- },
- "https://fortune.com/2026/12/11/warren-buffett-coca-cola-coke-habit-berkshire-hathaway/": {
-  "at": "2026-12-11T17:38:08+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers": {
-  "at": "2026-12-11T17:39:24+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
- "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html": {
-  "at": "2026-12-11T18:44:38+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/": {
-  "at": "2026-12-11T18:44:38+00:00",
-  "n": 2,
   "why": "repeats recent headline R10"
  },
- "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/": {
-  "at": "2026-12-11T18:46:10+00:00",
+ "https://www.businessinsider.com/takeaways-from-anthropic-ceo-dario-amodei-60-minutes-interview-2026-12": {
+  "at": "2026-12-14T21:05:15+00:00",
   "n": 2,
-  "why": "not relevant to the audience"
+  "why": "repeats recent headline R38"
  },
- "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026": {
-  "at": "2026-12-11T18:46:10+00:00",
-  "n": 1,
-  "why": "dek: drops the source's hedge ('Could we see retread coaching hires?'): \"ESPN's column asks about retread coaching hires"
- },
- "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/": {
-  "at": "2026-12-11T19:20:39+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal": {
-  "at": "2026-12-11T19:55:54+00:00",
+ "https://www.skysports.com/watch/video/13623895/jamie-carragher-on-man-utd-away-games-they-cant-keep-playing-like-a-top-team": {
+  "at": "2026-12-14T21:06:43+00:00",
   "n": 2,
-  "why": "repeats recent headline R11"
- },
- "https://fortune.com/2026/12/11/ai-trade-2000-2008-bubbles-recession-nvidia-data-center-debt/": {
-  "at": "2026-12-11T19:55:54+00:00",
-  "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theguardian.com/football/2026/dec/11/premier-league-team-news-predicted-lineups-for-weekend-action": {
-  "at": "2026-12-11T19:57:00+00:00",
-  "n": 1,
+ "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates": {
+  "at": "2026-12-14T21:44:52+00:00",
+  "n": 4,
+  "why": "repeats recent headline R19"
+ },
+ "https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html": {
+  "at": "2026-12-14T21:44:52+00:00",
+  "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/": {
+  "at": "2026-12-14T22:25:17+00:00",
+  "n": 4,
+  "why": "repeats recent headline R64"
+ },
+ "https://www.theglobeandmail.com/world/article-eu-targets-russian-sports-teams-and-tightens-visa-rules-with-sweeping/": {
+  "at": "2026-12-14T22:25:17+00:00",
+  "n": 1,
+  "why": "repeats recent headline R59"
  }
 }

@@ -159,7 +159,7 @@ def duration(path):
 VOICES = {"river": "SAz9YHcvj6GT2YYXdXww", "mark": "UgBBYS2sOqTuMpoF3BR0"}
 # a story that clearly suits one voice: hard numbers to Mark, lighter or culture stories to River
 SUITS = {"Markets": "mark", "Economy": "mark", "Business": "mark", "Culture": "river", "Tech": "river", "AI": "river"}
-CREDIT_FLOOR = 0.10  # below a tenth of the month's characters left, Shorts go out silent
+CREDIT_FLOOR = 0.0  # owner, 11 Dec 2026: spend the month's characters to the end; the free narration takes over after (was 0.10)
 
 
 def voices():

@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-14-0514-1",
+ "batch": "2026-12-14-0514",
+ "n": 1,
+ "created": "2026-12-14T05:14:13+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 18% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Stanford management-based AI agent team solves 78% of hard math tasks\n\nStanford · AI\n\nIn early tests, agents working entirely on their own solved 35 percent of the same set of difficult math problems. The system follows principles from organizational research and solved 78 percent of the problems in early tests.\n\nReported by The Decoder; arXiv cs.AI RSS; arXiv cs.LG RSS.\nFull article and sources: boardread.news/s/2026-12-14-0514-1\n\nSend this on if you build or buy AI agent systems.\n\n#stanford #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/"
+ ],
+ "links": [
+  "https://arxiv.org/abs/2612.18238",
+  "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/"
+ ],
+ "headlines": [
+  "Stanford management-based AI agent team solves 78% of hard math tasks"
+ ],
+ "share_for": "if you build or buy AI agent systems",
+ "categories": [
+  "research"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.981,
+ "figure": "78%",
+ "company": "Stanford",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Stanford"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "In early tests, agents working entirely on their own solved 35 percent of the same set of difficult math problems.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The system follows principles from organizational research and solved 78 percent of the problems in early tests. Running the system costs nearly three times as much as running a four-agent team.",
+ "supported": "572cb5d84443",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Decoder",
+  "arXiv cs.AI RSS",
+  "arXiv cs.LG RSS"
+ ],
+ "coverage": [
+  [
+   "The Decoder",
+   "2026-12-13T10:41:16+00:00"
+  ],
+  [
+   "arXiv cs.AI RSS",
+   "2026-12-14T05:00:00+00:00"
+  ],
+  [
+   "arXiv cs.LG RSS",
+   "2026-12-14T05:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 47,
+    "s": "78%",
+    "quote": "… around principles from organizational research solved 78 percent of a set of …",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 60,
+    "s": "35 percent",
+    "quote": "… compared with 35 percent for agents working entirely on their own.",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 70,
+    "s": "78 percent",
+    "quote": "… around principles from organizational research solved 78 percent of a set of …",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+  "https://arxiv.org/abs/2612.18238"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T05:14:13+00:00",
+ "story": ""
+}

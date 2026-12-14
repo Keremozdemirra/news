@@ -167,7 +167,7 @@ class Text(Env):
         t = platforms.threads_text(post(dek="\U0001F600" * 200, body=""))
         self.assertLessEqual(len(t.encode()), 500)
 
-    def test_the_ai_line_comes_only_from_the_switch_and_never_on_bluesky(self):
+    def test_the_ai_line_comes_only_from_the_switch_and_short_on_bluesky(self):
         # since 2026-11-27 the switch (growth.caption_ai_line) decides; a stale queued caption never leaks into the text
         p = post(caption="x\n\nReported by CNBC. Written by AI.")
         with mock.patch.dict(desk.CONFIG, {"growth": {**desk.CONFIG.get("growth", {}), "caption_ai_line": False}}):
@@ -175,7 +175,9 @@ class Text(Env):
                          platforms.facebook_text(p), platforms.facebook_link_text(p), platforms.threads_reply_text(p)):
                 self.assertNotRegex(text, DISCLOSURE)
         with mock.patch.dict(desk.CONFIG, {"growth": {**desk.CONFIG.get("growth", {}), "caption_ai_line": True}}):
-            self.assertNotRegex(platforms.bluesky_text(p)[0], DISCLOSURE)  # Bluesky: the bot label and the bio
+            # owner, 12 Dec 2026: Bluesky carries the short line in the post (EU AI Act Art. 50(4)-(5)), once
+            self.assertEqual(platforms.bluesky_text(p)[0].count("Written by AI."), 1)
+            self.assertIn("Written by AI.\n", platforms.bluesky_video_text(p)[0])
             self.assertEqual(platforms.telegram_caption(p).count("Written by AI"), 1)
 
     def test_every_caption_carries_the_ai_line_kerem_2026_11_27(self):
@@ -216,7 +218,9 @@ class Text(Env):
     def test_bluesky_text_is_the_claim_and_never_the_dek_or_a_body_sentence_and_carries_one_tag(self):
         p = post(headlines=["Denny's shares rise after Jensen Huang's return"])
         t, facets = platforms.bluesky_text(p)
-        claim, credit, tag = t.split("\n\n")
+        claim, foot, tag = t.split("\n\n")
+        ai, credit = foot.split("\n") if "\n" in foot else ("", foot)
+        self.assertIn(ai, ("", "Written by AI."))  # follows growth.caption_ai_line
         self.assertEqual(credit, "Archive photo: A, CC BY 4.0, edited.")
         self.assertEqual(claim, "Denny's shares rise after Jensen Huang's return")  # no cover of its own: the headline
         self.assertNotIn("reinstalled a plaque", t)  # the card's description already says it
@@ -915,6 +919,48 @@ class Isolation(Env):
         self.assertEqual(got["status"], "published")
         self.assertEqual(got["platforms"]["bluesky"]["id"], "bluesky1")
         self.assertEqual(bsky.sent, 1)
+
+
+class ShortCrosspost(unittest.TestCase):
+    """Owner, 12 Dec 2026: the narrated Shorts went to YouTube and Instagram only."""
+
+    def setUp(self):
+        from unittest import mock
+        from aidaily import desk, platforms
+        self.desk, self.P = desk, platforms
+        self.tmp = Path(tempfile.mkdtemp())
+        self.at = desk.now().isoformat(timespec="seconds")
+        self.patches = [mock.patch.object(desk, "STATE", self.tmp), mock.patch.object(desk, "growth", lambda k, *a: True)]
+        for p in self.patches:
+            p.start()
+
+    def tearDown(self):
+        for p in self.patches:
+            p.stop()
+
+    def reg(self, lane, folder, name, **extra):
+        self.desk._save(self.tmp / "built-videos.json", {"S1": {"file": f"{folder}/{name}", "lane": lane, "at": self.at}})
+        for k, v in extra.items():
+            self.desk._save(self.tmp / k, v)
+
+    def test_a_short_youtube_took_goes_as_the_platform_s_video(self):
+        self.reg("short", "D-short-S1", "short.mp4", **{"shorts.json": {"attempted": {"S1": {"video_id": "abc"}}}})
+        v = self.P.short_for({"id": "S1"})
+        self.assertTrue(v["url"].endswith("D-short-S1/short.mp4"))
+        self.assertTrue(v["cover"].endswith("D-short-S1/frame1.jpg"))
+        self.assertEqual(v["height"], 1920)
+
+    def test_a_reel_instagram_published_goes_too(self):
+        self.reg("trial", "D-trial-S1", "reel.mp4", **{"trial-reels.json": {"reels": [{"id": "D-trial-S1", "post": "S1", "media_id": "9"}]}})
+        self.assertTrue(self.P.short_for({"id": "S1"})["url"].endswith("D-trial-S1/reel.mp4"))
+
+    def test_a_video_that_never_went_out_or_is_stale_is_not_sent(self):
+        self.reg("short", "D-short-S1", "short.mp4", **{"shorts.json": {"attempted": {"S1": {}}}})
+        self.assertIsNone(self.P.short_for({"id": "S1"}))
+        self.at = (self.desk.now() - timedelta(hours=self.P.SHORT_HOURS + 1)).isoformat(timespec="seconds")
+        self.reg("short", "D-short-S1", "short.mp4", **{"shorts.json": {"attempted": {"S1": {"video_id": "abc"}}}})
+        self.assertIsNone(self.P.short_for({"id": "S1"}))
+        self.assertIsNone(self.P.short_for({"id": "other"}))
 
 
 if __name__ == "__main__":

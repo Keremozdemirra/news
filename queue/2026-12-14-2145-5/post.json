@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-14-2145-5",
+ "batch": "2026-12-14-2145",
+ "n": 5,
+ "created": "2026-12-14T21:46:41+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Morocco appoints Zineb Bentahila as its first ambassador to Israel\n\nZineb Bentahila · World\n\nThe royal court announced the appointment in a statement on Monday. Israeli Foreign Minister Yair Lapid hailed the appointment and pointed to a \"better future.\"\n\nReported by Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-14-2145-5\n\n#bentahila #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/14/morocco-appoints-first-ever-ambassador-to-israel_6803920_4.html"
+ ],
+ "links": [
+  "https://www.lemonde.fr/en/international/article/2026/12/14/morocco-appoints-first-ever-ambassador-to-israel_6803920_4.html"
+ ],
+ "headlines": [
+  "Morocco appoints Zineb Bentahila as its first ambassador to Israel"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.403,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Zineb Bentahila",
+ "person_role": "Moroccan diplomat, ambassador to Israel",
+ "image_query": "embassy building",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The appointment of Ambassador Zineb Bentahila raises Morocco's representation in Israel from a liaison office to an embassy.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The royal court announced the appointment in a statement on Monday. Israeli Foreign Minister Yair Lapid hailed the appointment and pointed to a \"better future.\"",
+ "supported": "347ab0cd4637",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "Le Monde in English",
+   "2026-12-14T21:03:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/14/morocco-appoints-first-ever-ambassador-to-israel_6803920_4.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T21:46:41+00:00",
+ "story": ""
+}

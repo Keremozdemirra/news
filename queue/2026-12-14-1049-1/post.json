@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-14-1049-1",
+ "batch": "2026-12-14-1049",
+ "n": 1,
+ "created": "2026-12-14T10:49:52+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "European shares open higher on Monday, led by banks and carmakers\n\nInvestors wait for interest rate decisions this week, while oil climbs back from four-month lows on worries about more Houthi attacks. Crude climbed off a four-month low on fears of further Houthi strikes on Saudi Arabia.\n\nReported by Euronews; CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-14-1049-1\n\nSend this on if you trade European stocks or oil.\n\n#banking #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/oil-rebounds-4-month-lows-continued-attacks-in-middle-east-6713991",
+  "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
+  "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks"
+ ],
+ "headlines": [
+  "European shares open higher on Monday, led by banks and carmakers"
+ ],
+ "cover": "European shares open higher, led by banks and carmakers",
+ "share_for": "if you trade European stocks or oil",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.099,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil refinery",
+ "orgs": [
+  "International Energy Agency"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Investors wait for interest rate decisions this week, while oil climbs back from four-month lows on worries about more Houthi attacks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Crude climbed off a four-month low on fears of further Houthi strikes on Saudi Arabia.",
+ "supported": "ec0aaf62771d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Euronews",
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-14T01:53:06+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-14T02:45:00+00:00"
+  ],
+  [
+   "Euronews",
+   "2026-12-14T09:26:28+00:00"
+  ]
+ ],
+ "consequence": "Oil buyers pay more as prices rebound from four-month lows.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
+  "https://www.channelnewsasia.com/business/oil-rebounds-4-month-lows-continued-attacks-in-middle-east-6713991",
+  "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T10:49:52+00:00",
+ "story": ""
+}

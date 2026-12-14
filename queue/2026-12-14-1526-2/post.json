@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-14-1526-2",
+ "batch": "2026-12-14-1526",
+ "n": 2,
+ "created": "2026-12-14T15:27:04+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "ECB adopts opinions on its next President and two board members\n\nThe opinions concern the appointment of the central bank's future President and two members of its Executive Board.\n\nBoardRead check: The ECB deposit rate has been 2.50% since 16 Sep 2026.\n\nReported by European Central Bank.\nFull article and sources: boardread.news/s/2026-12-14-1526-2\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+ ],
+ "links": [
+  "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+ ],
+ "headlines": [
+  "ECB adopts opinions on its next President and two board members"
+ ],
+ "cover": "ECB adopts opinions on next President, two members",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.44,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Eurotower Frankfurt",
+ "orgs": [],
+ "venue": "European Central Bank",
+ "logo_names": [],
+ "dek": "The opinions concern the appointment of the central bank's future President and two members of its Executive Board.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "42dbff95ea44",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Central Bank"
+ ],
+ "coverage": [
+  [
+   "European Central Bank",
+   "2026-12-14T15:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "source": "ECB",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+  "text": "The ECB deposit rate has been 2.50% since 16 Sep 2026."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T15:27:04+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "European Central Bank building, Frankfurt.jpg",
+  "kind": "place",
+  "why": [
+   "photo file names Frankfurt, which the story does not name"
+  ],
+  "at": "2026-12-14T15:27:13+00:00"
+ },
+ "web_reason": "copy check: no report under the dek"
+}

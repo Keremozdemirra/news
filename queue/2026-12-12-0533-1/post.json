@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-12-0533-1",
+ "batch": "2026-12-12-0533",
+ "n": 1,
+ "created": "2026-12-12T05:33:47+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cathay Pacific helps probe how a 16-year-old boarded a Hong Kong flight\n\nCathay Pacific Airways · Business\n\nThe teen skipped required immigration checks in Johannesburg on December 5 and was sent back to South Africa once the plane landed in Hong Kong. Airports Company South Africa and the Border Management Authority said in a Friday statement that they are investigating.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-12-0533-1\n\nSend this on if you work in airline or airport operations.\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/hong-kong/transport/article/3377819/cathay-helps-probe-how-teen-boarded-south-africa-hong-kong-flight-without-checks"
+ ],
+ "links": [
+  "https://www.scmp.com/news/hong-kong/transport/article/3377819/cathay-helps-probe-how-teen-boarded-south-africa-hong-kong-flight-without-checks"
+ ],
+ "headlines": [
+  "Cathay Pacific helps probe how a 16-year-old boarded a Hong Kong flight"
+ ],
+ "cover": "Cathay helps probe how 16-year-old boarded flight",
+ "share_for": "if you work in airline or airport operations",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.334,
+ "figure": "",
+ "company": "Cathay Pacific Airways",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Cathay Pacific aircraft",
+ "orgs": [
+  "Cathay Pacific Airways",
+  "Airports Company South Africa",
+  "Border Management Authority"
+ ],
+ "venue": "O. R. Tambo International Airport",
+ "logo_names": [],
+ "dek": "The teen skipped required immigration checks in Johannesburg on December 5 and was sent back to South Africa once the plane landed in Hong Kong.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Airports Company South Africa and the Border Management Authority said in a Friday statement that they are investigating.",
+ "supported": "44a7f9403a49",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-12T04:29:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 33,
+    "s": "16",
+    "quote": "… authorities to find out how a 16-year-old boarded a flight from Johannesburg …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/hong-kong/transport/article/3377819/cathay-helps-probe-how-teen-boarded-south-africa-hong-kong-flight-without-checks",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/hong-kong/transport/article/3377819/cathay-helps-probe-how-teen-boarded-south-africa-hong-kong-flight-without-checks"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-12T05:33:47+00:00",
+ "story": ""
+}

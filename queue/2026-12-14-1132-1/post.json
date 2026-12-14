@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-14-1132-1",
+ "batch": "2026-12-14-1132",
+ "n": 1,
+ "created": "2026-12-14T11:32:51+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Aerial Microsoft West Campus August 2009.jpg",
+   "credit": "Photo: Jelson25, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jelson25",
+    "licence": "Public domain",
+    "file": "Aerial Microsoft West Campus August 2009.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_Microsoft_West_Campus_August_2009.jpg",
+    "title": "Aerial Microsoft West Campus August 2009",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Microsoft reverses Xbox suspensions over GTA 6 achievement\n\nMicrosoft · Tech\n\nMicrosoft is retracting penalties for users reported for profanity after they unlocked a cheekily titled achievement in Rockstar's Grand Theft Auto VI. Trolls searched public profiles for it and reported the owners.\n\nReported by The Verge; IGN.\nFull article and sources: boardread.news/s/2026-12-14-1132-1\n\nSend this on if you play on Xbox.\n\n#microsoft #xbox #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban"
+ ],
+ "links": [
+  "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
+  "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban"
+ ],
+ "headlines": [
+  "Microsoft reverses Xbox suspensions over GTA 6 achievement"
+ ],
+ "share_for": "if you play on Xbox",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "Aerial Microsoft West Campus August 2009.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Aerial Microsoft West Campus August 2009.jpg",
+ "score": 9.034,
+ "figure": "",
+ "company": "Microsoft",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Xbox Series X",
+ "orgs": [
+  "Microsoft",
+  "Rockstar",
+  "Xbox"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Microsoft"
+ ],
+ "dek": "Microsoft is retracting penalties for users reported for profanity after they unlocked a cheekily titled achievement in Rockstar's Grand Theft Auto VI.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trolls searched public profiles for it and reported the owners. Microsoft admitted its AI moderation tools incorrectly banned those users.",
+ "supported": "4c79b21b8317",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "IGN"
+ ],
+ "coverage": [
+  [
+   "IGN",
+   "2026-12-14T07:25:26+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-14T10:36:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+  "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement"
+ ],
+ "credit": "Photo: Jelson25, Public domain, via Wikimedia Commons",
+ "credit_file": "Aerial Microsoft West Campus August 2009.jpg",
+ "logo_meta": [
+  {
+   "name": "Microsoft",
+   "file": "Microsoft logo (2012).svg",
+   "licence": "Public domain",
+   "creator": "Microsoft Corporation — Jason Wells",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Microsoft_logo_%282012%29.svg",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Jelson25",
+  "licence": "Public domain",
+  "file": "Aerial Microsoft West Campus August 2009.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_Microsoft_West_Campus_August_2009.jpg",
+  "title": "Aerial Microsoft West Campus August 2009",
+  "source": "wikimedia-commons"
+ },
+ "event_capped": true,
+ "status": "web",
+ "published": "2026-12-14T11:32:51+00:00",
+ "story": ""
+}

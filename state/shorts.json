@@ -326,20 +326,278 @@
    "media": "2026-12-11-1712-short-2026-12-11-1318-1",
    "video_id": "RN6uCUBvzVs",
    "url": "https://youtube.com/shorts/RN6uCUBvzVs"
+  },
+  "2026-12-11-1920-1": {
+   "at": "2026-12-11T21:27:34+00:00",
+   "headline": "Senate advances House stopgap bill ahead of midnight shutdown deadline",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.4,
+    "parts": {
+     "importance": 3.0,
+     "audience": 2.4
+    },
+    "threshold": 3.5,
+    "left": 1,
+    "late": true,
+    "rank": 20,
+    "voiced": true,
+    "why": "late in the day, the next good story"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Senate advances House stopgap bill before deadline",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-11-2127-short-2026-12-11-1920-1",
+   "video_id": "M9tBkTP77Yo",
+   "url": "https://youtube.com/shorts/M9tBkTP77Yo"
+  },
+  "2026-12-12-0148-1": {
+   "at": "2026-12-12T09:07:12+00:00",
+   "headline": "Modi arrives in Toronto to seek trade deal with Canada",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.22,
+    "parts": {
+     "importance": 2.71,
+     "people": 1.0,
+     "complexity": 0.51,
+     "audience": 2.0
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Modi arrives in Toronto to seek trade deal",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-12-0907-short-2026-12-12-0148-1",
+   "video_id": "JQrErfKcp5I",
+   "url": "https://youtube.com/shorts/JQrErfKcp5I"
+  },
+  "2026-12-12-2233-1": {
+   "at": "2026-12-12T22:49:06+00:00",
+   "headline": "Trump signs stopgap bill funding many agencies through mid-March",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 8.5,
+    "parts": {
+     "importance": 3.0,
+     "breaking": 1.5,
+     "people": 1.0,
+     "quotes": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 9,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Trump signs stopgap bill funding many agencies through mid-March",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-12-2249-short-2026-12-12-2233-1",
+   "video_id": "TkD_t-DMN68",
+   "url": "https://youtube.com/shorts/TkD_t-DMN68",
+   "playlist": "not added: playlist not made (403: insufficientPermissions)"
+  },
+  "2026-12-13-1704-1": {
+   "at": "2026-12-13T17:37:26+00:00",
+   "headline": "French Greens back Melenchon for the presidency",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.35,
+    "parts": {
+     "importance": 2.35,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "French Greens back Melenchon for the presidency",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-13-1737-short-2026-12-13-1704-1",
+   "video_id": "HsrBp-SoK2o",
+   "url": "https://youtube.com/shorts/HsrBp-SoK2o",
+   "playlist": "not added: playlist not made (403: insufficientPermissions)"
+  },
+  "2026-12-13-1849-1": {
+   "at": "2026-12-13T21:12:50+00:00",
+   "headline": "Trump plans to meet Israel's Eisenkot at Mar-a-Lago next week",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.36,
+    "parts": {
+     "importance": 2.36,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Trump plans to meet Eisenkot at Mar-a-Lago next week",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-13-2112-short-2026-12-13-1849-1",
+   "video_id": "_JqHdHcfF94",
+   "url": "https://youtube.com/shorts/_JqHdHcfF94",
+   "playlist": "not added: playlist not made (403: insufficientPermissions)"
+  },
+  "2026-12-14-0358-1": {
+   "at": "2026-12-14T13:16:11+00:00",
+   "headline": "IndiGo cancels hundreds of flights during Microsoft outage",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.88,
+    "parts": {
+     "importance": 2.3,
+     "complexity": 0.58,
+     "audience": 2.0
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "lane": "Tech & security",
+   "claim": "",
+   "claim_words": 0,
+   "title": "IndiGo cancels hundreds of flights during Microsoft outage",
+   "recognised": 1,
+   "consequence": false,
+   "media": "2026-12-14-1316-short-2026-12-14-0358-1",
+   "video_id": "r_LqqB4F4yU",
+   "url": "https://youtube.com/shorts/r_LqqB4F4yU",
+   "playlist": "not added: playlist not made (403: insufficientPermissions)"
+  },
+  "2026-12-14-1049-3": {
+   "at": "2026-12-14T17:42:51+00:00",
+   "headline": "Kallas says Ukraine's president should join the G20 in Miami",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 7.7,
+    "parts": {
+     "importance": 2.73,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.57,
+     "audience": 2.4
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Kallas says Ukraine's president should join the G20 in Miami",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-14-1742-short-2026-12-14-1049-3",
+   "video_id": "hPOhG6NeHmU",
+   "url": "https://youtube.com/shorts/hPOhG6NeHmU",
+   "playlist": "not added: playlist not made (403: insufficientPermissions)"
+  },
+  "2026-12-14-0138-1": {
+   "at": "2026-12-14T22:06:38+00:00",
+   "headline": "Canada's Paul Martin, who ended the federal deficit, dies at 88",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 7.71,
+    "parts": {
+     "importance": 2.23,
+     "breaking": 1.5,
+     "people": 1.0,
+     "complexity": 0.98,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Canada's Paul Martin dies at 88",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-14-2206-short-2026-12-14-0138-1",
+   "video_id": "h5Jy_Fb2134",
+   "url": "https://youtube.com/shorts/h5Jy_Fb2134",
+   "playlist": "not added: playlist not made (403: insufficientPermissions)"
   }
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "figure: qa gate: other: Frame 4 repeats frame 3 almost word for word (\"THE DETAIL / Reuters says the poll covered five thousand people in six countries.\"), so the same sentence appears twice in a row.",
+ "build_error": "2026-12-14-0642-2: no picture of the story's subject under CC0, CC BY or public domain",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
-  "2026-12-11": {
-   "figure": 1
+  "2026-12-14": {
+   "story": 2
   }
  },
  "gate_skipped": {
   "2026-11-30-1830-1": "text in the app's zone (0, 0, 119, 1920): '$96.22 billion'; text in the app's zone (881, 0, 1080, 1920): '$46.74 billion'"
+ },
+ "refused": {
+  "2026-12-14": {
+   "2026-12-14-0642-2": "no picture of the story's subject under CC0, CC BY or public domain"
+  }
  }
 }

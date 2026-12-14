@@ -100,6 +100,9 @@ jobs:
         run: |
           export DESK_MEDIA_REF=$(git ls-remote origin refs/heads/media | cut -f1)
           python3 -m aidaily publish
+          # recorded on main at once, like the Short below: on 14 Dec 2026 the 09:00 run posted an Instagram story at 09:06, the
+          # Short step then ran into the job's 15-minute limit before Commit, and the 09:2x run sent the same story a second time
+          scripts/commit.sh "desk: publish $(date -u +%F-%H%M)" || echo "publish state commit failed; the Commit step tries again"
       # Off unless desk.json growth.daily_reel is true: `reel due` then exits 1 and nothing below runs.
       - name: Daily reel
         if: always()
@@ -115,6 +118,8 @@ jobs:
               scripts/media.sh push
               export DESK_MEDIA_REF=$(git ls-remote origin refs/heads/media | cut -f1)
               python3 -m aidaily reel send
+              # recorded at once, for the same reason as the Publish step above
+              scripts/commit.sh "desk: reel $(date -u +%F-%H%M)" || echo "reel state commit failed; the Commit step tries again"
             fi
           fi
       # Off unless desk.json growth.shorts is true: `shorts due` then exits 1 and nothing below runs. The YouTube
@@ -130,6 +135,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           PHOTO_EYE: "1"
+          SHORTS_FOOTAGE_FIRST: "1"  # shorts.event_clip searches for the story's own footage (network) only here
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           DESK_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
@@ -141,6 +147,9 @@ jobs:
             export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
             [ -d media ] || scripts/media.sh pull
             python3 -m aidaily shorts run
+            # the upload is recorded on main at once: on 14 Dec 2026 the job's 15-minute limit cut the run in the next step, before
+            # Commit, so the upload was never recorded and the next run sent the same Short a second time
+            scripts/commit.sh "desk: short $(date -u +%F-%H%M)" || echo "Short state commit failed; the Commit step tries again"
             # the published Short and its key frames go to the media branch for the post review
             if ls -d media/*-short-* >/dev/null 2>&1; then scripts/media.sh push || echo "media push failed; the Short is up"; fi
           fi
@@ -155,6 +164,9 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           PHOTO_EYE: "1"
+          # the video desk's clip of the story plays in the Reel too (14 Dec 2026: the 06:14 Reel of the Von der Leyen-Xi meeting went out
+          # on photos while the desk held that meeting's own EU footage, because the switch was set on the Short step alone)
+          SHORTS_FOOTAGE_FIRST: "1"
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           DESK_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
@@ -168,6 +180,8 @@ jobs:
               scripts/media.sh push
               export DESK_MEDIA_REF=$(git ls-remote origin refs/heads/media | cut -f1)
               python3 -m aidaily trial send
+              # recorded at once, like the Short above, so a run cut after the send never posts the Reel again
+              scripts/commit.sh "desk: trial reel $(date -u +%F-%H%M)" || echo "Reel state commit failed; the Commit step tries again"
             fi
           fi
       # Off unless desk.json growth.games_post is true. One post a day per platform with the three puzzle numbers, sent

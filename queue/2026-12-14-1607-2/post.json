@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-14-1607-2",
+ "batch": "2026-12-14-1607",
+ "n": 2,
+ "created": "2026-12-14T16:07:45+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 30% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US Supreme Court leaves Ten Commandments classroom laws in place\n\nTexas and Louisiana require public schools to display the commandments in every classroom, and the justices left both laws intact. The court did not take up arguments that the measures violate the Constitution.\n\nReported by Bloomberg; The New York Times.\nFull article and sources: boardread.news/s/2026-12-14-1607-2\n\nSend this on if you work in a Texas or Louisiana public school.\n\n#ussupremecourt #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-14/supreme-court-lets-texas-post-ten-commandments-in-class-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/supreme-court-allows-laws-requiring-ten-commandments-in-schools",
+  "https://www.bloomberg.com/news/videos/2026-12-14/supreme-court-lets-texas-post-ten-commandments-in-class-video",
+  "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html"
+ ],
+ "headlines": [
+  "US Supreme Court leaves Ten Commandments classroom laws in place"
+ ],
+ "share_for": "if you work in a Texas or Louisiana public school",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.575,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "classroom",
+ "orgs": [
+  "US Supreme Court"
+ ],
+ "venue": "Supreme Court of the United States",
+ "logo_names": [],
+ "dek": "Texas and Louisiana require public schools to display the commandments in every classroom, and the justices left both laws intact.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The court did not take up arguments that the measures violate the Constitution.",
+ "supported": "92bbf4a86fc8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-14T14:33:38+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-14T15:19:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-14/supreme-court-lets-texas-post-ten-commandments-in-class-video",
+  "https://www.bloomberg.com/news/articles/2026-12-14/supreme-court-allows-laws-requiring-ten-commandments-in-schools",
+  "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T16:07:45+00:00",
+ "story": ""
+}

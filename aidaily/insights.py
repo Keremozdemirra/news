@@ -27,6 +27,7 @@ import statistics
 import urllib.error
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta
 
 from . import desk
@@ -434,6 +435,41 @@ class YouTubeStats(Source):
         got = self.get_json(f"{self.HOST}/channels", {"part": "statistics", "forHandle": self.handle, "key": self.key}, "youtube channel")
         st = ((got.get("items") or [{}])[0]).get("statistics") or {}
         return None if st.get("hiddenSubscriberCount") or "subscriberCount" not in st else int(st["subscriberCount"])
+
+
+FEED_NS = {"atom": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
+           "media": "http://search.yahoo.com/mrss/"}
+
+
+def feed_views(xml):
+    """{video id: {"views": n}} from a YouTube Atom feed. An entry without a readable count is left out, never 0."""
+    out = {}
+    for entry in ET.fromstring(xml).findall("atom:entry", FEED_NS):
+        vid = entry.findtext("yt:videoId", "", FEED_NS)
+        stats = entry.find("media:group/media:community/media:statistics", FEED_NS)
+        views = stats.get("views", "") if stats is not None else ""
+        if vid and views.isdigit():
+            out[vid] = {"views": int(views)}
+    return out
+
+
+class YouTubeFeed(Source):
+    """View counts of the channel's 15 newest Shorts from the public Atom feed of its Shorts playlist (UUSH plus the
+    channel id after UC): no key, no Data API units, one GET. Read only when YT_API_KEY is missing or refused. On
+    2026-12-11 the player data showed 0 for two Shorts while this feed showed 328 and 866, so the feed is the public
+    count used. A Short that has left the 15 is absent from the result."""
+    name = "youtube feed"
+    URL = "https://www.youtube.com/feeds/videos.xml"
+
+    def __init__(self, opener=urllib.request.urlopen):
+        super().__init__(opener)
+        cid = next((a.get("channel_id", "") for a in desk.CONFIG.get("accounts", []) if a["name"] == "YouTube"), "")
+        if not cid.startswith("UC"):
+            raise LookupError("the YouTube channel_id in desk.json accounts")
+        self.playlist = "UUSH" + cid[2:]
+
+    def videos(self):
+        return feed_views(self.get(self.URL, {"playlist_id": self.playlist}, "youtube feed"))
 
 
 SOURCES = {"instagram": Instagram, "threads": Threads, "facebook": Facebook, "bluesky": Bluesky, "telegram": Telegram}
@@ -951,22 +987,37 @@ def scope_note(src):
 
 def youtube_stats(factories=None):
     """({video id: stats}, extra): the Shorts in state/shorts.json read through YouTubeStats. extra holds the subscriber
-    count under "followers" or the failure under "youtube". Nothing is read without YT_API_KEY."""
+    count under "followers", the failure under "youtube" and where the views came from under "source" ("api" or "feed").
+    Without YT_API_KEY, or when videos.list fails, views come from the public Shorts feed while growth.yt_feed_stats
+    is on; the feed has no subscriber count. Each number carries "source"."""
+    make = factories or {}
     try:
-        src = (factories or {}).get("youtube", YouTubeStats)()
+        src = make.get("youtube", YouTubeStats)()
     except LookupError:
+        src = None
+    if src is None and not desk.growth("yt_feed_stats"):
         return {}, {}
     ids = [v.get("video_id") for v in (desk._load(desk.STATE / "shorts.json", {}).get("attempted") or {}).values()]
     out, extra, failed = {}, {}, []
     # each read alone: a failing videos.list (quota, a deleted video) must not hide the subscriber count, nor the reverse
-    try:
-        out = src.videos(ids)
-    except Exception as e:  # noqa: BLE001
-        failed.append(str(e)[:200])
-    try:
-        extra["followers"] = src.followers()
-    except Exception as e:  # noqa: BLE001
-        failed.append(str(e)[:200])
+    if src is not None:
+        try:
+            out = {k: {**v, "source": "api"} for k, v in src.videos(ids).items()}
+            extra["source"] = "api"
+        except Exception as e:  # noqa: BLE001
+            failed.append(str(e)[:200])
+        try:
+            extra["followers"] = src.followers()
+        except Exception as e:  # noqa: BLE001
+            failed.append(str(e)[:200])
+    if "source" not in extra and desk.growth("yt_feed_stats"):
+        # failed is not cleared: the refused key stays in the day's errors until someone replaces it
+        try:
+            got = make.get("youtube_feed", YouTubeFeed)().videos()
+            out = {k: {**v, "source": "feed"} for k, v in got.items() if k in ids}
+            extra["source"] = "feed"
+        except Exception as e:  # noqa: BLE001
+            failed.append(str(e)[:200])
     if failed:
         extra["youtube"] = {"count": len(failed), "first": failed[0]}
     return out, extra
@@ -1006,6 +1057,8 @@ def daily(factories=None, day=None):
     if yt_err.get("followers") is not None:  # a hidden count or a failed read stays unknown: no key, no zero
         followers["youtube"] = yt_err["followers"]
     table = day_table([p for p, _ in rows], followers, day, youtube=youtube)
+    if yt_err.get("source"):
+        table["youtube"]["source"] = yt_err["source"]
     notes = {}
     ig = errors.get("instagram") or {}
     if ig and (ig.get("refused") or PERMISSION.search(ig["first"])):
@@ -1026,16 +1079,23 @@ def daily(factories=None, day=None):
 
 
 SHORT_AGE_HOURS = 48  # Shorts are compared at the same age: their views 48 hours after upload
+# (key, from hours, until hours). The row is read once a day (desk.METRICS_HOUR), so a checkpoint is the first read
+# after its age and "read" keeps the real age. 24 h and 72 h stop 36 h after their age so that a first read of an old
+# Short is not stored as its early count; 48 h and 7 d keep their first rule, under which state/metrics.json was written.
+SHORT_CHECKPOINTS = (("views_24h", 24, 60), ("views_48h", SHORT_AGE_HOURS, None), ("views_72h", 72, 108),
+                     ("views_7d", 7 * 24, None))
 
 
 def shorts_views(log, youtube, st=None):
-    """{video id: {at, views_48h, per_day}}: each Short's views once it is 48 hours old, with the daily cap it went
-    out under, so the average per Short at 2 a day and at 4 a day can be compared (Kerem asked for 4 on 2026-11-30;
-    the research said 1). Swipe-away needs the YouTube Analytics scope and is not read."""
+    """{video id: {at, views_24h, views_48h, views_72h, views_7d, read, per_day}}: each Short's views at those ages,
+    with the daily cap it went out under, so the average per Short at 2 a day and at 4 a day can be compared (Kerem
+    asked for 4 on 2026-11-30; the research said 1). read[key] is {hours, source}: the age at the read and "api" or
+    "feed". Swipe-away needs the YouTube Analytics scope and is not read."""
     st = st if st is not None else desk._load(desk.STATE / "shorts.json", {})
     for v in (st.get("attempted") or {}).values():
         vid, at = v.get("video_id"), v.get("at", "")
-        if not vid or not at or vid not in (youtube or {}) or "views" not in youtube[vid]:
+        # a 0 is unread, not a count: player data held two Shorts at 0 while the feed showed 328 and 866 (2026-12-11)
+        if not vid or not at or vid not in (youtube or {}) or not youtube[vid].get("views"):
             continue
         age = desk.now() - datetime.fromisoformat(at)
         row = log.setdefault(vid, {"at": at, "per_day": 4 if at >= "2026-11-30" else 2})
@@ -1045,11 +1105,12 @@ def shorts_views(log, youtube, st=None):
                 row[k] = v[k]
         if v.get("title"):
             row["title_chars"] = len(v["title"])
-        if age >= timedelta(hours=SHORT_AGE_HOURS) and "views_48h" not in row:
-            row["views_48h"] = youtube[vid]["views"]
-        if age >= timedelta(days=7) and "views_7d" not in row:
-            row["views_7d"] = youtube[vid]["views"]
-        if not any(k in row for k in ("views_48h", "views_7d")):
+        hours = age.total_seconds() / 3600
+        for key, start, until in SHORT_CHECKPOINTS:
+            if key not in row and hours >= start and (until is None or hours < until):
+                row[key] = youtube[vid]["views"]
+                row.setdefault("read", {})[key] = {"hours": int(hours), "source": youtube[vid].get("source", "api")}
+        if not any(key in row for key, _, _ in SHORT_CHECKPOINTS):
             log.pop(vid)
     return log
 

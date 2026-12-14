@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-13-0722-1",
+ "batch": "2026-12-13-0722",
+ "n": 1,
+ "created": "2026-12-13T07:22:18+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
+   "credit": "Photo: Maxim75, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Maxim75",
+    "licence": "CC0",
+    "file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2026-09-26_Scan%26Go_smart_trolley_at_Woolworths_store.jpg",
+    "title": "2026-09-26 Scan&Go smart trolley at Woolworths store",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Woolworths warns of pre-Christmas produce gaps after cyber-attacks\n\nWoolworths · Business\n\nSouth-east Queensland, Adelaide and inner Melbourne are the worst-hit areas for supply disruptions. Woolworths says its Queensland stores have the biggest gaps in key grocery and food items, and Victoria, South Australia and the Northern Territory are affected.\n\nEarlier on BoardRead: BoardRead's 3rd report on Woolworths in seven days. On 8 Dec: Woolworths shuts online shopping after second cyberattack in days.\n\nReported by The Guardian; The Sydney Morning Herald.\nFull article and sources: boardread.news/s/2026-12-13-0722-1\n\nSend this on if you shop at Woolworths or supply it.\n\n#woolworths #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
+ ],
+ "links": [
+  "https://www.smh.com.au/business/companies/woolworths-in-pre-christmas-scramble-amid-gaps-in-supplies-20261213-p61m1h.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
+ ],
+ "headlines": [
+  "Woolworths warns of pre-Christmas produce gaps after cyber-attacks"
+ ],
+ "share_for": "if you shop at Woolworths or supply it",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
+ "score": 8.067,
+ "figure": "",
+ "company": "Woolworths",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Woolworths supermarket",
+ "orgs": [
+  "Woolworths"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Shoppers met empty shelves at some Woolworths stores across Australia this weekend after cyber-attacks disrupted supplies.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "South-east Queensland, Adelaide and inner Melbourne are the worst-hit areas for supply disruptions. Woolworths says its Queensland stores have the biggest gaps in key grocery and food items, and Victoria, South Australia and the Northern Territory are affected. Pork farmers say they are diverting supplies to other retail partners.",
+ "supported": "d60c62d66185",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The Sydney Morning Herald"
+ ],
+ "coverage": [
+  [
+   "The Sydney Morning Herald",
+   "2026-12-13T03:01:05+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-13T06:43:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-08-0707-1/",
+  "ref": "2026-12-08-0707-1",
+  "text": "BoardRead's 3rd report on Woolworths in seven days. On 8 Dec: Woolworths shuts online shopping after second cyberattack in days."
+ },
+ "source_urls": [
+  "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+  "https://www.smh.com.au/business/companies/woolworths-in-pre-christmas-scramble-amid-gaps-in-supplies-20261213-p61m1h.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "credit": "Photo: Maxim75, CC0, via Wikimedia Commons",
+ "credit_file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Maxim75",
+  "licence": "CC0",
+  "file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:2026-09-26_Scan%26Go_smart_trolley_at_Woolworths_store.jpg",
+  "title": "2026-09-26 Scan&Go smart trolley at Woolworths store",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-13T07:22:18+00:00",
+ "story": "",
+ "platforms": {
+  "telegram": {
+   "id": "218",
+   "url": "https://t.me/boardread/218",
+   "at": "2026-12-13T07:31:35+00:00",
+   "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4jxen62g22x",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4jxen62g22x",
+   "at": "2026-12-13T08:01:30+00:00",
+   "format": "link"
+  },
+  "threads": {
+   "id": "18433601896150325",
+   "url": "https://www.threads.com/@boardread/post/Dg4gj96lcZw",
+   "at": "2026-12-13T09:02:30+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "17927962860217798"
+   }
+  },
+  "facebook": {
+   "id": "1508957942295455_122111570535564316",
+   "url": "https://www.facebook.com/1508957942295455_122111570535564316",
+   "at": "2026-12-13T10:01:34+00:00",
+   "format": "link"
+  }
+ },
+ "metrics": {
+  "threads": {
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-14T06:00:49+00:00"
+  },
+  "facebook": {
+   "shares": 0,
+   "at": "2026-12-14T06:02:07+00:00"
+  },
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-14T06:02:15+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-14T06:02:23+00:00"
+  }
+ }
+}

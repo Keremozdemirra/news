@@ -1578,6 +1578,11 @@ def figure_ok(fig, seen):
 ABBR = re.compile(r"(?:^|\s)(?:Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|Mr|Mrs|Ms|Dr|St|Gov|Sen|Rep|Gen|Lt|"
                   r"Col|Corp|Inc|Ltd|No|vs|[A-Z]\.[A-Z]|U\.S|U\.K|U\.N|[A-Z])\.$")
 
+# "at 11 a.m. CET on Saturday" is one sentence: split at "a.m.", the dek of 2026-12-12-1242-1 became "CET on Saturday, local
+# media reported." and the Belgian PM's resignation, a 9 on the score, was held from Instagram as a broken fragment
+CLOCK_END = re.compile(r"\b[ap]\.m\.$", re.I)
+ZONE_START = re.compile(r"(?:[A-Z]{1,2}[SD]?T|CEST|AEST|AEDT|local time|Eastern|Pacific|Central|Mountain|Greenwich)\b")
+
 
 def sentences(text):
     out = []
@@ -1586,7 +1591,7 @@ def sentences(text):
     for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9$€£\"“‘'])|(?<=[.!?][\"”’])\s+(?=[A-Z0-9$€£\"“‘'])", text or ""):
         if not x.strip():
             continue
-        if out and ABBR.search(out[-1]):
+        if out and (ABBR.search(out[-1]) or (CLOCK_END.search(out[-1]) and ZONE_START.match(x))):
             out[-1] += " " + x
         else:
             out.append(x)
@@ -2114,32 +2119,97 @@ def brief_block(stories):
     return "\n\n".join(out)
 
 
-def rewrite_thin(stories, ask=None):
-    """Asks the writer once for a dek and report of the stories given (copy_status "ok", too thin) and keeps what passes
-    apply() again. Returns the urls that now have a dek and a report. A failed call or an empty answer changes nothing."""
+REWRITE_TRIES = 3  # writer calls for one thin story: the first, then two more that are told why the last draft was refused
+REWRITE_SECONDS = 150  # no further try starts after this: the daily job's ceiling is 15 minutes and a run takes 2 to 5
+
+
+def _rewrite_why(s, trial, rep, rejected):
+    """Why a rewritten draft did not give the story a report it can stand on, as feedback for the writer's next try."""
+    if rejected:
+        return "refused: " + "; ".join(str(x)[:140] for x in rejected[:3])
+    if trial.get("headline") != s.get("headline"):
+        return "the headline changed; it is fixed"
+    src, why = source_text(s), []
+    for sent in sentences(rep):
+        if copied_run(sent, src) or article_copied(sent, s):
+            why.append(f"cut, it copies a source's wording: {sent[:120]!r}")
+        elif ungrounded(sent, src):
+            why.append(f"cut, its words are mostly not the sources': {sent[:120]!r}")
+    if not rep:
+        why.append("no report was returned")
+    elif not body_of(trial.get("linkedin_post")).strip():
+        why.append("every report sentence was cut (it repeated the headline or the dek, or copied a source)")
+    return "; ".join(why) or "the report was too thin after the checks"
+
+
+def _stands(trial):
+    """A draft the page and the post can stand on: a dek and a report, or a dek long enough to be the report itself
+    (site.dek_is_report). A dek alone under 12 words was kept before and the site then held the strong story as
+    'empty body' (GPT-6.3 Astra, 11.1, and Don McLean, 10.1, on 11 Dec 2026)."""
+    dek = (trial.get("dek") or "").strip()
+    return bool(dek) and (bool(body_of(trial.get("linkedin_post")).strip()) or len(dek.split()) >= SHORT_WORDS)
+
+
+def rewrite_thin(stories, ask=None, tries=REWRITE_TRIES):
+    """Asks the writer for a dek and report of the stories given (copy_status "ok", too thin) and keeps what passes
+    apply() again. A draft that does not stand (_stands) is asked for again, up to `tries` calls, each told why the last
+    one was refused: one call used to rewrite 9 of 15 stories (11-12 Dec 2026) and the rest went to the site with an empty
+    body. Returns the urls that now have a dek and a report. A failed call or an empty answer changes nothing; when no try
+    stands, a dek the checks passed is still kept (desk.pick keeps a strong story with a dek)."""
     import copy as _copy
     if not stories:
         return []
-    rows = (ask or ask_claude)(BRIEF_PROMPT.format(stories=brief_block(stories), voice_rules=VOICE_RULES))
-    by_id = {int(r["id"]) if str(r.get("id", "")).isdigit() else r.get("id"): r for r in rows if isinstance(r, dict)}
-    fixed = []
-    for i, s in enumerate(stories):
-        r = by_id.get(i) or {}
-        dek, rep = (r.get("dek") or "").strip(), (r.get("report") or "").strip()
-        if not dek and not rep:
-            continue
-        trial = _copy.deepcopy(s)
-        row = {k: s.get(k, "") for k in ("headline", "company", "company_domain", "backer", "person", "person_role", "figure",
-                                           "x_post", "image_query", "topic", "venue")}
-        row.update(id=0, dek=dek or s.get("dek", ""), orgs=list(s.get("orgs") or []), _model=s.get("copy_model", ""),
-                   linkedin_post=(rep + "\n\n" if rep else "") + f"Source: {s.get('source', '')}")
-        apply([trial], [row])
-        if trial.get("copy_status") != "ok" or trial.get("headline") != s.get("headline") or not (trial.get("dek") or "").strip():
-            continue
-        # a dek alone is a brief (desk.pick keeps it); the report is whatever passed
-        for k in ("dek", "linkedin_post", "supported", "copied_cut"):
-            s[k] = trial.get(k, s.get(k))
-        fixed.append(s["url"])
+    fixed, fallback, notes = [], {}, {}
+    todo = list(range(len(stories)))
+    import time
+    began = time.monotonic()
+    for attempt in range(tries):
+        if not todo or (attempt and time.monotonic() - began > REWRITE_SECONDS):
+            break
+        ask_for = [stories[i] for i in todo]
+        prompt = BRIEF_PROMPT.format(stories=brief_block(ask_for), voice_rules=VOICE_RULES)
+        if notes:
+            prompt += "\n\nYour last drafts were refused; write them again in other words:\n" + "\n".join(
+                f"- id {k}: {notes[i]}" for k, i in enumerate(todo) if i in notes)
+        try:
+            rows = (ask or ask_claude)(prompt)
+        except Exception as e:  # noqa: BLE001  a failed call ends the tries; what passed so far stays
+            print(f"rewrite: call {attempt + 1} failed: {str(e)[:120]}")
+            break
+        by_id = {int(r["id"]) if str(r.get("id", "")).isdigit() else r.get("id"): r for r in rows or [] if isinstance(r, dict)}
+        left = []
+        for k, i in enumerate(todo):
+            s = stories[i]
+            r = by_id.get(k) or {}
+            dek, rep = (r.get("dek") or "").strip(), (r.get("report") or "").strip()
+            if not dek and not rep:
+                notes[i] = "nothing was returned; the sources hold more than the headline, so write the dek and report from them"
+                left.append(i)
+                continue
+            trial = _copy.deepcopy(s)
+            row = {k2: s.get(k2, "") for k2 in ("headline", "company", "company_domain", "backer", "person", "person_role", "figure",
+                                                 "x_post", "image_query", "topic", "venue")}
+            row.update(id=0, dek=dek or s.get("dek", ""), orgs=list(s.get("orgs") or []), _model=s.get("copy_model", ""),
+                       linkedin_post=(rep + "\n\n" if rep else "") + f"Source: {s.get('source', '')}")
+            rejected = [p for _t, ps in apply([trial], [row]) for p in ps]
+            ok = trial.get("copy_status") == "ok" and trial.get("headline") == s.get("headline") and (trial.get("dek") or "").strip()
+            if ok and _stands(trial):
+                for k2 in ("dek", "linkedin_post", "supported", "copied_cut"):
+                    s[k2] = trial.get(k2, s.get(k2))
+                fixed.append(s["url"])
+                fallback.pop(i, None)
+                continue
+            if ok and i not in fallback:
+                fallback[i] = trial
+            notes[i] = _rewrite_why(s, trial, rep, rejected if not ok else [])
+            left.append(i)
+        todo = left
+    for i, trial in fallback.items():  # no try stood: a checked dek still beats the first draft's (a brief, as before)
+        s = stories[i]
+        for k2 in ("dek", "linkedin_post", "supported", "copied_cut"):
+            s[k2] = trial.get(k2, s.get(k2))
+    for i in todo:
+        print(f"rewrite: not fixed after {tries} tries: {str(stories[i].get('headline', ''))[:60]}: {notes.get(i, '')[:200]}")
     return fixed
 
 

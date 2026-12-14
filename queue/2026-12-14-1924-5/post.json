@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-14-1924-5",
+ "batch": "2026-12-14-1924",
+ "n": 5,
+ "created": "2026-12-14T19:25:14+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "credit": "Photo: The Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "The Presidential Press and Information Office",
+    "licence": "CC BY 4.0",
+    "file": "Vladimir Putin 17-11-2021 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_17-11-2021_%28cropped%29.jpg",
+    "title": "Vladimir Putin 17-11-2021 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Putin tells G20 by video that the Ukraine war is not an invasion\n\nG20, Vladimir Putin · World\n\nRussian President Vladimir Putin rejected the word invasion in a video address and criticized Western sanctions on Russia. UK Prime Minister Andy Burnham urged Putin to end the killing now.\n\nEarlier on BoardRead: BoardRead's 10th report on G20 in seven days. On 14 Dec: Kallas says Ukraine's president should join the G20 in Miami.\n\nReported by BBC; The New York Times.\nFull article and sources: boardread.news/s/2026-12-14-1924-5\n\nSend this on if you follow Russia sanctions or the Ukraine war.\n\n#g20 #putin #worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html"
+ ],
+ "headlines": [
+  "Putin tells G20 by video that the Ukraine war is not an invasion"
+ ],
+ "share_for": "if you follow Russia sanctions or the Ukraine war",
+ "categories": [
+  "policy"
+ ],
+ "topic": "World",
+ "photo_file": "Vladimir Putin 17-11-2021 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Vladimir Putin 17-11-2021 (cropped).jpg",
+ "score": 8.506,
+ "figure": "",
+ "company": "G20",
+ "ticker": null,
+ "person": "Vladimir Putin",
+ "person_role": "Russian president",
+ "image_query": "",
+ "orgs": [
+  "G20"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Russian President Vladimir Putin rejected the word invasion in a video address and criticized Western sanctions on Russia.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "UK Prime Minister Andy Burnham urged Putin to end the killing now.",
+ "supported": "7b2184c26dc0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-14T14:04:20+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-14T18:17:42+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-14-1049-3/",
+  "ref": "2026-12-14-1049-3",
+  "text": "BoardRead's 10th report on G20 in seven days. On 14 Dec: Kallas says Ukraine's president should join the G20 in Miami."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html"
+ ],
+ "credit": "Photo: The Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Vladimir Putin 17-11-2021 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "The Presidential Press and Information Office",
+  "licence": "CC BY 4.0",
+  "file": "Vladimir Putin 17-11-2021 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_17-11-2021_%28cropped%29.jpg",
+  "title": "Vladimir Putin 17-11-2021 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T19:25:14+00:00",
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "18109032965637798",
+   "url": "https://www.threads.com/@boardread/post/Dg8M9Pmmwmo",
+   "at": "2026-12-14T19:28:10+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18142933354635801"
+   }
+  }
+ }
+}

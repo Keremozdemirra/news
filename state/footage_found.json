@@ -1,0 +1,95 @@
+{
+ "clips": [
+  {
+   "id": "ecav-i-298430",
+   "source": "ecav",
+   "url": "https://vod.prd.commavservices.eu/10/298430/01a23b9c-b8f3-7688-8b46-a048caa3419c/1080p-qaa.mp4?latest=0011639963",
+   "file": "I-298430",
+   "licence": "CC BY 4.0",
+   "author": "European Union",
+   "page": "https://audiovisual.ec.europa.eu/en/video/I-298430",
+   "date": "2026-12-03",
+   "start": 0.0,
+   "seconds": 86,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Instagram, Facebook and WhatsApp go down for thousands of Meta users"
+   ],
+   "age": "archive",
+   "audio": false,
+   "alt": "EC Midday press briefing of 03/12/2026: ANNOUNCEMENT - Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertise",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "ecav-i-299408",
+   "source": "ecav",
+   "url": "https://vod.prd.commavservices.eu/08/299408/01a271ca-cb06-73bd-b7a1-127638249eeb/1080p-qaa.mp4?latest=0011659245",
+   "file": "I-299408",
+   "licence": "CC BY 4.0",
+   "author": "European Union",
+   "page": "https://audiovisual.ec.europa.eu/en/video/I-299408",
+   "date": "2026-12-13",
+   "start": 3.0,
+   "seconds": 24,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Von der Leyen and Costa meet Xi Jinping on the sidelines of the G20 in Miami"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "European Commission President Ursula von der LEYEN and European Council President Ant\u00f3nio COSTA at the G20 Heads of State and Government Leaders\u2019 Summit in Miami, USA: Trilateral meeting Ursula von de",
+   "desk": true,
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "bluesky-mancity-com-3n4gaiz3ds22n",
+   "source": "bluesky",
+   "url": "https://video.bsky.app/watch/did%3Aplc%3Azi55hvfbtohpdx7y35viqqma/bafkreie33v6uie5eozy376cdpgsjtparf6mcyjyqrcaf4xsrajpmzfahji/playlist.m3u8",
+   "file": "mancity.com/3n4gaiz3ds22n",
+   "licence": "the account's own post",
+   "author": "Manchester City",
+   "page": "https://bsky.app/profile/mancity.com/post/3n4gaiz3ds22n",
+   "date": "2026-12-11",
+   "start": 0.0,
+   "seconds": 30,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Man City's appeal over 114 Premier League breaches starts Monday",
+    "Manchester City begin appeal against Premier League financial rules verdict"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "Our last Premier League meeting with Chelsea was a good one \ud83d\ude2e\u200d\ud83d\udca8",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "bluesky-mark-carney-bsky-social-3n4lzug36ak2f",
+   "source": "bluesky",
+   "url": "https://video.bsky.app/watch/did%3Aplc%3Akx375dszrbvqtu7o4xxxmojn/bafkreicvkyieixmyeuo3be62mypqyrz6l7nlkyh4zc5ahnlf27nm7tnn6a/playlist.m3u8",
+   "file": "mark-carney.bsky.social/3n4lzug36ak2f",
+   "licence": "the account's own post",
+   "author": "Mark Carney",
+   "page": "https://bsky.app/profile/mark-carney.bsky.social/post/3n4lzug36ak2f",
+   "date": "2026-12-14",
+   "start": 15.0,
+   "seconds": 39,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Canada's Paul Martin, who ended the federal deficit, dies at 88"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "Paul Martin was a generational Finance Minister. A principled Prime Minister. \n\nA great Canadian.",
+   "desk": true,
+   "checked": "2026-12-14"
+  }
+ ]
+}

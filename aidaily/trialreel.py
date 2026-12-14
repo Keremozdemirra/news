@@ -85,7 +85,8 @@ def ramp_level(st, now):
         d += timedelta(days=1)
     r["day"] = today
     r["error_days"] = [x for x in r["error_days"] if x >= f"{now - timedelta(days=10):%Y-%m-%d}"]
-    return min(int(r["level"]), ceiling())
+    # never under the start: a level stored before the start was raised (2 to 4 on 11 Dec 2026, one Reel for every Short) keeps it
+    return min(max(int(r["level"]), start_level()), ceiling())
 
 
 def mark_error(st, now, why=""):
@@ -229,6 +230,7 @@ def build(now=None, out=None, post=None, narrate=None):
             print(f"trial: not building ({why})")
             return None
     tried = [post] if post else narration.ready_first(candidates(st, now))[:MAX_BUILD_TRIES]
+    failed = False
     for p in tried:
         rid = f"{now:%Y-%m-%d-%H%M}-trial-{p['id']}"
         dest = Path(out) if out else desk.MEDIA / rid / "reel.mp4"
@@ -260,9 +262,15 @@ def build(now=None, out=None, post=None, narrate=None):
                 raise ValueError(f"qa gate: {why}")
             if fresh and not out:
                 autoshort.register(p["id"], f"{rid}/reel.mp4", info)
+        except autoshort.NoVoice as e:
+            if post is not None:
+                raise
+            print(f"trial: {p['id']} waits for its voice: {e}")   # not set aside: its narration is spoken within the hour
+            continue
         except Exception as e:  # noqa: BLE001  one story failing never stops the lane: set aside, the next is tried
             if post is not None:
                 raise
+            failed = True
             st.setdefault("set_aside", {})[p["id"]] = now.isoformat(timespec="seconds")
             print(f"trial: {p['id']} set aside: {str(e)[-200:]}")
             continue
@@ -275,6 +283,11 @@ def build(now=None, out=None, post=None, narrate=None):
         _save(st)
         print(f"trial: built {rid} ({'voiced' if rec['narrated'] else 'silent'})")
         return rec
+    if not failed:
+        # nothing to build (no candidate, or one waiting for its voice) is no failed build: counted, six empty ticks on 12 Dec
+        # 2026 shut the lane for the rest of the day before any story with a picture had come in
+        print(f"trial: nothing to build this tick ({len(tried)} waiting for a voice)" if tried else "trial: no candidate this tick")
+        return None
     f = st.get("failed_ticks") or {}
     st["failed_ticks"] = {"day": f"{now:%Y-%m-%d}", "n": (f.get("n", 0) if f.get("day") == f"{now:%Y-%m-%d}" else 0) + 1}
     _save(st)
@@ -320,12 +333,14 @@ def send(client=None, now=None):
     st["pending"] = None
     _save(st)  # on disk before the call: the month's count and the "never twice" both start here
     url = desk.video_url(rec["id"], "reel.mp4")
+    # both voices (ElevenLabs and Curious) are synthetic, and since 2026-12-02 Meta keeps unlabeled realistic AI audio out of recommendations
+    label = {"ai_generated": True} if desk.growth("meta_ai_label") and rec.get("narrated") else {}
     try:
         media = link = None
         if mode(st) == "trial" or probe_due(st, now):
             probing = mode(st) == "normal"
             try:
-                media, link = client.reel(url, rec["caption"], share_to_feed=True, trial=STRATEGY, trial_only=True)
+                media, link = client.reel(url, rec["caption"], share_to_feed=True, trial=STRATEGY, trial_only=True, **label)
                 rec.update(mode="trial", strategy=STRATEGY, graduated=None)
                 if probing:
                     print("trial: Meta accepted trial_params again; the lane is back in trial mode")
@@ -343,8 +358,12 @@ def send(client=None, now=None):
                     print(f"trial: Meta refused trial_params ({str(e)[:160]}); trial unavailable, the lane posts normal Reels and tries trial again in {PROBE_DAYS} days")
                 _save(st)
         if media is None:
-            media, link = client.reel(url, rec["caption"], share_to_feed=True, trial="")
+            media, link = client.reel(url, rec["caption"], share_to_feed=True, trial="", **label)
             rec["mode"] = "normal"
+        refused = getattr(client, "ai_label_refused", "")
+        if refused and isinstance(refused, str):
+            rec["ai_label_error"] = refused
+            print(f"trial: Meta refused the AI label, posted without it: {refused[:160]}")
     except Exception as e:  # noqa: BLE001
         desk.note_block(e)
         rec["error"] = str(e)[:300]
@@ -381,7 +400,7 @@ def refresh_insights(client, now=None, limit=INSIGHT_PER_TICK):
 
 
 def health(now=None):
-    """[(key, message)] for the health check: the account refusing trial Reels, and the voice credits having run out (the lane then posts silent)."""
+    """[(key, message)] for the health check: the account refusing trial Reels, Meta refusing the AI label, and the voice credits having run out (the lane then posts silent)."""
     now = now or desk.now()
     out = []
     st = _state()
@@ -390,6 +409,10 @@ def health(now=None):
         nxt = (st.get("trial_probe") or {}).get("next_at", "")[:16]
         out.append(("trial-unavailable", f"Trial unavailable, posting normal Reels: Meta refused trial_params since {(ref or {}).get('at', '')[:16]} UTC "
                     f"({(ref or {}).get('why', '')[:100]}). Trial Reels need roughly 200 followers. The lane tries trial again on {nxt} UTC and returns to it when accepted."))
+    unlabeled = [r for r in st["reels"] if r.get("ai_label_error") and r.get("attempted") and now - _t(r["attempted"]) < timedelta(hours=24)]
+    if unlabeled:
+        out.append(("ai-label-refused", f"Meta refused the AI label on {len(unlabeled)} voiced Reel(s) in 24 hours; they posted without it "
+                    f"({unlabeled[-1]['ai_label_error'][:100]}). Unlabeled realistic AI audio is kept out of recommendations since 2026-12-02."))
     v = desk._load(desk.STATE / "voice.json", {})
     if v.get("exhausted_at") and now - _t(v["exhausted_at"]) < timedelta(hours=24):
         out.append(("voice-credits", "The ElevenLabs credits are used up or unreadable: Shorts and trial Reels are posting silent, with captions, "

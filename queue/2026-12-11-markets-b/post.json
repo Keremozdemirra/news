@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-11-markets-b",
+ "kind": "story",
+ "created": "2026-12-11T22:12:00+00:00",
+ "publish_after": "2026-12-11T22:13:00+00:00",
+ "status": "published",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Markets close: rates"
+ ],
+ "after": "2026-12-11-markets",
+ "qa": {
+  "key": "99278f12eb24bcb04771e863",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-10T22:26:02+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.012,
+  "attempts": 1,
+  "dry": false
+ },
+ "fb_story": {
+  "id": "2178693179521298",
+  "url": "https://www.facebook.com/2178693179521298",
+  "at": "2026-12-11T22:41:08+00:00"
+ },
+ "attempted": "2026-12-11T22:52:12+00:00",
+ "published": "2026-12-11T22:52:12+00:00",
+ "media_id": "18177519970421972"
+}

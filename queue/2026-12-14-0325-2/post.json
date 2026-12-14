@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-14-0325-2",
+ "batch": "2026-12-14-0325",
+ "n": 2,
+ "created": "2026-12-14T03:26:03+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US trade official brushes off China threat\n\nTrump's top trade official says Washington will not give up national security, even as it works to stabilize relations with Beijing. The threat from China is retaliation against tougher American export controls on chips.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-14-0325-2\n\nSend this on if you make or export chips.\n\n#trade #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/14/tech/us-trade-chief-china-chip-curbs/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says",
+  "https://www.japantimes.co.jp/business/2026/12/14/tech/us-trade-chief-china-chip-curbs/"
+ ],
+ "headlines": [
+  "US trade official brushes off China threat"
+ ],
+ "share_for": "if you make or export chips",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.066,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "semiconductor wafer",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Trump's top trade official says Washington will not give up national security, even as it works to stabilize relations with Beijing.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The threat from China is retaliation against tougher American export controls on chips.",
+ "supported": "c43950239e56",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-13T16:50:20+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-14T02:44:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/14/tech/us-trade-chief-china-chip-curbs/",
+  "https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T03:26:03+00:00",
+ "story": ""
+}

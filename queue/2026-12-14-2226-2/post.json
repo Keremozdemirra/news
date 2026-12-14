@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-14-2226-2",
+ "batch": "2026-12-14-2226",
+ "n": 2,
+ "created": "2026-12-14T22:26:37+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel Torok",
+    "licence": "Public domain",
+    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg",
+    "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump says Vietnam drops duties on almost all US goods\n\nDonald Trump · Economy\n\nThe two countries are to sign the agreement at this week's G20 summit. The negotiator spoke in Doral, Florida.\n\nEarlier on BoardRead: BoardRead's 21st report on Donald Trump in seven days. On 12 Dec: White House says Trump will sign Vietnam trade deal at G20.\n\nReported by Bloomberg; Bangkok Post.\nFull article and sources: boardread.news/s/2026-12-14-2226-2\n\nSend this on if you export US goods to Vietnam.\n\n#donaldtrump #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-reach-trade-deal-cutting-tariffs-on-american-goods"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3372224/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says",
+  "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-reach-trade-deal-cutting-tariffs-on-american-goods"
+ ],
+ "headlines": [
+  "Trump says Vietnam drops duties on almost all US goods"
+ ],
+ "share_for": "if you export US goods to Vietnam",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Economy",
+ "photo_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "score": 8.947,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American politician, President of the United States",
+ "image_query": "container terminal",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The top US trade negotiator said Sunday that Vietnam will bring tariffs on all US industrial goods down to zero.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The two countries are to sign the agreement at this week's G20 summit. The negotiator spoke in Doral, Florida.",
+ "supported": "3af8d06c298e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Bangkok Post"
+ ],
+ "coverage": [
+  [
+   "Bangkok Post",
+   "2026-12-14T06:56:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-14T20:58:27+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-12-2117-1/",
+  "ref": "2026-12-12-2117-1",
+  "text": "BoardRead's 21st report on Donald Trump in seven days. On 12 Dec: White House says Trump will sign Vietnam trade deal at G20."
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-reach-trade-deal-cutting-tariffs-on-american-goods",
+  "https://www.bangkokpost.com/business/general/3372224/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says"
+ ],
+ "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+ "credit_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel Torok",
+  "licence": "Public domain",
+  "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg",
+  "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "report opens leaning on a sentence that is not there: \"The two countries are to sign the agreement at this week's G20 summit.\""
+ ],
+ "photo_truth": {
+  "at": "2026-12-14T22:30:45+00:00",
+  "files": {
+   "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg": {
+    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Daniel Torok",
+    "licence": "Public domain",
+    "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+    "sha1": "e8d2e29788dedeb65c1936baade8e4d93d7805c2",
+    "checked_at": "2026-12-14T22:30:45+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "reaudits": 1
+}

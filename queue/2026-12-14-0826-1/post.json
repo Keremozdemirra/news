@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-14-0826-1",
+ "batch": "2026-12-14-0826",
+ "n": 1,
+ "created": "2026-12-14T08:26:45+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Beauden Barrett agrees two-year deal to join Bristol Bears\n\nBristol Bears, Beauden Barrett · Sport\n\nAll Blacks back Beauden Barrett signs a two-year contract and will move to England after the 2027 Rugby World Cup. The Guardian reported the contract at £1m a year.\n\nReported by BBC Sport; The Guardian.\nFull article and sources: boardread.news/s/2026-12-14-0826-1\n\n#bristolbears #barrett #dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/14/all-black-beauden-barrett-bristol-bears-new-zealand-rugby-union"
+ ],
+ "headlines": [
+  "Beauden Barrett agrees two-year deal to join Bristol Bears"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.145,
+ "figure": "",
+ "company": "Bristol Bears",
+ "ticker": null,
+ "person": "Beauden Barrett",
+ "person_role": "New Zealand rugby union back, All Blacks, Bristol Bears signing",
+ "image_query": "Ashton Gate Stadium",
+ "orgs": [],
+ "venue": "Ashton Gate Stadium",
+ "logo_names": [],
+ "dek": "All Blacks back Beauden Barrett signs a two-year contract and will move to England after the 2027 Rugby World Cup.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bristol Bears announced the deal for English Premiership Rugby. The Guardian reported the contract at £1m a year. He will be 36 when he first pulls on a Bears shirt.",
+ "supported": "d9dc3379cddf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-14T07:00:26+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-14T08:12:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 125,
+    "s": "36",
+    "quote": "Barrett will be 36 by the time he pulls on a Bears …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/14/all-black-beauden-barrett-bristol-bears-new-zealand-rugby-union",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/14/all-black-beauden-barrett-bristol-bears-new-zealand-rugby-union"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T08:26:45+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

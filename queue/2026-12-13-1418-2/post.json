@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-13-1418-2",
+ "batch": "2026-12-13-1418",
+ "n": 2,
+ "created": "2026-12-13T14:18:29+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Celestica has $700.8 million of sold receivables\n\nCelestica · Business\n\nThose factored receivables, outstanding at the end of Q3, gave the contract manufacturer a sizable lift to cash flow, CNBC says investors should weigh.\n\nFrom the filing: Celestica reported revenue of $5.83 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 26, 2026, against $3.19 billion a year earlier. Source: U.S. Securities and Exchange Commission (EDGAR).\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-13-1418-2\n\nSend this on if you hold Celestica shares or track its cash flow.\n\n#celestica #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html"
+ ],
+ "headlines": [
+  "Celestica has $700.8 million of sold receivables"
+ ],
+ "share_for": "if you hold Celestica shares or track its cash flow",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.055,
+ "figure": "$700.8M",
+ "company": "Celestica",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "printed circuit board",
+ "orgs": [
+  "Celestica"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Those factored receivables, outstanding at the end of Q3, gave the contract manufacturer a sizable lift to cash flow, CNBC says investors should weigh.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "930b754e5a4b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-13T13:33:42+00:00"
+  ],
+  [
+   "CNBC Investing",
+   "2026-12-13T13:33:42+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Celestica reported revenue of $5.83 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 26, 2026, against $3.19 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000050/0001030894-26-000050-index.htm",
+   "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001030894 10-Q filed 2026-10-26: 2026-07-01 to 2026-09-30 val 5829700000; year earlier 2025-07-01 to 2025-09-30 val 3194000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "Celestica reported net income of $397.2 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 26, 2026, against $267.8 million a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000050/0001030894-26-000050-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001030894 10-Q filed 2026-10-26: 2026-07-01 to 2026-09-30 val 397200000; year earlier 2025-07-01 to 2025-09-30 val 267800000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the filing",
+  "text": "Celestica reported revenue of $5.83 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 26, 2026, against $3.19 billion a year earlier.",
+  "source": "U.S. Securities and Exchange Commission (EDGAR)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000050/0001030894-26-000050-index.htm"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 14,
+    "s": "$700.8 million",
+    "quote": "Celestica had $700.8 million of sold receivables outstanding at the end of …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

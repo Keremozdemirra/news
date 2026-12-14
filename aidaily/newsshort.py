@@ -1180,12 +1180,28 @@ def split_long(plan, pics, words):
     return plan
 
 
-def merge_runs(plan):
+SAME_PLACE_MAX = 7.0  # seconds one picture may carry when it stands in for a run of pictures of the same place
+
+
+def _same_place(pics, a, b):
+    """Two different pictures of the same place with no person named in either (owner, 12 Dec 2026: four Capitol photos in a row, each
+    framed at its own scale, read as the building zooming in and out)."""
+    if not pics or a == b:
+        return False
+    pa, pb = pics[a], pics[b]
+    place = (pa.get("place") or "").strip().casefold()
+    return bool(place) and place == (pb.get("place") or "").strip().casefold() and not pa.get("who") and not pb.get("who") \
+        and not any(p.get(k) for p in (pa, pb) for k in ("card", "figure", "bars", "map"))
+
+
+def merge_runs(plan, pics=None):
     """Consecutive shots of the same picture become one beat: first start to last end, one slow move, no re-cut. The first stat card in the run
-    stays (it finds its spoken number inside the longer beat); a stat card is never two overlays."""
+    stays (it finds its spoken number inside the longer beat); a stat card is never two overlays. With `pics`, a shot of another picture of
+    the same place joins the run too, while the run stays within SAME_PLACE_MAX seconds."""
     out = []
     for sh in plan:
-        if out and out[-1]["pic"] == sh["pic"]:
+        if out and (out[-1]["pic"] == sh["pic"] or (_same_place(pics, out[-1]["pic"], sh["pic"])
+                                                    and sh["t1"] - out[-1]["t0"] <= SAME_PLACE_MAX)):
             prev = out[-1]
             prev["t1"] = sh["t1"]
             if not prev.get("callout") and sh.get("callout"):
@@ -1233,6 +1249,12 @@ def _sequence_video(tmp, pngs, count, seconds, name):
     return out
 
 
+def _motion_steps(count):
+    """One drawn frame per output frame while a card moves. 14 drawn frames over 2 s held each for about four video frames at 30 fps,
+    and the map zoom read as stepping (owner, 12 Dec 2026, Toronto Short JQrErfKcp5I)."""
+    return max(2, round(count * FPS))
+
+
 def _ease(i, n):
     return 1 - (1 - (i + 1) / n) ** 3
 
@@ -1277,7 +1299,8 @@ def bars_beat(tmp, a, b, seconds, name, labels=("BEFORE", "NOW"), kicker="THE CH
     na, nb = _number(a), _number(b)
     if not na or not nb or max(na, nb) <= 0:
         return None
-    steps, count = 14, min(1.4, max(seconds - 0.8, 0.5))
+    count = min(1.4, max(seconds - 0.8, 0.5))
+    steps = _motion_steps(count)
     x0 = LEFT + (TEXT_W - (2 * BAR_W + BAR_GAP)) // 2
     top_h = BAR_BASE - BAR_TOP
     change = change_line(a, b)
@@ -1328,7 +1351,8 @@ def map_beat(tmp, lat, lon, label, seconds, name, rings=None):
     name under it. Natural Earth land, white Libre Franklin on the charcoal ground. Returns an MP4 of `seconds`."""
     import math
     rings = rings or land_rings()
-    steps, count = 14, min(2.0, max(seconds - 0.8, 0.6))
+    count = min(2.0, max(seconds - 0.8, 0.6))
+    steps = _motion_steps(count)
     cy = 860
 
     def frame(j):
@@ -1356,8 +1380,8 @@ def figure_beat(tmp, big, small, seconds, name):
     """A figure card as motion: the number counts up from zero (eased, about a second), then holds; the wordmark and a kicker and one line under it.
     Returns an MP4 of exactly `seconds`. A figure that is not a plain number is shown whole."""
     m = FIGURE.match(big)
-    steps = 14
     count = min(1.2, max(seconds - 0.8, 0.4))
+    steps = _motion_steps(count)
     values = []
     for i in range(steps):
         if m:
@@ -1412,16 +1436,21 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     plan = split_long(shot_plan(sentences, starts, spoken, total), spec["pics"], words)
     hook_end = plan[0]["t1"]  # the headline leaves and the captions take over here, whatever the beats do after
     plan = resolve_unclear(plan, spec, tmp)
-    plan = sync_cards(relieve(merge_runs(plan), spec, words, tmp), spec, words, tmp)
+    plan = sync_cards(relieve(merge_runs(plan, spec["pics"]), spec, words, tmp), spec, words, tmp)
 
     for sh in plan:  # a head that needs ground added above it makes its picture an edited one: the credit says so first
         pic = spec["pics"][sh["pic"]]
         if sh.get("head", pic.get("head")) and "edited" not in pic:
             _, mv, pic["edited"] = head_plan(pic["path"], sh.get("head", pic.get("head")), tmp / f"head{sh['pic']}.png", others=sh.get("others", pic.get("others", ())))
     jobs = []
+    named = set()  # a place is named once per Short: four Capitol shots each saying "United States Senate" read as a flicker
     for k, sh in enumerate(plan):
         pic = spec["pics"][sh["pic"]]
         strap = None if sh.get("again") else shot_strap(pic, bool(sh.get('callout')))  # a label shows once per picture
+        if strap and strap[0] and not pic.get("who"):
+            key = strap[0].casefold()
+            strap = None if key in named else strap
+            named.add(key)
         label = " \u00b7 ".join(x for x in strap if x) + " \u00b7 " if k == 0 and strap else ""  # the headline owns the hook's lower third
         logo_note = f" \u00b7 {spec['logo']['credit']}" if k == 0 and spec.get("logo", {}).get("credit") else ""
         credit_line = label + on_screen_credit(credit_with_edit(pic["credit"], pic.get("edited"))) + logo_note + ("" if spec.get("voiced") is False else " \u00b7 Voice: AI")

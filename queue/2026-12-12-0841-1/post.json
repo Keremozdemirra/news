@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-12-0841-1",
+ "batch": "2026-12-12-0841",
+ "n": 1,
+ "created": "2026-12-12T08:41:55+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Hinkle Fieldhouse Exterior.jpg",
+   "credit": "Photo: JKBrooks85, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "JKBrooks85",
+    "licence": "Public domain",
+    "file": "Hinkle Fieldhouse Exterior.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hinkle_Fieldhouse_Exterior.jpg",
+    "title": "Hinkle Fieldhouse Exterior",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NBA Cup final moves from Las Vegas to Hinkle Fieldhouse in Indianapolis\n\nNBA Cup · Sport\n\nHinkle Fieldhouse, a 9,100-seat venue in Indianapolis, hosts the final in place of Las Vegas. CBS Sports calls the historic building the perfect fit.\n\nReported by CBS Sports.\nFull article and sources: boardread.news/s/2026-12-12-0841-1\n\nSend this on if you follow the NBA Cup or Indianapolis.\n\n#nbacup #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nba/news/nba-cup-final-hinkle-fieldhouse-indianapolis-indiana-celtics-spurs/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nba/news/nba-cup-final-hinkle-fieldhouse-indianapolis-indiana-celtics-spurs/"
+ ],
+ "headlines": [
+  "NBA Cup final moves from Las Vegas to Hinkle Fieldhouse in Indianapolis"
+ ],
+ "cover": "NBA Cup final leaves Las Vegas for Hinkle Fieldhouse",
+ "share_for": "if you follow the NBA Cup or Indianapolis",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Hinkle Fieldhouse Exterior.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Hinkle Fieldhouse Exterior.jpg",
+ "score": 7.474,
+ "figure": "",
+ "company": "NBA Cup",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Hinkle Fieldhouse",
+ "orgs": [],
+ "venue": "Hinkle Fieldhouse",
+ "logo_names": [],
+ "dek": "Hinkle Fieldhouse, a 9,100-seat venue in Indianapolis, hosts the final in place of Las Vegas.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Las Vegas held the event for three years. CBS Sports calls the historic building the perfect fit.",
+ "supported": "6cbe1c0b2d07",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-12T01:07:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 21,
+    "s": "9,100",
+    "quote": "… years in Las Vegas, the historic 9,100-seat venue in Indianapolis emerged as …",
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/news/nba-cup-final-hinkle-fieldhouse-indianapolis-indiana-celtics-spurs/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cbssports.com/nba/news/nba-cup-final-hinkle-fieldhouse-indianapolis-indiana-celtics-spurs/"
+ ],
+ "credit": "Photo: JKBrooks85, Public domain, via Wikimedia Commons",
+ "credit_file": "Hinkle Fieldhouse Exterior.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "JKBrooks85",
+  "licence": "Public domain",
+  "file": "Hinkle Fieldhouse Exterior.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Hinkle_Fieldhouse_Exterior.jpg",
+  "title": "Hinkle Fieldhouse Exterior",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-12T08:41:55+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

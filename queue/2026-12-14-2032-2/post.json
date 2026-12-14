@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-14-2032-2",
+ "batch": "2026-12-14-2032",
+ "n": 2,
+ "created": "2026-12-14T20:34:14+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Apple delays Apple Watch AI listening features indefinitely\n\nApple · Tech\n\nApple says the delay will address feedback after the features drew controversy over their privacy implications. Apple marketed them at launch as a handy way to remember key details from daily conversations.\n\nReported by CNBC; The Verge; Bloomberg; Engadget.\nFull article and sources: boardread.news/s/2026-12-14-2032-2\n\nSend this on if you own an Apple Watch or track Apple.\n\n#apple #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
+  "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+  "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+  "https://www.techmeme.com/261214/p40#a261214p40"
+ ],
+ "headlines": [
+  "Apple delays Apple Watch AI listening features indefinitely"
+ ],
+ "share_for": "if you own an Apple Watch or track Apple",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Tech",
+ "photo_file": "Apple Headquarters - panoramio.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Apple Headquarters - panoramio.jpg",
+ "score": 9.844,
+ "figure": "",
+ "company": "Apple",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Apple Watch",
+ "orgs": [
+  "Apple"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Apple says the delay will address feedback after the features drew controversy over their privacy implications.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The features listen to and analyze conversations on Apple's smartwatches. Apple marketed them at launch as a handy way to remember key details from daily conversations.",
+ "supported": "7f5e0a3f903e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The Verge",
+  "Bloomberg",
+  "Engadget"
+ ],
+ "coverage": [
+  [
+   "The Verge",
+   "2026-12-14T18:35:01+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-14T18:56:09+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-14T19:46:06+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-14T19:51:45+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+  "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
+  "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/"
+ ],
+ "credit": "Photo: Almondox, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Apple Headquarters - panoramio.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Almondox",
+  "licence": "CC BY 3.0",
+  "file": "Apple Headquarters - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Headquarters_-_panoramio.jpg",
+  "title": "Apple Headquarters - panoramio",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T20:34:14+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "Apple Park Wellness Center.jpg",
+  "now": "Apple Headquarters - panoramio.jpg",
+  "at": "2026-12-14T20:34:22+00:00"
+ }
+}

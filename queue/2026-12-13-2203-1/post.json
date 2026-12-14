@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-13-2203-1",
+ "batch": "2026-12-13-2203",
+ "n": 1,
+ "created": "2026-12-13T22:03:56+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Coventry Building Society Arena november 2025.jpg",
+   "credit": "Photo: Asj1977, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Asj1977",
+    "licence": "CC0",
+    "file": "Coventry Building Society Arena november 2025.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Coventry_Building_Society_Arena_november_2025.jpg",
+    "title": "Coventry Building Society Arena november 2025",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Aston Villa beat Coventry 6-0\n\nAston Villa · Sport\n\nAston Villa won 6-0 at Coventry City, extending their unbeaten run in the Premier League to 11 games. The clubs had not met in a Premier League game for 25 years.\n\nReported by BBC Sport; Sky Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-13-2203-1\n\nSend this on if you follow Aston Villa or Coventry City.\n\n#astonvilla #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/coventry-city-vs-aston-villa/report/559586",
+  "https://www.skysports.com/watch/video/13623478/coventry-0-6-aston-villa-premier-league-highlights",
+  "https://www.theguardian.com/football/2026/dec/13/coventry-aston-villa-premier-league-match-report"
+ ],
+ "headlines": [
+  "Aston Villa beat Coventry 6-0"
+ ],
+ "share_for": "if you follow Aston Villa or Coventry City",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Coventry Building Society Arena november 2025.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Coventry Building Society Arena november 2025.jpg",
+ "score": 8.909,
+ "figure": "6-0",
+ "company": "Aston Villa",
+ "ticker": null,
+ "person": "",
+ "person_role": "Senegalese footballer, Aston Villa striker",
+ "image_query": "Coventry Building Society Arena",
+ "orgs": [],
+ "venue": "Coventry Building Society Arena",
+ "logo_names": [],
+ "dek": "Aston Villa won 6-0 at Coventry City, extending their unbeaten run in the Premier League to 11 games.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Alysson scored twice. Johan Manzambi, another close-season arrival, powered in a goal with his laces. The clubs had not met in a Premier League game for 25 years.",
+ "supported": "b0a1f9ad4ea0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-13T18:30:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-13T18:47:04+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-13T21:28:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 92,
+    "s": "11",
+    "quote": "… to extend their unbeaten run to 11 games in the Premier League.",
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/football/coventry-city-vs-aston-villa/report/559586",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 153,
+    "s": "25",
+    "quote": "… in the first Premier League game between the clubs for 25 years.",
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/coventry-city-vs-aston-villa/report/559586",
+  "https://www.skysports.com/watch/video/13623478/coventry-0-6-aston-villa-premier-league-highlights",
+  "https://www.theguardian.com/football/2026/dec/13/coventry-aston-villa-premier-league-match-report"
+ ],
+ "credit": "Photo: Asj1977, CC0, via Wikimedia Commons",
+ "credit_file": "Coventry Building Society Arena november 2025.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Asj1977",
+  "licence": "CC0",
+  "file": "Coventry Building Society Arena november 2025.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Coventry_Building_Society_Arena_november_2025.jpg",
+  "title": "Coventry Building Society Arena november 2025",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-13T22:03:56+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

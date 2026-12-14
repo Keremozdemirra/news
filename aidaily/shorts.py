@@ -25,6 +25,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -496,10 +497,31 @@ def metadata(post, credit, claim="", narrated=False):
     """The videos resource for insert. containsSyntheticMedia is set although the pictures are real: the text is
     written by AI, and the flag is the conservative choice (YouTube says it does not limit reach,
     support.google.com/youtube/answer/14328491)."""
-    tags = [x for x in (desk.lane(post), post.get("series", ""), post.get("topic"), "business news", "news") if x]
     return {"snippet": {"title": short_title(post, claim) or title(post), "description": description(post, credit, narrated), "categoryId": NEWS_CATEGORY,
-                        "tags": tags, "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+                        "tags": tags(post), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": _status()}
+
+
+TAGS_MAX, TAGS_CHARS = 12, 450  # YouTube takes 500 characters of tags in all, a tag with a space counting its quotes
+
+
+def tags(post):
+    """Topic tags from what the story names: the person, the company, the place, the other organisations, the topic,
+    the series, then the plain news tags, to at most TAGS_MAX (owner, 12 Dec 2026: 8 to 12 topic tags, filled by the
+    uploader, never by hand). Each once, case folded."""
+    names = [post.get("person"), post.get("company"), post.get("venue"), *(post.get("orgs") or [])[:4],
+             post.get("topic"), desk.lane(post), post.get("series"), "news", "business news", "world news", "BoardRead"]
+    out, seen = [], set()
+    for x in names:
+        x = re.sub(r"[<>,]", "", str(x or "")).strip()[:60]
+        if len(x) < 2 or x.lower() in seen:
+            continue
+        cost = len(x) + (2 if " " in x else 0) + 1
+        if len(out) >= TAGS_MAX or sum(len(t) + (2 if " " in t else 0) + 1 for t in out) + cost > TAGS_CHARS:
+            break
+        out.append(x)
+        seen.add(x.lower())
+    return out
 
 
 def _status():
@@ -565,6 +587,13 @@ def used_stories(st):
     return ids, heads
 
 
+def _only_no_visual(post):
+    """True when the one thing keeping a post off the platforms is that its cover shows no picture (a desk clip is the picture), and the
+    judge has not failed it for good."""
+    q = post.get("qa") or {}
+    return all(r.startswith("no visual:") for r in desk.social_blocks(post)) and not (q.get("verdict") == "fail" and q.get("final"))
+
+
 def candidates():
     """Posts that may become a Short now, best first."""
     st = _state()
@@ -574,20 +603,27 @@ def candidates():
     refused = (st.get("refused") or {}).get(f"{desk.now():%Y-%m-%d}") or {}
     rows = []
     for p, _ in desk.posts():
-        if p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST or not desk.video_allowed(p):
+        if p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST:
+            continue
+        # a story a video-desk clip confirms needs no photo and stays fresh as long as the clip does (the desk's window is 24 hours): the
+        # clip is its picture (videodesk.py, step 2b; 13 Dec 2026: the Carney trade-deal story was 16 hours old, had no photo, so the site
+        # filed it under "no visual: the cover shows no picture", and the Prime Minister had posted his own video of the signing)
+        from . import videodesk
+        on_desk = bool(videodesk.pick(p))
+        if not desk.video_allowed(p) and not (on_desk and _only_no_visual(p)):
             continue
         if p["id"] in refused:
             continue
         if p["id"] in tried or _norm(p["headlines"][0]) in seen or (p.get("score") or 0) < floor:
             continue
         when = _dt(p.get("published")) if p.get("published") else None
-        if not when or when < since:
+        if not when or when < (min(since, desk.now() - timedelta(hours=videodesk.WINDOW_HOURS)) if on_desk else since):
             continue
-        if not p.get("photo_file") or not V.photo_ok({"credit": p.get("credit", "")}) or not facts(p):
+        if not facts(p) or not (on_desk or (p.get("photo_file") and V.photo_ok({"credit": p.get("credit", "")}))):
             continue
         # a picture of the story or a clip, or a story big enough to carry its type (Kerem, 2026-11-29)
         # (or a named person or company: build() then looks for their own licensed photo, and makes no Short without one)
-        if not desk.visual_of(p) and p.get("visual") != "exempt" and not (p.get("person") or p.get("company")):
+        if not on_desk and not desk.visual_of(p) and p.get("visual") != "exempt" and not (p.get("person") or p.get("company")):
             continue
         # something of our own on every Short (YouTube's originality rule): a chart, a timeline or the newsrooms' own facts,
         # drawn by ownshort.py (E042). The earlier figure-and-baseline gate (original()) stacked on top of it and left
@@ -609,7 +645,52 @@ def candidates():
         top = rows[:OWN_POOL]
         with_el = [p for p in top if ownshort.element(p)]
         rows = with_el + [p for p in top if p not in with_el] + rows[OWN_POOL:]
-    return rows
+    # footage first (Kerem, 13 Dec 2026): among the top few, a story with real footage of its own event this week goes first.
+    # Official sources cover about 2 in 30 stories, so the clip has to choose the story, not the other way round
+    # a story a video-desk clip confirms (videodesk.py, step 2b) goes first wherever it stands: the clip is the news
+    from . import videodesk
+    confirmed = [p for p in rows if videodesk.pick(p)]
+    top = [p for p in rows[:FOOTAGE_POOL] if p not in confirmed]
+    with_clip = confirmed + [p for p in top if event_clip(p)]
+    rows = with_clip + [p for p in top if p not in with_clip] + [p for p in rows[FOOTAGE_POOL:] if p not in confirmed]
+    # a big story just in goes first, whatever the order above (owner, 11 Dec 2026)
+    return [p for p in rows if urgent(p)] + [p for p in rows if not urgent(p)]
+
+
+FOOTAGE_POOL = 6  # each look is several source searches; six keeps a run under about two minutes
+_CLIPS = {}
+
+
+def event_clip(post):
+    """True when broll.discover finds footage of this story's own event (age 'event', 7 days). Only on the live Short step,
+    which sets SHORTS_FOOTAGE_FIRST=1 (publish.yml): the search goes to the network, and tests and previews must not."""
+    if os.environ.get("SHORTS_FOOTAGE_FIRST") != "1":
+        return False
+    from . import videodesk
+    if videodesk.pick(post):  # a video-desk clip confirms this story: no search
+        return True
+    if post["id"] not in _CLIPS:
+        from . import broll
+        try:
+            c = broll.discover(post)
+        except Exception:  # noqa: BLE001  no footage is a normal outcome
+            c = None
+        _CLIPS[post["id"]] = bool(c and c.get("age") == "event")
+    return _CLIPS[post["id"]]
+
+
+# Owner, 11 Dec 2026: an important story should not wait for the next window or the three-hour spacing. Fresh and scoring at least
+# growth.shorts_urgent_score on the voice selector's scale (7.8 was about one story a day over 4 to 11 Dec), it goes now: outside the
+# windows, after URGENT_SPACING minutes from the last Short, and up to URGENT_EXTRA over the day's count.
+URGENT_SPACING, URGENT_EXTRA = 60, 2
+
+
+def urgent(post):
+    from . import voiceplan
+    when = _dt(post.get("published")) if post.get("published") else None
+    if not when or when < desk.now() - timedelta(hours=float(cfg("shorts_urgent_hours", 3))):
+        return False
+    return voiceplan.score(post, 6)[0] >= float(cfg("shorts_urgent_score", 7.8))
 
 
 OWN_POOL = 3  # the element breaks ties among this many best candidates
@@ -667,11 +748,21 @@ def original(post):
     return bool(BASELINE.search(text)) or len(set(FIGURE.findall(text))) >= 2
 
 
+# YouTube Studio, 28 days to 13 Dec 2026: the Shorts that held viewers were a change of power or a breach (Eisenkot
+# becomes Israel's PM: 91% of the Short watched on average; hackers breach the US Air Force: 70%; Canada's spy agency:
+# 62%), while a company's routine move lost two thirds of its viewers at 0:03 (Nvidia compliance roles: 35%)
+STAKES = re.compile(r"\b(?:becomes|elected|wins|ousted|resigns?|quits|fired|sworn in|coup|impeach\w*|breach\w*|hack\w*|"
+                    r"spy|spies|espionage|attack\w*|strikes?|war|ceasefire|invad\w*|sanction\w*|arrest\w*|indict\w*|"
+                    r"launch(?:es)? a foreign)\b", re.I)
+
+
 def favoured(post):
-    """Tech, AI or policy news with a business consequence (the lane research of 2026-11-30)."""
+    """Tech, AI, policy or world news with a consequence or a change of power, a breach or a conflict (lane research of
+    2026-11-30; YouTube retention of 13 Dec 2026, STAKES)."""
     lane_ = desk.lane(post)
     head_ = post["headlines"][0] + " " + post.get("dek", "")
-    return (lane_ == "Tech & security" or post.get("topic") in ("AI", "Tech", "Politics")) and bool(CONSEQUENCE.search(head_))
+    return ((lane_ == "Tech & security" or post.get("topic") in ("AI", "Tech", "Politics", "World"))
+            and bool(CONSEQUENCE.search(head_) or STAKES.search(head_)))
 
 
 def brief_pool():
@@ -803,13 +894,15 @@ def due():
     if desk.paused():
         return False, "paused"
     st = _state()
-    if not in_window():
+    first = (candidates() or [None])[0]
+    rush = bool(first and urgent(first))
+    if not in_window() and not rush:
         return False, "outside the posting windows"
-    if today_count(st) >= per_day():
+    if today_count(st) >= min(per_day() + (URGENT_EXTRA if rush else 0), HARD_CAP):
         return False, "daily cap reached"
     last = max((v.get("at", "") for v in st.get("attempted", {}).values()), default="")
     # the spacing floor plus a fixed 0..30 minutes drawn from the last upload, so Shorts do not land on a beat
-    wait = int(cfg("shorts_spacing_minutes", 180)) + desk.zlib.crc32(last.encode()) % 31 if last else 0
+    wait = (URGENT_SPACING if rush else int(cfg("shorts_spacing_minutes", 180)) + desk.zlib.crc32(last.encode()) % 31) if last else 0
     if last and _dt(last) > desk.now() - timedelta(minutes=wait):
         return False, "spacing"
     if not plan_next(st):
@@ -892,6 +985,47 @@ def upload(path, meta, token, http=_http, tries=3):
     raise Rejected("upload did not finish after retries")
 
 
+PLAYLIST_URL = "https://www.googleapis.com/youtube/v3/playlists"
+PLAYLIST_ITEMS_URL = "https://www.googleapis.com/youtube/v3/playlistItems"
+PLAYLIST_STRUCTURES = {"brief": "Daily brief", "data": "Markets data", "replay": "Replay"}
+
+
+def playlist_name(post, job):
+    """The Short's playlist: its lane (desk.LANES), else its topic, else what the Short is (a brief, a data Short)."""
+    kind = PLAYLIST_STRUCTURES.get((job or {}).get("structure"))
+    name = kind or (desk.lane(post) or post.get("topic") if post else "") or "News"
+    return f"BoardRead · {name}"
+
+
+def add_to_playlist(vid, name, token, http=_http):
+    """Put the uploaded video in its playlist, made public on first use and its id kept in state/yt-playlists.json.
+    Owner, 12 Dec 2026: every upload field filled by the uploader. Needs the youtube.force-ssl permission
+    (scripts/youtube_token.py); with the upload-only token the answer is a 403 and the upload stands as it is.
+    Returns the playlist id, or the reason it was not added."""
+    path = desk.STATE / "yt-playlists.json"
+    ids = desk._load(path, {})
+    auth = {"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8"}
+    try:
+        pid = ids.get(name)
+        if not pid:
+            body = {"snippet": {"title": name[:150], "description": f"{name}: every BoardRead Short in it, newest first. "
+                                "Written by AI from the sources each video lists.", "defaultLanguage": "en"},
+                    "status": {"privacyStatus": "public"}}
+            code, _, raw = http("POST", f"{PLAYLIST_URL}?part=snippet,status", auth, json.dumps(body).encode(), timeout=60)
+            if code != 200:
+                return f"not added: playlist not made ({code}: {_reason(raw)})"
+            pid = json.loads(raw)["id"]
+            ids[name] = pid
+            desk._save(path, ids)
+        item = {"snippet": {"playlistId": pid, "position": 0, "resourceId": {"kind": "youtube#video", "videoId": vid}}}
+        code, _, raw = http("POST", f"{PLAYLIST_ITEMS_URL}?part=snippet", auth, json.dumps(item).encode(), timeout=60)
+        if code != 200:
+            return f"not added ({code}: {_reason(raw)})"
+        return pid
+    except Exception as e:  # noqa: BLE001  the video is up; a playlist failure never turns it into a failed upload
+        return f"not added: {type(e).__name__}: {str(e)[:120]}"
+
+
 def _reason(raw):
     try:
         err = json.loads(raw).get("error", {})
@@ -923,6 +1057,11 @@ def keep_copy(mp4, key):
     except Exception as e:  # noqa: BLE001
         print(f"shorts: no copy kept: {str(e)[:160]}")
         return ""
+
+
+def autoshort_novoice():
+    from . import autoshort
+    return autoshort.NoVoice
 
 
 def autoshort_wanted(job):
@@ -973,6 +1112,11 @@ def qa_gate(job, post, mp4):
     return _judge_down(f"the judge could not look: {v.get('error', '')[:120]}") if v["verdict"] == "error" else ""
 
 
+# a new story's build starts only this many seconds into the run: one build takes up to about 5 minutes, and the publish job,
+# which holds the shared desk group, is cut at 15
+NEXT_TRY_WITHIN = 300
+
+
 def run(http=_http, render=build):
     """Make and upload one Short when due. Returns the video id or None. Never raises: a failed Short is logged and
     counted, never fatal to the publish run."""
@@ -981,6 +1125,7 @@ def run(http=_http, render=build):
         print(f"shorts: not now ({why})")
         return None
     QA_FAILS["n"] = 0
+    started = time.monotonic()
     st = _state()
     jobs = plan_jobs(st)
     day = f"{desk.now():%Y-%m-%d}"
@@ -999,7 +1144,12 @@ def run(http=_http, render=build):
         # is tried, the plain single-story Short last; failures are counted per structure (a refused brief at 00:00
         # stopped every Short on 28 Nov when they were counted per day)
         mp4 = job = None
-        for job in jobs:
+        for n, job in enumerate(jobs):
+            if n and time.monotonic() - started > NEXT_TRY_WITHIN:
+                # 14 Dec 2026: refused stories tried one after another took the step to 14 minutes, the publish job hit its 15-minute
+                # limit, and the run was cut before its Commit step; the next story waits for the next run instead
+                print(f"shorts: {int(time.monotonic() - started)} s spent, the next story is tried next run")
+                break
             post, info, clip = job.get("post"), {"structure": job["structure"]}, None
             if post and post["id"] in ((st.get("refused") or {}).get(day) or {}):
                 continue  # another structure of this story was refused a moment ago: it fails the same way
@@ -1059,6 +1209,9 @@ def run(http=_http, render=build):
                     if not short_title(post, job["claim"]):
                         raise ValueError("title gate: " + "; ".join(title_problems(title(post), post["headlines"][0])))
                 break
+            except autoshort_novoice() as e:
+                print(f"shorts: {post['id'] if post else job['structure']} waits for its voice: {e}")
+                mp4 = None
             except PostRefused as e:
                 note_refused(st, post["id"], e)
                 _save(st)
@@ -1111,6 +1264,7 @@ def run(http=_http, render=build):
             print(f"shorts: {job['key']} failed, not retried: {rec['error'][:200]}")
             return None
     rec.update(video_id=vid, url=f"https://youtube.com/shorts/{vid}")
+    rec["playlist"] = add_to_playlist(vid, playlist_name(post, job), token, http)
     _save(st)
-    print(f"shorts: uploaded {job['key']} ({info['structure']}) as {rec['url']}")
+    print(f"shorts: uploaded {job['key']} ({info['structure']}) as {rec['url']}; playlist: {rec['playlist']}")
     return vid

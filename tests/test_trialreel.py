@@ -90,6 +90,19 @@ def post(pid, topic="Business", hours_ago=2, score=5, **kw):
 
 
 class Ramp(Env):
+    # the ramp's mechanics at a start of two; desk.json may set another start (trial_reels_start), tested on its own below
+    def setUp(self):
+        super().setUp()
+        p = mock.patch.object(TR, "start_level", return_value=2)
+        p.start()
+        self.addCleanup(p.stop)
+
+    def test_a_stored_level_under_the_start_is_raised_to_it(self):
+        """11 Dec 2026: the start went from 2 to 4 (one Reel for every Short); a lane stored at 2 must not wait days to reach it."""
+        TR._save({"reels": [], "ramp": {"level": 2, "day": "2026-12-10", "error_days": []}})
+        with mock.patch.object(TR, "start_level", return_value=4):
+            self.assertEqual(TR.ramp_level(TR._state(), at(10, day=11)), 4)
+
     def test_the_lane_starts_at_two_a_day(self):
         TR._save({"reels": []})
         st = TR._state()
@@ -267,6 +280,13 @@ class Building(Env):
                 mock.patch.object(TR, "caption_for", side_effect=lambda p: "cap"), mock.patch.object(desk, "MEDIA", Path(self.tmp) / "m"):
             self.assertIsNone(TR.build(at(8, 30)))
         self.assertEqual(TR._state()["failed_ticks"]["n"], 1)
+
+    def test_a_tick_with_nothing_to_build_is_not_a_failed_build(self):
+        """12 Dec 2026: six ticks with no candidate shut the lane for the day ("builds failed repeatedly today")."""
+        self.state()
+        with self._posts(), mock.patch.object(desk, "MEDIA", Path(self.tmp) / "m"):
+            self.assertIsNone(TR.build(at(8, 30)))
+        self.assertFalse(TR._state().get("failed_ticks"))
 
     def test_a_video_the_judge_fails_gives_way_to_the_next_story(self):
         self.state()
@@ -490,6 +510,114 @@ class Sending(Env):
         self.assertEqual(len(got), 1)
         self.assertEqual(TR._state()["reels"][0]["metrics"], {"views": 120, "reach": 90})
         self.assertEqual(TR.refresh_insights(C(), at(9, 30)), [])      # not again for six hours
+
+
+class RecordingClient(IG.Client):
+    """The real reel() with the network replaced: every container's params are kept; `refuse` is the error the first container gets."""
+    def __init__(self, refuse=None):
+        self.user_id, self.containers, self.refuse = "1", [], refuse
+
+    def call(self, method, path, params=None):
+        self.containers.append(dict(params or {}))
+        if self.refuse and len(self.containers) == 1:
+            raise IG.IGError(self.refuse)
+        return {"id": f"c{len(self.containers)}"}
+
+    def _video_ready(self, c, sleep):
+        return "FINISHED"
+
+    def publish(self, c):
+        return "m1"
+
+    def permalink(self, media):
+        return "https://instagram.com/reel/x"
+
+    def media_insights(self, *a, **k):
+        return {}
+
+
+class AILabel(Env):
+    def pending(self, narrated=True):
+        return {"id": "2026-12-08-0830-trial-p", "post": "p", "built": at(8, 30).isoformat(), "narrated": narrated, "caption": "cap"}
+
+    def test_a_voiced_reel_carries_is_ai_generated_true_on_its_container(self):
+        self.state(pending=self.pending())
+        c = RecordingClient()
+        self.assertEqual(TR.send(c, at(8, 40)), "m1")
+        self.assertEqual(len(c.containers), 1)
+        self.assertEqual(c.containers[0]["is_ai_generated"], "true")
+        self.assertIn("trial_params", c.containers[0])
+        self.assertNotIn("ai_label_error", TR._state()["reels"][0])
+
+    def test_a_silent_reel_carries_no_label(self):
+        self.state(pending=self.pending(narrated=False))
+        c = RecordingClient()
+        TR.send(c, at(8, 40))
+        self.assertNotIn("is_ai_generated", c.containers[0])
+
+    def test_the_switch_off_sends_no_label(self):
+        self.state(pending=self.pending())
+        c = RecordingClient()
+        with mock.patch.object(desk, "growth", side_effect=lambda name: name != "meta_ai_label"):
+            TR.send(c, at(8, 40))
+        self.assertNotIn("is_ai_generated", c.containers[0])
+
+    def test_a_refused_label_retries_once_without_it_posts_and_flags_the_reel(self):
+        self.state(pending=self.pending())
+        c = RecordingClient(refuse="POST 1/media: HTTP 400: (#100) Invalid parameter is_ai_generated")
+        with mock.patch("builtins.print"):
+            self.assertEqual(TR.send(c, at(8, 40)), "m1")
+        self.assertEqual(len(c.containers), 2)                        # one retry, no more
+        self.assertNotIn("is_ai_generated", c.containers[1])
+        self.assertIn("trial_params", c.containers[1])                # the retry drops the label only
+        st = TR._state()
+        self.assertEqual(st.get("mode", "trial"), "trial")            # a label refusal is not a trial refusal
+        self.assertIn("is_ai_generated", st["reels"][0]["ai_label_error"])
+        self.assertIn("posted without it", dict(TR.health(at(9)))["ai-label-refused"])
+        self.assertNotIn("ai-label-refused", dict(TR.health(at(9) + timedelta(days=2))))
+
+    def test_a_trial_refusal_is_not_taken_for_a_label_refusal(self):
+        self.state(pending=self.pending())
+
+        class C(RecordingClient):
+            def call(self, method, path, params=None):
+                self.containers.append(dict(params or {}))
+                if "trial_params" in (params or {}):
+                    raise IG.IGError("(#10) Application does not have permission for this action")
+                return {"id": "c"}
+        c = C()
+        with mock.patch("builtins.print"):
+            TR.send(c, at(8, 40))
+        self.assertEqual([("trial_params" in p, p.get("is_ai_generated")) for p in c.containers], [(True, "true"), (False, "true")])
+        st = TR._state()
+        self.assertEqual(st["mode"], "normal")
+        self.assertNotIn("ai_label_error", st["reels"][0])
+
+    def test_every_short_s_reel_carries_the_label_when_the_short_was_voiced(self):
+        # the Reel for every Short: the registered Short's own record decides, from build() through send()
+        from aidaily import autoshort
+        media, state = Path(self.tmp) / "media", Path(self.tmp)
+        (media / "s").mkdir(parents=True)
+        (media / "s" / "short.mp4").write_bytes(b"video")
+        sent = {}
+        for pid, narrated in (("voiced", True), ("silent", False)):
+            self.state()
+            with mock.patch.object(desk, "MEDIA", media), mock.patch.object(desk, "STATE", state), \
+                    mock.patch.object(desk, "posts", return_value=[(post(pid), None)]), mock.patch.object(desk, "video_allowed", return_value=True), \
+                    mock.patch.object(autoshort, "uploaded_shorts", return_value=[pid]), \
+                    mock.patch.object(autoshort, "build", side_effect=AssertionError("rendered twice")), \
+                    mock.patch.object(TR, "caption_for", side_effect=lambda p: "cap"), mock.patch("builtins.print"):
+                autoshort.register(pid, "s/short.mp4", {"narrated": narrated, "seconds": 22.0}, lane="short")
+                self.assertEqual(TR.build(at(8, 30))["post"], pid)
+                c = RecordingClient()
+                TR.send(c, at(8, 40))
+            sent[pid] = c.containers[0].get("is_ai_generated")
+        self.assertEqual(sent, {"voiced": "true", "silent": None})
+
+    def test_feed_reels_send_no_label_by_default(self):
+        c = RecordingClient()
+        c.reel("https://x/v.mp4", "cap")
+        self.assertNotIn("is_ai_generated", c.containers[0])
 
 
 class Health(Env):

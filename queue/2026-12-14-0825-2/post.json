@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-14-0825-2",
+ "batch": "2026-12-14-0825",
+ "n": 2,
+ "created": "2026-12-14T08:25:55+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea to launch free homegrown AI service, AI for All\n\nThe science ministry showed videos of the first services at an event in Seoul. South Korea is rolling it out with telecom companies SK Telecom and KT, and with Kakao.\n\nReported by The Japan Times; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-14-0825-2\n\nSend this on if you build or sell AI services in Korea.\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/14/tech/south-korea-ai-foreign-rivals/"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3RYVl9KbWVWc095ODNZdnNLYUNsSEFNb0Z2Y0FxQnNCektzSjNWUldpUVJzdnRqUURLOW9wZE9KMDh0N09mNkpPYU5yWU83NERYcHk4VEhaU19FRmRiaFZSSUxxTEdGWDYwR3dCNTZTY0ZVM3B2dG9mN1F6WEVSSDI3MzVPZjJ1NGtrQktYZjFSaHYweVp5SWpiOEptR2ZjWGlHcnVsWTFYbi1mQ1Y1Z0NqNFZhUlBQWTR6aG5YenVqOFItZUxN?oc=5",
+  "https://www.japantimes.co.jp/business/2026/12/14/tech/south-korea-ai-foreign-rivals/",
+  "https://www.straitstimes.com/asia/east-asia/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals"
+ ],
+ "headlines": [
+  "South Korea to launch free homegrown AI service, AI for All"
+ ],
+ "share_for": "if you build or sell AI services in Korea",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.088,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Seoul skyline",
+ "orgs": [
+  "SK Telecom",
+  "KT",
+  "Kakao"
+ ],
+ "venue": "Ministry of Science and ICT",
+ "logo_names": [],
+ "dek": "The science ministry showed videos of the first services at an event in Seoul.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The service takes on foreign AI rivals. South Korea is rolling it out with telecom companies SK Telecom and KT, and with Kakao.",
+ "supported": "f3a26193b961",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-14T06:30:00+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-14T06:39:09+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-14T07:03:00+00:00"
+  ]
+ ],
+ "consequence": "Foreign AI providers face a free domestic competitor in South Korea.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/14/tech/south-korea-ai-foreign-rivals/",
+  "https://www.straitstimes.com/asia/east-asia/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T08:25:55+00:00",
+ "story": ""
+}

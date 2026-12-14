@@ -178,10 +178,13 @@ class YouTubeReads(Tmp):
     def run_(self, **kw):
         (desk.STATE).mkdir(parents=True, exist_ok=True)
         (desk.STATE / "shorts.json").write_text(json.dumps({"attempted": {"a": {"video_id": "v1", "at": "2026-12-01T10:00:00+00:00"}}}))
-        return insights.youtube_stats({"youtube": lambda: self.Src(**kw)})
+        # the feed fallback has its own tests (test_insights.YouTubeFeedViews): here it finds nothing
+        feed = SimpleNamespace(videos=lambda: {})
+        return insights.youtube_stats({"youtube": lambda: self.Src(**kw), "youtube_feed": lambda: feed})
 
     def test_both_reads_fine(self):
-        self.assertEqual(self.run_(videos={"v1": {"views": 3}}, followers=9), ({"v1": {"views": 3}}, {"followers": 9}))
+        self.assertEqual(self.run_(videos={"v1": {"views": 3}}, followers=9),
+                         ({"v1": {"views": 3, "source": "api"}}, {"followers": 9, "source": "api"}))
 
     def test_a_failing_video_read_does_not_hide_the_subscriber_count(self):
         out, extra = self.run_(videos=RuntimeError("quota"), followers=9)
@@ -189,7 +192,7 @@ class YouTubeReads(Tmp):
 
     def test_a_failing_subscriber_read_keeps_the_videos(self):
         out, extra = self.run_(videos={"v1": {"views": 3}}, followers=RuntimeError("API key not valid"))
-        self.assertEqual(out, {"v1": {"views": 3}})
+        self.assertEqual(out, {"v1": {"views": 3, "source": "api"}})
         self.assertNotIn("followers", extra)
         self.assertIn("API key not valid", extra["youtube"]["first"])
 

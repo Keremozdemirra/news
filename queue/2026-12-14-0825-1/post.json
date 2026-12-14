@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-14-0825-1",
+ "batch": "2026-12-14-0825",
+ "n": 1,
+ "created": "2026-12-14T08:25:40+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Volkswagen loses Indian court case over $1.2 billion tax demand\n\nVolkswagen · Business\n\nThe court rejected the local unit's challenge to a demand of nearly 110 billion rupees ($1.2 billion). The amount is a record tax bill, according to The Straits Times.\n\nReported by Financial Times; Bloomberg; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-14-0825-1\n\nSend this on if you invest in Volkswagen or operate in India.\n\n#volkswagen #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/28f8f878-cea1-496b-8c9a-0efcfd03852f?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/india-court-rejects-volkswagen-s-plea-in-1-2-billion-tax-case",
+  "https://www.ft.com/content/28f8f878-cea1-496b-8c9a-0efcfd03852f?syn-25a6b1a6=1",
+  "https://www.straitstimes.com/asia/south-asia/volkswagen-loses-indian-court-fight-over-record-us1-2-billion-tax-bill"
+ ],
+ "headlines": [
+  "Volkswagen loses Indian court case over $1.2 billion tax demand"
+ ],
+ "cover": "Volkswagen loses India tax case over $1.2 billion",
+ "share_for": "if you invest in Volkswagen or operate in India",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.463,
+ "figure": "$1.2B",
+ "company": "Volkswagen",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Volkswagen car",
+ "orgs": [
+  "Volkswagen"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The court rejected the local unit's challenge to a demand of nearly 110 billion rupees ($1.2 billion).",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Volkswagen's setback complicates its efforts to revive business in India, the world's third-largest car market. The amount is a record tax bill, according to The Straits Times. Some business leaders call India's tax agencies capricious, and the Volkswagen case is cited as an example.",
+ "supported": "ca7f1b3751d1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Bloomberg",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-14T07:23:04+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-14T07:40:00+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-14T08:08:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 40,
+    "s": "$1.2 billion",
+    "quote": "India Court Rejects Volkswagen’s Plea in $1.2 Billion Tax Case.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-court-rejects-volkswagen-s-plea-in-1-2-billion-tax-case",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 88,
+    "s": "$1.2 billion",
+    "quote": "India Court Rejects Volkswagen’s Plea in $1.2 Billion Tax Case.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-court-rejects-volkswagen-s-plea-in-1-2-billion-tax-case",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Volkswagen loses Indian court case over $1.2 billion tax demand",
+  "figure": "$1.2 billion",
+  "rows": [
+   {
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/28f8f878-cea1-496b-8c9a-0efcfd03852f?syn-25a6b1a6=1",
+    "span": "Indian court rejects Volkswagen’s challenge to $1.2bn tax bill.",
+    "figure": "$1.2 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-court-rejects-volkswagen-s-plea-in-1-2-billion-tax-case",
+    "span": "unit’s challenge to a nearly 110-billion-rupee ($1.2 billion) tax demand",
+    "figure": "$1.2 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/south-asia/volkswagen-loses-indian-court-fight-over-record-us1-2-billion-tax-bill",
+    "span": "Volkswagen loses Indian court fight over record US$1.2 billion tax bill.",
+    "figure": "$1.2 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 3,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.ft.com/content/28f8f878-cea1-496b-8c9a-0efcfd03852f?syn-25a6b1a6=1",
+  "https://www.bloomberg.com/news/articles/2026-12-14/india-court-rejects-volkswagen-s-plea-in-1-2-billion-tax-case",
+  "https://www.straitstimes.com/asia/south-asia/volkswagen-loses-indian-court-fight-over-record-us1-2-billion-tax-bill"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T08:25:40+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg' is of a person the story does not name"
+  ],
+  "at": "2026-12-14T08:25:48+00:00"
+ }
+}

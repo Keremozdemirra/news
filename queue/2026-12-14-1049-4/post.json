@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-14-1049-4",
+ "batch": "2026-12-14-1049",
+ "n": 4,
+ "created": "2026-12-14T10:50:19+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Stethoscope No.120.JPG",
+   "credit": "Photo: Tama998, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tama998",
+    "licence": "CC0",
+    "file": "Stethoscope No.120.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stethoscope_No.120.JPG",
+    "title": "Stethoscope No.120",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Startups pay doctors $500 an hour to build AI clones of themselves\n\nDrug firms pay doctors billions a year for market research, and the startups bet that interviewing AI clones is cheaper and faster. The research tries to understand why doctors prescribe the way they do.\n\nReported by MIT Tech Review.\nFull article and sources: boardread.news/s/2026-12-14-1049-4\n\nSend this on if you work in pharma or sell to doctors.\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM052eUt2dEdrTFBmLUhFeVQ4dnJEeTBOQXhtOFNxdU1lWFZlbHhEWHJOR1ZVNzZRZks2SzF1Q1FHVmVpWlFQMl9GNjFReHo1YnpGOGpXVXA2em1sZnR4YTJkajY3QUxlRkI4UGJ3c2FBcnpQRng3VlJZalNZVTh4ZFhHSXI4NjN1ZTk5cnRRSjhSNldlZmo5bjhiWXlDSGlLbmFsTmhxNFV1ZnBqWHhoS0VlcUtUWUFMdUlZX1IxVETSAcYBQVVfeXFMTmtQUTVrMmJOR0FQZmxJTVhHQWFoZVM3VVF3aVo0azVaTjZKclpVSV93NzJoQ0Q1al9hVndwVjROOFR2NnhnNVF0X2tFandJMWV2c3VYanFpTWtpaExHUmVZSFRJR19Ea2NaNDh5UTdNb0tMY3FCQTBHTG5IM0hmcnZzSWgxOGl5akpWbi1oa0gtSGhpTVd6NHpNLWZEbjJXR21CeHRqeFpxalYtODlkVThjVzFmcS1MVEV2VFpJbkk0OTkxTDNn?oc=5",
+  "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+ ],
+ "headlines": [
+  "Startups pay doctors $500 an hour to build AI clones of themselves"
+ ],
+ "share_for": "if you work in pharma or sell to doctors",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "Stethoscope No.120.JPG",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Stethoscope No.120.JPG",
+ "score": 8.057,
+ "figure": "$500",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "stethoscope",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Drug firms pay doctors billions a year for market research, and the startups bet that interviewing AI clones is cheaper and faster.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The research tries to understand why doctors prescribe the way they do.",
+ "supported": "b9edb1a96b78",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "MIT Tech Review"
+ ],
+ "coverage": [
+  [
+   "MIT Technology Review",
+   "2026-12-14T10:00:00+00:00"
+  ],
+  [
+   "MIT Tech Review",
+   "2026-12-14T10:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 21,
+    "s": "$500",
+    "quote": "Doctors are getting paid $500 an hour to create AI clones of …",
+    "outlet": "MIT Tech Review",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+ ],
+ "credit": "Photo: Tama998, CC0, via Wikimedia Commons",
+ "credit_file": "Stethoscope No.120.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Tama998",
+  "licence": "CC0",
+  "file": "Stethoscope No.120.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Stethoscope_No.120.JPG",
+  "title": "Stethoscope No.120",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T10:50:19+00:00",
+ "story": "",
+ "platforms": {
+  "telegram": {
+   "id": "229",
+   "url": "https://t.me/boardread/229",
+   "at": "2026-12-14T16:12:37+00:00",
+   "found_live": true
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4nqoyzpqe2b",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4nqoyzpqe2b",
+   "at": "2026-12-14T20:12:41+00:00",
+   "format": "image",
+   "alt": "Startups pay doctors $500 an hour to build AI clones of themselves"
+  }
+ }
+}

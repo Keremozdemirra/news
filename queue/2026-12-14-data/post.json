@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-14-data",
+ "kind": "data",
+ "batch": "2026-12-14-data",
+ "n": 1,
+ "created": "2026-12-14T17:17:20+00:00",
+ "tier": "instagram",
+ "status": "published",
+ "publish_after": "2026-12-14T17:17:20+00:00",
+ "render_version": 7,
+ "cards": [
+  "chart.jpg",
+  "close.jpg"
+ ],
+ "caption": "Markets close, 14 Dec 2026\n\nChart: USD/JPY, up 4.4% since 16 Sep 2026. 155.05 on 16 Sep 2026, 161.87 on 14 Dec 2026.\n\nCurrencies\nEUR/USD: 1.0754 (14 Dec), ▼ 0.0066 (0.6%)\nUSD/JPY: 161.87 (14 Dec), ▲ 0.66 (0.4%)\nGBP/USD: 1.2873 (14 Dec), ▼ 0.0084 (0.6%)\nEUR/GBP: 0.8354 (14 Dec), ▲ 0.0003 (0.04%)\nEUR/TRY: 55.0944 (14 Dec), ▼ 0.3120 (0.6%)\n\nRates\nECB deposit rate: 2.50%, unchanged since 16 Sep\nUS 2-year: 4.74% (11 Dec), ▼ 0.04\nUS 10-year: 4.88% (11 Dec), ▼ 0.05\n\nSource: ECB, U.S. Treasury. USD/JPY, GBP/USD calculated from ECB reference rates.\n\nWritten by AI from named newsrooms.",
+ "urls": [],
+ "headlines": [
+  "Markets close, 14 Dec 2026"
+ ],
+ "topic": "Markets",
+ "series": "usdjpy",
+ "story": "",
+ "chart_last": {
+  "date": "2026-12-14",
+  "value": 161.8653524270039
+ },
+ "asof": {
+  "eurusd": "2026-12-14",
+  "usdjpy": "2026-12-14",
+  "gbpusd": "2026-12-14",
+  "eurgbp": "2026-12-14",
+  "eurtry": "2026-12-14",
+  "dfr": "2026-09-16",
+  "ust2": "2026-12-11",
+  "ust10": "2026-12-11"
+ },
+ "alts": [
+  "Line chart of USD/JPY over three months: Up 4.4% since 16 Sep 2026, from 155.05 · 16 Sep 2026 to 161.87 · 14 Dec 2026.",
+  "Markets close, 14 Dec 2026: EUR/USD 1.0754, ▼ 0.0066 (0.6%); USD/JPY 161.87, ▲ 0.66 (0.4%); GBP/USD 1.2873, ▼ 0.0084 (0.6%); EUR/GBP 0.8354, ▲ 0.0003 (0.04%); EUR/TRY 55.0944, ▼ 0.3120 (0.6%); ECB deposit rate 2.50%, unchanged; US 2-year 4.74%, ▼ 0.04; US 10-year 4.88%, ▼ 0.05."
+ ],
+ "issue": 96,
+ "attempted": "2026-12-14T17:25:26+00:00",
+ "published": "2026-12-14T17:25:49+00:00",
+ "media_id": "18070500146716946",
+ "permalink": "https://www.instagram.com/p/Dg7_E0-D_Bd/"
+}

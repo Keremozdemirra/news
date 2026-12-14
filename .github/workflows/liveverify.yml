@@ -7,8 +7,11 @@ on:
     - cron: "7-59/10 * * * *"
   workflow_dispatch:
 permissions: {}  # none by default; the job states what it needs
+# its own group: in "desk" the five-minute publish, site and engage runs kept replacing its one pending run, so it ran
+# about twice a day instead of every ten minutes (11-12 Dec 2026). It writes only state/liveverify.json, state/health.json
+# and state/meta-usage.json, and scripts/commit.sh rebases onto whatever the desk pushed meanwhile.
 concurrency:
-  group: desk
+  group: liveverify
   cancel-in-progress: false
 jobs:
   liveverify:

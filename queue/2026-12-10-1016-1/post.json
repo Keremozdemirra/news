@@ -3,33 +3,18 @@
  "batch": "2026-12-10-1016",
  "n": 1,
  "created": "2026-12-10T10:16:17+00:00",
- "layout": "photo",
- "photos": [
-  {
-   "file": "Shanghai skyline.jpg",
-   "credit": "Photo: Rose Abrams, CC BY 4.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Rose Abrams",
-    "licence": "CC BY 4.0",
-    "file": "Shanghai skyline.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Shanghai_skyline.jpg",
-    "title": "Shanghai skyline",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "layout": "type",
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 10,
- "render_version": 6,
- "tier": "instagram",
- "visual": "photo",
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
  "cards": [
   "card.jpg",
   "detail.jpg",
-  "number.jpg",
-  "sources.jpg"
+  "number.jpg"
  ],
  "caption": "DeepSeek targets $250 billion valuation in Shanghai IPO, sources say\n\nDeepSeek · Business\n\nThe Chinese AI startup seeks a valuation of around $250 billion and aims to file documents by Feb. 6, 2027, sources told Reuters. The sources said the debut would come in mid-2027.\n\nReported by Reuters; Bloomberg; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-10-1016-1\n\nSend this on if you invest in Chinese AI companies.\n\n#deepseek #ipo #business\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
@@ -50,10 +35,10 @@
   "funding"
  ],
  "topic": "Business",
- "photo_file": "Shanghai skyline.jpg",
- "photo_kind": "place",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "Shanghai skyline.jpg",
+ "photo_alt_file": "",
  "score": 9.625,
  "figure": "$250B",
  "company": "DeepSeek",
@@ -147,8 +132,8 @@
   "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports",
   "https://www.straitstimes.com/asia/east-asia/deepseek-weighs-us250-billion-ipo-valuation-filing-by-early-february-people-say"
  ],
- "credit": "Photo: Rose Abrams, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Shanghai skyline.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [
   {
    "name": "DeepSeek",
@@ -160,19 +145,36 @@
    "retrieved": "2026-12-10"
   }
  ],
- "photo_meta": {
-  "creator": "Rose Abrams",
-  "licence": "CC BY 4.0",
-  "file": "Shanghai skyline.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Shanghai_skyline.jpg",
-  "title": "Shanghai skyline",
-  "source": "wikimedia-commons"
- },
- "status": "held",
+ "status": "web",
  "publish_after": "2026-12-10T10:15:04+00:00",
  "story": "",
- "held": [
-  "photo 'Shanghai skyline.jpg' shows nothing the headline or dek names",
-  "photo could not be dropped: its card was not redrawn (visual gate on number: empty band 18% of the canvas deep)"
- ]
+ "reaudits": 1,
+ "reaudit_gate": 11,
+ "photo_truth": {
+  "at": "2026-12-12T09:51:11+00:00",
+  "files": {
+   "Shanghai skyline.jpg": {
+    "file": "Shanghai skyline.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Rose Abrams",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: Rose Abrams, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "d1830ff0fbd0218036d836f1adbd391c8ceaab77",
+    "checked_at": "2026-12-12T09:51:11+00:00"
+   }
+  },
+  "drawn_sha256": "64b563e3758a3fcfcae68c76788569efcd9fe1cd9fb87ac40ab1415eb90b1476"
+ },
+ "photo_dropped": {
+  "file": "Shanghai skyline.jpg",
+  "kind": "place",
+  "why": [
+   "photo 'Shanghai skyline.jpg' shows nothing the headline or dek names"
+  ],
+  "at": "2026-12-12T09:51:20+00:00"
+ },
+ "reaudited": "2026-12-12T09:41:21+00:00",
+ "released_late": true,
+ "published": "2026-12-10T10:16:17+00:00"
 }
