@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-14-0716-1",
+ "batch": "2026-12-14-0716",
+ "n": 1,
+ "created": "2026-12-14T07:16:47+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "ASML headquarters Veldhoven.jpg",
+   "credit": "Photo: A ansems, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "A ansems",
+    "licence": "Public domain",
+    "file": "ASML headquarters Veldhoven.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg",
+    "title": "ASML headquarters Veldhoven",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China lifts trade restrictions on Sindlhauser Materials, an ASML supplier\n\nSindlhauser Materials · Economy\n\nSindlhauser, based in Germany, was added to China's export control list in July, which restricted its access to rare earths. China lifted the restrictions on Sindlhauser Materials GmbH, a small company in the supply chain of ASML Holding NV.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-14-0716-1\n\nSend this on if you supply ASML or depend on rare earths.\n\n#asml #trade #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261214/p5#a261214p5"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain",
+  "https://www.techmeme.com/261214/p5#a261214p5"
+ ],
+ "headlines": [
+  "China lifts trade restrictions on Sindlhauser Materials, an ASML supplier"
+ ],
+ "cover": "China lifts trade curbs on ASML supplier Sindlhauser",
+ "share_for": "if you supply ASML or depend on rare earths",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Economy",
+ "photo_file": "ASML headquarters Veldhoven.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "ASML headquarters Veldhoven.jpg",
+ "score": 8.36,
+ "figure": "",
+ "company": "Sindlhauser Materials",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "ASML lithography machine",
+ "orgs": [
+  "ASML",
+  "Sindlhauser Materials GmbH",
+  "ASML Holding NV"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Sindlhauser, based in Germany, was added to China's export control list in July, which restricted its access to rare earths.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "China lifted the restrictions on Sindlhauser Materials GmbH, a small company in the supply chain of ASML Holding NV.",
+ "supported": "69cdc040fe49",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-14T05:35:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain"
+ ],
+ "credit": "Photo: A ansems, Public domain, via Wikimedia Commons",
+ "credit_file": "ASML headquarters Veldhoven.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "A ansems",
+  "licence": "Public domain",
+  "file": "ASML headquarters Veldhoven.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg",
+  "title": "ASML headquarters Veldhoven",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T07:16:47+00:00",
+ "story": ""
+}

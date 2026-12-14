@@ -2945,6 +2945,36 @@
    "why": "Hotel building in Jeju, the property sold, formerly Ramada Plaza Jeju, now Maison Glad Jeju.",
    "file": "Ramada Plaza Jeju Hotel.JPG",
    "at": "2026-12-14T06:42:30+00:00"
+  },
+  "3966e80199f5b9934190": {
+   "ok": true,
+   "why": "Woolworths headquarters building with 'more SAVINGS every day' Woolworths sign, the company's own building.",
+   "file": "Woolworths HQ - panoramio.jpg",
+   "at": "2026-12-14T07:15:33+00:00"
+  },
+  "853535bf2e6ee91fa57a": {
+   "ok": true,
+   "why": "Ramada Plaza Jeju Hotel, now Maison Glad Jeju, the hotel in the story.",
+   "file": "Ramada Plaza Jeju Hotel.JPG",
+   "at": "2026-12-14T07:16:06+00:00"
+  },
+  "c874d372a743b1bb09da": {
+   "ok": true,
+   "why": "ASML's own headquarters tower in Veldhoven, the company named in the story.",
+   "file": "ASML headquarters Veldhoven.jpg",
+   "at": "2026-12-14T07:16:12+00:00"
+  },
+  "7b0eeae45b41deb5e579": {
+   "ok": false,
+   "why": "Generic Dar es Salaam harbour skyline with boat wake; no bank building, sign or branding visible.",
+   "file": "Dar es Salaam, Tanzania (51554820591).jpg",
+   "at": "2026-12-14T07:16:22+00:00"
+  },
+  "cfce38ea0708f09ebf17": {
+   "ok": true,
+   "why": "Interior of the Australian Securities Exchange with ASX signage and boards, the institution's own building.",
+   "file": "Australian Securities Exchange entrance (cropped).jpg",
+   "at": "2026-12-14T07:16:30+00:00"
   }
  },
  "days": {
@@ -2969,8 +2999,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 53,
-   "refused": 24,
+   "calls": 58,
+   "refused": 25,
    "error": 0
   }
  }

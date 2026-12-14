@@ -90,7 +90,7 @@
   "why": "not relevant to the audience"
  },
  "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-bills-packers-nfl-week-14-sunday-night-football/": {
-  "at": "2026-12-14T01:03:38+00:00",
+  "at": "2026-12-14T07:16:50+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -133,5 +133,10 @@
   "at": "2026-12-14T06:42:31+00:00",
   "n": 2,
   "why": "repeats recent headline R43"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-14/anti-government-protest-rocks-tel-aviv-video": {
+  "at": "2026-12-14T07:16:31+00:00",
+  "n": 2,
+  "why": "repeats recent headline R45"
  }
 }

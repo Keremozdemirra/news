@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T14:31:36+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T15:04:51+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T15:05:41+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,43 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T07:15:20+00:00",
+   "checked": 8,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T07:16:50+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss",
-   "headline": "Liverpool's Florian Wirtz wins Premier League player of the month award",
-   "claim": "H",
-   "text": "Liverpool's Florian Wirtz wins Premier League player of the month award",
-   "why": "Sources never say Wirtz plays for Liverpool.",
-   "at": "2026-12-11T13:19:41+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/11/cyclone-kaani-makes-rare-landfall-in-maldives-no-significant-damage-reported/",
-   "headline": "Cyclone Kaani hits Maldives, the first direct strike in nearly 150 years",
-   "claim": "C",
-   "text": "Cyclone Kaani hits Maldives, first in nearly 150 years",
-   "why": "Drops the 'direct' qualifier present in the headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T13:55:47+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-amazon-bans-off-duty-worker-gatherings-to-thwart-union-drive-unifor/",
-   "headline": "Unifor says Amazon bans off-duty worker gatherings to block union drive",
-   "claim": "H",
-   "text": "Unifor says Amazon bans off-duty worker gatherings to block union drive",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T14:29:59+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
-   "headline": "Democrats press KPMG on a Treasury account of Venezuelan oil revenue",
-   "claim": "H",
-   "text": "The accounting firm has been monitoring the Treasury account, which holds money collected from Venezuela's exports of natural resources.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T15:38:33+00:00"
-  },
   {
    "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
    "headline": "SEC small business advocate sends 2026 capital-raising report to Congress",
@@ -3772,6 +3738,39 @@
    "text": "Australian shares stall Monday",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T06:41:00+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/markets/asx-set-to-advance-as-wall-street-stops-the-bleeding-20261214-p61m4i.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Australian shares stall Monday",
+   "claim": "C",
+   "text": "Australian shares stall as oil drop hits energy stocks",
+   "why": "adds oil-price cause the headline doesn't state",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T07:15:20+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+   "headline": "Oil rises from four-month lows on Houthi attack fears",
+   "claim": "H",
+   "text": "Oil rises from four-month lows on Houthi attack fears",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T07:15:20+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals",
+   "headline": "South Korea rolls out free homegrown AI service with SK Telecom, KT, Kakao",
+   "claim": "H",
+   "text": "South Korea rolls out free homegrown AI service with SK Telecom, KT, Kakao",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T07:15:20+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
+   "headline": "Anthropic shares fall in overnight trading before IPO lockup ends",
+   "claim": "H",
+   "text": "Anthropic shares fall in overnight trading before IPO lockup ends",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T07:15:20+00:00"
   }
  ]
 }
