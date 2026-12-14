@@ -2003,17 +2003,17 @@
    "alarms": []
   },
   "2026-12-14": {
-   "attempted": 363,
-   "rejected": 185,
+   "attempted": 366,
+   "rejected": 187,
    "voice_rejected": 41,
-   "copied_cut": 152,
+   "copied_cut": 153,
    "rejected_by": {
-    "other": 144,
+    "other": 146,
     "voice_tells": 41,
     "headline_copy": 1
    },
    "models": {
-    "claude-sonnet-5-5": 363
+    "claude-sonnet-5-5": 366
    }
   }
  },

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T03:06:44+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T03:07:37+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T03:42:40+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T23:14:15+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T23:14:38+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/energy/oilandgas/article/nuprc-cuts-field-development-plan-approval-timeline-to-90-days/",
-   "headline": "Nigeria's upstream regulator cuts field plan approval time to 90 days",
-   "claim": "H",
-   "text": "The Nigerian Upstream Petroleum Regulatory Commission says the faster timeline applies to Field Development Plans, which operators must file to develop a field.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T13:18:39+00:00"
-  },
-  {
-   "url": "https://businessday.ng/companies/article/africa-re-reports-143-4m-nine-months-profit/",
-   "headline": "Africa Re reports $143.4 million profit for nine months",
-   "claim": "H",
-   "text": "Net profit at the reinsurer rose 10.1 percent, and its insurance revenue passed the $1 billion mark.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T13:18:39+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-   "headline": "Kalshi's block trades concentrate in sports contracts, CNBC analysis finds",
-   "claim": "H",
-   "text": "Kalshi's block trades concentrate in sports contracts, CNBC analysis finds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T13:51:48+00:00"
-  },
   {
    "url": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
    "headline": "Van Dijk is a major doubt for Liverpool against Leeds",
@@ -3781,6 +3755,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-14T23:03:35+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
+   "headline": "Finland's Stubb warns of AI catastrophe within six months at G20",
+   "claim": "C",
+   "text": "Finland's Stubb warns of AI catastrophe in six months",
+   "why": "drops 'within'; 'in six months' implies a fixed date",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T23:14:15+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/inghams-withdraws-guidance-as-woolworths-hack-hits-poultry-sales",
+   "headline": "Inghams withdraws guidance, sees up to A$20m hit from Woolworths hack",
+   "claim": "H",
+   "text": "Cyberattacks on the supermarket chain left shelves bare and farm gates oversupplied, which disrupted the Australian poultry producer's supply chain.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T23:14:15+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
+   "headline": "Finland's Stubb warns of AI catastrophe within six months at G20",
+   "claim": "H",
+   "text": "Finland's Stubb warns of AI catastrophe within six months at G20",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T23:14:15+00:00"
   }
  ]
 }
