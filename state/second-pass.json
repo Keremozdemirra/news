@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T16:19:23+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T16:56:13+00:00",
-   "checked": 8,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T16:57:52+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,85 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T09:04:00+00:00",
+   "checked": 7,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T09:05:33+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/spain-balks-at-eu-bid-to-lift-sanctions-on-venezuela-s-rodriguez",
-   "headline": "Spain's incoming government opposes EU plan to lift Rodríguez sanctions",
-   "claim": "C",
-   "text": "Spain opposes EU plan to lift Rodríguez sanctions",
-   "why": "Drops 'incoming government' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T18:09:27+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
-   "headline": "Federal ban on hemp-derived THC products takes effect",
-   "claim": "H",
-   "text": "A last-minute court bid by makers and retailers failed, so gummies and drinks with intoxicating THC are now illegal to sell under the closed 2018 farm law gap.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T18:09:27+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
-   "headline": "SEC seeks candidates for its Investor Advisory Committee",
-   "claim": "H",
-   "text": "The panel, set up under a 1934 securities law, advises the agency on protecting investors, and the commission wants candidates for membership.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T18:09:27+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/spain-balks-at-eu-bid-to-lift-sanctions-on-venezuela-s-rodriguez",
-   "headline": "Spain's incoming government opposes EU plan to lift Rodríguez sanctions",
-   "claim": "H",
-   "text": "Spain's incoming government opposes EU plan to lift Rodríguez sanctions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T18:09:27+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "EU approves its 22nd Russia sanctions package since 2022 invasion",
-   "claim": "H",
-   "text": "EU approves its 22nd Russia sanctions package since 2022 invasion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T18:09:27+00:00"
-  },
-  {
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-   "headline": "Anthropic's Claude Managed Agents enter preview on Amazon Bedrock",
-   "claim": "H",
-   "text": "Anthropic's Claude Managed Agents enter preview on Amazon Bedrock",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T18:09:27+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/spain-balks-at-eu-bid-to-lift-sanctions-on-venezuela-s-rodriguez",
-   "headline": "Spain's incoming government opposes EU bid to drop Rodriguez sanctions",
-   "claim": "C",
-   "text": "Spain opposes EU plan to lift Rodriguez sanctions",
-   "why": "drops 'incoming government' qualifier, names only Spain",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T18:44:21+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/spain-balks-at-eu-bid-to-lift-sanctions-on-venezuela-s-rodriguez",
-   "headline": "Spain's incoming government opposes EU bid to drop Rodriguez sanctions",
-   "claim": "H",
-   "text": "Spain's incoming government opposes EU bid to drop Rodriguez sanctions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T18:44:21+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/sports/2026/12/11/uk-watchdog-opens-probe-into-bdo-audits-of-manchester-city?traffic_source=rss",
-   "headline": "Financial Reporting Council investigates BDO audits of Manchester City",
-   "claim": "H",
-   "text": "Financial Reporting Council investigates BDO audits of Manchester City",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T18:44:21+00:00"
-  },
   {
    "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "headline": "EU approves 22nd sanctions package over Russia's war in Ukraine",
@@ -3774,6 +3698,84 @@
    "why": "Quote omits 'massive'; source reads 'is massive'.",
    "verdict": "line dropped",
    "at": "2026-12-14T08:26:22+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/new-report-ranks-nigeria-as-worlds-deadliest-nation-after-ukraine/",
+   "headline": "Nigeria ranks second deadliest for armed conflict in 2026, ACLED report says",
+   "claim": "C",
+   "text": "Nigeria ranks second deadliest for conflict, ACLED says",
+   "why": "drops the 2026 period qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T09:04:00+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/",
+   "headline": "Itochu and Mitsubishi are among trading houses exploring Tepco bid tie-ups",
+   "claim": "C",
+   "text": "Itochu and Mitsubishi explore Tepco bid tie-ups",
+   "why": "drops 'among', implying only Itochu and Mitsubishi explore",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T09:04:00+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/economy/series/3377974/under-surface-g20-miami",
+   "headline": "G20 summit in Miami is shaped by US-China trade talks and Ukraine diplomacy",
+   "claim": "H",
+   "text": "Leaders meet at Trump's Doral golf course while wars in Ukraine and Iran and a widening Nvidia scandal hang over the talks.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T09:04:00+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10968790",
+   "headline": "Koramco Asset to buy Maison Glad Jeju for 220 billion won ($166.6 million)",
+   "claim": "H",
+   "text": "The deal with an affiliate of DL Group supports a goal of raising hotel assets under management to 5 trillion won within five years.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T09:04:00+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/",
+   "headline": "Itochu and Mitsubishi are among trading houses exploring Tepco bid tie-ups",
+   "claim": "H",
+   "text": "Itochu and Mitsubishi are among trading houses exploring Tepco bid tie-ups",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T09:04:00+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+   "headline": "EU's Kallas says Zelenskyy should be at the G20 summit in Miami",
+   "claim": "H",
+   "text": "Ukraine's president was not invited to the Miami summit, though a Russian delegation will attend, and the EU is meeting on sanctions.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T09:04:00+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+   "headline": "Oil prices recover from four-month low, with more Houthi attacks feared",
+   "claim": "H",
+   "text": "The International Energy Agency expects the world oil market to carry a smaller surplus in 2027.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T09:04:00+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-14/bp-sells-north-sea-business-to-serica-for-3-6-billion-video",
+   "headline": "BP agrees to sell UK North Sea business to Serica for up to $3.6 billion",
+   "claim": "H",
+   "text": "BP agrees to sell UK North Sea business to Serica for up to $3.6 billion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T09:04:00+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cw99ed3739dko?at_medium=RSS&at_campaign=rss",
+   "headline": "Namibia beat Jersey by six wickets in Cricket World Cup play-off",
+   "claim": "H",
+   "text": "Namibia beat Jersey by six wickets in Cricket World Cup play-off",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T09:05:33+00:00"
   }
  ]
 }

@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-14-0904-1",
+ "batch": "2026-12-14-0904",
+ "n": 1,
+ "created": "2026-12-14T09:05:06+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nigeria ranks second deadliest for armed conflict in 2026, ACLED report says\n\nUkraine is the only country ranked deadlier than Nigeria in the conflict tally. The violence has raised concern ahead of the presidential election in January 2027.\n\nReported by BusinessDay Nigeria; Bloomberg; BBC.\nFull article and sources: boardread.news/s/2026-12-14-0904-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://businessday.ng/news-2/article/new-report-ranks-nigeria-as-worlds-deadliest-nation-after-ukraine/"
+ ],
+ "links": [
+  "https://businessday.ng/news-2/article/new-report-ranks-nigeria-as-worlds-deadliest-nation-after-ukraine/",
+  "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-14/world-s-deadliest-nation-after-ukraine-is-nigeria-report-finds"
+ ],
+ "headlines": [
+  "Nigeria ranks second deadliest for armed conflict in 2026, ACLED report says"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.877,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Armed Conflict Location & Event Data project"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Ukraine is the only country ranked deadlier than Nigeria in the conflict tally.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The violence has raised concern ahead of the presidential election in January 2027.",
+ "supported": "83f244e71e45",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BusinessDay Nigeria",
+  "Bloomberg",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-14T00:01:00+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-14T06:38:01+00:00"
+  ],
+  [
+   "BusinessDay Nigeria",
+   "2026-12-14T08:15:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://businessday.ng/news-2/article/new-report-ranks-nigeria-as-worlds-deadliest-nation-after-ukraine/",
+  "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-14/world-s-deadliest-nation-after-ukraine-is-nigeria-report-finds"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T09:05:06+00:00",
+ "story": ""
+}

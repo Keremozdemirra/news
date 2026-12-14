@@ -3101,6 +3101,24 @@
    "why": "Volkswagen's own plant building with its name visible above the entrance, under a clear sky.",
    "file": "Volkswagen Chattanooga Assembly Plant in Tennessee 01.jpg",
    "at": "2026-12-14T08:25:45+00:00"
+  },
+  "771a5281a48066f8af9f": {
+   "ok": true,
+   "why": "Nvidia's own corporate sign on Scott Blvd, clearly legible; company is in the story",
+   "file": "Nvidia sign.jpg",
+   "at": "2026-12-14T09:04:17+00:00"
+  },
+  "f6d07dbfd48949ff887c": {
+   "ok": true,
+   "why": "Official portrait of Kaja Kallas, the named subject, in front of an EU flag.",
+   "file": "Kaja Kallas, High Representative of the Union, and Vice-President of the European Commission - P064583-775481 (cropped).jpg",
+   "at": "2026-12-14T09:04:33+00:00"
+  },
+  "bceec8f02faf6afc8002": {
+   "ok": true,
+   "why": "Oil tanker at sea, clearly visible, fits a story on the oil market.",
+   "file": "Oil Tanker in North Sea 3928.jpg",
+   "at": "2026-12-14T09:04:49+00:00"
   }
  },
  "days": {
@@ -3125,7 +3143,7 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 79,
+   "calls": 82,
    "refused": 40,
    "error": 0
   }

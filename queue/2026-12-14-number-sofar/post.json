@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-14-number-sofar",
+ "kind": "story",
+ "created": "2026-12-14T09:00:54+00:00",
+ "publish_after": "2026-12-14T09:00:54+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "So far today"
+ ],
+ "refs": [
+  "2026-12-14-0642-2",
+  "2026-12-14-0103-1",
+  "2026-12-14-0716-1",
+  "2026-12-14-0138-2",
+  "2026-12-14-0434-1"
+ ],
+ "photo_of": "2026-12-14-0642-2",
+ "qa": {
+  "key": "6a029c8f972dfff2d9e97210",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-11T08:30:30+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0146,
+  "attempts": 1,
+  "dry": false
+ }
+}
