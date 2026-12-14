@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-14-0642-2",
+ "batch": "2026-12-14-0642",
+ "n": 2,
+ "created": "2026-12-14T06:43:26+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bondi Beach in January 2023.jpg",
+   "credit": "Photo: Uploaded, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Uploaded",
+    "licence": "CC BY 2.0",
+    "file": "Bondi Beach in January 2023.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bondi_Beach_in_January_2023.jpg",
+    "title": "Bondi Beach in January 2023",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia vows to stamp out antisemitism a year after Bondi shootings\n\nThe country's spy agency has warned of a persistent threat to Jewish people and a risk of copycat attacks. Australia made the pledge on the first anniversary of the Bondi Beach mass shooting, which claimed 15 lives.\n\nReported by The Japan Times; The Straits Times; BBC; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-14-0642-2\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/australia-antisemitism-bondi-shootings/"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+  "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/australia-antisemitism-bondi-shootings/",
+  "https://www.straitstimes.com/asia/australianz/australia-vows-to-stamp-out-anti-semitism-one-year-after-bondi-shootings"
+ ],
+ "headlines": [
+  "Australia vows to stamp out antisemitism a year after Bondi shootings"
+ ],
+ "cover": "Australia vows to stamp out antisemitism after Bondi",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Bondi Beach in January 2023.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Bondi Beach in January 2023.jpg",
+ "score": 8.886,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bondi Beach",
+ "orgs": [
+  "Sydney Opera House"
+ ],
+ "venue": "Sydney Opera House",
+ "logo_names": [],
+ "dek": "The country's spy agency has warned of a persistent threat to Jewish people and a risk of copycat attacks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Australia made the pledge on the first anniversary of the Bondi Beach mass shooting, which claimed 15 lives. The BBC says the country is divided and that its view of itself as safe and harmonious remains broken.",
+ "supported": "9c497f2422c2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Straits Times",
+  "BBC",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-13T18:16:57+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-13T19:02:42+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-14T00:38:55+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-14T01:22:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 99,
+    "s": "15",
+    "quote": "Australia is marking one year since the tragedy claimed 15 lives.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/australianz/australia-vows-to-stamp-out-anti-semitism-one-year-after-bondi-shootings",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/australia-antisemitism-bondi-shootings/",
+  "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+  "https://www.straitstimes.com/asia/australianz/australia-vows-to-stamp-out-anti-semitism-one-year-after-bondi-shootings"
+ ],
+ "credit": "Photo: Uploaded, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Bondi Beach in January 2023.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Uploaded",
+  "licence": "CC BY 2.0",
+  "file": "Bondi Beach in January 2023.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bondi_Beach_in_January_2023.jpg",
+  "title": "Bondi Beach in January 2023",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T06:43:26+00:00",
+ "story": "",
+ "qa": {
+  "key": "68de2fe1682b4ab53e4e859f",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-14T06:43:38+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0222,
+  "attempts": 1,
+  "dry": false
+ }
+}

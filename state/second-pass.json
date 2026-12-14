@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T13:58:11+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T14:29:59+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T14:31:36+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,66 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T06:41:00+00:00",
+   "checked": 9,
+   "held": 6,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T06:43:37+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/india-ipo-fundraising-hits-record-for-third-straight-year",
-   "headline": "India IPOs raise a record 1.97 trillion rupees ($21.3 billion) this year",
-   "claim": "H",
-   "text": "India IPOs raise a record 1.97 trillion rupees ($21.3 billion) this year",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T12:05:58+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-6710486",
-   "headline": "OECD says early AI use lifts productivity",
-   "claim": "H",
-   "text": "OECD says early AI use lifts productivity",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T12:05:58+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
-   "headline": "Paul George says NBA Cup win would be special for Celtics' Brad Stevens",
-   "claim": "H",
-   "text": "Paul George says NBA Cup win would be special for Celtics' Brad Stevens",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T12:07:29+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812",
-   "headline": "Commission welcomes political deal on European Business Wallets",
-   "claim": "C",
-   "text": "Commission welcomes deal on European Business Wallets",
-   "why": "drops 'political' qualifier from 'political agreement'",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T12:40:01+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "headline": "Car explosion kills four in central Kyiv, police and mayor say",
-   "claim": "H",
-   "text": "Car explosion kills four in central Kyiv, police and mayor say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T12:40:01+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/earnings-estimates-far-too-high-for-2027-2028-dawson-video",
-   "headline": "NewEdge's Dawson says 2027 and 2028 earnings estimates are far too high",
-   "claim": "H",
-   "text": "NewEdge's Dawson says 2027 and 2028 earnings estimates are far too high",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T12:40:01+00:00"
-  },
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50742927/haiti-ghana-women-world-cup-last-chance-qualifier",
-   "headline": "Draw sets Haiti against Ghana in last-chance Women's World Cup qualifier",
-   "claim": "H",
-   "text": "Draw sets Haiti against Ghana in last-chance Women's World Cup qualifier",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T12:42:30+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss",
    "headline": "Liverpool's Florian Wirtz wins Premier League player of the month award",
@@ -3772,6 +3715,63 @@
    "text": "Meta's Instagram, Facebook, Muse and WhatsApp go down for thousands in US",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T05:53:24+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+   "headline": "Oil climbs from four-month lows on worry",
+   "claim": "C",
+   "text": "Oil climbs from four-month lows on Houthi attack worry",
+   "why": "adds 'Houthi attack', which H omits; drops 'more'",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T06:41:00+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/woolworths-takes-180m-hit-from-crisis-20261214-p61m5x.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Australia Post customer data is offered for sale on the dark web",
+   "claim": "H",
+   "text": "Australia Post customer data is offered for sale on the dark web",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T06:41:00+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+   "headline": "Oil climbs from four-month lows on worry",
+   "claim": "H",
+   "text": "Oil climbs from four-month lows on worry",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T06:41:00+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261214/p5#a261214p5",
+   "headline": "China lifts sanctions on Sindlhauser, a German supplier to ASML",
+   "claim": "H",
+   "text": "China lifts sanctions on Sindlhauser, a German supplier to ASML",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T06:41:00+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals",
+   "headline": "South Korea rolls out free homegrown AI service with SK Telecom, KT and Kakao",
+   "claim": "H",
+   "text": "South Korea rolls out free homegrown AI service with SK Telecom, KT and Kakao",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T06:41:00+00:00"
+  },
+  {
+   "url": "https://businessday.ng/africa/article/nbc-to-acquire-absa-bank-tanzania-creating-countrys-third-largest-lender/",
+   "headline": "NBC agrees to buy Absa Bank Tanzania, forming Tanzania's third-largest lender",
+   "claim": "H",
+   "text": "NBC agrees to buy Absa Bank Tanzania, forming Tanzania's third-largest lender",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T06:41:00+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/markets/asx-set-to-advance-as-wall-street-stops-the-bleeding-20261214-p61m4i.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Australian shares stall Monday",
+   "claim": "H",
+   "text": "Australian shares stall Monday",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T06:41:00+00:00"
   }
  ]
 }

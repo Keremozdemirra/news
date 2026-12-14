@@ -1,26 +1,4 @@
 {
- "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-13T06:10:58+00:00",
-  "first": "2026-12-12T21:16:12+00:00",
-  "headline": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-  "why": "select: skip topic 'kills 11'",
-  "newsrooms": 4,
-  "score": 9.04,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html": {
-  "at": "2026-12-13T06:10:58+00:00",
-  "first": "2026-12-12T23:06:12+00:00",
-  "headline": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
-  "why": "select: skip topic 'Kill at Least 11'",
-  "newsrooms": 4,
-  "score": 8.32,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area": {
   "at": "2026-12-13T15:21:10+00:00",
   "first": "2026-12-13T01:31:38+00:00",
@@ -94,6 +72,17 @@
   "why": "select: skip topic 'kills 39'",
   "newsrooms": 4,
   "score": 9.34,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html": {
+  "at": "2026-12-14T06:36:31+00:00",
+  "first": "2026-12-14T06:36:31+00:00",
+  "headline": "Earthquake Kills Dozens in Northwest China",
+  "why": "select: skip topic 'Kills Dozens'",
+  "newsrooms": 4,
+  "score": 9.61,
   "dek": "",
   "person": "",
   "company": ""

@@ -125,8 +125,13 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html": {
-  "at": "2026-12-14T05:53:57+00:00",
+  "at": "2026-12-14T06:42:31+00:00",
+  "n": 3,
+  "why": "report: drops the source's hedge ('Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% c"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-14/right-wing-protest-rocks-tel-aviv-video": {
+  "at": "2026-12-14T06:42:31+00:00",
   "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "repeats recent headline R43"
  }
 }

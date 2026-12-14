@@ -21,6 +21,28 @@
    "audio": false,
    "alt": "Our last Premier League meeting with Chelsea was a good one \ud83d\ude2e\u200d\ud83d\udca8",
    "checked": "2026-12-13"
+  },
+  {
+   "id": "ecav-i-298430",
+   "source": "ecav",
+   "url": "https://vod.prd.commavservices.eu/10/298430/01a23b9c-b8f3-7688-8b46-a048caa3419c/1080p-qaa.mp4?latest=0011639963",
+   "file": "I-298430",
+   "licence": "CC BY 4.0",
+   "author": "European Union",
+   "page": "https://audiovisual.ec.europa.eu/en/video/I-298430",
+   "date": "2026-12-03",
+   "start": 0.0,
+   "seconds": 86,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Instagram, Facebook and WhatsApp go down for thousands of Meta users"
+   ],
+   "age": "archive",
+   "audio": false,
+   "alt": "EC Midday press briefing of 03/12/2026: ANNOUNCEMENT - Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertise",
+   "checked": "2026-12-14"
   }
  ]
 }

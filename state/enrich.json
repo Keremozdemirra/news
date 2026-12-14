@@ -1,37 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T06:10:29+00:00",
-   "url": "https://www.straitstimes.com/asia/east-asia/people-queue-at-japanese-zoo-to-pay-respects-to-baby-monkey-punch",
-   "urls": [
-    "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-    "https://www.channelnewsasia.com/east-asia/baby-monkey-punch-dies-japan-zoo-6710141",
-    "https://www.straitstimes.com/asia/east-asia/people-queue-at-japanese-zoo-to-pay-respects-to-baby-monkey-punch"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-12T06:10:29+00:00",
-   "url": "https://www.techmeme.com/261212/p2#a261212p2",
-   "urls": [
-    "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-    "https://www.channelnewsasia.com/business/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-reports-6711736",
-    "https://www.techmeme.com/261212/p2#a261212p2"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-12T06:10:29+00:00",
-   "url": "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-waller-says-he-read-trump-s-email-deleted-it",
-    "https://www.bloomberg.com/news/videos/2026-12-11/waller-i-got-trump-s-email-and-deleted-it-video",
-    "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
-    "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-12T17:41:03+00:00",
    "url": "https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/",
    "urls": [

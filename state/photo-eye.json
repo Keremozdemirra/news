@@ -2897,6 +2897,54 @@
    "why": "Plain studio portrait, file title identifies Ursula von der Leyen, who is named in the story.",
    "file": "Ursula von der Leyen 2024 v2 (cropped).jpg",
    "at": "2026-12-14T06:20:21+00:00"
+  },
+  "d89d246eb3139860206a": {
+   "ok": false,
+   "why": "Distant office buildings across a marsh; mostly water and grass, generic stand-in for a tech outage.",
+   "file": "Facebook Offices Menlo Park California (34183281176).jpg",
+   "at": "2026-12-14T06:41:16+00:00"
+  },
+  "2f7b379399361df938a1": {
+   "ok": false,
+   "why": "Sydney Opera House at sunset; story is about antisemitism and Bondi shootings, so it is a generic stand-in.",
+   "file": "Sunset over the Sydney Opera House.jpg",
+   "at": "2026-12-14T06:41:24+00:00"
+  },
+  "caa7ae25d962d5f096dc": {
+   "ok": false,
+   "why": "Sydney Opera House and bridge under cloudy sky; story is about Bondi shootings, not this landmark.",
+   "file": "Sydney - Opera House & Bridge 10 (4028518339).jpg",
+   "at": "2026-12-14T06:41:27+00:00"
+  },
+  "fc67dfe06912ced7803c": {
+   "ok": false,
+   "why": "Sydney Opera House and harbour scene; story is about Bondi shootings and antisemitism, so it's a generic stand-in.",
+   "file": "Sydney - Opera House & Bridge 11 (4028511627).jpg",
+   "at": "2026-12-14T06:41:30+00:00"
+  },
+  "4f877395bed1c6b76945": {
+   "ok": false,
+   "why": "Sydney Opera House and Harbour Bridge, a generic landmark unrelated to Bondi shootings or antisemitism.",
+   "file": "AUS Sydney, Central Business District, Sydney Opera House 001.jpg",
+   "at": "2026-12-14T06:41:36+00:00"
+  },
+  "fff729c47ca9383dd291": {
+   "ok": false,
+   "why": "Portrait of a woman in a suit, not the Sydney Opera House or anyone the story names.",
+   "file": "Pam Bondi official photo (cropped).jpg",
+   "at": "2026-12-14T06:41:39+00:00"
+  },
+  "7492268b4f81f18b94dc": {
+   "ok": true,
+   "why": "Bondi Beach with sunbathers and seaside buildings, the place named in the headline",
+   "file": "Bondi Beach in January 2023.jpg",
+   "at": "2026-12-14T06:42:23+00:00"
+  },
+  "b944ab262d80db2732aa": {
+   "ok": true,
+   "why": "Hotel building in Jeju, the property sold, formerly Ramada Plaza Jeju, now Maison Glad Jeju.",
+   "file": "Ramada Plaza Jeju Hotel.JPG",
+   "at": "2026-12-14T06:42:30+00:00"
   }
  },
  "days": {
@@ -2921,8 +2969,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 45,
-   "refused": 18,
+   "calls": 53,
+   "refused": 24,
    "error": 0
   }
  }
