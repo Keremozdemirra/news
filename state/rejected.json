@@ -4,21 +4,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss": {
-  "at": "2026-12-13T08:32:32+00:00",
-  "n": 2,
-  "why": "repeats recent headline R11"
- },
- "https://www.japantimes.co.jp/news/2026/12/13/japan/missing-plane-wing-ehime/": {
-  "at": "2026-12-13T08:32:32+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.japantimes.co.jp/news/2026/12/13/world/putin-capture-destroy-ukraine/": {
-  "at": "2026-12-13T09:43:17+00:00",
-  "n": 2,
-  "why": "does not fit its slot"
- },
  "https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html": {
   "at": "2026-12-13T10:22:06+00:00",
   "n": 3,
@@ -151,6 +136,26 @@
  },
  "https://www.espn.com/nfl/story/_/id/50705161/top-10-super-bowl-catches-history": {
   "at": "2026-12-14T08:26:28+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.koreaherald.com/article/10968849": {
+  "at": "2026-12-14T09:52:02+00:00",
+  "n": 1,
+  "why": "repeats recent headline R3"
+ },
+ "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates": {
+  "at": "2026-12-14T09:52:02+00:00",
+  "n": 1,
+  "why": "repeats recent headline R11"
+ },
+ "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html": {
+  "at": "2026-12-14T09:52:02+00:00",
+  "n": 2,
+  "why": "repeats recent headline R22"
+ },
+ "https://businessday.ng/opinion/article/nigerias-2026-oil-licensing-round-why-financial-weaknesses-and-poor-preparation-could-eliminate-bidders/": {
+  "at": "2026-12-14T09:52:02+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

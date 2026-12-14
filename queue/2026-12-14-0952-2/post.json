@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-14-0952-2",
+ "batch": "2026-12-14-0952",
+ "n": 2,
+ "created": "2026-12-14T09:52:35+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Japan's Diet passes two-year cut in consumption tax on food\n\nLegislation passed Monday cuts the food consumption tax for two years, a political victory for Prime Minister Sanae Takaichi. The cut will cushion households from rising living costs and further strain public finances.\n\nReported by The Straits Times; Financial Times.\nFull article and sources: boardread.news/s/2026-12-14-0952-2\n\nSend this on if you follow Japan's budget or consumer prices.\n\n#japansparliament #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi"
+ ],
+ "links": [
+  "https://www.ft.com/content/f7bce820-9e60-411b-8f6e-0ca9701b7d8d?syn-25a6b1a6=1",
+  "https://www.straitstimes.com/asia/japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi"
+ ],
+ "headlines": [
+  "Japan's Diet passes two-year cut in consumption tax on food"
+ ],
+ "share_for": "if you follow Japan's budget or consumer prices",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.049,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Japanese politician, Prime Minister of Japan",
+ "image_query": "supermarket",
+ "orgs": [
+  "Japan's parliament"
+ ],
+ "venue": "National Diet Building",
+ "logo_names": [],
+ "dek": "Legislation passed Monday cuts the food consumption tax for two years, a political victory for Prime Minister Sanae Takaichi.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The cut will cushion households from rising living costs and further strain public finances.",
+ "supported": "9f7dd2adf806",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-14T08:59:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-14T09:01:57+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi",
+  "https://www.ft.com/content/f7bce820-9e60-411b-8f6e-0ca9701b7d8d?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T09:52:35+00:00",
+ "story": ""
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T16:57:52+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T17:03:49+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T17:05:15+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,52 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T09:51:00+00:00",
+   "checked": 7,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T09:53:13+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "EU approves 22nd sanctions package over Russia's war in Ukraine",
-   "claim": "H",
-   "text": "EU approves 22nd sanctions package over Russia's war in Ukraine",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T18:44:21+00:00"
-  },
-  {
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-   "headline": "Amazon Bedrock puts Claude Managed Agents in preview",
-   "claim": "H",
-   "text": "Amazon Bedrock puts Claude Managed Agents in preview",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T18:44:21+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/senate-advances-house-stopgap-funding-bill-video",
-   "headline": "Senate advances House stopgap bill ahead of midnight shutdown deadline",
-   "claim": "W",
-   "text": "Federal agencies and workers face a smaller chance of a shutdown at midnight.",
-   "why": "Sources never mention federal agencies or workers",
-   "verdict": "line dropped",
-   "at": "2026-12-11T19:19:35+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/senate-advances-house-stopgap-funding-bill-video",
-   "headline": "Senate advances House stopgap bill ahead of midnight shutdown deadline",
-   "claim": "H",
-   "text": "The House already passed the temporary spending measure, and the full Senate still has to vote on it, with a final vote expected later today.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T19:19:35+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/spain-balks-at-eu-bid-to-lift-sanctions-on-venezuela-s-rodriguez",
-   "headline": "Spain's incoming government opposes EU plan to drop Rodriguez sanctions",
-   "claim": "H",
-   "text": "The EU move to lift sanctions on Venezuelan leader Delcy Rodríguez is part of her wider return to normal relations abroad.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T19:19:35+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
    "headline": "Burnham discloses 54 meetings with Manchester City",
@@ -3776,6 +3733,49 @@
    "text": "Namibia beat Jersey by six wickets in Cricket World Cup play-off",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T09:05:33+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
+   "headline": "European stocks open higher, led by banks and carmakers",
+   "claim": "S2",
+   "text": "The International Energy Agency sees a smaller global oil surplus in 2027.",
+   "why": "source says 'likely to see' smaller surplus; copy states it flatly",
+   "verdict": "line dropped",
+   "at": "2026-12-14T09:51:00+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/",
+   "headline": "Itochu and Mitsubishi explore teaming up on Tepco power business bids",
+   "claim": "C",
+   "text": "Itochu and Mitsubishi explore joining Tepco power bids",
+   "why": "'joining bids' implies direct bidding; source says teaming up with bidders",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T09:51:00+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10969012",
+   "headline": "Seoul stocks rise 1.32% to 5,131.24 on Monday",
+   "claim": "C",
+   "text": "Seoul stocks rise 1.32% to 5,131.24 as tech gains",
+   "why": "adds causal 'as tech gains' not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T09:51:00+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
+   "headline": "European stocks open higher, led by banks and carmakers",
+   "claim": "H",
+   "text": "European stocks open higher, led by banks and carmakers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T09:51:00+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+   "headline": "Anthropic's Amodei says 'we don't know how' AI models work",
+   "claim": "H",
+   "text": "Anthropic's Amodei says 'we don't know how' AI models work",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T09:51:00+00:00"
   }
  ]
 }
