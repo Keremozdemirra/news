@@ -175,6 +175,13 @@
    "url": "https://www.facebook.com/reel/1689226106040819/",
    "at": "2026-12-14T16:11:05+00:00",
    "found_live": true
+  },
+  "telegram": {
+   "id": "230",
+   "url": "https://t.me/boardread/230",
+   "at": "2026-12-14T17:01:30+00:00",
+   "video": true,
+   "format": "video"
   }
  }
 }

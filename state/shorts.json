@@ -517,7 +517,7 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "story: other: The on-screen text is garbled: 'rescheduling after the outage It advises' starts mid-sentence, runs two sentences together and has a stray capital 'It'.; other: The sentence is cut off: 'travelers to check flight status before' never reaches 'heading to the airport', and no later frame finish",
+ "build_error": "2026-12-14-0642-2: no picture of the story's subject under CC0, CC BY or public domain",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
@@ -528,5 +528,10 @@
  },
  "gate_skipped": {
   "2026-11-30-1830-1": "text in the app's zone (0, 0, 119, 1920): '$96.22 billion'; text in the app's zone (881, 0, 1080, 1920): '$46.74 billion'"
+ },
+ "refused": {
+  "2026-12-14": {
+   "2026-12-14-0642-2": "no picture of the story's subject under CC0, CC BY or public domain"
+  }
  }
 }
