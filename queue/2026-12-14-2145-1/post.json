@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Oracle forecasts third-quarter revenue growth of 36% to 40%\n\nOracle (NYSE: ORCL) · Business\n\nOracle puts third-quarter revenue at $23.38 billion to $24.07 billion, above estimates, as demand for its AI cloud holds up. Oracle reported cloud growth above analyst estimates, and Bloomberg says that points to progress on big data center builds for customers such as OpenAI.\n\nReported by The Globe and Mail; Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-14-2145-1\n\nSend this on if you hold Oracle or sell cloud services.\n\n#oracle #business #companies\n\nWritten by AI from named newsrooms.",
+ "caption": "Oracle forecasts third-quarter revenue growth of 36% to 40%\n\nOracle (NYSE: ORCL) · Business\n\nOracle puts third-quarter revenue at $23.38 billion to $24.07 billion, above estimates, as demand for its AI cloud holds up. Oracle reported cloud growth above analyst estimates, and Bloomberg says that points to progress on big data center builds for customers such as OpenAI.\n\nReported by The Globe and Mail; Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-14-2145-1\nPhoto: DronePhotographer, CC0, via Wikimedia Commons. Archive photo from before this event.\n\nSend this on if you hold Oracle or sell cloud services.\n\n#oracle #business #companies\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.theglobeandmail.com/business/article-oracle-forecasts-third-quarter-revenue-above-estimates-as-ai-cloud/"
@@ -184,7 +184,7 @@
   ],
   "seconds": 8.0
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-14T21:43:09+00:00",
  "story": "",
  "qa": {
@@ -198,5 +198,25 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 97
+ "issue": 97,
+ "photo_truth": {
+  "at": "2026-12-14T21:50:08+00:00",
+  "files": {
+   "Oracle Campus in Austin 2018.jpg": {
+    "file": "Oracle Campus in Austin 2018.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "DronePhotographer",
+    "licence": "CC0",
+    "credit": "Photo: DronePhotographer, CC0, via Wikimedia Commons",
+    "sha1": "cd507d951c13e0b9100f1764af8deb7b5a899440",
+    "checked_at": "2026-12-14T21:50:08+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-14T21:50:08+00:00",
+ "published": "2026-12-14T21:51:27+00:00",
+ "media_id": "18137218522688266",
+ "permalink": "https://www.instagram.com/p/Dg8dbfngny4/"
 }
