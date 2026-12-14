@@ -1,77 +1,4 @@
 {
- "2026-12-11-0306-1": {
-  "file": "2026-12-11-1307-short-2026-12-11-0306-1/short.mp4",
-  "lane": "short",
-  "at": "2026-12-11T13:07:50+00:00",
-  "design": "d-b04cfd5c11",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 16.6,
-   "narrated": false,
-   "voice_plan": {
-    "score": 4.67,
-    "parts": {
-     "importance": 2.43,
-     "quotes": 1.0,
-     "complexity": 0.54,
-     "audience": 0.7
-    },
-    "threshold": 7.5,
-    "left": 1,
-    "late": false,
-    "rank": 18,
-    "voiced": false,
-    "why": "score 4.67 is under the threshold 7.5"
-   },
-   "credits": [
-    "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
-    "Photo: Auledas, CC BY 4.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons | Photo: Auledas, CC BY 4.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     3.0,
-     0
-    ],
-    [
-     3.0,
-     5.5,
-     1
-    ],
-    [
-     5.5,
-     8.5,
-     2
-    ],
-    [
-     8.5,
-     11.0,
-     3
-    ],
-    [
-     11.0,
-     14.0,
-     4
-    ],
-    [
-     14.0,
-     16.6,
-     5
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
-    "photo:pic2.jpg",
-    "photo:pic3.jpg",
-    "card:And IGN says the clip gives a first look at Liberty Prime.",
-    "card:end"
-   ],
-   "silent_build": true
-  }
- },
  "2026-12-11-1135-1": {
   "file": "2026-12-11-1434-trial-2026-12-11-1135-1/reel.mp4",
   "lane": "trial",
@@ -1270,6 +1197,88 @@
     "card:China had added it to its export control list in July",
     "photo:pic0.jpg",
     "card:Bloomberg reported the story"
+   ],
+   "silent_build": false
+  }
+ },
+ "2026-12-14-0358-1": {
+  "file": "2026-12-14-1316-short-2026-12-14-0358-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-14T13:16:13+00:00",
+  "design": "d-cb0f4ec037",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 22.03,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.88,
+    "parts": {
+     "importance": 2.3,
+     "complexity": 0.58,
+     "audience": 2.0
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: User:Jer.dv, Public domain, via Wikimedia Commons",
+    "Map: Natural Earth, public domain",
+    "Photo: Jeff Wilcox from Seattle, WA, USA, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Derrick Coetzee, Public domain, via Wikimedia Commons",
+    "Photo: Jelson25, Public domain, via Wikimedia Commons"
+   ],
+   "credit": "Photo: User:Jer.dv, Public domain, via Wikimedia Commons | Map: Natural Earth, public domain | Photo: Jeff Wilcox from Seattle, WA, USA, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Derrick Coetzee, Public domain, via Wikimedia Commons | Photo: Jelson25, Public domain, via Wikimedia Commons",
+   "beats": [
+    [
+     0.0,
+     4.17,
+     0
+    ],
+    [
+     4.17,
+     6.3,
+     4
+    ],
+    [
+     6.3,
+     9.35,
+     2
+    ],
+    [
+     9.35,
+     11.9,
+     7
+    ],
+    [
+     11.9,
+     14.35,
+     3
+    ],
+    [
+     14.35,
+     18.69,
+     1
+    ],
+    [
+     18.69,
+     22.03,
+     8
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:(22.8, 83.0, 'India')",
+    "photo:pic2.jpg",
+    "card:Travelers can take a refund or free rescheduling after the outage disrupted flight operations",
+    "photo:pic3.jpg",
+    "photo:pic1.jpg",
+    "card:CNBC and Mint reported the story"
    ],
    "silent_build": false
   }

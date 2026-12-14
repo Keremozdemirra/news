@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Kallas says Ukraine's president should join the G20 in Miami\n\nG20, Kaja Kallas · Politics\n\nKallas argues Zelenskyy belongs at the Miami summit, which he was not invited to even though a Russian delegation is attending. Finnish minister Elina Valtonen backed the new sanctions, including bans on Russian athletes.\n\nEarlier on BoardRead: BoardRead's 8th report on G20 in seven days. On 13 Dec: Burnham says he will confront Putin if he joins G20 by video.\n\nReported by The Guardian; Politico Europe.\nFull article and sources: boardread.news/s/2026-12-14-1049-3\n\nSend this on if you follow Russia sanctions or Ukraine diplomacy.\n\n#g20 #kajakallas #politics\n\nWritten by AI from named newsrooms.",
+ "caption": "Kallas says Ukraine's president should join the G20 in Miami\n\nG20, Kaja Kallas · Politics\n\nKallas argues Zelenskyy belongs at the Miami summit, which he was not invited to even though a Russian delegation is attending. Finnish minister Elina Valtonen backed the new sanctions, including bans on Russian athletes.\n\nEarlier on BoardRead: BoardRead's 8th report on G20 in seven days. On 13 Dec: Burnham says he will confront Putin if he joins G20 by video.\n\nReported by The Guardian; Politico Europe.\nFull article and sources: boardread.news/s/2026-12-14-1049-3\nPhoto: Aurore Martignoni / European Union, CC BY 4.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nSend this on if you follow Russia sanctions or Ukraine diplomacy.\n\n#g20 #kajakallas #politics\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
@@ -107,8 +107,8 @@
   "title": "Kaja Kallas, High Representative of the Union, and Vice-President of the European Commission - P064583-775481 (cropped)",
   "source": "wikimedia-commons"
  },
- "status": "queued",
- "published": "2026-12-14T10:50:13+00:00",
+ "status": "published",
+ "published": "2026-12-14T13:02:08+00:00",
  "story": "",
  "qa": {
   "key": "f65b60faa03c1eb8b25684a4",
@@ -137,5 +137,24 @@
   ],
   "seconds": 8.0
  },
- "issue": 94
+ "issue": 94,
+ "photo_truth": {
+  "at": "2026-12-14T13:00:53+00:00",
+  "files": {
+   "Kaja Kallas, High Representative of the Union, and Vice-President of the European Commission - P064583-775481 (cropped).jpg": {
+    "file": "Kaja Kallas, High Representative of the Union, and Vice-President of the European Commission - P064583-775481 (cropped).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Aurore Martignoni / European Union",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: Aurore Martignoni / European Union, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "1a25bfb0c8aa1fc86ff9d3d49c8feb01c7f59088",
+    "checked_at": "2026-12-14T13:00:53+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-14T13:00:54+00:00",
+ "media_id": "17948295930369040",
+ "permalink": "https://www.instagram.com/p/Dg7g2uPlT_A/"
 }

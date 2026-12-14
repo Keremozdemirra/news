@@ -481,6 +481,38 @@
    "video_id": "_JqHdHcfF94",
    "url": "https://youtube.com/shorts/_JqHdHcfF94",
    "playlist": "not added: playlist not made (403: insufficientPermissions)"
+  },
+  "2026-12-14-0358-1": {
+   "at": "2026-12-14T13:16:11+00:00",
+   "headline": "IndiGo cancels hundreds of flights during Microsoft outage",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.88,
+    "parts": {
+     "importance": 2.3,
+     "complexity": 0.58,
+     "audience": 2.0
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "lane": "Tech & security",
+   "claim": "",
+   "claim_words": 0,
+   "title": "IndiGo cancels hundreds of flights during Microsoft outage",
+   "recognised": 1,
+   "consequence": false,
+   "media": "2026-12-14-1316-short-2026-12-14-0358-1",
+   "video_id": "r_LqqB4F4yU",
+   "url": "https://youtube.com/shorts/r_LqqB4F4yU",
+   "playlist": "not added: playlist not made (403: insufficientPermissions)"
   }
  },
  "build_date": "2026-11-28",
