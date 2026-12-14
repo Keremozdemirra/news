@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-14-1526-3",
+ "batch": "2026-12-14-1526",
+ "n": 3,
+ "created": "2026-12-14T15:27:25+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "DeepSeek says new AI model trained on Huawei and Nvidia chips\n\nDeepSeek · AI\n\nThe V4.1-Flash-1214 model was built on a mix of Huawei Ascend 950DT processors and Nvidia hardware, as US curbs widen. Chinese President Xi Jinping and US President Donald Trump will meet at the summit for the fourth time this year.\n\nReported by South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-14-1526-3\n\nSend this on if you hold Nvidia or follow US chip curbs.\n\n#deepseek #huawei #semiconductors\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
+  "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips",
+  "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+  "https://www.techmeme.com/261214/p23#a261214p23"
+ ],
+ "headlines": [
+  "DeepSeek says new AI model trained on Huawei and Nvidia chips"
+ ],
+ "cover": "DeepSeek says AI model trained on Huawei, Nvidia chips",
+ "share_for": "if you hold Nvidia or follow US chip curbs",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.167,
+ "figure": "",
+ "company": "DeepSeek",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "graphics processing unit",
+ "orgs": [
+  "DeepSeek",
+  "Huawei Technologies",
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [
+  "DeepSeek",
+  "Nvidia"
+ ],
+ "dek": "The V4.1-Flash-1214 model was built on a mix of Huawei Ascend 950DT processors and Nvidia hardware, as US curbs widen.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Chinese President Xi Jinping and US President Donald Trump will meet at the summit for the fourth time this year. The model is open-weight and upgrades DeepSeek's most advanced one. The US is expanding its curbs, Bloomberg reported.",
+ "supported": "64c245bc8278",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-14T13:49:09+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-14T15:20:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+  "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "DeepSeek",
+   "file": "DeepSeek logo.svg",
+   "licence": "MIT",
+   "creator": "DeepSeek",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DeepSeek_logo.svg",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-14T15:27:25+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "NVIDIATorontoOffice.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'NVIDIATorontoOffice.jpg' shows nothing the headline or dek names",
+   "photo 'NVIDIATorontoOffice.jpg' does not name the company the story is about"
+  ],
+  "at": "2026-12-14T15:27:31+00:00"
+ }
+}

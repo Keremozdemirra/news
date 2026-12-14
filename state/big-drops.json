@@ -1,15 +1,4 @@
 {
- "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area": {
-  "at": "2026-12-13T15:21:10+00:00",
-  "first": "2026-12-13T01:31:38+00:00",
-  "headline": "Huge blast at Serbian explosives factory kills at least 11 people",
-  "why": "select: skip topic 'kills at least 11'",
-  "newsrooms": 4,
-  "score": 8.02,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates": {
   "at": "2026-12-13T16:26:29+00:00",
   "first": "2026-12-13T12:41:09+00:00",
@@ -44,12 +33,12 @@
   "company": ""
  },
  "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-14T02:46:11+00:00",
+  "at": "2026-12-14T15:22:10+00:00",
   "first": "2026-12-14T02:46:11+00:00",
-  "headline": "39 dead in earthquake in north-west China - state media",
-  "why": "select: skip topic 'dead'",
+  "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+  "why": "select: skip topic 'kills 61'",
   "newsrooms": 4,
-  "score": 9.63,
+  "score": 9.59,
   "dek": "",
   "person": "",
   "company": ""
@@ -66,12 +55,12 @@
   "company": ""
  },
  "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html": {
-  "at": "2026-12-14T14:52:15+00:00",
+  "at": "2026-12-14T15:22:10+00:00",
   "first": "2026-12-14T06:36:31+00:00",
   "headline": "Earthquake in Northwest China Kills at Least 62",
   "why": "select: skip topic 'Kills at Least 62'",
   "newsrooms": 4,
-  "score": 9.42,
+  "score": 9.34,
   "dek": "",
   "person": "",
   "company": ""

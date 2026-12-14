@@ -3377,6 +3377,36 @@
    "why": "Highway overhead sign reading 'Sand Hill Rd 1 Mile' on I-280, the named place",
    "file": "Sand Hill Road - 1 Mile.jpg",
    "at": "2026-12-14T14:05:57+00:00"
+  },
+  "65cae3e8bff2de4518d0": {
+   "ok": true,
+   "why": "The European Central Bank's own tower in Frankfurt, seen from below through a fence.",
+   "file": "European Central Bank building, Frankfurt.jpg",
+   "at": "2026-12-14T15:25:33+00:00"
+  },
+  "162e1d37fc0282ae7b68": {
+   "ok": true,
+   "why": "The Jeju hotel building the story is about, shown under its former Ramada Plaza name.",
+   "file": "Ramada Plaza Jeju Hotel.JPG",
+   "at": "2026-12-14T15:26:00+00:00"
+  },
+  "50956a56bea46792d75c": {
+   "ok": true,
+   "why": "Nvidia's own sign with logo on a brick wall at its office",
+   "file": "NVIDIATorontoOffice.jpg",
+   "at": "2026-12-14T15:26:11+00:00"
+  },
+  "b515305b24b77d4223ac": {
+   "ok": true,
+   "why": "Portrait of a smiling man in blue suit, file title identifies him as Rob Jetten, the named subject.",
+   "file": "Rob Jetten D66 (cropped).jpg",
+   "at": "2026-12-14T15:26:19+00:00"
+  },
+  "58605053434948b23720": {
+   "ok": true,
+   "why": "The European Central Bank's own headquarters tower in Frankfurt, the institution named in the story.",
+   "file": "Frankfurt - New headquarters for the European Central Bank (ECB) (16334894341).jpg",
+   "at": "2026-12-14T15:27:07+00:00"
   }
  },
  "days": {
@@ -3401,7 +3431,7 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 125,
+   "calls": 130,
    "refused": 52,
    "error": 0
   }

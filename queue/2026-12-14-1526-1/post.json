@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-14-1526-1",
+ "batch": "2026-12-14-1526",
+ "n": 1,
+ "created": "2026-12-14T15:26:48+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "S&P Global completes majority stake in Agusto & Co\n\nS&P Global · Business\n\nAgusto & Co. is a Pan-African credit rating agency, and the investment by S&P Global has now closed.\n\nFrom the filing: S&P Global reported revenue of $3.68 billion for the quarter ended Sep 30, 2026, against $3.44 billion a year earlier, in a 10-Q filed Oct 28, 2026. Source: U.S. Securities and Exchange Commission (EDGAR).\n\nReported by BusinessDay Nigeria.\nFull article and sources: boardread.news/s/2026-12-14-1526-1\n\nSend this on if you use African credit ratings.\n\n#agusto #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://businessday.ng/news-2/article/sp-global-completes-majority-stake-acquisition-in-agusto-co/"
+ ],
+ "links": [
+  "https://businessday.ng/news-2/article/sp-global-completes-majority-stake-acquisition-in-agusto-co/"
+ ],
+ "headlines": [
+  "S&P Global completes majority stake in Agusto & Co"
+ ],
+ "share_for": "if you use African credit ratings",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.349,
+ "figure": "",
+ "company": "S&P Global",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "S&P Global building",
+ "orgs": [
+  "S&P Global",
+  "Agusto & Co"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Agusto & Co. is a Pan-African credit rating agency, and the investment by S&P Global has now closed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "b73a35311ae2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BusinessDay Nigeria"
+ ],
+ "coverage": [
+  [
+   "BusinessDay Nigeria",
+   "2026-12-14T14:26:01+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "S&P Global reported revenue of $3.68 billion for the quarter ended Sep 30, 2026, against $3.44 billion a year earlier, in a 10-Q filed Oct 28, 2026.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000058/0000064040-26-000058-index.htm",
+   "evidence": "S&P Global reported revenue of $3.68 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $3.44 billion a year earlier. SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000064040 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 3678000000; year earlier 2025-07-01 to 2025-09-30 val 3443000000 S&P Global reported net income of $1.24 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $1.18 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0000064040 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 1240000000; year earlier 2025-07-01 to 2025-09-30 val 1176000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "Net income for the same quarter was $1.24 billion, against $1.18 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000058/0000064040-26-000058-index.htm",
+   "evidence": "S&P Global reported revenue of $3.68 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $3.44 billion a year earlier. SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000064040 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 3678000000; year earlier 2025-07-01 to 2025-09-30 val 3443000000 S&P Global reported net income of $1.24 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $1.18 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0000064040 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 1240000000; year earlier 2025-07-01 to 2025-09-30 val 1176000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the filing",
+  "text": "S&P Global reported revenue of $3.68 billion for the quarter ended Sep 30, 2026, against $3.44 billion a year earlier, in a 10-Q filed Oct 28, 2026.",
+  "source": "U.S. Securities and Exchange Commission (EDGAR)",
+  "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000058/0000064040-26-000058-index.htm"
+ },
+ "source_urls": [
+  "https://businessday.ng/news-2/article/sp-global-completes-majority-stake-acquisition-in-agusto-co/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T20:31:54+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T21:03:58+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,43 +1193,15 @@
    "checked": 7,
    "held": 5,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T15:25:28+00:00",
+   "checked": 8,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
-   "headline": "Arteta demands more from a faltering Arsenal side",
-   "claim": "H",
-   "text": "Arteta says the high standards at Arsenal are a monster the club made, while Liverpool's Iraola called his side's Chelsea display a red flag.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T00:04:41+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-   "headline": "Supreme Court to weigh Trump-appointed prosecutors in New York and Nevada",
-   "claim": "C",
-   "text": "Supreme Court to weigh Trump-appointed prosecutors",
-   "why": "drops 'in New York and Nevada', broadening the claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-12T00:37:46+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
-   "headline": "Modi arrives in Toronto to seek trade deal with Canada",
-   "claim": "H",
-   "text": "Modi arrives in Toronto to seek trade deal with Canada",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T00:37:46+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-   "headline": "Supreme Court to weigh Trump-appointed prosecutors in New York and Nevada",
-   "claim": "H",
-   "text": "Supreme Court to weigh Trump-appointed prosecutors in New York and Nevada",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T00:37:46+00:00"
-  },
   {
    "url": "https://www.cbssports.com/soccer/news/2027-fifa-womens-world-cup-schedule-date-kickoff-times-every-match-brazil/",
    "headline": "FIFA releases full schedule for 2027 Women's World Cup in Brazil",
@@ -3779,6 +3745,40 @@
    "text": "Oura acquires Counsel Health in a $625 million deal",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T14:55:15+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
+   "headline": "Merriam-Webster names agency its word of the year",
+   "claim": "H",
+   "text": "Merriam-Webster names agency its word of the year",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T15:25:28+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+   "headline": "DeepSeek says new AI model trained on Huawei and Nvidia chips",
+   "claim": "H",
+   "text": "The V4.1-Flash-1214 model was built on a mix of Huawei Ascend 950DT processors and Nvidia hardware, as US curbs widen.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T15:25:28+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/dutch-pm-to-ask-trump-for-help-blocking-the-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "Dutch leader Jetten to lobby Trump to block chip export control bill",
+   "claim": "H",
+   "text": "The bill targets China's access to advanced chipmaking technology, but it could hurt European suppliers such as ASML.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T15:25:28+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-supreme-court-turns-down-apple-watch-import-ban-case-6715451",
+   "headline": "US Supreme Court declines to hear Apple Watch import ban case",
+   "claim": "H",
+   "text": "US Supreme Court declines to hear Apple Watch import ban case",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T15:25:28+00:00"
   }
  ]
 }
