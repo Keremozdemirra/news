@@ -3827,6 +3827,24 @@
    "why": "Laurier Monument statue and Parliament Hill building, not Martin; plants dominate foreground, statue small",
    "file": "Laurier Monument -- Parliament Hill.jpg",
    "at": "2026-12-14T22:03:51+00:00"
+  },
+  "11a7a9cc68af641b748b": {
+   "ok": false,
+   "why": "Night aerial of a Minneapolis US rail container yard; story is about Vietnam tariffs, generic and dark.",
+   "file": "Container terminal in Minneapolis.jpg",
+   "at": "2026-12-14T22:24:59+00:00"
+  },
+  "579b383a7bbcc714ebc4": {
+   "ok": false,
+   "why": "Container ship at Gdynia, Poland port; generic trade stand-in, not Vietnam, the US or Trump.",
+   "file": "Baltic Container Terminal in Gdynia.jpg",
+   "at": "2026-12-14T22:25:03+00:00"
+  },
+  "c12c18064e91c077b52e": {
+   "ok": true,
+   "why": "Official portrait of Donald Trump, the person the story is about, per file title.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-14T22:26:18+00:00"
   }
  },
  "days": {
@@ -3851,8 +3869,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 200,
-   "refused": 81,
+   "calls": 203,
+   "refused": 83,
    "error": 0
   }
  }

@@ -223,5 +223,15 @@
   "at": "2026-12-14T21:44:52+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/": {
+  "at": "2026-12-14T22:25:17+00:00",
+  "n": 4,
+  "why": "repeats recent headline R64"
+ },
+ "https://www.theglobeandmail.com/world/article-eu-targets-russian-sports-teams-and-tightens-visa-rules-with-sweeping/": {
+  "at": "2026-12-14T22:25:17+00:00",
+  "n": 1,
+  "why": "repeats recent headline R59"
  }
 }

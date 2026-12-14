@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-14-2226-1",
+ "batch": "2026-12-14-2226",
+ "n": 1,
+ "created": "2026-12-14T22:26:27+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Garuda Indonesia CEO outlines plan to return to profit\n\nGaruda Indonesia, Thomas Oentoro · Business\n\nChief executive Thomas Oentoro tells CNA the flag carrier plans to return to profitability and streamline its network of subsidiaries. Garuda Indonesia is looking at investment opportunities as it tries to reclaim profitability.\n\nReported by CNA.\nFull article and sources: boardread.news/s/2026-12-14-2226-1\n\n#garudaindonesia #oentoro #earnings\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/indonesia-garuda-airline-profitability-thomas-oentoro-6681586"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/indonesia-garuda-airline-profitability-thomas-oentoro-6681586"
+ ],
+ "headlines": [
+  "Garuda Indonesia CEO outlines plan to return to profit"
+ ],
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.44,
+ "figure": "",
+ "company": "Garuda Indonesia",
+ "ticker": null,
+ "person": "Thomas Oentoro",
+ "person_role": "Indonesian airline executive, Garuda Indonesia CEO",
+ "image_query": "Garuda Indonesia aircraft",
+ "orgs": [
+  "Garuda Indonesia",
+  "CNA"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Chief executive Thomas Oentoro tells CNA the flag carrier plans to return to profitability and streamline its network of subsidiaries.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Oentoro plans to overhaul the corporate culture at Garuda Indonesia. Garuda Indonesia is looking at investment opportunities as it tries to reclaim profitability.",
+ "supported": "22cba4459e91",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-14T22:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/indonesia-garuda-airline-profitability-thomas-oentoro-6681586"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T22:26:27+00:00",
+ "story": ""
+}

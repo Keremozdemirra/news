@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T01:47:40+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T01:49:08+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T02:33:49+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,36 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T22:24:43+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T22:27:16+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3377705/why-niger-targeting-chinas-cnpc-sanctions-us5-billion-oil-stand",
-   "headline": "Niger accuses CNPC of failing to repatriate about $5 billion",
-   "claim": "H",
-   "text": "The junta names refinery operator Soraz and pipeline firm Wapco, after the 2023 ouster of the president brought expulsions, tax demands and rebel attacks.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T10:57:10+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o?at_medium=RSS&at_campaign=rss",
-   "headline": "Nepal win by three wickets against Jersey in 2027 World Cup qualifying",
-   "claim": "C",
-   "text": "Nepal beat Jersey by three wickets in qualifying",
-   "why": "drops '2027 World Cup' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-12T10:57:59+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
-   "headline": "Fans lay flowers at Japanese zoo",
-   "claim": "C",
-   "text": "Fans lay flowers after death of Punch the macaque",
-   "why": "adds Punch's death, which the headline does not state",
-   "verdict": "cover dropped",
-   "at": "2026-12-12T11:31:54+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
    "headline": "FIA upholds Norris time penalty from Abu Dhabi Grand Prix",
@@ -3783,6 +3756,31 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-14T21:42:14+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
+   "headline": "Brazil's Indigenous leader Raoni Metuktire dies",
+   "claim": "H",
+   "text": "Brazil's Indigenous leader Raoni Metuktire dies",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T22:24:43+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
+   "headline": "India agrees to buy $500bn of goods in US trade deal",
+   "claim": "H",
+   "text": "The deal was announced at the G20 summit after months of talks, and the purchases are to be spread over the next five years.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T22:24:43+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
+   "headline": "Don Garber says Netflix's World Cup rights show a disruptive media period",
+   "claim": "H",
+   "text": "Don Garber says Netflix's World Cup rights show a disruptive media period",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T22:27:16+00:00"
   }
  ]
 }
