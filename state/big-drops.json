@@ -66,23 +66,23 @@
   "company": ""
  },
  "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html": {
-  "at": "2026-12-14T14:02:31+00:00",
+  "at": "2026-12-14T14:52:15+00:00",
   "first": "2026-12-14T06:36:31+00:00",
   "headline": "Earthquake in Northwest China Kills at Least 62",
   "why": "select: skip topic 'Kills at Least 62'",
   "newsrooms": 4,
-  "score": 9.55,
+  "score": 9.42,
   "dek": "",
   "person": "",
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures": {
-  "at": "2026-12-14T14:02:31+00:00",
+  "at": "2026-12-14T14:52:15+00:00",
   "first": "2026-12-14T12:52:00+00:00",
   "headline": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
   "why": "select: skip topic 'kills at least 62'",
   "newsrooms": 4,
-  "score": 9.35,
+  "score": 9.22,
   "dek": "",
   "person": "",
   "company": ""

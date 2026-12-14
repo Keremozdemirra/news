@@ -1,29 +1,4 @@
 {
- "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html": {
-  "at": "2026-12-13T13:57:27+00:00",
-  "n": 3,
-  "why": "not relevant to the audience"
- },
- "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html": {
-  "at": "2026-12-13T13:57:27+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.bloomberg.com/news/videos/2026-12-13/israel-s-new-government-faces-netanyahu-protests-video": {
-  "at": "2026-12-13T13:57:27+00:00",
-  "n": 2,
-  "why": "repeats recent headline R13"
- },
- "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live": {
-  "at": "2026-12-13T14:18:54+00:00",
-  "n": 3,
-  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
- },
- "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-13T13:57:57+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-nfl-week-14-rams-vs-49ers-bills-vs-packers-sunday/": {
   "at": "2026-12-13T15:58:47+00:00",
   "n": 1,
@@ -185,8 +160,23 @@
   "why": "headline: drops the source's hedge ('How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran'): \"Analysts s"
  },
  "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html": {
-  "at": "2026-12-14T13:36:02+00:00",
-  "n": 2,
-  "why": "repeats recent headline R38"
+  "at": "2026-12-14T14:55:47+00:00",
+  "n": 3,
+  "why": "repeats recent headline R45"
+ },
+ "https://www.politico.eu/article/italy-and-others-resist-danish-push-to-ban-russian-tourists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
+  "at": "2026-12-14T14:55:47+00:00",
+  "n": 1,
+  "why": "repeats recent headline R29"
+ },
+ "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-14T14:55:47+00:00",
+  "n": 1,
+  "why": "repeats recent headline R6"
+ },
+ "https://businessday.ng/companies/article/citn-seeks-greater-role-for-licensed-tax-professionals-in-revenue-administration/": {
+  "at": "2026-12-14T14:55:47+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
