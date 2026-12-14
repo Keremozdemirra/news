@@ -6296,7 +6296,9 @@ def _publish(client, dry):
         print(f"Instagram cooldown until {blocked:%Y-%m-%d %H:%M} UTC: nothing published")
         return 0
 
-    if not dry:
+    # only in the publish workflow (DESK_PUBLISH=1), like the other account reads: the unit suite runs this function
+    # with mocks that must see no Instagram call at all
+    if not dry and os.environ.get("DESK_PUBLISH") == "1":
         stray_stories(client)
 
     ramp()
