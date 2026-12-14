@@ -607,5 +607,14 @@ class LiveVerifyTicked(unittest.TestCase):
         self.assertEqual(len(hits), 2)
 
 
+class UploadRecordedAtOnce(unittest.TestCase):
+    """14 Dec 2026: a run cut by the job limit after the Short upload and before Commit sent the same Short twice."""
+
+    def test_short_and_trial_reel_commit_right_after_sending(self):
+        text = (FLOWS / "publish.yml").read_text()
+        self.assertRegex(text, r"aidaily shorts run\n(?:\s+#.*\n)*\s+scripts/commit\.sh ")
+        self.assertRegex(text, r"aidaily trial send\n(?:\s+#.*\n)*\s+scripts/commit\.sh ")
+
+
 if __name__ == "__main__":
     unittest.main()

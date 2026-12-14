@@ -142,6 +142,9 @@ jobs:
             export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
             [ -d media ] || scripts/media.sh pull
             python3 -m aidaily shorts run
+            # the upload is recorded on main at once: on 14 Dec 2026 the job's 15-minute limit cut the run in the next step, before
+            # Commit, so the upload was never recorded and the next run sent the same Short a second time
+            scripts/commit.sh "desk: short $(date -u +%F-%H%M)" || echo "Short state commit failed; the Commit step tries again"
             # the published Short and its key frames go to the media branch for the post review
             if ls -d media/*-short-* >/dev/null 2>&1; then scripts/media.sh push || echo "media push failed; the Short is up"; fi
           fi
@@ -172,6 +175,8 @@ jobs:
               scripts/media.sh push
               export DESK_MEDIA_REF=$(git ls-remote origin refs/heads/media | cut -f1)
               python3 -m aidaily trial send
+              # recorded at once, like the Short above, so a run cut after the send never posts the Reel again
+              scripts/commit.sh "desk: trial reel $(date -u +%F-%H%M)" || echo "Reel state commit failed; the Commit step tries again"
             fi
           fi
       # Off unless desk.json growth.games_post is true. One post a day per platform with the three puzzle numbers, sent
