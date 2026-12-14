@@ -113,7 +113,7 @@
   "stock phrase 'unlock'"
  ],
  "photo_truth": {
-  "at": "2026-12-14T19:46:42+00:00",
+  "at": "2026-12-14T20:11:16+00:00",
   "files": {
    "Original iPhone - iPhone 3G - iPhone 4 - Flickr - Yutaka Tsutano.jpg": {
     "file": "Original iPhone - iPhone 3G - iPhone 4 - Flickr - Yutaka Tsutano.jpg",
@@ -123,10 +123,10 @@
     "licence": "CC BY 2.0",
     "credit": "Photo: Yutaka Tsutano from Lincoln, United States, CC BY 2.0, via Wikimedia Commons",
     "sha1": "21148b24b34809a3d14a24f1b971eec4725d86a4",
-    "checked_at": "2026-12-14T19:46:42+00:00"
+    "checked_at": "2026-12-14T20:11:16+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 2
+ "reaudits": 3
 }

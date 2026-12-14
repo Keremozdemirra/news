@@ -122,6 +122,13 @@
    "url": "https://t.me/boardread/229",
    "at": "2026-12-14T16:12:37+00:00",
    "found_live": true
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4nqoyzpqe2b",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4nqoyzpqe2b",
+   "at": "2026-12-14T20:12:41+00:00",
+   "format": "image",
+   "alt": "Startups pay doctors $500 an hour to build AI clones of themselves"
   }
  }
 }
