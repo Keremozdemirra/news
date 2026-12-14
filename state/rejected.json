@@ -1,9 +1,4 @@
 {
- "https://www.channelnewsasia.com/asia/bangkok-air-pollution-exceeds-safe-limits-in-nine-districts-could-worsen-in-coming-week-6712726": {
-  "at": "2026-12-13T05:03:08+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.channelnewsasia.com/asia/bangkok-air-pollution-exceeds-safe-limits-in-10-districts-could-worsen-in-coming-week-6712726": {
   "at": "2026-12-13T12:08:31+00:00",
   "n": 2,
@@ -118,5 +113,10 @@
   "at": "2026-12-14T04:34:09+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses": {
+  "at": "2026-12-14T05:13:42+00:00",
+  "n": 2,
+  "why": "repeats recent headline R37"
  }
 }

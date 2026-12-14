@@ -2765,6 +2765,60 @@
    "why": "Evergreen container ship on calm water in the Suez Canal, matching the story's subject",
    "file": "Evergreen container ship in Suez Canal (4171874814).jpg",
    "at": "2026-12-14T04:34:08+00:00"
+  },
+  "13171178d2f6ad76acad": {
+   "ok": false,
+   "why": "Fisheye shot of a person working at server racks at Gemini South; generic data center, not Stanford.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-14T05:11:52+00:00"
+  },
+  "c9d0eb45867dee9298a7": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers dominate; Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-14T05:12:32+00:00"
+  },
+  "78ced1c57adfd9b07e27": {
+   "ok": true,
+   "why": "East front of the U.S. Capitol, the Congress building named in the story",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-14T05:12:42+00:00"
+  },
+  "3d467908d7e703039f1d": {
+   "ok": false,
+   "why": "Trans-Alaska Pipeline before snowy mountains; a different country than Nigeria's pipeline story.",
+   "file": "Pipeline and Mountains Alaska Oil Pipeline (4597397875).jpg",
+   "at": "2026-12-14T05:12:59+00:00"
+  },
+  "232f391702b39ec44a75": {
+   "ok": false,
+   "why": "Enbridge pipeline marker at Straits of Mackinac, Michigan; story concerns Nigeria's PINL, a different company and country.",
+   "file": "Enbridge Line 5 Oil Pipeline at the Straits of Mackinac - Michigan.jpg",
+   "at": "2026-12-14T05:13:05+00:00"
+  },
+  "a9c0e18b5c9dfe74a31c": {
+   "ok": false,
+   "why": "Amateur close-up of white crystals in a grimy jar; no refinery, company or Nigeria link.",
+   "file": "Lithium hydroxide with carbonate growths.JPG",
+   "at": "2026-12-14T05:13:16+00:00"
+  },
+  "3861bd2c958c0930c8a1": {
+   "ok": false,
+   "why": "Pink lithium carbonate pills stamped 223; a medication, not a lithium refinery or the named companies.",
+   "file": "Lithium carbonate ER 300 mg.jpg",
+   "at": "2026-12-14T05:13:20+00:00"
+  },
+  "749e20f4e3c5b9535c44": {
+   "ok": false,
+   "why": "Two Chinese-labelled reagent jars, lithium carbonate and nickel nitrate; generic lab stock, not a refinery or the named firms.",
+   "file": "Lithium carbonate and Nickel(II) nitrate.jpg",
+   "at": "2026-12-14T05:13:24+00:00"
+  },
+  "da98132757b45f440cfb": {
+   "ok": true,
+   "why": "Portrait of the named person, Dario Amodei, per file title: smiling man, glasses, navy suit.",
+   "file": "Dario Amodei in 2023 (cropped).jpg",
+   "at": "2026-12-14T05:13:38+00:00"
   }
  },
  "days": {
@@ -2789,8 +2843,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 23,
-   "refused": 10,
+   "calls": 32,
+   "refused": 17,
    "error": 0
   }
  }

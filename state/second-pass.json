@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T12:07:29+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T12:40:01+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T12:42:30+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,176 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T05:11:37+00:00",
+   "checked": 12,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T05:14:34+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
-   "headline": "Federal ban on hemp-derived THC products takes effect",
-   "claim": "H",
-   "text": "Federal ban on hemp-derived THC products takes effect",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T10:55:57+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/how-drone-strikes-on-russian-ships-changed-naval-warfare-video",
-   "headline": "UFORCE CEO calls Ukraine's sea drone strike off Libya a moment",
-   "claim": "H",
-   "text": "UFORCE CEO calls Ukraine's sea drone strike off Libya a moment",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T10:55:57+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/11/brazil-lulas-re-election-formally-certified-ahead-of-january-inauguration/",
-   "headline": "Brazil's electoral court certifies Lula's re-election",
-   "claim": "H",
-   "text": "Brazil's electoral court certifies Lula's re-election",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T10:55:57+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/d0a07863-d3f3-4fc4-ade3-a73851109171?syn-25a6b1a6=1",
-   "headline": "Ukraine's central bank governor Pyshnyi quits over tension with Zelenskyy",
-   "claim": "C",
-   "text": "Ukraine bank governor quits over Zelenskyy tension",
-   "why": "drops 'central', so it reads as any bank's governor",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T11:32:16+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-   "headline": "IEA cuts its 2027 global oil supply forecast by 1.3 million barrels a day",
-   "claim": "C",
-   "text": "IEA cuts 2027 supply forecast 1.3 million barrels daily",
-   "why": "drops 'global', leaving forecast scope unclear",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T11:32:16+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/politics/article/2026/12/11/2027-french-presidential-election-lisnard-casts-himself-as-common-sense-candidate-floats-hard-right-measures-on-citizenship_6801115_5.html",
-   "headline": "Lisnard says he is the best antidote to extremes in France's 2027 race",
-   "claim": "C",
-   "text": "Lisnard says he is best antidote to France's extremes",
-   "why": "drops '2027 race' context; claim is no longer election-specific",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T11:32:16+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261211/p4#a261211p4",
-   "headline": "OpenAI opens a Shanghai supply chain company, its first in mainland China",
-   "claim": "C",
-   "text": "OpenAI opens its first mainland China subsidiary",
-   "why": "drops 'Shanghai' and 'supply chain' qualifiers from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T11:32:16+00:00"
-  },
-  {
-   "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
-   "headline": "PRA finalizes funded reinsurance rules for UK life insurers",
-   "claim": "C",
-   "text": "PRA finalizes funded reinsurance rules for insurers",
-   "why": "drops 'UK life', broadening scope to all insurers",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T11:32:16+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/how-drone-strikes-on-russian-ships-changed-naval-warfare-video",
-   "headline": "UFORCE CEO calls Ukraine's sea drone strike off Libya a moment",
-   "claim": "C",
-   "text": "UFORCE CEO calls Ukraine drone strike a massive moment",
-   "why": "adds 'massive', which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T11:32:16+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/how-drone-strikes-on-russian-ships-changed-naval-warfare-video",
-   "headline": "UFORCE CEO calls Ukraine's sea drone strike off Libya a moment",
-   "claim": "S1",
-   "text": "Rogynskyy told Bloomberg Tech: Europe host Tom Mackenzie that the drones are combat-tested and the fleets agile.",
-   "why": "source says 'speaking to' Mackenzie; never calls him host",
-   "verdict": "line dropped",
-   "at": "2026-12-11T11:32:16+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
-   "headline": "GTA VI wins game of the year at the 2026 Game Awards",
-   "claim": "H",
-   "text": "Rockstar's game took eight awards in all, while Star Wars: Galactic Racer won best sports/racing game.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T11:32:16+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/d0a07863-d3f3-4fc4-ade3-a73851109171?syn-25a6b1a6=1",
-   "headline": "Ukraine's central bank governor Pyshnyi quits over tension with Zelenskyy",
-   "claim": "H",
-   "text": "Ukraine's central bank governor Pyshnyi quits over tension with Zelenskyy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T11:32:16+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-   "headline": "IEA cuts its 2027 global oil supply forecast by 1.3 million barrels a day",
-   "claim": "H",
-   "text": "The IEA lowered its 2027 supply outlook by 1.3 million barrels a day, citing security risks and no OPEC+ production targets.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T11:32:16+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/politics/article/2026/12/11/2027-french-presidential-election-lisnard-casts-himself-as-common-sense-candidate-floats-hard-right-measures-on-citizenship_6801115_5.html",
-   "headline": "Lisnard says he is the best antidote to extremes in France's 2027 race",
-   "claim": "H",
-   "text": "Polling third, Lisnard pitched himself as the best antidote to extremes on France 2, days before a big rally in Lyon.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T11:32:16+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261211/p4#a261211p4",
-   "headline": "OpenAI opens a Shanghai supply chain company, its first in mainland China",
-   "claim": "H",
-   "text": "OpenAI set up a Shanghai supply chain firm, its first mainland China unit, as it moves into consumer electronics.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T11:32:16+00:00"
-  },
-  {
-   "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
-   "headline": "PRA finalizes funded reinsurance rules for UK life insurers",
-   "claim": "H",
-   "text": "The Bank's regulator set final rules so life insurers' balance sheets capture the risks of funded reinsurance more fully.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T11:32:16+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/how-drone-strikes-on-russian-ships-changed-naval-warfare-video",
-   "headline": "UFORCE CEO calls Ukraine's sea drone strike off Libya a moment",
-   "claim": "H",
-   "text": "UFORCE's Oleg Rogynskyy says combat-tested sea drones are moving navies toward mixed fleets of crewed and uncrewed vessels.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T11:32:16+00:00"
-  },
-  {
-   "url": "https://www.bangkokpost.com/business/general/3370554/awr-sets-new-benchmark-with-thailands-largestever-freehold-reit-ipo",
-   "headline": "AWR's freehold REIT IPO is Thailand's largest ever",
-   "claim": "H",
-   "text": "The record listing gives investors exposure to freehold hotels and lifestyle commercial properties in Thailand.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T11:32:16+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/europe/article/3377771/frances-government-survives-first-no-confidence-vote",
-   "headline": "France's Lecornu survives two no-confidence votes on 2027 budget",
-   "claim": "C",
-   "text": "France's Lecornu survives two no-confidence votes",
-   "why": "Drops 'on 2027 budget', a limiting qualifier of the votes",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T12:05:58+00:00"
-  },
   {
    "url": "https://www.scmp.com/news/world/europe/article/3377771/frances-government-survives-first-no-confidence-vote",
    "headline": "France's Lecornu survives two no-confidence votes on 2027 budget",
@@ -3773,6 +3606,172 @@
    "text": "Anthropic CEO Dario Amodei says no model is too dangerous to release",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T04:33:23+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+   "headline": "Stanford management-based AI agent team solves 78% of hard math tasks",
+   "claim": "C",
+   "text": "Stanford agent team solves 78% of hard math problems",
+   "why": "drops 'management-based', the defining approach qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-14/xi-arrives-g20-in-miami-amid-low-expectations-video",
+   "headline": "Xi arrives in Miami for G20 with low hopes for US-China trade progress",
+   "claim": "C",
+   "text": "Xi arrives at Miami G20 with low expectations",
+   "why": "drops 'for US-China trade progress' scope, broadening the claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10968790",
+   "headline": "Koramco Asset buys Maison Glad Jeju for 220 billion won",
+   "claim": "H",
+   "text": "Koramco Asset buys Maison Glad Jeju for 220 billion won",
+   "why": "sources say deal signed, completion expected by year-end",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261213/p26#a261213p26",
+   "headline": "Anthropic's Amodei says no company model is too dangerous to release",
+   "claim": "C",
+   "text": "Amodei says no model is too dangerous to release",
+   "why": "drops 'company', widening claim to all models",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/who-is-gaurav-jindal-meet-the-former-bcg-partner-joining-blackstone-s-ai-push-in-asia-11797223070462.html",
+   "headline": "Blackstone hires BCG partner Gaurav Jindal to lead AI work in Asia",
+   "claim": "H",
+   "text": "Blackstone hires BCG partner Gaurav Jindal to lead AI work in Asia",
+   "why": "Mint says Jindal is a former BCG partner, not current",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "EU Foreign Affairs Council looks set to approve 22nd Russia sanctions package",
+   "claim": "C",
+   "text": "EU council looks set to approve 22nd Russia sanctions",
+   "why": "drops 'Foreign Affairs'; 'EU council' is vaguer, may mean European Council",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/onemillisecond-test-us-congress-considering-law-resisted-by-jensen-huang-to-track-location-of-nvidias-ai-chips-11797217894427.html",
+   "headline": "Congress weighs bipartisan Chip Security Act to track exported AI chips",
+   "claim": "C",
+   "text": "Congress weighs bill to track exported AI chips",
+   "why": "drops 'bipartisan', a qualifier of the bill",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/pinl-gets-senate-commendation-on-nigerias-rising-oil-output/",
+   "headline": "Nigeria's Senate commends pipeline firm PINL on rising oil output",
+   "claim": "C",
+   "text": "Nigeria's Senate commends pipeline firm PINL",
+   "why": "drops 'on rising oil output', the commendation's stated basis",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://businessday.ng/energy/article/cmfc-singapores-greta-minerals-sign-deal-for-nigerias-first-lithium-refinery/",
+   "headline": "CMFC signs preliminary agreements for Nigeria's first lithium refinery",
+   "claim": "C",
+   "text": "CMFC signs preliminary Nigeria lithium refinery deals",
+   "why": "drops 'first' from 'Nigeria's first lithium refinery'",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/carlsberg-india-sets-ipo-price-range-to-raise-up-to-397-million",
+   "headline": "Carlsberg India sets IPO range of 404 rupees ($4.4) to 425 rupees a share",
+   "claim": "C",
+   "text": "Carlsberg India sets IPO price 404 to 425 rupees",
+   "why": "says 'price', dropping the 'range' qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+   "headline": "Oil rises from four-month lows on worries about more Houthi attacks",
+   "claim": "H",
+   "text": "Oil rises from four-month lows on worries about more Houthi attacks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-14/xi-arrives-g20-in-miami-amid-low-expectations-video",
+   "headline": "Xi arrives in Miami for G20 with low hopes for US-China trade progress",
+   "claim": "H",
+   "text": "Xi arrives in Miami for G20 with low hopes for US-China trade progress",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261213/p26#a261213p26",
+   "headline": "Anthropic's Amodei says no company model is too dangerous to release",
+   "claim": "H",
+   "text": "Anthropic's Amodei says no company model is too dangerous to release",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "EU Foreign Affairs Council looks set to approve 22nd Russia sanctions package",
+   "claim": "H",
+   "text": "The Council is poised to approve the 22nd package today, but a ban on Russian tourists is still unsettled and Denmark wants visas halted.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/onemillisecond-test-us-congress-considering-law-resisted-by-jensen-huang-to-track-location-of-nvidias-ai-chips-11797217894427.html",
+   "headline": "Congress weighs bipartisan Chip Security Act to track exported AI chips",
+   "claim": "H",
+   "text": "The bill would require location verification on exported advanced AI chips, and Nvidia, once opposed, now backs anti-diversion steps.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/pinl-gets-senate-commendation-on-nigerias-rising-oil-output/",
+   "headline": "Nigeria's Senate commends pipeline firm PINL on rising oil output",
+   "claim": "H",
+   "text": "The Senate praised PINL, described as one of the country's two top pipeline protection firms, over the rise in Nigeria's oil output.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://businessday.ng/energy/article/cmfc-singapores-greta-minerals-sign-deal-for-nigerias-first-lithium-refinery/",
+   "headline": "CMFC signs preliminary agreements for Nigeria's first lithium refinery",
+   "claim": "H",
+   "text": "Africa-focused investment bank CMFC reached preliminary deals with Singapore's Greta Minerals to build Nigeria's first lithium refinery.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/carlsberg-india-sets-ipo-price-range-to-raise-up-to-397-million",
+   "headline": "Carlsberg India sets IPO range of 404 rupees ($4.4) to 425 rupees a share",
+   "claim": "H",
+   "text": "The country's second-largest brewer announced the range in a newspaper ad, aiming to raise up to $397 million.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T05:11:37+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+   "headline": "Amodei says Anthropic does not know how AI models work",
+   "claim": "H",
+   "text": "Amodei told CBS Anthropic does not know how its models work, calling the work closer to growing a plant than to designing a bridge.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T05:11:37+00:00"
   }
  ]
 }

@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T04:51:22+00:00",
-   "url": "https://www.straitstimes.com/business/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-dec-21",
-   "urls": [
-    "https://www.channelnewsasia.com/business/anthropic-join-tech-heavyweights-in-nasdaq-100-december-21-6711696",
-    "https://www.straitstimes.com/business/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-dec-21"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-12T04:51:22+00:00",
-   "url": "https://www.channelnewsasia.com/east-asia/japan-410-billion-defence-plan-military-6710676",
-   "urls": [
-    "https://www.channelnewsasia.com/east-asia/japan-410-billion-defence-plan-military-6710676",
-    "https://www.straitstimes.com/asia/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more"
-   ],
-   "facts": 1
-  },
-  {
    "at": "2026-12-12T05:31:24+00:00",
    "url": "https://www.livemint.com/companies/people/nvidias-china-chip-smuggling-probe-how-jensen-huang-s-trump-ties-allegedly-slowed-us-investigations-11797049662831.html",
    "urls": [
@@ -311,6 +293,16 @@
    "urls": [
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFV4WFBEM2lnZ2F1MDVQYklRN1hTeDJWa2Q3cXVrN0ZjN3MzeHJkMzh6WHJmSEl3R0xac2VKQ2tDeUx5eG5XWFktb1BuRjdONVpsb09VZG9FZGF3QzJzcmZ3Sll3b2dkX3ZUNWFENmI3T3IyMTdzWmxHcmNIX01jTzJMQ0hwSHpsRHNLQmp3NUthMDJfYkJPRFo4MXdjdkIyZmxUSkZYWQ?oc=5",
     "https://www.livemint.com/companies/news/onemillisecond-test-us-congress-considering-law-resisted-by-jensen-huang-to-track-location-of-nvidias-ai-chips-11797217894427.html"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-14T05:07:00+00:00",
+   "url": "https://www.livemint.com/companies/news/who-is-gaurav-jindal-meet-the-former-bcg-partner-joining-blackstone-s-ai-push-in-asia-11797223070462.html",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-14/blackstone-hires-bcg-s-jindal-to-lead-ai-deployment-in-asia",
+    "https://www.livemint.com/companies/news/who-is-gaurav-jindal-meet-the-former-bcg-partner-joining-blackstone-s-ai-push-in-asia-11797223070462.html"
    ],
    "facts": 0,
    "kept": []
