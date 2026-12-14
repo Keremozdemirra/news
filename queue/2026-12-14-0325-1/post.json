@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-14-0325-1",
+ "batch": "2026-12-14-0325",
+ "n": 1,
+ "created": "2026-12-14T03:26:01+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "White House counsel could not verify pay-for-play claim against Grenell\n\nRic Grenell · Politics\n\nThe White House counsel's office could not verify the claim against Ric Grenell, Trump's former acting intelligence director. The dispute centers on a $17.6 million payment and pitted two of Trump's advisers against each other.\n\nReported by Axios.\nFull article and sources: boardread.news/s/2026-12-14-0325-1\n\nSend this on if you follow Trump's inner circle.\n\n#ricgrenell #whitehouse #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case"
+ ],
+ "headlines": [
+  "White House counsel could not verify pay-for-play claim against Grenell"
+ ],
+ "share_for": "if you follow Trump's inner circle",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.295,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Ric Grenell",
+ "person_role": "American diplomat, former acting director of national intelligence",
+ "image_query": "",
+ "orgs": [
+  "White House"
+ ],
+ "venue": "White House",
+ "logo_names": [],
+ "dek": "The White House counsel's office could not verify the claim against Ric Grenell, Trump's former acting intelligence director.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The dispute centers on a $17.6 million payment and pitted two of Trump's advisers against each other.",
+ "supported": "37b5f4336a55",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-14T02:05:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 25,
+    "s": "$17.6 million",
+    "quote": "… in: The case revolved around a $17.6 million payment involving a private …",
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T03:26:01+00:00",
+ "story": ""
+}

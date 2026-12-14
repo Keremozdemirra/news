@@ -86,5 +86,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "https://www.straitstimes.com/asia/earthquake-in-northwest-china-kills-39-trapping-dozens": {
+  "at": "2026-12-14T03:21:57+00:00",
+  "first": "2026-12-14T03:21:57+00:00",
+  "headline": "Earthquake in northwest China kills 39, trapping dozens",
+  "why": "select: skip topic 'kills 39'",
+  "newsrooms": 4,
+  "score": 9.62,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }

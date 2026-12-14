@@ -2717,6 +2717,24 @@
    "why": "Bank of Japan's own branch building exterior, the institution's building in Shimonoseki",
    "file": "Bank of Japan Shimonoseki branch 230730.jpg",
    "at": "2026-12-14T02:47:54+00:00"
+  },
+  "fb3c6c02b5dcbe421f3b": {
+   "ok": false,
+   "why": "Marine One helicopter on White House lawn; generic stand-in, not Grenell or the counsel's office.",
+   "file": "Marine One on the South Lawn of the White House.jpg",
+   "at": "2026-12-14T03:24:43+00:00"
+  },
+  "0a8635392437ac14a660": {
+   "ok": true,
+   "why": "Smiling man in navy suit and blue tie, file title identifies Donald Trump, the story's subject.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "at": "2026-12-14T03:25:29+00:00"
+  },
+  "a5567c089d4570b4bd16": {
+   "ok": false,
+   "why": "Seattle waterfront with ferry and port cranes; generic stand-in, not tied to a US-China trade story.",
+   "file": "Washington State Ferry with Port of Seattle cranes from Kerry Park, June 2026.jpg",
+   "at": "2026-12-14T03:25:34+00:00"
   }
  },
  "days": {
@@ -2741,8 +2759,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 15,
-   "refused": 5,
+   "calls": 18,
+   "refused": 7,
    "error": 0
   }
  }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T10:17:10+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T10:55:57+00:00",
-   "checked": 12,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T10:57:44+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T03:24:24+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T03:26:23+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
-   "headline": "Australia's Albanese to meet AI CEOs on cyberattacks",
-   "claim": "H",
-   "text": "Albanese says a cyberattack is attempted in Australia every six minutes, a rate experts link to fast advances in AI.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T09:39:57+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticises-tech-leaders-6709191",
-   "headline": "Anthropic raises its assessment of catastrophic AI risk",
-   "claim": "H",
-   "text": "Anthropic raises its assessment of catastrophic AI risk",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T09:39:57+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50743406/grizzlies-isaiah-stewart-fined-60000-improper-conduct",
-   "headline": "NBA fines Isaiah Stewart $60,000 for conduct toward an official",
-   "claim": "H",
-   "text": "The Memphis Grizzlies forward-center was penalized by the league on Thursday over his behavior toward a game official.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T09:40:47+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/temasek-forms-joint-venture-with-universal-music-to-invest-in-music-catalogues",
-   "headline": "Temasek and Universal Music launch $800 million Chinese music catalog venture",
-   "claim": "W",
-   "text": "Owners of Greater China music catalogs gain a new buyer backed by Temasek and Universal Music.",
-   "why": "Drops 'expected'; venture only expected to launch, not launched",
-   "verdict": "line dropped",
-   "at": "2026-12-11T10:14:47+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticises-tech-leaders-6709191",
-   "headline": "Anthropic increases its assessment of catastrophic risk from AI",
-   "claim": "H",
-   "text": "Anthropic increases its assessment of catastrophic risk from AI",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T10:14:47+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/11/brazil-lulas-re-election-formally-certified-ahead-of-january-inauguration/",
-   "headline": "Brazil's Superior Electoral Court certifies Lula's re-election",
-   "claim": "H",
-   "text": "Brazil's Superior Electoral Court certifies Lula's re-election",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T10:14:47+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/politics/article/2026/12/11/le-pen-s-appeal-hearing-set-to-happen-before-presidential-election_6801016_5.html",
    "headline": "French court says Le Pen appeal could be heard March 4",
@@ -3774,6 +3723,57 @@
    "text": "Raiders-Chargers ends with an NFL final score never seen before",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T02:48:49+00:00"
+  },
+  {
+   "url": "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case",
+   "headline": "White House counsel could not verify pay-for-play claim against Grenell",
+   "claim": "C",
+   "text": "White House counsel cannot verify Grenell claim",
+   "why": "says 'cannot', not H's 'could not'; drops 'pay-for-play'",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T03:24:24+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/world/g20-summit-week-what-expect-trump-xi-tariffs-6712961",
+   "headline": "G20 summit this week is shaped by US-China trade talks and Ukraine diplomacy",
+   "claim": "C",
+   "text": "G20 summit is shaped by US-China trade and Ukraine",
+   "why": "drops 'this week' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T03:24:24+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+   "headline": "Oil rises from four-month lows on Houthi attack fears",
+   "claim": "H",
+   "text": "Oil rises from four-month lows on Houthi attack fears",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T03:24:24+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+   "headline": "Trump says US could go on the offensive against Iran",
+   "claim": "H",
+   "text": "The remarks on the war, now in its tenth month, have become part of a dispute over the annual U.S. defense bill.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T03:24:24+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/world/g20-summit-week-what-expect-trump-xi-tariffs-6712961",
+   "headline": "G20 summit this week is shaped by US-China trade talks and Ukraine diplomacy",
+   "claim": "H",
+   "text": "G20 summit this week is shaped by US-China trade talks and Ukraine diplomacy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T03:24:24+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50771021/italy-spain-17-world-cup",
+   "headline": "Italy beat Spain 3-1 in the Under-17 World Cup final",
+   "claim": "H",
+   "text": "Italy beat Spain 3-1 in the Under-17 World Cup final",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T03:26:23+00:00"
   }
  ]
 }
