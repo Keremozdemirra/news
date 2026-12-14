@@ -148,18 +148,18 @@
  },
  "metrics": {
   "threads": {
-   "views": 11,
+   "views": 0,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "own_replies": 1,
-   "at": "2026-12-12T23:02:16+00:00"
+   "at": "2026-12-14T06:00:47+00:00"
   },
   "telegram": {
    "views": 1,
-   "at": "2026-12-12T23:02:24+00:00"
+   "at": "2026-12-14T06:02:23+00:00"
   }
  }
 }

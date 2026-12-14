@@ -256,23 +256,23 @@
  },
  "metrics": {
   "threads": {
-   "views": 2,
+   "views": 0,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "own_replies": 1,
-   "at": "2026-12-12T23:02:13+00:00"
+   "at": "2026-12-14T06:00:44+00:00"
   },
   "facebook": {
    "comments": 0,
    "reactions": 0,
-   "at": "2026-12-12T23:02:19+00:00"
+   "at": "2026-12-14T06:01:50+00:00"
   },
   "telegram": {
    "views": 1,
-   "at": "2026-12-12T23:02:24+00:00"
+   "at": "2026-12-14T06:02:23+00:00"
   }
  }
 }

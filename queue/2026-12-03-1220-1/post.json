@@ -193,6 +193,16 @@
   "telegram": {
    "views": 1,
    "at": "2026-12-07T06:03:12+00:00"
+  },
+  "threads": {
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-14T06:00:26+00:00"
   }
  }
 }

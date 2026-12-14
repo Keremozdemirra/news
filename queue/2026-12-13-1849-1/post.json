@@ -147,25 +147,25 @@
  },
  "metrics": {
   "threads": {
-   "views": 51,
+   "views": 0,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "own_replies": 1,
-   "at": "2026-12-13T23:01:38+00:00"
+   "at": "2026-12-14T06:00:53+00:00"
   },
   "bluesky": {
    "likes": 0,
    "reposts": 0,
    "quotes": 0,
    "replies": 0,
-   "at": "2026-12-13T23:01:41+00:00"
+   "at": "2026-12-14T06:02:15+00:00"
   },
   "telegram": {
    "views": 1,
-   "at": "2026-12-13T23:01:41+00:00"
+   "at": "2026-12-14T06:02:23+00:00"
   }
  }
 }
