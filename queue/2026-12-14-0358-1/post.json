@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "IndiGo cancels hundreds of flights during Microsoft outage\n\nIndiGo · Business\n\nIndia's largest airline offers refunds or free rescheduling after the global Azure outage disrupted its flight operations. Mint puts the cancellations at 250 flights.\n\nReported by CNBC; Mint.\nFull article and sources: boardread.news/s/2026-12-14-0358-1\n\nSend this on if you fly IndiGo or run on Microsoft Azure.\n\n#indigo #microsoft #business\n\nWritten by AI from named newsrooms.",
+ "caption": "IndiGo cancels hundreds of flights during Microsoft outage\n\nIndiGo · Business\n\nIndia's largest airline offers refunds or free rescheduling after the global Azure outage disrupted its flight operations. Mint puts the cancellations at 250 flights.\n\nReported by CNBC; Mint.\nFull article and sources: boardread.news/s/2026-12-14-0358-1\nPhoto: User:Jer.dv, Public domain, via Wikimedia Commons. Archive photo from before this event.\n\nSend this on if you fly IndiGo or run on Microsoft Azure.\n\n#indigo #microsoft #business\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
@@ -117,8 +117,8 @@
   "title": "IndiGo A320 Interior",
   "source": "wikimedia-commons"
  },
- "status": "queued",
- "published": "2026-12-14T03:58:50+00:00",
+ "status": "published",
+ "published": "2026-12-14T07:21:08+00:00",
  "story": "",
  "qa": {
   "key": "7e8f8be10272d94e3d8a1384",
@@ -133,5 +133,24 @@
  },
  "publish_after": "2026-12-14T07:01:10+00:00",
  "slot_fill": true,
- "issue": 93
+ "issue": 93,
+ "photo_truth": {
+  "at": "2026-12-14T07:20:45+00:00",
+  "files": {
+   "IndiGo A320 Interior.jpg": {
+    "file": "IndiGo A320 Interior.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "User:Jer.dv",
+    "licence": "Public domain",
+    "credit": "Photo: User:Jer.dv, Public domain, via Wikimedia Commons",
+    "sha1": "0f478c1ec3d614d0de537e4e663f5d3669f38ffc",
+    "checked_at": "2026-12-14T07:20:45+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-14T07:20:45+00:00",
+ "media_id": "17925713328463413",
+ "permalink": "https://www.instagram.com/p/Dg6530nDviv/"
 }
