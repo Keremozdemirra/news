@@ -485,13 +485,13 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "story: qa gate: other: The on-screen text reads 'rescheduling The airline has adjusted', a garbled fragment that repeats 'rescheduling' from the previous frame and runs two sentences together.",
+ "build_error": "story: other: The on-screen text is garbled: 'rescheduling after the outage It advises' starts mid-sentence, runs two sentences together and has a stray capital 'It'.; other: The sentence is cut off: 'travelers to check flight status before' never reaches 'heading to the airport', and no later frame finish",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
   "2026-12-14": {
-   "story": 1
+   "story": 2
   }
  },
  "gate_skipped": {

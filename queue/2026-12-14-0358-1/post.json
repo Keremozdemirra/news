@@ -164,7 +164,13 @@
    "id": "18085800224772867",
    "url": "https://www.threads.com/@boardread/post/Dg7F_Vfkaau",
    "at": "2026-12-14T09:26:53+00:00",
-   "found_live": true
+   "found_live": true,
+   "reply_tries": 1,
+   "reply_at": "2026-12-14T09:54:30+00:00",
+   "reply": {
+    "id": "18289881961292448",
+    "found": true
+   }
   },
   "telegram": {
    "id": "226",

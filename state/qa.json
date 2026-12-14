@@ -67,14 +67,14 @@
    "dry": 0
   },
   "2026-12-14": {
-   "calls": 5,
+   "calls": 6,
    "pass": 3,
-   "fail": 2,
+   "fail": 3,
    "error": 0,
    "cached": 3,
    "deterministic": 0,
-   "cost_usd": 0.1288,
-   "seconds": 31.4,
+   "cost_usd": 0.1598,
+   "seconds": 39.9,
    "dry": 0
   }
  },
@@ -1183,6 +1183,28 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0259,
    "seconds": 4.9
+  },
+  "16c5c5beea0ecbfe18ff5f1f": {
+   "key": "16c5c5beea0ecbfe18ff5f1f",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "short frame3",
+     "detail": "The on-screen text is garbled: 'rescheduling after the outage It advises' starts mid-sentence, runs two sentences together and has a stray capital 'It'."
+    },
+    {
+     "code": "other",
+     "frame": "short frame5",
+     "detail": "The sentence is cut off: 'travelers to check flight status before' never reaches 'heading to the airport', and no later frame finishes it."
+    }
+   ],
+   "at": "2026-12-14T10:06:39+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.031,
+   "seconds": 8.5
   }
  }
 }
