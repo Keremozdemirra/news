@@ -3407,6 +3407,36 @@
    "why": "The European Central Bank's own headquarters tower in Frankfurt, the institution named in the story.",
    "file": "Frankfurt - New headquarters for the European Central Bank (ECB) (16334894341).jpg",
    "at": "2026-12-14T15:27:07+00:00"
+  },
+  "d2e9e72632b3ffc78b36": {
+   "ok": true,
+   "why": "Meta's (Facebook's) own Menlo Park office buildings beside a lagoon, per file title",
+   "file": "Facebook Offices Menlo Park California (34183281176).jpg",
+   "at": "2026-12-14T16:06:14+00:00"
+  },
+  "6d6744c85369b2e0b362": {
+   "ok": false,
+   "why": "Rashmi Cement plant gate in Jhargram, a different company than UltraTech or Adani.",
+   "file": "Rashmi Cement plant at Jitusol village, Jhargram district 07.jpg",
+   "at": "2026-12-14T16:06:26+00:00"
+  },
+  "d36c41b939503bd71f4e": {
+   "ok": false,
+   "why": "Old Senate Chamber interior in the Capitol, not the Supreme Court's own building.",
+   "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
+   "at": "2026-12-14T16:06:41+00:00"
+  },
+  "d17081be287a9122c49d": {
+   "ok": false,
+   "why": "Old Senate Chamber interior, a different institution than the Supreme Court; not the story's subject.",
+   "file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
+   "at": "2026-12-14T16:06:44+00:00"
+  },
+  "7c4e1fe5ab6641b77b4a": {
+   "ok": true,
+   "why": "Aerial view of Meta's (Facebook's) Menlo Park campus buildings, per file title.",
+   "file": "Facebook Campus, Menlo Park, CA.jpg",
+   "at": "2026-12-14T16:07:31+00:00"
   }
  },
  "days": {
@@ -3431,8 +3461,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 130,
-   "refused": 52,
+   "calls": 135,
+   "refused": 55,
    "error": 0
   }
  }

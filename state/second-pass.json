@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T21:03:58+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T21:05:01+00:00",
    "checked": 2,
    "held": 2,
@@ -1199,79 +1193,15 @@
    "checked": 8,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T16:05:59+00:00",
+   "checked": 8,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/soccer/news/2027-fifa-womens-world-cup-schedule-date-kickoff-times-every-match-brazil/",
-   "headline": "FIFA releases full schedule for 2027 Women's World Cup in Brazil",
-   "claim": "C",
-   "text": "FIFA releases 2027 Women's World Cup schedule",
-   "why": "drops 'full' from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-12T00:39:18+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/soccer/news/2027-fifa-womens-world-cup-schedule-date-kickoff-times-every-match-brazil/",
-   "headline": "FIFA releases full schedule for 2027 Women's World Cup in Brazil",
-   "claim": "H",
-   "text": "FIFA releases full schedule for 2027 Women's World Cup in Brazil",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T00:39:18+00:00"
-  },
-  {
-   "url": "https://www.espn.com/college-football/story/_/id/50755445/sources-alabama-targets-lsu-charlie-weis-jr-oc-job",
-   "headline": "Alabama hires LSU's Charlie Weis Jr. as offensive coordinator",
-   "claim": "H",
-   "text": "Weis Jr. has called plays for Lane Kiffin at three programs, and Alabama fired Ryan Grubb earlier this week.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T00:39:18+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-   "headline": "Supreme Court to weigh dispute over Trump-appointed prosecutors",
-   "claim": "H",
-   "text": "The justices will hear a fight over Trump's use of unconfirmed appointees to run U.S. attorneys' offices in New York and Nevada.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T01:12:53+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
-   "headline": "Modi arrives in Toronto to seek trade deal with Canada",
-   "claim": "H",
-   "text": "He and Prime Minister Mark Carney are expected to sign nearly a dozen agreements, among them a provisional trade pact and defense and security deals.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T01:47:40+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-   "headline": "Eritrea condemns UK's visa ban on all its nationals",
-   "claim": "H",
-   "text": "Eritrea condemns UK's visa ban on all its nationals",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T01:47:40+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/soccer/news/2027-fifa-womens-world-cup-schedule-date-kickoff-times-every-match-brazil/",
-   "headline": "FIFA releases full schedule for 2027 Women's World Cup in Brazil",
-   "claim": "H",
-   "text": "The schedule lists dates and kickoff times for every match of the tournament, which will be played in Brazil in 2027.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T01:49:08+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/1500-migrants-sent-back-by-malaysia-arrive-in-myanmar-navy-officer",
-   "headline": "Navy officer says Malaysia's migrant convoy arrives in Myanmar",
-   "claim": "H",
-   "text": "The ships left Lumut Naval Base on Nov 7, the second sea repatriation of Myanmar migrants by Malaysia, which has drawn concern about their safety.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T02:33:49+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/openai-will-not-reveal-hardware-device-in-2026-planned-fortune-reports-6711646",
    "headline": "OpenAI delays first look at its hardware device to 2027",
@@ -3779,6 +3709,75 @@
    "text": "US Supreme Court declines to hear Apple Watch import ban case",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T15:25:28+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-14/supreme-court-lets-texas-post-ten-commandments-in-class-video",
+   "headline": "US Supreme Court leaves Ten Commandments classroom laws in place",
+   "claim": "C",
+   "text": "Supreme Court leaves Ten Commandments laws in place",
+   "why": "drops 'classroom' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T16:05:59+00:00"
+  },
+  {
+   "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+   "headline": "Meta planned to buy up to 20 million books to train AI, documents show",
+   "claim": "C",
+   "text": "Meta planned to buy up to 20 million books",
+   "why": "drops 'documents show' attribution from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T16:05:59+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10968790",
+   "headline": "Koramco Asset buys Maison Glad Jeju hotel for 220 billion won",
+   "claim": "C",
+   "text": "Koramco Asset buys Jeju hotel for 220 billion won",
+   "why": "asserts completed purchase; source says completion pending",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T16:05:59+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10968790",
+   "headline": "Koramco Asset buys Maison Glad Jeju hotel for 220 billion won",
+   "claim": "H",
+   "text": "Koramco Asset buys Maison Glad Jeju hotel for 220 billion won",
+   "why": "deal only signed; completion expected by year-end, not done",
+   "at": "2026-12-14T16:05:59+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820",
+   "headline": "EU approves new sanctions regime on migrant smuggling",
+   "claim": "H",
+   "text": "EU approves new sanctions regime on migrant smuggling",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T16:05:59+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10969012",
+   "headline": "Kospi rises 1.32% Monday to 5,131.24 after Friday's plunge",
+   "claim": "H",
+   "text": "Tech shares rose and oil fell on hopes of easing Middle East tensions, and the won gained on the dollar after a 5.36% Friday drop.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T16:05:59+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-supreme-court-turns-down-apple-watch-import-ban-case-6715451",
+   "headline": "US Supreme Court declines to hear Apple Watch import ban case",
+   "claim": "H",
+   "text": "US Supreme Court declines to hear Apple Watch import ban case",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T16:05:59+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/video/2026/12/14/oura-ceo-tom-hale-on-625m-counsel-health-deal-ipo-plans.html",
+   "headline": "Oura acquires Counsel Health in a $625 million deal",
+   "claim": "H",
+   "text": "Oura CEO Tom Hale discussed the Counsel Health purchase, the company's health strategy and IPO plans on CNBC's Squawk Box.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T16:05:59+00:00"
   }
  ]
 }

@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-14-person",
+ "kind": "story",
+ "created": "2026-12-14T16:03:16+00:00",
+ "publish_after": "2026-12-14T16:03:16+00:00",
+ "status": "held",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "In the news: Rob Jetten"
+ ],
+ "refs": [
+  "2026-12-14-1526-5"
+ ],
+ "photo_of": "2026-12-14-1526-5",
+ "held": [
+  "visual gate: type over the face: 38% of the photo under 'Full article: link in bio' is skin",
+  "visual gate: type over the face: 42% of the photo under 'Photo: Martijn Beekman, CC BY 4.0, via W' is skin",
+  "visual gate: type over the face: 57% of the photo under 'Dutch leader Jetten to lobby Trump to bl' is skin",
+  "visual gate: type over the face: 90% of the photo under 'In the news' is skin",
+  "visual gate: type over the face: 91% of the photo under 'Rob&nbsp;Jetten' is skin",
+  "visual gate: the face fills the frame: a crop of eyes and nose is not a photo of the person"
+ ]
+}
