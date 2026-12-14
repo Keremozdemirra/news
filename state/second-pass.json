@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T21:05:01+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T21:40:55+00:00",
    "checked": 4,
    "held": 3,
@@ -1199,17 +1193,15 @@
    "checked": 8,
    "held": 3,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T16:39:40+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/openai-will-not-reveal-hardware-device-in-2026-planned-fortune-reports-6711646",
-   "headline": "OpenAI delays first look at its hardware device to 2027",
-   "claim": "H",
-   "text": "OpenAI delays first look at its hardware device to 2027",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T02:33:49+00:00"
-  },
   {
    "url": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
    "headline": "NBA admits a missed call at the end of Lakers' loss to Jazz",
@@ -3778,6 +3770,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-14T16:05:59+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-food-regulator-seeks-recall-of-basmati-rice-brand-batch",
+   "headline": "India's food regulator seeks recall of India Gate rice batch",
+   "claim": "C",
+   "text": "India's food regulator seeks India Gate rice recall",
+   "why": "Drops 'batch'; implies whole India Gate rice line recalled.",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T16:39:40+00:00"
   }
  ]
 }
