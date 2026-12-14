@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-14-1757-2",
+ "batch": "2026-12-14-1757",
+ "n": 2,
+ "created": "2026-12-14T17:57:56+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK lawmakers urge home secretary to review Prince Harry's security\n\nPrince Harry · Politics\n\nA cross-party group of MPs wrote to Home Secretary Shabana Mahmood on Monday after Prince Harry was denied police protection. Labour MP Mike Tapp, a former Home Office minister under Mahmood, organized it, and Reform UK leader Nigel Farage signed it.\n\nReported by South China Morning Post; The Guardian.\nFull article and sources: boardread.news/s/2026-12-14-1757-2\n\n#princeharry #homeoffice #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/europe/article/3378057/uk-lawmakers-urge-review-after-prince-harry-denied-state-funded-security"
+ ],
+ "links": [
+  "https://www.scmp.com/news/world/europe/article/3378057/uk-lawmakers-urge-review-after-prince-harry-denied-state-funded-security",
+  "https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood"
+ ],
+ "headlines": [
+  "UK lawmakers urge home secretary to review Prince Harry's security"
+ ],
+ "cover": "UK lawmakers urge review of Prince Harry's security",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.019,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Prince Harry",
+ "person_role": "British royal, Duke of Sussex",
+ "image_query": "2 Marsham Street",
+ "orgs": [
+  "Home Office"
+ ],
+ "venue": "Home Office",
+ "logo_names": [],
+ "dek": "A cross-party group of MPs wrote to Home Secretary Shabana Mahmood on Monday after Prince Harry was denied police protection.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The letter asks Mahmood to review the arrangements personally and urgently. Labour MP Mike Tapp, a former Home Office minister under Mahmood, organized it, and Reform UK leader Nigel Farage signed it. Harry was told that he and his family do not qualify, following his return to the UK.",
+ "supported": "e8078f07a997",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-14T08:32:41+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-14T16:56:13+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/world/europe/article/3378057/uk-lawmakers-urge-review-after-prince-harry-denied-state-funded-security",
+  "https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T17:57:56+00:00",
+ "story": ""
+}

@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T21:41:56+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T22:15:04+00:00",
    "checked": 7,
    "held": 3,
@@ -1199,43 +1193,15 @@
    "checked": 8,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T17:55:45+00:00",
+   "checked": 8,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/news/hong-kong/transport/article/3377819/cathay-helps-probe-how-teen-boarded-south-africa-hong-kong-flight-without-checks",
-   "headline": "Cathay Pacific helps probe how a 16-year-old boarded without immigration checks",
-   "claim": "S1",
-   "text": "Airports Company South Africa and the Border Management Authority said in a statement on Friday that they are investigating the incident at Johannesburg's O.R. Tambo International Airport.",
-   "why": "source says 'were investigating' as of Friday; copy says 'are'",
-   "at": "2026-12-12T04:53:21+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-   "headline": "OpenAI releases GPT-6.3 Astra with day-long persistent mode",
-   "claim": "H",
-   "text": "OpenAI releases GPT-6.3 Astra with day-long persistent mode",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T04:53:21+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-   "headline": "OpenAI releases GPT-6.3 Astra with a persistent mode for day-long tasks",
-   "claim": "S2",
-   "text": "Latent Space calls it smarter, 3x cheaper per task and strong at 3D rendering.",
-   "why": "source says 'incredible' at 3D rendering, copy says 'strong'",
-   "verdict": "line dropped",
-   "at": "2026-12-12T05:32:54+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/hong-kong/transport/article/3377819/cathay-helps-probe-how-teen-boarded-south-africa-hong-kong-flight-without-checks",
-   "headline": "Cathay Pacific helps probe how a 16-year-old boarded a Hong Kong flight",
-   "claim": "H",
-   "text": "The teen skipped required immigration checks in Johannesburg on December 5 and was sent back to South Africa once the plane landed in Hong Kong.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T05:32:54+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261212/p2#a261212p2",
    "headline": "SoftBank sold SkyVault over possible Megaspeed ties, sources tell WSJ",
@@ -3779,6 +3745,40 @@
    "text": "EU sanctions Kremlin officials, propaganda networks and a video game developer",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T17:21:06+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/attaques-hybrides-lue-et-le-royaume-uni-imposent-des-sanctions-a-la-russie/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "EU sanctions Kremlin officials and propaganda networks",
+   "claim": "C",
+   "text": "EU sanctions Kremlin officials over hybrid attacks",
+   "why": "adds 'over hybrid attacks', absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T17:55:45+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/economy/article/2026/12/14/french-broadcasting-regulator-slaps-record-fines-on-cnews_6803788_19.html",
+   "headline": "France's ARCOM fines CNews €650,000 in two new penalties",
+   "claim": "H",
+   "text": "The regulator ordered CNews to read a statement on air over a third violation of its obligations.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T17:55:45+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/attaques-hybrides-lue-et-le-royaume-uni-imposent-des-sanctions-a-la-russie/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "EU sanctions Kremlin officials and propaganda networks",
+   "claim": "H",
+   "text": "EU sanctions Kremlin officials and propaganda networks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T17:55:45+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2822",
+   "headline": "EU Commission publishes blueprint to counter foreign information manipulation",
+   "claim": "H",
+   "text": "EU Commission publishes blueprint to counter foreign information manipulation",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T17:55:45+00:00"
   }
  ]
 }
