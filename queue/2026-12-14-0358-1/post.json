@@ -152,5 +152,13 @@
  },
  "attempted": "2026-12-14T07:20:45+00:00",
  "media_id": "17925713328463413",
- "permalink": "https://www.instagram.com/p/Dg6530nDviv/"
+ "permalink": "https://www.instagram.com/p/Dg6530nDviv/",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4mif3b6ed2r",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4mif3b6ed2r",
+   "at": "2026-12-14T08:11:18+00:00",
+   "format": "link"
+  }
+ }
 }
