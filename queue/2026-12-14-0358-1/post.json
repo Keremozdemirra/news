@@ -23,7 +23,7 @@
  "gate_version": 4,
  "audit_version": 11,
  "render_version": 7,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
@@ -117,7 +117,7 @@
   "title": "IndiGo A320 Interior",
   "source": "wikimedia-commons"
  },
- "status": "web",
+ "status": "queued",
  "published": "2026-12-14T03:58:50+00:00",
  "story": "",
  "qa": {
@@ -130,5 +130,7 @@
   "cost_usd": 0.0226,
   "attempts": 1,
   "dry": false
- }
+ },
+ "publish_after": "2026-12-14T07:01:10+00:00",
+ "slot_fill": true
 }
