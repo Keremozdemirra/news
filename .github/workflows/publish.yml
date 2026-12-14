@@ -100,6 +100,9 @@ jobs:
         run: |
           export DESK_MEDIA_REF=$(git ls-remote origin refs/heads/media | cut -f1)
           python3 -m aidaily publish
+          # recorded on main at once, like the Short below: on 14 Dec 2026 the 09:00 run posted an Instagram story at 09:06, the
+          # Short step then ran into the job's 15-minute limit before Commit, and the 09:2x run sent the same story a second time
+          scripts/commit.sh "desk: publish $(date -u +%F-%H%M)" || echo "publish state commit failed; the Commit step tries again"
       # Off unless desk.json growth.daily_reel is true: `reel due` then exits 1 and nothing below runs.
       - name: Daily reel
         if: always()
@@ -115,6 +118,8 @@ jobs:
               scripts/media.sh push
               export DESK_MEDIA_REF=$(git ls-remote origin refs/heads/media | cut -f1)
               python3 -m aidaily reel send
+              # recorded at once, for the same reason as the Publish step above
+              scripts/commit.sh "desk: reel $(date -u +%F-%H%M)" || echo "reel state commit failed; the Commit step tries again"
             fi
           fi
       # Off unless desk.json growth.shorts is true: `shorts due` then exits 1 and nothing below runs. The YouTube

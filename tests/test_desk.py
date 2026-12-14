@@ -243,6 +243,16 @@ class Publish(Tmp):
         self.assertEqual(json.loads((desk.QUEUE / "a" / "post.json").read_text())["status"], "failed")
 
 
+class StateRecordedAtOnce(unittest.TestCase):
+    def test_every_sending_step_commits_before_the_next_step(self):
+        """14 Dec 2026: a story sent in Publish was never recorded because a later step hit the job limit before Commit."""
+        y = (Path(__file__).resolve().parent.parent / ".github" / "workflows" / "publish.yml").read_text()
+        for send in ("python3 -m aidaily publish\n", "python3 -m aidaily reel send\n", "python3 -m aidaily shorts run\n",
+                     "python3 -m aidaily trial send\n"):
+            after = y.split(send, 1)[1]
+            self.assertIn("scripts/commit.sh", after.split("- name:", 1)[0], send)
+
+
 class StrayStories(Tmp):
     """14 Dec 2026: two "Also today" frames were live while the desk had sent one."""
 
