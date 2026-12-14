@@ -130,5 +130,18 @@
    "format": "image",
    "alt": "Startups pay doctors $500 an hour to build AI clones of themselves"
   }
+ },
+ "metrics": {
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-14T23:05:25+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-14T23:05:25+00:00"
+  }
  }
 }

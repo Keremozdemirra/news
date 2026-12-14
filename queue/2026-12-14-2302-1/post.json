@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-14-2302-1",
+ "batch": "2026-12-14-2302",
+ "n": 1,
+ "created": "2026-12-14T23:02:29+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cloudflare signs seven-year deal worth more than $8.6 billion with AI company\n\nCloudflare (NYSE: NET) · Business\n\nThe agreement with a US-based AI firm is the first time Cloudflare has set aside hardware capacity for one customer, and it lifted its revenue outlook. Cloudflare raised its revenue forecasts alongside the announcement.\n\nReported by CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-14-2302-1\n\nSend this on if you sell AI infrastructure or hold Cloudflare.\n\n#cloudflare #dealmaking #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-6716156"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+  "https://www.channelnewsasia.com/business/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-6716156"
+ ],
+ "headlines": [
+  "Cloudflare signs seven-year deal worth more than $8.6 billion with AI company"
+ ],
+ "cover": "Cloudflare signs deal worth more than $8.6 billion",
+ "share_for": "if you sell AI infrastructure or hold Cloudflare",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.553,
+ "figure": "",
+ "company": "Cloudflare",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "NET"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Cloudflare"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Cloudflare"
+ ],
+ "dek": "The agreement with a US-based AI firm is the first time Cloudflare has set aside hardware capacity for one customer, and it lifted its revenue outlook.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Cloudflare raised its revenue forecasts alongside the announcement.",
+ "supported": "1aed3f0cf57b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-14T21:15:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-14T22:17:36+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 49,
+    "s": "$8.6 billion",
+    "quote": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-6716156",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Cloudflare signs seven-year deal worth more than $8.6 billion with AI company",
+  "figure": "$8.6 billion",
+  "rows": [
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-6716156",
+    "span": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts.",
+    "figure": "$8.6 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+    "span": "a seven-year deal worth more than $8.6 billion with a leading US-based",
+    "figure": "$8.6 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-6716156",
+  "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Cloudflare",
+   "file": "Cloudflare Logo.svg",
+   "licence": "Public domain",
+   "creator": "Cloudflare",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cloudflare_Logo.svg",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-14T23:02:29+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Cloudflare and EY Office Complex – Modern Architecture in Alcântara, Lisbon (54708346011).jpg",
+  "kind": "company",
+  "why": [
+   "photo 'Cloudflare and EY Office Complex – Modern Architecture in Alcântara, Lisbon (54708346011).jpg' names ['portugal'], which the story does not"
+  ],
+  "at": "2026-12-14T23:02:35+00:00"
+ }
+}

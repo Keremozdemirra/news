@@ -236,6 +236,34 @@
    "at": "2026-12-14T22:41:25+00:00",
    "video": true,
    "format": "video"
+  },
+  "facebook": {
+   "id": "1161790490179248",
+   "url": "https://www.facebook.com/1508957942295455/videos/1161790490179248",
+   "at": "2026-12-14T22:51:57+00:00",
+   "video": true,
+   "format": "video"
+  }
+ },
+ "metrics": {
+  "threads": {
+   "views": 1,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-14T23:05:20+00:00"
+  },
+  "facebook": {
+   "comments": 0,
+   "reactions": 0,
+   "at": "2026-12-14T23:05:24+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-14T23:05:25+00:00"
   }
  }
 }
