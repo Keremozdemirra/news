@@ -43,6 +43,28 @@
    "audio": false,
    "alt": "EC Midday press briefing of 03/12/2026: ANNOUNCEMENT - Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertise",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "ecav-i-299408",
+   "source": "ecav",
+   "url": "https://vod.prd.commavservices.eu/08/299408/01a271ca-cb06-73bd-b7a1-127638249eeb/1080p-qaa.mp4?latest=0011659245",
+   "file": "I-299408",
+   "licence": "CC BY 4.0",
+   "author": "European Union",
+   "page": "https://audiovisual.ec.europa.eu/en/video/I-299408",
+   "date": "2026-12-13",
+   "start": 3.0,
+   "seconds": 24,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Von der Leyen and Costa meet Xi Jinping on the sidelines of the G20 in Miami"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "European Commission President Ursula von der LEYEN and European Council President Ant\u00f3nio COSTA at the G20 Heads of State and Government Leaders\u2019 Summit in Miami, USA: Trilateral meeting Ursula von de",
+   "desk": true
   }
  ]
 }

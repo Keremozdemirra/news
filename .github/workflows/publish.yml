@@ -156,6 +156,9 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           PHOTO_EYE: "1"
+          # the video desk's clip of the story plays in the Reel too (14 Dec 2026: the 06:14 Reel of the Von der Leyen-Xi meeting went out
+          # on photos while the desk held that meeting's own EU footage, because the switch was set on the Short step alone)
+          SHORTS_FOOTAGE_FIRST: "1"
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           DESK_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
