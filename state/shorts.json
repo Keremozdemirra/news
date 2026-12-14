@@ -546,6 +546,39 @@
    "video_id": "hPOhG6NeHmU",
    "url": "https://youtube.com/shorts/hPOhG6NeHmU",
    "playlist": "not added: playlist not made (403: insufficientPermissions)"
+  },
+  "2026-12-14-0138-1": {
+   "at": "2026-12-14T22:06:38+00:00",
+   "headline": "Canada's Paul Martin, who ended the federal deficit, dies at 88",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 7.71,
+    "parts": {
+     "importance": 2.23,
+     "breaking": 1.5,
+     "people": 1.0,
+     "complexity": 0.98,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Canada's Paul Martin dies at 88",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-14-2206-short-2026-12-14-0138-1",
+   "video_id": "h5Jy_Fb2134",
+   "url": "https://youtube.com/shorts/h5Jy_Fb2134",
+   "playlist": "not added: playlist not made (403: insufficientPermissions)"
   }
  },
  "build_date": "2026-11-28",

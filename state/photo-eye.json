@@ -3815,6 +3815,18 @@
    "why": "Michigan Stadium entry sculpture with block M logo, the named place in the story",
    "file": "Michigan Stadium Entry (8295130075).jpg",
    "at": "2026-12-14T21:47:48+00:00"
+  },
+  "eff19fe5683537f5b507": {
+   "ok": true,
+   "why": "Close-up portrait of an older man in a trench coat and tie, file titled as Paul Martin.",
+   "file": "Paul Martin in 2011 crop.jpg",
+   "at": "2026-12-14T22:03:39+00:00"
+  },
+  "fccaa366b08ca439e86c": {
+   "ok": false,
+   "why": "Laurier Monument statue and Parliament Hill building, not Martin; plants dominate foreground, statue small",
+   "file": "Laurier Monument -- Parliament Hill.jpg",
+   "at": "2026-12-14T22:03:51+00:00"
   }
  },
  "days": {
@@ -3839,8 +3851,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 198,
-   "refused": 80,
+   "calls": 200,
+   "refused": 81,
    "error": 0
   }
  }

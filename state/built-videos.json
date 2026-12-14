@@ -1324,5 +1324,81 @@
    ],
    "silent_build": false
   }
+ },
+ "2026-12-14-0138-1": {
+  "file": "2026-12-14-2206-short-2026-12-14-0138-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-14T22:06:41+00:00",
+  "design": "d-cb0f4ec037",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 19.57,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 7.71,
+    "parts": {
+     "importance": 2.23,
+     "breaking": 1.5,
+     "people": 1.0,
+     "complexity": 0.98,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Video: Mark Carney, on Bluesky",
+    "Map: Natural Earth, public domain",
+    "Photo: Andrew Rusk, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Video: Mark Carney, on Bluesky | Map: Natural Earth, public domain | Photo: Andrew Rusk, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     4.61,
+     0
+    ],
+    [
+     4.61,
+     7.03,
+     3
+    ],
+    [
+     7.03,
+     10.45,
+     1
+    ],
+    [
+     10.45,
+     13.62,
+     6
+    ],
+    [
+     13.62,
+     16.65,
+     2
+    ],
+    [
+     16.65,
+     19.57,
+     7
+    ]
+   ],
+   "beat_keys": [
+    "photo:clip.jpg",
+    "card:(56.0, -109.0, 'Canada')",
+    "photo:pic0.jpg",
+    "card:As prime minister from 2003, he saw same-sex marriage legalized nationwide in 2005",
+    "photo:pic1.jpg",
+    "card:The son of a prominent politician, he also worked to raise living standards of Indigenous people"
+   ],
+   "silent_build": false
+  }
  }
 }

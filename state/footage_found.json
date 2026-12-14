@@ -67,6 +67,29 @@
    "audio": false,
    "alt": "Our last Premier League meeting with Chelsea was a good one \ud83d\ude2e\u200d\ud83d\udca8",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "bluesky-mark-carney-bsky-social-3n4lzug36ak2f",
+   "source": "bluesky",
+   "url": "https://video.bsky.app/watch/did%3Aplc%3Akx375dszrbvqtu7o4xxxmojn/bafkreicvkyieixmyeuo3be62mypqyrz6l7nlkyh4zc5ahnlf27nm7tnn6a/playlist.m3u8",
+   "file": "mark-carney.bsky.social/3n4lzug36ak2f",
+   "licence": "the account's own post",
+   "author": "Mark Carney",
+   "page": "https://bsky.app/profile/mark-carney.bsky.social/post/3n4lzug36ak2f",
+   "date": "2026-12-14",
+   "start": 15.0,
+   "seconds": 39,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Canada's Paul Martin, who ended the federal deficit, dies at 88"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "Paul Martin was a generational Finance Minister. A principled Prime Minister. \n\nA great Canadian.",
+   "desk": true,
+   "checked": "2026-12-14"
   }
  ]
 }
