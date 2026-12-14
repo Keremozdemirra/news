@@ -23,7 +23,7 @@
  "gate_version": 4,
  "audit_version": 11,
  "render_version": 7,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo+",
  "cards": [
   "card.jpg",
@@ -107,7 +107,7 @@
   "title": "Kaja Kallas, High Representative of the Union, and Vice-President of the European Commission - P064583-775481 (cropped)",
   "source": "wikimedia-commons"
  },
- "status": "web",
+ "status": "queued",
  "published": "2026-12-14T10:50:13+00:00",
  "story": "",
  "qa": {
@@ -120,5 +120,21 @@
   "cost_usd": 0.0209,
   "attempts": 1,
   "dry": false
+ },
+ "publish_after": "2026-12-14T12:10:46+00:00",
+ "slot_fill": true,
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Kallas says Ukraine's president should join the G20 in Miami",
+  "photo_file": "Kaja Kallas, High Representative of the Union, and Vice-President of the European Commission - P064583-775481 (cropped).jpg",
+  "credit": "Photo: Aurore Martignoni / European Union, CC BY 4.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 8.0
  }
 }

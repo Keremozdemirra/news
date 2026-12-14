@@ -67,14 +67,14 @@
    "dry": 0
   },
   "2026-12-14": {
-   "calls": 7,
+   "calls": 9,
    "pass": 4,
-   "fail": 3,
+   "fail": 5,
    "error": 0,
    "cached": 4,
    "deterministic": 0,
-   "cost_usd": 0.1807,
-   "seconds": 44.4,
+   "cost_usd": 0.2376,
+   "seconds": 56.7,
    "dry": 0
   }
  },
@@ -1216,6 +1216,40 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0209,
    "seconds": 4.5
+  },
+  "83dc6f7e909bf821d03a9b3a": {
+   "key": "83dc6f7e909bf821d03a9b3a",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "video frame1",
+     "detail": "The cover photo shows a G20 leaders' line-up in front of a large 'SOUTH AFR...' sign, but the story is about the G20 summit in Miami, so a visible South African place name is on a Miami story."
+    }
+   ],
+   "at": "2026-12-14T12:25:11+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0298,
+   "seconds": 7.2
+  },
+  "0b5e3338e77c986c43d39c93": {
+   "key": "0b5e3338e77c986c43d39c93",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "video frame4",
+     "detail": "The frame shows a Mitsubishi Motors North America sign, a different company from Mitsubishi Corp, the trading house in the story, and it sits under the line about Itochu."
+    }
+   ],
+   "at": "2026-12-14T12:29:12+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0271,
+   "seconds": 5.1
   }
  }
 }

@@ -3209,6 +3209,60 @@
    "why": "New York Stock Exchange building facade with columns, pediment and American flags, on Wall Street.",
    "file": "New York Stock Exchange (10197531115).jpg",
    "at": "2026-12-14T12:05:39+00:00"
+  },
+  "a7e17165d69344cf8509": {
+   "ok": true,
+   "why": "Smiling man in navy fleece and blue gingham shirt; file title names Andy Burnham, the story's subject.",
+   "file": "Andy Burnham.jpg",
+   "at": "2026-12-14T12:21:58+00:00"
+  },
+  "026ced6f0f43180fe183": {
+   "ok": true,
+   "why": "Formal portrait of a man in glasses and navy suit, file title identifies Andy Burnham, the story's subject.",
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4) 2.jpg",
+   "at": "2026-12-14T12:22:06+00:00"
+  },
+  "10e8451dbd7f65037384": {
+   "ok": true,
+   "why": "Portrait of Vladimir Putin per file title, who is named in the story, with Russian flag behind.",
+   "file": "Владимир Путин (08-03-2024) (cropped) (higher res) 2.jpg",
+   "at": "2026-12-14T12:22:12+00:00"
+  },
+  "0519ff9f6e86b352977e": {
+   "ok": true,
+   "why": "G20 South Africa 2025 leaders' group photo with readable banner; the G20 is the story's subject.",
+   "file": "G20 South Africa leaders photo 000186343.jpg",
+   "at": "2026-12-14T12:22:19+00:00"
+  },
+  "ca58d5eb8febdbb17740": {
+   "ok": true,
+   "why": "Close portrait of Vladimir Putin per file title, who is named in the story.",
+   "file": "Vladimir Putin official photo 02.jpg",
+   "at": "2026-12-14T12:22:25+00:00"
+  },
+  "ca778e9ae3bda12798d3": {
+   "ok": true,
+   "why": "Formal studio portrait of a man in glasses, suit and burgundy tie, per file title Andy Burnham.",
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4).jpg",
+   "at": "2026-12-14T12:22:29+00:00"
+  },
+  "92e790d810c87a7538a7": {
+   "ok": true,
+   "why": "Portrait of Vladimir Putin per file title, who is named in the story.",
+   "file": "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "at": "2026-12-14T12:22:36+00:00"
+  },
+  "a703bc7179e3f633dad4": {
+   "ok": true,
+   "why": "Mitsubishi Motors headquarters building with company sign, matching the Mitsubishi named in the story",
+   "file": "Headquarters of MITSUBISHI MOTORS CORPORATION.JPG",
+   "at": "2026-12-14T12:25:25+00:00"
+  },
+  "7d90e54ace1855400ace": {
+   "ok": true,
+   "why": "Mitsubishi Motors North America headquarters sign and building; company named in the story.",
+   "file": "Mitsubishi Motors North America Headquarters Cypress California 2019.jpg",
+   "at": "2026-12-14T12:25:28+00:00"
   }
  },
  "days": {
@@ -3233,7 +3287,7 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 97,
+   "calls": 106,
    "refused": 42,
    "error": 0
   }
