@@ -142,6 +142,8 @@ LEGAL = {"impressum": "/impressum/", "privacy": "/privacy/"}
 OPERATOR = {"name": "Kerem Özdemir", "street": "Ricarda-Huch-Straße 1", "city": "80807 München", "country": "Germany",
             "email": "kozdemir3523@gmail.com"}
 CONTACT_ISSUES = "https://github.com/Keremozdemirra/news/issues"
+FOUNDER = {"@type": "Person", "@id": "https://keremozdemir.de#person", "name": OPERATOR["name"], "url": "https://keremozdemir.de/",
+           "sameAs": ["https://keremozdemir.de/", "https://github.com/Keremozdemirra", "https://www.linkedin.com/in/keremozdemir23"]}
 
 
 def published():
@@ -942,11 +944,10 @@ def join_prompt(place="site-article"):
 
 
 def tab_title(headline, suffix=" · BoardRead", limit=70):
-    """The <title> of an article: the headline, cut at a word to fit `limit` with the site name (search results cut longer ones); og:title keeps it whole."""
-    if len(headline) + len(suffix) <= limit:
-        return headline + suffix
-    room = limit - len(suffix) - 1
-    return headline[:room].rsplit(" ", 1)[0].rstrip(" ,;:-\u2013\u2014") + "\u2026" + suffix
+    """The <title> of an article: the headline with the site name when both fit `limit`, else the whole headline alone. Search
+    engines match a query against the whole <title> and cut only what they display, so a title cut at 70 characters dropped the
+    words a reader searches for ("...affair with suspected Chinese spy" lost "suspected Chinese spy", 2026-12-11)."""
+    return headline + suffix if len(headline) + len(suffix) <= limit else headline
 
 
 def row_time(p):
@@ -1705,7 +1706,7 @@ def about_page():
 <p>BoardRead is on <a href="{BASE}/feed.xml">RSS</a> (the latest 50, no Sport){follow}. Sport has <a href="{BASE}/sport/feed.xml">its own feed</a>, and so does every section and company. The <a href="{BASE}/follow/">Follow page</a> says what each channel sends.</p>
 {PREFERRED}<h2>Daily email</h2>
 {signup_form("about")}
-<p>BoardRead is run by {OPERATOR["name"]}.</p>
+<p>BoardRead is run by <a href="{FOUNDER["url"]}">{OPERATOR["name"]}</a>.</p>
 <p>See the <a href="{BASE}/standards/">editorial standards and corrections policy</a>, the <a href="{BASE}/contact/">contact page</a> and the <a href="{BASE}{LEGAL['impressum']}">Impressum</a>.</p>
 </div>"""
 
@@ -2054,7 +2055,10 @@ def build(out=desk.HERE / "_site"):
     from . import datacard  # E110: the number of the day, also the front page's link preview
     card_img = datacard.build(out, sm, MARKETS)
     if news:
-        site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "inLanguage": "en",
+        # alternateName: the other ways people type the brand, which Google's site-name docs read from the home page's WebSite
+        # (developers.google.com/search/docs/appearance/site-names); "board read" returned no BoardRead page on 2026-12-11
+        site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "alternateName": ["Board Read", "BoardRead News"],
+                   "url": SITE + "/", "inLanguage": "en",
                    "publisher": seo.organization(SITE, NAME, accounts())}
         put(out, "/", page(TAGLINE, views.front(news, companies(news), MARKETS, sport), desc, "/", ld=site_ld, front=True,
                            image=card_img, ads=True))
@@ -2127,8 +2131,9 @@ def build(out=desk.HERE / "_site"):
                               ("follow", "Follow BoardRead", follow_page, "The channels BoardRead is on and what they send."),
                               ("impressum", "Impressum", impressum_page, "Legal notice for boardread.news."),
                               ("privacy", "Privacy", privacy_page, "What BoardRead collects, what your browser stores and what happens to a SOURCE comment.")):
+        # the founder carries the @id keremozdemir.de declares for its Person, so engines join the operator's two sites (2026-12-11)
         about_ld = {"@context": "https://schema.org", "@type": "AboutPage", "name": title, "url": f"{SITE}/{key}/", "inLanguage": "en",
-                    "about": seo.organization(SITE, NAME, accounts())} if key == "about" else None
+                    "about": {**seo.organization(SITE, NAME, accounts()), "founder": FOUNDER}} if key == "about" else None
         put(out, f"/{key}/", page(f"{title} · BoardRead", fn(), d, f"/{key}/", ld=about_ld))
         sm.append((f"{SITE}/{key}/", ""))  # prose that changes when the desk's rules do, not when an article lands
     # E040: the explainers, from the series the build already holds; evergreen, so the sitemap gives them no date

@@ -297,6 +297,34 @@ def company_page(name, slug, rows, logo, base="c"):
             f'<p class="meta"><a href="{S.BASE}/{base}/{slug}/feed.xml">Follow {E(name)} by RSS</a></p></div>')
 
 
+def hub_desc(name, rows):
+    """A company or person page's description: what it holds, counted, and the newest headline, so each page's snippet differs."""
+    n = f"{len(rows)} {'article' if len(rows) == 1 else 'articles'}"
+    return S.clip(f"{name} news from BoardRead: {n} since {S.day_label(S.day_of(rows[-1]['published']))}, each with its sources. "
+                  f"Latest: {rows[0]['headlines'][0]}", 200)
+
+
+HUB_INDEX = {"c": ("Companies", "Every company and institution with at least {n} BoardRead articles, most covered first."),
+             "p": ("People", "Every person named in at least {n} BoardRead articles, most covered first.")}
+
+
+def hub_index(out, base, group, sm):
+    """/c/ and /p/: one link to each company or person page that is indexed, most articles first. Without it the address under
+    every hub answered 404 and a hub was reached only from an article that named it."""
+    title, desc = HUB_INDEX[base]
+    desc = desc.format(n=S.MIN_HUB)
+    hubs = sorted(((name, slug, rows) for slug, (name, rows) in group.items() if len(rows) >= S.MIN_HUB), key=lambda h: (-len(h[2]), h[0]))
+    items = "".join(f'<li><a href="{S.BASE}/{base}/{slug}/">{E(name)}</a> <span class="meta">{len(rows)} articles</span></li>'
+                    for name, slug, rows in hubs)
+    body = S.pagehead(title, desc) + (f'<div class="prose"><ul class="past">{items}</ul></div>' if hubs
+                                      else '<div class="empty">None yet.</div>')
+    path = f"/{base}/"
+    S.put(out, path, S.page(f"{title} · BoardRead", body, desc, path, noindex=len(hubs) < S.MIN_HUB,
+                            ld=S.collection_ld(title, desc, path) if hubs else None))
+    if len(hubs) >= S.MIN_HUB:
+        sm.append((S.SITE + path, max(S.iso(rows[0]["published"]) for _, _, rows in hubs)))
+
+
 def feed_for(out, shown_rows, path, title, link):
     items = [(p["headlines"][0], f"{S.SITE}/s/{p['id']}/", format_datetime(S.dt(p["published"])), p.get("dek", ""),
               {"category": S.topic(p), "image": f"{S.BASE}/og/{p['id']}.jpg" if p.get("_og") else None,
@@ -407,21 +435,21 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
             old = S.old_slug(name)
             if old and old != slug:
                 moved(out, f"/{base}/{old}/", f"/{base}/{slug}/")
-    for slug, (name, rows) in cos.items():
-        S.put(out, f"/c/{slug}/", S.page(f"{name} · BoardRead", company_page(name, slug, rows, company_logo(out, slug, rows, name)),
-                                         f"Every BoardRead article about {name}, newest first.", f"/c/{slug}/",
-                                         feed=(f"boardread. {name}", f"/c/{slug}/feed.xml"), noindex=len(rows) < S.MIN_HUB))
-        feed_for(out, rows, f"/c/{slug}/", f"boardread. {name}", f"{S.SITE}/c/{slug}/")
-        if len(rows) >= S.MIN_HUB:
-            sm.append((f"{S.SITE}/c/{slug}/", S.iso(rows[0]["published"])))
-    # E039: a page per person in two or more articles, out of the index until it holds MIN_HUB of them, like a company's
-    for slug, (name, rows) in (ppl or {}).items():
-        S.put(out, f"/p/{slug}/", S.page(f"{name} · BoardRead", company_page(name, slug, rows, "", base="p"),
-                                         f"Every BoardRead article that names {name}, newest first.", f"/p/{slug}/",
-                                         feed=(f"boardread. {name}", f"/p/{slug}/feed.xml"), noindex=len(rows) < S.MIN_HUB))
-        feed_for(out, rows, f"/p/{slug}/", f"boardread. {name}", f"{S.SITE}/p/{slug}/")
-        if len(rows) >= S.MIN_HUB:
-            sm.append((f"{S.SITE}/p/{slug}/", S.iso(rows[0]["published"])))
+    # A company or person page is titled "<name> news", the words people search with, and carries its list as a CollectionPage
+    # with an ItemList, as the topic and brief pages do. E039: a page per person in two or more articles; both kinds stay out of
+    # the index until they hold MIN_HUB articles.
+    for base, group, logo_of in (("c", cos, lambda slug, rows, name: company_logo(out, slug, rows, name)),
+                                 ("p", ppl or {}, lambda *_: "")):
+        for slug, (name, rows) in group.items():
+            path = f"/{base}/{slug}/"
+            desc = hub_desc(name, rows)
+            S.put(out, path, S.page(f"{name} news · BoardRead", company_page(name, slug, rows, logo_of(slug, rows, name), base=base),
+                                    desc, path, feed=(f"boardread. {name}", f"{path}feed.xml"), noindex=len(rows) < S.MIN_HUB,
+                                    ld=S.collection_ld(f"{name} news", desc, path, rows[:S.PER])))
+            feed_for(out, rows, path, f"boardread. {name}", f"{S.SITE}{path}")
+            if len(rows) >= S.MIN_HUB:
+                sm.append((f"{S.SITE}{path}", S.iso(rows[0]["published"])))
+        hub_index(out, base, group, sm)
     for t in S.NEWS_ORDER:  # Sport is built by site.build, which has its articles
         rows = [p for p in shown if S.topic(p) == t]
         feed_for(out, rows, S.topic_path(t), f"boardread. {t}", f"{S.SITE}{S.topic_path(t)}")

@@ -138,7 +138,7 @@ class Features(Tmp):
         self.assertLess(page.index("SAP explores"), page.index("SAP names a new chief"))  # newest first
         self.assertNotIn("co-sap.svg", page)  # the newest SAP article is job cuts: no mark over a critical story
         self.assertIn(f'href="{site.BASE}/c/sap/"', self.read("s/2026-11-26-0900-1/index.html"))
-        self.assertEqual(sorted(p.name for p in (self.out / "c").iterdir()), ["sap"])
+        self.assertEqual(sorted(p.name for p in (self.out / "c").iterdir()), ["index.html", "sap"])  # /c/ lists the hubs
 
     def test_feeds_per_topic_and_company_parse_and_are_advertised(self):
         for rel in ("t/tech/feed.xml", "c/sap/feed.xml", "t/business/feed.xml"):

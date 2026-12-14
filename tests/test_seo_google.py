@@ -181,6 +181,36 @@ class PreferredSources(unittest.TestCase):
         with mock.patch.object(site, "BASE", "/news"):
             self.assertNotIn("preferences/source", site.about_page())
 
+class TitlesAndHubs(unittest.TestCase):
+    """2026-12-11 SEO pass: a long headline keeps every word in <title>, and /c/ and /p/ list the hubs instead of a 404."""
+
+    def test_a_long_headline_is_whole_in_the_title(self):
+        long = "Nvidia's Huang apologizes to Congress over affair with suspected Chinese spy"
+        self.assertEqual(site.tab_title(long), long)
+        self.assertEqual(site.tab_title("Oil falls 4%"), "Oil falls 4% · BoardRead")
+
+    def hub(self, rows):
+        from aidaily import sitepages
+        group = {"nvidia": ("Nvidia", rows), "tiny": ("Tiny", rows[:1])}
+        sm = []
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(site, "CORRECTIONS", {}):
+            sitepages.hub_index(Path(t), "c", group, sm)
+            return (Path(t) / "c/index.html").read_text(), sm
+
+    def test_the_company_index_lists_only_indexed_hubs(self):
+        rows = [art(str(i), published=f"2026-11-28T0{i}:00:00+00:00") for i in range(site.MIN_HUB)]
+        html, _ = self.hub(rows)
+        self.assertIn(f'href="{site.BASE}/c/nvidia/"', html)
+        self.assertNotIn("/c/tiny/", html)
+        self.assertIn('"CollectionPage"', html)
+
+    def test_hub_description_counts_and_names_the_latest(self):
+        from aidaily import sitepages
+        rows = [art("b", published="2026-11-28T06:00:00+00:00"), art("a", published="2026-11-27T06:00:00+00:00")]
+        d = sitepages.hub_desc("Nvidia", rows)
+        self.assertTrue(d.startswith("Nvidia news from BoardRead: 2 articles since"), d)
+        self.assertIn("Latest: Headline b", d)
+
 
 if __name__ == "__main__":
     unittest.main()
