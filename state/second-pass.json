@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T13:19:41+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T13:55:47+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T13:58:11+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,33 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T05:53:24+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T05:54:10+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812",
-   "headline": "Commission welcomes Parliament and Council deal on Business Wallets",
-   "claim": "H",
-   "text": "Commission welcomes Parliament and Council deal on Business Wallets",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T12:05:58+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/earnings-estimates-far-too-high-for-2027-2028-dawson-video",
-   "headline": "NewEdge's Dawson says 2027 and 2028 earnings estimates are far too high",
-   "claim": "H",
-   "text": "NewEdge's Dawson says 2027 and 2028 earnings estimates are far too high",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T12:05:58+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/chinese-lithium-miners-ask-zimbabwe-to-delay-upcoming-export-ban",
-   "headline": "Chinese lithium miners ask Zimbabwe to delay export ban by nine months",
-   "claim": "H",
-   "text": "Chinese lithium miners ask Zimbabwe to delay export ban by nine months",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T12:05:58+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/india-ipo-fundraising-hits-record-for-third-straight-year",
    "headline": "India IPOs raise a record 1.97 trillion rupees ($21.3 billion) this year",
@@ -3771,6 +3747,31 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-14T05:23:45+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+   "headline": "Oil climbs off four-month low on Houthi attack fears",
+   "claim": "H",
+   "text": "Oil climbs off four-month low on Houthi attack fears",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T05:53:24+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261213/p26#a261213p26",
+   "headline": "Anthropic CEO Dario Amodei says no model is too dangerous to release",
+   "claim": "H",
+   "text": "Amodei said Anthropic holds no model it deems too dangerous to release, though a report this week called its internal Model 7 hard to assess.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T05:53:24+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261214/p2#a261214p2",
+   "headline": "Meta's Instagram, Facebook, Muse and WhatsApp go down for thousands in US",
+   "claim": "H",
+   "text": "Meta's Instagram, Facebook, Muse and WhatsApp go down for thousands in US",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T05:53:24+00:00"
   }
  ]
 }
