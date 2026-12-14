@@ -109,5 +109,22 @@
  "story": "",
  "held": [
   "report opens leaning on a sentence that is not there: \"The two countries are to sign the agreement at this week's G20 summit.\""
- ]
+ ],
+ "photo_truth": {
+  "at": "2026-12-14T22:30:45+00:00",
+  "files": {
+   "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg": {
+    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Daniel Torok",
+    "licence": "Public domain",
+    "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+    "sha1": "e8d2e29788dedeb65c1936baade8e4d93d7805c2",
+    "checked_at": "2026-12-14T22:30:45+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "reaudits": 1
 }
