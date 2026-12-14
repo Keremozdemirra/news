@@ -2,7 +2,6 @@
  "since": {
   "trial-unavailable": "2026-12-08T22:26:45+00:00",
   "silent-instagram": "2026-12-13T20:33:41+00:00",
-  "missed-instagram-slot": "2026-12-13T21:34:42+00:00",
   "big-story-dropped": "2026-12-12T21:21:45+00:00",
   "strong-story-held": "2026-12-07T09:10:55+00:00",
   "live-verify-unreadable": "2026-12-13T19:05:56+00:00"
@@ -11,7 +10,6 @@
  "reported": [
   "big-story-dropped",
   "live-verify-unreadable",
-  "missed-instagram-slot",
   "silent-instagram",
   "strong-story-held",
   "trial-unavailable"
@@ -20,7 +18,6 @@
  "active": {
   "trial-unavailable": "Trial unavailable, posting normal Reels: Meta refused trial_params since 2026-12-08T20:14 UTC (POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission fo). Trial Reels need roughly 200 followers. The lane tries trial again on 2026-12-15T22:25 UTC and returns to it when accepted.",
   "silent-instagram": "Instagram has sent nothing for 4 hours (last at 13 Dec 17:32 UTC).",
-  "missed-instagram-slot": "Instagram feed slot 20:00 UTC passed with no feed post.",
   "big-story-dropped": "Big story dropped and nothing on it is out: Serbia tightens security as death toll from blasts rises to 14 (5 newsrooms, dropped as: select: skip topic 'death'); Serbia explosion death toll rises to 14 as thousands still displaced (4 newsrooms, dropped as: select: skip topic 'death').",
   "strong-story-held": "6 strong stories are held and nothing on the story is out: 2026-12-13-1628-1 (9.5) \"Man City's appeal over 114 Premier League breaches starts Monday\": no visual: the cover shows no picture; 2026-12-13-0611-1 (9.2) 'India says messaging apps must link new accounts to SIM cards from Jan': site page held back: empty body; 2026-12-12-1132-1 (8.9) 'Fans lay flowers at Japanese zoo': sources lead with a death the headline and dek never state; and 3 more.",
   "live-verify-unreadable": "8 platform copies could not be read back in 4 tries (e.g. 2026-12-13-chart|og|2026-12-13-chart); nothing was verified or deleted for them."
