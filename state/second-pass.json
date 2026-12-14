@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T18:46:10+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T19:19:35+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T19:21:57+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,42 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T12:55:19+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T12:56:26+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "headline": "OpenAI introduces GPT-6.3 Astra, its new flagship model",
-   "claim": "H",
-   "text": "OpenAI introduces GPT-6.3 Astra, its new flagship model",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T22:15:04+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
-   "headline": "Modi arrives in Toronto to seek trade deal with Canada",
-   "claim": "H",
-   "text": "Modi arrives in Toronto to seek trade deal with Canada",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T22:15:04+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts",
-   "headline": "Principal Financial Group keeps retirement accounts locked for nine days",
-   "claim": "H",
-   "text": "Principal Financial Group keeps retirement accounts locked for nine days",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T22:15:04+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-   "headline": "Supreme Court to weigh Trump-appointed prosecutors in New York, Nevada",
-   "claim": "H",
-   "text": "The ruling could decide whether the administration can keep appointees without Senate approval running U.S. attorneys' offices.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T22:15:04+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
    "headline": "More inflation data and AI earnings are due next week",
@@ -3782,6 +3749,38 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-14T12:04:52+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
+   "headline": "AJ Bell says a third party accessed customer data in cyber-attack",
+   "claim": "H",
+   "text": "AJ Bell says a third party accessed customer data in cyber-attack",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T12:55:19+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/technology/article-ai-hacking-wave-nasa-department-of-energy-government-agencies/",
+   "headline": "AI hacks hit around 80 U.S. government agencies, including NASA",
+   "claim": "H",
+   "text": "AI hacks hit around 80 U.S. government agencies, including NASA",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T12:55:19+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/14/eu-sanctions-iran-guards-over-fridge-hacks-in-france-and-other-countries_6803326_4.html",
+   "headline": "EU sanctions Iran Guards unit Shahid Kaveh over hacking campaigns",
+   "claim": "H",
+   "text": "EU sanctions Iran Guards unit Shahid Kaveh over hacking campaigns",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T12:55:19+00:00"
+  },
+  {
+   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+   "headline": "Google prepares to buy Spirit data in bankruptcy sale",
+   "claim": "H",
+   "text": "Google prepares to buy Spirit data in bankruptcy sale",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T12:55:19+00:00"
   }
  ]
 }

@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-14-1255-1",
+ "batch": "2026-12-14-1255",
+ "n": 1,
+ "created": "2026-12-14T12:56:02+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Presidency of Ukraine",
+    "licence": "CC BY 4.0",
+    "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29.jpg",
+    "title": "Donald Trump in the Oval Office, June 2017 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump hosts G20 leaders at a summit in Florida\n\nG20, Donald Trump · Politics\n\nWorld leaders are expected to discuss key issues, including artificial intelligence, at the meeting hosted by President Trump. Bloomberg calls the meeting a fitting close to a year in which Trump often focused abroad.\n\nEarlier on BoardRead: BoardRead's 8th report on G20 in seven days. On 13 Dec: Xi leaves Beijing for the G20 summit in Miami.\n\nReported by Bloomberg; NPR.\nFull article and sources: boardread.news/s/2026-12-14-1255-1\n\n#g20 #donaldtrump #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/newsletters/2026-12-14/trump-plays-host-in-chief-with-florida-g20-summit"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/newsletters/2026-12-14/trump-plays-host-in-chief-with-florida-g20-summit",
+  "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+ ],
+ "headlines": [
+  "Trump hosts G20 leaders at a summit in Florida"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+ "score": 8.062,
+ "figure": "",
+ "company": "G20",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American businessman, 47th president of the United States",
+ "image_query": "Miami skyline",
+ "orgs": [
+  "G20"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "World leaders are expected to discuss key issues, including artificial intelligence, at the meeting hosted by President Trump.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bloomberg calls the meeting a fitting close to a year in which Trump often focused abroad.",
+ "supported": "33fcbbcd6308",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "NPR"
+ ],
+ "coverage": [
+  [
+   "NPR",
+   "2026-12-14T12:02:02+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-14T12:12:17+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-13-0503-1/",
+  "ref": "2026-12-13-0503-1",
+  "text": "BoardRead's 8th report on G20 in seven days. On 13 Dec: Xi leaves Beijing for the G20 summit in Miami."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/newsletters/2026-12-14/trump-plays-host-in-chief-with-florida-g20-summit",
+  "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+ ],
+ "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Presidency of Ukraine",
+  "licence": "CC BY 4.0",
+  "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29.jpg",
+  "title": "Donald Trump in the Oval Office, June 2017 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T12:56:02+00:00",
+ "story": ""
+}

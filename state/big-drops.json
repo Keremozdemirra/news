@@ -10,17 +10,6 @@
   "person": "",
   "company": ""
  },
- "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13": {
-  "at": "2026-12-13T12:06:21+00:00",
-  "first": "2026-12-13T12:06:21+00:00",
-  "headline": "Death toll in Serbia explosives factory blast rises to 13",
-  "why": "select: skip topic 'Death'",
-  "newsrooms": 4,
-  "score": 9.62,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates": {
   "at": "2026-12-13T16:26:29+00:00",
   "first": "2026-12-13T12:41:09+00:00",
@@ -77,12 +66,23 @@
   "company": ""
  },
  "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html": {
-  "at": "2026-12-14T12:02:00+00:00",
+  "at": "2026-12-14T12:52:00+00:00",
   "first": "2026-12-14T06:36:31+00:00",
   "headline": "Earthquake in Northwest China Kills at Least 62",
   "why": "select: skip topic 'Kills at Least 62'",
   "newsrooms": 4,
-  "score": 9.33,
+  "score": 9.21,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures": {
+  "at": "2026-12-14T12:52:00+00:00",
+  "first": "2026-12-14T12:52:00+00:00",
+  "headline": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+  "why": "select: skip topic 'kills at least 62'",
+  "newsrooms": 4,
+  "score": 9.53,
   "dek": "",
   "person": "",
   "company": ""

@@ -3263,6 +3263,24 @@
    "why": "Mitsubishi Motors North America headquarters sign and building; company named in the story.",
    "file": "Mitsubishi Motors North America Headquarters Cypress California 2019.jpg",
    "at": "2026-12-14T12:25:28+00:00"
+  },
+  "7ffcfa175749848769ef": {
+   "ok": false,
+   "why": "Jeju City Hall building; story is about a hotel deal and companies, not city government.",
+   "file": "Jeju City Hall.JPG",
+   "at": "2026-12-14T12:55:25+00:00"
+  },
+  "008871b937c78d80f4e8": {
+   "ok": false,
+   "why": "Scenic Jeju coastal inlet with red pavilion; generic landscape, not the hotel or companies.",
+   "file": "Jeju City - Jejusi2522.jpg",
+   "at": "2026-12-14T12:55:27+00:00"
+  },
+  "c7bbbcbd066859d0d5c5": {
+   "ok": true,
+   "why": "Close-up portrait of Donald Trump, named in story, per file title, smiling in suit and blue tie",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "at": "2026-12-14T12:55:46+00:00"
   }
  },
  "days": {
@@ -3287,8 +3305,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 106,
-   "refused": 42,
+   "calls": 109,
+   "refused": 44,
    "error": 0
   }
  }

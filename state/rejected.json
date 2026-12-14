@@ -1,9 +1,4 @@
 {
- "https://www.channelnewsasia.com/asia/bangkok-air-pollution-exceeds-safe-limits-in-10-districts-could-worsen-in-coming-week-6712726": {
-  "at": "2026-12-13T12:08:31+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html": {
   "at": "2026-12-13T13:57:27+00:00",
   "n": 3,
@@ -173,5 +168,10 @@
   "at": "2026-12-14T11:32:38+00:00",
   "n": 1,
   "why": "same event as story 0"
+ },
+ "https://businessday.ng/politics/article/sowore-court-fixes-december-16-for-ruling-on-dss-bid-to-close-defence/": {
+  "at": "2026-12-14T12:55:47+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
