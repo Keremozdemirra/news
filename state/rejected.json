@@ -238,5 +238,15 @@
   "at": "2026-12-14T23:02:17+00:00",
   "n": 1,
   "why": "repeats recent headline R7"
+ },
+ "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/": {
+  "at": "2026-12-14T23:50:21+00:00",
+  "n": 2,
+  "why": "repeats recent headline R13"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-14/the-close-12-14-2026-video": {
+  "at": "2026-12-14T23:50:21+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
  }
 }

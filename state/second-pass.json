@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T03:42:40+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T04:17:00+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T04:17:21+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,36 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T23:49:40+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T23:50:43+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
-   "headline": "Van Dijk is a major doubt for Liverpool against Leeds",
-   "claim": "H",
-   "text": "A knee injury kept the defender out of Thursday's training, and Gravenberch, Mac Allister and Barcola are unavailable for the Leeds game.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T13:52:31+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-   "headline": "A large share of Kalshi block trades involve sports contracts, CNBC finds",
-   "claim": "C",
-   "text": "Kalshi block trades concentrate in sports contracts",
-   "why": "drops 'large share' qualifier and CNBC attribution",
-   "verdict": "cover dropped",
-   "at": "2026-12-12T14:31:37+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-   "headline": "A large share of Kalshi block trades involve sports contracts, CNBC finds",
-   "claim": "H",
-   "text": "Institutions use the platform to hedge risks tied to specific events, and the analysis turned up election contracts among the large trades.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T14:31:37+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
    "headline": "Gaza baby delivered by emergency caesarean after strike kills his parents",
@@ -3781,6 +3754,32 @@
    "text": "Finland's Stubb warns of AI catastrophe within six months at G20",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T23:14:15+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes",
+   "headline": "Congress passes bill ordering FAA to end supersonic ban over land",
+   "claim": "C",
+   "text": "Congress passes bill to end supersonic ban over land",
+   "why": "suggests Congress ends ban; source says bill directs FAA to end it",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T23:49:40+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
+   "headline": "Finnish President Stubb warns of AI catastrophe within six months",
+   "claim": "H",
+   "text": "Finnish President Stubb warns of AI catastrophe within six months",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T23:49:40+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50783029/source-eagles-chief-medical-officer-takes-personal-leave",
+   "headline": "Eagles chief medical officer Arsh Dhanota takes leave from the team",
+   "claim": "H",
+   "text": "Dr. Dhanota has missed the Eagles' last two games, as a joint NFL and players' union probe into Jalen Hurts' blood clots goes on.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T23:50:43+00:00"
   }
  ]
 }
