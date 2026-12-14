@@ -179,10 +179,27 @@
    "found_live": true
   },
   "facebook": {
-   "id": "1508957942295455_122111939295564316",
-   "url": "https://www.facebook.com/122099251899564316/posts/122111939295564316",
-   "at": "2026-12-14T12:12:41+00:00",
-   "found_live": true
+   "id": "1508957942295455_122111986491564316",
+   "url": "https://www.facebook.com/1508957942295455_122111986491564316",
+   "at": "2026-12-14T12:36:02+00:00",
+   "format": "link"
+  }
+ },
+ "live_verify": {
+  "replaced": {
+   "facebook": [
+    {
+     "id": "1508957942295455_122111939295564316",
+     "url": "https://www.facebook.com/122099251899564316/posts/122111939295564316",
+     "at": "2026-12-14T12:12:41+00:00",
+     "found_live": true,
+     "removed": "2026-12-14T12:35:48+00:00",
+     "removal": "unconfirmed"
+    }
+   ]
+  },
+  "resent": {
+   "facebook": 1
   }
  }
 }
