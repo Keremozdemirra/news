@@ -2757,7 +2757,7 @@
   "2026-12-14-0138-1|youtube|None": {
    "post": "2026-12-14-0138-1",
    "platform": "youtube",
-   "at": "2026-12-14T23:05:43+00:00",
+   "at": "2026-12-14T23:35:55+00:00",
    "sent": "2026-12-14T22:06:38+00:00",
    "findings": [],
    "assets": [
@@ -2775,7 +2775,7 @@
     }
    ],
    "status": "retry",
-   "tries": 2,
+   "tries": 3,
    "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
   },
   "2026-12-14-0138-1|og|2026-12-14-0138-1": {
@@ -2858,23 +2858,23 @@
   "2026-12-14-markets|og|2026-12-14-markets": {
    "post": "2026-12-14-markets",
    "platform": "og",
-   "at": "2026-12-14T23:05:43+00:00",
+   "at": "2026-12-14T23:35:55+00:00",
    "sent": "2026-12-14T22:30:48+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 2,
+   "tries": 3,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-14-2145-1|telegram|236": {
    "post": "2026-12-14-2145-1",
    "platform": "telegram",
-   "at": "2026-12-14T23:05:43+00:00",
+   "at": "2026-12-14T23:35:55+00:00",
    "sent": "2026-12-14T22:41:25+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 1,
+   "tries": 2,
    "detail": "telegram video thumbnail: only 256 px wide: a thumbnail, not the media"
   },
   "2026-12-14-markets-b|instagram|18132089038923333": {
@@ -2890,24 +2890,24 @@
   "2026-12-14-markets-b|og|2026-12-14-markets-b": {
    "post": "2026-12-14-markets-b",
    "platform": "og",
-   "at": "2026-12-14T23:05:43+00:00",
+   "at": "2026-12-14T23:35:55+00:00",
    "sent": "2026-12-14T22:51:09+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 1,
+   "tries": 2,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-14-2145-1|facebook|1161790490179248": {
    "post": "2026-12-14-2145-1",
    "platform": "facebook",
-   "at": "2026-12-14T23:05:43+00:00",
+   "at": "2026-12-14T23:35:55+00:00",
    "sent": "2026-12-14T22:51:57+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 1,
-   "detail": "facebook GET post: HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (full_picture)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AC5V"
+   "tries": 2,
+   "detail": "facebook GET post: HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (full_picture)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AUYq"
   }
  },
  "open": {},
@@ -2937,15 +2937,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-14T14:06:13+00:00",
-   "looked": 4,
-   "ok": 1,
-   "flaw": 0,
-   "unreadable": 3,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-14T14:37:44+00:00",
    "looked": 6,
@@ -3116,8 +3107,17 @@
    "unreadable": 5,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-14T23:35:55+00:00",
+   "looked": 5,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 5,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-14T23:05:43+00:00"
+ "last_run": "2026-12-14T23:35:55+00:00"
 }
