@@ -5,7 +5,8 @@
   "missed-instagram-slot": "2026-12-14T11:35:54+00:00",
   "big-story-dropped": "2026-12-12T21:21:45+00:00",
   "strong-story-held": "2026-12-07T09:10:55+00:00",
-  "live-verify-unreadable": "2026-12-13T19:05:56+00:00"
+  "live-verify-unreadable": "2026-12-13T19:05:56+00:00",
+  "qa-gate-kept": "2026-12-14T19:35:56+00:00"
  },
  "issue": 65,
  "reported": [
@@ -23,6 +24,7 @@
   "missed-instagram-slot": "Instagram feed slot 10:00 UTC passed with no feed post.",
   "big-story-dropped": "Big story dropped and nothing on it is out: China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperat (4 newsrooms, dropped as: select: skip topic 'kills at least 62'); Earthquake in Northwest China Kills at Least 62 (4 newsrooms, dropped as: select: skip topic 'Kills at Least 62'); China earthquake kills 61 as rescuers search for survivors in freezing weather (4 newsrooms, dropped as: select: skip topic 'kills 61').",
   "strong-story-held": "3 strong stories are held and nothing on the story is out: 2026-12-13-1628-1 (9.5) \"Man City's appeal over 114 Premier League breaches starts Monday\": no visual: the cover shows no picture; 2026-12-13-0611-1 (9.2) 'India says messaging apps must link new accounts to SIM cards from Jan': site page held back: empty body; 2026-12-13-1242-1 (8.8) 'Republicans win both Louisiana House runoffs, the last of the midterms': site page held back: empty body.",
-  "live-verify-unreadable": "16 platform copies could not be read back in 4 tries (e.g. 2026-12-13-chart|og|2026-12-13-chart); nothing was verified or deleted for them."
+  "live-verify-unreadable": "18 platform copies could not be read back in 4 tries (e.g. 2026-12-13-chart|og|2026-12-13-chart); nothing was verified or deleted for them.",
+  "qa-gate-kept": "The QA gate kept 1 post off social in the last 24 hours (web only): 2026-12-14-1924-2 'BP sells its North Sea business to Serica Energy f': wrong_subject: The Commons title names a 'Unocol' platform (P9 Horizon), a different operator from BP, so the photo is tied to another entit."
  }
 }
