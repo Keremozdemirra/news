@@ -77,12 +77,12 @@
   "company": ""
  },
  "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html": {
-  "at": "2026-12-14T09:46:45+00:00",
+  "at": "2026-12-14T10:41:41+00:00",
   "first": "2026-12-14T06:36:31+00:00",
-  "headline": "Earthquake Kills Dozens in Northwest China",
-  "why": "select: skip topic 'Kills Dozens'",
-  "newsrooms": 4,
-  "score": 9.64,
+  "headline": "Earthquake in Northwest China Kills at Least 62",
+  "why": "select: skip topic 'Kills at Least 62'",
+  "newsrooms": 5,
+  "score": 10.06,
   "dek": "",
   "person": "",
   "company": ""

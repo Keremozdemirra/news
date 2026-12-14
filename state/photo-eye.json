@@ -3125,6 +3125,30 @@
    "why": "Itochu Corporation's headquarters building in Osaka, with company logo visible on top.",
    "file": "Headquarter of ITOCHU Corporation 2.JPG",
    "at": "2026-12-14T09:51:49+00:00"
+  },
+  "b33e0c601a865b7289bc": {
+   "ok": true,
+   "why": "Aerial view of Aden Abdulle International Airport in Mogadishu, with aircraft on the apron and the sea.",
+   "file": "A view of Aden Abdulle International airport in Mogadishu (cropped).jpg",
+   "at": "2026-12-14T10:48:53+00:00"
+  },
+  "d293d499a82dfc6b7fb6": {
+   "ok": true,
+   "why": "A stethoscope on a dark table, a plain but relevant symbol of doctors.",
+   "file": "Stethoscope No.120.JPG",
+   "at": "2026-12-14T10:49:17+00:00"
+  },
+  "f52625b23ffe87ba16d7": {
+   "ok": true,
+   "why": "Formal portrait of Kaja Kallas, the named person in the story, per file title, with EU flag.",
+   "file": "Kaja Kallas, High Representative of the Union, and Vice-President of the European Commission - P064583-775481 (cropped).jpg",
+   "at": "2026-12-14T10:49:47+00:00"
+  },
+  "922fda9ee0202039e60e": {
+   "ok": true,
+   "why": "Ferrari's own headquarters building with prancing horse logo, matching the story's company.",
+   "file": "GESTIONE SPORTIVA FERRARI (36309430764).jpg",
+   "at": "2026-12-14T10:50:59+00:00"
   }
  },
  "days": {
@@ -3149,7 +3173,7 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 83,
+   "calls": 87,
    "refused": 40,
    "error": 0
   }

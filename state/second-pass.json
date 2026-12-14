@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T17:05:15+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T17:36:48+00:00",
-   "checked": 7,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T17:39:12+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,87 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T10:46:56+00:00",
+   "checked": 10,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T10:50:44+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-   "headline": "Burnham discloses 54 meetings with Manchester City",
-   "claim": "H",
-   "text": "The records cover his eight years as Greater Manchester mayor and include two meetings with club chair Khaldoon al-Mubarak, one a private talk in 2021.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T19:21:57+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50744079/spurs-nba-cup-final-prize-money-revenge",
-   "headline": "Spurs return to the NBA Cup final",
-   "claim": "H",
-   "text": "Spurs return to the NBA Cup final",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T19:21:57+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/nissan-to-invest-1-4-billion-in-us-plants-video",
-   "headline": "Nissan says it will invest $1.4 billion in US plants",
-   "claim": "H",
-   "text": "Nissan will split the money evenly, $700 million for two Tennessee plants and $700 million for Canton, Mississippi, to build hybrid SUVs and trucks.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T19:54:38+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states",
-   "headline": "Maryland declares state of emergency",
-   "claim": "C",
-   "text": "Maryland declares state of emergency after cyberattacks",
-   "why": "adds 'after cyberattacks', not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T20:29:47+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/deloitte-says-us-employee-payroll-data-affected-cybersecurity-incident-6711341",
-   "headline": "Deloitte says a September cyber incident hit US payroll records",
-   "claim": "C",
-   "text": "Deloitte says cyber incident hit US payroll data",
-   "why": "drops 'September' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T20:29:47+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house",
-   "headline": "Trump asks Israel's new prime minister Gadi Eisenkot to visit White House",
-   "claim": "C",
-   "text": "Trump asks Israel's Eisenkot to visit White House",
-   "why": "drops 'new' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T20:29:47+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/us-lashes-out-at-russia-on-sudan-despite-apparent-alignment-on-uae-un-bid",
-   "headline": "US accuses Russia of obstructing stronger UN sanctions on Sudan",
-   "claim": "C",
-   "text": "US accuses Russia of obstructing UN Sudan sanctions",
-   "why": "drops 'stronger', changing what sanctions Russia obstructed",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T20:29:47+00:00"
-  },
-  {
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "headline": "OpenAI launches GPT-6.3 Astra as its new flagship model",
-   "claim": "H",
-   "text": "OpenAI launches GPT-6.3 Astra as its new flagship model",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T20:29:47+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/us-lashes-out-at-russia-on-sudan-despite-apparent-alignment-on-uae-un-bid",
-   "headline": "US accuses Russia of obstructing stronger UN sanctions on Sudan",
-   "claim": "H",
-   "text": "US accuses Russia of obstructing stronger UN sanctions on Sudan",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T20:29:47+00:00"
-  },
   {
    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
    "headline": "OpenAI introduces GPT-6.3 Astra as its new flagship model",
@@ -3776,6 +3698,86 @@
    "text": "Anthropic's Amodei says 'we don't know how' AI models work",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T09:51:00+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
+   "headline": "European shares open higher on Monday, led by banks and carmakers",
+   "claim": "S2",
+   "text": "The International Energy Agency expects a smaller global oil surplus in 2027.",
+   "why": "source says 'likely' a smaller surplus; copy drops the hedge",
+   "verdict": "line dropped",
+   "at": "2026-12-14T10:46:56+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+   "headline": "Anthropic's Amodei likens making AI models to growing a plant",
+   "claim": "W",
+   "text": "Customers of Anthropic's models use systems whose maker says it does not know how they work.",
+   "why": "Customers' use of the models is not in the sources",
+   "verdict": "line dropped",
+   "at": "2026-12-14T10:46:56+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10969134",
+   "headline": "Broadcom's venture with Toppan prepares to enter glass substrates for AI chips",
+   "claim": "S1",
+   "text": "Glass substrates are meant to replace parts of conventional chip packaging, allowing larger and more powerful AI chips.",
+   "why": "source frames larger chips as an aim; copy states as result",
+   "verdict": "line dropped",
+   "at": "2026-12-14T10:46:56+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+   "headline": "Somali Airlines flies again after 35 years with a Nairobi flight",
+   "claim": "W",
+   "text": "Travelers between Mogadishu and Nairobi have a Somali carrier flying the route again.",
+   "why": "Source reports one inaugural flight; no ongoing route service stated",
+   "verdict": "line dropped",
+   "at": "2026-12-14T10:46:56+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
+   "headline": "European shares open higher on Monday, led by banks and carmakers",
+   "claim": "H",
+   "text": "Investors wait for interest rate decisions this week, while oil climbs back from four-month lows on worries about more Houthi attacks.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T10:46:56+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+   "headline": "Kallas says Ukraine's president should join the G20 in Miami",
+   "claim": "H",
+   "text": "Kallas argues Zelenskyy belongs at the Miami summit, which he was not invited to even though a Russian delegation is attending.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T10:46:56+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/thai-airways-set-to-appoint-its-first-female-ceo-local-media-report",
+   "headline": "Thai Airways set to name Varangkana Luerojvong its first female CEO",
+   "claim": "H",
+   "text": "Thai Airways set to name Varangkana Luerojvong its first female CEO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T10:46:56+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10969134",
+   "headline": "Broadcom's venture with Toppan prepares to enter glass substrates for AI chips",
+   "claim": "H",
+   "text": "The venture with Japan's Toppan could compete with Samsung Electro-Mechanics and other Korean makers for future substrate orders.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T10:46:56+00:00"
+  },
+  {
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "headline": "Startups pay doctors $500 an hour to build AI clones of themselves",
+   "claim": "H",
+   "text": "Drug firms pay doctors billions a year for market research, and the startups bet that interviewing AI clones is cheaper and faster.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T10:46:56+00:00"
   }
  ]
 }

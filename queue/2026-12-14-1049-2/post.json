@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-14-1049-2",
+ "batch": "2026-12-14-1049",
+ "n": 2,
+ "created": "2026-12-14T10:50:01+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic's Amodei likens making AI models to growing a plant\n\nAnthropic (NASDAQ: ANT), Dario Amodei · AI\n\nAnthropic boss Amodei says building the models is closer to growing a plant than to designing a bridge. Amodei told CBS, the BBC's US news partner, that \"we don't know how\" AI models work.\n\nReported by BBC.\nFull article and sources: boardread.news/s/2026-12-14-1049-2\n\nSend this on if you use or buy AI models.\n\n#anthropic #darioamodei #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqajdDZXVCejVtamQ0QW5hSWg1NUxPclZoSUF2VmRzTTRYU2ttWTRoMDdGTEE5c3FJNzA4OUFjTWVZX1JzZjB2bUZjVTBWaXFCT29TeUVEdk1tVlU?oc=5",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JTHExcGxkZTUwWVdfOWJLZEF2cE1lUXM4MVVlMjJfSTJXVmtWVV9jTTZtdnVVOXp0WV9Tb0h6b21sOFpPcWE4cFZlcDBoZUdwaHIzV0NBWUJMVGhhaE5BUmF3ZUhYNzlzNEJ1MFpyWQ?oc=5",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSVJ4cUpSWjBGQ0Fob0VBY0tUU0RLSmVDZlBobWxEZEFqVXRhTVhHMmxXNWxNSEY4UVBhMXdQMGdvSFZSSC0wU1pTOGlLd1hOUlByNWFuemRqek90clRVaXF3TUQ1aFlJTDI0YkktQkJZSEMzRkFuWkhvWkc3WmZ5WjdWb1M2YVhsR0l5YTE5dkR5Ukt1Q0w4?oc=5",
+  "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "Anthropic's Amodei likens making AI models to growing a plant"
+ ],
+ "cover": "Amodei likens making AI models to growing a plant",
+ "share_for": "if you use or buy AI models",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.842,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "Dario Amodei",
+ "person_role": "American AI researcher, Anthropic chief executive",
+ "image_query": "data center",
+ "orgs": [
+  "Anthropic",
+  "CBS",
+  "BBC"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "Anthropic boss Amodei says building the models is closer to growing a plant than to designing a bridge.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Amodei told CBS, the BBC's US news partner, that \"we don't know how\" AI models work.",
+ "supported": "3a8efa530dc1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "Hürriyet Daily News",
+   "2026-12-14T03:24:06+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-14T04:45:19+00:00"
+  ],
+  [
+   "Tech Xplore",
+   "2026-12-14T09:43:01+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-14T10:50:01+00:00",
+ "story": ""
+}
