@@ -1,9 +1,4 @@
 {
- "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss": {
-  "at": "2026-12-13T03:51:38+00:00",
-  "n": 3,
-  "why": "repeats recent headline R4"
- },
  "https://www.channelnewsasia.com/asia/bangkok-air-pollution-exceeds-safe-limits-in-nine-districts-could-worsen-in-coming-week-6712726": {
   "at": "2026-12-13T05:03:08+00:00",
   "n": 2,
@@ -113,5 +108,10 @@
   "at": "2026-12-14T02:13:34+00:00",
   "n": 1,
   "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis": {
+  "at": "2026-12-14T03:59:21+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

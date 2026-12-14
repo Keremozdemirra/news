@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-14-0358-2",
+ "batch": "2026-12-14-0358",
+ "n": 2,
+ "created": "2026-12-14T03:58:58+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Explosion at West Bengal coal mine traps about 40 workers\n\nEastern Coalfields · World\n\nThe Indian Air Force and rescue teams are mobilised after Sunday's explosion at Chinakuri No 3 Colliery. The National Disaster Response Force and Western Coalfields teams are involved, along with mine operator Eastern Coalfields.\n\nReported by The Straits Times; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-14-0358-2\n\nSend this on if you work in Indian coal mining.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/south-asia/india-mobilises-air-force-rescue-teams-after-mine-blast-traps-40-workers"
+ ],
+ "links": [
+  "https://www.scmp.com/news/asia/south-asia/article/3377935/indian-air-force-joins-rescue-after-west-bengal-coal-mine-blast-traps-40-workers",
+  "https://www.straitstimes.com/asia/south-asia/india-mobilises-air-force-rescue-teams-after-mine-blast-traps-40-workers"
+ ],
+ "headlines": [
+  "Explosion at West Bengal coal mine traps about 40 workers"
+ ],
+ "share_for": "if you work in Indian coal mining",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.138,
+ "figure": "",
+ "company": "Eastern Coalfields",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "coal mine West Bengal",
+ "orgs": [
+  "Eastern Coalfields",
+  "Western Coalfields",
+  "Indian Air Force"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Indian Air Force and rescue teams are mobilised after Sunday's explosion at Chinakuri No 3 Colliery.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The explosion trapped about 40 workers underground at the mine in Kulti, near Asansol. The National Disaster Response Force and Western Coalfields teams are involved, along with mine operator Eastern Coalfields. Neighbouring coal and mine operators are providing assistance.",
+ "supported": "97f6b14db916",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-14T03:43:38+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-14T03:45:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 47,
+    "s": "40",
+    "quote": "India mobilises air force, rescue teams after mine blast traps 40 workers.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/south-asia/india-mobilises-air-force-rescue-teams-after-mine-blast-traps-40-workers",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 28,
+    "s": "40",
+    "quote": "India mobilises air force, rescue teams after mine blast traps 40 workers.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/south-asia/india-mobilises-air-force-rescue-teams-after-mine-blast-traps-40-workers",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.straitstimes.com/asia/south-asia/india-mobilises-air-force-rescue-teams-after-mine-blast-traps-40-workers",
+  "https://www.scmp.com/news/asia/south-asia/article/3377935/indian-air-force-joins-rescue-after-west-bengal-coal-mine-blast-traps-40-workers"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T03:58:58+00:00",
+ "story": ""
+}

@@ -2735,6 +2735,12 @@
    "why": "Seattle waterfront with ferry and port cranes; generic stand-in, not tied to a US-China trade story.",
    "file": "Washington State Ferry with Port of Seattle cranes from Kerry Park, June 2026.jpg",
    "at": "2026-12-14T03:25:34+00:00"
+  },
+  "3ca6c1981135a51b4a43": {
+   "ok": true,
+   "why": "IndiGo A320 economy cabin with passengers; seat-back shows IndiGo branding and website, matching the airline.",
+   "file": "IndiGo A320 Interior.jpg",
+   "at": "2026-12-14T03:58:12+00:00"
   }
  },
  "days": {
@@ -2759,7 +2765,7 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 18,
+   "calls": 19,
    "refused": 7,
    "error": 0
   }
