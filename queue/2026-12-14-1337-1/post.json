@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-14-1337-1",
+ "batch": "2026-12-14-1337",
+ "n": 1,
+ "created": "2026-12-14T13:38:29+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Etihad Stadium (16025238054).jpg",
+   "credit": "Photo: Jonathan Palombo, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jonathan Palombo",
+    "licence": "CC BY 2.0",
+    "file": "Etihad Stadium (16025238054).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium_%2816025238054%29.jpg",
+    "title": "Etihad Stadium (16025238054)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Manchester City begin appeal against Premier League financial rules verdict\n\nManchester City · Sport\n\nManchester City lawyer Lord Pannick says he is confident the club will win as the appeal hearing opens in central London on Monday. An independent commission found City guilty of more than 100 charges of breaching Premier League financial rules.\n\nReported by The Guardian; BBC Sport; ESPN.\nFull article and sources: boardread.news/s/2026-12-14-1337-1\n\nSend this on if you follow Manchester City or the Premier League.\n\n#manchestercity #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/14/manchester-city-lawyer-lord-pannick-confident-appeal-premier-league-verdict"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/soccer/story/_/id/50778535/man-city-lawyer-confident-appeal-guilty-verdict",
+  "https://www.theguardian.com/football/2026/dec/14/manchester-city-lawyer-lord-pannick-confident-appeal-premier-league-verdict"
+ ],
+ "headlines": [
+  "Manchester City begin appeal against Premier League financial rules verdict"
+ ],
+ "cover": "Manchester City start financial rules appeal",
+ "share_for": "if you follow Manchester City or the Premier League",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Etihad Stadium (16025238054).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Etihad Stadium (16025238054).jpg",
+ "score": 8.952,
+ "figure": "",
+ "company": "Manchester City",
+ "ticker": null,
+ "person": "",
+ "person_role": "British barrister, Manchester City lawyer, Lord Pannick",
+ "image_query": "Etihad Stadium",
+ "orgs": [],
+ "venue": "Etihad Stadium",
+ "logo_names": [],
+ "dek": "Manchester City lawyer Lord Pannick says he is confident the club will win as the appeal hearing opens in central London on Monday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "An independent commission found City guilty of more than 100 charges of breaching Premier League financial rules. A verdict is expected next month.",
+ "supported": "2e3fad56e854",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport",
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-14T12:46:18+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-14T12:55:11+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-14T13:11:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 57,
+    "s": "100",
+    "quote": "… were found guilty of more than 100 charges by an independent commission …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/14/manchester-city-lawyer-lord-pannick-confident-appeal-premier-league-verdict",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/14/manchester-city-lawyer-lord-pannick-confident-appeal-premier-league-verdict",
+  "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/soccer/story/_/id/50778535/man-city-lawyer-confident-appeal-guilty-verdict"
+ ],
+ "credit": "Photo: Jonathan Palombo, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Etihad Stadium (16025238054).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jonathan Palombo",
+  "licence": "CC BY 2.0",
+  "file": "Etihad Stadium (16025238054).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium_%2816025238054%29.jpg",
+  "title": "Etihad Stadium (16025238054)",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Manchester City begin appeal against Premier League financial rules verdict",
+  "photo_file": "Etihad Stadium (16025238054).jpg",
+  "credit": "Photo: Jonathan Palombo, CC BY 2.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 8.0,
+  "footage": {
+   "id": "bluesky-mancity-com-3n4gaiz3ds22n",
+   "credit": "Video: Manchester City, on Bluesky",
+   "page": "https://bsky.app/profile/mancity.com/post/3n4gaiz3ds22n",
+   "licence": "the account's own post"
+  }
+ },
+ "status": "web",
+ "published": "2026-12-14T13:38:29+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

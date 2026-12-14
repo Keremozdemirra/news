@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T19:21:57+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T19:54:38+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T19:57:00+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,51 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T13:34:01+00:00",
+   "checked": 11,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T13:37:23+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
-   "headline": "More inflation data and AI earnings are due next week",
-   "claim": "H",
-   "text": "Investors hope the reports lift stocks after a rough week of selling that dimmed hopes for a year-end rally.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T22:15:04+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50752484/sources-nba-dunk-contest-champ-win-1m-topps-trading-card",
-   "headline": "NBA dunk contest winner to receive $1 million Topps card, sources say",
-   "claim": "H",
-   "text": "Fanatics Studios, the league's new event producer, will hand over a one-of-one card at All-Star Weekend in Phoenix this February.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-11T22:16:55+00:00"
-  },
-  {
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "headline": "OpenAI launches GPT-6.3 Astra, a new flagship model",
-   "claim": "H",
-   "text": "OpenAI launches GPT-6.3 Astra, a new flagship model",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T22:49:12+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-   "headline": "Supreme Court to weigh Trump's appointed prosecutors in New York and Nevada",
-   "claim": "H",
-   "text": "Supreme Court to weigh Trump's appointed prosecutors in New York and Nevada",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T22:49:12+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video",
-   "headline": "Chanel CEO Leena Nair says the company will stay privately owned",
-   "claim": "H",
-   "text": "Chanel CEO Leena Nair says the company will stay privately owned",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T22:49:12+00:00"
-  },
   {
    "url": "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts",
    "headline": "Principal locks workers out of retirement accounts for nine days",
@@ -3781,6 +3739,49 @@
    "text": "Google prepares to buy Spirit data in bankruptcy sale",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T12:55:19+00:00"
+  },
+  {
+   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+   "headline": "FTC is urged to stop bankruptcy data sales as Google readies Spirit buy",
+   "claim": "H",
+   "text": "FTC is urged to stop bankruptcy data sales as Google readies Spirit buy",
+   "why": "Sources say Google buys Spirit's data, not Spirit itself.",
+   "at": "2026-12-14T13:34:01+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/technology/article-dialpad-merger-ada-accelerating-ai-customer-service-potential-ipo/",
+   "headline": "Ada and Dialpad merge, creating US$500 million in combined revenue",
+   "claim": "W",
+   "text": "Ada and Dialpad customers now buy from a single combined company.",
+   "why": "Sources never mention customers or a completed merger.",
+   "verdict": "line dropped",
+   "at": "2026-12-14T13:34:01+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in",
+   "headline": "Hassett says no criminal probe into Fed's Cook",
+   "claim": "H",
+   "text": "Hassett said no criminal probe of Cook exists, as letters with her lawyer preceded a Monday proceeding on her mortgage contracts.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T13:34:01+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/technology/article-dialpad-merger-ada-accelerating-ai-customer-service-potential-ipo/",
+   "headline": "Ada and Dialpad merge, creating US$500 million in combined revenue",
+   "claim": "H",
+   "text": "Ada and Dialpad merge, creating US$500 million in combined revenue",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T13:34:01+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/economy/article-statistics-canada-inflation-report-november/",
+   "headline": "Economists expect Canada's inflation cooled in November",
+   "claim": "H",
+   "text": "Economists forecast a cooler November inflation reading in Canada, with Statistics Canada due to publish the data Monday.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T13:34:01+00:00"
   }
  ]
 }

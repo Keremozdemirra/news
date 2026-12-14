@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-14-1336-2",
+ "batch": "2026-12-14-1336",
+ "n": 2,
+ "created": "2026-12-14T13:36:34+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "AJ Bell says hackers accessed some customer data in cyber-attack\n\nAJ Bell · Business\n\nAJ Bell says a third party accessed data of a small number of customers, and that no assets or investments were accessed. The attack came over the weekend and follows an incident at Hargreaves Lansdown.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-14-1336-2\n\nSend this on if you invest through AJ Bell.\n\n#ajbell #cybersecurity #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown"
+ ],
+ "links": [
+  "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown"
+ ],
+ "headlines": [
+  "AJ Bell says hackers accessed some customer data in cyber-attack"
+ ],
+ "share_for": "if you invest through AJ Bell",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.38,
+ "figure": "",
+ "company": "AJ Bell",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "AJ Bell",
+  "Hargreaves Lansdown"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "AJ Bell says a third party accessed data of a small number of customers, and that no assets or investments were accessed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The attack came over the weekend and follows an incident at Hargreaves Lansdown.",
+ "supported": "6997d523f8d1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-14T12:45:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T13:36:34+00:00",
+ "story": ""
+}

@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-14-1336-4",
+ "batch": "2026-12-14-1336",
+ "n": 4,
+ "created": "2026-12-14T13:37:06+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "The Federal Reserve Building - Washington D.C..jpg",
+   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0",
+    "file": "The Federal Reserve Building - Washington D.C..jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_Federal_Reserve_Building_-_Washington_D.C..jpg",
+    "title": "The Federal Reserve Building - Washington D.C.",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hassett says no criminal probe into Fed's Cook\n\nLisa Cook · Politics\n\nHassett said no criminal probe of Cook exists, as letters with her lawyer preceded a Monday proceeding on her mortgage contracts. A senior Democratic senator called the proceeding a \"show trial.\"\n\nOfficial figure: The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026. Source: Federal Reserve Board via FRED.\n\nReported by Bloomberg; The New York Times.\nFull article and sources: boardread.news/s/2026-12-14-1336-4\n\nSend this on if you follow the Federal Reserve.\n\n#lisacook #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in",
+  "https://www.bloomberg.com/news/articles/2026-12-14/can-trump-fire-fed-governor-lisa-cook-what-to-know-about-the-hearing",
+  "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html"
+ ],
+ "headlines": [
+  "Hassett says no criminal probe into Fed's Cook"
+ ],
+ "share_for": "if you follow the Federal Reserve",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "The Federal Reserve Building - Washington D.C..jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "The Federal Reserve Building - Washington D.C..jpg",
+ "score": 8.466,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Lisa Cook",
+ "person_role": "American economist, Federal Reserve governor",
+ "image_query": "Federal Reserve building",
+ "orgs": [
+  "Federal Reserve",
+  "White House"
+ ],
+ "venue": "Marriner S. Eccles Federal Reserve Board Building",
+ "logo_names": [],
+ "dek": "Hassett said no criminal probe of Cook exists, as letters with her lawyer preceded a Monday proceeding on her mortgage contracts.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A senior Democratic senator called the proceeding a \"show trial.\"",
+ "supported": "489c21b3657b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-14T13:17:07+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-14 4.00; DFEDTARU 2026-12-14 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-14"
+  },
+  {
+   "text": "That range is up from 3.75% to 4.00%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-14 4.00; DFEDTARU 2026-12-14 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-14"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026, the same as in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-14 4.00; DFEDTARU 2026-12-14 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in",
+  "https://www.bloomberg.com/news/articles/2026-12-14/can-trump-fire-fed-governor-lisa-cook-what-to-know-about-the-hearing",
+  "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html"
+ ],
+ "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "The Federal Reserve Building - Washington D.C..jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Tony Webster",
+  "licence": "CC BY 2.0",
+  "file": "The Federal Reserve Building - Washington D.C..jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_Federal_Reserve_Building_-_Washington_D.C..jpg",
+  "title": "The Federal Reserve Building - Washington D.C.",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T13:37:06+00:00",
+ "story": ""
+}

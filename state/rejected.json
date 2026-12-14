@@ -173,5 +173,20 @@
   "at": "2026-12-14T12:55:47+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html": {
+  "at": "2026-12-14T13:36:02+00:00",
+  "n": 2,
+  "why": "same event as story 4"
+ },
+ "https://www.ft.com/content/02fd7bbc-1f9b-44e2-98cb-f05f175e0c90?syn-25a6b1a6=1": {
+  "at": "2026-12-14T13:36:02+00:00",
+  "n": 2,
+  "why": "headline: drops the source's hedge ('How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran'): \"Analysts s"
+ },
+ "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html": {
+  "at": "2026-12-14T13:36:02+00:00",
+  "n": 2,
+  "why": "repeats recent headline R38"
  }
 }

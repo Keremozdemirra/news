@@ -3281,6 +3281,78 @@
    "why": "Close-up portrait of Donald Trump, named in story, per file title, smiling in suit and blue tie",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
    "at": "2026-12-14T12:55:46+00:00"
+  },
+  "528fa40b3c76ecc154d0": {
+   "ok": true,
+   "why": "Aerial of the European Commission's Sofia representation building, a glass-faceted block centred among city rooftops.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-14T13:34:27+00:00"
+  },
+  "718e7545a0b7f761f841": {
+   "ok": true,
+   "why": "Federal Reserve's Eccles Building in Washington, the institution's own headquarters, lit by evening sun.",
+   "file": "The Federal Reserve Building - Washington D.C..jpg",
+   "at": "2026-12-14T13:34:40+00:00"
+  },
+  "65673942c5f9c5c14d49": {
+   "ok": false,
+   "why": "Fisheye view of a person working at generic data center server racks, unrelated to AJ Bell.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-14T13:34:54+00:00"
+  },
+  "77b786d9f3a76d2b862d": {
+   "ok": true,
+   "why": "NASA's red logo sign outside Mary W. Jackson NASA Headquarters, a named victim agency.",
+   "file": "NASA Headquarters (53839146142).jpg",
+   "at": "2026-12-14T13:35:21+00:00"
+  },
+  "ba7deefe608cf56bfe82": {
+   "ok": false,
+   "why": "Generic hand holding a Samsung phone showing an app grid; no Telegram or TikTok visible.",
+   "file": "Smartphone Use.jpg",
+   "at": "2026-12-14T13:35:31+00:00"
+  },
+  "7e3df43028e3f497a66a": {
+   "ok": false,
+   "why": "Three unnamed people using smartphones at a railway station; generic stand-in, not Telegram, TikTok or Myanmar.",
+   "file": "Smartphone use at railway station.jpg",
+   "at": "2026-12-14T13:35:36+00:00"
+  },
+  "7de7a97144df4f6c1e0e": {
+   "ok": false,
+   "why": "Generic electronics store interior with shoppers; unrelated to Telegram, TikTok, or Myanmar hate speech.",
+   "file": "Smartphones - MediaMarkt - HUMA Einkaufspark 2025 - 07.jpg",
+   "at": "2026-12-14T13:35:43+00:00"
+  },
+  "b079182230491fffefbf": {
+   "ok": false,
+   "why": "Generic Shanghai Lujiazui skyline; story is about Beijing policy, not a specific place or institution.",
+   "file": "Lujiazui financial district from Oriental Pearl Tower (October 1st 2022).jpg",
+   "at": "2026-12-14T13:35:50+00:00"
+  },
+  "c33d351e9961b30d3391": {
+   "ok": false,
+   "why": "A Shanghai Pudong electric city bus on a road; unrelated to cross-border financing policy.",
+   "file": "(CHN-Shanghai) Pudong Yanggao S9G-023 沪A53028D Lujiazui Financial District Line 3 2024-11-23.jpg",
+   "at": "2026-12-14T13:35:53+00:00"
+  },
+  "cfa54725dcc4f3b5ca3c": {
+   "ok": false,
+   "why": "Electric city bus on a Shanghai street; generic stand-in, unrelated to foreign borrowing rules.",
+   "file": "(CHN-Shanghai) Pudong Yanggao S9G-025 沪A38895D Lujiazui Financial District Line 3 2024-11-23.jpg",
+   "at": "2026-12-14T13:35:57+00:00"
+  },
+  "10f01073520e93d582d0": {
+   "ok": true,
+   "why": "The Berlaymont building, European Commission headquarters in Brussels, the institution's own building.",
+   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+   "at": "2026-12-14T13:36:49+00:00"
+  },
+  "b15ae0e90aa23389a0d2": {
+   "ok": true,
+   "why": "Interior of the Etihad Stadium, Manchester City's home ground, with blue seats and pitch.",
+   "file": "Etihad Stadium (16025238054).jpg",
+   "at": "2026-12-14T13:37:33+00:00"
   }
  },
  "days": {
@@ -3305,8 +3377,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 109,
-   "refused": 44,
+   "calls": 121,
+   "refused": 51,
    "error": 0
   }
  }

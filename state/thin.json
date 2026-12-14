@@ -1,8 +1,4 @@
 {
- "https://www.politico.com/news/2026/12/13/2028-democrats-digital-clip-social-media-01208173": {
-  "at": "2026-12-13T12:08:32+00:00",
-  "n": 1
- },
  "https://www.cbssports.com/nfl/news/mike-tomlins-coaching-future-possible-roadblock-could-prevent-teams-from-hiring/": {
   "at": "2026-12-13T15:23:51+00:00",
   "n": 1
@@ -197,6 +193,26 @@
  },
  "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-eyes-openai-ipo-after-us-listings-hit-258-billion-record": {
   "at": "2026-12-14T12:05:40+00:00",
+  "n": 1
+ },
+ "https://www.cnbc.com/2026/12/14/anthropic-stock-analyst-ratings-price-targets.html": {
+  "at": "2026-12-14T13:36:03+00:00",
+  "n": 2
+ },
+ "https://www.theglobeandmail.com/business/technology/article-ai-hacking-wave-nasa-department-of-energy-government-agencies/": {
+  "at": "2026-12-14T13:36:03+00:00",
+  "n": 2
+ },
+ "https://www.straitstimes.com/asia/se-asia/un-probe-detects-hate-speech-spike-since-myanmar-genocide-ruling": {
+  "at": "2026-12-14T13:36:03+00:00",
+  "n": 1
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-14/china-plans-to-ease-foreign-borrowing-rules-to-support-economy": {
+  "at": "2026-12-14T13:36:03+00:00",
+  "n": 1
+ },
+ "https://www.theglobeandmail.com/business/economy/article-statistics-canada-inflation-report-november/": {
+  "at": "2026-12-14T13:36:03+00:00",
   "n": 1
  }
 }
