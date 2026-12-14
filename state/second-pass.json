@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T22:15:04+00:00",
-   "checked": 7,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T22:16:55+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T22:49:12+00:00",
    "checked": 5,
    "held": 3,
@@ -1199,18 +1187,21 @@
    "checked": 8,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T18:30:15+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T18:30:56+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261212/p2#a261212p2",
-   "headline": "SoftBank sold SkyVault over possible Megaspeed ties, sources tell WSJ",
-   "claim": "C",
-   "text": "SoftBank sold SkyVault over possible Megaspeed ties",
-   "why": "drops 'sources tell WSJ' attribution hedge",
-   "verdict": "cover dropped",
-   "at": "2026-12-12T06:12:21+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/",
    "headline": "Fed Governor Waller says he read and deleted Trump's email urging lower rates",
@@ -3779,6 +3770,14 @@
    "text": "EU Commission publishes blueprint to counter foreign information manipulation",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T17:55:45+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261214/p37#a261214p37",
+   "headline": "Trump Media shareholders approve merger with fusion firm TAE Technologies",
+   "claim": "H",
+   "text": "Trump Media shareholders approve merger with fusion firm TAE Technologies",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T18:30:15+00:00"
   }
  ]
 }

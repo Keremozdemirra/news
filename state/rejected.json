@@ -120,7 +120,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2821": {
-  "at": "2026-12-14T11:32:38+00:00",
+  "at": "2026-12-14T18:30:29+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -178,5 +178,15 @@
   "at": "2026-12-14T17:22:33+00:00",
   "n": 2,
   "why": "repeats recent headline R15"
+ },
+ "https://www.theglobeandmail.com/world/article-white-house-says-no-active-criminal-investigation-fed-lisa-cook/": {
+  "at": "2026-12-14T18:30:29+00:00",
+  "n": 1,
+  "why": "repeats recent headline R18"
+ },
+ "https://www.lemonde.fr/en/france/article/2026/12/14/lupin-actor-omar-sy-fined-for-insulting-train-employee-over-refusing-to-muzzle-his-dog_6803623_7.html": {
+  "at": "2026-12-14T18:30:29+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

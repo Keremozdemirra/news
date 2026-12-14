@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-14-1831-1",
+ "batch": "2026-12-14-1831",
+ "n": 1,
+ "created": "2026-12-14T18:31:26+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "RheinEnergieStadion (Müngersdorfer Stadion) nordwestlicher Eckpfeiler HDR.jpg",
+   "credit": "Photo: Stodtmeister, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Stodtmeister",
+    "licence": "CC BY 3.0",
+    "file": "RheinEnergieStadion (Müngersdorfer Stadion) nordwestlicher Eckpfeiler HDR.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:RheinEnergieStadion_%28M%C3%BCngersdorfer_Stadion%29_nordwestlicher_Eckpfeiler_HDR.jpg",
+    "title": "RheinEnergieStadion (Müngersdorfer Stadion) nordwestlicher Eckpfeiler HDR",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Köln beat RB Leipzig 4-1 in the Bundesliga\n\nFC Köln, Mikey Moore · Sport\n\nSpurs loanee Mikey Moore and Saïd El Mala inspired Köln's 4-1 win over RB Leipzig on Saturday. The Guardian wrote that Köln's team has rarely matched the enthusiasm of its supporters in recent years.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-14-1831-1\n\n#fckoln #mikeymoore #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/14/mikey-moore-koln-rb-leipzig-bundesliga"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/dec/14/mikey-moore-koln-rb-leipzig-bundesliga"
+ ],
+ "headlines": [
+  "Köln beat RB Leipzig 4-1 in the Bundesliga"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "RheinEnergieStadion (Müngersdorfer Stadion) nordwestlicher Eckpfeiler HDR.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "RheinEnergieStadion (Müngersdorfer Stadion) nordwestlicher Eckpfeiler HDR.jpg",
+ "score": 7.804,
+ "figure": "4-1",
+ "company": "FC Köln",
+ "ticker": null,
+ "person": "Mikey Moore",
+ "person_role": "English footballer, Tottenham winger on loan at Köln",
+ "image_query": "RheinEnergieStadion",
+ "orgs": [],
+ "venue": "RheinEnergieStadion",
+ "logo_names": [],
+ "dek": "Spurs loanee Mikey Moore and Saïd El Mala inspired Köln's 4-1 win over RB Leipzig on Saturday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Moore had an inconsistent season before the match. The Guardian wrote that Köln's team has rarely matched the enthusiasm of its supporters in recent years.",
+ "supported": "0d420032ade3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-14T13:42:18+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/14/mikey-moore-koln-rb-leipzig-bundesliga"
+ ],
+ "credit": "Photo: Stodtmeister, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "RheinEnergieStadion (Müngersdorfer Stadion) nordwestlicher Eckpfeiler HDR.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Stodtmeister",
+  "licence": "CC BY 3.0",
+  "file": "RheinEnergieStadion (Müngersdorfer Stadion) nordwestlicher Eckpfeiler HDR.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:RheinEnergieStadion_%28M%C3%BCngersdorfer_Stadion%29_nordwestlicher_Eckpfeiler_HDR.jpg",
+  "title": "RheinEnergieStadion (Müngersdorfer Stadion) nordwestlicher Eckpfeiler HDR",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T18:31:26+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

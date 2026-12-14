@@ -3605,6 +3605,24 @@
    "why": "Wall Street with the NYSE building and flag, the place named in the headline and relevant to IPO listings.",
    "file": "Wall Street (55314253740).jpg",
    "at": "2026-12-14T17:57:03+00:00"
+  },
+  "e1f0b513455e89366e59": {
+   "ok": true,
+   "why": "The Moscow Kremlin's cathedral and palace, the institution named in the story, under a stormy sky.",
+   "file": "Moscow Kremlin (5193576413).jpg",
+   "at": "2026-12-14T18:30:27+00:00"
+  },
+  "c1360d5f5e2228919f41": {
+   "ok": true,
+   "why": "Exterior of RheinEnergieStadion, Köln's home ground, named in the story, shown at dusk.",
+   "file": "RheinEnergieStadion (Müngersdorfer Stadion) nordwestlicher Eckpfeiler HDR.jpg",
+   "at": "2026-12-14T18:31:03+00:00"
+  },
+  "f4da9b9458aff7b818b7": {
+   "ok": true,
+   "why": "Portrait of a woman in a yellow top, a headset mic, at a conference; file title names Claressa Shields.",
+   "file": "Claressa GWOAT Shields.jpg",
+   "at": "2026-12-14T18:31:09+00:00"
   }
  },
  "days": {
@@ -3629,7 +3647,7 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 163,
+   "calls": 166,
    "refused": 66,
    "error": 0
   }
