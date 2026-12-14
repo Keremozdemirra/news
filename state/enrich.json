@@ -23,8 +23,7 @@
     "https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html",
     "https://www.livemint.com/companies/news/astrazeneca-nears-10-bn-rare-disease-biotecrhythm-deal-heres-what-report-says-about-takeover-offer-payment-term-11797157131296.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-13T13:56:17+00:00",
@@ -364,6 +363,16 @@
      "period": "2026-10-31"
     }
    ]
+  },
+  {
+   "at": "2026-12-14T12:02:00+00:00",
+   "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+    "https://www.ft.com/content/ae7c9005-435a-445a-8f85-6f9682b3294c?syn-25a6b1a6=1"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

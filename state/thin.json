@@ -1,8 +1,4 @@
 {
- "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech": {
-  "at": "2026-12-13T11:34:10+00:00",
-  "n": 1
- },
  "https://www.politico.com/news/2026/12/13/2028-democrats-digital-clip-social-media-01208173": {
   "at": "2026-12-13T12:08:32+00:00",
   "n": 1
@@ -189,6 +185,18 @@
  },
  "https://www.channelnewsasia.com/business/exclusive-india-warns-walmart-unit-myntra-tiger-global-penalties-in-e-commerce-probe-6714976": {
   "at": "2026-12-14T11:32:38+00:00",
+  "n": 1
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2826": {
+  "at": "2026-12-14T12:05:40+00:00",
+  "n": 1
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-14/goldman-s-bell-says-falling-inflation-key-for-european-stocks": {
+  "at": "2026-12-14T12:05:40+00:00",
+  "n": 1
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-eyes-openai-ipo-after-us-listings-hit-258-billion-record": {
+  "at": "2026-12-14T12:05:40+00:00",
   "n": 1
  }
 }
