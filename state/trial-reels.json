@@ -354,7 +354,7 @@
    "permalink": "https://www.instagram.com/reel/DgxsBBiBr7y/",
    "published": "2026-12-10T17:26:25+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-13T17:50:12+00:00"
+   "metrics_at": "2026-12-14T12:45:09+00:00"
   },
   {
    "id": "2026-12-11-0611-trial-2026-12-10-1849-1",
@@ -656,7 +656,7 @@
    "permalink": "https://www.instagram.com/reel/Dg1_TEAv7qN/",
    "published": "2026-12-12T09:31:59+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-13T17:50:12+00:00"
+   "metrics_at": "2026-12-14T12:45:09+00:00"
   },
   {
    "id": "2026-12-12-1251-trial-2026-12-11-2031-2",
@@ -907,7 +907,7 @@
    "permalink": "https://www.instagram.com/reel/Dg4gHKnh4ND/",
    "published": "2026-12-13T08:57:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-13T17:50:12+00:00"
+   "metrics_at": "2026-12-14T12:45:09+00:00"
   },
   {
    "id": "2026-12-13-1453-trial-2026-12-13-1447-1",
@@ -1331,7 +1331,84 @@
    "mode": "normal",
    "media_id": "18658371805023568",
    "permalink": "https://www.instagram.com/reel/Dg6zTm_i0Yx/",
-   "published": "2026-12-14T06:23:20+00:00"
+   "published": "2026-12-14T06:23:20+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-14T12:45:09+00:00"
+  },
+  {
+   "id": "2026-12-14-1237-trial-2026-12-14-0716-1",
+   "post": "2026-12-14-0716-1",
+   "built": "2026-12-14T12:37:31+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 2.67,
+    "parts": {
+     "importance": 1.77,
+     "quotes": 1.0,
+     "audience": 2.4,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "China lifts trade restrictions on Sindlhauser Materials, an ASML supplier\n\nSindlhauser Materials · Economy\n\nSindlhauser, based in Germany, was added to China's export control list in July, which restricted its access to rare earths. China lifted the restrictions on Sindlhauser Materials GmbH, a small company in the supply chain of ASML Holding NV.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-14-0716-1\nPhoto: A ansems, Public domain, via Wikimedia Commons. Archive photo from before this event. Voice: AI.\n\nSend this on if you supply ASML or depend on rare earths.\n\n#asml #trade #economy\n\nWritten by AI from named newsrooms.",
+   "seconds": 20.24,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 20.24,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.55,
+      0
+     ],
+     [
+      2.55,
+      5.34,
+      4
+     ],
+     [
+      5.34,
+      9.85,
+      0
+     ],
+     [
+      9.85,
+      14.54,
+      5
+     ],
+     [
+      14.54,
+      17.74,
+      0
+     ],
+     [
+      17.74,
+      20.24,
+      6
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:China has lifted its trade restrictions on Sindlhauser Materials, a German company",
+     "photo:pic0.jpg",
+     "card:China had added it to its export control list in July",
+     "photo:pic0.jpg",
+     "card:Bloomberg reported the story"
+    ],
+    "silent_build": false
+   },
+   "attempted": "2026-12-14T12:45:09+00:00",
+   "mode": "normal",
+   "media_id": "18129749794925154",
+   "permalink": "https://www.instagram.com/reel/Dg7e_weIobc/",
+   "published": "2026-12-14T12:45:09+00:00"
   }
  ],
  "set_aside": {

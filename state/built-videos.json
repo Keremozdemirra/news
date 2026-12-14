@@ -1,163 +1,4 @@
 {
- "2026-12-10-1849-1": {
-  "file": "2026-12-11-0611-trial-2026-12-10-1849-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-11T06:26:02+00:00",
-  "design": "d-b04cfd5c11",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 17.6,
-   "narrated": false,
-   "voice_plan": {
-    "score": 5.14,
-    "parts": {
-     "importance": 2.59,
-     "complexity": 0.55,
-     "audience": 2.0
-    },
-    "threshold": 5.5,
-    "left": 2,
-    "late": false,
-    "rank": 17,
-    "voiced": false,
-    "why": "score 5.14 is under the threshold 5.5"
-   },
-   "credits": [
-    "Photo: Fvanhoof, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons"
-   ],
-   "credit": "Photo: Fvanhoof, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
-   "beats": [
-    [
-     0.0,
-     3.0,
-     0
-    ],
-    [
-     3.0,
-     6.25,
-     1
-    ],
-    [
-     6.25,
-     10.0,
-     2
-    ],
-    [
-     10.0,
-     15.0,
-     3
-    ],
-    [
-     15.0,
-     17.6,
-     11
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
-    "photo:pic2.jpg",
-    "photo:pic3.jpg",
-    "card:end"
-   ],
-   "silent_build": true
-  }
- },
- "2026-12-10-2304-1": {
-  "file": "2026-12-11-0918-short-2026-12-10-2304-1/short.mp4",
-  "lane": "short",
-  "at": "2026-12-11T09:18:50+00:00",
-  "design": "d-b04cfd5c11",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 23.01,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 8.4,
-    "parts": {
-     "importance": 3.0,
-     "people": 1.0,
-     "quotes": 1.0,
-     "complexity": 1.0,
-     "audience": 2.4
-    },
-    "threshold": 5.5,
-    "left": 2,
-    "late": false,
-    "rank": 0,
-    "voiced": true,
-    "why": "top of the day's candidates"
-   },
-   "credits": [
-    "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Map: Natural Earth, public domain",
-    "Photo: Gary Lee Todd, Ph.D., CC0, via Wikimedia Commons",
-    "Photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense, CC BY 2.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited | Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain | Photo: Gary Lee Todd, Ph.D., CC0, via Wikimedia Commons | Photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons. Edited | Photo: U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense, CC BY 2.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     4.69,
-     0
-    ],
-    [
-     4.69,
-     7.38,
-     4
-    ],
-    [
-     7.38,
-     10.76,
-     6
-    ],
-    [
-     10.76,
-     12.87,
-     1
-    ],
-    [
-     12.87,
-     14.93,
-     3
-    ],
-    [
-     14.93,
-     17.12,
-     7
-    ],
-    [
-     17.12,
-     19.31,
-     2
-    ],
-    [
-     19.31,
-     23.01,
-     5
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic4.jpg",
-    "card:(31.0, 35.0, 'Israel')",
-    "photo:pic2.jpg",
-    "photo:pic3.jpg",
-    "card:“national rupture and division.”",
-    "photo:pic1.jpg",
-    "photo:pic5.jpg"
-   ],
-   "silent_build": false
-  }
- },
  "2026-12-11-0306-1": {
   "file": "2026-12-11-1307-short-2026-12-11-0306-1/short.mp4",
   "lane": "short",
@@ -1356,6 +1197,79 @@
     "photo:pic5.jpg",
     "photo:pic6.jpg",
     "photo:pic7.jpg"
+   ],
+   "silent_build": false
+  }
+ },
+ "2026-12-14-0716-1": {
+  "file": "2026-12-14-1237-trial-2026-12-14-0716-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-14T12:44:58+00:00",
+  "design": "d-cb0f4ec037",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 20.24,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 2.67,
+    "parts": {
+     "importance": 1.77,
+     "quotes": 1.0,
+     "audience": 2.4,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: A ansems, Public domain, via Wikimedia Commons"
+   ],
+   "credit": "Photo: A ansems, Public domain, via Wikimedia Commons",
+   "beats": [
+    [
+     0.0,
+     2.55,
+     0
+    ],
+    [
+     2.55,
+     5.34,
+     4
+    ],
+    [
+     5.34,
+     9.85,
+     0
+    ],
+    [
+     9.85,
+     14.54,
+     5
+    ],
+    [
+     14.54,
+     17.74,
+     0
+    ],
+    [
+     17.74,
+     20.24,
+     6
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:China has lifted its trade restrictions on Sindlhauser Materials, a German company",
+    "photo:pic0.jpg",
+    "card:China had added it to its export control list in July",
+    "photo:pic0.jpg",
+    "card:Bloomberg reported the story"
    ],
    "silent_build": false
   }

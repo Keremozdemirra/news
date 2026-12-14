@@ -149,7 +149,13 @@
    "id": "18123609754750683",
    "url": "https://www.threads.com/@boardread/post/Dg7XHesGzy4",
    "at": "2026-12-14T12:12:53+00:00",
-   "found_live": true
+   "found_live": true,
+   "reply_tries": 1,
+   "reply_at": "2026-12-14T12:31:26+00:00",
+   "reply": {
+    "id": "18435116695145628",
+    "found": true
+   }
   }
  }
 }
