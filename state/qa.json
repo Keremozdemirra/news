@@ -67,14 +67,14 @@
    "dry": 0
   },
   "2026-12-14": {
-   "calls": 15,
+   "calls": 16,
    "pass": 10,
-   "fail": 5,
+   "fail": 6,
    "error": 0,
    "cached": 4,
    "deterministic": 0,
-   "cost_usd": 0.3852,
-   "seconds": 90.0,
+   "cost_usd": 0.4093,
+   "seconds": 97.1,
    "dry": 0
   }
  },
@@ -1316,6 +1316,23 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.028,
    "seconds": 6.4
+  },
+  "00245d5cec7fe295978de796": {
+   "key": "00245d5cec7fe295978de796",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "card",
+     "detail": "The Commons title names a 'Unocol' platform (P9 Horizon), a different operator from BP, so the photo is tied to another entity than the story's, and the caption carries no archive-photo line."
+    }
+   ],
+   "at": "2026-12-14T19:25:32+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0241,
+   "seconds": 7.1
   }
  }
 }

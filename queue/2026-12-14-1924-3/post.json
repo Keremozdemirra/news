@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-14-1924-3",
+ "batch": "2026-12-14-1924",
+ "n": 3,
+ "created": "2026-12-14T19:24:49+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Original iPhone - iPhone 3G - iPhone 4 - Flickr - Yutaka Tsutano.jpg",
+   "credit": "Photo: Yutaka Tsutano from Lincoln, United States, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Yutaka Tsutano from Lincoln, United States",
+    "licence": "CC BY 2.0",
+    "file": "Original iPhone - iPhone 3G - iPhone 4 - Flickr - Yutaka Tsutano.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Original_iPhone_-_iPhone_3G_-_iPhone_4_-_Flickr_-_Yutaka_Tsutano.jpg",
+    "title": "Original iPhone - iPhone 3G - iPhone 4 - Flickr - Yutaka Tsutano",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Apple releases iOS 27.3 with a redesigned Health app\n\nApple · Tech\n\nThe update adds AI-powered insights to Health and expands Siri AI capabilities. The update adds face unlock for iPhone Duo and Adaptive Dark Mode for Safari, plus smaller changes.\n\nReported by Engadget; 9to5Mac; ZDNet.\nFull article and sources: boardread.news/s/2026-12-14-1924-3\n\nSend this on if you use an iPhone.\n\n#apple #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/"
+ ],
+ "links": [
+  "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
+  "https://www.techmeme.com/261214/p39#a261214p39",
+  "https://www.zdnet.com/tech/apple-revamped-health-app-whats-new/"
+ ],
+ "headlines": [
+  "Apple releases iOS 27.3 with a redesigned Health app"
+ ],
+ "share_for": "if you use an iPhone",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "Original iPhone - iPhone 3G - iPhone 4 - Flickr - Yutaka Tsutano.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Original iPhone - iPhone 3G - iPhone 4 - Flickr - Yutaka Tsutano.jpg",
+ "score": 8.949,
+ "figure": "",
+ "company": "Apple",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "iPhone",
+ "orgs": [
+  "Apple"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The update adds AI-powered insights to Health and expands Siri AI capabilities.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Apple aims to help users make more sense of their health data. The update adds face unlock for iPhone Duo and Adaptive Dark Mode for Safari, plus smaller changes. Health was a rather bare-bones app until now and has more actionable insights, ZDNet reported.",
+ "supported": "775256c91ba8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "9to5Mac",
+  "ZDNet"
+ ],
+ "coverage": [
+  [
+   "9to5Mac",
+   "2026-12-14T18:30:01+00:00"
+  ],
+  [
+   "ZDNet",
+   "2026-12-14T18:40:41+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-14T19:00:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
+  "https://www.zdnet.com/tech/apple-revamped-health-app-whats-new/"
+ ],
+ "credit": "Photo: Yutaka Tsutano from Lincoln, United States, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Original iPhone - iPhone 3G - iPhone 4 - Flickr - Yutaka Tsutano.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Yutaka Tsutano from Lincoln, United States",
+  "licence": "CC BY 2.0",
+  "file": "Original iPhone - iPhone 3G - iPhone 4 - Flickr - Yutaka Tsutano.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Original_iPhone_-_iPhone_3G_-_iPhone_4_-_Flickr_-_Yutaka_Tsutano.jpg",
+  "title": "Original iPhone - iPhone 3G - iPhone 4 - Flickr - Yutaka Tsutano",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "stock phrase 'unlock'",
+  "stock phrase 'unlock'"
+ ]
+}

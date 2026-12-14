@@ -188,5 +188,25 @@
   "at": "2026-12-14T18:30:29+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins": {
+  "at": "2026-12-14T19:23:49+00:00",
+  "n": 2,
+  "why": "repeats recent headline R23"
+ },
+ "https://www.cnbc.com/2026/12/14/mark-mahaney-2027-internet-stock-picks.html": {
+  "at": "2026-12-14T19:23:49+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2830": {
+  "at": "2026-12-14T19:23:49+00:00",
+  "n": 1,
+  "why": "repeats recent headline R23"
+ },
+ "https://www.lemonde.fr/en/religions/article/2026/12/14/us-supreme-court-refuses-to-hear-challenge-to-ten-commandments-display-in-public-schools_6803690_63.html": {
+  "at": "2026-12-14T19:23:49+00:00",
+  "n": 1,
+  "why": "repeats recent headline R10"
  }
 }

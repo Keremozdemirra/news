@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-14-1924-4",
+ "batch": "2026-12-14-1924",
+ "n": 4,
+ "created": "2026-12-14T19:24:55+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Capital Group says AI regulation will shape the buildout without halting it\n\nCapital Group · AI\n\nInvestment director Jayme Colosimo told Bloomberg Tech that Capital Group stays optimistic on AI-driven productivity and growth in 2027. A more complex rule environment could favor established technology companies.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-14-1924-4\n\nSend this on if you invest in AI or big tech.\n\n#capital #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-14/capital-group-regulation-to-reshape-ai-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-14/capital-group-regulation-to-reshape-ai-video"
+ ],
+ "headlines": [
+  "Capital Group says AI regulation will shape the buildout without halting it"
+ ],
+ "cover": "Capital Group says regulation won't halt AI buildout",
+ "share_for": "if you invest in AI or big tech",
+ "categories": [
+  "policy"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.421,
+ "figure": "",
+ "company": "Capital Group",
+ "ticker": null,
+ "person": "",
+ "person_role": "American investment director, Capital Group",
+ "image_query": "",
+ "orgs": [
+  "Capital Group"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Investment director Jayme Colosimo told Bloomberg Tech that Capital Group stays optimistic on AI-driven productivity and growth in 2027.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Colosimo said regulatory scrutiny will affect the place, pace and price of the buildout. A more complex rule environment could favor established technology companies.",
+ "supported": "7a0163b784dc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-14T18:49:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-14/capital-group-regulation-to-reshape-ai-video"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-14T19:24:55+00:00",
+ "story": ""
+}

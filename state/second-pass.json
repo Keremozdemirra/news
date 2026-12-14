@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T22:49:12+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T22:50:40+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T23:28:28+00:00",
    "checked": 5,
    "held": 2,
@@ -1199,27 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T19:22:07+00:00",
+   "checked": 6,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T19:25:32+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/article-us-fed-waller-trump-interest-rate-email/",
-   "headline": "Fed Governor Waller says he read and deleted Trump's email urging lower rates",
-   "claim": "S3",
-   "text": "Waller spoke with Bloomberg's Peggy Collins at the event.",
-   "why": "Source says he spoke to Collins; doesn't place it at event",
-   "verdict": "line dropped",
-   "at": "2026-12-12T06:12:21+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/people-queue-at-japanese-zoo-to-pay-respects-to-baby-monkey-punch",
-   "headline": "Punch, the viral baby macaque, dies at a Japanese zoo aged one",
-   "claim": "H",
-   "text": "Punch died after a Dec 9 diagnosis of balantidiasis, an intestinal infection, and people queued at the zoo to pay their respects.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T06:12:21+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261212/p2#a261212p2",
    "headline": "SoftBank sold SkyVault over possible Megaspeed ties, sources tell WSJ",
@@ -3778,6 +3760,24 @@
    "text": "Trump Media shareholders approve merger with fusion firm TAE Technologies",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T18:30:15+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-media-shareholders-approve-merger-with-nuclear-fusion-firm",
+   "headline": "Trump Media shareholders approve merger with fusion firm TAE Technologies",
+   "claim": "H",
+   "text": "The deal with the privately held company is expected to formally close by the end of the week, as Trump Media faces financial strain.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T19:22:07+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+   "headline": "Disney+ to add TikTok videos from fans and creators",
+   "claim": "H",
+   "text": "The partnership starts with fan videos about Avengers: Doomsday, and select creators will be invited to Disney's Creator Ambassador Program.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-14T19:22:07+00:00"
   }
  ]
 }

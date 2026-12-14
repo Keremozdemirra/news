@@ -3623,6 +3623,36 @@
    "why": "Portrait of a woman in a yellow top, a headset mic, at a conference; file title names Claressa Shields.",
    "file": "Claressa GWOAT Shields.jpg",
    "at": "2026-12-14T18:31:09+00:00"
+  },
+  "b7655b961a45a0ff4b6c": {
+   "ok": true,
+   "why": "North Sea offshore oil and gas production platform, the kind of asset the sale covers",
+   "file": "Unocol Oil Production Platform P9 Horizon North Sea.jpg",
+   "at": "2026-12-14T19:22:44+00:00"
+  },
+  "4997eb45590ba6104bc9": {
+   "ok": false,
+   "why": "Covered wooden walkway beside glass wall and grasses; generic, no clear Apple or Health link.",
+   "file": "Apple Park Wellness Center.jpg",
+   "at": "2026-12-14T19:23:02+00:00"
+  },
+  "7b0df04010bc8eed3888": {
+   "ok": true,
+   "why": "Three Apple iPhone models shown from the back, the company's own product.",
+   "file": "Original iPhone - iPhone 3G - iPhone 4 - Flickr - Yutaka Tsutano.jpg",
+   "at": "2026-12-14T19:23:10+00:00"
+  },
+  "28609d864100672b08ac": {
+   "ok": true,
+   "why": "Portrait of the story's named subject per file title, a man in suit before a flag.",
+   "file": "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "at": "2026-12-14T19:23:20+00:00"
+  },
+  "0e49b00ce1311c152e1b": {
+   "ok": true,
+   "why": "TikTok headquarters building with visible TikTok signage, matching the story's named partner company.",
+   "file": "TikTok Headquarters.jpg",
+   "at": "2026-12-14T19:23:48+00:00"
   }
  },
  "days": {
@@ -3647,8 +3677,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 166,
-   "refused": 66,
+   "calls": 171,
+   "refused": 67,
    "error": 0
   }
  }
