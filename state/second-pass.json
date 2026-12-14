@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T07:53:50+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T08:29:34+00:00",
-   "checked": 5,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T08:30:29+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T01:02:43+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T01:03:38+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/sify-infinit-said-to-be-in-talks-with-advent-for-pre-ipo-deal",
-   "headline": "Sify Infinit Spaces in advanced talks with Advent, people say",
-   "claim": "H",
-   "text": "Sify Infinit Spaces in advanced talks with Advent, people say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T08:29:34+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
    "headline": "Paul George says an NBA Cup win for Brad Stevens would be special",
@@ -3772,6 +3764,15 @@
    "text": "Bank of Japan posts December Tankan summary and outline",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T00:27:42+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818",
+   "headline": "Von der Leyen and Costa meet Xi Jinping on the sidelines of the G20 in Miami",
+   "claim": "C",
+   "text": "Von der Leyen and Costa meet Xi in Miami",
+   "why": "drops 'on the sidelines of the G20' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T01:02:43+00:00"
   }
  ]
 }

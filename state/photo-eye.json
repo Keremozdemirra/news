@@ -2651,6 +2651,18 @@
    "why": "Woman in red dress being interviewed at Academy of Country Music Awards; file title identifies Lindsey Vonn.",
    "file": "Lindsey Vonn April 2010 7.jpg",
    "at": "2026-12-14T00:29:52+00:00"
+  },
+  "48c4042900cb0aeecb1a": {
+   "ok": true,
+   "why": "Official portrait of Ursula von der Leyen, named in the story, smiling before an EU flag.",
+   "file": "Official Portrait of Ursula von der Leyen (cropped) (2).jpg",
+   "at": "2026-12-14T01:02:50+00:00"
+  },
+  "1c4f4137e44cb439dde8": {
+   "ok": true,
+   "why": "Exterior of a Bank of Japan branch building, the institution's own premises.",
+   "file": "Bank of Japan Shimonoseki branch 230730.jpg",
+   "at": "2026-12-14T01:03:04+00:00"
   }
  },
  "days": {
@@ -2675,7 +2687,7 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 4,
+   "calls": 6,
    "refused": 2,
    "error": 0
   }

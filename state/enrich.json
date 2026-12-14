@@ -255,6 +255,24 @@
      "kind": "release"
     }
    ]
+  },
+  {
+   "at": "2026-12-14T01:01:27+00:00",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818",
+   "urls": [
+    "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "JOINT filed an 8-K on Dec 10, 2026 under item 8.01: other events.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1612630/000161263026000083/0001612630-26-000083-index.htm",
+     "evidence": "SEC EDGAR submissions CIK0001612630: form 8-K filed 2026-12-10 items 8.01",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/submissions/CIK0001612630.json"
+    }
+   ]
   }
  ]
 }
