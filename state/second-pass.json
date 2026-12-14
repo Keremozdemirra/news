@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-11T11:36:11+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-11T12:05:58+00:00",
-   "checked": 9,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-11T12:07:29+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,78 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T04:33:23+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-14T04:34:48+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-   "headline": "IEA cuts 2027 oil supply forecast by 1.3 million a day",
-   "claim": "W",
-   "text": "Oil buyers face supply that depends on Gulf shipping flows.",
-   "why": "Sources say surplus hinges on Gulf flows; 'shipping' is added.",
-   "verdict": "line dropped",
-   "at": "2026-12-11T10:55:57+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810",
-   "headline": "EU green bonds help avoid 21.8 million tonnes of CO2 yearly",
-   "claim": "C",
-   "text": "EU green bonds help avoid 21.8 million tonnes CO2",
-   "why": "Drops 'yearly' qualifier from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T10:55:57+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/how-drone-strikes-on-russian-ships-changed-naval-warfare-video",
-   "headline": "UFORCE CEO calls Ukraine's sea drone strike off Libya a moment",
-   "claim": "C",
-   "text": "UFORCE CEO calls Ukraine's sea strike a massive moment",
-   "why": "Adds 'massive', which the headline lacks.",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T10:55:57+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/russian-tourist-visa-ban-is-floated-by-eu-s-new-sanctions-chief",
-   "headline": "EU's incoming sanctions envoy calls for tourist visa ban on all Russians",
-   "claim": "C",
-   "text": "EU sanctions envoy urges tourist visa ban on Russians",
-   "why": "Drops 'all' and 'incoming' qualifiers from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T10:55:57+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/india-election-chief-vows-fair-polls-after-voter-roll-uproar",
-   "headline": "India's election chief pledges fair, violence-free Manipur polls",
-   "claim": "C",
-   "text": "India's election chief pledges fair Manipur polls",
-   "why": "Drops 'violence-free' qualifier from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-11T10:55:57+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-   "headline": "IEA cuts 2027 oil supply forecast by 1.3 million a day",
-   "claim": "H",
-   "text": "IEA cuts 2027 oil supply forecast by 1.3 million a day",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T10:55:57+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/politics/article/2026/12/11/2027-french-presidential-election-lisnard-casts-himself-as-common-sense-candidate-floats-hard-right-measures-on-citizenship_6801115_5.html",
-   "headline": "Lisnard says he is the best antidote to extremes in French race",
-   "claim": "H",
-   "text": "Lisnard says he is the best antidote to extremes in French race",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T10:55:57+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810",
-   "headline": "EU green bonds help avoid 21.8 million tonnes of CO2 yearly",
-   "claim": "H",
-   "text": "EU green bonds help avoid 21.8 million tonnes of CO2 yearly",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-11T10:55:57+00:00"
-  },
   {
    "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
    "headline": "Federal ban on hemp-derived THC products takes effect",
@@ -3774,6 +3705,74 @@
    "text": "Italy beat Spain 3-1 in the Under-17 World Cup final",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-14T03:59:21+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+   "headline": "Woolworths puts cyber-attack hit at $180m in under a week",
+   "claim": "C",
+   "text": "Woolworths puts cyber-attack hit at $180m",
+   "why": "drops 'in under a week' qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T04:33:23+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+   "headline": "Oil prices rise from four-month lows",
+   "claim": "C",
+   "text": "Oil rises from four-month lows on Houthi attack fears",
+   "why": "adds cause (Houthi attack fears) not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T04:33:23+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/onemillisecond-test-us-congress-considering-law-resisted-by-jensen-huang-to-track-location-of-nvidias-ai-chips-11797217894427.html",
+   "headline": "Congress weighs Chip Security Act to track exported AI chips",
+   "claim": "C",
+   "text": "Congress weighs Chip Security Act to track AI chips",
+   "why": "drops 'exported', broadening scope beyond the sources",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T04:33:23+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/carlsberg-india-sets-ipo-price-range-to-raise-up-to-397-million",
+   "headline": "Carlsberg India sets IPO price range at 404 to 425 rupees a share",
+   "claim": "C",
+   "text": "Carlsberg India sets IPO range at 404 to 425 rupees",
+   "why": "drops 'a share', leaving the per-share unit unclear",
+   "verdict": "cover dropped",
+   "at": "2026-12-14T04:33:23+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+   "headline": "Oil prices rise from four-month lows",
+   "claim": "H",
+   "text": "Oil prices rise from four-month lows",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T04:33:23+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/onemillisecond-test-us-congress-considering-law-resisted-by-jensen-huang-to-track-location-of-nvidias-ai-chips-11797217894427.html",
+   "headline": "Congress weighs Chip Security Act to track exported AI chips",
+   "claim": "H",
+   "text": "Congress weighs Chip Security Act to track exported AI chips",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T04:33:23+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/carlsberg-india-sets-ipo-price-range-to-raise-up-to-397-million",
+   "headline": "Carlsberg India sets IPO price range at 404 to 425 rupees a share",
+   "claim": "H",
+   "text": "Carlsberg India sets IPO price range at 404 to 425 rupees a share",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T04:33:23+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261213/p26#a261213p26",
+   "headline": "Anthropic CEO Dario Amodei says no model is too dangerous to release",
+   "claim": "H",
+   "text": "Anthropic CEO Dario Amodei says no model is too dangerous to release",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-14T04:33:23+00:00"
   }
  ]
 }

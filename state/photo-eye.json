@@ -2741,6 +2741,30 @@
    "why": "IndiGo A320 economy cabin with passengers; seat-back shows IndiGo branding and website, matching the airline.",
    "file": "IndiGo A320 Interior.jpg",
    "at": "2026-12-14T03:58:12+00:00"
+  },
+  "f4a639377a3ef230441f": {
+   "ok": false,
+   "why": "Friendly Express supermarket building in Trinidad, not Woolworths or Australia; wrong company and country.",
+   "file": "Friendly Express Supermarket El Socorro Main Road San Juan, Trinidad.jpg",
+   "at": "2026-12-14T04:33:40+00:00"
+  },
+  "c45a6d23786c534382b0": {
+   "ok": false,
+   "why": "Weathered facade of a derelict building in Alexandria; not canal traffic or shipping, reader wouldn't see relevance.",
+   "file": "Suez Canal Bank Building in Alexandria 05.jpg",
+   "at": "2026-12-14T04:33:58+00:00"
+  },
+  "def2777eab7babc52091": {
+   "ok": false,
+   "why": "Container port with cranes and ship; file title says Vancouver, not the Suez Canal.",
+   "file": "Vancouver Container Port (11436902093).jpg",
+   "at": "2026-12-14T04:34:05+00:00"
+  },
+  "909933b0d0341f46b767": {
+   "ok": true,
+   "why": "Evergreen container ship on calm water in the Suez Canal, matching the story's subject",
+   "file": "Evergreen container ship in Suez Canal (4171874814).jpg",
+   "at": "2026-12-14T04:34:08+00:00"
   }
  },
  "days": {
@@ -2765,8 +2789,8 @@
    "error": 0
   },
   "2026-12-14": {
-   "calls": 19,
-   "refused": 7,
+   "calls": 23,
+   "refused": 10,
    "error": 0
   }
  }

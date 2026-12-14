@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-14-0434-1",
+ "batch": "2026-12-14-0434",
+ "n": 1,
+ "created": "2026-12-14T04:34:22+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Evergreen container ship in Suez Canal (4171874814).jpg",
+   "credit": "Photo: Aah-Yeah, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Aah-Yeah",
+    "licence": "CC BY 2.0",
+    "file": "Evergreen container ship in Suez Canal (4171874814).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Evergreen_container_ship_in_Suez_Canal_%284171874814%29.jpg",
+    "title": "Evergreen container ship in Suez Canal (4171874814)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Suez Canal container traffic nears levels from before Houthi attacks\n\nSuez Canal · Economy\n\nContainer shipping through the canal is almost back to its level before the Houthi attacks of late 2023, as global trade sets records. Global merchandise trade started 2026 with a weak outlook and is ending the year at record levels.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-14-0434-1\n\nSend this on if you ship goods or manage freight.\n\n#suezcanal #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/14/markets/global-trade-ai-suez-transits/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-13/global-trade-chases-ai-demand-with-suez-transits-nearing-normal",
+  "https://www.japantimes.co.jp/business/2026/12/14/markets/global-trade-ai-suez-transits/"
+ ],
+ "headlines": [
+  "Suez Canal container traffic nears levels from before Houthi attacks"
+ ],
+ "cover": "Suez Canal container traffic nears pre-attack levels",
+ "share_for": "if you ship goods or manage freight",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "Evergreen container ship in Suez Canal (4171874814).jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Evergreen container ship in Suez Canal (4171874814).jpg",
+ "score": 8.098,
+ "figure": "",
+ "company": "Suez Canal",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Suez Canal container ship",
+ "orgs": [
+  "Suez Canal"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Container shipping through the canal is almost back to its level before the Houthi attacks of late 2023, as global trade sets records.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Global merchandise trade started 2026 with a weak outlook and is ending the year at record levels. Freight networks, which typically slow during the holiday season, are under strain. Trade is chasing demand for artificial intelligence.",
+ "supported": "29cf5bf2ef84",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-13T14:30:00+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-14T04:05:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/14/markets/global-trade-ai-suez-transits/",
+  "https://www.bloomberg.com/news/articles/2026-12-13/global-trade-chases-ai-demand-with-suez-transits-nearing-normal"
+ ],
+ "credit": "Photo: Aah-Yeah, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Evergreen container ship in Suez Canal (4171874814).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Aah-Yeah",
+  "licence": "CC BY 2.0",
+  "file": "Evergreen container ship in Suez Canal (4171874814).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Evergreen_container_ship_in_Suez_Canal_%284171874814%29.jpg",
+  "title": "Evergreen container ship in Suez Canal (4171874814)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-14T04:34:22+00:00",
+ "story": ""
+}
