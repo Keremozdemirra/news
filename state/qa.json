@@ -78,14 +78,14 @@
    "dry": 0
   },
   "2026-12-15": {
-   "calls": 23,
+   "calls": 24,
    "pass": 17,
-   "fail": 6,
+   "fail": 7,
    "error": 0,
    "cached": 5,
    "deterministic": 0,
-   "cost_usd": 0.5605,
-   "seconds": 126.2,
+   "cost_usd": 0.5906,
+   "seconds": 134.8,
    "dry": 0
   }
  },
@@ -1681,6 +1681,33 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0274,
    "seconds": 4.7
+  },
+  "5c6e1603876af4b6a56fa3a7": {
+   "key": "5c6e1603876af4b6a56fa3a7",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "short frame2",
+     "detail": "The 'THE PLACE: York' map pins York in northern England, but the story is about New York and Ohio leading a US states' lawsuit."
+    },
+    {
+     "code": "other",
+     "frame": "short frame4",
+     "detail": "The burned-in source subtitle 'investment?' overlaps the desk's own caption text, and the 'Only Kalshi Raised Their Hand...' banner is also part of the source video, so the text collides and the frame is messy."
+    },
+    {
+     "code": "other",
+     "frame": "short frame1",
+     "detail": "The headline sits on top of the source banner 'Only Kalshi Raised Their Hand...', which is partly hidden and unreadable, and the source subtitle 'raise your hand if' competes with it."
+    }
+   ],
+   "at": "2026-12-15T21:31:42+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0301,
+   "seconds": 8.6
   }
  }
 }

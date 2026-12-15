@@ -180,6 +180,29 @@
    "alt": "Even in the best-case scenario under Israeli Prime Minister Gadi Eisenkot's gov't, Palestinians would continue to live under occupation and apartheid.\n\nSpeaking at the UN Committee on Palestinians\u2019 Rights, HRW's Claudio Francavilla calls on states to take concrete measures to halt Israeli crimes:",
    "desk": true,
    "checked": "2026-12-15"
+  },
+  {
+   "id": "bluesky-council-nyc-gov-3n4qequem4s25",
+   "source": "bluesky",
+   "url": "https://video.bsky.app/watch/did%3Aplc%3Aexnzbida4vm3bbpeofeay3qz/bafkreihvbvj6q65h5qpk5blvx2arwlwf5qli4jqncnvcpykdvceyt7igqm/playlist.m3u8",
+   "file": "council.nyc.gov/3n4qequem4s25",
+   "licence": "the account's own post",
+   "author": "New York City Council",
+   "page": "https://bsky.app/profile/council.nyc.gov/post/3n4qequem4s25",
+   "date": "2026-12-15",
+   "start": 3.0,
+   "seconds": 26,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "24 states sue CFTC over prediction market rules on sports betting"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "Is betting on a prediction market a good investment?\n\u00a0\nOnly Kalshi said yes. Here's their response to CM Krishnan",
+   "desk": true,
+   "checked": "2026-12-15"
   }
  ]
 }

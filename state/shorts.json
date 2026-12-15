@@ -680,13 +680,14 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "2026-12-15-1308-1: no picture of the story's subject under CC0, CC BY or public domain",
+ "build_error": "story: wrong_subject: The 'THE PLACE: York' map pins York in northern England, but the story is about New York and Ohio leading a US states' lawsuit.; other: The burned-in source subtitle 'investment?' overlaps the desk's own caption text, and the 'Only Kalshi Raised Their Hand...' banner is also part of t",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
   "2026-12-15": {
-   "figure": 2
+   "figure": 2,
+   "story": 1
   }
  },
  "gate_skipped": {
