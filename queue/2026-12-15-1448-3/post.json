@@ -110,5 +110,14 @@
  },
  "status": "web",
  "published": "2026-12-15T14:49:25+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4ppt7qp7r2q",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4ppt7qp7r2q",
+   "at": "2026-12-15T15:02:28+00:00",
+   "format": "image",
+   "alt": "Apple ships its first Mac minis built in Houston"
+  }
+ }
 }
