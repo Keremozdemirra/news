@@ -10,35 +10,13 @@
   "person": "",
   "company": ""
  },
- "https://www.straitstimes.com/asia/earthquake-in-northwest-china-kills-39-trapping-dozens": {
-  "at": "2026-12-14T05:07:00+00:00",
-  "first": "2026-12-14T03:21:57+00:00",
-  "headline": "Earthquake in northwest China kills 39, trapping dozens",
-  "why": "select: skip topic 'kills 39'",
+ "https://www.straitstimes.com/asia/australianz/big-tech-failing-to-tackle-ai-generated-child-sexual-abuse-material-australian-regulator": {
+  "at": "2026-12-15T22:42:46+00:00",
+  "first": "2026-12-15T22:42:46+00:00",
+  "headline": "Big Tech failing to tackle AI-generated child sexual abuse material: Australian regulator",
+  "why": "select: skip topic 'sexual abuse'",
   "newsrooms": 4,
-  "score": 9.34,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html": {
-  "at": "2026-12-14T16:37:56+00:00",
-  "first": "2026-12-14T06:36:31+00:00",
-  "headline": "Earthquake in Northwest China Kills at Least 62",
-  "why": "select: skip topic 'Kills at Least 62'",
-  "newsrooms": 4,
-  "score": 9.16,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures": {
-  "at": "2026-12-14T14:52:15+00:00",
-  "first": "2026-12-14T12:52:00+00:00",
-  "headline": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-  "why": "select: skip topic 'kills at least 62'",
-  "newsrooms": 4,
-  "score": 9.22,
+  "score": 8.93,
   "dek": "",
   "person": "",
   "company": ""

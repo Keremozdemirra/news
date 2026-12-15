@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-15-2246-2",
+ "batch": "2026-12-15-2246",
+ "n": 2,
+ "created": "2026-12-15T22:47:16+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Governor Kathy Hochul Press Conference (cropped).jpg",
+   "credit": "Photo: Maryland GovPics, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Maryland GovPics",
+    "licence": "CC BY 4.0",
+    "file": "Governor Kathy Hochul Press Conference (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Governor_Kathy_Hochul_Press_Conference_%28cropped%29.jpg",
+    "title": "Governor Kathy Hochul Press Conference (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hochul pledges $350 million for subway fare gates\n\nKathy Hochul · Politics\n\nNew York Governor Kathy Hochul announced the $350m on Tuesday, with new gates going to 50 more stations. The goal is 200 stations with the modern gates by the end of the decade.\n\nReported by The Guardian; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-15-2246-2\n\nSend this on if you ride New York's subway.\n\n#kathyhochul #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang"
+ ],
+ "links": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3378224/jacky-liang-killing-spurs-new-york-install-more-subway-fare-gates-amid-safety-fears",
+  "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang"
+ ],
+ "headlines": [
+  "Hochul pledges $350 million for subway fare gates"
+ ],
+ "cover": "Hochul pledges $350 million for subway fare gates",
+ "share_for": "if you ride New York's subway",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Politics",
+ "photo_file": "Governor Kathy Hochul Press Conference (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Governor Kathy Hochul Press Conference (cropped).jpg",
+ "score": 8.552,
+ "figure": "$350m",
+ "company": "",
+ "ticker": null,
+ "person": "Kathy Hochul",
+ "person_role": "American politician, New York governor",
+ "image_query": "subway turnstile",
+ "orgs": [
+  "Metropolitan Transportation Authority"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "New York Governor Kathy Hochul announced the $350m on Tuesday, with new gates going to 50 more stations.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Officials had planned the new gates for 150 stations. The goal is 200 stations with the modern gates by the end of the decade. Hochul spoke at Broadway-Lafayette Street station with Metropolitan Transportation Authority officials. Jacky Jie Cai Liang, a Brooklyn chef, was attacked on the subway last month while returning home. Three teenagers entered the subway illegally before the attack.",
+ "supported": "e2d44526b363",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-15T19:05:49+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-15T21:58:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 45,
+    "s": "$350m",
+    "quote": "New York governor pledges $350m for subway gates after Jacky Jie Cai …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 40,
+    "s": "150",
+    "quote": "… officials planned to put the new gates in 150 stations …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378224/jacky-liang-killing-spurs-new-york-install-more-subway-fare-gates-amid-safety-fears",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 66,
+    "s": "200",
+    "quote": "… having the more modern gates in 200 subway stops by the end …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378224/jacky-liang-killing-spurs-new-york-install-more-subway-fare-gates-amid-safety-fears",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang",
+  "https://www.scmp.com/news/world/united-states-canada/article/3378224/jacky-liang-killing-spurs-new-york-install-more-subway-fare-gates-amid-safety-fears"
+ ],
+ "credit": "Photo: Maryland GovPics, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Governor Kathy Hochul Press Conference (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Maryland GovPics",
+  "licence": "CC BY 4.0",
+  "file": "Governor Kathy Hochul Press Conference (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Governor_Kathy_Hochul_Press_Conference_%28cropped%29.jpg",
+  "title": "Governor Kathy Hochul Press Conference (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T22:47:16+00:00",
+ "story": ""
+}

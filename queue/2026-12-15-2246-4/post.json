@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-15-2246-4",
+ "batch": "2026-12-15-2246",
+ "n": 4,
+ "created": "2026-12-15T22:47:36+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lula says he may make Brics trip to China a bilateral visit\n\nBrics · World\n\nBrazilian President Luiz Inacio Lula da Silva says he may bring business leaders from both countries, after meeting Chinese President Xi Jinping on Tuesday. The leaders met at the G20 summit, held at US President Donald Trump's golf resort in Doral, near Miami.\n\nReported by South China Morning Post; The Japan Times; BusinessDay Nigeria; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-15-2246-4\n\nSend this on if you do business in Brazil or China.\n\n#brics #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/china/article/3378229/brazils-lula-floats-china-visit-business-leaders-after-xi-talks-miami"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/business/2026/12/15/economy/japan-business-visit-china-march/",
+  "https://www.scmp.com/news/china/article/3378229/brazils-lula-floats-china-visit-business-leaders-after-xi-talks-miami",
+  "https://businessday.ng/news-2/article/nigeria-seeks-us-investment-in-critical-minerals-manufacturing/",
+  "https://www.bloomberg.com/news/articles/2026-12-15/lula-seeks-deeper-ties-with-xi-in-critical-minerals-ai-at-g20"
+ ],
+ "headlines": [
+  "Lula says he may make Brics trip to China a bilateral visit"
+ ],
+ "cover": "Lula says Brics China trip may turn bilateral",
+ "share_for": "if you do business in Brazil or China",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.076,
+ "figure": "",
+ "company": "Brics",
+ "ticker": null,
+ "person": "",
+ "person_role": "Brazilian president, Workers' Party politician",
+ "image_query": "",
+ "orgs": [
+  "Brics"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Brazilian President Luiz Inacio Lula da Silva says he may bring business leaders from both countries, after meeting Chinese President Xi Jinping on Tuesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The leaders met at the G20 summit, held at US President Donald Trump's golf resort in Doral, near Miami. Lula confirmed in a social media post that he would attend the Brics gathering.",
+ "supported": "e0e9e620f39c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Japan Times",
+  "BusinessDay Nigeria",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-15T04:45:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-15T22:07:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/china/article/3378229/brazils-lula-floats-china-visit-business-leaders-after-xi-talks-miami",
+  "https://www.japantimes.co.jp/business/2026/12/15/economy/japan-business-visit-china-march/",
+  "https://businessday.ng/news-2/article/nigeria-seeks-us-investment-in-critical-minerals-manufacturing/",
+  "https://www.bloomberg.com/news/articles/2026-12-15/lula-seeks-deeper-ties-with-xi-in-critical-minerals-ai-at-g20"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T22:47:36+00:00",
+ "story": ""
+}

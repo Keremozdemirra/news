@@ -14,16 +14,6 @@
   "n": 2,
   "why": "repeats recent headline R57"
  },
- "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/": {
-  "at": "2026-12-14T22:25:17+00:00",
-  "n": 4,
-  "why": "repeats recent headline R64"
- },
- "https://www.theglobeandmail.com/world/article-eu-targets-russian-sports-teams-and-tightens-visa-rules-with-sweeping/": {
-  "at": "2026-12-14T22:25:17+00:00",
-  "n": 1,
-  "why": "repeats recent headline R59"
- },
  "https://www.businessinsider.com/warren-buffett-will-employee-payments-2026-12": {
   "at": "2026-12-14T23:02:17+00:00",
   "n": 2,
@@ -258,5 +248,15 @@
   "at": "2026-12-15T22:00:22+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit": {
+  "at": "2026-12-15T22:46:22+00:00",
+  "n": 4,
+  "why": "repeats recent headline R10"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-15/lula-seeks-deeper-ties-with-xi-in-critical-minerals-ai-at-g20": {
+  "at": "2026-12-15T22:46:22+00:00",
+  "n": 2,
+  "why": "same event as story 5"
  }
 }

@@ -4619,6 +4619,42 @@
    "why": "Chrysler Building in Manhattan skyline; a landmark, not Stellantis's plants or product, so a generic stand-in.",
    "file": "500px photo (203162611).jpeg",
    "at": "2026-12-15T22:00:10+00:00"
+  },
+  "d73a5be82f97f59dbf4e": {
+   "ok": true,
+   "why": "Portrait of a man at microphones, identified by file title as Javier Milei, the story's subject.",
+   "file": "Javier Milei in 2026 (cropped 1).jpg",
+   "at": "2026-12-15T22:45:14+00:00"
+  },
+  "fd737aeb84a6ab4feb45": {
+   "ok": true,
+   "why": "Close-up portrait of Kathy Hochul, named in the story, per the file title.",
+   "file": "Governor Kathy Hochul Press Conference (cropped).jpg",
+   "at": "2026-12-15T22:45:39+00:00"
+  },
+  "290ae147b64d66fbce99": {
+   "ok": false,
+   "why": "Cherry blossom trees and pedestrians; the Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-15T22:45:58+00:00"
+  },
+  "6f33b1d503ecc1ce52f9": {
+   "ok": true,
+   "why": "US Capitol building, dome and east front, the institution's own building, clearly visible.",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-15T22:46:08+00:00"
+  },
+  "90232b00dd2efa83229b": {
+   "ok": false,
+   "why": "Fisheye view of server racks with a technician at an observatory; generic stand-in, not Western Australia.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-15T22:46:20+00:00"
+  },
+  "949568568093b4d73fc5": {
+   "ok": false,
+   "why": "Group photo with a 'G20 South Africa 2025' banner, a different summit from this story's; Trump not among the leaders.",
+   "file": "G20 South Africa leaders photo 000186343.jpg",
+   "at": "2026-12-15T22:46:45+00:00"
   }
  },
  "days": {
@@ -4648,8 +4684,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 123,
-   "refused": 43,
+   "calls": 129,
+   "refused": 46,
    "error": 0
   }
  }

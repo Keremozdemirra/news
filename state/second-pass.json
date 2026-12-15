@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T22:33:04+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T22:34:33+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,69 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T22:45:08+00:00",
+   "checked": 6,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/world/g20-summit-week-what-expect-trump-xi-tariffs-6712961",
-   "headline": "US-China trade and Ukraine diplomacy shape this week's G20 summit",
-   "claim": "H",
-   "text": "US-China trade and Ukraine diplomacy shape this week's G20 summit",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T03:58:08+00:00"
-  },
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50771021/italy-spain-17-world-cup",
-   "headline": "Italy beat Spain 3-1 in the Under-17 World Cup final",
-   "claim": "H",
-   "text": "Italy beat Spain 3-1 in the Under-17 World Cup final",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T03:59:21+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
-   "headline": "Woolworths puts cyber-attack hit at $180m in under a week",
-   "claim": "C",
-   "text": "Woolworths puts cyber-attack hit at $180m",
-   "why": "drops 'in under a week' qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T04:33:23+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
-   "headline": "Oil prices rise from four-month lows",
-   "claim": "C",
-   "text": "Oil rises from four-month lows on Houthi attack fears",
-   "why": "adds cause (Houthi attack fears) not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T04:33:23+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/onemillisecond-test-us-congress-considering-law-resisted-by-jensen-huang-to-track-location-of-nvidias-ai-chips-11797217894427.html",
-   "headline": "Congress weighs Chip Security Act to track exported AI chips",
-   "claim": "C",
-   "text": "Congress weighs Chip Security Act to track AI chips",
-   "why": "drops 'exported', broadening scope beyond the sources",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T04:33:23+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/carlsberg-india-sets-ipo-price-range-to-raise-up-to-397-million",
-   "headline": "Carlsberg India sets IPO price range at 404 to 425 rupees a share",
-   "claim": "C",
-   "text": "Carlsberg India sets IPO range at 404 to 425 rupees",
-   "why": "drops 'a share', leaving the per-share unit unclear",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T04:33:23+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
-   "headline": "Oil prices rise from four-month lows",
-   "claim": "H",
-   "text": "Oil prices rise from four-month lows",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T04:33:23+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/onemillisecond-test-us-congress-considering-law-resisted-by-jensen-huang-to-track-location-of-nvidias-ai-chips-11797217894427.html",
    "headline": "Congress weighs Chip Security Act to track exported AI chips",
@@ -3767,6 +3707,69 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-15T22:01:04+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/economy/argentina-monthly-inflation-hits-lowest-level-of-milei-era.phtml",
+   "headline": "Argentina's November inflation matches lowest monthly rate under Milei",
+   "claim": "W",
+   "text": "Argentine consumers see prices rise at the slowest monthly pace since Milei took office.",
+   "why": "Source never says consumers perceive prices; that is added",
+   "verdict": "line dropped",
+   "at": "2026-12-15T22:45:08+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/economy/argentina-monthly-inflation-hits-lowest-level-of-milei-era.phtml",
+   "headline": "Argentina's November inflation matches lowest monthly rate under Milei",
+   "claim": "C",
+   "text": "Argentina inflation matches lowest rate under Milei",
+   "why": "drops 'November' and 'monthly' qualifiers from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T22:45:08+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+   "headline": "House passes bipartisan Farm Bill",
+   "claim": "W",
+   "text": "Farmers who rely on crop insurance and range conservation funding wait on whether the Senate acts before adjournment.",
+   "why": "Source never says farmers rely on these programs",
+   "verdict": "line dropped",
+   "at": "2026-12-15T22:45:08+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+   "headline": "House passes bipartisan Farm Bill",
+   "claim": "C",
+   "text": "House passes bipartisan Farm Bill, Senate uncertain",
+   "why": "adds 'Senate uncertain', which the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T22:45:08+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+   "headline": "House passes bipartisan Farm Bill",
+   "claim": "S2",
+   "text": "The lame duck Congress adjourns before the Senate's action on the bill is settled.",
+   "why": "Source says Senate fate uncertain, not that adjournment precedes settlement",
+   "verdict": "line dropped",
+   "at": "2026-12-15T22:45:08+00:00"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-12-16/calls-for-more-clarity-data-centre-after-new-wa-guidance/107501536",
+   "headline": "Industry and critics want clarity on Western Australia's data center guidance",
+   "claim": "C",
+   "text": "Industry and critics want clarity on WA data centers",
+   "why": "drops 'guidance', broadening subject to all data centres",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T22:45:08+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+   "headline": "House passes bipartisan Farm Bill",
+   "claim": "H",
+   "text": "The House approved the bill covering crop insurance and range conservation, but its Senate fate before the lame duck Congress ends is unclear.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T22:45:08+00:00"
   }
  ]
 }

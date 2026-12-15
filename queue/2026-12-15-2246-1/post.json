@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-15-2246-1",
+ "batch": "2026-12-15-2246",
+ "n": 1,
+ "created": "2026-12-15T22:47:04+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump tells G20 the US rejects global oversight of AI\n\nG20, Donald Trump · AI\n\nTrump told fellow leaders the US opposes any globalist regime meant to restrict superintelligence.\n\nEarlier on BoardRead: BoardRead's 23rd report on Donald Trump in seven days. On 15 Dec: Trump says he does not like some of his fellow G20 leaders.\n\nReported by Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-15-2246-1\n\nSend this on if you build or regulate AI.\n\n#g20 #donaldtrump #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/15/trump-at-g20-says-us-totally-rejects-global-ai-oversight_6804778_4.html"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeExZSFVKSkZLb2pkYkF5MFZoVUV3dDRYUWh3WXAyc2ktYUFHQk56bDRSN2dHaVpyeVZ4OHRzcm1mYVdPYlZfM0UyQUkteU1sYVBoNnRJdGRNR21sRVpuYmNHaEdGS2dBZkp4azBFRXJJeXZQMmhZOU1wdUdrOGhTdVlFdWI2LVRJMHlZaUJ3QUt4ZTRZVU9wQUh1bHEzTXE3dWU5SGh0b2hkSldBcEJ5THVWNXJtWXYtbEVPOGtQV0QwRU9zelBVaENR?oc=5",
+  "https://www.lemonde.fr/en/international/article/2026/12/15/trump-at-g20-says-us-totally-rejects-global-ai-oversight_6804778_4.html"
+ ],
+ "headlines": [
+  "Trump tells G20 the US rejects global oversight of AI"
+ ],
+ "share_for": "if you build or regulate AI",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.751,
+ "figure": "",
+ "company": "G20",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American businessman, 47th president of the United States",
+ "image_query": "",
+ "orgs": [
+  "G20"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Trump told fellow leaders the US opposes any globalist regime meant to restrict superintelligence.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "c7157ce5ce4a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "Reuters",
+   "2026-12-15T21:04:11+00:00"
+  ],
+  [
+   "Le Monde.fr",
+   "2026-12-15T21:08:28+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-15T21:08:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-1523-3/",
+  "ref": "2026-12-15-1523-3",
+  "text": "BoardRead's 23rd report on Donald Trump in seven days. On 15 Dec: Trump says he does not like some of his fellow G20 leaders."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/15/trump-at-g20-says-us-totally-rejects-global-ai-oversight_6804778_4.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T22:47:04+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
