@@ -612,6 +612,38 @@
    "video_id": "wEz81qOjgoU",
    "url": "https://youtube.com/shorts/wEz81qOjgoU",
    "playlist": "not added (409: alreadyExists)"
+  },
+  "2026-12-15-1000-2": {
+   "at": "2026-12-15T13:57:12+00:00",
+   "headline": "Senegal's president puts 2027 budget into force by decree",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.33,
+    "parts": {
+     "importance": 2.33,
+     "quotes": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "claim": "",
+   "claim_words": 0,
+   "title": "Senegal's president enforces 2027 budget by decree",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-15-1357-short-2026-12-15-1000-2",
+   "video_id": "GfqQZQHBJe0",
+   "url": "https://youtube.com/shorts/GfqQZQHBJe0",
+   "playlist": "not added (409: alreadyExists)"
   }
  },
  "build_date": "2026-11-28",
