@@ -16,6 +16,7 @@
   "live-verify-unreadable",
   "missed-instagram-slot",
   "qa-gate-kept",
+  "site",
   "strong-story-held",
   "trial-unavailable"
  ],
@@ -28,6 +29,6 @@
   "live-verify-flaw": "The live check found 4 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-15-0730-2 on instagram (old_design, manual): 2026-12-15-0730-2: the API cannot delete this post. Open https://www.instagram.com/p/Dg9gBUeF4I1/ in the Instagram app, ; 2026-12-15-0730-2 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (9% of the height); the rendered file has it t; 2026-12-15-0730-2 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (9% of the height); the rendered file has it to; and 1 more. Trace: state/liveverify.json.",
   "live-verify-brake": "The live check has taken 4 copies down in 24 hours and stopped acting: a fault in the check is likelier than that many bad posts. Read state/liveverify.json before it is let to continue.",
   "live-verify-unreadable": "32 platform copies could not be read back in 4 tries (e.g. 2026-12-13-chart|og|2026-12-13-chart); nothing was verified or deleted for them.",
-  "qa-gate-kept": "The QA gate kept 1 post off social in the last 24 hours (web only): 2026-12-14-1924-2 'BP sells its North Sea business to Serica Energy f': wrong_subject: The Commons title names a 'Unocol' platform (P9 Horizon), a different operator from BP, so the photo is tied to another entit."
+  "qa-gate-kept": "The QA gate kept 1 post off social in the last 24 hours (web only): 2026-12-15-1922-2 \"Fed's Williams says rates need to rise further to \": wrong_subject: The left half is an old engraving captioned 'John Williams Bishop of Lincoln', a 17th-century clergyman and not the New York ."
  }
 }
