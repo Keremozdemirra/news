@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-15-1448-3",
+ "batch": "2026-12-15-1448",
+ "n": 3,
+ "created": "2026-12-15T14:49:25+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Mac mini 2020 (M1) Anschlüsse.jpg",
+   "credit": "Photo: Gerd Fahrenhorst, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Gerd Fahrenhorst",
+    "licence": "CC BY 4.0",
+    "file": "Mac mini 2020 (M1) Anschlüsse.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mac_mini_2020_%28M1%29_Anschl%C3%BCsse.jpg",
+    "title": "Mac mini 2020 (M1) Anschlüsse",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Apple ships its first Mac minis built in Houston\n\nApple · Business\n\nApple calls the first units \"assembled in Houston with components sourced from around the world.\" Shipping starts about 10 months after Apple announced the plan, CNBC reported.\n\nEarlier on BoardRead: BoardRead's 4th report on Apple in seven days. On 2 Dec: Apple's iPhone Duo outsells Samsung foldables by 37% in third week.\n\nReported by The Verge; CNBC.\nFull article and sources: boardread.news/s/2026-12-15-1448-3\n\nSend this on if you buy Apple hardware or follow US manufacturing.\n\n#apple #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+  "https://www.techmeme.com/261215/p21#a261215p21",
+  "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston"
+ ],
+ "headlines": [
+  "Apple ships its first Mac minis built in Houston"
+ ],
+ "share_for": "if you buy Apple hardware or follow US manufacturing",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Business",
+ "photo_file": "Mac mini 2020 (M1) Anschlüsse.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Mac mini 2020 (M1) Anschlüsse.jpg",
+ "score": 8.431,
+ "figure": "",
+ "company": "Apple",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Mac mini",
+ "orgs": [
+  "Apple"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The computers are expected to reach US customers next week from a site that makes AI servers, Apple says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Apple calls the first units \"assembled in Houston with components sourced from around the world.\" Shipping starts about 10 months after Apple announced the plan, CNBC reported.",
+ "supported": "369b2d13b2f0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-15T12:50:03+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-15T14:27:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-02-1829-5/",
+  "ref": "2026-12-02-1829-5",
+  "text": "BoardRead's 4th report on Apple in seven days. On 2 Dec: Apple's iPhone Duo outsells Samsung foldables by 37% in third week."
+ },
+ "source_urls": [
+  "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
+  "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html"
+ ],
+ "credit": "Photo: Gerd Fahrenhorst, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Mac mini 2020 (M1) Anschlüsse.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Gerd Fahrenhorst",
+  "licence": "CC BY 4.0",
+  "file": "Mac mini 2020 (M1) Anschlüsse.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Mac_mini_2020_%28M1%29_Anschl%C3%BCsse.jpg",
+  "title": "Mac mini 2020 (M1) Anschlüsse",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T14:49:25+00:00",
+ "story": ""
+}

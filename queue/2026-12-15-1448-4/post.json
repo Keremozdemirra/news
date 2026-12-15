@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-15-1448-4",
+ "batch": "2026-12-15-1448",
+ "n": 4,
+ "created": "2026-12-15T14:49:35+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Former Terminal 2 at John F. Kennedy International Airport.jpg",
+   "credit": "Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Quintin Soloviev",
+    "licence": "CC BY 4.0",
+    "file": "Former Terminal 2 at John F. Kennedy International Airport.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Former_Terminal_2_at_John_F._Kennedy_International_Airport.jpg",
+    "title": "Former Terminal 2 at John F. Kennedy International Airport",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Two planes clip tails on the ground at New York's JFK airport\n\nEndeavor Air · World\n\nThree people had minor injuries after an El Al plane and a Delta-owned Endeavor Air plane collided early Tuesday. The Port Authority of New York and New Jersey identified them as El Al flight 008 and Endeavor Air flight 5264.\n\nReported by Bloomberg; South China Morning Post; BBC; The Guardian.\nFull article and sources: boardread.news/s/2026-12-15-1448-4\n\nSend this on if you fly through JFK or book El Al.\n\n#endeavorair #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-15/two-planes-collide-at-jfk-airport-video"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/videos/2026-12-15/two-planes-collide-at-jfk-airport-video",
+  "https://www.scmp.com/news/world/united-states-canada/article/3378161/tails-2-planes-collide-tarmac-new-yorks-jfk-airport",
+  "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport"
+ ],
+ "headlines": [
+  "Two planes clip tails on the ground at New York's JFK airport"
+ ],
+ "share_for": "if you fly through JFK or book El Al",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Former Terminal 2 at John F. Kennedy International Airport.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Former Terminal 2 at John F. Kennedy International Airport.jpg",
+ "score": 9.555,
+ "figure": "",
+ "company": "Endeavor Air",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "airport tarmac aircraft",
+ "orgs": [
+  "Endeavor Air",
+  "El Al Israel Airlines"
+ ],
+ "venue": "John F. Kennedy International Airport",
+ "logo_names": [],
+ "dek": "Three people had minor injuries after an El Al plane and a Delta-owned Endeavor Air plane collided early Tuesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Port Authority of New York and New Jersey identified them as El Al flight 008 and Endeavor Air flight 5264. The airport kept running as normal.",
+ "supported": "0631b3f52b05",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "South China Morning Post",
+  "BBC",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-15T09:06:17+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-15T12:51:18+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-15T13:55:23+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-15T14:09:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 106,
+    "s": "5264",
+    "quote": "… flight 008 and Endeavor Air flight 5264, according to the Port Authority …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378161/tails-2-planes-collide-tarmac-new-yorks-jfk-airport",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-15/two-planes-collide-at-jfk-airport-video",
+  "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+  "https://www.scmp.com/news/world/united-states-canada/article/3378161/tails-2-planes-collide-tarmac-new-yorks-jfk-airport",
+  "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport"
+ ],
+ "credit": "Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Former Terminal 2 at John F. Kennedy International Airport.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Quintin Soloviev",
+  "licence": "CC BY 4.0",
+  "file": "Former Terminal 2 at John F. Kennedy International Airport.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Former_Terminal_2_at_John_F._Kennedy_International_Airport.jpg",
+  "title": "Former Terminal 2 at John F. Kennedy International Airport",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T14:49:35+00:00",
+ "story": "",
+ "qa": {
+  "key": "77657f344d30de11b1d6ae13",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-15T14:49:55+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.024,
+  "attempts": 1,
+  "dry": false
+ }
+}

@@ -4289,6 +4289,42 @@
    "why": "Upward view of St. Peter's Basilica facade in Vatican City, the named place",
    "file": "St. Peter's Basilica, Vatican City (48466571761).jpg",
    "at": "2026-12-15T14:11:45+00:00"
+  },
+  "c40ee1480088ab08a3db": {
+   "ok": false,
+   "why": "Virgin Atlantic wing from a window at JFK; story involves El Al and Endeavor Air.",
+   "file": "Arrival into John F. Kennedy International Airport (JFK), New York City, New York (U.S.A.) (53336658731).jpg",
+   "at": "2026-12-15T14:47:33+00:00"
+  },
+  "152daa42b496bdb76d21": {
+   "ok": true,
+   "why": "Aerial view of a JFK airport terminal with airliners parked at gates, matching the named airport.",
+   "file": "Former Terminal 2 at John F. Kennedy International Airport.jpg",
+   "at": "2026-12-15T14:47:36+00:00"
+  },
+  "e619964ef088e3a90720": {
+   "ok": true,
+   "why": "Aerial view of Meta's Facebook campus in Menlo Park, the company's own headquarters.",
+   "file": "Facebook Campus, Menlo Park, CA.jpg",
+   "at": "2026-12-15T14:47:53+00:00"
+  },
+  "2908f1db6ce4a98b2482": {
+   "ok": true,
+   "why": "MetLife Building tower in Manhattan, the company's named headquarters building, seen from street level.",
+   "file": "MetLife Building September 2024 003.jpg",
+   "at": "2026-12-15T14:48:03+00:00"
+  },
+  "cfcdad0cfbe9114c6cb9": {
+   "ok": true,
+   "why": "Rear ports of an Apple Mac mini, the company's own product the story is about",
+   "file": "Mac mini 2020 (M1) Anschlüsse.jpg",
+   "at": "2026-12-15T14:48:10+00:00"
+  },
+  "253e532e5c0ca5d4c59b": {
+   "ok": true,
+   "why": "Aerial view of Meta's Menlo Park headquarters campus, the company the story names.",
+   "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
+   "at": "2026-12-15T14:48:59+00:00"
   }
  },
  "days": {
@@ -4318,8 +4354,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 68,
-   "refused": 26,
+   "calls": 74,
+   "refused": 27,
    "error": 0
   }
  }

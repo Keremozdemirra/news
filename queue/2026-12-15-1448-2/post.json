@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-15-1448-2",
+ "batch": "2026-12-15-1448",
+ "n": 2,
+ "created": "2026-12-15T14:49:15+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "MetLife Building September 2024 003.jpg",
+   "credit": "Photo: Kidfly182, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kidfly182",
+    "licence": "CC BY 4.0",
+    "file": "MetLife Building September 2024 003.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:MetLife_Building_September_2024_003.jpg",
+    "title": "MetLife Building September 2024 003",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "MetLife confirms a data breach from a cyberattack in November\n\nMetLife (NYSE: MET) · Business\n\nMetLife has over 100 million customers worldwide and is the latest financial services firm hit by hackers.\n\nReported by TechCrunch; CNA.\nFull article and sources: boardread.news/s/2026-12-15-1448-2\n\n#metlife #cybersecurity #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+  "https://www.channelnewsasia.com/business/insurance-giant-metlife-reveals-data-breach-cyber-hacks-surge-6717701"
+ ],
+ "headlines": [
+  "MetLife confirms a data breach from a cyberattack in November"
+ ],
+ "cover": "MetLife confirms breach after November cyberattack",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "MetLife Building September 2024 003.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "MetLife Building September 2024 003.jpg",
+ "score": 9.134,
+ "figure": "",
+ "company": "MetLife",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "MET"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "MetLife Building New York",
+ "orgs": [
+  "MetLife"
+ ],
+ "venue": "",
+ "logo_names": [
+  "MetLife"
+ ],
+ "dek": "MetLife has over 100 million customers worldwide and is the latest financial services firm hit by hackers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "c78de04c5c4b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "TechCrunch",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-15T11:58:44+00:00"
+  ],
+  [
+   "TechCrunch",
+   "2026-12-15T14:28:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 17,
+    "s": "100 million",
+    "quote": "… which has over 100 million customers worldwide …",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+  "https://www.channelnewsasia.com/business/insurance-giant-metlife-reveals-data-breach-cyber-hacks-surge-6717701"
+ ],
+ "credit": "Photo: Kidfly182, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "MetLife Building September 2024 003.jpg",
+ "logo_meta": [
+  {
+   "name": "MetLife",
+   "file": "MetLife logo.svg",
+   "licence": "Public domain",
+   "creator": "MetLife",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:MetLife_logo.svg",
+   "retrieved": "2026-12-15"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Kidfly182",
+  "licence": "CC BY 4.0",
+  "file": "MetLife Building September 2024 003.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:MetLife_Building_September_2024_003.jpg",
+  "title": "MetLife Building September 2024 003",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T14:49:15+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

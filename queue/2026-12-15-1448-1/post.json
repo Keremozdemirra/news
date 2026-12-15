@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-15-1448-1",
+ "batch": "2026-12-15-1448",
+ "n": 1,
+ "created": "2026-12-15T14:48:56+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "France fines Meta €275 million ($295 million) over ad practices\n\nMeta · Business\n\nFrance's antitrust regulator concluded that Meta deliberately shut a local ad-verification company out of access. Bloomberg says the penalty sanctions an abuse of a dominant position in the local market for advertising on social media.\n\nReported by Engadget; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-15-1448-1\n\nSend this on if you advertise on Meta or sell ad verification.\n\n#meta #metaplatforms #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification",
+  "https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/"
+ ],
+ "headlines": [
+  "France fines Meta €275 million ($295 million) over ad practices"
+ ],
+ "cover": "France fines Meta €275 million over ad practices",
+ "share_for": "if you advertise on Meta or sell ad verification",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.226,
+ "figure": "€275M",
+ "company": "Meta",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Meta headquarters Menlo Park",
+ "orgs": [
+  "Meta",
+  "Meta Platforms"
+ ],
+ "venue": "Autorité de la concurrence",
+ "logo_names": [
+  "Meta"
+ ],
+ "dek": "France's antitrust regulator concluded that Meta deliberately shut a local ad-verification company out of access.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bloomberg says the penalty sanctions an abuse of a dominant position in the local market for advertising on social media.",
+ "supported": "7dfdde4a9172",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T10:00:44+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-15T11:49:02+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 18,
+    "s": "€275 million",
+    "quote": "Meta Fined €275 Million by French Watchdog Over Ad Practices.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 32,
+    "s": "$295 million",
+    "quote": "Meta fined $295 million for boxing out French ad company.",
+    "outlet": "Engadget",
+    "url": "https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/",
+  "https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Meta",
+   "file": "Meta Platforms Inc. logo.svg",
+   "licence": "Public domain",
+   "creator": "Meta Platforms",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg",
+   "retrieved": "2026-12-15"
+  }
+ ],
+ "status": "web",
+ "story": "",
+ "published": "2026-12-15T14:48:59+00:00",
+ "photo_dropped": {
+  "file": "Facebook Campus, Menlo Park, CA.jpg",
+  "kind": "company",
+  "why": [
+   "photo file names Facebook Campus, which the story does not name",
+   "photo file names Facebook, which the story does not name"
+  ],
+  "at": "2026-12-15T14:49:02+00:00"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-15-1448-5",
+ "batch": "2026-12-15-1448",
+ "n": 5,
+ "created": "2026-12-15T14:49:40+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 19% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Venezuela pardons more than 1,000 people held\n\nInterim leader Delcy Rodríguez announced the pardon, covering around 1,200 people, ahead of Christmas. An advocacy group confirmed that more than 141 political prisoners were freed in the hours after the decree.\n\nReported by The New York Times; BBC; The Guardian.\nFull article and sources: boardread.news/s/2026-12-15-1448-5\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+  "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
+ ],
+ "headlines": [
+  "Venezuela pardons more than 1,000 people held"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.968,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Venezuelan interim president",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Interim leader Delcy Rodríguez announced the pardon, covering around 1,200 people, ahead of Christmas.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "An advocacy group confirmed that more than 141 political prisoners were freed in the hours after the decree. Marco Rubio hailed the releases, while rights advocates warn that the repressive system remains.",
+ "supported": "9f385750aa27",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "BBC",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-15T11:21:45+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-15T13:52:00+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-15T14:30:19+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 28,
+    "s": "1,000",
+    "quote": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners.",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+    "primary": null,
+    "n": 3
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 69,
+    "s": "1,200",
+    "quote": "… Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 43,
+    "s": "141",
+    "quote": "More than 141 political prisoners were released in the hours after the …",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+  "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T14:49:40+00:00",
+ "story": ""
+}

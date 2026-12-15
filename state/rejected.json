@@ -253,5 +253,15 @@
   "at": "2026-12-15T14:12:06+00:00",
   "n": 1,
   "why": "does not fit its slot"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-15/oracle-cloud-revenue-lifts-ai-sentiment-for-high-quality-issuers": {
+  "at": "2026-12-15T14:48:16+00:00",
+  "n": 1,
+  "why": "repeats recent headline R52"
+ },
+ "https://www.espn.com/nba/story/_/id/50771971/lebron-giannis-lamelo-rookies-top-newcomers": {
+  "at": "2026-12-15T14:49:54+00:00",
+  "n": 2,
+  "why": "linkedin_post: points back 'It', does not fit its slot, not relevant to the audience"
  }
 }
