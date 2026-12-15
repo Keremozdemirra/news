@@ -2132,18 +2132,18 @@
    "alarms": []
   },
   "2026-12-15": {
-   "attempted": 304,
-   "rejected": 167,
+   "attempted": 309,
+   "rejected": 170,
    "voice_rejected": 36,
-   "copied_cut": 129,
+   "copied_cut": 130,
    "rejected_by": {
-    "other": 122,
+    "other": 125,
     "voice_tells": 36,
     "fact_mismatch": 7,
     "headline_copy": 2
    },
    "models": {
-    "claude-sonnet-5-5": 304
+    "claude-sonnet-5-5": 309
    }
   }
  },

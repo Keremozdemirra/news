@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-15-2354-1",
+ "batch": "2026-12-15-2354",
+ "n": 1,
+ "created": "2026-12-15T23:54:12+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia stock falls to 50% below its high as Huang scrutiny lingers\n\nNvidia, Jensen Huang · Markets\n\nNvidia shares fell 50% from their all-time high on Tuesday as scrutiny of Chief Executive Officer Jensen Huang lingers. Nvidia has had a historically volatile run, Bloomberg said, and public scrutiny of its chief executive is intense.\n\nEarlier on BoardRead: BoardRead's 14th report on Nvidia in seven days. On 15 Dec: Perplexity raises new funding at a $35 billion valuation with Nvidia.\n\nReported by The Straits Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-15-2354-1\n\nSend this on if you hold Nvidia shares.\n\n#nvidia #jensenhuang #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/companies-markets/nvidias-stock-swings-wildly-as-jensen-huang-scrutiny-lingers-over-firm"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
+  "https://www.straitstimes.com/business/companies-markets/nvidias-stock-swings-wildly-as-jensen-huang-scrutiny-lingers-over-firm"
+ ],
+ "headlines": [
+  "Nvidia stock falls to 50% below its high as Huang scrutiny lingers"
+ ],
+ "cover": "Nvidia stock falls to 50% below its high",
+ "share_for": "if you hold Nvidia shares",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.396,
+ "figure": "50%",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "Jensen Huang",
+ "person_role": "American businessman, Nvidia CEO",
+ "image_query": "",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Nvidia shares fell 50% from their all-time high on Tuesday as scrutiny of Chief Executive Officer Jensen Huang lingers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Revelations about Huang's extramarital affairs continue to rock the leading AI chipmaker. The stock swings wildly. Nvidia has had a historically volatile run, Bloomberg said, and public scrutiny of its chief executive is intense.",
+ "supported": "06344c4bee51",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T11:01:57+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-15T23:25:00+00:00"
+  ]
+ ],
+ "consequence": "Nvidia shareholders hold stock valued at half its all-time high.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-0211-1/",
+  "ref": "2026-12-15-0211-1",
+  "text": "BoardRead's 14th report on Nvidia in seven days. On 15 Dec: Perplexity raises new funding at a $35 billion valuation with Nvidia."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 22,
+    "s": "50%",
+    "quote": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 19,
+    "s": "50%",
+    "quote": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.straitstimes.com/business/companies-markets/nvidias-stock-swings-wildly-as-jensen-huang-scrutiny-lingers-over-firm",
+  "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T23:54:12+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+  "kind": "person",
+  "why": [
+   "photo of Jensen Huang, whom the cover headline does not name"
+  ],
+  "at": "2026-12-15T23:54:15+00:00"
+ }
+}

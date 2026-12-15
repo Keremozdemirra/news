@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T23:07:28+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T00:16:16+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,42 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T23:53:38+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/news/onemillisecond-test-us-congress-considering-law-resisted-by-jensen-huang-to-track-location-of-nvidias-ai-chips-11797217894427.html",
-   "headline": "Congress weighs Chip Security Act to track exported AI chips",
-   "claim": "H",
-   "text": "Congress weighs Chip Security Act to track exported AI chips",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T04:33:23+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/carlsberg-india-sets-ipo-price-range-to-raise-up-to-397-million",
-   "headline": "Carlsberg India sets IPO price range at 404 to 425 rupees a share",
-   "claim": "H",
-   "text": "Carlsberg India sets IPO price range at 404 to 425 rupees a share",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T04:33:23+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261213/p26#a261213p26",
-   "headline": "Anthropic CEO Dario Amodei says no model is too dangerous to release",
-   "claim": "H",
-   "text": "Anthropic CEO Dario Amodei says no model is too dangerous to release",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T04:33:23+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
-   "headline": "Stanford management-based AI agent team solves 78% of hard math tasks",
-   "claim": "C",
-   "text": "Stanford agent team solves 78% of hard math problems",
-   "why": "drops 'management-based', the defining approach qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T05:11:37+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-14/xi-arrives-g20-in-miami-amid-low-expectations-video",
    "headline": "Xi arrives in Miami for G20 with low hopes for US-China trade progress",
@@ -3770,6 +3737,39 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-15T22:45:08+00:00"
+  },
+  {
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "headline": "Google DeepMind releases Gemini Decision 2, a decision model",
+   "claim": "H",
+   "text": "Google DeepMind releases Gemini Decision 2, a decision model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T23:53:38+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "headline": "Goodfire raises $200M at a $2.1B valuation, led by NEA",
+   "claim": "H",
+   "text": "The interpretability startup, founded in 2024, is among a few firms OpenAI just hired to help it understand and control its models.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T23:53:38+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "headline": "Google makes Gemini computer use free in its Mac app",
+   "claim": "H",
+   "text": "Google makes Gemini computer use free in its Mac app",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T23:53:38+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+   "headline": "EU proposes ban on AI to discipline or fire employees",
+   "claim": "H",
+   "text": "EU proposes ban on AI to discipline or fire employees",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T23:53:38+00:00"
   }
  ]
 }
