@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-15-0133-2",
+ "batch": "2026-12-15-0133",
+ "n": 2,
+ "created": "2026-12-15T01:33:59+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Burrito, Chipotle Mexican Grill, Rue de Montfaucon, Paris 002.jpg",
+   "credit": "Photo: Guilhem Vellut from Paris, France, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Guilhem Vellut from Paris, France",
+    "licence": "CC BY 2.0",
+    "file": "Burrito, Chipotle Mexican Grill, Rue de Montfaucon, Paris 002.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Burrito%2C_Chipotle_Mexican_Grill%2C_Rue_de_Montfaucon%2C_Paris_002.jpg",
+    "title": "Burrito, Chipotle Mexican Grill, Rue de Montfaucon, Paris 002",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Chipotle removes nonstick surfaces from grills at about 2,000 restaurants\n\nChipotle · Business\n\nChipotle said Monday that third-party testing supports the safety of the grills, and that it is listening to fans. The chain expanded the technology gradually and reached about 2,000 locations this month.\n\nReported by Business Insider; CNBC.\nFull article and sources: boardread.news/s/2026-12-15-0133-2\n\nSend this on if you eat at Chipotle.\n\n#chipotle #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/chipotle-drops-nonstick-grills-online-backlash-teflon-safe-2026-12"
+ ],
+ "links": [
+  "https://www.businessinsider.com/chipotle-drops-nonstick-grills-online-backlash-teflon-safe-2026-12",
+  "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html"
+ ],
+ "headlines": [
+  "Chipotle removes nonstick surfaces from grills at about 2,000 restaurants"
+ ],
+ "cover": "Chipotle drops nonstick grills at about 2,000 sites",
+ "share_for": "if you eat at Chipotle",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "Burrito, Chipotle Mexican Grill, Rue de Montfaucon, Paris 002.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Burrito, Chipotle Mexican Grill, Rue de Montfaucon, Paris 002.jpg",
+ "score": 8.086,
+ "figure": "",
+ "company": "Chipotle",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Chipotle Mexican Grill",
+ "orgs": [
+  "Chipotle"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Chipotle said Monday that third-party testing supports the safety of the grills, and that it is listening to fans.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The chain expanded the technology gradually and reached about 2,000 locations this month. The removal follows online backlash to the nonstick grills.",
+ "supported": "eda4afb22b86",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-14T22:00:23+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-15T01:00:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 56,
+    "s": "2,000",
+    "quote": "… surface on the grills at about 2,000 locations in response to customer …",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/chipotle-drops-nonstick-grills-online-backlash-teflon-safe-2026-12",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 62,
+    "s": "2,000",
+    "quote": "… 2023 and gradually expanded the technology to about 2,000 locations this month.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.businessinsider.com/chipotle-drops-nonstick-grills-online-backlash-teflon-safe-2026-12",
+  "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html"
+ ],
+ "credit": "Photo: Guilhem Vellut from Paris, France, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Burrito, Chipotle Mexican Grill, Rue de Montfaucon, Paris 002.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Guilhem Vellut from Paris, France",
+  "licence": "CC BY 2.0",
+  "file": "Burrito, Chipotle Mexican Grill, Rue de Montfaucon, Paris 002.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Burrito%2C_Chipotle_Mexican_Grill%2C_Rue_de_Montfaucon%2C_Paris_002.jpg",
+  "title": "Burrito, Chipotle Mexican Grill, Rue de Montfaucon, Paris 002",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T01:33:59+00:00",
+ "story": ""
+}

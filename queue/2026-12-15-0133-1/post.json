@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-15-0133-1",
+ "batch": "2026-12-15-0133",
+ "n": 1,
+ "created": "2026-12-15T01:33:49+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "24 states sue CFTC over prediction market rules on sports betting\n\nCFTC · Politics\n\nThe coalition, led by Ohio and New York, sued Monday to block rules it says unlawfully permit sports betting on prediction markets. A dozen Republican-run states joined staunch critics of the Trump administration in suing it.\n\nReported by CNN; Bloomberg; The Verge.\nFull article and sources: boardread.news/s/2026-12-15-0133-1\n\nSend this on if you work in sports betting or prediction markets.\n\n#cftc #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261214/p55#a261214p55"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/cftc-sued-by-24-states-in-fight-for-control-of-sports-betting",
+  "https://www.techmeme.com/261214/p55#a261214p55",
+  "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule"
+ ],
+ "headlines": [
+  "24 states sue CFTC over prediction market rules on sports betting"
+ ],
+ "share_for": "if you work in sports betting or prediction markets",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.625,
+ "figure": "24",
+ "company": "CFTC",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "CFTC"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The coalition, led by Ohio and New York, sued Monday to block rules it says unlawfully permit sports betting on prediction markets.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A dozen Republican-run states joined staunch critics of the Trump administration in suing it. The rules would give the federal regulator more authority over sports betting.",
+ "supported": "ff761ee173d5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNN",
+  "Bloomberg",
+  "The Verge"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-14T23:03:55+00:00"
+  ],
+  [
+   "CNN",
+   "2026-12-15T01:15:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 0,
+    "s": "24",
+    "quote": "A bipartisan coalition of 24 states …",
+    "outlet": "CNN",
+    "url": "https://www.techmeme.com/261214/p55#a261214p55",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/cftc-sued-by-24-states-in-fight-for-control-of-sports-betting",
+  "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T01:33:49+00:00",
+ "story": ""
+}
