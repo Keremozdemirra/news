@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T13:19:29+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T13:51:48+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,26 +1193,15 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T13:06:25+00:00",
+   "checked": 7,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
-   "claim": "S1",
-   "text": "Al Jazeera says creeping berms have locked 65 percent of the Gaza Strip off limits.",
-   "why": "berm sentence is a different event than the strike headline",
-   "verdict": "line dropped",
-   "at": "2026-12-13T18:12:14+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
-   "claim": "H",
-   "text": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T18:12:14+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-13/eisenkot-seeks-to-reset-eu-ties-wants-sanctions-motions-voided",
    "headline": "Eisenkot urges EU to shelve motions to sanction Israel",
@@ -3771,6 +3754,22 @@
    "text": "France's antitrust regulator fines Meta €275 million ($295 million)",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T12:23:53+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+   "headline": "India's top court asks for Air India crash report in confidence",
+   "claim": "H",
+   "text": "India's top court asks for Air India crash report in confidence",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T13:06:25+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/video/2026/12/15/bp-ceo-meg-oaneill-we-are-making-portfolio-decisions-to-increase-earnings-capacity.html",
+   "headline": "BP CEO Meg O'Neill says portfolio decisions aim to raise earnings capacity",
+   "claim": "H",
+   "text": "BP CEO Meg O'Neill says portfolio decisions aim to raise earnings capacity",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T13:06:25+00:00"
   }
  ]
 }

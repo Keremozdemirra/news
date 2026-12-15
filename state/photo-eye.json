@@ -4217,6 +4217,42 @@
    "why": "Large concrete office building identified by file title as the IMF headquarters, an institution named in the story.",
    "file": "IMF building HR.jpg",
    "at": "2026-12-15T12:57:17+00:00"
+  },
+  "7373a4b5edee0f61cce5": {
+   "ok": true,
+   "why": "Close-up of a DRAM memory chip on a circuit board, the product the story covers",
+   "file": "Raspberry Pi 4 8GB Memory Chip (50120709591).jpg",
+   "at": "2026-12-15T13:06:58+00:00"
+  },
+  "3e05110ef2f71c33ee70": {
+   "ok": false,
+   "why": "Volvo dealership in Chattanooga with car lot; a different company than Hyundai.",
+   "file": "A Volvo car dealership in Chattanooga, Tennessee.jpg",
+   "at": "2026-12-15T13:07:28+00:00"
+  },
+  "706c625ba9d1312967d7": {
+   "ok": true,
+   "why": "Woolworths headquarters building with company 'more savings every day' logo, matching the story's company",
+   "file": "Woolworths HQ - panoramio.jpg",
+   "at": "2026-12-15T13:07:49+00:00"
+  },
+  "811a6773caaf5482c06e": {
+   "ok": false,
+   "why": "Man at a podium before a 'London Conference on Afghanistan' backdrop; not named in the story, not the IMF head.",
+   "file": "International Monetary Fund Deputy Director, Adnam Mazarei (15942569221).jpg",
+   "at": "2026-12-15T13:07:59+00:00"
+  },
+  "503f4f864ba7c0d35ce7": {
+   "ok": false,
+   "why": "Dim photo of a 1946 typed IMF Articles of Agreement document in a museum display case.",
+   "file": "Articles of Agreement of the International Monetary Fund.jpg",
+   "at": "2026-12-15T13:08:03+00:00"
+  },
+  "4114619d464783be142c": {
+   "ok": true,
+   "why": "Concrete headquarters building of the International Monetary Fund, the institution named in the story.",
+   "file": "IMF building HR.jpg",
+   "at": "2026-12-15T13:08:17+00:00"
   }
  },
  "days": {
@@ -4246,8 +4282,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 56,
-   "refused": 21,
+   "calls": 62,
+   "refused": 24,
    "error": 0
   }
  }

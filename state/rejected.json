@@ -1,28 +1,8 @@
 {
- "https://www.businessinsider.com/how-turned-sneaker-reselling-hobby-into-6-figure-business-2026-12": {
-  "at": "2026-12-14T10:49:18+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.skysports.com/nfl/news/12040/13623563/bo-nix-stole-patrick-mahomes-dark-magic-jamarr-chase-still-hates-the-kansas-city-chiefs-and-shedeur-sanders-does-it-again-nfl-sunday-review": {
-  "at": "2026-12-14T10:51:01+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2821": {
   "at": "2026-12-15T00:59:26+00:00",
   "n": 1,
   "why": "repeats recent headline R8"
- },
- "https://www.bloomberg.com/news/articles/2026-12-14/eisenkot-orders-oct-7-probe-in-step-to-reverse-netanyahu-agenda": {
-  "at": "2026-12-14T11:32:38+00:00",
-  "n": 1,
-  "why": "same event as story 0"
- },
- "https://businessday.ng/politics/article/sowore-court-fixes-december-16-for-ruling-on-dss-bid-to-close-defence/": {
-  "at": "2026-12-14T12:55:47+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
  },
  "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html": {
   "at": "2026-12-14T13:36:02+00:00",
@@ -273,5 +253,10 @@
   "at": "2026-12-15T10:34:32+00:00",
   "n": 3,
   "why": "repeats recent headline R47"
+ },
+ "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html": {
+  "at": "2026-12-15T13:08:18+00:00",
+  "n": 2,
+  "why": "repeats recent headline R48"
  }
 }

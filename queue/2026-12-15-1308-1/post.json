@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-15-1308-1",
+ "batch": "2026-12-15-1308",
+ "n": 1,
+ "created": "2026-12-15T13:08:23+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Raspberry Pi 4 8GB Memory Chip (50120709591).jpg",
+   "credit": "Photo: Jeff Geerling from St. Louis, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jeff Geerling from St. Louis, USA",
+    "licence": "CC BY 2.0",
+    "file": "Raspberry Pi 4 8GB Memory Chip (50120709591).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_8GB_Memory_Chip_%2850120709591%29.jpg",
+    "title": "Raspberry Pi 4 8GB Memory Chip (50120709591)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Memory chip prices are expected to fall from 2028, research firm says\n\nThe research firm expects supply to outpace demand from 2028, after the industry's worst-ever shortage in 2027. SK Hynix sees tight supply through 2030.\n\nReported by The Globe and Mail; CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-15-1308-1\n\nSend this on if you buy memory chips or invest in SK Hynix.\n\n#semiconductors #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/business/international-business/article-memory-chip-prices-expected-to-fall-from-2028-ai-supply-demand/"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/memory-chip-prices-set-slide-2028-supply-outpaces-demand-6717276",
+  "https://www.straitstimes.com/business/memory-chip-prices-could-fall-from-2028-as-supply-overtakes-demand",
+  "https://www.theglobeandmail.com/business/international-business/article-memory-chip-prices-expected-to-fall-from-2028-ai-supply-demand/"
+ ],
+ "headlines": [
+  "Memory chip prices are expected to fall from 2028, research firm says"
+ ],
+ "share_for": "if you buy memory chips or invest in SK Hynix",
+ "categories": [
+  "business"
+ ],
+ "topic": "Tech",
+ "photo_file": "Raspberry Pi 4 8GB Memory Chip (50120709591).jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Raspberry Pi 4 8GB Memory Chip (50120709591).jpg",
+ "score": 8.829,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "memory chip",
+ "orgs": [
+  "Samsung",
+  "SK Hynix"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The research firm expects supply to outpace demand from 2028, after the industry's worst-ever shortage in 2027.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Samsung and SK Hynix expect memory shortages to last longer. SK Hynix sees tight supply through 2030.",
+ "supported": "82f8846f0ddb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-15T08:33:10+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-15T08:56:59+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-15T12:00:24+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theglobeandmail.com/business/international-business/article-memory-chip-prices-expected-to-fall-from-2028-ai-supply-demand/",
+  "https://www.channelnewsasia.com/business/memory-chip-prices-set-slide-2028-supply-outpaces-demand-6717276",
+  "https://www.straitstimes.com/business/memory-chip-prices-could-fall-from-2028-as-supply-overtakes-demand"
+ ],
+ "credit": "Photo: Jeff Geerling from St. Louis, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Raspberry Pi 4 8GB Memory Chip (50120709591).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jeff Geerling from St. Louis, USA",
+  "licence": "CC BY 2.0",
+  "file": "Raspberry Pi 4 8GB Memory Chip (50120709591).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_8GB_Memory_Chip_%2850120709591%29.jpg",
+  "title": "Raspberry Pi 4 8GB Memory Chip (50120709591)",
+  "source": "wikimedia-commons"
+ },
+ "status": "queued",
+ "publish_after": "2026-12-15T12:58:19+00:00",
+ "story": "",
+ "qa": {
+  "key": "a788d271ae6d748790c79aca",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-15T13:08:23+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0206,
+  "attempts": 1,
+  "dry": false
+ }
+}
