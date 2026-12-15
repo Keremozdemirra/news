@@ -1,14 +1,15 @@
 {
- "date": "2026-12-14",
- "attempted": "2026-12-14T17:30:23+00:00",
- "subject": "Mon 14 Dec: US Supreme Court leaves Ten Commandments classroom laws in place; Musalem says a few more rate hikes needed",
+ "date": "2026-12-15",
+ "attempted": "2026-12-15T17:30:26+00:00",
+ "subject": "Tue 15 Dec: Two planes clip tails on the ground at New York's JFK airport",
  "posts": [
-  "2026-12-14-1607-2",
-  "2026-12-14-1526-4",
-  "2026-12-14-1405-2",
-  "2026-12-14-1336-1",
-  "2026-12-14-1336-4",
-  "2026-12-14-0138-1"
+  "2026-12-15-1448-4",
+  "2026-12-15-1523-4",
+  "2026-12-15-1410-1",
+  "2026-12-15-1523-3",
+  "2026-12-15-1448-5",
+  "2026-12-15-0730-2",
+  "2026-12-15-1448-2"
  ],
  "trigger": {
   "event": "workflow_dispatch",
@@ -118,6 +119,18 @@
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]"
    }
+  },
+  {
+   "date": "2026-12-14",
+   "id": "em_51hpx8me0r85c8c25x8fbp3syf",
+   "status": "sent",
+   "confirmed": "2026-12-14T17:31:24+00:00",
+   "at": "2026-12-14T17:30:23+00:00",
+   "attempted": "2026-12-14T17:30:23+00:00",
+   "trigger": {
+    "event": "workflow_dispatch",
+    "actor": "github-actions[bot]"
+   }
   }
  ],
  "subscribers": {
@@ -170,8 +183,8 @@
    "pending": 0
   }
  },
- "id": "em_51hpx8me0r85c8c25x8fbp3syf",
+ "id": "em_7eggtsrgnc8ng9yx441g5z0z67",
  "status": "sent",
- "at": "2026-12-14T17:30:23+00:00",
- "confirmed": "2026-12-14T17:31:24+00:00"
+ "at": "2026-12-15T17:30:26+00:00",
+ "confirmed": "2026-12-15T17:30:46+00:00"
 }
