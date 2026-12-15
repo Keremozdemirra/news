@@ -118,5 +118,13 @@
  },
  "status": "web",
  "published": "2026-12-15T08:06:05+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "telegram": {
+   "id": "243",
+   "url": "https://t.me/boardread/243",
+   "at": "2026-12-15T10:22:08+00:00",
+   "format": "photo"
+  }
+ }
 }
