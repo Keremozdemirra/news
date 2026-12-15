@@ -610,16 +610,26 @@ def candidates():
         # filed it under "no visual: the cover shows no picture", and the Prime Minister had posted his own video of the signing)
         from . import videodesk
         on_desk = bool(videodesk.pick(p))
+
+        def drop(why, p=p, on_desk=on_desk):
+            # a story the video desk holds footage of never leaves the Short lane without saying why (15 Dec 2026)
+            if on_desk:
+                print(f"shorts: {p['id']} has its own clip but is no candidate: {why}")
         if not desk.video_allowed(p) and not (on_desk and _only_no_visual(p)):
+            drop("not allowed on video: " + "; ".join(desk.social_blocks(p))[:160])
             continue
         if p["id"] in refused:
+            drop(f"set aside today: {refused[p['id']][:120]}")
             continue
         if p["id"] in tried or _norm(p["headlines"][0]) in seen or (p.get("score") or 0) < floor:
+            drop("already in a Short" if p["id"] in tried or _norm(p["headlines"][0]) in seen else f"score {p.get('score')} under {floor}")
             continue
         when = _dt(p.get("published")) if p.get("published") else None
         if not when or when < (min(since, desk.now() - timedelta(hours=videodesk.WINDOW_HOURS)) if on_desk else since):
+            drop(f"published {p.get('published')}, older than the window")
             continue
         if not facts(p) or not (on_desk or (p.get("photo_file") and V.photo_ok({"credit": p.get("credit", "")}))):
+            drop("no facts to tell")
             continue
         # a picture of the story or a clip, or a story big enough to carry its type (Kerem, 2026-11-29)
         # (or a named person or company: build() then looks for their own licensed photo, and makes no Short without one)
@@ -635,6 +645,10 @@ def candidates():
         # without one a story can still be the Short, since YouTube's cadence comes first (2026-11-30)
         rows.append(p)
     # E128: strategy, governance and personnel news stays out of the Short slot unless a household name leads it
+    from . import videodesk
+    for p in rows:
+        if PERSONNEL.search(p["headlines"][0]) and recognised(p) < 2 and videodesk.pick(p):
+            print(f"shorts: {p['id']} has its own clip but is no candidate: personnel news with no household name leading it")
     rows = [p for p in rows if not (PERSONNEL.search(p["headlines"][0]) and recognised(p) < 2)]
     rows.sort(key=lambda p: ((p.get("score") or 0) + (LANE_BONUS if favoured(p) else 0) + RECOGNISED_BONUS * recognised(p)
                              + (EFFECT_BONUS if EFFECT.search(consequence(p)) else 0)
@@ -664,9 +678,9 @@ _CLIPS = {}
 def event_clip(post):
     """True when broll.discover finds footage of this story's own event (age 'event', 7 days). Only on the live Short step,
     which sets SHORTS_FOOTAGE_FIRST=1 (publish.yml): the search goes to the network, and tests and previews must not."""
-    if os.environ.get("SHORTS_FOOTAGE_FIRST") != "1":
-        return False
     from . import videodesk
+    if os.environ.get("SHORTS_FOOTAGE_FIRST") != "1" or videodesk.is_quiet():
+        return False
     if videodesk.pick(post):  # a video-desk clip confirms this story: no search
         return True
     if post["id"] not in _CLIPS:
@@ -800,6 +814,8 @@ def plan_jobs(st=None):
     from . import narration
     cands = narration.ready_first(candidates())
     if cands:
+        from . import autoshort
+        print("shorts: next stories: " + ", ".join(f"{p['id']}{' (footage)' if autoshort.footage_known(p['id']) else ''}" for p in cands[:4]))
         p = cands[0]
         for name in SF.post_structures(p, _light_story(p), facts(p, 3)):
             avail[name] = {"structure": name, "key": p["id"], "post": p}
@@ -894,7 +910,11 @@ def due():
     if desk.paused():
         return False, "paused"
     st = _state()
-    first = (candidates() or [None])[0]
+    # the answer needs no footage: the video desk's scan (about four minutes) ran here on every tick until 15 Dec 2026, before the step had
+    # even installed its build tools; it runs in `shorts run`, and here only when no story would be a candidate without a desk clip
+    from . import videodesk
+    with videodesk.quiet():
+        first = (candidates() or [None])[0]
     rush = bool(first and urgent(first))
     if not in_window() and not rush:
         return False, "outside the posting windows"
@@ -905,7 +925,9 @@ def due():
     wait = (URGENT_SPACING if rush else int(cfg("shorts_spacing_minutes", 180)) + desk.zlib.crc32(last.encode()) % 31) if last else 0
     if last and _dt(last) > desk.now() - timedelta(minutes=wait):
         return False, "spacing"
-    if not plan_next(st):
+    with videodesk.quiet():
+        nxt = plan_next(st)
+    if not nxt and not plan_next(st):  # a story whose only picture is its desk clip
         return False, "no candidate"
     return True, ""
 
@@ -1233,6 +1255,9 @@ def run(http=_http, render=build):
                **({"voice_plan": info["voice_plan"]} if info.get("voice_plan") else {}),
                **({"hook_cover": info["hook_cover"]} if info.get("hook_cover") else {}),
                **({"layout": info["layout"]} if info.get("layout") else {}), **({"footage": clip["id"]} if clip else {}),
+               # the story's own footage in the uploaded file, for the daily footage share (status.footage_share)
+               **({"footage": info["footage"]} if info.get("footage") else {}),
+               **({"footage_seconds": info["footage_seconds"]} if info.get("footage_seconds") is not None else {}),
                **({"lane": desk.lane(post)} if post and desk.lane(post) else {}),
                # E131: what the teardown's rules are re-tested on after 40 Shorts
                **({"claim": job.get("claim", ""), "claim_words": len((job.get("claim") or "").split()),

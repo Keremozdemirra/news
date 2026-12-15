@@ -567,6 +567,10 @@ class NamedShots(unittest.TestCase):
         pics = [{"path": "k", "place": "Kremlin"}, {"path": "c", "place": "CIA"}, {"path": "x", "place": "Elsewhere"}]
         self.assertEqual(self._resolve(pics, [0, 1, 0]), [0, 1, 2])
 
+    def test_the_storys_footage_returns_and_is_never_swapped_for_a_still(self):
+        pics = [{"path": "clip.jpg", "clip": {"path": "c.mp4", "seconds": 24.0}}, {"path": "c", "place": "CIA"}, {"path": "x", "place": "Elsewhere"}]
+        self.assertEqual(self._resolve(pics, [0, 1, 0, 2, 0]), [0, 1, 0, 2, 0])
+
     def test_a_hook_framed_twice_in_a_row_is_one_use_and_stays(self):
         pics = [{"path": "k", "place": "Kremlin"}, {"path": "c", "place": "CIA"}]
         self.assertEqual(self._resolve(pics, [0, 0, 1]), [0, 0, 1])

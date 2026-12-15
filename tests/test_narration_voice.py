@@ -131,6 +131,12 @@ class FewPictures(unittest.TestCase):
         line = words("The regulator set final rules so life insurers' balance sheets capture the risks of these long and complicated funded reinsurance deals far more fully.")
         self.assertEqual(" ".join(N.passage(line, 0.0, line[7][2])), "The regulator set final rules")
 
+    def test_the_storys_footage_comes_back_before_any_still(self):
+        # 14 Dec 2026: the Paul Martin Short played the Prime Minister's video for its first 4.6 s only
+        out, pics = self.run_plan([{"clip": {"path": "c.mp4", "seconds": 24.0}}, {}], [(0, 0.0, 3.0), (1, 3.0, 15.0)])
+        self.check(out)
+        self.assertGreaterEqual(sum(1 for sh in out if pics[sh["pic"]].get("clip")), 2, out)  # a long photo beat is relieved by the footage
+
     def test_a_face_is_not_shown_while_somebody_else_is_named(self):
         out, pics = self.run_plan([{"who": "Mark Kelly"}, {"who": "President Trump"}, {}], [(0, 0.0, 3.5), (2, 3.5, 7.9), (1, 7.9, 11.2), (2, 11.2, 11.3), (1, 11.3, 14.0)])
         self.assertEqual(pics[out[-1]["pic"]].get("who"), "Mark Kelly")

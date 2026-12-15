@@ -181,10 +181,17 @@ def speaker(rec):
 
 
 def ready_first(posts):
-    """A lane's next stories with the ones that have a voice (a narration, or a video already built for the other lane) ahead, among the first STORIES."""
+    """A lane's next stories, among the first STORIES: the ones with footage of their own event first (Kerem, 13 Dec 2026), then the ones that
+    have a voice (a narration, or a video already built for the other lane). Until 15 Dec 2026 the voice came first and undid the lanes'
+    footage-first order: on 14 Dec the 13:16 and 17:42 Shorts went out on photos while the desk held clips of two other stories."""
     from . import autoshort
+
+    def key(p):
+        have = autoshort.shared(p["id"])
+        footage = autoshort.footage_known(p["id"]) or bool(have and autoshort.footage_seconds(have[1]))
+        return (not footage, not (have or ready(p)))
     top = posts[:STORIES]
-    return sorted(top, key=lambda p: not (autoshort.shared(p["id"]) or ready(p))) + posts[STORIES:]
+    return sorted(top, key=key) + posts[STORIES:]
 
 
 def upcoming():

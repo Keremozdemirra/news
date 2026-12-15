@@ -273,7 +273,9 @@ def resolve_unclear(plan, spec, tmp):
         while j + 1 < len(plan) and plan[j + 1]["pic"] == plan[k]["pic"]:
             j += 1
         pic = plan[k]["pic"]
-        if pic in seen:
+        # the story's own footage comes back on purpose (autoshort.plan_beats: every other beat) and plays on from where it left off: it is
+        # never swapped for a still (14 Dec 2026: the Paul Martin Short lost every return of the Prime Minister's video to the photos)
+        if pic in seen and not spec["pics"][pic].get("clip"):
             fresh = [i for i, p in enumerate(spec["pics"]) if i not in used and i not in seen and clear(p)]
             if fresh:
                 for sh in plan[k:j + 1]:
@@ -601,7 +603,11 @@ def relieve(plan, spec, words, tmp):
             back = [i for i in real if i != seen[-1] and not (last and i == after) and clear(i)]
             back.sort(key=lambda i: max([n for n, x in enumerate(seen) if x == i], default=-1))
             card_next = last and after is not None and spec["pics"][after].get("card")
-            if spare is not None:
+            # footage before any still: the story's own clip, when it is not the picture just cut away from, plays on (it moves, so it is no hold)
+            footage = next((i for i in back if spec["pics"][i].get("clip")), None)
+            if footage is not None:
+                pic = footage
+            elif spare is not None:
                 pic = spare
                 used.add(pic)
             elif back and (spec["pics"][seen[-1]].get("card") or card_next or not 3 <= len(said) <= CARD_WORDS):

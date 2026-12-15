@@ -363,6 +363,41 @@ def photo_coverage(rows=None, day=None):
     return sum(1 for p in today if not desk.card_photo_less(p)), len(today)
 
 
+def footage_share(day=None):
+    """{"shorts": [n with footage, n], "reels": [...], "videos": [...]} for one UTC day: of the Shorts uploaded and the Reels published that day,
+    how many play footage of the story's own event (Kerem, 15 Dec 2026: the measure of the footage-first work). A video counts by its own
+    record (footage_seconds), else by its beat plan (a beat that shows autoshort's clip still)."""
+    from . import autoshort
+    day = day or f"{now():%Y-%m-%d}"
+    shorts = desk._load(desk.STATE / "shorts.json", {}).get("attempted") or {}
+    built = desk._load(desk.STATE / "built-videos.json", {})
+    reels = desk._load(desk.STATE / "trial-reels.json", {}).get("reels") or []
+
+    def moving(rec, info):
+        if rec.get("footage_seconds") is not None:
+            return rec["footage_seconds"] > 0
+        return autoshort.footage_seconds(info or {}) > 0
+    s = [moving(v, (built.get(k) or {}).get("info") if (built.get(k) or {}).get("at", "")[:16] == v.get("at", "")[:16] else None)
+         for k, v in shorts.items() if v.get("video_id") and (v.get("at") or "")[:10] == day]
+    r = [moving(x, x.get("gate_info")) for x in reels if x.get("permalink") and (x.get("published") or "")[:10] == day]
+    out = {"shorts": [sum(s), len(s)], "reels": [sum(r), len(r)]}
+    out["videos"] = [out["shorts"][0] + out["reels"][0], out["shorts"][1] + out["reels"][1]]
+    return out
+
+
+def footage_share_line(day=None):
+    """The day's footage share as one line, and the day written to state/footage-share.json (60 days kept)."""
+    day = day or f"{now():%Y-%m-%d}"
+    f = footage_share(day)
+    got, total = f["videos"]
+    path = desk.STATE / "footage-share.json"
+    rec = desk._load(path, {})
+    rec[day] = dict(f, share=round(got / total, 3) if total else None)
+    desk._save(path, {k: rec[k] for k in sorted(rec)[-60:]})
+    return (f"story footage: {got} of {total} Shorts and Reels today" + (f" ({100 * got // total}%)" if total else "")
+            + f"; Shorts {f['shorts'][0]} of {f['shorts'][1]}, Reels {f['reels'][0]} of {f['reels'][1]}")
+
+
 def photo_coverage_line(rows=None, day=None):
     """("photo coverage: X of Y posts today", warning or ""): the warning when the day has enough posts and fewer than
     PHOTO_WARN_BELOW of them show a picture."""
@@ -385,6 +420,10 @@ def health(snap=None, live_site=None, gh=github):
             print(f"::warning title=Photo coverage::{warn}")
     except Exception as e:  # noqa: BLE001  the metric is an extra; the problems above are the check
         print(f"health: photo coverage not counted: {str(e)[:120]}")
+    try:
+        print(f"health: {footage_share_line()}")
+    except Exception as e:  # noqa: BLE001  likewise
+        print(f"health: story footage not counted: {str(e)[:120]}")
     t = now()
     state = desk._load(desk.STATE / "health.json", {"since": {}, "issue": None, "reported": [], "clear_since": None})
     since = {k: state["since"].get(k, iso(t)) for k, _ in found}

@@ -174,7 +174,7 @@ def candidates(st, now):
     8 Dec 2026: every Short is also a trial Reel, the same mp4; these take slots of the day's count before any new video is built). Then new
     stories: published on the feed within FRESH_HOURS, social-eligible, not Sport, best score first. None repeats a trial Reel of the last 24 h
     or a story set aside in the last 24 h."""
-    from . import autoshort
+    from . import autoshort, shorts, videodesk
     used = {r["post"] for r in st["reels"] if r.get("attempted") and now - _t(r["attempted"]) < timedelta(hours=24)}
     aside = {p for p, at in (st.get("set_aside") or {}).items() if now - _t(at) < timedelta(hours=SET_ASIDE_HOURS)}
     by_id = {p["id"]: p for p, _ in desk.posts()}
@@ -183,16 +183,32 @@ def candidates(st, now):
     out = list(first)
     rest = []
     for p in by_id.values():
-        if p in first or p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST or not desk.video_allowed(p) or not p.get("headlines"):
+        # a story the video desk holds footage of needs no photo (the clip is its picture) and stays fresh as long as the clip does, as in
+        # shorts.candidates (15 Dec 2026: the Reel lane left out the EU sanctions story while the desk held its EU Audiovisual Service footage)
+        on_desk = bool(videodesk.pick(p))
+        if p in first or p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST or not p.get("headlines"):
+            continue
+        if not desk.video_allowed(p) and not (on_desk and shorts._only_no_visual(p)):
+            if on_desk:
+                print(f"trial: {p['id']} has its own clip but is no candidate: not allowed on video: " + "; ".join(desk.social_blocks(p))[:160])
             continue
         if p.get("topic") == "Sport" or p["id"] in used or p["id"] in aside or on_ig_feed(p):
+            if on_desk:
+                print(f"trial: {p['id']} has its own clip but is no candidate: a Reel of it went out or was set aside, or it is Sport or on the feed")
             continue
         pub = _t(p.get("published") or "")
-        if not pub or now - pub > timedelta(hours=FRESH_HOURS):
+        if not pub or now - pub > timedelta(hours=max(FRESH_HOURS, videodesk.WINDOW_HOURS) if on_desk else FRESH_HOURS):
+            if on_desk:
+                print(f"trial: {p['id']} has its own clip but is no candidate: published {p.get('published')}, older than the window")
             continue
         rest.append(p)
     rest.sort(key=lambda p: (bool(autoshort.shared(p["id"])), p.get("score") or 0, p.get("published", "")), reverse=True)
-    return out + rest
+    # footage first (Kerem, 13 Dec 2026): a story with footage of its own event goes ahead of the Shorts still waiting for their Reel, which
+    # otherwise keep their place ahead of new stories (the owner's rule of 8 Dec 2026)
+    def moving(p):
+        have = autoshort.shared(p["id"])
+        return autoshort.footage_known(p["id"]) or bool(have and autoshort.footage_seconds(have[1]))
+    return [p for p in out + rest if moving(p)] + [p for p in out if not moving(p)] + [p for p in rest if not moving(p)]
 
 
 def caption_for(post):
@@ -230,6 +246,8 @@ def build(now=None, out=None, post=None, narrate=None):
             print(f"trial: not building ({why})")
             return None
     tried = [post] if post else narration.ready_first(candidates(st, now))[:MAX_BUILD_TRIES]
+    if post is None:
+        print("trial: next stories: " + ", ".join(f"{p['id']}{' (footage)' if autoshort.footage_known(p['id']) else ''}" for p in tried) if tried else "trial: no candidate")
     failed = False
     for p in tried:
         rid = f"{now:%Y-%m-%d-%H%M}-trial-{p['id']}"
@@ -276,7 +294,8 @@ def build(now=None, out=None, post=None, narrate=None):
             continue
         cap = with_credits(cap, info)
         rec = {"id": rid, "post": p["id"], "built": now.isoformat(timespec="seconds"), "narrated": bool(info.get("narrated")), "voice": info.get("voice", ""), "voice_plan": info.get("voice_plan"), "caption": cap,
-               "seconds": info.get("seconds"), "gate_info": {k: info[k] for k in videogate.INFO_KEYS if info.get(k) is not None}}
+               "seconds": info.get("seconds"), "gate_info": {k: info[k] for k in videogate.INFO_KEYS if info.get(k) is not None},
+               "footage": info.get("footage") or "", "footage_seconds": autoshort.footage_seconds(info)}
         if post is not None:  # a local sample leaves no state
             return rec
         st["pending"] = rec

@@ -504,5 +504,79 @@ class FootageFirst(unittest.TestCase):
             self.assertFalse(SH.event_clip({"id": "c", "headlines": ["z"]}))
 
 
+class FootageAtEveryHop(unittest.TestCase):
+    """15 Dec 2026: the desk found clips and matched them to stories, and on 14 Dec two Shorts still went out on photos."""
+
+    def setUp(self):
+        SH._CLIPS.clear()
+
+    def test_footage_goes_ahead_of_a_ready_voice(self):
+        # the 13:16 and 17:42 Shorts of 14 Dec: narration.ready_first put the voiced stories ahead of the desk-confirmed ones
+        from aidaily import autoshort, narration
+        posts = [{"id": "voiced"}, {"id": "desk"}, {"id": "plain"}]
+        with mock.patch("aidaily.videodesk.load_picks", return_value={"desk": {"id": "c"}}), mock.patch.object(autoshort, "shared", return_value=None), \
+                mock.patch.object(narration, "ready", side_effect=lambda p: p["id"] == "voiced"):
+            self.assertEqual([p["id"] for p in narration.ready_first(posts)], ["desk", "voiced", "plain"])
+
+    def test_a_built_video_without_footage_is_not_reused_once_the_story_has_a_clip(self):
+        from aidaily import autoshort
+        with tempfile.TemporaryDirectory() as tmp:
+            media, state = Path(tmp) / "media", Path(tmp) / "state"
+            (media / "x").mkdir(parents=True)
+            (media / "x" / "reel.mp4").write_bytes(b"v")
+            with mock.patch.object(desk, "MEDIA", media), mock.patch.object(desk, "STATE", state):
+                state.mkdir()
+                autoshort.register("p1", "x/reel.mp4", {"beats": [[0.0, 4.0, 0]], "beat_keys": ["photo:pic0.jpg"]})
+                with mock.patch("aidaily.videodesk.load_picks", return_value={}):
+                    self.assertIsNotNone(autoshort.shared("p1"))
+                with mock.patch("aidaily.videodesk.load_picks", return_value={"p1": {"id": "c"}}):
+                    self.assertIsNone(autoshort.shared("p1"))
+                autoshort.register("p1", "x/reel.mp4", {"beats": [[0.0, 4.0, 0]], "beat_keys": [autoshort.CLIP_KEY]})
+                with mock.patch("aidaily.videodesk.load_picks", return_value={"p1": {"id": "c"}}):
+                    self.assertIsNotNone(autoshort.shared("p1"))
+
+    def test_footage_seconds_from_the_beat_plan(self):
+        from aidaily import autoshort
+        info = {"beats": [[0.0, 4.6, 0], [4.6, 7.0, 3], [7.0, 10.0, 0]], "beat_keys": [autoshort.CLIP_KEY, "card:x", autoshort.CLIP_KEY]}
+        self.assertAlmostEqual(autoshort.footage_seconds(info), 7.6)
+        self.assertEqual(autoshort.footage_seconds({"footage_seconds": 3.0, **info}), 3.0)
+
+    def test_due_asks_the_desk_nothing_when_no_short_is_due(self):
+        # every 10-minute tick spent about four minutes scanning the desk before it said "spacing" (until 15 Dec 2026)
+        with mock.patch("aidaily.videodesk.load_picks", side_effect=AssertionError("scanned")), mock.patch.object(SH.desk, "growth", return_value=True), \
+                mock.patch.object(SH.desk, "paused", return_value=False), mock.patch.object(SH, "_state", return_value={}), \
+                mock.patch.object(SH.desk, "posts", return_value=[]), mock.patch.object(SH, "in_window", return_value=False):
+            self.assertEqual(SH.due(), (False, "outside the posting windows"))
+
+    def test_a_dropped_desk_story_says_why(self):
+        from datetime import datetime, timezone
+        now = datetime(2026, 12, 14, 17, 0, tzinfo=timezone.utc)
+        post = {"id": "p1", "status": "web", "headlines": ["EU ministers approve sanctions"], "score": 9, "published": now.isoformat()}
+        with mock.patch.object(SH.desk, "posts", return_value=[(post, None)]), mock.patch.object(SH, "_state", return_value={"refused": {"2026-12-14": {"p1": "no picture"}}}), \
+                mock.patch.object(SH.desk, "now", return_value=now), mock.patch.object(SH.desk, "video_allowed", return_value=True), \
+                mock.patch("aidaily.videodesk.load_picks", return_value={"p1": {"id": "c"}}), mock.patch("builtins.print") as out:
+            self.assertEqual(SH.candidates(), [])
+        self.assertIn("p1 has its own clip but is no candidate: set aside today: no picture", " ".join(str(c.args[0]) for c in out.call_args_list))
+
+
+class DeskCache(unittest.TestCase):
+    def test_a_second_process_of_the_job_reads_the_first_ones_picks(self):
+        from aidaily import videodesk as VD
+        with tempfile.TemporaryDirectory() as tmp:
+            cache = str(Path(tmp) / "picks.json")
+            env = {"SHORTS_FOOTAGE_FIRST": "1", "VIDEODESK_CACHE": cache}
+            for first in (True, False):
+                VD._PICKS.clear()
+                VD._LOADED[0] = False
+                scan = mock.Mock(return_value=[{"id": "v", "queue": "p1", "file": "f", "seconds": 30, "source": "ecav", "creator": "EC",
+                                                "licence": "l", "page": "pg", "title": "t", "desc": "", "date": desk.now()}])
+                with mock.patch.dict("os.environ", env), mock.patch.object(VD, "scan", scan), mock.patch.object(VD, "choose_segment", return_value=(3.0, 24.0)), \
+                        mock.patch.object(VD, "broadcast_overlay", return_value=(False, "clean")), mock.patch.object(VD, "log_orphans"), \
+                        mock.patch.object(desk, "posts", return_value=[({"id": "p1", "status": "web", "headlines": ["h"]}, None)]):
+                    self.assertIn("p1", VD.load_picks())
+                self.assertEqual(scan.called, first)
+            VD._PICKS.clear()
+            VD._LOADED[0] = False
+
 if __name__ == "__main__":
     unittest.main()

@@ -162,6 +162,17 @@ class Candidates(Env):
             got = TR.candidates(TR._state(), at(12))
         self.assertEqual([p["id"] for p in got], ["best", "good"])
 
+    def test_a_story_the_desk_holds_footage_of_comes_first_and_needs_no_photo(self):
+        # 15 Dec 2026: the EU sanctions story had the EU Audiovisual Service's footage and no photo; the Reel lane never saw it
+        self.state()
+        rows = [post("best", score=9), post("desk", hours_ago=20)]
+        allowed = lambda p: p["id"] != "desk"  # noqa: E731  "no visual: the cover shows no picture"
+        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "video_allowed", side_effect=allowed), \
+                mock.patch.object(desk, "social_blocks", side_effect=lambda p: iter(["no visual: the cover shows no picture"])), \
+                mock.patch("aidaily.videodesk.load_picks", return_value={"desk": {"id": "c"}}):
+            got = TR.candidates(TR._state(), at(12))
+        self.assertEqual([p["id"] for p in got], ["desk", "best"])
+
 
 class OneFormatPerStory(Env):
     def test_a_story_on_the_instagram_feed_or_queued_for_it_gets_no_reel(self):

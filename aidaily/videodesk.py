@@ -579,6 +579,7 @@ SCAN_SPAN = 150.0  # seconds of a long clip searched for a moving window; a meet
 ENGLISH = set("the of and to in a is for on that with as by at from this will has have are was be an it its after over new says said "
               "who his her their agree agrees signs meets talks trade president minister prime".split())
 _PICKS, _LOADED = {}, [False]
+CACHE_MINUTES = 30  # a job runs about 15 minutes: one scan serves its Short and its Reel
 
 
 def _english(c):
@@ -679,6 +680,19 @@ def load_picks(now=None, posts=None, scan_fn=None, segment_fn=None, overlay_fn=N
         return _PICKS
     _LOADED[0] = True
     now = now or datetime.now(timezone.utc)
+    cache = os.environ.get("VIDEODESK_CACHE", "") if scan_fn is None and posts is None else ""
+    if cache:
+        # one scan per job: `shorts due`, `shorts run` and the Reel step each loaded the desk on their own, about four minutes each, and the
+        # publish job has 15 (14 Dec 2026). A later process of the same job reads the first one's picks while they are CACHE_MINUTES fresh
+        try:
+            rec = json.loads(Path(cache).read_text())
+            if now - datetime.fromisoformat(rec["at"]) <= timedelta(minutes=CACHE_MINUTES):
+                _PICKS.update(rec["picks"])
+                print(f"videodesk: {len(_PICKS)} clip(s) confirm a published story (this job's scan of {rec['at'][11:16]}Z): "
+                      + (", ".join(f"{k} {v['id']}" for k, v in _PICKS.items()) or "none"))
+                return _PICKS
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
     log = []
     try:
         if posts is None:
@@ -704,11 +718,34 @@ def load_picks(now=None, posts=None, scan_fn=None, segment_fn=None, overlay_fn=N
             print(f"videodesk: {sid} has its own clip {_PICKS[sid]['id']} from {start:.0f} s ({c['source']}, {c['date']:%d %b %H:%M}Z)")
         log_orphans(orphans, now)
         print(f"videodesk: {len(found)} gated clip(s), {len(_PICKS)} confirm a published story, {len(orphans)} footage without a story")
+        if cache:
+            try:
+                Path(cache).write_text(json.dumps({"at": now.isoformat(timespec="seconds"), "picks": _PICKS}))
+            except OSError as e:
+                print(f"videodesk: picks not cached: {e}")
     except Exception as e:  # noqa: BLE001  the desk failing costs the clip, never the Short
         print(f"videodesk: picks failed: {str(e)[:160]}")
     return _PICKS
 
 
+_QUIET = [0]
+
+
+class quiet:
+    """Inside `with quiet():` pick() answers None and loads nothing: a question that needs no footage (is a Short due at all) costs no scan."""
+    def __enter__(self):
+        _QUIET[0] += 1
+
+    def __exit__(self, *exc):
+        _QUIET[0] -= 1
+
+
+def is_quiet():
+    return bool(_QUIET[0])
+
+
 def pick(post):
     """The desk clip that confirms this story (broll shape), or None. Empty outside the live Short step."""
+    if _QUIET[0]:
+        return None
     return load_picks().get(post.get("id"))

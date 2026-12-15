@@ -103,7 +103,26 @@ VIDEO_DESIGN = design_stamp()  # once, at import: one process never changes its 
 
 
 # what the video gate (videogate.py) needs to judge a shared file again: the beat plan, what each beat shows, and how it was built
-REGISTER_KEYS = ("structure", "layout", "seconds", "narrated", "voice", "voice_plan", "credits", "credit", "beats", "beat_keys", "silent_build")
+REGISTER_KEYS = ("structure", "layout", "seconds", "narrated", "voice", "voice_plan", "credits", "credit", "beats", "beat_keys", "silent_build",
+                 "footage_seconds", "footage")
+CLIP_KEY = "photo:clip.jpg"  # beat_keys of a beat that plays the story's own footage (story_clip's still is clip.jpg)
+
+
+def footage_seconds(info):
+    """Seconds of the story's own moving footage in a built video, from its info: the build's own count, else its beats and beat keys."""
+    if info.get("footage_seconds") is not None:
+        return float(info["footage_seconds"])
+    return round(sum(b[1] - b[0] for b, k in zip(info.get("beats") or [], info.get("beat_keys") or []) if k == CLIP_KEY), 2)
+
+
+def footage_known(post_id):
+    """True when this process already knows footage of the story's own event: a video-desk clip that confirms it, or a search that found
+    one this run (shorts.event_clip). No network."""
+    from . import shorts, videodesk
+    return bool(videodesk.pick({"id": post_id}) or shorts._CLIPS.get(post_id))
+
+
+_STALE_SAID = set()
 
 
 def register(post_id, relpath, info, lane="trial"):
@@ -141,7 +160,14 @@ def shared(post_id, max_age_hours=36):
     path = desk.MEDIA / rec["file"]
     if not path.exists() or desk.now() - datetime.fromisoformat(rec["at"]) > timedelta(hours=max_age_hours):
         return None
-    return path, dict(rec.get("info") or {})
+    info = dict(rec.get("info") or {})
+    if not footage_seconds(info) and footage_known(post_id):
+        # 14 Dec 2026: a video built on photos before the desk found the story's own clip would have been posted as is in the other lane
+        if post_id not in _STALE_SAID:
+            _STALE_SAID.add(post_id)
+            print(f"autoshort: {post_id}: its built video has no footage and the story's own clip is here now: it is built again")
+        return None
+    return path, info
 
 
 def voice_id():
@@ -533,6 +559,7 @@ def story_clip(post, tmp):
         else:
             c = broll.discover(post)
         if not c:
+            print(f"autoshort: {post.get('id', '')}: no story footage: the video desk confirms no clip and the search found none")
             return None
         if c.get("age") != "event":
             # an older clip is footage of another day (a 2025 bill signing under a 2026 stopgap story, 13 Dec 2026) and the
@@ -969,9 +996,16 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
             silent_path, silent_spec = True, spec["beats"]
         keys = beat_keys(spec["pics"], built["beats"], silent_spec)  # while the temp files still exist
     used = [spec["pics"][b[2]] for b in built["beats"]]
+    moving = round(sum(b[1] - b[0] for b in built["beats"] if spec["pics"][b[2]].get("clip")), 2)
+    clip_pic = next((p for p in spec["pics"] if p.get("clip")), None)
+    if clip_pic is not None:
+        print(f"autoshort: {post.get('id', '')}: story footage {clip_pic['clip'].get('id', '')} plays {moving:.1f} of {built['seconds']:.1f} s")
+    else:
+        print(f"autoshort: {post.get('id', '')}: no story footage in this video ({built['seconds']:.1f} s of photos and cards)")
     credits = list(dict.fromkeys(N.credit_with_edit(p["credit"], p.get("edited")) for p in used if p.get("credit")))
     if info is not None:
         info.update(structure=structure, layout="newsshort", seconds=built["seconds"], narrated=voiced, **({"voice": who} if voiced else {}),
-                    pictures=len({b[2] for b in built["beats"]}), voice_plan=plan, beats=built["beats"], beat_keys=keys, silent_build=silent_path, sentences=sentences, credits=credits,
+                    pictures=len({b[2] for b in built["beats"]}), voice_plan=plan, footage_seconds=moving,
+                    footage=(clip_pic.get("footage") or {}).get("id", "") if clip_pic is not None else "", beats=built["beats"], beat_keys=keys, silent_build=silent_path, sentences=sentences, credits=credits,
                     files=[{"file": p.get("name", ""), "kind": p.get("kind", ""), "solo": bool(p.get("solo")), "group": bool(p.get("group"))} for p in used])
     return out_mp4, " | ".join(credits)
