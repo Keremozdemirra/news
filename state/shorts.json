@@ -680,14 +680,14 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "story: wrong_subject: The map labels 'The place: York' and pins it in England, but the story concerns New York state, so the place is wrong.; other: The burned-in 'Only Kalshi Raised Their Hand...' caption collides with the headline and is partly hidden behind it, so the text is garbled.; other: The subtit",
+ "build_error": "story: wrong_subject: The map labelled 'The place: York' puts the dot on England, but the story is about a coalition of US states led by Ohio and New York, so the place is wrong.; other: The headline is drawn over a leftover video caption ('Only Kalshi Raised Their Hand...'), so the two overlap and the cov",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
   "2026-12-15": {
    "figure": 2,
-   "story": 2
+   "story": 3
   }
  },
  "gate_skipped": {
