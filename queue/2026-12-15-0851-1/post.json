@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-15-0851-1",
+ "batch": "2026-12-15-0851",
+ "n": 1,
+ "created": "2026-12-15T08:51:25+00:00",
+ "layout": "place",
+ "photos": [
+  {
+   "file": "European Parliament languages.jpg",
+   "credit": "Photo: fdecomite, CC BY 2.0, via Wikimedia Commons",
+   "name": "Place",
+   "meta": {
+    "creator": "fdecomite",
+    "licence": "CC BY 2.0",
+    "file": "European Parliament languages.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:European_Parliament_languages.jpg",
+    "title": "European Parliament languages",
+    "source": "wikimedia-commons"
+   }
+  },
+  {
+   "file": "Rima Hassan.jpg",
+   "credit": "Photo: Frank Barat, CC BY 4.0, via Wikimedia Commons",
+   "name": "Rima Hassan",
+   "meta": {
+    "creator": "Frank Barat",
+    "licence": "CC BY 4.0",
+    "file": "Rima Hassan.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Rima_Hassan.jpg",
+    "title": "Rima Hassan",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "European Parliament bans Rima Hassan for two months\n\nRima Hassan · Politics\n\nRima Hassan, a member of the European Parliament for the radical left party La France Insoumise, loses a daily stipend for two weeks. Parliament imposed the ban on Monday.\n\nReported by Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-15-0851-1\n\nSend this on if you follow French politics or the European Parliament.\n\n#rimahassan #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/15/eu-parliament-sanctions-french-lawmaker-for-removing-israeli-flag-at-commemoration_6804316_4.html"
+ ],
+ "links": [
+  "https://www.lemonde.fr/en/international/article/2026/12/15/eu-parliament-sanctions-french-lawmaker-for-removing-israeli-flag-at-commemoration_6804316_4.html"
+ ],
+ "headlines": [
+  "European Parliament bans Rima Hassan for two months"
+ ],
+ "share_for": "if you follow French politics or the European Parliament",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "European Parliament languages.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "European Parliament languages.jpg",
+ "score": 8.419,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Rima Hassan",
+ "person_role": "French member of European Parliament, La France Insoumise",
+ "image_query": "Israeli flag",
+ "orgs": [
+  "European Parliament",
+  "La France Insoumise"
+ ],
+ "venue": "European Parliament",
+ "logo_names": [],
+ "dek": "Rima Hassan, a member of the European Parliament for the radical left party La France Insoumise, loses a daily stipend for two weeks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The European Parliament sanctioned Hassan for removing an Israeli flag at a commemoration. Parliament imposed the ban on Monday.",
+ "supported": "644f9abebc63",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "Le Monde in English",
+   "2026-12-15T08:17:22+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/15/eu-parliament-sanctions-french-lawmaker-for-removing-israeli-flag-at-commemoration_6804316_4.html"
+ ],
+ "credit": "Photo: fdecomite, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "European Parliament languages.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "fdecomite",
+  "licence": "CC BY 2.0",
+  "file": "European Parliament languages.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:European_Parliament_languages.jpg",
+  "title": "European Parliament languages",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T08:51:25+00:00",
+ "story": ""
+}

@@ -4085,6 +4085,18 @@
    "why": "Suvarnabhumi Airport concourse in Bangkok, Thailand's main air entry point, relevant to a fee on air arrivals.",
    "file": "Suvarnabhumi Airport, Sunset, Bangkok, Thailand.jpg",
    "at": "2026-12-15T08:05:27+00:00"
+  },
+  "aa7b14be90fe59f780b4": {
+   "ok": true,
+   "why": "Wall plaque listing 'European Parliament' in many EU languages, the institution's own signage.",
+   "file": "European Parliament languages.jpg",
+   "at": "2026-12-15T08:50:27+00:00"
+  },
+  "94ef51a8e45343cfb6fc": {
+   "ok": false,
+   "why": "Metro station entrance with Kotak-branded ad; a bank's station signage, not Virtusa or Kotak's own premises.",
+   "file": "One entrance of Kotak Bandra Kurla metro station.jpg",
+   "at": "2026-12-15T08:50:39+00:00"
   }
  },
  "days": {
@@ -4114,8 +4126,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 34,
-   "refused": 14,
+   "calls": 36,
+   "refused": 15,
    "error": 0
   }
  }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T10:24:00+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T10:57:10+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T10:57:59+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T08:50:01+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T08:52:30+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
-   "headline": "Celestica has $700.8 million of sold receivables",
-   "claim": "H",
-   "text": "Those factored receivables, outstanding at the end of Q3, gave the contract manufacturer a sizable lift to cash flow, CNBC says investors should weigh.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T14:17:12+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/football/hibernian-vs-rangers/live/578395",
-   "headline": "Gassama gives Rangers an early lead",
-   "claim": "H",
-   "text": "Gassama gives Rangers an early lead",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T15:23:07+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-13/vance-s-globalism-remarks-set-tone-for-g20-summit-video",
-   "headline": "Vance says era of globalism is over in speech before Miami G20 summit",
-   "claim": "H",
-   "text": "Speaking to business leaders in Miami on Saturday, the vice president described a new economic paradigm for how Washington will approach the world's largest economies.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T15:57:27+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas",
-   "headline": "Aston Martin F1 staff leave",
-   "claim": "C",
-   "text": "Aston Martin F1 staff leave after Ondas request",
-   "why": "adds 'after Ondas request', which the H headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-13T15:58:44+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-13/vance-s-globalism-remarks-set-tone-for-g20-summit-video",
    "headline": "Vance says the era of globalism is over ahead of Miami G20",
@@ -3770,6 +3735,40 @@
    "text": "49ers clinch the NFC West title",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T08:06:35+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+   "headline": "UK earnings growth falls to 3.3%",
+   "claim": "H",
+   "text": "UK earnings growth falls to 3.3%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T08:50:01+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/virtusa-picks-kotak-to-lead-india-ipo-7-billion-valuation-11797316876932.html",
+   "headline": "Virtusa hires Kotak to lead India IPO at potential $7 billion value",
+   "claim": "H",
+   "text": "The Massachusetts IT services firm, with about 47,000 staff worldwide, is preparing a 2027 listing and is still weighing where to base its holding company.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T08:50:01+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/cricket/news/12040/13623984/david-warner-opens-up-on-relationship-with-australia-captain-pat-cummins-and-toll-of-sandpapergate-narrative",
+   "headline": "David Warner says he sought professional help",
+   "claim": "C",
+   "text": "Warner says he sought help after Sandpapergate",
+   "why": "adds 'after Sandpapergate', which the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T08:52:30+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-49ers-nfc-west-afc-nfc-wild-card-race/",
+   "headline": "49ers clinch the NFC West",
+   "claim": "H",
+   "text": "49ers clinch the NFC West",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T08:52:30+00:00"
   }
  ]
 }

@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-15-0851-2",
+ "batch": "2026-12-15-0851",
+ "n": 2,
+ "created": "2026-12-15T08:51:36+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK's FCA drops £9.1bn car finance compensation scheme\n\nThe Financial Conduct Authority made errors before it abandoned the scheme, the BBC says. The regulator will no longer defend legal challenges to the under-fire scheme.\n\nReported by BBC; Financial Times.\nFull article and sources: boardread.news/s/2026-12-15-0851-2\n\nSend this on if you took out car finance in the UK.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "UK's FCA drops £9.1bn car finance compensation scheme"
+ ],
+ "share_for": "if you took out car finance in the UK",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.122,
+ "figure": "£9.1bn",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "used car dealership",
+ "orgs": [
+  "Financial Conduct Authority"
+ ],
+ "venue": "Financial Conduct Authority",
+ "logo_names": [],
+ "dek": "Drivers must now go to individual lenders for compensation instead of a central £9.1bn scheme.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Financial Conduct Authority made errors before it abandoned the scheme, the BBC says. The regulator will no longer defend legal challenges to the under-fire scheme.",
+ "supported": "41ea9fd8b038",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-15T08:03:27+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-15T08:29:32+00:00"
+  ]
+ ],
+ "consequence": "Lenders become the point of contact for drivers' compensation claims.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 15,
+    "s": "£9.1bn",
+    "quote": "UK regulator ditches £9.1bn car finance compensation scheme.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 80,
+    "s": "£9.1bn",
+    "quote": "UK regulator ditches £9.1bn car finance compensation scheme.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T08:51:36+00:00",
+ "story": ""
+}
