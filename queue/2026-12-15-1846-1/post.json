@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-15-1846-1",
+ "batch": "2026-12-15-1846",
+ "n": 1,
+ "created": "2026-12-15T18:46:11+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Judge sets January 19 deposition for Trump in $10 billion BBC suit\n\nBBC, Donald Trump · Politics\n\nFederal Judge Jeffrey Kuntz approved the January 19 date for President Donald Trump at a 15-minute hearing after both sides agreed. Kuntz's order says the deposition runs January 19-20.\n\nReported by South China Morning Post; Axios.\nFull article and sources: boardread.news/s/2026-12-15-1846-1\n\nSend this on if you work at a news organization.\n\n#bbc #donaldtrump #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/15/trump-bbc-defamation-lawsuit-deposition-january",
+  "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc"
+ ],
+ "headlines": [
+  "Judge sets January 19 deposition for Trump in $10 billion BBC suit"
+ ],
+ "cover": "Judge sets Trump deposition in $10 billion BBC suit",
+ "share_for": "if you work at a news organization",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.634,
+ "figure": "$10 billion",
+ "company": "BBC",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American businessman, President of the United States",
+ "image_query": "federal courthouse",
+ "orgs": [
+  "BBC"
+ ],
+ "venue": "",
+ "logo_names": [
+  "BBC"
+ ],
+ "dek": "Federal Judge Jeffrey Kuntz approved the January 19 date for President Donald Trump at a 15-minute hearing after both sides agreed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Kuntz's order says the deposition runs January 19-20. No location has been announced.",
+ "supported": "28b46737a787",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-15T16:53:04+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-15T18:28:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 46,
+    "s": "$10 billion",
+    "quote": "… to sit for deposition in his US$10 billion defamation suit against BBC.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 89,
+    "s": "15",
+    "quote": "… the plan in court during a 15-minute hearing, after lawyers for both …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Judge sets January 19 deposition for Trump in $10 billion BBC suit",
+  "figure": "$10 billion",
+  "rows": [
+   {
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc",
+    "span": "deposition starting January 19 in his US$10 billion defamation lawsuit against the",
+    "figure": "$10 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/15/trump-bbc-defamation-lawsuit-deposition-january",
+    "span": "a deposition Jan. 19 in his $10 billion defamation lawsuit against the",
+    "figure": "$10 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc",
+  "https://www.axios.com/2026/12/15/trump-bbc-defamation-lawsuit-deposition-january"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "BBC",
+   "file": "BBC Logo 2021.svg",
+   "licence": "Public domain",
+   "creator": "British Broadcasting Corporation (BBC)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BBC_Logo_2021.svg",
+   "retrieved": "2026-12-15"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-15T18:46:11+00:00",
+ "story": ""
+}

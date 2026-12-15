@@ -4517,6 +4517,18 @@
    "why": "Japan Tobacco International's Geneva headquarters glass facade beside a footbridge, per file title; the company's own building.",
    "file": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382).jpg",
    "at": "2026-12-15T18:10:58+00:00"
+  },
+  "ef5b49b8bdb5f14c1eef": {
+   "ok": false,
+   "why": "Group of six formally dressed people in an ornate room; unnamed, no link to cyber outage.",
+   "file": "Ejecutivos de Principal Financial Group (16951465198).jpg",
+   "at": "2026-12-15T18:45:28+00:00"
+  },
+  "00a550c5663500a35d75": {
+   "ok": true,
+   "why": "Banco de la República's own building in Barranquilla, a large white modernist bank headquarters.",
+   "file": "Barranquilla Banco de la República.jpg",
+   "at": "2026-12-15T18:45:39+00:00"
   }
  },
  "days": {
@@ -4546,8 +4558,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 106,
-   "refused": 34,
+   "calls": 108,
+   "refused": 35,
    "error": 0
   }
  }

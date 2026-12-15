@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T18:54:56+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T19:33:12+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T19:35:01+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 8,
    "held": 5,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T18:44:56+00:00",
+   "checked": 7,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T18:46:26+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks",
-   "headline": "Australia's Albanese tells AI executives humans must control AI",
-   "claim": "H",
-   "text": "He made the point in talks on Sunday as a wave of cyberattacks hit major Australian companies.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T23:48:38+00:00"
-  },
-  {
-   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
-   "headline": "Bank of Japan posts December Tankan summary and outline",
-   "claim": "H",
-   "text": "Bank of Japan posts December Tankan summary and outline",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T00:27:42+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818",
-   "headline": "Von der Leyen and Costa meet Xi Jinping on the sidelines of the G20 in Miami",
-   "claim": "C",
-   "text": "Von der Leyen and Costa meet Xi in Miami",
-   "why": "drops 'on the sidelines of the G20' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T01:02:43+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
-   "headline": "Canada's Paul Martin, who ended the federal deficit, dies at 88",
-   "claim": "H",
-   "text": "Martin helped found the G20 and, as prime minister from 2003, saw same-sex marriage legalized nationwide in 2005; his sons announced his death.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T01:37:53+00:00"
-  },
   {
    "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
    "headline": "Bank of Japan's December Tankan comes with summary and outline",
@@ -3766,6 +3731,39 @@
    "text": "Canada and Brazil launch free trade negotiations",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T18:09:43+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc",
+   "headline": "Judge sets January 19 deposition for Trump in $10 billion BBC suit",
+   "claim": "S3",
+   "text": "A federal judge then set a December 11 deadline and later pushed it back.",
+   "why": "Dec 11 deadline is a separate, earlier event than the January setting.",
+   "verdict": "line dropped",
+   "at": "2026-12-15T18:44:56+00:00"
+  },
+  {
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "headline": "Google launches Lyria 4 music model with editable song outlines",
+   "claim": "H",
+   "text": "Google launches Lyria 4 music model with editable song outlines",
+   "why": "Sources say users edit a section or instrument, not the outline.",
+   "at": "2026-12-15T18:44:56+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
+   "headline": "Drug makers cut off from ingredients now manufacture their own",
+   "claim": "H",
+   "text": "Drug makers cut off from ingredients now manufacture their own",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T18:44:56+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/cbn-launches-digital-platform-to-fast-track-federation-revenue-reporting/",
+   "headline": "Central Bank of Nigeria launches platform for faster revenue reporting",
+   "claim": "H",
+   "text": "Central Bank of Nigeria launches platform for faster revenue reporting",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T18:44:56+00:00"
   }
  ]
 }
