@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-15-0211-1",
+ "batch": "2026-12-15-0211",
+ "n": 1,
+ "created": "2026-12-15T02:11:43+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Nvidia sign.jpg",
+   "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Will Buckner",
+    "licence": "CC BY 2.0",
+    "file": "Nvidia sign.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+    "title": "Nvidia sign",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Perplexity raises new funding at a $35 billion valuation with Nvidia\n\nNvidia · AI\n\nPerplexity Chief Executive Aravind Srinivas said in a post on X and LinkedIn that the AI search startup recently closed the round. The company released revenue numbers with the announcement.\n\nEarlier on BoardRead: BoardRead's 12th report on Nvidia in seven days. On 14 Dec: Nvidia's Jensen Huang skips Trump's G20 dinner, sources say.\n\nReported by SiliconANGLE; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-15-0211-1\n\nSend this on if you invest in AI startups or follow Nvidia.\n\n#nvidia #perplexityai #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/"
+ ],
+ "links": [
+  "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
+  "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+ ],
+ "headlines": [
+  "Perplexity raises new funding at a $35 billion valuation with Nvidia"
+ ],
+ "cover": "Perplexity raises at $35 billion valuation with Nvidia",
+ "share_for": "if you invest in AI startups or follow Nvidia",
+ "categories": [
+  "funding"
+ ],
+ "topic": "AI",
+ "photo_file": "Nvidia sign.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Nvidia sign.jpg",
+ "score": 8.58,
+ "figure": "$35B",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "",
+ "person_role": "Indian-American entrepreneur, Perplexity AI chief executive",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Perplexity AI Inc.",
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Perplexity Chief Executive Aravind Srinivas said in a post on X and LinkedIn that the AI search startup recently closed the round.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The company released revenue numbers with the announcement. TechCrunch says Perplexity's pivot to enterprise AI is working.",
+ "supported": "827c9e228039",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "SiliconANGLE",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-14T20:41:52+00:00"
+  ],
+  [
+   "SiliconANGLE",
+   "2026-12-15T01:34:27+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-14-2145-2/",
+  "ref": "2026-12-14-2145-2",
+  "text": "BoardRead's 12th report on Nvidia in seven days. On 14 Dec: Nvidia's Jensen Huang skips Trump's G20 dinner, sources say."
+ },
+ "crosscheck": {
+  "claim": "Perplexity raises new funding at a $35 billion valuation with Nvidia",
+  "figure": "$35 billion",
+  "rows": [
+   {
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
+    "span": "with fresh funding at a cool $35B valuation appeared first on SiliconANGLE",
+    "figure": "$35 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "span": "Perplexity raises at $35B valuation with participation from Nvidia.",
+    "figure": "$35 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
+  "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+ ],
+ "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Nvidia sign.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Will Buckner",
+  "licence": "CC BY 2.0",
+  "file": "Nvidia sign.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+  "title": "Nvidia sign",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T02:11:43+00:00",
+ "story": ""
+}

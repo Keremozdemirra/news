@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-15-0211-2",
+ "batch": "2026-12-15-0211",
+ "n": 2,
+ "created": "2026-12-15T02:11:57+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Reserve Bank of Australia sells 36 tonnes of gold, nearly half its reserves\n\nReserve Bank of Australia Assistant Governor Christopher Kent says the bank wants more foreign currency; it last sold gold in 1997. Kent said sales began in September, with deliveries earlier this month at an average US$4,140 per ounce.\n\nReported by South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-15-0211-2\n\nSend this on if you follow central bank reserves or gold.\n\n#centralbanks #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/australasia/article/3378079/australias-central-bank-sells-nearly-half-its-gold-reserves-first-sale-1997"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings",
+  "https://www.scmp.com/news/asia/australasia/article/3378079/australias-central-bank-sells-nearly-half-its-gold-reserves-first-sale-1997"
+ ],
+ "headlines": [
+  "Reserve Bank of Australia sells 36 tonnes of gold, nearly half its reserves"
+ ],
+ "cover": "RBA sells nearly half its gold, 36 tonnes",
+ "share_for": "if you follow central bank reserves or gold",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.099,
+ "figure": "36 tonnes",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "gold bars",
+ "orgs": [
+  "Reserve Bank of Australia"
+ ],
+ "venue": "Reserve Bank of Australia",
+ "logo_names": [],
+ "dek": "Reserve Bank of Australia Assistant Governor Christopher Kent says the bank wants more foreign currency; it last sold gold in 1997.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Kent said sales began in September, with deliveries earlier this month at an average US$4,140 per ounce. The sales generated A$7.2 billion. Kent gave the figures on Tuesday in a speech on Australia's foreign reserves. Foreign currency is more liquid and less volatile than gold.",
+ "supported": "ff84243a7d4e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-14T22:54:08+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-15T01:41:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 32,
+    "s": "36",
+    "quote": "Australia’s central bank on Tuesday said ⁠it had sold 36 ⁠tonnes …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/australasia/article/3378079/australias-central-bank-sells-nearly-half-its-gold-reserves-first-sale-1997",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 88,
+    "s": "4,140",
+    "quote": "… this month at an average price of US$4,140 per ounce (28 grams).",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/australasia/article/3378079/australias-central-bank-sells-nearly-half-its-gold-reserves-first-sale-1997",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 127,
+    "s": "7.2 billion",
+    "quote": "The sales generated A$7.2 billion...",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/australasia/article/3378079/australias-central-bank-sells-nearly-half-its-gold-reserves-first-sale-1997",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/asia/australasia/article/3378079/australias-central-bank-sells-nearly-half-its-gold-reserves-first-sale-1997",
+  "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T02:11:57+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "RBA2.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'RBA2.jpg' shows nothing the headline or dek names",
+   "photo 'RBA2.jpg' does not name the company the story is about"
+  ],
+  "at": "2026-12-15T02:12:02+00:00"
+ }
+}

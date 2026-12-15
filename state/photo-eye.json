@@ -3917,6 +3917,18 @@
    "why": "Close-up of a Chipotle burrito in foil wrapper, the company's own product.",
    "file": "Burrito, Chipotle Mexican Grill, Rue de Montfaucon, Paris 002.jpg",
    "at": "2026-12-15T01:33:30+00:00"
+  },
+  "5980b723097607aea881": {
+   "ok": true,
+   "why": "Reserve Bank of Australia building facade with its name sign, Sydney",
+   "file": "RBA2.jpg",
+   "at": "2026-12-15T02:10:44+00:00"
+  },
+  "a3041d7433a23a110217": {
+   "ok": true,
+   "why": "Nvidia's own roadside sign with logo, clearly readable, at its Scott Blvd. headquarters.",
+   "file": "Nvidia sign.jpg",
+   "at": "2026-12-15T02:11:04+00:00"
   }
  },
  "days": {
@@ -3946,7 +3958,7 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 6,
+   "calls": 8,
    "refused": 3,
    "error": 0
   }

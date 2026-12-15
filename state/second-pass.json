@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T06:13:17+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T06:42:29+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T06:43:19+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,79 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T02:10:37+00:00",
+   "checked": 9,
+   "held": 6,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T02:12:24+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
-   "headline": "England Women to base at a single venue for Women's World Cup",
-   "claim": "H",
-   "text": "The team will fly to matches from one camp, likely near Rio de Janeiro, as Tuchel's men did, after FA staff toured hotels in Brazil.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T18:54:56+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/12/germans-hold-mass-protests-against-far-right_6802171_4.html",
-   "headline": "Organizers say 130,000 protest far right in more than 40 German cities",
-   "claim": "C",
-   "text": "Organizers say 130,000 protest far right across Germany",
-   "why": "drops 'more than 40 cities'; adds 'across Germany' scope",
-   "verdict": "cover dropped",
-   "at": "2026-12-12T19:33:12+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/12/germans-hold-mass-protests-against-far-right_6802171_4.html",
-   "headline": "Organizers say 130,000 protest far right in more than 40 German cities",
-   "claim": "H",
-   "text": "Police counted over 20,000 marchers in Hamburg and 8,000 in Berlin, days after the AfD took charge in a small eastern state.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T19:33:12+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says",
-   "headline": "US and Vietnam to sign trade deal at G-20, White House says",
-   "claim": "H",
-   "text": "US officials said negotiators are making progress on a similar agreement with India.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T19:33:12+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-   "headline": "White House says Trump will sign Vietnam trade deal at G20 Monday",
-   "claim": "H",
-   "text": "White House says Trump will sign Vietnam trade deal at G20 Monday",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T20:41:35+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o?at_medium=RSS&at_campaign=rss",
-   "headline": "Nepal beat Jersey by three wickets in World Cup qualifier",
-   "claim": "C",
-   "text": "Nepal beat Jersey by three wickets in qualifier",
-   "why": "drops 'World Cup' from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-12T21:17:47+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o?at_medium=RSS&at_campaign=rss",
-   "headline": "Nepal beat Jersey by three wickets in World Cup qualifier",
-   "claim": "H",
-   "text": "Nepal beat Jersey by three wickets in World Cup qualifier",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T21:17:47+00:00"
-  },
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50762482/man-city-chelsea-premier-league",
-   "headline": "Levi Colwill own goal gives Manchester City 3-3 draw with Chelsea",
-   "claim": "S1",
-   "text": "Manchester City hosted Chelsea in a Premier League match at Etihad Stadium.",
-   "why": "Sources give venue, not that City were hosts.",
-   "verdict": "line dropped",
-   "at": "2026-12-12T21:52:01+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
    "headline": "Trump signs stopgap bill funding many agencies through mid-March",
@@ -3778,6 +3708,72 @@
    "text": "Bank of Japan's December Tankan comprehensive data set",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T01:33:18+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/technology/article-ai-hacking-wave-nasa-department-of-energy-government-agencies/",
+   "headline": "New wave of AI hacks hits U.S. space, energy and patent agencies",
+   "claim": "C",
+   "text": "AI hacks hit U.S. space, energy and patent agencies",
+   "why": "Drops 'new wave' qualifier from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T02:10:37+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
+   "headline": "SmartNews shares fall in Tokyo debut",
+   "claim": "C",
+   "text": "SmartNews falls in Tokyo debut after 80% valuation cut",
+   "why": "Adds '80% valuation cut', which headline does not say.",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T02:10:37+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/15/g20-miami-multiple-leaders-urge-regulation-of-ai-s-rapid-growth_6804085_4.html",
+   "headline": "Several G20 leaders urge regulation of AI's rapid growth in Miami",
+   "claim": "H",
+   "text": "Several G20 leaders urge regulation of AI's rapid growth in Miami",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T02:10:37+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3378052/chinas-cic-posts-23-profit-rise-amid-strong-returns-overseas-investment",
+   "headline": "China Investment Corporation's net profit rises 23.4% in 2025",
+   "claim": "H",
+   "text": "China Investment Corporation's net profit rises 23.4% in 2025",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T02:10:37+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/economy/united-states-backs-us35-billion-ai-push-in-argentinas-vast-shale-region.phtml",
+   "headline": "US Export-Import Bank signals up to $3.5 billion for Argentine AI campus",
+   "claim": "H",
+   "text": "US Export-Import Bank signals up to $3.5 billion for Argentine AI campus",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T02:10:37+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/15/world/serbia-probe-munitions-factory-blast/",
+   "headline": "Serbia probes munitions factory blasts in Belgrade suburb",
+   "claim": "H",
+   "text": "Serbia probes munitions factory blasts in Belgrade suburb",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T02:10:37+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
+   "headline": "SmartNews shares fall in Tokyo debut",
+   "claim": "H",
+   "text": "SmartNews shares fall in Tokyo debut",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T02:10:37+00:00"
+  },
+  {
+   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+   "headline": "Bank of Japan posts December Tankan comprehensive data set",
+   "claim": "H",
+   "text": "Bank of Japan posts December Tankan comprehensive data set",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T02:10:37+00:00"
   }
  ]
 }
