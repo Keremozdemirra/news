@@ -10,6 +10,7 @@
  "issue": 65,
  "reported": [
   "big-story-dropped",
+  "live-verify-flaw",
   "live-verify-unreadable",
   "qa-gate-kept",
   "strong-story-held",
