@@ -3893,6 +3893,24 @@
    "why": "Dark, cluttered Palazzo casino sportsbook in Las Vegas; unrelated to CFTC, Kalshi or Polymarket, so only a generic stand-in.",
    "file": "The Palazzo Sportsbook.jpg",
    "at": "2026-12-15T00:23:32+00:00"
+  },
+  "84a858b54d7e699581a9": {
+   "ok": false,
+   "why": "Generic Tokyo high-rise office buildings and sky; no SK Hynix or Nikkei signage visible.",
+   "file": "Otemachi @ Tokyo (9479869370).jpg",
+   "at": "2026-12-15T00:59:07+00:00"
+  },
+  "1079643b849f56196651": {
+   "ok": true,
+   "why": "Nikkei's Nagoya office building, with signage naming Nihon Keizai Shimbun, the newspaper the story cites.",
+   "file": "Nikkei Nagoya Office Building 120222.jpg",
+   "at": "2026-12-15T00:59:10+00:00"
+  },
+  "6db76e9a26e36759a1fb": {
+   "ok": true,
+   "why": "CFTC's own building entrance with agency seal and CFTC sign, matching the story's subject.",
+   "file": "Commodity Futures Trading Commission entrance Washington DC 2026-03-15 08-47-48.jpg",
+   "at": "2026-12-15T00:59:25+00:00"
   }
  },
  "days": {
@@ -3922,8 +3940,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 2,
-   "refused": 2,
+   "calls": 5,
+   "refused": 3,
    "error": 0
   }
  }

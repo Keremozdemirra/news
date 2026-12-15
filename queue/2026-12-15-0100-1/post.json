@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-15-0100-1",
+ "batch": "2026-12-15-0100",
+ "n": 1,
+ "created": "2026-12-15T01:00:14+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NFL suspends Lions' Chuck Clark one game for punching Titans' JC Latham\n\nDetroit Lions, Chuck Clark · Sport\n\nLions safety Chuck Clark, 31, is suspended one game without pay after his ejection against Tennessee on Sunday. He misses the NFC North game against the Minnesota Vikings on Sunday.\n\nReported by The Guardian; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-15-0100-1\n\nSend this on if you follow the Lions or the Vikings.\n\n#detroitlions #chuckclark #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/14/lions-clark-suspended-after-punching-opponent-and-returning-to-field-following-ejection"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/chuck-clark-loses-mind-lions-safety-ejected-throwing-punch-jc-latham-ejection/",
+  "https://www.theguardian.com/sport/2026/dec/14/lions-clark-suspended-after-punching-opponent-and-returning-to-field-following-ejection"
+ ],
+ "headlines": [
+  "NFL suspends Lions' Chuck Clark one game for punching Titans' JC Latham"
+ ],
+ "cover": "NFL suspends Lions' Chuck Clark one game for punch",
+ "share_for": "if you follow the Lions or the Vikings",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.722,
+ "figure": "",
+ "company": "Detroit Lions",
+ "ticker": null,
+ "person": "Chuck Clark",
+ "person_role": "American NFL safety, Detroit Lions",
+ "image_query": "Ford Field",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Lions safety Chuck Clark, 31, is suspended one game without pay after his ejection against Tennessee on Sunday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Clark punched Titans offensive tackle JC Latham during a second-quarter timeout and returned to the field after his ejection. He misses the NFC North game against the Minnesota Vikings on Sunday. Clark can return to the active roster next Monday, and he can appeal the suspension.",
+ "supported": "d3dab1db13d6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-14T20:56:38+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-14T22:02:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 26,
+    "s": "31",
+    "quote": "… into brawl with Titans’ JC Latham 31-year-old will miss NFC North clash …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/14/lions-clark-suspended-after-punching-opponent-and-returning-to-field-following-ejection",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/14/lions-clark-suspended-after-punching-opponent-and-returning-to-field-following-ejection",
+  "https://www.cbssports.com/nfl/news/chuck-clark-loses-mind-lions-safety-ejected-throwing-punch-jc-latham-ejection/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T01:00:14+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

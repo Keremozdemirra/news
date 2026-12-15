@@ -1,14 +1,4 @@
 {
- "https://www.bloomberg.com/news/videos/2026-12-14/carney-modi-seal-trade-and-defense-pacts-video": {
-  "at": "2026-12-14T00:28:29+00:00",
-  "n": 3,
-  "why": "repeats recent headline R30"
- },
- "https://www.espn.com/mens-college-basketball/story/_/id/50774852/lsu-first-win-vs-no-1-06-beating-houston": {
-  "at": "2026-12-14T00:29:54+00:00",
-  "n": 2,
-  "why": "x_post: points back 'It', not relevant to the audience"
- },
  "https://www.abc.net.au/news/2026-12-14/kimberley-power-cuts-prepaid-systems-rising-temepratures/107470550": {
   "at": "2026-12-14T01:03:05+00:00",
   "n": 1,
@@ -110,9 +100,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2821": {
-  "at": "2026-12-14T18:30:29+00:00",
+  "at": "2026-12-15T00:59:26+00:00",
   "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "repeats recent headline R8"
  },
  "https://www.bloomberg.com/news/articles/2026-12-14/eisenkot-orders-oct-7-probe-in-step-to-reverse-netanyahu-agenda": {
   "at": "2026-12-14T11:32:38+00:00",
@@ -257,6 +247,11 @@
  "https://www.bloomberg.com/news/videos/2026-12-15/opinion-china-needs-to-give-up-its-k-pop-ban-video": {
   "at": "2026-12-15T00:23:43+00:00",
   "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-15T00:59:56+00:00",
+  "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  }
 }

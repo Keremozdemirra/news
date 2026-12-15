@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T04:54:25+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T05:32:54+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T05:34:27+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T00:59:00+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T00:59:52+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1",
-   "headline": "Belgium's king accepts Prime Minister Bart De Wever's resignation",
-   "claim": "W",
-   "text": "Belgians are left without a government while the budget deadlock stays unbroken.",
-   "why": "Sources say deadlock failed to break; 'stays unbroken' predicts continuation.",
-   "verdict": "line dropped",
-   "at": "2026-12-12T16:17:14+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
-   "headline": "Doctors in Gaza deliver baby from mother killed in Israeli strike",
-   "claim": "H",
-   "text": "Doctors in Gaza deliver baby from mother killed in Israeli strike",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-12T16:17:14+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
-   "headline": "Gaza baby born by emergency caesarean",
-   "claim": "C",
-   "text": "Gaza baby delivered after Israeli strike kills parents",
-   "why": "adds parents' deaths, which H does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-12T16:52:17+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
    "headline": "Kalshi block trades concentrate in sports contracts",
@@ -3779,6 +3753,31 @@
    "text": "Bank of Japan releases December Tankan data set",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T00:23:20+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+   "headline": "24 state attorneys general sue to block CFTC sports betting rule",
+   "claim": "C",
+   "text": "24 states sue to block CFTC sports betting rule",
+   "why": "Says states sued; sources say attorneys general sued.",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T00:59:00+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
+   "headline": "SmartNews shares fall on Tokyo debut after 80% valuation cut",
+   "claim": "H",
+   "text": "SmartNews shares fall on Tokyo debut after 80% valuation cut",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T00:59:00+00:00"
+  },
+  {
+   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+   "headline": "Bank of Japan sets out December Tankan data in full",
+   "claim": "H",
+   "text": "Bank of Japan sets out December Tankan data in full",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T00:59:00+00:00"
   }
  ]
 }

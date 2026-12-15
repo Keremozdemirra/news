@@ -874,6 +874,16 @@
      "data_url": "https://data.sec.gov/submissions/CIK0001341439.json"
     }
    ]
+  },
+  {
+   "at": "2026-12-15T00:57:19+00:00",
+   "url": "https://www.straitstimes.com/business/sk-hynix-to-build-semiconductor-facility-in-japan-report",
+   "urls": [
+    "https://www.channelnewsasia.com/business/sk-hynix-build-semiconductor-facility-in-japan-nikkei-reports-6716126",
+    "https://www.straitstimes.com/business/sk-hynix-to-build-semiconductor-facility-in-japan-report"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }
