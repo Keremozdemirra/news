@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-15-0620-2",
+ "batch": "2026-12-15-0620",
+ "n": 2,
+ "created": "2026-12-15T06:20:32+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia gives Amazon 364 days to pay for chips, Meta 90 days, sources say\n\nNvidia · Business\n\nThe deal covers tens of billions of dollars of Nvidia AI chips for Amazon, as the company works to shore up its market dominance. Nvidia signed the contract earlier this year, and the payment windows for both buyers sit well above standard terms.\n\nEarlier on BoardRead: BoardRead's 13th report on Nvidia in seven days. On 9 Dec: US charges three over diverting Nvidia servers to China.\n\nReported by Financial Times; CNA.\nFull article and sources: boardread.news/s/2026-12-15-0620-2\n\nSend this on if you hold Nvidia or Amazon shares.\n\n#nvidia #amazon #semiconductors\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261215/p2#a261215p2"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-6716876",
+  "https://www.techmeme.com/261215/p2#a261215p2"
+ ],
+ "headlines": [
+  "Nvidia gives Amazon 364 days to pay for chips, Meta 90 days, sources say"
+ ],
+ "cover": "Nvidia gives Amazon 364 days to pay, sources say",
+ "share_for": "if you hold Nvidia or Amazon shares",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.098,
+ "figure": "364 days",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Nvidia",
+  "Amazon",
+  "Meta"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The deal covers tens of billions of dollars of Nvidia AI chips for Amazon, as the company works to shore up its market dominance.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nvidia signed the contract earlier this year, and the payment windows for both buyers sit well above standard terms.",
+ "supported": "3a947f779728",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-15T05:14:48+00:00"
+  ],
+  [
+   "Financial Times",
+   "2026-12-15T05:50:14+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-09-0305-1/",
+  "ref": "2026-12-09-0305-1",
+  "text": "BoardRead's 13th report on Nvidia in seven days. On 9 Dec: US charges three over diverting Nvidia servers to China."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 20,
+    "s": "364",
+    "quote": "… earlier this year that gave Amazon 364 days to pay for chip …",
+    "outlet": "Financial Times",
+    "url": "https://www.techmeme.com/261215/p2#a261215p2",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 52,
+    "s": "90",
+    "quote": "… Meta was given 90 days …",
+    "outlet": "Financial Times",
+    "url": "https://www.techmeme.com/261215/p2#a261215p2",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-6716876"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T06:20:32+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
+  "kind": "company",
+  "why": [
+   "photo file names Facebook, which the story does not name",
+   "photo 'Facebook Headquarters, Menlo Park (7254480922).jpg' does not name the company the story is about"
+  ],
+  "at": "2026-12-15T06:20:41+00:00"
+ }
+}

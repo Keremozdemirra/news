@@ -258,5 +258,20 @@
   "at": "2026-12-15T05:47:00+00:00",
   "n": 4,
   "why": "repeats recent headline R29"
+ },
+ "https://www.scmp.com/news/asia/australasia/article/3378120/oh-deer-australian-far-right-leader-pauline-hanson-feeds-reindeer-guinness": {
+  "at": "2026-12-15T06:20:03+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/15/world/politics/xi-trump-g20-photo-burnham/": {
+  "at": "2026-12-15T06:20:03+00:00",
+  "n": 2,
+  "why": "repeats recent headline R59"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-15/bok-bank-korea-inflation-could-raise-economic-costs-interest-rate": {
+  "at": "2026-12-15T06:20:03+00:00",
+  "n": 1,
+  "why": "same event as story 0"
  }
 }

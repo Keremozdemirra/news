@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T09:12:16+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T09:12:47+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,43 +1193,15 @@
    "checked": 7,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T06:19:32+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.batimes.com.ar/news/latin-america/argentina-recalls-top-chile-diplomat-amid-shipping-spat.phtml",
-   "headline": "Argentina moves to replace its ambassador to Chile over Falklands shipping row",
-   "claim": "H",
-   "text": "Tensions rose after a private shipping company planned to carry goods to the disputed Falkland Islands, prompting Buenos Aires to act on its envoy in Santiago.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T11:33:22+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/astrazeneca-nears-10-bn-rare-disease-biotecrhythm-deal-heres-what-report-says-about-takeover-offer-payment-term-11797157131296.html",
-   "headline": "AstraZeneca nears deal to buy Rhythm Pharmaceuticals for about $10 billion",
-   "claim": "H",
-   "text": "AstraZeneca nears deal to buy Rhythm Pharmaceuticals for about $10 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T11:33:22+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
-   "headline": "China summons GM and other US carmakers",
-   "claim": "H",
-   "text": "Beijing objects to the Connected Vehicle Security Act of 2026, which would bar Chinese-linked vehicles, and urged the companies to help keep global trade stable.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T11:33:22+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10967964",
-   "headline": "Nearly 1 in 3 South Korean workers say they could face job cuts within a year",
-   "claim": "H",
-   "text": "Nearly 1 in 3 South Korean workers say they could face job cuts within a year",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T11:33:22+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/astrazeneca-nears-10-bn-rare-disease-biotecrhythm-deal-heres-what-report-says-about-takeover-offer-payment-term-11797157131296.html",
    "headline": "AstraZeneca nears roughly $10 billion deal for Rhythm Pharmaceuticals",
@@ -3770,6 +3736,40 @@
    "text": "Bank of Korea warns delayed inflation response could cost more",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T05:45:49+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261215/p5#a261215p5",
+   "headline": "Nvidia suspends shipments of four AI chips to Chinese customers, sources say",
+   "claim": "C",
+   "text": "Nvidia suspends shipments of four AI chips, sources say",
+   "why": "drops 'to Chinese customers' scope, implying broader suspension",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T06:19:32+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10970126",
+   "headline": "Korea's tax agency gets about 3.2 trillion won ($2.4 billion) from delinquents",
+   "claim": "C",
+   "text": "Korea's tax agency gets about 3.2 trillion won",
+   "why": "drops 'from delinquents' qualifier, leaving source unstated",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T06:19:32+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10970097",
+   "headline": "Bank of Korea sees prices staying above target for a considerable period",
+   "claim": "H",
+   "text": "Bank of Korea sees prices staying above target for a considerable period",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T06:19:32+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10970126",
+   "headline": "Korea's tax agency gets about 3.2 trillion won ($2.4 billion) from delinquents",
+   "claim": "H",
+   "text": "Korea's tax agency gets about 3.2 trillion won ($2.4 billion) from delinquents",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T06:19:32+00:00"
   }
  ]
 }

@@ -2052,17 +2052,17 @@
    "alarms": []
   },
   "2026-12-15": {
-   "attempted": 78,
-   "rejected": 48,
-   "voice_rejected": 7,
-   "copied_cut": 30,
+   "attempted": 87,
+   "rejected": 54,
+   "voice_rejected": 9,
+   "copied_cut": 35,
    "rejected_by": {
-    "other": 38,
-    "voice_tells": 7,
+    "other": 42,
+    "voice_tells": 9,
     "fact_mismatch": 3
    },
    "models": {
-    "claude-sonnet-5-5": 78
+    "claude-sonnet-5-5": 87
    }
   }
  },

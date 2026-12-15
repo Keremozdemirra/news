@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-15-0620-1",
+ "batch": "2026-12-15-0620",
+ "n": 1,
+ "created": "2026-12-15T06:20:16+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia suspends shipments of four AI chips to Chinese customers, sources say\n\nNvidia (NASDAQ: NVDA) · Tech\n\nCNBC said two people familiar with the matter confirmed that Nvidia has already told its customers in China about the suspension.\n\nEarlier on BoardRead: BoardRead's 13th report on Nvidia in seven days. On 10 Dec: Nvidia's Huang apologizes to Congress over affair with suspected Chinese spy.\n\nReported by Reuters; CNBC.\nFull article and sources: boardread.news/s/2026-12-15-0620-1\n\nSend this on if you hold Nvidia or sell chips to China.\n\n#nvidia #semiconductors #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261215/p5#a261215p5"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+  "https://www.techmeme.com/261215/p5#a261215p5"
+ ],
+ "headlines": [
+  "Nvidia suspends shipments of four AI chips to Chinese customers, sources say"
+ ],
+ "share_for": "if you hold Nvidia or sell chips to China",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.166,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Nvidia graphics card",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "CNBC said two people familiar with the matter confirmed that Nvidia has already told its customers in China about the suspension.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "35684fff6dda",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-15T05:26:24+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-15T06:15:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-10-1927-1/",
+  "ref": "2026-12-10-1927-1",
+  "text": "BoardRead's 13th report on Nvidia in seven days. On 10 Dec: Nvidia's Huang apologizes to Congress over affair with suspected Chinese spy."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-15"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-15T06:20:16+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "NVIDIATorontoOffice.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'NVIDIATorontoOffice.jpg' shows nothing the headline or dek names",
+   "photo 'NVIDIATorontoOffice.jpg' does not name the company the story is about"
+  ],
+  "at": "2026-12-15T06:20:21+00:00"
+ },
+ "web_reason": "copy check: no report under the dek"
+}

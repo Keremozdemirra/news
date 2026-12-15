@@ -4013,6 +4013,30 @@
    "why": "Airliners from SAS, Swiss and United on the apron at Narita airport, the named place.",
    "file": "012 SAS Scandinavian Airlines, Swiss Air Lines, United Airlines at Tokyo Narita International Airport, Japan.JPG",
    "at": "2026-12-15T05:46:59+00:00"
+  },
+  "b674a143ed22e86de5d9": {
+   "ok": true,
+   "why": "Nvidia's own office sign with logo on a brick wall, matching the story's company",
+   "file": "NVIDIATorontoOffice.jpg",
+   "at": "2026-12-15T06:19:39+00:00"
+  },
+  "1fe9fd30370682559d3d": {
+   "ok": true,
+   "why": "Woolworths Limited headquarters building with its 'more savings every day' sign, the company's own premises.",
+   "file": "Woolworths HQ - panoramio.jpg",
+   "at": "2026-12-15T06:19:46+00:00"
+  },
+  "fd814f71522326ff603d": {
+   "ok": true,
+   "why": "Aerial view of Meta's (Facebook's) Menlo Park headquarters campus, a company named in the story.",
+   "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
+   "at": "2026-12-15T06:20:01+00:00"
+  },
+  "9891afacd3c26b1c6400": {
+   "ok": true,
+   "why": "Amazon's own Spheres at its Seattle headquarters, shown under construction; clear and relevant to Amazon.",
+   "file": "Amazon Spheres under construction, August 2016 (30676330475).jpg",
+   "at": "2026-12-15T06:20:37+00:00"
   }
  },
  "days": {
@@ -4042,7 +4066,7 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 22,
+   "calls": 26,
    "refused": 9,
    "error": 0
   }
