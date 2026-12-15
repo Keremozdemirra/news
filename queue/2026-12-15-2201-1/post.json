@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-15-2201-1",
+ "batch": "2026-12-15-2201",
+ "n": 1,
+ "created": "2026-12-15T22:01:28+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Rick Carlisle rules Pacers assistant Jenny Boucek out of Fever job\n\nJenny Boucek · Sport\n\nCarlisle said Boucek belongs in the NBA and should be considered for head coaching jobs there, which takes her out of the Fever search.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-15-2201-1\n\nSend this on if you follow the Fever or the Pacers.\n\n#jennyboucek #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/wnba/story/_/id/50792294/pacers-assistant-jenny-boucek-not-candidate-fever-job"
+ ],
+ "links": [
+  "https://www.cbssports.com/wnba/news/rick-carlisle-rules-out-jenny-boucek-fever-coaching-job-shes-in-the-nba/",
+  "https://www.espn.com/wnba/story/_/id/50792294/pacers-assistant-jenny-boucek-not-candidate-fever-job"
+ ],
+ "headlines": [
+  "Rick Carlisle rules Pacers assistant Jenny Boucek out of Fever job"
+ ],
+ "share_for": "if you follow the Fever or the Pacers",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.65,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Jenny Boucek",
+ "person_role": "American basketball coach, Indiana Pacers assistant",
+ "image_query": "Gainbridge Fieldhouse",
+ "orgs": [],
+ "venue": "Gainbridge Fieldhouse",
+ "logo_names": [],
+ "dek": "Carlisle said Boucek belongs in the NBA and should be considered for head coaching jobs there, which takes her out of the Fever search.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "7aae0fe73556",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-15T20:16:28+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-15T21:50:17+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/wnba/story/_/id/50792294/pacers-assistant-jenny-boucek-not-candidate-fever-job",
+  "https://www.cbssports.com/wnba/news/rick-carlisle-rules-out-jenny-boucek-fever-coaching-job-shes-in-the-nba/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T22:01:28+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

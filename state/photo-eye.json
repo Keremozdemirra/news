@@ -4601,6 +4601,24 @@
    "why": "Man in brown hat and sunglasses, file titled Johnny Depp 2009, the story's named subject.",
    "file": "Johnny Depp 2009.jpg",
    "at": "2026-12-15T21:20:00+00:00"
+  },
+  "6e7eb7c9c1c9fdfa7e81": {
+   "ok": false,
+   "why": "Night view of Grand Central Terminal and Chrysler Building in New York, unrelated to Stellantis plant pauses.",
+   "file": "Chrysler Building (3).jpg",
+   "at": "2026-12-15T22:00:02+00:00"
+  },
+  "612c78adc17c0864f7ef": {
+   "ok": false,
+   "why": "Three unnamed men on a New York street; unrelated to Stellantis plants.",
+   "file": "New York City, 1 Aug 08 (2724430981).jpg",
+   "at": "2026-12-15T22:00:06+00:00"
+  },
+  "c3af050d7b87edbc6075": {
+   "ok": false,
+   "why": "Chrysler Building in Manhattan skyline; a landmark, not Stellantis's plants or product, so a generic stand-in.",
+   "file": "500px photo (203162611).jpeg",
+   "at": "2026-12-15T22:00:10+00:00"
   }
  },
  "days": {
@@ -4630,8 +4648,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 120,
-   "refused": 40,
+   "calls": 123,
+   "refused": 43,
    "error": 0
   }
  }

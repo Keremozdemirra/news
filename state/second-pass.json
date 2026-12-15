@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T21:17:47+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T21:52:01+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T22:33:04+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,42 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T21:59:55+00:00",
+   "checked": 4,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T22:01:04+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
-   "headline": "Trump says US could go on the offensive against Iran",
-   "claim": "H",
-   "text": "The remarks on the war, now in its tenth month, have become part of a dispute over the annual U.S. defense bill.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T03:24:24+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/world/g20-summit-week-what-expect-trump-xi-tariffs-6712961",
-   "headline": "G20 summit this week is shaped by US-China trade talks and Ukraine diplomacy",
-   "claim": "H",
-   "text": "G20 summit this week is shaped by US-China trade talks and Ukraine diplomacy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T03:24:24+00:00"
-  },
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50771021/italy-spain-17-world-cup",
-   "headline": "Italy beat Spain 3-1 in the Under-17 World Cup final",
-   "claim": "H",
-   "text": "Italy beat Spain 3-1 in the Under-17 World Cup final",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T03:26:23+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
-   "headline": "Oil price recovers from four-month low on Houthi attack fears",
-   "claim": "H",
-   "text": "Oil price recovers from four-month low on Houthi attack fears",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T03:58:08+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/world/g20-summit-week-what-expect-trump-xi-tariffs-6712961",
    "headline": "US-China trade and Ukraine diplomacy shape this week's G20 summit",
@@ -3767,6 +3734,39 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-15T21:19:06+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/15/trump-at-g20-says-us-totally-rejects-global-ai-oversight_6804778_4.html",
+   "headline": "Trump tells G20 the US rejects global AI oversight",
+   "claim": "H",
+   "text": "Trump tells G20 the US rejects global AI oversight",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T21:59:55+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "headline": "Google makes Gemini computer use free on Mac",
+   "claim": "H",
+   "text": "Google makes Gemini computer use free on Mac",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T21:59:55+00:00"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-12-16/calls-for-more-clarity-data-centre-after-new-wa-guidance/107501536",
+   "headline": "WA government releases expectations for data centers",
+   "claim": "H",
+   "text": "WA government releases expectations for data centers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T21:59:55+00:00"
+  },
+  {
+   "url": "https://www.espn.com/wnba/story/_/id/50792294/pacers-assistant-jenny-boucek-not-candidate-fever-job",
+   "headline": "Rick Carlisle rules Pacers assistant Jenny Boucek out of Fever job",
+   "claim": "H",
+   "text": "Carlisle said Boucek belongs in the NBA and should be considered for head coaching jobs there, which takes her out of the Fever search.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T22:01:04+00:00"
   }
  ]
 }

@@ -4,35 +4,15 @@
   "n": 1,
   "why": "repeats recent headline R8"
  },
- "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-14T21:05:15+00:00",
-  "n": 1,
-  "why": "repeats recent headline R29"
- },
  "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1": {
   "at": "2026-12-15T02:44:53+00:00",
   "n": 4,
   "why": "repeats recent headline R48"
  },
- "https://www.businessinsider.com/takeaways-from-anthropic-ceo-dario-amodei-60-minutes-interview-2026-12": {
-  "at": "2026-12-14T21:05:15+00:00",
-  "n": 2,
-  "why": "repeats recent headline R38"
- },
- "https://www.skysports.com/watch/video/13623895/jamie-carragher-on-man-utd-away-games-they-cant-keep-playing-like-a-top-team": {
-  "at": "2026-12-14T21:06:43+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates": {
   "at": "2026-12-15T09:59:57+00:00",
   "n": 2,
   "why": "repeats recent headline R57"
- },
- "https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html": {
-  "at": "2026-12-14T21:44:52+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/": {
   "at": "2026-12-14T22:25:17+00:00",
@@ -273,5 +253,10 @@
   "at": "2026-12-15T20:05:58+00:00",
   "n": 1,
   "why": "x_post: points back 'It', not relevant to the audience"
+ },
+ "https://fortune.com/2026/12/15/why-openais-gpt-6-3-astra-skydive-releases-make-me-more-bullish-on-the-future-of-voice-ai/": {
+  "at": "2026-12-15T22:00:22+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

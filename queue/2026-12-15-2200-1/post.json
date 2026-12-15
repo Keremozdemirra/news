@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-15-2200-1",
+ "batch": "2026-12-15-2200",
+ "n": 1,
+ "created": "2026-12-15T22:00:38+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Stellantis plans to pause production at nine North American plants\n\nStellantis · Business\n\nStellantis plans pauses at plants in Michigan, Ohio, Mexico and Canada. Unsold inventory is rising.\n\nReported by Mint; CNBC; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-15-2200-1\n\nSend this on if you hold Stellantis stock.\n\n#stellantis #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/stellantis-to-pause-production-at-9-north-american-assembly-plants-to-cut-inventory-11797370383533.html"
+ ],
+ "links": [
+  "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss",
+  "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+  "https://www.livemint.com/companies/stellantis-to-pause-production-at-9-north-american-assembly-plants-to-cut-inventory-11797370383533.html"
+ ],
+ "headlines": [
+  "Stellantis plans to pause production at nine North American plants"
+ ],
+ "cover": "Stellantis plans to pause nine North American plants",
+ "share_for": "if you hold Stellantis stock",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.934,
+ "figure": "",
+ "company": "Stellantis",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "car assembly plant",
+ "orgs": [
+  "Stellantis"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Stellantis plans to idle nine assembly plants for varying periods to lower inventories and reduce costs.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Stellantis plans pauses at plants in Michigan, Ohio, Mexico and Canada. Unsold inventory is rising. Stellantis stock falls.",
+ "supported": "ed9d980e5a64",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "CNBC",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-14T21:18:33+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-15T16:32:22+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-15T21:33:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.livemint.com/companies/stellantis-to-pause-production-at-9-north-american-assembly-plants-to-cut-inventory-11797370383533.html",
+  "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss",
+  "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T22:00:38+00:00",
+ "story": ""
+}
