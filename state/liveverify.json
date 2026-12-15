@@ -2936,12 +2936,12 @@
   "2026-12-15-last12|og|2026-12-15-last12": {
    "post": "2026-12-15-last12",
    "platform": "og",
-   "at": "2026-12-15T07:35:44+00:00",
+   "at": "2026-12-15T08:06:04+00:00",
    "sent": "2026-12-15T06:21:46+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-15-0211-1|telegram|240": {
@@ -2990,9 +2990,90 @@
    ],
    "status": "ok",
    "detail": ""
+  },
+  "2026-12-15-0730-2|instagram|18121713845026841": {
+   "post": "2026-12-15-0730-2",
+   "platform": "instagram",
+   "at": "2026-12-15T08:06:04+00:00",
+   "sent": "2026-12-15T07:33:25+00:00",
+   "findings": [
+    {
+     "code": "old_design",
+     "detail": "the old design is live: a boxed plate holds the headline (9% of the height); the rendered file has it too (the render, not the platform, is stale)",
+     "severity": "flaw",
+     "asset": "instagram slide 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1350",
+     "bytes": 217871,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.024,
+      "bottom": 35.7,
+      "plate": 0.089,
+      "chip": false
+     },
+     "had_reference": true
+    },
+    {
+     "label": "instagram slide 2",
+     "size": "1080x1350",
+     "bytes": 191134,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.026,
+      "bottom": 7.7,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "flaw",
+   "detail": "instagram slide 1: the old design is live: a boxed plate holds the headline (9% of the height); the rendered file has it too (the render, not the platform, is stale)",
+   "action": "manual: 2026-12-15-0730-2: the API cannot delete this post. Open https://www.instagram.com/p/Dg9gBUeF4I1/ in the Instagram app, tap the three dots, Delete. Then run the delete workflow again for 2026-12-15-0730-2 with confirmed=true, which checks the permalink logged out and marks the record."
+  },
+  "2026-12-15-0730-2|og|2026-12-15-0730-2": {
+   "post": "2026-12-15-0730-2",
+   "platform": "og",
+   "at": "2026-12-15T08:06:04+00:00",
+   "sent": "2026-12-15T07:33:25+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 99459,
+     "signals": {
+      "white": 0.036,
+      "bottom": 36.7,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
   }
  },
- "open": {},
+ "open": {
+  "2026-12-15-0730-2|instagram": {
+   "post": "2026-12-15-0730-2",
+   "platform": "instagram",
+   "since": "2026-12-15T08:06:04+00:00",
+   "codes": [
+    "old_design"
+   ],
+   "detail": "instagram slide 1: the old design is live: a boxed plate holds the headline (9% of the height); the rendered file has it too (the render, not the platform, is stale)",
+   "state": "manual",
+   "url": "https://www.instagram.com/p/Dg9gBUeF4I1/",
+   "action": "2026-12-15-0730-2: the API cannot delete this post. Open https://www.instagram.com/p/Dg9gBUeF4I1/ in the Instagram app, tap the three dots, Delete. Then run the delete workflow again for 2026-12-15-0730-2 with confirmed=true, which checks the permalink logged out and marks the record."
+  }
+ },
  "actions": [
   {
    "at": "2026-12-11T16:48:41+00:00",
@@ -3016,18 +3097,17 @@
    "delete": "deleted",
    "detail": "deleted (unconfirmed: permalink HTTP 200 (a login wall cannot tell live from deleted))",
    "resend": "sent again: https://www.facebook.com/1508957942295455_122111986491564316"
+  },
+  {
+   "at": "2026-12-15T08:06:04+00:00",
+   "post": "2026-12-15-0730-2",
+   "platform": "instagram",
+   "delete": "manual",
+   "detail": "2026-12-15-0730-2: the API cannot delete this post. Open https://www.instagram.com/p/Dg9gBUeF4I1/ in the Instagram app, tap the three dots, Delete. Then run the delete workflow again for 2026-12-15-0730-2 with confirmed=true, which checks the permalink logged out and marks the record.",
+   "resend": ""
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-14T22:05:43+00:00",
-   "looked": 4,
-   "ok": 2,
-   "flaw": 0,
-   "unreadable": 2,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-14T22:38:34+00:00",
    "looked": 7,
@@ -3198,8 +3278,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-15T08:06:04+00:00",
+   "looked": 3,
+   "ok": 1,
+   "flaw": 1,
+   "unreadable": 1,
+   "acted": 1,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-15T07:35:44+00:00"
+ "last_run": "2026-12-15T08:06:04+00:00"
 }
