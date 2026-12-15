@@ -78,14 +78,14 @@
    "dry": 0
   },
   "2026-12-15": {
-   "calls": 1,
+   "calls": 2,
    "pass": 1,
-   "fail": 0,
+   "fail": 1,
    "error": 0,
    "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.0197,
-   "seconds": 3.9,
+   "cost_usd": 0.0447,
+   "seconds": 8.1,
    "dry": 0
   }
  },
@@ -1388,6 +1388,23 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0197,
    "seconds": 3.9
+  },
+  "aef6ecad0ba230afd319f200": {
+   "key": "aef6ecad0ba230afd319f200",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "cut_text",
+     "frame": "short frame2",
+     "detail": "The big figure \"$23.38B\" runs off the right edge of the frame, so the final character is clipped to a sliver."
+    }
+   ],
+   "at": "2026-12-15T09:16:15+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.025,
+   "seconds": 4.2
   }
  }
 }

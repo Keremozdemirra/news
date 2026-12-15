@@ -583,13 +583,13 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "2026-12-14-0642-2: no picture of the story's subject under CC0, CC BY or public domain",
+ "build_error": "figure: qa gate: cut_text: The big figure \"$23.38B\" runs off the right edge of the frame, so the final character is clipped to a sliver.",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
-  "2026-12-14": {
-   "story": 2
+  "2026-12-15": {
+   "figure": 1
   }
  },
  "gate_skipped": {

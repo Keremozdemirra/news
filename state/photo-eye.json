@@ -4097,6 +4097,24 @@
    "why": "Metro station entrance with Kotak-branded ad; a bank's station signage, not Virtusa or Kotak's own premises.",
    "file": "One entrance of Kotak Bandra Kurla metro station.jpg",
    "at": "2026-12-15T08:50:39+00:00"
+  },
+  "aa73f1e3b5834a278074": {
+   "ok": true,
+   "why": "Oracle's own headquarters towers with visible ORACLE sign, matching the company in the story.",
+   "file": "Oracle Headquarters (6532521).jpg",
+   "at": "2026-12-15T09:11:21+00:00"
+  },
+  "9477acfa8451eb3d65d1": {
+   "ok": true,
+   "why": "Oracle's own headquarters towers (Redwood Shores) beside the lagoon, matching the file title",
+   "file": "Oracle HQ2.jpg",
+   "at": "2026-12-15T09:11:26+00:00"
+  },
+  "5aa92aaac965e162db05": {
+   "ok": true,
+   "why": "Oracle's own headquarters towers, with Oracle sign visible, beside a lake in Redwood City.",
+   "file": "Oracle Headquarters in Redwood City.jpg",
+   "at": "2026-12-15T09:11:31+00:00"
   }
  },
  "days": {
@@ -4126,7 +4144,7 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 36,
+   "calls": 39,
    "refused": 15,
    "error": 0
   }
