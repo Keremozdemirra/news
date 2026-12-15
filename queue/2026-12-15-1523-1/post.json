@@ -177,5 +177,28 @@
    "format": "link",
    "video_error": "bluesky video: fetch image: HTTP 403: File size exceeded the configured limit of 20 MB."
   }
+ },
+ "metrics": {
+  "threads": {
+   "views": 4,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-15T23:11:21+00:00"
+  },
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-15T23:11:25+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-15T23:11:28+00:00"
+  }
  }
 }

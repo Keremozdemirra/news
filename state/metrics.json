@@ -1359,6 +1359,86 @@
    "notes": {
     "instagram": "the token carries an insights scope but Instagram still refuses: check the system user's access to the Instagram account"
    }
+  },
+  "2026-12-15": {
+   "at": "2026-12-15T23:11:30+00:00",
+   "platforms": {
+    "instagram": {
+     "posts": 5,
+     "followers": 19,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "threads": {
+     "posts": 8,
+     "followers": 2,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 74,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0
+    },
+    "facebook": {
+     "posts": 2,
+     "followers": null,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": 0
+    },
+    "bluesky": {
+     "posts": 6,
+     "followers": 13,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "telegram": {
+     "posts": 10,
+     "followers": 3,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 10,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "youtube": {
+     "posts": 3,
+     "narrated": 3,
+     "views": 580,
+     "likes": 2,
+     "comments": 0,
+     "shares": null,
+     "followers": 10,
+     "source": "api"
+    }
+   },
+   "photo_repeat_share": 0.0,
+   "errors": {
+    "instagram": {
+     "count": 1,
+     "first": "instagram insights refused on https://graph.facebook.com: the token needs instagram_manage_insights (Instagram API with Unified/Facebook Login, graph.facebook.com), and the Instagram account must be a",
+     "refused": true
+    },
+    "facebook": {
+     "count": 1,
+     "first": "facebook followers: Meta answered {\"followers_count\": 0, \"fan_count\": 0} for the Page, which cannot be right for a Page that posts; the Page token may lack pages_read_engagement"
+    }
+   },
+   "notes": {
+    "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
+   }
   }
  },
  "writer": {
@@ -2126,9 +2206,14 @@
     "views_72h": {
      "hours": 104,
      "source": "feed"
+    },
+    "views_7d": {
+     "hours": 176,
+     "source": "api"
     }
    },
-   "views_72h": 151
+   "views_72h": 151,
+   "views_7d": 154
   },
   "yj4eW10Ugcw": {
    "at": "2026-12-08T18:25:08+00:00",
@@ -2148,9 +2233,14 @@
     "views_72h": {
      "hours": 100,
      "source": "feed"
+    },
+    "views_7d": {
+     "hours": 172,
+     "source": "api"
     }
    },
-   "views_72h": 30
+   "views_72h": 30,
+   "views_7d": 31
   },
   "AHbnkxmCUhw": {
    "at": "2026-12-08T22:32:31+00:00",
@@ -2169,9 +2259,14 @@
     "views_72h": {
      "hours": 96,
      "source": "feed"
+    },
+    "views_7d": {
+     "hours": 168,
+     "source": "api"
     }
    },
-   "views_72h": 381
+   "views_72h": 381,
+   "views_7d": 383
   },
   "SB7X5QSACKE": {
    "at": "2026-12-10T09:13:12+00:00",
@@ -2395,9 +2490,14 @@
     "views_48h": {
      "hours": 61,
      "source": "feed"
+    },
+    "views_72h": {
+     "hours": 86,
+     "source": "api"
     }
    },
-   "views_48h": 740
+   "views_48h": 740,
+   "views_72h": 740
   },
   "TkD_t-DMN68": {
    "at": "2026-12-12T22:49:06+00:00",
@@ -2416,9 +2516,14 @@
     "views_48h": {
      "hours": 48,
      "source": "feed"
+    },
+    "views_72h": {
+     "hours": 72,
+     "source": "api"
     }
    },
-   "views_48h": 1893
+   "views_48h": 1893,
+   "views_72h": 1915
   },
   "HsrBp-SoK2o": {
    "at": "2026-12-13T17:37:26+00:00",
@@ -2433,8 +2538,13 @@
     "views_24h": {
      "hours": 29,
      "source": "feed"
+    },
+    "views_48h": {
+     "hours": 53,
+     "source": "api"
     }
-   }
+   },
+   "views_48h": 378
   },
   "_JqHdHcfF94": {
    "at": "2026-12-13T21:12:50+00:00",
@@ -2449,6 +2559,109 @@
     "views_24h": {
      "hours": 25,
      "source": "feed"
+    },
+    "views_48h": {
+     "hours": 49,
+     "source": "api"
+    }
+   },
+   "views_48h": 1688
+  },
+  "AHy9YPLUpe4": {
+   "at": "2026-11-27T10:55:25+00:00",
+   "per_day": 2,
+   "views_48h": 170,
+   "read": {
+    "views_48h": {
+     "hours": 444,
+     "source": "api"
+    },
+    "views_7d": {
+     "hours": 444,
+     "source": "api"
+    }
+   },
+   "views_7d": 170
+  },
+  "LzqiZZIdflI": {
+   "at": "2026-11-27T14:03:39+00:00",
+   "per_day": 2,
+   "views_48h": 1257,
+   "read": {
+    "views_48h": {
+     "hours": 441,
+     "source": "api"
+    },
+    "views_7d": {
+     "hours": 441,
+     "source": "api"
+    }
+   },
+   "views_7d": 1257
+  },
+  "Y8adD79YDAs": {
+   "at": "2026-11-28T16:02:42+00:00",
+   "per_day": 2,
+   "structure": "story",
+   "views_48h": 47,
+   "read": {
+    "views_48h": {
+     "hours": 415,
+     "source": "api"
+    },
+    "views_7d": {
+     "hours": 415,
+     "source": "api"
+    }
+   },
+   "views_7d": 47
+  },
+  "2nr6QVuiF60": {
+   "at": "2026-11-28T22:01:38+00:00",
+   "per_day": 2,
+   "structure": "brief",
+   "views_48h": 52,
+   "read": {
+    "views_48h": {
+     "hours": 409,
+     "source": "api"
+    },
+    "views_7d": {
+     "hours": 409,
+     "source": "api"
+    }
+   },
+   "views_7d": 52
+  },
+  "hPOhG6NeHmU": {
+   "at": "2026-12-14T17:42:51+00:00",
+   "per_day": 4,
+   "structure": "story",
+   "recognised": 0,
+   "claim_words": 0,
+   "consequence": false,
+   "title_chars": 60,
+   "views_24h": 1730,
+   "read": {
+    "views_24h": {
+     "hours": 29,
+     "source": "api"
+    }
+   }
+  },
+  "h5Jy_Fb2134": {
+   "at": "2026-12-14T22:06:38+00:00",
+   "per_day": 4,
+   "structure": "story",
+   "recognised": 0,
+   "claim_words": 0,
+   "consequence": false,
+   "title_chars": 31,
+   "views_24h": 972,
+   "read": {
+    "views_24h": {
+     "hours": 25,
+     "source": "api"
     }
    }
   }

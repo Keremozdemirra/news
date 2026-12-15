@@ -159,5 +159,28 @@
     "id": "18042563729895428"
    }
   }
+ },
+ "metrics": {
+  "threads": {
+   "views": 2,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-15T23:11:19+00:00"
+  },
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-15T23:11:25+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-15T23:11:28+00:00"
+  }
  }
 }

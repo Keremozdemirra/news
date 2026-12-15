@@ -126,5 +126,11 @@
    "video": true,
    "format": "video"
   }
+ },
+ "metrics": {
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-15T23:11:28+00:00"
+  }
  }
 }
