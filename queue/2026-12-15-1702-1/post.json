@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-15-1702-1",
+ "batch": "2026-12-15-1702",
+ "n": 1,
+ "created": "2026-12-15T17:02:26+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Senate Democrats",
+    "licence": "CC BY 2.0",
+    "file": "U.S. Capitol east front in 2020.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:U.S._Capitol_east_front_in_2020.jpg",
+    "title": "U.S. Capitol east front in 2020",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [
+  "detail slide: empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI urges a new U.S. federal agency to regulate AI\n\nOpenAI · AI\n\nOpenAI's top leaders are in Washington after pitching the concept to officials at the G20 in Florida.\n\nReported by The Globe and Mail.\nFull article and sources: boardread.news/s/2026-12-15-1702-1\n\nSend this on if you build or deploy AI systems.\n\n#openai #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/business/article-openai-pushes-for-new-us-federal-agency-to-regulate-ai/"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOEF4c3lVMFVnZlJjWlhPemY2bnV5ZVdLSVZEUi1WQnMzbUdTUTMwSVd3c1c4VHlqMlJLZ1I4TDFoS1QyQ1QzanFZcm91djZDWjczdi05aE93QXcyOVN4cGg0Y3BVYVphVnVQSnJkUDNHSmFiMVNzaE9oSmVuTXJSNWtMeW9iSlFWQVVZeDhjakZHaUtFX1FXaWVyZVdlTXVPNmtFaTUxejRDa1Q4ckxoZWthREVQd0JPMnR5c1huWQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOazlyT0I2ejJGcWhtd2hlcWtsLUlhTVB2S0VRaVVWY05WLUNYN3hhdU1OdFV3clg0cWo1X0RaWTFYV0ZLZWhmMmc2eXJrcFJ0ak1xMnpieFRCdFI2M2JsVXBkMUhpSU1UaWhHaEZOcjNrUTU5Z3pJQ0VTM1JCUjJjVGY2NElSYThCamVOWjFVcmZkS1VGdDdXb0V1UUZYc1o1ZFY2cHlCenRkUFBEb3JEbzlPUEZweEVxUnRCZzlSRnJ3THhyeEI2Rg?oc=5",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSll1T0RhbjBleU9Bc3poR0RjYnV0d1VRcW5jbTlFVnVZMmNmU1pXcG91ZWN6WDZqVFNXQlZGcUpxVUk0dmtZQ2NtLXBBMDViakhIQnhlMHNlSnN3MHhfTl92UWdpbGpxSnBQeDN1eWNiX04yT2FMTjhWOXNwdmJDaG1hU21RMEdvLXV2LVpkMXhIanZxM19XQXMteWQ0ZmZFaGp1ZXQ3Q0NpWlFkXzN2WUU2Mml0cVItbWkwSEpzR0VIVExqZzNiVkNR0gHIAUFVX3lxTE80bXFiWGlOTnN1VG1MaW8yemNxWVhaeHZBRHdQYWF1VzJ4U0FGN3pzdGlhZGt6clJjME82UFZjV1NvYlo3c21aaXhubnBnWUlZWnZvMFNVdTFfMzRYVFFpaExDWHdka0tVUHVJLXk3MExDbWpGa0RqWXMxRW80MV9ES0JPMzJkdWs3RVBGbzdNMVJmWUMtdXBXd0M5QUF5X2FDZ2RodEp4Vmpmb1R6U3pUMlRMQ0VQN3VNc1k5S3VIa3c5UzU5SVRq?oc=5",
+  "https://www.theglobeandmail.com/business/article-openai-pushes-for-new-us-federal-agency-to-regulate-ai/"
+ ],
+ "headlines": [
+  "OpenAI urges a new U.S. federal agency to regulate AI"
+ ],
+ "share_for": "if you build or deploy AI systems",
+ "categories": [
+  "policy"
+ ],
+ "topic": "AI",
+ "photo_file": "U.S. Capitol east front in 2020.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "U.S. Capitol east front in 2020.jpg",
+ "score": 10.036,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "OpenAI"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "OpenAI's top leaders are in Washington after pitching the concept to officials at the G20 in Florida.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "162b59855541",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "Українські Національні Новини (УНН)",
+   "2026-12-15T14:55:34+00:00"
+  ],
+  [
+   "U.S. News & World Report",
+   "2026-12-15T15:25:00+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-15T15:51:33+00:00"
+  ],
+  [
+   "Anadolu Ajansı",
+   "2026-12-15T16:18:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theglobeandmail.com/business/article-openai-pushes-for-new-us-federal-agency-to-regulate-ai/"
+ ],
+ "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "U.S. Capitol east front in 2020.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Senate Democrats",
+  "licence": "CC BY 2.0",
+  "file": "U.S. Capitol east front in 2020.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:U.S._Capitol_east_front_in_2020.jpg",
+  "title": "U.S. Capitol east front in 2020",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "web_reason": "copy check: no report under the dek",
+ "held": [
+  "visual gate: detail slide: empty band 16% of the canvas deep"
+ ]
+}

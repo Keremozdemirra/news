@@ -14,11 +14,6 @@
   "n": 4,
   "why": "repeats recent headline R48"
  },
- "https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker": {
-  "at": "2026-12-14T16:06:30+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates": {
   "at": "2026-12-14T17:22:33+00:00",
   "n": 2,
@@ -263,5 +258,15 @@
   "at": "2026-12-15T15:53:25+00:00",
   "n": 1,
   "why": "same event as story 1"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-15/putin-s-defense-of-war-gets-heavy-pushback-at-g20-video": {
+  "at": "2026-12-15T17:02:11+00:00",
+  "n": 2,
+  "why": "repeats recent headline R71"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/": {
+  "at": "2026-12-15T17:02:11+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
