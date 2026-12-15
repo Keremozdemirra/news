@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "New York Times licenses its journalism to Google for AI platforms\n\nGoogle · AI\n\nThe agreement is the Times' second AI licensing deal, after one with Amazon last year, and it follows the paper's lawsuits against OpenAI and another AI firm. The Times has sued AI companies, including OpenAI, and sued another one last week.\n\nReported by CNA; Variety.\nFull article and sources: boardread.news/s/2026-12-15-1523-1\n\nSend this on if you publish news or build AI products.\n\n#google #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "caption": "New York Times licenses its journalism to Google for AI platforms\n\nGoogle · AI\n\nThe agreement is the Times' second AI licensing deal, after one with Amazon last year, and it follows the paper's lawsuits against OpenAI and another AI firm. The Times has sued AI companies, including OpenAI, and sued another one last week.\n\nReported by CNA; Variety.\nFull article and sources: boardread.news/s/2026-12-15-1523-1\nPhoto: Anthony Quintano from Mount Laurel, United States, CC BY 2.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nSend this on if you publish news or build AI products.\n\n#google #ai #generativeai\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016"
@@ -117,7 +117,7 @@
   ],
   "seconds": 8.0
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-15T15:31:19+00:00",
  "story": "",
  "qa": {
@@ -131,5 +131,25 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 100
+ "issue": 100,
+ "photo_truth": {
+  "at": "2026-12-15T15:41:03+00:00",
+  "files": {
+   "New York City Blizzard 2015 New York Times Building (52635226583).jpg": {
+    "file": "New York City Blizzard 2015 New York Times Building (52635226583).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Anthony Quintano from Mount Laurel, United States",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: Anthony Quintano from Mount Laurel, United States, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "6e9e74cfd4057b067bda13461e958d7d5a63212e",
+    "checked_at": "2026-12-15T15:41:03+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-15T15:41:04+00:00",
+ "published": "2026-12-15T15:42:47+00:00",
+ "media_id": "17943067254122060",
+ "permalink": "https://www.instagram.com/p/Dg-YErZjbYy/"
 }
