@@ -4499,6 +4499,24 @@
    "why": "The New York Times building with its name sign, the company at the story's center.",
    "file": "New York Times Building (new style).jpg",
    "at": "2026-12-15T17:47:35+00:00"
+  },
+  "fda20dfd219fa860b1ba": {
+   "ok": true,
+   "why": "Japan Tobacco's own Hiroshima building per file title, a named party in the story.",
+   "file": "JT Hiroshima 140803.JPG",
+   "at": "2026-12-15T18:10:10+00:00"
+  },
+  "734697cfc1088635be3f": {
+   "ok": true,
+   "why": "Tesla-branded company building with sign; Anderson is an ex-Tesla executive, so Tesla is named in the story.",
+   "file": "Tesla Visit 3 (9267529364).jpg",
+   "at": "2026-12-15T18:10:22+00:00"
+  },
+  "8a02848143c115a3263a": {
+   "ok": true,
+   "why": "Japan Tobacco International's Geneva headquarters glass facade beside a footbridge, per file title; the company's own building.",
+   "file": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382).jpg",
+   "at": "2026-12-15T18:10:58+00:00"
   }
  },
  "days": {
@@ -4528,7 +4546,7 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 103,
+   "calls": 106,
    "refused": 34,
    "error": 0
   }

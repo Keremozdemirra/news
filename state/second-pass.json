@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T18:53:00+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T18:54:56+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,59 +1193,15 @@
    "checked": 5,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T18:09:43+00:00",
+   "checked": 8,
+   "held": 5,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "Burnham says he will confront Putin if he joins G20 by video",
-   "claim": "H",
-   "text": "The prime minister says he will stay in the room and press the Russian leader for a ceasefire, which could set up a clash with Trump.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T23:12:37+00:00"
-  },
-  {
-   "url": "https://www.axios.com/2026/12/13/unions-democrats-data-centers",
-   "headline": "Union leaders warn 2028 Democrats against backing data center bans",
-   "claim": "H",
-   "text": "Union leaders warn 2028 Democrats against backing data center bans",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T23:12:37+00:00"
-  },
-  {
-   "url": "https://www.telegraph.co.uk/football/2026/12/13/arsenal-vs-bournemouth-live-score-latest-premier-league/",
-   "headline": "Odegaard scores twice as Arsenal beat Bournemouth 4-1 to go six points clear",
-   "claim": "H",
-   "text": "Odegaard scores twice as Arsenal beat Bournemouth 4-1 to go six points clear",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T23:14:13+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/football/live-blog/12040/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission",
-   "headline": "Burnham says he met City before the Premier League open letter",
-   "claim": "H",
-   "text": "Burnham says he met City before the Premier League open letter",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T23:14:13+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
-   "headline": "US stock futures rise",
-   "claim": "C",
-   "text": "Stock futures rise as tech looks to extend rebound",
-   "why": "adds tech rebound claim absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-13T23:48:38+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/dbs-ocbc-and-uob-shares-face-test-with-fed-rate-hike-deposit-competition",
-   "headline": "DBS, OCBC and UOB shares face test with Fed rate hike",
-   "claim": "H",
-   "text": "DBS, OCBC and UOB shares face test with Fed rate hike",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T23:48:38+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks",
    "headline": "Australia's Albanese tells AI executives humans must control AI",
@@ -3767,6 +3717,55 @@
    "text": "Chile's government seeks to scrap proposed AI regulations",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T17:34:39+00:00"
+  },
+  {
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "headline": "Google DeepMind says Gemini 4 is helping scientists speed up research",
+   "claim": "C",
+   "text": "DeepMind says Gemini 4 speeds up scientists' research",
+   "why": "drops 'is helping' hedge; asserts speed-up outright",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T18:09:43+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
+   "headline": "Drug traffickers start making their own ingredients",
+   "claim": "H",
+   "text": "Drug traffickers start making their own ingredients",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T18:09:43+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/15/jpmorgan-adds-microsoft-to-favorite-stocks-list-says-it-is-cheap.html",
+   "headline": "JPMorgan adds Microsoft to favorite stocks, calling it cheap",
+   "claim": "H",
+   "text": "JPMorgan adds Microsoft to favorite stocks, calling it cheap",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T18:09:43+00:00"
+  },
+  {
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "headline": "Google DeepMind says Gemini 4 is helping scientists speed up research",
+   "claim": "H",
+   "text": "Google DeepMind says Gemini 4 is helping scientists speed up research",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T18:09:43+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/cbn-launches-digital-platform-to-fast-track-federation-revenue-reporting/",
+   "headline": "Central Bank of Nigeria launches platform to speed revenue reporting",
+   "claim": "H",
+   "text": "Central Bank of Nigeria launches platform to speed revenue reporting",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T18:09:43+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
+   "headline": "Canada and Brazil launch free trade negotiations",
+   "claim": "H",
+   "text": "Canada and Brazil launch free trade negotiations",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T18:09:43+00:00"
   }
  ]
 }

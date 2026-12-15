@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-15-1810-2",
+ "batch": "2026-12-15-1810",
+ "n": 2,
+ "created": "2026-12-15T18:10:51+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Imperial Brands rejects Altria and Japan Tobacco bid, FT says\n\nImperial Brands · Business\n\nThe rejected offer was an initial approach, and the Financial Times cited people familiar with the matter. Imperial Brands Plc competes in cigarettes with both Altria Group Inc. and Japan Tobacco Inc.\n\nReported by CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-15-1810-2\n\nSend this on if you hold Imperial Brands or follow tobacco deals.\n\n#imperialbrands #altria #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/imperial-brands-rejects-takeover-bid-altria-and-japan-tobacco-ft-reports-6718421"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/imperial-rejects-initial-bid-from-altria-japan-tobacco-ft",
+  "https://www.channelnewsasia.com/business/imperial-brands-rejects-takeover-bid-altria-and-japan-tobacco-ft-reports-6718421"
+ ],
+ "headlines": [
+  "Imperial Brands rejects Altria and Japan Tobacco bid, FT says"
+ ],
+ "cover": "Imperial rejects Altria and Japan Tobacco bid, FT says",
+ "share_for": "if you hold Imperial Brands or follow tobacco deals",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382).jpg",
+ "score": 9.083,
+ "figure": "",
+ "company": "Imperial Brands",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "cigarettes",
+ "orgs": [
+  "Imperial Brands",
+  "Altria Group",
+  "Japan Tobacco"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The rejected offer was an initial approach, and the Financial Times cited people familiar with the matter.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Imperial Brands Plc competes in cigarettes with both Altria Group Inc. and Japan Tobacco Inc.",
+ "supported": "b61498a00199",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T17:24:13+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-15T17:35:37+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/imperial-brands-rejects-takeover-bid-altria-and-japan-tobacco-ft-reports-6718421",
+  "https://www.bloomberg.com/news/articles/2026-12-15/imperial-rejects-initial-bid-from-altria-japan-tobacco-ft"
+ ],
+ "credit": "Photo: Guilhem Vellut from Annecy, France, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Guilhem Vellut from Annecy, France",
+  "licence": "CC BY 2.0",
+  "file": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Headquarters_of_Japan_Tobacco_International_%40_Passerelle_de_la_Paix_%40_Gen%C3%A8ve_%2850620433382%29.jpg",
+  "title": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T18:10:51+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "JT Hiroshima 140803.JPG",
+  "now": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382).jpg",
+  "at": "2026-12-15T18:11:01+00:00"
+ }
+}

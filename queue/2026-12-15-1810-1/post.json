@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-15-1810-1",
+ "batch": "2026-12-15-1810",
+ "n": 1,
+ "created": "2026-12-15T18:10:39+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "FDA approves Grail's Galleri blood test for multiple cancers\n\nGrail · Business\n\nMany cancer specialists say Galleri, designed for adults 50 and older, has not been proven to benefit patients. Grail already sells Galleri in the United States, and the approval could open the door to wider use.\n\nReported by The New York Times; CNBC.\nFull article and sources: boardread.news/s/2026-12-15-1810-1\n\nSend this on if you work in health care or follow Grail.\n\n#grail #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/15/grails-cancer-blood-test-gets-us-approval.html",
+  "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"
+ ],
+ "headlines": [
+  "FDA approves Grail's Galleri blood test for multiple cancers"
+ ],
+ "cover": "FDA approves Grail's Galleri multi-cancer blood test",
+ "share_for": "if you work in health care or follow Grail",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.161,
+ "figure": "",
+ "company": "Grail",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "blood test tube",
+ "orgs": [
+  "Grail"
+ ],
+ "venue": "Food and Drug Administration",
+ "logo_names": [],
+ "dek": "Many cancer specialists say Galleri, designed for adults 50 and older, has not been proven to benefit patients.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Grail already sells Galleri in the United States, and the approval could open the door to wider use.",
+ "supported": "0df02783148a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-15T17:39:22+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-15T18:03:58+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 57,
+    "s": "50",
+    "quote": "… is designed for adults aged 50 and older.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/15/grails-cancer-blood-test-gets-us-approval.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+  "https://www.cnbc.com/2026/12/15/grails-cancer-blood-test-gets-us-approval.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T18:10:39+00:00",
+ "story": ""
+}
