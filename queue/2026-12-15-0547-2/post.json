@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-15-0547-2",
+ "batch": "2026-12-15-0547",
+ "n": 2,
+ "created": "2026-12-15T05:47:10+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Africa's central bank says public debt hurts private investment\n\nA new central bank study finds high public debt makes private investment react more to tighter monetary policy. The study stresses fiscal discipline as a way to promote economic growth.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-15-0547-2\n\nSend this on if you invest in South Africa or lend to it.\n\n#centralbanks #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/south-african-investment-public-debt-central-bank-fiscal-economic-growth"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/south-african-investment-public-debt-central-bank-fiscal-economic-growth"
+ ],
+ "headlines": [
+  "South Africa's central bank says public debt hurts private investment"
+ ],
+ "share_for": "if you invest in South Africa or lend to it",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.466,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "South African Reserve Bank",
+ "logo_names": [],
+ "dek": "A new central bank study finds high public debt makes private investment react more to tighter monetary policy.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The study stresses fiscal discipline as a way to promote economic growth.",
+ "supported": "d61ddcac6b37",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T05:30:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/south-african-investment-public-debt-central-bank-fiscal-economic-growth"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T05:47:10+00:00",
+ "story": ""
+}

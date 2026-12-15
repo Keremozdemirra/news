@@ -4,16 +4,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses": {
-  "at": "2026-12-14T05:13:42+00:00",
-  "n": 2,
-  "why": "repeats recent headline R37"
- },
- "https://www.bloomberg.com/news/videos/2026-12-14/the-asia-trade-12-14-2026-video": {
-  "at": "2026-12-14T05:24:27+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html": {
   "at": "2026-12-14T06:42:31+00:00",
   "n": 3,
@@ -253,5 +243,20 @@
   "at": "2026-12-15T05:09:29+00:00",
   "n": 1,
   "why": "repeats recent headline R55"
+ },
+ "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit": {
+  "at": "2026-12-15T05:47:00+00:00",
+  "n": 2,
+  "why": "repeats recent headline R30"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/": {
+  "at": "2026-12-15T05:47:00+00:00",
+  "n": 2,
+  "why": "repeats recent headline R30"
+ },
+ "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss": {
+  "at": "2026-12-15T05:47:00+00:00",
+  "n": 4,
+  "why": "repeats recent headline R29"
  }
 }

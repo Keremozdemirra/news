@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T08:41:38+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T09:12:16+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,43 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T05:45:49+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html",
-   "headline": "Google may have paused work with data labeler Mercor",
-   "claim": "H",
-   "text": "Google may have paused work with data labeler Mercor",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T10:22:06+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html",
-   "headline": "Google may have paused work with AI data labeler Mercor",
-   "claim": "S1",
-   "text": "TechCrunch calls the apparent pause unrelated to accusations about Mercor's China business.",
-   "why": "Source says 'ostensibly unrelated'; copy drops that hedge.",
-   "verdict": "line dropped",
-   "at": "2026-12-13T10:56:44+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html",
-   "headline": "Google may have paused work with AI data labeler Mercor",
-   "claim": "H",
-   "text": "Google may have paused work with AI data labeler Mercor",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T10:56:44+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
-   "headline": "China summons GM and other US carmakers",
-   "claim": "C",
-   "text": "China summons GM and other US carmakers over bill",
-   "why": "adds 'over bill', which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-13T11:33:22+00:00"
-  },
   {
    "url": "https://www.batimes.com.ar/news/latin-america/argentina-recalls-top-chile-diplomat-amid-shipping-spat.phtml",
    "headline": "Argentina moves to replace its ambassador to Chile over Falklands shipping row",
@@ -3769,6 +3735,41 @@
    "why": "Drops 'sports media period' qualifier from headline; 'disruption' is broader",
    "verdict": "cover dropped",
    "at": "2026-12-15T05:10:06+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/south-african-investment-public-debt-central-bank-fiscal-economic-growth",
+   "headline": "South Africa's central bank says public debt hurts private investment",
+   "claim": "C",
+   "text": "South Africa's central bank says debt hurts investment",
+   "why": "drops 'public' from debt, broadening the claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T05:45:49+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/15/japan/narita-runway-land-acquisition/",
+   "headline": "Narita Airport operator seeks forced land acquisition for new runway",
+   "claim": "C",
+   "text": "Narita Airport seeks forced land acquisition for runway",
+   "why": "says Narita Airport acted; source says its operator",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T05:45:49+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612150061.html",
+   "headline": "Nigeria's electricity regulator grants 500MW license for Abuja power plant",
+   "claim": "H",
+   "text": "The licence goes to Gwagwalada Power Limited, the company behind the NNPC-linked plant, moving the project closer to commissioning.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T05:45:49+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/bok-bank-korea-inflation-could-raise-economic-costs-interest-rate",
+   "headline": "Bank of Korea warns delayed inflation response could cost more",
+   "claim": "H",
+   "text": "Bank of Korea warns delayed inflation response could cost more",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T05:45:49+00:00"
   }
  ]
 }

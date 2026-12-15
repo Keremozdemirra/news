@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-15-0547-3",
+ "batch": "2026-12-15-0547",
+ "n": 3,
+ "created": "2026-12-15T05:47:14+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China's factory output growth slows for a second month\n\nRetail sales grew less than expected in November, and China's investment slump continued. Industrial production growth decelerated unexpectedly in November, the second month in a row.\n\nReported by Bloomberg; CNBC.\nFull article and sources: boardread.news/s/2026-12-15-0547-3\n\nSend this on if you sell into China or invest there.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-15/china-s-economy-disappoints-again-in-november-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-15/china-s-economy-disappoints-again-in-november-video",
+  "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+ ],
+ "headlines": [
+  "China's factory output growth slows for a second month"
+ ],
+ "share_for": "if you sell into China or invest there",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.097,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Chinese factory",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Retail sales grew less than expected in November, and China's investment slump continued.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Industrial production growth decelerated unexpectedly in November, the second month in a row.",
+ "supported": "b7da220e48f4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-15T03:30:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-15T05:15:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-15/china-s-economy-disappoints-again-in-november-video",
+  "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T05:47:14+00:00",
+ "story": ""
+}

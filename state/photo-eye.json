@@ -3989,6 +3989,30 @@
    "why": "Airport apron with an ANA jet at a gate, labelled Narita International Airport.",
    "file": "ANA plane just arrived at Narita airport during COVID-19 pandemic.jpg",
    "at": "2026-12-15T05:09:28+00:00"
+  },
+  "04d6201b7ee4ec4dd286": {
+   "ok": true,
+   "why": "Woolworths headquarters building with 'more savings every day' logo, the company's own premises",
+   "file": "Woolworths HQ - panoramio.jpg",
+   "at": "2026-12-15T05:46:04+00:00"
+  },
+  "cdea9d94a38bd03498ad": {
+   "ok": false,
+   "why": "Car dealership showroom in Russia with Škoda and other cars; not China's factory output.",
+   "file": "Skoda Kodiaq by Chinese factory in Balashikha car dealer.jpg",
+   "at": "2026-12-15T05:46:21+00:00"
+  },
+  "982aa0cc2e5a7724241c": {
+   "ok": true,
+   "why": "Back of a Kyoto City Bus and Kyoto Bus one-day pass card, the city's transit product",
+   "file": "Back of Kyoto City Bus & Kyoto Bus One-day Pass.jpg",
+   "at": "2026-12-15T05:46:33+00:00"
+  },
+  "ab600e24bbdd7c5f4191": {
+   "ok": true,
+   "why": "Airliners from SAS, Swiss and United on the apron at Narita airport, the named place.",
+   "file": "012 SAS Scandinavian Airlines, Swiss Air Lines, United Airlines at Tokyo Narita International Airport, Japan.JPG",
+   "at": "2026-12-15T05:46:59+00:00"
   }
  },
  "days": {
@@ -4018,8 +4042,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 18,
-   "refused": 8,
+   "calls": 22,
+   "refused": 9,
    "error": 0
   }
  }

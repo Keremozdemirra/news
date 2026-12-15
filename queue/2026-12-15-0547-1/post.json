@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-15-0547-1",
+ "batch": "2026-12-15-0547",
+ "n": 1,
+ "created": "2026-12-15T05:47:06+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Back of Kyoto City Bus & Kyoto Bus One-day Pass.jpg",
+   "credit": "Photo: Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Unknown authorUnknown author",
+    "licence": "Public domain",
+    "file": "Back of Kyoto City Bus & Kyoto Bus One-day Pass.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Back_of_Kyoto_City_Bus_%26_Kyoto_Bus_One-day_Pass.jpg",
+    "title": "Back of Kyoto City Bus & Kyoto Bus One-day Pass",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kyoto is set to be Japan's first city with dual transit pricing\n\nMany Japanese local governments, businesses and attractions are moving to two-tier prices. Record quarterly tourism spending backs the move, though the travel industry disagrees on whether it will ease overtourism or push away foreign visitors.\n\nReported by CNA; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-15-0547-1\n\nSend this on if you run tourism businesses in Japan.\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/japan-kyoto-overtourism-tourists-pay-higher-bus-fare-6716686"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/japan-kyoto-overtourism-tourists-pay-higher-bus-fare-6716686",
+  "https://www.scmp.com/week-asia/economics/article/3378074/how-much-extra-will-tourists-pay-japan-kyotos-bus-fare-hike-tests-limits"
+ ],
+ "headlines": [
+  "Kyoto is set to be Japan's first city with dual transit pricing"
+ ],
+ "cover": "Kyoto set to be Japan's first with dual transit pricing",
+ "share_for": "if you run tourism businesses in Japan",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Back of Kyoto City Bus & Kyoto Bus One-day Pass.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Back of Kyoto City Bus & Kyoto Bus One-day Pass.jpg",
+ "score": 8.01,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Kyoto city bus",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Many Japanese local governments, businesses and attractions are moving to two-tier prices.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Record quarterly tourism spending backs the move, though the travel industry disagrees on whether it will ease overtourism or push away foreign visitors.",
+ "supported": "abfc319d9662",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-15T00:17:43+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-15T04:43:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/japan-kyoto-overtourism-tourists-pay-higher-bus-fare-6716686",
+  "https://www.scmp.com/week-asia/economics/article/3378074/how-much-extra-will-tourists-pay-japan-kyotos-bus-fare-hike-tests-limits"
+ ],
+ "credit": "Photo: Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+ "credit_file": "Back of Kyoto City Bus & Kyoto Bus One-day Pass.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Unknown authorUnknown author",
+  "licence": "Public domain",
+  "file": "Back of Kyoto City Bus & Kyoto Bus One-day Pass.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Back_of_Kyoto_City_Bus_%26_Kyoto_Bus_One-day_Pass.jpg",
+  "title": "Back of Kyoto City Bus & Kyoto Bus One-day Pass",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T05:47:06+00:00",
+ "story": ""
+}
