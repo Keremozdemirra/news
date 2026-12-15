@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T13:18:39+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T13:19:29+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,18 +1193,15 @@
    "checked": 5,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T12:23:53+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
-   "claim": "C",
-   "text": "Israeli strikes kill 10 in Gaza, Eisenkot's first day",
-   "why": "drops 'full' from 'first full day'",
-   "verdict": "cover dropped",
-   "at": "2026-12-13T18:12:14+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
    "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
@@ -3772,6 +3763,14 @@
    "text": "India court pauses probe of Walmart's Myntra",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T11:49:31+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/",
+   "headline": "France's antitrust regulator fines Meta €275 million ($295 million)",
+   "claim": "H",
+   "text": "France's antitrust regulator fines Meta €275 million ($295 million)",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T12:23:53+00:00"
   }
  ]
 }
