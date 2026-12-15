@@ -14,11 +14,6 @@
   "n": 4,
   "why": "repeats recent headline R48"
  },
- "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates": {
-  "at": "2026-12-14T17:22:33+00:00",
-  "n": 2,
-  "why": "repeats recent headline R15"
- },
  "https://www.theglobeandmail.com/world/article-white-house-says-no-active-criminal-investigation-fed-lisa-cook/": {
   "at": "2026-12-14T18:30:29+00:00",
   "n": 1,
@@ -268,5 +263,10 @@
   "at": "2026-12-15T17:02:11+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-15/trump-to-discuss-ai-guardrails-with-china-s-xi-video": {
+  "at": "2026-12-15T17:35:02+00:00",
+  "n": 1,
+  "why": "same event as story 0"
  }
 }

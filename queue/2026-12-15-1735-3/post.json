@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-15-1735-3",
+ "batch": "2026-12-15-1735",
+ "n": 3,
+ "created": "2026-12-15T17:35:33+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Russian officials circulate photos of Rubio, Vance and Musk with Lavrov\n\nRussian Foreign Minister Sergei Lavrov spoke with Vice President JD Vance and Secretary of State Marco Rubio after a G20 dinner Trump hosted. Elon Musk and others appear in the photos from the dinner at Mar-a-Lago.\n\nReported by The New York Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-15-1735-3\n\nSend this on if you follow U.S.-Russia relations.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/vance-rubio-mingle-with-lavrov-after-trump-s-mar-a-lago-dinner",
+  "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html"
+ ],
+ "headlines": [
+  "Russian officials circulate photos of Rubio, Vance and Musk with Lavrov"
+ ],
+ "share_for": "if you follow U.S.-Russia relations",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.145,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Mar-a-Lago",
+ "orgs": [
+  "G20"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Russian Foreign Minister Sergei Lavrov spoke with Vice President JD Vance and Secretary of State Marco Rubio after a G20 dinner Trump hosted.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Elon Musk and others appear in the photos from the dinner at Mar-a-Lago. Bloomberg calls the encounter the latest example of the Trump administration's engagement with Russian officials that other Western nations treat as pariahs.",
+ "supported": "ded816fd48d2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T14:46:15+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-15T17:22:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+  "https://www.bloomberg.com/news/articles/2026-12-15/vance-rubio-mingle-with-lavrov-after-trump-s-mar-a-lago-dinner"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T17:35:33+00:00",
+ "story": ""
+}

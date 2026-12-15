@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-15-1735-1",
+ "batch": "2026-12-15-1735",
+ "n": 1,
+ "created": "2026-12-15T17:35:19+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump and Xi hold trade talks and dinner on Tuesday\n\nThe two leaders have now met four times this year, and the talks fall on the final day of the G20 summit.\n\nReported by Al Jazeera; The Globe and Mail; Reuters; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-15-1735-1\n\n#trade #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss",
+  "https://www.theglobeandmail.com/world/article-trump-xi-g20-summit-trade-talks/",
+  "https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks",
+  "https://www.bloomberg.com/news/videos/2026-12-15/trump-to-discuss-ai-guardrails-with-china-s-xi-video",
+  "https://www.techmeme.com/261215/p32#a261215p32"
+ ],
+ "headlines": [
+  "Trump and Xi hold trade talks and dinner on Tuesday"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.63,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "G20"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The two leaders have now met four times this year, and the talks fall on the final day of the G20 summit.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "249e1c42ac25",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Globe and Mail",
+  "Reuters",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "The Globe and Mail",
+   "2026-12-15T11:48:01+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-15T13:57:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss",
+  "https://www.theglobeandmail.com/world/article-trump-xi-g20-summit-trade-talks/",
+  "https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks",
+  "https://www.bloomberg.com/news/videos/2026-12-15/trump-to-discuss-ai-guardrails-with-china-s-xi-video"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

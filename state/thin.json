@@ -7,14 +7,6 @@
   "at": "2026-12-15T02:11:29+00:00",
   "n": 2
  },
- "https://www.bloomberg.com/news/articles/2026-12-14/french-premier-survives-no-confidence-vote-in-boost-for-budget": {
-  "at": "2026-12-14T17:22:33+00:00",
-  "n": 2
- },
- "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/": {
-  "at": "2026-12-14T17:22:33+00:00",
-  "n": 2
- },
  "https://www.lemonde.fr/en/economy/article/2026/12/14/french-broadcasting-regulator-slaps-record-fines-on-cnews_6803788_19.html": {
   "at": "2026-12-14T17:57:19+00:00",
   "n": 1
@@ -197,6 +189,10 @@
  },
  "https://www.theglobeandmail.com/business/article-sp-global-maintains-canadas-aaa-credit-rating/": {
   "at": "2026-12-15T17:02:12+00:00",
+  "n": 1
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2836": {
+  "at": "2026-12-15T17:35:02+00:00",
   "n": 1
  }
 }

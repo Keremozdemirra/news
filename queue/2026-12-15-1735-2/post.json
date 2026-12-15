@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-15-1735-2",
+ "batch": "2026-12-15-1735",
+ "n": 2,
+ "created": "2026-12-15T17:35:24+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 28% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Saxony-Anhalt's far-right premier plans office to deport migrants\n\nPremier Ulrich Siegmund of the AfD announces the plan in his first speech as leader of the eastern German state. The BBC calls the migrant plan, which would organise remigration from the state, highly contentious.\n\nReported by BBC; Politico Europe.\nFull article and sources: boardread.news/s/2026-12-15-1735-2\n\nSend this on if you follow German politics.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+  "https://www.politico.eu/article/afd-ulrich-siegmund-saxony-anhalt-migrants-germany/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "Saxony-Anhalt's far-right premier plans office to deport migrants"
+ ],
+ "share_for": "if you follow German politics",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.389,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "German politician, AfD premier of Saxony-Anhalt",
+ "image_query": "",
+ "orgs": [
+  "AfD"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Premier Ulrich Siegmund of the AfD announces the plan in his first speech as leader of the eastern German state.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The BBC calls the migrant plan, which would organise remigration from the state, highly contentious.",
+ "supported": "56ed008df67c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Politico Europe"
+ ],
+ "coverage": [
+  [
+   "Politico Europe",
+   "2026-12-15T13:10:35+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-15T17:02:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+  "https://www.politico.eu/article/afd-ulrich-siegmund-saxony-anhalt-migrants-germany/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T17:35:24+00:00",
+ "story": ""
+}

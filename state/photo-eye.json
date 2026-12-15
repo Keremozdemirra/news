@@ -4421,6 +4421,24 @@
    "why": "Parliament Hill's East Block in Ottawa with a Canadian flag, matching the story's government.",
    "file": "Parliament Hill (Ottawa, ON, 12-17-24).jpg",
    "at": "2026-12-15T17:02:10+00:00"
+  },
+  "98b0cabba37c5be6ba8a": {
+   "ok": false,
+   "why": "Aerial view of Sofia streets; the EC office is not identifiable and Bulgaria isn't in the story.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-15T17:34:57+00:00"
+  },
+  "6f457124120d02530bda": {
+   "ok": true,
+   "why": "The Berlaymont building in Brussels, the European Commission's headquarters, with EU flags.",
+   "file": "Berlaymont building in Brussels.jpg",
+   "at": "2026-12-15T17:35:01+00:00"
+  },
+  "68691be523b31b7aa28e": {
+   "ok": false,
+   "why": "G20 South Africa 2025 leaders' group photo; many small figures, Trump and Xi not identifiable as the focus.",
+   "file": "G20 South Africa leaders photo 000186343.jpg",
+   "at": "2026-12-15T17:35:05+00:00"
   }
  },
  "days": {
@@ -4450,8 +4468,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 90,
-   "refused": 32,
+   "calls": 93,
+   "refused": 34,
    "error": 0
   }
  }

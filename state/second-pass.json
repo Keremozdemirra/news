@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T18:16:49+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T18:53:00+00:00",
    "checked": 4,
    "held": 0,
@@ -1199,18 +1193,15 @@
    "checked": 5,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T17:34:39+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "Burnham says he will confront Putin if he joins G20 by video",
-   "claim": "C",
-   "text": "Burnham says he'd confront Putin if he joins G20",
-   "why": "Drops 'by video'; implies Putin joins G20 generally.",
-   "verdict": "cover dropped",
-   "at": "2026-12-13T23:12:37+00:00"
-  },
   {
    "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "headline": "Burnham says he will confront Putin if he joins G20 by video",
@@ -3768,6 +3759,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-15T17:00:35+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/ai-proposal-would-ease-chile-tech-rules-in-bid-for-investment",
+   "headline": "Chile's government seeks to scrap proposed AI regulations",
+   "claim": "H",
+   "text": "Chile's government seeks to scrap proposed AI regulations",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T17:34:39+00:00"
   }
  ]
 }
