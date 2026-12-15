@@ -2835,12 +2835,12 @@
   "2026-12-15-number-sofar|og|2026-12-15-number-sofar": {
    "post": "2026-12-15-number-sofar",
    "platform": "og",
-   "at": "2026-12-15T10:05:44+00:00",
+   "at": "2026-12-15T10:35:41+00:00",
    "sent": "2026-12-15T08:54:10+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-15-0730-2|threads|18654673609021078": {
@@ -2970,6 +2970,132 @@
    "status": "flaw",
    "detail": "telegram photo: the old design is live: a boxed plate holds the headline (9% of the height); the rendered file has it too (the render, not the platform, is stale)",
    "action": "not acted: 4 actions already in 24 h"
+  },
+  "2026-12-15-0730-2|facebook|1508957942295455_122112337059564316": {
+   "post": "2026-12-15-0730-2",
+   "platform": "facebook",
+   "at": "2026-12-15T10:35:41+00:00",
+   "sent": "2026-12-15T10:04:49+00:00",
+   "findings": [
+    {
+     "code": "old_design",
+     "detail": "the old design is live: a boxed plate holds the headline (9% of the height); the rendered file has it too (the render, not the platform, is stale)",
+     "severity": "flaw",
+     "asset": "facebook image 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "facebook image 1",
+     "size": "720x900",
+     "bytes": 64490,
+     "phash_distance": 2,
+     "signals": {
+      "white": 0.024,
+      "bottom": 35.7,
+      "plate": 0.093,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "flaw",
+   "detail": "facebook image 1: the old design is live: a boxed plate holds the headline (9% of the height); the rendered file has it too (the render, not the platform, is stale)",
+   "action": "not acted: 4 actions already in 24 h"
+  },
+  "2026-12-15-0730-2|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4p773ykes2e": {
+   "post": "2026-12-15-0730-2",
+   "platform": "bluesky",
+   "at": "2026-12-15T10:35:41+00:00",
+   "sent": "2026-12-15T10:04:53+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "bluesky link card",
+     "size": "1000x525",
+     "bytes": 38210,
+     "signals": {
+      "white": 0.035,
+      "bottom": 36.8,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-15-0730-2|youtube|None": {
+   "post": "2026-12-15-0730-2",
+   "platform": "youtube",
+   "at": "2026-12-15T10:35:41+00:00",
+   "sent": "2026-12-15T10:14:14+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "youtube thumbnail",
+     "size": "405x720",
+     "bytes": 67357,
+     "signals": {
+      "white": 0.007,
+      "bottom": 16.2,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "retry",
+   "tries": 1,
+   "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
+  },
+  "2026-12-15-0805-2|telegram|243": {
+   "post": "2026-12-15-0805-2",
+   "platform": "telegram",
+   "at": "2026-12-15T10:35:41+00:00",
+   "sent": "2026-12-15T10:22:08+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "telegram photo",
+     "size": "640x800",
+     "bytes": 94176,
+     "phash_distance": 8,
+     "signals": {
+      "white": 0.031,
+      "bottom": 36.9,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-15-0805-2|og|2026-12-15-0805-2": {
+   "post": "2026-12-15-0805-2",
+   "platform": "og",
+   "at": "2026-12-15T10:35:41+00:00",
+   "sent": "2026-12-15T10:22:08+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 91536,
+     "signals": {
+      "white": 0.032,
+      "bottom": 34.4,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
   }
  },
  "open": {
@@ -3006,6 +3132,17 @@
    "detail": "telegram photo: the old design is live: a boxed plate holds the headline (9% of the height); the rendered file has it too (the render, not the platform, is stale)",
    "state": "breaker",
    "url": "https://t.me/boardread/242"
+  },
+  "2026-12-15-0730-2|facebook": {
+   "post": "2026-12-15-0730-2",
+   "platform": "facebook",
+   "since": "2026-12-15T10:35:41+00:00",
+   "codes": [
+    "old_design"
+   ],
+   "detail": "facebook image 1: the old design is live: a boxed plate holds the headline (9% of the height); the rendered file has it too (the render, not the platform, is stale)",
+   "state": "breaker",
+   "url": "https://www.facebook.com/1508957942295455_122112337059564316"
   }
  },
  "actions": [
@@ -3058,15 +3195,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-15T00:36:13+00:00",
-   "looked": 3,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 3,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-15T01:06:13+00:00",
    "looked": 0,
@@ -3237,8 +3365,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-15T10:35:41+00:00",
+   "looked": 6,
+   "ok": 3,
+   "flaw": 1,
+   "unreadable": 2,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-15T10:05:44+00:00"
+ "last_run": "2026-12-15T10:35:41+00:00"
 }
