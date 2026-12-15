@@ -3723,18 +3723,18 @@
   "2026-12-15-data|og|2026-12-15-data": {
    "post": "2026-12-15-data",
    "platform": "og",
-   "at": "2026-12-15T19:05:50+00:00",
+   "at": "2026-12-15T19:36:11+00:00",
    "sent": "2026-12-15T17:41:12+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-15-1523-1|youtube|None": {
    "post": "2026-12-15-1523-1",
    "platform": "youtube",
-   "at": "2026-12-15T19:05:50+00:00",
+   "at": "2026-12-15T19:36:11+00:00",
    "sent": "2026-12-15T17:52:19+00:00",
    "findings": [],
    "assets": [
@@ -3751,8 +3751,8 @@
      "had_reference": false
     }
    ],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
   },
   "2026-12-15-1523-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4pztg2qxh2e": {
@@ -3828,12 +3828,12 @@
   "2026-12-15-1448-3|telegram|249": {
    "post": "2026-12-15-1448-3",
    "platform": "telegram",
-   "at": "2026-12-15T19:05:50+00:00",
+   "at": "2026-12-15T19:36:11+00:00",
    "sent": "2026-12-15T19:02:16+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 1,
+   "tries": 2,
    "detail": "telegram video thumbnail: only 180 px wide: a thumbnail, not the media"
   }
  },
@@ -3941,15 +3941,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-15T10:05:44+00:00",
-   "looked": 1,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 1,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-15T10:35:41+00:00",
    "looked": 6,
@@ -4120,8 +4111,17 @@
    "unreadable": 4,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-15T19:36:11+00:00",
+   "looked": 3,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 3,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-15T19:05:50+00:00"
+ "last_run": "2026-12-15T19:36:11+00:00"
 }
