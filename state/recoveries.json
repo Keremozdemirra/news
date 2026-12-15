@@ -1006,5 +1006,23 @@
   "alarm": "stale-game-face-the-figure",
   "action": "rebuild the site",
   "result": "serves 2026-12-14, today is 2026-12-15: requested through the site fingerprint"
+ },
+ {
+  "time": "2026-12-15T02:13:26+00:00",
+  "alarm": "stale-game-topfloor",
+  "action": "rebuild the site",
+  "result": "serves 2026-12-14, today is 2026-12-15: requested through the site fingerprint"
+ },
+ {
+  "time": "2026-12-15T02:13:26+00:00",
+  "alarm": "stale-game-tickerflip",
+  "action": "rebuild the site",
+  "result": "serves 2026-12-14, today is 2026-12-15: requested through the site fingerprint"
+ },
+ {
+  "time": "2026-12-15T02:13:26+00:00",
+  "alarm": "stale-game-face-the-figure",
+  "action": "rebuild the site",
+  "result": "serves 2026-12-14, today is 2026-12-15: requested through the site fingerprint"
  }
 ]
