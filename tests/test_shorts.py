@@ -559,6 +559,19 @@ class FootageAtEveryHop(unittest.TestCase):
         self.assertIn("p1 has its own clip but is no candidate: set aside today: no picture", " ".join(str(c.args[0]) for c in out.call_args_list))
 
 
+    def test_footage_lowers_the_score_floor_by_the_margin(self):
+        from datetime import datetime, timezone
+        now = datetime(2026, 12, 15, 10, 0, tzinfo=timezone.utc)
+        post = {"id": "p1", "status": "web", "headlines": ["Carney hosts G20 talks"], "score": 8.06, "published": now.isoformat(), "photo_file": "", "credit": ""}
+        for picks, want in (({"p1": {"id": "c"}}, ["p1"]), ({}, [])):
+            with mock.patch.object(SH.desk, "posts", return_value=[(post, None)]), mock.patch.object(SH, "_state", return_value={}), \
+                    mock.patch.object(SH.desk, "now", return_value=now), mock.patch.object(SH.desk, "video_allowed", return_value=True), \
+                    mock.patch.dict(SH.desk.CONFIG, {"social_min_score": 8.8}), mock.patch.object(SH, "facts", return_value=["A fact."]), \
+                    mock.patch("aidaily.videodesk.load_picks", return_value=picks), mock.patch.object(SH.ownshort, "element", return_value=None), \
+                    mock.patch.object(SH, "urgent", return_value=False), mock.patch.object(SH.desk, "visual_of", return_value=True):
+                self.assertEqual([p["id"] for p in SH.candidates()], want)
+
+
 class DeskCache(unittest.TestCase):
     def test_a_second_process_of_the_job_reads_the_first_ones_picks(self):
         from aidaily import videodesk as VD

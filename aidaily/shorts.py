@@ -621,8 +621,11 @@ def candidates():
         if p["id"] in refused:
             drop(f"set aside today: {refused[p['id']][:120]}")
             continue
-        if p["id"] in tried or _norm(p["headlines"][0]) in seen or (p.get("score") or 0) < floor:
-            drop("already in a Short" if p["id"] in tried or _norm(p["headlines"][0]) in seen else f"score {p.get('score')} under {floor}")
+        # footage of the story's own event lowers the bar by growth.shorts_footage_floor_margin (15 Dec 2026: three desk-confirmed stories at
+        # 8.06 to 8.71 stayed out under the 8.8 floor and the Short went out on photos; the Reel lane, which has no floor, posted one of them)
+        bar = floor - float(cfg("shorts_footage_floor_margin", 1.0)) if on_desk else floor
+        if p["id"] in tried or _norm(p["headlines"][0]) in seen or (p.get("score") or 0) < bar:
+            drop("already in a Short" if p["id"] in tried or _norm(p["headlines"][0]) in seen else f"score {p.get('score')} under {bar:g}")
             continue
         when = _dt(p.get("published")) if p.get("published") else None
         if not when or when < (min(since, desk.now() - timedelta(hours=videodesk.WINDOW_HOURS)) if on_desk else since):
