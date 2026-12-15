@@ -151,5 +151,24 @@
  "attempted": "2026-12-15T20:11:33+00:00",
  "published": "2026-12-15T20:13:54+00:00",
  "media_id": "18125482469515595",
- "permalink": "https://www.instagram.com/p/Dg-3D5tgIIN/"
+ "permalink": "https://www.instagram.com/p/Dg-3D5tgIIN/",
+ "platforms": {
+  "threads": {
+   "id": "17992812593878177",
+   "url": "https://www.threads.com/@boardread/post/Dg_DlK8PPJf",
+   "at": "2026-12-15T22:03:57+00:00",
+   "reply": {
+    "id": "17962838784322040"
+   },
+   "video": true,
+   "format": "video"
+  },
+  "telegram": {
+   "id": "253",
+   "url": "https://t.me/boardread/253",
+   "at": "2026-12-15T22:04:04+00:00",
+   "video": true,
+   "format": "video"
+  }
+ }
 }
