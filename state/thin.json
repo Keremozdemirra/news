@@ -1,12 +1,4 @@
 {
- "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm": {
-  "at": "2026-12-14T02:47:56+00:00",
-  "n": 1
- },
- "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html": {
-  "at": "2026-12-14T03:25:35+00:00",
-  "n": 3
- },
  "https://www.livemint.com/companies/news/onemillisecond-test-us-congress-considering-law-resisted-by-jensen-huang-to-track-location-of-nvidias-ai-chips-11797217894427.html": {
   "at": "2026-12-14T05:13:42+00:00",
   "n": 1
@@ -257,6 +249,10 @@
  },
  "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation": {
   "at": "2026-12-15T02:44:53+00:00",
+  "n": 1
+ },
+ "https://www.livemint.com/companies/news/ixigo-to-acquire-majority-stake-of-55-59-in-travel-platform-yatra-in-rs-1-408-crore-deal-includes-mandatory-open-offer-11797304272388.html": {
+  "at": "2026-12-15T03:54:04+00:00",
   "n": 1
  }
 }
