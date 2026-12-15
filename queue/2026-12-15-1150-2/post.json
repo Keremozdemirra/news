@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-15-1150-2",
+ "batch": "2026-12-15-1150",
+ "n": 2,
+ "created": "2026-12-15T11:50:29+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "At least 50 miners are trapped in an Indian coal mine after a blast\n\nAt least 50 miners remain trapped 36 hours after the explosion, and rescuers face debris and toxic gases. India's air force and teams from the national disaster response agency take part in the rescue operation.\n\nReported by Al Jazeera; ABC News Australia.\nFull article and sources: boardread.news/s/2026-12-15-1150-2\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.abc.net.au/news/2026-12-14/india-mine-blast-traps-miners-rescue-efforts/107498602",
+  "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss"
+ ],
+ "headlines": [
+  "At least 50 miners are trapped in an Indian coal mine after a blast"
+ ],
+ "cover": "At least 50 miners trapped in Indian coal mine",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.026,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "coal mine",
+ "orgs": [
+  "India's air force"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "At least 50 miners remain trapped 36 hours after the explosion, and rescuers face debris and toxic gases.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "India's air force and teams from the national disaster response agency take part in the rescue operation. Carbon monoxide blocks rescuers from reaching the miners.",
+ "supported": "0f23dc346aff",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "ABC News Australia"
+ ],
+ "coverage": [
+  [
+   "ABC News Australia",
+   "2026-12-14T07:09:20+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-15T10:53:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 9,
+    "s": "50",
+    "quote": "At least 50 miners trapped in an Indian coal mine 36 hours …",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 9,
+    "s": "50",
+    "quote": "At least 50 miners trapped in an Indian coal mine 36 hours …",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 34,
+    "s": "36",
+    "quote": "… 50 miners trapped in an Indian coal mine 36 hours after blast.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
+  "https://www.abc.net.au/news/2026-12-14/india-mine-blast-traps-miners-rescue-efforts/107498602"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T11:50:29+00:00",
+ "story": ""
+}

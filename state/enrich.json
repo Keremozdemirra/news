@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T11:31:19+00:00",
-   "url": "https://www.livemint.com/companies/news/astrazeneca-nears-10-bn-rare-disease-biotecrhythm-deal-heres-what-report-says-about-takeover-offer-payment-term-11797157131296.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html",
-    "https://www.livemint.com/companies/news/astrazeneca-nears-10-bn-rare-disease-biotecrhythm-deal-heres-what-report-says-about-takeover-offer-payment-term-11797157131296.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-13T13:56:17+00:00",
    "url": "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html",
    "urls": [
@@ -151,16 +142,7 @@
    "urls": [
     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820"
    ],
-   "facts": 1,
-   "kept": [
-    {
-     "text": "The sanctions run alongside national criminal investigations and proceedings, and are meant to respect the EU Charter of Fundamental Rights.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820",
-     "evidence": "The new sanctions regime complements criminal investigations and proceedings in the Member States, respecting the principles of the Charter of Fundamental Rights of the European Union. Background The initiative follows President von der Leyen 's 2025 State of the Union address, where she called for the creation of a new EU sanctions regime targeting migrant smugglers and human traffickers that would include freezing their assets, restricting their movements, and cutting off their profits.",
-     "kind": "release"
-    }
-   ]
+   "facts": 1
   },
   {
    "at": "2026-12-14T11:27:20+00:00",
@@ -168,29 +150,7 @@
    "urls": [
     "https://www.channelnewsasia.com/business/exclusive-india-warns-walmart-unit-myntra-tiger-global-penalties-in-e-commerce-probe-6714976"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Walmart reported revenue of $188.84 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 30, 2026, against $179.50 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0000104169 10-Q filed 2026-11-30: 2026-08-01 to 2026-10-31 val 188835000000; year earlier 2025-08-01 to 2025-10-31 val 179496000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-10-31"
-    },
-    {
-     "text": "Walmart reported net income of $4.95 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 30, 2026, against $6.14 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0000104169 10-Q filed 2026-11-30: 2026-08-01 to 2026-10-31 val 4945000000; year earlier 2025-08-01 to 2025-10-31 val 6143000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-10-31"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-14T12:02:00+00:00",
@@ -882,6 +842,77 @@
      "data_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23/data",
      "src": "ons",
      "period": "2026-10"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-15T11:46:56+00:00",
+   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "urls": [
+    "https://www.channelnewsasia.com/business/teslas-assisted-driving-system-wins-eu-wide-approval-6717521",
+    "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $28.09 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 28046000000; year earlier 2025-07-01 to 2025-09-30 val 28095000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Tesla reported net income of $787.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.37 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 787000000; year earlier 2025-07-01 to 2025-09-30 val 1373000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-15T11:46:56+00:00",
+   "url": "https://www.techmeme.com/261215/p14#a261215p14",
+   "urls": [
+    "https://www.straitstimes.com/business/chinese-executive-shuwei-shao-resigns-after-us-accusations-of-chip-smuggling",
+    "https://www.techmeme.com/261215/p14#a261215p14"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-15T11:46:56+00:00",
+   "url": "https://www.channelnewsasia.com/business/india-court-pauses-probe-walmarts-myntra-after-potential-535-million-penalty-warning-6717501",
+   "urls": [
+    "https://www.channelnewsasia.com/business/india-court-pauses-probe-walmarts-myntra-after-potential-535-million-penalty-warning-6717501"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Walmart reported revenue of $188.84 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 30, 2026, against $179.50 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0000104169 10-Q filed 2026-11-30: 2026-08-01 to 2026-10-31 val 188835000000; year earlier 2025-08-01 to 2025-10-31 val 179496000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-10-31"
+    },
+    {
+     "text": "Walmart reported net income of $4.95 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 30, 2026, against $6.14 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0000104169 10-Q filed 2026-11-30: 2026-08-01 to 2026-10-31 val 4945000000; year earlier 2025-08-01 to 2025-10-31 val 6143000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-10-31"
     }
    ]
   }

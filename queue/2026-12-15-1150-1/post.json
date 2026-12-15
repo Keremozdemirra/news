@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-15-1150-1",
+ "batch": "2026-12-15-1150",
+ "n": 1,
+ "created": "2026-12-15T11:50:15+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tesla says EU countries voted in favor of its assisted driving\n\nTesla · Business\n\nTesla shares rise after the company says European Union countries backed the assisted driving system in a vote.\n\nFrom the filing: Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, against $28.09 billion a year earlier. Source: U.S. Securities and Exchange Commission (EDGAR).\n\nReported by CNBC; CNA.\nFull article and sources: boardread.news/s/2026-12-15-1150-1\n\nSend this on if you hold Tesla shares.\n\n#tesla #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/teslas-assisted-driving-system-wins-eu-wide-approval-6717521",
+  "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+ ],
+ "headlines": [
+  "Tesla says EU countries voted in favor of its assisted driving"
+ ],
+ "cover": "Tesla says EU countries voted for its assisted driving",
+ "share_for": "if you hold Tesla shares",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.439,
+ "figure": "",
+ "company": "Tesla",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Tesla Model Y",
+ "orgs": [
+  "Tesla",
+  "European Union"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Tesla shares rise after the company says European Union countries backed the assisted driving system in a vote.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "a9970c39186a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-15T10:41:35+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-15T11:35:01+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, against $28.09 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+   "evidence": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $28.09 billion a year earlier. SEC EDGAR Revenues CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 28046000000; year earlier 2025-07-01 to 2025-09-30 val 28095000000 Tesla reported net income of $787.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.37 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 787000000; year earlier 2025-07-01 to 2025-09-30 val 1373000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "Tesla reported net income of $787.0 million for that quarter, against $1.37 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+   "evidence": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $28.09 billion a year earlier. SEC EDGAR Revenues CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 28046000000; year earlier 2025-07-01 to 2025-09-30 val 28095000000 Tesla reported net income of $787.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.37 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 787000000; year earlier 2025-07-01 to 2025-09-30 val 1373000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the filing",
+  "text": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, against $28.09 billion a year earlier.",
+  "source": "U.S. Securities and Exchange Commission (EDGAR)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm"
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+  "https://www.channelnewsasia.com/business/teslas-assisted-driving-system-wins-eu-wide-approval-6717521"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T11:50:15+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Tesla Visit 3 (9267529364).jpg",
+  "kind": "company",
+  "why": [
+   "photo 'Tesla Visit 3 (9267529364).jpg' shows something of Tesla's, not its premises"
+  ],
+  "at": "2026-12-15T11:50:20+00:00"
+ },
+ "web_reason": "copy check: no report under the dek"
+}

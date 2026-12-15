@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T12:43:10+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T13:18:39+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,51 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T11:49:31+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-   "headline": "Israeli strikes in Gaza kill 10 Palestinians, local and medical sources say",
-   "claim": "H",
-   "text": "Israeli strikes in Gaza kill 10 Palestinians, local and medical sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T17:03:12+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
-   "claim": "C",
-   "text": "Israeli strikes kill 10 on Eisenkot's first full day",
-   "why": "drops 'in Gaza' location qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-13T17:40:01+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/middle-east/article/3377914/israeli-pm-gadi-eisenkot-announces-inquiry-october-7-security-failures",
-   "headline": "Eisenkot says cabinet will approve October 7 inquiry on Monday",
-   "claim": "C",
-   "text": "Eisenkot says cabinet will approve October 7 inquiry",
-   "why": "drops 'on Monday' timing qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-13T17:40:01+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
-   "claim": "H",
-   "text": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T17:40:01+00:00"
-  },
-  {
-   "url": "https://www.telegraph.co.uk/football/2026/12/13/arsenal-vs-bournemouth-live-score-latest-premier-league/",
-   "headline": "Arsenal beat Bournemouth 4-1 to open a six-point lead",
-   "claim": "H",
-   "text": "Arsenal beat Bournemouth 4-1 to open a six-point lead",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T17:41:42+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
    "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
@@ -3771,6 +3729,49 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-15T09:59:18+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+   "headline": "Dionne Warwick, 86, retires from performing after almost 66 years",
+   "claim": "C",
+   "text": "Dionne Warwick, 86, retires after almost 66 years",
+   "why": "Drops 'from performing', broadening the retirement claim.",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T11:49:31+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/india-court-pauses-probe-walmarts-myntra-after-potential-535-million-penalty-warning-6717501",
+   "headline": "India court pauses probe of Walmart's Myntra",
+   "claim": "C",
+   "text": "Court pauses Myntra probe after $535M penalty warning",
+   "why": "Adds $535M penalty warning absent from headline; drops 'potential'.",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T11:49:31+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/15/south-african-police-foil-alleged-50000-bid-to-secure-kemi-sebas-release/",
+   "headline": "South African police arrest three",
+   "claim": "C",
+   "text": "Police arrest three over alleged Kemi Seba release bid",
+   "why": "Adds Kemi Seba bid detail absent from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T11:49:31+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+   "headline": "Dionne Warwick, 86, retires from performing after almost 66 years",
+   "claim": "H",
+   "text": "Dionne Warwick, 86, retires from performing after almost 66 years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T11:49:31+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/india-court-pauses-probe-walmarts-myntra-after-potential-535-million-penalty-warning-6717501",
+   "headline": "India court pauses probe of Walmart's Myntra",
+   "claim": "H",
+   "text": "India court pauses probe of Walmart's Myntra",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T11:49:31+00:00"
   }
  ]
 }
