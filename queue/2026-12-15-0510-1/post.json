@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-15-0510-1",
+ "batch": "2026-12-15-0510",
+ "n": 1,
+ "created": "2026-12-15T05:10:25+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Don Garber says Netflix World Cup deal shows a disruptive sports media period\n\nMLS, Don Garber · Sport\n\nGarber hinted that MLS is open to staying with Apple TV in the league's next media agreement. Garber leaves the job after 27 years at the end of the year, and hands off MLS Cup this Friday in Vancouver.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-15-0510-1\n\nSend this on if you follow MLS or its Apple TV broadcasts.\n\n#mls #dongarber #dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple"
+ ],
+ "headlines": [
+  "Don Garber says Netflix World Cup deal shows a disruptive sports media period"
+ ],
+ "share_for": "if you follow MLS or its Apple TV broadcasts",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.495,
+ "figure": "",
+ "company": "MLS",
+ "ticker": null,
+ "person": "Don Garber",
+ "person_role": "American sports executive, MLS commissioner",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "MLS Commissioner Don Garber calls Netflix's capture of US World Cup rights an example of a disruptive period in sports.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Garber hinted that MLS is open to staying with Apple TV in the league's next media agreement. Garber leaves the job after 27 years at the end of the year, and hands off MLS Cup this Friday in Vancouver.",
+ "supported": "60a466063c8d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-14T21:46:13+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 122,
+    "s": "27",
+    "quote": "… stepping down from his role after 27 years on the job at …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T05:10:25+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

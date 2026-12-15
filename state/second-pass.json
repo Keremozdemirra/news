@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T08:32:12+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T08:40:20+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T08:41:38+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 5,
    "held": 4,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T05:09:14+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T05:10:06+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/13/tech/ai-bust-threat-xi-china-us/",
-   "headline": "China's leadership warns of AI investment bust risk",
-   "claim": "S1",
-   "text": "Donald Trump's confidence in AI has held through market selloffs, scandals and voter anger at data centers.",
-   "why": "Trump's AI confidence is a different event from the China warnings.",
-   "verdict": "line dropped",
-   "at": "2026-12-13T09:42:53+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html",
-   "headline": "Google may have paused its work with data labeler Mercor",
-   "claim": "H",
-   "text": "Google may have paused its work with data labeler Mercor",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T09:42:53+00:00"
-  },
-  {
-   "url": "https://www.thenationalnews.com/business/banking/2026/12/13/saudis-kingdom-holding-signs-initial-pact-to-buy-17-of-riyad-bank-from-pif-for-38bn/",
-   "headline": "Kingdom Holding signs initial pact to buy 17% of Riyad Bank",
-   "claim": "H",
-   "text": "Prince Alwaleed Bin Talal's firm would pay the Public Investment Fund 14.3 billion riyals ($3.8 billion) for the stake in the Saudi lender.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T09:42:53+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html",
    "headline": "Google may have paused work with data labeler Mercor",
@@ -3770,6 +3744,31 @@
    "text": "Most Indian IPOs this year far outperform the wider market",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T04:33:29+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/japan-kyoto-overtourism-tourists-pay-higher-bus-fare-6716686",
+   "headline": "Kyoto is set to be Japan's first city with dual public transport pricing",
+   "claim": "H",
+   "text": "Kyoto is set to be Japan's first city with dual public transport pricing",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T05:09:14+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+   "headline": "OpenAI turns to Chinese advertising firms to lift revenue before IPO",
+   "claim": "H",
+   "text": "OpenAI turns to Chinese advertising firms to lift revenue before IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T05:09:14+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
+   "headline": "Don Garber says Netflix World Cup deal shows a disruptive sports media period",
+   "claim": "C",
+   "text": "Garber says Netflix World Cup deal shows disruption",
+   "why": "Drops 'sports media period' qualifier from headline; 'disruption' is broader",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T05:10:06+00:00"
   }
  ]
 }

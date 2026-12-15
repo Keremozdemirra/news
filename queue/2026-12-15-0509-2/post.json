@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-15-0509-2",
+ "batch": "2026-12-15-0509",
+ "n": 2,
+ "created": "2026-12-15T05:09:40+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thailand offers residents 100-baht vouchers to lift tourism spending\n\nEach voucher sells for about $3.80 as Thailand works to counter a slump in its tourism sector. Holders get discounted hotel stays, meals, spa treatments and access to tourist attractions.\n\nReported by The Straits Times.\nFull article and sources: boardread.news/s/2026-12-15-0509-2\n\nSend this on if you work in Thai tourism or hospitality.\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/se-asia/thailand-courts-locals-with-3-80-deals-to-counter-tourism-slump"
+ ],
+ "links": [
+  "https://www.straitstimes.com/asia/se-asia/thailand-courts-locals-with-3-80-deals-to-counter-tourism-slump"
+ ],
+ "headlines": [
+  "Thailand offers residents 100-baht vouchers to lift tourism spending"
+ ],
+ "share_for": "if you work in Thai tourism or hospitality",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.078,
+ "figure": "100 baht",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Thailand beach resort",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Each voucher sells for about $3.80 as Thailand works to counter a slump in its tourism sector.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Holders get discounted hotel stays, meals, spa treatments and access to tourist attractions.",
+ "supported": "7c8b66442dc1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-15T04:33:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 26,
+    "s": "100",
+    "quote": "… priced at 100 baht each …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/se-asia/thailand-courts-locals-with-3-80-deals-to-counter-tourism-slump",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 29,
+    "s": "$3.80",
+    "quote": "Thailand courts locals with $3.80 deals to counter tourism slump.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/se-asia/thailand-courts-locals-with-3-80-deals-to-counter-tourism-slump",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/se-asia/thailand-courts-locals-with-3-80-deals-to-counter-tourism-slump"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T05:09:40+00:00",
+ "story": ""
+}

@@ -4,16 +4,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis": {
-  "at": "2026-12-14T03:59:21+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://businessday.ng/opinion/article/cybersecurity-in-the-age-of-artificial-intelligence/": {
-  "at": "2026-12-14T04:34:09+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses": {
   "at": "2026-12-14T05:13:42+00:00",
   "n": 2,
@@ -258,5 +248,10 @@
   "at": "2026-12-15T03:54:03+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.ft.com/content/0425a13e-1361-4278-a3fd-98d20500cc38?syn-25a6b1a6=1": {
+  "at": "2026-12-15T05:09:29+00:00",
+  "n": 1,
+  "why": "repeats recent headline R55"
  }
 }

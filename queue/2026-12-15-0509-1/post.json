@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-15-0509-1",
+ "batch": "2026-12-15-0509",
+ "n": 1,
+ "created": "2026-12-15T05:09:36+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 24% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australian regulators tell financial firms to put cyber resilience first\n\nThe regulators said security should come ahead of all other considerations, after a rare run of hacking attacks in Australia.\n\nReported by The Straits Times; Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-15-0509-1\n\nSend this on if you run security at an Australian financial firm.\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/australianz/australian-regulators-urge-financial-firms-to-bolster-cyber-defences-as-attacks-mount"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/australian-regulators-urge-firms-to-prioritize-cyber-resilience",
+  "https://www.channelnewsasia.com/business/australian-regulators-urge-financial-firms-bolster-cyber-defences-attacks-mount-6716671",
+  "https://www.straitstimes.com/asia/australianz/australian-regulators-urge-financial-firms-to-bolster-cyber-defences-as-attacks-mount"
+ ],
+ "headlines": [
+  "Australian regulators tell financial firms to put cyber resilience first"
+ ],
+ "share_for": "if you run security at an Australian financial firm",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.427,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Woolworths supermarket",
+ "orgs": [
+  "Woolworths"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The regulators said security should come ahead of all other considerations, after a rare run of hacking attacks in Australia.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "8c085f134210",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T01:39:27+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-15T03:45:54+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-15T04:40:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/australianz/australian-regulators-urge-financial-firms-to-bolster-cyber-defences-as-attacks-mount",
+  "https://www.bloomberg.com/news/articles/2026-12-15/australian-regulators-urge-firms-to-prioritize-cyber-resilience",
+  "https://www.channelnewsasia.com/business/australian-regulators-urge-financial-firms-bolster-cyber-defences-attacks-mount-6716671"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T05:09:36+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

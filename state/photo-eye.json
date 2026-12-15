@@ -3983,6 +3983,12 @@
    "why": "Porter Airlines Q400 aircraft in flight, with Porter livery and name visible",
    "file": "Porter Airlines Bombardier Q400 C-GLQF departing Boston March 2025.jpg",
    "at": "2026-12-15T04:34:18+00:00"
+  },
+  "2b714f92f082cc5d5cf8": {
+   "ok": true,
+   "why": "Airport apron with an ANA jet at a gate, labelled Narita International Airport.",
+   "file": "ANA plane just arrived at Narita airport during COVID-19 pandemic.jpg",
+   "at": "2026-12-15T05:09:28+00:00"
   }
  },
  "days": {
@@ -4012,7 +4018,7 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 17,
+   "calls": 18,
    "refused": 8,
    "error": 0
   }
