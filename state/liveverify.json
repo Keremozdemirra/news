@@ -3976,12 +3976,12 @@
   "2026-12-15-top5|og|2026-12-15-top5": {
    "post": "2026-12-15-top5",
    "platform": "og",
-   "at": "2026-12-15T22:05:41+00:00",
+   "at": "2026-12-15T22:35:45+00:00",
    "sent": "2026-12-15T20:50:50+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-15-1922-1|telegram|252": {
@@ -4030,6 +4030,53 @@
    ],
    "status": "ok",
    "detail": ""
+  },
+  "2026-12-15-2005-1|threads|17992812593878177": {
+   "post": "2026-12-15-2005-1",
+   "platform": "threads",
+   "at": "2026-12-15T22:35:45+00:00",
+   "sent": "2026-12-15T22:03:57+00:00",
+   "findings": [
+    {
+     "code": "edge_ink",
+     "detail": "ink within 72 px of the right edge: 28 px at x 1012 to 1025, y 41 to 42",
+     "severity": "note",
+     "asset": "threads image 1"
+    },
+    {
+     "code": "dead_space",
+     "detail": "an empty band 22% of the height",
+     "severity": "note",
+     "asset": "threads image 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "threads image 1",
+     "size": "640x800",
+     "bytes": 29307,
+     "signals": {
+      "white": 0.004,
+      "bottom": 1.9,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-15-2005-1|telegram|253": {
+   "post": "2026-12-15-2005-1",
+   "platform": "telegram",
+   "at": "2026-12-15T22:35:45+00:00",
+   "sent": "2026-12-15T22:04:04+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
+   "detail": "telegram video thumbnail: only 256 px wide: a thumbnail, not the media"
   }
  },
  "open": {
@@ -4136,15 +4183,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-15T13:06:11+00:00",
-   "looked": 1,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 1,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-15T13:36:01+00:00",
    "looked": 5,
@@ -4315,8 +4353,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-15T22:35:45+00:00",
+   "looked": 3,
+   "ok": 1,
+   "flaw": 0,
+   "unreadable": 2,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-15T22:05:41+00:00"
+ "last_run": "2026-12-15T22:35:45+00:00"
 }
