@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T04:17:21+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T04:53:21+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T04:54:25+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T00:23:20+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T00:24:18+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
-   "headline": "Gaza baby delivered by emergency caesarean after strike kills his parents",
-   "claim": "C",
-   "text": "Gaza baby born by caesarean after strike kills parents",
-   "why": "drops 'emergency' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-12T15:42:42+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
-   "headline": "Gaza baby delivered by emergency caesarean after strike kills his parents",
-   "claim": "S1",
-   "text": "The BBC said the latest attacks shattered the cautious optimism that greeted Israel's new Prime Minister Gadi Eisenkot.",
-   "why": "describes broader attacks and PM arrival, not the headline's strike",
-   "verdict": "line dropped",
-   "at": "2026-12-12T15:42:42+00:00"
-  },
   {
    "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1",
    "headline": "Belgium's king accepts Prime Minister Bart De Wever's resignation",
@@ -3780,6 +3762,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-14T23:50:43+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+   "headline": "24 state attorneys general sue to block CFTC sports betting rule",
+   "claim": "C",
+   "text": "24 state attorneys general sue to block CFTC rule",
+   "why": "drops 'sports betting' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T00:23:20+00:00"
+  },
+  {
+   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+   "headline": "Bank of Japan releases December Tankan data set",
+   "claim": "H",
+   "text": "Bank of Japan releases December Tankan data set",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T00:23:20+00:00"
   }
  ]
 }

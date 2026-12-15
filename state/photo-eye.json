@@ -3881,6 +3881,18 @@
    "why": "Aerial view of Lincoln Financial Field, the Eagles' home stadium named in the story.",
    "file": "Lincoln Financial Field (Aerial view).jpg",
    "at": "2026-12-14T23:50:55+00:00"
+  },
+  "424d81578773a8dfb13d": {
+   "ok": false,
+   "why": "DraftKings Sportsbook at Wrigley Field behind a construction fence; a different company than Kalshi, Polymarket or the CFTC.",
+   "file": "Draftkings Sportsbook Wrigley Field IMG 4929.jpg",
+   "at": "2026-12-15T00:23:27+00:00"
+  },
+  "f8b6811526f70907975f": {
+   "ok": false,
+   "why": "Dark, cluttered Palazzo casino sportsbook in Las Vegas; unrelated to CFTC, Kalshi or Polymarket, so only a generic stand-in.",
+   "file": "The Palazzo Sportsbook.jpg",
+   "at": "2026-12-15T00:23:32+00:00"
   }
  },
  "days": {
@@ -3907,6 +3919,11 @@
   "2026-12-14": {
    "calls": 209,
    "refused": 85,
+   "error": 0
+  },
+  "2026-12-15": {
+   "calls": 2,
+   "refused": 2,
    "error": 0
   }
  }

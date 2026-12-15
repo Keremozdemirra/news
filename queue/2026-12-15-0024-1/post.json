@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-15-0024-1",
+ "batch": "2026-12-15-0024",
+ "n": 1,
+ "created": "2026-12-15T00:25:04+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Colts cornerback Sauce Gardner is out for the season, sources say\n\nSauce Gardner · Sport\n\nGardner's season ends after Week 14. CBS Sports calls 2026 the worst of his five NFL seasons.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-15-0024-1\n\nSend this on if you follow the Colts.\n\n#gardner #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nfl/story/_/id/50783443/sources-colts-cb-gardner-neck-injury-end-season"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/colts-sauce-gardner-rest-of-2026-season-neck-injury/",
+  "https://www.espn.com/nfl/story/_/id/50783443/sources-colts-cb-gardner-neck-injury-end-season"
+ ],
+ "headlines": [
+  "Colts cornerback Sauce Gardner is out for the season, sources say"
+ ],
+ "share_for": "if you follow the Colts",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.066,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sauce Gardner",
+ "person_role": "American football cornerback, Indianapolis Colts",
+ "image_query": "Lucas Oil Stadium",
+ "orgs": [],
+ "venue": "Lucas Oil Stadium",
+ "logo_names": [],
+ "dek": "Colts cornerback Sauce Gardner suffered a neck injury on Sunday that ends his season, sources told NFL Network's Ian Rapoport.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Gardner's season ends after Week 14. CBS Sports calls 2026 the worst of his five NFL seasons.",
+ "supported": "01243c04c3f7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-14T22:36:45+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-14T23:44:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/nfl/story/_/id/50783443/sources-colts-cb-gardner-neck-injury-end-season",
+  "https://www.cbssports.com/nfl/news/colts-sauce-gardner-rest-of-2026-season-neck-injury/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T00:25:04+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

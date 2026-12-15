@@ -248,5 +248,15 @@
   "at": "2026-12-14T23:50:21+00:00",
   "n": 1,
   "why": "does not fit its slot"
+ },
+ "https://www.straitstimes.com/business/oracles-contracted-backlog-falls-despite-us42-billion-in-new-deals": {
+  "at": "2026-12-15T00:23:43+00:00",
+  "n": 2,
+  "why": "repeats recent headline R10"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-15/opinion-china-needs-to-give-up-its-k-pop-ban-video": {
+  "at": "2026-12-15T00:23:43+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
