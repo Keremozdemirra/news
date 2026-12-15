@@ -78,14 +78,14 @@
    "dry": 0
   },
   "2026-12-15": {
-   "calls": 24,
+   "calls": 25,
    "pass": 17,
-   "fail": 7,
+   "fail": 8,
    "error": 0,
    "cached": 5,
    "deterministic": 0,
-   "cost_usd": 0.5906,
-   "seconds": 134.8,
+   "cost_usd": 0.6197,
+   "seconds": 142.1,
    "dry": 0
   }
  },
@@ -1708,6 +1708,33 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0301,
    "seconds": 8.6
+  },
+  "66c8253f4166e67a7f9cb8d3": {
+   "key": "66c8253f4166e67a7f9cb8d3",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "short frame2",
+     "detail": "The map labels 'The place: York' and pins it in England, but the story concerns New York state, so the place is wrong."
+    },
+    {
+     "code": "other",
+     "frame": "short frame1",
+     "detail": "The burned-in 'Only Kalshi Raised Their Hand...' caption collides with the headline and is partly hidden behind it, so the text is garbled."
+    },
+    {
+     "code": "other",
+     "frame": "short frame4",
+     "detail": "The subtitle lines 'A dozen of the states are' and 'platforms is a good' overlap each other, and a leftover 'Only Kalshi Raised Their Hand...' label sits on the picture, so the text is cluttered and hard to read."
+    }
+   ],
+   "at": "2026-12-15T21:51:18+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0291,
+   "seconds": 7.3
   }
  }
 }
