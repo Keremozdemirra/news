@@ -4367,6 +4367,30 @@
    "why": "Official portrait of the named Commissioner, per file title, in front of an EU flag.",
    "file": "Mînzatu EC Portrait 2024.jpg",
    "at": "2026-12-15T15:53:17+00:00"
+  },
+  "eb4af52cce8c7ca87b02": {
+   "ok": true,
+   "why": "Apple's own headquarters building per the file title, with flags and trees in front.",
+   "file": "Apple Headquarters - panoramio.jpg",
+   "at": "2026-12-15T16:29:37+00:00"
+  },
+  "d85574f21e78dab04a61": {
+   "ok": true,
+   "why": "Aerial view of Apple Park, Apple's own headquarters building, in a story about Apple.",
+   "file": "Apple Park aerial view, June 2024.jpg",
+   "at": "2026-12-15T16:29:40+00:00"
+  },
+  "1a7f3bc80b546b596abb": {
+   "ok": true,
+   "why": "Apple Park's curved glass ring building, Apple's own headquarters, with lawn and orchard.",
+   "file": "Apple Park Inner.jpg",
+   "at": "2026-12-15T16:29:44+00:00"
+  },
+  "11b79456150506c5f5ec": {
+   "ok": false,
+   "why": "Wooden-roofed walkway beside glass and grasses at Apple Park; no Mac mini, Houston or product.",
+   "file": "Apple Park Wellness Center.jpg",
+   "at": "2026-12-15T16:29:47+00:00"
   }
  },
  "days": {
@@ -4396,8 +4420,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 81,
-   "refused": 28,
+   "calls": 85,
+   "refused": 29,
    "error": 0
   }
  }
