@@ -6,7 +6,8 @@ whatever built it:
 
   stills      no single picture holds longer than MAX_HOLD seconds (the build's own beat plan, info["beats"]; with no plan, cuts found in the frames)
   repeats     no two neighbouring beats show the same picture (info["beat_keys"], and the frames at the middle of each)
-  sound       info says narrated: the audio has speech level (mean volume above SPEECH_DB). Not narrated: the file was made by the silent
+  sound       decode the final mix through EOF and check timing and peaks. Narration also needs speech level and no long dropouts.
+              Silent news videos must come from the silent
               design (info["silent_build"]), so a voiced build that lost its voice cannot go out as a silent one by accident
   empty       no frame is near-uniform for more than EMPTY_SECONDS, but the last frame, which is deliberate
   overlays    no wordmark or text in the top 250 px or the bottom 320 px of 1920 (Instagram's header and caption, YouTube's bar and title): the
@@ -17,6 +18,8 @@ guard() is what the lanes call: a refused file is forgotten (the registry entry 
 story is set aside (Refused). The reason is one printed line and a record in state/videogate.json that status.health() reports. A refusal never
 stops a lane for the day: the next story is tried.
 """
+import json
+import math
 import re
 import shutil
 import subprocess
@@ -27,6 +30,10 @@ from . import desk
 MAX_HOLD = 5.0
 MIN_SECONDS, MAX_SECONDS = 8.0, 60.0
 SPEECH_DB = -40.0  # mean volume of a narrated video; the silent track measures about -91 dB, speech about -25 to -15
+# Local guardrails for short narrated news edits. Allow AAC padding, brief pauses and the end card.
+AV_TOLERANCE = 0.25
+MAX_SILENCE = 1.5
+MIN_LUFS, MAX_LUFS = -30, -8
 EMPTY_SECONDS = 0.3
 EMPTY_SPREAD = 6  # a frame whose 2nd to 98th percentile luma differ by no more than this is empty
 TOP_PX, BOTTOM_PX, FRAME_H, FRAME_W = 250, 320, 1920, 1080
@@ -53,18 +60,60 @@ def _run(cmd, timeout=180):
 
 
 def probe(path):
-    """(duration seconds, has audio) from ffprobe."""
-    r = _run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type", "-of", "default=nw=1", str(path)], 60)
-    out = r.stdout.decode("utf-8", "replace")
-    m = re.search(r"duration=([\d.]+)", out)
-    return (float(m.group(1)) if m else 0.0), "codec_type=audio" in out
+    """Use stream timings: a container can report the longer track even when narration was cut short."""
+    r = _run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,start_time,duration,sample_rate",
+              "-of", "json", str(path)], 60)
+    r.check_returncode()
+    data = json.loads(r.stdout)
+    video = next(s for s in data["streams"] if s["codec_type"] == "video")
+    tracks = [s for s in data["streams"] if s["codec_type"] == "audio"]
+    return float(data["format"]["duration"]), video, tracks
 
 
-def mean_volume(path):
-    """Mean volume in dB (ffmpeg volumedetect), -91 for no audio at all."""
-    r = _run(["ffmpeg", "-v", "info", "-i", str(path), "-vn", "-af", "volumedetect", "-f", "null", "-"], 180)
-    m = re.search(r"mean_volume:\s*(-?[\d.]+|-inf)", r.stderr.decode("utf-8", "replace"))
-    return -91.0 if not m or m.group(1) == "-inf" else float(m.group(1))
+def audio_faults(path, video, tracks, narrated):
+    """Check the encoded track that will actually ship, including files reused from another lane."""
+    if not tracks:
+        return ["narrated, but the audio is missing"] if narrated else []
+    if len(tracks) != 1:
+        return ["ambiguous audio: expected one final mix"]
+    audio = tracks[0]
+    start, vstart = (float(s.get("start_time", 0)) for s in (audio, video))
+    end, vend = start + float(audio["duration"]), vstart + float(video["duration"])
+    if not all(map(math.isfinite, (start, vstart, end, vend))):
+        return ["invalid stream timing"]
+    why = []
+    if abs(start - vstart) > AV_TOLERANCE or abs(end - vend) > AV_TOLERANCE:
+        why.append(f"audio {start:.2f}–{end:.2f} s vs picture {vstart:.2f}–{vend:.2f} s")
+    filters = (f"silencedetect=n=-50dB:d={MAX_SILENCE},"
+               "astats=reset=0:measure_perchannel=none:measure_overall=RMS_level+Number_of_samples,"
+               "ebur128=peak=true:framelog=verbose")
+    r = _run(["ffmpeg", "-nostdin", "-hide_banner", "-nostats", "-xerror", "-i", str(path), "-map", "0:a:0",
+              "-af", filters, "-f", "null", "-"])
+    if r.returncode:
+        return why + ["full audio decode failed"]
+    log = r.stderr.decode("utf-8", "replace")
+
+    def metric(label):
+        matches = re.findall(r"^.*?" + re.escape(label) + r"\s*(-?inf|-?[0-9.]+)\b", log, re.M)
+        if not matches:
+            raise ValueError(f"missing audio measurement: {label}")
+        return float(matches[-1])
+
+    seconds = metric("Number of samples:") / int(audio["sample_rate"])
+    if seconds <= 0 or abs(seconds - (end - start)) > AV_TOLERANCE:
+        why.append(f"decoded {seconds:.2f} s of audio, expected {end - start:.2f} s")
+    peak = metric("Peak:")
+    if peak >= 0:
+        why.append(f"audio true peak {peak:.1f} dBTP reaches full scale")
+    if narrated:
+        db, loudness = metric("RMS level dB:"), metric("I:")
+        if db <= SPEECH_DB:
+            why.append(f"narrated, but the audio is {db:.0f} dB (speech is above {SPEECH_DB:.0f})")
+        elif not MIN_LUFS <= loudness <= MAX_LUFS:
+            why.append(f"narration mix outside range at {loudness:.1f} LUFS")
+        for t in re.findall(r"silence_start:\s*(-?[0-9.]+)", log):
+            why.append(f"narration silent for at least {MAX_SILENCE:g} s at {float(t):.2f} s")
+    return why
 
 
 def frames(path, fps=FPS):
@@ -135,7 +184,7 @@ def check(path, info=None):
 
 def _check(path, info):
     why = []
-    duration, has_audio = probe(path)
+    duration, video, tracks = probe(path)
     if not MIN_SECONDS <= duration <= MAX_SECONDS:
         why.append(f"length {duration:.1f} s, outside {MIN_SECONDS:g} to {MAX_SECONDS:g} s")
     if duration <= 0:
@@ -166,11 +215,8 @@ def _check(path, info):
                 why.append(f"beats {k} and {k + 1} show the same picture")
     # sound
     narrated = info.get("narrated")
-    if narrated is True:
-        db = mean_volume(path) if has_audio else -91.0
-        if db <= SPEECH_DB:
-            why.append(f"narrated, but the audio is {db:.0f} dB (speech is above {SPEECH_DB:.0f})")
-    elif narrated is False and info.get("layout") == "newsshort" and not info.get("silent_build"):
+    why.extend(audio_faults(path, video, tracks, narrated))
+    if narrated is False and info.get("layout") == "newsshort" and not info.get("silent_build"):
         why.append("silent, but not built by the silent design (build_silent)")
     # empty frames
     run = 0

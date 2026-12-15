@@ -83,6 +83,32 @@ class Videos(unittest.TestCase):
         why = G.check(self.silent, self.info(narrated=True))
         self.assertTrue(any("narrated, but the audio" in w for w in why), why)
 
+    def test_full_mix_reports_all_long_gaps_even_with_good_average_level(self):
+        path = self.dir / "gaps.mp4"
+        ff("-i", str(self.good), "-af", "volume=0:enable='between(t,2,4)+between(t,7,9)'", "-c:v", "copy", "-c:a", "aac", str(path))
+        why = G.check(path, self.info())
+        self.assertEqual(len([w for w in why if "silent for at least" in w]), 2, why)
+
+    def test_short_or_missing_audio_cannot_pass_as_narration(self):
+        path = self.dir / "truncated.mp4"
+        ff("-i", str(self.good), "-af", "atrim=duration=8", "-c:v", "copy", "-c:a", "aac", str(path))
+        self.assertTrue(any("vs picture" in w for w in G.check(path, self.info())))
+        ff("-i", str(self.good), "-an", "-c:v", "copy", str(path))
+        self.assertTrue(any("audio is missing" in w for w in G.check(path, self.info())))
+
+    def test_overdriven_mix_fails_true_peak(self):
+        path = self.dir / "over.mp4"
+        ff("-i", str(self.good), "-af", "volume=20", "-c:v", "copy", "-c:a", "aac", str(path))
+        self.assertTrue(any("true peak" in w for w in G.check(path, self.info())))
+
+    def test_decoding_or_meter_failure_is_not_a_pass(self):
+        _, video, tracks = G.probe(self.good)
+        with mock.patch.object(G, "_run", return_value=subprocess.CompletedProcess([], 1)):
+            self.assertIn("full audio decode failed", G.audio_faults(self.good, video, tracks, True))
+        with mock.patch.object(G, "_run", return_value=subprocess.CompletedProcess([], 0, stderr=b"")):
+            with self.assertRaisesRegex(ValueError, "missing audio measurement"):
+                G.audio_faults(self.good, video, tracks, True)
+
     def test_a_silent_video_must_come_from_the_silent_design(self):
         self.assertEqual(G.check(self.silent, self.info(narrated=False, layout="newsshort", silent_build=True)), [])
         why = G.check(self.silent, self.info(narrated=False, layout="newsshort", silent_build=False))
