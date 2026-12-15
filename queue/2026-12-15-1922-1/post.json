@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-15-1922-1",
+ "batch": "2026-12-15-1922",
+ "n": 1,
+ "created": "2026-12-15T19:23:06+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+   "credit": "Photo: Chad Davis, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Chad Davis",
+    "licence": "CC BY 2.0",
+    "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Data_Center%2C_Council_Bluffs_Iowa_%2849062863796%29.jpg",
+    "title": "Google Data Center, Council Bluffs Iowa (49062863796)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google launches Lyria 4, a music model that outlines a song before rendering\n\nGoogle · AI\n\nUsers can edit a single section or instrument, and the model is aimed at working alongside musicians from first idea to finished track. Google DeepMind's blog describes the release as moving music generation toward co-production.\n\nEarlier on BoardRead: BoardRead's 7th report on Google in seven days. On 14 Dec: Google launches Gemini agent to take on Meta's Muse.\n\nReported by Google DeepMind Blog; Google.\nFull article and sources: boardread.news/s/2026-12-15-1922-1\n\n#google #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+ ],
+ "links": [
+  "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+  "https://www.techmeme.com/261215/p36#a261215p36"
+ ],
+ "headlines": [
+  "Google launches Lyria 4, a music model that outlines a song before rendering"
+ ],
+ "cover": "Google launches Lyria 4 music model",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+ "score": 8.016,
+ "figure": "",
+ "company": "Google",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Google"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Users can edit a single section or instrument, and the model is aimed at working alongside musicians from first idea to finished track.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Google DeepMind's blog describes the release as moving music generation toward co-production.",
+ "supported": "56d9fb11691b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Google DeepMind Blog",
+  "Google"
+ ],
+ "coverage": [
+  [
+   "Google DeepMind Blog",
+   "2026-12-15T18:01:30+00:00"
+  ],
+  [
+   "Google",
+   "2026-12-15T18:20:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-14-2032-1/",
+  "ref": "2026-12-14-2032-1",
+  "text": "BoardRead's 7th report on Google in seven days. On 14 Dec: Google launches Gemini agent to take on Meta's Muse."
+ },
+ "short": true,
+ "source_urls": [
+  "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+ ],
+ "credit": "Photo: Chad Davis, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Chad Davis",
+  "licence": "CC BY 2.0",
+  "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Google_Data_Center%2C_Council_Bluffs_Iowa_%2849062863796%29.jpg",
+  "title": "Google Data Center, Council Bluffs Iowa (49062863796)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T19:23:06+00:00",
+ "story": ""
+}

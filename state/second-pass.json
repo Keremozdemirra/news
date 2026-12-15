@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T19:35:01+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T20:06:47+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T20:08:02+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,43 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T19:21:24+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T19:24:02+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
-   "headline": "Bank of Japan's December Tankan comes with summary and outline",
-   "claim": "H",
-   "text": "Bank of Japan's December Tankan comes with summary and outline",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T01:37:53+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50768834/sources-mike-tomlin-contract-sought-nfl-teams",
-   "headline": "Mike Tomlin turns down Michigan, sources say",
-   "claim": "H",
-   "text": "Tomlin has shown no interest in coaching again, and any NFL team that wants him may have to wait for his Steelers contract to run out.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T01:39:44+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/australia-antisemitism-bondi-shootings/",
-   "headline": "Australia says it will end antisemitism a year",
-   "claim": "H",
-   "text": "Australia says it will end antisemitism a year",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T02:13:01+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
-   "headline": "Oil rebounds from four-month lows on Houthi attack fears",
-   "claim": "C",
-   "text": "Oil rebounds from four-month lows on Houthi fears",
-   "why": "drops 'attack' from headline, making the fear vaguer",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T02:47:36+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
    "headline": "Oil rebounds from four-month lows on Houthi attack fears",
@@ -3764,6 +3730,41 @@
    "text": "Central Bank of Nigeria launches platform for faster revenue reporting",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T18:44:56+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+   "headline": "Sequoia raises new Stripe-only fund valuing Stripe at $159 billion",
+   "claim": "C",
+   "text": "Sequoia raises Stripe fund valuing it at $159 billion",
+   "why": "drops 'Stripe-only' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T19:21:24+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/cbn-launches-digital-platform-to-fast-track-federation-revenue-reporting/",
+   "headline": "Central Bank of Nigeria launches digital platform to speed revenue reporting",
+   "claim": "C",
+   "text": "Central Bank of Nigeria launches revenue platform",
+   "why": "drops 'digital'; 'revenue platform' suggests a revenue-generating platform",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T19:21:24+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/cbn-launches-digital-platform-to-fast-track-federation-revenue-reporting/",
+   "headline": "Central Bank of Nigeria launches digital platform to speed revenue reporting",
+   "claim": "H",
+   "text": "Central Bank of Nigeria launches digital platform to speed revenue reporting",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T19:21:24+00:00"
+  },
+  {
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "headline": "Google launches Lyria 4, a music model that outlines a song before rendering",
+   "claim": "H",
+   "text": "Users can edit a single section or instrument, and the model is aimed at working alongside musicians from first idea to finished track.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T19:21:24+00:00"
   }
  ]
 }

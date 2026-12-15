@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-15-1922-3",
+ "batch": "2026-12-15-1922",
+ "n": 3,
+ "created": "2026-12-15T19:23:36+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Presidency of Ukraine",
+    "licence": "CC BY 4.0",
+    "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29_%28b%29.jpg",
+    "title": "Donald Trump in the Oval Office, June 2017 (cropped) (b)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump to host Israel's newly elected prime minister, Gadi Eisenkot\n\nGadi Eisenkot · Politics\n\nIsraeli Prime Minister Gadi Eisenkot is a former military chief who ousted Benjamin Netanyahu. US President Donald Trump confirmed he will host Eisenkot in the coming week.\n\nEarlier on BoardRead: BoardRead's 8th report on Gadi Eisenkot in seven days. On 13 Dec: Trump plans to meet Israel's Eisenkot at Mar-a-Lago next week.\n\nReported by Al Jazeera; The New York Times.\nFull article and sources: boardread.news/s/2026-12-15-1922-3\n\nSend this on if you follow Israel or US foreign policy.\n\n#eisenkot #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html"
+ ],
+ "headlines": [
+  "Trump to host Israel's newly elected prime minister, Gadi Eisenkot"
+ ],
+ "cover": "Trump to host Israel's new prime minister Eisenkot",
+ "share_for": "if you follow Israel or US foreign policy",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "score": 8.101,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Gadi Eisenkot",
+ "person_role": "Israeli politician, former military chief, prime minister",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Israeli Prime Minister Gadi Eisenkot is a former military chief who ousted Benjamin Netanyahu.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "US President Donald Trump confirmed he will host Eisenkot in the coming week. He overcame repeated hurdles on the way to the premiership.",
+ "supported": "67501377fdf8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-15T10:02:23+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-15T18:51:59+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-13-1849-1/",
+  "ref": "2026-12-13-1849-1",
+  "text": "BoardRead's 8th report on Gadi Eisenkot in seven days. On 13 Dec: Trump plans to meet Israel's Eisenkot at Mar-a-Lago next week."
+ },
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html"
+ ],
+ "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Presidency of Ukraine",
+  "licence": "CC BY 4.0",
+  "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29_%28b%29.jpg",
+  "title": "Donald Trump in the Oval Office, June 2017 (cropped) (b)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T19:23:36+00:00",
+ "story": ""
+}

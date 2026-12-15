@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-15-1922-2",
+ "batch": "2026-12-15-1922",
+ "n": 2,
+ "created": "2026-12-15T19:23:25+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Fed's Williams says rates need to rise further to curb inflation\n\nJohn Williams · Economy\n\nNew York Fed President John Williams calls inflation \"persistently too high\" and says the Fed must raise rates further. Williams spoke Tuesday at an event at Bloomberg.\n\nOfficial figure: Consumer prices in November were 3.7% above their level a year earlier, at 336.040 against 324.122. Source: U.S. Bureau of Labor Statistics.\n\nReported by Bloomberg; The Globe and Mail.\nFull article and sources: boardread.news/s/2026-12-15-1922-2\n\nSend this on if you follow Fed policy or inflation.\n\n#williams #inflation #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation",
+  "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video",
+  "https://www.theglobeandmail.com/business/article-federal-reserve-john-williams-monetary-policy-2027/"
+ ],
+ "headlines": [
+  "Fed's Williams says rates need to rise further to curb inflation"
+ ],
+ "cover": "Fed's Williams says rates need to rise further",
+ "share_for": "if you follow Fed policy or inflation",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.098,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "John Williams",
+ "person_role": "American economist, New York Fed president",
+ "image_query": "",
+ "orgs": [
+  "Federal Reserve Bank of New York",
+  "Federal Reserve",
+  "Bloomberg"
+ ],
+ "venue": "Federal Reserve Bank of New York",
+ "logo_names": [],
+ "dek": "New York Fed President John Williams calls inflation \"persistently too high\" and says the Fed must raise rates further.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Williams spoke Tuesday at an event at Bloomberg. He described economic growth as strong and inflation as persistent. The Globe and Mail reported that he called further tightening likely next year.",
+ "supported": "423732ef7118",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T18:15:00+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-15T18:41:24+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Consumer prices in November were 3.7% above their level a year earlier, at 336.040 against 324.122.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7% The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-15 4.00; DFEDTARU 2026-12-15 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  },
+  {
+   "text": "The consumer price index in November was 0.4% below the October level of 337.511.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7% The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-15 4.00; DFEDTARU 2026-12-15 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  },
+  {
+   "text": "The Fed's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7% The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-15 4.00; DFEDTARU 2026-12-15 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-15"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026, the same as in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7% The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-15 4.00; DFEDTARU 2026-12-15 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "Consumer prices in November were 3.7% above their level a year earlier, at 336.040 against 324.122.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://data.bls.gov/timeseries/CUUR0000SA0"
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video",
+  "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation",
+  "https://www.theglobeandmail.com/business/article-federal-reserve-john-williams-monetary-policy-2027/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T19:23:25+00:00",
+ "story": "",
+ "qa": {
+  "key": "0a7a181a6c8ffaca2b62ae78",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "wrong_subject",
+    "frame": "card",
+    "detail": "The left half is an old engraving captioned 'John Williams Bishop of Lincoln', a 17th-century clergyman and not the New York Fed's John Williams, so it puts the wrong person on the story."
+   },
+   {
+    "code": "other",
+    "frame": "card",
+    "detail": "The cover is a two-photo split with a hard vertical seam, not the approved single full-bleed photograph, and the engraving's tiny caption and signature text sit on the picture."
+   }
+  ],
+  "at": "2026-12-15T19:24:04+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0225,
+  "attempts": 1,
+  "dry": false,
+  "redrawn": "photo dropped",
+  "final": true
+ },
+ "photo_dropped": {
+  "file": "Federal Reserve Bank of New York Building - Entrance (48126532156).jpg",
+  "kind": "place",
+  "why": [
+   "qa gate: wrong_subject: The left half is an old engraving captioned 'John Williams Bishop of Lincoln', a 17th-century clergyman and not the New York Fed's John Williams, so it puts the wrong person on the story."
+  ],
+  "at": "2026-12-15T19:24:14+00:00"
+ }
+}

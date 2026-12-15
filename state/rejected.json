@@ -115,8 +115,8 @@
   "why": "not relevant to the audience"
  },
  "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html": {
-  "at": "2026-12-15T03:54:03+00:00",
-  "n": 1,
+  "at": "2026-12-15T19:22:31+00:00",
+  "n": 2,
   "why": "not relevant to the audience"
  },
  "https://www.ft.com/content/0425a13e-1361-4278-a3fd-98d20500cc38?syn-25a6b1a6=1": {
@@ -265,8 +265,18 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html": {
-  "at": "2026-12-15T18:45:40+00:00",
+  "at": "2026-12-15T19:22:31+00:00",
+  "n": 3,
+  "why": "repeats recent headline R70"
+ },
+ "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers": {
+  "at": "2026-12-15T19:22:31+00:00",
   "n": 2,
-  "why": "repeats recent headline R69"
+  "why": "not relevant to the audience"
+ },
+ "https://businessday.ng/news-2/article/court-jails-ex-inec-official-five-years-over-n163-92m-2015-election-funds/": {
+  "at": "2026-12-15T19:22:31+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

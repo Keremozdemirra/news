@@ -4529,6 +4529,36 @@
    "why": "Banco de la República's own building in Barranquilla, a large white modernist bank headquarters.",
    "file": "Barranquilla Banco de la República.jpg",
    "at": "2026-12-15T18:45:39+00:00"
+  },
+  "88d39695bd83cb13699e": {
+   "ok": false,
+   "why": "Old engraved portrait of John Williams, Bishop of Lincoln, a different person from the Fed's Williams.",
+   "file": "Portrait of John Williams, Bishop of Lincoln (4672185).jpg",
+   "at": "2026-12-15T19:21:29+00:00"
+  },
+  "e84e2f866951cbdf2333": {
+   "ok": false,
+   "why": "Old engraved portrait of John Williams, Bishop of Lincoln, a different person than the Fed's Williams.",
+   "file": "Portrait of John Williams, Bishop of Lincoln (4672186).jpg",
+   "at": "2026-12-15T19:21:32+00:00"
+  },
+  "185ba7c8ddbcd0d32ce6": {
+   "ok": true,
+   "why": "Federal Reserve Bank of New York building entrance, the institution's own building, per file title.",
+   "file": "Federal Reserve Bank of New York Building - Entrance (48126532156).jpg",
+   "at": "2026-12-15T19:21:41+00:00"
+  },
+  "54d716724bd88268a079": {
+   "ok": true,
+   "why": "Aerial view of a Google data center, the company's own facility, at sunset.",
+   "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+   "at": "2026-12-15T19:22:29+00:00"
+  },
+  "55dbc1442539054e7a04": {
+   "ok": true,
+   "why": "Smiling man in suit and blue tie, titled Trump in Oval Office; Trump is named in the headline.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "at": "2026-12-15T19:22:50+00:00"
   }
  },
  "days": {
@@ -4558,8 +4588,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 108,
-   "refused": 35,
+   "calls": 113,
+   "refused": 37,
    "error": 0
   }
  }

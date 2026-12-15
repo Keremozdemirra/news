@@ -78,14 +78,14 @@
    "dry": 0
   },
   "2026-12-15": {
-   "calls": 19,
+   "calls": 20,
    "pass": 15,
-   "fail": 4,
+   "fail": 5,
    "error": 0,
    "cached": 4,
    "deterministic": 0,
-   "cost_usd": 0.454,
-   "seconds": 103.7,
+   "cost_usd": 0.4765,
+   "seconds": 109.1,
    "dry": 0
   }
  },
@@ -1610,6 +1610,28 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0279,
    "seconds": 6.4
+  },
+  "855a25bd319f8797f362b8a5": {
+   "key": "855a25bd319f8797f362b8a5",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "card",
+     "detail": "The left half is an old engraving captioned 'John Williams Bishop of Lincoln', a 17th-century clergyman and not the New York Fed's John Williams, so it puts the wrong person on the story."
+    },
+    {
+     "code": "other",
+     "frame": "card",
+     "detail": "The cover is a two-photo split with a hard vertical seam, not the approved single full-bleed photograph, and the engraving's tiny caption and signature text sit on the picture."
+    }
+   ],
+   "at": "2026-12-15T19:24:04+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0225,
+   "seconds": 5.4
   }
  }
 }
