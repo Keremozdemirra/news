@@ -579,6 +579,39 @@
    "video_id": "h5Jy_Fb2134",
    "url": "https://youtube.com/shorts/h5Jy_Fb2134",
    "playlist": "not added: playlist not made (403: insufficientPermissions)"
+  },
+  "2026-12-15-0730-2": {
+   "at": "2026-12-15T10:14:14+00:00",
+   "headline": "Bank of Korea expects inflation to stay above target",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.38,
+    "parts": {
+     "importance": 2.38,
+     "quotes": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "lane": "Markets",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Bank of Korea expects inflation to stay above target",
+   "recognised": 1,
+   "consequence": false,
+   "media": "2026-12-15-1014-short-2026-12-15-0730-2",
+   "video_id": "wEz81qOjgoU",
+   "url": "https://youtube.com/shorts/wEz81qOjgoU",
+   "playlist": "not added (409: alreadyExists)"
   }
  },
  "build_date": "2026-11-28",

@@ -4169,6 +4169,18 @@
    "why": "Portrait of the story's named subject, per file title: Sanae Takaichi, smiling in a navy jacket.",
    "file": "Sanae Takaichi October 2025 (3x4 cropped).jpg",
    "at": "2026-12-15T10:02:01+00:00"
+  },
+  "77d49b7c46291dd73766": {
+   "ok": true,
+   "why": "Bank of Korea's own branch building, with its Korean-language bank sign visible above the entrance.",
+   "file": "The Bank of Korea Chungbuk Branch.jpg",
+   "at": "2026-12-15T10:09:34+00:00"
+  },
+  "029030b2a5bcb99bd018": {
+   "ok": true,
+   "why": "The Bank of Korea's own building, with Korean and English signage clearly visible.",
+   "file": "Bank of Korea Changwon.jpg",
+   "at": "2026-12-15T10:09:42+00:00"
   }
  },
  "days": {
@@ -4198,7 +4210,7 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 48,
+   "calls": 50,
    "refused": 19,
    "error": 0
   }
