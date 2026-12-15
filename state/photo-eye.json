@@ -4199,6 +4199,12 @@
    "why": "Exxon's own roadside sign with fuel prices at a Texas gas station",
    "file": "Exxon Jourdanton Gas Sign.jpg",
    "at": "2026-12-15T10:34:27+00:00"
+  },
+  "117cdcfb759a478d6046": {
+   "ok": true,
+   "why": "Cricketer in England cap and shirt at a ground; file title names Jonathan Trott, the story's subject.",
+   "file": "Jonathan Trott1.jpg",
+   "at": "2026-12-15T11:08:17+00:00"
   }
  },
  "days": {
@@ -4228,7 +4234,7 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 53,
+   "calls": 54,
    "refused": 21,
    "error": 0
   }
