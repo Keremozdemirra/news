@@ -134,5 +134,16 @@
   "dry": false,
   "redrawn": "drawn again in the current look"
  },
- "restyled": "2026-12-15T10:02:18+00:00"
+ "restyled": "2026-12-15T10:02:18+00:00",
+ "platforms": {
+  "threads": {
+   "id": "18422643823082200",
+   "url": "https://www.threads.com/@boardread/post/Dg93-ZUm7jq",
+   "at": "2026-12-15T11:03:17+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "17961068427085379"
+   }
+  }
+ }
 }
