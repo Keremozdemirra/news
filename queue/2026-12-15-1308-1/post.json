@@ -142,5 +142,23 @@
  "attempted": "2026-12-15T13:11:17+00:00",
  "published": "2026-12-15T13:11:38+00:00",
  "media_id": "18151736968568295",
- "permalink": "https://www.instagram.com/p/Dg-GyWrl3oH/"
+ "permalink": "https://www.instagram.com/p/Dg-GyWrl3oH/",
+ "platforms": {
+  "threads": {
+   "id": "17879513514594843",
+   "url": "https://www.threads.com/@boardread/post/Dg-MimqIAMA",
+   "at": "2026-12-15T14:03:03+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18215243272371082"
+   }
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4pmj5j34r2e",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4pmj5j34r2e",
+   "at": "2026-12-15T14:03:09+00:00",
+   "format": "image",
+   "alt": "Memory chip prices are expected to fall from 2028, research firm says"
+  }
+ }
 }

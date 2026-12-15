@@ -1,8 +1,8 @@
 {
- "date": "2026-12-14",
- "attempted": "2026-12-14T20:12:47+00:00",
+ "date": "2026-12-15",
+ "attempted": "2026-12-15T14:03:16+00:00",
  "pair": [
-  "2026-12-14-1049-4"
+  "2026-12-15-0211-1"
  ],
  "history": [
   {
@@ -58,22 +58,16 @@
    "pair": [
     "2026-12-14-1049-4"
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "pair": [
+    "2026-12-15-0211-1"
+   ]
   }
  ],
- "reveal": "<b>Answer: $500</b>\nStartups pay doctors $500 an hour to build AI clones of themselves (<a href=\"https://boardread.news/s/2026-12-14-1049-4/\">source</a>)\n\nPlay today's games: <a href=\"https://boardread.news/play/\">https://boardread.news/play/</a>",
- "id": "233",
- "url": "https://t.me/boardread/233",
- "at": "2026-12-14T20:12:48+00:00",
- "reveal_attempted": "2026-12-14T20:23:28+00:00",
- "votes": {
-  "total": 0,
-  "options": [
-   0,
-   0,
-   0,
-   0
-  ]
- },
- "revealed": "234",
- "revealed_at": "2026-12-14T20:23:29+00:00"
+ "reveal": "<b>Answer: Nvidia</b>\nPerplexity raises new funding at a $35 billion valuation with Nvidia (<a href=\"https://boardread.news/s/2026-12-15-0211-1/\">source</a>)\n\nPlay today's games: <a href=\"https://boardread.news/play/\">https://boardread.news/play/</a>",
+ "id": "246",
+ "url": "https://t.me/boardread/246",
+ "at": "2026-12-15T14:03:16+00:00"
 }
