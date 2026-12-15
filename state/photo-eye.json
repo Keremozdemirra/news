@@ -4559,6 +4559,12 @@
    "why": "Smiling man in suit and blue tie, titled Trump in Oval Office; Trump is named in the headline.",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
    "at": "2026-12-15T19:22:50+00:00"
+  },
+  "834c7e20c1aa62b593e2": {
+   "ok": false,
+   "why": "Aerial view of a city street and a glass-faceted building; no person, no visible Commission link.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-15T19:52:07+00:00"
   }
  },
  "days": {
@@ -4588,8 +4594,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 113,
-   "refused": 37,
+   "calls": 114,
+   "refused": 38,
    "error": 0
   }
  }

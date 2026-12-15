@@ -78,14 +78,14 @@
    "dry": 0
   },
   "2026-12-15": {
-   "calls": 20,
-   "pass": 15,
-   "fail": 5,
+   "calls": 22,
+   "pass": 16,
+   "fail": 6,
    "error": 0,
    "cached": 4,
    "deterministic": 0,
-   "cost_usd": 0.4765,
-   "seconds": 109.1,
+   "cost_usd": 0.5331,
+   "seconds": 121.5,
    "dry": 0
   }
  },
@@ -1632,6 +1632,44 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0225,
    "seconds": 5.4
+  },
+  "66b6f4976ccf906295167789": {
+   "key": "66b6f4976ccf906295167789",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "video frame3",
+     "detail": "The footage is a UN panel with a Human Rights Watch logo and a nameplate reading 'Claudio Francavilla', so it shows someone else and has nothing to do with Trump or Eisenkot."
+    },
+    {
+     "code": "wrong_subject",
+     "frame": "video frame1",
+     "detail": "The cover frame uses the same unrelated Human Rights Watch UN panel footage under a headline about Trump hosting Eisenkot."
+    },
+    {
+     "code": "other",
+     "frame": "video frame4",
+     "detail": "Burned-in subtitles from the source footage ('If that's a good scenario for EU states', 'crimes against humanity') sit behind or under the desk's own captions, so the text is cluttered and partly hidden."
+    }
+   ],
+   "at": "2026-12-15T19:51:41+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0314,
+   "seconds": 8.2
+  },
+  "9383cedadfccf768b963ce49": {
+   "key": "9383cedadfccf768b963ce49",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-15T19:54:11+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0252,
+   "seconds": 4.2
   }
  }
 }

@@ -1554,5 +1554,81 @@
    "footage_seconds": 0,
    "footage": ""
   }
+ },
+ "2026-12-15-1553-1": {
+  "file": "2026-12-15-1942-trial-2026-12-15-1553-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-15T19:54:16+00:00",
+  "design": "d-b26411c5e3",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 19.03,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.7,
+    "parts": {
+     "importance": 2.2,
+     "people": 1.0,
+     "quotes": 1.0,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: European Commission Audiovisual Service, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: European Commission Audiovisual Service, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.77,
+     0
+    ],
+    [
+     2.77,
+     5.03,
+     4
+    ],
+    [
+     5.03,
+     8.81,
+     5
+    ],
+    [
+     8.81,
+     12.74,
+     0
+    ],
+    [
+     12.74,
+     16.44,
+     6
+    ],
+    [
+     16.44,
+     19.03,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:A European Commission executive vice-president has spoken on the Quality Jobs Act",
+    "card:Mînzatu says the rules on work must keep pace with AI",
+    "photo:pic0.jpg",
+    "card:Twenty years ago, the world had neither AI nor today's always-on culture",
+    "photo:pic0.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
+  }
  }
 }

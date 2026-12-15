@@ -157,6 +157,29 @@
    "audio": false,
    "alt": "European Commissioner Andrius KUBILIUS in Rome, Italy for the ESA Intermediate Ministerial Meeting (IMM26): Family photo of the ESA Intermediate Ministerial Meeting",
    "checked": "2026-12-15"
+  },
+  {
+   "id": "bluesky-hrw-org-3n4ny4xdtsf2r",
+   "source": "bluesky",
+   "url": "https://video.bsky.app/watch/did%3Aplc%3An5ygsvktcea43nu54t3sv2ic/bafkreig5whosgcmslnipgclg27xkbxmpefjnlqippzccv3uz3uqfbv6yjq/playlist.m3u8",
+   "file": "hrw.org/3n4ny4xdtsf2r",
+   "licence": "the account's own post",
+   "author": "Human Rights Watch",
+   "page": "https://bsky.app/profile/hrw.org/post/3n4ny4xdtsf2r",
+   "date": "2026-12-14",
+   "start": 40.0,
+   "seconds": 64,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Trump to host Israel's newly elected prime minister, Gadi Eisenkot"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "Even in the best-case scenario under Israeli Prime Minister Gadi Eisenkot's gov't, Palestinians would continue to live under occupation and apartheid.\n\nSpeaking at the UN Committee on Palestinians\u2019 Rights, HRW's Claudio Francavilla calls on states to take concrete measures to halt Israeli crimes:",
+   "desk": true,
+   "checked": "2026-12-15"
   }
  ]
 }

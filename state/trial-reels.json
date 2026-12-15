@@ -44,7 +44,7 @@
    "permalink": "https://www.instagram.com/reel/DgtEnuiBp7G/",
    "published": "2026-12-08T22:25:17+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-14T19:53:06+00:00"
+   "metrics_at": "2026-12-15T19:54:26+00:00"
   },
   {
    "id": "2026-12-09-0611-trial-2026-12-08-2000-2",
@@ -498,7 +498,7 @@
    "permalink": "https://www.instagram.com/reel/Dgz9dSEKHbX/",
    "published": "2026-12-11T14:37:16+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-14T16:25:47+00:00"
+   "metrics_at": "2026-12-15T19:54:26+00:00"
   },
   {
    "id": "2026-12-12-0602-trial-2026-12-11-1920-1",
@@ -1410,7 +1410,7 @@
    "permalink": "https://www.instagram.com/reel/Dg7e_weIobc/",
    "published": "2026-12-14T12:45:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-14T16:25:47+00:00"
+   "metrics_at": "2026-12-15T19:54:26+00:00"
   },
   {
    "id": "2026-12-14-1616-trial-2026-12-14-1526-5",
@@ -1885,7 +1885,87 @@
    "mode": "normal",
    "media_id": "18005447169045072",
    "permalink": "https://www.instagram.com/reel/Dg-d6NfQlwp/",
-   "published": "2026-12-15T16:33:19+00:00"
+   "published": "2026-12-15T16:33:19+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-15T19:54:26+00:00"
+  },
+  {
+   "id": "2026-12-15-1942-trial-2026-12-15-1553-1",
+   "post": "2026-12-15-1553-1",
+   "built": "2026-12-15T19:42:33+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.7,
+    "parts": {
+     "importance": 2.2,
+     "people": 1.0,
+     "quotes": 1.0,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "EU's Mînzatu says work rules must keep pace with AI\n\nRoxana Mînzatu · Politics\n\nEuropean Commission Executive Vice-President Mînzatu spoke on the Quality Jobs Act, saying the rules must keep pace with change. Twenty years ago, the world had neither AI nor today's always-on culture, Mînzatu says.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-15-1553-1\nPhoto: European Commission Audiovisual Service, CC BY 4.0, via Wikimedia Commons, edited. Archive photo from before this event. Voice: AI.\n\nSend this on if you employ staff or work in the EU.\n\n#minzatu #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 19.03,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 19.03,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.77,
+      0
+     ],
+     [
+      2.77,
+      5.03,
+      4
+     ],
+     [
+      5.03,
+      8.81,
+      5
+     ],
+     [
+      8.81,
+      12.74,
+      0
+     ],
+     [
+      12.74,
+      16.44,
+      6
+     ],
+     [
+      16.44,
+      19.03,
+      0
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:A European Commission executive vice-president has spoken on the Quality Jobs Act",
+     "card:Mînzatu says the rules on work must keep pace with AI",
+     "photo:pic0.jpg",
+     "card:Twenty years ago, the world had neither AI nor today's always-on culture",
+     "photo:pic0.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-15T19:54:26+00:00",
+   "mode": "normal",
+   "media_id": "17921757096264933",
+   "permalink": "https://www.instagram.com/reel/Dg-06lSB2X2/",
+   "published": "2026-12-15T19:54:26+00:00"
   }
  ],
  "set_aside": {
@@ -1897,7 +1977,8 @@
   "2026-12-13-2312-1": "2026-12-14T12:17:11+00:00",
   "2026-12-14-0952-1": "2026-12-14T12:17:11+00:00",
   "2026-12-15-1523-3": "2026-12-15T16:22:22+00:00",
-  "2026-12-15-0211-1": "2026-12-15T16:22:22+00:00"
+  "2026-12-15-0211-1": "2026-12-15T16:22:22+00:00",
+  "2026-12-15-1922-3": "2026-12-15T19:42:33+00:00"
  },
  "pending": null,
  "refused": {
