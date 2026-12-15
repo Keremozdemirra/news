@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-15-2324-1",
+ "batch": "2026-12-15-2324",
+ "n": 1,
+ "created": "2026-12-15T23:24:18+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "credit": "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jomar Thomas jmrthms",
+    "licence": "CC0",
+    "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Hill%2C_Washington%2C_United_States_%28Unsplash%29.jpg",
+    "title": "Capitol Hill, Washington, United States (Unsplash)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "House lawmakers question whether TikTok US is independent of ByteDance\n\nTikTok · Politics\n\nHawaii Democrat Jill Tokuda said a spinoff may not be divestiture if TikTok still relies on ByteDance for its algorithm. A joint venture let TikTok keep operating in the United States nearly a year ago after a restructuring meant to safeguard national security.\n\nReported by South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-15-2324-1\n\nSend this on if you work with TikTok or ByteDance.\n\n#tiktok #bytedance #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/us/article/3378230/us-lawmakers-question-tiktoks-independence-chinas-bytedance"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/lawmakers-challenge-tiktok-us-on-bytedance-relationship",
+  "https://www.scmp.com/news/us/article/3378230/us-lawmakers-question-tiktoks-independence-chinas-bytedance"
+ ],
+ "headlines": [
+  "House lawmakers question whether TikTok US is independent of ByteDance"
+ ],
+ "cover": "House lawmakers question TikTok US independence",
+ "share_for": "if you work with TikTok or ByteDance",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+ "score": 8.089,
+ "figure": "",
+ "company": "TikTok",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "smartphone",
+ "orgs": [
+  "TikTok",
+  "ByteDance"
+ ],
+ "venue": "United States House of Representatives",
+ "logo_names": [
+  "TikTok",
+  "ByteDance"
+ ],
+ "dek": "Hawaii Democrat Jill Tokuda said a spinoff may not be divestiture if TikTok still relies on ByteDance for its algorithm.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A joint venture let TikTok keep operating in the United States nearly a year ago after a restructuring meant to safeguard national security. Lawmakers from both parties questioned an executive from TikTok US on Tuesday. Several said they doubt the app is free of Chinese influence. Tokuda named the algorithm, the advertising business and the commercial platform as possible areas of dependence on ByteDance.",
+ "supported": "ae26db44ce6a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T22:50:39+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-15T22:53:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/us/article/3378230/us-lawmakers-question-tiktoks-independence-chinas-bytedance",
+  "https://www.bloomberg.com/news/articles/2026-12-15/lawmakers-challenge-tiktok-us-on-bytedance-relationship"
+ ],
+ "credit": "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
+ "credit_file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+ "logo_meta": [
+  {
+   "name": "TikTok",
+   "file": "TikTok logo.svg",
+   "licence": "Public domain",
+   "creator": "ByteDance Ltd",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:TikTok_logo.svg",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "name": "ByteDance",
+   "file": "ByteDance logo English.svg",
+   "licence": "Public domain",
+   "creator": "ByteDance",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:ByteDance_logo_English.svg",
+   "retrieved": "2026-12-15"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Jomar Thomas jmrthms",
+  "licence": "CC0",
+  "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Hill%2C_Washington%2C_United_States_%28Unsplash%29.jpg",
+  "title": "Capitol Hill, Washington, United States (Unsplash)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T23:24:18+00:00",
+ "story": ""
+}

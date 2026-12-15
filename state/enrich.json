@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T23:11:24+00:00",
-   "url": "https://www.axios.com/2026/12/13/unions-democrats-data-centers",
-   "urls": [
-    "https://www.axios.com/2026/12/13/unions-democrats-data-centers"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-14T01:01:27+00:00",
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818",
    "urls": [
@@ -289,17 +281,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
     "https://www.channelnewsasia.com/business/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-6716156"
    ],
-   "facts": 1,
-   "kept": [
-    {
-     "text": "Cloudflare filed an 8-K on Dec 14, 2026 under items 1.01, 7.01, 8.01: an entry into a material agreement, a Regulation FD disclosure, other events.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/0001477333-26-000063-index.htm",
-     "evidence": "SEC EDGAR submissions CIK0001477333: form 8-K filed 2026-12-14 items 1.01,7.01,8.01,9.01",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/submissions/CIK0001477333.json"
-    }
-   ]
+   "facts": 1
   },
   {
    "at": "2026-12-14T23:00:33+00:00",
@@ -307,37 +289,7 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-14/oracle-credit-risk-gauge-eases-after-revenue-tops-estimates"
    ],
-   "facts": 3,
-   "kept": [
-    {
-     "text": "Oracle reported revenue of $67.36 billion for the year ended May 31, 2026, in its 10-K filed Jun 22, 2026, against $57.40 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001341439 10-K filed 2026-06-22: 2025-06-01 to 2026-05-31 val 67357000000; year earlier 2024-06-01 to 2025-05-31 val 57399000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-05-31"
-    },
-    {
-     "text": "Oracle reported net income of $4.76 billion for the quarter ended Aug 31, 2026, in its 10-Q filed Sep 11, 2026, against $2.93 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/0001193125-26-389274-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001341439 10-Q filed 2026-09-11: 2026-06-01 to 2026-08-31 val 4760000000; year earlier 2025-06-01 to 2025-08-31 val 2927000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-08-31"
-    },
-    {
-     "text": "Oracle filed an 8-K on Dec 14, 2026 under items 2.02, 8.01: results of operations, other events.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
-     "evidence": "SEC EDGAR submissions CIK0001341439: form 8-K filed 2026-12-14 items 2.02,8.01,9.01",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/submissions/CIK0001341439.json"
-    }
-   ]
+   "facts": 3
   },
   {
    "at": "2026-12-14T23:00:33+00:00",
@@ -346,8 +298,7 @@
     "https://fortune.com/2026/12/14/warren-buffett-will-billionaire-kids-charity-employees/",
     "https://www.businessinsider.com/warren-buffett-will-employee-payments-2026-12"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-14T23:47:21+00:00",

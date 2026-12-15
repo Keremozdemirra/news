@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-15-2324-2",
+ "batch": "2026-12-15-2324",
+ "n": 2,
+ "created": "2026-12-15T23:25:11+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "10-26-17 Moda Center (10 of 23).jpg",
+   "credit": "Photo: TriMet, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "TriMet",
+    "licence": "CC BY 4.0",
+    "file": "10-26-17 Moda Center (10 of 23).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:10-26-17_Moda_Center_%2810_of_23%29.jpg",
+    "title": "10-26-17 Moda Center (10 of 23)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NBA panel reviews Damian Lillard over possible new blood clot\n\nDamian Lillard · Sport\n\nLillard's right calf is the concern, and ESPN's sources say the review covers the chance of a new clot there. Lillard had a blood clot in that calf in 2025 while with the Bucks, before he tore his Achilles.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-15-2324-2\n\nSend this on if you follow Lillard or the Blazers.\n\n#lillard #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nba/story/_/id/50791460/sources-nba-reviewing-damian-lillard-possible-new-blood-clot"
+ ],
+ "links": [
+  "https://www.cbssports.com/nba/news/damian-lillard-injury-update-blood-clot-portland-trail-blazers/",
+  "https://www.espn.com/nba/story/_/id/50791460/sources-nba-reviewing-damian-lillard-possible-new-blood-clot"
+ ],
+ "headlines": [
+  "NBA panel reviews Damian Lillard over possible new blood clot"
+ ],
+ "share_for": "if you follow Lillard or the Blazers",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "10-26-17 Moda Center (10 of 23).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "10-26-17 Moda Center (10 of 23).jpg",
+ "score": 9.624,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Damian Lillard",
+ "person_role": "American basketball player, Portland Trail Blazers guard",
+ "image_query": "Moda Center",
+ "orgs": [],
+ "venue": "Moda Center",
+ "logo_names": [],
+ "dek": "Lillard's right calf is the concern, and ESPN's sources say the review covers the chance of a new clot there.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lillard had a blood clot in that calf in 2025 while with the Bucks, before he tore his Achilles.",
+ "supported": "135d2f8cda23",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-15T22:20:02+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-15T23:06:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/nba/story/_/id/50791460/sources-nba-reviewing-damian-lillard-possible-new-blood-clot",
+  "https://www.cbssports.com/nba/news/damian-lillard-injury-update-blood-clot-portland-trail-blazers/"
+ ],
+ "credit": "Photo: TriMet, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "10-26-17 Moda Center (10 of 23).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "TriMet",
+  "licence": "CC BY 4.0",
+  "file": "10-26-17 Moda Center (10 of 23).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:10-26-17_Moda_Center_%2810_of_23%29.jpg",
+  "title": "10-26-17 Moda Center (10 of 23)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T23:25:11+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

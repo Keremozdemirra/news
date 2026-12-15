@@ -14,16 +14,6 @@
   "n": 2,
   "why": "repeats recent headline R57"
  },
- "https://www.businessinsider.com/warren-buffett-will-employee-payments-2026-12": {
-  "at": "2026-12-14T23:02:17+00:00",
-  "n": 2,
-  "why": "repeats recent headline R24"
- },
- "https://www.bloomberg.com/news/articles/2026-12-14/oracle-credit-risk-gauge-eases-after-revenue-tops-estimates": {
-  "at": "2026-12-14T23:02:17+00:00",
-  "n": 1,
-  "why": "repeats recent headline R7"
- },
  "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/": {
   "at": "2026-12-14T23:50:21+00:00",
   "n": 2,
@@ -245,8 +235,8 @@
   "why": "x_post: points back 'It', not relevant to the audience"
  },
  "https://fortune.com/2026/12/15/why-openais-gpt-6-3-astra-skydive-releases-make-me-more-bullish-on-the-future-of-voice-ai/": {
-  "at": "2026-12-15T22:00:22+00:00",
-  "n": 2,
+  "at": "2026-12-15T23:24:05+00:00",
+  "n": 3,
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit": {

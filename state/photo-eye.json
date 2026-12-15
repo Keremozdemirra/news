@@ -4655,6 +4655,24 @@
    "why": "Group photo with a 'G20 South Africa 2025' banner, a different summit from this story's; Trump not among the leaders.",
    "file": "G20 South Africa leaders photo 000186343.jpg",
    "at": "2026-12-15T22:46:45+00:00"
+  },
+  "d772f97b7a47e880cc61": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers with the Capitol dome small in the distance; blossoms dominate, not the story's subject.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-15T23:23:39+00:00"
+  },
+  "20db6c6f96df7746f276": {
+   "ok": true,
+   "why": "US Capitol dome, the House of Representatives' institution building, which the story is about",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-15T23:23:45+00:00"
+  },
+  "8836ab5c97d23a0c63bb": {
+   "ok": true,
+   "why": "Moda Center arena and its sign at dusk, with a MAX train in front.",
+   "file": "10-26-17 Moda Center (10 of 23).jpg",
+   "at": "2026-12-15T23:24:49+00:00"
   }
  },
  "days": {
@@ -4684,8 +4702,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 129,
-   "refused": 46,
+   "calls": 132,
+   "refused": 47,
    "error": 0
   }
  }
