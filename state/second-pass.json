@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T13:52:31+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T14:31:37+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T15:06:33+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 5,
    "held": 3,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T14:10:05+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T14:12:06+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules",
-   "headline": "Microsoft's Brad Smith urges Congress to speed up AI regulation",
-   "claim": "H",
-   "text": "Smith asked the incoming Democratic-led Congress for legal guardrails so Americans can trust that AI will be used for good.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T18:47:59+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/live/2026/dec/13/nfl-week-14-bengals-v-chiefs-lions-v-titans-and-more-live",
-   "headline": "Panthers lead Saints 7-0 early in NFL Week 14",
-   "claim": "H",
-   "text": "Panthers lead Saints 7-0 early in NFL Week 14",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T18:50:17+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
    "headline": "Gaza strikes kill 10 Palestinians as Eisenkot begins as Israel's PM",
@@ -3769,6 +3752,22 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-15T13:34:50+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "European Parliament agrees to soften combustion engine ban",
+   "claim": "H",
+   "text": "European Parliament agrees to soften combustion engine ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T14:10:05+00:00"
+  },
+  {
+   "url": "https://businessday.ng/energy/article/neiti-uncovers-3-67bn-oil-revenue-gaps-questions-nnpcs-n4-33trn-dividends/",
+   "headline": "NEITI finds $3.67 billion in unresolved oil revenue gaps in Nigeria",
+   "claim": "H",
+   "text": "NEITI finds $3.67 billion in unresolved oil revenue gaps in Nigeria",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T14:10:05+00:00"
   }
  ]
 }

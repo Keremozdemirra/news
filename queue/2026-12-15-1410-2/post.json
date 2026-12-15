@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-15-1410-2",
+ "batch": "2026-12-15-1410",
+ "n": 2,
+ "created": "2026-12-15T14:11:18+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Scotland's government plans to oppose UK cut to electric vehicle targets\n\nAndy Burnham · Politics\n\nThe plan would lower the share of electric cars that makers must sell from 80% to 53% by 2030. Current rules phase out new petrol and diesel cars by 2030, with all new cars zero emission by 2035.\n\nWhy it matters: Car companies' 2030 electric sales requirement stays undecided while the Scottish government opposes the cut.\n\nReported by The Guardian; BBC.\nFull article and sources: boardread.news/s/2026-12-15-1410-2\n\n#andyburnham #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets"
+ ],
+ "headlines": [
+  "Scotland's government plans to oppose UK cut to electric vehicle targets"
+ ],
+ "cover": "Scotland plans to oppose UK electric vehicle target cut",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.15,
+ "figure": "53%",
+ "company": "",
+ "ticker": null,
+ "person": "Andy Burnham",
+ "person_role": "British prime minister, Labour politician",
+ "image_query": "electric car charging",
+ "orgs": [
+  "Scottish government",
+  "Downing Street"
+ ],
+ "venue": "Scottish Parliament",
+ "logo_names": [],
+ "dek": "The plan would lower the share of electric cars that makers must sell from 80% to 53% by 2030.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Downing Street needs the Scottish and Welsh governments to approve the changes, so the Scottish objection puts the plan in doubt. Current rules phase out new petrol and diesel cars by 2030, with all new cars zero emission by 2035.",
+ "supported": "3643732708ae",
+ "by_source": [],
+ "so_what": "Car companies' 2030 electric sales requirement stays undecided while the Scottish government opposes the cut.",
+ "sources": [
+  "The Guardian",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-15T13:31:51+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-15T13:59:24+00:00"
+  ]
+ ],
+ "consequence": "Car companies' 2030 electric sales requirement stays undecided while the Scottish government opposes the cut.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": {
+  "type": "why",
+  "label": "Why it matters",
+  "text": "Car companies' 2030 electric sales requirement stays undecided while the Scottish government opposes the cut.",
+  "source": "",
+  "url": ""
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 75,
+    "s": "80%",
+    "quote": "… which car companies have to sell from 80% to 53% by 2030.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 82,
+    "s": "53%",
+    "quote": "… which car companies have to sell from 80% to 53% by 2030.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
+  "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T14:11:18+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "2017-08-26 09-09 Schottland 038 Edinburgh, Scottish Parliament Building (36948624113).jpg",
+  "kind": "place",
+  "why": [
+   "photo of Andy Burnham, who the text does not name"
+  ],
+  "at": "2026-12-15T14:11:30+00:00"
+ }
+}

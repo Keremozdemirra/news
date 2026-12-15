@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-15-1410-3",
+ "batch": "2026-12-15-1410",
+ "n": 3,
+ "created": "2026-12-15T14:11:40+00:00",
+ "layout": "photo",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pope Leo warns of military AI use and militarization of outer space\n\nPope Leo · World\n\nThe Vatican released the pope's message ahead of World Peace Day on January 1. Leo said AI tools that identify targets can speed up decisions sharply while leaving less time for careful human judgment.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-15-1410-3\n\nSend this on if you work in defense or AI policy.\n\n#popeleo #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/europe/article/3378203/pope-leo-decries-dangers-ai-warfare-outer-space-militarisation"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OenVsdVBwbnVTajl4enhUZFJGcjNSR1pKNzVZRE9RbFUyZVZWd1BEMktIdV8ySnphOUlhSmFyLWVWQmp2OEh2MVlnNkZUSXhUQmo4ZHdORXJiaUNGOFJMa3NBTnBaZw?oc=5",
+  "https://www.scmp.com/news/world/europe/article/3378203/pope-leo-decries-dangers-ai-warfare-outer-space-militarisation"
+ ],
+ "headlines": [
+  "Pope Leo warns of military AI use and militarization of outer space"
+ ],
+ "cover": "Pope Leo warns of military AI and space militarization",
+ "share_for": "if you work in defense or AI policy",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "St. Peter's Basilica, Vatican City (48466571761).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "St. Peter's Basilica, Vatican City (48466571761).jpg",
+ "score": 8.109,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Pope Leo",
+ "person_role": "Head of the Catholic Church, Vatican",
+ "image_query": "St. Peter's Basilica Vatican",
+ "orgs": [
+  "Vatican"
+ ],
+ "venue": "Vatican City",
+ "logo_names": [],
+ "dek": "The Vatican released the pope's message ahead of World Peace Day on January 1.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Leo said AI tools that identify targets can speed up decisions sharply while leaving less time for careful human judgment. He singled out nuclear weapons as an area of particular risk.",
+ "supported": "c60745b6fbea",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-15T12:55:46+00:00"
+  ],
+  [
+   "CBS News",
+   "2026-12-15T13:44:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/world/europe/article/3378203/pope-leo-decries-dangers-ai-warfare-outer-space-militarisation"
+ ],
+ "credit": "Photo: Gary Todd from Xinzheng, China, Public domain, via Wikimedia Commons",
+ "credit_file": "St. Peter's Basilica, Vatican City (48466571761).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Gary Todd from Xinzheng, China",
+  "licence": "Public domain",
+  "file": "St. Peter's Basilica, Vatican City (48466571761).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:St._Peter%27s_Basilica%2C_Vatican_City_%2848466571761%29.jpg",
+  "title": "St. Peter's Basilica, Vatican City (48466571761)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T14:11:40+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "Saint Peter's Basilica Vatican Vaticano Holy See Italy Italia Roma - Castielli - CC0 - panoramio.jpg",
+  "now": "St. Peter's Basilica, Vatican City (48466571761).jpg",
+  "at": "2026-12-15T14:11:52+00:00"
+ }
+}

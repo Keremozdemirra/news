@@ -1,31 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T13:56:17+00:00",
-   "url": "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html",
-    "https://www.livemint.com/companies/news/goldman-sachs-weighs-10-per-cent-cut-in-junior-banker-hiring-as-ai-boosts-productivity-what-it-means-11797158129061.html"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-13T13:56:17+00:00",
-   "url": "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-13T13:56:17+00:00",
-   "url": "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-13T15:21:10+00:00",
    "url": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
    "urls": [
@@ -184,8 +159,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/14/apple-to-gain-as-resilient-iphone-demand-overcomes-sluggish-smartphone-sales.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-14T14:52:15+00:00",
