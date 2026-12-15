@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T07:17:48+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T07:52:46+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T07:53:39+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,36 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T03:20:04+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T03:21:38+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-in-pre-christmas-scramble-amid-gaps-in-supplies-20261213-p61m1h.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Woolworths says cyber-attacks leave supply gaps in four Australian regions",
-   "claim": "S2",
-   "text": "Pork farmers said they are diverting supplies to other retail partners and that Christmas hams will still be available.",
-   "why": "Source says 'were diverting'; copy says 'are diverting'; period shifts.",
-   "verdict": "line dropped",
-   "at": "2026-12-13T03:16:33+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/",
-   "headline": "Thousands rally in Tel Aviv for and against Eisenkot's new government",
-   "claim": "C",
-   "text": "Tel Aviv rallies for and against Eisenkot government",
-   "why": "drops 'Thousands' and 'new' the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-13T03:51:30+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/",
-   "headline": "Thousands rally in Tel Aviv for and against Eisenkot's new government",
-   "claim": "H",
-   "text": "Ousted leader Benjamin Netanyahu released a video urging his backers to speak up as both crowds gathered on the new premier's second full day.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T03:51:30+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/wisetechs-white-says-plan-in-place-but-he-s-not-retiring-soon-11797136454701.html",
    "headline": "WiseTech founder Richard White says he has no plans to retire soon",
@@ -3773,6 +3746,32 @@
    "text": "Bank of Japan releases its December Tankan comprehensive data set",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T02:44:21+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/15/g20-miami-multiple-leaders-urge-regulation-of-ai-s-rapid-growth_6804085_4.html",
+   "headline": "UK's Burnham tells G20 an AI incident is possibly weeks away",
+   "claim": "H",
+   "text": "Finland's Stubb and Brazil's Lula backed the call for AI rules at the summit, which puts them at odds with host Donald Trump.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T03:20:04+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
+   "headline": "Illegal drug makers now produce their own ingredients",
+   "claim": "H",
+   "text": "Illegal drug makers now produce their own ingredients",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T03:20:04+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents",
+   "headline": "Only two of 35 Fifa council members read confidential FFE documents",
+   "claim": "C",
+   "text": "Only two of 35 Fifa council members read documents",
+   "why": "drops 'confidential FFE' qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T03:21:38+00:00"
   }
  ]
 }

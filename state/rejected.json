@@ -243,5 +243,15 @@
   "at": "2026-12-15T01:33:31+00:00",
   "n": 1,
   "why": "same event as story 0"
+ },
+ "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-15T03:20:46+00:00",
+  "n": 2,
+  "why": "repeats recent headline R32"
+ },
+ "https://businessday.ng/technology/article/wto-head-okonjo-iweala-tests-electric-bike-in-carbon-cutting-push/": {
+  "at": "2026-12-15T03:20:46+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

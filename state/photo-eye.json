@@ -3971,6 +3971,12 @@
    "why": "Close-up of a player in an Oregon green and yellow jersey, matching the file title's Dante Moore.",
    "file": "Dante Moore Oregon 2026 (55232585830).jpg",
    "at": "2026-12-15T02:46:42+00:00"
+  },
+  "cb97b7aec2b7c6b979b0": {
+   "ok": true,
+   "why": "Close-up portrait of smiling man in blue gingham shirt, file titled Andy Burnham, the named subject.",
+   "file": "Andy Burnham (cropped2).jpg",
+   "at": "2026-12-15T03:21:01+00:00"
   }
  },
  "days": {
@@ -4000,7 +4006,7 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 15,
+   "calls": 16,
    "refused": 8,
    "error": 0
   }

@@ -1,22 +1,11 @@
 {
- "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html": {
-  "at": "2026-12-14T02:46:11+00:00",
-  "first": "2026-12-13T23:46:44+00:00",
-  "headline": "Serbia tightens security as death toll from blasts rises to 14",
-  "why": "select: skip topic 'death'",
-  "newsrooms": 4,
-  "score": 9.12,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-15T02:42:08+00:00",
+  "at": "2026-12-15T03:18:13+00:00",
   "first": "2026-12-14T02:46:11+00:00",
   "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
   "why": "select: skip topic 'kills 61'",
-  "newsrooms": 5,
-  "score": 8.74,
+  "newsrooms": 4,
+  "score": 8.16,
   "dek": "",
   "person": "",
   "company": ""

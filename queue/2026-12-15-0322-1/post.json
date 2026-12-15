@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-15-0322-1",
+ "batch": "2026-12-15-0322",
+ "n": 1,
+ "created": "2026-12-15T03:22:13+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Only two of 35 Fifa council members read confidential FFE documents\n\nFifa · Sport\n\nUefa has lobbied Fifa repeatedly since July for access to the documents. Fifa agreed last month to open key documents on Fifa Forward Enterprise to council members.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-15-0322-1\n\nSend this on if you follow Fifa governance or Uefa.\n\n#fifa #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents"
+ ],
+ "headlines": [
+  "Only two of 35 Fifa council members read confidential FFE documents"
+ ],
+ "share_for": "if you follow Fifa governance or Uefa",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.391,
+ "figure": "",
+ "company": "Fifa",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Of 35 eligible members, two viewed the documents, which Fifa allowed only in Zurich after a signed non-disclosure agreement.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Uefa has lobbied Fifa repeatedly since July for access to the documents. Fifa agreed last month to open key documents on Fifa Forward Enterprise to council members.",
+ "supported": "7df363e63888",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-14T19:00:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 12,
+    "s": "35",
+    "quote": "… Hewitt and Montagliani the two from 35 eligible members Only two of …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 3,
+    "s": "35",
+    "quote": "… Hewitt and Montagliani the two from 35 eligible members Only two of …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T03:22:13+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
