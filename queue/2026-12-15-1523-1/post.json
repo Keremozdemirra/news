@@ -169,6 +169,13 @@
    "at": "2026-12-15T17:03:32+00:00",
    "video": true,
    "format": "video"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4pztg2qxh2e",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4pztg2qxh2e",
+   "at": "2026-12-15T18:01:32+00:00",
+   "format": "link",
+   "video_error": "bluesky video: fetch image: HTTP 403: File size exceeded the configured limit of 20 MB."
   }
  }
 }
