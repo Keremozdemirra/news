@@ -14,26 +14,6 @@
   "n": 4,
   "why": "repeats recent headline R48"
  },
- "https://www.bloomberg.com/news/videos/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins": {
-  "at": "2026-12-14T19:23:49+00:00",
-  "n": 2,
-  "why": "repeats recent headline R23"
- },
- "https://www.cnbc.com/2026/12/14/mark-mahaney-2027-internet-stock-picks.html": {
-  "at": "2026-12-14T19:23:49+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2830": {
-  "at": "2026-12-14T19:23:49+00:00",
-  "n": 1,
-  "why": "repeats recent headline R23"
- },
- "https://www.lemonde.fr/en/religions/article/2026/12/14/us-supreme-court-refuses-to-hear-challenge-to-ten-commandments-display-in-public-schools_6803690_63.html": {
-  "at": "2026-12-14T19:23:49+00:00",
-  "n": 1,
-  "why": "repeats recent headline R10"
- },
  "https://www.businessinsider.com/takeaways-from-anthropic-ceo-dario-amodei-60-minutes-interview-2026-12": {
   "at": "2026-12-14T21:05:15+00:00",
   "n": 2,
@@ -278,5 +258,20 @@
   "at": "2026-12-15T19:22:31+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.polygon.com/neil-newbon-astarion-baldurs-gate-3-updates/": {
+  "at": "2026-12-15T20:05:58+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html": {
+  "at": "2026-12-15T20:05:58+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.theglobeandmail.com/investing/personal-finance/retirement/article-afraid-of-stock-market-crash-maybe-time-for-bond-ladder/": {
+  "at": "2026-12-15T20:05:58+00:00",
+  "n": 1,
+  "why": "x_post: points back 'It', not relevant to the audience"
  }
 }

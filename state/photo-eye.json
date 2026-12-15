@@ -4565,6 +4565,18 @@
    "why": "Aerial view of a city street and a glass-faceted building; no person, no visible Commission link.",
    "file": "The European Commission in Bulgaria (37850509161).jpg",
    "at": "2026-12-15T19:52:07+00:00"
+  },
+  "139bc9fcd9641fc49df8": {
+   "ok": true,
+   "why": "East front of the U.S. Capitol, the institution's own building, shown clearly.",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-15T20:05:40+00:00"
+  },
+  "ccfd9df2272293ea18b7": {
+   "ok": true,
+   "why": "The SEC's own headquarters building in Washington, D.C., with its seal and signage visible.",
+   "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+   "at": "2026-12-15T20:05:57+00:00"
   }
  },
  "days": {
@@ -4594,7 +4606,7 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 114,
+   "calls": 116,
    "refused": 38,
    "error": 0
   }

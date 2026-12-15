@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-15-2007-1",
+ "batch": "2026-12-15-2007",
+ "n": 1,
+ "created": "2026-12-15T20:07:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "IOC puts nine disciplines at risk for 2032 Brisbane Olympics\n\nInternational Olympic Committee · Sport\n\nThe IOC sees the nine disciplines as \"falling a little short\". BMX biking and water polo are in danger of missing the cut.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-15-2007-1\n\nSend this on if you follow Team GB or Olympic hockey.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/15/golf-equestrian-hockey-under-threat-2032-brisbane-olympics"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/15/golf-equestrian-hockey-under-threat-2032-brisbane-olympics"
+ ],
+ "headlines": [
+  "IOC puts nine disciplines at risk for 2032 Brisbane Olympics"
+ ],
+ "cover": "IOC puts nine disciplines at risk for 2032 Olympics",
+ "share_for": "if you follow Team GB or Olympic hockey",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.561,
+ "figure": "",
+ "company": "International Olympic Committee",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The IOC confirms nine disciplines, including golf, equestrian, hockey and modern pentathlon, are at risk of being cut.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The IOC sees the nine disciplines as \"falling a little short\". BMX biking and water polo are in danger of missing the cut. Futsal may be added.",
+ "supported": "90deda6af41b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-15T19:11:11+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-15T19:22:36+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/15/golf-equestrian-hockey-under-threat-2032-brisbane-olympics",
+  "https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T20:07:23+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
