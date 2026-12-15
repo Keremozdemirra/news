@@ -1458,5 +1458,101 @@
    "footage_seconds": 0,
    "footage": ""
   }
+ },
+ "2026-12-15-1523-1": {
+  "file": "2026-12-15-1752-short-2026-12-15-1523-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-15T17:52:21+00:00",
+  "design": "d-b26411c5e3",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 21.98,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.05,
+    "parts": {
+     "importance": 2.35,
+     "audience": 1.7000000000000002
+    },
+    "threshold": 15.5,
+    "left": 7,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+    "Photo: Dan DeLuca, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: razvan.orendovici, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Jdforrester, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Anthony Quintano from Mount Laurel, United States, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Eden, Janine and Jim, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons | Photo: Dan DeLuca, CC BY 2.0, via Wikimedia Commons. Edited | Photo: razvan.orendovici, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jdforrester, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Anthony Quintano from Mount Laurel, United States, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Eden, Janine and Jim, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.4,
+     0
+    ],
+    [
+     2.4,
+     4.48,
+     1
+    ],
+    [
+     4.48,
+     6.82,
+     8
+    ],
+    [
+     6.82,
+     8.71,
+     2
+    ],
+    [
+     8.71,
+     11.33,
+     3
+    ],
+    [
+     11.33,
+     13.44,
+     4
+    ],
+    [
+     13.44,
+     15.83,
+     5
+    ],
+    [
+     15.83,
+     18.51,
+     6
+    ],
+    [
+     18.51,
+     21.98,
+     7
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "photo:pic8.jpg",
+    "photo:pic2.jpg",
+    "photo:pic3.jpg",
+    "photo:pic4.jpg",
+    "photo:pic5.jpg",
+    "photo:pic6.jpg",
+    "photo:pic7.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
+  }
  }
 }

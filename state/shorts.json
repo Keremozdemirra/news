@@ -644,6 +644,38 @@
    "video_id": "GfqQZQHBJe0",
    "url": "https://youtube.com/shorts/GfqQZQHBJe0",
    "playlist": "not added (409: alreadyExists)"
+  },
+  "2026-12-15-1523-1": {
+   "at": "2026-12-15T17:52:19+00:00",
+   "headline": "New York Times licenses its journalism to Google for AI platforms",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.05,
+    "parts": {
+     "importance": 2.35,
+     "audience": 1.7000000000000002
+    },
+    "threshold": 15.5,
+    "left": 7,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "lane": "Tech & security",
+   "claim": "",
+   "claim_words": 0,
+   "title": "New York Times licenses its journalism to Google for AI platforms",
+   "recognised": 1,
+   "consequence": false,
+   "media": "2026-12-15-1752-short-2026-12-15-1523-1",
+   "video_id": "reoObe9tJTs",
+   "url": "https://youtube.com/shorts/reoObe9tJTs",
+   "playlist": "not added (409: alreadyExists)"
   }
  },
  "build_date": "2026-11-28",
