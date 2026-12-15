@@ -4361,6 +4361,12 @@
    "why": "Hockey arena in Rouyn-Noranda named after a sponsor; unrelated to Glencore trade fraud story.",
    "file": "Aréna Glencore interior (Rouyn-Noranda Huskies).jpg",
    "at": "2026-12-15T15:23:15+00:00"
+  },
+  "670ccbec293f5c9b4c29": {
+   "ok": true,
+   "why": "Official portrait of the named Commissioner, per file title, in front of an EU flag.",
+   "file": "Mînzatu EC Portrait 2024.jpg",
+   "at": "2026-12-15T15:53:17+00:00"
   }
  },
  "days": {
@@ -4390,7 +4396,7 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 80,
+   "calls": 81,
    "refused": 28,
    "error": 0
   }

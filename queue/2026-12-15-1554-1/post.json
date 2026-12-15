@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-15-1554-1",
+ "batch": "2026-12-15-1554",
+ "n": 1,
+ "created": "2026-12-15T15:54:26+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NBA keeps USA vs. World format for 2027 All-Star Game in Phoenix\n\nNBA · Sport\n\nThe 2027 game keeps last year's three-team round-robin tournament, making it the second year of the format. The NBA announced the format Tuesday.\n\nReported by CBS Sports; ESPN.\nFull article and sources: boardread.news/s/2026-12-15-1554-1\n\nSend this on if you follow the NBA All-Star Game.\n\n#nba #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nba/news/2027-nba-all-star-game-format-rules/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nba/news/2027-nba-all-star-game-format-rules/",
+  "https://www.espn.com/nba/story/_/id/50789313/us-vs-world-format-returning-2027-nba-all-star-game"
+ ],
+ "headlines": [
+  "NBA keeps USA vs. World format for 2027 All-Star Game in Phoenix"
+ ],
+ "cover": "NBA keeps USA vs. World All-Star format for 2027",
+ "share_for": "if you follow the NBA All-Star Game",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.648,
+ "figure": "",
+ "company": "NBA",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The 2027 game keeps last year's three-team round-robin tournament, making it the second year of the format.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The NBA announced the format Tuesday. ESPN called last season's debut of the U.S. vs. The World format successful.",
+ "supported": "a7d98df645a1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-15T15:21:27+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-15T15:44:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cbssports.com/nba/news/2027-nba-all-star-game-format-rules/",
+  "https://www.espn.com/nba/story/_/id/50789313/us-vs-world-format-returning-2027-nba-all-star-game"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T15:54:26+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
