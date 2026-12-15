@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-15-0924-2",
+ "batch": "2026-12-15-0924",
+ "n": 2,
+ "created": "2026-12-15T09:25:14+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "De Zerbi says Tottenham gave Hull a gift in 2-0 loss\n\nRoberto De Zerbi · Sport\n\nTottenham manager Roberto De Zerbi saw his side lose 2-0 at Hull City in the Premier League on Monday, a first defeat in five games. Tottenham dropped to 12th in the Premier League table.\n\nReported by ESPN; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-15-0924-2\n\nSend this on if you follow Tottenham or Hull City.\n\n#zerbi #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50783751/de-zerbi-hull-city-tottenham-premier-league"
+ ],
+ "links": [
+  "https://www.espn.com/soccer/story/_/id/50783751/de-zerbi-hull-city-tottenham-premier-league",
+  "https://www.skysports.com/football/news/12040/13623943/roberto-de-zerbi-says-tottenham-gave-hull-a-big-gift-for-christmas-after-errors-from-antonin-kinsky-and-mohammed-kudus"
+ ],
+ "headlines": [
+  "De Zerbi says Tottenham gave Hull a gift in 2-0 loss"
+ ],
+ "share_for": "if you follow Tottenham or Hull City",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.073,
+ "figure": "2-0",
+ "company": "",
+ "ticker": null,
+ "person": "Roberto De Zerbi",
+ "person_role": "Italian football manager, Tottenham Hotspur head coach",
+ "image_query": "Tottenham Hotspur Stadium",
+ "orgs": [],
+ "venue": "MKM Stadium",
+ "logo_names": [],
+ "dek": "Tottenham manager Roberto De Zerbi saw his side lose 2-0 at Hull City in the Premier League on Monday, a first defeat in five games.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Errors from Antonin Kinsky and Mohammed Kudus led to both Hull goals. Tottenham dropped to 12th in the Premier League table. De Zerbi called the result a \"big gift for Christmas\" to the hosts.",
+ "supported": "7605164d482e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-14T22:31:00+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-15T08:47:18+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50783751/de-zerbi-hull-city-tottenham-premier-league",
+  "https://www.skysports.com/football/news/12040/13623943/roberto-de-zerbi-says-tottenham-gave-hull-a-big-gift-for-christmas-after-errors-from-antonin-kinsky-and-mohammed-kudus"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T09:25:14+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

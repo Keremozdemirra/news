@@ -4115,6 +4115,12 @@
    "why": "Oracle's own headquarters towers, with Oracle sign visible, beside a lake in Redwood City.",
    "file": "Oracle Headquarters in Redwood City.jpg",
    "at": "2026-12-15T09:11:31+00:00"
+  },
+  "4cfb1d09457941265372": {
+   "ok": false,
+   "why": "Crowded concourse inside Tottenham stadium; story concerns Hull's MKM Stadium match, so wrong place and generic.",
+   "file": "Concourse inside the Tottenham Hotspur Stadium.jpg",
+   "at": "2026-12-15T09:24:42+00:00"
   }
  },
  "days": {
@@ -4144,8 +4150,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 39,
-   "refused": 15,
+   "calls": 40,
+   "refused": 16,
    "error": 0
   }
  }

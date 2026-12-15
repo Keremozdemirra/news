@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-15-0924-1",
+ "batch": "2026-12-15-0924",
+ "n": 1,
+ "created": "2026-12-15T09:25:07+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Jaguars quarterback Trevor Lawrence enters NFL concussion protocol\n\nJacksonville Jaguars, Trevor Lawrence · Sport\n\nJaguars quarterback Trevor Lawrence entered the protocol after Jacksonville beat the Pittsburgh Steelers 27-9 on Monday night. He is in his sixth NFL season and had concussions in 2023 and 2024.\n\nReported by The Guardian; ESPN.\nFull article and sources: boardread.news/s/2026-12-15-0924-1\n\n#lawrence #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/15/jacksonville-jaguars-trevor-lawrence-nfl-concussion-protocol-pittsburgh-steelers"
+ ],
+ "links": [
+  "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
+  "https://www.theguardian.com/sport/2026/dec/15/jacksonville-jaguars-trevor-lawrence-nfl-concussion-protocol-pittsburgh-steelers"
+ ],
+ "headlines": [
+  "Jaguars quarterback Trevor Lawrence enters NFL concussion protocol"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.612,
+ "figure": "",
+ "company": "Jacksonville Jaguars",
+ "ticker": null,
+ "person": "Trevor Lawrence",
+ "person_role": "American quarterback, Jacksonville Jaguars",
+ "image_query": "EverBank Stadium",
+ "orgs": [],
+ "venue": "EverBank Stadium",
+ "logo_names": [],
+ "dek": "Jaguars quarterback Trevor Lawrence entered the protocol after Jacksonville beat the Pittsburgh Steelers 27-9 on Monday night.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lawrence played the entire game, and it was unclear when he got hurt. ESPN reported that he self-reported concussion symptoms after the contest. He is in his sixth NFL season and had concussions in 2023 and 2024. Jacksonville hosted the game at its renovated Everbank, a $1.4bn project.",
+ "supported": "7832323f98cf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-15T06:18:43+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-15T09:01:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 105,
+    "s": "27",
+    "quote": "Jacksonville win 27-9 in new $1.4bn renovated Everbank Lawrence reported concussion symptoms …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/15/jacksonville-jaguars-trevor-lawrence-nfl-concussion-protocol-pittsburgh-steelers",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 271,
+    "s": "$1.4bn",
+    "quote": "Jacksonville win 27-9 in new $1.4bn renovated Everbank Lawrence reported concussion symptoms …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/15/jacksonville-jaguars-trevor-lawrence-nfl-concussion-protocol-pittsburgh-steelers",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/15/jacksonville-jaguars-trevor-lawrence-nfl-concussion-protocol-pittsburgh-steelers",
+  "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T09:25:07+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
