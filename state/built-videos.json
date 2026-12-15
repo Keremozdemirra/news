@@ -1,77 +1,4 @@
 {
- "2026-12-11-2031-2": {
-  "file": "2026-12-12-1251-trial-2026-12-11-2031-2/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-12T12:55:01+00:00",
-  "design": "d-6318850348",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 18.19,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 3.75,
-    "parts": {
-     "importance": 2.35,
-     "audience": 2.4,
-     "pictures": -1.0
-    },
-    "threshold": 9.5,
-    "left": 10,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: aparlette, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: m01229, CC BY 2.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: aparlette, CC BY 2.0, via Wikimedia Commons. Edited | Photo: m01229, CC BY 2.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     3.06,
-     0
-    ],
-    [
-     3.06,
-     5.78,
-     1
-    ],
-    [
-     5.78,
-     8.18,
-     4
-    ],
-    [
-     8.18,
-     11.02,
-     1
-    ],
-    [
-     11.02,
-     14.59,
-     5
-    ],
-    [
-     14.59,
-     18.19,
-     0
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
-    "card:Wes Moore signed the order",
-    "photo:pic1.jpg",
-    "card:And Bloomberg reports the count has grown to at least twenty-five",
-    "photo:pic0.jpg"
-   ],
-   "silent_build": false
-  }
- },
  "2026-12-12-2233-1": {
   "file": "2026-12-12-2249-short-2026-12-12-2233-1/short.mp4",
   "lane": "short",
@@ -1387,6 +1314,82 @@
    "silent_build": false,
    "footage_seconds": 6.73,
    "footage": "bluesky-mark-carney-bsky-social-3n4n5mit4ik2s"
+  }
+ },
+ "2026-12-15-1000-2": {
+  "file": "2026-12-15-1252-trial-2026-12-15-1000-2/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-15T13:00:25+00:00",
+  "design": "d-b26411c5e3",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 19.39,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.33,
+    "parts": {
+     "importance": 2.33,
+     "quotes": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: 7TV - AZACTU, CC BY 3.0, via Wikimedia Commons. Edited",
+    "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: International Monetary Fund, Public domain, via Wikimedia Commons"
+   ],
+   "credit": "Photo: 7TV - AZACTU, CC BY 3.0, via Wikimedia Commons. Edited | Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons. Edited | Photo: International Monetary Fund, Public domain, via Wikimedia Commons",
+   "beats": [
+    [
+     0.0,
+     4.66,
+     0
+    ],
+    [
+     4.66,
+     7.46,
+     1
+    ],
+    [
+     7.46,
+     10.32,
+     3
+    ],
+    [
+     10.32,
+     13.16,
+     4
+    ],
+    [
+     13.16,
+     16.02,
+     3
+    ],
+    [
+     16.02,
+     19.39,
+     6
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic2.jpg",
+    "photo:pic3.jpg",
+    "card:$2.2",
+    "photo:pic3.jpg",
+    "card:Africanews and Bloomberg reported the story"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
   }
  }
 }

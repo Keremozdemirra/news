@@ -354,7 +354,7 @@
    "permalink": "https://www.instagram.com/reel/DgxsBBiBr7y/",
    "published": "2026-12-10T17:26:25+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-14T12:45:09+00:00"
+   "metrics_at": "2026-12-15T13:00:35+00:00"
   },
   {
    "id": "2026-12-11-0611-trial-2026-12-10-1849-1",
@@ -656,7 +656,7 @@
    "permalink": "https://www.instagram.com/reel/Dg1_TEAv7qN/",
    "published": "2026-12-12T09:31:59+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-14T12:45:09+00:00"
+   "metrics_at": "2026-12-15T13:00:35+00:00"
   },
   {
    "id": "2026-12-12-1251-trial-2026-12-11-2031-2",
@@ -907,7 +907,7 @@
    "permalink": "https://www.instagram.com/reel/Dg4gHKnh4ND/",
    "published": "2026-12-13T08:57:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-14T12:45:09+00:00"
+   "metrics_at": "2026-12-15T13:00:35+00:00"
   },
   {
    "id": "2026-12-13-1453-trial-2026-12-13-1447-1",
@@ -1734,7 +1734,85 @@
    "mode": "normal",
    "media_id": "17920074192519343",
    "permalink": "https://www.instagram.com/reel/Dg9y9fhB7Ba/",
-   "published": "2026-12-15T10:17:27+00:00"
+   "published": "2026-12-15T10:17:27+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-15T13:00:35+00:00"
+  },
+  {
+   "id": "2026-12-15-1252-trial-2026-12-15-1000-2",
+   "post": "2026-12-15-1000-2",
+   "built": "2026-12-15T12:52:22+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.33,
+    "parts": {
+     "importance": 2.33,
+     "quotes": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Senegal's president puts 2027 budget into force by decree\n\nPresident Bassirou Diomaye Faye ordered the budget into force on Monday, bypassing Parliament. The IMF has said the step is needed to finalize a $2.2-billion bailout deal.\n\nReported by Africanews; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-15-1000-2\nPhotos: 7TV - AZACTU, CC BY 3.0, via Wikimedia Commons, edited; Tony Webster, CC BY 2.0, via Wikimedia Commons, edited; International Monetary Fund, Public domain, via Wikimedia Commons. Archive photos from before this event. Voice: AI.\n\nSend this on if you follow Senegal or IMF lending.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+   "seconds": 19.39,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 19.39,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.66,
+      0
+     ],
+     [
+      4.66,
+      7.46,
+      1
+     ],
+     [
+      7.46,
+      10.32,
+      3
+     ],
+     [
+      10.32,
+      13.16,
+      4
+     ],
+     [
+      13.16,
+      16.02,
+      3
+     ],
+     [
+      16.02,
+      19.39,
+      6
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic2.jpg",
+     "photo:pic3.jpg",
+     "card:$2.2",
+     "photo:pic3.jpg",
+     "card:Africanews and Bloomberg reported the story"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-15T13:00:35+00:00",
+   "mode": "normal",
+   "media_id": "17982543405176963",
+   "permalink": "https://www.instagram.com/reel/Dg-FjkgBIGR/",
+   "published": "2026-12-15T13:00:35+00:00"
   }
  ],
  "set_aside": {
