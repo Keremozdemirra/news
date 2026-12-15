@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Memory chip prices are expected to fall from 2028, research firm says\n\nThe research firm expects supply to outpace demand from 2028, after the industry's worst-ever shortage in 2027. SK Hynix sees tight supply through 2030.\n\nReported by The Globe and Mail; CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-15-1308-1\n\nSend this on if you buy memory chips or invest in SK Hynix.\n\n#semiconductors #tech #technology\n\nWritten by AI from named newsrooms.",
+ "caption": "Memory chip prices are expected to fall from 2028, research firm says\n\nThe research firm expects supply to outpace demand from 2028, after the industry's worst-ever shortage in 2027. SK Hynix sees tight supply through 2030.\n\nReported by The Globe and Mail; CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-15-1308-1\nPhoto: Jeff Geerling from St. Louis, USA, CC BY 2.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nSend this on if you buy memory chips or invest in SK Hynix.\n\n#semiconductors #tech #technology\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.theglobeandmail.com/business/international-business/article-memory-chip-prices-expected-to-fall-from-2028-ai-supply-demand/"
@@ -108,7 +108,7 @@
   "title": "Raspberry Pi 4 8GB Memory Chip (50120709591)",
   "source": "wikimedia-commons"
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-15T12:58:19+00:00",
  "story": "",
  "qa": {
@@ -122,5 +122,25 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 99
+ "issue": 99,
+ "photo_truth": {
+  "at": "2026-12-15T13:11:16+00:00",
+  "files": {
+   "Raspberry Pi 4 8GB Memory Chip (50120709591).jpg": {
+    "file": "Raspberry Pi 4 8GB Memory Chip (50120709591).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Jeff Geerling from St. Louis, USA",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: Jeff Geerling from St. Louis, USA, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "641249938a59ffebfd162e359caccd7ab76b6198",
+    "checked_at": "2026-12-15T13:11:16+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-15T13:11:17+00:00",
+ "published": "2026-12-15T13:11:38+00:00",
+ "media_id": "18151736968568295",
+ "permalink": "https://www.instagram.com/p/Dg-GyWrl3oH/"
 }
