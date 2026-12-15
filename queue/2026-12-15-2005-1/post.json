@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "House Democrats plan to force release of more Epstein files\n\nOversight Committee Democrats unveiled the plans Tuesday and say they will use every tool available. Democrats, soon to control the Hill, pledge to turn up the pressure in the 120th Congress.\n\nReported by Al Jazeera; Axios.\nFull article and sources: boardread.news/s/2026-12-15-2005-1\n\nSend this on if you follow Congress or the White House.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "caption": "House Democrats plan to force release of more Epstein files\n\nOversight Committee Democrats unveiled the plans Tuesday and say they will use every tool available. Democrats, soon to control the Hill, pledge to turn up the pressure in the 120th Congress.\n\nReported by Al Jazeera; Axios.\nFull article and sources: boardread.news/s/2026-12-15-2005-1\nPhoto: Michael Scialdone, CC BY 2.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nSend this on if you follow Congress or the White House.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss"
@@ -117,7 +117,7 @@
   ],
   "seconds": 8.0
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-15T20:00:59+00:00",
  "story": "",
  "qa": {
@@ -131,5 +131,25 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 102
+ "issue": 102,
+ "photo_truth": {
+  "at": "2026-12-15T20:11:33+00:00",
+  "files": {
+   "United States Capitol, east front (2014).jpg": {
+    "file": "United States Capitol, east front (2014).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Michael Scialdone",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: Michael Scialdone, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "d2f9be5c2b7b834e1b40c1f274fbb284029c117b",
+    "checked_at": "2026-12-15T20:11:33+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-15T20:11:33+00:00",
+ "published": "2026-12-15T20:13:54+00:00",
+ "media_id": "18125482469515595",
+ "permalink": "https://www.instagram.com/p/Dg-3D5tgIIN/"
 }
