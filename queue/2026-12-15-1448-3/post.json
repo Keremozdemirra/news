@@ -118,6 +118,13 @@
    "at": "2026-12-15T15:02:28+00:00",
    "format": "image",
    "alt": "Apple ships its first Mac minis built in Houston"
+  },
+  "telegram": {
+   "id": "249",
+   "url": "https://t.me/boardread/249",
+   "at": "2026-12-15T19:02:16+00:00",
+   "video": true,
+   "format": "video"
   }
  }
 }
