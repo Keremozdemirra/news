@@ -135,6 +135,28 @@
    "alt": "In Florida for the G20 Summit.\n\nWe\u2019re here to strengthen our partnerships, to create new opportunities for workers and businesses back home, and help build a stronger, more resilient, more just global economy.",
    "desk": true,
    "checked": "2026-12-15"
+  },
+  {
+   "id": "ecav-i-299654",
+   "source": "ecav",
+   "url": "https://vod.prd.commavservices.eu/14/299654/01a27a50-21d9-70a0-96d4-940d9c0aca45/1080p-qaa.mp4?latest=0011675209",
+   "file": "I-299654",
+   "licence": "CC BY 4.0",
+   "author": "European Union",
+   "page": "https://audiovisual.ec.europa.eu/en/video/I-299654",
+   "date": "2026-12-15",
+   "start": 0.0,
+   "seconds": 30,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "EU Commissioner Kubilius speaks at ESA ministerial meeting in Rome"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "European Commissioner Andrius KUBILIUS in Rome, Italy for the ESA Intermediate Ministerial Meeting (IMM26): Family photo of the ESA Intermediate Ministerial Meeting",
+   "checked": "2026-12-15"
   }
  ]
 }

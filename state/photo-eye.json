@@ -4391,6 +4391,12 @@
    "why": "Wooden-roofed walkway beside glass and grasses at Apple Park; no Mac mini, Houston or product.",
    "file": "Apple Park Wellness Center.jpg",
    "at": "2026-12-15T16:29:47+00:00"
+  },
+  "b4d9cd7874a58f0af6ab": {
+   "ok": false,
+   "why": "Generic oil tanker and offshore wind farm at sea; nothing links it to Mercuria or the court case.",
+   "file": "Oil Tanker in North Sea 3928.jpg",
+   "at": "2026-12-15T16:40:14+00:00"
   }
  },
  "days": {
@@ -4420,8 +4426,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 85,
-   "refused": 29,
+   "calls": 86,
+   "refused": 30,
    "error": 0
   }
  }
