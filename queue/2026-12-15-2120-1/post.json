@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-15-2120-1",
+ "batch": "2026-12-15-2120",
+ "n": 1,
+ "created": "2026-12-15T21:20:22+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US and Vietnam sign trade document at G20 summit in Florida\n\nG20 · Economy\n\nTrump says the paper would end Vietnam's tariffs on US goods, though the final US rate on Vietnamese imports is still undecided.\n\nEarlier on BoardRead: BoardRead's 14th report on G20 in seven days. On 15 Dec: Trump says he does not like some of his fellow G20 leaders.\n\nReported by Bloomberg; The Globe and Mail; CNA; The Straits Times and 4 more.\nFull article and sources: boardread.news/s/2026-12-15-2120-1\n\nSend this on if you export to Vietnam or import from it.\n\n#g20 #trade #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3372949/us-and-india-sign-trade-deal-at-g20-summit",
+  "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video",
+  "https://www.channelnewsasia.com/world/us-india-vietnam-trade-deal-g20-summit-6716176",
+  "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html",
+  "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight",
+  "https://www.straitstimes.com/asia/trump-vietnamese-president-lam-sign-trade-document-at-g20-summit",
+  "https://www.theglobeandmail.com/world/article-us-india-trade-g20-trump-modi/"
+ ],
+ "headlines": [
+  "US and Vietnam sign trade document at G20 summit in Florida"
+ ],
+ "cover": "US and Vietnam sign trade document at G20 summit",
+ "share_for": "if you export to Vietnam or import from it",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 12.523,
+ "figure": "",
+ "company": "G20",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Hanoi skyline",
+ "orgs": [
+  "G20",
+  "Bloomberg"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Trump says the paper would end Vietnam's tariffs on US goods, though the final US rate on Vietnamese imports is still undecided.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "729abc08b49c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Globe and Mail",
+  "CNA",
+  "The Straits Times",
+  "BBC",
+  "The New York Times",
+  "Bangkok Post",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "The Globe and Mail",
+   "2026-12-14T21:15:38+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-14T22:50:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-15T03:29:23+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-15T04:05:57+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-15T08:45:53+00:00"
+  ],
+  [
+   "Bangkok Post",
+   "2026-12-15T10:45:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-15T20:30:09+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-15T20:33:58+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-1523-3/",
+  "ref": "2026-12-15-1523-3",
+  "text": "BoardRead's 14th report on G20 in seven days. On 15 Dec: Trump says he does not like some of his fellow G20 leaders."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video",
+  "https://www.bangkokpost.com/business/general/3372949/us-and-india-sign-trade-deal-at-g20-summit",
+  "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+  "https://www.channelnewsasia.com/world/us-india-vietnam-trade-deal-g20-summit-6716176",
+  "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T21:20:22+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

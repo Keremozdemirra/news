@@ -4583,6 +4583,24 @@
    "why": "Bank of Canada head office building in Ottawa, the institution's own headquarters",
    "file": "Bank of Canada Head Office (46969259934).jpg",
    "at": "2026-12-15T20:44:12+00:00"
+  },
+  "24ae7bc841a60dd4158a": {
+   "ok": false,
+   "why": "Generic Hanoi skyline at dusk; story is about a trade deal signed in Florida.",
+   "file": "Purple haze of Hanoi Skyline (22507027147).jpg",
+   "at": "2026-12-15T21:19:21+00:00"
+  },
+  "559497913873000ee25e": {
+   "ok": false,
+   "why": "Night skyline of Hanoi's Truc Bach Lake; a generic skyline, not tied to the G20 Florida story.",
+   "file": "Hanoi skyline (22813421939).jpg",
+   "at": "2026-12-15T21:19:24+00:00"
+  },
+  "296619549c12b33ab179": {
+   "ok": true,
+   "why": "Man in brown hat and sunglasses, file titled Johnny Depp 2009, the story's named subject.",
+   "file": "Johnny Depp 2009.jpg",
+   "at": "2026-12-15T21:20:00+00:00"
   }
  },
  "days": {
@@ -4612,8 +4630,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 117,
-   "refused": 38,
+   "calls": 120,
+   "refused": 40,
    "error": 0
   }
  }

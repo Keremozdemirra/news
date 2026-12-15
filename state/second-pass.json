@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T21:16:40+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T21:17:47+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,26 +1193,15 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T21:19:06+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/world/g20-summit-week-what-expect-trump-xi-tariffs-6712961",
-   "headline": "G20 summit this week is shaped by US-China trade talks and Ukraine diplomacy",
-   "claim": "C",
-   "text": "G20 summit is shaped by US-China trade and Ukraine",
-   "why": "drops 'this week' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T03:24:24+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
-   "headline": "Oil rises from four-month lows on Houthi attack fears",
-   "claim": "H",
-   "text": "Oil rises from four-month lows on Houthi attack fears",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T03:24:24+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
    "headline": "Trump says US could go on the offensive against Iran",
@@ -3766,6 +3749,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-15T20:44:00+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video",
+   "headline": "US and Vietnam sign trade document at G20 summit in Florida",
+   "claim": "S1",
+   "text": "Brendan Murray, Bloomberg News trade tsar, said Vietnam is set to slash tariffs on American goods.",
+   "why": "source says potential deal; copy drops the hedge",
+   "verdict": "line dropped",
+   "at": "2026-12-15T21:19:06+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video",
+   "headline": "US and Vietnam sign trade document at G20 summit in Florida",
+   "claim": "H",
+   "text": "Trump says the paper would end Vietnam's tariffs on US goods, though the final US rate on Vietnamese imports is still undecided.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T21:19:06+00:00"
   }
  ]
 }

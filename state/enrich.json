@@ -239,17 +239,7 @@
     "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2832",
     "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2830"
    ],
-   "facts": 1,
-   "kept": [
-    {
-     "text": "JOINT filed an 8-K on Dec 10, 2026 under item 8.01: other events.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1612630/000161263026000083/0001612630-26-000083-index.htm",
-     "evidence": "SEC EDGAR submissions CIK0001612630: form 8-K filed 2026-12-10 items 8.01",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/submissions/CIK0001612630.json"
-    }
-   ]
+   "facts": 1
   },
   {
    "at": "2026-12-14T21:01:48+00:00",
@@ -258,8 +248,7 @@
     "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
     "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-14T21:39:32+00:00",
@@ -1082,6 +1071,37 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-15T21:17:30+00:00",
+   "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
+   "urls": [
+    "https://variety.com/2026/tv/news/johnny-depp-netflix-documentary-1236975596/",
+    "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Netflix reported revenue of $12.87 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $11.51 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001065280 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 12874176000; year earlier 2025-07-01 to 2025-09-30 val 11510307000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001065280/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Netflix reported net income of $3.66 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $2.55 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001065280 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 3663927000; year earlier 2025-07-01 to 2025-09-30 val 2546916000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001065280/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-15-2120-2",
+ "batch": "2026-12-15-2120",
+ "n": 2,
+ "created": "2026-12-15T21:20:41+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Netflix to air four-part Johnny Depp docuseries by Allen Hughes\n\nNetflix, Johnny Depp · Business\n\nNetflix will air the series next year, according to the Hollywood Reporter. He has made arthouse films outside Hollywood.\n\nReported by The Guardian; Variety.\nFull article and sources: boardread.news/s/2026-12-15-2120-2\n\nSend this on if you work in streaming or media.\n\n#netflix #johnnydepp #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries"
+ ],
+ "links": [
+  "https://variety.com/2026/tv/news/johnny-depp-netflix-documentary-1236975596/",
+  "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries"
+ ],
+ "headlines": [
+  "Netflix to air four-part Johnny Depp docuseries by Allen Hughes"
+ ],
+ "share_for": "if you work in streaming or media",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Johnny Depp 2009.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Johnny Depp 2009.jpg",
+ "score": 8.092,
+ "figure": "",
+ "company": "Netflix",
+ "ticker": null,
+ "person": "Johnny Depp",
+ "person_role": "American actor, star of Pirates of the Caribbean",
+ "image_query": "Netflix headquarters",
+ "orgs": [
+  "Netflix"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Emmy-nominated documentarian Allen Hughes directs, with interviews of actor Johnny Depp and access to his journals, sketches, art and music.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Netflix will air the series next year, according to the Hollywood Reporter. The project is untitled and Netflix will retain final cut. He has made arthouse films outside Hollywood.",
+ "supported": "82d010b9d643",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-15T20:16:12+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-15T20:48:36+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
+  "https://variety.com/2026/tv/news/johnny-depp-netflix-documentary-1236975596/"
+ ],
+ "credit": "Photo: Andy Templeton, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Johnny Depp 2009.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Andy Templeton",
+  "licence": "CC BY 2.0",
+  "file": "Johnny Depp 2009.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Johnny_Depp_2009.jpg",
+  "title": "Johnny Depp 2009",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T21:20:41+00:00",
+ "story": ""
+}
