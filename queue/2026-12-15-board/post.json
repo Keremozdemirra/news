@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-15-board",
+ "kind": "story",
+ "created": "2026-12-15T13:32:35+00:00",
+ "publish_after": "2026-12-15T13:32:35+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Business this week"
+ ],
+ "refs": [
+  "2026-12-10-0245-1",
+  "2026-12-14-2145-1",
+  "2026-12-11-1135-1",
+  "2026-12-11-1956-2"
+ ],
+ "topic": "Business",
+ "photo_of": "2026-12-10-0245-1",
+ "qa": {
+  "key": "8d1059868fc2faecb4380c0e",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-15T13:35:06+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0158,
+  "attempts": 1,
+  "dry": false
+ }
+}

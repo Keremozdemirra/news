@@ -4253,6 +4253,12 @@
    "why": "Concrete headquarters building of the International Monetary Fund, the institution named in the story.",
    "file": "IMF building HR.jpg",
    "at": "2026-12-15T13:08:17+00:00"
+  },
+  "b6feac1fe0542291a5c5": {
+   "ok": true,
+   "why": "Close-up portrait of the story's named subject, identified by file title as Donald Trump, in suit and blue tie.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-15T13:35:02+00:00"
   }
  },
  "days": {
@@ -4282,7 +4288,7 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 62,
+   "calls": 63,
    "refused": 24,
    "error": 0
   }

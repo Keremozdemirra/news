@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T13:51:48+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T13:52:31+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,52 +1193,15 @@
    "checked": 7,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T13:34:50+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-13/eisenkot-seeks-to-reset-eu-ties-wants-sanctions-motions-voided",
-   "headline": "Eisenkot urges EU to shelve motions to sanction Israel",
-   "claim": "H",
-   "text": "The prime minister pledged to reboot relations with the bloc, as he asked Brussels to drop the proposed penalties against the Jewish state.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T18:12:14+00:00"
-  },
-  {
-   "url": "https://www.telegraph.co.uk/football/2026/12/13/arsenal-vs-bournemouth-live-score-latest-premier-league/",
-   "headline": "Arsenal beat Bournemouth 4-1 to go six points clear",
-   "claim": "S1",
-   "text": "The Telegraph says Arsenal went from a 'crisis' to the top, with Odegaard as the architect.",
-   "why": "Telegraph says six points clear, not 'to the top'",
-   "verdict": "line dropped",
-   "at": "2026-12-13T18:13:44+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/live/2026/dec/13/bbc-sports-personality-of-the-year-2026-live",
-   "headline": "BBC opens vote for Sports Personality of the Year with six contenders",
-   "claim": "H",
-   "text": "Alex Scott, Gaby Logan and Claire Balding introduced the contenders, and viewers can vote on the Team of the Year award too.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T18:13:44+00:00"
-  },
-  {
-   "url": "https://www.telegraph.co.uk/football/2026/12/13/arsenal-vs-bournemouth-live-score-latest-premier-league/",
-   "headline": "Arsenal beat Bournemouth 4-1 to go six points clear",
-   "claim": "H",
-   "text": "Arsenal beat Bournemouth 4-1 to go six points clear",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T18:13:44+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day as PM",
-   "claim": "H",
-   "text": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day as PM",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T18:47:59+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules",
    "headline": "Microsoft's Brad Smith urges Congress to speed up AI regulation",
@@ -3770,6 +3727,48 @@
    "text": "BP CEO Meg O'Neill says portfolio decisions aim to raise earnings capacity",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T13:06:25+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/world/trump-elevates-xi-to-g20-spotlight-while-sidelining-us-allies.phtml",
+   "headline": "Trump puts Xi in the G20 spotlight at his Florida resorts",
+   "claim": "S1",
+   "text": "US equity futures rose after Oracle posted better-than-expected results.",
+   "why": "Market move is a different event than the G20 headline",
+   "verdict": "line dropped",
+   "at": "2026-12-15T13:34:50+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/brazil-s-police-search-ex-governor-s-properties-in-master-probe",
+   "headline": "Brazil authorities search properties linked to ex-governor Ibaneis Rocha",
+   "claim": "H",
+   "text": "Brazil authorities search properties linked to ex-governor Ibaneis Rocha",
+   "why": "Source attributes search to unnamed person; headline states it as fact",
+   "at": "2026-12-15T13:34:50+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "European Parliament backs weaker combustion engine ban",
+   "claim": "H",
+   "text": "European Parliament backs weaker combustion engine ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T13:34:50+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+   "headline": "India's top court asks Air India crash report be confidential",
+   "claim": "H",
+   "text": "India's top court asks Air India crash report be confidential",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T13:34:50+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+   "headline": "Israel's foreign minister promises EU an end to settler violence",
+   "claim": "H",
+   "text": "Yair Lapid told EU foreign policy chief Kaja Kallas that the new government would root out the attacks and repair ties damaged under Netanyahu.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T13:34:50+00:00"
   }
  ]
 }
