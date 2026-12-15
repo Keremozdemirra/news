@@ -4577,6 +4577,12 @@
    "why": "The SEC's own headquarters building in Washington, D.C., with its seal and signage visible.",
    "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
    "at": "2026-12-15T20:05:57+00:00"
+  },
+  "d9264fbccd8d6e103fc9": {
+   "ok": true,
+   "why": "Bank of Canada head office building in Ottawa, the institution's own headquarters",
+   "file": "Bank of Canada Head Office (46969259934).jpg",
+   "at": "2026-12-15T20:44:12+00:00"
   }
  },
  "days": {
@@ -4606,7 +4612,7 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 116,
+   "calls": 117,
    "refused": 38,
    "error": 0
   }

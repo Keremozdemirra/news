@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T20:42:01+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T21:16:40+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,26 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T20:44:00+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nfl/news/scorigami-raiders-chargers-final-score-nfl-history/",
-   "headline": "Raiders-Chargers ends with an NFL final score never seen before",
-   "claim": "H",
-   "text": "Raiders-Chargers ends with an NFL final score never seen before",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T02:48:49+00:00"
-  },
-  {
-   "url": "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case",
-   "headline": "White House counsel could not verify pay-for-play claim against Grenell",
-   "claim": "C",
-   "text": "White House counsel cannot verify Grenell claim",
-   "why": "says 'cannot', not H's 'could not'; drops 'pay-for-play'",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T03:24:24+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/world/g20-summit-week-what-expect-trump-xi-tariffs-6712961",
    "headline": "G20 summit this week is shaped by US-China trade talks and Ukraine diplomacy",
@@ -3765,6 +3748,24 @@
    "text": "Researcher posts hotd0g, an iOS zero-day that reads other apps' data",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T20:05:25+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-tiff-macklem-ai-risks-financial-services-cybersecurity-bank-of-canada/",
+   "headline": "Bank of Canada's Macklem says AI adds to financial stability risks",
+   "claim": "H",
+   "text": "The governor urged banks to adopt the technology with care and called for strong oversight, citing pockets of risk from heavy AI investment and cyber-attack threats.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T20:44:00+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
+   "headline": "Judge throws out Medicare overbilling suit against UnitedHealth",
+   "claim": "H",
+   "text": "The suit accused the insurer of overcharging the federal government by billions of dollars through payments tied to its private Medicare Advantage plans.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T20:44:00+00:00"
   }
  ]
 }
