@@ -4181,6 +4181,12 @@
    "why": "The Bank of Korea's own building, with Korean and English signage clearly visible.",
    "file": "Bank of Korea Changwon.jpg",
    "at": "2026-12-15T10:09:42+00:00"
+  },
+  "e8141b3d1cc8d76afd9a": {
+   "ok": false,
+   "why": "Group photo of G20 leaders in South Africa 2025, not the Florida summit; Trump not identifiable as main subject.",
+   "file": "G20 South Africa leaders photo 000186343.jpg",
+   "at": "2026-12-15T10:14:53+00:00"
   }
  },
  "days": {
@@ -4210,8 +4216,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 50,
-   "refused": 19,
+   "calls": 51,
+   "refused": 20,
    "error": 0
   }
  }

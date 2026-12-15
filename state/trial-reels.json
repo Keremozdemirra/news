@@ -579,7 +579,7 @@
    "permalink": "https://www.instagram.com/reel/Dg1n5vkB1_S/",
    "published": "2026-12-12T06:07:32+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-14T06:23:20+00:00"
+   "metrics_at": "2026-12-15T10:17:27+00:00"
   },
   {
    "id": "2026-12-12-0931-trial-2026-12-12-0148-1",
@@ -816,7 +816,7 @@
    "permalink": "https://www.instagram.com/reel/Dg4Mm1qB6Ae/",
    "published": "2026-12-13T06:06:46+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-14T06:23:20+00:00"
+   "metrics_at": "2026-12-15T10:17:27+00:00"
   },
   {
    "id": "2026-12-13-0851-trial-2026-12-13-0722-1",
@@ -1245,7 +1245,7 @@
    "permalink": "https://www.instagram.com/reel/Dg502HHNW4D/",
    "published": "2026-12-13T21:17:34+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-14T06:23:20+00:00"
+   "metrics_at": "2026-12-15T10:17:27+00:00"
   },
   {
    "id": "2026-12-14-0614-trial-2026-12-14-0103-1",
@@ -1662,7 +1662,79 @@
    "mode": "normal",
    "media_id": "18130615820301799",
    "permalink": "https://www.instagram.com/reel/Dg9WIYqzKaF/",
-   "published": "2026-12-15T06:06:09+00:00"
+   "published": "2026-12-15T06:06:09+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-15T10:17:27+00:00"
+  },
+  {
+   "id": "2026-12-15-1014-trial-2026-12-14-1255-1",
+   "post": "2026-12-14-1255-1",
+   "built": "2026-12-15T10:14:31+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.95,
+    "parts": {
+     "importance": 1.55,
+     "people": 1.0,
+     "audience": 2.4
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Trump hosts G20 leaders at a summit in Florida\n\nG20, Donald Trump · Politics\n\nWorld leaders are expected to discuss key issues, including artificial intelligence, at the meeting hosted by President Trump. Bloomberg calls the meeting a fitting close to a year in which Trump often focused abroad.\n\nEarlier on BoardRead: BoardRead's 8th report on G20 in seven days. On 13 Dec: Xi leaves Beijing for the G20 summit in Miami.\n\nReported by Bloomberg; NPR.\nFull article and sources: boardread.news/s/2026-12-14-1255-1\nPhotos: Video: Mark Carney, on Bluesky; Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons, edited; Map: Natural Earth, public domain; Daniel Torok, Public domain, via Wikimedia Commons. Archive photos from before this event. Voice: AI.\n\n#g20 #donaldtrump #politics\n\nWritten by AI from named newsrooms.",
+   "seconds": 15.59,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 15.59,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.96,
+      0
+     ],
+     [
+      3.96,
+      6.83,
+      2
+     ],
+     [
+      6.83,
+      9.87,
+      3
+     ],
+     [
+      9.87,
+      12.64,
+      0
+     ],
+     [
+      12.64,
+      15.59,
+      1
+     ]
+    ],
+    "beat_keys": [
+     "photo:clip.jpg",
+     "photo:pic1.jpg",
+     "card:(28.133333333333, -81.631666666667, 'Florida')",
+     "photo:clip.jpg",
+     "photo:pic0.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "bluesky-mark-carney-bsky-social-3n4n5mit4ik2s",
+   "footage_seconds": 6.73,
+   "attempted": "2026-12-15T10:17:27+00:00",
+   "mode": "normal",
+   "media_id": "17920074192519343",
+   "permalink": "https://www.instagram.com/reel/Dg9y9fhB7Ba/",
+   "published": "2026-12-15T10:17:27+00:00"
   }
  ],
  "set_aside": {

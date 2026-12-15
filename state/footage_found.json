@@ -112,6 +112,29 @@
    "audio": false,
    "alt": "EP Plenary Session Automotive package: Opening statement by Wopke HOEKSTRA, European Commissioner for Climate, Net Zero and Clean Growth",
    "checked": "2026-12-15"
+  },
+  {
+   "id": "bluesky-mark-carney-bsky-social-3n4n5mit4ik2s",
+   "source": "bluesky",
+   "url": "https://video.bsky.app/watch/did%3Aplc%3Akx375dszrbvqtu7o4xxxmojn/bafkreiemeneqfmo5khe65bv7tikcevqsxwgym52xzqfrecyhcbj6wnuw7y/playlist.m3u8",
+   "file": "mark-carney.bsky.social/3n4n5mit4ik2s",
+   "licence": "the account's own post",
+   "author": "Mark Carney",
+   "page": "https://bsky.app/profile/mark-carney.bsky.social/post/3n4n5mit4ik2s",
+   "date": "2026-12-14",
+   "start": 3.0,
+   "seconds": 18,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Trump hosts G20 leaders at a summit in Florida"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "In Florida for the G20 Summit.\n\nWe\u2019re here to strengthen our partnerships, to create new opportunities for workers and businesses back home, and help build a stronger, more resilient, more just global economy.",
+   "desk": true,
+   "checked": "2026-12-15"
   }
  ]
 }

@@ -1317,5 +1317,76 @@
    "footage_seconds": 0,
    "footage": ""
   }
+ },
+ "2026-12-14-1255-1": {
+  "file": "2026-12-15-1014-trial-2026-12-14-1255-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-15T10:17:18+00:00",
+  "design": "d-b26411c5e3",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 15.59,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.95,
+    "parts": {
+     "importance": 1.55,
+     "people": 1.0,
+     "audience": 2.4
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Video: Mark Carney, on Bluesky",
+    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain",
+    "Photo: Daniel Torok, Public domain, via Wikimedia Commons"
+   ],
+   "credit": "Video: Mark Carney, on Bluesky | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited | Map: Natural Earth, public domain | Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+   "beats": [
+    [
+     0.0,
+     3.96,
+     0
+    ],
+    [
+     3.96,
+     6.83,
+     2
+    ],
+    [
+     6.83,
+     9.87,
+     3
+    ],
+    [
+     9.87,
+     12.64,
+     0
+    ],
+    [
+     12.64,
+     15.59,
+     1
+    ]
+   ],
+   "beat_keys": [
+    "photo:clip.jpg",
+    "photo:pic1.jpg",
+    "card:(28.133333333333, -81.631666666667, 'Florida')",
+    "photo:clip.jpg",
+    "photo:pic0.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 6.73,
+   "footage": "bluesky-mark-carney-bsky-social-3n4n5mit4ik2s"
+  }
  }
 }
