@@ -645,7 +645,7 @@ def to_clip(c, post, start, length):
     who = re.sub(r"\s+", " ", c["creator"]).strip() if c["source"] != "nasa" else (c["creator"] if c["creator"].startswith("NASA") else "NASA")
     return {"id": f"{c['source']}-{re.sub(r'[^a-z0-9]+', '-', c['id'].lower()).strip('-')[:60]}", "source": c["source"], "url": c["file"],
             "file": c["id"], "licence": c["licence"], "author": who, "page": c["page"], "date": c["date"].date().isoformat(),
-            "start": start, "seconds": int(start + length), "people": c["source"] in F.OFFICIAL, "match": ".", "dynamic": True,
+            "start": start, "seconds": int(start + length), "full": c.get("seconds"), "people": c["source"] in F.OFFICIAL, "match": ".", "dynamic": True,
             "for": [post["headlines"][0]], "age": "event", "audio": False, "alt": c["title"], "desk": True,
             # broll.record keeps it in the clip library, where every clip carries the day it was checked (test_broll.Library)
             "checked": datetime.now(timezone.utc).date().isoformat()}

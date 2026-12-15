@@ -291,6 +291,7 @@ class Inventory(unittest.TestCase):
         "voicedbrief.py": "voiced brief: briefmotion frames; switch off",
         "newsshort.py": "Short layers: the cover system's own (fade, white Franklin)",
         "autoshort.py": "Short builder over newsshort",
+        "clipshort.py": "clip-sound Short: newsshort's base layer and captions, one label line in the same white Franklin",
         "cardvideo.py": "video card layers: cards.cover(motion=True), drawn above",
         "restyle.py": "calls the templates above, writes no markup",
         "ownshort.py": "charts inside Short beats: reelcard.page, drawn above",

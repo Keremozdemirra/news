@@ -393,8 +393,43 @@ def send(client=None, now=None):
     rec.update(media_id=media, permalink=link, published=now.isoformat(timespec="seconds"))
     _save(st)
     print(f"trial: published {link} ({rec['mode']})")
+    context_card(client, st, rec, now)
     refresh_insights(client, now)
     return media
+
+
+CARD_HOURS = 20  # a story card lives 24 hours: one posted this recently is still up, and the Reel's card would show it twice
+
+
+def context_card(client, st, rec, now):
+    """After a Reel that plays the clip's own sound, the story's context card as an Instagram story (Kerem, 15 Dec 2026: the context goes
+    beside the video, never over it). The card is the one the desk made for the story; it is not posted when the story's own card is still
+    up, when Meta's daily count is near its stop, or when the story has none. Its own switch, growth.reel_context_card, off until Kerem turns
+    it on: the desk's "stories" switch (a "New post" card after every feed post) is off by his decision of 8 Dec. Marked on disk before the
+    call; a failure costs only the card."""
+    if not (rec.get("gate_info") or {}).get("clip_audio") or not desk.growth("reel_context_card"):
+        return None
+    post = next((p for p, _ in desk.posts() if p.get("id") == rec["post"]), None)
+    last = (post or {}).get("story_attempted") or ""
+    why = ("the story has no card" if not post or not post.get("story")
+           else "the story's own card is still up" if last and now - datetime.fromisoformat(last) < timedelta(hours=CARD_HOURS)
+           else "Meta's daily count is near its stop" if desk._over_story_quota() else "")
+    if why:
+        rec["context_card"] = f"not posted: {why}"
+        _save(st)
+        print(f"trial: context card for {rec['post']} not posted: {why}")
+        return None
+    rec["context_card_attempted"] = now.isoformat(timespec="seconds")
+    _save(st)
+    try:
+        rec["context_card"] = client.story(desk.media_url(post["id"], post["story"]))
+        print(f"trial: context card for {rec['post']} posted as a story ({rec['context_card']})")
+    except Exception as e:  # noqa: BLE001  the Reel is up; the card is extra
+        desk.note_block(e)
+        rec["context_card_error"] = str(e)[:300]
+        print(f"trial: context card for {rec['post']} failed: {str(e)[:160]}")
+    _save(st)
+    return rec.get("context_card")
 
 
 def refresh_insights(client, now=None, limit=INSIGHT_PER_TICK):

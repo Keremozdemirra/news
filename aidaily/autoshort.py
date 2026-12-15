@@ -82,7 +82,7 @@ def voice_wanted():
 # the modules the build draws with: newsshort (layout, beats, captions), this file (the plan), briefmotion (camera, canvas, screenshots),
 # cardvideo (layer rendering), focus and cutout (head finding, mattes). Raw bytes, so any edit to them (a comment too) makes the old files
 # stale: a rebuild costs one render, a stale file costs a post. templates and video are left out: the build uses only their escape and CSS helpers.
-DESIGN_FILES = ("newsshort.py", "autoshort.py", "briefmotion.py", "cardvideo.py", "focus.py", "cutout.py")
+DESIGN_FILES = ("newsshort.py", "autoshort.py", "clipshort.py", "briefmotion.py", "cardvideo.py", "focus.py", "cutout.py")
 
 
 def design_stamp(root=None, files=DESIGN_FILES):
@@ -104,7 +104,7 @@ VIDEO_DESIGN = design_stamp()  # once, at import: one process never changes its 
 
 # what the video gate (videogate.py) needs to judge a shared file again: the beat plan, what each beat shows, and how it was built
 REGISTER_KEYS = ("structure", "layout", "seconds", "narrated", "voice", "voice_plan", "credits", "credit", "beats", "beat_keys", "silent_build",
-                 "footage_seconds", "footage")
+                 "footage_seconds", "footage", "clip_audio", "window", "transcript", "label", "sound")
 CLIP_KEY = "photo:clip.jpg"  # beat_keys of a beat that plays the story's own footage (story_clip's still is clip.jpg)
 
 
@@ -557,7 +557,7 @@ def story_clip(post, tmp):
         if c:
             broll.record(c)
         else:
-            c = broll.discover(post)
+            c = discover(post)
         if not c:
             print(f"autoshort: {post.get('id', '')}: no story footage: the video desk confirms no clip and the search found none")
             return None
@@ -936,6 +936,47 @@ def beat_keys(pics, beats, silent=None):
 SILENT_OK = False
 
 
+_FOUND = {}
+
+
+def discover(post):
+    """broll.discover once per story and process: the clip-sound try and the picture gathering after it ask the same question."""
+    from . import broll
+    key = (post.get("id") or id(post), broll.discover)  # the function in the key: a test's stand-in is never answered from the real one's memory
+    if key not in _FOUND:
+        _FOUND[key] = broll.discover(post)
+    return _FOUND[key]
+
+
+def footage_of(post):
+    """The story's own clip in broll shape (the video desk's pick, else a clip found for the story), or None. Archive footage of
+    another day is not the story's own (story_clip)."""
+    from . import videodesk
+    try:
+        c = videodesk.pick(post) or discover(post)
+    except Exception as e:  # noqa: BLE001  no footage is a normal outcome
+        print(f"autoshort: {post.get('id', '')}: footage search failed: {str(e)[:140]}")
+        return None
+    return c if c and c.get("age") == "event" else None
+
+
+def clip_with_sound(post, out_mp4, info=None, build_fn=None):
+    """(path, credit) when the story's clip carries the video with its own sound; (None, reason) when the story has a clip whose sound
+    cannot (the lane then plays the clip silent in the reading design, and the reason is logged and kept); (None, None) with no clip."""
+    from . import clipshort
+    clip = footage_of(post)
+    if not clip:
+        return None, None
+    try:
+        return (build_fn or clipshort.build)(post, clip, out_mp4, info=info)
+    except clipshort.Unusable as e:
+        why = str(e)[:200]
+    except Exception as e:  # noqa: BLE001  a failed render of the spoken clip is a reason, not a lost Short
+        why = f"the clip-sound build failed: {type(e).__name__}: {str(e)[:160]}"
+    print(f"autoshort: {post.get('id', '')}: story footage {clip['id']} plays silent in the reading design, no narrator: {why}")
+    return None, why
+
+
 class NoVoice(RuntimeError):
     """The story has no voice yet. Not a refusal: the lanes try the next story and come back to this one once its narration is spoken."""
 
@@ -951,7 +992,15 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
         raise RuntimeError("ffmpeg not found")
     out_mp4 = Path(out_mp4)
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
-    own = narration.ready(post) if speak_fn is None and script is None and narrate is not False else None
+    sound = None
+    if fetch and speak_fn is None and script is None:
+        # the story's own clip, spoken: its sound is the audio, its words the captions (Kerem, 15 Dec 2026). A clip whose sound
+        # cannot carry it is played silent in the reading design: a video of the story never gets the narrator over it
+        made = clip_with_sound(post, out_mp4, info)
+        if made[0] is not None:
+            return made
+        sound = made[1]
+    own = narration.ready(post) if sound is None and speak_fn is None and script is None and narrate is not False else None
     sentences = own["sentences"] if own else script_for(post, script, write)  # both voices read the one script: a failed request has its stand-in
     if len(sentences) < 2:
         raise shorts.PostRefused("not enough published copy for a Short")
@@ -961,7 +1010,7 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
         if not pics:
             raise shorts.PostRefused("no picture of the story's subject under CC0, CC BY or public domain")
         plan, silent_path, silent_spec = {}, False, None
-        if speak_fn is not None:
+        if speak_fn is not None or sound is not None:
             voiced = False
         elif narrate is not None:
             voiced = narrate
@@ -986,7 +1035,7 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
                     raise
                 print(f"autoshort: voice {who} failed: {str(e)[:160]}")
         if built is None:
-            if not SILENT_OK:
+            if not SILENT_OK and sound is None:
                 raise NoVoice(f"{post.get('id', '')}: no voice ready (no narration yet and no paid voice for it)")
             voiced, who = False, ""
             spec = spec_for(post, photos, sentences, [(t, []) for t in sentences])
@@ -1007,5 +1056,6 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
         info.update(structure=structure, layout="newsshort", seconds=built["seconds"], narrated=voiced, **({"voice": who} if voiced else {}),
                     pictures=len({b[2] for b in built["beats"]}), voice_plan=plan, footage_seconds=moving,
                     footage=(clip_pic.get("footage") or {}).get("id", "") if clip_pic is not None else "", beats=built["beats"], beat_keys=keys, silent_build=silent_path, sentences=sentences, credits=credits,
+                    **({"sound": sound} if sound else {}),
                     files=[{"file": p.get("name", ""), "kind": p.get("kind", ""), "solo": bool(p.get("solo")), "group": bool(p.get("group"))} for p in used])
     return out_mp4, " | ".join(credits)
