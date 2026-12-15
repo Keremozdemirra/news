@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-15-1034-4",
+ "batch": "2026-12-15-1034",
+ "n": 4,
+ "created": "2026-12-15T10:35:22+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Exxon Jourdanton Gas Sign.jpg",
+   "credit": "Photo: Brendansoloughlin, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Brendansoloughlin",
+    "licence": "CC BY 4.0",
+    "file": "Exxon Jourdanton Gas Sign.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Exxon_Jourdanton_Gas_Sign.jpg",
+    "title": "Exxon Jourdanton Gas Sign",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Exxon tells senators a proposed oil windfall tax would raise fuel costs\n\nExxon · Politics\n\nSix oil companies answered a Senate inquiry into profits from the Iran war, and CNBC reviewed their replies. Exxon cautioned that fuel costs would rise if the windfall tax turned out to be excessive.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-15-1034-4\n\nSend this on if you track oil company profits or fuel costs.\n\n#exxon #oil #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html"
+ ],
+ "headlines": [
+  "Exxon tells senators a proposed oil windfall tax would raise fuel costs"
+ ],
+ "cover": "Exxon says windfall tax would raise fuel costs",
+ "share_for": "if you track oil company profits or fuel costs",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Politics",
+ "photo_file": "Exxon Jourdanton Gas Sign.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Exxon Jourdanton Gas Sign.jpg",
+ "score": 8.413,
+ "figure": "",
+ "company": "Exxon",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil refinery",
+ "orgs": [
+  "Exxon"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "Six oil companies answered a Senate inquiry into profits from the Iran war, and CNBC reviewed their replies.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Exxon cautioned that fuel costs would rise if the windfall tax turned out to be excessive.",
+ "supported": "9823875d529f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-15T10:00:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html"
+ ],
+ "credit": "Photo: Brendansoloughlin, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Exxon Jourdanton Gas Sign.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Brendansoloughlin",
+  "licence": "CC BY 4.0",
+  "file": "Exxon Jourdanton Gas Sign.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Exxon_Jourdanton_Gas_Sign.jpg",
+  "title": "Exxon Jourdanton Gas Sign",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T10:35:22+00:00",
+ "story": ""
+}

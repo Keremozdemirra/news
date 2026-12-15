@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-15-1034-2",
+ "batch": "2026-12-15-1034",
+ "n": 2,
+ "created": "2026-12-15T10:35:07+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Avengers: Doomsday gets mixed first reactions after premiere\n\nMarvel · Business\n\nEarly responses call the Marvel film an action-packed spectacle and nostalgia-fueled fan service, with Robert Downey Jr. returning as Doctor Doom. Other reactions call the film perfectly entertaining and describe the Doctor Doom turn as genuinely terrifying.\n\nReported by Polygon; Variety.\nFull article and sources: boardread.news/s/2026-12-15-1034-2\n\nSend this on if you follow Marvel releases or box office talk.\n\n#marvel #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.polygon.com/avengers-doomsday-first-reactions/"
+ ],
+ "links": [
+  "https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/",
+  "https://www.polygon.com/avengers-doomsday-first-reactions/"
+ ],
+ "headlines": [
+  "Avengers: Doomsday gets mixed first reactions after premiere"
+ ],
+ "cover": "Avengers: Doomsday draws mixed first reactions",
+ "share_for": "if you follow Marvel releases or box office talk",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.348,
+ "figure": "",
+ "company": "Marvel",
+ "ticker": null,
+ "person": "",
+ "person_role": "American actor, Doctor Doom in Avengers: Doomsday",
+ "image_query": "movie theater",
+ "orgs": [
+  "Marvel"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Early responses call the Marvel film an action-packed spectacle and nostalgia-fueled fan service, with Robert Downey Jr. returning as Doctor Doom.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Critics have not been won over, according to Polygon, based on first reactions. Other reactions call the film perfectly entertaining and describe the Doctor Doom turn as genuinely terrifying.",
+ "supported": "5f6aadf7ce76",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Polygon",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-15T06:27:05+00:00"
+  ],
+  [
+   "Polygon",
+   "2026-12-15T10:23:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.polygon.com/avengers-doomsday-first-reactions/",
+  "https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T10:35:07+00:00",
+ "story": ""
+}

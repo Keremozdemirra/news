@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-15-1034-3",
+ "batch": "2026-12-15-1034",
+ "n": 3,
+ "created": "2026-12-15T10:35:11+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cuban farm output collapses under U.S. sanctions and oil blockade\n\nCuba's food production has dropped to a wartime scale after sanctions and, now, a blockade of oil. Central planning for more than half a century left Cuba's agriculture sector fragile.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-15-1034-3\n\n#oil #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html"
+ ],
+ "headlines": [
+  "Cuban farm output collapses under U.S. sanctions and oil blockade"
+ ],
+ "cover": "Cuban farm output collapses under U.S. sanctions",
+ "categories": [
+  "policy"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.418,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "farm tractor",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Cuba's food production has dropped to a wartime scale after sanctions and, now, a blockade of oil.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Central planning for more than half a century left Cuba's agriculture sector fragile.",
+ "supported": "7b3362d31c12",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-15T10:01:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T10:35:11+00:00",
+ "story": ""
+}

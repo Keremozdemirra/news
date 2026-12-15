@@ -4187,6 +4187,18 @@
    "why": "Group photo of G20 leaders in South Africa 2025, not the Florida summit; Trump not identifiable as main subject.",
    "file": "G20 South Africa leaders photo 000186343.jpg",
    "at": "2026-12-15T10:14:53+00:00"
+  },
+  "0a3c41cb3ab272daff44": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers with a distant Capitol dome; blossoms dominate, not the Senate or Exxon.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-15T10:34:22+00:00"
+  },
+  "a49313526acf15479ade": {
+   "ok": true,
+   "why": "Exxon's own roadside sign with fuel prices at a Texas gas station",
+   "file": "Exxon Jourdanton Gas Sign.jpg",
+   "at": "2026-12-15T10:34:27+00:00"
   }
  },
  "days": {
@@ -4216,8 +4228,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 51,
-   "refused": 20,
+   "calls": 53,
+   "refused": 21,
    "error": 0
   }
  }
