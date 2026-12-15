@@ -142,6 +142,13 @@
    "url": "https://t.me/boardread/240",
    "at": "2026-12-15T07:02:24+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4pfq2c5sg2a",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4pfq2c5sg2a",
+   "at": "2026-12-15T12:01:44+00:00",
+   "format": "image",
+   "alt": "Perplexity raises new funding at a $35 billion valuation with Nvidia"
   }
  }
 }
