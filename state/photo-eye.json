@@ -4037,6 +4037,12 @@
    "why": "Amazon's own Spheres at its Seattle headquarters, shown under construction; clear and relevant to Amazon.",
    "file": "Amazon Spheres under construction, August 2016 (30676330475).jpg",
    "at": "2026-12-15T06:20:37+00:00"
+  },
+  "fefc5d46f2244983c765": {
+   "ok": false,
+   "why": "Bus stop at Sejong Government Complex; not the National Tax Service, so no clear link.",
+   "file": "대한민국 정부세종청사 고속시외버스정류장 (Intercity Bus Stop in front of Sejong Government Complex, in Korea).jpg",
+   "at": "2026-12-15T06:55:59+00:00"
   }
  },
  "days": {
@@ -4066,8 +4072,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 26,
-   "refused": 9,
+   "calls": 27,
+   "refused": 10,
    "error": 0
   }
  }

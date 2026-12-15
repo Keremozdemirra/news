@@ -4,16 +4,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html": {
-  "at": "2026-12-14T06:42:31+00:00",
-  "n": 3,
-  "why": "report: drops the source's hedge ('Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% c"
- },
- "https://www.bloomberg.com/news/videos/2026-12-14/right-wing-protest-rocks-tel-aviv-video": {
-  "at": "2026-12-14T06:42:31+00:00",
-  "n": 2,
-  "why": "repeats recent headline R43"
- },
  "https://www.bloomberg.com/news/videos/2026-12-14/anti-government-protest-rocks-tel-aviv-video": {
   "at": "2026-12-14T07:16:31+00:00",
   "n": 2,
@@ -273,5 +263,15 @@
   "at": "2026-12-15T06:20:03+00:00",
   "n": 1,
   "why": "same event as story 0"
+ },
+ "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss": {
+  "at": "2026-12-15T06:55:54+00:00",
+  "n": 3,
+  "why": "repeats recent headline R61"
+ },
+ "https://www.straitstimes.com/asia/australias-one-nation-defends-leader-pauline-hanson-giving-guinness-to-reindeer": {
+  "at": "2026-12-15T06:55:54+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }
