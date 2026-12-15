@@ -2936,12 +2936,12 @@
   "2026-12-15-last12|og|2026-12-15-last12": {
    "post": "2026-12-15-last12",
    "platform": "og",
-   "at": "2026-12-15T07:05:41+00:00",
+   "at": "2026-12-15T07:35:44+00:00",
    "sent": "2026-12-15T06:21:46+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 2,
+   "tries": 3,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-15-0211-1|telegram|240": {
@@ -3019,15 +3019,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-14T21:45:37+00:00",
-   "looked": 1,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 1,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-14T22:05:43+00:00",
    "looked": 4,
@@ -3198,8 +3189,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-15T07:35:44+00:00",
+   "looked": 1,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 1,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-15T07:05:41+00:00"
+ "last_run": "2026-12-15T07:35:44+00:00"
 }
