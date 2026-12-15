@@ -3241,13 +3241,25 @@
   "2026-12-15-1308-1|og|2026-12-15-1308-1": {
    "post": "2026-12-15-1308-1",
    "platform": "og",
-   "at": "2026-12-15T14:36:46+00:00",
+   "at": "2026-12-15T15:06:07+00:00",
    "sent": "2026-12-15T13:11:38+00:00",
    "findings": [],
-   "assets": [],
-   "status": "retry",
-   "tries": 3,
-   "detail": "the article page is not on the site yet"
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 110287,
+     "signals": {
+      "white": 0.03,
+      "bottom": 41.3,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
   },
   "2026-12-15-0211-1|threads|18108135440405862": {
    "post": "2026-12-15-0211-1",
@@ -3347,18 +3359,18 @@
   "2026-12-15-board|og|2026-12-15-board": {
    "post": "2026-12-15-board",
    "platform": "og",
-   "at": "2026-12-15T14:36:46+00:00",
+   "at": "2026-12-15T15:06:07+00:00",
    "sent": "2026-12-15T13:40:56+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 2,
+   "tries": 3,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-15-1000-2|youtube|None": {
    "post": "2026-12-15-1000-2",
    "platform": "youtube",
-   "at": "2026-12-15T14:36:46+00:00",
+   "at": "2026-12-15T15:06:07+00:00",
    "sent": "2026-12-15T13:57:12+00:00",
    "findings": [],
    "assets": [
@@ -3376,7 +3388,7 @@
     }
    ],
    "status": "retry",
-   "tries": 2,
+   "tries": 3,
    "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
   },
   "2026-12-15-1308-1|threads|17879513514594843": {
@@ -3422,6 +3434,115 @@
       "chip": false
      },
      "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-15-1308-1|facebook|1508957942295455_122112428655564316": {
+   "post": "2026-12-15-1308-1",
+   "platform": "facebook",
+   "at": "2026-12-15T15:06:07+00:00",
+   "sent": "2026-12-15T15:02:08+00:00",
+   "findings": [
+    {
+     "code": "aspect",
+     "detail": "630x630 is not 1.91:1",
+     "severity": "note",
+     "asset": "facebook image 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "facebook image 1",
+     "size": "630x630",
+     "bytes": 37123,
+     "signals": {
+      "white": 0.047,
+      "bottom": 45.7,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-15-1308-1|telegram|247": {
+   "post": "2026-12-15-1308-1",
+   "platform": "telegram",
+   "at": "2026-12-15T15:06:07+00:00",
+   "sent": "2026-12-15T15:02:20+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "telegram photo",
+     "size": "640x800",
+     "bytes": 99042,
+     "phash_distance": 6,
+     "signals": {
+      "white": 0.03,
+      "bottom": 48.5,
+      "plate": 0.007,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-15-1448-3|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4ppt7qp7r2q": {
+   "post": "2026-12-15-1448-3",
+   "platform": "bluesky",
+   "at": "2026-12-15T15:06:07+00:00",
+   "sent": "2026-12-15T15:02:28+00:00",
+   "findings": [
+    {
+     "code": "old_design",
+     "detail": "the old design is live: a boxed plate holds the headline (5% of the height); the rendered file has it too (the render, not the platform, is stale)",
+     "severity": "flaw",
+     "asset": "bluesky image 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "bluesky image 1",
+     "size": "1080x1350",
+     "bytes": 64200,
+     "phash_distance": 24,
+     "signals": {
+      "white": 0.207,
+      "bottom": 212.4,
+      "plate": 0.052,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "flaw",
+   "detail": "bluesky image 1: the old design is live: a boxed plate holds the headline (5% of the height); the rendered file has it too (the render, not the platform, is stale)",
+   "action": "failed: delete confirmed but the copy is still readable: AppView still lists it"
+  },
+  "2026-12-15-1448-3|og|2026-12-15-1448-3": {
+   "post": "2026-12-15-1448-3",
+   "platform": "og",
+   "at": "2026-12-15T15:06:07+00:00",
+   "sent": "2026-12-15T15:02:28+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 64070,
+     "signals": {
+      "white": 0.03,
+      "bottom": 28.7,
+      "plate": 0.088,
+      "chip": false
+     },
+     "had_reference": false
     }
    ],
    "status": "ok",
@@ -3473,6 +3594,18 @@
    "detail": "facebook image 1: the old design is live: a boxed plate holds the headline (9% of the height); the rendered file has it too (the render, not the platform, is stale)",
    "state": "breaker",
    "url": "https://www.facebook.com/1508957942295455_122112337059564316"
+  },
+  "2026-12-15-1448-3|bluesky": {
+   "post": "2026-12-15-1448-3",
+   "platform": "bluesky",
+   "since": "2026-12-15T15:06:07+00:00",
+   "codes": [
+    "old_design"
+   ],
+   "detail": "bluesky image 1: the old design is live: a boxed plate holds the headline (5% of the height); the rendered file has it too (the render, not the platform, is stale)",
+   "state": "failed",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4ppt7qp7r2q",
+   "action": "delete confirmed but the copy is still readable: AppView still lists it"
   }
  },
  "actions": [
@@ -3522,18 +3655,17 @@
    "delete": "deleted",
    "detail": "deleted (unconfirmed: permalink HTTP 200 (a login wall cannot tell live from deleted))",
    "resend": "not sent again: the rendered file is flawed too"
+  },
+  {
+   "at": "2026-12-15T15:06:07+00:00",
+   "post": "2026-12-15-1448-3",
+   "platform": "bluesky",
+   "delete": "failed",
+   "detail": "delete confirmed but the copy is still readable: AppView still lists it",
+   "resend": ""
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-15T05:05:51+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-15T05:35:41+00:00",
    "looked": 0,
@@ -3704,8 +3836,17 @@
    "unreadable": 3,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-15T15:06:07+00:00",
+   "looked": 7,
+   "ok": 4,
+   "flaw": 1,
+   "unreadable": 2,
+   "acted": 1,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-15T14:36:46+00:00"
+ "last_run": "2026-12-15T15:06:07+00:00"
 }
