@@ -3929,6 +3929,48 @@
    "why": "Nvidia's own roadside sign with logo, clearly readable, at its Scott Blvd. headquarters.",
    "file": "Nvidia sign.jpg",
    "at": "2026-12-15T02:11:04+00:00"
+  },
+  "b32a649b9a74a7733a9d": {
+   "ok": true,
+   "why": "Tokyo Stock Exchange main building with JPX sign, the institution named in the story",
+   "file": "Tokyo Stock Exchange.JPG",
+   "at": "2026-12-15T02:44:51+00:00"
+  },
+  "520e61a9b7ae33323184": {
+   "ok": false,
+   "why": "Firefighter in gear thumbs-up at a 9/11 stair climb; unnamed person, not Moore or football.",
+   "file": "9-11 Memorial Stair Climb at Autzen Stadium, Eugene, Oregon on September 11, 2025 - 75.jpg",
+   "at": "2026-12-15T02:45:44+00:00"
+  },
+  "86e321d130ee7a0d6fe6": {
+   "ok": false,
+   "why": "Group of unnamed National Guard soldiers posing at a 9/11 event; stadium is only background.",
+   "file": "9-11 Memorial Stair Climb at Autzen Stadium, Eugene, Oregon on September 11, 2025 - 1.jpg",
+   "at": "2026-12-15T02:45:54+00:00"
+  },
+  "3966980404bea27ea691": {
+   "ok": false,
+   "why": "Firefighter in gear at a 9/11 stair climb; unnamed people, not Moore or football.",
+   "file": "9-11 Memorial Stair Climb at Autzen Stadium, Eugene, Oregon on September 11, 2025 - 100.jpg",
+   "at": "2026-12-15T02:46:03+00:00"
+  },
+  "d5ebea8b01f4428784a8": {
+   "ok": false,
+   "why": "9/11 memorial event at Autzen Stadium; unnamed people hugging, not Dante Moore or football.",
+   "file": "9-11 Memorial Stair Climb at Autzen Stadium, Eugene, Oregon on September 11, 2025 - 102.jpg",
+   "at": "2026-12-15T02:46:08+00:00"
+  },
+  "ecd0d3994d254dc021a6": {
+   "ok": false,
+   "why": "Smiling man with child in carrier at a 9/11 stair climb; not Dante Moore.",
+   "file": "9-11 Memorial Stair Climb at Autzen Stadium, Eugene, Oregon on September 11, 2025 - 103.jpg",
+   "at": "2026-12-15T02:46:13+00:00"
+  },
+  "c09bbca9d6584de570aa": {
+   "ok": true,
+   "why": "Close-up of a player in an Oregon green and yellow jersey, matching the file title's Dante Moore.",
+   "file": "Dante Moore Oregon 2026 (55232585830).jpg",
+   "at": "2026-12-15T02:46:42+00:00"
   }
  },
  "days": {
@@ -3958,8 +4000,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 8,
-   "refused": 3,
+   "calls": 15,
+   "refused": 8,
    "error": 0
   }
  }

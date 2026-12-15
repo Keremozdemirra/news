@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-15-0246-1",
+ "batch": "2026-12-15-0246",
+ "n": 1,
+ "created": "2026-12-15T02:46:51+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Dante Moore Oregon 2026 (55232585830).jpg",
+   "credit": "Photo: Oregon National Guard, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Oregon National Guard",
+    "licence": "CC BY 4.0",
+    "file": "Dante Moore Oregon 2026 (55232585830).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dante_Moore_Oregon_2026_%2855232585830%29.jpg",
+    "title": "Dante Moore Oregon 2026 (55232585830)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Dante Moore skips NFL draft again, returns to Oregon for 2027\n\nOregon, Dante Moore · Sport\n\nMoore will work again with Chip Kelly, his former UCLA coach and now the Ducks' offensive coordinator. He will run Kelly's offense next season.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-15-0246-1\n\nSend this on if you follow Oregon or the NFL draft.\n\n#oregon #dantemoore #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/college-football/story/_/id/50784427/qb-dante-moore-returning-oregon-ducks-2027-season"
+ ],
+ "links": [
+  "https://www.cbssports.com/college-football/news/dante-moore-returning-to-oregon-2027-nfl-draft/",
+  "https://www.espn.com/college-football/story/_/id/50784427/qb-dante-moore-returning-oregon-ducks-2027-season"
+ ],
+ "headlines": [
+  "Dante Moore skips NFL draft again, returns to Oregon for 2027"
+ ],
+ "cover": "Dante Moore skips NFL draft again, returns to Oregon",
+ "share_for": "if you follow Oregon or the NFL draft",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Dante Moore Oregon 2026 (55232585830).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Dante Moore Oregon 2026 (55232585830).jpg",
+ "score": 9.504,
+ "figure": "",
+ "company": "Oregon",
+ "ticker": null,
+ "person": "Dante Moore",
+ "person_role": "American college football quarterback, Oregon Ducks",
+ "image_query": "Autzen Stadium",
+ "orgs": [],
+ "venue": "Autzen Stadium",
+ "logo_names": [],
+ "dek": "Oregon quarterback Dante Moore will not declare for the draft for the second straight year and will stay with the Ducks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Moore will work again with Chip Kelly, his former UCLA coach and now the Ducks' offensive coordinator. He will run Kelly's offense next season.",
+ "supported": "85d13c8941e5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-15T00:32:57+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-15T01:40:31+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/college-football/story/_/id/50784427/qb-dante-moore-returning-oregon-ducks-2027-season",
+  "https://www.cbssports.com/college-football/news/dante-moore-returning-to-oregon-2027-nfl-draft/"
+ ],
+ "credit": "Photo: Oregon National Guard, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Dante Moore Oregon 2026 (55232585830).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Oregon National Guard",
+  "licence": "CC BY 4.0",
+  "file": "Dante Moore Oregon 2026 (55232585830).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Dante_Moore_Oregon_2026_%2855232585830%29.jpg",
+  "title": "Dante Moore Oregon 2026 (55232585830)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T02:46:51+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

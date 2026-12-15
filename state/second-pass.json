@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T06:43:19+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T07:17:26+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T07:17:48+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,71 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T02:44:21+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T02:45:32+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-   "headline": "Trump signs stopgap bill funding many agencies through mid-March",
-   "claim": "C",
-   "text": "Trump signs stopgap bill funding many agencies",
-   "why": "drops the 'through mid-March' period the headline states",
-   "verdict": "cover dropped",
-   "at": "2026-12-12T22:33:04+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-   "headline": "Trump signs stopgap bill funding many agencies through mid-March",
-   "claim": "H",
-   "text": "The Senate passed the measure hours before a midnight deadline, and it puts no limits on the Iran war, which Democrats had hoped to target.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T22:33:04+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
-   "headline": "Reporters assess Ocasio-Cortez's Senate bid on NPR",
-   "claim": "H",
-   "text": "NPR's Felix Contreras spoke with Sabrina Rodriguez of the Wall Street Journal and Holly Otterbein of Axios about the effect of her run.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-12T23:06:34+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/sports/2026/12/13/soccer/kozo-tashima-fifa-future/",
-   "headline": "Kozo Tashima says FIFA's future is at stake in the upcoming election",
-   "claim": "H",
-   "text": "Kozo Tashima says FIFA's future is at stake in the upcoming election",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T01:00:57+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/sports/2026/12/13/soccer/kozo-tashima-fifa-future/",
-   "headline": "Kozo Tashima says FIFA's future is at stake in presidential election",
-   "claim": "C",
-   "text": "Kozo Tashima says FIFA's future is at stake",
-   "why": "drops 'in upcoming presidential election' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-13T01:32:24+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/sports/2026/12/13/soccer/kozo-tashima-fifa-future/",
-   "headline": "Kozo Tashima says FIFA's future is at stake in presidential election",
-   "claim": "H",
-   "text": "Kozo Tashima raises the alarm as FIFA President Gianni Infantino draws heavy criticism for a dropped plan to let private money into the World Cup.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T01:32:24+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-in-pre-christmas-scramble-amid-gaps-in-supplies-20261213-p61m1h.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Woolworths says cyber-attacks leave supply gaps in four Australian regions",
-   "claim": "C",
-   "text": "Woolworths says cyber-attacks leave stores short",
-   "why": "Source says only some stores empty; cover implies all stores short.",
-   "verdict": "cover dropped",
-   "at": "2026-12-13T03:16:33+00:00"
-  },
   {
    "url": "https://www.smh.com.au/business/companies/woolworths-in-pre-christmas-scramble-amid-gaps-in-supplies-20261213-p61m1h.html?ref=rss&utm_medium=rss&utm_source=rss_business",
    "headline": "Woolworths says cyber-attacks leave supply gaps in four Australian regions",
@@ -3774,6 +3712,67 @@
    "text": "Bank of Japan posts December Tankan comprehensive data set",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T02:10:37+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/15/g20-miami-multiple-leaders-urge-regulation-of-ai-s-rapid-growth_6804085_4.html",
+   "headline": "UK's Burnham says dangerous AI incident is possibly weeks away",
+   "claim": "W",
+   "text": "AI companies face calls for regulation from several G20 leaders.",
+   "why": "source says AI growth, not AI companies, faces regulation calls",
+   "verdict": "line dropped",
+   "at": "2026-12-15T02:44:21+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/15/world/serbia-probe-munitions-factory-blast/",
+   "headline": "Serbia probes munitions factory blasts in Belgrade suburb of Baric",
+   "claim": "S1",
+   "text": "The blasts stripped nearby buildings of their roofs, windows and doors.",
+   "why": "source says buildings in suburb; 'nearby' is added",
+   "verdict": "line dropped",
+   "at": "2026-12-15T02:44:21+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
+   "headline": "SmartNews falls in Tokyo debut",
+   "claim": "C",
+   "text": "SmartNews falls in debut after IPO 80% below peak",
+   "why": "adds IPO 80% below peak; headline doesn't say so",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T02:44:21+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/15/g20-miami-multiple-leaders-urge-regulation-of-ai-s-rapid-growth_6804085_4.html",
+   "headline": "UK's Burnham says dangerous AI incident is possibly weeks away",
+   "claim": "H",
+   "text": "UK's Burnham says dangerous AI incident is possibly weeks away",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T02:44:21+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/15/world/serbia-probe-munitions-factory-blast/",
+   "headline": "Serbia probes munitions factory blasts in Belgrade suburb of Baric",
+   "claim": "H",
+   "text": "The site was still smoldering two days after the explosions tore roofs, windows and doors off nearby buildings.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T02:44:21+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
+   "headline": "SmartNews falls in Tokyo debut",
+   "claim": "H",
+   "text": "The Japanese company listed at a valuation 80% below its peak, and its shares slid on the first day of trading.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T02:44:21+00:00"
+  },
+  {
+   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+   "headline": "Bank of Japan releases its December Tankan comprehensive data set",
+   "claim": "H",
+   "text": "Bank of Japan releases its December Tankan comprehensive data set",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T02:44:21+00:00"
   }
  ]
 }

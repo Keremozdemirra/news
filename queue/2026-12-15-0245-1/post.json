@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-15-0245-1",
+ "batch": "2026-12-15-0245",
+ "n": 1,
+ "created": "2026-12-15T02:45:10+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tanboer opens flat in Hong Kong debut after $78.3 million IPO\n\nTanboer Group · Markets\n\nChinese outdoor apparel maker Tanboer Group raised HK$613.4 million ($78.3 million) by pricing shares at HK$11 apiece. Shares climbed as much as 2% in early trade and held at the IPO price.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-15-0245-1\n\n#tanboer #ipo #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/business/china-business/article/3378084/chinas-clothing-line-tanboer-opened-flat-trading-debut-raised-us783-million-ipo"
+ ],
+ "links": [
+  "https://www.scmp.com/business/china-business/article/3378084/chinas-clothing-line-tanboer-opened-flat-trading-debut-raised-us783-million-ipo"
+ ],
+ "headlines": [
+  "Tanboer opens flat in Hong Kong debut after $78.3 million IPO"
+ ],
+ "cover": "Tanboer opens flat after $78.3 million Hong Kong IPO",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.459,
+ "figure": "$78.3M",
+ "company": "Tanboer Group",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Tanboer Group"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Chinese outdoor apparel maker Tanboer Group raised HK$613.4 million ($78.3 million) by pricing shares at HK$11 apiece.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Shares climbed as much as 2% in early trade and held at the IPO price.",
+ "supported": "be6811e6365d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-15T02:26:57+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 44,
+    "s": "$78.3 million",
+    "quote": "… raised US$78.3 million in IPO.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3378084/chinas-clothing-line-tanboer-opened-flat-trading-debut-raised-us783-million-ipo",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 54,
+    "s": "613.4 million",
+    "quote": "… after raising HK$613.4 million …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3378084/chinas-clothing-line-tanboer-opened-flat-trading-debut-raised-us783-million-ipo",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 69,
+    "s": "$78.3 million",
+    "quote": "… raised US$78.3 million in IPO.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3378084/chinas-clothing-line-tanboer-opened-flat-trading-debut-raised-us783-million-ipo",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 108,
+    "s": "11",
+    "quote": "Tanboer priced its Hong Kong listing at HK$11 apiece, the top...",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3378084/chinas-clothing-line-tanboer-opened-flat-trading-debut-raised-us783-million-ipo",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 26,
+    "s": "2%",
+    "quote": "The shares climbed as much as 2 per cent in early trade …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3378084/chinas-clothing-line-tanboer-opened-flat-trading-debut-raised-us783-million-ipo",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/business/china-business/article/3378084/chinas-clothing-line-tanboer-opened-flat-trading-debut-raised-us783-million-ipo"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T02:45:10+00:00",
+ "story": ""
+}
