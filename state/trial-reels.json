@@ -63,7 +63,7 @@
    "permalink": "https://www.instagram.com/reel/Dgt5-lvBlMp/",
    "published": "2026-12-09T06:11:38+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-14T16:25:47+00:00"
+   "metrics_at": "2026-12-15T16:33:19+00:00"
   },
   {
    "id": "2026-12-09-1431-trial-2026-12-09-0640-1",
@@ -279,7 +279,7 @@
    "permalink": "https://www.instagram.com/reel/DgxFF3fIPbc/",
    "published": "2026-12-10T11:45:45+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-14T16:25:47+00:00"
+   "metrics_at": "2026-12-15T16:33:19+00:00"
   },
   {
    "id": "2026-12-10-1726-trial-2026-12-10-1326-1",
@@ -1333,7 +1333,7 @@
    "permalink": "https://www.instagram.com/reel/Dg6zTm_i0Yx/",
    "published": "2026-12-14T06:23:20+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-14T12:45:09+00:00"
+   "metrics_at": "2026-12-15T16:33:19+00:00"
   },
   {
    "id": "2026-12-14-1237-trial-2026-12-14-0716-1",
@@ -1812,7 +1812,80 @@
    "mode": "normal",
    "media_id": "17982543405176963",
    "permalink": "https://www.instagram.com/reel/Dg-FjkgBIGR/",
-   "published": "2026-12-15T13:00:35+00:00"
+   "published": "2026-12-15T13:00:35+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-15T16:33:19+00:00"
+  },
+  {
+   "id": "2026-12-15-1622-trial-2026-12-15-1448-3",
+   "post": "2026-12-15-1448-3",
+   "built": "2026-12-15T16:22:22+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.38,
+    "parts": {
+     "importance": 1.82,
+     "quotes": 1.0,
+     "complexity": 0.56,
+     "audience": 2.0
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Apple ships its first Mac minis built in Houston\n\nApple · Business\n\nApple calls the first units \"assembled in Houston with components sourced from around the world.\" Shipping starts about 10 months after Apple announced the plan, CNBC reported.\n\nEarlier on BoardRead: BoardRead's 4th report on Apple in seven days. On 2 Dec: Apple's iPhone Duo outsells Samsung foldables by 37% in third week.\n\nReported by The Verge; CNBC.\nFull article and sources: boardread.news/s/2026-12-15-1448-3\nPhotos: Almondox, CC BY 3.0, via Wikimedia Commons, edited; Map: Natural Earth, public domain; Nils Huenerfuerst, CC0, via Wikimedia Commons; Nicolapps, CC BY 4.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you buy Apple hardware or follow US manufacturing.\n\n#apple #business #companies\n\nWritten by AI from named newsrooms.",
+   "seconds": 19.51,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 19.51,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.01,
+      0
+     ],
+     [
+      4.01,
+      7.68,
+      3
+     ],
+     [
+      7.68,
+      12.34,
+      1
+     ],
+     [
+      12.34,
+      16.04,
+      2
+     ],
+     [
+      16.04,
+      19.51,
+      5
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:(29.762777777778, -95.383055555556, 'Houston')",
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "card:The Verge and CNBC reported the story"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-15T16:33:19+00:00",
+   "mode": "normal",
+   "media_id": "18005447169045072",
+   "permalink": "https://www.instagram.com/reel/Dg-d6NfQlwp/",
+   "published": "2026-12-15T16:33:19+00:00"
   }
  ],
  "set_aside": {
@@ -1822,7 +1895,9 @@
   "2026-12-14-0358-1": "2026-12-14T06:14:48+00:00",
   "2026-12-14-0642-2": "2026-12-14T12:17:11+00:00",
   "2026-12-13-2312-1": "2026-12-14T12:17:11+00:00",
-  "2026-12-14-0952-1": "2026-12-14T12:17:11+00:00"
+  "2026-12-14-0952-1": "2026-12-14T12:17:11+00:00",
+  "2026-12-15-1523-3": "2026-12-15T16:22:22+00:00",
+  "2026-12-15-0211-1": "2026-12-15T16:22:22+00:00"
  },
  "pending": null,
  "refused": {

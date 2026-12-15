@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-15-today",
+ "kind": "story",
+ "created": "2026-12-15T16:37:15+00:00",
+ "publish_after": "2026-12-15T16:37:15+00:00",
+ "status": "published",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Today on BoardRead: Two planes clip tails on the ground at New York's JFK airport; Bank of Korea expects inflation to stay above target; New York Times licenses its journalism to Google for AI platforms; Senegal's president puts 2027 budget into force by decree"
+ ],
+ "refs": [
+  "2026-12-15-1448-4",
+  "2026-12-15-0730-2",
+  "2026-12-15-1523-1",
+  "2026-12-15-1000-2"
+ ],
+ "qa": {
+  "key": "64389acfa6eac9ca110e07ae",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-15T16:41:03+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0122,
+  "attempts": 1,
+  "dry": false
+ },
+ "attempted": "2026-12-15T16:51:26+00:00",
+ "published": "2026-12-15T16:51:26+00:00",
+ "media_id": "18194118883408428",
+ "fb_story": {
+  "id": "2307132006513355",
+  "url": "https://www.facebook.com/2307132006513355",
+  "at": "2026-12-15T16:51:44+00:00"
+ }
+}

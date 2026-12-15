@@ -78,14 +78,14 @@
    "dry": 0
   },
   "2026-12-15": {
-   "calls": 15,
-   "pass": 12,
-   "fail": 3,
+   "calls": 18,
+   "pass": 14,
+   "fail": 4,
    "error": 0,
    "cached": 4,
    "deterministic": 0,
-   "cost_usd": 0.3572,
-   "seconds": 83.1,
+   "cost_usd": 0.4261,
+   "seconds": 97.3,
    "dry": 0
   }
  },
@@ -1560,6 +1560,45 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0204,
    "seconds": 4.8
+  },
+  "1d841749b67ee5204e44e157": {
+   "key": "1d841749b67ee5204e44e157",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "text_on_face",
+     "frame": "video frame1",
+     "detail": "The headline lines 'Trump says he' and 'does not like' run across the lower face, over the area under the nose, the mouth and the chin."
+    }
+   ],
+   "at": "2026-12-15T16:29:12+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0285,
+   "seconds": 6.5
+  },
+  "02bdeb98e10f690a6aacc2e2": {
+   "key": "02bdeb98e10f690a6aacc2e2",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-15T16:33:01+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0282,
+   "seconds": 6.3
+  },
+  "64389acfa6eac9ca110e07ae": {
+   "key": "64389acfa6eac9ca110e07ae",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-15T16:41:03+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0122,
+   "seconds": 1.4
   }
  }
 }

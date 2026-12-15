@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-15-1640-2",
+ "batch": "2026-12-15-1640",
+ "n": 2,
+ "created": "2026-12-15T16:41:03+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "New York City bans pricing based on shoppers' personal data\n\nNew York City banned companies on Monday from setting different prices for shoppers based on personal information, following Seattle. Other parts of the U.S. have made similar moves, calling the practice detrimental to consumers.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-15-1640-2\n\nSend this on if you sell to consumers in New York City.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/15/new-york-surveillance-pricing-ban"
+ ],
+ "links": [
+  "https://www.theguardian.com/us-news/2026/dec/15/new-york-surveillance-pricing-ban"
+ ],
+ "headlines": [
+  "New York City bans pricing based on shoppers' personal data"
+ ],
+ "cover": "New York City bans pricing based on personal data",
+ "share_for": "if you sell to consumers in New York City",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.411,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "supermarket checkout",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "New York City banned companies on Monday from setting different prices for shoppers based on personal information, following Seattle.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Other parts of the U.S. have made similar moves, calling the practice detrimental to consumers.",
+ "supported": "fcb9ff54b3b3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-15T16:04:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/15/new-york-surveillance-pricing-ban"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T16:41:03+00:00",
+ "story": ""
+}

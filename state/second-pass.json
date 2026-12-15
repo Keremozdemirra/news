@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T17:42:27+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T18:16:39+00:00",
    "checked": 2,
    "held": 2,
@@ -1199,25 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T16:39:41+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "Burnham says he would confront Putin on G20 video call",
-   "claim": "H",
-   "text": "Burnham says he would confront Putin on G20 video call",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T22:02:40+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
-   "claim": "H",
-   "text": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T22:02:40+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
    "headline": "Aston Villa beat Coventry 6-0",
@@ -3767,6 +3751,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-15T15:20:39+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/mercuria-loses-case-over-baltic-exchange-iran-war-tanker-rates",
+   "headline": "Mercuria loses court fight",
+   "claim": "C",
+   "text": "Mercuria loses court fight over main tanker rate",
+   "why": "adds 'over main tanker rate', not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T16:39:41+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2836",
+   "headline": "Latvia, Lithuania and Romania receive more than €2.1 billion under SAFE",
+   "claim": "H",
+   "text": "Latvia, Lithuania and Romania receive more than €2.1 billion under SAFE",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T16:39:41+00:00"
   }
  ]
 }
