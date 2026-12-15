@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-15-1000-2",
+ "batch": "2026-12-15-1000",
+ "n": 2,
+ "created": "2026-12-15T10:01:44+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C..jpg",
+   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0",
+    "file": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C..jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:International_Monetary_Fund_%28IMF%29_Building_-_700_19th_St_NW_-_Washington_D.C..jpg",
+    "title": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C.",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Senegal's president puts 2027 budget into force by decree\n\nPresident Bassirou Diomaye Faye ordered the budget into force on Monday, bypassing Parliament. The IMF has said the step is needed to finalize a $2.2-billion bailout deal.\n\nReported by Africanews; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-15-1000-2\n\nSend this on if you follow Senegal or IMF lending.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/15/senegal-president-enforces-2027-budget-by-decree-amid-imf-bailout-talks/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/15/senegal-president-enforces-2027-budget-by-decree-amid-imf-bailout-talks/",
+  "https://www.bloomberg.com/news/videos/2026-12-15/senegal-s-president-passes-budget-by-decree-video"
+ ],
+ "headlines": [
+  "Senegal's president puts 2027 budget into force by decree"
+ ],
+ "cover": "Senegal's president enforces 2027 budget by decree",
+ "share_for": "if you follow Senegal or IMF lending",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C..jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C..jpg",
+ "score": 9.112,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Senegalese president",
+ "image_query": "",
+ "orgs": [
+  "IMF",
+  "Pastef"
+ ],
+ "venue": "International Monetary Fund",
+ "logo_names": [],
+ "dek": "President Bassirou Diomaye Faye ordered the budget into force on Monday, bypassing Parliament.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The IMF has said the step is needed to finalize a $2.2-billion bailout deal.",
+ "supported": "be18d6c083ff",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T09:13:33+00:00"
+  ],
+  [
+   "Africanews",
+   "2026-12-15T09:35:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 50,
+    "s": "$2.2",
+    "quote": "… has said is a crucial step in finalising a $2.2-billion bailout deal.",
+    "outlet": "Africanews",
+    "url": "http://www.africanews.com/2026/12/15/senegal-president-enforces-2027-budget-by-decree-amid-imf-bailout-talks/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/15/senegal-president-enforces-2027-budget-by-decree-amid-imf-bailout-talks/",
+  "https://www.bloomberg.com/news/videos/2026-12-15/senegal-s-president-passes-budget-by-decree-video"
+ ],
+ "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C..jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Tony Webster",
+  "licence": "CC BY 2.0",
+  "file": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C..jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:International_Monetary_Fund_%28IMF%29_Building_-_700_19th_St_NW_-_Washington_D.C..jpg",
+  "title": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C.",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T10:01:44+00:00",
+ "story": "",
+ "qa": {
+  "key": "8fecb63daf0bf3dee8005e08",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-15T10:02:18+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0226,
+  "attempts": 2,
+  "dry": false,
+  "redrawn": "drawn again in the current look"
+ },
+ "restyled": "2026-12-15T10:02:18+00:00"
+}

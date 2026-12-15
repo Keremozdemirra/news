@@ -1,24 +1,4 @@
 {
- "https://www.koreaherald.com/article/10968849": {
-  "at": "2026-12-14T09:52:02+00:00",
-  "n": 1,
-  "why": "repeats recent headline R3"
- },
- "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates": {
-  "at": "2026-12-14T09:52:02+00:00",
-  "n": 1,
-  "why": "repeats recent headline R11"
- },
- "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html": {
-  "at": "2026-12-14T09:52:02+00:00",
-  "n": 2,
-  "why": "repeats recent headline R22"
- },
- "https://businessday.ng/opinion/article/nigerias-2026-oil-licensing-round-why-financial-weaknesses-and-poor-preparation-could-eliminate-bidders/": {
-  "at": "2026-12-14T09:52:02+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.businessinsider.com/how-turned-sneaker-reselling-hobby-into-6-figure-business-2026-12": {
   "at": "2026-12-14T10:49:18+00:00",
   "n": 1,
@@ -130,9 +110,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates": {
-  "at": "2026-12-15T03:54:03+00:00",
-  "n": 4,
-  "why": "repeats recent headline R39"
+  "at": "2026-12-15T09:59:57+00:00",
+  "n": 2,
+  "why": "repeats recent headline R57"
  },
  "https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html": {
   "at": "2026-12-14T21:44:52+00:00",
@@ -283,5 +263,10 @@
   "at": "2026-12-15T09:23:57+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.npr.org/2026/12/15/nx-s1-6078878/analyst-discusses-importance-of-courts-ruling-on-ex-fbi-directors-case": {
+  "at": "2026-12-15T09:59:57+00:00",
+  "n": 1,
+  "why": "repeats recent headline R39"
  }
 }

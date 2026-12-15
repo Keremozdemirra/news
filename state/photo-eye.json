@@ -4121,6 +4121,54 @@
    "why": "Crowded concourse inside Tottenham stadium; story concerns Hull's MKM Stadium match, so wrong place and generic.",
    "file": "Concourse inside the Tottenham Hotspur Stadium.jpg",
    "at": "2026-12-15T09:24:42+00:00"
+  },
+  "060ba1ad45e64bc165ee": {
+   "ok": false,
+   "why": "Man at a 2014 London Afghanistan conference; not Senegal's president and not named in the story.",
+   "file": "International Monetary Fund Deputy Director, Adnam Mazarei (15942569221).jpg",
+   "at": "2026-12-15T09:59:25+00:00"
+  },
+  "d98430b2fa98a9dd4713": {
+   "ok": false,
+   "why": "Dim photo of a 1946 IMF agreement document in a museum case; archive scene, unclear relevance.",
+   "file": "Articles of Agreement of the International Monetary Fund.jpg",
+   "at": "2026-12-15T09:59:29+00:00"
+  },
+  "63dce76c6b604d3bb902": {
+   "ok": true,
+   "why": "IMF headquarters building in Washington, the institution named in the story",
+   "file": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C..jpg",
+   "at": "2026-12-15T09:59:35+00:00"
+  },
+  "0aec7a78eb715ed0f1ce": {
+   "ok": true,
+   "why": "Official European Commission portrait of Wopke Hoekstra, the named commissioner, in suit before EU flag",
+   "file": "Hoekstra EC Portrait 2024.jpg",
+   "at": "2026-12-15T09:59:43+00:00"
+  },
+  "193804cddff8eed5ade8": {
+   "ok": true,
+   "why": "Official portrait of Prime Minister Sanae Takaichi, the named subject, smiling in blue jacket before Japanese flag.",
+   "file": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+   "at": "2026-12-15T10:00:11+00:00"
+  },
+  "6c23928a74e7482215a8": {
+   "ok": false,
+   "why": "Headphones on a 'Reserved Press' sheet: a detail with no visible link to Hoekstra or the story.",
+   "file": "Headphones used for simultaneous interpretation in the European Parliament.jpg",
+   "at": "2026-12-15T10:01:19+00:00"
+  },
+  "3ac468969f857c83987b": {
+   "ok": true,
+   "why": "Wall plaque reading 'European Parliament' in many languages, with EU emblem: the institution's own signage.",
+   "file": "European Parliament languages.jpg",
+   "at": "2026-12-15T10:01:32+00:00"
+  },
+  "d36ce984ff28daacc692": {
+   "ok": true,
+   "why": "Portrait of the story's named subject, per file title: Sanae Takaichi, smiling in a navy jacket.",
+   "file": "Sanae Takaichi October 2025 (3x4 cropped).jpg",
+   "at": "2026-12-15T10:02:01+00:00"
   }
  },
  "days": {
@@ -4150,8 +4198,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 40,
-   "refused": 16,
+   "calls": 48,
+   "refused": 19,
    "error": 0
   }
  }

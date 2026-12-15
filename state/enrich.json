@@ -134,29 +134,7 @@
     "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
     "https://www.japantimes.co.jp/sports/2026/12/14/more-sports/aston-martin-drone-mak/"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Ondas reported revenue of $167.5 million for the quarter ended Sep 30, 2026, in its 10-Q filed Nov 12, 2026, against $10.1 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/0001193125-26-458517-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001646188 10-Q filed 2026-11-12: 2026-07-01 to 2026-09-30 val 167489000; year earlier 2025-07-01 to 2025-09-30 val 10098000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001646188/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Ondas reported net loss of $64.7 million for the quarter ended Sep 30, 2026, in its 10-Q filed Nov 12, 2026, against a net loss of $7.5 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/0001193125-26-458517-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001646188 10-Q filed 2026-11-12: 2026-07-01 to 2026-09-30 val -64672000; year earlier 2025-07-01 to 2025-09-30 val -7481000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001646188/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-14T10:41:41+00:00",

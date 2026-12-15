@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-15-1000-1",
+ "batch": "2026-12-15-1000",
+ "n": 1,
+ "created": "2026-12-15T10:00:59+00:00",
+ "layout": "photo",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hoekstra addresses European Parliament on the automotive package\n\nWopke Hoekstra · Politics\n\nCommissioner Hoekstra spoke in Strasbourg on the package the Commission adopted a year ago, which targets climate neutrality by 2050.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-15-1000-1\n\nSend this on if you work in autos or EU climate policy.\n\n#hoekstra #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2834"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2834"
+ ],
+ "headlines": [
+  "Hoekstra addresses European Parliament on the automotive package"
+ ],
+ "cover": "Hoekstra addresses Parliament on automotive package",
+ "share_for": "if you work in autos or EU climate policy",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "European Parliament languages.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "European Parliament languages.jpg",
+ "score": 9.949,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Wopke Hoekstra",
+ "person_role": "Dutch European Commissioner for climate action",
+ "image_query": "",
+ "orgs": [
+  "European Commission",
+  "European Parliament"
+ ],
+ "venue": "European Parliament",
+ "logo_names": [],
+ "dek": "Commissioner Hoekstra spoke in Strasbourg on the package the Commission adopted a year ago, which targets climate neutrality by 2050.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "0651010652dd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-15T09:37:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2834"
+ ],
+ "credit": "Photo: fdecomite, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "European Parliament languages.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "fdecomite",
+  "licence": "CC BY 2.0",
+  "file": "European Parliament languages.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:European_Parliament_languages.jpg",
+  "title": "European Parliament languages",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T10:00:59+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "Hoekstra EC Portrait 2024.jpg",
+  "now": "European Parliament languages.jpg",
+  "at": "2026-12-15T10:01:39+00:00"
+ },
+ "web_reason": "copy check: no report under the dek"
+}

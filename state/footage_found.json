@@ -90,6 +90,28 @@
    "alt": "Paul Martin was a generational Finance Minister. A principled Prime Minister. \n\nA great Canadian.",
    "desk": true,
    "checked": "2026-12-14"
+  },
+  {
+   "id": "ecav-i-299152",
+   "source": "ecav",
+   "url": "https://vod.prd.commavservices.eu/12/299152/01a278c3-c357-7705-bc00-7e5aa1c1e7c7/1080p-qaa.mp4?latest=0011668302",
+   "file": "I-299152",
+   "licence": "CC BY 4.0",
+   "author": "European Union",
+   "page": "https://audiovisual.ec.europa.eu/en/video/I-299152",
+   "date": "2026-12-15",
+   "start": 0.0,
+   "seconds": 90,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Hoekstra addresses European Parliament on the automotive package"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "EP Plenary Session Automotive package: Opening statement by Wopke HOEKSTRA, European Commissioner for Climate, Net Zero and Clean Growth",
+   "checked": "2026-12-15"
   }
  ]
 }

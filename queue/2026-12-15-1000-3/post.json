@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-15-1000-3",
+ "batch": "2026-12-15-1000",
+ "n": 3,
+ "created": "2026-12-15T10:01:55+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Japan plans ¥7.5 trillion for defense buildup through budget reforms\n\nSanae Takaichi · Politics\n\nPrime Minister Sanae Takaichi seeks ¥7.5 trillion ($46.3 billion) over five years while keeping market confidence in Japan's finances. Takaichi plans to raise Japan's military spending about 50 percent over the next five years.\n\nReported by Bloomberg; The New York Times.\nFull article and sources: boardread.news/s/2026-12-15-1000-3\n\nSend this on if you follow Japan's finances or defense policy.\n\n#takaichi #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/japan-sanae-takaichi-doge-fund-defense-buildup-spending-reforms"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/japan-sanae-takaichi-doge-fund-defense-buildup-spending-reforms",
+  "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html"
+ ],
+ "headlines": [
+  "Japan plans ¥7.5 trillion for defense buildup through budget reforms"
+ ],
+ "cover": "Japan plans ¥7.5 trillion for defense buildup",
+ "share_for": "if you follow Japan's finances or defense policy",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.388,
+ "figure": "¥7.5 trillion",
+ "company": "",
+ "ticker": null,
+ "person": "Sanae Takaichi",
+ "person_role": "Japanese prime minister",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Prime Minister Sanae Takaichi seeks ¥7.5 trillion ($46.3 billion) over five years while keeping market confidence in Japan's finances.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Takaichi plans to raise Japan's military spending about 50 percent over the next five years. The New York Times reported that she wants to highlight those plans in talks with Donald Trump.",
+ "supported": "c17c79df1662",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-14T15:58:08+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-15T08:10:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 12,
+    "s": "¥7.5 trillion",
+    "quote": "Japan plans to secure ¥7.5 trillion …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/japan-sanae-takaichi-doge-fund-defense-buildup-spending-reforms",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 36,
+    "s": "¥7.5 trillion",
+    "quote": "Japan plans to secure ¥7.5 trillion …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/japan-sanae-takaichi-doge-fund-defense-buildup-spending-reforms",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 51,
+    "s": "$46.3 billion",
+    "quote": "… $46.3 billion …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/japan-sanae-takaichi-doge-fund-defense-buildup-spending-reforms",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 56,
+    "s": "50 percent",
+    "quote": "… to raise Japan’s military spending about 50 percent in the next five …",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/japan-sanae-takaichi-doge-fund-defense-buildup-spending-reforms",
+  "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T10:01:55+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+  "kind": "person",
+  "why": [
+   "photo of Sanae Takaichi, whom the cover headline does not name"
+  ],
+  "at": "2026-12-15T10:02:05+00:00"
+ }
+}

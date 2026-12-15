@@ -78,14 +78,14 @@
    "dry": 0
   },
   "2026-12-15": {
-   "calls": 3,
-   "pass": 1,
-   "fail": 2,
+   "calls": 5,
+   "pass": 2,
+   "fail": 3,
    "error": 0,
-   "cached": 2,
+   "cached": 3,
    "deterministic": 0,
-   "cost_usd": 0.0697,
-   "seconds": 12.7,
+   "cost_usd": 0.1152,
+   "seconds": 25.6,
    "dry": 0
   }
  },
@@ -1422,6 +1422,34 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.025,
    "seconds": 4.6
+  },
+  "f2fda91599cb2947166fe52f": {
+   "key": "f2fda91599cb2947166fe52f",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "card",
+     "detail": "The approved feed cover look requires a small \"boardread.news\" at the bottom right, but none is visible there; only trees and the building appear."
+    }
+   ],
+   "at": "2026-12-15T10:02:05+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0229,
+   "seconds": 6.6
+  },
+  "8fecb63daf0bf3dee8005e08": {
+   "key": "8fecb63daf0bf3dee8005e08",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-15T10:02:18+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0226,
+   "seconds": 6.3
   }
  }
 }

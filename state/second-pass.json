@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T11:32:51+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T12:06:47+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,33 +1193,15 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T09:59:18+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
-   "claim": "H",
-   "text": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T16:28:00+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
-   "headline": "US-China AI dialogue stalls ahead of Xi-Trump meeting in Miami",
-   "claim": "H",
-   "text": "US-China AI dialogue stalls ahead of Xi-Trump meeting in Miami",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T16:28:00+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "headline": "Sunderland's O'Nien says it felt like scoring in a World Cup final",
-   "claim": "H",
-   "text": "Sunderland's O'Nien says it felt like scoring in a World Cup final",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T16:30:39+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
    "headline": "Israeli strikes in Gaza kill 10 Palestinians, local and medical sources say",
@@ -3769,6 +3745,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-15T09:23:36+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2834",
+   "headline": "Hoekstra addresses European Parliament on the automotive package",
+   "claim": "H",
+   "text": "Commissioner Hoekstra spoke in Strasbourg on the package the Commission adopted a year ago, which targets climate neutrality by 2050.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T09:59:18+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+   "headline": "UK average earnings growth falls to 3.3%",
+   "claim": "H",
+   "text": "UK average earnings growth falls to 3.3%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T09:59:18+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2346269/star-trek-chief-alex-kurtzman-officially-steps-down/",
+   "headline": "Alex Kurtzman leaves CBS Studios at the end of the year",
+   "claim": "H",
+   "text": "Kurtzman has overseen nearly all of Star Trek's streaming era and is leaving to pursue new opportunities.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T09:59:18+00:00"
   }
  ]
 }
