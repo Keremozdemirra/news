@@ -1,7 +1,7 @@
 {
  "posts": {},
  "refused": {
-  "at": "2026-12-15T02:13:31+00:00",
-  "why": "GET 17957781633343022/insights: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHIJCBDjPsXqR0pz1lV0u05\"}}"
+  "at": "2026-12-15T08:20:55+00:00",
+  "why": "GET 18083071244722831/insights: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AslS9tnMZvREi9eNcEMdgpX\"}}"
  }
 }
