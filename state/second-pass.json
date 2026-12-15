@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T09:57:53+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T10:22:39+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T10:24:00+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T08:04:41+00:00",
+   "checked": 7,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T08:06:35+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban",
-   "headline": "CBI urges UK government to broker talks on zero-hours contract ban",
-   "claim": "H",
-   "text": "CBI chief Rain Newton-Smith says a recent youth jobs report shows the urgency of getting Labour's new rules right, as unions and business clash.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T12:42:26+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10967964",
-   "headline": "Nearly 1 in 3 South Korean workers fear job cuts within a year",
-   "claim": "H",
-   "text": "Nearly 1 in 3 South Korean workers fear job cuts within a year",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T12:42:26+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10967964",
-   "headline": "32.8% of South Korean workers see job cut risk within a year",
-   "claim": "C",
-   "text": "32.8% of South Korean workers see job cut risk",
-   "why": "drops 'within a year' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-13T13:22:06+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html",
-   "headline": "Google may have paused work with data labeler Mercor",
-   "claim": "H",
-   "text": "Google may have paused work with data labeler Mercor",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T13:22:06+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
-   "headline": "Celestica's $700.8 million of sold receivables help turn cash flow positive",
-   "claim": "C",
-   "text": "Celestica's $700.8M receivables help turn cash positive",
-   "why": "Says 'cash positive', not 'cash flow positive'; drops 'sold'.",
-   "verdict": "cover dropped",
-   "at": "2026-12-13T13:57:27+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
-   "headline": "Celestica's $700.8 million of sold receivables help turn cash flow positive",
-   "claim": "H",
-   "text": "Celestica's $700.8 million of sold receivables help turn cash flow positive",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T13:57:27+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
    "headline": "Celestica has $700.8 million of sold receivables",
@@ -3771,6 +3720,56 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-15T07:29:40+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy",
+   "headline": "Britain's equality watchdog takes no action against Greens over Zionism motion",
+   "claim": "W",
+   "text": "The Greens keep the policy in place without facing action from the regulator.",
+   "why": "Sources don't say the policy stays in place",
+   "verdict": "line dropped",
+   "at": "2026-12-15T08:04:41+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry",
+   "headline": "Trump to host Xi at G20 in Florida",
+   "claim": "C",
+   "text": "Trump to host Xi as trade truce nears expiry",
+   "why": "Adds trade truce expiry, which H does not state",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T08:04:41+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+   "headline": "UK real wage growth stalls",
+   "claim": "H",
+   "text": "UK real wage growth stalls",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T08:04:41+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy",
+   "headline": "Britain's equality watchdog takes no action against Greens over Zionism motion",
+   "claim": "H",
+   "text": "Britain's equality watchdog takes no action against Greens over Zionism motion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T08:04:41+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261215/p7#a261215p7",
+   "headline": "OpenAI hires Chinese ad agencies to lift revenue ahead of 2027 IPO",
+   "claim": "H",
+   "text": "OpenAI hires Chinese ad agencies to lift revenue ahead of 2027 IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T08:04:41+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-49ers-nfc-west-afc-nfc-wild-card-race/",
+   "headline": "49ers clinch the NFC West title",
+   "claim": "H",
+   "text": "49ers clinch the NFC West title",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T08:06:35+00:00"
   }
  ]
 }

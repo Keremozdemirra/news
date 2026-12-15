@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-15-0805-2",
+ "batch": "2026-12-15-0805",
+ "n": 2,
+ "created": "2026-12-15T08:06:05+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Suvarnabhumi Airport, Sunset, Bangkok, Thailand.jpg",
+   "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Vyacheslav Argenberg",
+    "licence": "CC BY 4.0",
+    "file": "Suvarnabhumi Airport, Sunset, Bangkok, Thailand.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Suvarnabhumi_Airport%2C_Sunset%2C_Bangkok%2C_Thailand.jpg",
+    "title": "Suvarnabhumi Airport, Sunset, Bangkok, Thailand",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thailand to charge foreign tourists entry fee despite falling arrivals\n\nThe one-time fee covers a 30-day stay and will first apply to visitors who arrive by air. Competition from other destinations in the region is growing while Thailand presses ahead with the charge.\n\nReported by The Straits Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-15-0805-2\n\nSend this on if you work in travel or tourism.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/se-asia/thailand-to-charge-foreign-tourists-17-despite-falling-arrivals"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/thailand-to-charge-foreign-tourists-13-despite-falling-arrivals",
+  "https://www.straitstimes.com/asia/se-asia/thailand-to-charge-foreign-tourists-17-despite-falling-arrivals"
+ ],
+ "headlines": [
+  "Thailand to charge foreign tourists entry fee despite falling arrivals"
+ ],
+ "cover": "Thailand to charge entry fee despite falling arrivals",
+ "share_for": "if you work in travel or tourism",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "Suvarnabhumi Airport, Sunset, Bangkok, Thailand.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Suvarnabhumi Airport, Sunset, Bangkok, Thailand.jpg",
+ "score": 8.097,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Suvarnabhumi Airport",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The one-time fee covers a 30-day stay and will first apply to visitors who arrive by air.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Competition from other destinations in the region is growing while Thailand presses ahead with the charge.",
+ "supported": "07604955f747",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T06:50:15+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-15T07:35:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 26,
+    "s": "30",
+    "quote": "… valid for a 30-day stay …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/se-asia/thailand-to-charge-foreign-tourists-17-despite-falling-arrivals",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/se-asia/thailand-to-charge-foreign-tourists-17-despite-falling-arrivals",
+  "https://www.bloomberg.com/news/articles/2026-12-15/thailand-to-charge-foreign-tourists-13-despite-falling-arrivals"
+ ],
+ "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Suvarnabhumi Airport, Sunset, Bangkok, Thailand.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Vyacheslav Argenberg",
+  "licence": "CC BY 4.0",
+  "file": "Suvarnabhumi Airport, Sunset, Bangkok, Thailand.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Suvarnabhumi_Airport%2C_Sunset%2C_Bangkok%2C_Thailand.jpg",
+  "title": "Suvarnabhumi Airport, Sunset, Bangkok, Thailand",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T08:06:05+00:00",
+ "story": ""
+}

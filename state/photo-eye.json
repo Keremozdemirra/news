@@ -4061,6 +4061,30 @@
    "why": "Generic large office building on a street corner; no Euronext sign or visible link to story.",
    "file": "LoksumstraatParochiaanstraat.jpg",
    "at": "2026-12-15T07:31:10+00:00"
+  },
+  "fd42c139e6c315a00bd7": {
+   "ok": false,
+   "why": "Generic Samsung smartphone in a hand showing an app grid; not SK Telecom, its AI, or people.",
+   "file": "Smartphone Use.jpg",
+   "at": "2026-12-15T08:04:56+00:00"
+  },
+  "b9e94c836afc3cf02468": {
+   "ok": false,
+   "why": "Generic stand-in: three unnamed people using smartphones at a railway station, unrelated to SK Telecom or Chey.",
+   "file": "Smartphone use at railway station.jpg",
+   "at": "2026-12-15T08:05:02+00:00"
+  },
+  "17e0b04d0fe04d7308a5": {
+   "ok": false,
+   "why": "Generic German MediaMarkt electronics store interior with shoppers; unrelated to SK Telecom or Korea.",
+   "file": "Smartphones - MediaMarkt - HUMA Einkaufspark 2025 - 07.jpg",
+   "at": "2026-12-15T08:05:08+00:00"
+  },
+  "5875ba020ed38e507209": {
+   "ok": true,
+   "why": "Suvarnabhumi Airport concourse in Bangkok, Thailand's main air entry point, relevant to a fee on air arrivals.",
+   "file": "Suvarnabhumi Airport, Sunset, Bangkok, Thailand.jpg",
+   "at": "2026-12-15T08:05:27+00:00"
   }
  },
  "days": {
@@ -4090,8 +4114,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 30,
-   "refused": 11,
+   "calls": 34,
+   "refused": 14,
    "error": 0
   }
  }
