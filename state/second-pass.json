@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T08:31:47+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T08:32:12+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,43 +1193,15 @@
    "checked": 3,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T04:33:29+00:00",
+   "checked": 5,
+   "held": 4,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo?at_medium=RSS&at_campaign=rss",
-   "headline": "Dmitry Bivol outpoints Callum Smith comfortably",
-   "claim": "H",
-   "text": "Dmitry Bivol outpoints Callum Smith comfortably",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T06:12:10+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-   "headline": "US deports Cuban migrant to Central African Republic",
-   "claim": "H",
-   "text": "The man was sent to a country he has no ties to under the Trump administration's third country deportation program.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T06:47:27+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
-   "headline": "Woolworths warns of pre-Christmas produce gaps after cyber-attacks",
-   "claim": "S4",
-   "text": "Christmas hams will still be available, the pork farmers stress.",
-   "why": "source has 'would be available'; copy adds 'still'",
-   "verdict": "line dropped",
-   "at": "2026-12-13T07:21:34+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/google-suspends-work-with-20-billion-ai-data-labeler-mercor-what-we-know-so-far-11797135363648.html",
-   "headline": "Google may have paused its work with AI data labeler Mercor",
-   "claim": "H",
-   "text": "Google may have paused its work with AI data labeler Mercor",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T09:06:44+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/business/2026/12/13/tech/ai-bust-threat-xi-china-us/",
    "headline": "China's leadership warns of AI investment bust risk",
@@ -3772,6 +3738,38 @@
    "text": "Narita Airport operator seeks forced land acquisition for runway",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T03:53:46+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-15/australia-hit-by-wave-of-cyberattacks-video",
+   "headline": "Cyberattacks disrupt Australian banks and supermarkets",
+   "claim": "H",
+   "text": "Cyberattacks disrupt Australian banks and supermarkets",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T04:33:29+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/15/japan/narita-runway-land-acquisition/",
+   "headline": "Narita Airport operator applies to forcibly acquire land for runway",
+   "claim": "H",
+   "text": "Narita Airport operator applies to forcibly acquire land for runway",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T04:33:29+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+   "headline": "OpenAI works with Chinese advertising firms to raise revenue",
+   "claim": "H",
+   "text": "OpenAI works with Chinese advertising firms to raise revenue",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T04:33:29+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-s-ipo-stocks-outshine-market-fueling-optimism-for-2027",
+   "headline": "Most Indian IPOs this year far outperform the wider market",
+   "claim": "H",
+   "text": "Most Indian IPOs this year far outperform the wider market",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-15T04:33:29+00:00"
   }
  ]
 }

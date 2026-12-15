@@ -3977,6 +3977,12 @@
    "why": "Close-up portrait of smiling man in blue gingham shirt, file titled Andy Burnham, the named subject.",
    "file": "Andy Burnham (cropped2).jpg",
    "at": "2026-12-15T03:21:01+00:00"
+  },
+  "c162a9a283c675ec4f90": {
+   "ok": true,
+   "why": "Porter Airlines Q400 aircraft in flight, with Porter livery and name visible",
+   "file": "Porter Airlines Bombardier Q400 C-GLQF departing Boston March 2025.jpg",
+   "at": "2026-12-15T04:34:18+00:00"
   }
  },
  "days": {
@@ -4006,7 +4012,7 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 16,
+   "calls": 17,
    "refused": 8,
    "error": 0
   }

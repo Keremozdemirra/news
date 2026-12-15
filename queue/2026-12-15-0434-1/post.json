@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-15-0434-1",
+ "batch": "2026-12-15-0434",
+ "n": 1,
+ "created": "2026-12-15T04:34:29+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Porter Airlines Bombardier Q400 C-GLQF departing Boston March 2025.jpg",
+   "credit": "Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "4300streetcar",
+    "licence": "CC BY 4.0",
+    "file": "Porter Airlines Bombardier Q400 C-GLQF departing Boston March 2025.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_Bombardier_Q400_C-GLQF_departing_Boston_March_2025.jpg",
+    "title": "Porter Airlines Bombardier Q400 C-GLQF departing Boston March 2025",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Porter Airlines pilots union issues 72-hour strike notice\n\nPorter Airlines · Business\n\nThe union's 72-hour notice means pilots could be on picket lines by Thursday. Flight cancellations would start before then unless the union and Porter reach a deal, The Globe and Mail reported.\n\nReported by Mint; The Globe and Mail.\nFull article and sources: boardread.news/s/2026-12-15-0434-1\n\nSend this on if you fly Porter in Canada.\n\n#porterairlines #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/pilots-union-for-canadas-porter-airlines-issues-72-hour-strike-notice-11797305001344.html"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/pilots-union-for-canadas-porter-airlines-issues-72-hour-strike-notice-11797305001344.html",
+  "https://www.theglobeandmail.com/canada/article-porter-airlines-pilot-strike/"
+ ],
+ "headlines": [
+  "Porter Airlines pilots union issues 72-hour strike notice"
+ ],
+ "cover": "Porter pilots union issues 72-hour strike notice",
+ "share_for": "if you fly Porter in Canada",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Porter Airlines Bombardier Q400 C-GLQF departing Boston March 2025.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Porter Airlines Bombardier Q400 C-GLQF departing Boston March 2025.jpg",
+ "score": 8.985,
+ "figure": "72-hour",
+ "company": "Porter Airlines",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Porter Airlines aircraft",
+ "orgs": [
+  "Porter Airlines"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Porter Airlines"
+ ],
+ "dek": "The union's 72-hour notice means pilots could be on picket lines by Thursday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Flight cancellations would start before then unless the union and Porter reach a deal, The Globe and Mail reported.",
+ "supported": "ab5afa0aff03",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "The Globe and Mail",
+   "2026-12-15T01:38:39+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-15T03:23:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 36,
+    "s": "72",
+    "quote": "Pilots union for Canadas Porter Airlines issues 72-hour strike notice.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/pilots-union-for-canadas-porter-airlines-issues-72-hour-strike-notice-11797305001344.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 12,
+    "s": "72",
+    "quote": "Pilots union for Canadas Porter Airlines issues 72-hour strike notice.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/pilots-union-for-canadas-porter-airlines-issues-72-hour-strike-notice-11797305001344.html",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/pilots-union-for-canadas-porter-airlines-issues-72-hour-strike-notice-11797305001344.html",
+  "https://www.theglobeandmail.com/canada/article-porter-airlines-pilot-strike/"
+ ],
+ "credit": "Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Porter Airlines Bombardier Q400 C-GLQF departing Boston March 2025.jpg",
+ "logo_meta": [
+  {
+   "name": "Porter Airlines",
+   "file": "Porter Airlines Logo.svg",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_Logo.svg",
+   "retrieved": "2026-12-15"
+  }
+ ],
+ "photo_meta": {
+  "creator": "4300streetcar",
+  "licence": "CC BY 4.0",
+  "file": "Porter Airlines Bombardier Q400 C-GLQF departing Boston March 2025.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_Bombardier_Q400_C-GLQF_departing_Boston_March_2025.jpg",
+  "title": "Porter Airlines Bombardier Q400 C-GLQF departing Boston March 2025",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T04:34:29+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}
