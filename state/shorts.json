@@ -583,13 +583,13 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "figure: qa gate: cut_text: The big figure \"$23.38B\" runs off the right edge of the frame, so the final character is clipped to a sliver.",
+ "build_error": "figure: qa gate: cut_text: The big figure \"$23.38B\" runs off the right edge of the frame, so the final \"B\" is clipped and reads as \"$23.38I\".",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
   "2026-12-15": {
-   "figure": 1
+   "figure": 2
   }
  },
  "gate_skipped": {
