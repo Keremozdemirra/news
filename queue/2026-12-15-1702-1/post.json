@@ -118,7 +118,7 @@
   "visual gate: detail slide: empty band 16% of the canvas deep"
  ],
  "photo_truth": {
-  "at": "2026-12-15T17:03:21+00:00",
+  "at": "2026-12-15T17:11:13+00:00",
   "files": {
    "U.S. Capitol east front in 2020.jpg": {
     "file": "U.S. Capitol east front in 2020.jpg",
@@ -128,10 +128,10 @@
     "licence": "CC BY 2.0",
     "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons",
     "sha1": "f253d7d11333250ae320cebeb13325361775648b",
-    "checked_at": "2026-12-15T17:03:21+00:00"
+    "checked_at": "2026-12-15T17:11:13+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 1
+ "reaudits": 2
 }
