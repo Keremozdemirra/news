@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T15:42:42+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-12T15:43:19+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T16:17:14+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,79 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T15:20:39+00:00",
+   "checked": 8,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T15:25:06+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/energy/oilandgas/article/nuprc-hails-stable-operations-across-asset-as-oil-production-hit-1-72mbpd-in-november/",
-   "headline": "Nigeria's November oil output hits 1.72 million barrels a day",
-   "claim": "H",
-   "text": "The upstream regulator praised operators for keeping operations steady across oil and gas assets during the month.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T20:38:06+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss",
-   "headline": "Lisnard draws 15,000 people to his first presidential rally in Lyon",
-   "claim": "W",
-   "text": "Right-leaning French voters have another candidate drawing large crowds ahead of next spring's election.",
-   "why": "Sources don't say other candidates draw crowds; 'another' is added.",
-   "verdict": "line dropped",
-   "at": "2026-12-13T21:28:06+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day as PM",
-   "claim": "H",
-   "text": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day as PM",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T21:28:06+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss",
-   "headline": "Lisnard draws 15,000 people to his first presidential rally in Lyon",
-   "claim": "H",
-   "text": "Lisnard draws 15,000 people to his first presidential rally in Lyon",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-13T21:28:06+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches",
-   "headline": "Lions safety Chuck Clark is ejected",
-   "claim": "S1",
-   "text": "Clark threw the punch during a timeout in the second quarter.",
-   "why": "Source says he lost his mind during timeout, not that the punch was then",
-   "verdict": "line dropped",
-   "at": "2026-12-13T21:29:00+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "Burnham says he would confront Putin on G20 video call",
-   "claim": "S1",
-   "text": "Burnham told reporters his plan holds despite the UK's policy of not engaging with Russia.",
-   "why": "source conditional on Putin appearing; 'plan holds' unsourced",
-   "verdict": "line dropped",
-   "at": "2026-12-13T22:02:40+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-   "headline": "Israeli strikes kill 10 in Gaza on Eisenkot's first full day",
-   "claim": "C",
-   "text": "Strikes kill 10 in Gaza on Eisenkot's first day",
-   "why": "drops 'Israeli' and 'full' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-13T22:02:40+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261213/p19#a261213p19",
-   "headline": "Samsung considers $226 million investment in AI chip startup Rebellions",
-   "claim": "S1",
-   "text": "Industry sources cited by Yonhap said the plan was still under consideration, and Bloomberg relayed the account on Sunday.",
-   "why": "Yonhap reported Sunday; Bloomberg's relay day isn't stated",
-   "verdict": "line dropped",
-   "at": "2026-12-13T22:02:40+00:00"
-  },
   {
    "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "headline": "Burnham says he would confront Putin on G20 video call",
@@ -3765,6 +3695,78 @@
    "text": "Nigeria's NEITI reports $3.67 billion in unresolved oil revenue gaps",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T14:47:28+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+   "headline": "Microsoft resolves most of an Azure outage a month",
+   "claim": "C",
+   "text": "Microsoft resolves most of an Azure outage",
+   "why": "drops 'a month', losing which outage is meant",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T15:20:39+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+   "headline": "Microsoft resolves most of an Azure outage a month",
+   "claim": "S1",
+   "text": "Microsoft 365 was hit, and the company worked to restore Teams, SharePoint, OneDrive and other services.",
+   "why": "source describes Microsoft 365 outage, not the Azure outage",
+   "verdict": "line dropped",
+   "at": "2026-12-15T15:20:39+00:00"
+  },
+  {
+   "url": "https://www.bangkokpost.com/business/general/3373004/thailand-expects-smaller-budget-deficit-in-2028",
+   "headline": "Thailand projects a 653 billion baht deficit for fiscal 2028",
+   "claim": "W",
+   "text": "Thai consumers and businesses see no VAT increase in the government's next-year budget plan.",
+   "why": "adds consumers and businesses impact not stated in sources",
+   "verdict": "line dropped",
+   "at": "2026-12-15T15:20:39+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016",
+   "headline": "New York Times licenses its journalism to Google for AI platforms",
+   "claim": "H",
+   "text": "The agreement is the Times' second AI licensing deal, after one with Amazon last year, and it follows the paper's lawsuits against OpenAI and another AI firm.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T15:20:39+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+   "headline": "Microsoft resolves most of an Azure outage a month",
+   "claim": "H",
+   "text": "Microsoft said the Azure problems did not appear to stem from a security breach, and Meta services were briefly down.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T15:20:39+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html",
+   "headline": "Morgan Stanley says Eli Lilly stock has room to rise on new launches",
+   "claim": "H",
+   "text": "Morgan Stanley expects the drugmaker's rollout of several weight-loss and diabetes products in different markets to lift the shares.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T15:20:39+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "European Parliament backs weaker combustion engine ban",
+   "claim": "H",
+   "text": "The vote sets Parliament's negotiating stance on the European Commission's Automotive Package.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T15:20:39+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
+   "headline": "BP cuts oil output in a strategy overhaul under CEO Meg O'Neill",
+   "claim": "H",
+   "text": "O'Neill presented the plan at a capital markets day in New York.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T15:20:39+00:00"
   }
  ]
 }

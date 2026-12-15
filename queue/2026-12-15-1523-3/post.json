@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-15-1523-3",
+ "batch": "2026-12-15-1523",
+ "n": 3,
+ "created": "2026-12-15T15:24:38+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+    "licence": "CC BY 2.5",
+    "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped_%28trimmed%29.jpg",
+    "title": "Donald Trump (29273256122) - Cropped (trimmed)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump says he does not like some of his fellow G20 leaders\n\nG20, Donald Trump · Politics\n\nUS President Donald Trump spoke at a signing for a trade and transport corridor linking Uzbekistan and Armenia to Europe. Trump hosted G20 leaders and business figures at Mar-a-Lago on Monday night and said of the leaders, \"Some of them I do not like.\"\n\nEarlier on BoardRead: BoardRead's 20th report on Donald Trump in seven days. On 14 Dec: Trump hosts G20 leaders at a summit in Florida.\n\nReported by The Guardian; BBC; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-15-1523-3\n\n#g20 #donaldtrump #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss",
+  "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
+ ],
+ "headlines": [
+  "Trump says he does not like some of his fellow G20 leaders"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "score": 8.979,
+ "figure": "",
+ "company": "G20",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American businessman, 47th US president",
+ "image_query": "Mar-a-Lago",
+ "orgs": [
+  "G20"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "US President Donald Trump spoke at a signing for a trade and transport corridor linking Uzbekistan and Armenia to Europe.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump hosted G20 leaders and business figures at Mar-a-Lago on Monday night and said of the leaders, \"Some of them I do not like.\" Trump made clear he believes Ukraine is partly to blame for the war continuing, The Guardian says. Critics fault Trump for hosting the G20 at his own resorts.",
+ "supported": "77e974644c01",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-15T07:42:28+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-15T11:23:59+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-15T15:09:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-14-1255-1/",
+  "ref": "2026-12-14-1255-1",
+  "text": "BoardRead's 20th report on Donald Trump in seven days. On 14 Dec: Trump hosts G20 leaders at a summit in Florida."
+ },
+ "source_urls": [
+  "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss",
+  "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+ "credit_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+  "licence": "CC BY 2.5",
+  "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped_%28trimmed%29.jpg",
+  "title": "Donald Trump (29273256122) - Cropped (trimmed)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-15T15:24:38+00:00",
+ "story": "",
+ "qa": {
+  "key": "07e403e0bec92e80eef36b89",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-15T15:25:36+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0221,
+  "attempts": 1,
+  "dry": false
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-15-1523-4",
+ "batch": "2026-12-15-1523",
+ "n": 4,
+ "created": "2026-12-15T15:24:42+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thailand projects a 653 billion baht deficit for fiscal 2028\n\nThe Ministry of Finance said Tuesday spending would reach 3.91 trillion baht in fiscal 2028, leaving a 653 billion baht deficit. Stronger-than-expected revenue collections have eased pressure on public finances.\n\nReported by Bangkok Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-15-1523-4\n\nSend this on if you do business in Thailand.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bangkokpost.com/business/general/3373004/thailand-expects-smaller-budget-deficit-in-2028"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3373004/thailand-expects-smaller-budget-deficit-in-2028",
+  "https://www.bloomberg.com/news/articles/2026-12-15/thailand-shelves-vat-hike-with-narrower-budget-deficit-in-sight"
+ ],
+ "headlines": [
+  "Thailand projects a 653 billion baht deficit for fiscal 2028"
+ ],
+ "share_for": "if you do business in Thailand",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.037,
+ "figure": "653 billion baht",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Thai baht banknotes",
+ "orgs": [
+  "Ministry of Finance"
+ ],
+ "venue": "Ministry of Finance (Thailand)",
+ "logo_names": [],
+ "dek": "The Ministry of Finance said Tuesday spending would reach 3.91 trillion baht in fiscal 2028, leaving a 653 billion baht deficit.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The government plans to narrow the deficit next fiscal year without raising value-added tax. Stronger-than-expected revenue collections have eased pressure on public finances.",
+ "supported": "52b230ac07da",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bangkok Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T08:29:39+00:00"
+  ],
+  [
+   "Bangkok Post",
+   "2026-12-15T14:28:00+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 20,
+    "s": "653 billion",
+    "quote": "… with a budget deficit projected at 653 billion baht …",
+    "outlet": "Bangkok Post",
+    "url": "https://www.bangkokpost.com/business/general/3373004/thailand-expects-smaller-budget-deficit-in-2028",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 58,
+    "s": "3.91 trillion",
+    "quote": "Thailand expects spending to reach ​3.91 trillion baht in the 2028 fiscal …",
+    "outlet": "Bangkok Post",
+    "url": "https://www.bangkokpost.com/business/general/3373004/thailand-expects-smaller-budget-deficit-in-2028",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 103,
+    "s": "653 billion",
+    "quote": "… with a budget deficit projected at 653 billion baht …",
+    "outlet": "Bangkok Post",
+    "url": "https://www.bangkokpost.com/business/general/3373004/thailand-expects-smaller-budget-deficit-in-2028",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bangkokpost.com/business/general/3373004/thailand-expects-smaller-budget-deficit-in-2028",
+  "https://www.bloomberg.com/news/articles/2026-12-15/thailand-shelves-vat-hike-with-narrower-budget-deficit-in-sight"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T15:24:42+00:00",
+ "story": ""
+}

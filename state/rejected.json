@@ -4,25 +4,10 @@
   "n": 1,
   "why": "repeats recent headline R8"
  },
- "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html": {
-  "at": "2026-12-14T14:55:47+00:00",
-  "n": 3,
-  "why": "repeats recent headline R45"
- },
- "https://www.politico.eu/article/italy-and-others-resist-danish-push-to-ban-russian-tourists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
-  "at": "2026-12-14T14:55:47+00:00",
-  "n": 1,
-  "why": "repeats recent headline R29"
- },
  "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-14T21:05:15+00:00",
   "n": 1,
   "why": "repeats recent headline R29"
- },
- "https://businessday.ng/companies/article/citn-seeks-greater-role-for-licensed-tax-professionals-in-revenue-administration/": {
-  "at": "2026-12-14T14:55:47+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
  },
  "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1": {
   "at": "2026-12-15T02:44:53+00:00",
@@ -210,9 +195,9 @@
   "why": "same event as story 1"
  },
  "https://www.straitstimes.com/asia/se-asia/from-perfume-to-meth-how-drug-traffickers-are-using-chemicals-too-common-to-ban": {
-  "at": "2026-12-15T08:50:59+00:00",
+  "at": "2026-12-15T15:23:01+00:00",
   "n": 2,
-  "why": "not relevant to the audience"
+  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://fortune.com/2026/12/15/kids-side-hustles-economy-youth-job-market/": {
   "at": "2026-12-15T08:50:59+00:00",
@@ -263,5 +248,15 @@
   "at": "2026-12-15T14:49:54+00:00",
   "n": 2,
   "why": "linkedin_post: points back 'It', does not fit its slot, not relevant to the audience"
+ },
+ "https://www.polygon.com/chronicles-of-narnia-the-magicians-nephew-new-trailer-meryl-streep-aslan/": {
+  "at": "2026-12-15T15:23:01+00:00",
+  "n": 3,
+  "why": "x_post: points back 'It', not relevant to the audience"
+ },
+ "https://www.scmp.com/news/china/diplomacy/article/3378207/xi-jinping-joins-donald-trump-centre-g20-family-photos-allies-further-back": {
+  "at": "2026-12-15T15:23:01+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

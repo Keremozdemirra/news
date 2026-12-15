@@ -4325,6 +4325,42 @@
    "why": "Aerial view of Meta's Menlo Park headquarters campus, the company the story names.",
    "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
    "at": "2026-12-15T14:48:59+00:00"
+  },
+  "bc43f45bf8bf887e5c3a": {
+   "ok": true,
+   "why": "The New York Times Building with its sign, in a snowy night street scene.",
+   "file": "New York City Blizzard 2015 New York Times Building (52635226583).jpg",
+   "at": "2026-12-15T15:20:51+00:00"
+  },
+  "7ee32afe6114ef5a7cc1": {
+   "ok": true,
+   "why": "Close-up portrait of the named subject, per file title, in dark suit and blue tie",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-15T15:21:25+00:00"
+  },
+  "3c23bc3e720b9502cb5b": {
+   "ok": true,
+   "why": "Glass-fronted entrance of a Microsoft campus building, per file title; the company's own building.",
+   "file": "Microsoft building 17 front door.jpg",
+   "at": "2026-12-15T15:21:37+00:00"
+  },
+  "c92db2e23bafdff6ee58": {
+   "ok": true,
+   "why": "Eli Lilly corporate headquarters building with red Lilly signage and an American flag",
+   "file": "Eli Lilly & Company corporate campus, Feb. 2011.jpg",
+   "at": "2026-12-15T15:21:47+00:00"
+  },
+  "18dc57428f8790064a0e": {
+   "ok": true,
+   "why": "Berlaymont building, the European Commission's headquarters in Brussels, with EU flags in front.",
+   "file": "Berlaymont building in Brussels.jpg",
+   "at": "2026-12-15T15:22:33+00:00"
+  },
+  "ea21954197d2acd53dde": {
+   "ok": false,
+   "why": "Hockey arena in Rouyn-Noranda named after a sponsor; unrelated to Glencore trade fraud story.",
+   "file": "Aréna Glencore interior (Rouyn-Noranda Huskies).jpg",
+   "at": "2026-12-15T15:23:15+00:00"
   }
  },
  "days": {
@@ -4354,8 +4390,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 74,
-   "refused": 27,
+   "calls": 80,
+   "refused": 28,
    "error": 0
   }
  }

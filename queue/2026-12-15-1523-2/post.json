@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-15-1523-2",
+ "batch": "2026-12-15-1523",
+ "n": 2,
+ "created": "2026-12-15T15:24:22+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Radiant World founder denies Glencore's fraud accusation over trade documents\n\nRadiant World, Pinkesh Nahar · Business\n\nRadiant World founder Pinkesh Nahar says the unusual documentation was created at Glencore's behest. Radiant has made claims against Glencore, which calls them meritless.\n\nReported by The Straits Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-15-1523-2\n\nSend this on if you do business with Glencore or Radiant.\n\n#radiantworld #nahar #trade\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/radiant-world-founder-blames-glencore-for-unusual-document-trail"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/radiant-world-founder-blames-glencore-for-unusual-document-trail",
+  "https://www.straitstimes.com/business/radiant-world-founder-blames-glencore-for-unusual-document-trail"
+ ],
+ "headlines": [
+  "Radiant World founder denies Glencore's fraud accusation over trade documents"
+ ],
+ "cover": "Radiant World founder denies Glencore fraud claim",
+ "share_for": "if you do business with Glencore or Radiant",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.008,
+ "figure": "",
+ "company": "Radiant World",
+ "ticker": null,
+ "person": "Pinkesh Nahar",
+ "person_role": "Founder of Radiant World trading group",
+ "image_query": "Glencore headquarters",
+ "orgs": [
+  "Radiant World",
+  "Glencore"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Radiant World founder Pinkesh Nahar says the unusual documentation was created at Glencore's behest.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nahar acknowledged contradictory sets of documents relating to Radiant's trades but denied any fraud. Radiant has made claims against Glencore, which calls them meritless.",
+ "supported": "0b8796b885d8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T11:40:51+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-15T14:17:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.straitstimes.com/business/radiant-world-founder-blames-glencore-for-unusual-document-trail",
+  "https://www.bloomberg.com/news/articles/2026-12-15/radiant-world-founder-blames-glencore-for-unusual-document-trail"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T15:24:22+00:00",
+ "story": ""
+}

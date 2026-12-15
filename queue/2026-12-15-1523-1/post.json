@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-15-1523-1",
+ "batch": "2026-12-15-1523",
+ "n": 1,
+ "created": "2026-12-15T15:24:13+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "New York City Blizzard 2015 New York Times Building (52635226583).jpg",
+   "credit": "Photo: Anthony Quintano from Mount Laurel, United States, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Anthony Quintano from Mount Laurel, United States",
+    "licence": "CC BY 2.0",
+    "file": "New York City Blizzard 2015 New York Times Building (52635226583).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:New_York_City_Blizzard_2015_New_York_Times_Building_%2852635226583%29.jpg",
+    "title": "New York City Blizzard 2015 New York Times Building (52635226583)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "New York Times licenses its journalism to Google for AI platforms\n\nGoogle · AI\n\nThe agreement is the Times' second AI licensing deal, after one with Amazon last year, and it follows the paper's lawsuits against OpenAI and another AI firm. The Times has sued AI companies, including OpenAI, and sued another one last week.\n\nReported by CNA; Variety.\nFull article and sources: boardread.news/s/2026-12-15-1523-1\n\nSend this on if you publish news or build AI products.\n\n#google #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016"
+ ],
+ "links": [
+  "https://variety.com/2026/digital/news/new-york-times-strikes-ai-partnership-with-google-1236975099/",
+  "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016"
+ ],
+ "headlines": [
+  "New York Times licenses its journalism to Google for AI platforms"
+ ],
+ "share_for": "if you publish news or build AI products",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "New York City Blizzard 2015 New York Times Building (52635226583).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "New York City Blizzard 2015 New York Times Building (52635226583).jpg",
+ "score": 9.138,
+ "figure": "",
+ "company": "Google",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "New York Times Building",
+ "orgs": [
+  "The New York Times",
+  "Google",
+  "Amazon"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The agreement is the Times' second AI licensing deal, after one with Amazon last year, and it follows the paper's lawsuits against OpenAI and another AI firm.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Times has sued AI companies, including OpenAI, and sued another one last week.",
+ "supported": "ca609418798b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-15T14:13:35+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-15T15:05:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016",
+  "https://variety.com/2026/digital/news/new-york-times-strikes-ai-partnership-with-google-1236975099/"
+ ],
+ "credit": "Photo: Anthony Quintano from Mount Laurel, United States, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "New York City Blizzard 2015 New York Times Building (52635226583).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Anthony Quintano from Mount Laurel, United States",
+  "licence": "CC BY 2.0",
+  "file": "New York City Blizzard 2015 New York Times Building (52635226583).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:New_York_City_Blizzard_2015_New_York_Times_Building_%2852635226583%29.jpg",
+  "title": "New York City Blizzard 2015 New York Times Building (52635226583)",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "New York Times licenses its journalism to Google for AI platforms",
+  "photo_file": "New York City Blizzard 2015 New York Times Building (52635226583).jpg",
+  "credit": "Photo: Anthony Quintano from Mount Laurel, United States, CC BY 2.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-12-15T15:31:19+00:00",
+ "story": "",
+ "qa": {
+  "key": "ed7e386d4fa89e84a6b4037b",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-15T15:25:42+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0279,
+  "attempts": 1,
+  "dry": false
+ }
+}
