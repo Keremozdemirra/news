@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-12T09:57:06+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-12T09:57:53+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,27 +1193,15 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-15T07:29:40+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.politico.com/news/2026/12/13/2028-democrats-digital-clip-social-media-01208173",
-   "headline": "Democratic 2028 hopefuls expand their digital operations",
-   "claim": "H",
-   "text": "Campaigns are courting digital talent, opening a new front in the shadow primary for the party's presidential nomination.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T12:08:02+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-   "headline": "Republicans win both Louisiana House runoffs, the last of the midterms",
-   "claim": "H",
-   "text": "Both seats stayed Republican after November's all-party ballots produced no majority winner, and Trump carried each district by over 30 points in 2024.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-13T12:42:26+00:00"
-  },
   {
    "url": "https://www.theguardian.com/uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban",
    "headline": "CBI urges UK government to broker talks on zero-hours contract ban",
@@ -3771,6 +3753,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-15T06:54:54+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/sports/2026/12/15/more-sports/eu-sanctions-olympics-russia/",
+   "headline": "EU sanctions on Russian athletes expected to hit LA 2028 events",
+   "claim": "C",
+   "text": "EU sanctions on Russian athletes expected to hit events",
+   "why": "drops 'LA 2028' qualifier, widening scope to all events",
+   "verdict": "cover dropped",
+   "at": "2026-12-15T07:29:40+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/sports/2026/12/15/more-sports/eu-sanctions-olympics-russia/",
+   "headline": "EU sanctions on Russian athletes expected to hit LA 2028 events",
+   "claim": "H",
+   "text": "Hundreds of qualifying events for the 2028 Los Angeles Games, many held in Europe, will run over the next 18 months across all sports.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-15T07:29:40+00:00"
   }
  ]
 }

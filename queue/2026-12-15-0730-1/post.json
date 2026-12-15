@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-15-0730-1",
+ "batch": "2026-12-15-0730",
+ "n": 1,
+ "created": "2026-12-15T07:31:05+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Euronext CEO says French bond risk premium may fall\n\nEuronext, Stephane Boujnah · Markets\n\nEuronext CEO Stephane Boujnah expects market volatility to last until the 2027 French presidential elections. Euronext is Europe's largest stock exchange, and Boujnah spoke exclusively to Bloomberg's Stephen Carroll from Paris.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-15-0730-1\n\nSend this on if you hold French bonds.\n\n#euronext #boujnah #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-15/euronext-ceo-on-french-risks-2027-elections-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-15/euronext-ceo-on-french-risks-2027-elections-video"
+ ],
+ "headlines": [
+  "Euronext CEO says French bond risk premium may fall"
+ ],
+ "share_for": "if you hold French bonds",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.267,
+ "figure": "",
+ "company": "Euronext",
+ "ticker": null,
+ "person": "Stephane Boujnah",
+ "person_role": "French executive, Euronext chief executive",
+ "image_query": "Euronext Paris",
+ "orgs": [
+  "Euronext",
+  "Bloomberg"
+ ],
+ "venue": "Euronext",
+ "logo_names": [],
+ "dek": "Euronext CEO Stephane Boujnah expects market volatility to last until the 2027 French presidential elections.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Boujnah said the premium on French bonds might drop once the budget is adopted this week. Euronext is Europe's largest stock exchange, and Boujnah spoke exclusively to Bloomberg's Stephen Carroll from Paris.",
+ "supported": "091077cb8bd2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T07:15:23+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-15/euronext-ceo-on-french-risks-2027-elections-video"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-15T07:31:05+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Stéphane Boujnah - 2024 (cropped).jpg",
+  "kind": "person",
+  "why": [
+   "photo of Stephane Boujnah, whom the cover headline does not name"
+  ],
+  "at": "2026-12-15T07:31:17+00:00"
+ }
+}

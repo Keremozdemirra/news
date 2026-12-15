@@ -1,14 +1,4 @@
 {
- "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-bills-packers-nfl-week-14-sunday-night-football/": {
-  "at": "2026-12-14T07:16:50+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bloomberg.com/news/videos/2026-12-14/anti-government-protest-rocks-tel-aviv-video": {
-  "at": "2026-12-14T07:16:31+00:00",
-  "n": 2,
-  "why": "repeats recent headline R45"
- },
  "https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e?syn-25a6b1a6=1": {
   "at": "2026-12-14T07:52:25+00:00",
   "n": 2,
@@ -271,6 +261,11 @@
  },
  "https://www.straitstimes.com/asia/australias-one-nation-defends-leader-pauline-hanson-giving-guinness-to-reindeer": {
   "at": "2026-12-15T06:55:54+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/east-asia/central-eastern-china-blizzards-rain-travel-6717036": {
+  "at": "2026-12-15T07:30:39+00:00",
   "n": 2,
   "why": "not relevant to the audience"
  }

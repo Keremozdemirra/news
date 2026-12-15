@@ -4043,6 +4043,24 @@
    "why": "Bus stop at Sejong Government Complex; not the National Tax Service, so no clear link.",
    "file": "대한민국 정부세종청사 고속시외버스정류장 (Intercity Bus Stop in front of Sejong Government Complex, in Korea).jpg",
    "at": "2026-12-15T06:55:59+00:00"
+  },
+  "b2052c7fa98135494499": {
+   "ok": true,
+   "why": "Bank of Korea's own building, with its name signed on the facade.",
+   "file": "Bank of Korea Gwangju Jeonnam Headquarter.jpg",
+   "at": "2026-12-15T07:29:48+00:00"
+  },
+  "3c76d4952c1cbbf74ec1": {
+   "ok": true,
+   "why": "Portrait of a bald man in a blue suit; file title names Stéphane Boujnah, the story's subject.",
+   "file": "Stéphane Boujnah - 2024 (cropped).jpg",
+   "at": "2026-12-15T07:30:54+00:00"
+  },
+  "3eb573d7606321ecce48": {
+   "ok": false,
+   "why": "Generic large office building on a street corner; no Euronext sign or visible link to story.",
+   "file": "LoksumstraatParochiaanstraat.jpg",
+   "at": "2026-12-15T07:31:10+00:00"
   }
  },
  "days": {
@@ -4072,8 +4090,8 @@
    "error": 0
   },
   "2026-12-15": {
-   "calls": 27,
-   "refused": 10,
+   "calls": 30,
+   "refused": 11,
    "error": 0
   }
  }
