@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T03:51:30+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T03:52:20+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T04:27:02+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T03:23:31+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T03:24:25+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261213/p26#a261213p26",
-   "headline": "Anthropic CEO Dario Amodei says no model is too dangerous to release",
-   "claim": "H",
-   "text": "Amodei said Anthropic holds no model it deems too dangerous to release, though a report this week called its internal Model 7 hard to assess.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T05:53:24+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261214/p2#a261214p2",
-   "headline": "Meta's Instagram, Facebook, Muse and WhatsApp go down for thousands in US",
-   "claim": "H",
-   "text": "Meta's Instagram, Facebook, Muse and WhatsApp go down for thousands in US",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T05:53:24+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
    "headline": "Oil climbs from four-month lows on worry",
@@ -3763,6 +3746,23 @@
    "text": "Supreme Court rejects Washington teen's bid to bar trans athletes",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T02:50:54+00:00"
+  },
+  {
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "headline": "OpenAI says GPT-6 Cyber got code execution in every trial on NGINX flaw",
+   "claim": "H",
+   "text": "The company used a model that adapts exploits to a live target, and says some flaws may be easier to exploit reliably than believed.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T03:23:31+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+   "headline": "US Supreme Court rejects Washington teen's bid to bar trans athletes",
+   "claim": "H",
+   "text": "US Supreme Court rejects Washington teen's bid to bar trans athletes",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T03:23:31+00:00"
   }
  ]
 }

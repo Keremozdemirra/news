@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-16-0324-1",
+ "batch": "2026-12-16-0324",
+ "n": 1,
+ "created": "2026-12-16T03:24:11+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI says GPT-6 Cyber got code execution in every trial on NGINX flaw\n\nOpenAI · AI\n\nThe company used a model that adapts exploits to a live target, and says some flaws may be easier to exploit reliably than believed. OpenAI calls the technique dynamic weird machine programming and ran it with GPT-6 Cyber.\n\nEarlier on BoardRead: BoardRead's 6th report on OpenAI in seven days. On 14 Dec: OpenAI says its Skydive upgrade lets ChatGPT control your computer.\n\nReported by OpenAI Blog; OpenAI.\nFull article and sources: boardread.news/s/2026-12-16-0324-1\n\nSend this on if you run NGINX or work in security.\n\n#openai #nginx #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://openai.com/index/dynamic-weird-machine-programming"
+ ],
+ "links": [
+  "https://openai.com/index/dynamic-weird-machine-programming",
+  "https://www.techmeme.com/261215/p54#a261215p54"
+ ],
+ "headlines": [
+  "OpenAI says GPT-6 Cyber got code execution in every trial on NGINX flaw"
+ ],
+ "cover": "OpenAI says GPT-6 Cyber got code execution every trial",
+ "share_for": "if you run NGINX or work in security",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.097,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "OpenAI",
+  "NGINX"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The company used a model that adapts exploits to a live target, and says some flaws may be easier to exploit reliably than believed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "OpenAI calls the technique dynamic weird machine programming and ran it with GPT-6 Cyber.",
+ "supported": "4d283ce1d934",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "OpenAI Blog",
+  "OpenAI"
+ ],
+ "coverage": [
+  [
+   "OpenAI Blog",
+   "2026-12-15T18:00:00+00:00"
+  ],
+  [
+   "OpenAI",
+   "2026-12-16T02:55:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-14-2002-1/",
+  "ref": "2026-12-14-2002-1",
+  "text": "BoardRead's 6th report on OpenAI in seven days. On 14 Dec: OpenAI says its Skydive upgrade lets ChatGPT control your computer."
+ },
+ "short": true,
+ "source_urls": [
+  "https://openai.com/index/dynamic-weird-machine-programming"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T03:24:11+00:00",
+ "story": ""
+}

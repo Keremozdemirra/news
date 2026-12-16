@@ -9,11 +9,6 @@
   "n": 3,
   "why": "repeats recent headline R46"
  },
- "https://businessday.ng/technology/article/wto-head-okonjo-iweala-tests-electric-bike-in-carbon-cutting-push/": {
-  "at": "2026-12-15T03:20:46+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html": {
   "at": "2026-12-16T01:40:27+00:00",
   "n": 2,
@@ -223,5 +218,15 @@
   "at": "2026-12-16T02:14:46+00:00",
   "n": 1,
   "why": "repeats recent headline R3"
+ },
+ "https://businessday.ng/africa/article/world-in-brief-zelenskiy-offers-to-quit-for-peace-nvidia-halts-china-chip-shipments-ghana-revives-anti-lgbtq-bill-and-other-stories/": {
+  "at": "2026-12-16T03:23:51+00:00",
+  "n": 5,
+  "why": "repeats recent headline R69"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-16/solar-group-gcl-shares-tumble-on-probe-by-chinese-regulator": {
+  "at": "2026-12-16T03:23:51+00:00",
+  "n": 1,
+  "why": "repeats recent headline R10"
  }
 }
