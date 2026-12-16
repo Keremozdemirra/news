@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-16-1516-2",
+ "batch": "2026-12-16-1516",
+ "n": 2,
+ "created": "2026-12-16T15:16:19+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Scott Bessent 2025 Official Portrait.jpg",
+   "credit": "Photo: Treasury Department, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Treasury Department",
+    "licence": "Public domain",
+    "file": "Scott Bessent 2025 Official Portrait.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Scott_Bessent_2025_Official_Portrait.jpg",
+    "title": "Scott Bessent 2025 Official Portrait",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bessent confirms $20 billion US swap line renewal for Argentina\n\nScott Bessent · Economy\n\nUS Treasury Secretary Scott Bessent confirmed the renewal ahead of President Javier Milei's reelection bid next year. The renewed line totals $20 billion, and Bloomberg calls the renewal a show of support for Argentina.\n\nEarlier on BoardRead: On 4 Dec: Bessent and Katayama discuss the yen after its decline.\n\nReported by Buenos Aires Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-16-1516-2\n\nSend this on if you follow Argentina's economy.\n\n#bessent #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.batimes.com.ar/news/economy/argentina-gets-us-swap-renewal-imf-funding-boost.phtml"
+ ],
+ "links": [
+  "https://www.batimes.com.ar/news/economy/argentina-gets-us-swap-renewal-imf-funding-boost.phtml",
+  "https://www.bloomberg.com/news/articles/2026-12-15/imf-unlocks-about-900-million-for-argentina-in-program-review"
+ ],
+ "headlines": [
+  "Bessent confirms $20 billion US swap line renewal for Argentina"
+ ],
+ "cover": "Bessent confirms $20 billion Argentina swap renewal",
+ "share_for": "if you follow Argentina's economy",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Economy",
+ "photo_file": "Scott Bessent 2025 Official Portrait.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Scott Bessent 2025 Official Portrait.jpg",
+ "score": 8.657,
+ "figure": "$20B",
+ "company": "",
+ "ticker": null,
+ "person": "Scott Bessent",
+ "person_role": "American official, US Treasury Secretary",
+ "image_query": "",
+ "orgs": [
+  "US Treasury",
+  "IMF"
+ ],
+ "venue": "United States Department of the Treasury",
+ "logo_names": [],
+ "dek": "US Treasury Secretary Scott Bessent confirmed the renewal ahead of President Javier Milei's reelection bid next year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The renewed line totals $20 billion, and Bloomberg calls the renewal a show of support for Argentina. The IMF gives Argentina a funding boost.",
+ "supported": "9d20ed27171f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Buenos Aires Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T23:39:25+00:00"
+  ],
+  [
+   "Buenos Aires Times",
+   "2026-12-16T15:07:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-04-0125-3/",
+  "ref": "2026-12-04-0125-3",
+  "text": "On 4 Dec: Bessent and Katayama discuss the yen after its decline."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 17,
+    "s": "$20 billion",
+    "quote": "… Bessent confirmed the renewal of a $20 billion swap line with Argentina …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/imf-unlocks-about-900-million-for-argentina-in-program-review",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 24,
+    "s": "$20 billion",
+    "quote": "… Bessent confirmed the renewal of a $20 billion swap line with Argentina …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/imf-unlocks-about-900-million-for-argentina-in-program-review",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.batimes.com.ar/news/economy/argentina-gets-us-swap-renewal-imf-funding-boost.phtml",
+  "https://www.bloomberg.com/news/articles/2026-12-15/imf-unlocks-about-900-million-for-argentina-in-program-review"
+ ],
+ "credit": "Photo: Treasury Department, Public domain, via Wikimedia Commons",
+ "credit_file": "Scott Bessent 2025 Official Portrait.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Treasury Department",
+  "licence": "Public domain",
+  "file": "Scott Bessent 2025 Official Portrait.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Scott_Bessent_2025_Official_Portrait.jpg",
+  "title": "Scott Bessent 2025 Official Portrait",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T15:16:19+00:00",
+ "story": ""
+}

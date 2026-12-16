@@ -5255,6 +5255,24 @@
    "why": "Infosys's own Mysore campus building, a neoclassical facade with palms, per file title.",
    "file": "Infosys Mysore Campus.jpg",
    "at": "2026-12-16T14:54:39+00:00"
+  },
+  "034c95a3a91528369648": {
+   "ok": true,
+   "why": "Official portrait of the story's named subject, smiling woman in pink blazer with pearl necklace, per file title",
+   "file": "Ursula von der Leyen 2024.jpg",
+   "at": "2026-12-16T15:15:16+00:00"
+  },
+  "654aabb5c58bc267d32a": {
+   "ok": true,
+   "why": "Adobe's own office building with its logo clearly visible at dusk",
+   "file": "Adobe, Lehi (53560419845).jpg",
+   "at": "2026-12-16T15:15:32+00:00"
+  },
+  "afc671eff4c89cf02f7d": {
+   "ok": true,
+   "why": "Formal portrait of a man in a suit; file title identifies Scott Bessent, the named subject.",
+   "file": "Scott Bessent 2025 Official Portrait.jpg",
+   "at": "2026-12-16T15:16:00+00:00"
   }
  },
  "days": {
@@ -5289,7 +5307,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 96,
+   "calls": 99,
    "refused": 30,
    "error": 0
   }

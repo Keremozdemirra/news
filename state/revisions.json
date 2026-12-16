@@ -488,6 +488,10 @@
      [
       "2026-11-17",
       "700427"
+     ],
+     [
+      "2026-12-16",
+      "700408"
      ]
     ],
     "2025-11-01": [
@@ -506,6 +510,10 @@
      [
       "2026-09-28",
       "705453"
+     ],
+     [
+      "2026-12-16",
+      "704706"
      ]
     ],
     "2025-12-01": [
@@ -678,16 +686,30 @@
      [
       "2026-11-17",
       "746637"
+     ],
+     [
+      "2026-12-16",
+      "746553"
      ]
     ],
     "2026-10-01": [
      [
       "2026-11-17",
       "748220"
+     ],
+     [
+      "2026-12-16",
+      "748693"
+     ]
+    ],
+    "2026-11-01": [
+     [
+      "2026-12-16",
+      "748738"
      ]
     ]
    },
-   "last": "2026-11-17",
+   "last": "2026-12-16",
    "vintages": [
     "2025-11-25",
     "2025-12-16",
@@ -703,7 +725,8 @@
     "2026-09-16",
     "2026-09-28",
     "2026-10-15",
-    "2026-11-17"
+    "2026-11-17",
+    "2026-12-16"
    ]
   }
  },
@@ -789,7 +812,48 @@
     "url": "https://alfred.stlouisfed.org/series?seid=CPIAUCSL"
    },
    "created": "2026-12-10T14:36:59+00:00"
+  },
+  {
+   "key": "retail-sales-2026-10-01-2026-12-16",
+   "series": "retail-sales",
+   "series_id": "RSAFS",
+   "name": "US retail sales",
+   "short": "retail sales",
+   "obs": "2026-10-01",
+   "obs_label": "October 2026",
+   "vintage": "2026-12-16",
+   "stamp": "REVISED",
+   "claim": "October 2026 retail sales were revised from +0.2% to +0.3%.",
+   "lines": [
+    {
+     "label": "1st print",
+     "vintage": "2026-11-17",
+     "vintage_label": "Nov 17, 2026",
+     "value": "+0.2%",
+     "change": "",
+     "level": "748220"
+    },
+    {
+     "label": "Revision 1",
+     "vintage": "2026-12-16",
+     "vintage_label": "Dec 16, 2026",
+     "value": "+0.3%",
+     "change": "+0.1 pp",
+     "level": "748693"
+    }
+   ],
+   "net": "+0.1 percentage points",
+   "net_short": "+0.1 pp",
+   "relative": "The net revision is 50% of the first print.",
+   "headline": "Month-on-month change, percent, seasonally adjusted",
+   "caption": "October 2026 retail sales were revised from +0.2% to +0.3%. First print Nov 17, 2026, latest vintage Dec 16, 2026. Net change +0.1 percentage points. The net revision is 50% of the first print. Source: ALFRED, Federal Reserve Bank of St. Louis (RSAFS); vintage dates are the days ALFRED first held each figure. All vintages: https://boardread.news/revisions/retail-sales/",
+   "url": "https://boardread.news/revisions/retail-sales/",
+   "source": {
+    "name": "ALFRED, Federal Reserve Bank of St. Louis",
+    "url": "https://alfred.stlouisfed.org/series?seid=RSAFS"
+   },
+   "created": "2026-12-16T15:12:05+00:00"
   }
  ],
- "updated": "2026-12-16T12:52:19+00:00"
+ "updated": "2026-12-16T15:12:05+00:00"
 }

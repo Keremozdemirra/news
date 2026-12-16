@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-16-1516-1",
+ "batch": "2026-12-16-1516",
+ "n": 1,
+ "created": "2026-12-16T15:16:09+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "CDS Superstores reports cyber incident at The Range, Wilko, Homebase\n\nCDS Superstores · Business\n\nHackers accessed customer names, email addresses and phone numbers, the parent company told shoppers. Some payment card details were accessed, and The Range customers are advised to change their passwords.\n\nReported by The Guardian; BBC.\nFull article and sources: boardread.news/s/2026-12-16-1516-1\n\nSend this on if you shop at CDS Superstores brands.\n\n#cdssuperstores #range #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident"
+ ],
+ "headlines": [
+  "CDS Superstores reports cyber incident at The Range, Wilko, Homebase"
+ ],
+ "cover": "CDS Superstores reports cyber incident at three brands",
+ "share_for": "if you shop at CDS Superstores brands",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.04,
+ "figure": "",
+ "company": "CDS Superstores",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Homebase store",
+ "orgs": [
+  "CDS Superstores",
+  "The Range",
+  "Wilko"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Hackers accessed customer names, email addresses and phone numbers, the parent company told shoppers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Some payment card details were accessed, and The Range customers are advised to change their passwords.",
+ "supported": "79a794d6cbb6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-16T12:01:59+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-16T14:24:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+  "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T15:16:09+00:00",
+ "story": ""
+}

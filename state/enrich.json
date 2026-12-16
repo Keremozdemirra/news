@@ -1,31 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T14:52:15+00:00",
-   "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices",
-    "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-14T14:52:15+00:00",
-   "url": "https://businessday.ng/news-2/article/sp-global-completes-majority-stake-acquisition-in-agusto-co/",
-   "urls": [
-    "https://businessday.ng/news-2/article/sp-global-completes-majority-stake-acquisition-in-agusto-co/"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-14T14:52:15+00:00",
-   "url": "https://www.cnbc.com/video/2026/12/14/oura-ceo-tom-hale-on-625m-counsel-health-deal-ipo-plans.html",
-   "urls": [
-    "https://www.cnbc.com/video/2026/12/14/oura-ceo-tom-hale-on-625m-counsel-health-deal-ipo-plans.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-14T15:22:10+00:00",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
    "urls": [
@@ -992,6 +967,30 @@
      "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000796343/us-gaap/NetIncomeLoss.json",
      "src": "sec",
      "period": "2026-08-28"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-16T15:11:57+00:00",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "urls": [
+    "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "RTW agreed to a $200,000 civil penalty and a cease-and-desist order without admitting or denying the SEC's findings.",
+     "label": "U.S. Securities and Exchange Commission",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+     "evidence": "Without admitting the SEC's findings, RTW agreed to a cease-and-desist order and a civil penalty of $200,000. RTW previously settled charges with the Commission in 2023 involving violations of beneficial ownership reporting requirements.",
+     "kind": "release"
+    },
+    {
+     "text": "RTW had settled earlier SEC charges in 2023 over beneficial ownership reporting, and the Commission weighed its compliance improvements in this resolution.",
+     "label": "U.S. Securities and Exchange Commission",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+     "evidence": "RTW previously settled charges with the Commission in 2023 involving violations of beneficial ownership reporting requirements. As part of this resolution, the Commission considered the remedial measures undertaken by RTW to improve its compliance with beneficial ownership filing requirements.",
+     "kind": "release"
     }
    ]
   }
