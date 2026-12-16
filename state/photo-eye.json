@@ -5159,6 +5159,60 @@
    "why": "Golfer mid-swing at the Players Championship, file title names Rory McIlroy, the story's subject.",
    "file": "Players Championship - 2014 - Rory McIlroy (14165373965) (cropped).jpg",
    "at": "2026-12-16T14:05:58+00:00"
+  },
+  "b750c32455ce2cef4270": {
+   "ok": true,
+   "why": "U.S. Capitol building, the House's own institution, clear daytime front view",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-16T14:40:10+00:00"
+  },
+  "569890e2c69b25b7e62b": {
+   "ok": true,
+   "why": "The U.S. Capitol dome, the House's own building, under a blue sky.",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-16T14:40:15+00:00"
+  },
+  "cbf5c86cee86915a8ec3": {
+   "ok": true,
+   "why": "East front of the U.S. Capitol, the House's own building, clear daytime shot.",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-16T14:40:18+00:00"
+  },
+  "8538c1cf13a109045953": {
+   "ok": true,
+   "why": "The U.S. Capitol dome, the House's own building, clearly shown in daylight.",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-16T14:40:22+00:00"
+  },
+  "9024964d71a4742dbf98": {
+   "ok": true,
+   "why": "US Capitol dome with American flag, the institution's own building, clear and current.",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-16T14:40:26+00:00"
+  },
+  "489c7df9a93cf0d9c768": {
+   "ok": true,
+   "why": "West Front of the US Capitol at sunset, the House's institutional building",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-16T14:40:29+00:00"
+  },
+  "4e2f4d7c9f2a94efe8a9": {
+   "ok": true,
+   "why": "United States Capitol dome and building at dusk, the House's own institution building",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-16T14:40:33+00:00"
+  },
+  "41c6f013dc616abc88d4": {
+   "ok": true,
+   "why": "The U.S. Capitol dome against blue sky; the House's own building, matching the story.",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-16T14:40:37+00:00"
+  },
+  "a9556c4871c0b490b930": {
+   "ok": true,
+   "why": "US Capitol building, East Front with dome, the institution's own building where the House sits.",
+   "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
+   "at": "2026-12-16T14:40:40+00:00"
   }
  },
  "days": {
@@ -5193,7 +5247,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 80,
+   "calls": 89,
    "refused": 27,
    "error": 0
   }

@@ -354,7 +354,7 @@
    "permalink": "https://www.instagram.com/reel/DgxsBBiBr7y/",
    "published": "2026-12-10T17:26:25+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-15T13:00:35+00:00"
+   "metrics_at": "2026-12-16T14:44:56+00:00"
   },
   {
    "id": "2026-12-11-0611-trial-2026-12-10-1849-1",
@@ -1245,7 +1245,7 @@
    "permalink": "https://www.instagram.com/reel/Dg502HHNW4D/",
    "published": "2026-12-13T21:17:34+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-15T10:17:27+00:00"
+   "metrics_at": "2026-12-16T14:44:56+00:00"
   },
   {
    "id": "2026-12-14-0614-trial-2026-12-14-0103-1",
@@ -1664,7 +1664,7 @@
    "permalink": "https://www.instagram.com/reel/Dg9WIYqzKaF/",
    "published": "2026-12-15T06:06:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-15T10:17:27+00:00"
+   "metrics_at": "2026-12-16T14:44:56+00:00"
   },
   {
    "id": "2026-12-15-1014-trial-2026-12-14-1255-1",
@@ -2217,7 +2217,90 @@
    "mode": "normal",
    "media_id": "18255296803311901",
    "permalink": "https://www.instagram.com/reel/DhAjlmsxIob/",
-   "published": "2026-12-16T12:01:18+00:00"
+   "published": "2026-12-16T12:01:18+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-16T14:44:56+00:00"
+  },
+  {
+   "id": "2026-12-16-1436-trial-2026-12-15-2246-3",
+   "post": "2026-12-15-2246-3",
+   "built": "2026-12-16T14:36:34+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.8,
+    "parts": {
+     "importance": 1.8,
+     "audience": 2.0
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "House passes bipartisan Farm Bill\n\nThe House approved the bill covering crop insurance and range conservation, but its Senate fate before the lame duck Congress ends is unclear. Farmers say they are tired of bailouts and tariff losses and want long-term stability.\n\nReported by NPR.\nFull article and sources: boardread.news/s/2026-12-15-2246-3\nPhotos: Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; dbking, CC BY 2.0, via Wikimedia Commons, edited; CaptMikey9, CC BY 2.0, via Wikimedia Commons, edited; Jomar Thomas jmrthms, CC0, via Wikimedia Commons; USCapitol, Public domain, via Wikimedia Commons; Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons, edited; peakfocus.agency, CC BY 4.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you farm or sell to farmers.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+   "seconds": 21.08,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 21.08,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.19,
+      0
+     ],
+     [
+      2.19,
+      6.71,
+      1
+     ],
+     [
+      6.71,
+      10.35,
+      3
+     ],
+     [
+      10.35,
+      12.95,
+      2
+     ],
+     [
+      12.95,
+      15.71,
+      5
+     ],
+     [
+      15.71,
+      18.55,
+      4
+     ],
+     [
+      18.55,
+      21.08,
+      7
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic3.jpg",
+     "photo:pic2.jpg",
+     "photo:pic5.jpg",
+     "photo:pic4.jpg",
+     "photo:pic7.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-16T14:44:56+00:00",
+   "mode": "normal",
+   "media_id": "18215218159370960",
+   "permalink": "https://www.instagram.com/reel/DhA2W02iig7/",
+   "published": "2026-12-16T14:44:56+00:00"
   }
  ],
  "set_aside": {
@@ -2230,7 +2313,8 @@
   "2026-12-14-0952-1": "2026-12-14T12:17:11+00:00",
   "2026-12-15-1523-3": "2026-12-15T16:22:22+00:00",
   "2026-12-15-0211-1": "2026-12-15T16:22:22+00:00",
-  "2026-12-15-1922-3": "2026-12-15T19:42:33+00:00"
+  "2026-12-15-1922-3": "2026-12-15T19:42:33+00:00",
+  "2026-12-16-0702-3": "2026-12-16T14:36:34+00:00"
  },
  "pending": null,
  "refused": {

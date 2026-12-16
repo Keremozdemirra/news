@@ -89,14 +89,14 @@
    "dry": 0
   },
   "2026-12-16": {
-   "calls": 12,
-   "pass": 9,
-   "fail": 5,
+   "calls": 13,
+   "pass": 10,
+   "fail": 6,
    "error": 0,
    "cached": 2,
-   "deterministic": 2,
-   "cost_usd": 0.2957,
-   "seconds": 66.5,
+   "deterministic": 3,
+   "cost_usd": 0.3214,
+   "seconds": 71.4,
    "dry": 0
   }
  },
@@ -1946,6 +1946,31 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0269,
    "seconds": 5.2
+  },
+  "58e855e1d96648a076e9f5fe": {
+   "key": "58e855e1d96648a076e9f5fe",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "slop",
+     "frame": "caption",
+     "detail": "stacked hedges 'Trump says Putin wants a deal but Zelensky likely does not\\n\\n'"
+    }
+   ],
+   "at": "2026-12-16T14:40:03+00:00",
+   "version": "2",
+   "source": "deterministic"
+  },
+  "21cb11fbd32ef16b4ed19e5a": {
+   "key": "21cb11fbd32ef16b4ed19e5a",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-16T14:44:38+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0257,
+   "seconds": 4.9
   }
  }
 }
