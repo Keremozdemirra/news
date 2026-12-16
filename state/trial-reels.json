@@ -423,7 +423,7 @@
    "permalink": "https://www.instagram.com/reel/DgzFPnVh0Au/",
    "published": "2026-12-11T06:26:12+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-14T19:53:06+00:00"
+   "metrics_at": "2026-12-16T06:14:50+00:00"
   },
   {
    "id": "2026-12-11-1434-trial-2026-12-11-1135-1",
@@ -1074,7 +1074,7 @@
    "permalink": "https://www.instagram.com/reel/Dg5dJn8OTGW/",
    "published": "2026-12-13T17:50:12+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-14T19:53:06+00:00"
+   "metrics_at": "2026-12-16T06:14:50+00:00"
   },
   {
    "id": "2026-12-13-1931-trial-2026-12-13-1849-1",
@@ -1498,7 +1498,7 @@
    "permalink": "https://www.instagram.com/reel/Dg74VRLiVWF/",
    "published": "2026-12-14T16:25:47+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-14T19:53:06+00:00"
+   "metrics_at": "2026-12-16T06:14:50+00:00"
   },
   {
    "id": "2026-12-14-1952-trial-2026-12-13-1849-1",
@@ -1965,7 +1965,94 @@
    "mode": "normal",
    "media_id": "17921757096264933",
    "permalink": "https://www.instagram.com/reel/Dg-06lSB2X2/",
-   "published": "2026-12-15T19:54:26+00:00"
+   "published": "2026-12-15T19:54:26+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-16T06:14:50+00:00"
+  },
+  {
+   "id": "2026-12-16-0602-trial-2026-12-16-0106-1",
+   "post": "2026-12-16-0106-1",
+   "built": "2026-12-16T06:02:31+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.9,
+    "parts": {
+     "importance": 2.21,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.69,
+     "audience": 2.0
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Nvidia's Jensen Huang admitted more affairs with foreign nationals, NYT says\n\nNvidia (NASDAQ: NVDA), Jensen Huang · Business\n\nAt a classified House hearing last week, Nvidia CEO Jensen Huang disclosed affairs including one in Taiwan, sources told the NYT. The disclosures leave apparent discrepancies with Huang's statements under oath to congressional committees, the Times reported.\n\nEarlier on BoardRead: BoardRead's 14th report on Nvidia in seven days. On 15 Dec: Nvidia suspends shipments of four AI chips to Chinese customers, sources say.\n\nReported by The New York Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-16-0106-1\nPhotos: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons, edited; Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; dbking, CC BY 2.0, via Wikimedia Commons, edited; Jomar Thomas jmrthms, CC0, via Wikimedia Commons. Archive photos from before this event. Voice: AI.\n\nSend this on if you hold Nvidia shares.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+   "seconds": 20.7,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 20.7,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.77,
+      0
+     ],
+     [
+      2.77,
+      5.42,
+      2
+     ],
+     [
+      5.42,
+      8.36,
+      3
+     ],
+     [
+      8.36,
+      10.54,
+      4
+     ],
+     [
+      10.54,
+      12.95,
+      5
+     ],
+     [
+      12.95,
+      16.26,
+      6
+     ],
+     [
+      16.26,
+      20.7,
+      7
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "photo:pic3.jpg",
+     "photo:pic4.jpg",
+     "photo:pic5.jpg",
+     "photo:pic8.jpg",
+     "photo:pic6.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-16T06:14:50+00:00",
+   "trial_refused": "POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error",
+   "mode": "normal",
+   "media_id": "17953064460364966",
+   "permalink": "https://www.instagram.com/reel/Dg_77PhB4sV/",
+   "published": "2026-12-16T06:14:50+00:00"
   }
  ],
  "set_aside": {
@@ -1983,7 +2070,7 @@
  "pending": null,
  "refused": {
   "at": "2026-12-08T20:14:02+00:00",
-  "last": "2026-12-08T22:25:17+00:00",
+  "last": "2026-12-16T06:14:50+00:00",
   "why": "POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"The Instagram account does not meet the trial reel follower requirement to create trial "
  },
  "ramp": {
@@ -2003,7 +2090,7 @@
  },
  "mode": "normal",
  "trial_probe": {
-  "last": "2026-12-08T22:25:17+00:00",
-  "next_at": "2026-12-15T22:25:17+00:00"
+  "last": "2026-12-16T06:14:50+00:00",
+  "next_at": "2026-12-23T06:14:50+00:00"
  }
 }

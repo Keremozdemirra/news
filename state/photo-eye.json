@@ -4823,6 +4823,66 @@
    "why": "Spurs player in San Antonio jersey dribbling a basketball; file title identifies Wembanyama.",
    "file": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg",
    "at": "2026-12-16T05:48:51+00:00"
+  },
+  "da598ec887aefe8289c9": {
+   "ok": false,
+   "why": "Sheraton New York hotel street scene; unrelated to Huang, Nvidia, or the hearing.",
+   "file": "Sheraton New York Times Square Hotel alternate exterior view.jpg",
+   "at": "2026-12-16T06:09:25+00:00"
+  },
+  "97f2a94a37df05828a97": {
+   "ok": true,
+   "why": "The New York Times headquarters with its sign, and the NYT is named in the story.",
+   "file": "The New York Times building 2.jpg",
+   "at": "2026-12-16T06:09:32+00:00"
+  },
+  "3ad57fe2409714bee1b3": {
+   "ok": true,
+   "why": "Close portrait of a man in glasses and leather jacket; file title names Jensen Huang, the story's subject.",
+   "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+   "at": "2026-12-16T06:09:44+00:00"
+  },
+  "dd80eec035f0588f290e": {
+   "ok": true,
+   "why": "US Capitol east front, the building where the House of Representatives meets",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-16T06:09:57+00:00"
+  },
+  "a1ba182812943ca01ce5": {
+   "ok": true,
+   "why": "Single man in glasses and black leather jacket; file title names Jensen Huang, the story's subject.",
+   "file": "Jensen huang stanford 2026-04-30 010 (cropped 3).jpg",
+   "at": "2026-12-16T06:10:04+00:00"
+  },
+  "7045c0341064ee684f20": {
+   "ok": true,
+   "why": "US Capitol building, the institution (House of Representatives) hosting the hearing in the story",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-16T06:10:13+00:00"
+  },
+  "0a9e42118db174eb53aa": {
+   "ok": true,
+   "why": "US Capitol dome in Washington, the House of Representatives' home, where the hearing took place.",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-16T06:10:21+00:00"
+  },
+  "6abe592a57e6a79bc8bc": {
+   "ok": true,
+   "why": "Nvidia's own corporate sign at its Scott Blvd headquarters, clearly legible, matching the company in the story.",
+   "file": "Nvidia sign.jpg",
+   "at": "2026-12-16T06:10:28+00:00"
+  },
+  "68bd60b6bcdb0e8a1357": {
+   "ok": true,
+   "why": "Close portrait of a gray-haired man in glasses and a leather jacket, titled as Jensen Huang, the story's subject.",
+   "file": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg",
+   "at": "2026-12-16T06:10:35+00:00"
+  },
+  "5e1d353f463f231bbf45": {
+   "ok": true,
+   "why": "Close portrait of a gray-haired man in glasses and leather jacket; file title names Jensen Huang, the story's subject.",
+   "file": "Jensen huang stanford 2026-04-30 010 (cropped).jpg",
+   "at": "2026-12-16T06:10:41+00:00"
   }
  },
  "days": {
@@ -4857,8 +4917,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 24,
-   "refused": 8,
+   "calls": 34,
+   "refused": 9,
    "error": 0
   }
  }
