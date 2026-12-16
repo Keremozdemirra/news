@@ -42,5 +42,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-16T18:42:19+00:00",
+  "first": "2026-12-16T18:42:19+00:00",
+  "headline": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+  "why": "select: skip topic 'killed'",
+  "newsrooms": 4,
+  "score": 9.55,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }

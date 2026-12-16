@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T18:27:15+00:00",
-   "url": "https://www.theglobeandmail.com/world/article-white-house-says-no-active-criminal-investigation-fed-lisa-cook/",
-   "urls": [
-    "https://www.theglobeandmail.com/world/article-white-house-says-no-active-criminal-investigation-fed-lisa-cook/"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-14T19:18:41+00:00",
    "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
    "urls": [
@@ -340,37 +332,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
    ],
-   "facts": 3,
-   "kept": [
-    {
-     "text": "Oracle reported revenue of $67.36 billion for the year ended May 31, 2026, in its 10-K filed Jun 22, 2026, against $57.40 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001341439 10-K filed 2026-06-22: 2025-06-01 to 2026-05-31 val 67357000000; year earlier 2024-06-01 to 2025-05-31 val 57399000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-05-31"
-    },
-    {
-     "text": "Oracle reported net income of $4.76 billion for the quarter ended Aug 31, 2026, in its 10-Q filed Sep 11, 2026, against $2.93 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/0001193125-26-389274-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001341439 10-Q filed 2026-09-11: 2026-06-01 to 2026-08-31 val 4760000000; year earlier 2025-06-01 to 2025-08-31 val 2927000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-08-31"
-    },
-    {
-     "text": "Oracle filed an 8-K on Dec 14, 2026 under items 2.02, 8.01: results of operations, other events.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
-     "evidence": "SEC EDGAR submissions CIK0001341439: form 8-K filed 2026-12-14 items 2.02,8.01,9.01",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/submissions/CIK0001341439.json"
-    }
-   ]
+   "facts": 3
   },
   {
    "at": "2026-12-15T18:42:07+00:00",
@@ -379,37 +341,7 @@
     "https://www.channelnewsasia.com/business/principal-financial-restores-systems-after-nearly-two-week-cyber-disruption-6718526",
     "https://www.livemint.com/companies/principal-financial-restores-systems-after-nearly-two-week-cyber-disruption-11797359497421.html"
    ],
-   "facts": 3,
-   "kept": [
-    {
-     "text": "Principal Financial Group reported revenue of $4.62 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $3.68 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926120103/0001104659-26-120103-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001126328 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 4616400000; year earlier 2025-07-01 to 2025-09-30 val 3681600000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001126328/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Principal Financial Group reported net income of $631.9 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $213.8 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926120103/0001104659-26-120103-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001126328 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 631900000; year earlier 2025-07-01 to 2025-09-30 val 213800000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001126328/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Principal Financial Group filed an 8-K on Dec 11, 2026 under item 8.01: other events.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136606/0001104659-26-136606-index.htm",
-     "evidence": "SEC EDGAR submissions CIK0001126328: form 8-K filed 2026-12-11 items 8.01",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/submissions/CIK0001126328.json"
-    }
-   ]
+   "facts": 3
   },
   {
    "at": "2026-12-15T19:17:48+00:00",

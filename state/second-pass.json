@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T18:50:17+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T19:26:52+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,53 +1193,15 @@
    "checked": 7,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T18:44:51+00:00",
+   "checked": 4,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
-   "headline": "Don Garber says Netflix World Cup rights show a disruptive media era",
-   "claim": "H",
-   "text": "The MLS commissioner, leaving after 27 years, hinted the league could stay with Apple TV when it sets its next media deal.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T23:03:35+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
-   "headline": "Finland's Stubb warns of AI catastrophe within six months at G20",
-   "claim": "C",
-   "text": "Finland's Stubb warns of AI catastrophe in six months",
-   "why": "drops 'within'; 'in six months' implies a fixed date",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T23:14:15+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/inghams-withdraws-guidance-as-woolworths-hack-hits-poultry-sales",
-   "headline": "Inghams withdraws guidance, sees up to A$20m hit from Woolworths hack",
-   "claim": "H",
-   "text": "Cyberattacks on the supermarket chain left shelves bare and farm gates oversupplied, which disrupted the Australian poultry producer's supply chain.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T23:14:15+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
-   "headline": "Finland's Stubb warns of AI catastrophe within six months at G20",
-   "claim": "H",
-   "text": "Finland's Stubb warns of AI catastrophe within six months at G20",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T23:14:15+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes",
-   "headline": "Congress passes bill ordering FAA to end supersonic ban over land",
-   "claim": "C",
-   "text": "Congress passes bill to end supersonic ban over land",
-   "why": "suggests Congress ends ban; source says bill directs FAA to end it",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T23:49:40+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
    "headline": "Finnish President Stubb warns of AI catastrophe within six months",
@@ -3754,6 +3710,48 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-16T18:12:37+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html",
+   "headline": "Google agrees to $1 billion FTC deal, lets schools turn off AI Mode",
+   "claim": "C",
+   "text": "Google pays $1 billion, lets schools disable AI Mode",
+   "why": "says Google pays; sources say it agreed to pay",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T18:44:51+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "headline": "Cognition buys Zellic, its second cyber acquisition in two months",
+   "claim": "C",
+   "text": "Cognition buys Zellic, its second cyber purchase",
+   "why": "drops 'in two months' qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T18:44:51+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/house-democrats-release-their-ai-bill-of-rights-2026-12",
+   "headline": "House Democrats release 10-point AI bill of rights",
+   "claim": "H",
+   "text": "House Democrats release 10-point AI bill of rights",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T18:44:51+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "headline": "Cognition buys Zellic, its second cyber acquisition in two months",
+   "claim": "H",
+   "text": "Cognition buys Zellic, its second cyber acquisition in two months",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T18:44:51+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/economy/article/2026/12/16/france-s-economy-set-to-rebound-at-year-s-end-after-recession-insee-says_6805603_19.html",
+   "headline": "France's statistics institute expects GDP to grow 0.3% in fourth quarter",
+   "claim": "H",
+   "text": "France's statistics institute expects GDP to grow 0.3% in fourth quarter",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T18:44:51+00:00"
   }
  ]
 }
