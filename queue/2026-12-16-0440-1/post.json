@@ -111,5 +111,14 @@
  },
  "status": "web",
  "published": "2026-12-16T04:40:37+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4rwrtg3m32w",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4rwrtg3m32w",
+   "at": "2026-12-16T12:12:17+00:00",
+   "video": true,
+   "format": "video"
+  }
+ }
 }
