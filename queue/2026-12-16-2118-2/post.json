@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-16-2118-2",
+ "batch": "2026-12-16-2118",
+ "n": 2,
+ "created": "2026-12-16T21:19:53+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bloomberg Tower 005.jpg",
+   "credit": "Photo: Kidfly182, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kidfly182",
+    "licence": "CC BY 4.0",
+    "file": "Bloomberg Tower 005.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bloomberg_Tower_005.jpg",
+    "title": "Bloomberg Tower 005",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Apple is scaling back Vision Pro sales, Bloomberg reports\n\nApple · Business\n\nOnline pickup is unavailable at 99% of Apple's US stores, Bloomberg reports, less than three years after the headset's debut. Apple may be turning its attention to smart glasses instead.\n\nReported by The Verge; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-16-2118-2\n\nSend this on if you develop for or sell Apple's Vision Pro.\n\n#apple #bloomberg #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup",
+  "https://www.techmeme.com/261216/p59#a261216p59",
+  "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+ ],
+ "headlines": [
+  "Apple is scaling back Vision Pro sales, Bloomberg reports"
+ ],
+ "cover": "Apple scales back Vision Pro sales, Bloomberg reports",
+ "share_for": "if you develop for or sell Apple's Vision Pro",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Bloomberg Tower 005.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Bloomberg Tower 005.jpg",
+ "score": 8.036,
+ "figure": "99%",
+ "company": "Apple",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Apple Vision Pro",
+ "orgs": [
+  "Apple",
+  "Bloomberg"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Online pickup is unavailable at 99% of Apple's US stores, Bloomberg reports, less than three years after the headset's debut.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Retail staff say Apple seems set to sell the Vision Pro only until supplies run out. Apple may be turning its attention to smart glasses instead.",
+ "supported": "cd4167811b47",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-16T17:57:31+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-16T20:21:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 32,
+    "s": "99%",
+    "quote": "… with online pickup unavailable at 99% of US stores …",
+    "outlet": "Bloomberg",
+    "url": "https://www.techmeme.com/261216/p59#a261216p59",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+  "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup"
+ ],
+ "credit": "Photo: Kidfly182, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Bloomberg Tower 005.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Kidfly182",
+  "licence": "CC BY 4.0",
+  "file": "Bloomberg Tower 005.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bloomberg_Tower_005.jpg",
+  "title": "Bloomberg Tower 005",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T21:19:53+00:00",
+ "story": ""
+}

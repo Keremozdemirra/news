@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T21:01:48+00:00",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2832",
-   "urls": [
-    "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2832",
-    "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2830"
-   ],
-   "facts": 1
-  },
-  {
-   "at": "2026-12-14T21:01:48+00:00",
-   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "urls": [
-    "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-14T21:39:32+00:00",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
    "urls": [
@@ -742,6 +724,54 @@
    "urls": [
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUJ6aURobURQWXhLUTd5WVNLTmpEV0w1amY1b2RRcndrMFBIYVhRa2F0RWJNa1RyWXozb1pzaUlFTlRBbzNuS0pVOVhUWDRXWlRtTUUyNzNrVUR1OEpJQzVudXBvZDNoY096WWVmWV9BNk12M0QwbVhzRXIxdWJMb1MwVHZtYUVxS1hlNTNlMWhBWlBjaVk2NW9WYnlwY0hGV2paZ2hMczRaRXJSS3BGR1hVbDlBLUVvcnNNRjJydkpfTTVDRnFj?oc=5",
     "https://www.theglobeandmail.com/business/article-new-york-attorney-general-probing-nvidia-board-knowledge-huang-affairs/"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-16T21:11:36+00:00",
+   "url": "https://www.businessinsider.com/where-applovin-criteo-bid-leaves-adtech-market-2026-12",
+   "urls": [
+    "https://www.businessinsider.com/where-applovin-criteo-bid-leaves-adtech-market-2026-12"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "AppLovin reported revenue of $5.48 billion for the year ended Dec 31, 2025, in its 10-K filed Feb 19, 2026, against $3.22 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000010/0001751008-26-000010-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001751008 10-K filed 2026-02-19: 2025-01-01 to 2025-12-31 val 5480717000; year earlier 2024-01-01 to 2024-12-31 val 3224058000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001751008/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2025-12-31"
+    },
+    {
+     "text": "AppLovin filed an 8-K on Dec 16, 2026 under items 1.01, 7.01: an entry into a material agreement, a Regulation FD disclosure.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+     "evidence": "SEC EDGAR submissions CIK0001751008: form 8-K filed 2026-12-16 items 1.01,7.01,9.01",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/submissions/CIK0001751008.json"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-16T21:11:36+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-16T21:11:36+00:00",
+   "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup",
+    "https://www.techmeme.com/261216/p59#a261216p59",
+    "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
    ],
    "facts": 0,
    "kept": []

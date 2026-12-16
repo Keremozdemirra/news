@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T20:38:50+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T21:28:06+00:00",
    "checked": 3,
    "held": 2,
@@ -1199,75 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T21:16:33+00:00",
+   "checked": 11,
+   "held": 4,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/technology/article-ai-hacking-wave-nasa-department-of-energy-government-agencies/",
-   "headline": "New wave of AI hacks hits U.S. space, energy and patent agencies",
-   "claim": "C",
-   "text": "AI hacks hit U.S. space, energy and patent agencies",
-   "why": "Drops 'new wave' qualifier from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T02:10:37+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
-   "headline": "SmartNews shares fall in Tokyo debut",
-   "claim": "C",
-   "text": "SmartNews falls in Tokyo debut after 80% valuation cut",
-   "why": "Adds '80% valuation cut', which headline does not say.",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T02:10:37+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/15/g20-miami-multiple-leaders-urge-regulation-of-ai-s-rapid-growth_6804085_4.html",
-   "headline": "Several G20 leaders urge regulation of AI's rapid growth in Miami",
-   "claim": "H",
-   "text": "Several G20 leaders urge regulation of AI's rapid growth in Miami",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T02:10:37+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3378052/chinas-cic-posts-23-profit-rise-amid-strong-returns-overseas-investment",
-   "headline": "China Investment Corporation's net profit rises 23.4% in 2025",
-   "claim": "H",
-   "text": "China Investment Corporation's net profit rises 23.4% in 2025",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T02:10:37+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/economy/united-states-backs-us35-billion-ai-push-in-argentinas-vast-shale-region.phtml",
-   "headline": "US Export-Import Bank signals up to $3.5 billion for Argentine AI campus",
-   "claim": "H",
-   "text": "US Export-Import Bank signals up to $3.5 billion for Argentine AI campus",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T02:10:37+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/15/world/serbia-probe-munitions-factory-blast/",
-   "headline": "Serbia probes munitions factory blasts in Belgrade suburb",
-   "claim": "H",
-   "text": "Serbia probes munitions factory blasts in Belgrade suburb",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T02:10:37+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
-   "headline": "SmartNews shares fall in Tokyo debut",
-   "claim": "H",
-   "text": "SmartNews shares fall in Tokyo debut",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T02:10:37+00:00"
-  },
-  {
-   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
-   "headline": "Bank of Japan posts December Tankan comprehensive data set",
-   "claim": "H",
-   "text": "Bank of Japan posts December Tankan comprehensive data set",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T02:10:37+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/international/article/2026/12/15/g20-miami-multiple-leaders-urge-regulation-of-ai-s-rapid-growth_6804085_4.html",
    "headline": "UK's Burnham says dangerous AI incident is possibly weeks away",
@@ -3752,6 +3686,74 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-16T20:36:44+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+   "headline": "Apple is scaling back Vision Pro sales, Bloomberg reports",
+   "claim": "S3",
+   "text": "A rumored less expensive version of the headset likely isn't launching any time soon.",
+   "why": "Source cut off at 'any time'; 'soon' is unverified",
+   "verdict": "line dropped",
+   "at": "2026-12-16T21:16:33+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/argentina-suspends-primaries-in-boost-to-milei-s-reelection-bid",
+   "headline": "Argentina's Congress approves electoral reform that suspends primaries",
+   "claim": "C",
+   "text": "Argentina's Congress votes to suspend party primaries",
+   "why": "Adds 'party'; source says only 'primaries'",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T21:16:33+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/robinhood-seeks-us-regulatory-approval-national-trust-bank-6721461",
+   "headline": "Robinhood applies for US regulatory approval of a national trust bank",
+   "claim": "C",
+   "text": "Robinhood applies for US trust bank approval",
+   "why": "Drops the 'national' qualifier from 'trust bank'",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T21:16:33+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
+   "headline": "Meta starts US beta rollout of Muse on its AI smart glasses",
+   "claim": "H",
+   "text": "Wearers must pick between Muse and Meta AI on the glasses, and Muse can't yet do everything Meta AI does, though it adds a custom wake word.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T21:16:33+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/ramps-valuation-soars-to-78-billion-as-investors-bet-big-on-ai-fintech-11797447201525.html",
+   "headline": "Ramp reaches a $78 billion valuation",
+   "claim": "H",
+   "text": "Ramp reaches a $78 billion valuation",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T21:16:33+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/economy/argentina-enters-technical-recession-as-signs-of-recovery-emerge.phtml",
+   "headline": "Argentina's economy enters a technical recession in third quarter",
+   "claim": "H",
+   "text": "Argentina's economy enters a technical recession in third quarter",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T21:16:33+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/world/united-nations-faces-prospect-of-interim-secretary-general-with-deadlock.phtml",
+   "headline": "UN may need an interim secretary-general for the first time in 65 years",
+   "claim": "H",
+   "text": "UN may need an interim secretary-general for the first time in 65 years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T21:16:33+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/robinhood-seeks-us-regulatory-approval-national-trust-bank-6721461",
+   "headline": "Robinhood applies for US regulatory approval of a national trust bank",
+   "claim": "H",
+   "text": "Robinhood applies for US regulatory approval of a national trust bank",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T21:16:33+00:00"
   }
  ]
 }

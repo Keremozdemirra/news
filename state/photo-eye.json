@@ -5519,6 +5519,48 @@
    "why": "Arsenal dressing room at Emirates Stadium with 'We Are The Arsenal' sign and shirts",
    "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
    "at": "2026-12-16T20:37:59+00:00"
+  },
+  "8c716614e53f067ff4c9": {
+   "ok": true,
+   "why": "Aerial view of Meta's (Facebook's) Menlo Park campus buildings, the company's own headquarters.",
+   "file": "Facebook Campus, Menlo Park, CA.jpg",
+   "at": "2026-12-16T21:16:45+00:00"
+  },
+  "8aed1d7e01550af58d17": {
+   "ok": true,
+   "why": "Disney Store storefront with illuminated Disney sign and Mickey Mouse figure in Times Square",
+   "file": "Disney Store Times Square NYC.jpg",
+   "at": "2026-12-16T21:17:12+00:00"
+  },
+  "8962b37f6a190a70d647": {
+   "ok": false,
+   "why": "Glass office tower seen through branches; Bloomberg is only the source, the story is about Apple.",
+   "file": "Bloomberg Tower 006.jpg",
+   "at": "2026-12-16T21:17:23+00:00"
+  },
+  "ff9db1ba9253591bf09e": {
+   "ok": true,
+   "why": "Bloomberg Tower in Manhattan, the HQ of Bloomberg, one of the two companies the story names.",
+   "file": "Bloomberg Tower 005.jpg",
+   "at": "2026-12-16T21:17:37+00:00"
+  },
+  "8d9176cc302a799c8c69": {
+   "ok": true,
+   "why": "Coffered ceiling and atrium interior of Argentina's Congress Palace, the institution's own building.",
+   "file": "Atrio del Palacio del Congreso de la Nación Argentina.jpg",
+   "at": "2026-12-16T21:17:44+00:00"
+  },
+  "ed986fb3f2b9b20321f5": {
+   "ok": true,
+   "why": "Alaska State Capitol building, the state institution whose officials made the finding in the story",
+   "file": "Alaska State Capitol.jpg",
+   "at": "2026-12-16T21:17:58+00:00"
+  },
+  "f214f9ab484e63acd277": {
+   "ok": true,
+   "why": "Aerial view of Meta's (Facebook's) Menlo Park headquarters campus, the company's own building.",
+   "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
+   "at": "2026-12-16T21:19:34+00:00"
   }
  },
  "days": {
@@ -5553,8 +5595,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 140,
-   "refused": 36,
+   "calls": 147,
+   "refused": 37,
    "error": 0
   }
  }

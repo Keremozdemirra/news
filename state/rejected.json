@@ -238,5 +238,20 @@
   "at": "2026-12-16T20:37:07+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/": {
+  "at": "2026-12-16T21:18:01+00:00",
+  "n": 3,
+  "why": "repeats recent headline R76"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal": {
+  "at": "2026-12-16T21:18:01+00:00",
+  "n": 1,
+  "why": "repeats recent headline R2"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/": {
+  "at": "2026-12-16T21:18:01+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -2182,18 +2182,18 @@
    "alarms": []
   },
   "2026-12-16": {
-   "attempted": 370,
-   "rejected": 214,
-   "voice_rejected": 43,
-   "copied_cut": 142,
+   "attempted": 387,
+   "rejected": 224,
+   "voice_rejected": 45,
+   "copied_cut": 149,
    "rejected_by": {
-    "voice_tells": 43,
-    "other": 151,
+    "voice_tells": 45,
+    "other": 158,
     "headline_copy": 3,
-    "fact_mismatch": 17
+    "fact_mismatch": 18
    },
    "models": {
-    "claude-sonnet-5-5": 370
+    "claude-sonnet-5-5": 387
    }
   }
  },
