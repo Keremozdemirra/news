@@ -154,6 +154,13 @@
    "url": "https://t.me/boardread/258",
    "at": "2026-12-16T17:42:04+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4skbufxjj2e",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4skbufxjj2e",
+   "at": "2026-12-16T18:01:16+00:00",
+   "format": "image",
+   "alt": "Bessent confirms $20 billion US swap line renewal for Argentina"
   }
  },
  "live_verify": {
