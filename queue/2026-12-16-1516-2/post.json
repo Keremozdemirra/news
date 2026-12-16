@@ -139,17 +139,24 @@
  "status": "web",
  "published": "2026-12-16T15:16:19+00:00",
  "story": "",
- "platforms": {
-  "threads": {
-   "id": "17873746626659912",
-   "url": "https://www.threads.com/@boardread/post/DhA_Jt_mkK9",
-   "at": "2026-12-16T16:04:18+00:00",
-   "format": "photo",
-   "reply_error": "threads POST threads_publish: HTTP 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":4279047,\"is_transient\":false,\"error_user_msg\":\"The post you're trying to publish has an invalid link attachment.\",\"error_user_title\":\"Invalid Link Attachment\",\"fbtrace_id\":\"AwmlUK6nb",
-   "reply": {
-    "id": "18006571683040095"
-   },
-   "reply_plain": true
+ "platforms": {},
+ "live_verify": {
+  "replaced": {
+   "threads": [
+    {
+     "id": "17873746626659912",
+     "url": "https://www.threads.com/@boardread/post/DhA_Jt_mkK9",
+     "at": "2026-12-16T16:04:18+00:00",
+     "format": "photo",
+     "reply_error": "threads POST threads_publish: HTTP 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":4279047,\"is_transient\":false,\"error_user_msg\":\"The post you're trying to publish has an invalid link attachment.\",\"error_user_title\":\"Invalid Link Attachment\",\"fbtrace_id\":\"AwmlUK6nb",
+     "reply": {
+      "id": "18006571683040095"
+     },
+     "reply_plain": true,
+     "removed": "2026-12-16T16:36:03+00:00",
+     "removal": "unconfirmed"
+    }
+   ]
   }
  }
 }
