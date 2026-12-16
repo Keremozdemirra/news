@@ -1463,9 +1463,9 @@
   }
  },
  "2026-12-16-0106-1": {
-  "file": "2026-12-16-0602-trial-2026-12-16-0106-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-16T06:14:38+00:00",
+  "file": "2026-12-16-0755-short-2026-12-16-0106-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-16T07:55:14+00:00",
   "design": "d-b26411c5e3",
   "info": {
    "structure": "story",
@@ -1489,12 +1489,6 @@
     "rank": null,
     "why": "every Short is voiced while the credits last"
    },
-   "credits": [
-    "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons"
-   ],
    "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
    "beats": [
     [

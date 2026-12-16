@@ -676,6 +676,41 @@
    "video_id": "reoObe9tJTs",
    "url": "https://youtube.com/shorts/reoObe9tJTs",
    "playlist": "not added (409: alreadyExists)"
+  },
+  "2026-12-16-0106-1": {
+   "at": "2026-12-16T07:55:11+00:00",
+   "headline": "Nvidia's Jensen Huang admitted more affairs with foreign nationals, NYT says",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.9,
+    "parts": {
+     "importance": 2.21,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.69,
+     "audience": 2.0
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "lane": "Big companies",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Nvidia's Jensen Huang admitted more affairs",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-16-0755-short-2026-12-16-0106-1",
+   "video_id": "RHsJCftQy08",
+   "url": "https://youtube.com/shorts/RHsJCftQy08",
+   "playlist": "PLMVy9OnA-bZA"
   }
  },
  "build_date": "2026-11-28",
