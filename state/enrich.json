@@ -963,6 +963,25 @@
      "period": "2026-11"
     }
    ]
+  },
+  {
+   "at": "2026-12-16T02:12:10+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-xi-finds-opening-among-us-allies-in-strategy-to-shape-ai-rules",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUFqaUJ4VkdpMi1LUkJUS0wxNm55VjNfS1RQMm5MbEdpMUZuZXhEUTZCQ3NtY0pXUEdxY0txMlZ2cGtGdjhtY2pmRHJYeFRhbkNyUVFrSHlPbUlCWFk1NTYwcDBzTmI4SThhb29CTk45ZXNZR0RZUW1tUFRUcDc2UlRkdTdhS1N1czFMdEU1RF9LS1dvN00yODFRRFBmc1EwWG5UZkRCZGhwbUUzNl9EdmhtOVNuWDIxcW1NT0lR?oc=5",
+    "https://www.bloomberg.com/news/articles/2026-12-16/china-s-xi-finds-opening-among-us-allies-in-strategy-to-shape-ai-rules"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "Strategy filed an 8-K on Dec 14, 2026 under items 7.01, 8.01: a Regulation FD disclosure, other events.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/0001193125-26-495265-index.htm",
+     "evidence": "SEC EDGAR submissions CIK0001050446: form 8-K filed 2026-12-14 items 7.01,8.01",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/submissions/CIK0001050446.json"
+    }
+   ]
   }
  ]
 }
