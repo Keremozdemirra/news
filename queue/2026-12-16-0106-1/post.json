@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-16-0106-1",
+ "batch": "2026-12-16-0106",
+ "n": 1,
+ "created": "2026-12-16T01:06:42+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "credit": "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ron Cogswell from Arlington, Virginia, USA",
+    "licence": "CC BY 2.0",
+    "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Restored_Dome_of_the_U.S._Capitol_%28West_Front%29_Washington_%28DC%29_October_2016_%2829766573323%29.jpg",
+    "title": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia's Jensen Huang admitted more affairs with foreign nationals, NYT says\n\nNvidia (NASDAQ: NVDA), Jensen Huang · Business\n\nAt a classified House hearing last week, Nvidia CEO Jensen Huang disclosed affairs including one in Taiwan, sources told the NYT. The disclosures leave apparent discrepancies with Huang's statements under oath to congressional committees, the Times reported.\n\nEarlier on BoardRead: BoardRead's 14th report on Nvidia in seven days. On 15 Dec: Nvidia suspends shipments of four AI chips to Chinese customers, sources say.\n\nReported by The New York Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-16-0106-1\n\nSend this on if you hold Nvidia shares.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261215/p49#a261215p49"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-s-huang-admitted-to-sex-with-more-foreign-women-nyt-says",
+  "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+  "https://www.techmeme.com/261215/p49#a261215p49"
+ ],
+ "headlines": [
+  "Nvidia's Jensen Huang admitted more affairs with foreign nationals, NYT says"
+ ],
+ "share_for": "if you hold Nvidia shares",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+ "score": 8.953,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "Jensen Huang",
+ "person_role": "Taiwanese-American co-founder and CEO of Nvidia",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia",
+  "New York Times"
+ ],
+ "venue": "United States House of Representatives",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "At a classified House hearing last week, Nvidia CEO Jensen Huang disclosed affairs including one in Taiwan, sources told the NYT.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Huang had acknowledged fewer relationships with foreign nationals before the hearing. The disclosures leave apparent discrepancies with Huang's statements under oath to congressional committees, the Times reported.",
+ "supported": "0fc8d54234eb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-16T00:12:24+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-16T00:31:30+00:00"
+  ],
+  [
+   "New York Times",
+   "2026-12-16T00:45:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-0620-1/",
+  "ref": "2026-12-15-0620-1",
+  "text": "BoardRead's 14th report on Nvidia in seven days. On 15 Dec: Nvidia suspends shipments of four AI chips to Chinese customers, sources say."
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-s-huang-admitted-to-sex-with-more-foreign-women-nyt-says",
+  "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+ ],
+ "credit": "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Ron Cogswell from Arlington, Virginia, USA",
+  "licence": "CC BY 2.0",
+  "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Restored_Dome_of_the_U.S._Capitol_%28West_Front%29_Washington_%28DC%29_October_2016_%2829766573323%29.jpg",
+  "title": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T01:06:42+00:00",
+ "story": "",
+ "qa": {
+  "key": "4ddc239114d5f295b24d01b4",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-16T01:07:55+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.022,
+  "attempts": 1,
+  "dry": false
+ }
+}

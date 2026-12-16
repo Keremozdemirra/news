@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-16-0106-3",
+ "batch": "2026-12-16-0106",
+ "n": 3,
+ "created": "2026-12-16T01:07:04+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "G20 declaration omits Ukraine for first time since full-scale war began\n\nG20 · Politics\n\nThe White House published the 3,000-word declaration, which names neither Ukraine nor Russia's ongoing invasion. Hours earlier, a photo of Secretary of State Marco Rubio and Vice President JD Vance bantering with Russian Foreign Minister Sergei Lavrov drew criticism.\n\nEarlier on BoardRead: BoardRead's 16th report on G20 in seven days. On 15 Dec: US and Vietnam sign trade document at G20 summit in Florida.\n\nReported by Politico Europe; The Guardian.\nFull article and sources: boardread.news/s/2026-12-16-0106-3\n\n#g20 #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "links": [
+  "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
+ ],
+ "headlines": [
+  "G20 declaration omits Ukraine for first time since full-scale war began"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.104,
+ "figure": "",
+ "company": "G20",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "G20",
+  "White House"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "European leaders signed a text that Vladimir Putin could accept, which cites the war only through its effect on Black Sea trade.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The White House published the 3,000-word declaration, which names neither Ukraine nor Russia's ongoing invasion. Hours earlier, a photo of Secretary of State Marco Rubio and Vice President JD Vance bantering with Russian Foreign Minister Sergei Lavrov drew criticism. President Donald Trump scrambled to restore the summit after a late night at Mar-a-Lago on Monday.",
+ "supported": "6a8f83f28e5d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Politico Europe",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-15T21:00:08+00:00"
+  ],
+  [
+   "Politico Europe",
+   "2026-12-16T00:37:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-2120-1/",
+  "ref": "2026-12-15-2120-1",
+  "text": "BoardRead's 16th report on G20 in seven days. On 15 Dec: US and Vietnam sign trade document at G20 summit in Florida."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 30,
+    "s": "3,000",
+    "quote": "… The White House has published a 3,000-word declaration from the G20 leaders …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T01:07:04+00:00",
+ "story": ""
+}

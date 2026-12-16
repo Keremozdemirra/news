@@ -4685,6 +4685,30 @@
    "why": "Exterior of Estadio de La Romareda, Real Zaragoza's ground, where the match was played.",
    "file": "Zaragoza - Estadio de La Romareda 2.jpg",
    "at": "2026-12-16T00:31:07+00:00"
+  },
+  "06cb5903f54737c15a9f": {
+   "ok": false,
+   "why": "Cherry blossoms and strolling pedestrians with the Capitol dome small in the distance; no Huang or Nvidia.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-16T01:05:42+00:00"
+  },
+  "26c512fb889d68437c7a": {
+   "ok": true,
+   "why": "US Capitol dome, the building housing the House named in the story",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-16T01:05:51+00:00"
+  },
+  "63138505330526b935f9": {
+   "ok": true,
+   "why": "G20 South Africa 2025 Leaders' Summit family photo with banner, the very event in the story.",
+   "file": "G20 South Africa leaders photo 000186343.jpg",
+   "at": "2026-12-16T01:06:23+00:00"
+  },
+  "53ef596fc3e5af852437": {
+   "ok": true,
+   "why": "Smiling man in black cap and jersey; file title identifies Deion Sanders, the story's named subject.",
+   "file": "Deion Sanders (17952279314) (cropped).jpg",
+   "at": "2026-12-16T01:07:42+00:00"
   }
  },
  "days": {
@@ -4719,8 +4743,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 1,
-   "refused": 0,
+   "calls": 5,
+   "refused": 1,
    "error": 0
   }
  }

@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-16-0107-1",
+ "batch": "2026-12-16-0107",
+ "n": 1,
+ "created": "2026-12-16T01:07:55+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Deion Sanders (17952279314) (cropped).jpg",
+   "credit": "Photo: Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "file": "Deion Sanders (17952279314) (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Deion_Sanders_%2817952279314%29_%28cropped%29.jpg",
+    "title": "Deion Sanders (17952279314) (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Deion Sanders says he cried watching Shedeur lead Browns past Falcons\n\nCleveland Browns, Deion Sanders · Sport\n\nPro Football Hall of Famer Deion Sanders watched son Shedeur complete 30 of 33 passes in the Browns' 27-13 win over the Falcons. The Colorado head coach says critics tried to portray his son as a \"dumb Negro\" before last year's NFL draft.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-16-0107-1\n\nSend this on if you follow the Browns or Shedeur Sanders.\n\n#clevelandbrowns #sanders #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns"
+ ],
+ "links": [
+  "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns"
+ ],
+ "headlines": [
+  "Deion Sanders says he cried watching Shedeur lead Browns past Falcons"
+ ],
+ "cover": "Deion Sanders says he cried at Shedeur's Browns win",
+ "share_for": "if you follow the Browns or Shedeur Sanders",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Deion Sanders (17952279314) (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Deion Sanders (17952279314) (cropped).jpg",
+ "score": 8.179,
+ "figure": "",
+ "company": "Cleveland Browns",
+ "ticker": null,
+ "person": "Deion Sanders",
+ "person_role": "American Pro Football Hall of Famer, Colorado head coach",
+ "image_query": "Huntington Bank Field",
+ "orgs": [],
+ "venue": "Huntington Bank Field",
+ "logo_names": [],
+ "dek": "Pro Football Hall of Famer Deion Sanders watched son Shedeur complete 30 of 33 passes in the Browns' 27-13 win over the Falcons.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Colorado head coach says critics tried to portray his son as a \"dumb Negro\" before last year's NFL draft. Shedeur, a fifth-round pick, threw for 235 yards and has five touchdowns with no interceptions.",
+ "supported": "4edc65605a62",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-15T23:00:06+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 70,
+    "s": "30",
+    "quote": "… win over Falcons Browns quarterback completed 30 of 33 passes Fifth-round pick …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 76,
+    "s": "33",
+    "quote": "… Falcons Browns quarterback completed 30 of 33 passes Fifth-round pick has five …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 101,
+    "s": "27",
+    "quote": "… yards and a touchdown in a 27-13 win over the Falcons, the …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 149,
+    "s": "235",
+    "quote": "… complete 30 of 33 passes for 235 yards and a touchdown in …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns"
+ ],
+ "credit": "Photo: Erik Drost, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Deion Sanders (17952279314) (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Erik Drost",
+  "licence": "CC BY 2.0",
+  "file": "Deion Sanders (17952279314) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Deion_Sanders_%2817952279314%29_%28cropped%29.jpg",
+  "title": "Deion Sanders (17952279314) (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T01:07:55+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

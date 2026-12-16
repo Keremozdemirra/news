@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T00:52:51+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T01:00:57+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T01:32:24+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,86 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T01:05:31+00:00",
+   "checked": 9,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T01:07:37+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/news/who-is-gaurav-jindal-meet-the-former-bcg-partner-joining-blackstone-s-ai-push-in-asia-11797223070462.html",
-   "headline": "Blackstone hires BCG partner Gaurav Jindal to lead AI work in Asia",
-   "claim": "H",
-   "text": "Blackstone hires BCG partner Gaurav Jindal to lead AI work in Asia",
-   "why": "Mint says Jindal is a former BCG partner, not current",
-   "at": "2026-12-14T05:11:37+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "EU Foreign Affairs Council looks set to approve 22nd Russia sanctions package",
-   "claim": "C",
-   "text": "EU council looks set to approve 22nd Russia sanctions",
-   "why": "drops 'Foreign Affairs'; 'EU council' is vaguer, may mean European Council",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T05:11:37+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/onemillisecond-test-us-congress-considering-law-resisted-by-jensen-huang-to-track-location-of-nvidias-ai-chips-11797217894427.html",
-   "headline": "Congress weighs bipartisan Chip Security Act to track exported AI chips",
-   "claim": "C",
-   "text": "Congress weighs bill to track exported AI chips",
-   "why": "drops 'bipartisan', a qualifier of the bill",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T05:11:37+00:00"
-  },
-  {
-   "url": "https://businessday.ng/news-2/article/pinl-gets-senate-commendation-on-nigerias-rising-oil-output/",
-   "headline": "Nigeria's Senate commends pipeline firm PINL on rising oil output",
-   "claim": "C",
-   "text": "Nigeria's Senate commends pipeline firm PINL",
-   "why": "drops 'on rising oil output', the commendation's stated basis",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T05:11:37+00:00"
-  },
-  {
-   "url": "https://businessday.ng/energy/article/cmfc-singapores-greta-minerals-sign-deal-for-nigerias-first-lithium-refinery/",
-   "headline": "CMFC signs preliminary agreements for Nigeria's first lithium refinery",
-   "claim": "C",
-   "text": "CMFC signs preliminary Nigeria lithium refinery deals",
-   "why": "drops 'first' from 'Nigeria's first lithium refinery'",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T05:11:37+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/carlsberg-india-sets-ipo-price-range-to-raise-up-to-397-million",
-   "headline": "Carlsberg India sets IPO range of 404 rupees ($4.4) to 425 rupees a share",
-   "claim": "C",
-   "text": "Carlsberg India sets IPO price 404 to 425 rupees",
-   "why": "says 'price', dropping the 'range' qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T05:11:37+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
-   "headline": "Oil rises from four-month lows on worries about more Houthi attacks",
-   "claim": "H",
-   "text": "Oil rises from four-month lows on worries about more Houthi attacks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T05:11:37+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-14/xi-arrives-g20-in-miami-amid-low-expectations-video",
-   "headline": "Xi arrives in Miami for G20 with low hopes for US-China trade progress",
-   "claim": "H",
-   "text": "Xi arrives in Miami for G20 with low hopes for US-China trade progress",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T05:11:37+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261213/p26#a261213p26",
-   "headline": "Anthropic's Amodei says no company model is too dangerous to release",
-   "claim": "H",
-   "text": "Anthropic's Amodei says no company model is too dangerous to release",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T05:11:37+00:00"
-  },
   {
    "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "headline": "EU Foreign Affairs Council looks set to approve 22nd Russia sanctions package",
@@ -3769,6 +3692,82 @@
    "text": "EU proposes ban on using AI to discipline or fire employees",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T00:29:59+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261215/p49#a261215p49",
+   "headline": "Nvidia's Jensen Huang admitted more affairs with foreign nationals, NYT says",
+   "claim": "C",
+   "text": "Nvidia's Huang admitted more affairs, NYT says",
+   "why": "drops 'with foreign nationals' scope the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T01:05:31+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/bankers-who-rode-asia-data-centre-boom-brace-for-sharp-slowdown",
+   "headline": "Bankers behind Southeast Asia's data center boom brace for slowdown",
+   "claim": "S1",
+   "text": "Bankers who earned the most from the boom fret about smaller bonuses.",
+   "why": "source says 'beginning to fret'; copy drops that hedge",
+   "verdict": "line dropped",
+   "at": "2026-12-16T01:05:31+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "G20 declaration omits Ukraine for first time since full-scale war began",
+   "claim": "C",
+   "text": "G20 declaration omits Ukraine for first time",
+   "why": "drops 'since full-scale war began' qualifier from 'first time'",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T01:05:31+00:00"
+  },
+  {
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "headline": "Google DeepMind introduces Gemini Decision 2 model",
+   "claim": "H",
+   "text": "Google DeepMind introduces Gemini Decision 2 model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T01:05:31+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
+   "headline": "Trump calls $500 billion India trade deal one of the biggest ever",
+   "claim": "H",
+   "text": "Trump calls $500 billion India trade deal one of the biggest ever",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T01:05:31+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/15/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "headline": "Dow falls nearly 800 points on Tuesday",
+   "claim": "H",
+   "text": "Dow falls nearly 800 points on Tuesday",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T01:05:31+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/economy/imf-unlocks-us900-million-for-argentina-in-programme-review.phtml",
+   "headline": "IMF board approves Argentina review, releasing about $900 million",
+   "claim": "H",
+   "text": "IMF board approves Argentina review, releasing about $900 million",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T01:05:31+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/bankers-who-rode-asia-data-centre-boom-brace-for-sharp-slowdown",
+   "headline": "Bankers behind Southeast Asia's data center boom brace for slowdown",
+   "claim": "H",
+   "text": "Bankers behind Southeast Asia's data center boom brace for slowdown",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T01:05:31+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+   "headline": "EU proposes ban on using AI to discipline or fire workers",
+   "claim": "H",
+   "text": "The bloc proposes giving workers across the EU a right to disconnect from their jobs.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T01:05:31+00:00"
   }
  ]
 }

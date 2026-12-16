@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-16-0106-2",
+ "batch": "2026-12-16-0106",
+ "n": 2,
+ "created": "2026-12-16T01:06:53+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "G20 leaders work around Trump, with several talking to Xi Jinping\n\nG20, Donald Trump · Politics\n\nLeaders of Japan, Germany, Canada and the UK talked informally with China's president at the summit's main venue on day two. Leaders who once rushed to the White House to plead with the U.S. president now choose to work around him.\n\nEarlier on BoardRead: BoardRead's 24th report on Donald Trump in seven days. On 15 Dec: Trump says he does not like some of his fellow G20 leaders.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-16-0106-2\n\nSend this on if you follow US foreign policy.\n\n#g20 #donaldtrump #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/16/world/politics/world-leaders-trump-g20/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/world-leaders-look-past-trump-at-g20-that-put-him-at-its-center",
+  "https://www.japantimes.co.jp/news/2026/12/16/world/politics/world-leaders-trump-g20/"
+ ],
+ "headlines": [
+  "G20 leaders work around Trump, with several talking to Xi Jinping"
+ ],
+ "cover": "G20 leaders work around Trump, chat with Xi",
+ "share_for": "if you follow US foreign policy",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.621,
+ "figure": "",
+ "company": "G20",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American president, 47th President of the United States",
+ "image_query": "",
+ "orgs": [
+  "G20"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Leaders of Japan, Germany, Canada and the UK talked informally with China's president at the summit's main venue on day two.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Cameras at the main meeting venue caught the exchange before the day's events began. Leaders who once rushed to the White House to plead with the U.S. president now choose to work around him.",
+ "supported": "af6c34ac6a81",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T21:24:35+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-16T00:44:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-1523-3/",
+  "ref": "2026-12-15-1523-3",
+  "text": "BoardRead's 24th report on Donald Trump in seven days. On 15 Dec: Trump says he does not like some of his fellow G20 leaders."
+ },
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/16/world/politics/world-leaders-trump-g20/",
+  "https://www.bloomberg.com/news/articles/2026-12-15/world-leaders-look-past-trump-at-g20-that-put-him-at-its-center"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T01:06:53+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "G20 South Africa leaders photo 000186343.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'G20 South Africa leaders photo 000186343.jpg' names ['south_africa'], which the story does not"
+  ],
+  "at": "2026-12-16T01:06:57+00:00"
+ }
+}
