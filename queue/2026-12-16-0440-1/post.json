@@ -119,6 +119,15 @@
    "at": "2026-12-16T12:12:17+00:00",
    "video": true,
    "format": "video"
+  },
+  "threads": {
+   "id": "18090092507333999",
+   "url": "https://www.threads.com/@boardread/post/DhAyjZ8G08m",
+   "at": "2026-12-16T14:13:42+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "17943279189123992"
+   }
   }
  }
 }
