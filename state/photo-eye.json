@@ -5273,6 +5273,24 @@
    "why": "Formal portrait of a man in a suit; file title identifies Scott Bessent, the named subject.",
    "file": "Scott Bessent 2025 Official Portrait.jpg",
    "at": "2026-12-16T15:16:00+00:00"
+  },
+  "3d6db4295cfa945e6e35": {
+   "ok": true,
+   "why": "Aerial of the European Commission's own representation building in Sofia, glass facade central in frame.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-16T15:51:09+00:00"
+  },
+  "a5adeb58dc4ac734a97c": {
+   "ok": true,
+   "why": "Chase Tower building with Chase signage, the company's own branded building.",
+   "file": "Chase Tower in Mansfield, Ohio.jpg",
+   "at": "2026-12-16T15:51:19+00:00"
+  },
+  "582709e892cd50bd5ad4": {
+   "ok": true,
+   "why": "JPMorgan Chase Tower in Houston, the company's named building, dominating the frame",
+   "file": "JPMorgan Chase Tower, Houston Texas.jpg",
+   "at": "2026-12-16T15:51:44+00:00"
   }
  },
  "days": {
@@ -5307,7 +5325,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 99,
+   "calls": 102,
    "refused": 30,
    "error": 0
   }

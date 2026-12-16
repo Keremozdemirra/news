@@ -4,21 +4,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.straitstimes.com/asia/se-asia/from-perfume-to-meth-how-drug-traffickers-are-using-chemicals-too-common-to-ban": {
-  "at": "2026-12-15T15:23:01+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.polygon.com/chronicles-of-narnia-the-magicians-nephew-new-trailer-meryl-streep-aslan/": {
-  "at": "2026-12-15T15:23:01+00:00",
-  "n": 3,
-  "why": "x_post: points back 'It', not relevant to the audience"
- },
- "https://www.scmp.com/news/china/diplomacy/article/3378207/xi-jinping-joins-donald-trump-centre-g20-family-photos-allies-further-back": {
-  "at": "2026-12-15T15:23:01+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2807": {
   "at": "2026-12-15T15:53:25+00:00",
   "n": 1,
@@ -233,5 +218,10 @@
   "at": "2026-12-16T15:15:38+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/business/saudi-wealth-fund-pif-combines-ea-savvy-create-video-game-giant-6720926": {
+  "at": "2026-12-16T15:51:21+00:00",
+  "n": 3,
+  "why": "repeats recent headline R12"
  }
 }

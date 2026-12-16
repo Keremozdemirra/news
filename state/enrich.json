@@ -1,25 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T15:22:10+00:00",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-   "urls": [
-    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-14T15:22:10+00:00",
-   "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
-    "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips",
-    "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
-    "https://www.techmeme.com/261214/p23#a261214p23"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-14T17:17:40+00:00",
    "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
    "urls": [
@@ -316,8 +297,7 @@
     "https://variety.com/2026/digital/news/new-york-times-strikes-ai-partnership-with-google-1236975099/",
     "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-15T15:52:15+00:00",
@@ -993,6 +973,15 @@
      "kind": "release"
     }
    ]
+  },
+  {
+   "at": "2026-12-16T15:48:53+00:00",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859",
+   "urls": [
+    "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

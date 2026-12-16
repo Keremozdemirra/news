@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-16-1551-1",
+ "batch": "2026-12-16-1551",
+ "n": 1,
+ "created": "2026-12-16T15:51:36+00:00",
+ "layout": "photo",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "JPMorgan tops US investment-grade bond league table for second year\n\nJPMorgan · Markets\n\nJPMorgan Chase & Co. grew its syndicated volume by more than 39% year over year in 2026. The 2025 race for the top spot was closely contested, and JPMorgan built a commanding lead in 2026.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-16-1551-1\n\nSend this on if you issue corporate bonds or compete in underwriting.\n\n#jpmorgan #jpmorganchase #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/jpmorgan-widens-lead-for-2026-us-high-grade-bond-sales-crown"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/jpmorgan-widens-lead-for-2026-us-high-grade-bond-sales-crown"
+ ],
+ "headlines": [
+  "JPMorgan tops US investment-grade bond league table for second year"
+ ],
+ "cover": "JPMorgan tops US high-grade bond table for second year",
+ "share_for": "if you issue corporate bonds or compete in underwriting",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "JPMorgan Chase Tower, Houston Texas.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "JPMorgan Chase Tower, Houston Texas.jpg",
+ "score": 8.398,
+ "figure": "",
+ "company": "JPMorgan",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "JPMorgan",
+  "JPMorgan Chase & Co."
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "JPMorgan Chase & Co. grew its syndicated volume by more than 39% year over year in 2026.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The 2025 race for the top spot was closely contested, and JPMorgan built a commanding lead in 2026. The league table covers US investment-grade corporate bonds in primary market syndication and leaves out self-led deals.",
+ "supported": "472c063f9798",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-16T15:10:47+00:00"
+  ]
+ ],
+ "consequence": "Competing banks rank behind JPMorgan in US investment-grade bond syndication.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 61,
+    "s": "39%",
+    "quote": "… with its syndicated volume increasing more than 39% year over year.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/jpmorgan-widens-lead-for-2026-us-high-grade-bond-sales-crown",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/jpmorgan-widens-lead-for-2026-us-high-grade-bond-sales-crown"
+ ],
+ "credit": "Photo: Jim Porter from Houston, usa, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "JPMorgan Chase Tower, Houston Texas.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jim Porter from Houston, usa",
+  "licence": "CC BY 2.0",
+  "file": "JPMorgan Chase Tower, Houston Texas.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:JPMorgan_Chase_Tower%2C_Houston_Texas.jpg",
+  "title": "JPMorgan Chase Tower, Houston Texas",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T15:51:36+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "Chase Tower in Mansfield, Ohio.jpg",
+  "now": "JPMorgan Chase Tower, Houston Texas.jpg",
+  "at": "2026-12-16T15:51:50+00:00"
+ }
+}

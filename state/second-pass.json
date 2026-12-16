@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T16:30:39+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T17:03:12+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,35 +1193,15 @@
    "checked": 6,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T15:50:57+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/french-premier-survives-no-confidence-vote-in-boost-for-budget",
-   "headline": "France's Lecornu survives four no-confidence votes on Monday",
-   "claim": "S1",
-   "text": "The left filed the motions after the government forced its budget legislation through without a parliamentary vote.",
-   "why": "Source says 'without a vote'; copy adds 'parliamentary'.",
-   "verdict": "line dropped",
-   "at": "2026-12-14T17:21:06+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/attaques-hybrides-lue-et-le-royaume-uni-imposent-des-sanctions-a-la-russie/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "EU sanctions Kremlin officials, propaganda networks and a video game developer",
-   "claim": "H",
-   "text": "EU sanctions Kremlin officials, propaganda networks and a video game developer",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T17:21:06+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/attaques-hybrides-lue-et-le-royaume-uni-imposent-des-sanctions-a-la-russie/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "EU sanctions Kremlin officials and propaganda networks",
-   "claim": "C",
-   "text": "EU sanctions Kremlin officials over hybrid attacks",
-   "why": "adds 'over hybrid attacks', absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T17:55:45+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/economy/article/2026/12/14/french-broadcasting-regulator-slaps-record-fines-on-cnews_6803788_19.html",
    "headline": "France's ARCOM fines CNews €650,000 in two new penalties",
@@ -3761,6 +3735,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-16T14:52:42+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
+   "headline": "Supreme Court agrees to review high-capacity gun magazine bans",
+   "claim": "W",
+   "text": "State and local governments with magazine bans see those laws go before the nation's highest court.",
+   "why": "Sources never say magazine bans are state or local.",
+   "verdict": "line dropped",
+   "at": "2026-12-16T15:50:57+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
+   "headline": "Supreme Court agrees to review high-capacity gun magazine bans",
+   "claim": "C",
+   "text": "Supreme Court agrees to review magazine bans",
+   "why": "Drops the 'high-capacity' qualifier from the headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T15:50:57+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
+   "headline": "Supreme Court agrees to review high-capacity gun magazine bans",
+   "claim": "H",
+   "text": "Supreme Court agrees to review high-capacity gun magazine bans",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T15:50:57+00:00"
   }
  ]
 }
