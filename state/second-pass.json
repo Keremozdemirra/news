@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T19:27:52+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T20:02:46+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,35 +1193,15 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T19:27:10+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
-   "headline": "24 state attorneys general sue to block CFTC sports betting rule",
-   "claim": "C",
-   "text": "24 state attorneys general sue to block CFTC rule",
-   "why": "drops 'sports betting' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T00:23:20+00:00"
-  },
-  {
-   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
-   "headline": "Bank of Japan releases December Tankan data set",
-   "claim": "H",
-   "text": "Bank of Japan releases December Tankan data set",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T00:23:20+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
-   "headline": "24 state attorneys general sue to block CFTC sports betting rule",
-   "claim": "C",
-   "text": "24 states sue to block CFTC sports betting rule",
-   "why": "Says states sued; sources say attorneys general sued.",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T00:59:00+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
    "headline": "SmartNews shares fall on Tokyo debut after 80% valuation cut",
@@ -3752,6 +3726,31 @@
    "text": "France's statistics institute expects 0.3% GDP growth in fourth quarter",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T18:50:22+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/ramps-valuation-soars-to-78-billion-as-investors-bet-big-on-ai-fintech-11797447201525.html",
+   "headline": "Ramp's valuation rises to $78 billion",
+   "claim": "H",
+   "text": "Ramp's valuation rises to $78 billion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T19:27:10+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-new-york-attorney-general-probing-nvidia-board-knowledge-huang-affairs/",
+   "headline": "New York AG probes Nvidia board's knowledge of Huang's affairs, source says",
+   "claim": "H",
+   "text": "New York AG probes Nvidia board's knowledge of Huang's affairs, source says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T19:27:10+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/world/article-us-justice-department-targeted-by-ai-powered-cyberattacks-forbes/",
+   "headline": "AI-powered cyberattacks target U.S. Justice Department, Forbes reports",
+   "claim": "H",
+   "text": "Attackers using AI tools hit several federal agencies, including the Justice Department, by exploiting weak points in Microsoft systems.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T19:27:10+00:00"
   }
  ]
 }

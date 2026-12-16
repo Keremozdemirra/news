@@ -5417,6 +5417,24 @@
    "why": "Googleplex campus: Google's own glass building, lawn and sculpture, per the file title.",
    "file": "Googleplex - panoramio (10).jpg",
    "at": "2026-12-16T19:12:55+00:00"
+  },
+  "6239dadd64ff154bcf84": {
+   "ok": false,
+   "why": "Cherry blossoms and strolling pedestrians, Capitol dome tiny in background; reader wouldn't see the link.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-16T19:27:23+00:00"
+  },
+  "d09a20982e7e0b588d37": {
+   "ok": true,
+   "why": "US Capitol dome with American flag; the House's own building, the institution in the story.",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-16T19:27:36+00:00"
+  },
+  "84bbf48a1a4bca91efaa": {
+   "ok": true,
+   "why": "The U.S. Department of Justice's own headquarters building, seen from the street, matching the story's named institution.",
+   "file": "US Department of Justice building with road.jpg",
+   "at": "2026-12-16T19:28:10+00:00"
   }
  },
  "days": {
@@ -5451,8 +5469,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 123,
-   "refused": 35,
+   "calls": 126,
+   "refused": 36,
    "error": 0
   }
  }

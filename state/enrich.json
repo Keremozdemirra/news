@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T19:18:41+00:00",
-   "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
-   "urls": [
-    "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
-    "https://www.techmeme.com/261214/p39#a261214p39",
-    "https://www.zdnet.com/tech/apple-revamped-health-app-whats-new/"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-14T19:56:39+00:00",
    "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
    "urls": [
@@ -351,49 +341,7 @@
     "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video",
     "https://www.theglobeandmail.com/business/article-federal-reserve-john-williams-monetary-policy-2027/"
    ],
-   "facts": 4,
-   "kept": [
-    {
-     "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
-     "label": "U.S. Bureau of Labor Statistics",
-     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
-     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4%",
-     "kind": "stat",
-     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
-     "src": "bls",
-     "period": "2026-11"
-    },
-    {
-     "text": "The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122.",
-     "label": "U.S. Bureau of Labor Statistics",
-     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
-     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
-     "kind": "stat",
-     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
-     "src": "bls",
-     "period": "2026-11"
-    },
-    {
-     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-     "evidence": "FRED DFEDTARL 2026-12-15 4.00; DFEDTARU 2026-12-15 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-     "src": "fred:DFEDTAR",
-     "period": "2026-12-15"
-    },
-    {
-     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
-     "src": "fred:FEDFUNDS",
-     "period": "2026-11-01"
-    }
-   ]
+   "facts": 4
   },
   {
    "at": "2026-12-15T20:02:31+00:00",
@@ -803,6 +751,16 @@
    "urls": [
     "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006",
     "https://www.techmeme.com/261216/p53#a261216p53"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-16T19:22:32+00:00",
+   "url": "https://www.theglobeandmail.com/business/article-new-york-attorney-general-probing-nvidia-board-knowledge-huang-affairs/",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUJ6aURobURQWXhLUTd5WVNLTmpEV0w1amY1b2RRcndrMFBIYVhRa2F0RWJNa1RyWXozb1pzaUlFTlRBbzNuS0pVOVhUWDRXWlRtTUUyNzNrVUR1OEpJQzVudXBvZDNoY096WWVmWV9BNk12M0QwbVhzRXIxdWJMb1MwVHZtYUVxS1hlNTNlMWhBWlBjaVk2NW9WYnlwY0hGV2paZ2hMczRaRXJSS3BGR1hVbDlBLUVvcnNNRjJydkpfTTVDRnFj?oc=5",
+    "https://www.theglobeandmail.com/business/article-new-york-attorney-general-probing-nvidia-board-knowledge-huang-affairs/"
    ],
    "facts": 0,
    "kept": []

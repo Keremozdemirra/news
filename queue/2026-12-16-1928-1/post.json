@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-16-1928-1",
+ "batch": "2026-12-16-1928",
+ "n": 1,
+ "created": "2026-12-16T19:28:27+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Capitol_Dome_%281%29.jpg",
+    "title": "Flickr - USCapitol - Capitol Dome (1)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "House Democrats publish 10 AI regulation principles\n\nHouse Democrats, Hakeem Jeffries · Politics\n\nDemocrats leading a commission on House AI policy released it as guidance for the party on the fast-evolving technology. Soon-to-be Speaker Hakeem Jeffries initiated the drafting, which was largely done in secret, Politico reports.\n\nReported by Business Insider.\nFull article and sources: boardread.news/s/2026-12-16-1928-1\n\nSend this on if you follow AI regulation.\n\n#housedemocrats #jeffries #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/house-democrats-release-their-ai-bill-of-rights-2026-12"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB?oc=5",
+  "https://www.businessinsider.com/house-democrats-release-their-ai-bill-of-rights-2026-12"
+ ],
+ "headlines": [
+  "House Democrats publish 10 AI regulation principles"
+ ],
+ "share_for": "if you follow AI regulation",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+ "score": 8.34,
+ "figure": "10",
+ "company": "House Democrats",
+ "ticker": null,
+ "person": "Hakeem Jeffries",
+ "person_role": "American politician, House Democratic leader",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "House Democrats",
+  "Politico"
+ ],
+ "venue": "United States House of Representatives",
+ "logo_names": [],
+ "dek": "Democrats leading a commission on House AI policy released it as guidance for the party on the fast-evolving technology.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Soon-to-be Speaker Hakeem Jeffries initiated the drafting, which was largely done in secret, Politico reports.",
+ "supported": "ed252e78a747",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider"
+ ],
+ "coverage": [
+  [
+   "The Washington Post",
+   "2026-12-16T18:16:02+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-16T18:33:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.businessinsider.com/house-democrats-release-their-ai-bill-of-rights-2026-12"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Capitol_Dome_%281%29.jpg",
+  "title": "Flickr - USCapitol - Capitol Dome (1)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T19:28:27+00:00",
+ "story": ""
+}
