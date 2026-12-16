@@ -139,23 +139,7 @@
  "status": "web",
  "published": "2026-12-16T15:16:19+00:00",
  "story": "",
- "platforms": {
-  "threads": {
-   "id": "17896252749460615",
-   "url": "https://www.threads.com/@boardread/post/DhBDrR7lUOJ",
-   "at": "2026-12-16T16:43:19+00:00",
-   "format": "photo",
-   "reply": {
-    "id": "18182676568453738"
-   }
-  },
-  "telegram": {
-   "id": "257",
-   "url": "https://t.me/boardread/257",
-   "at": "2026-12-16T17:04:02+00:00",
-   "format": "photo"
-  }
- },
+ "platforms": {},
  "live_verify": {
   "replaced": {
    "threads": [
@@ -170,6 +154,17 @@
      },
      "reply_plain": true,
      "removed": "2026-12-16T16:36:03+00:00",
+     "removal": "unconfirmed"
+    },
+    {
+     "id": "17896252749460615",
+     "url": "https://www.threads.com/@boardread/post/DhBDrR7lUOJ",
+     "at": "2026-12-16T16:43:19+00:00",
+     "format": "photo",
+     "reply": {
+      "id": "18182676568453738"
+     },
+     "removed": "2026-12-16T17:05:54+00:00",
      "removal": "unconfirmed"
     }
    ]
