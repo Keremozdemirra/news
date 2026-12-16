@@ -89,14 +89,14 @@
    "dry": 0
   },
   "2026-12-16": {
-   "calls": 19,
+   "calls": 20,
    "pass": 14,
-   "fail": 8,
+   "fail": 9,
    "error": 0,
    "cached": 3,
    "deterministic": 3,
-   "cost_usd": 0.4623,
-   "seconds": 107.4,
+   "cost_usd": 0.4899,
+   "seconds": 112.5,
    "dry": 0
   }
  },
@@ -2054,6 +2054,28 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0251,
    "seconds": 4.0
+  },
+  "4c511608f2c3f9e417fe2b32": {
+   "key": "4c511608f2c3f9e417fe2b32",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "video frame1",
+     "detail": "The photo is the Bloomberg Tower (Commons title and category), which is the outlet cited as the source, not Apple, the subject of the Vision Pro story."
+    },
+    {
+     "code": "wrong_subject",
+     "frame": "video frame6",
+     "detail": "The closing frame repeats the Bloomberg Tower photo, which places the story with Bloomberg rather than Apple."
+    }
+   ],
+   "at": "2026-12-16T21:30:20+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0276,
+   "seconds": 5.1
   }
  }
 }
