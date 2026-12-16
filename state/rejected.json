@@ -14,36 +14,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit": {
-  "at": "2026-12-15T05:47:00+00:00",
-  "n": 2,
-  "why": "repeats recent headline R30"
- },
- "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/": {
-  "at": "2026-12-15T05:47:00+00:00",
-  "n": 2,
-  "why": "repeats recent headline R30"
- },
- "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss": {
-  "at": "2026-12-15T05:47:00+00:00",
-  "n": 4,
-  "why": "repeats recent headline R29"
- },
- "https://www.scmp.com/news/asia/australasia/article/3378120/oh-deer-australian-far-right-leader-pauline-hanson-feeds-reindeer-guinness": {
-  "at": "2026-12-15T06:20:03+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.japantimes.co.jp/news/2026/12/15/world/politics/xi-trump-g20-photo-burnham/": {
-  "at": "2026-12-15T06:20:03+00:00",
-  "n": 2,
-  "why": "repeats recent headline R59"
- },
- "https://www.bloomberg.com/news/articles/2026-12-15/bok-bank-korea-inflation-could-raise-economic-costs-interest-rate": {
-  "at": "2026-12-15T06:20:03+00:00",
-  "n": 1,
-  "why": "same event as story 0"
- },
  "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss": {
   "at": "2026-12-15T06:55:54+00:00",
   "n": 3,
@@ -248,5 +218,10 @@
   "at": "2026-12-16T05:15:49+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://arxiv.org/abs/2612.23625": {
+  "at": "2026-12-16T06:25:19+00:00",
+  "n": 2,
+  "why": "x_post: points back 'It', not relevant to the audience"
  }
 }

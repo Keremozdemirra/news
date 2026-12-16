@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T06:47:27+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T06:48:08+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T07:21:34+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,33 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T06:24:50+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T06:26:34+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/sagar-defence-is-said-to-plan-369-million-india-ipo-next-week",
-   "headline": "Sagar Defence may start India IPO as early",
-   "claim": "H",
-   "text": "Sagar Defence may start India IPO as early",
-   "why": "headline truncated; 'as early' lacks 'as next week' timing",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/economy/series/3377974/under-surface-g20-miami",
-   "headline": "G20 leaders meet in Miami this week with US-China trade talks on the table",
-   "claim": "H",
-   "text": "G20 leaders meet in Miami this week with US-China trade talks on the table",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10969012",
-   "headline": "Seoul stocks rise 1.32% on Monday",
-   "claim": "H",
-   "text": "Seoul stocks rise 1.32% on Monday",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
   {
    "url": "https://www.smh.com.au/business/companies/woolworths-takes-180m-hit-from-crisis-20261214-p61m5x.html?ref=rss&utm_medium=rss&utm_source=rss_business",
    "headline": "Australia Post customer database goes up for sale on dark web for $US15,000",
@@ -3764,6 +3740,33 @@
    "text": "NEITI finds $3.67bn gap in Nigeria's oil and gas payment records",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T05:47:58+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261216/p6#a261216p6",
+   "headline": "Xinhua: Trump tells Xi US willing to export more chips",
+   "claim": "S2",
+   "text": "Xinhua says the leaders agreed to cooperate on chips and Trump reaffirmed that Washington's Taiwan policy remains unchanged.",
+   "why": "Bloomberg attributes chips deal to Chinese state media, not Xinhua",
+   "verdict": "line dropped",
+   "at": "2026-12-16T06:24:50+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/sara-duterte-philippine-vice-president-impeachment-6719711",
+   "headline": "Philippine VP Duterte's spokesperson says she proved her innocence",
+   "claim": "H",
+   "text": "Her camp says she made her case ahead of the verdict, and a conviction could remove her and bar her from future office.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T06:24:50+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261216/p6#a261216p6",
+   "headline": "Xinhua: Trump tells Xi US willing to export more chips",
+   "claim": "H",
+   "text": "The two leaders met for a fourth time this year at a Miami dinner after the G20, and Trump said Taiwan policy stays the same.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T06:24:50+00:00"
   }
  ]
 }

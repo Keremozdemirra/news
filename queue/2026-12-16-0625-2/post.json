@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-16-0625-2",
+ "batch": "2026-12-16-0625",
+ "n": 2,
+ "created": "2026-12-16T06:26:04+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 22% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Philippine VP Duterte's spokesperson says she proved her innocence\n\nSara Duterte · Politics\n\nHer camp says she made her case ahead of the verdict, and a conviction could remove her and bar her from future office. A guilty verdict could end her presidential ambitions.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-16-0625-2\n\nSend this on if you follow Philippine politics.\n\n#saraduterte #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/sara-duterte-philippine-vice-president-impeachment-6719711"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/sara-duterte-philippine-vice-president-impeachment-6719711",
+  "https://www.straitstimes.com/asia/se-asia/philippine-vp-duterte-believes-she-has-proved-her-innocence-ahead-of-impeachment-verdict"
+ ],
+ "headlines": [
+  "Philippine VP Duterte's spokesperson says she proved her innocence"
+ ],
+ "cover": "Duterte's spokesperson says she proved her innocence",
+ "share_for": "if you follow Philippine politics",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Sara Duterte.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Sara Duterte.jpg",
+ "score": 9.086,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sara Duterte",
+ "person_role": "Philippine Vice President",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Her camp says she made her case ahead of the verdict, and a conviction could remove her and bar her from future office.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A guilty verdict could end her presidential ambitions.",
+ "supported": "a0438618cbfa",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-16T05:37:30+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-16T05:50:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/sara-duterte-philippine-vice-president-impeachment-6719711",
+  "https://www.straitstimes.com/asia/se-asia/philippine-vp-duterte-believes-she-has-proved-her-innocence-ahead-of-impeachment-verdict"
+ ],
+ "credit": "Photo: George Parilla, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Sara Duterte.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "George Parilla",
+  "licence": "CC BY 2.0",
+  "file": "Sara Duterte.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Sara_Duterte.jpg",
+  "title": "Sara Duterte",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T06:26:04+00:00",
+ "story": ""
+}

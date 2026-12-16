@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-16-0625-1",
+ "batch": "2026-12-16-0625",
+ "n": 1,
+ "created": "2026-12-16T06:25:43+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea's KRX Bank Index drops 9.89% over a week\n\nThe drop through Wednesday was the steepest among all thematic indices the Korea Exchange tracks. The KRX Semiconductor Index fell 1.15 percent over the same period.\n\nReported by The Korea Herald; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-16-0625-1\n\nSend this on if you hold South Korean bank stocks.\n\n#koreaexchange #banking #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10971521"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-15/brazil-sees-rates-staying-high-despite-sharper-economic-slowdown",
+  "https://www.koreaherald.com/article/10971521"
+ ],
+ "headlines": [
+  "South Korea's KRX Bank Index drops 9.89% over a week"
+ ],
+ "share_for": "if you hold South Korean bank stocks",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.47,
+ "figure": "9.89%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Korea Exchange building",
+ "orgs": [
+  "Korea Exchange"
+ ],
+ "venue": "Korea Exchange",
+ "logo_names": [],
+ "dek": "The drop through Wednesday was the steepest among all thematic indices the Korea Exchange tracks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Funding costs and strict regulation have stoked worries about thin profit margins and weighed on investor sentiment. The KRX Semiconductor Index fell 1.15 percent over the same period.",
+ "supported": "bcc394cfb5a5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-15T11:40:45+00:00"
+  ],
+  [
+   "The Korea Herald",
+   "2026-12-16T15:15:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 35,
+    "s": "9.89%",
+    "quote": "… Exchange, the KRX Bank Index dropped 9.89 percent over the week through …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10971521",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 150,
+    "s": "1.15 percent",
+    "quote": "… which fell 1.15 percent …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10971521",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10971521",
+  "https://www.bloomberg.com/news/articles/2026-12-15/brazil-sees-rates-staying-high-despite-sharper-economic-slowdown"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T06:25:43+00:00",
+ "story": ""
+}

@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-16-0626-1",
+ "batch": "2026-12-16-0626",
+ "n": 1,
+ "created": "2026-12-16T06:26:53+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Etihad Stadium (16647531785).jpg",
+   "credit": "Photo: Jonathan Palombo, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jonathan Palombo",
+    "licence": "CC BY 2.0",
+    "file": "Etihad Stadium (16647531785).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium_%2816647531785%29.jpg",
+    "title": "Etihad Stadium (16647531785)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Manchester City beat 10-man Bradford 5-0 to reach Carabao Cup semi-finals\n\nManchester City, Rayan Cherki · Sport\n\nLeague One side Bradford City played with 10 men from the seventh minute after Matthew Pennington's red card, and Manchester City won 5-0. Pennington was shown the red card for tripping Antoine Semenyo.\n\nReported by The Guardian; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-16-0626-1\n\nSend this on if you follow Manchester City or Bradford City.\n\n#manchestercity #rayancherki #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report"
+ ],
+ "links": [
+  "https://www.skysports.com/football/manchester-city-vs-bradford-city/report/579051",
+  "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report"
+ ],
+ "headlines": [
+  "Manchester City beat 10-man Bradford 5-0 to reach Carabao Cup semi-finals"
+ ],
+ "cover": "Man City beat 10-man Bradford 5-0 to reach semis",
+ "share_for": "if you follow Manchester City or Bradford City",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Etihad Stadium (16647531785).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Etihad Stadium (16647531785).jpg",
+ "score": 7.056,
+ "figure": "5-0",
+ "company": "Manchester City",
+ "ticker": null,
+ "person": "Rayan Cherki",
+ "person_role": "French footballer, Manchester City attacking midfielder",
+ "image_query": "Etihad Stadium",
+ "orgs": [],
+ "venue": "Etihad Stadium",
+ "logo_names": [],
+ "dek": "League One side Bradford City played with 10 men from the seventh minute after Matthew Pennington's red card, and Manchester City won 5-0.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Rayan Cherki led Manchester City's display. Pennington was shown the red card for tripping Antoine Semenyo. Bradford, a third-tier club, saw the contest effectively settled within seven minutes.",
+ "supported": "e92d51da4af6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-15T21:30:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-15T22:00:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report",
+  "https://www.skysports.com/football/manchester-city-vs-bradford-city/report/579051"
+ ],
+ "credit": "Photo: Jonathan Palombo, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Etihad Stadium (16647531785).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jonathan Palombo",
+  "licence": "CC BY 2.0",
+  "file": "Etihad Stadium (16647531785).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium_%2816647531785%29.jpg",
+  "title": "Etihad Stadium (16647531785)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T06:26:53+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

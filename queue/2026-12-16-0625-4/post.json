@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-16-0625-4",
+ "batch": "2026-12-16-0625",
+ "n": 4,
+ "created": "2026-12-16T06:26:13+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NEITI finds $3.67 billion gap in Nigeria's oil and gas payments\n\nNEITI · Economy\n\nThe gap lies between payments oil and gas companies declared and receipts that government agencies reported. The Nigeria Extractive Industries Transparency Initiative, known as NEITI, says the discrepancies are unresolved.\n\nReported by AllAfrica.\nFull article and sources: boardread.news/s/2026-12-16-0625-4\n\n#neiti #oil #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://allafrica.com/stories/202612160095.html"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612160095.html"
+ ],
+ "headlines": [
+  "NEITI finds $3.67 billion gap in Nigeria's oil and gas payments"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.06,
+ "figure": "$3.67 billion",
+ "company": "NEITI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "offshore oil platform",
+ "orgs": [
+  "NEITI"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The gap lies between payments oil and gas companies declared and receipts that government agencies reported.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Nigeria Extractive Industries Transparency Initiative, known as NEITI, says the discrepancies are unresolved.",
+ "supported": "939ca04b9239",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-16T04:51:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 12,
+    "s": "$3.67 billion",
+    "quote": "… Neiti Flags $3.67bn Oil Revenue Mismatch …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612160095.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://allafrica.com/stories/202612160095.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T06:26:13+00:00",
+ "story": ""
+}

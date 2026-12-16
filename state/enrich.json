@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T05:51:28+00:00",
-   "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-14T09:46:45+00:00",
    "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
    "urls": [
@@ -314,8 +306,7 @@
     "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
     "https://www.techmeme.com/261215/p5#a261215p5"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-15T06:16:36+00:00",
@@ -324,8 +315,7 @@
     "https://www.channelnewsasia.com/business/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-6716876",
     "https://www.techmeme.com/261215/p2#a261215p2"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-15T08:01:33+00:00",

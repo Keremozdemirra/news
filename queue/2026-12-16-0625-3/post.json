@@ -1,0 +1,180 @@
+{
+ "id": "2026-12-16-0625-3",
+ "batch": "2026-12-16-0625",
+ "n": 3,
+ "created": "2026-12-16T06:26:04+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK government proposes £150 fee on every household to fund BBC\n\nBBC, Andy Burnham · Politics\n\nPrime Minister Andy Burnham's model cuts the licence fee from £180 and makes the charge mandatory for every household. The plan leaves Burnham open to the charge of raising costs for some households struggling with the cost of living, the FT says.\n\nEarlier on BoardRead: BoardRead's 6th report on Andy Burnham in seven days. On 14 Dec: UK accuses Russia's FSB of cyber-attack on energy sector.\n\nReported by Financial Times; BBC; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-16-0625-3\n\nSend this on if you live in the UK or work in media.\n\n#bbc #andyburnham #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-16/uk-s-burnham-announces-universal-fee-to-fund-the-bbc",
+  "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "UK government proposes £150 fee on every household to fund BBC"
+ ],
+ "cover": "UK proposes £150 fee on every household for BBC",
+ "share_for": "if you live in the UK or work in media",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "BBC Broadcasting House (20211011 112943).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "BBC Broadcasting House (20211011 112943).jpg",
+ "score": 8.942,
+ "figure": "£150",
+ "company": "BBC",
+ "ticker": null,
+ "person": "Andy Burnham",
+ "person_role": "British Prime Minister, Labour Party leader",
+ "image_query": "BBC Broadcasting House",
+ "orgs": [
+  "BBC"
+ ],
+ "venue": "",
+ "logo_names": [
+  "BBC"
+ ],
+ "dek": "Prime Minister Andy Burnham's model cuts the licence fee from £180 and makes the charge mandatory for every household.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Burnham says \"everybody will be asked to contribute.\" The plan leaves Burnham open to the charge of raising costs for some households struggling with the cost of living, the FT says.",
+ "supported": "5cc23e615c55",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "BBC",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-16T05:59:53+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-16T06:00:00+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-16T06:00:41+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-14-0752-2/",
+  "ref": "2026-12-14-0752-2",
+  "text": "BoardRead's 6th report on Andy Burnham in seven days. On 14 Dec: UK accuses Russia's FSB of cyber-attack on energy sector."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 23,
+    "s": "£150",
+    "quote": "Every UK household to pay £150 levy to fund the BBC.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 62,
+    "s": "£180",
+    "quote": "… which will see the licence fee cut from £180.",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "UK government proposes £150 fee on every household to fund BBC",
+  "figure": "£150",
+  "rows": [
+   {
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
+    "span": "Every UK household to pay £150 levy to fund the BBC.",
+    "figure": "£150",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/uk-s-burnham-announces-universal-fee-to-fund-the-bbc",
+    "span": "",
+    "figure": "",
+    "verdict": "silent"
+   },
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+    "span": "Government to propose mandatory £150 fee on all households to fund BBC.",
+    "figure": "£150",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
+  "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-16/uk-s-burnham-announces-universal-fee-to-fund-the-bbc"
+ ],
+ "credit": "Photo: Michael, Public domain, via Wikimedia Commons",
+ "credit_file": "BBC Broadcasting House (20211011 112943).jpg",
+ "logo_meta": [
+  {
+   "name": "BBC",
+   "file": "BBC Logo 2021.svg",
+   "licence": "Public domain",
+   "creator": "British Broadcasting Corporation (BBC)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BBC_Logo_2021.svg",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Michael",
+  "licence": "Public domain",
+  "file": "BBC Broadcasting House (20211011 112943).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:BBC_Broadcasting_House_%2820211011_112943%29.jpg",
+  "title": "BBC Broadcasting House (20211011 112943)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: headline: headline figure 150 contradicts the 180 the dek and report state"
+ ]
+}

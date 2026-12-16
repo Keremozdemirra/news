@@ -4883,6 +4883,24 @@
    "why": "Close portrait of a gray-haired man in glasses and leather jacket; file title names Jensen Huang, the story's subject.",
    "file": "Jensen huang stanford 2026-04-30 010 (cropped).jpg",
    "at": "2026-12-16T06:10:41+00:00"
+  },
+  "a13c6ef8629b77dd7666": {
+   "ok": true,
+   "why": "Woman in purple blouse interviewed by ABS-CBN mic; file title identifies her as Sara Duterte.",
+   "file": "Sara Duterte.jpg",
+   "at": "2026-12-16T06:24:55+00:00"
+  },
+  "97fc8bd235c06455ff49": {
+   "ok": true,
+   "why": "BBC's Broadcasting House in London, the institution's own building, clearly visible.",
+   "file": "BBC Broadcasting House (20211011 112943).jpg",
+   "at": "2026-12-16T06:25:04+00:00"
+  },
+  "e8c88967429a6a9ead30": {
+   "ok": true,
+   "why": "Etihad Stadium (Manchester City's ground) interior with players warming up on the pitch",
+   "file": "Etihad Stadium (16647531785).jpg",
+   "at": "2026-12-16T06:26:40+00:00"
   }
  },
  "days": {
@@ -4917,7 +4935,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 34,
+   "calls": 37,
    "refused": 9,
    "error": 0
   }
