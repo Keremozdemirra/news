@@ -214,6 +214,12 @@
    "url": "https://bsky.app/profile/boardread.news/post/3n4srcimbgy2n",
    "at": "2026-12-16T20:06:54+00:00",
    "format": "link"
+  },
+  "telegram": {
+   "id": "262",
+   "url": "https://t.me/boardread/262",
+   "at": "2026-12-16T21:02:13+00:00",
+   "found_live": true
   }
  }
 }
