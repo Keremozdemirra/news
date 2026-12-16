@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T07:57:58+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T08:32:32+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,54 +1193,15 @@
    "checked": 6,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T08:29:31+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
-   "headline": "Beauden Barrett agrees two-year deal to join Bristol Bears",
-   "claim": "S4",
-   "text": "Pat Lam said: \"To bring Beauden to our club is .\"",
-   "why": "Quote omits 'massive'; source reads 'is massive'.",
-   "verdict": "line dropped",
-   "at": "2026-12-14T08:26:22+00:00"
-  },
-  {
-   "url": "https://businessday.ng/news-2/article/new-report-ranks-nigeria-as-worlds-deadliest-nation-after-ukraine/",
-   "headline": "Nigeria ranks second deadliest for armed conflict in 2026, ACLED report says",
-   "claim": "C",
-   "text": "Nigeria ranks second deadliest for conflict, ACLED says",
-   "why": "drops the 2026 period qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T09:04:00+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/",
-   "headline": "Itochu and Mitsubishi are among trading houses exploring Tepco bid tie-ups",
-   "claim": "C",
-   "text": "Itochu and Mitsubishi explore Tepco bid tie-ups",
-   "why": "drops 'among', implying only Itochu and Mitsubishi explore",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T09:04:00+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/economy/series/3377974/under-surface-g20-miami",
-   "headline": "G20 summit in Miami is shaped by US-China trade talks and Ukraine diplomacy",
-   "claim": "H",
-   "text": "Leaders meet at Trump's Doral golf course while wars in Ukraine and Iran and a widening Nvidia scandal hang over the talks.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T09:04:00+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10968790",
-   "headline": "Koramco Asset to buy Maison Glad Jeju for 220 billion won ($166.6 million)",
-   "claim": "H",
-   "text": "The deal with an affiliate of DL Group supports a goal of raising hotel assets under management to 5 trillion won within five years.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T09:04:00+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/",
    "headline": "Itochu and Mitsubishi are among trading houses exploring Tepco bid tie-ups",
@@ -3768,6 +3723,50 @@
    "text": "Mark Walter's insurers are told they are no longer a DOJ probe subject",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T08:01:05+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/uk-andy-burnham-backs-away-rejoining-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "Burnham says he is no longer sure he wants Britain to rejoin the EU",
+   "claim": "S1",
+   "text": "The prime minister is now unsure Britain will rejoin the EU in his lifetime, a step back from his earlier aim of reversing Brexit.",
+   "why": "source says unsure he wanted rejoining; copy says unsure it will happen",
+   "verdict": "line dropped",
+   "at": "2026-12-16T08:29:31+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/volodymyr-zelenskyy-step-down-vladimir-putin-ends-ukraine-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "Zelenskyy says he would leave office if Russia stopped fighting",
+   "claim": "H",
+   "text": "Ukraine's president accused Putin of casting doubt on his legitimacy as a way to dodge peace talks, calling the messages crazy.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T08:29:31+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+   "headline": "Xinhua says Trump told Xi the U.S. is willing to sell China more chips",
+   "claim": "H",
+   "text": "Xinhua says Trump told Xi the U.S. is willing to sell China more chips",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T08:29:31+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/uk-andy-burnham-backs-away-rejoining-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "Burnham says he is no longer sure he wants Britain to rejoin the EU",
+   "claim": "H",
+   "text": "The prime minister, speaking of a changing Europe and the need to be pragmatic, backed off his earlier goal of reversing Brexit.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T08:29:31+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe",
+   "headline": "Prosecutors tell Mark Walter's insurers they are no longer a probe subject",
+   "claim": "H",
+   "text": "Prosecutors had been examining the firms' failure to disclose billions of dollars in loans between affiliated companies.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T08:29:31+00:00"
   }
  ]
 }

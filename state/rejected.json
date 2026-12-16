@@ -4,20 +4,10 @@
   "n": 2,
   "why": "repeats recent headline R57"
  },
- "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-15T08:05:39+00:00",
-  "n": 3,
-  "why": "repeats recent headline R46"
- },
  "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html": {
   "at": "2026-12-16T08:01:40+00:00",
   "n": 2,
   "why": "not relevant to the audience"
- },
- "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-15T08:05:39+00:00",
-  "n": 2,
-  "why": "same event as story 1"
  },
  "https://www.straitstimes.com/asia/se-asia/from-perfume-to-meth-how-drug-traffickers-are-using-chemicals-too-common-to-ban": {
   "at": "2026-12-15T15:23:01+00:00",
@@ -213,5 +203,15 @@
   "at": "2026-12-16T07:41:27+00:00",
   "n": 2,
   "why": "dek: points back 'The news', x_post: points back 'The news', does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-16T08:30:09+00:00",
+  "n": 2,
+  "why": "repeats recent headline R5"
+ },
+ "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx": {
+  "at": "2026-12-16T08:30:09+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

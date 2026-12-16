@@ -4943,6 +4943,18 @@
    "why": "Container terminal at Reykjavík, Iceland; generic port stand-in unrelated to G20 trade talks of Canada, Brazil, Mexico.",
    "file": "Eimskip container terminal at Port of Reykjavík.jpg",
    "at": "2026-12-16T08:01:30+00:00"
+  },
+  "8723a2334668de35ec1d": {
+   "ok": true,
+   "why": "Official portrait of Volodymyr Zelenskyy (per file title), arms crossed, in suit, Ukrainian flag beside him.",
+   "file": "Volodymyr Zelensky Official portrait.jpg",
+   "at": "2026-12-16T08:29:45+00:00"
+  },
+  "76d3fa55e92d9621ae0e": {
+   "ok": true,
+   "why": "Smiling man in blue gingham shirt and dark jacket; file title identifies Andy Burnham, the story's subject.",
+   "file": "Andy Burnham.jpg",
+   "at": "2026-12-16T08:30:00+00:00"
   }
  },
  "days": {
@@ -4977,7 +4989,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 44,
+   "calls": 46,
    "refused": 13,
    "error": 0
   }
