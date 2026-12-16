@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T07:21:34+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T07:22:57+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,53 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T06:59:33+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-takes-180m-hit-from-crisis-20261214-p61m5x.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Australia Post customer database goes up for sale on dark web for $US15,000",
-   "claim": "H",
-   "text": "The listing claims more than 5 million customer records, and it surfaced as Bunnings and Origin Energy disclosed cyber incidents.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
-   "headline": "Oil prices climb from four-month low on Houthi attack concerns",
-   "claim": "H",
-   "text": "Oil prices climb from four-month low on Houthi attack concerns",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/14/tech/south-korea-ai-foreign-rivals/",
-   "headline": "South Korea to launch free homegrown AI service with SK Telecom, KT and Kakao",
-   "claim": "H",
-   "text": "The science ministry showed videos of the first services, called AI for All, at an event in Seoul.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/sembcorp-to-acquire-minority-stake-in-thai-energy-company-b-grimm-power-for-441-million",
-   "headline": "Sembcorp to buy minority stake in B Grimm Power for $441 million",
-   "claim": "H",
-   "text": "The company says the purchase of the Thai energy firm stake will likely close in the first half of 2027.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/14/nyc-ai-tax-windfall-anthropic-ipo-council-forecast/",
-   "headline": "New York City forecasts $7.5 billion tax windfall tied to AI and Wall Street",
-   "claim": "H",
-   "text": "The forecast shows the city's budget leans heavily on the AI boom and would be exposed if that boom ends.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
    "headline": "Anthropic shares fall in overnight trading before IPO lockup ends",
@@ -3767,6 +3723,50 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-16T06:24:50+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/australia-woolworths-online-shopping-delays-cyberattacks-6719796",
+   "headline": "Woolworths keeps online shopping shut until 2027 after cyberattack",
+   "claim": "S1",
+   "text": "Australia's Woolworths had planned to bring online shopping back sooner, as CNA describes a delayed restart.",
+   "why": "No source says Woolworths had planned an earlier restart",
+   "verdict": "line dropped",
+   "at": "2026-12-16T06:59:33+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/16/economy/trade-deficit-november/",
+   "headline": "Japan's November trade deficit widens as imports rise 27.5%",
+   "claim": "C",
+   "text": "Japan's trade deficit widens as imports rise 27.5%",
+   "why": "Drops 'November', the month the deficit widened",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T06:59:33+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/australia-woolworths-online-shopping-delays-cyberattacks-6719796",
+   "headline": "Woolworths keeps online shopping shut until 2027 after cyberattack",
+   "claim": "H",
+   "text": "Woolworths keeps online shopping shut until 2027 after cyberattack",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T06:59:33+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+   "headline": "Albanese says Australia probes criminal links to wave of cyberattacks",
+   "claim": "H",
+   "text": "Albanese is calling state and federal leaders to a virtual meeting next week as attacks hit firms during the busy pre-Christmas shopping period.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T06:59:33+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "headline": "Trump says Putin wants a deal but Zelensky likely does not",
+   "claim": "H",
+   "text": "Speaking after the G20 summit in Florida, Trump called it a gut feeling and said he could be wrong.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T06:59:33+00:00"
   }
  ]
 }

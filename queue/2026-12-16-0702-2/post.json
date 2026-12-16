@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-16-0702-2",
+ "batch": "2026-12-16-0702",
+ "n": 2,
+ "created": "2026-12-16T07:02:44+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Albanese says Australia probes criminal links to wave of cyberattacks\n\nAnthony Albanese · Politics\n\nAlbanese is calling state and federal leaders to a virtual meeting next week as attacks hit firms during the busy pre-Christmas shopping period. The government and cybersecurity experts have warned about advances in AI.\n\nEarlier on BoardRead: On 14 Dec: Albanese asks AI companies to help protect Australia from AI threats.\n\nReported by Al Jazeera; The Straits Times; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-16-0702-2\n\nSend this on if you run a business in Australia.\n\n#albanese #cybersecurity #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+  "https://www.scmp.com/news/asia/australasia/article/3378232/criminal-elements-behind-wave-australian-cyberattacks-albanese-says",
+  "https://www.straitstimes.com/asia/australianz/australia-probes-criminal-links-to-cyberattacks-albanese-urges-ai-safeguards"
+ ],
+ "headlines": [
+  "Albanese says Australia probes criminal links to wave of cyberattacks"
+ ],
+ "cover": "Albanese says Australia probes criminal cyber links",
+ "share_for": "if you run a business in Australia",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Anthony Albanese-CHOGM 2024.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Anthony Albanese-CHOGM 2024.jpg",
+ "score": 8.955,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Anthony Albanese",
+ "person_role": "Australian Prime Minister, Labor leader",
+ "image_query": "Parliament House Canberra",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Albanese is calling state and federal leaders to a virtual meeting next week as attacks hit firms during the busy pre-Christmas shopping period.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The government and cybersecurity experts have warned about advances in AI.",
+ "supported": "93c4e45fedb1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Straits Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-16T00:14:48+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-16T01:09:33+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-16T06:40:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-14-0028-2/",
+  "ref": "2026-12-14-0028-2",
+  "text": "On 14 Dec: Albanese asks AI companies to help protect Australia from AI threats."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+  "https://www.scmp.com/news/asia/australasia/article/3378232/criminal-elements-behind-wave-australian-cyberattacks-albanese-says",
+  "https://www.straitstimes.com/asia/australianz/australia-probes-criminal-links-to-cyberattacks-albanese-urges-ai-safeguards"
+ ],
+ "credit": "Photo: Number 10, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Anthony Albanese-CHOGM 2024.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Number 10",
+  "licence": "CC BY 2.0",
+  "file": "Anthony Albanese-CHOGM 2024.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Anthony_Albanese-CHOGM_2024.jpg",
+  "title": "Anthony Albanese-CHOGM 2024",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T07:02:44+00:00",
+ "story": ""
+}

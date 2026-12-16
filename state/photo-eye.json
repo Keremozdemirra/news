@@ -4901,6 +4901,36 @@
    "why": "Etihad Stadium (Manchester City's ground) interior with players warming up on the pitch",
    "file": "Etihad Stadium (16647531785).jpg",
    "at": "2026-12-16T06:26:40+00:00"
+  },
+  "7bebbb212b8c4842ffaa": {
+   "ok": true,
+   "why": "Smiling man in grey blazer and glasses; file title identifies him as Anthony Albanese, the story's subject.",
+   "file": "Anthony Albanese-CHOGM 2024.jpg",
+   "at": "2026-12-16T06:59:43+00:00"
+  },
+  "a1d6744bc3d00bbba0c5": {
+   "ok": false,
+   "why": "Container terminal in Reykjavík, Iceland; story is about Japan's trade, so wrong country.",
+   "file": "Eimskip container terminal at Port of Reykjavík.jpg",
+   "at": "2026-12-16T07:00:44+00:00"
+  },
+  "cf193f864d1f328c980e": {
+   "ok": false,
+   "why": "Chennai Port, India, with beachgoers; story concerns Japan's trade, so it's a different country.",
+   "file": "Chennai Port Container terminal.JPG",
+   "at": "2026-12-16T07:00:49+00:00"
+  },
+  "5642ab265bd1fc3c0653": {
+   "ok": false,
+   "why": "Group photo of leaders at the G20 South Africa 2025 summit, not Florida; Trump not the subject.",
+   "file": "G20 South Africa leaders photo 000186343.jpg",
+   "at": "2026-12-16T07:01:59+00:00"
+  },
+  "2eccd4148306503e02ec": {
+   "ok": true,
+   "why": "Portrait of Vladimir Putin per file title, who is named in the story",
+   "file": "Владимир Путин (08-03-2024) (cropped) (higher res) 2.jpg",
+   "at": "2026-12-16T07:02:05+00:00"
   }
  },
  "days": {
@@ -4935,8 +4965,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 37,
-   "refused": 9,
+   "calls": 42,
+   "refused": 12,
    "error": 0
   }
  }

@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-16-0702-1",
+ "batch": "2026-12-16-0702",
+ "n": 1,
+ "created": "2026-12-16T07:02:18+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Researchers build AI Science Navigator to find AI openings in 24 fields\n\nThe team reviewed 24,349 question records and found most research plans focused on conditions for learning and validation. Of 5,261 records with limited AI progress that met the readiness criteria, 47.2% reached substantial progress once every scientific method was counted.\n\nReported by arXiv cs.AI RSS; HF Daily Papers API; arXiv cs.CL RSS.\nFull article and sources: boardread.news/s/2026-12-16-0702-1\n\nSend this on if you work in scientific research.\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://arxiv.org/abs/2612.23625"
+ ],
+ "links": [
+  "https://arxiv.org/abs/2612.23625",
+  "https://huggingface.co/papers/2612.23625",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSC05Yi1oY2FZUGtuZ3NXczkwYVBiZ2lISlJOa1BMcEhnWEpBRGtjeVRnd0NqVC0xb0l4R3NVSDdOdEx0RjV6SDJhWk1jSC1UdDRWQWJ3Q25YeTV5NjJocW9yQmI2WnR3WXNYaE9CT3U0NjVqVWZncHBhOXBYb1VsbWhsWTNpSzJhRUZVdno3QVZJMnotTkRHWGwyX0tkQnZQRGtHQ3V4WQ?oc=5"
+ ],
+ "headlines": [
+  "Researchers build AI Science Navigator to find AI openings in 24 fields"
+ ],
+ "cover": "Researchers build AI Science Navigator for 24 fields",
+ "share_for": "if you work in scientific research",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.336,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "supercomputer data center",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The team reviewed 24,349 question records and found most research plans focused on conditions for learning and validation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Of 5,261 records with limited AI progress that met the readiness criteria, 47.2% reached substantial progress once every scientific method was counted.",
+ "supported": "a948a7d5bbe8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "arXiv cs.AI RSS",
+  "HF Daily Papers API",
+  "arXiv cs.CL RSS"
+ ],
+ "coverage": [
+  [
+   "HF Daily Papers API",
+   "2026-12-14T19:00:00+00:00"
+  ],
+  [
+   "TCTMD.com",
+   "2026-12-15T14:43:52+00:00"
+  ],
+  [
+   "arXiv cs.AI RSS",
+   "2026-12-16T05:00:00+00:00"
+  ],
+  [
+   "arXiv cs.CL RSS",
+   "2026-12-16T05:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 62,
+    "s": "24",
+    "quote": "Across 24 …",
+    "outlet": "arXiv cs.AI RSS",
+    "url": "https://arxiv.org/abs/2612.23625",
+    "primary": null,
+    "n": 3
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 18,
+    "s": "24,349",
+    "quote": "Across 24,349 question records in 24 fields, most research plans prioritized establishing …",
+    "outlet": "arXiv cs.AI RSS",
+    "url": "https://arxiv.org/abs/2612.23625",
+    "primary": null,
+    "n": 3
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 3,
+    "s": "5,261",
+    "quote": "Among 5,261 records that met our AI readiness criteria and showed limited …",
+    "outlet": "arXiv cs.AI RSS",
+    "url": "https://arxiv.org/abs/2612.23625",
+    "primary": null,
+    "n": 3
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 75,
+    "s": "47.2%",
+    "quote": "… 47.2% showed substantial progress when all scientific met",
+    "outlet": "arXiv cs.AI RSS",
+    "url": "https://arxiv.org/abs/2612.23625",
+    "primary": null,
+    "n": 3
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://arxiv.org/abs/2612.23625",
+  "https://huggingface.co/papers/2612.23625"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T07:02:18+00:00",
+ "story": ""
+}

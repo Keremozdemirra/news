@@ -14,16 +14,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss": {
-  "at": "2026-12-15T06:55:54+00:00",
-  "n": 3,
-  "why": "repeats recent headline R61"
- },
- "https://www.straitstimes.com/asia/australias-one-nation-defends-leader-pauline-hanson-giving-guinness-to-reindeer": {
-  "at": "2026-12-15T06:55:54+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.channelnewsasia.com/east-asia/central-eastern-china-blizzards-rain-travel-6717036": {
   "at": "2026-12-15T07:30:39+00:00",
   "n": 2,
@@ -155,7 +145,7 @@
   "why": "x_post: points back 'It', not relevant to the audience"
  },
  "https://fortune.com/2026/12/15/why-openais-gpt-6-3-astra-skydive-releases-make-me-more-bullish-on-the-future-of-voice-ai/": {
-  "at": "2026-12-15T23:24:05+00:00",
+  "at": "2026-12-16T07:01:02+00:00",
   "n": 3,
   "why": "does not fit its slot, not relevant to the audience"
  },
