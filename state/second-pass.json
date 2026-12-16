@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T20:03:17+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T20:38:06+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T20:38:50+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,42 +1187,21 @@
    "checked": 6,
    "held": 3,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T20:36:44+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T20:37:51+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
-   "headline": "SmartNews falls on Tokyo debut",
-   "claim": "C",
-   "text": "SmartNews falls on Tokyo debut after 80% IPO cut",
-   "why": "adds 80% figure not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T01:33:18+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3378052/chinas-cic-posts-23-profit-rise-amid-strong-returns-overseas-investment",
-   "headline": "China's CIC reports 2025 net profit of $173.6 billion",
-   "claim": "H",
-   "text": "China's CIC reports 2025 net profit of $173.6 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T01:33:18+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
-   "headline": "SmartNews falls on Tokyo debut",
-   "claim": "H",
-   "text": "SmartNews falls on Tokyo debut",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T01:33:18+00:00"
-  },
-  {
-   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
-   "headline": "Bank of Japan's December Tankan comprehensive data set",
-   "claim": "H",
-   "text": "Bank of Japan's December Tankan comprehensive data set",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T01:33:18+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/technology/article-ai-hacking-wave-nasa-department-of-energy-government-agencies/",
    "headline": "New wave of AI hacks hits U.S. space, energy and patent agencies",
@@ -3750,6 +3717,41 @@
    "text": "Argentina's economy falls into technical recession in third quarter",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T20:00:08+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b5c2cded-f5ce-4ff4-a9eb-906b76d774f8?syn-25a6b1a6=1",
+   "headline": "Justice Department alleges political bias in Wall Street account closures",
+   "claim": "H",
+   "text": "The department's probe says banks shut accounts over customers' political and religious views, though the FT says it found no legal violations.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T20:36:44+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/world/united-nations-faces-prospect-of-interim-secretary-general-with-deadlock.phtml",
+   "headline": "UN officials face prospect of first interim secretary-general in 65 years",
+   "claim": "H",
+   "text": "UN officials face prospect of first interim secretary-general in 65 years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T20:36:44+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/italy-joins-global-crackdown-childrens-social-media-use-6721421",
+   "headline": "Italy bars children under 13 from using social media",
+   "claim": "H",
+   "text": "Italy joins other countries limiting kids online, and it is still unclear whether such bans will work.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T20:36:44+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/alaska-ends-probe-of-us-senate-race-challenged-by-trump-s-doj",
+   "headline": "Alaska closes probe into second Dan Sullivan on Senate ballot, finds no crime",
+   "claim": "H",
+   "text": "State officials found no criminal conduct in how the second Sullivan got on the ballot against the Republican incumbent, a race Trump's DOJ had challenged.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T20:36:44+00:00"
   }
  ]
 }

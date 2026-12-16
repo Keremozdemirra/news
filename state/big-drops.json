@@ -64,5 +64,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria": {
+  "at": "2026-12-16T20:32:35+00:00",
+  "first": "2026-12-16T20:32:35+00:00",
+  "headline": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+  "why": "select: skip topic 'kills four'",
+  "newsrooms": 4,
+  "score": 10.61,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }

@@ -9,20 +9,10 @@
   "n": 3,
   "why": "not relevant to the audience"
  },
- "https://www.polygon.com/neil-newbon-astarion-baldurs-gate-3-updates/": {
-  "at": "2026-12-15T20:05:58+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html": {
   "at": "2026-12-16T09:14:53+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theglobeandmail.com/investing/personal-finance/retirement/article-afraid-of-stock-market-crash-maybe-time-for-bond-ladder/": {
-  "at": "2026-12-15T20:05:58+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', not relevant to the audience"
  },
  "https://fortune.com/2026/12/15/why-openais-gpt-6-3-astra-skydive-releases-make-me-more-bullish-on-the-future-of-voice-ai/": {
   "at": "2026-12-16T07:01:02+00:00",
@@ -238,5 +228,15 @@
   "at": "2026-12-16T20:00:53+00:00",
   "n": 2,
   "why": "headline: title case headline, dek: drama word 'blockbuster', does not fit its slot"
+ },
+ "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html": {
+  "at": "2026-12-16T20:37:07+00:00",
+  "n": 3,
+  "why": "not relevant to the audience"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/": {
+  "at": "2026-12-16T20:37:07+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

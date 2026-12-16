@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-16-2037-1",
+ "batch": "2026-12-16-2037",
+ "n": 1,
+ "created": "2026-12-16T20:37:21+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "New York attorney general probes what Nvidia's board knew of Huang's affairs\n\nNvidia (NASDAQ: NVDA), Jensen Huang · Business\n\nThe probe is the second publicly identified state investigation of Nvidia, whose CEO is Jensen Huang, a source says. New York Attorney General Letitia James is examining what Nvidia's board and company leaders knew about the affairs.\n\nEarlier on BoardRead: BoardRead's 14th report on Nvidia in seven days. On 9 Dec: Nvidia's delayed 10-Q confirms government probes into Megaspeed dealings.\n\nReported by Al Jazeera; Bangkok Post; The Globe and Mail.\nFull article and sources: boardread.news/s/2026-12-16-2037-1\n\nSend this on if you hold Nvidia stock.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+  "https://www.bangkokpost.com/business/general/3373504/nvidia-ceo-acknowledges-more-affairs",
+  "https://www.theglobeandmail.com/business/article-new-york-attorney-general-probing-nvidia-board-knowledge-huang-affairs/"
+ ],
+ "headlines": [
+  "New York attorney general probes what Nvidia's board knew of Huang's affairs"
+ ],
+ "cover": "New York AG probes Nvidia board on Huang affairs",
+ "share_for": "if you hold Nvidia stock",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.819,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "Jensen Huang",
+ "person_role": "Taiwanese-American businessman, Nvidia chief executive",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "The probe is the second publicly identified state investigation of Nvidia, whose CEO is Jensen Huang, a source says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "New York Attorney General Letitia James is examining what Nvidia's board and company leaders knew about the affairs.",
+ "supported": "f71d0c8a96f9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "Bangkok Post",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "Bangkok Post",
+   "2026-12-16T07:45:00+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-16T14:30:33+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-16T19:24:52+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-09-2252-1/",
+  "ref": "2026-12-09-2252-1",
+  "text": "BoardRead's 14th report on Nvidia in seven days. On 9 Dec: Nvidia's delayed 10-Q confirms government probes into Megaspeed dealings."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+  "https://www.bangkokpost.com/business/general/3373504/nvidia-ceo-acknowledges-more-affairs",
+  "https://www.theglobeandmail.com/business/article-new-york-attorney-general-probing-nvidia-board-knowledge-huang-affairs/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "event_capped": true,
+ "status": "web",
+ "published": "2026-12-16T20:37:22+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "NVIDIATorontoOffice.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'NVIDIATorontoOffice.jpg' shows nothing the headline or dek names"
+  ],
+  "at": "2026-12-16T20:37:28+00:00"
+ }
+}

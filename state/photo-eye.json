@@ -5507,6 +5507,18 @@
    "why": "US Capitol east front, the Senate's own building, matching a story about senators.",
    "file": "U.S. Capitol east front in 2020.jpg",
    "at": "2026-12-16T20:02:24+00:00"
+  },
+  "08dd596a35933fd47ff4": {
+   "ok": true,
+   "why": "Nvidia's own wall plaque with logo, on its Toronto office building",
+   "file": "NVIDIATorontoOffice.jpg",
+   "at": "2026-12-16T20:36:56+00:00"
+  },
+  "b7594175268886cbd08e": {
+   "ok": true,
+   "why": "Arsenal dressing room at Emirates Stadium with 'We Are The Arsenal' sign and shirts",
+   "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+   "at": "2026-12-16T20:37:59+00:00"
   }
  },
  "days": {
@@ -5541,7 +5553,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 138,
+   "calls": 140,
    "refused": 36,
    "error": 0
   }
