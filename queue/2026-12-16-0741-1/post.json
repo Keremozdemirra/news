@@ -143,5 +143,6 @@
   "cost_usd": 0.0224,
   "attempts": 1,
   "dry": false
- }
+ },
+ "issue": 103
 }
