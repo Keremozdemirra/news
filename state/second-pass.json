@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T20:02:46+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T20:03:17+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,43 +1193,15 @@
    "checked": 4,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T20:00:08+00:00",
+   "checked": 6,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
-   "headline": "SmartNews shares fall on Tokyo debut after 80% valuation cut",
-   "claim": "H",
-   "text": "SmartNews shares fall on Tokyo debut after 80% valuation cut",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T00:59:00+00:00"
-  },
-  {
-   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
-   "headline": "Bank of Japan sets out December Tankan data in full",
-   "claim": "H",
-   "text": "Bank of Japan sets out December Tankan data in full",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T00:59:00+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261214/p55#a261214p55",
-   "headline": "24 states sue CFTC over prediction market rules on sports betting",
-   "claim": "C",
-   "text": "24 states sue CFTC over sports betting rules",
-   "why": "drops 'prediction market' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T01:33:18+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261214/p55#a261214p55",
-   "headline": "24 states sue CFTC over prediction market rules on sports betting",
-   "claim": "S3",
-   "text": "Bloomberg calls it a fight for control over who regulates sports betting.",
-   "why": "source says 'control of sports betting', copy adds 'who regulates'",
-   "verdict": "line dropped",
-   "at": "2026-12-15T01:33:18+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
    "headline": "SmartNews falls on Tokyo debut",
@@ -3751,6 +3717,39 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-16T19:27:10+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b5c2cded-f5ce-4ff4-a9eb-906b76d774f8?syn-25a6b1a6=1",
+   "headline": "Justice Department accuses Wall Street banks of debanking, finds no violations",
+   "claim": "H",
+   "text": "Justice Department accuses Wall Street banks of debanking, finds no violations",
+   "why": "source says no legal violations; headline drops 'legal'",
+   "at": "2026-12-16T20:00:08+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/argentina-entered-technical-recession-as-signs-of-recovery-emerge",
+   "headline": "Argentina's economy falls into technical recession in third quarter",
+   "claim": "C",
+   "text": "Argentina's economy falls into technical recession",
+   "why": "drops 'in third quarter' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T20:00:08+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html",
+   "headline": "UBS names SpaceX among its top stock picks for 2027",
+   "claim": "H",
+   "text": "UBS names SpaceX among its top stock picks for 2027",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T20:00:08+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/argentina-entered-technical-recession-as-signs-of-recovery-emerge",
+   "headline": "Argentina's economy falls into technical recession in third quarter",
+   "claim": "H",
+   "text": "Argentina's economy falls into technical recession in third quarter",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T20:00:08+00:00"
   }
  ]
 }

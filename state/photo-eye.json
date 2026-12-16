@@ -5495,6 +5495,18 @@
    "why": "US Capitol East Front, the House of Representatives' own building, matching the story's institution.",
    "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
    "at": "2026-12-16T19:41:40+00:00"
+  },
+  "446b19043c71e609019d": {
+   "ok": true,
+   "why": "US Capitol building at sunset, the Senate's own institution building where the senators work.",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-16T20:01:26+00:00"
+  },
+  "b1c0b9147fce986b2ed4": {
+   "ok": true,
+   "why": "US Capitol east front, the Senate's own building, matching a story about senators.",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-16T20:02:24+00:00"
   }
  },
  "days": {
@@ -5529,7 +5541,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 136,
+   "calls": 138,
    "refused": 36,
    "error": 0
   }

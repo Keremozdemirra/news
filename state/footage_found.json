@@ -226,6 +226,28 @@
    "alt": "Marylanders with disabilities deserve to live, work, and thrive in their communities.\n\nAs the Trump administration threatens disability rights, I\u2019ve signed an executive order to protect that freedom, expand ADA training, review state law, and create a plan for greater community inclusion.\n",
    "desk": true,
    "checked": "2026-12-16"
+  },
+  {
+   "id": "bluesky-newsfromgoogle-bsky-social-3n4sfqzn5522b",
+   "source": "bluesky",
+   "url": "https://video.bsky.app/watch/did%3Aplc%3Av46lelmg2arh4cihy5ff76ki/bafkreigxxtuf3g75cqho2elwg4iqwho2i6qdj3parahq5krwmvjcmtmysu/playlist.m3u8",
+   "file": "newsfromgoogle.bsky.social/3n4sfqzn5522b",
+   "licence": "the account's own post",
+   "author": "Google",
+   "page": "https://bsky.app/profile/newsfromgoogle.bsky.social/post/3n4sfqzn5522b",
+   "date": "2026-12-16",
+   "start": 0.0,
+   "seconds": 8,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Google DeepMind details Gemini Titanium for cyber defense"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "Introducing Gemini Titanium, a cybersecurity model built to help vetted defenders find and fix software flaws before attackers can exploit them.",
+   "checked": "2026-12-16"
   }
  ]
 }

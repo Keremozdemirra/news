@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T19:56:39+00:00",
-   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-    "https://www.techmeme.com/261214/p40#a261214p40"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-14T19:56:39+00:00",
-   "url": "https://www.scmp.com/news/world/americas/article/3378063/amazon-chief-raoni-metuktire-fierce-defender-indigenous-lands-dies-94",
-   "urls": [
-    "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
-    "https://www.scmp.com/news/world/americas/article/3378063/amazon-chief-raoni-metuktire-fierce-defender-indigenous-lands-dies-94"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-14T21:01:48+00:00",
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2832",
    "urls": [

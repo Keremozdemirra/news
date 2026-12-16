@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-16-2001-1",
+ "batch": "2026-12-16-2001",
+ "n": 1,
+ "created": "2026-12-16T20:02:07+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "footage",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google DeepMind details Gemini Titanium for cyber defense\n\nGoogle DeepMind's blog post covers its work on frontier cyber defense with Gemini Titanium.\n\nReported by Google DeepMind Blog; Google AI Blog.\nFull article and sources: boardread.news/s/2026-12-16-2001-1\n\nSend this on if you work in cybersecurity.\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+ ],
+ "links": [
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+ ],
+ "headlines": [
+  "Google DeepMind details Gemini Titanium for cyber defense"
+ ],
+ "cover": "DeepMind details Gemini Titanium for cyber defense",
+ "share_for": "if you work in cybersecurity",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 11.403,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Google DeepMind's blog post covers its work on frontier cyber defense with Gemini Titanium.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "a7f4bf64336c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Google DeepMind Blog",
+  "Google AI Blog"
+ ],
+ "coverage": [
+  [
+   "Google AI Blog",
+   "2026-12-16T16:00:00+00:00"
+  ],
+  [
+   "Google DeepMind Blog",
+   "2026-12-16T16:00:35+00:00"
+  ],
+  [
+   "HN Front Page",
+   "2026-12-16T16:03:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "video_held": [
+  "photo licence does not allow an edited video"
+ ],
+ "status": "web",
+ "published": "2026-12-16T20:02:07+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

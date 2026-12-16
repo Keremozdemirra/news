@@ -150,9 +150,9 @@
   "why": "repeats recent headline R65"
  },
  "https://www.theglobeandmail.com/business/article-five-us-states-sue-american-chinese-ai-giants-openai-anthropic-google/": {
-  "at": "2026-12-16T13:37:41+00:00",
-  "n": 2,
-  "why": "repeats recent headline R4"
+  "at": "2026-12-16T20:00:53+00:00",
+  "n": 1,
+  "why": "repeats recent headline R21"
  },
  "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack": {
   "at": "2026-12-16T13:37:41+00:00",
@@ -233,5 +233,10 @@
   "at": "2026-12-16T19:28:11+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review": {
+  "at": "2026-12-16T20:00:53+00:00",
+  "n": 2,
+  "why": "headline: title case headline, dek: drama word 'blockbuster', does not fit its slot"
  }
 }
