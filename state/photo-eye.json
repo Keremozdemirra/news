@@ -5579,6 +5579,18 @@
    "why": "Bartiromo is in focus, but two unnamed men in the foreground are as large or larger.",
    "file": "Maria Bartiromo (2015-02-25).jpg",
    "at": "2026-12-16T21:47:46+00:00"
+  },
+  "4977ed4c55ab023dc24c": {
+   "ok": false,
+   "why": "Fisheye view of server racks with a technician at an observatory; generic stand-in, distorted, not Thailand.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-16T22:24:50+00:00"
+  },
+  "4b5c2ecead0cc2c9ca29": {
+   "ok": false,
+   "why": "Aerial view of a Sofia city block with a glass-faceted building; a regional delegation office, not EU institutions.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-16T22:24:58+00:00"
   }
  },
  "days": {
@@ -5613,8 +5625,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 150,
-   "refused": 39,
+   "calls": 152,
+   "refused": 41,
    "error": 0
   }
  }

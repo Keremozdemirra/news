@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T21:29:00+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T22:02:40+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T22:03:30+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,61 +1187,21 @@
    "checked": 7,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T22:24:41+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T22:25:45+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/15/world/serbia-probe-munitions-factory-blast/",
-   "headline": "Serbia probes munitions factory blasts in Belgrade suburb of Baric",
-   "claim": "H",
-   "text": "The site was still smoldering two days after the explosions tore roofs, windows and doors off nearby buildings.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T02:44:21+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
-   "headline": "SmartNews falls in Tokyo debut",
-   "claim": "H",
-   "text": "The Japanese company listed at a valuation 80% below its peak, and its shares slid on the first day of trading.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T02:44:21+00:00"
-  },
-  {
-   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
-   "headline": "Bank of Japan releases its December Tankan comprehensive data set",
-   "claim": "H",
-   "text": "Bank of Japan releases its December Tankan comprehensive data set",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T02:44:21+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/15/g20-miami-multiple-leaders-urge-regulation-of-ai-s-rapid-growth_6804085_4.html",
-   "headline": "UK's Burnham tells G20 an AI incident is possibly weeks away",
-   "claim": "H",
-   "text": "Finland's Stubb and Brazil's Lula backed the call for AI rules at the summit, which puts them at odds with host Donald Trump.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T03:20:04+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
-   "headline": "Illegal drug makers now produce their own ingredients",
-   "claim": "H",
-   "text": "Illegal drug makers now produce their own ingredients",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T03:20:04+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents",
-   "headline": "Only two of 35 Fifa council members read confidential FFE documents",
-   "claim": "C",
-   "text": "Only two of 35 Fifa council members read documents",
-   "why": "drops 'confidential FFE' qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T03:21:38+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/ixigo-to-acquire-majority-stake-of-55-59-in-travel-platform-yatra-in-rs-1-408-crore-deal-includes-mandatory-open-offer-11797304272388.html",
    "headline": "ixigo to buy 55.59% of Yatra for ₹959.55 crore",
@@ -3754,6 +3702,58 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-16T21:47:19+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/brazils-senate-approves-bill-expanding-watchdog-powers-oversee-big-tech-6721551",
+   "headline": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
+   "claim": "C",
+   "text": "Brazil's Senate approves Big Tech watchdog powers bill",
+   "why": "drops 'expanding'; bill now reads as merely about watchdog powers",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T22:24:41+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html",
+   "headline": "Hackers break into Justice Department emergency alert system",
+   "claim": "H",
+   "text": "Hackers break into Justice Department emergency alert system",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T22:24:41+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/brazils-senate-approves-bill-expanding-watchdog-powers-oversee-big-tech-6721551",
+   "headline": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
+   "claim": "H",
+   "text": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T22:24:41+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261216/p66#a261216p66",
+   "headline": "Sources say SpaceX is developing an AI chip with Broadcom",
+   "claim": "H",
+   "text": "TSMC would make the chip as early as mid-2028, and the move could cut SpaceX's reliance on Nvidia.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T22:24:41+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
+   "headline": "Bayern Munich beat Barça 4-2 in Women's Champions League finale",
+   "claim": "S1",
+   "text": "Arsenal won 6-1 at Inter, and Arsenal and City go into the playoffs.",
+   "why": "Different event from headline (Bayern-Barça); sentence is about Arsenal-Inter",
+   "verdict": "line dropped",
+   "at": "2026-12-16T22:25:45+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
+   "headline": "Bayern Munich beat Barça 4-2 in Women's Champions League finale",
+   "claim": "H",
+   "text": "Chelsea sealed a top-four place with a 4-0 win at Leuven, while Arsenal beat Inter 6-1 on the same night of league-phase finales.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T22:25:45+00:00"
   }
  ]
 }

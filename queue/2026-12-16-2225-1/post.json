@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-16-2225-1",
+ "batch": "2026-12-16-2225",
+ "n": 1,
+ "created": "2026-12-16T22:25:21+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Presidents of EU institutions sign joint declaration on 2027 priorities\n\nThe declaration sets competitiveness, security and the social model as shared legislative priorities to pursue by the end of 2027. The European Commission said the presidents signed the declaration in Brussels on December 16.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-16-2225-1\n\nSend this on if you lobby or sell in the EU market.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2864"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2864"
+ ],
+ "headlines": [
+  "Presidents of EU institutions sign joint declaration on 2027 priorities"
+ ],
+ "cover": "EU presidents sign joint declaration on 2027 priorities",
+ "share_for": "if you lobby or sell in the EU market",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.115,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The declaration sets competitiveness, security and the social model as shared legislative priorities to pursue by the end of 2027.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The European Commission said the presidents signed the declaration in Brussels on December 16.",
+ "supported": "e52470420b15",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-16T16:02:59+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2864"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T22:25:21+00:00",
+ "story": ""
+}

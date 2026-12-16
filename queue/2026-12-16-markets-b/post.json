@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-16-markets-b",
+ "kind": "story",
+ "created": "2026-12-16T22:21:10+00:00",
+ "publish_after": "2026-12-16T22:22:10+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Markets close: rates and energy"
+ ],
+ "after": "2026-12-16-markets",
+ "qa": {
+  "key": "900752623489994ed9268b20",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-16T22:25:53+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.012,
+  "attempts": 1,
+  "dry": false
+ }
+}
