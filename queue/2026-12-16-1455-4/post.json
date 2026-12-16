@@ -149,5 +149,20 @@
  },
  "status": "web",
  "published": "2026-12-16T14:56:22+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4sac7krsz2d",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4sac7krsz2d",
+   "at": "2026-12-16T15:02:30+00:00",
+   "format": "image",
+   "alt": "Infosys raises minimum daily office hours to six from January 2027"
+  },
+  "telegram": {
+   "id": "256",
+   "url": "https://t.me/boardread/256",
+   "at": "2026-12-16T15:02:35+00:00",
+   "format": "photo"
+  }
+ }
 }
