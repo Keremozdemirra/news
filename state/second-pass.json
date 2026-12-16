@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T08:32:32+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T09:06:44+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,35 +1193,15 @@
    "checked": 5,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T09:14:32+00:00",
+   "checked": 6,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/",
-   "headline": "Itochu and Mitsubishi are among trading houses exploring Tepco bid tie-ups",
-   "claim": "H",
-   "text": "Itochu and Mitsubishi are among trading houses exploring Tepco bid tie-ups",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T09:04:00+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-   "headline": "EU's Kallas says Zelenskyy should be at the G20 summit in Miami",
-   "claim": "H",
-   "text": "Ukraine's president was not invited to the Miami summit, though a Russian delegation will attend, and the EU is meeting on sanctions.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T09:04:00+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
-   "headline": "Oil prices recover from four-month low, with more Houthi attacks feared",
-   "claim": "H",
-   "text": "The International Energy Agency expects the world oil market to carry a smaller surplus in 2027.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T09:04:00+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-14/bp-sells-north-sea-business-to-serica-for-3-6-billion-video",
    "headline": "BP agrees to sell UK North Sea business to Serica for up to $3.6 billion",
@@ -3767,6 +3741,30 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-16T08:29:31+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/bank-korea-governor-warns-relocation-seoul-would-undermine-independence-credibility-6720071",
+   "headline": "Bank of Korea governor warns moving out of Seoul would hurt independence",
+   "claim": "H",
+   "text": "Bank of Korea governor warns moving out of Seoul would hurt independence",
+   "why": "source says 'could undermine trust'; headline drops the hedge",
+   "at": "2026-12-16T09:14:32+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2848",
+   "headline": "European Commission lists first non-OECD countries allowed to receive EU waste",
+   "claim": "H",
+   "text": "European Commission lists first non-OECD countries allowed to receive EU waste",
+   "why": "source limits to certain non-hazardous waste; headline says all EU waste",
+   "at": "2026-12-16T09:14:32+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261216/p13#a261216p13",
+   "headline": "STMicroelectronics signs multibillion-dollar laser chip supply deal with AWS",
+   "claim": "H",
+   "text": "STMicroelectronics signs multibillion-dollar laser chip supply deal with AWS",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T09:14:32+00:00"
   }
  ]
 }

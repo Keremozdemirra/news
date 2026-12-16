@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-16-0915-2",
+ "batch": "2026-12-16-0915",
+ "n": 2,
+ "created": "2026-12-16T09:15:57+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NNPC to keep 49% of Warri and Port Harcourt refineries in Chinese deal\n\nNNPC · Business\n\nNigerian President Bola Ahmed Tinubu commended NNPC and its Chinese partners for progress; NNPC says it keeps 49% equity. Physical rehabilitation works are expected to begin in early 2027.\n\nReported by BusinessDay Nigeria; AllAfrica.\nFull article and sources: boardread.news/s/2026-12-16-0915-2\n\nSend this on if you follow Nigerian oil or Chinese investment.\n\n#nnpc #dealmaking #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://businessday.ng/news-2/article/tinubu-commends-nnpc-chinese-pact-to-revive-warri-port-harcourt-refineries/"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612160138.html",
+  "https://businessday.ng/news-2/article/tinubu-commends-nnpc-chinese-pact-to-revive-warri-port-harcourt-refineries/"
+ ],
+ "headlines": [
+  "NNPC to keep 49% of Warri and Port Harcourt refineries in Chinese deal"
+ ],
+ "cover": "NNPC to keep 49% of refineries in Chinese deal",
+ "share_for": "if you follow Nigerian oil or Chinese investment",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.022,
+ "figure": "49%",
+ "company": "NNPC",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil refinery",
+ "orgs": [
+  "NNPC",
+  "Nigerian National Petroleum Company Limited"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Nigerian President Bola Ahmed Tinubu commended NNPC and its Chinese partners for progress; NNPC says it keeps 49% equity.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "NNPC Limited says the arrangement is a Technical Equity Partnership with two Chinese firms. Physical rehabilitation works are expected to begin in early 2027.",
+ "supported": "3bbde9116244",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BusinessDay Nigeria",
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-16T05:09:39+00:00"
+  ],
+  [
+   "BusinessDay Nigeria",
+   "2026-12-16T08:17:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 13,
+    "s": "49%",
+    "quote": "… Limited says it will retain a 49 per cent equity stake in …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612160138.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 110,
+    "s": "49%",
+    "quote": "… Limited says it will retain a 49 per cent equity stake in …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612160138.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://businessday.ng/news-2/article/tinubu-commends-nnpc-chinese-pact-to-revive-warri-port-harcourt-refineries/",
+  "https://allafrica.com/stories/202612160138.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T09:15:57+00:00",
+ "story": ""
+}
