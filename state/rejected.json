@@ -1,9 +1,4 @@
 {
- "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates": {
-  "at": "2026-12-15T09:59:57+00:00",
-  "n": 2,
-  "why": "repeats recent headline R57"
- },
  "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html": {
   "at": "2026-12-16T08:01:40+00:00",
   "n": 2,
@@ -13,21 +8,6 @@
   "at": "2026-12-15T15:23:01+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.scmp.com/news/china/diplomacy/article/3378094/doral-mar-lago-trumps-florida-resorts-are-now-hub-global-diplomacy": {
-  "at": "2026-12-15T09:23:57+00:00",
-  "n": 3,
-  "why": "repeats recent headline R68"
- },
- "https://www.politico.eu/podcast/politics-at-sam-and-annes/farage-great-escape-what-we-are-hearing-on-the-standards-probe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
-  "at": "2026-12-15T09:23:57+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.npr.org/2026/12/15/nx-s1-6078878/analyst-discusses-importance-of-courts-ruling-on-ex-fbi-directors-case": {
-  "at": "2026-12-15T09:59:57+00:00",
-  "n": 1,
-  "why": "repeats recent headline R39"
  },
  "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-15T10:34:32+00:00",
@@ -208,5 +188,15 @@
   "at": "2026-12-16T09:14:53+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.japantimes.co.jp/commentary/2026/12/16/world/ai-encryption-threats-grow/": {
+  "at": "2026-12-16T09:59:17+00:00",
+  "n": 1,
+  "why": "headline: two stories in one (two actions joined by \"and\": 'Prince posts on AI encryption lack evide'), does not fit its"
+ },
+ "https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment": {
+  "at": "2026-12-16T10:00:18+00:00",
+  "n": 1,
+  "why": "headline: drops the source's hedge ('Man City reach Carabao Cup semifinals -- and it might mean more than any Premier Le"
  }
 }

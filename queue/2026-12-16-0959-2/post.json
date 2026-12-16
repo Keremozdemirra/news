@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-16-0959-2",
+ "batch": "2026-12-16-0959",
+ "n": 2,
+ "created": "2026-12-16T09:59:50+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bank of Korea Changwon.jpg",
+   "credit": "Photo: iTurtle, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "iTurtle",
+    "licence": "CC BY 3.0",
+    "file": "Bank of Korea Changwon.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Korea_Changwon.jpg",
+    "title": "Bank of Korea Changwon",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bank of Korea governor warns a move out of Seoul could hurt independence\n\nBank of Korea · Economy\n\nGovernor Shin Hyun Song said a headquarters outside Seoul could shake trust in the central bank and harm South Korea's standing abroad. Bloomberg carried the governor's remarks, which framed the risk as one to public trust in the bank's independence and to the country's international credibility.\n\nReported by CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-16-0959-2\n\n#bankofkorea #centralbanks #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/bank-korea-governor-warns-relocation-seoul-would-undermine-independence-credibility-6720071"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/bok-governor-warns-relocation-risks-central-bank-s-independence",
+  "https://www.channelnewsasia.com/business/bank-korea-governor-warns-relocation-seoul-would-undermine-independence-credibility-6720071"
+ ],
+ "headlines": [
+  "Bank of Korea governor warns a move out of Seoul could hurt independence"
+ ],
+ "cover": "BOK governor warns Seoul move could hurt independence",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Bank of Korea Changwon.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bank of Korea Changwon.jpg",
+ "score": 9.012,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "South Korean economist, Bank of Korea governor",
+ "image_query": "Bank of Korea building",
+ "orgs": [
+  "Bank of Korea"
+ ],
+ "venue": "Bank of Korea",
+ "logo_names": [
+  "Bank of Korea"
+ ],
+ "dek": "Governor Shin Hyun Song said a headquarters outside Seoul could shake trust in the central bank and harm South Korea's standing abroad.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bloomberg carried the governor's remarks, which framed the risk as one to public trust in the bank's independence and to the country's international credibility.",
+ "supported": "22ea95de5155",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-16T06:44:47+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-16T08:54:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/bank-korea-governor-warns-relocation-seoul-would-undermine-independence-credibility-6720071",
+  "https://www.bloomberg.com/news/articles/2026-12-16/bok-governor-warns-relocation-risks-central-bank-s-independence"
+ ],
+ "credit": "Photo: iTurtle, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Bank of Korea Changwon.jpg",
+ "logo_meta": [
+  {
+   "name": "Bank of Korea",
+   "file": "Bank of Korea Logo.svg",
+   "licence": "Public domain",
+   "creator": "Bank of Korea",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bank_of_Korea_Logo.svg",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "photo_meta": {
+  "creator": "iTurtle",
+  "licence": "CC BY 3.0",
+  "file": "Bank of Korea Changwon.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Korea_Changwon.jpg",
+  "title": "Bank of Korea Changwon",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T09:59:50+00:00",
+ "story": "",
+ "qa": {
+  "key": "973565ac865307b27f51ddf6",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "slop",
+    "frame": "caption",
+    "detail": "stacked hedges 'Bank of Korea governor warns a move out of Seoul could hurt '"
+   }
+  ],
+  "at": "2026-12-16T10:00:19+00:00",
+  "source": "deterministic",
+  "attempts": 1,
+  "dry": false,
+  "final": true
+ }
+}

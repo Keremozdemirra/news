@@ -4979,6 +4979,30 @@
    "why": "Woolworths Scan&Go smart trolley in a store: the company's own product and store.",
    "file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
    "at": "2026-12-16T09:28:39+00:00"
+  },
+  "085409951b7450382046": {
+   "ok": true,
+   "why": "Bank of Korea's own building with its name sign visible (Changwon branch).",
+   "file": "Bank of Korea Changwon.jpg",
+   "at": "2026-12-16T09:57:05+00:00"
+  },
+  "904d30547d1e24464983": {
+   "ok": true,
+   "why": "Von der Leyen (Commission head) and Metsola (Parliament president) meeting at Strasbourg plenary, both institutions in the story",
+   "file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-01).jpg",
+   "at": "2026-12-16T09:58:17+00:00"
+  },
+  "0c502f2351f30aa17af7": {
+   "ok": false,
+   "why": "Aerial of Sofia city blocks; the Commission's Bulgaria office is not recognisable, and the story is Brussels.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-16T09:58:34+00:00"
+  },
+  "82e6ee87372ccfc8e39a": {
+   "ok": true,
+   "why": "Berlaymont building in Brussels, the European Commission's headquarters, with EU flags in front.",
+   "file": "Berlaymont building in Brussels.jpg",
+   "at": "2026-12-16T09:58:38+00:00"
   }
  },
  "days": {
@@ -5013,8 +5037,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 50,
-   "refused": 14,
+   "calls": 54,
+   "refused": 15,
    "error": 0
   }
  }

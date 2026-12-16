@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-16-0959-1",
+ "batch": "2026-12-16-0959",
+ "n": 1,
+ "created": "2026-12-16T09:59:39+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nigeria's inflation falls to 13.92% in November, lowest since October 2020\n\nAnnual food inflation declined to 17.94 percent, while monthly food prices rose after two consecutive months of decline. NBS figures put the headline rate at 13.92 percent for November 2026.\n\nReported by BusinessDay Nigeria; AllAfrica.\nFull article and sources: boardread.news/s/2026-12-16-0959-1\n\nSend this on if you do business in Nigeria.\n\n#inflation #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://businessday.ng/business-economy/article/nigerias-inflation-falls-to-a-six-year-low-but-the-price-pressures-are-not-over/"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612160143.html",
+  "https://businessday.ng/business-economy/article/nigerias-inflation-falls-to-a-six-year-low-but-the-price-pressures-are-not-over/"
+ ],
+ "headlines": [
+  "Nigeria's inflation falls to 13.92% in November, lowest since October 2020"
+ ],
+ "cover": "Nigeria's inflation falls to 13.92% in November",
+ "share_for": "if you do business in Nigeria",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.077,
+ "figure": "13.92%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Lagos market",
+ "orgs": [
+  "NBS"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Annual food inflation declined to 17.94 percent, while monthly food prices rose after two consecutive months of decline.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "NBS figures put the headline rate at 13.92 percent for November 2026.",
+ "supported": "86c9c00221d1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BusinessDay Nigeria",
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-16T05:13:15+00:00"
+  ],
+  [
+   "BusinessDay Nigeria",
+   "2026-12-16T09:19:07+00:00"
+  ]
+ ],
+ "consequence": "Nigerian households pay for food whose prices are rising faster than the overall price level.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 29,
+    "s": "13.92%",
+    "quote": "Nigeria’s headline inflation rate declined to 13.92 percent in November 2026 …",
+    "outlet": "BusinessDay Nigeria",
+    "url": "https://businessday.ng/business-economy/article/nigerias-inflation-falls-to-a-six-year-low-but-the-price-pressures-are-not-over/",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 34,
+    "s": "17.94 percent",
+    "quote": "… NBS. [Premium Times] Annual food inflation also declined to 17.94 per cent …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612160143.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 37,
+    "s": "13.92 percent",
+    "quote": "Nigeria’s headline inflation rate declined to 13.92 percent in November 2026 …",
+    "outlet": "BusinessDay Nigeria",
+    "url": "https://businessday.ng/business-economy/article/nigerias-inflation-falls-to-a-six-year-low-but-the-price-pressures-are-not-over/",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Nigeria's inflation falls to 13.92% in November, lowest since October 2020",
+  "figure": "13.92%",
+  "rows": [
+   {
+    "outlet": "BusinessDay Nigeria",
+    "url": "https://businessday.ng/business-economy/article/nigerias-inflation-falls-to-a-six-year-low-but-the-price-pressures-are-not-over/",
+    "span": "Nigeria’s headline inflation rate declined to 13.92 percent in November 2026",
+    "figure": "13.92%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612160143.html",
+    "span": "Nigeria",
+    "figure": "13.92%",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://businessday.ng/business-economy/article/nigerias-inflation-falls-to-a-six-year-low-but-the-price-pressures-are-not-over/",
+  "https://allafrica.com/stories/202612160143.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T09:59:39+00:00",
+ "story": ""
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T09:06:44+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T09:07:04+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T09:42:53+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,68 +1187,21 @@
    "checked": 6,
    "held": 3,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T09:56:46+00:00",
+   "checked": 10,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T10:00:18+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-14/bp-sells-north-sea-business-to-serica-for-3-6-billion-video",
-   "headline": "BP agrees to sell UK North Sea business to Serica for up to $3.6 billion",
-   "claim": "H",
-   "text": "BP agrees to sell UK North Sea business to Serica for up to $3.6 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T09:04:00+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cw99ed3739dko?at_medium=RSS&at_campaign=rss",
-   "headline": "Namibia beat Jersey by six wickets in Cricket World Cup play-off",
-   "claim": "H",
-   "text": "Namibia beat Jersey by six wickets in Cricket World Cup play-off",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T09:05:33+00:00"
-  },
-  {
-   "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
-   "headline": "European stocks open higher, led by banks and carmakers",
-   "claim": "S2",
-   "text": "The International Energy Agency sees a smaller global oil surplus in 2027.",
-   "why": "source says 'likely to see' smaller surplus; copy states it flatly",
-   "verdict": "line dropped",
-   "at": "2026-12-14T09:51:00+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/",
-   "headline": "Itochu and Mitsubishi explore teaming up on Tepco power business bids",
-   "claim": "C",
-   "text": "Itochu and Mitsubishi explore joining Tepco power bids",
-   "why": "'joining bids' implies direct bidding; source says teaming up with bidders",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T09:51:00+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10969012",
-   "headline": "Seoul stocks rise 1.32% to 5,131.24 on Monday",
-   "claim": "C",
-   "text": "Seoul stocks rise 1.32% to 5,131.24 as tech gains",
-   "why": "adds causal 'as tech gains' not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T09:51:00+00:00"
-  },
-  {
-   "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
-   "headline": "European stocks open higher, led by banks and carmakers",
-   "claim": "H",
-   "text": "European stocks open higher, led by banks and carmakers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T09:51:00+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-   "headline": "Anthropic's Amodei says 'we don't know how' AI models work",
-   "claim": "H",
-   "text": "Anthropic's Amodei says 'we don't know how' AI models work",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T09:51:00+00:00"
-  },
   {
    "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
    "headline": "European shares open higher on Monday, led by banks and carmakers",
@@ -3765,6 +3706,64 @@
    "text": "STMicroelectronics signs multibillion-dollar laser chip supply deal with AWS",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T09:14:32+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/269c762d-e1bb-415d-a677-e065a96e9872?syn-25a6b1a6=1",
+   "headline": "UK PM Burnham warns an AI cyberattack could block cash withdrawals",
+   "claim": "C",
+   "text": "Burnham warns AI cyberattack could block withdrawals",
+   "why": "drops 'cash'; 'withdrawals' now covers any withdrawal",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T09:56:46+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261216/p13#a261216p13",
+   "headline": "STMicroelectronics signs multibillion-dollar laser chip deal with AWS",
+   "claim": "C",
+   "text": "STMicro signs multibillion-dollar chip deal with AWS",
+   "why": "drops 'laser'; 'chip deal' is broader than laser chips",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T09:56:46+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/269c762d-e1bb-415d-a677-e065a96e9872?syn-25a6b1a6=1",
+   "headline": "UK PM Burnham warns an AI cyberattack could block cash withdrawals",
+   "claim": "H",
+   "text": "UK PM Burnham warns an AI cyberattack could block cash withdrawals",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T09:56:46+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/britains-tesco-trial-grocery-deliveries-drone-6720126",
+   "headline": "Tesco plans a grocery delivery trial using drones",
+   "claim": "H",
+   "text": "Tesco plans a grocery delivery trial using drones",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T09:56:46+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/politics/article/3378317/taipei-mayor-vows-annual-shanghai-forum-will-continue-amid-cross-strait-chill",
+   "headline": "Taipei mayor Chiang says annual forum with Shanghai will continue",
+   "claim": "H",
+   "text": "Taipei mayor Chiang says annual forum with Shanghai will continue",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T09:56:46+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6078225/veterans-await-vote-on-benefits-bill",
+   "headline": "Veterans benefits bill passes Senate, awaits House vote",
+   "claim": "H",
+   "text": "Veterans benefits bill passes Senate, awaits House vote",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T09:56:46+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss",
+   "headline": "Imane Khelif wins her first professional bout",
+   "claim": "H",
+   "text": "Imane Khelif wins her first professional bout",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T10:00:18+00:00"
   }
  ]
 }

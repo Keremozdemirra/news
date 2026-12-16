@@ -91,10 +91,10 @@
   "2026-12-16": {
    "calls": 8,
    "pass": 6,
-   "fail": 2,
+   "fail": 3,
    "error": 0,
    "cached": 1,
-   "deterministic": 0,
+   "deterministic": 1,
    "cost_usd": 0.1977,
    "seconds": 43.4,
    "dry": 0
@@ -1868,6 +1868,20 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0275,
    "seconds": 5.7
+  },
+  "973565ac865307b27f51ddf6": {
+   "key": "973565ac865307b27f51ddf6",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "slop",
+     "frame": "caption",
+     "detail": "stacked hedges 'Bank of Korea governor warns a move out of Seoul could hurt '"
+    }
+   ],
+   "at": "2026-12-16T10:00:19+00:00",
+   "version": "2",
+   "source": "deterministic"
   }
  }
 }

@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-16-0959-3",
+ "batch": "2026-12-16-0959",
+ "n": 3,
+ "created": "2026-12-16T09:59:54+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump administration asks federal appeals court to allow arch work\n\nJustice Department lawyers claim people could die if work on President Trump's triumphal arch does not start. The department is appealing a decision that halted construction of the arch.\n\nReported by NPR.\nFull article and sources: boardread.news/s/2026-12-16-0959-3\n\nSend this on if you follow Trump administration court fights.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.npr.org/2026/12/16/nx-s1-6079993/justice-department-appeals-decision-to-halt-archs-construction"
+ ],
+ "links": [
+  "https://www.npr.org/2026/12/16/nx-s1-6079993/justice-department-appeals-decision-to-halt-archs-construction"
+ ],
+ "headlines": [
+  "Trump administration asks federal appeals court to allow arch work"
+ ],
+ "cover": "Trump team asks appeals court to allow arch work",
+ "share_for": "if you follow Trump administration court fights",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.372,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "triumphal arch",
+ "orgs": [
+  "Justice Department"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Justice Department lawyers claim people could die if work on President Trump's triumphal arch does not start.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The department is appealing a decision that halted construction of the arch.",
+ "supported": "62afefc0ff44",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "NPR"
+ ],
+ "coverage": [
+  [
+   "NPR",
+   "2026-12-16T09:06:10+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.npr.org/2026/12/16/nx-s1-6079993/justice-department-appeals-decision-to-halt-archs-construction"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T09:59:54+00:00",
+ "story": ""
+}
