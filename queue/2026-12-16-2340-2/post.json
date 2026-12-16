@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-16-2340-2",
+ "batch": "2026-12-16-2340",
+ "n": 2,
+ "created": "2026-12-16T23:41:54+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Vice President Sara Duterte Crop.jpg",
+   "credit": "Photo: Philippine Department of Foreign Affairs, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Philippine Department of Foreign Affairs",
+    "licence": "Public domain",
+    "file": "Vice President Sara Duterte Crop.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vice_President_Sara_Duterte_Crop.jpg",
+    "title": "Vice President Sara Duterte Crop",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Philippine Senate to rule Thursday in Sara Duterte impeachment trial\n\nSara Duterte · Politics\n\nVice President Sara Duterte, a front-runner for the presidency, could face a lifelong ban from office when senators vote Thursday. The trial has run 23 weeks and is politically charged.\n\nEarlier on BoardRead: On 16 Dec: Philippine VP Duterte's spokesperson says she proved her innocence.\n\nReported by The Straits Times; The New York Times.\nFull article and sources: boardread.news/s/2026-12-16-2340-2\n\nSend this on if you follow Philippine politics.\n\n#saraduterte #philippinesenate #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/philippines-vp-duterte-faces-make-or-break-ruling-in-impeachment-trial"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
+  "https://www.straitstimes.com/asia/explainer-how-will-judges-reach-a-decision-in-philippine-vp-dutertes-impeachment-trial",
+  "https://www.straitstimes.com/asia/philippines-vp-duterte-faces-make-or-break-ruling-in-impeachment-trial"
+ ],
+ "headlines": [
+  "Philippine Senate to rule Thursday in Sara Duterte impeachment trial"
+ ],
+ "cover": "Philippine Senate to rule Thursday on Duterte trial",
+ "share_for": "if you follow Philippine politics",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Vice President Sara Duterte Crop.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Vice President Sara Duterte Crop.jpg",
+ "score": 9.606,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sara Duterte",
+ "person_role": "Philippine vice president, daughter of Rodrigo Duterte",
+ "image_query": "Philippine Senate building",
+ "orgs": [
+  "Philippine Senate"
+ ],
+ "venue": "Senate of the Philippines",
+ "logo_names": [],
+ "dek": "Vice President Sara Duterte, a front-runner for the presidency, could face a lifelong ban from office when senators vote Thursday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The trial has run 23 weeks and is politically charged. A feud between two political dynasties is intensifying.",
+ "supported": "745c7f3f7e8d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-16T05:57:51+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-16T12:13:27+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-16-0625-2/",
+  "ref": "2026-12-16-0625-2",
+  "text": "On 16 Dec: Philippine VP Duterte's spokesperson says she proved her innocence."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 18,
+    "s": "23",
+    "quote": "… final act of a politically charged, 23-week spectacle that could derail her …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/philippines-vp-duterte-faces-make-or-break-ruling-in-impeachment-trial",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.straitstimes.com/asia/philippines-vp-duterte-faces-make-or-break-ruling-in-impeachment-trial",
+  "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
+  "https://www.straitstimes.com/asia/explainer-how-will-judges-reach-a-decision-in-philippine-vp-dutertes-impeachment-trial"
+ ],
+ "credit": "Photo: Philippine Department of Foreign Affairs, Public domain, via Wikimedia Commons",
+ "credit_file": "Vice President Sara Duterte Crop.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Philippine Department of Foreign Affairs",
+  "licence": "Public domain",
+  "file": "Vice President Sara Duterte Crop.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Vice_President_Sara_Duterte_Crop.jpg",
+  "title": "Vice President Sara Duterte Crop",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Philippine Senate to rule Thursday in Sara Duterte impeachment trial",
+  "photo_file": "Vice President Sara Duterte Crop.jpg",
+  "credit": "Photo: Philippine Department of Foreign Affairs, Public domain, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-12-16T23:34:51+00:00",
+ "story": "",
+ "qa": {
+  "key": "7c83404590a8bce8e46eb4ea",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-16T23:42:42+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0263,
+  "attempts": 1,
+  "dry": false
+ }
+}

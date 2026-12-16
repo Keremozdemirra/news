@@ -5603,6 +5603,66 @@
    "why": "Korean Air's own storefront sign on a Paris office, matching the story's company.",
    "file": "Boulevard de la Madeleine, 9.jpg",
    "at": "2026-12-16T23:01:03+00:00"
+  },
+  "cd2f6d205f035fcbab64": {
+   "ok": true,
+   "why": "Portrait of Sara Duterte, the named subject, per file title, with official seal.",
+   "file": "Vice President Sara Duterte Crop.jpg",
+   "at": "2026-12-16T23:37:50+00:00"
+  },
+  "0cc44d82f444037596a8": {
+   "ok": true,
+   "why": "Federal Reserve Annex building in Washington D.C., an institution building matching the story.",
+   "file": "The Federal Reserve Building - Washington D.C..jpg",
+   "at": "2026-12-16T23:39:01+00:00"
+  },
+  "f42362d2bc0286d0073e": {
+   "ok": false,
+   "why": "Crowd with Trump flags at the Capitol in 2021; unrelated to Cuellar's ethics censure story.",
+   "file": "2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched).jpg",
+   "at": "2026-12-16T23:39:42+00:00"
+  },
+  "2246961720a93a901fc5": {
+   "ok": false,
+   "why": "US Capitol dome behind street fencing; Ethics Committee is not the Capitol itself, generic stand-in",
+   "file": "United States Capitol 11.jpg",
+   "at": "2026-12-16T23:39:48+00:00"
+  },
+  "4f97d1b060cf26c674bc": {
+   "ok": true,
+   "why": "U.S. Capitol building behind security fencing, the House's own institutional home.",
+   "file": "United States Capitol 12.jpg",
+   "at": "2026-12-16T23:39:53+00:00"
+  },
+  "cd3c7849ef1bdaf21f07": {
+   "ok": false,
+   "why": "Meta sign is a tiny part of a frame of sky, road and blossoms.",
+   "file": "Meta Platforms Headquarters Menlo Park California.jpg",
+   "at": "2026-12-16T23:40:22+00:00"
+  },
+  "782af19c78d31742d8b9": {
+   "ok": true,
+   "why": "Facebook/Meta's Menlo Park office campus beside a marsh, matching the company in the story",
+   "file": "Facebook Offices Menlo Park California (34183281176).jpg",
+   "at": "2026-12-16T23:40:24+00:00"
+  },
+  "87f63629e4678a026d57": {
+   "ok": false,
+   "why": "Old Senate Chamber in the Capitol, not the Supreme Court building; wrong institution.",
+   "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
+   "at": "2026-12-16T23:40:42+00:00"
+  },
+  "d82950240649f3f9c171": {
+   "ok": false,
+   "why": "Old Senate Chamber interior in the US Capitol, not the Supreme Court building.",
+   "file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
+   "at": "2026-12-16T23:40:46+00:00"
+  },
+  "7cf4be14ad51684f75e8": {
+   "ok": true,
+   "why": "Aerial view of Facebook/Meta's Menlo Park headquarters campus by the bay, per file title.",
+   "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
+   "at": "2026-12-16T23:41:08+00:00"
   }
  },
  "days": {
@@ -5637,8 +5697,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 154,
-   "refused": 42,
+   "calls": 164,
+   "refused": 47,
    "error": 0
   }
  }

@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-16-2340-3",
+ "batch": "2026-12-16-2340",
+ "n": 3,
+ "created": "2026-12-16T23:42:02+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US Supreme Court to hear New Jersey ammunition magazine limit case\n\nA lower court found the state's ban on magazines holding more than 10 rounds violates the Second Amendment right to bear arms. New Jersey officials brought the appeal, and the justices agreed on Wednesday to take it up.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-16-2340-3\n\nSend this on if you follow gun rights litigation.\n\n#ussupremecourt #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case"
+ ],
+ "links": [
+  "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case"
+ ],
+ "headlines": [
+  "US Supreme Court to hear New Jersey ammunition magazine limit case"
+ ],
+ "cover": "Supreme Court to hear New Jersey magazine limit case",
+ "share_for": "if you follow gun rights litigation",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.43,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Supreme Court building",
+ "orgs": [
+  "US Supreme Court"
+ ],
+ "venue": "Supreme Court of the United States",
+ "logo_names": [],
+ "dek": "A lower court found the state's ban on magazines holding more than 10 rounds violates the Second Amendment right to bear arms.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "New Jersey officials brought the appeal, and the justices agreed on Wednesday to take it up. The case gives the court another chance to address how far gun rights reach, which it has broadened in other rulings.",
+ "supported": "bdd19ec15023",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-16T23:07:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T23:42:02+00:00",
+ "story": ""
+}

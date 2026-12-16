@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-16-2340-1",
+ "batch": "2026-12-16-2340",
+ "n": 1,
+ "created": "2026-12-16T23:41:04+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Meta plans monthly AI token budgets for full-time employees\n\nMeta · AI\n\nThe budgets begin in January as Meta tries to rein in what it spends internally on AI. Jyoti Mann of The Information reported the plan, citing an internal memo at Meta Platforms.\n\nEarlier on BoardRead: BoardRead's 10th report on Meta in seven days. On 14 Dec: Meta planned to buy up to 20 million books to train AI, documents show.\n\nReported by The Information; CNA.\nFull article and sources: boardread.news/s/2026-12-16-2340-1\n\nSend this on if you work at Meta.\n\n#meta #metaplatforms #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261216/p68#a261216p68"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/meta-bringing-ai-token-budgets-in-january-rein-in-costs-information-reports-6721556",
+  "https://www.techmeme.com/261216/p68#a261216p68"
+ ],
+ "headlines": [
+  "Meta plans monthly AI token budgets for full-time employees"
+ ],
+ "share_for": "if you work at Meta",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.395,
+ "figure": "",
+ "company": "Meta",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Meta Platforms headquarters",
+ "orgs": [
+  "Meta",
+  "Meta Platforms"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Meta"
+ ],
+ "dek": "The budgets begin in January as Meta tries to rein in what it spends internally on AI.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Jyoti Mann of The Information reported the plan, citing an internal memo at Meta Platforms.",
+ "supported": "9acaa94529e4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Information",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-16T21:54:53+00:00"
+  ],
+  [
+   "The Information",
+   "2026-12-16T23:05:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-14-1607-1/",
+  "ref": "2026-12-14-1607-1",
+  "text": "BoardRead's 10th report on Meta in seven days. On 14 Dec: Meta planned to buy up to 20 million books to train AI, documents show."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/meta-bringing-ai-token-budgets-in-january-rein-in-costs-information-reports-6721556"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Meta",
+   "file": "Meta Platforms Inc. logo.svg",
+   "licence": "Public domain",
+   "creator": "Meta Platforms",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-16T23:41:04+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Facebook Offices Menlo Park California (34183281176).jpg",
+  "kind": "company",
+  "why": [
+   "photo file names California, which the story does not name"
+  ],
+  "at": "2026-12-16T23:41:12+00:00"
+ }
+}

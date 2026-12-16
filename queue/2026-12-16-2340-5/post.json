@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-16-2340-5",
+ "batch": "2026-12-16-2340",
+ "n": 5,
+ "created": "2026-12-16T23:42:18+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "United States Capitol 12.jpg",
+   "credit": "Photo: Kurt Kaiser, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kurt Kaiser",
+    "licence": "CC0",
+    "file": "United States Capitol 12.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_12.jpg",
+    "title": "United States Capitol 12",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "House Ethics Committee recommends censuring Rep. Henry Cuellar\n\nHouse Ethics Committee, Henry Cuellar · Politics\n\nThe gifts took the form of payments to his wife, according to Axios. President Trump pardoned Cuellar last year, after a 2024 indictment on conspiracy and bribery charges that Cuellar denies.\n\nReported by NPR; Axios.\nFull article and sources: boardread.news/s/2026-12-16-2340-5\n\nSend this on if you follow House ethics enforcement.\n\n#cuellar #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/16/henry-cuellar-house-ethics-trump-pardon",
+  "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee"
+ ],
+ "headlines": [
+  "House Ethics Committee recommends censuring Rep. Henry Cuellar"
+ ],
+ "cover": "House Ethics Committee recommends Cuellar censure",
+ "share_for": "if you follow House ethics enforcement",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "United States Capitol 12.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "United States Capitol 12.jpg",
+ "score": 8.06,
+ "figure": "",
+ "company": "House Ethics Committee",
+ "ticker": null,
+ "person": "Henry Cuellar",
+ "person_role": "American politician, Texas Democratic congressman",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "House Ethics Committee"
+ ],
+ "venue": "United States House Committee on Ethics",
+ "logo_names": [],
+ "dek": "An ethics investigative subcommittee recommended the censure along with a fine.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The gifts took the form of payments to his wife, according to Axios. President Trump pardoned Cuellar last year, after a 2024 indictment on conspiracy and bribery charges that Cuellar denies.",
+ "supported": "53b6f489117c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "NPR",
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-16T19:51:23+00:00"
+  ],
+  [
+   "NPR",
+   "2026-12-16T22:52:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
+  "https://www.axios.com/2026/12/16/henry-cuellar-house-ethics-trump-pardon"
+ ],
+ "credit": "Photo: Kurt Kaiser, CC0, via Wikimedia Commons",
+ "credit_file": "United States Capitol 12.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Kurt Kaiser",
+  "licence": "CC0",
+  "file": "United States Capitol 12.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_12.jpg",
+  "title": "United States Capitol 12",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T23:42:18+00:00",
+ "story": ""
+}

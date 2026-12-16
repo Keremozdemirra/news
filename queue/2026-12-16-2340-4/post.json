@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-16-2340-4",
+ "batch": "2026-12-16-2340",
+ "n": 4,
+ "created": "2026-12-16T23:42:06+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Philippine central bank set to raise key rate for a fifth straight meeting\n\nPolicymakers are expected to act against sticky core inflation even as growth slows and the vice president's impeachment trial nears its end. The vice president's impeachment trial is drawing to a close, which adds political uncertainty to the decision.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-16-2340-4\n\nSend this on if you borrow or invest in the Philippines.\n\n#interestrates #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/philippines-set-to-hike-rate-to-tame-inflation-despite-weak-growth-uncertainty"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/philippines-set-to-hike-rate-to-tame-inflation-despite-weak-growth-uncertainty"
+ ],
+ "headlines": [
+  "Philippine central bank set to raise key rate for a fifth straight meeting"
+ ],
+ "share_for": "if you borrow or invest in the Philippines",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.411,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bangko Sentral ng Pilipinas building",
+ "orgs": [
+  "Philippine central bank"
+ ],
+ "venue": "Bangko Sentral ng Pilipinas",
+ "logo_names": [],
+ "dek": "Policymakers are expected to act against sticky core inflation even as growth slows and the vice president's impeachment trial nears its end.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The vice president's impeachment trial is drawing to a close, which adds political uncertainty to the decision.",
+ "supported": "f01023e6be38",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-16T23:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/philippines-set-to-hike-rate-to-tame-inflation-despite-weak-growth-uncertainty"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T23:42:06+00:00",
+ "story": ""
+}

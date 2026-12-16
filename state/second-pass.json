@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T22:38:15+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T23:12:37+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T23:14:13+00:00",
    "checked": 3,
    "held": 2,
@@ -1199,69 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T23:37:41+00:00",
+   "checked": 10,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T23:42:42+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-s-ipo-stocks-outshine-market-fueling-optimism-for-2027",
-   "headline": "Most Indian IPOs this year far outperform the wider market",
-   "claim": "H",
-   "text": "Most Indian IPOs this year far outperform the wider market",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T04:33:29+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/japan-kyoto-overtourism-tourists-pay-higher-bus-fare-6716686",
-   "headline": "Kyoto is set to be Japan's first city with dual public transport pricing",
-   "claim": "H",
-   "text": "Kyoto is set to be Japan's first city with dual public transport pricing",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T05:09:14+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
-   "headline": "OpenAI turns to Chinese advertising firms to lift revenue before IPO",
-   "claim": "H",
-   "text": "OpenAI turns to Chinese advertising firms to lift revenue before IPO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T05:09:14+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
-   "headline": "Don Garber says Netflix World Cup deal shows a disruptive sports media period",
-   "claim": "C",
-   "text": "Garber says Netflix World Cup deal shows disruption",
-   "why": "Drops 'sports media period' qualifier from headline; 'disruption' is broader",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T05:10:06+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/south-african-investment-public-debt-central-bank-fiscal-economic-growth",
-   "headline": "South Africa's central bank says public debt hurts private investment",
-   "claim": "C",
-   "text": "South Africa's central bank says debt hurts investment",
-   "why": "drops 'public' from debt, broadening the claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T05:45:49+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/15/japan/narita-runway-land-acquisition/",
-   "headline": "Narita Airport operator seeks forced land acquisition for new runway",
-   "claim": "C",
-   "text": "Narita Airport seeks forced land acquisition for runway",
-   "why": "says Narita Airport acted; source says its operator",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T05:45:49+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612150061.html",
-   "headline": "Nigeria's electricity regulator grants 500MW license for Abuja power plant",
-   "claim": "H",
-   "text": "The licence goes to Gwagwalada Power Limited, the company behind the NNPC-linked plant, moving the project closer to commissioning.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T05:45:49+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-15/bok-bank-korea-inflation-could-raise-economic-costs-interest-rate",
    "headline": "Bank of Korea warns delayed inflation response could cost more",
@@ -3755,6 +3695,65 @@
    "text": "France's highest court rejects Marine Le Pen's constitutional challenge",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T23:00:30+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-google-asks-quebec-regulator-to-reject-data-centre-electricity-rate/",
+   "headline": "Google asks Quebec regulator to reject data center power rate increase",
+   "claim": "C",
+   "text": "Google asks Quebec to reject data center rate hike",
+   "why": "Targets Quebec itself, not the Quebec regulator.",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T23:37:41+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/brazils-senate-approves-bill-expanding-watchdog-powers-oversee-big-tech-6721551",
+   "headline": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
+   "claim": "C",
+   "text": "Brazil's Senate approves Big Tech watchdog powers bill",
+   "why": "Drops 'expanding', so powers no longer grow.",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T23:37:41+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1",
+   "headline": "Argentina's Congress suspends 2027 primary elections",
+   "claim": "H",
+   "text": "Argentina's Congress suspends 2027 primary elections",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T23:37:41+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work",
+   "headline": "Banksy confirms Newport vape shop mural is his work",
+   "claim": "H",
+   "text": "Banksy confirms Newport vape shop mural is his work",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T23:37:41+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/philippines-set-to-hike-rate-to-tame-inflation-despite-weak-growth-uncertainty",
+   "headline": "Philippine central bank set to raise key rate for a fifth straight meeting",
+   "claim": "H",
+   "text": "Policymakers are expected to act against sticky core inflation even as growth slows and the vice president's impeachment trial nears its end.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T23:37:41+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-google-asks-quebec-regulator-to-reject-data-centre-electricity-rate/",
+   "headline": "Google asks Quebec regulator to reject data center power rate increase",
+   "claim": "H",
+   "text": "Google asks Quebec regulator to reject data center power rate increase",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T23:37:41+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/brazils-senate-approves-bill-expanding-watchdog-powers-oversee-big-tech-6721551",
+   "headline": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
+   "claim": "H",
+   "text": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T23:37:41+00:00"
   }
  ]
 }
