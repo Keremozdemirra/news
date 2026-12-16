@@ -4679,6 +4679,12 @@
    "why": "Close-up portrait of a gray-haired man in glasses; file title identifies Jensen Huang, the story's subject.",
    "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
    "at": "2026-12-15T23:53:59+00:00"
+  },
+  "51ca0fdf2fdecb7dd61c": {
+   "ok": true,
+   "why": "Exterior of Estadio de La Romareda, Real Zaragoza's ground, where the match was played.",
+   "file": "Zaragoza - Estadio de La Romareda 2.jpg",
+   "at": "2026-12-16T00:31:07+00:00"
   }
  },
  "days": {
@@ -4710,6 +4716,11 @@
   "2026-12-15": {
    "calls": 133,
    "refused": 47,
+   "error": 0
+  },
+  "2026-12-16": {
+   "calls": 1,
+   "refused": 0,
    "error": 0
   }
  }

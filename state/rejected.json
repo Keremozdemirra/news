@@ -14,26 +14,6 @@
   "n": 2,
   "why": "repeats recent headline R57"
  },
- "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/": {
-  "at": "2026-12-14T23:50:21+00:00",
-  "n": 2,
-  "why": "repeats recent headline R13"
- },
- "https://www.bloomberg.com/news/videos/2026-12-14/the-close-12-14-2026-video": {
-  "at": "2026-12-14T23:50:21+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
- "https://www.straitstimes.com/business/oracles-contracted-backlog-falls-despite-us42-billion-in-new-deals": {
-  "at": "2026-12-15T00:23:43+00:00",
-  "n": 2,
-  "why": "repeats recent headline R10"
- },
- "https://www.bloomberg.com/news/videos/2026-12-15/opinion-china-needs-to-give-up-its-k-pop-ban-video": {
-  "at": "2026-12-15T00:23:43+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-15T00:59:56+00:00",
   "n": 2,
@@ -200,9 +180,9 @@
   "why": "same event as story 0"
  },
  "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
-  "at": "2026-12-15T18:10:23+00:00",
+  "at": "2026-12-16T00:30:23+00:00",
   "n": 3,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html": {
   "at": "2026-12-15T19:22:31+00:00",

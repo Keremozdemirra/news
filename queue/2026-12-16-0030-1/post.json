@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-16-0030-1",
+ "batch": "2026-12-16-0030",
+ "n": 1,
+ "created": "2026-12-16T00:30:40+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China's securities regulator investigates solar tycoon Zhu Gongshan\n\nGCL System Integration Technology · Business\n\nSolar energy tycoon Zhu Gongshan is under investigation over suspected information disclosure violations at GCL System Integration Technology. GCL System Integration Technology disclosed the CSRC notice in a filing with the Shenzhen Stock Exchange on Tuesday.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-16-0030-1\n\nSend this on if you hold GCL shares or track China's solar sector.\n\n#zhugongshan #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/business/china-business/article/3378216/chinas-securities-regulator-launches-probe-solar-power-tycoon-zhu-gongshan"
+ ],
+ "links": [
+  "https://www.scmp.com/business/china-business/article/3378216/chinas-securities-regulator-launches-probe-solar-power-tycoon-zhu-gongshan"
+ ],
+ "headlines": [
+  "China's securities regulator investigates solar tycoon Zhu Gongshan"
+ ],
+ "cover": "China's securities regulator investigates Zhu Gongshan",
+ "share_for": "if you hold GCL shares or track China's solar sector",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.427,
+ "figure": "",
+ "company": "GCL System Integration Technology",
+ "ticker": null,
+ "person": "Zhu Gongshan",
+ "person_role": "Chinese solar tycoon, GCL Group founder",
+ "image_query": "solar panels",
+ "orgs": [
+  "China Securities Regulatory Commission",
+  "GCL System Integration Technology",
+  "Shenzhen Stock Exchange"
+ ],
+ "venue": "China Securities Regulatory Commission",
+ "logo_names": [],
+ "dek": "Solar energy tycoon Zhu Gongshan is under investigation over suspected information disclosure violations at GCL System Integration Technology.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "GCL System Integration Technology disclosed the CSRC notice in a filing with the Shenzhen Stock Exchange on Tuesday. The notice covers Zhu, the company and its controlling shareholder GCL Group.",
+ "supported": "bd72e84a4ad4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-16T00:00:37+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/business/china-business/article/3378216/chinas-securities-regulator-launches-probe-solar-power-tycoon-zhu-gongshan"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T00:30:40+00:00",
+ "story": ""
+}

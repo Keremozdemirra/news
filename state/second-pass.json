@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T00:16:16+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T00:51:45+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T00:52:51+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 5,
    "held": 3,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T00:29:59+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T00:31:02+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-14/xi-arrives-g20-in-miami-amid-low-expectations-video",
-   "headline": "Xi arrives in Miami for G20 with low hopes for US-China trade progress",
-   "claim": "C",
-   "text": "Xi arrives at Miami G20 with low expectations",
-   "why": "drops 'for US-China trade progress' scope, broadening the claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T05:11:37+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10968790",
-   "headline": "Koramco Asset buys Maison Glad Jeju for 220 billion won",
-   "claim": "H",
-   "text": "Koramco Asset buys Maison Glad Jeju for 220 billion won",
-   "why": "sources say deal signed, completion expected by year-end",
-   "at": "2026-12-14T05:11:37+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261213/p26#a261213p26",
-   "headline": "Anthropic's Amodei says no company model is too dangerous to release",
-   "claim": "C",
-   "text": "Amodei says no model is too dangerous to release",
-   "why": "drops 'company', widening claim to all models",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T05:11:37+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/who-is-gaurav-jindal-meet-the-former-bcg-partner-joining-blackstone-s-ai-push-in-asia-11797223070462.html",
    "headline": "Blackstone hires BCG partner Gaurav Jindal to lead AI work in Asia",
@@ -3770,6 +3744,31 @@
    "text": "EU proposes ban on AI to discipline or fire employees",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-15T23:53:38+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/15/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "headline": "Dow drops nearly 800 points on Tuesday, turning negative for the year",
+   "claim": "S1",
+   "text": "Senator Elizabeth Warren is set to appear on CNBC on Wednesday.",
+   "why": "Warren appearance is a different event than the Dow drop.",
+   "verdict": "line dropped",
+   "at": "2026-12-16T00:29:59+00:00"
+  },
+  {
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "headline": "Google DeepMind introduces Gemini Decision 2 model",
+   "claim": "H",
+   "text": "Google DeepMind introduces Gemini Decision 2 model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T00:29:59+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+   "headline": "EU proposes ban on using AI to discipline or fire employees",
+   "claim": "H",
+   "text": "EU proposes ban on using AI to discipline or fire employees",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T00:29:59+00:00"
   }
  ]
 }
