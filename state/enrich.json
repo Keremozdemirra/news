@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T14:02:31+00:00",
-   "url": "https://www.cnbc.com/2026/12/14/apple-to-gain-as-resilient-iphone-demand-overcomes-sluggish-smartphone-sales.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/14/apple-to-gain-as-resilient-iphone-demand-overcomes-sluggish-smartphone-sales.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-14T14:52:15+00:00",
    "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
    "urls": [
@@ -305,8 +297,7 @@
    "urls": [
     "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-15T14:42:19+00:00",

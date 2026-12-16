@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-16-1405-1",
+ "batch": "2026-12-16-1405",
+ "n": 1,
+ "created": "2026-12-16T14:06:10+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Players Championship - 2014 - Rory McIlroy (14165373965) (cropped).jpg",
+   "credit": "Photo: Active Magazine, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Active Magazine",
+    "licence": "CC BY 2.0",
+    "file": "Players Championship - 2014 - Rory McIlroy (14165373965) (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Players_Championship_-_2014_-_Rory_McIlroy_%2814165373965%29_%28cropped%29.jpg",
+    "title": "Players Championship - 2014 - Rory McIlroy (14165373965) (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "McIlroy helps design 2031 Ryder Cup course at Camiral\n\nRyder Cup, Rory McIlroy · Sport\n\nGil Hanse and his partner Jim Wagner will work with the golfer on the layout for the event on the Costa Brava in Spain.\n\nReported by BBC Sport; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-16-1405-1\n\nSend this on if you follow the Ryder Cup.\n\n#rydercup #rorymcilroy #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/golf/articles/c699ezdydz7jo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/golf/articles/c699ezdydz7jo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/golf/news/12040/13624444/rory-mcilroy-to-design-2031-ryder-cup-venue-at-camiral-in-spain-alongside-golf-course-architect-gil-hanse"
+ ],
+ "headlines": [
+  "McIlroy helps design 2031 Ryder Cup course at Camiral"
+ ],
+ "share_for": "if you follow the Ryder Cup",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Players Championship - 2014 - Rory McIlroy (14165373965) (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Players Championship - 2014 - Rory McIlroy (14165373965) (cropped).jpg",
+ "score": 9.625,
+ "figure": "",
+ "company": "Ryder Cup",
+ "ticker": null,
+ "person": "Rory McIlroy",
+ "person_role": "Northern Irish professional golfer",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Gil Hanse and his partner Jim Wagner will work with the golfer on the layout for the event on the Costa Brava in Spain.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "df5a7d2e38d6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-16T12:30:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-16T13:46:17+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/golf/articles/c699ezdydz7jo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/golf/news/12040/13624444/rory-mcilroy-to-design-2031-ryder-cup-venue-at-camiral-in-spain-alongside-golf-course-architect-gil-hanse"
+ ],
+ "credit": "Photo: Active Magazine, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Players Championship - 2014 - Rory McIlroy (14165373965) (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Active Magazine",
+  "licence": "CC BY 2.0",
+  "file": "Players Championship - 2014 - Rory McIlroy (14165373965) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Players_Championship_-_2014_-_Rory_McIlroy_%2814165373965%29_%28cropped%29.jpg",
+  "title": "Players Championship - 2014 - Rory McIlroy (14165373965) (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T14:06:10+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

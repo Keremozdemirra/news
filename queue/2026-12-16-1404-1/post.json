@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-16-1404-1",
+ "batch": "2026-12-16-1404",
+ "n": 1,
+ "created": "2026-12-16T14:04:57+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Brunello Cucinelli says a cyberattack hit its investor website\n\nBrunello Cucinelli · Business\n\nThe Italian fashion house said the attack on its investor relations site happened on Dec. 15.\n\nReported by Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-16-1404-1\n\nSend this on if you invest in Brunello Cucinelli.\n\n#cybersecurity #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/brunello-cucinelli-s-investor-website-hit-by-cyberattack"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/brunello-cucinelli-s-investor-website-hit-by-cyberattack",
+  "https://www.channelnewsasia.com/business/italys-brunello-cucinelli-probes-reports-cyberattack-says-operations-unaffected-6720431"
+ ],
+ "headlines": [
+  "Brunello Cucinelli says a cyberattack hit its investor website"
+ ],
+ "cover": "Cucinelli says cyberattack hit its investor website",
+ "share_for": "if you invest in Brunello Cucinelli",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.062,
+ "figure": "",
+ "company": "Brunello Cucinelli",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Brunello Cucinelli"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Italian fashion house said the attack on its investor relations site happened on Dec. 15.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "b74d217966b6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-16T11:59:04+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-16T13:22:40+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/brunello-cucinelli-s-investor-website-hit-by-cyberattack",
+  "https://www.channelnewsasia.com/business/italys-brunello-cucinelli-probes-reports-cyberattack-says-operations-unaffected-6720431"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T14:04:57+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
