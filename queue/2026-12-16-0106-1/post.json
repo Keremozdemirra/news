@@ -156,6 +156,16 @@
    "at": "2026-12-16T08:05:38+00:00",
    "video": true,
    "format": "video"
+  },
+  "threads": {
+   "id": "18119506154032873",
+   "url": "https://www.threads.com/@boardread/post/DhAqZzNvH_q",
+   "at": "2026-12-16T13:02:21+00:00",
+   "reply": {
+    "id": "18449360851177990"
+   },
+   "video": true,
+   "format": "video"
   }
  }
 }
