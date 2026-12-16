@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-16-0440-1",
+ "batch": "2026-12-16-0440",
+ "n": 1,
+ "created": "2026-12-16T04:40:37+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Google Head Office Kondapur Hyderabad.jpg",
+   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kavali Chandrakanth KCK",
+    "licence": "CC0",
+    "file": "Google Head Office Kondapur Hyderabad.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad.jpg",
+    "title": "Google Head Office Kondapur Hyderabad",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google makes Gemini's Computer Use on Mac free\n\nGoogle · AI\n\nGoogle adds Apple Mail integration and file creation to the app. A Windows mini-chat opens with Alt+G.\n\nReported by Engadget; The Decoder; The Verge.\nFull article and sources: boardread.news/s/2026-12-16-0440-1\n\nSend this on if you use a Mac or compare AI assistants.\n\n#google #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/"
+ ],
+ "links": [
+  "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+  "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+  "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+ ],
+ "headlines": [
+  "Google makes Gemini's Computer Use on Mac free"
+ ],
+ "share_for": "if you use a Mac or compare AI assistants",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "Google Head Office Kondapur Hyderabad.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Google Head Office Kondapur Hyderabad.jpg",
+ "score": 8.783,
+ "figure": "",
+ "company": "Google",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "MacBook laptop",
+ "orgs": [
+  "Google",
+  "OpenAI",
+  "Apple"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Computer Use in the Gemini app for macOS no longer requires a paid subscription, and it runs tasks in a background window.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Google says Gemini can take over repetitive chores on a Mac. The AI fills out web forms or edits photos in the background, which leaves the user's screen and mouse free. A live preview of the work appears in the chat. Google adds Apple Mail integration and file creation to the app. A Windows mini-chat opens with Alt+G. Google released the update a day after OpenAI's Skydive.",
+ "supported": "83d7e6b59237",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "The Decoder",
+  "The Verge"
+ ],
+ "coverage": [
+  [
+   "The Decoder",
+   "2026-12-15T19:20:13+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-15T23:20:39+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-16T03:15:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+  "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+  "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+ ],
+ "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+ "credit_file": "Google Head Office Kondapur Hyderabad.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Kavali Chandrakanth KCK",
+  "licence": "CC0",
+  "file": "Google Head Office Kondapur Hyderabad.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad.jpg",
+  "title": "Google Head Office Kondapur Hyderabad",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T04:40:37+00:00",
+ "story": ""
+}

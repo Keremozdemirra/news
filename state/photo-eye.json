@@ -4739,6 +4739,18 @@
    "why": "Oracle's own building at night with the ORACLE sign visible, matching the story's company",
    "file": "Oracle Campus in Austin 2018.jpg",
    "at": "2026-12-16T02:52:35+00:00"
+  },
+  "9221a74e9dc58d8baef3": {
+   "ok": false,
+   "why": "Distant Google campus is only a thin strip between dry grass and sky; hard to read.",
+   "file": "Google-headquarters.jpg",
+   "at": "2026-12-16T04:39:23+00:00"
+  },
+  "8156db24da087aa52eab": {
+   "ok": true,
+   "why": "Google's own office building with its logo sign, matching the story's company.",
+   "file": "Google Head Office Kondapur Hyderabad.jpg",
+   "at": "2026-12-16T04:40:22+00:00"
   }
  },
  "days": {
@@ -4773,8 +4785,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 10,
-   "refused": 1,
+   "calls": 12,
+   "refused": 2,
    "error": 0
   }
  }

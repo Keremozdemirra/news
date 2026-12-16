@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T05:02:46+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T05:04:02+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T05:37:09+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,25 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T04:39:08+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T04:40:51+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261214/p5#a261214p5",
-   "headline": "China lifts sanctions on Sindlhauser, a German supplier to ASML",
-   "claim": "H",
-   "text": "China lifts sanctions on Sindlhauser, a German supplier to ASML",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T06:41:00+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals",
-   "headline": "South Korea rolls out free homegrown AI service with SK Telecom, KT and Kakao",
-   "claim": "H",
-   "text": "South Korea rolls out free homegrown AI service with SK Telecom, KT and Kakao",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T06:41:00+00:00"
-  },
   {
    "url": "https://businessday.ng/africa/article/nbc-to-acquire-absa-bank-tanzania-creating-countrys-third-largest-lender/",
    "headline": "NBC agrees to buy Absa Bank Tanzania, forming Tanzania's third-largest lender",
@@ -3763,6 +3747,22 @@
    "text": "Supreme Court rejects Washington teen's bid to bar trans athletes",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T03:59:06+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261215/p56#a261215p56",
+   "headline": "China's PLA sought Nvidia chips for 304 projects, report says",
+   "claim": "H",
+   "text": "China's PLA sought Nvidia chips for 304 projects, report says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T04:39:08+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+   "headline": "Supreme Court denies Washington teen's request to ban trans athletes",
+   "claim": "H",
+   "text": "Supreme Court denies Washington teen's request to ban trans athletes",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T04:39:08+00:00"
   }
  ]
 }
