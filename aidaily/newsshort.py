@@ -573,9 +573,12 @@ def sync_cards(plan, spec, words, tmp):
             quote = {re.sub(r"\W", "", w).lower() for w in pic["type_text"].split()}
             if len(quote & {re.sub(r"\W", "", w).lower() for w in said}) >= 0.5 * len(quote):
                 continue
-        if said:
+        if said and not CREDIT.search(" ".join(said)):
             sh["pic"] = text_card(spec, tmp, " ".join(said))
     return plan
+
+
+CREDIT = re.compile(r"(?i)\breported (?:the story|it)\b")
 
 
 def relieve(plan, spec, words, tmp):
@@ -610,7 +613,10 @@ def relieve(plan, spec, words, tmp):
             elif spare is not None:
                 pic = spare
                 used.add(pic)
-            elif back and (spec["pics"][seen[-1]].get("card") or card_next or not 3 <= len(said) <= CARD_WORDS):
+            elif back and (spec["pics"][seen[-1]].get("card") or card_next or not 3 <= len(said) <= CARD_WORDS
+                           or CREDIT.search(" ".join(said))):
+                # the credit line set large on charcoal became the feed cover of the Bank of Korea Short (116 views, 15 Dec 2026):
+                # who reported it is spoken over the story's own picture, never shown as the only thing on screen
                 pic = back[0]
             else:
                 pic = text_card(spec, tmp, " ".join(said))
