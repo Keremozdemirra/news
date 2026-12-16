@@ -4817,6 +4817,12 @@
    "why": "Aerial view of NRG Stadium in Houston, the Texans' home ground named in the story.",
    "file": "NRG Stadium, Houston, Texas, United States.jpg",
    "at": "2026-12-16T05:18:05+00:00"
+  },
+  "909ebab7b307c86e9fea": {
+   "ok": true,
+   "why": "Spurs player in San Antonio jersey dribbling a basketball; file title identifies Wembanyama.",
+   "file": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg",
+   "at": "2026-12-16T05:48:51+00:00"
   }
  },
  "days": {
@@ -4851,7 +4857,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 23,
+   "calls": 24,
    "refused": 8,
    "error": 0
   }

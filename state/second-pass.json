@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T06:11:36+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T06:12:10+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T06:47:27+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T05:47:58+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T05:48:38+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://fortune.com/2026/12/14/nyc-ai-tax-windfall-anthropic-ipo-council-forecast/",
-   "headline": "New York City forecasts $7.5 billion tax windfall tied to AI and Wall Street",
-   "claim": "C",
-   "text": "New York City forecasts $7.5 billion tax windfall",
-   "why": "drops 'tied to AI and Wall Street' qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/sagar-defence-is-said-to-plan-369-million-india-ipo-next-week",
    "headline": "Sagar Defence may start India IPO as early",
@@ -3765,6 +3756,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-16T05:17:24+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612160095.html",
+   "headline": "NEITI finds $3.67bn gap in Nigeria's oil and gas payment records",
+   "claim": "H",
+   "text": "NEITI finds $3.67bn gap in Nigeria's oil and gas payment records",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T05:47:58+00:00"
   }
  ]
 }
