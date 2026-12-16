@@ -171,6 +171,23 @@
    "url": "https://www.facebook.com/1508957942295455_122112662535564316",
    "at": "2026-12-16T08:10:56+00:00",
    "format": "photo"
+  },
+  "threads": {
+   "id": "18121875188160529",
+   "url": "https://www.threads.com/@boardread/post/DhARPBmG6HI",
+   "at": "2026-12-16T09:23:02+00:00",
+   "format": "photo",
+   "reply_error": "threads POST threads_publish: HTTP 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":4279047,\"is_transient\":false,\"error_user_msg\":\"The post you're trying to publish has an invalid link attachment.\",\"error_user_title\":\"Invalid Link Attachment\",\"fbtrace_id\":\"AudhCKaRb",
+   "reply": {
+    "id": "18105249083389186"
+   },
+   "reply_plain": true
+  },
+  "telegram": {
+   "id": "255",
+   "url": "https://t.me/boardread/255",
+   "at": "2026-12-16T09:23:05+00:00",
+   "format": "photo"
   }
  }
 }
