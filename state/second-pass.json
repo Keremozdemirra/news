@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T07:22:57+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T07:57:37+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,34 +1193,15 @@
    "checked": 6,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T07:40:16+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
-   "headline": "Anthropic shares fall in overnight trading before IPO lockup ends",
-   "claim": "H",
-   "text": "Anthropic shares fall in overnight trading before IPO lockup ends",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/american-football/articles/c6m25rl79my2o?at_medium=RSS&at_campaign=rss",
-   "headline": "49ers become first NFL team to clinch a playoff spot",
-   "claim": "H",
-   "text": "49ers become first NFL team to clinch a playoff spot",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T07:53:37+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/",
-   "headline": "Trading houses including Itochu and Mitsubishi explore Tepco power bids",
-   "claim": "C",
-   "text": "Itochu and Mitsubishi explore Tepco power bids",
-   "why": "drops 'including', implying only Itochu and Mitsubishi explore bids",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T08:24:17+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/",
    "headline": "Trading houses including Itochu and Mitsubishi explore Tepco power bids",
@@ -3767,6 +3742,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-16T06:59:33+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+   "headline": "Trump tells Xi the US is willing to export more chips, Xinhua says",
+   "claim": "C",
+   "text": "Xinhua: Trump says US willing to export more chips",
+   "why": "Drops 'tells Xi'; the statement's recipient is lost.",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T07:40:16+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/china-us-geopolitics-wrap-2027-tariffs-ai-critical-minerals-6719841",
+   "headline": "One analyst says China won the year's trade contest with the US",
+   "claim": "H",
+   "text": "One analyst says China won the year's trade contest with the US",
+   "why": "Analyst's conditional 'if' dropped; headline asserts China won outright.",
+   "at": "2026-12-16T07:40:16+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+   "headline": "Trump tells Xi the US is willing to export more chips, Xinhua says",
+   "claim": "H",
+   "text": "The two leaders met for a private dinner in Miami after the G20, and Xinhua said Trump kept Washington's Taiwan policy unchanged.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T07:40:16+00:00"
   }
  ]
 }

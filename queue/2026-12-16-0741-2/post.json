@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-16-0741-2",
+ "batch": "2026-12-16-0741",
+ "n": 2,
+ "created": "2026-12-16T07:41:46+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 18% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK inflation holds at 3.6% in November, below forecasts\n\nThe annual consumer prices index rate matched October's 3.6%, while City economists had forecast 3.7%. Bank of England officials meet this week to decide whether to raise interest rates.\n\nOfficial figure: The Office for National Statistics puts annual consumer price inflation at 3.6% for November 2026, against 3.6% in October 2026. Source: UK Office for National Statistics.\n\nReported by Financial Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-16-0741-2\n\nSend this on if you follow the Bank of England's rate decision.\n\n#inflation #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+  "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates"
+ ],
+ "headlines": [
+  "UK inflation holds at 3.6% in November, below forecasts"
+ ],
+ "share_for": "if you follow the Bank of England's rate decision",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.16,
+ "figure": "3.6%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bank of England building",
+ "orgs": [
+  "Bank of England"
+ ],
+ "venue": "Bank of England",
+ "logo_names": [],
+ "dek": "The annual consumer prices index rate matched October's 3.6%, while City economists had forecast 3.7%.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Fuel and energy prices have risen over the past year, adding pressure on the rate. Bank of England officials meet this week to decide whether to raise interest rates.",
+ "supported": "a82bbccb24ac",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-16T07:03:28+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-16T07:33:25+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Office for National Statistics puts annual consumer price inflation at 3.6% for November 2026, against 3.6% in October 2026.",
+   "label": "UK Office for National Statistics",
+   "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23",
+   "evidence": "ONS D7G7 CPI ANNUAL RATE 00: ALL ITEMS 2015=100: 2026 OCT 3.6; 2026 NOV 3.6; updated 2026-12-16T00:00:00.000Z",
+   "kind": "stat",
+   "src": "ons",
+   "period": "2026-11"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Office for National Statistics puts annual consumer price inflation at 3.6% for November 2026, against 3.6% in October 2026.",
+  "source": "UK Office for National Statistics",
+  "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 22,
+    "s": "3.6%",
+    "quote": "Inflation unexpectedly held steady at 3.6% in November.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+    "primary": {
+     "label": "UK Office for National Statistics",
+     "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23"
+    },
+    "n": 3
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 56,
+    "s": "3.6%",
+    "quote": "… was in line with 3.6% in October …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+    "primary": {
+     "label": "UK Office for National Statistics",
+     "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23"
+    },
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 97,
+    "s": "3.7%",
+    "quote": "… the expectations of City economists who had forecast a rise to 3.7%.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "UK inflation holds at 3.6% in November, below forecasts",
+  "figure": "3.6%",
+  "rows": [
+   {
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+    "span": "Inflation unexpectedly held steady at 3.6% in November.",
+    "figure": "3.6%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+    "span": "index (CPI) was in line with 3.6% in October",
+    "figure": "3.6%",
+    "verdict": "agree"
+   }
+  ],
+  "primary": {
+   "label": "UK Office for National Statistics",
+   "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23",
+   "span": "The Office for National Statistics puts annual consumer price inflation at 3.6% for November 2026",
+   "figure": "3.6%",
+   "verdict": "agree"
+  },
+  "verdict": "agree",
+  "agree": 3,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+  "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T07:41:46+00:00",
+ "story": ""
+}

@@ -4931,6 +4931,12 @@
    "why": "Portrait of Vladimir Putin per file title, who is named in the story",
    "file": "Владимир Путин (08-03-2024) (cropped) (higher res) 2.jpg",
    "at": "2026-12-16T07:02:05+00:00"
+  },
+  "8117a6a2e15fd7534688": {
+   "ok": true,
+   "why": "Woolworths headquarters building with 'more SAVINGS every day' Woolworths logo, the company's own building.",
+   "file": "Woolworths HQ - panoramio.jpg",
+   "at": "2026-12-16T07:40:33+00:00"
   }
  },
  "days": {
@@ -4965,7 +4971,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 42,
+   "calls": 43,
    "refused": 12,
    "error": 0
   }

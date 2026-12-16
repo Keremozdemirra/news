@@ -14,11 +14,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.channelnewsasia.com/east-asia/central-eastern-china-blizzards-rain-travel-6717036": {
-  "at": "2026-12-15T07:30:39+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-15T08:05:39+00:00",
   "n": 2,
@@ -213,5 +208,10 @@
   "at": "2026-12-16T06:25:19+00:00",
   "n": 2,
   "why": "x_post: points back 'It', not relevant to the audience"
+ },
+ "https://www.japantimes.co.jp/business/2026/12/16/companies/smartnews-valuation-ai-power/": {
+  "at": "2026-12-16T07:41:27+00:00",
+  "n": 2,
+  "why": "dek: points back 'The news', x_post: points back 'The news', does not fit its slot, not relevant to the audience"
  }
 }

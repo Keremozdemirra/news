@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-16-0741-1",
+ "batch": "2026-12-16-0741",
+ "n": 1,
+ "created": "2026-12-16T07:41:42+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Woolworths HQ - panoramio.jpg",
+   "credit": "Photo: Gonzo Gooner, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Gonzo Gooner",
+    "licence": "CC BY 3.0",
+    "file": "Woolworths HQ - panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Woolworths_HQ_-_panoramio.jpg",
+    "title": "Woolworths HQ - panoramio",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Woolworths keeps online shopping offline until 2027 after two cyber-attacks\n\nWoolworths · Business\n\nWoolworths made the statement to the ASX on Wednesday. The December attacks exposed the data of millions of Australians, and Reuters put the share at about half the population.\n\nEarlier on BoardRead: BoardRead's 3rd report on Woolworths in seven days. On 13 Dec: Woolworths warns of pre-Christmas produce gaps after cyber-attacks.\n\nReported by The Guardian; CNA; The Sydney Morning Herald; Reuters and 1 more.\nFull article and sources: boardread.news/s/2026-12-16-0741-1\n\nSend this on if you order groceries from Woolworths online.\n\n#woolworths #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/australia-woolworths-online-shopping-delays-cyberattacks-6719796",
+  "https://www.smh.com.au/business/companies/investigators-probing-whether-criminal-gangs-are-behind-woolworths-attacks-20261216-p61mrn.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.straitstimes.com/asia/australianz/cyberattack-hit-woolworths-wont-resume-online-shopping-until-new-year",
+  "https://www.techmeme.com/261216/p10#a261216p10",
+  "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks"
+ ],
+ "headlines": [
+  "Woolworths keeps online shopping offline until 2027 after two cyber-attacks"
+ ],
+ "cover": "Woolworths online shopping stays offline until 2027",
+ "share_for": "if you order groceries from Woolworths online",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "Woolworths HQ - panoramio.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Woolworths HQ - panoramio.jpg",
+ "score": 11.135,
+ "figure": "",
+ "company": "Woolworths",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "supermarket store",
+ "orgs": [
+  "Woolworths",
+  "ASX",
+  "DoorDash"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Customers cannot order online until next year, and Woolworths suggests DoorDash as an alternative.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Woolworths made the statement to the ASX on Wednesday. The December attacks exposed the data of millions of Australians, and Reuters put the share at about half the population. Services will return in stages once Woolworths knows they are safe. Woolworths says many customers need to plan for the week ahead.",
+ "supported": "18e44d8b8f47",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "CNA",
+  "The Sydney Morning Herald",
+  "Reuters",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-16T06:26:00+00:00"
+  ],
+  [
+   "The Sydney Morning Herald",
+   "2026-12-16T07:13:01+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-16T07:15:01+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-16T07:23:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-16T07:24:19+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-13-0722-1/",
+  "ref": "2026-12-13-0722-1",
+  "text": "BoardRead's 3rd report on Woolworths in seven days. On 13 Dec: Woolworths warns of pre-Christmas produce gaps after cyber-attacks."
+ },
+ "source_urls": [
+  "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+  "https://www.channelnewsasia.com/business/australia-woolworths-online-shopping-delays-cyberattacks-6719796",
+  "https://www.smh.com.au/business/companies/investigators-probing-whether-criminal-gangs-are-behind-woolworths-attacks-20261216-p61mrn.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.straitstimes.com/asia/australianz/cyberattack-hit-woolworths-wont-resume-online-shopping-until-new-year"
+ ],
+ "credit": "Photo: Gonzo Gooner, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Woolworths HQ - panoramio.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Gonzo Gooner",
+  "licence": "CC BY 3.0",
+  "file": "Woolworths HQ - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Woolworths_HQ_-_panoramio.jpg",
+  "title": "Woolworths HQ - panoramio",
+  "source": "wikimedia-commons"
+ },
+ "status": "queued",
+ "publish_after": "2026-12-16T07:32:30+00:00",
+ "story": "",
+ "qa": {
+  "key": "f784cf5ad901a7d0233c79e9",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-16T07:41:47+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0224,
+  "attempts": 1,
+  "dry": false
+ }
+}
