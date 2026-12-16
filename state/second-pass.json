@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T17:40:01+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T17:41:42+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T18:12:14+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,106 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T17:01:03+00:00",
+   "checked": 9,
+   "held": 6,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T17:02:16+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk",
-   "headline": "UK competition regulator orders Meta to keep rival AI agents on WhatsApp",
-   "claim": "C",
-   "text": "UK orders Meta to keep rival AI agents on WhatsApp",
-   "why": "attributes order to UK, not the competition regulator",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T19:59:27+00:00"
-  },
-  {
-   "url": "https://businessday.ng/news-2/article/nigeria-transits-non-oil-export-permits-processing-to-national-single-window/",
-   "headline": "Nigeria moves non-oil export permit processing to National Single Window",
-   "claim": "C",
-   "text": "Nigeria moves non-oil export permits to single window",
-   "why": "drops 'processing'; says permits themselves move, not their processing",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T19:59:27+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-   "headline": "Apple delays AI listening features for Apple Watch",
-   "claim": "H",
-   "text": "Apple pushed back the Apple Watch listening tools, which were sold at launch as a way to help people recall details of their conversations, to address feedback.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T19:59:27+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-investigating-outage-coaches-headsets-week-14-report/",
-   "headline": "NFL investigates league-wide coaches' headset outage in Week 14, report says",
-   "claim": "C",
-   "text": "NFL investigates coaches' headset outage, report says",
-   "why": "drops headline's 'league-wide' qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T20:04:06+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-investigating-outage-coaches-headsets-week-14-report/",
-   "headline": "NFL investigates league-wide coaches' headset outage in Week 14, report says",
-   "claim": "H",
-   "text": "NFL investigates league-wide coaches' headset outage in Week 14, report says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T20:04:06+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/americas/article/3378063/amazon-chief-raoni-metuktire-fierce-defender-indigenous-lands-dies-94",
-   "headline": "Amazonian chief Raoni Metuktire dies in Brazil at an estimated 94",
-   "claim": "H",
-   "text": "The Raoni Institute announced the Kayapó leader's death on Monday after cancer care, and he was born before his people had regular Western contact.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T20:30:09+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-   "headline": "Judge dismisses new Justice Department case against Comey as too late",
-   "claim": "C",
-   "text": "Judge dismisses Justice Department case against Comey",
-   "why": "drops 'new' and 'as too late' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T21:03:59+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-   "headline": "Judge dismisses new Justice Department case against Comey as too late",
-   "claim": "S1",
-   "text": "The Justice Department has failed in several earlier attempts to prosecute him.",
-   "why": "source says 'repeated' attempts; 'several' describes Trump foes",
-   "verdict": "line dropped",
-   "at": "2026-12-14T21:03:59+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-   "headline": "Judge dismisses new Justice Department case against Comey as too late",
-   "claim": "H",
-   "text": "Judge Trevor McFadden ruled prosecutors filed after the statute of limitations ran out, in a case over sharing defense information with a reporter in 2016.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T21:03:59+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "headline": "Perplexity raises new funding at $35 billion valuation, CEO says",
-   "claim": "H",
-   "text": "Chief Executive Aravind Srinivas disclosed the round for the AI search startup, and Nvidia took part in the funding.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T21:03:59+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2832",
-   "headline": "Von der Leyen and Japan's Takaichi reaffirm strategic relationship at G20",
-   "claim": "H",
-   "text": "Von der Leyen and Japan's Takaichi reaffirm strategic relationship at G20",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T21:03:59+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html",
    "headline": "Congress votes to allow civil supersonic flights across the U.S.",
@@ -3761,6 +3664,99 @@
    "text": "Supreme Court agrees to review bans on high-capacity gun magazines",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T16:27:56+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
+   "headline": "Supreme Court to review bans on high-capacity gun magazines",
+   "claim": "S1",
+   "text": "The question in that matter is whether state and local bans on the rifles conflict with the Second Amendment.",
+   "why": "rifle-ban case is separate, not magazine review",
+   "verdict": "line dropped",
+   "at": "2026-12-16T17:01:03+00:00"
+  },
+  {
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "headline": "Google launches Gemini Titanium cybersecurity model for approved partners",
+   "claim": "C",
+   "text": "Google launches Gemini Titanium cybersecurity model",
+   "why": "drops 'for approved partners' restriction from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T17:01:03+00:00"
+  },
+  {
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "headline": "Google launches Gemini Titanium cybersecurity model for approved partners",
+   "claim": "S1",
+   "text": "Raluca Ada Popa, a distinguished research scientist at Google DeepMind, is credited with the announcement.",
+   "why": "Popa's name is a photo credit, not announcement credit",
+   "verdict": "line dropped",
+   "at": "2026-12-16T17:01:03+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261216/p51#a261216p51",
+   "headline": "Google agrees to pay $1 billion in largest COPPA settlement, FTC says",
+   "claim": "H",
+   "text": "Google agrees to pay $1 billion in largest COPPA settlement, FTC says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T17:01:03+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "headline": "Adobe adds a setting to turn off generative AI in Photoshop and Lightroom",
+   "claim": "H",
+   "text": "Adobe adds a setting to turn off generative AI in Photoshop and Lightroom",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T17:01:03+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
+   "headline": "Supreme Court to review bans on high-capacity gun magazines",
+   "claim": "H",
+   "text": "Supreme Court to review bans on high-capacity gun magazines",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T17:01:03+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election",
+   "headline": "Insee says France's economy stays listless in first half of 2027",
+   "claim": "H",
+   "text": "Insee says France's economy stays listless in first half of 2027",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T17:01:03+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+   "headline": "Iran steps up attacks on tankers near the Strait of Hormuz",
+   "claim": "H",
+   "text": "Iran steps up attacks on tankers near the Strait of Hormuz",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T17:01:03+00:00"
+  },
+  {
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "headline": "Google launches Gemini Titanium cybersecurity model for approved partners",
+   "claim": "H",
+   "text": "Google launches Gemini Titanium cybersecurity model for approved partners",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T17:01:03+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
+   "headline": "TNT Sports keeps Premier League and Prem Rugby in UK next season",
+   "claim": "C",
+   "text": "TNT keeps Premier League and Prem Rugby next season",
+   "why": "drops the 'in UK' scope qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T17:02:16+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
+   "headline": "TNT Sports keeps Premier League and Prem Rugby in UK next season",
+   "claim": "H",
+   "text": "Paramount Skydance kept the channel after its takeover of Warner Bros Discovery, but Champions League games look set to move to Paramount+.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T17:02:16+00:00"
   }
  ]
 }

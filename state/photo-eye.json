@@ -5315,6 +5315,12 @@
    "why": "Berlaymont building, the European Commission's headquarters in Brussels, with an EU banner.",
    "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
    "at": "2026-12-16T16:30:40+00:00"
+  },
+  "a2edc3935e95ecd20e8e": {
+   "ok": true,
+   "why": "SpiceJet Boeing 737 on the tarmac with company livery visible, matching the story's company.",
+   "file": "SpiceJet Boeing 737-8GJ VT-SPJ (21751944195).jpg",
+   "at": "2026-12-16T17:01:20+00:00"
   }
  },
  "days": {
@@ -5349,7 +5355,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 106,
+   "calls": 107,
    "refused": 30,
    "error": 0
   }

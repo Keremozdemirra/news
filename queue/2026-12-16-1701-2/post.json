@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-16-1701-2",
+ "batch": "2026-12-16-1701",
+ "n": 2,
+ "created": "2026-12-16T17:01:51+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Svatantra Microfin plans to cut unsecured loans from 88% to 60-70%\n\nSvatantra Microfin · Business\n\nAnanya Birla says promoter control of Svatantra Microfin will stay above 51%. Unsecured loans are 88% of its loan book now, with a target of 60-70% over the long term.\n\nReported by Mint.\nFull article and sources: boardread.news/s/2026-12-16-1701-2\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/svatantra-microfin-ipo-i-am-not-selling-anything-ananya-birla-vows-to-keep-over-51-promoter-control-11797435472057.html"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/news/svatantra-microfin-ipo-i-am-not-selling-anything-ananya-birla-vows-to-keep-over-51-promoter-control-11797435472057.html"
+ ],
+ "headlines": [
+  "Svatantra Microfin plans to cut unsecured loans from 88% to 60-70%"
+ ],
+ "cover": "Svatantra plans to cut unsecured loans to 60-70%",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.238,
+ "figure": "88%",
+ "company": "Svatantra Microfin",
+ "ticker": null,
+ "person": "",
+ "person_role": "Indian businesswoman, founder of Svatantra Microfin",
+ "image_query": "",
+ "orgs": [
+  "Svatantra Microfin"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Ananya Birla says promoter control of Svatantra Microfin will stay above 51%.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Svatantra Microfin plans to reduce its reliance on unsecured lending gradually. Unsecured loans are 88% of its loan book now, with a target of 60-70% over the long term.",
+ "supported": "802ef3adf556",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-16T16:34:27+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 53,
+    "s": "88%",
+    "quote": "… unsecured loans down from the current 88% of its loan book to …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/svatantra-microfin-ipo-i-am-not-selling-anything-ananya-birla-vows-to-keep-over-51-promoter-control-11797435472057.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 60,
+    "s": "60",
+    "quote": "… aims to trim unsecured loan book to 60–70%.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/svatantra-microfin-ipo-i-am-not-selling-anything-ananya-birla-vows-to-keep-over-51-promoter-control-11797435472057.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 73,
+    "s": "51%",
+    "quote": "… Ananya Birla vows to keep over 51% promoter control …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/svatantra-microfin-ipo-i-am-not-selling-anything-ananya-birla-vows-to-keep-over-51-promoter-control-11797435472057.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 100,
+    "s": "88%",
+    "quote": "… unsecured loans down from the current 88% of its loan book to …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/svatantra-microfin-ipo-i-am-not-selling-anything-ananya-birla-vows-to-keep-over-51-promoter-control-11797435472057.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 143,
+    "s": "60",
+    "quote": "… aims to trim unsecured loan book to 60–70%.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/svatantra-microfin-ipo-i-am-not-selling-anything-ananya-birla-vows-to-keep-over-51-promoter-control-11797435472057.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.livemint.com/companies/news/svatantra-microfin-ipo-i-am-not-selling-anything-ananya-birla-vows-to-keep-over-51-promoter-control-11797435472057.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T17:01:51+00:00",
+ "story": ""
+}

@@ -322,29 +322,7 @@
    "urls": [
     "https://www.theglobeandmail.com/business/article-sp-global-maintains-canadas-aaa-credit-rating/"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "S&P Global reported revenue of $3.68 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $3.44 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000058/0000064040-26-000058-index.htm",
-     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000064040 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 3678000000; year earlier 2025-07-01 to 2025-09-30 val 3443000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000064040/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "S&P Global reported net income of $1.24 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $1.18 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000058/0000064040-26-000058-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0000064040 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 1240000000; year earlier 2025-07-01 to 2025-09-30 val 1176000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000064040/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-15T16:58:42+00:00",
