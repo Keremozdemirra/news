@@ -5351,6 +5351,72 @@
    "why": "Brick building with garden and gravel; MRC Cognition Unit, unrelated to Cognition the AI company.",
    "file": "Rear of main building at the MRC Cognition and Brain Sciences Unit.jpg",
    "at": "2026-12-16T18:51:19+00:00"
+  },
+  "b02c6a32d50ab980694f": {
+   "ok": true,
+   "why": "Google's own office building with visible Google logo, matching the story about the company.",
+   "file": "Google Head Office Kondapur Hyderabad.jpg",
+   "at": "2026-12-16T19:11:53+00:00"
+  },
+  "d9461f28c6e67680397e": {
+   "ok": true,
+   "why": "Google's own building entrance with logo sign reading 'Google Docks', company premises.",
+   "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+   "at": "2026-12-16T19:11:58+00:00"
+  },
+  "9d7e85bb1af228862ca7": {
+   "ok": true,
+   "why": "Google's own office building at night with illuminated Google sign, clearly visible",
+   "file": "Google Head Office Kondapur Hyderabad Night View.jpg",
+   "at": "2026-12-16T19:12:02+00:00"
+  },
+  "dd53195c7b5957a5a4e8": {
+   "ok": true,
+   "why": "Modern glass-and-metal Googleplex campus building, per file title; the company's own building.",
+   "file": "Googleplex (4104387867).jpg",
+   "at": "2026-12-16T19:12:09+00:00"
+  },
+  "164627b3c5cb973df0fe": {
+   "ok": true,
+   "why": "The Federal Trade Commission's own headquarters building, per the file title, in daylight.",
+   "file": "Federal Trade Commission Building (53839143157).jpg",
+   "at": "2026-12-16T19:12:17+00:00"
+  },
+  "184b119e175bedd4c144": {
+   "ok": true,
+   "why": "Google's own office building with visible Google sign, matching the story's company.",
+   "file": "Google Head Office Kondapur Hyderabad Telangana.jpg",
+   "at": "2026-12-16T19:12:20+00:00"
+  },
+  "b77b1cad760ad67c4271": {
+   "ok": false,
+   "why": "T. rex skeleton with pink flamingos on a lawn; no Google sign or identifiable link to the story.",
+   "file": "Don't be evil - Googleplex - IMG 2445.JPG",
+   "at": "2026-12-16T19:12:28+00:00"
+  },
+  "eb5854f581d9d7a49f63": {
+   "ok": true,
+   "why": "Googleplex campus per file title: office buildings, lawn, and outdoor seating at Google's own headquarters.",
+   "file": "Googleplex - panoramio (11).jpg",
+   "at": "2026-12-16T19:12:33+00:00"
+  },
+  "e27b2e0be45769dae5fc": {
+   "ok": true,
+   "why": "Google's own sign at 1489 Charleston Rd, with flowers and lawn in front.",
+   "file": "Googleplex - panoramio (2).jpg",
+   "at": "2026-12-16T19:12:40+00:00"
+  },
+  "3bfdc6d613e486e14628": {
+   "ok": true,
+   "why": "Googleplex, Google's own campus building, seen across a lawn with flowers and trees.",
+   "file": "Googleplex - panoramio (1).jpg",
+   "at": "2026-12-16T19:12:48+00:00"
+  },
+  "6eceec878097a2d71771": {
+   "ok": true,
+   "why": "Googleplex campus: Google's own glass building, lawn and sculpture, per the file title.",
+   "file": "Googleplex - panoramio (10).jpg",
+   "at": "2026-12-16T19:12:55+00:00"
   }
  },
  "days": {
@@ -5385,8 +5451,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 112,
-   "refused": 34,
+   "calls": 123,
+   "refused": 35,
    "error": 0
   }
  }

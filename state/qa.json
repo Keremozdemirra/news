@@ -89,14 +89,14 @@
    "dry": 0
   },
   "2026-12-16": {
-   "calls": 16,
+   "calls": 17,
    "pass": 13,
-   "fail": 6,
+   "fail": 7,
    "error": 0,
    "cached": 2,
    "deterministic": 3,
-   "cost_usd": 0.3749,
-   "seconds": 86.0,
+   "cost_usd": 0.4053,
+   "seconds": 93.5,
    "dry": 0
   }
  },
@@ -2004,6 +2004,23 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.021,
    "seconds": 5.1
+  },
+  "e6ce32d30758fbafd3502c93": {
+   "key": "e6ce32d30758fbafd3502c93",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "video frame2",
+     "detail": "The frame is labelled 'Federal Trade Commission' but shows a curved modern glass office building with no FTC sign. The real FTC building is the neoclassical one in frame 4, so the label does not match the picture."
+    }
+   ],
+   "at": "2026-12-16T19:17:58+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0304,
+   "seconds": 7.5
   }
  }
 }
