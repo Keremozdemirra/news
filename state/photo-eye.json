@@ -4751,6 +4751,72 @@
    "why": "Google's own office building with its logo sign, matching the story's company.",
    "file": "Google Head Office Kondapur Hyderabad.jpg",
    "at": "2026-12-16T04:40:22+00:00"
+  },
+  "5dfc6ca1aac7d4bc0513": {
+   "ok": false,
+   "why": "Wall Street sign with American flags; story is about Korea's market, so wrong country.",
+   "file": "Wall Street Sign Close-up with American Flags (50849584006).jpg",
+   "at": "2026-12-16T05:14:39+00:00"
+  },
+  "3ce81e143324c74c0ba5": {
+   "ok": false,
+   "why": "Ma Ying-jeou, a politician the story doesn't name, walks with a group in front of a TSMC fab; the people dominate the frame.",
+   "file": "104年11月25日 「節能減碳之旅」－馬英九總統訪視「台積公司中科15廠」 (22685574194).jpg",
+   "at": "2026-12-16T05:14:52+00:00"
+  },
+  "534d75b2f64f82732e74": {
+   "ok": false,
+   "why": "Four men walking at a construction site in Arizona; none named in the story, and Texas is the story's location.",
+   "file": "P20221206AS-0874 (52651359370).jpg",
+   "at": "2026-12-16T05:14:59+00:00"
+  },
+  "bd197d890a15f1f5c86d": {
+   "ok": false,
+   "why": "Group of men at a green-walled building; plant and unnamed people dominate, subject unclear.",
+   "file": "104年11月25日 「節能減碳之旅」－馬英九總統訪視「台積公司中科15廠」 (22685575344).jpg",
+   "at": "2026-12-16T05:15:04+00:00"
+  },
+  "c96b9545a2df959774fb": {
+   "ok": true,
+   "why": "TSMC's own fab building with its logo, the company the story is about",
+   "file": "TSMC AP2 building May 2025.jpg",
+   "at": "2026-12-16T05:15:09+00:00"
+  },
+  "4368e5de5a91daa949f9": {
+   "ok": true,
+   "why": "Interior lobby of the UN General Assembly Building, the institution's own building.",
+   "file": "Interior of the north lobby UN General Assembly Building NYC.jpg",
+   "at": "2026-12-16T05:15:16+00:00"
+  },
+  "3210b1392355a7b326a6": {
+   "ok": false,
+   "why": "Georgia Supreme Court's Judicial building in Atlanta, not the US Supreme Court in Washington.",
+   "file": "The Judicial building which housed the Supreme Court of Georgia.jpg",
+   "at": "2026-12-16T05:15:42+00:00"
+  },
+  "b1121e830213d330ec85": {
+   "ok": true,
+   "why": "Front of the US Supreme Court building, the institution named in the story.",
+   "file": "Supreme Court Of The United States (193413861).jpeg",
+   "at": "2026-12-16T05:15:48+00:00"
+  },
+  "f1dbc58929ca5a588de3": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers dominate; the Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-16T05:17:41+00:00"
+  },
+  "1229fa935c9f91936433": {
+   "ok": true,
+   "why": "US Capitol dome with American flag, the House's own building, clear daytime shot",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-16T05:17:51+00:00"
+  },
+  "5a0ae21c0fef3ff981cb": {
+   "ok": true,
+   "why": "Aerial view of NRG Stadium in Houston, the Texans' home ground named in the story.",
+   "file": "NRG Stadium, Houston, Texas, United States.jpg",
+   "at": "2026-12-16T05:18:05+00:00"
   }
  },
  "days": {
@@ -4785,8 +4851,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 12,
-   "refused": 2,
+   "calls": 23,
+   "refused": 8,
    "error": 0
   }
  }

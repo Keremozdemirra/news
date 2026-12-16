@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T05:37:09+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T05:38:15+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T06:11:36+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,121 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T05:14:16+00:00",
+   "checked": 8,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T05:17:24+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/africa/article/nbc-to-acquire-absa-bank-tanzania-creating-countrys-third-largest-lender/",
-   "headline": "NBC agrees to buy Absa Bank Tanzania, forming Tanzania's third-largest lender",
-   "claim": "H",
-   "text": "NBC agrees to buy Absa Bank Tanzania, forming Tanzania's third-largest lender",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T06:41:00+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/markets/asx-set-to-advance-as-wall-street-stops-the-bleeding-20261214-p61m4i.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Australian shares stall Monday",
-   "claim": "H",
-   "text": "Australian shares stall Monday",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T06:41:00+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/markets/asx-set-to-advance-as-wall-street-stops-the-bleeding-20261214-p61m4i.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Australian shares stall Monday",
-   "claim": "C",
-   "text": "Australian shares stall as oil drop hits energy stocks",
-   "why": "adds oil-price cause the headline doesn't state",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T07:15:20+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
-   "headline": "Oil rises from four-month lows on Houthi attack fears",
-   "claim": "H",
-   "text": "Oil rises from four-month lows on Houthi attack fears",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T07:15:20+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals",
-   "headline": "South Korea rolls out free homegrown AI service with SK Telecom, KT, Kakao",
-   "claim": "H",
-   "text": "South Korea rolls out free homegrown AI service with SK Telecom, KT, Kakao",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T07:15:20+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
-   "headline": "Anthropic shares fall in overnight trading before IPO lockup ends",
-   "claim": "H",
-   "text": "Anthropic shares fall in overnight trading before IPO lockup ends",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T07:15:20+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/economy/series/3377974/under-surface-g20-miami",
-   "headline": "G20 leaders meet in Miami this week with US-China trade talks on the table",
-   "claim": "C",
-   "text": "G20 leaders meet in Miami with US-China trade talks",
-   "why": "drops 'on the table' and 'this week' qualifiers",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10969012",
-   "headline": "Seoul stocks rise 1.32% on Monday",
-   "claim": "C",
-   "text": "Seoul stocks rise 1.32% Monday on tech rebound",
-   "why": "adds 'on tech rebound', which headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10969012",
-   "headline": "Seoul stocks rise 1.32% on Monday",
-   "claim": "S1",
-   "text": "Emerging-market stocks rose Monday as investors bought beaten-down technology shares, Bloomberg reported, and the won led currency gains.",
-   "why": "describes emerging-market stocks, not the Seoul index",
-   "verdict": "line dropped",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/asia/east-asia/article/3377973/south-korea-appoints-ministerial-pick-who-called-singapore-home-dirtiest-races",
-   "headline": "South Korea appoints Han Jun-ho interior minister despite Singapore remark",
-   "claim": "C",
-   "text": "South Korea appoints Han Jun-ho interior minister",
-   "why": "drops 'despite Singapore remark' qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-takes-180m-hit-from-crisis-20261214-p61m5x.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Australia Post customer database goes up for sale on dark web for $US15,000",
-   "claim": "S1",
-   "text": "Bunnings revealed a second cyberattack.",
-   "why": "Bunnings attack is a different event from the listing",
-   "verdict": "line dropped",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-takes-180m-hit-from-crisis-20261214-p61m5x.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Australia Post customer database goes up for sale on dark web for $US15,000",
-   "claim": "S2",
-   "text": "Origin Energy flagged its own cyber incident.",
-   "why": "Origin incident is a different event from the listing",
-   "verdict": "line dropped",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10968790",
-   "headline": "Koramco Asset agrees to buy Maison Glad Jeju for 220 billion won",
-   "claim": "C",
-   "text": "Koramco Asset buys Maison Glad Jeju for 220 billion won",
-   "why": "'buys' drops 'agrees to'; deal not yet complete",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T07:51:02+00:00"
-  },
   {
    "url": "https://fortune.com/2026/12/14/nyc-ai-tax-windfall-anthropic-ipo-council-forecast/",
    "headline": "New York City forecasts $7.5 billion tax windfall tied to AI and Wall Street",
@@ -3763,6 +3651,120 @@
    "text": "Supreme Court denies Washington teen's request to ban trans athletes",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T04:39:08+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612160071.html",
+   "headline": "UN General Assembly president urges clear-eyed look at AI risks",
+   "claim": "C",
+   "text": "UN Assembly president urges clear-eyed look at AI risks",
+   "why": "drops 'General' from 'UN General Assembly'",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T05:14:16+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612160071.html",
+   "headline": "UN General Assembly president urges clear-eyed look at AI risks",
+   "claim": "S1",
+   "text": "Artificial intelligence has immense potential to speed up development in countries and regions.",
+   "why": "source says 'accelerate development'; 'countries and regions' is added",
+   "verdict": "line dropped",
+   "at": "2026-12-16T05:14:16+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/economy/argentina-monthly-inflation-hits-lowest-level-of-milei-era.phtml",
+   "headline": "Argentina's monthly inflation in November matches Milei-era low",
+   "claim": "C",
+   "text": "Argentina's November inflation matches Milei-era low",
+   "why": "drops 'monthly', so it reads as general inflation",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T05:14:16+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612160095.html",
+   "headline": "NEITI flags $3.67 billion gap in Nigeria's oil and gas payment records",
+   "claim": "C",
+   "text": "NEITI flags $3.67 billion gap in Nigeria oil payments",
+   "why": "says gap is in payments, not records; drops 'and gas'",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T05:14:16+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+   "headline": "US Supreme Court denies Washington teen's request to ban trans athletes",
+   "claim": "C",
+   "text": "Supreme Court denies teen's bid to ban trans athletes",
+   "why": "drops 'US' and 'Washington', losing which court and teen",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T05:14:16+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/china-xi-us-allies-ai-rules/",
+   "headline": "Xi invites G20 countries to join China's AI organization",
+   "claim": "H",
+   "text": "Xi used the Group of 20 summit hosted by Trump to court some of America's closest allies on AI, without antagonizing his host.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T05:14:16+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
+   "headline": "TSMC picks site for $22.6 billion chip plant in Texas",
+   "claim": "H",
+   "text": "Texas will give the Taiwanese chipmaker more than $260 million in grants for the plant, which is part of a major US chipmaking expansion.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T05:14:16+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612160071.html",
+   "headline": "UN General Assembly president urges clear-eyed look at AI risks",
+   "claim": "H",
+   "text": "Speaking Tuesday, the assembly president said AI could speed development, but unequal access and rising safety worries threaten its benefits.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T05:14:16+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/economy/argentina-monthly-inflation-hits-lowest-level-of-milei-era.phtml",
+   "headline": "Argentina's monthly inflation in November matches Milei-era low",
+   "claim": "H",
+   "text": "Argentina's monthly inflation in November matches Milei-era low",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T05:14:16+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612160095.html",
+   "headline": "NEITI flags $3.67 billion gap in Nigeria's oil and gas payment records",
+   "claim": "H",
+   "text": "NEITI flags $3.67 billion gap in Nigeria's oil and gas payment records",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T05:14:16+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/sri-lanka-loses-lawsuit-bondholder-filed-over-2022-debt-default",
+   "headline": "Sri Lanka loses lawsuit filed by bondholder over 2022 debt default",
+   "claim": "H",
+   "text": "Sri Lanka loses lawsuit filed by bondholder over 2022 debt default",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T05:14:16+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+   "headline": "US Supreme Court denies Washington teen's request to ban trans athletes",
+   "claim": "H",
+   "text": "The court's refusal leaves in place a Washington state law that has let transgender athletes join public school sports by gender identity for almost 20 years.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T05:14:16+00:00"
+  },
+  {
+   "url": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
+   "headline": "House passes amended Protect College Sports Act 218-205",
+   "claim": "H",
+   "text": "The amended bill goes back to the Senate, which has to approve it before it can be signed into law, and time is short.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T05:17:24+00:00"
   }
  ]
 }

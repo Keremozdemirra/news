@@ -1,15 +1,4 @@
 {
- "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-15T05:06:41+00:00",
-  "first": "2026-12-14T02:46:11+00:00",
-  "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-  "why": "select: skip topic 'kills 61'",
-  "newsrooms": 4,
-  "score": 8.02,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.straitstimes.com/asia/australianz/big-tech-failing-to-tackle-ai-generated-child-sexual-abuse-material-australian-regulator": {
   "at": "2026-12-15T22:42:46+00:00",
   "first": "2026-12-15T22:42:46+00:00",
@@ -22,12 +11,12 @@
   "company": ""
  },
  "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss": {
-  "at": "2026-12-16T04:37:25+00:00",
+  "at": "2026-12-16T05:11:45+00:00",
   "first": "2026-12-16T03:21:56+00:00",
   "headline": "US Border Patrol agent charged with murder of Alex Pretti",
   "why": "select: skip topic 'murder'",
   "newsrooms": 4,
-  "score": 9.38,
+  "score": 9.29,
   "dek": "",
   "person": "",
   "company": ""

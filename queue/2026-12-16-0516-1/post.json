@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-16-0516-1",
+ "batch": "2026-12-16-0516",
+ "n": 1,
+ "created": "2026-12-16T05:16:25+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Xi invites G20 countries to join China's AI organization\n\nXi used the Group of 20 summit hosted by Trump to court some of America's closest allies on AI, without antagonizing his host. Bloomberg says the outreach advances Beijing's ambitions to set global AI rules without picking a fight with Trump.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-16-0516-1\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/china-xi-us-allies-ai-rules/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/china-s-xi-finds-opening-among-us-allies-in-strategy-to-shape-ai-rules",
+  "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/china-xi-us-allies-ai-rules/"
+ ],
+ "headlines": [
+  "Xi invites G20 countries to join China's AI organization"
+ ],
+ "cover": "Xi invites G20 nations to join China's AI organization",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.129,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Chinese president, Communist Party general secretary",
+ "image_query": "",
+ "orgs": [
+  "Group of 20"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Xi used the Group of 20 summit hosted by Trump to court some of America's closest allies on AI, without antagonizing his host.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bloomberg says the outreach advances Beijing's ambitions to set global AI rules without picking a fight with Trump.",
+ "supported": "3a8ca712fb8e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-16T01:07:52+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-16T04:57:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 21,
+    "s": "20",
+    "quote": "At the Group of 20 summit …",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/china-xi-us-allies-ai-rules/",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/china-xi-us-allies-ai-rules/",
+  "https://www.bloomberg.com/news/articles/2026-12-16/china-s-xi-finds-opening-among-us-allies-in-strategy-to-shape-ai-rules"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T05:16:25+00:00",
+ "story": ""
+}

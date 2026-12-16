@@ -14,11 +14,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.ft.com/content/0425a13e-1361-4278-a3fd-98d20500cc38?syn-25a6b1a6=1": {
-  "at": "2026-12-15T05:09:29+00:00",
-  "n": 1,
-  "why": "repeats recent headline R55"
- },
  "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit": {
   "at": "2026-12-15T05:47:00+00:00",
   "n": 2,
@@ -228,5 +223,30 @@
   "at": "2026-12-16T03:23:51+00:00",
   "n": 1,
   "why": "repeats recent headline R10"
+ },
+ "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss": {
+  "at": "2026-12-16T05:15:49+00:00",
+  "n": 3,
+  "why": "not relevant to the audience"
+ },
+ "https://www.ft.com/content/00cd2b9f-fe96-44cc-b71d-94fd2b794ed1?syn-25a6b1a6=1": {
+  "at": "2026-12-16T05:15:49+00:00",
+  "n": 2,
+  "why": "repeats recent headline R64"
+ },
+ "https://www.scmp.com/news/world/united-states-canada/article/3378265/us-prosecutors-refile-child-sex-contact-charges-against-west-wing-actor-timothy-busfield": {
+  "at": "2026-12-16T05:15:49+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://allafrica.com/stories/202612160093.html": {
+  "at": "2026-12-16T05:15:49+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/": {
+  "at": "2026-12-16T05:15:49+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

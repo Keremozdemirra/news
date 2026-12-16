@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-16-0516-2",
+ "batch": "2026-12-16-0516",
+ "n": 2,
+ "created": "2026-12-16T05:16:37+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UN General Assembly president urges clear-eyed look at AI risks\n\nUN General Assembly · AI\n\nSpeaking Tuesday, the assembly president said AI could speed development, but unequal access and rising safety worries threaten its benefits.\n\nReported by AllAfrica.\nFull article and sources: boardread.news/s/2026-12-16-0516-2\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://allafrica.com/stories/202612160071.html"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612160071.html",
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xTzNUUkx6cjN5MndSY2IzdTlmU05HcWd4QlJ2YzczZGlBUlpVNjNfQ1ZwVDk3ZlByZmxvenY5ODU2bzNCYU92UlloOG43bU9EazZydTBVZw?oc=5"
+ ],
+ "headlines": [
+  "UN General Assembly president urges clear-eyed look at AI risks"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "Interior of the north lobby UN General Assembly Building NYC.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Interior of the north lobby UN General Assembly Building NYC.jpg",
+ "score": 9.077,
+ "figure": "",
+ "company": "UN General Assembly",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "UN General Assembly"
+ ],
+ "venue": "United Nations General Assembly",
+ "logo_names": [],
+ "dek": "Speaking Tuesday, the assembly president said AI could speed development, but unequal access and rising safety worries threaten its benefits.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "35ef51d0bf9e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "UN News",
+   "2026-12-15T12:00:00+00:00"
+  ],
+  [
+   "AllAfrica",
+   "2026-12-16T04:37:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://allafrica.com/stories/202612160071.html"
+ ],
+ "credit": "Photo: Hayden Soloviev, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Interior of the north lobby UN General Assembly Building NYC.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Hayden Soloviev",
+  "licence": "CC BY 4.0",
+  "file": "Interior of the north lobby UN General Assembly Building NYC.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_north_lobby_UN_General_Assembly_Building_NYC.jpg",
+  "title": "Interior of the north lobby UN General Assembly Building NYC",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T05:16:38+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

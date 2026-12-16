@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-16-0516-3",
+ "batch": "2026-12-16-0516",
+ "n": 3,
+ "created": "2026-12-16T05:16:38+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kospi drops 2.93% to 4,863.02 by 9:15 a.m. in Seoul\n\nSouth Korean stocks opened sharply lower Wednesday, tracking Wall Street losses and concerns over AI spending and higher inflation. The Korea Composite Stock Price Index started 2.53 percent lower and had fallen 147.02 points by 9:15 a.m.\n\nOfficial figure: The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. Source: U.S. Bureau of Labor Statistics.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-16-0516-3\n\nSend this on if you hold Korean stocks or tech shares.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10970845"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10969503",
+  "https://www.koreaherald.com/article/10970267",
+  "https://www.koreaherald.com/article/10970845"
+ ],
+ "headlines": [
+  "Kospi drops 2.93% to 4,863.02 by 9:15 a.m. in Seoul"
+ ],
+ "share_for": "if you hold Korean stocks or tech shares",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.3,
+ "figure": "2.93%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Oracle"
+ ],
+ "venue": "Korea Exchange",
+ "logo_names": [],
+ "dek": "South Korean stocks opened sharply lower Wednesday, tracking Wall Street losses and concerns over AI spending and higher inflation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Korea Composite Stock Price Index started 2.53 percent lower and had fallen 147.02 points by 9:15 a.m. Oracle's better-than-expected earnings failed to lift investor sentiment as major U.S. stocks finished lower.",
+ "supported": "151629a378eb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-15T09:29:57+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  },
+  {
+   "text": "The index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://data.bls.gov/timeseries/CUUR0000SA0"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 46,
+    "s": "2.53 percent",
+    "quote": "Starting 2.53 percent lower …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10970845",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 80,
+    "s": "147.02",
+    "quote": "… the benchmark Korea Composite Stock Price Index fell 147.02 points …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10970845",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 99,
+    "s": "15",
+    "quote": "… 15 a.m.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10970845",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10970845",
+  "https://www.koreaherald.com/article/10969503",
+  "https://www.koreaherald.com/article/10970267"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: headline: headline figure 2.93 contradicts the 2.53 the dek and report state"
+ ]
+}
