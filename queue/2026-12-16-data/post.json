@@ -5,7 +5,7 @@
  "n": 1,
  "created": "2026-12-16T16:57:23+00:00",
  "tier": "instagram",
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-16T16:57:23+00:00",
  "render_version": 7,
  "cards": [
@@ -38,5 +38,9 @@
   "Line chart of USD/CNY over three months: Up 0.2% since 18 Sep 2026, from 6.6976 · 18 Sep 2026 to 6.7118 · 16 Dec 2026.",
   "Markets close, 16 Dec 2026: EUR/USD 1.0704, ▼ 0.0029 (0.3%); USD/JPY 162.01, ▼ 0.03 (0.02%); GBP/USD 1.2760, ▼ 0.0065 (0.5%); EUR/GBP 0.8388, ▲ 0.0020 (0.2%); EUR/TRY 54.8929, ▼ 0.1142 (0.2%); ECB deposit rate 2.50%, unchanged; US 2-year 4.67%, ▼ 0.05; US 10-year 4.84%, ▼ 0.02."
  ],
- "issue": 105
+ "issue": 105,
+ "attempted": "2026-12-16T17:40:46+00:00",
+ "published": "2026-12-16T17:41:07+00:00",
+ "media_id": "18124909045979465",
+ "permalink": "https://www.instagram.com/p/DhBKanNGiYd/"
 }
