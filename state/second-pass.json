@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T02:42:06+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T03:16:33+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T03:51:30+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 5,
    "held": 5,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T02:50:54+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T02:53:25+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/news/who-is-gaurav-jindal-meet-the-former-bcg-partner-joining-blackstone-s-ai-push-in-asia-11797223070462.html",
-   "headline": "Blackstone hires BCG partner Gaurav Jindal for a new AI role in Asia",
-   "claim": "H",
-   "text": "The newly created post will have Jindal help Blackstone's portfolio companies across Asia adopt AI and improve productivity, Bloomberg and Mint report.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T05:23:45+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612140066.html",
-   "headline": "Nigeria's oil, condensate output hits 1.716 million bpd",
-   "claim": "H",
-   "text": "Nigeria's regulator says average November crude and condensate production reached 1.716 million barrels per day.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T05:23:45+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
-   "headline": "Anthropic CEO says it has no model too risky to release",
-   "claim": "H",
-   "text": "Dario Amodei said Anthropic still weighs the risks of increasingly powerful AI systems, but none of its models is too dangerous or unpredictable to release.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T05:23:45+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
-   "headline": "Oil climbs off four-month low on Houthi attack fears",
-   "claim": "H",
-   "text": "Oil climbs off four-month low on Houthi attack fears",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T05:53:24+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261213/p26#a261213p26",
    "headline": "Anthropic CEO Dario Amodei says no model is too dangerous to release",
@@ -3763,6 +3728,41 @@
    "text": "Tecsys agrees to $897 million private equity buyout at $60 a share",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T02:14:46+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+   "headline": "Oracle shares rise 10% after beating fiscal second-quarter estimates",
+   "claim": "C",
+   "text": "Oracle shares rise 10% after beating estimates",
+   "why": "Drops 'fiscal second-quarter' qualifier from the headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T02:50:54+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+   "headline": "Oracle shares rise 10% after beating fiscal second-quarter estimates",
+   "claim": "S2",
+   "text": "Analysts differed on whether the stock's earlier sell-off offers a buying opportunity.",
+   "why": "Source says sell-off, not 'earlier sell-off'; 'earlier' is added.",
+   "verdict": "line dropped",
+   "at": "2026-12-16T02:50:54+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/swiggy-s-1-billion-rally-needs-profit-proof-to-sustain-revival",
+   "headline": "Swiggy stock rallies by $1 billion in a week",
+   "claim": "H",
+   "text": "The Indian food and instant-delivery firm now has to show it can curb losses and post its first profit since going public.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T02:50:54+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+   "headline": "Supreme Court rejects Washington teen's bid to bar trans athletes",
+   "claim": "H",
+   "text": "Supreme Court rejects Washington teen's bid to bar trans athletes",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T02:50:54+00:00"
   }
  ]
 }

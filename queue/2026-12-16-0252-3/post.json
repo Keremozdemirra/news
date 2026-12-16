@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-16-0252-3",
+ "batch": "2026-12-16-0252",
+ "n": 3,
+ "created": "2026-12-16T02:52:52+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Swiggy stock rallies by $1 billion in a week\n\nSwiggy · Markets\n\nThe Indian food and instant-delivery firm now has to show it can curb losses and post its first profit since going public. Bloomberg says the rally raises the stakes for Swiggy to stem its losses and post a first profit.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-16-0252-3\n\nSend this on if you hold Swiggy shares.\n\n#swiggy #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/swiggy-s-1-billion-rally-needs-profit-proof-to-sustain-revival"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/swiggy-s-1-billion-rally-needs-profit-proof-to-sustain-revival"
+ ],
+ "headlines": [
+  "Swiggy stock rallies by $1 billion in a week"
+ ],
+ "share_for": "if you hold Swiggy shares",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.446,
+ "figure": "$1B",
+ "company": "Swiggy",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Swiggy"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Swiggy"
+ ],
+ "dek": "The Indian food and instant-delivery firm now has to show it can curb losses and post its first profit since going public.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bloomberg says the rally raises the stakes for Swiggy to stem its losses and post a first profit.",
+ "supported": "95340bfab039",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-16T02:27:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 24,
+    "s": "$1 billion",
+    "quote": "Swiggy’s $1 Billion Rally Needs Profit Proof to Sustain Revival.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/swiggy-s-1-billion-rally-needs-profit-proof-to-sustain-revival",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/swiggy-s-1-billion-rally-needs-profit-proof-to-sustain-revival"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Swiggy",
+   "file": "Swiggy Logo 2024.webp",
+   "licence": "CC0",
+   "creator": "Alterbach",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Swiggy_Logo_2024.webp",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-16T02:52:52+00:00",
+ "story": ""
+}

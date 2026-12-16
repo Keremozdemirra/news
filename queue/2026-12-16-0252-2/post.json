@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-16-0252-2",
+ "batch": "2026-12-16-0252",
+ "n": 2,
+ "created": "2026-12-16T02:52:31+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Oracle shares rise 10% after beating fiscal second-quarter estimates\n\nOracle (NYSE: ORCL) · Markets\n\nOracle is heavily indebted and its free cash flow remains negative, though Evercore analysts called Monday's results a solid start. Oracle topped Wall Street's earnings and revenue estimates for the fiscal second quarter as cloud sales surged.\n\nEarlier on BoardRead: On 14 Dec: Oracle forecasts third-quarter revenue growth of 36% to 40%.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-16-0252-2\n\nSend this on if you hold Oracle shares or follow cloud spending.\n\n#oracle #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html",
+  "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
+ ],
+ "headlines": [
+  "Oracle shares rise 10% after beating fiscal second-quarter estimates"
+ ],
+ "share_for": "if you hold Oracle shares or follow cloud spending",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "Oracle Campus in Austin 2018.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Oracle Campus in Austin 2018.jpg",
+ "score": 8.648,
+ "figure": "10%",
+ "company": "Oracle",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "ORCL"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Oracle",
+  "Evercore"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Oracle"
+ ],
+ "dek": "Oracle is heavily indebted and its free cash flow remains negative, though Evercore analysts called Monday's results a solid start.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Oracle topped Wall Street's earnings and revenue estimates for the fiscal second quarter as cloud sales surged.",
+ "supported": "3c16fa6bfad4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC Investing",
+   "2026-12-15T12:45:05+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-15T21:01:02+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Oracle reported revenue of $67.36 billion for the year ended May 31, 2026, against $57.40 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm",
+   "evidence": "Oracle reported revenue of $67.36 billion for the year ended May 31, 2026, in its 10-K filed Jun 22, 2026, against $57.40 billion a year earlier. SEC EDGAR Revenues CIK0001341439 10-K filed 2026-06-22: 2025-06-01 to 2026-05-31 val 67357000000; year earlier 2024-06-01 to 2025-05-31 val 57399000000 Oracle reported net income of $4.76 billion for the quarter ended Aug 31, 2026, in its 10-Q filed Sep 11, 2026, against $2.93 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001341439 10-Q filed 2026-09-11: 2026-06-01 to 2026-08-31 val 4760000000; year earlier 2025-06-01 to 2025-08-31 val 2927000000 Oracle filed an 8-K on Dec 14, 2026 under items 2.02, 8.01: results of operations, other events. SEC EDGAR submissions CIK0001341439: form 8-K filed 2026-12-14 items 2.02,8.01,9.01",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-05-31"
+  },
+  {
+   "text": "Net income was $4.76 billion for the quarter ended Aug 31, 2026, against $2.93 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/0001193125-26-389274-index.htm",
+   "evidence": "Oracle reported revenue of $67.36 billion for the year ended May 31, 2026, in its 10-K filed Jun 22, 2026, against $57.40 billion a year earlier. SEC EDGAR Revenues CIK0001341439 10-K filed 2026-06-22: 2025-06-01 to 2026-05-31 val 67357000000; year earlier 2024-06-01 to 2025-05-31 val 57399000000 Oracle reported net income of $4.76 billion for the quarter ended Aug 31, 2026, in its 10-Q filed Sep 11, 2026, against $2.93 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001341439 10-Q filed 2026-09-11: 2026-06-01 to 2026-08-31 val 4760000000; year earlier 2025-06-01 to 2025-08-31 val 2927000000 Oracle filed an 8-K on Dec 14, 2026 under items 2.02, 8.01: results of operations, other events. SEC EDGAR submissions CIK0001341439: form 8-K filed 2026-12-14 items 2.02,8.01,9.01",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-08-31"
+  },
+  {
+   "text": "Oracle filed an 8-K on Dec 14, 2026, covering results of operations and other events.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
+   "evidence": "Oracle reported revenue of $67.36 billion for the year ended May 31, 2026, in its 10-K filed Jun 22, 2026, against $57.40 billion a year earlier. SEC EDGAR Revenues CIK0001341439 10-K filed 2026-06-22: 2025-06-01 to 2026-05-31 val 67357000000; year earlier 2024-06-01 to 2025-05-31 val 57399000000 Oracle reported net income of $4.76 billion for the quarter ended Aug 31, 2026, in its 10-Q filed Sep 11, 2026, against $2.93 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001341439 10-Q filed 2026-09-11: 2026-06-01 to 2026-08-31 val 4760000000; year earlier 2025-06-01 to 2025-08-31 val 2927000000 Oracle filed an 8-K on Dec 14, 2026 under items 2.02, 8.01: results of operations, other events. SEC EDGAR submissions CIK0001341439: form 8-K filed 2026-12-14 items 2.02,8.01,9.01",
+   "kind": "filing"
+  }
+ ],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-14-2145-1/",
+  "ref": "2026-12-14-2145-1",
+  "text": "On 14 Dec: Oracle forecasts third-quarter revenue growth of 36% to 40%."
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+  "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html"
+ ],
+ "credit": "Photo: DronePhotographer, CC0, via Wikimedia Commons",
+ "credit_file": "Oracle Campus in Austin 2018.jpg",
+ "logo_meta": [
+  {
+   "name": "Oracle",
+   "file": "Oracle logo.svg",
+   "licence": "Public domain",
+   "creator": "Oracle Corporation",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Oracle_logo.svg",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "photo_meta": {
+  "creator": "DronePhotographer",
+  "licence": "CC0",
+  "file": "Oracle Campus in Austin 2018.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Oracle_Campus_in_Austin_2018.jpg",
+  "title": "Oracle Campus in Austin 2018",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T02:52:31+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "Drive carefully, penguins ahead (4113269859).jpg",
+  "now": "Oracle Campus in Austin 2018.jpg",
+  "at": "2026-12-16T02:52:42+00:00"
+ }
+}

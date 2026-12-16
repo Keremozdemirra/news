@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-16-0252-4",
+ "batch": "2026-12-16-0252",
+ "n": 4,
+ "created": "2026-12-16T02:53:04+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thousands gather in Bangkok for late Queen Mother Sirikit's cremation\n\nSirikit · World\n\nMourners wore black on Dec 16 as Thailand held a grand farewell for the late queen mother. Mourners lined the city streets.\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-16-0252-4\n\n#sirikit #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/se-asia/thailand-bids-grand-farewell-to-late-queen-mother-sirikit"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/thailand-grand-farewell-late-queen-mother-sirikit-6719156",
+  "https://www.straitstimes.com/asia/se-asia/thailand-bids-grand-farewell-to-late-queen-mother-sirikit"
+ ],
+ "headlines": [
+  "Thousands gather in Bangkok for late Queen Mother Sirikit's cremation"
+ ],
+ "cover": "Thousands gather in Bangkok for Sirikit's cremation",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.111,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sirikit",
+ "person_role": "Thai Queen Mother, widow of King Bhumibol Adulyadej",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Mourners wore black on Dec 16 as Thailand held a grand farewell for the late queen mother.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mourners lined the city streets.",
+ "supported": "9afe8dae9e89",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-16T02:11:12+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-16T02:25:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/se-asia/thailand-bids-grand-farewell-to-late-queen-mother-sirikit",
+  "https://www.channelnewsasia.com/asia/thailand-grand-farewell-late-queen-mother-sirikit-6719156"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T02:53:04+00:00",
+ "story": ""
+}

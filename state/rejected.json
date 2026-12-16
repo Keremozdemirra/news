@@ -1,9 +1,4 @@
 {
- "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1": {
-  "at": "2026-12-15T02:44:53+00:00",
-  "n": 4,
-  "why": "repeats recent headline R48"
- },
  "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates": {
   "at": "2026-12-15T09:59:57+00:00",
   "n": 2,
@@ -190,9 +185,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html": {
-  "at": "2026-12-15T20:44:39+00:00",
+  "at": "2026-12-16T02:51:51+00:00",
   "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "dek: points back 'These', not relevant to the audience"
  },
  "https://www.theglobeandmail.com/investing/personal-finance/retirement/article-afraid-of-stock-market-crash-maybe-time-for-bond-ladder/": {
   "at": "2026-12-15T20:05:58+00:00",
@@ -215,9 +210,9 @@
   "why": "same event as story 5"
  },
  "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video": {
-  "at": "2026-12-16T01:40:27+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
+  "at": "2026-12-16T02:51:51+00:00",
+  "n": 3,
+  "why": "linkedin_post: points back 'They', not relevant to the audience"
  },
  "https://www.channelnewsasia.com/east-asia/chinas-economy-factory-output-exports-trade-risks-6716491": {
   "at": "2026-12-16T01:40:27+00:00",

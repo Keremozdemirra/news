@@ -4721,6 +4721,24 @@
    "why": "Close-up portrait of Mark Carney, named in the headline, per the file title.",
    "file": "Prime Minister Mark Carney - 2025 (54591686189) (cropped).jpg",
    "at": "2026-12-16T01:40:26+00:00"
+  },
+  "8385b0d62c5cee3d1995": {
+   "ok": true,
+   "why": "Yellow road sign with penguins and the Oracle logo, clearly the company's own branding.",
+   "file": "Drive carefully, penguins ahead (4113269859).jpg",
+   "at": "2026-12-16T02:51:27+00:00"
+  },
+  "e5c2909d2cab0f33bafe": {
+   "ok": true,
+   "why": "The Toronto Stock Exchange building with its name on the facade, which the story names.",
+   "file": "Toronto Stock Exchange.jpg",
+   "at": "2026-12-16T02:51:50+00:00"
+  },
+  "907bce8de8fd010760b3": {
+   "ok": true,
+   "why": "Oracle's own building at night with the ORACLE sign visible, matching the story's company",
+   "file": "Oracle Campus in Austin 2018.jpg",
+   "at": "2026-12-16T02:52:35+00:00"
   }
  },
  "days": {
@@ -4755,7 +4773,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 7,
+   "calls": 10,
    "refused": 1,
    "error": 0
   }

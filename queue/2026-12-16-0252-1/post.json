@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-16-0252-1",
+ "batch": "2026-12-16-0252",
+ "n": 1,
+ "created": "2026-12-16T02:52:17+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google DeepMind introduces Gemini Decision 2, a frontier decision model\n\nGoogle DeepMind describes the model on its own blog.\n\nReported by Google DeepMind Blog.\nFull article and sources: boardread.news/s/2026-12-16-0252-1\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+ ],
+ "links": [
+  "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+ ],
+ "headlines": [
+  "Google DeepMind introduces Gemini Decision 2, a frontier decision model"
+ ],
+ "cover": "Google DeepMind introduces Gemini Decision 2 model",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.043,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Google DeepMind describes the model on its own blog.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "771ac9601d64",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Google DeepMind Blog"
+ ],
+ "coverage": [
+  [
+   "Google DeepMind Blog",
+   "2026-12-15T09:55:26+00:00"
+  ],
+  [
+   "HN Front Page",
+   "2026-12-15T22:07:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

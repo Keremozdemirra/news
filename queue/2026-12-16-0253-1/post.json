@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-16-0253-1",
+ "batch": "2026-12-16-0253",
+ "n": 1,
+ "created": "2026-12-16T02:53:46+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Imane Khelif beats Elsa Hemat by TKO in her pro debut in Paris\n\nImane Khelif · Sport\n\nAlgerian Imane Khelif, 27, wins by technical knockout in the sixth and final round against France's Elsa Hemat. Around 1,200 people watched in Paris, where Khelif won the Olympic welterweight title two years ago during a gender eligibility dispute.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-16-0253-1\n\n#imanekhelif #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/16/imane-khelif-elsa-hemat-professional-debut-paris"
+ ],
+ "links": [
+  "https://www.theguardian.com/sport/2026/dec/16/imane-khelif-elsa-hemat-professional-debut-paris"
+ ],
+ "headlines": [
+  "Imane Khelif beats Elsa Hemat by TKO in her pro debut in Paris"
+ ],
+ "cover": "Imane Khelif beats Hemat by TKO in pro debut",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.258,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Imane Khelif",
+ "person_role": "Algerian boxer, Olympic welterweight champion",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Algerian Imane Khelif, 27, wins by technical knockout in the sixth and final round against France's Elsa Hemat.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Around 1,200 people watched in Paris, where Khelif won the Olympic welterweight title two years ago during a gender eligibility dispute. Khelif says: \"Now the controversy is behind me, I'm only looking at the positive.\"",
+ "supported": "8bac2ffb4410",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-16T01:16:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 23,
+    "s": "27",
+    "quote": "The 27-year-old Algerian secured a technical knockout ⁠victory over Hemat in ⁠the …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/16/imane-khelif-elsa-hemat-professional-debut-paris",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/16/imane-khelif-elsa-hemat-professional-debut-paris"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T02:53:46+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
