@@ -89,14 +89,14 @@
    "dry": 0
   },
   "2026-12-16": {
-   "calls": 9,
-   "pass": 6,
-   "fail": 4,
+   "calls": 10,
+   "pass": 7,
+   "fail": 5,
    "error": 0,
    "cached": 1,
-   "deterministic": 1,
-   "cost_usd": 0.2265,
-   "seconds": 50.0,
+   "deterministic": 2,
+   "cost_usd": 0.2459,
+   "seconds": 53.6,
    "dry": 0
   }
  },
@@ -1899,6 +1899,31 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0288,
    "seconds": 6.6
+  },
+  "3c107fd92e332bdf01640b3d": {
+   "key": "3c107fd92e332bdf01640b3d",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-16T10:33:40+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0194,
+   "seconds": 3.6
+  },
+  "04696a5054ce2b59431a286f": {
+   "key": "04696a5054ce2b59431a286f",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "slop",
+     "frame": "caption",
+     "detail": "stacked hedges 'Burnham warns AI cyberattack could block cash access\\n\\nAndy B'"
+    }
+   ],
+   "at": "2026-12-16T10:33:43+00:00",
+   "version": "2",
+   "source": "deterministic"
   }
  }
 }

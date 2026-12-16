@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-16-1031-1",
+ "batch": "2026-12-16-1031",
+ "n": 1,
+ "created": "2026-12-16T10:32:20+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Andy Burnham.jpg",
+   "credit": "Photo: photographic-leigh from ENGLAND, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "photographic-leigh from ENGLAND",
+    "licence": "CC BY 2.0",
+    "file": "Andy Burnham.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Andy_Burnham.jpg",
+    "title": "Andy Burnham",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Burnham warns AI cyberattack could block cash access\n\nAndy Burnham · AI\n\nU.K. Prime Minister Andy Burnham says people could soon be unable to withdraw cash from banks after an AI-driven cyberattack. Burnham spoke at the G20 summit in the United States after meeting leading tech bosses.\n\nEarlier on BoardRead: BoardRead's 6th report on Andy Burnham in seven days. On 14 Dec: UK accuses Russia's FSB of cyber-attack on energy sector.\n\nReported by Financial Times; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-16-1031-1\n\nSend this on if you run a bank or hold cash savings.\n\n#andyburnham #cybersecurity #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/269c762d-e1bb-415d-a677-e065a96e9872?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/269c762d-e1bb-415d-a677-e065a96e9872?syn-25a6b1a6=1",
+  "https://www.scmp.com/news/world/europe/article/3378291/uks-burnham-warns-ai-cyberattack-could-block-access-cash-savings"
+ ],
+ "headlines": [
+  "Burnham warns AI cyberattack could block cash access"
+ ],
+ "share_for": "if you run a bank or hold cash savings",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "Andy Burnham.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Andy Burnham.jpg",
+ "score": 8.981,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Andy Burnham",
+ "person_role": "British politician, UK prime minister",
+ "image_query": "ATM cash machine",
+ "orgs": [
+  "G20"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "U.K. Prime Minister Andy Burnham says people could soon be unable to withdraw cash from banks after an AI-driven cyberattack.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Burnham spoke at the G20 summit in the United States after meeting leading tech bosses. He said a dangerous incident involving AI could be \"potentially months, possibly weeks away\". Asked by reporters what he meant, he said it could mean a number of things and pointed to a concern about the financial system. He said the government is doing everything it can to prevent it.",
+ "supported": "048d9f587644",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-16T07:39:44+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-16T09:16:24+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-14-0752-2/",
+  "ref": "2026-12-14-0752-2",
+  "text": "BoardRead's 6th report on Andy Burnham in seven days. On 14 Dec: UK accuses Russia's FSB of cyber-attack on energy sector."
+ },
+ "source_urls": [
+  "https://www.ft.com/content/269c762d-e1bb-415d-a677-e065a96e9872?syn-25a6b1a6=1",
+  "https://www.scmp.com/news/world/europe/article/3378291/uks-burnham-warns-ai-cyberattack-could-block-access-cash-savings"
+ ],
+ "credit": "Photo: photographic-leigh from ENGLAND, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Andy Burnham.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "photographic-leigh from ENGLAND",
+  "licence": "CC BY 2.0",
+  "file": "Andy Burnham.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Andy_Burnham.jpg",
+  "title": "Andy Burnham",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Burnham warns AI cyberattack could block cash access",
+  "photo_file": "Andy Burnham.jpg",
+  "credit": "Photo: photographic-leigh from ENGLAND, CC BY 2.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 8.0
+ },
+ "status": "web",
+ "story": "",
+ "qa": {
+  "key": "04696a5054ce2b59431a286f",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "slop",
+    "frame": "caption",
+    "detail": "stacked hedges 'Burnham warns AI cyberattack could block cash access\\n\\nAndy B'"
+   }
+  ],
+  "at": "2026-12-16T10:33:43+00:00",
+  "source": "deterministic",
+  "attempts": 1,
+  "dry": false,
+  "final": true
+ },
+ "published": "2026-12-16T10:32:20+00:00",
+ "web_at": "2026-12-16T10:33:44+00:00",
+ "web_reason": "qa gate: slop: stacked hedges 'Burnham warns AI cyberattack could block cash access\\n\\nAndy B'"
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T09:42:53+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T10:22:06+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T10:56:44+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,71 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T10:30:43+00:00",
+   "checked": 11,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T10:33:10+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
-   "headline": "European shares open higher on Monday, led by banks and carmakers",
-   "claim": "S2",
-   "text": "The International Energy Agency expects a smaller global oil surplus in 2027.",
-   "why": "source says 'likely' a smaller surplus; copy drops the hedge",
-   "verdict": "line dropped",
-   "at": "2026-12-14T10:46:56+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-   "headline": "Anthropic's Amodei likens making AI models to growing a plant",
-   "claim": "W",
-   "text": "Customers of Anthropic's models use systems whose maker says it does not know how they work.",
-   "why": "Customers' use of the models is not in the sources",
-   "verdict": "line dropped",
-   "at": "2026-12-14T10:46:56+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10969134",
-   "headline": "Broadcom's venture with Toppan prepares to enter glass substrates for AI chips",
-   "claim": "S1",
-   "text": "Glass substrates are meant to replace parts of conventional chip packaging, allowing larger and more powerful AI chips.",
-   "why": "source frames larger chips as an aim; copy states as result",
-   "verdict": "line dropped",
-   "at": "2026-12-14T10:46:56+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-   "headline": "Somali Airlines flies again after 35 years with a Nairobi flight",
-   "claim": "W",
-   "text": "Travelers between Mogadishu and Nairobi have a Somali carrier flying the route again.",
-   "why": "Source reports one inaugural flight; no ongoing route service stated",
-   "verdict": "line dropped",
-   "at": "2026-12-14T10:46:56+00:00"
-  },
-  {
-   "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
-   "headline": "European shares open higher on Monday, led by banks and carmakers",
-   "claim": "H",
-   "text": "Investors wait for interest rate decisions this week, while oil climbs back from four-month lows on worries about more Houthi attacks.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T10:46:56+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-   "headline": "Kallas says Ukraine's president should join the G20 in Miami",
-   "claim": "H",
-   "text": "Kallas argues Zelenskyy belongs at the Miami summit, which he was not invited to even though a Russian delegation is attending.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T10:46:56+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/thai-airways-set-to-appoint-its-first-female-ceo-local-media-report",
-   "headline": "Thai Airways set to name Varangkana Luerojvong its first female CEO",
-   "claim": "H",
-   "text": "Thai Airways set to name Varangkana Luerojvong its first female CEO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T10:46:56+00:00"
-  },
   {
    "url": "https://www.koreaherald.com/article/10969134",
    "headline": "Broadcom's venture with Toppan prepares to enter glass substrates for AI chips",
@@ -3764,6 +3702,64 @@
    "text": "Imane Khelif wins her first professional bout",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T10:00:18+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/ck-hutchison-s-as-watson-is-said-to-plan-ipo-filings-by-year-end",
+   "headline": "A.S. Watson is said to plan Hong Kong and London listing filings",
+   "claim": "C",
+   "text": "A.S. Watson said to plan Hong Kong, London listing",
+   "why": "drops 'filings'; implies listing itself, not just filing.",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T10:30:43+00:00"
+  },
+  {
+   "url": "https://www.bangkokpost.com/business/general/3373519/ai-developers-plan-130-new-us-gasfired-power-plants",
+   "headline": "US data center developers plan at least 130 new gas plants",
+   "claim": "C",
+   "text": "US data center developers plan at least 130 gas plants",
+   "why": "drops 'new'; plants may be existing, not new.",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T10:30:43+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850",
+   "headline": "Commissioner Serafin previews Commission points for EU summit",
+   "claim": "H",
+   "text": "Commissioner Serafin previews Commission points for EU summit",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T10:30:43+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261216/p13#a261216p13",
+   "headline": "STMicro signs multibillion-dollar laser chip supply deal with AWS",
+   "claim": "H",
+   "text": "STMicro signs multibillion-dollar laser chip supply deal with AWS",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T10:30:43+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/britains-tesco-trial-grocery-deliveries-drone-6720126",
+   "headline": "Tesco plans a trial of drone grocery deliveries",
+   "claim": "H",
+   "text": "Tesco plans a trial of drone grocery deliveries",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T10:30:43+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/indonesian-police-probe-presidential-palace-circle-in-treason-case",
+   "headline": "Presidential Palace circle under police investigation in Indonesian treason case",
+   "claim": "H",
+   "text": "Presidential Palace circle under police investigation in Indonesian treason case",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T10:30:43+00:00"
+  },
+  {
+   "url": "https://www.bangkokpost.com/business/general/3373519/ai-developers-plan-130-new-us-gasfired-power-plants",
+   "headline": "US data center developers plan at least 130 new gas plants",
+   "claim": "H",
+   "text": "US data center developers plan at least 130 new gas plants",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T10:30:43+00:00"
   }
  ]
 }

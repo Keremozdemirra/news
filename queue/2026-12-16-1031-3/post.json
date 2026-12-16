@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-16-1031-3",
+ "batch": "2026-12-16-1031",
+ "n": 3,
+ "created": "2026-12-16T10:32:43+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Liberia's EITI reports find about $4.24 million gap in payments\n\nTwo EITI reports find about $4.24 million in gaps between company payments and government records. Liberia's management of its natural resources faces renewed scrutiny after the release of the Extractive Industries Transparency Initiative reports.\n\nReported by AllAfrica.\nFull article and sources: boardread.news/s/2026-12-16-1031-3\n\nSend this on if you work in Liberian mining or resources.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://allafrica.com/stories/202612160298.html"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612160298.html"
+ ],
+ "headlines": [
+  "Liberia's EITI reports find about $4.24 million gap in payments"
+ ],
+ "cover": "Liberia's EITI reports find about $4.24 million gap",
+ "share_for": "if you work in Liberian mining or resources",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.262,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "open pit mine",
+ "orgs": [
+  "Extractive Industries Transparency Initiative",
+  "Liberian Observer"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Two EITI reports find about $4.24 million in gaps between company payments and government records.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Liberia's management of its natural resources faces renewed scrutiny after the release of the Extractive Industries Transparency Initiative reports.",
+ "supported": "75576c74034a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-16T10:12:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 34,
+    "s": "$4.24 million",
+    "quote": "Liberia: U.S.$4.24m Revenue Gap Rocks Extractive Sector. [Liberian Observer] Liberia's management of …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612160298.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 28,
+    "s": "$4.24 million",
+    "quote": "Liberia: U.S.$4.24m Revenue Gap Rocks Extractive Sector. [Liberian Observer] Liberia's management of …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612160298.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://allafrica.com/stories/202612160298.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T10:32:43+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

@@ -5003,6 +5003,36 @@
    "why": "Berlaymont building in Brussels, the European Commission's headquarters, with EU flags in front.",
    "file": "Berlaymont building in Brussels.jpg",
    "at": "2026-12-16T09:58:38+00:00"
+  },
+  "b8c05c7209163072266c": {
+   "ok": true,
+   "why": "Formal portrait of a man in glasses and suit, identified by file title as Andy Burnham, named in story.",
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4).jpg",
+   "at": "2026-12-16T10:30:49+00:00"
+  },
+  "93d75c0c40cd16616633": {
+   "ok": true,
+   "why": "Portrait of a smiling man in a dark jacket and blue check shirt; file title names Andy Burnham, the story's subject.",
+   "file": "Andy Burnham.jpg",
+   "at": "2026-12-16T10:31:00+00:00"
+  },
+  "5393fda8ff09d1745afc": {
+   "ok": true,
+   "why": "Bank Indonesia's own office building in Medan, with a flagpole and crowd in front.",
+   "file": "Kantor Bank Indonesia.jpg",
+   "at": "2026-12-16T10:31:09+00:00"
+  },
+  "0555377e7b18c22a6556": {
+   "ok": true,
+   "why": "Bank of England's own building facade in London, dusk, clearly the institution's headquarters.",
+   "file": "Bank of England (24350138772).jpg",
+   "at": "2026-12-16T10:31:19+00:00"
+  },
+  "b89027f70af99ec23eea": {
+   "ok": true,
+   "why": "Arsenal dressing room at Emirates Stadium with shirts and 'We Are The Arsenal' banner",
+   "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+   "at": "2026-12-16T10:33:20+00:00"
   }
  },
  "days": {
@@ -5037,7 +5067,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 54,
+   "calls": 59,
    "refused": 15,
    "error": 0
   }

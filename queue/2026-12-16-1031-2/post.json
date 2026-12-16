@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-16-1031-2",
+ "batch": "2026-12-16-1031",
+ "n": 2,
+ "created": "2026-12-16T10:32:35+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4).jpg",
+   "credit": "Photo: House of Commons, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "House of Commons",
+    "licence": "CC BY 3.0",
+    "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Andy_Burnham_MP_2026_%28cropped_3x4%29.jpg",
+    "title": "Official portrait of Andy Burnham MP 2026 (cropped 3x4)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Burnham confirms plan to cut BBC license fee\n\nBBC, Andy Burnham · Politics\n\nThe lower fee arrives in 2028 under a new funding model in which every U.K. household pays. The annual fee is £180 ($231) now.\n\nReported by Politico Europe; Variety.\nFull article and sources: boardread.news/s/2026-12-16-1031-2\n\nSend this on if you pay the license fee or work in media.\n\n#bbc #andyburnham #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.politico.eu/podcast/politics-at-sam-and-annes/burnhams-bbc-gamble-every-household-must-pay/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "links": [
+  "https://variety.com/2026/tv/news/andy-burnham-confirms-universal-bbc-charge-fee-1236976375/",
+  "https://www.politico.eu/podcast/politics-at-sam-and-annes/burnhams-bbc-gamble-every-household-must-pay/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "Burnham confirms plan to cut BBC license fee"
+ ],
+ "share_for": "if you pay the license fee or work in media",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4).jpg",
+ "score": 9.123,
+ "figure": "",
+ "company": "BBC",
+ "ticker": null,
+ "person": "Andy Burnham",
+ "person_role": "British politician, UK prime minister",
+ "image_query": "Broadcasting House",
+ "orgs": [
+  "BBC"
+ ],
+ "venue": "",
+ "logo_names": [
+  "BBC"
+ ],
+ "dek": "The lower fee arrives in 2028 under a new funding model in which every U.K. household pays.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Prime Minister Andy Burnham called it the first reduction in the BBC's history. The annual fee is £180 ($231) now.",
+ "supported": "be50e6801cc9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Politico Europe",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-16T07:15:52+00:00"
+  ],
+  [
+   "Politico Europe",
+   "2026-12-16T10:09:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 98,
+    "s": "£180",
+    "quote": "The annual fee is set to drop from £180 ($231) […]",
+    "outlet": "Variety",
+    "url": "https://variety.com/2026/tv/news/andy-burnham-confirms-universal-bbc-charge-fee-1236976375/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 104,
+    "s": "$231",
+    "quote": "The annual fee is set to drop from £180 ($231) […]",
+    "outlet": "Variety",
+    "url": "https://variety.com/2026/tv/news/andy-burnham-confirms-universal-bbc-charge-fee-1236976375/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.politico.eu/podcast/politics-at-sam-and-annes/burnhams-bbc-gamble-every-household-must-pay/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://variety.com/2026/tv/news/andy-burnham-confirms-universal-bbc-charge-fee-1236976375/"
+ ],
+ "credit": "Photo: House of Commons, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4).jpg",
+ "logo_meta": [
+  {
+   "name": "BBC",
+   "file": "BBC Logo 2021.svg",
+   "licence": "Public domain",
+   "creator": "British Broadcasting Corporation (BBC)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BBC_Logo_2021.svg",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "photo_meta": {
+  "creator": "House of Commons",
+  "licence": "CC BY 3.0",
+  "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Andy_Burnham_MP_2026_%28cropped_3x4%29.jpg",
+  "title": "Official portrait of Andy Burnham MP 2026 (cropped 3x4)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T10:32:35+00:00",
+ "story": "",
+ "qa": {
+  "key": "3c107fd92e332bdf01640b3d",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-16T10:33:40+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0194,
+  "attempts": 1,
+  "dry": false
+ }
+}
