@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-16-2301-3",
+ "batch": "2026-12-16-2301",
+ "n": 3,
+ "created": "2026-12-16T23:02:26+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sen. Mark Warner plans 60-day AI sprint\n\nMark Warner · Politics\n\nVirginia Democrat Sen. Mark Warner plans to open the 60-day sprint in January, as he takes over the committee next year. Axios reports that AI-driven cyber attacks are ramping up and calls for government intervention are growing.\n\nReported by Axios.\nFull article and sources: boardread.news/s/2026-12-16-2301-3\n\nSend this on if you follow AI policy or national security.\n\n#markwarner #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZUdDUUtMNEh5aHZENTFGd2g1YXBPX2NiaEd2Y0xkaFRteVQ2QXMtNlJycTlQQkNkMVg0SENEVmNhWXNsdFZocnhGVDZ4YWhBalQta01waWx4R3QxMjdwRHpNbGM2bmJNSmxVS1hyVC04STJhQ25LTUxGN0VCakJtaF82NG5Zbml0cGhnd1lsSUFObVRKem54U3Fn?oc=5",
+  "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41"
+ ],
+ "headlines": [
+  "Sen. Mark Warner plans 60-day AI sprint"
+ ],
+ "share_for": "if you follow AI policy or national security",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.501,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Mark Warner",
+ "person_role": "American senator, Virginia Democrat, Senate Intelligence Committee",
+ "image_query": "",
+ "orgs": [
+  "Axios"
+ ],
+ "venue": "United States Senate Select Committee on Intelligence",
+ "logo_names": [],
+ "dek": "Virginia Democrat Sen. Mark Warner plans to open the 60-day sprint in January, as he takes over the committee next year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Warner says AI will change how intelligence is collected and analyzed, how adversaries operate and how the country is protected. Axios reports that AI-driven cyber attacks are ramping up and calls for government intervention are growing.",
+ "supported": "eefb70cb3eba",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-16T10:00:06+00:00"
+  ],
+  [
+   "Politico",
+   "2026-12-16T21:54:35+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 23,
+    "s": "60",
+    "quote": "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate …",
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 53,
+    "s": "60",
+    "quote": "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate …",
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T23:02:26+00:00",
+ "story": ""
+}

@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-16-2303-1",
+ "batch": "2026-12-16-2303",
+ "n": 1,
+ "created": "2026-12-16T23:03:09+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "CFP leaders weigh Texas Tech forfeit if Castellanos plays\n\nTexas Tech, Thomas Castellanos · Sport\n\nPlayoff leaders strongly consider a forfeit of Saturday's game at Miami if Texas Tech plays QB Thomas Castellanos, per sources. Campbell called NCAA president Charlie Baker a \"coward\".\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-16-2303-1\n\nSend this on if you follow Texas Tech or the College Football Playoff.\n\n#texas #castellanos #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/college-football/story/_/id/50800050/sources-texas-tech-forfeit-cfp-game-ineligible-castellanos-plays"
+ ],
+ "links": [
+  "https://www.cbssports.com/college-football/news/texas-tech-thomas-castellanos-cfp-forfeit-cody-campbell/",
+  "https://www.espn.com/college-football/story/_/id/50800050/sources-texas-tech-forfeit-cfp-game-ineligible-castellanos-plays"
+ ],
+ "headlines": [
+  "CFP leaders weigh Texas Tech forfeit if Castellanos plays"
+ ],
+ "cover": "CFP weighs Texas Tech forfeit if Castellanos plays",
+ "share_for": "if you follow Texas Tech or the College Football Playoff",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.151,
+ "figure": "",
+ "company": "Texas Tech",
+ "ticker": null,
+ "person": "Thomas Castellanos",
+ "person_role": "American college football quarterback, Texas Tech Red Raiders",
+ "image_query": "Jones AT&T Stadium",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Playoff leaders strongly consider a forfeit of Saturday's game at Miami if Texas Tech plays QB Thomas Castellanos, per sources.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The NCAA has ruled Castellanos ineligible, and Texas Tech is deciding whether to play him. Campbell called NCAA president Charlie Baker a \"coward\". The eligibility ruling could jeopardize Texas Tech's playoff run, CBS Sports reported.",
+ "supported": "a5213251c5d6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-16T17:02:10+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-16T22:50:30+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/college-football/story/_/id/50800050/sources-texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
+  "https://www.cbssports.com/college-football/news/texas-tech-thomas-castellanos-cfp-forfeit-cody-campbell/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T23:03:09+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

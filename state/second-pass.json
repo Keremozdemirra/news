@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T22:03:30+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T22:37:55+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T22:38:15+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,58 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T23:00:30+00:00",
+   "checked": 8,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T23:02:51+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/news/ixigo-to-acquire-majority-stake-of-55-59-in-travel-platform-yatra-in-rs-1-408-crore-deal-includes-mandatory-open-offer-11797304272388.html",
-   "headline": "ixigo to buy 55.59% of Yatra for ₹959.55 crore",
-   "claim": "H",
-   "text": "The ixigo deal, worth up to ₹1,408.33 crore with an open offer for another 26%, adds Yatra's corporate travel business and hotel network.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T03:53:46+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/nvidia-acquires-14-04-stake-in-l-t-subsidiary-ltn-compute-for-rs-218-6-crore-to-boost-ai-infra-in-india-11797303324414.html",
-   "headline": "Nvidia buys 14.04% of L&T unit LTN Compute for ₹218.6 crore",
-   "claim": "H",
-   "text": "Nvidia buys 14.04% of L&T unit LTN Compute for ₹218.6 crore",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T03:53:46+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/15/japan/narita-runway-land-acquisition/",
-   "headline": "Narita Airport operator seeks forced land acquisition for runway",
-   "claim": "H",
-   "text": "Narita Airport operator seeks forced land acquisition for runway",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T03:53:46+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/australia-hit-by-wave-of-cyberattacks-video",
-   "headline": "Cyberattacks disrupt Australian banks and supermarkets",
-   "claim": "H",
-   "text": "Cyberattacks disrupt Australian banks and supermarkets",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T04:33:29+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/15/japan/narita-runway-land-acquisition/",
-   "headline": "Narita Airport operator applies to forcibly acquire land for runway",
-   "claim": "H",
-   "text": "Narita Airport operator applies to forcibly acquire land for runway",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T04:33:29+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
-   "headline": "OpenAI works with Chinese advertising firms to raise revenue",
-   "claim": "H",
-   "text": "OpenAI works with Chinese advertising firms to raise revenue",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T04:33:29+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-s-ipo-stocks-outshine-market-fueling-optimism-for-2027",
    "headline": "Most Indian IPOs this year far outperform the wider market",
@@ -3754,6 +3705,56 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-16T22:25:45+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
+   "headline": "ABC keeps Jimmy Kimmel on air until at least May 2028",
+   "claim": "H",
+   "text": "ABC keeps Jimmy Kimmel on air until at least May 2028",
+   "why": "dek/report say one year; headline says until May 2028",
+   "at": "2026-12-16T23:00:30+00:00"
+  },
+  {
+   "url": "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41",
+   "headline": "Sen. Mark Warner plans 60-day AI sprint",
+   "claim": "C",
+   "text": "Warner plans 60-day AI sprint at Senate Intelligence",
+   "why": "adds 'at Senate Intelligence', not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T23:00:30+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html",
+   "headline": "France's highest court rejects Marine Le Pen's constitutional challenge",
+   "claim": "C",
+   "text": "France's top court rejects Marine Le Pen's challenge",
+   "why": "drops 'constitutional' qualifier from the challenge",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T23:00:30+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1",
+   "headline": "Argentina's Congress suspends 2027 primary elections",
+   "claim": "H",
+   "text": "Argentina's Congress suspends 2027 primary elections",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T23:00:30+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/brazils-senate-approves-bill-expanding-watchdog-powers-oversee-big-tech-6721551",
+   "headline": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
+   "claim": "H",
+   "text": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T23:00:30+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html",
+   "headline": "France's highest court rejects Marine Le Pen's constitutional challenge",
+   "claim": "H",
+   "text": "France's highest court rejects Marine Le Pen's constitutional challenge",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T23:00:30+00:00"
   }
  ]
 }

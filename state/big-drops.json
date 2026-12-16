@@ -1,15 +1,4 @@
 {
- "https://www.straitstimes.com/asia/australianz/big-tech-failing-to-tackle-ai-generated-child-sexual-abuse-material-australian-regulator": {
-  "at": "2026-12-15T22:42:46+00:00",
-  "first": "2026-12-15T22:42:46+00:00",
-  "headline": "Big Tech failing to tackle AI-generated child sexual abuse material: Australian regulator",
-  "why": "select: skip topic 'sexual abuse'",
-  "newsrooms": 4,
-  "score": 8.93,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss": {
   "at": "2026-12-16T05:47:10+00:00",
   "first": "2026-12-16T03:21:56+00:00",
@@ -33,12 +22,12 @@
   "company": ""
  },
  "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html": {
-  "at": "2026-12-16T22:21:10+00:00",
+  "at": "2026-12-16T22:57:15+00:00",
   "first": "2026-12-16T18:08:40+00:00",
   "headline": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
   "why": "select: skip topic 'Kills Four'",
   "newsrooms": 4,
-  "score": 10.47,
+  "score": 10.38,
   "dek": "",
   "person": "",
   "company": ""

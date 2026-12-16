@@ -19,16 +19,6 @@
   "n": 3,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit": {
-  "at": "2026-12-15T22:46:22+00:00",
-  "n": 4,
-  "why": "repeats recent headline R10"
- },
- "https://www.bloomberg.com/news/articles/2026-12-15/lula-seeks-deeper-ties-with-xi-in-critical-minerals-ai-at-g20": {
-  "at": "2026-12-15T22:46:22+00:00",
-  "n": 2,
-  "why": "same event as story 5"
- },
  "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video": {
   "at": "2026-12-16T02:51:51+00:00",
   "n": 3,
@@ -180,9 +170,9 @@
   "why": "repeats recent headline R12"
  },
  "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": {
-  "at": "2026-12-16T16:28:50+00:00",
-  "n": 2,
-  "why": "repeats recent headline R11"
+  "at": "2026-12-16T23:01:05+00:00",
+  "n": 1,
+  "why": "repeats recent headline R29"
  },
  "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861": {
   "at": "2026-12-16T16:28:50+00:00",

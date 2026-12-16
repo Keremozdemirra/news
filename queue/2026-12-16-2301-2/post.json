@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-16-2301-2",
+ "batch": "2026-12-16-2301",
+ "n": 2,
+ "created": "2026-12-16T23:02:19+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Boulevard de la Madeleine, 9.jpg",
+   "credit": "Photo: Tangopaso, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tangopaso",
+    "licence": "Public domain",
+    "file": "Boulevard de la Madeleine, 9.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Boulevard_de_la_Madeleine%2C_9.jpg",
+    "title": "Boulevard de la Madeleine, 9",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [
+  "detail slide: a logo does not show on its ground"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Korean Air and Asiana Airlines begin operating as one carrier\n\nKorean Air (KRX: 003490) · Business\n\nThe merged airline has about 230 aircraft and roughly 28,100 employees. The airline connects 126 cities in 41 countries.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-16-2301-2\n\nSend this on if you fly Korean Air or Asiana.\n\n#koreanair #asianaairlines #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10972038"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10972038"
+ ],
+ "headlines": [
+  "Korean Air and Asiana Airlines begin operating as one carrier"
+ ],
+ "cover": "Korean Air and Asiana begin operating as one carrier",
+ "share_for": "if you fly Korean Air or Asiana",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Boulevard de la Madeleine, 9.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Boulevard de la Madeleine, 9.jpg",
+ "score": 8.0,
+ "figure": "",
+ "company": "Korean Air",
+ "ticker": {
+  "exchange": "KRX",
+  "symbol": "003490"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Korean Air aircraft",
+ "orgs": [
+  "Korean Air",
+  "Asiana Airlines"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Korean Air",
+  "Asiana Airlines"
+ ],
+ "dek": "The merged airline has about 230 aircraft and roughly 28,100 employees.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The airline connects 126 cities in 41 countries. Whether it can turn its larger size into a more reliable passenger experience will decide how well the merger works out.",
+ "supported": "c3eb1c4c2705",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-17T07:43:46+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 29,
+    "s": "230",
+    "quote": "The combined airline operates about 230 aircraft and employs roughly 28 …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10972038",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 54,
+    "s": "28,100",
+    "quote": "… about 230 aircraft and employs roughly 28,100 people, connecting 126 cities in …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10972038",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 21,
+    "s": "126",
+    "quote": "… connecting 126 cities in 41 countries.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10972038",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 35,
+    "s": "41",
+    "quote": "… connecting 126 cities in 41 countries.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10972038",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10972038"
+ ],
+ "credit": "Photo: Tangopaso, Public domain, via Wikimedia Commons",
+ "credit_file": "Boulevard de la Madeleine, 9.jpg",
+ "logo_meta": [
+  {
+   "name": "Korean Air",
+   "file": "Korean Air 2025.svg",
+   "licence": "Public domain",
+   "creator": "Korean Air (designed by Lippincott)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Air_2025.svg",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "name": "Asiana Airlines",
+   "file": "Asiana Airlines.svg",
+   "licence": "Public domain",
+   "creator": "Asiana Airlines",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Asiana_Airlines.svg",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Tangopaso",
+  "licence": "Public domain",
+  "file": "Boulevard de la Madeleine, 9.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Boulevard_de_la_Madeleine%2C_9.jpg",
+  "title": "Boulevard de la Madeleine, 9",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: detail slide: a logo does not show on its ground",
+  "photo 'Boulevard de la Madeleine, 9.jpg' shows nothing the headline or dek names",
+  "photo 'Boulevard de la Madeleine, 9.jpg' does not name the company the story is about"
+ ]
+}

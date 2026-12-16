@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-16-2301-1",
+ "batch": "2026-12-16-2301",
+ "n": 1,
+ "created": "2026-12-16T23:02:08+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "footage",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google launches Gemini Live Duplex 1, its first full-duplex model\n\nGoogle · AI\n\nDuplex 1 takes first place on the Artificial Analysis Speech to Speech Index with 90.9, just above Phonic 1.1. Phonic 1.1 (High) scores 90.2, which places it between the two Google models.\n\nEarlier on BoardRead: BoardRead's 10th report on Google in seven days. On 15 Dec: Google launches Lyria 4, a music model that outlines a song before rendering.\n\nReported by Google DeepMind Blog; Google.\nFull article and sources: boardread.news/s/2026-12-16-2301-1\n\n#google #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+ ],
+ "links": [
+  "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "https://www.techmeme.com/261216/p62#a261216p62",
+  "https://www.techmeme.com/261216/p63#a261216p63"
+ ],
+ "headlines": [
+  "Google launches Gemini Live Duplex 1, its first full-duplex model"
+ ],
+ "cover": "Google launches its first full-duplex Gemini model",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 11.828,
+ "figure": "",
+ "company": "Google",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "smartphone",
+ "orgs": [
+  "Google",
+  "Artificial Analysis",
+  "Phonic"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Duplex 1 takes first place on the Artificial Analysis Speech to Speech Index with 90.9, just above Phonic 1.1.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Google says both models share a base built for fast audio and visual conversation. Duplex 1 can see, listen and talk at the same time. Phonic 1.1 (High) scores 90.2, which places it between the two Google models. Gemini Live 1 (High) ranks third at 89.6 and costs under half as much as Duplex 1.",
+ "supported": "4b0ffa649fdc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Google DeepMind Blog",
+  "Google"
+ ],
+ "coverage": [
+  [
+   "Google DeepMind Blog",
+   "2026-12-16T20:03:38+00:00"
+  ],
+  [
+   "HN Front Page",
+   "2026-12-16T20:07:25+00:00"
+  ],
+  [
+   "Google",
+   "2026-12-16T20:35:02+00:00"
+  ],
+  [
+   "@artificialanlys",
+   "2026-12-16T21:00:57+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-1922-1/",
+  "ref": "2026-12-15-1922-1",
+  "text": "BoardRead's 10th report on Google in seven days. On 15 Dec: Google launches Lyria 4, a music model that outlines a song before rendering."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 82,
+    "s": "90.9",
+    "quote": "… takes #1 on the Artificial Analysis Speech to Speech Index at 90.9 …",
+    "outlet": "@artificialanlys",
+    "url": "https://www.techmeme.com/261216/p63#a261216p63",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 106,
+    "s": "1.1",
+    "quote": "… to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 …",
+    "outlet": "@artificialanlys",
+    "url": "https://www.techmeme.com/261216/p63#a261216p63",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 142,
+    "s": "1.1",
+    "quote": "… to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 …",
+    "outlet": "@artificialanlys",
+    "url": "https://www.techmeme.com/261216/p63#a261216p63",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 160,
+    "s": "90.2",
+    "quote": "… sits between them at 90.2 ➤ 𝜏-Voice 2.0 …",
+    "outlet": "@artificialanlys",
+    "url": "https://www.techmeme.com/261216/p63#a261216p63",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 249,
+    "s": "89.6",
+    "quote": "… ranks #3 at 89.6 ➤ Speech to Speech Index …",
+    "outlet": "@artificialanlys",
+    "url": "https://www.techmeme.com/261216/p63#a261216p63",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "video_held": [
+  "photo licence does not allow an edited video"
+ ],
+ "event_capped": true,
+ "status": "web",
+ "published": "2026-12-16T23:02:08+00:00",
+ "story": ""
+}

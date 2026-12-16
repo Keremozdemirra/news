@@ -5591,6 +5591,18 @@
    "why": "Aerial view of a Sofia city block with a glass-faceted building; a regional delegation office, not EU institutions.",
    "file": "The European Commission in Bulgaria (37850509161).jpg",
    "at": "2026-12-16T22:24:58+00:00"
+  },
+  "dc737064236964a6925e": {
+   "ok": false,
+   "why": "Distant Google campus is a thin strip between dry grass and sky; hard to read.",
+   "file": "Google-headquarters.jpg",
+   "at": "2026-12-16T23:00:39+00:00"
+  },
+  "3e0532bed461e70e8403": {
+   "ok": true,
+   "why": "Korean Air's own storefront sign on a Paris office, matching the story's company.",
+   "file": "Boulevard de la Madeleine, 9.jpg",
+   "at": "2026-12-16T23:01:03+00:00"
   }
  },
  "days": {
@@ -5625,8 +5637,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 152,
-   "refused": 41,
+   "calls": 154,
+   "refused": 42,
    "error": 0
   }
  }

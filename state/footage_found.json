@@ -242,7 +242,8 @@
    "match": ".",
    "dynamic": true,
    "for": [
-    "Google DeepMind details Gemini Titanium for cyber defense"
+    "Google DeepMind details Gemini Titanium for cyber defense",
+    "Google launches Gemini Live Duplex 1, its first full-duplex model"
    ],
    "age": "event",
    "audio": false,
