@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T03:21:57+00:00",
-   "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
-    "https://www.livemint.com/companies/news/indigo-reschedules-flights-offers-refunds-after-flight-operations-impacted-amid-global-microsoft-azure-outage-details-11797210848570.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-14T04:31:22+00:00",
    "url": "https://www.livemint.com/companies/news/onemillisecond-test-us-congress-considering-law-resisted-by-jensen-huang-to-track-location-of-nvidias-ai-chips-11797217894427.html",
    "urls": [

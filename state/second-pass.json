@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T04:27:02+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T04:27:14+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T05:02:46+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,34 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T03:59:06+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T04:00:02+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
-   "headline": "Oil climbs from four-month lows on worry",
-   "claim": "C",
-   "text": "Oil climbs from four-month lows on Houthi attack worry",
-   "why": "adds 'Houthi attack', which H omits; drops 'more'",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T06:41:00+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-takes-180m-hit-from-crisis-20261214-p61m5x.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Australia Post customer data is offered for sale on the dark web",
-   "claim": "H",
-   "text": "Australia Post customer data is offered for sale on the dark web",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T06:41:00+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
-   "headline": "Oil climbs from four-month lows on worry",
-   "claim": "H",
-   "text": "Oil climbs from four-month lows on worry",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T06:41:00+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261214/p5#a261214p5",
    "headline": "China lifts sanctions on Sindlhauser, a German supplier to ASML",
@@ -3763,6 +3738,31 @@
    "text": "US Supreme Court rejects Washington teen's bid to bar trans athletes",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T03:23:31+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl",
+   "headline": "Asian stocks fall sharply on worries",
+   "claim": "C",
+   "text": "Asian stocks fall sharply on AI, US rate hike worries",
+   "why": "Names AI and rate hikes causes; H says only worries.",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T03:59:06+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/sri-lanka-loses-lawsuit-bondholder-filed-over-2022-debt-default",
+   "headline": "Sri Lanka loses US lawsuit brought by a bondholder over 2022 default",
+   "claim": "H",
+   "text": "Sri Lanka loses US lawsuit brought by a bondholder over 2022 default",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T03:59:06+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+   "headline": "Supreme Court rejects Washington teen's bid to bar trans athletes",
+   "claim": "H",
+   "text": "Supreme Court rejects Washington teen's bid to bar trans athletes",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T03:59:06+00:00"
   }
  ]
 }
