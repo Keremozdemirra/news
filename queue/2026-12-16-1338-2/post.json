@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-16-1338-2",
+ "batch": "2026-12-16-1338",
+ "n": 2,
+ "created": "2026-12-16T13:38:22+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "MacKenzie Scott gives $1 billion to Feeding America\n\nFeeding America, MacKenzie Scott · Business\n\nBillionaire philanthropist MacKenzie Scott's $1 billion grant is the largest donation in the hunger-relief network's history. Scott is one of modern philanthropy's most prolific donors, the Guardian says.\n\nReported by The Guardian; The New York Times.\nFull article and sources: boardread.news/s/2026-12-16-1338-2\n\nSend this on if you work in philanthropy or hunger relief.\n\n#feedingamerica #scott #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/16/mackenzie-scott-feeding-america-donation"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
+  "https://www.theguardian.com/us-news/2026/dec/16/mackenzie-scott-feeding-america-donation"
+ ],
+ "headlines": [
+  "MacKenzie Scott gives $1 billion to Feeding America"
+ ],
+ "share_for": "if you work in philanthropy or hunger relief",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.115,
+ "figure": "$1B",
+ "company": "Feeding America",
+ "ticker": null,
+ "person": "MacKenzie Scott",
+ "person_role": "American billionaire philanthropist and author",
+ "image_query": "food bank",
+ "orgs": [
+  "Feeding America"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Billionaire philanthropist MacKenzie Scott's $1 billion grant is the largest donation in the hunger-relief network's history.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "No other publicly disclosed gift from Scott is larger. Scott is one of modern philanthropy's most prolific donors, the Guardian says. Feeding America is seeing rising demand for food assistance.",
+ "supported": "ae1697dca73b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-16T13:08:42+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-16T13:11:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 22,
+    "s": "$1 billion",
+    "quote": "MacKenzie Scott Gives Record $1 Billion to Feeding America.",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 45,
+    "s": "$1 billion",
+    "quote": "MacKenzie Scott Gives Record $1 Billion to Feeding America.",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "MacKenzie Scott gives $1 billion to Feeding America",
+  "figure": "$1 billion",
+  "rows": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/16/mackenzie-scott-feeding-america-donation",
+    "span": "announced Tuesday a $1bn gift from billionaire philanthropist MacKenzie Scott.",
+    "figure": "$1 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
+    "span": "MacKenzie Scott Gives Record $1 Billion to Feeding America.",
+    "figure": "$1 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/16/mackenzie-scott-feeding-america-donation",
+  "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T13:38:22+00:00",
+ "story": ""
+}

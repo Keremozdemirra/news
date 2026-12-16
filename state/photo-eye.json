@@ -5141,6 +5141,18 @@
    "why": "Generic drive-in theater screens at sunset; not Disney, Marvel, or the film's Infinity Vision screening.",
    "file": "(Drive-in Movie Theater Screens at Sunset) - DPLA - 43f5988384039db1d96b432b52a39e71.jpg",
    "at": "2026-12-16T12:55:46+00:00"
+  },
+  "16c209a7e06450259cc1": {
+   "ok": true,
+   "why": "General Motors Canada headquarters building with GM sign and logo, the company named in the story.",
+   "file": "GeneralMotorsCanada3.jpg",
+   "at": "2026-12-16T13:37:13+00:00"
+  },
+  "9de6815c776389acf2fd": {
+   "ok": false,
+   "why": "Grass labyrinth with a snail sculpture; nothing connects it to EA, Savvy, or PIF.",
+   "file": "2010-365-217 Labyrinth Here? (4864861493).jpg",
+   "at": "2026-12-16T13:37:33+00:00"
   }
  },
  "days": {
@@ -5175,8 +5187,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 77,
-   "refused": 26,
+   "calls": 79,
+   "refused": 27,
    "error": 0
   }
  }

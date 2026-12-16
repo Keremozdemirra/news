@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T14:18:54+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T14:47:01+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T15:21:51+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,95 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T13:36:52+00:00",
+   "checked": 9,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T13:39:00+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in",
-   "headline": "Hassett says no criminal probe into Fed's Cook",
-   "claim": "H",
-   "text": "Hassett said no criminal probe of Cook exists, as letters with her lawyer preceded a Monday proceeding on her mortgage contracts.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T13:34:01+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/technology/article-dialpad-merger-ada-accelerating-ai-customer-service-potential-ipo/",
-   "headline": "Ada and Dialpad merge, creating US$500 million in combined revenue",
-   "claim": "H",
-   "text": "Ada and Dialpad merge, creating US$500 million in combined revenue",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T13:34:01+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/economy/article-statistics-canada-inflation-report-november/",
-   "headline": "Economists expect Canada's inflation cooled in November",
-   "claim": "H",
-   "text": "Economists forecast a cooler November inflation reading in Canada, with Statistics Canada due to publish the data Monday.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T13:34:01+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-takes-180m-hit-from-crisis-20261214-p61m5x.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Australia Post customer database is advertised for sale at US$15,000",
-   "claim": "W",
-   "text": "Customers whose records sit in the database face the sale of their personal data.",
-   "why": "Sources say advertised for sale; 'face sale' overstates",
-   "verdict": "line dropped",
-   "at": "2026-12-14T14:04:16+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-takes-180m-hit-from-crisis-20261214-p61m5x.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Australia Post customer database is advertised for sale at US$15,000",
-   "claim": "H",
-   "text": "Australia Post customer database is advertised for sale at US$15,000",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T14:04:16+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/clickhouse-lands-500-million-eyes-2028-ipo",
-   "headline": "ClickHouse raises $500 million at a $25.5 billion valuation",
-   "claim": "H",
-   "text": "ClickHouse raises $500 million at a $25.5 billion valuation",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T14:04:16+00:00"
-  },
-  {
-   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-   "headline": "FTC is urged to stop bankruptcy sales",
-   "claim": "H",
-   "text": "FTC is urged to stop bankruptcy sales",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T14:04:16+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-takes-180m-hit-from-crisis-20261214-p61m5x.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Australia Post customer data is advertised for sale on dark web for $US15,000",
-   "claim": "S2",
-   "text": "Origin Energy flagged its own cyber incident.",
-   "why": "Origin Energy incident is a different event from the headline",
-   "verdict": "line dropped",
-   "at": "2026-12-14T14:55:15+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-takes-180m-hit-from-crisis-20261214-p61m5x.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Australia Post customer data is advertised for sale on dark web for $US15,000",
-   "claim": "S3",
-   "text": "Woolworths takes a $180m hit from a cyberattack.",
-   "why": "Woolworths hit is a different event from the headline",
-   "verdict": "line dropped",
-   "at": "2026-12-14T14:55:15+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/supreme-court-allows-laws-requiring-ten-commandments-in-schools",
-   "headline": "US Supreme Court lets Texas and Louisiana Ten Commandments school laws stand",
-   "claim": "C",
-   "text": "Supreme Court lets Ten Commandments school laws stand",
-   "why": "Drops Texas and Louisiana, broadening scope to all laws.",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T14:55:15+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
    "headline": "Fed's Musalem says a few more rate hikes are needed",
@@ -3761,6 +3675,90 @@
    "text": "Former Croatian tennis chief banned 18 years",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T12:58:07+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
+   "headline": "European Commission refers Spain to EU court over motorway concessions",
+   "claim": "C",
+   "text": "Commission refers Spain to EU court over concessions",
+   "why": "drops 'motorway', so 'concessions' is broader than sourced",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T13:36:52+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+   "headline": "Travelodge ends new bookings for rough sleepers",
+   "claim": "H",
+   "text": "Travelodge ends new bookings for rough sleepers",
+   "why": "DEK limits the ban to long-term street homelessness, not all rough sleepers",
+   "at": "2026-12-16T13:36:52+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
+   "headline": "Infosys raises minimum daily office hours to six from January 2027",
+   "claim": "C",
+   "text": "Infosys raises daily office minimum to six hours",
+   "why": "drops 'from January 2027', implying the change already applies",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T13:36:52+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
+   "headline": "Modi accused of conflict of interest over Toronto rally funding",
+   "claim": "C",
+   "text": "Modi accused of conflict of interest over rally funding",
+   "why": "drops 'Toronto', so the rally is unidentified",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T13:36:52+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
+   "headline": "European Commission refers Spain to EU court over motorway concessions",
+   "claim": "H",
+   "text": "European Commission refers Spain to EU court over motorway concessions",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T13:36:52+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
+   "headline": "Infosys raises minimum daily office hours to six from January 2027",
+   "claim": "H",
+   "text": "Infosys raises minimum daily office hours to six from January 2027",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T13:36:52+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1",
+   "headline": "Turkey threatens retaliation against EU's Made in Europe rules",
+   "claim": "H",
+   "text": "Turkey threatens retaliation against EU's Made in Europe rules",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T13:36:52+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
+   "headline": "Modi accused of conflict of interest over Toronto rally funding",
+   "claim": "H",
+   "text": "Modi accused of conflict of interest over Toronto rally funding",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T13:36:52+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss",
+   "headline": "Four key bowlers miss second Test in Adelaide for Australia and New Zealand",
+   "claim": "C",
+   "text": "Injuries rule out four key bowlers in Adelaide Test",
+   "why": "adds injuries as the cause, which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T13:39:00+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss",
+   "headline": "Four key bowlers miss second Test in Adelaide for Australia and New Zealand",
+   "claim": "H",
+   "text": "Four key bowlers miss second Test in Adelaide for Australia and New Zealand",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T13:39:00+00:00"
   }
  ]
 }

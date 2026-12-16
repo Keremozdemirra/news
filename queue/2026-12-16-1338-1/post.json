@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-16-1338-1",
+ "batch": "2026-12-16-1338",
+ "n": 1,
+ "created": "2026-12-16T13:38:14+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Saudi wealth fund plans to merge EA stake into Savvy Games unit\n\nElectronic Arts, Andrew Wilson · Business\n\nSaudi Arabia's Public Investment Fund took a stake of more than 93% in EA in August. Savvy Entertainment is to combine Savvy Games Group with EA, the publisher of Madden, Battlefield and The Sims.\n\nReported by Bloomberg; Variety.\nFull article and sources: boardread.news/s/2026-12-16-1338-1\n\nSend this on if you follow EA or Saudi games investment.\n\n#electronicarts #wilson #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261216/p31#a261216p31"
+ ],
+ "links": [
+  "https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095/",
+  "https://www.techmeme.com/261216/p31#a261216p31"
+ ],
+ "headlines": [
+  "Saudi wealth fund plans to merge EA stake into Savvy Games unit"
+ ],
+ "cover": "PIF plans to merge EA stake into Savvy Games unit",
+ "share_for": "if you follow EA or Saudi games investment",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.142,
+ "figure": "",
+ "company": "Electronic Arts",
+ "ticker": null,
+ "person": "Andrew Wilson",
+ "person_role": "American executive, Electronic Arts chief executive",
+ "image_query": "Electronic Arts headquarters",
+ "orgs": [
+  "Electronic Arts",
+  "Savvy Games Group",
+  "PIF"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Electronic Arts CEO Andrew Wilson is set to lead Savvy Entertainment, the entity the fund plans to form.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Saudi Arabia's Public Investment Fund took a stake of more than 93% in EA in August. Savvy Entertainment is to combine Savvy Games Group with EA, the publisher of Madden, Battlefield and The Sims. Wilson is EA's longtime CEO.",
+ "supported": "e241ae73bb70",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-16T13:02:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-16T13:21:52+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 64,
+    "s": "93%",
+    "quote": "PIF took a more than 93% stake in EA in August when …",
+    "outlet": "Variety",
+    "url": "https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T13:38:14+00:00",
+ "story": ""
+}

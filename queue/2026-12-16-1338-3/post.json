@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-16-1338-3",
+ "batch": "2026-12-16-1338",
+ "n": 3,
+ "created": "2026-12-16T13:38:31+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Four states file suit in Rhode Island against major AI companies\n\nA bipartisan coalition of attorneys general from Kentucky, New Mexico, New Hampshire and Rhode Island filed the suit Wednesday in Rhode Island District Court. The complaint, reviewed by Reuters, names OpenAI, Anthropic, Alphabet's Google, Meta, SpaceX and Chinese rivals including Alibaba and DeepSeek.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-16-1338-3\n\nSend this on if you build or buy AI systems.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates"
+ ],
+ "links": [
+  "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates"
+ ],
+ "headlines": [
+  "Four states file suit in Rhode Island against major AI companies"
+ ],
+ "cover": "Four states sue major AI companies in Rhode Island",
+ "share_for": "if you build or buy AI systems",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.442,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "OpenAI",
+  "Anthropic",
+  "Google"
+ ],
+ "venue": "United States District Court for the District of Rhode Island",
+ "logo_names": [],
+ "dek": "A bipartisan coalition of attorneys general from Kentucky, New Mexico, New Hampshire and Rhode Island filed the suit Wednesday in Rhode Island District Court.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The complaint, reviewed by Reuters, names OpenAI, Anthropic, Alphabet's Google, Meta, SpaceX and Chinese rivals including Alibaba and DeepSeek.",
+ "supported": "9aa4256d5567",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-16T13:10:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T13:38:31+00:00",
+ "story": ""
+}

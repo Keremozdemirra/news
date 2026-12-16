@@ -9,11 +9,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html": {
-  "at": "2026-12-15T13:08:18+00:00",
-  "n": 2,
-  "why": "repeats recent headline R48"
- },
  "https://www.skysports.com/nfl/news/12040/13624030/jaxon-smith-njigba-why-unstoppable-seattle-seahawks-wide-receiver-could-defy-nfl-history-and-become-first-non-quarterback-mvp-since-2012": {
   "at": "2026-12-15T14:12:06+00:00",
   "n": 1,
@@ -218,5 +213,15 @@
   "at": "2026-12-16T12:55:55+00:00",
   "n": 1,
   "why": "repeats recent headline R65"
+ },
+ "https://www.theglobeandmail.com/business/article-five-us-states-sue-american-chinese-ai-giants-openai-anthropic-google/": {
+  "at": "2026-12-16T13:37:41+00:00",
+  "n": 2,
+  "why": "repeats recent headline R4"
+ },
+ "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack": {
+  "at": "2026-12-16T13:37:41+00:00",
+  "n": 3,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
