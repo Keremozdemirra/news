@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Burnham confirms plan to cut BBC license fee\n\nBBC, Andy Burnham · Politics\n\nThe lower fee arrives in 2028 under a new funding model in which every U.K. household pays. The annual fee is £180 ($231) now.\n\nReported by Politico Europe; Variety.\nFull article and sources: boardread.news/s/2026-12-16-1031-2\n\nSend this on if you pay the license fee or work in media.\n\n#bbc #andyburnham #politics\n\nWritten by AI from named newsrooms.",
+ "caption": "Burnham confirms plan to cut BBC license fee\n\nBBC, Andy Burnham · Politics\n\nThe lower fee arrives in 2028 under a new funding model in which every U.K. household pays. The annual fee is £180 ($231) now.\n\nReported by Politico Europe; Variety.\nFull article and sources: boardread.news/s/2026-12-16-1031-2\nPhoto: House of Commons, CC BY 3.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nSend this on if you pay the license fee or work in media.\n\n#bbc #andyburnham #politics\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.politico.eu/podcast/politics-at-sam-and-annes/burnhams-bbc-gamble-every-household-must-pay/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -139,18 +139,18 @@
   "title": "Official portrait of Andy Burnham MP 2026 (cropped 3x4)",
   "source": "wikimedia-commons"
  },
- "status": "queued",
- "published": "2026-12-16T10:32:35+00:00",
+ "status": "published",
+ "published": "2026-12-16T10:52:56+00:00",
  "story": "",
  "qa": {
-  "key": "3c107fd92e332bdf01640b3d",
+  "key": "837b6a39996d5ae522c89784",
   "verdict": "pass",
   "reasons": [],
-  "at": "2026-12-16T10:33:40+00:00",
+  "at": "2026-12-16T10:50:28+00:00",
   "source": "model",
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.0194,
-  "attempts": 1,
+  "cost_usd": 0.0229,
+  "attempts": 2,
   "dry": false
  },
  "publish_after": "2026-12-16T10:35:08+00:00",
@@ -168,5 +168,24 @@
    0.25
   ],
   "seconds": 8.0
- }
+ },
+ "photo_truth": {
+  "at": "2026-12-16T10:51:07+00:00",
+  "files": {
+   "Official portrait of Andy Burnham MP 2026 (cropped 3x4).jpg": {
+    "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "House of Commons",
+    "licence": "CC BY 3.0",
+    "credit": "Photo: House of Commons, CC BY 3.0, via Wikimedia Commons",
+    "sha1": "a3b29bf630304cb6e5cb1e1a0744702ee08658f4",
+    "checked_at": "2026-12-16T10:51:07+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-16T10:51:08+00:00",
+ "media_id": "18395883394231271",
+ "permalink": "https://www.instagram.com/p/DhAbp7eCNOz/"
 }
