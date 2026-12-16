@@ -89,14 +89,14 @@
    "dry": 0
   },
   "2026-12-16": {
-   "calls": 8,
+   "calls": 9,
    "pass": 6,
-   "fail": 3,
+   "fail": 4,
    "error": 0,
    "cached": 1,
    "deterministic": 1,
-   "cost_usd": 0.1977,
-   "seconds": 43.4,
+   "cost_usd": 0.2265,
+   "seconds": 50.0,
    "dry": 0
   }
  },
@@ -1882,6 +1882,23 @@
    "at": "2026-12-16T10:00:19+00:00",
    "version": "2",
    "source": "deterministic"
+  },
+  "c8129ba73829e6381152d1b9": {
+   "key": "c8129ba73829e6381152d1b9",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "cut_text",
+     "frame": "short frame4",
+     "detail": "The caption over the photo reads \"of Australians, Services will return in\", which starts mid-sentence and stops mid-phrase, so the sentence is clipped and out of order."
+    }
+   ],
+   "at": "2026-12-16T10:22:10+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0288,
+   "seconds": 6.6
   }
  }
 }

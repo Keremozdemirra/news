@@ -715,13 +715,13 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "story: qa gate: cut_text: The caption line reads \"of Australians, Services will return in\", which starts mid-sentence, joins two fragments and stops mid-phrase, so it is broken text.",
+ "build_error": "story: qa gate: cut_text: The caption over the photo reads \"of Australians, Services will return in\", which starts mid-sentence and stops mid-phrase, so the sentence is clipped and out of order.",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
   "2026-12-16": {
-   "story": 2
+   "story": 3
   }
  },
  "gate_skipped": {
