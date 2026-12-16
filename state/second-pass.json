@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T21:28:06+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T21:29:00+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,44 +1193,15 @@
    "checked": 11,
    "held": 4,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T21:47:19+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/15/g20-miami-multiple-leaders-urge-regulation-of-ai-s-rapid-growth_6804085_4.html",
-   "headline": "UK's Burnham says dangerous AI incident is possibly weeks away",
-   "claim": "W",
-   "text": "AI companies face calls for regulation from several G20 leaders.",
-   "why": "source says AI growth, not AI companies, faces regulation calls",
-   "verdict": "line dropped",
-   "at": "2026-12-15T02:44:21+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/15/world/serbia-probe-munitions-factory-blast/",
-   "headline": "Serbia probes munitions factory blasts in Belgrade suburb of Baric",
-   "claim": "S1",
-   "text": "The blasts stripped nearby buildings of their roofs, windows and doors.",
-   "why": "source says buildings in suburb; 'nearby' is added",
-   "verdict": "line dropped",
-   "at": "2026-12-15T02:44:21+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
-   "headline": "SmartNews falls in Tokyo debut",
-   "claim": "C",
-   "text": "SmartNews falls in debut after IPO 80% below peak",
-   "why": "adds IPO 80% below peak; headline doesn't say so",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T02:44:21+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/15/g20-miami-multiple-leaders-urge-regulation-of-ai-s-rapid-growth_6804085_4.html",
-   "headline": "UK's Burnham says dangerous AI incident is possibly weeks away",
-   "claim": "H",
-   "text": "UK's Burnham says dangerous AI incident is possibly weeks away",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T02:44:21+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/news/2026/12/15/world/serbia-probe-munitions-factory-blast/",
    "headline": "Serbia probes munitions factory blasts in Belgrade suburb of Baric",
@@ -3754,6 +3719,41 @@
    "text": "Robinhood applies for US regulatory approval of a national trust bank",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T21:16:33+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html",
+   "headline": "France's top court rejects Marine Le Pen's constitutional challenge",
+   "claim": "C",
+   "text": "France's top court rejects Marine Le Pen's challenge",
+   "why": "drops 'constitutional'; challenge type no longer specified",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T21:47:19+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/robinhood-seeks-us-regulatory-approval-national-trust-bank-6721461",
+   "headline": "Robinhood asks US regulators to approve a national trust bank",
+   "claim": "C",
+   "text": "Robinhood asks US regulators to approve trust bank",
+   "why": "drops 'national'; trust bank no longer specified as national",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T21:47:19+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html",
+   "headline": "France's top court rejects Marine Le Pen's constitutional challenge",
+   "claim": "H",
+   "text": "France's top court rejects Marine Le Pen's constitutional challenge",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T21:47:19+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
+   "headline": "Alaska officials find no evidence of crime in same-name US Senate race",
+   "claim": "H",
+   "text": "Critics said Democrats recruited a candidate who shares a name with the Republican, but officials found no sign any law was broken.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T21:47:19+00:00"
   }
  ]
 }

@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-16-2148-1",
+ "batch": "2026-12-16-2148",
+ "n": 1,
+ "created": "2026-12-16T21:48:11+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Smartmatic asks judge to order Fox to share details on Maria Bartiromo's exit\n\nSmartmatic, Maria Bartiromo · Politics\n\nSmartmatic asked Justice David B Cohen of New York state supreme court on Tuesday to overturn a hearing officer's ruling from last week. Fox abruptly parted ways with longtime host Maria Bartiromo, who is a co-defendant in the case.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-16-2148-1\n\nSend this on if you follow the Fox lawsuit.\n\n#smartmatic #bartiromo #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit"
+ ],
+ "links": [
+  "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit"
+ ],
+ "headlines": [
+  "Smartmatic asks judge to order Fox to share details on Maria Bartiromo's exit"
+ ],
+ "cover": "Smartmatic asks judge to force Fox to share details",
+ "share_for": "if you follow the Fox lawsuit",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.385,
+ "figure": "",
+ "company": "Smartmatic",
+ "ticker": null,
+ "person": "Maria Bartiromo",
+ "person_role": "American journalist, former Fox News host",
+ "image_query": "",
+ "orgs": [
+  "Smartmatic",
+  "Fox Corporation",
+  "Fox News"
+ ],
+ "venue": "New York Supreme Court",
+ "logo_names": [],
+ "dek": "Smartmatic asked Justice David B Cohen of New York state supreme court on Tuesday to overturn a hearing officer's ruling from last week.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Fox abruptly parted ways with longtime host Maria Bartiromo, who is a co-defendant in the case.",
+ "supported": "6ca2cda1828c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-16T20:59:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T21:48:11+00:00",
+ "story": ""
+}

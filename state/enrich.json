@@ -1,37 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T21:39:32+00:00",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
-   "urls": [
-    "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana",
-    "https://www.lemonde.fr/en/religions/article/2026/12/14/us-supreme-court-refuses-to-hear-challenge-to-ten-commandments-display-in-public-schools_6803690_63.html",
-    "https://www.scmp.com/news/world/united-states-canada/article/3378058/us-supreme-court-leaves-texas-and-louisiana-ten-commandments-school-display-laws-intact",
-    "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates"
-   ],
-   "facts": 1
-  },
-  {
-   "at": "2026-12-14T21:39:32+00:00",
-   "url": "https://www.theglobeandmail.com/business/article-oracle-forecasts-third-quarter-revenue-above-estimates-as-ai-cloud/",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand",
-    "https://www.channelnewsasia.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-6716081",
-    "https://www.theglobeandmail.com/business/article-oracle-forecasts-third-quarter-revenue-above-estimates-as-ai-cloud/"
-   ],
-   "facts": 3
-  },
-  {
-   "at": "2026-12-14T21:39:32+00:00",
-   "url": "https://www.techmeme.com/261214/p48#a261214p48",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-14/nvidia-s-huang-will-not-attend-dinner-with-trump-at-g20-summit",
-    "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again",
-    "https://www.techmeme.com/261214/p48#a261214p48"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-14T22:22:23+00:00",
    "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
    "urls": [
@@ -323,29 +292,7 @@
     "https://variety.com/2026/tv/news/johnny-depp-netflix-documentary-1236975596/",
     "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Netflix reported revenue of $12.87 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $11.51 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001065280 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 12874176000; year earlier 2025-07-01 to 2025-09-30 val 11510307000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001065280/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Netflix reported net income of $3.66 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $2.55 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001065280 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 3663927000; year earlier 2025-07-01 to 2025-09-30 val 2546916000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001065280/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-15T23:52:26+00:00",

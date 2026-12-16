@@ -5573,6 +5573,12 @@
    "why": "Wooden-roofed glass walkway with plants at Apple Park; generic architecture, not Vision Pro or the sales story.",
    "file": "Apple Park Wellness Center.jpg",
    "at": "2026-12-16T21:27:23+00:00"
+  },
+  "c895d5dfaab566bf62b2": {
+   "ok": false,
+   "why": "Bartiromo is in focus, but two unnamed men in the foreground are as large or larger.",
+   "file": "Maria Bartiromo (2015-02-25).jpg",
+   "at": "2026-12-16T21:47:46+00:00"
   }
  },
  "days": {
@@ -5607,8 +5613,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 149,
-   "refused": 38,
+   "calls": 150,
+   "refused": 39,
    "error": 0
   }
  }

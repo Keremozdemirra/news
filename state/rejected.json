@@ -253,5 +253,15 @@
   "at": "2026-12-16T21:18:01+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.smh.com.au/business/companies/woolworths-boss-says-online-services-may-be-down-for-weeks-20261217-p61n5q.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
+  "at": "2026-12-16T21:47:53+00:00",
+  "n": 2,
+  "why": "repeats recent headline R57"
+ },
+ "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss": {
+  "at": "2026-12-16T21:47:53+00:00",
+  "n": 1,
+  "why": "repeats recent headline R23"
  }
 }
