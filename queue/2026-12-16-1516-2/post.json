@@ -139,7 +139,17 @@
  "status": "web",
  "published": "2026-12-16T15:16:19+00:00",
  "story": "",
- "platforms": {},
+ "platforms": {
+  "threads": {
+   "id": "17896252749460615",
+   "url": "https://www.threads.com/@boardread/post/DhBDrR7lUOJ",
+   "at": "2026-12-16T16:43:19+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18182676568453738"
+   }
+  }
+ },
  "live_verify": {
   "replaced": {
    "threads": [
