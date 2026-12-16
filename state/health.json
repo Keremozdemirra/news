@@ -11,6 +11,7 @@
  },
  "issue": 65,
  "reported": [
+  "live-verify-brake",
   "live-verify-flaw",
   "live-verify-unreadable",
   "qa-gate-kept",
