@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-16-1108-2",
+ "batch": "2026-12-16-1108",
+ "n": 2,
+ "created": "2026-12-16T11:08:37+00:00",
+ "layout": "photo",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Swiss Parliament votes to rejoin Erasmus+ programme in 2027\n\nErasmus+ · Politics\n\nThe European Commission welcomed the vote in a press release issued in Brussels on 16 December 2026.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-16-1108-2\n\nSend this on if you follow Swiss relations with the EU.\n\n#erasmus #swissparliament #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2851"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2851"
+ ],
+ "headlines": [
+  "Swiss Parliament votes to rejoin Erasmus+ programme in 2027"
+ ],
+ "cover": "Swiss Parliament votes to rejoin Erasmus+ in 2027",
+ "share_for": "if you follow Swiss relations with the EU",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "The Swiss Parliament Building, Berne, Switzerland - panoramio.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "The Swiss Parliament Building, Berne, Switzerland - panoramio.jpg",
+ "score": 9.9,
+ "figure": "",
+ "company": "Erasmus+",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Federal Palace Bern",
+ "orgs": [
+  "European Commission",
+  "Swiss Parliament",
+  "Erasmus+"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The European Commission welcomed the vote in a press release issued in Brussels on 16 December 2026.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "1cb7d72e1a80",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-16T10:25:46+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2851"
+ ],
+ "credit": "Photo: Николай Максимович, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "The Swiss Parliament Building, Berne, Switzerland - panoramio.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Николай Максимович",
+  "licence": "CC BY 3.0",
+  "file": "The Swiss Parliament Building, Berne, Switzerland - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_Swiss_Parliament_Building%2C_Berne%2C_Switzerland_-_panoramio.jpg",
+  "title": "The Swiss Parliament Building, Berne, Switzerland - panoramio",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T11:08:37+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "The European Commission in Bulgaria (37850509161).jpg",
+  "now": "The Swiss Parliament Building, Berne, Switzerland - panoramio.jpg",
+  "at": "2026-12-16T11:08:49+00:00"
+ },
+ "web_reason": "copy check: no report under the dek"
+}

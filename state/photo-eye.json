@@ -5033,6 +5033,48 @@
    "why": "Arsenal dressing room at Emirates Stadium with shirts and 'We Are The Arsenal' banner",
    "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
    "at": "2026-12-16T10:33:20+00:00"
+  },
+  "629cce52d867965d1f40": {
+   "ok": true,
+   "why": "Aerial view of the European Commission's own representation building in Sofia, the organisation named in the story.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-16T11:06:07+00:00"
+  },
+  "d946416f40f4425297f8": {
+   "ok": true,
+   "why": "Official portrait of Piotr Serafin, the named commissioner, in a suit before an EU flag.",
+   "file": "Serafin EC Portrait 2024.jpg",
+   "at": "2026-12-16T11:06:39+00:00"
+  },
+  "0ac1d35ed549ee1b57f5": {
+   "ok": true,
+   "why": "Curved facade of the Berlaymont building, the European Commission's headquarters in Brussels",
+   "file": "Berlaymont EU Building-Brussels.jpg",
+   "at": "2026-12-16T11:07:49+00:00"
+  },
+  "b738d3fca60a0db43d1c": {
+   "ok": true,
+   "why": "Swiss Parliament Building (Bundeshaus) in Bern at night, with projected face on facade",
+   "file": "The Swiss Parliament Building, Berne, Switzerland - panoramio.jpg",
+   "at": "2026-12-16T11:08:44+00:00"
+  },
+  "c17bd137971c9863502d": {
+   "ok": false,
+   "why": "Headphones on a 'Reserved Press' sheet; generic stand-in, no named person or institution visible.",
+   "file": "Headphones used for simultaneous interpretation in the European Parliament.jpg",
+   "at": "2026-12-16T11:09:31+00:00"
+  },
+  "e241baa7261a824dafe6": {
+   "ok": false,
+   "why": "Wall plaques of 'European Parliament' in many languages; a detail, not clearly the story's subject.",
+   "file": "European Parliament languages.jpg",
+   "at": "2026-12-16T11:09:46+00:00"
+  },
+  "496f5017405f4b3399b5": {
+   "ok": false,
+   "why": "Two women at European Parliament; story is about Serafin, who isn't shown; second person unnamed.",
+   "file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-01).jpg",
+   "at": "2026-12-16T11:09:59+00:00"
   }
  },
  "days": {
@@ -5067,8 +5109,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 59,
-   "refused": 15,
+   "calls": 66,
+   "refused": 18,
    "error": 0
   }
  }

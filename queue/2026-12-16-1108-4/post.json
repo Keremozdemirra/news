@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-16-1108-4",
+ "batch": "2026-12-16-1108",
+ "n": 4,
+ "created": "2026-12-16T11:10:15+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Survey finds geopolitics top 2027 worry for Hong Kong, Singapore firms\n\nStatrys · Business\n\nStatrys, a Hong Kong corporate services provider, says a combined 46% of businesses named geopolitical issues their biggest worry for 2027. A survey reported by The Straits Times found Singapore business sentiment for the first quarter of 2027 improved moderately.\n\nReported by South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-16-1108-4\n\nSend this on if you run a business in Hong Kong or Singapore.\n\n#statrys #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/business/companies/article/3378267/geopolitics-eclipses-costs-top-2027-worry-hong-kong-singapore-businesses-survey"
+ ],
+ "links": [
+  "https://www.scmp.com/business/companies/article/3378267/geopolitics-eclipses-costs-top-2027-worry-hong-kong-singapore-businesses-survey",
+  "https://www.straitstimes.com/business/singapore-business-sentiment-for-q1-2027-improves-moderately-survey"
+ ],
+ "headlines": [
+  "Survey finds geopolitics top 2027 worry for Hong Kong, Singapore firms"
+ ],
+ "cover": "Geopolitics tops 2027 worries for Hong Kong, Singapore",
+ "share_for": "if you run a business in Hong Kong or Singapore",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.002,
+ "figure": "46%",
+ "company": "Statrys",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Victoria Harbour",
+ "orgs": [
+  "Statrys"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Statrys, a Hong Kong corporate services provider, says a combined 46% of businesses named geopolitical issues their biggest worry for 2027.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Many businesses already feel the impact of rising costs this year. Statrys published the report this week. A survey reported by The Straits Times found Singapore business sentiment for the first quarter of 2027 improved moderately.",
+ "supported": "816dd54cb295",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-15T09:35:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-16T10:00:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 66,
+    "s": "46%",
+    "quote": "A combined 46 per cent of businesses cited geopolitical issues …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/companies/article/3378267/geopolitics-eclipses-costs-top-2027-worry-hong-kong-singapore-businesses-survey",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/business/companies/article/3378267/geopolitics-eclipses-costs-top-2027-worry-hong-kong-singapore-businesses-survey",
+  "https://www.straitstimes.com/business/singapore-business-sentiment-for-q1-2027-improves-moderately-survey"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T11:10:15+00:00",
+ "story": ""
+}

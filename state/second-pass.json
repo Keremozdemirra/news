@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T10:56:44+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T11:33:22+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T12:08:02+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,45 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T11:05:54+00:00",
+   "checked": 9,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T11:10:42+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.koreaherald.com/article/10969134",
-   "headline": "Broadcom's venture with Toppan prepares to enter glass substrates for AI chips",
-   "claim": "H",
-   "text": "The venture with Japan's Toppan could compete with Samsung Electro-Mechanics and other Korean makers for future substrate orders.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T10:46:56+00:00"
-  },
-  {
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "headline": "Startups pay doctors $500 an hour to build AI clones of themselves",
-   "claim": "H",
-   "text": "Drug firms pay doctors billions a year for market research, and the startups bet that interviewing AI clones is cheaper and faster.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T10:46:56+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/thai-airways-set-to-appoint-its-first-female-ceo-local-media-report",
-   "headline": "Thai Airways set to name first female CEO, local media report",
-   "claim": "C",
-   "text": "Thai Airways set to name first female CEO",
-   "why": "drops 'local media report' attribution",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T11:31:23+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10968790",
-   "headline": "Koramco Asset to buy Maison Glad Jeju for 220 billion won ($166.6 million)",
-   "claim": "H",
-   "text": "The hotel deal from DL Group affiliate Glad Hotels fits a plan to grow lodging assets to 5 trillion won within five years.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T11:31:23+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
    "headline": "Israeli arms firms sign 54 foreign arrangements in 18 countries since 2023",
@@ -3760,6 +3724,41 @@
    "text": "US data center developers plan at least 130 new gas plants",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T10:30:43+00:00"
+  },
+  {
+   "url": "https://www.bangkokpost.com/business/general/3373544/tesco-to-trial-grocery-delivery-by-drone-in-uk",
+   "headline": "Tesco plans drone grocery delivery trial in northwest England",
+   "claim": "C",
+   "text": "Tesco plans grocery drone trial in northwest England",
+   "why": "drops 'plans' is fine; headline says 'plans' but cover adds nothing, see note",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T11:05:54+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
+   "headline": "Global stocks near erasing 2026 gains",
+   "claim": "C",
+   "text": "Global stocks near erasing 2026 gains on AI worries",
+   "why": "cover adds 'on AI worries', which sources attribute to the AI trade unwinding",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T11:05:54+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/economy/article/2026/12/16/eurozone-business-activity-growth-slows-to-six-month-low-in-december_6805141_19.html",
+   "headline": "Eurozone PMI falls to 51.3 in December, a six-month low",
+   "claim": "H",
+   "text": "Eurozone PMI falls to 51.3 in December, a six-month low",
+   "why": "sources say 51.3 from 51.9 in November; 'six-month low' not stated",
+   "at": "2026-12-16T11:05:54+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850",
+   "headline": "Commissioner Serafin outlines Commission points for 17-18 December summit",
+   "claim": "H",
+   "text": "Speaking to the European Parliament in Strasbourg on 16 December, Serafin said the summit opens with a meeting before the main talks begin.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T11:05:54+00:00"
   }
  ]
 }

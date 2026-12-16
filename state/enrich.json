@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T10:41:41+00:00",
-   "url": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
-   "urls": [
-    "https://www.ft.com/content/f91f92bd-ec29-43ab-aeb1-a3c0bf9e701f",
-    "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-14T11:27:20+00:00",
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820",
    "urls": [
@@ -1005,6 +996,45 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-16T11:02:28+00:00",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2847",
+   "urls": [
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2847"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "A Commission call for evidence ran from May 26 to June 23, 2026 and drew 100 responses, showing broad support for changing the most vulnerable stock definition.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2847",
+     "evidence": "Between 26 May and 23 June 2026, the Commission ran a call for evidence that received 100 responses from fishers' associations, public authorities, NGOs and research institutions. Responses showed broad support for changing the definition of \u201cmost vulnerable stock\u201d and for moving to an approach better suited to mixed fisheries.",
+     "kind": "release"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-16T11:02:28+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+    "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
+    "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "U.S. real GDP growth at an annual rate was 4.3% for the quarter that began Jul 1, 2026, against 2.2% for the quarter that began Apr 1, 2026.",
+     "label": "U.S. Bureau of Economic Analysis via FRED",
+     "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA",
+     "evidence": "FRED A191RL1Q225SBEA: 2026-04-01 2.2; 2026-07-01 4.3",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA",
+     "src": "fred:A191RL1Q225SBEA",
+     "period": "2026-07-01"
+    }
+   ]
   }
  ]
 }

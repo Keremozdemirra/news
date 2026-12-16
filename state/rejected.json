@@ -9,11 +9,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-15T10:34:32+00:00",
-  "n": 3,
-  "why": "repeats recent headline R47"
- },
  "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html": {
   "at": "2026-12-15T13:08:18+00:00",
   "n": 2,
@@ -203,5 +198,10 @@
   "at": "2026-12-16T10:31:22+00:00",
   "n": 1,
   "why": "same event as story 7"
+ },
+ "https://www.espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu": {
+  "at": "2026-12-16T11:10:42+00:00",
+  "n": 1,
+  "why": "x_post: points back 'They', does not fit its slot, not relevant to the audience"
  }
 }
