@@ -89,14 +89,14 @@
    "dry": 0
   },
   "2026-12-16": {
-   "calls": 6,
+   "calls": 7,
    "pass": 6,
-   "fail": 0,
+   "fail": 1,
    "error": 0,
    "cached": 1,
    "deterministic": 0,
-   "cost_usd": 0.1416,
-   "seconds": 31.5,
+   "cost_usd": 0.1702,
+   "seconds": 37.7,
    "dry": 0
   }
  },
@@ -1834,6 +1834,23 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0253,
    "seconds": 4.2
+  },
+  "ffd7d3b10ae6dc8c3ba3bd71": {
+   "key": "ffd7d3b10ae6dc8c3ba3bd71",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "cut_text",
+     "frame": "short frame4",
+     "detail": "The on-screen caption reads \"of Australians, Services will return in\", which starts mid-sentence and stops mid-sentence, so it reads as two clipped fragments joined together."
+    }
+   ],
+   "at": "2026-12-16T09:31:53+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0286,
+   "seconds": 6.2
   }
  }
 }

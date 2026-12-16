@@ -715,14 +715,13 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "story: wrong_subject: The map labelled 'The place: York' puts the dot on England, but the story is about a coalition of US states led by Ohio and New York, so the place is wrong.; other: The headline is drawn over a leftover video caption ('Only Kalshi Raised Their Hand...'), so the two overlap and the cov",
+ "build_error": "story: qa gate: cut_text: The on-screen caption reads \"of Australians, Services will return in\", which starts mid-sentence and stops mid-sentence, so it reads as two clipped fragments joined together.",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
-  "2026-12-15": {
-   "figure": 2,
-   "story": 3
+  "2026-12-16": {
+   "story": 1
   }
  },
  "gate_skipped": {

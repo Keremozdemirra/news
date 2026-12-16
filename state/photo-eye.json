@@ -4967,6 +4967,18 @@
    "why": "Google's own office building at night with its illuminated Google sign clearly visible.",
    "file": "Google Head Office Kondapur Hyderabad Night View.jpg",
    "at": "2026-12-16T08:59:57+00:00"
+  },
+  "14a46047a23abdca8de8": {
+   "ok": false,
+   "why": "Woolworths food store in Johannesburg, South Africa, a different company from the ASX-listed Australian Woolworths.",
+   "file": "Woolworths Johannesburg.jpg",
+   "at": "2026-12-16T09:28:34+00:00"
+  },
+  "86517af56e7e41b3fefb": {
+   "ok": true,
+   "why": "Woolworths Scan&Go smart trolley in a store: the company's own product and store.",
+   "file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
+   "at": "2026-12-16T09:28:39+00:00"
   }
  },
  "days": {
@@ -5001,8 +5013,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 48,
-   "refused": 13,
+   "calls": 50,
+   "refused": 14,
    "error": 0
   }
  }
