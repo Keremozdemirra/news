@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T12:02:00+00:00",
-   "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
-    "https://www.ft.com/content/ae7c9005-435a-445a-8f85-6f9682b3294c?syn-25a6b1a6=1"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-14T13:29:25+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in",
    "urls": [
@@ -298,29 +289,7 @@
     "https://www.channelnewsasia.com/business/teslas-assisted-driving-system-wins-eu-wide-approval-6717521",
     "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $28.09 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 28046000000; year earlier 2025-07-01 to 2025-09-30 val 28095000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Tesla reported net income of $787.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.37 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 787000000; year earlier 2025-07-01 to 2025-09-30 val 1373000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-15T11:46:56+00:00",
@@ -329,8 +298,7 @@
     "https://www.straitstimes.com/business/chinese-executive-shuwei-shao-resigns-after-us-accusations-of-chip-smuggling",
     "https://www.techmeme.com/261215/p14#a261215p14"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-15T11:46:56+00:00",
@@ -338,29 +306,7 @@
    "urls": [
     "https://www.channelnewsasia.com/business/india-court-pauses-probe-walmarts-myntra-after-potential-535-million-penalty-warning-6717501"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Walmart reported revenue of $188.84 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 30, 2026, against $179.50 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0000104169 10-Q filed 2026-11-30: 2026-08-01 to 2026-10-31 val 188835000000; year earlier 2025-08-01 to 2025-10-31 val 179496000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-10-31"
-    },
-    {
-     "text": "Walmart reported net income of $4.95 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 30, 2026, against $6.14 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0000104169 10-Q filed 2026-11-30: 2026-08-01 to 2026-10-31 val 4945000000; year earlier 2025-08-01 to 2025-10-31 val 6143000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-10-31"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-15T13:04:02+00:00",
@@ -1017,6 +963,36 @@
      "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA",
      "src": "fred:A191RL1Q225SBEA",
      "period": "2026-07-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-16T12:17:50+00:00",
+   "url": "https://www.cnbc.com/2026/12/16/procter-gamble-stock-piper-sandler-upgrade.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/16/procter-gamble-stock-piper-sandler-upgrade.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "PROCTER & GAMBLE reported revenue of $23.28 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $22.39 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000256/0000080424-26-000256-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0000080424 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 23276000000; year earlier 2025-07-01 to 2025-09-30 val 22386000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000080424/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "PROCTER & GAMBLE reported net income of $4.73 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $4.75 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000256/0000080424-26-000256-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0000080424 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 4731000000; year earlier 2025-07-01 to 2025-09-30 val 4750000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000080424/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
     }
    ]
   }

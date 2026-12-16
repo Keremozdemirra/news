@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-16-1222-2",
+ "batch": "2026-12-16-1222",
+ "n": 2,
+ "created": "2026-12-16T12:22:57+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Belgian daily says 446 million euros seized in probe of Tshisekedi associates\n\nThe paper, quoting Congolese activist Jean-Pierre Muteba, reported Monday that raids on several properties yielded 446 million euros in cash. The cash was in euros, British pounds, Swiss francs and U.S. dollars.\n\nReported by Africanews.\nFull article and sources: boardread.news/s/2026-12-16-1222-2\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/16/new-claims-in-belgian-corruption-probe-against-tshisekedi-associates/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/16/new-claims-in-belgian-corruption-probe-against-tshisekedi-associates/"
+ ],
+ "headlines": [
+  "Belgian daily says 446 million euros seized in probe of Tshisekedi associates"
+ ],
+ "cover": "Belgian daily says 446 million euros seized in probe",
+ "categories": [
+  "policy"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.369,
+ "figure": "€446M",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "euro banknotes",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The paper, quoting Congolese activist Jean-Pierre Muteba, reported Monday that raids on several properties yielded 446 million euros in cash.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The cash was in euros, British pounds, Swiss francs and U.S. dollars.",
+ "supported": "4482f626e53d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews"
+ ],
+ "coverage": [
+  [
+   "Africanews",
+   "2026-12-16T11:29:33+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 19,
+    "s": "446 million",
+    "quote": "… on Monday that authorities had seized 446 million euros in cash—in euros, …",
+    "outlet": "Africanews",
+    "url": "http://www.africanews.com/2026/12/16/new-claims-in-belgian-corruption-probe-against-tshisekedi-associates/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 115,
+    "s": "446 million",
+    "quote": "… on Monday that authorities had seized 446 million euros in cash—in euros, …",
+    "outlet": "Africanews",
+    "url": "http://www.africanews.com/2026/12/16/new-claims-in-belgian-corruption-probe-against-tshisekedi-associates/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/16/new-claims-in-belgian-corruption-probe-against-tshisekedi-associates/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T12:22:57+00:00",
+ "story": ""
+}

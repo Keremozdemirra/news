@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-16-format-explainer",
+ "kind": "data",
+ "format": "explainer",
+ "batch": "2026-12-16-format-explainer",
+ "n": 1,
+ "created": "2026-12-16T12:23:04+00:00",
+ "tier": "instagram",
+ "status": "queued",
+ "publish_after": "2026-12-16T12:23:04+00:00",
+ "cards": [
+  "cover.jpg",
+  "step1.jpg",
+  "step2.jpg",
+  "step3.jpg",
+  "step4.jpg"
+ ],
+ "caption": "What a funding round's valuation actually means\n\nThe number in every startup headline, explained in four steps.\n\n1. Post-money is what the company is worth after the money goes in. It is the value before the round (pre-money) plus the new equity the investors put in.\n2. A worked example. A company worth $100 million before the round takes $25 million. It is then worth $125 million, and the investor owns 20% of it.\n3. It is not a market price. A round sets a price for new shares at one moment between one company and its investors. Nobody can trade the company daily at that price.\n4. Why the shares are not all equal. Investors' preferred shares usually carry extra rights, which the simple formula ignores. So the headline number rounds the whole company up to the investors' price.\n\nSource: Wikipedia. Dates and links:\nWikipedia, Post-money valuation, page read 2026-12-01: https://en.wikipedia.org/wiki/Post-money_valuation\n\nEach statement was checked against the text of these sources. It explains how things work; it is not advice or a forecast.\n\nPhoto: Aaron Parecki, CC BY 2.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nWritten by AI from named sources.",
+ "urls": [],
+ "headlines": [
+  "What a funding round's valuation actually means"
+ ],
+ "topic": "Explainer",
+ "story": "",
+ "alts": [
+  "Explainer: What a funding round's valuation actually means.",
+  "Post-money is what the company is worth after the money goes in. It is the value before the round (pre-money) plus the new equity the investors put in.",
+  "A worked example. A company worth $100 million before the round takes $25 million. It is then worth $125 million, and the investor owns 20% of it.",
+  "It is not a market price. A round sets a price for new shares at one moment between one company and its investors. Nobody can trade the company daily at that price.",
+  "Why the shares are not all equal. Investors' preferred shares usually carry extra rights, which the simple formula ignores. So the headline number rounds the whole company up to the investors' price."
+ ],
+ "format_sources": [
+  {
+   "publisher": "Wikipedia",
+   "title": "Post-money valuation",
+   "date": "2026-12-01",
+   "date_kind": "page read",
+   "url": "https://en.wikipedia.org/wiki/Post-money_valuation"
+  }
+ ],
+ "refs": []
+}

@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-16-1222-1",
+ "batch": "2026-12-16-1222",
+ "n": 1,
+ "created": "2026-12-16T12:22:52+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "European Parliament members call US MATCH Act coercion at emergency debate\n\nSpeakers said the US law infringes on Dutch sovereignty and applies a double standard. Washington wants to limit China's ability to make advanced chips for AI and military uses.\n\nReported by Politico; Politico Europe.\nFull article and sources: boardread.news/s/2026-12-16-1222-1\n\nSend this on if you make or sell advanced chips.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261216/p17#a261216p17"
+ ],
+ "links": [
+  "https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.techmeme.com/261216/p17#a261216p17"
+ ],
+ "headlines": [
+  "European Parliament members call US MATCH Act coercion at emergency debate"
+ ],
+ "cover": "European Parliament members call US MATCH Act coercion",
+ "share_for": "if you make or sell advanced chips",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.989,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "semiconductor wafer",
+ "orgs": [
+  "European Parliament",
+  "Politico"
+ ],
+ "venue": "European Parliament",
+ "logo_names": [],
+ "dek": "Speakers said the US law infringes on Dutch sovereignty and applies a double standard.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Washington wants to limit China's ability to make advanced chips for AI and military uses.",
+ "supported": "53ee9f8842c1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Politico",
+  "Politico Europe"
+ ],
+ "coverage": [
+  [
+   "Politico Europe",
+   "2026-12-16T06:07:56+00:00"
+  ],
+  [
+   "Politico",
+   "2026-12-16T11:10:24+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T12:22:52+00:00",
+ "story": ""
+}

@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-16-1222-3",
+ "batch": "2026-12-16-1222",
+ "n": 3,
+ "created": "2026-12-16T12:23:03+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Eurozone PMI falls to 51.3 in December, a six-month low\n\nS&P Global's index fell from 51.9 in November and missed the 52 that economists surveyed by Bloomberg expected. S&P Global published the eurozone purchasing managers' index on Wednesday.\n\nReported by Le Monde in English; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-16-1222-3\n\nSend this on if you do business in France or Germany.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/economy/article/2026/12/16/eurozone-business-activity-growth-slows-to-six-month-low-in-december_6805141_19.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/eurozone-business-activity-slows-as-top-economies-disappoint",
+  "https://www.bloomberg.com/news/videos/2026-12-16/france-germany-business-activity-data-disappoint-video",
+  "https://www.lemonde.fr/en/economy/article/2026/12/16/eurozone-business-activity-growth-slows-to-six-month-low-in-december_6805141_19.html"
+ ],
+ "headlines": [
+  "Eurozone PMI falls to 51.3 in December, a six-month low"
+ ],
+ "share_for": "if you do business in France or Germany",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.213,
+ "figure": "51.3",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "euro banknotes",
+ "orgs": [
+  "S&P Global",
+  "Bloomberg"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "S&P Global's index fell from 51.9 in November and missed the 52 that economists surveyed by Bloomberg expected.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "S&P Global published the eurozone purchasing managers' index on Wednesday. French business activity shrank at its fastest pace since May because of uncertainty over the outcome of spring's presidential election. Bloomberg's report says the revival of the German economy looks intact.",
+ "supported": "8d8d8a3921cd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-16T09:00:00+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-16T10:40:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 22,
+    "s": "51.3",
+    "quote": "… S&P Global on Wednesday fell to 51.3 from 51.9 in November, well …",
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/economy/article/2026/12/16/eurozone-business-activity-growth-slows-to-six-month-low-in-december_6805141_19.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 29,
+    "s": "51.9",
+    "quote": "… on Wednesday fell to 51.3 from 51.9 in November, well below the …",
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/economy/article/2026/12/16/eurozone-business-activity-growth-slows-to-six-month-low-in-december_6805141_19.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 61,
+    "s": "52",
+    "quote": "… who had expected it to rise to 52 points.",
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/economy/article/2026/12/16/eurozone-business-activity-growth-slows-to-six-month-low-in-december_6805141_19.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.lemonde.fr/en/economy/article/2026/12/16/eurozone-business-activity-growth-slows-to-six-month-low-in-december_6805141_19.html",
+  "https://www.bloomberg.com/news/articles/2026-12-16/eurozone-business-activity-slows-as-top-economies-disappoint",
+  "https://www.bloomberg.com/news/videos/2026-12-16/france-germany-business-activity-data-disappoint-video"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T12:23:03+00:00",
+ "story": ""
+}

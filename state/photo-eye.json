@@ -5087,6 +5087,36 @@
    "why": "The Berlaymont building in Brussels, the European Commission's own headquarters, with EU flags.",
    "file": "Berlaymont building Brussels.jpg",
    "at": "2026-12-16T11:46:02+00:00"
+  },
+  "29e4ceecd9ee58770fac": {
+   "ok": false,
+   "why": "Two officials in European Parliament setting; von der Leyen, unnamed in the story, is as prominent as Metsola.",
+   "file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-01).jpg",
+   "at": "2026-12-16T12:21:18+00:00"
+  },
+  "426e3ded2dbf53827ce1": {
+   "ok": false,
+   "why": "Four unnamed protesters with petition boxes dominate the frame; the Netflix sign is only background, and the protest is unrelated to the UK story.",
+   "file": "Netflix - “Porta dos Fundos” (EEUU).jpg",
+   "at": "2026-12-16T12:21:36+00:00"
+  },
+  "01e3ef6f8ce53448c732": {
+   "ok": false,
+   "why": "Headphones on a 'Reserved Press' sheet; generic stand-in, no recognisable European Parliament or story link.",
+   "file": "Headphones used for simultaneous interpretation in the European Parliament.jpg",
+   "at": "2026-12-16T12:22:22+00:00"
+  },
+  "b4dba6d54b310d886804": {
+   "ok": false,
+   "why": "Two women in an office meeting; neither is named in the story, and the second person is equally prominent.",
+   "file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-02).jpg",
+   "at": "2026-12-16T12:22:32+00:00"
+  },
+  "7cb82921a2078a9181b9": {
+   "ok": true,
+   "why": "Highway sign reading 'Sand Hill Rd 1 Mile' on I-280, the story's named place",
+   "file": "Sand Hill Road - 1 Mile.jpg",
+   "at": "2026-12-16T12:23:08+00:00"
   }
  },
  "days": {
@@ -5121,8 +5151,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 68,
-   "refused": 19,
+   "calls": 73,
+   "refused": 23,
    "error": 0
   }
  }
