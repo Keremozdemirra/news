@@ -5117,6 +5117,30 @@
    "why": "Highway sign reading 'Sand Hill Rd 1 Mile' on I-280, the story's named place",
    "file": "Sand Hill Road - 1 Mile.jpg",
    "at": "2026-12-16T12:23:08+00:00"
+  },
+  "19484fbae08101136168": {
+   "ok": true,
+   "why": "Caterpillar headquarters building with the company name on its roof, matching the story's company.",
+   "file": "Caterpillarhq.JPG",
+   "at": "2026-12-16T12:54:57+00:00"
+  },
+  "70789c5f4d05e556b7d1": {
+   "ok": false,
+   "why": "Generic fisheye view of a person at data center server racks, unrelated to the named companies.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-16T12:55:24+00:00"
+  },
+  "be9d71ae4e0ebfd50eb2": {
+   "ok": false,
+   "why": "Idle drilling rigs in Scotland's Cromarty Firth, not Angola's Block 28 or the companies named.",
+   "file": "Offshore drilling rigs and a platform supply vessel lay idle in Scotland (9287).jpg",
+   "at": "2026-12-16T12:55:38+00:00"
+  },
+  "60843bb827b031d889c2": {
+   "ok": false,
+   "why": "Generic drive-in theater screens at sunset; not Disney, Marvel, or the film's Infinity Vision screening.",
+   "file": "(Drive-in Movie Theater Screens at Sunset) - DPLA - 43f5988384039db1d96b432b52a39e71.jpg",
+   "at": "2026-12-16T12:55:46+00:00"
   }
  },
  "days": {
@@ -5151,8 +5175,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 73,
-   "refused": 23,
+   "calls": 77,
+   "refused": 26,
    "error": 0
   }
  }

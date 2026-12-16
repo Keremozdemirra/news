@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T13:57:57+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T14:17:12+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T14:18:54+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T12:54:46+00:00",
+   "checked": 6,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T12:58:07+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-   "headline": "FTC is urged to stop bankruptcy data sales as Google readies Spirit buy",
-   "claim": "H",
-   "text": "FTC is urged to stop bankruptcy data sales as Google readies Spirit buy",
-   "why": "Sources say Google buys Spirit's data, not Spirit itself.",
-   "at": "2026-12-14T13:34:01+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/technology/article-dialpad-merger-ada-accelerating-ai-customer-service-potential-ipo/",
-   "headline": "Ada and Dialpad merge, creating US$500 million in combined revenue",
-   "claim": "W",
-   "text": "Ada and Dialpad customers now buy from a single combined company.",
-   "why": "Sources never mention customers or a completed merger.",
-   "verdict": "line dropped",
-   "at": "2026-12-14T13:34:01+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in",
    "headline": "Hassett says no criminal probe into Fed's Cook",
@@ -3761,6 +3744,23 @@
    "why": "Drops 'frontier' and 'other labs'; 'AI work' broadens scope",
    "verdict": "cover dropped",
    "at": "2026-12-16T12:20:02+00:00"
+  },
+  {
+   "url": "https://www.espn.com/tennis/story/_/id/50797679/ex-croatian-tennis-ceo-banned-18-years-corrupt-wild-cards",
+   "headline": "Former Croatian tennis chief banned 18 years",
+   "claim": "C",
+   "text": "Croatian tennis ex-chief banned 18 years for wild cards",
+   "why": "Adds 'for wild cards', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T12:58:07+00:00"
+  },
+  {
+   "url": "https://www.espn.com/tennis/story/_/id/50797679/ex-croatian-tennis-ceo-banned-18-years-corrupt-wild-cards",
+   "headline": "Former Croatian tennis chief banned 18 years",
+   "claim": "H",
+   "text": "Former Croatian tennis chief banned 18 years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T12:58:07+00:00"
   }
  ]
 }

@@ -203,5 +203,20 @@
   "at": "2026-12-16T11:10:42+00:00",
   "n": 1,
   "why": "x_post: points back 'They', does not fit its slot, not relevant to the audience"
+ },
+ "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html": {
+  "at": "2026-12-16T12:55:55+00:00",
+  "n": 3,
+  "why": "repeats recent headline R30"
+ },
+ "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai": {
+  "at": "2026-12-16T12:55:55+00:00",
+  "n": 1,
+  "why": "same event as story 2"
+ },
+ "https://www.channelnewsasia.com/business/imperial-shares-rise-investors-bet-higher-takeover-bid-6720511": {
+  "at": "2026-12-16T12:55:55+00:00",
+  "n": 1,
+  "why": "repeats recent headline R65"
  }
 }

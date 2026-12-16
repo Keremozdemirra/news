@@ -995,6 +995,25 @@
      "period": "2026-09-30"
     }
    ]
+  },
+  {
+   "at": "2026-12-16T12:52:14+00:00",
+   "url": "https://www.cnbc.com/2026/12/16/caterpillar-stock-barclays-upgrade.html",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnU5TkNmdmlMQWtMeTlaY29sYjBhM0RtRDhzMnd1UWhYNDlrSXJWZlB0cnRCc1otWnIzejljR2F1cDZsR25wV1UzT0V2cFNpTUhPdFpzd3Q0SGYxMU4yRWFZenAtbzMwaFhWX21pZUs0eVA2NmRXY0ZReUdJc3d6MTVUV09Qa3M3WElaWEYybFBaT0s4aDZqM0tYaWRJVXFSMnhZ?oc=5",
+    "https://www.cnbc.com/2026/12/16/caterpillar-stock-barclays-upgrade.html"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-16T12:52:14+00:00",
+   "url": "https://allafrica.com/stories/202612160441.html",
+   "urls": [
+    "https://allafrica.com/stories/202612160441.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

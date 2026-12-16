@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-16-1256-4",
+ "batch": "2026-12-16-1256",
+ "n": 4,
+ "created": "2026-12-16T12:57:07+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kourtney Kardashian Barker sells Lemme to The Quality Group for reported $1bn\n\nLemme, Kourtney Kardashian Barker · Business\n\nReality star Kourtney Kardashian Barker sold the brand; Women's Wear Daily values the deal at about $1 billion (£780 million). Kardashian Barker co-founded the brand in 2022.\n\nReported by The Guardian; BBC.\nFull article and sources: boardread.news/s/2026-12-16-1256-4\n\nSend this on if you invest in consumer wellness brands.\n\n#lemme #barker #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn"
+ ],
+ "headlines": [
+  "Kourtney Kardashian Barker sells Lemme to The Quality Group for reported $1bn"
+ ],
+ "cover": "Kardashian Barker sells Lemme for reported $1bn",
+ "share_for": "if you invest in consumer wellness brands",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.098,
+ "figure": "",
+ "company": "Lemme",
+ "ticker": null,
+ "person": "Kourtney Kardashian Barker",
+ "person_role": "American reality television star, Lemme co-founder",
+ "image_query": "vitamin gummies",
+ "orgs": [
+  "Lemme",
+  "The Quality Group"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Reality star Kourtney Kardashian Barker sold the brand; Women's Wear Daily values the deal at about $1 billion (£780 million).",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Quality Group (TQG), a German rival, bought Lemme for an undisclosed price. Kardashian Barker co-founded the brand in 2022. Lemme makes wellness and dietary supplements for women. The brand is known for brightly colored, squishy gummies.",
+ "supported": "3bb0925b1433",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-16T03:00:46+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-16T12:25:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 73,
+    "s": "$1bn",
+    "quote": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Kourtney Kardashian Barker sells Lemme to The Quality Group for reported $1bn",
+  "figure": "$1bn",
+  "rows": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+    "span": "sold her Lemme vitamin and supplement brand for a reported $1bn (£780m).",
+    "figure": "$1bn",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+    "span": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal.",
+    "figure": "$1bn",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+  "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T12:57:07+00:00",
+ "story": ""
+}

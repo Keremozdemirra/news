@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-16-1256-3",
+ "batch": "2026-12-16-1256",
+ "n": 3,
+ "created": "2026-12-16T12:57:01+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Angola approves QatarEnergy purchase of 27.5% stake in Block 28\n\nQatarEnergy · Business\n\nAzule Energy is the seller, and a decree in the official gazette on December 14 confirmed the government's approval. Angola's Namibe Basin holds the offshore exploration block, where water depths run between 1,000 and 2,500 meters.\n\nReported by AllAfrica.\nFull article and sources: boardread.news/s/2026-12-16-1256-3\n\nSend this on if you work in offshore oil or Angola's energy sector.\n\n#qatarenergy #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://allafrica.com/stories/202612160441.html"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612160441.html"
+ ],
+ "headlines": [
+  "Angola approves QatarEnergy purchase of 27.5% stake in Block 28"
+ ],
+ "cover": "Angola approves QatarEnergy buying 27.5% of Block 28",
+ "share_for": "if you work in offshore oil or Angola's energy sector",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.441,
+ "figure": "27.5%",
+ "company": "QatarEnergy",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "offshore drilling platform",
+ "orgs": [
+  "QatarEnergy",
+  "Azule Energy"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Azule Energy is the seller, and a decree in the official gazette on December 14 confirmed the government's approval.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Angola's Namibe Basin holds the offshore exploration block, where water depths run between 1,000 and 2,500 meters. The Qatari state company gains another exploration asset, which widens its footprint in African oil.",
+ "supported": "7b5d88b0aff0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-16T12:30:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 40,
+    "s": "27.5%",
+    "quote": "… has approved QatarEnergy's acquisition of a 27.5% stake in offshore oil exploration …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612160441.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 61,
+    "s": "28",
+    "quote": "… stake in offshore oil exploration Block 28 from Azule Energy, expanding the …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612160441.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 91,
+    "s": "1,000",
+    "quote": "… off Angola's coast, in waters ranging from 1,000 to 2,500 metres deep.",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612160441.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 101,
+    "s": "2,500",
+    "quote": "… off Angola's coast, in waters ranging from 1,000 to 2,500 metres deep.",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612160441.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://allafrica.com/stories/202612160441.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T12:57:01+00:00",
+ "story": ""
+}

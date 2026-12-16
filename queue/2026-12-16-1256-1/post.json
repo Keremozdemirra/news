@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-16-1256-1",
+ "batch": "2026-12-16-1256",
+ "n": 1,
+ "created": "2026-12-16T12:56:50+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "New Mexico-led states sue OpenAI, Anthropic and other AI companies\n\nOpenAI · AI\n\nThe states ask a federal court to force the companies to develop AI more safely, comparing the technology to nuclear weapons. The suit cites ultrahazardous activity and seeks to halt new advanced AI models.\n\nReported by The New York Times; Axios.\nFull article and sources: boardread.news/s/2026-12-16-1256-1\n\nSend this on if you build or invest in AI models.\n\n#openai #anthropic #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+  "https://www.techmeme.com/261216/p24#a261216p24",
+  "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+ ],
+ "headlines": [
+  "New Mexico-led states sue OpenAI, Anthropic and other AI companies"
+ ],
+ "cover": "New Mexico-led states sue OpenAI, Anthropic and others",
+ "share_for": "if you build or invest in AI models",
+ "categories": [
+  "policy"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.61,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "OpenAI",
+  "Anthropic",
+  "Google"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The states ask a federal court to force the companies to develop AI more safely, comparing the technology to nuclear weapons.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The suit cites ultrahazardous activity and seeks to halt new advanced AI models.",
+ "supported": "7e257df40ff1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "New York Times",
+   "2026-12-16T12:30:01+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-16T12:30:06+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+  "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T12:56:50+00:00",
+ "story": ""
+}

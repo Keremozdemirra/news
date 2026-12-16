@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-16-1256-2",
+ "batch": "2026-12-16-1256",
+ "n": 2,
+ "created": "2026-12-16T12:56:56+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nigeria expects oil output to reach 1.91 million barrels a day in 2027\n\nOritsemeyiwa Eyesan · Business\n\nNUPRC Chief Executive Oritsemeyiwa Eyesan expects output to rise about 12% from a 1.7 million barrel daily average. Eyesan outlined it in an interview published December 14, 2026.\n\nReported by AllAfrica.\nFull article and sources: boardread.news/s/2026-12-16-1256-2\n\nSend this on if you trade crude or invest in Nigeria.\n\n#eyesan #oil #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://allafrica.com/stories/202612160440.html"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612160440.html"
+ ],
+ "headlines": [
+  "Nigeria expects oil output to reach 1.91 million barrels a day in 2027"
+ ],
+ "cover": "Nigeria expects oil output of 1.91 million bpd in 2027",
+ "share_for": "if you trade crude or invest in Nigeria",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.441,
+ "figure": "1.91M",
+ "company": "",
+ "ticker": null,
+ "person": "Oritsemeyiwa Eyesan",
+ "person_role": "Nigerian oil regulator, NUPRC chief executive",
+ "image_query": "oil platform",
+ "orgs": [
+  "Nigerian Upstream Petroleum Regulatory Commission"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "NUPRC Chief Executive Oritsemeyiwa Eyesan expects output to rise about 12% from a 1.7 million barrel daily average.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Local companies are increasing investment and restoring production at existing fields, which underpins the forecast. Eyesan outlined it in an interview published December 14, 2026.",
+ "supported": "0dd451a1935a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-16T12:30:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 36,
+    "s": "1.91 million",
+    "quote": "… expects oil production to increase to 1.91 million barrels per day in …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612160440.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 82,
+    "s": "1.7 million",
+    "quote": "… up from an average of 1.7 million barrels …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612160440.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://allafrica.com/stories/202612160440.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T12:56:56+00:00",
+ "story": ""
+}
