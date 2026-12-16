@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T17:03:12+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T17:06:02+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T17:40:01+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,69 +1187,21 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T16:27:56+00:00",
+   "checked": 9,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T16:31:41+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/economy/article/2026/12/14/french-broadcasting-regulator-slaps-record-fines-on-cnews_6803788_19.html",
-   "headline": "France's ARCOM fines CNews €650,000 in two new penalties",
-   "claim": "H",
-   "text": "The regulator ordered CNews to read a statement on air over a third violation of its obligations.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T17:55:45+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/attaques-hybrides-lue-et-le-royaume-uni-imposent-des-sanctions-a-la-russie/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "EU sanctions Kremlin officials and propaganda networks",
-   "claim": "H",
-   "text": "EU sanctions Kremlin officials and propaganda networks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T17:55:45+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2822",
-   "headline": "EU Commission publishes blueprint to counter foreign information manipulation",
-   "claim": "H",
-   "text": "EU Commission publishes blueprint to counter foreign information manipulation",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T17:55:45+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261214/p37#a261214p37",
-   "headline": "Trump Media shareholders approve merger with fusion firm TAE Technologies",
-   "claim": "H",
-   "text": "Trump Media shareholders approve merger with fusion firm TAE Technologies",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T18:30:15+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-media-shareholders-approve-merger-with-nuclear-fusion-firm",
-   "headline": "Trump Media shareholders approve merger with fusion firm TAE Technologies",
-   "claim": "H",
-   "text": "The deal with the privately held company is expected to formally close by the end of the week, as Trump Media faces financial strain.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T19:22:07+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
-   "headline": "Disney+ to add TikTok videos from fans and creators",
-   "claim": "H",
-   "text": "The partnership starts with fan videos about Avengers: Doomsday, and select creators will be invited to Disney's Creator Ambassador Program.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T19:22:07+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/technology/article-ai-hacking-wave-nasa-department-of-energy-government-agencies/",
-   "headline": "New wave of AI hacks hits U.S. space, energy and patent agencies",
-   "claim": "C",
-   "text": "AI hacks hit U.S. space, energy and patent agencies",
-   "why": "drops 'New wave' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T19:59:27+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk",
    "headline": "UK competition regulator orders Meta to keep rival AI agents on WhatsApp",
@@ -3761,6 +3701,66 @@
    "text": "Supreme Court agrees to review high-capacity gun magazine bans",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T15:50:57+00:00"
+  },
+  {
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "headline": "Google launches Gemini Titanium, a cybersecurity model",
+   "claim": "S2",
+   "text": "Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote the announcement.",
+   "why": "Sources don't say she wrote the announcement; name is a credit.",
+   "verdict": "line dropped",
+   "at": "2026-12-16T16:27:56+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/16/buy-these-underperforming-dogs-for-a-new-year-bounce-trade-says-wolfe-research.html",
+   "headline": "Wolfe Research says beaten-down small and mid caps could rebound",
+   "claim": "C",
+   "text": "Wolfe Research says small and mid caps could rebound",
+   "why": "Drops 'beaten-down'; implies all small and mid caps could rebound.",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T16:27:56+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election",
+   "headline": "Insee says French economy will stay sluggish through first half of 2027",
+   "claim": "S1",
+   "text": "Companies are hesitant to invest as uncertainty builds before the presidential election.",
+   "why": "Source says 'hesitant investment', not that companies are hesitant.",
+   "verdict": "line dropped",
+   "at": "2026-12-16T16:27:56+00:00"
+  },
+  {
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "headline": "Google launches Gemini Titanium, a cybersecurity model",
+   "claim": "H",
+   "text": "Google launches Gemini Titanium, a cybersecurity model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T16:27:56+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/technology/article-google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-ftc-settlement/",
+   "headline": "Google to pay $1 billion in FTC settlement",
+   "claim": "H",
+   "text": "The settlement requires Google to let parents and schools switch children's searches to a web search mode in place of AI mode.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T16:27:56+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election",
+   "headline": "Insee says French economy will stay sluggish through first half of 2027",
+   "claim": "H",
+   "text": "Insee says French economy will stay sluggish through first half of 2027",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T16:27:56+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
+   "headline": "Supreme Court agrees to review bans on high-capacity gun magazines",
+   "claim": "H",
+   "text": "Supreme Court agrees to review bans on high-capacity gun magazines",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T16:27:56+00:00"
   }
  ]
 }

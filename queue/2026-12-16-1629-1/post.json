@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-16-1629-1",
+ "batch": "2026-12-16-1629",
+ "n": 1,
+ "created": "2026-12-16T16:30:32+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU and India sign free trade agreement in Brussels\n\nThe European Commission said the pact was signed at the EU-India Leaders' meeting in Brussels on December 16. Brussels and New Delhi are handling trade tensions with the U.S. and China.\n\nReported by European Commission; Bloomberg; Politico Europe.\nFull article and sources: boardread.news/s/2026-12-16-1629-1\n\nSend this on if you trade goods between the EU and India.\n\n#trade #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838",
+  "https://www.bloomberg.com/news/articles/2026-12-16/eu-and-india-sign-trade-agreement-in-shift-away-from-trump",
+  "https://www.politico.eu/article/eu-india-sign-landmark-trade-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861"
+ ],
+ "headlines": [
+  "EU and India sign free trade agreement in Brussels"
+ ],
+ "share_for": "if you trade goods between the EU and India",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 11.968,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Berlaymont building",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The European Commission said the pact was signed at the EU-India Leaders' meeting in Brussels on December 16.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The pact is nearly two decades in the making, and the two sides reached the deal earlier this year. Mounting uncertainty in global commerce is driving both sides to diversify their ties. Brussels and New Delhi are handling trade tensions with the U.S. and China.",
+ "supported": "995767b96a13",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission",
+  "Bloomberg",
+  "Politico Europe"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-15T23:00:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-16T15:36:27+00:00"
+  ],
+  [
+   "Politico Europe",
+   "2026-12-16T16:10:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838",
+  "https://www.bloomberg.com/news/articles/2026-12-16/eu-and-india-sign-trade-agreement-in-shift-away-from-trump",
+  "https://www.politico.eu/article/eu-india-sign-landmark-trade-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "story": "",
+ "published": "2026-12-16T16:30:40+00:00",
+ "photo_dropped": {
+  "file": "The European Commission in Bulgaria (37850509161).jpg",
+  "kind": "place",
+  "why": [
+   "photo file names Bulgaria, which the story does not name"
+  ],
+  "at": "2026-12-16T16:30:43+00:00"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-16-today",
+ "kind": "story",
+ "created": "2026-12-16T16:22:38+00:00",
+ "publish_after": "2026-12-16T16:22:38+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Today on BoardRead: Burnham confirms plan to cut BBC license fee; Woolworths keeps online shopping offline until 2027 after two cyber-attacks; Nvidia's Jensen Huang admitted more affairs with foreign nationals, NYT says; Google makes Gemini's Computer Use on Mac free"
+ ],
+ "refs": [
+  "2026-12-16-1031-2",
+  "2026-12-16-0741-1",
+  "2026-12-16-0106-1",
+  "2026-12-16-0440-1"
+ ],
+ "qa": {
+  "key": "d4306974e3e8bd67c318cd80",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-16T16:31:44+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0137,
+  "attempts": 1,
+  "dry": false
+ }
+}

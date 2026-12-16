@@ -5291,6 +5291,30 @@
    "why": "JPMorgan Chase Tower in Houston, the company's named building, dominating the frame",
    "file": "JPMorgan Chase Tower, Houston Texas.jpg",
    "at": "2026-12-16T15:51:44+00:00"
+  },
+  "5cde2bf7df14886455f0": {
+   "ok": true,
+   "why": "Aerial view of the European Commission's own building (representation in Sofia), the institution named in the story.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-16T16:28:04+00:00"
+  },
+  "0dafd4dd25598a51f2e5": {
+   "ok": true,
+   "why": "The Federal Trade Commission's Apex Building headquarters on Constitution Avenue, Washington, D.C.",
+   "file": "The Apex Building, headquarters of the Federal Trade Commission, on Constitution Avenue and 7th Streets in Washington, D.C.jpg",
+   "at": "2026-12-16T16:28:19+00:00"
+  },
+  "069fc49e7b8605d81dee": {
+   "ok": true,
+   "why": "Chevron's own sign with logo and headquarters address, clear and legible.",
+   "file": "Chevron Headquarters.jpg",
+   "at": "2026-12-16T16:28:40+00:00"
+  },
+  "3c18a56dcab38d3692c5": {
+   "ok": true,
+   "why": "Berlaymont building, the European Commission's headquarters in Brussels, with an EU banner.",
+   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+   "at": "2026-12-16T16:30:40+00:00"
   }
  },
  "days": {
@@ -5325,7 +5349,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 102,
+   "calls": 106,
    "refused": 30,
    "error": 0
   }

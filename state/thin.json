@@ -1,24 +1,4 @@
 {
- "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html": {
-  "at": "2026-12-15T15:23:02+00:00",
-  "n": 4
- },
- "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html": {
-  "at": "2026-12-15T15:23:02+00:00",
-  "n": 2
- },
- "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
-  "at": "2026-12-15T15:23:02+00:00",
-  "n": 1
- },
- "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1": {
-  "at": "2026-12-15T15:23:02+00:00",
-  "n": 1
- },
- "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari": {
-  "at": "2026-12-15T15:25:35+00:00",
-  "n": 2
- },
  "https://www.theglobeandmail.com/business/article-sp-global-maintains-canadas-aaa-credit-rating/": {
   "at": "2026-12-15T17:02:12+00:00",
   "n": 1
@@ -238,5 +218,21 @@
  "https://www.channelnewsasia.com/business/adobe-launches-ai-agent-help-brands-sell-personal-shopping-agents-6720741": {
   "at": "2026-12-16T15:15:39+00:00",
   "n": 1
+ },
+ "https://www.theglobeandmail.com/business/technology/article-google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-ftc-settlement/": {
+  "at": "2026-12-16T16:28:51+00:00",
+  "n": 2
+ },
+ "https://www.cnbc.com/2026/12/16/buy-these-underperforming-dogs-for-a-new-year-bounce-trade-says-wolfe-research.html": {
+  "at": "2026-12-16T16:28:51+00:00",
+  "n": 3
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-16/texas-approves-chevron-power-plant-for-microsoft-data-center": {
+  "at": "2026-12-16T16:28:51+00:00",
+  "n": 1
+ },
+ "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-16T16:31:43+00:00",
+  "n": 2
  }
 }
