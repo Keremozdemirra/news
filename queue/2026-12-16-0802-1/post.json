@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-16-0802-1",
+ "batch": "2026-12-16-0802",
+ "n": 1,
+ "created": "2026-12-16T08:03:00+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US Treasury yields stop falling ahead of retail sales data\n\nA sell-off in stocks is sending investors into bonds, which is lifting demand for Treasuries. Bond yields were flat on Wednesday, after sliding in each of the two sessions before it.\n\nBoardRead check: The 10-year Treasury yield was 4.84% on 15 Dec 2026, against 5.10% a month earlier. Source: US Treasury.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-16-0802-1\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html"
+ ],
+ "headlines": [
+  "US Treasury yields stop falling ahead of retail sales data"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.237,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "A sell-off in stocks is sending investors into bonds, which is lifting demand for Treasuries.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bond yields were flat on Wednesday, after sliding in each of the two sessions before it.",
+ "supported": "e247571f74df",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-16T07:34:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "The 10-year Treasury yield was 4.84% on 15 Dec 2026, against 5.10% a month earlier.",
+  "source": "US Treasury",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T08:03:00+00:00",
+ "story": ""
+}

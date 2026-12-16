@@ -4937,6 +4937,12 @@
    "why": "Woolworths headquarters building with 'more SAVINGS every day' Woolworths logo, the company's own building.",
    "file": "Woolworths HQ - panoramio.jpg",
    "at": "2026-12-16T07:40:33+00:00"
+  },
+  "9bc829dccb951befbd86": {
+   "ok": false,
+   "why": "Container terminal at Reykjavík, Iceland; generic port stand-in unrelated to G20 trade talks of Canada, Brazil, Mexico.",
+   "file": "Eimskip container terminal at Port of Reykjavík.jpg",
+   "at": "2026-12-16T08:01:30+00:00"
   }
  },
  "days": {
@@ -4971,8 +4977,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 43,
-   "refused": 12,
+   "calls": 44,
+   "refused": 13,
    "error": 0
   }
  }

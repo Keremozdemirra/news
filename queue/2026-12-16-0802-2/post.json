@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-16-0802-2",
+ "batch": "2026-12-16-0802",
+ "n": 2,
+ "created": "2026-12-16T08:03:53+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "footage",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Canada, Brazil and Mexico seek a trilateral trade partnership at G20\n\nG20 · Economy\n\nThe framework is meant to cover trade, democracy and environmental stewardship. Canada, Brazil and Mexico would work together on critical minerals, food security, climate change and combating organized crime.\n\nReported by The Japan Times; The Globe and Mail; Mexico News Daily.\nFull article and sources: boardread.news/s/2026-12-16-0802-2\n\nSend this on if you trade across the Americas.\n\n#g20 #trade #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/16/world/politics/canada-brazil-mexico-ties-g20/"
+ ],
+ "links": [
+  "https://mexiconewsdaily.com/politics/mexico-canada-brazil-partnership-g20/",
+  "https://www.japantimes.co.jp/news/2026/12/16/world/politics/canada-brazil-mexico-ties-g20/",
+  "https://www.theglobeandmail.com/canada/article-canada-brazil-mexico-cooperation-g20-summit/"
+ ],
+ "headlines": [
+  "Canada, Brazil and Mexico seek a trilateral trade partnership at G20"
+ ],
+ "share_for": "if you trade across the Americas",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.157,
+ "figure": "",
+ "company": "G20",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "container port",
+ "orgs": [
+  "G20"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The framework is meant to cover trade, democracy and environmental stewardship.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Canada, Brazil and Mexico would work together on critical minerals, food security, climate change and combating organized crime.",
+ "supported": "5d9798f6bed4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Globe and Mail",
+  "Mexico News Daily"
+ ],
+ "coverage": [
+  [
+   "The Globe and Mail",
+   "2026-12-15T15:42:27+00:00"
+  ],
+  [
+   "Mexico News Daily",
+   "2026-12-15T20:14:58+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-16T02:01:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/16/world/politics/canada-brazil-mexico-ties-g20/",
+  "https://mexiconewsdaily.com/politics/mexico-canada-brazil-partnership-g20/",
+  "https://www.theglobeandmail.com/canada/article-canada-brazil-mexico-cooperation-g20-summit/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "video_held": [
+  "photo licence does not allow an edited video"
+ ],
+ "status": "web",
+ "published": "2026-12-16T08:03:53+00:00",
+ "story": ""
+}

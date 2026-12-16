@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-16-0802-3",
+ "batch": "2026-12-16-0802",
+ "n": 3,
+ "created": "2026-12-16T08:03:59+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Analyst says China came out ahead in US trade tensions\n\nAn analyst told Reuters that if the year was a game, China won everywhere. U.S. President Donald Trump and Chinese leader Xi Jinping held high-profile summits this year.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-16-0802-3\n\nSend this on if you trade between the US and China.\n\n#trade #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/china-us-geopolitics-wrap-2027-tariffs-ai-critical-minerals-6719841"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/china-us-geopolitics-wrap-2027-tariffs-ai-critical-minerals-6719841",
+  "https://www.straitstimes.com/asia/china-enters-2027-with-upper-hand-as-us-trade-tensions-rumble-on"
+ ],
+ "headlines": [
+  "Analyst says China came out ahead in US trade tensions"
+ ],
+ "share_for": "if you trade between the US and China",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.013,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "shipping containers",
+ "orgs": [
+  "Reuters"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "An analyst told Reuters that if the year was a game, China won everywhere.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "U.S. President Donald Trump and Chinese leader Xi Jinping held high-profile summits this year.",
+ "supported": "b332357adb5e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-16T06:33:44+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-16T06:59:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/china-us-geopolitics-wrap-2027-tariffs-ai-critical-minerals-6719841",
+  "https://www.straitstimes.com/asia/china-enters-2027-with-upper-hand-as-us-trade-tensions-rumble-on"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T08:03:59+00:00",
+ "story": ""
+}
