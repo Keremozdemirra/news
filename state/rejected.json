@@ -4,21 +4,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.bloomberg.com/news/videos/2026-12-15/putin-s-defense-of-war-gets-heavy-pushback-at-g20-video": {
-  "at": "2026-12-15T17:02:11+00:00",
-  "n": 2,
-  "why": "repeats recent headline R71"
- },
- "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/": {
-  "at": "2026-12-15T17:02:11+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bloomberg.com/news/videos/2026-12-15/trump-to-discuss-ai-guardrails-with-china-s-xi-video": {
-  "at": "2026-12-15T17:35:02+00:00",
-  "n": 1,
-  "why": "same event as story 0"
- },
  "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
   "at": "2026-12-16T00:30:23+00:00",
   "n": 3,
@@ -228,5 +213,10 @@
   "at": "2026-12-16T16:28:50+00:00",
   "n": 1,
   "why": "same event as story 0"
+ },
+ "https://mexiconewsdaily.com/north-central-pacific-coast/mnd-local-puerto-vallarta-politics/": {
+  "at": "2026-12-16T17:35:37+00:00",
+  "n": 1,
+  "why": "headline: title case headline, not relevant to the audience"
  }
 }

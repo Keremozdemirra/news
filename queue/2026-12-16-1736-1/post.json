@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-16-1736-1",
+ "batch": "2026-12-16-1736",
+ "n": 1,
+ "created": "2026-12-16T17:36:48+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Samsung raises Texas chip investment to up to $133 billion\n\nSamsung · Business\n\nSamsung announced on Wednesday that it will build three more chip fabrication plants in Texas. The three new fabs use 2nm+ technology and lift the buildout from $37 billion to up to $133 billion.\n\nReported by CNA; CNBC.\nFull article and sources: boardread.news/s/2026-12-16-1736-1\n\nSend this on if you supply chip makers or invest in Samsung.\n\n#samsung #semiconductors #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/samsung-increase-chips-investment-in-texas-133-billion-6721011"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/samsung-increase-chips-investment-in-texas-133-billion-6721011",
+  "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+  "https://www.techmeme.com/261216/p47#a261216p47"
+ ],
+ "headlines": [
+  "Samsung raises Texas chip investment to up to $133 billion"
+ ],
+ "cover": "Samsung raises Texas chip spend up to $133 billion",
+ "share_for": "if you supply chip makers or invest in Samsung",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.527,
+ "figure": "",
+ "company": "Samsung",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "semiconductor fab",
+ "orgs": [
+  "Samsung"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Samsung announced on Wednesday that it will build three more chip fabrication plants in Texas.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The three new fabs use 2nm+ technology and lift the buildout from $37 billion to up to $133 billion.",
+ "supported": "01e6caf3462a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-16T15:35:01+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-16T16:38:58+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 46,
+    "s": "$133 billion",
+    "quote": "Samsung to increase chips investment in Texas to $133 billion.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/samsung-increase-chips-investment-in-texas-133-billion-6721011",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 87,
+    "s": "$133 billion",
+    "quote": "… Texas chip investment from $37B to $133B to build three new 2nm+ …",
+    "outlet": "CNBC",
+    "url": "https://www.techmeme.com/261216/p47#a261216p47",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Samsung raises Texas chip investment to up to $133 billion",
+  "figure": "$133 billion",
+  "rows": [
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/samsung-increase-chips-investment-in-texas-133-billion-6721011",
+    "span": "Samsung to increase chips investment in Texas to $133 billion.",
+    "figure": "$133 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "CNBC",
+    "url": "https://www.techmeme.com/261216/p47#a261216p47",
+    "span": "Texas chip investment from $37B to $133B to build three new 2nm+",
+    "figure": "$133 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/samsung-increase-chips-investment-in-texas-133-billion-6721011",
+  "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "report opens leaning on a sentence that is not there: 'The three new fabs use 2nm+ technology and lift the buildout from $37 billion to up to $133 billion.'"
+ ]
+}

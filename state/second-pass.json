@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T18:12:14+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T18:13:44+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T18:47:59+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,53 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T17:35:24+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T17:37:21+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html",
-   "headline": "Congress votes to allow civil supersonic flights across the U.S.",
-   "claim": "H",
-   "text": "The bill tells the FAA to write noise-based standards for faster-than-sound civil flights, though passengers may wait years to board one.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T21:03:59+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents",
-   "headline": "Two of 35 Fifa council members read the World Cup sell-off documents",
-   "claim": "H",
-   "text": "Fifa let members see the confidential files only at its Zurich headquarters after they signed a non-disclosure agreement, following Uefa lobbying.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T21:06:30+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2832",
-   "headline": "EU and Japan leaders reaffirm strategic relationship at G20 in Miami",
-   "claim": "H",
-   "text": "Ursula von der Leyen and Sanae Takaichi met on the sidelines of the Miami summit and issued a joint statement on their ties.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T21:42:14+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
-   "headline": "Brazil's Indigenous leader Raoni Metuktire dies",
-   "claim": "H",
-   "text": "Brazil's Indigenous leader Raoni Metuktire dies",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T22:24:43+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
-   "headline": "India agrees to buy $500bn of goods in US trade deal",
-   "claim": "H",
-   "text": "The deal was announced at the G20 summit after months of talks, and the purchases are to be spread over the next five years.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T22:24:43+00:00"
-  },
   {
    "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
    "headline": "Don Garber says Netflix's World Cup rights show a disruptive media period",
@@ -3757,6 +3713,47 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-16T17:02:16+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006",
+   "headline": "Anthropic is in talks to raise about $17 billion for Nvidia chips",
+   "claim": "S1",
+   "text": "Bloomberg's sources say Anthropic is negotiating with lenders directly.",
+   "why": "Source says talks with lenders; 'directly' is not stated.",
+   "verdict": "line dropped",
+   "at": "2026-12-16T17:35:24+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+   "headline": "Google agrees to pay $1 billion to settle FTC claims",
+   "claim": "H",
+   "text": "Google agrees to pay $1 billion to settle FTC claims",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T17:35:24+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+   "headline": "Iran steps up attacks on tankers near Strait of Hormuz",
+   "claim": "H",
+   "text": "Iran steps up attacks on tankers near Strait of Hormuz",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T17:35:24+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006",
+   "headline": "Anthropic is in talks to raise about $17 billion for Nvidia chips",
+   "claim": "H",
+   "text": "Anthropic is in talks to raise about $17 billion for Nvidia chips",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T17:35:24+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-16/doj-ends-probe-of-guggenheim-mark-walter-s-insurers-video",
+   "headline": "US prosecutors drop investigations of Guggenheim and Mark Walter's insurers",
+   "claim": "H",
+   "text": "US prosecutors drop investigations of Guggenheim and Mark Walter's insurers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T17:35:24+00:00"
   }
  ]
 }

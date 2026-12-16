@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-16-1736-2",
+ "batch": "2026-12-16-1736",
+ "n": 2,
+ "created": "2026-12-16T17:36:59+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Star Wars KOTOR remake trailer nearly pulled from Game Awards after leak\n\nSaber Interactive · Culture\n\nSaber Interactive scrambled after the trailer leaked the night before the show. The Star Wars RPG remake was highly anticipated, and the 2026 show almost went ahead without it.\n\nReported by Bloomberg; IGN; Polygon.\nFull article and sources: boardread.news/s/2026-12-16-1736-2\n\nSend this on if you follow Star Wars games or the Game Awards.\n\n#saberinteractive #entertainment #culture\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak",
+  "https://www.ign.com/articles/the-star-wars-knights-of-the-old-republic-remake-trailer-allegedly-almost-skipped-the-game-awards-due-to-leak",
+  "https://www.polygon.com/star-wars-kotor-remake-game-awards-trailer-leak-pull/"
+ ],
+ "headlines": [
+  "Star Wars KOTOR remake trailer nearly pulled from Game Awards after leak"
+ ],
+ "cover": "Star Wars remake trailer nearly pulled after leak",
+ "share_for": "if you follow Star Wars games or the Game Awards",
+ "categories": [
+  "news"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.925,
+ "figure": "",
+ "company": "Saber Interactive",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Knights of the Old Republic",
+ "orgs": [
+  "Saber Interactive",
+  "The Game Awards"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Saber Interactive scrambled after the trailer leaked the night before the show.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Geoff Keighley allegedly told the developers he was pulling the trailer because of the leak. The Star Wars RPG remake was highly anticipated, and the 2026 show almost went ahead without it.",
+ "supported": "585ae1531105",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "IGN",
+  "Polygon"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-16T14:24:29+00:00"
+  ],
+  [
+   "IGN",
+   "2026-12-16T15:15:43+00:00"
+  ],
+  [
+   "Polygon",
+   "2026-12-16T17:04:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak",
+  "https://www.ign.com/articles/the-star-wars-knights-of-the-old-republic-remake-trailer-allegedly-almost-skipped-the-game-awards-due-to-leak",
+  "https://www.polygon.com/star-wars-kotor-remake-game-awards-trailer-leak-pull/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T17:36:59+00:00",
+ "story": ""
+}
