@@ -179,7 +179,7 @@
   "photo 'Boulevard de la Madeleine, 9.jpg' does not name the company the story is about"
  ],
  "photo_truth": {
-  "at": "2026-12-16T23:04:53+00:00",
+  "at": "2026-12-16T23:20:39+00:00",
   "files": {
    "Boulevard de la Madeleine, 9.jpg": {
     "file": "Boulevard de la Madeleine, 9.jpg",
@@ -189,10 +189,10 @@
     "licence": "Public domain",
     "credit": "Photo: Tangopaso, Public domain, via Wikimedia Commons",
     "sha1": "975ce96585ef42fba72e0ddfbfd948124391f7b7",
-    "checked_at": "2026-12-16T23:04:53+00:00"
+    "checked_at": "2026-12-16T23:20:39+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 1
+ "reaudits": 2
 }
