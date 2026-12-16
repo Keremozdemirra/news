@@ -31,5 +31,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html": {
+  "at": "2026-12-16T18:08:40+00:00",
+  "first": "2026-12-16T18:08:40+00:00",
+  "headline": "Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says",
+  "why": "select: skip topic 'Kills Two'",
+  "newsrooms": 4,
+  "score": 9.52,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }

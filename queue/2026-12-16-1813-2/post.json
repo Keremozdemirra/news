@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-16-1813-2",
+ "batch": "2026-12-16-1813",
+ "n": 2,
+ "created": "2026-12-16T18:13:37+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 24% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cuba says it will pardon 709 prisoners before Christmas\n\nOpposition media report that only a handful of the 709 have left prison so far, including some political prisoners. Cuba cites health, behavior and the types of offenses as its grounds for the pardons.\n\nReported by BBC; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-16-1813-2\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "Cuba says it will pardon 709 prisoners before Christmas"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.107,
+ "figure": "709",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "prison building",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Opposition media report that only a handful of the 709 have left prison so far, including some political prisoners.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Cuba cites health, behavior and the types of offenses as its grounds for the pardons.",
+ "supported": "149a3f9ed194",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-16T14:50:41+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-16T17:45:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 25,
+    "s": "709",
+    "quote": "Cuba announces pardons for 709 prisoners ahead of Christmas.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T18:13:37+00:00",
+ "story": ""
+}

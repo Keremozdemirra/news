@@ -1,16 +1,4 @@
 {
- "https://www.theglobeandmail.com/business/article-sp-global-maintains-canadas-aaa-credit-rating/": {
-  "at": "2026-12-15T17:02:12+00:00",
-  "n": 1
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2836": {
-  "at": "2026-12-15T17:35:02+00:00",
-  "n": 1
- },
- "https://www.livemint.com/companies/news/who-is-sterling-anderson-meet-the-former-tesla-executive-named-general-motors-new-president-11797355179292.html": {
-  "at": "2026-12-15T18:10:23+00:00",
-  "n": 3
- },
  "https://www.livemint.com/companies/principal-financial-restores-systems-after-nearly-two-week-cyber-disruption-11797359497421.html": {
   "at": "2026-12-15T18:45:40+00:00",
   "n": 2
@@ -234,5 +222,21 @@
  "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-16T16:31:43+00:00",
   "n": 2
+ },
+ "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1": {
+  "at": "2026-12-16T18:13:06+00:00",
+  "n": 3
+ },
+ "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/": {
+  "at": "2026-12-16T18:13:06+00:00",
+  "n": 1
+ },
+ "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006": {
+  "at": "2026-12-16T18:13:06+00:00",
+  "n": 1
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election": {
+  "at": "2026-12-16T18:13:06+00:00",
+  "n": 1
  }
 }

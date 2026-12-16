@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-16-1813-1",
+ "batch": "2026-12-16-1813",
+ "n": 1,
+ "created": "2026-12-16T18:13:27+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Park confirms ten-episode Season 30 for 2027\n\nComedy Central · Business\n\nSeason 30 arrives in 2027 with ten episodes, and Comedy Central drops the South America name change. South Park spoofs the Skydance merger as it confirms the new season.\n\nReported by Polygon; IGN.\nFull article and sources: boardread.news/s/2026-12-16-1813-1\n\n#comedycentral #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.polygon.com/south-park-season-30-2027-release-announce/"
+ ],
+ "links": [
+  "https://www.ign.com/articles/south-park-spoofs-skydance-merger-and-confirms-season-30-for-2027-release",
+  "https://www.polygon.com/south-park-season-30-2027-release-announce/"
+ ],
+ "headlines": [
+  "South Park confirms ten-episode Season 30 for 2027"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.648,
+ "figure": "",
+ "company": "Comedy Central",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Comedy Central",
+  "Skydance"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Season 30 arrives in 2027 with ten episodes, and Comedy Central drops the South America name change.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "South Park spoofs the Skydance merger as it confirms the new season.",
+ "supported": "fcd0d2ca23d2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Polygon",
+  "IGN"
+ ],
+ "coverage": [
+  [
+   "IGN",
+   "2026-12-16T16:43:17+00:00"
+  ],
+  [
+   "Polygon",
+   "2026-12-16T18:00:41+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 39,
+    "s": "30",
+    "quote": "South Park Officially Returns in 2027 for Season 30.",
+    "outlet": "Polygon",
+    "url": "https://www.polygon.com/south-park-season-30-2027-release-announce/",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 7,
+    "s": "30",
+    "quote": "South Park Officially Returns in 2027 for Season 30.",
+    "outlet": "Polygon",
+    "url": "https://www.polygon.com/south-park-season-30-2027-release-announce/",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.polygon.com/south-park-season-30-2027-release-announce/",
+  "https://www.ign.com/articles/south-park-spoofs-skydance-merger-and-confirms-season-30-for-2027-release"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T18:13:27+00:00",
+ "story": ""
+}
