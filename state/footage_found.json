@@ -203,6 +203,29 @@
    "audio": false,
    "alt": "In Florida for the G20 Summit.\n\nWe\u2019re here to strengthen our partnerships, to create new opportunities for workers and businesses back home, and help build a stronger, more resilient, more just global economy.",
    "checked": "2026-12-16"
+  },
+  {
+   "id": "bluesky-govwesmoore-bsky-social-3n4sdqu5ixp2r",
+   "source": "bluesky",
+   "url": "https://video.bsky.app/watch/did%3Aplc%3A22h4ielakn7mno47fpsfyl2l/bafkreiapozmg3scuwmfth2b3fj63btjp2lhno6p2wjr7kzlh4u5huodkma/playlist.m3u8",
+   "file": "govwesmoore.bsky.social/3n4sdqu5ixp2r",
+   "licence": "the account's own post",
+   "author": "Wes Moore",
+   "page": "https://bsky.app/profile/govwesmoore.bsky.social/post/3n4sdqu5ixp2r",
+   "date": "2026-12-16",
+   "start": 71.0,
+   "seconds": 95,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Trump administration asks federal appeals court to allow arch work"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "Marylanders with disabilities deserve to live, work, and thrive in their communities.\n\nAs the Trump administration threatens disability rights, I\u2019ve signed an executive order to protect that freedom, expand ADA training, review state law, and create a plan for greater community inclusion.\n",
+   "desk": true,
+   "checked": "2026-12-16"
   }
  ]
 }

@@ -5435,6 +5435,66 @@
    "why": "The U.S. Department of Justice's own headquarters building, seen from the street, matching the story's named institution.",
    "file": "US Department of Justice building with road.jpg",
    "at": "2026-12-16T19:28:10+00:00"
+  },
+  "296b1178912efea897c7": {
+   "ok": true,
+   "why": "Formal portrait of the president, named in the story, per the file title",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-16T19:38:10+00:00"
+  },
+  "b3ac5d9891b59f0d3af5": {
+   "ok": true,
+   "why": "U.S. Capitol east front, the House of Representatives' own building, clear daytime view",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-16T19:40:59+00:00"
+  },
+  "a1f53c6286e0bad55570": {
+   "ok": true,
+   "why": "US Capitol building, the House of Representatives' institutional home, shown clearly in daylight.",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-16T19:41:03+00:00"
+  },
+  "e560efdf508f85f70278": {
+   "ok": true,
+   "why": "Dome of the U.S. Capitol, the House of Representatives' own building, with flag.",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-16T19:41:09+00:00"
+  },
+  "720cf25d423493f4da73": {
+   "ok": true,
+   "why": "US Capitol east front, the House of Representatives' own building, clearly shown",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-16T19:41:13+00:00"
+  },
+  "ace67721bcd5b08c1cbe": {
+   "ok": true,
+   "why": "The U.S. Capitol dome, the House of Representatives' own building, clearly shown.",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-16T19:41:17+00:00"
+  },
+  "a18b92b3633521334ac6": {
+   "ok": true,
+   "why": "US Capitol building at sunset, the House's own institution building, correct place for the story.",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-16T19:41:25+00:00"
+  },
+  "b14317fe12c2ca9ce41a": {
+   "ok": true,
+   "why": "US Capitol dome at dusk, the House's building, matching the House Democrats story",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-16T19:41:30+00:00"
+  },
+  "a8b501151d9948c2ab24": {
+   "ok": true,
+   "why": "US Capitol dome, the House of Representatives' own building, clear daytime shot.",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-16T19:41:35+00:00"
+  },
+  "33dc15700c510df69643": {
+   "ok": true,
+   "why": "US Capitol East Front, the House of Representatives' own building, matching the story's institution.",
+   "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
+   "at": "2026-12-16T19:41:40+00:00"
   }
  },
  "days": {
@@ -5469,7 +5529,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 126,
+   "calls": 136,
    "refused": 36,
    "error": 0
   }

@@ -656,7 +656,7 @@
    "permalink": "https://www.instagram.com/reel/Dg1_TEAv7qN/",
    "published": "2026-12-12T09:31:59+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-15T13:00:35+00:00"
+   "metrics_at": "2026-12-16T19:47:02+00:00"
   },
   {
    "id": "2026-12-12-1251-trial-2026-12-11-2031-2",
@@ -907,7 +907,7 @@
    "permalink": "https://www.instagram.com/reel/Dg4gHKnh4ND/",
    "published": "2026-12-13T08:57:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-15T13:00:35+00:00"
+   "metrics_at": "2026-12-16T19:47:02+00:00"
   },
   {
    "id": "2026-12-13-1453-trial-2026-12-13-1447-1",
@@ -1736,7 +1736,7 @@
    "permalink": "https://www.instagram.com/reel/Dg9y9fhB7Ba/",
    "published": "2026-12-15T10:17:27+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-15T13:00:35+00:00"
+   "metrics_at": "2026-12-16T19:47:02+00:00"
   },
   {
    "id": "2026-12-15-1252-trial-2026-12-15-1000-2",
@@ -2300,7 +2300,91 @@
    "mode": "normal",
    "media_id": "18215218159370960",
    "permalink": "https://www.instagram.com/reel/DhA2W02iig7/",
-   "published": "2026-12-16T14:44:56+00:00"
+   "published": "2026-12-16T14:44:56+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-16T19:47:02+00:00"
+  },
+  {
+   "id": "2026-12-16-1937-trial-2026-12-16-1928-1",
+   "post": "2026-12-16-1928-1",
+   "built": "2026-12-16T19:37:37+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.15,
+    "parts": {
+     "importance": 1.75,
+     "people": 1.0,
+     "audience": 2.4
+    },
+    "threshold": 3.5,
+    "left": 8,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "House Democrats publish 10 AI regulation principles\n\nHouse Democrats, Hakeem Jeffries · Politics\n\nDemocrats leading a commission on House AI policy released it as guidance for the party on the fast-evolving technology. Soon-to-be Speaker Hakeem Jeffries initiated the drafting, which was largely done in secret, Politico reports.\n\nReported by Business Insider.\nFull article and sources: boardread.news/s/2026-12-16-1928-1\nPhotos: Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; dbking, CC BY 2.0, via Wikimedia Commons, edited; CaptMikey9, CC BY 2.0, via Wikimedia Commons, edited; Jomar Thomas jmrthms, CC0, via Wikimedia Commons; USCapitol, Public domain, via Wikimedia Commons; Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons, edited; peakfocus.agency, CC BY 4.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you follow AI regulation.\n\n#housedemocrats #jeffries #politics\n\nWritten by AI from named newsrooms.",
+   "seconds": 21.68,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 21.68,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.5,
+      0
+     ],
+     [
+      3.5,
+      6.95,
+      1
+     ],
+     [
+      6.95,
+      9.06,
+      3
+     ],
+     [
+      9.06,
+      12.71,
+      2
+     ],
+     [
+      12.71,
+      16.06,
+      5
+     ],
+     [
+      16.06,
+      18.79,
+      4
+     ],
+     [
+      18.79,
+      21.68,
+      7
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic3.jpg",
+     "photo:pic2.jpg",
+     "photo:pic5.jpg",
+     "photo:pic4.jpg",
+     "photo:pic7.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-16T19:47:02+00:00",
+   "mode": "normal",
+   "media_id": "18151298212604988",
+   "permalink": "https://www.instagram.com/reel/DhBY3wTK3us/",
+   "published": "2026-12-16T19:47:02+00:00"
   }
  ],
  "set_aside": {
@@ -2317,7 +2401,8 @@
   "2026-12-16-0702-3": "2026-12-16T14:36:34+00:00",
   "2026-12-16-1516-2": "2026-12-16T17:27:29+00:00",
   "2026-12-16-1455-4": "2026-12-16T17:27:29+00:00",
-  "2026-12-16-1845-1": "2026-12-16T19:11:32+00:00"
+  "2026-12-16-1845-1": "2026-12-16T19:11:32+00:00",
+  "2026-12-16-0959-3": "2026-12-16T19:37:37+00:00"
  },
  "pending": null,
  "refused": {
