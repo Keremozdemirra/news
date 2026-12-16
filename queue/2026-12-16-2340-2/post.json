@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Philippine Senate to rule Thursday in Sara Duterte impeachment trial\n\nSara Duterte · Politics\n\nVice President Sara Duterte, a front-runner for the presidency, could face a lifelong ban from office when senators vote Thursday. The trial has run 23 weeks and is politically charged.\n\nEarlier on BoardRead: On 16 Dec: Philippine VP Duterte's spokesperson says she proved her innocence.\n\nReported by The Straits Times; The New York Times.\nFull article and sources: boardread.news/s/2026-12-16-2340-2\n\nSend this on if you follow Philippine politics.\n\n#saraduterte #philippinesenate #politics\n\nWritten by AI from named newsrooms.",
+ "caption": "Philippine Senate to rule Thursday in Sara Duterte impeachment trial\n\nSara Duterte · Politics\n\nVice President Sara Duterte, a front-runner for the presidency, could face a lifelong ban from office when senators vote Thursday. The trial has run 23 weeks and is politically charged.\n\nEarlier on BoardRead: On 16 Dec: Philippine VP Duterte's spokesperson says she proved her innocence.\n\nReported by The Straits Times; The New York Times.\nFull article and sources: boardread.news/s/2026-12-16-2340-2\nPhoto: Philippine Department of Foreign Affairs, Public domain, via Wikimedia Commons. Archive photo from before this event.\n\nSend this on if you follow Philippine politics.\n\n#saraduterte #philippinesenate #politics\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.straitstimes.com/asia/philippines-vp-duterte-faces-make-or-break-ruling-in-impeachment-trial"
@@ -140,7 +140,7 @@
   ],
   "seconds": 8.0
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-16T23:34:51+00:00",
  "story": "",
  "qa": {
@@ -154,5 +154,25 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 106
+ "issue": 106,
+ "photo_truth": {
+  "at": "2026-12-16T23:50:48+00:00",
+  "files": {
+   "Vice President Sara Duterte Crop.jpg": {
+    "file": "Vice President Sara Duterte Crop.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Philippine Department of Foreign Affairs",
+    "licence": "Public domain",
+    "credit": "Photo: Philippine Department of Foreign Affairs, Public domain, via Wikimedia Commons",
+    "sha1": "0d6ed5dc46830240eaa937fee4d6edb18c3cf783",
+    "checked_at": "2026-12-16T23:50:48+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-16T23:50:48+00:00",
+ "published": "2026-12-16T23:53:07+00:00",
+ "media_id": "18111898304342597",
+ "permalink": "https://www.instagram.com/p/DhB0-bxEzLr/"
 }
