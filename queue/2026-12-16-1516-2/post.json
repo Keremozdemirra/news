@@ -213,5 +213,28 @@
     }
    ]
   }
+ },
+ "metrics": {
+  "threads": {
+   "views": 12,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-16T23:06:51+00:00"
+  },
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-16T23:06:56+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-16T23:06:58+00:00"
+  }
  }
 }

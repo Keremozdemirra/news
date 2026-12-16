@@ -177,5 +177,22 @@
   "visual gate: detail slide: a logo does not show on its ground",
   "photo 'Boulevard de la Madeleine, 9.jpg' shows nothing the headline or dek names",
   "photo 'Boulevard de la Madeleine, 9.jpg' does not name the company the story is about"
- ]
+ ],
+ "photo_truth": {
+  "at": "2026-12-16T23:04:53+00:00",
+  "files": {
+   "Boulevard de la Madeleine, 9.jpg": {
+    "file": "Boulevard de la Madeleine, 9.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Tangopaso",
+    "licence": "Public domain",
+    "credit": "Photo: Tangopaso, Public domain, via Wikimedia Commons",
+    "sha1": "975ce96585ef42fba72e0ddfbfd948124391f7b7",
+    "checked_at": "2026-12-16T23:04:53+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "reaudits": 1
 }

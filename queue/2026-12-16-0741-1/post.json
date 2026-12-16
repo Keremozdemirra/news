@@ -195,5 +195,32 @@
    "at": "2026-12-16T10:12:22+00:00",
    "format": "link"
   }
+ },
+ "metrics": {
+  "threads": {
+   "views": 5,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-16T23:06:50+00:00"
+  },
+  "facebook": {
+   "shares": 0,
+   "at": "2026-12-16T23:06:55+00:00"
+  },
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-16T23:06:56+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-16T23:06:58+00:00"
+  }
  }
 }
