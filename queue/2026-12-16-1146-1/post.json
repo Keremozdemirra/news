@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-16-1146-1",
+ "batch": "2026-12-16-1146",
+ "n": 1,
+ "created": "2026-12-16T11:46:30+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 39% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "STMicroelectronics signs multibillion-dollar laser chip supply deal with AWS\n\nSTMicroelectronics · Business\n\nSTMicroelectronics said on Wednesday that it struck the agreement. The chips it will supply to Amazon Web Services are specialized laser chips.\n\nReported by Reuters; CNA.\nFull article and sources: boardread.news/s/2026-12-16-1146-1\n\nSend this on if you supply AWS or invest in chipmakers.\n\n#semiconductors #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261216/p13#a261216p13"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766",
+  "https://www.techmeme.com/261216/p13#a261216p13"
+ ],
+ "headlines": [
+  "STMicroelectronics signs multibillion-dollar laser chip supply deal with AWS"
+ ],
+ "share_for": "if you supply AWS or invest in chipmakers",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.24,
+ "figure": "",
+ "company": "STMicroelectronics",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "semiconductor laser chip",
+ "orgs": [
+  "STMicroelectronics",
+  "Amazon"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "STMicroelectronics said on Wednesday that it struck the agreement.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The chips it will supply to Amazon Web Services are specialized laser chips.",
+ "supported": "836978dfcae7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-16T06:08:59+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-16T08:55:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T11:46:30+00:00",
+ "story": ""
+}

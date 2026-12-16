@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-16-1146-2",
+ "batch": "2026-12-16-1146",
+ "n": 2,
+ "created": "2026-12-16T11:46:40+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Overnight US stock trading is shaping up\n\nCoinbase · Markets\n\nSmall traders drive the overnight session, which rivals Asian exchanges and could push markets toward weekend trading.\n\nReported by Bangkok Post; CNBC.\nFull article and sources: boardread.news/s/2026-12-16-1146-2\n\nSend this on if you trade US stocks from Asia.\n\n#coinbase #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bangkokpost.com/business/general/3373561/asia-warms-to-roundtheclock-us-stock-trading"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3373561/asia-warms-to-roundtheclock-us-stock-trading",
+  "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html"
+ ],
+ "headlines": [
+  "Overnight US stock trading is shaping up"
+ ],
+ "share_for": "if you trade US stocks from Asia",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.226,
+ "figure": "",
+ "company": "Coinbase",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "stock market screen",
+ "orgs": [
+  "Coinbase",
+  "JPMorgan",
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Small traders drive the overnight session, which rivals Asian exchanges and could push markets toward weekend trading.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "ff0d87d262bc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bangkok Post",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-15T20:25:57+00:00"
+  ],
+  [
+   "CNBC Investing",
+   "2026-12-15T20:25:57+00:00"
+  ],
+  [
+   "Bangkok Post",
+   "2026-12-16T11:15:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bangkokpost.com/business/general/3373561/asia-warms-to-roundtheclock-us-stock-trading",
+  "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T11:46:40+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

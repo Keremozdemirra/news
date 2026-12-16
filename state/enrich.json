@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T11:27:20+00:00",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820",
-   "urls": [
-    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820"
-   ],
-   "facts": 1
-  },
-  {
-   "at": "2026-12-14T11:27:20+00:00",
-   "url": "https://www.channelnewsasia.com/business/exclusive-india-warns-walmart-unit-myntra-tiger-global-penalties-in-e-commerce-probe-6714976",
-   "urls": [
-    "https://www.channelnewsasia.com/business/exclusive-india-warns-walmart-unit-myntra-tiger-global-penalties-in-e-commerce-probe-6714976"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-14T12:02:00+00:00",
    "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
    "urls": [

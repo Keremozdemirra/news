@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T12:08:02+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T12:42:26+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T13:22:06+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,102 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T11:45:21+00:00",
+   "checked": 7,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T11:47:07+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
-   "headline": "Israeli arms firms sign 54 foreign arrangements in 18 countries since 2023",
-   "claim": "H",
-   "text": "Israeli arms firms sign 54 foreign arrangements in 18 countries since 2023",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T11:31:23+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-eyes-openai-ipo-after-us-listings-hit-258-billion-record",
-   "headline": "US IPO volume hits record $258 billion",
-   "claim": "H",
-   "text": "US IPO volume hits record $258 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T11:31:23+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2826",
-   "headline": "European Commission presents blueprint against foreign information manipulation",
-   "claim": "C",
-   "text": "Commission presents blueprint on foreign manipulation",
-   "why": "Drops 'information'; 'against' becomes 'on'; blueprint counters manipulation",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T12:04:52+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-eyes-openai-ipo-after-us-listings-hit-258-billion-record",
-   "headline": "US listings reach a record $258 billion for the year",
-   "claim": "S1",
-   "text": "Wall Street is looking at a broader range of deals alongside the possible OpenAI listing.",
-   "why": "Copy adds 'possible'; source states OpenAI listing without hedge.",
-   "verdict": "line dropped",
-   "at": "2026-12-14T12:04:52+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
-   "headline": "UK competition regulator blocks Nexfibre's £2bn takeover of Netomnia",
-   "claim": "H",
-   "text": "The CMA found the two networks overlap enough that the deal would have cut wholesale broadband competition and could have raised prices.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T12:04:52+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
-   "headline": "Rio Tinto plans to invest an extra $4 billion in copper projects",
-   "claim": "H",
-   "text": "CEO Simon Trott sees data center demand driving copper use, even as the AI sell-off rattles investors.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T12:04:52+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/economy/article-statistics-canada-inflation-report-november/",
-   "headline": "Economists expect Canada's inflation cooled in November",
-   "claim": "H",
-   "text": "Economists expect Canada's inflation cooled in November",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T12:04:52+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/goldman-s-bell-says-falling-inflation-key-for-european-stocks",
-   "headline": "Goldman's Sharon Bell says falling inflation is key for European stocks",
-   "claim": "H",
-   "text": "Bell sees falling inflation as the biggest driver for European stocks and bonds into 2027, with pockets of opportunity across the region.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T12:04:52+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
-   "headline": "AJ Bell says a third party accessed customer data in cyber-attack",
-   "claim": "H",
-   "text": "AJ Bell says a third party accessed customer data in cyber-attack",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T12:55:19+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/technology/article-ai-hacking-wave-nasa-department-of-energy-government-agencies/",
-   "headline": "AI hacks hit around 80 U.S. government agencies, including NASA",
-   "claim": "H",
-   "text": "AI hacks hit around 80 U.S. government agencies, including NASA",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T12:55:19+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/14/eu-sanctions-iran-guards-over-fridge-hacks-in-france-and-other-countries_6803326_4.html",
-   "headline": "EU sanctions Iran Guards unit Shahid Kaveh over hacking campaigns",
-   "claim": "H",
-   "text": "EU sanctions Iran Guards unit Shahid Kaveh over hacking campaigns",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T12:55:19+00:00"
-  },
   {
    "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
    "headline": "Google prepares to buy Spirit data in bankruptcy sale",
@@ -3759,6 +3666,100 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-16T11:05:54+00:00"
+  },
+  {
+   "url": "https://www.bangkokpost.com/business/general/3373561/asia-warms-to-roundtheclock-us-stock-trading",
+   "headline": "Overnight US stock trading is shaping up",
+   "claim": "C",
+   "text": "US overnight trading shapes up as Asian bourse rival",
+   "why": "adds 'Asian bourse rival', absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T11:45:21+00:00"
+  },
+  {
+   "url": "https://www.bangkokpost.com/business/general/3373561/asia-warms-to-roundtheclock-us-stock-trading",
+   "headline": "Overnight US stock trading is shaping up",
+   "claim": "S1",
+   "text": "Coinbase has opened perpetual futures on 55 stocks to US customers, with Apple, Nvidia, JPMorgan, McDonald's and Berkshire Hathaway on the list.",
+   "why": "Coinbase listing is a different event from headline's session",
+   "verdict": "line dropped",
+   "at": "2026-12-16T11:45:21+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261216/p13#a261216p13",
+   "headline": "STMicroelectronics signs multibillion-dollar laser chip supply deal with AWS",
+   "claim": "C",
+   "text": "STMicro signs multibillion-dollar chip deal with AWS",
+   "why": "drops 'laser' and 'supply' qualifiers from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T11:45:21+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2853",
+   "headline": "EU Commission adopts December infringement procedures",
+   "claim": "S1",
+   "text": "The Commission links the procedures to helping citizens and businesses get the full benefit of EU legislation.",
+   "why": "source truncated; purpose of procedures not visible",
+   "verdict": "line dropped",
+   "at": "2026-12-16T11:45:21+00:00"
+  },
+  {
+   "url": "https://businessday.ng/politics/article/inec-transport-unions-sign-pact-to-strengthen-logistics-for-2027-elections/",
+   "headline": "Nigeria's INEC signs pact with three transport unions for 2027 vote",
+   "claim": "C",
+   "text": "Nigeria's INEC signs pact with three transport unions",
+   "why": "drops '2027 vote' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T11:45:21+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/uk-regulator-sets-tv-style-content-rules-netflix-disney-and-other-streamers-6720331",
+   "headline": "UK regulator imposes TV-style content rules on streaming services",
+   "claim": "C",
+   "text": "UK regulator imposes TV-style rules on streamers",
+   "why": "drops 'content' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T11:45:21+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/economy/article/2026/12/16/eurozone-business-activity-growth-slows-to-six-month-low-in-december_6805141_19.html",
+   "headline": "Eurozone business activity index drops to 51.3 in December",
+   "claim": "H",
+   "text": "Eurozone business activity index drops to 51.3 in December",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T11:45:21+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261216/p17#a261216p17",
+   "headline": "European Parliament members criticize US MATCH Act at emergency debate",
+   "claim": "H",
+   "text": "European Parliament members criticize US MATCH Act at emergency debate",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T11:45:21+00:00"
+  },
+  {
+   "url": "https://businessday.ng/politics/article/inec-transport-unions-sign-pact-to-strengthen-logistics-for-2027-elections/",
+   "headline": "Nigeria's INEC signs pact with three transport unions for 2027 vote",
+   "claim": "H",
+   "text": "Nigeria's INEC signs pact with three transport unions for 2027 vote",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T11:45:21+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/uk-regulator-sets-tv-style-content-rules-netflix-disney-and-other-streamers-6720331",
+   "headline": "UK regulator imposes TV-style content rules on streaming services",
+   "claim": "H",
+   "text": "UK regulator imposes TV-style content rules on streaming services",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T11:45:21+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
+   "headline": "Matheesha Pathirana becomes the record signing in an IPL auction",
+   "claim": "H",
+   "text": "Matheesha Pathirana becomes the record signing in an IPL auction",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T11:47:07+00:00"
   }
  ]
 }
