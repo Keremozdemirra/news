@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-16-1455-2",
+ "batch": "2026-12-16-1455",
+ "n": 2,
+ "created": "2026-12-16T14:55:51+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Supreme_Court_Building.jpg",
+    "title": "Flickr - USCapitol - Supreme Court Building",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Supreme Court to hear Trump appeal of $83 million Carroll payment\n\nDonald Trump · Politics\n\nThe justices will review the award a Manhattan federal jury gave the writer in 2024 after finding Trump defamed her.\n\nEarlier on BoardRead: BoardRead's 21st report on Donald Trump in seven days. On 15 Dec: Judge sets January 19 deposition for Trump in $10 billion BBC suit.\n\nReported by CNBC; The New York Times.\nFull article and sources: boardread.news/s/2026-12-16-1455-2\n\nSend this on if you track Trump's legal cases.\n\n#donaldtrump #supremecourt #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+  "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
+ ],
+ "headlines": [
+  "Supreme Court to hear Trump appeal of $83 million Carroll payment"
+ ],
+ "cover": "Supreme Court to hear Trump's $83 million appeal",
+ "share_for": "if you track Trump's legal cases",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Flickr - USCapitol - Supreme Court Building.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Flickr - USCapitol - Supreme Court Building.jpg",
+ "score": 9.666,
+ "figure": "$83M",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American president, Republican politician",
+ "image_query": "Supreme Court building",
+ "orgs": [
+  "Supreme Court"
+ ],
+ "venue": "Supreme Court of the United States",
+ "logo_names": [],
+ "dek": "The justices will review the award a Manhattan federal jury gave the writer in 2024 after finding Trump defamed her.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "dea5af004e76",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-16T14:41:36+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-16T14:47:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-1846-1/",
+  "ref": "2026-12-15-1846-1",
+  "text": "BoardRead's 21st report on Donald Trump in seven days. On 15 Dec: Judge sets January 19 deposition for Trump in $10 billion BBC suit."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 38,
+    "s": "$83 million",
+    "quote": "… Court Will Hear Trump’s Appeal of $83 Million E. Jean Carroll Payment.",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Supreme Court to hear Trump appeal of $83 million Carroll payment",
+  "figure": "$83 million",
+  "rows": [
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+    "span": "Supreme Court to hear Trump appeal in $83M E.",
+    "figure": "$83 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+    "span": "Supreme Court Will Hear Trump’s Appeal of $83 Million E.",
+    "figure": "$83 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+  "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Flickr - USCapitol - Supreme Court Building.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Supreme_Court_Building.jpg",
+  "title": "Flickr - USCapitol - Supreme Court Building",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T14:55:51+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T15:57:27+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-13T15:58:44+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T16:28:00+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,104 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T14:52:42+00:00",
+   "checked": 12,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T14:56:39+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/us-supreme-court-turns-down-apple-watch-import-ban-case-6715451",
-   "headline": "US Supreme Court declines to hear Apple Watch import ban case",
-   "claim": "H",
-   "text": "US Supreme Court declines to hear Apple Watch import ban case",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T15:25:28+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-14/supreme-court-lets-texas-post-ten-commandments-in-class-video",
-   "headline": "US Supreme Court leaves Ten Commandments classroom laws in place",
-   "claim": "C",
-   "text": "Supreme Court leaves Ten Commandments laws in place",
-   "why": "drops 'classroom' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T16:05:59+00:00"
-  },
-  {
-   "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
-   "headline": "Meta planned to buy up to 20 million books to train AI, documents show",
-   "claim": "C",
-   "text": "Meta planned to buy up to 20 million books",
-   "why": "drops 'documents show' attribution from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T16:05:59+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10968790",
-   "headline": "Koramco Asset buys Maison Glad Jeju hotel for 220 billion won",
-   "claim": "C",
-   "text": "Koramco Asset buys Jeju hotel for 220 billion won",
-   "why": "asserts completed purchase; source says completion pending",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T16:05:59+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10968790",
-   "headline": "Koramco Asset buys Maison Glad Jeju hotel for 220 billion won",
-   "claim": "H",
-   "text": "Koramco Asset buys Maison Glad Jeju hotel for 220 billion won",
-   "why": "deal only signed; completion expected by year-end, not done",
-   "at": "2026-12-14T16:05:59+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820",
-   "headline": "EU approves new sanctions regime on migrant smuggling",
-   "claim": "H",
-   "text": "EU approves new sanctions regime on migrant smuggling",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T16:05:59+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10969012",
-   "headline": "Kospi rises 1.32% Monday to 5,131.24 after Friday's plunge",
-   "claim": "H",
-   "text": "Tech shares rose and oil fell on hopes of easing Middle East tensions, and the won gained on the dollar after a 5.36% Friday drop.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T16:05:59+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/us-supreme-court-turns-down-apple-watch-import-ban-case-6715451",
-   "headline": "US Supreme Court declines to hear Apple Watch import ban case",
-   "claim": "H",
-   "text": "US Supreme Court declines to hear Apple Watch import ban case",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T16:05:59+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/video/2026/12/14/oura-ceo-tom-hale-on-625m-counsel-health-deal-ipo-plans.html",
-   "headline": "Oura acquires Counsel Health in a $625 million deal",
-   "claim": "H",
-   "text": "Oura CEO Tom Hale discussed the Counsel Health purchase, the company's health strategy and IPO plans on CNBC's Squawk Box.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T16:05:59+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-food-regulator-seeks-recall-of-basmati-rice-brand-batch",
-   "headline": "India's food regulator seeks recall of India Gate rice batch",
-   "claim": "C",
-   "text": "India's food regulator seeks India Gate rice recall",
-   "why": "Drops 'batch'; implies whole India Gate rice line recalled.",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T16:39:40+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261214/p30#a261214p30",
-   "headline": "EU countries agree new Russia sanctions on crypto and payment firms",
-   "claim": "C",
-   "text": "EU agrees Russia sanctions on crypto and payment firms",
-   "why": "Sources say EU countries agreed; copy says EU, drops 'new'.",
-   "verdict": "cover dropped",
-   "at": "2026-12-14T17:21:06+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/french-premier-survives-no-confidence-vote-in-boost-for-budget",
    "headline": "France's Lecornu survives four no-confidence votes on Monday",
@@ -3760,6 +3665,102 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-16T14:05:46+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/us-led-consortium-proposes-us32-billion-plan-acquire-and-revive-indias-spicejet-6720571",
+   "headline": "Cow Group consortium proposes $3.2 billion bid to buy SpiceJet",
+   "claim": "C",
+   "text": "Cow Group proposes $3.2 billion plan to buy SpiceJet",
+   "why": "drops 'consortium'; source says US-led consortium proposes",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T14:52:42+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
+   "headline": "Infosys raises minimum daily office hours to six from January 2027",
+   "claim": "C",
+   "text": "Infosys raises minimum office hours to six a day",
+   "why": "drops January 2027 start date; implies change takes effect now",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T14:52:42+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+   "headline": "Supreme Court to hear Trump appeal of $83 million Carroll payment",
+   "claim": "H",
+   "text": "The justices will review the award a Manhattan federal jury gave the writer in 2024 after finding Trump defamed her.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T14:52:42+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-it-meant-russia-ends-the-war/",
+   "headline": "Zelenskyy says he would leave office if Russia stops the war",
+   "claim": "H",
+   "text": "Zelenskyy says he would step down if it ended the war, and accuses Putin of raising his legitimacy to dodge peace talks.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T14:52:42+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/databricks-valued-236-billion-in-latest-funding-round-6720701",
+   "headline": "Databricks raises new funding at a $236 billion valuation",
+   "claim": "H",
+   "text": "Databricks raises new funding at a $236 billion valuation",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T14:52:42+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
+   "headline": "European Commission refers Spain to EU court",
+   "claim": "H",
+   "text": "Brussels took the step on 16 December over breaches of public procurement rules tied to two motorway concessions.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T14:52:42+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-meta-launching-teen-safety-controls-for-instagram-facebook-in-us/",
+   "headline": "Meta launches teen safety controls on Instagram and Facebook in US",
+   "claim": "H",
+   "text": "Meta rolled out the controls after an August deal with several states that settled claims its apps were designed to addict teens.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T14:52:42+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/adobe-launches-ai-agent-help-brands-sell-personal-shopping-agents-6720741",
+   "headline": "Adobe adds AI agent for brands selling through personal shopping agents",
+   "claim": "H",
+   "text": "Adobe adds AI agent for brands selling through personal shopping agents",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T14:52:42+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/us-led-consortium-proposes-us32-billion-plan-acquire-and-revive-indias-spicejet-6720571",
+   "headline": "Cow Group consortium proposes $3.2 billion bid to buy SpiceJet",
+   "claim": "H",
+   "text": "Cow Group consortium proposes $3.2 billion bid to buy SpiceJet",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T14:52:42+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1",
+   "headline": "Turkey threatens retaliation over EU Made in Europe rules",
+   "claim": "H",
+   "text": "Erdoğan told Merz and Macron he fears the EU plans would severely damage Turkish industry, and Ankara is threatening to retaliate.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T14:52:42+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
+   "headline": "Modi accused of conflict of interest over sponsor of Toronto rally",
+   "claim": "H",
+   "text": "The rally's sponsor heads a conglomerate that won clearance to take a controlling stake in a major Indian bank.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T14:52:42+00:00"
   }
  ]
 }

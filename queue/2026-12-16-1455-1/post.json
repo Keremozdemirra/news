@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-16-1455-1",
+ "batch": "2026-12-16-1455",
+ "n": 1,
+ "created": "2026-12-16T14:55:19+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Apple and Micron sign $8.5 billion deals for 5G modem memory\n\nApple · Business\n\nMicron will make the memory at its Virginia facility for modems that Apple builds in house. Apple and Micron will develop the specialty memory together, and the $8.5 billion is described as financial commitments.\n\nReported by CNBC; CNA; Apple; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-16-1455-1\n\nSend this on if you supply chips to Apple or follow Micron.\n\n#apple #micron #dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
+  "https://www.channelnewsasia.com/business/micron-apple-sign-85-billion-deal-us-made-memory-chips-6720786",
+  "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+  "https://www.techmeme.com/261216/p37#a261216p37"
+ ],
+ "headlines": [
+  "Apple and Micron sign $8.5 billion deals for 5G modem memory"
+ ],
+ "share_for": "if you supply chips to Apple or follow Micron",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.917,
+ "figure": "$8.5B",
+ "company": "Apple",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "semiconductor fab",
+ "orgs": [
+  "Apple",
+  "Micron"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Micron will make the memory at its Virginia facility for modems that Apple builds in house.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Apple and Micron will develop the specialty memory together, and the $8.5 billion is described as financial commitments.",
+ "supported": "b312178687bc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "CNA",
+  "Apple",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-16T14:20:19+00:00"
+  ],
+  [
+   "Apple",
+   "2026-12-16T14:24:36+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-16T14:36:00+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-16T14:38:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 22,
+    "s": "$8.5 billion",
+    "quote": "Apple announces $8.5 billion deal with Micron for memory.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 69,
+    "s": "$8.5 billion",
+    "quote": "Apple announces $8.5 billion deal with Micron for memory.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Apple and Micron sign $8.5 billion deals for 5G modem memory",
+  "figure": "$8.5 billion",
+  "rows": [
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+    "span": "Apple announces $8.5 billion deal with Micron for memory.",
+    "figure": "$8.5 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Apple",
+    "url": "https://www.techmeme.com/261216/p37#a261216p37",
+    "span": "Apple and Micron sign new deals worth ~$8.5B in financial commitments to",
+    "figure": "$8.5 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
+    "span": "Micron (MU) Announce $8.5 Billion Deal for 5G Modem Memory.",
+    "figure": "$8.5 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 3,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+  "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
+  "https://www.channelnewsasia.com/business/micron-apple-sign-85-billion-deal-us-made-memory-chips-6720786"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T14:55:19+00:00",
+ "story": ""
+}

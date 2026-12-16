@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-16-1455-3",
+ "batch": "2026-12-16-1455",
+ "n": 3,
+ "created": "2026-12-16T14:56:06+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Zelenskyy says he would leave office if Russia stops the war\n\nVolodymyr Zelenskyy · World\n\nZelenskyy says he would step down if it ended the war, and accuses Putin of raising his legitimacy to dodge peace talks.\n\nReported by Africanews; The Japan Times; Politico Europe; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-16-1455-3\n\nSend this on if you follow Ukraine peace talks.\n\n#zelenskyy #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-it-meant-russia-ends-the-war/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-it-meant-russia-ends-the-war/",
+  "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+  "https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/",
+  "https://www.politico.eu/article/volodymyr-zelenskyy-step-down-vladimir-putin-ends-ukraine-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "Zelenskyy says he would leave office if Russia stops the war"
+ ],
+ "cover": "Zelenskyy says he would leave office if war stops",
+ "share_for": "if you follow Ukraine peace talks",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.523,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Volodymyr Zelenskyy",
+ "person_role": "Ukrainian president",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Zelenskyy says he would step down if it ended the war, and accuses Putin of raising his legitimacy to dodge peace talks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "c90598380552",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews",
+  "The Japan Times",
+  "Politico Europe",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-16T05:21:00+00:00"
+  ],
+  [
+   "Politico Europe",
+   "2026-12-16T07:59:52+00:00"
+  ],
+  [
+   "Africanews",
+   "2026-12-16T12:46:47+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-16T14:04:07+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-it-meant-russia-ends-the-war/",
+  "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+  "https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/",
+  "https://www.politico.eu/article/volodymyr-zelenskyy-step-down-vladimir-putin-ends-ukraine-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T14:56:06+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

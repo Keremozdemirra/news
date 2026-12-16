@@ -9,21 +9,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.skysports.com/nfl/news/12040/13624030/jaxon-smith-njigba-why-unstoppable-seattle-seahawks-wide-receiver-could-defy-nfl-history-and-become-first-non-quarterback-mvp-since-2012": {
-  "at": "2026-12-15T14:12:06+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
- "https://www.bloomberg.com/news/articles/2026-12-15/oracle-cloud-revenue-lifts-ai-sentiment-for-high-quality-issuers": {
-  "at": "2026-12-15T14:48:16+00:00",
-  "n": 1,
-  "why": "repeats recent headline R52"
- },
- "https://www.espn.com/nba/story/_/id/50771971/lebron-giannis-lamelo-rookies-top-newcomers": {
-  "at": "2026-12-15T14:49:54+00:00",
-  "n": 2,
-  "why": "linkedin_post: points back 'It', does not fit its slot, not relevant to the audience"
- },
  "https://www.polygon.com/chronicles-of-narnia-the-magicians-nephew-new-trailer-meryl-streep-aslan/": {
   "at": "2026-12-15T15:23:01+00:00",
   "n": 3,
@@ -165,9 +150,9 @@
   "why": "dek: points back 'The news', x_post: points back 'The news', does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-16T08:30:09+00:00",
+  "at": "2026-12-16T14:54:44+00:00",
   "n": 2,
-  "why": "repeats recent headline R5"
+  "why": "repeats recent headline R33"
  },
  "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx": {
   "at": "2026-12-16T08:30:09+00:00",
@@ -228,5 +213,15 @@
   "at": "2026-12-16T14:04:42+00:00",
   "n": 3,
   "why": "repeats recent headline R1"
+ },
+ "https://www.straitstimes.com/asia/east-asia/dismembered-body-of-infant-found-in-shared-tokyo-house": {
+  "at": "2026-12-16T14:54:44+00:00",
+  "n": 2,
+  "why": "linkedin_post: numbers not in source ['05', '12'], not relevant to the audience"
+ },
+ "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026": {
+  "at": "2026-12-16T14:54:44+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

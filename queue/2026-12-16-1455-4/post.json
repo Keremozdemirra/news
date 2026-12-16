@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-16-1455-4",
+ "batch": "2026-12-16-1455",
+ "n": 4,
+ "created": "2026-12-16T14:56:22+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Infosys Mysore Campus.jpg",
+   "credit": "Photo: L'Astorina, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "L'Astorina",
+    "licence": "CC BY 4.0",
+    "file": "Infosys Mysore Campus.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Infosys_Mysore_Campus.jpg",
+    "title": "Infosys Mysore Campus",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Infosys raises minimum daily office hours to six from January 2027\n\nInfosys (NYSE: INFY) · Business\n\nInfosys lifts the daily minimum from 3.5 hours to six from Jan. 1, 2027, and keeps its 10-day monthly attendance rule. Minimum monthly office hours rise from 35 to 60 under the hybrid work policy.\n\nReported by Mint.\nFull article and sources: boardread.news/s/2026-12-16-1455-4\n\nSend this on if you work at Infosys or manage hybrid teams.\n\n#infosys #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html"
+ ],
+ "headlines": [
+  "Infosys raises minimum daily office hours to six from January 2027"
+ ],
+ "share_for": "if you work at Infosys or manage hybrid teams",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Infosys Mysore Campus.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Infosys Mysore Campus.jpg",
+ "score": 8.216,
+ "figure": "",
+ "company": "Infosys",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "INFY"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Infosys campus Bangalore",
+ "orgs": [
+  "Infosys"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Infosys"
+ ],
+ "dek": "Infosys lifts the daily minimum from 3.5 hours to six from Jan. 1, 2027, and keeps its 10-day monthly attendance rule.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Minimum monthly office hours rise from 35 to 60 under the hybrid work policy.",
+ "supported": "b0d3b77d7347",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-16T13:01:22+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 37,
+    "s": "3.5",
+    "quote": "… raise minimum daily office hours from 3.5 to six from 1 January …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 39,
+    "s": "35",
+    "quote": "The change increases minimum monthly office hours from 35 to 60 …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 45,
+    "s": "60",
+    "quote": "The change increases minimum monthly office hours from 35 to 60 …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html"
+ ],
+ "credit": "Photo: L'Astorina, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Infosys Mysore Campus.jpg",
+ "logo_meta": [
+  {
+   "name": "Infosys",
+   "file": "Infosys logo.svg",
+   "licence": "Public domain",
+   "creator": "Infosys",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Infosys_logo.svg",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "photo_meta": {
+  "creator": "L'Astorina",
+  "licence": "CC BY 4.0",
+  "file": "Infosys Mysore Campus.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Infosys_Mysore_Campus.jpg",
+  "title": "Infosys Mysore Campus",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-16T14:56:22+00:00",
+ "story": ""
+}

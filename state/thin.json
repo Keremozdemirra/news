@@ -1,12 +1,4 @@
 {
- "https://www.bloomberg.com/news/articles/2026-12-15/atticor-is-said-to-near-merger-deal-with-irenic-backed-spac": {
-  "at": "2026-12-15T14:10:49+00:00",
-  "n": 1
- },
- "https://www.polygon.com/epic-games-daniel-vogel-gta-6-ai-controversy/": {
-  "at": "2026-12-15T14:48:16+00:00",
-  "n": 2
- },
  "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html": {
   "at": "2026-12-15T15:23:02+00:00",
   "n": 4
@@ -218,5 +210,21 @@
  "https://www.espn.com/tennis/story/_/id/50797679/ex-croatian-tennis-ceo-banned-18-years-corrupt-wild-cards": {
   "at": "2026-12-16T14:05:50+00:00",
   "n": 2
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690": {
+  "at": "2026-12-16T14:54:45+00:00",
+  "n": 1
+ },
+ "https://www.theglobeandmail.com/business/article-meta-launching-teen-safety-controls-for-instagram-facebook-in-us/": {
+  "at": "2026-12-16T14:54:45+00:00",
+  "n": 2
+ },
+ "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1": {
+  "at": "2026-12-16T14:54:45+00:00",
+  "n": 1
+ },
+ "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss": {
+  "at": "2026-12-16T14:54:45+00:00",
+  "n": 1
  }
 }

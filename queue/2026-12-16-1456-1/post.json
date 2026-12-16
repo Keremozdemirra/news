@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-16-1456-1",
+ "batch": "2026-12-16-1456",
+ "n": 1,
+ "created": "2026-12-16T14:57:02+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Scottie Scheffler wins fifth straight PGA Tour Player of the Year award\n\nPGA Tour, Scottie Scheffler · Sport\n\nScottie Scheffler takes a fifth consecutive PGA Tour Player of the Year honor, tying Tiger Woods for the longest streak of all time. Kristoffer Reitan became the first European to win the PGA Tour's Rookie of the Year award.\n\nReported by CBS Sports; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-16-1456-1\n\nSend this on if you follow the PGA Tour.\n\n#pgatour #scheffler #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/golf/news/scottie-scheffler-tiger-woods-pga-tour-player-of-the-year/"
+ ],
+ "links": [
+  "https://www.cbssports.com/golf/news/scottie-scheffler-tiger-woods-pga-tour-player-of-the-year/",
+  "https://www.skysports.com/golf/news/12040/13624439/kristoffer-reitan-pga-tour-names-norwegian-as-rookie-of-the-year-and-first-european-winner-of-arnold-palmer-award",
+  "https://www.skysports.com/golf/news/12040/13624469/scottie-scheffler-crowned-pga-tours-player-of-the-year-for-2026-as-world-no-1-edges-out-rory-mcilroy-to-win-fifth-straight-award"
+ ],
+ "headlines": [
+  "Scottie Scheffler wins fifth straight PGA Tour Player of the Year award"
+ ],
+ "cover": "Scheffler wins fifth straight PGA Tour Player of Year",
+ "share_for": "if you follow the PGA Tour",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.97,
+ "figure": "",
+ "company": "PGA Tour",
+ "ticker": null,
+ "person": "Scottie Scheffler",
+ "person_role": "American golfer, PGA Tour player",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Scottie Scheffler takes a fifth consecutive PGA Tour Player of the Year honor, tying Tiger Woods for the longest streak of all time.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Kristoffer Reitan became the first European to win the PGA Tour's Rookie of the Year award.",
+ "supported": "1354da2db6c9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-16T13:32:00+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-16T13:34:33+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cbssports.com/golf/news/scottie-scheffler-tiger-woods-pga-tour-player-of-the-year/",
+  "https://www.skysports.com/golf/news/12040/13624439/kristoffer-reitan-pga-tour-names-norwegian-as-rookie-of-the-year-and-first-european-winner-of-arnold-palmer-award",
+  "https://www.skysports.com/golf/news/12040/13624469/scottie-scheffler-crowned-pga-tours-player-of-the-year-for-2026-as-world-no-1-edges-out-rory-mcilroy-to-win-fifth-straight-award"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-16T14:57:02+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

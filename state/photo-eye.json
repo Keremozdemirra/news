@@ -5213,6 +5213,48 @@
    "why": "US Capitol building, East Front with dome, the institution's own building where the House sits.",
    "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
    "at": "2026-12-16T14:40:40+00:00"
+  },
+  "5fc5e6187843842ca45d": {
+   "ok": false,
+   "why": "Covered wooden walkway beside glass wall with plants; no visible Apple branding, generic architecture.",
+   "file": "Apple Park Wellness Center.jpg",
+   "at": "2026-12-16T14:52:53+00:00"
+  },
+  "e73d413948898aae6924": {
+   "ok": true,
+   "why": "Supreme Court building exterior with crowd of protesters, the institution named in the story",
+   "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+   "at": "2026-12-16T14:53:22+00:00"
+  },
+  "bc1e9d503472741ec7a7": {
+   "ok": true,
+   "why": "Berlaymont building, the European Commission's headquarters in Brussels, shown from the front.",
+   "file": "Berlaymont building 2015.jpg",
+   "at": "2026-12-16T14:54:13+00:00"
+  },
+  "9e76dbcd5edffcf4ad5d": {
+   "ok": false,
+   "why": "Dim meeting room with people watching a projector; no Meta or teen-safety link, generic.",
+   "file": "At the Facebook server site (6811623217).jpg",
+   "at": "2026-12-16T14:54:24+00:00"
+  },
+  "605aa4faf6d19761cd04": {
+   "ok": false,
+   "why": "Man pointing at wall plans in a plain room; no visible Meta or Facebook link.",
+   "file": "At the Facebook server site (6811623591).jpg",
+   "at": "2026-12-16T14:54:27+00:00"
+  },
+  "3659762a5938b4dfb2ea": {
+   "ok": true,
+   "why": "Facebook's Menlo Park offices (Meta's own campus) by a lagoon, per file title",
+   "file": "Facebook Offices Menlo Park California (34183281176).jpg",
+   "at": "2026-12-16T14:54:32+00:00"
+  },
+  "7a50c0a6f90c277df46d": {
+   "ok": true,
+   "why": "Infosys's own Mysore campus building, a neoclassical facade with palms, per file title.",
+   "file": "Infosys Mysore Campus.jpg",
+   "at": "2026-12-16T14:54:39+00:00"
   }
  },
  "days": {
@@ -5247,8 +5289,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 89,
-   "refused": 27,
+   "calls": 96,
+   "refused": 30,
    "error": 0
   }
  }
