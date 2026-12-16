@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-16-1851-1",
+ "batch": "2026-12-16-1851",
+ "n": 1,
+ "created": "2026-12-16T18:51:43+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 31% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cognition buys cybersecurity startup Zellic\n\nCognition · Business\n\nThe company behind the Devin AI coding agent is expanding its cybersecurity offerings. Zellic is the second cybersecurity startup Cognition has bought in two months.\n\nReported by TechCrunch.\nFull article and sources: boardread.news/s/2026-12-16-1851-1\n\nSend this on if you work with AI coding tools.\n\n#cognition #zellic #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+ ],
+ "headlines": [
+  "Cognition buys cybersecurity startup Zellic"
+ ],
+ "share_for": "if you work with AI coding tools",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.37,
+ "figure": "",
+ "company": "Cognition",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Cognition",
+  "Zellic"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The company behind the Devin AI coding agent is expanding its cybersecurity offerings.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Zellic is the second cybersecurity startup Cognition has bought in two months.",
+ "supported": "41bf48dfc99e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-16T18:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "risk class merger or acquisition needs two newsrooms"
+ ]
+}

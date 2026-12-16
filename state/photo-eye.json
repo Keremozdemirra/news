@@ -5339,6 +5339,18 @@
    "why": "The Apex Building, FTC headquarters in Washington, D.C., the institution named in the story.",
    "file": "The Apex Building, headquarters of the Federal Trade Commission, on Constitution Avenue and 7th Streets in Washington, D.C.jpg",
    "at": "2026-12-16T18:45:03+00:00"
+  },
+  "047486e1e8aa2ea04b24": {
+   "ok": false,
+   "why": "Wooden shingled building behind tall grass; a Cambridge brain sciences unit, unrelated to Cognition or Zellic.",
+   "file": "MRC Cognition and Brain Sciences Unit MRI Building and garden.jpg",
+   "at": "2026-12-16T18:51:15+00:00"
+  },
+  "0b2c3783056c64963168": {
+   "ok": false,
+   "why": "Brick building with garden and gravel; MRC Cognition Unit, unrelated to Cognition the AI company.",
+   "file": "Rear of main building at the MRC Cognition and Brain Sciences Unit.jpg",
+   "at": "2026-12-16T18:51:19+00:00"
   }
  },
  "days": {
@@ -5373,8 +5385,8 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 110,
-   "refused": 32,
+   "calls": 112,
+   "refused": 34,
    "error": 0
   }
  }

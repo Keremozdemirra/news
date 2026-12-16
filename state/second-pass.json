@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T19:26:52+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T19:27:52+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,26 +1193,15 @@
    "checked": 4,
    "held": 3,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T18:50:22+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
-   "headline": "Finnish President Stubb warns of AI catastrophe within six months",
-   "claim": "H",
-   "text": "Finnish President Stubb warns of AI catastrophe within six months",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-14T23:49:40+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50783029/source-eagles-chief-medical-officer-takes-personal-leave",
-   "headline": "Eagles chief medical officer Arsh Dhanota takes leave from the team",
-   "claim": "H",
-   "text": "Dr. Dhanota has missed the Eagles' last two games, as a joint NFL and players' union probe into Jalen Hurts' blood clots goes on.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T23:50:43+00:00"
-  },
   {
    "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
    "headline": "24 state attorneys general sue to block CFTC sports betting rule",
@@ -3752,6 +3735,23 @@
    "text": "France's statistics institute expects GDP to grow 0.3% in fourth quarter",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-16T18:44:51+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/economy/article/2026/12/16/france-s-economy-set-to-rebound-at-year-s-end-after-recession-insee-says_6805603_19.html",
+   "headline": "France's statistics institute expects 0.3% GDP growth in fourth quarter",
+   "claim": "C",
+   "text": "France's statistics institute expects 0.3% GDP growth",
+   "why": "drops 'fourth quarter' qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-16T18:50:22+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/economy/article/2026/12/16/france-s-economy-set-to-rebound-at-year-s-end-after-recession-insee-says_6805603_19.html",
+   "headline": "France's statistics institute expects 0.3% GDP growth in fourth quarter",
+   "claim": "H",
+   "text": "France's statistics institute expects 0.3% GDP growth in fourth quarter",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T18:50:22+00:00"
   }
  ]
 }
