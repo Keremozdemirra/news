@@ -1527,5 +1527,87 @@
    "footage_seconds": 0,
    "footage": ""
   }
+ },
+ "2026-12-15-2246-2": {
+  "file": "2026-12-16-1158-trial-2026-12-15-2246-2/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-16T12:01:08+00:00",
+  "design": "d-b26411c5e3",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 24.13,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.4,
+    "parts": {
+     "importance": 1.91,
+     "people": 1.0,
+     "complexity": 0.99,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: MDGovpics, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: MDGovpics, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.84,
+     0
+    ],
+    [
+     2.84,
+     5.65,
+     5
+    ],
+    [
+     5.65,
+     9.3,
+     6
+    ],
+    [
+     9.3,
+     12.86,
+     0
+    ],
+    [
+     12.86,
+     15.42,
+     7
+    ],
+    [
+     15.42,
+     19.88,
+     0
+    ],
+    [
+     19.88,
+     24.13,
+     8
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:Governor Kathy Hochul put three hundred fifty million dollars toward new subway fare gates",
+    "card:She announced it Tuesday at Broadway-Lafayette Street station",
+    "photo:pic0.jpg",
+    "card:And this money adds fifty more to the list",
+    "photo:pic0.jpg",
+    "card:The Guardian and South China Morning Post reported the story"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
+  }
  }
 }
