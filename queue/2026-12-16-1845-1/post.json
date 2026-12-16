@@ -208,6 +208,12 @@
    "reply": {
     "id": "18073482350558301"
    }
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4srcimbgy2n",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4srcimbgy2n",
+   "at": "2026-12-16T20:06:54+00:00",
+   "format": "link"
   }
  }
 }
