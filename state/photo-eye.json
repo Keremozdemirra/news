@@ -4955,6 +4955,18 @@
    "why": "Smiling man in blue gingham shirt and dark jacket; file title identifies Andy Burnham, the story's subject.",
    "file": "Andy Burnham.jpg",
    "at": "2026-12-16T08:30:00+00:00"
+  },
+  "03580f0c5b9bd677532a": {
+   "ok": true,
+   "why": "Google's own office building with visible Google sign, matching the story's company",
+   "file": "Google Head Office Kondapur Hyderabad Telangana.jpg",
+   "at": "2026-12-16T08:59:51+00:00"
+  },
+  "f7bb59c4d4d8a34390c0": {
+   "ok": true,
+   "why": "Google's own office building at night with its illuminated Google sign clearly visible.",
+   "file": "Google Head Office Kondapur Hyderabad Night View.jpg",
+   "at": "2026-12-16T08:59:57+00:00"
   }
  },
  "days": {
@@ -4989,7 +5001,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 46,
+   "calls": 48,
    "refused": 13,
    "error": 0
   }

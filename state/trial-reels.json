@@ -132,7 +132,7 @@
    "permalink": "https://www.instagram.com/reel/Dguzottv0Y1/",
    "published": "2026-12-09T14:35:19+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-15T06:06:09+00:00"
+   "metrics_at": "2026-12-16T09:03:45+00:00"
   },
   {
    "id": "2026-12-10-0601-trial-2026-12-10-0356-1",
@@ -732,7 +732,7 @@
    "permalink": "https://www.instagram.com/reel/Dg2WjEuvDrG/",
    "published": "2026-12-12T12:55:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-15T06:06:09+00:00"
+   "metrics_at": "2026-12-16T09:03:45+00:00"
   },
   {
    "id": "2026-12-13-0601-trial-2026-12-13-0242-2",
@@ -1162,7 +1162,7 @@
    "permalink": "https://www.instagram.com/reel/Dg5pcxJTRJk/",
    "published": "2026-12-13T19:36:57+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-15T06:06:09+00:00"
+   "metrics_at": "2026-12-16T09:03:45+00:00"
   },
   {
    "id": "2026-12-13-2113-trial-2026-12-13-1849-2",
@@ -2052,7 +2052,86 @@
    "mode": "normal",
    "media_id": "17953064460364966",
    "permalink": "https://www.instagram.com/reel/Dg_77PhB4sV/",
-   "published": "2026-12-16T06:14:50+00:00"
+   "published": "2026-12-16T06:14:50+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-16T09:03:45+00:00"
+  },
+  {
+   "id": "2026-12-16-0853-trial-2026-12-16-0440-1",
+   "post": "2026-12-16-0440-1",
+   "built": "2026-12-16T08:53:27+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.79,
+    "parts": {
+     "importance": 2.09,
+     "quotes": 1.0,
+     "complexity": 1.0,
+     "audience": 1.7000000000000002
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Google makes Gemini's Computer Use on Mac free\n\nGoogle · AI\n\nGoogle adds Apple Mail integration and file creation to the app. A Windows mini-chat opens with Alt+G.\n\nReported by Engadget; The Decoder; The Verge.\nFull article and sources: boardread.news/s/2026-12-16-0440-1\nPhoto: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons. Archive photo from before this event. Voice: AI.\n\nSend this on if you use a Mac or compare AI assistants.\n\n#google #ai #generativeai\n\nWritten by AI from named newsrooms.",
+   "seconds": 20.43,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 20.43,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.03,
+      0
+     ],
+     [
+      4.03,
+      7.94,
+      6
+     ],
+     [
+      7.94,
+      10.63,
+      1
+     ],
+     [
+      10.63,
+      13.44,
+      7
+     ],
+     [
+      13.44,
+      16.95,
+      2
+     ],
+     [
+      16.95,
+      20.43,
+      8
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:Google says Gemini can take over repetitive chores on a Mac",
+     "photo:pic1.jpg",
+     "card:It fills out web forms or edits photos in the background, leaving your screen and mouse free",
+     "photo:pic2.jpg",
+     "card:The update also adds Apple Mail integration and file creation"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-16T09:03:45+00:00",
+   "mode": "normal",
+   "media_id": "18458450680135256",
+   "permalink": "https://www.instagram.com/reel/DhAPP-kIzP5/",
+   "published": "2026-12-16T09:03:45+00:00"
   }
  ],
  "set_aside": {
