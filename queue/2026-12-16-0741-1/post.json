@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Woolworths keeps online shopping offline until 2027 after two cyber-attacks\n\nWoolworths · Business\n\nWoolworths made the statement to the ASX on Wednesday. The December attacks exposed the data of millions of Australians, and Reuters put the share at about half the population.\n\nEarlier on BoardRead: BoardRead's 3rd report on Woolworths in seven days. On 13 Dec: Woolworths warns of pre-Christmas produce gaps after cyber-attacks.\n\nReported by The Guardian; CNA; The Sydney Morning Herald; Reuters and 1 more.\nFull article and sources: boardread.news/s/2026-12-16-0741-1\n\nSend this on if you order groceries from Woolworths online.\n\n#woolworths #business #companies\n\nWritten by AI from named newsrooms.",
+ "caption": "Woolworths keeps online shopping offline until 2027 after two cyber-attacks\n\nWoolworths · Business\n\nWoolworths made the statement to the ASX on Wednesday. The December attacks exposed the data of millions of Australians, and Reuters put the share at about half the population.\n\nEarlier on BoardRead: BoardRead's 3rd report on Woolworths in seven days. On 13 Dec: Woolworths warns of pre-Christmas produce gaps after cyber-attacks.\n\nReported by The Guardian; CNA; The Sydney Morning Herald; Reuters and 1 more.\nFull article and sources: boardread.news/s/2026-12-16-0741-1\nPhoto: Gonzo Gooner, CC BY 3.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nSend this on if you order groceries from Woolworths online.\n\n#woolworths #business #companies\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks"
@@ -130,7 +130,7 @@
   "title": "Woolworths HQ - panoramio",
   "source": "wikimedia-commons"
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-16T07:32:30+00:00",
  "story": "",
  "qa": {
@@ -144,5 +144,25 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 103
+ "issue": 103,
+ "photo_truth": {
+  "at": "2026-12-16T07:42:56+00:00",
+  "files": {
+   "Woolworths HQ - panoramio.jpg": {
+    "file": "Woolworths HQ - panoramio.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Gonzo Gooner",
+    "licence": "CC BY 3.0",
+    "credit": "Photo: Gonzo Gooner, CC BY 3.0, via Wikimedia Commons",
+    "sha1": "61b33c982487e1fcd12b12c9db8683a0a8ce3a8d",
+    "checked_at": "2026-12-16T07:42:56+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-16T07:42:57+00:00",
+ "published": "2026-12-16T07:43:15+00:00",
+ "media_id": "18121841648328384",
+ "permalink": "https://www.instagram.com/p/DhAF_4zGq8P/"
 }
