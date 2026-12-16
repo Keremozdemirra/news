@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T01:32:24+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-13T02:06:17+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,27 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-16T01:39:50+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "EU Foreign Affairs Council looks set to approve 22nd Russia sanctions package",
-   "claim": "H",
-   "text": "The Council is poised to approve the 22nd package today, but a ban on Russian tourists is still unsettled and Denmark wants visas halted.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T05:11:37+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/onemillisecond-test-us-congress-considering-law-resisted-by-jensen-huang-to-track-location-of-nvidias-ai-chips-11797217894427.html",
-   "headline": "Congress weighs bipartisan Chip Security Act to track exported AI chips",
-   "claim": "H",
-   "text": "The bill would require location verification on exported advanced AI chips, and Nvidia, once opposed, now backs anti-diversion steps.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-14T05:11:37+00:00"
-  },
   {
    "url": "https://businessday.ng/news-2/article/pinl-gets-senate-commendation-on-nigerias-rising-oil-output/",
    "headline": "Nigeria's Senate commends pipeline firm PINL on rising oil output",
@@ -3768,6 +3750,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-16T01:05:31+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/australasia/article/3378232/criminal-elements-behind-wave-australian-cyberattacks-albanese-says",
+   "headline": "Australia probes criminal links to company cyberattacks, Albanese says",
+   "claim": "H",
+   "text": "Albanese said the attacks hit firms in the busy run-up to Christmas, and he called for strong safeguards around artificial intelligence.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-16T01:39:50+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/pm-hasina-bangladesh-political-divide/",
+   "headline": "Ousted Bangladesh leader Hasina plans return, deepening political divide",
+   "claim": "H",
+   "text": "Ousted Bangladesh leader Hasina plans return, deepening political divide",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-16T01:39:50+00:00"
   }
  ]
 }

@@ -1,9 +1,4 @@
 {
- "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2821": {
-  "at": "2026-12-15T00:59:26+00:00",
-  "n": 1,
-  "why": "repeats recent headline R8"
- },
  "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1": {
   "at": "2026-12-15T02:44:53+00:00",
   "n": 4,
@@ -13,16 +8,6 @@
   "at": "2026-12-15T09:59:57+00:00",
   "n": 2,
   "why": "repeats recent headline R57"
- },
- "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-15T00:59:56+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule": {
-  "at": "2026-12-15T01:33:31+00:00",
-  "n": 1,
-  "why": "same event as story 0"
  },
  "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-15T08:05:39+00:00",
@@ -35,7 +20,7 @@
   "why": "not relevant to the audience"
  },
  "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html": {
-  "at": "2026-12-15T19:22:31+00:00",
+  "at": "2026-12-16T01:40:27+00:00",
   "n": 2,
   "why": "not relevant to the audience"
  },
@@ -228,5 +213,15 @@
   "at": "2026-12-15T22:46:22+00:00",
   "n": 2,
   "why": "same event as story 5"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video": {
+  "at": "2026-12-16T01:40:27+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/east-asia/chinas-economy-factory-output-exports-trade-risks-6716491": {
+  "at": "2026-12-16T01:40:27+00:00",
+  "n": 3,
+  "why": "repeats recent headline R66"
  }
 }

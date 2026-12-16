@@ -4709,6 +4709,18 @@
    "why": "Smiling man in black cap and jersey; file title identifies Deion Sanders, the story's named subject.",
    "file": "Deion Sanders (17952279314) (cropped).jpg",
    "at": "2026-12-16T01:07:42+00:00"
+  },
+  "9f677e8606ec370ff221": {
+   "ok": true,
+   "why": "Smiling man in glasses and grey blazer; file title identifies Albanese, the story's subject.",
+   "file": "Anthony Albanese-CHOGM 2024.jpg",
+   "at": "2026-12-16T01:39:56+00:00"
+  },
+  "0eae06258ca0222d8f81": {
+   "ok": true,
+   "why": "Close-up portrait of Mark Carney, named in the headline, per the file title.",
+   "file": "Prime Minister Mark Carney - 2025 (54591686189) (cropped).jpg",
+   "at": "2026-12-16T01:40:26+00:00"
   }
  },
  "days": {
@@ -4743,7 +4755,7 @@
    "error": 0
   },
   "2026-12-16": {
-   "calls": 5,
+   "calls": 7,
    "refused": 1,
    "error": 0
   }
