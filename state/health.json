@@ -19,6 +19,7 @@
   "live-verify-brake",
   "live-verify-flaw",
   "live-verify-unreadable",
+  "missed-instagram-slot",
   "newsletter-missed",
   "qa-gate-kept",
   "silent-instagram",
@@ -39,7 +40,7 @@
   "newsletter-missed": "The newsletter for Wed 16 Dec was not sent by 18:30 UTC.",
   "live-verify-flaw": "The live check found 7 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-15-0730-2 on instagram (old_design, manual): 2026-12-15-0730-2: the API cannot delete this post. Open https://www.instagram.com/p/Dg9gBUeF4I1/ in the Instagram app, ; 2026-12-15-0730-2 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (9% of the height); the rendered file has it t; 2026-12-15-0730-2 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (9% of the height); the rendered file has it to; and 4 more. Trace: state/liveverify.json.",
   "live-verify-brake": "The live check has taken 4 copies down in 24 hours and stopped acting: a fault in the check is likelier than that many bad posts. Read state/liveverify.json before it is let to continue.",
-  "live-verify-unreadable": "57 platform copies could not be read back in 4 tries (e.g. 2026-12-13-chart|og|2026-12-13-chart); nothing was verified or deleted for them.",
+  "live-verify-unreadable": "58 platform copies could not be read back in 4 tries (e.g. 2026-12-13-chart|og|2026-12-13-chart); nothing was verified or deleted for them.",
   "qa-gate-kept": "The QA gate kept 2 posts off social in the last 24 hours (web only): 2026-12-16-0959-2 'Bank of Korea governor warns a move out of Seoul c': slop: stacked hedges 'Bank of Korea governor warns a move out of Seoul could hurt '; 2026-12-16-1031-1 'Burnham warns AI cyberattack could block cash acce': slop: stacked hedges 'Burnham warns AI cyberattack could block cash access\\n\\nAndy B'."
  }
 }
