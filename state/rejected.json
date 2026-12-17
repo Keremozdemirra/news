@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R33"
  },
- "https://www.ft.com/content/bf250e74-7381-4e5f-b029-86b3e13cf5e0?syn-25a6b1a6=1": {
-  "at": "2026-12-16T10:31:22+00:00",
-  "n": 1,
-  "why": "same event as story 7"
- },
  "https://www.espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu": {
   "at": "2026-12-16T11:10:42+00:00",
   "n": 1,
@@ -115,9 +110,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review": {
-  "at": "2026-12-16T20:00:53+00:00",
+  "at": "2026-12-17T10:59:42+00:00",
   "n": 2,
-  "why": "headline: title case headline, dek: drama word 'blockbuster', does not fit its slot"
+  "why": "headline: title case headline, dek: drama word 'blockbuster', not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html": {
   "at": "2026-12-16T20:37:07+00:00",
@@ -218,5 +213,15 @@
   "at": "2026-12-17T10:20:53+00:00",
   "n": 2,
   "why": "repeats recent headline R1"
+ },
+ "https://www.euronews.com/2026/12/17/oil-prices-climb-for-second-day-as-tanker-attacks-fuel-supply-fears": {
+  "at": "2026-12-17T10:59:42+00:00",
+  "n": 2,
+  "why": "repeats recent headline R12"
+ },
+ "https://www.scmp.com/week-asia/lifestyle-culture/article/3378499/backlash-japan-restaurant-bans-singaporeans-over-last-minute-cancellation": {
+  "at": "2026-12-17T10:59:42+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

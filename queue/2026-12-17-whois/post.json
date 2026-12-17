@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-17-whois",
+ "kind": "story",
+ "created": "2026-12-17T10:52:05+00:00",
+ "publish_after": "2026-12-17T10:52:05+00:00",
+ "status": "held",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Who is this"
+ ],
+ "refs": [
+  "2026-12-15-1523-3"
+ ],
+ "person": "Donald Trump",
+ "photo_of": "2026-12-15-1523-3",
+ "qa": {
+  "key": "c648c7afbc2852d77104a50d",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "cut_text",
+    "frame": "story",
+    "detail": "Option A text 'Recep Tayyip Erdoğan' runs right up to and over the box border, so the final letters touch or overflow the edge of the answer box."
+   }
+  ],
+  "at": "2026-12-17T11:00:38+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0185,
+  "attempts": 1,
+  "dry": false,
+  "final": true
+ },
+ "held": [
+  "qa gate: cut_text: Option A text 'Recep Tayyip Erdoğan' runs right up to and over the box border, so the final letters touch or overflow the edge of the answer box."
+ ]
+}

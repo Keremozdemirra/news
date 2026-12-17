@@ -100,14 +100,14 @@
    "dry": 0
   },
   "2026-12-17": {
-   "calls": 12,
-   "pass": 8,
-   "fail": 4,
+   "calls": 14,
+   "pass": 9,
+   "fail": 5,
    "error": 0,
    "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.303,
-   "seconds": 68.5,
+   "cost_usd": 0.3404,
+   "seconds": 81.0,
    "dry": 0
   }
  },
@@ -2285,6 +2285,34 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0278,
    "seconds": 5.3
+  },
+  "4295653e763dc1d57c9a7829": {
+   "key": "4295653e763dc1d57c9a7829",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-17T11:00:32+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0189,
+   "seconds": 6.2
+  },
+  "c648c7afbc2852d77104a50d": {
+   "key": "c648c7afbc2852d77104a50d",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "cut_text",
+     "frame": "story",
+     "detail": "Option A text 'Recep Tayyip Erdoğan' runs right up to and over the box border, so the final letters touch or overflow the edge of the answer box."
+    }
+   ],
+   "at": "2026-12-17T11:00:38+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0185,
+   "seconds": 6.3
   }
  }
 }

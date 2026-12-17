@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-17-1059-1",
+ "batch": "2026-12-17-1059",
+ "n": 1,
+ "created": "2026-12-17T10:59:53+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU lists Russian ports and airports in 22nd sanctions package\n\nThe ports and airports fall under the package's energy measures.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-17-1059-1\n\nSend this on if you do business with Russia.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867",
+  "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868"
+ ],
+ "headlines": [
+  "EU lists Russian ports and airports in 22nd sanctions package"
+ ],
+ "cover": "EU lists Russian ports and airports in sanctions",
+ "share_for": "if you do business with Russia",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "The European Commission in Bulgaria (37850509161).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "The European Commission in Bulgaria (37850509161).jpg",
+ "score": 9.643,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Russian port",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The ports and airports fall under the package's energy measures.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "7b3b3b5c4cd6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-17T08:28:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868",
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867"
+ ],
+ "credit": "Photo: Deensel, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "The European Commission in Bulgaria (37850509161).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Deensel",
+  "licence": "CC BY 2.0",
+  "file": "The European Commission in Bulgaria (37850509161).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_European_Commission_in_Bulgaria_%2837850509161%29.jpg",
+  "title": "The European Commission in Bulgaria (37850509161)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

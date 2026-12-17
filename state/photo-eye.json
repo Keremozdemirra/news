@@ -6077,6 +6077,42 @@
    "why": "Official portrait of President Trump, per file title, whose administration's policy the story covers.",
    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
    "at": "2026-12-17T10:20:48+00:00"
+  },
+  "09a0a7b0aeb90aba3eaa": {
+   "ok": false,
+   "why": "Aerial of the EC's Sofia office in a Bulgarian cityscape; story is Brussels, with no visible cue.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-17T10:57:33+00:00"
+  },
+  "46b8bae1fba6430eb8bf": {
+   "ok": true,
+   "why": "Berlaymont building in Brussels, the European Commission's headquarters, with EU flags outside.",
+   "file": "Berlaymont building Brussels.jpg",
+   "at": "2026-12-17T10:58:05+00:00"
+  },
+  "81181d6ce5dede020f73": {
+   "ok": true,
+   "why": "Aerial view of the European Commission's representation building in Sofia, the institution's own building.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-17T10:58:12+00:00"
+  },
+  "c5b257456b508f13194f": {
+   "ok": true,
+   "why": "Curved glass facade of the Berlaymont building, the European Commission's headquarters in Brussels.",
+   "file": "Berlaymont EU Building-Brussels.jpg",
+   "at": "2026-12-17T10:58:43+00:00"
+  },
+  "13970f00bbdc02c59d5e": {
+   "ok": true,
+   "why": "Portrait of a gray-haired man in glasses and leather jacket; file title names Jensen Huang, the story's subject.",
+   "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+   "at": "2026-12-17T10:59:21+00:00"
+  },
+  "2151919bfc8a1a783e81": {
+   "ok": true,
+   "why": "The U.S. Treasury Building in Washington, the institution's own building, clearly visible.",
+   "file": "Us-treasury-building.jpg",
+   "at": "2026-12-17T10:59:41+00:00"
   }
  },
  "days": {
@@ -6116,8 +6152,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 69,
-   "refused": 24,
+   "calls": 75,
+   "refused": 25,
    "error": 0
   }
  }

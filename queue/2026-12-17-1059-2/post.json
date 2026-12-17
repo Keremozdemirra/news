@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-17-1059-2",
+ "batch": "2026-12-17-1059",
+ "n": 2,
+ "created": "2026-12-17T10:59:53+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Commission proposes farm rule changes for energy crisis and water scarcity\n\nThe Commission proposes targeted amendments to the Common Agricultural Policy for 2023-2027, announced in Brussels on Dec 17.\n\nFrom the release: Member States could back irrigation expansion in water-stressed areas only if water use falls at the same time, and water investments would qualify for higher EU co-financing. Source: European Commission.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-17-1059-2\n\nSend this on if you farm in the EU.\n\n#energy #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869"
+ ],
+ "headlines": [
+  "Commission proposes farm rule changes for energy crisis and water scarcity"
+ ],
+ "cover": "Commission proposes farm rule changes on energy, water",
+ "share_for": "if you farm in the EU",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "Berlaymont building Brussels.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Berlaymont building Brussels.jpg",
+ "score": 8.68,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Berlaymont building",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The Commission proposes targeted amendments to the Common Agricultural Policy for 2023-2027, announced in Brussels on Dec 17.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "14c97b85a595",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-17T08:49:50+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Member States could back irrigation expansion in water-stressed areas only if water use falls at the same time, and water investments would qualify for higher EU co-financing.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869",
+   "evidence": "Member States will also benefit from new possibilities to support the expansion of irrigation in areas suffering from water stress, only when water use is reduced at the same time. The proposed amendments to the CAP also reduce administrative burdens.",
+   "kind": "release"
+  },
+  {
+   "text": "The Commission's first support package, adopted in July 2026, targeted farmers hit by the sharp rise in fertiliser prices.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869",
+   "evidence": "In July 2026, the Commission adopted a first support package . It targeted farmers affected by the sharp increase in fertiliser prices. The urgent need to address the impact of the ongoing Middle East crisis, and the need for additional climate and water resilience, has prompted the Commission to propose further targeted measures.",
+   "kind": "release"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the release",
+  "text": "Member States could back irrigation expansion in water-stressed areas only if water use falls at the same time, and water investments would qualify for higher EU co-financing.",
+  "source": "European Commission",
+  "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869"
+ },
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869"
+ ],
+ "credit": "Photo: KenSwe72, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Berlaymont building Brussels.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "KenSwe72",
+  "licence": "CC BY 4.0",
+  "file": "Berlaymont building Brussels.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+  "title": "Berlaymont building Brussels",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T09:53:13+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T10:46:56+00:00",
-   "checked": 10,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T10:50:44+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T10:57:13+00:00",
+   "checked": 10,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T11:00:31+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video",
-   "headline": "US and Vietnam sign trade document at G20 summit in Florida",
-   "claim": "S1",
-   "text": "Brendan Murray, Bloomberg News trade tsar, said Vietnam is set to slash tariffs on American goods.",
-   "why": "source says potential deal; copy drops the hedge",
-   "verdict": "line dropped",
-   "at": "2026-12-15T21:19:06+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video",
-   "headline": "US and Vietnam sign trade document at G20 summit in Florida",
-   "claim": "H",
-   "text": "Trump says the paper would end Vietnam's tariffs on US goods, though the final US rate on Vietnamese imports is still undecided.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T21:19:06+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/15/trump-at-g20-says-us-totally-rejects-global-ai-oversight_6804778_4.html",
-   "headline": "Trump tells G20 the US rejects global AI oversight",
-   "claim": "H",
-   "text": "Trump tells G20 the US rejects global AI oversight",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T21:59:55+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "headline": "Google makes Gemini computer use free on Mac",
-   "claim": "H",
-   "text": "Google makes Gemini computer use free on Mac",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T21:59:55+00:00"
-  },
-  {
-   "url": "https://www.abc.net.au/news/2026-12-16/calls-for-more-clarity-data-centre-after-new-wa-guidance/107501536",
-   "headline": "WA government releases expectations for data centers",
-   "claim": "H",
-   "text": "WA government releases expectations for data centers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T21:59:55+00:00"
-  },
-  {
-   "url": "https://www.espn.com/wnba/story/_/id/50792294/pacers-assistant-jenny-boucek-not-candidate-fever-job",
-   "headline": "Rick Carlisle rules Pacers assistant Jenny Boucek out of Fever job",
-   "claim": "H",
-   "text": "Carlisle said Boucek belongs in the NBA and should be considered for head coaching jobs there, which takes her out of the Fever search.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T22:01:04+00:00"
-  },
   {
    "url": "https://www.batimes.com.ar/news/economy/argentina-monthly-inflation-hits-lowest-level-of-milei-era.phtml",
    "headline": "Argentina's November inflation matches lowest monthly rate under Milei",
@@ -3768,6 +3717,57 @@
    "text": "Chelsea beat OH Leuven 4-0 to reach Women's Champions League quarter-finals",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T10:22:00+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+   "headline": "Nepal calls for probe after Israeli shell kills four UN peacekeepers",
+   "claim": "S1",
+   "text": "Nepal's call for an investigation came on Dec 17, a day after the strike.",
+   "why": "Source gives strike as Wednesday; 'a day after' is inferred, not stated.",
+   "verdict": "line dropped",
+   "at": "2026-12-17T10:57:13+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat",
+   "headline": "House Democrat accuses DOJ and FBI of ignoring risks in Jensen Huang affair",
+   "claim": "S1",
+   "text": "The accusation prompted a probe of the FBI and the Justice Department by the lawmaker.",
+   "why": "Source says Nvidia fallout prompted the probe, not the accusation.",
+   "verdict": "line dropped",
+   "at": "2026-12-17T10:57:13+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+   "headline": "At least $1.2 billion in AI chips reached China via Taiwan, reports say",
+   "claim": "H",
+   "text": "At least $1.2 billion in AI chips reached China via Taiwan, reports say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T10:57:13+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/eu-membership-negotiations-ukraine/",
+   "headline": "EU leaders agree to open all remaining membership talks with Ukraine",
+   "claim": "H",
+   "text": "EU leaders agree to open all remaining membership talks with Ukraine",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T10:57:13+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/temasek-backed-ust-global-said-to-weigh-1-billion-ipo-in-india",
+   "headline": "Temasek-backed UST Global reportedly weighs India IPO of up to $1 billion",
+   "claim": "H",
+   "text": "UST Global, a technology services provider, is exploring a listing in India that could raise as much as $1 billion, people familiar say.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T10:57:13+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
+   "headline": "FIFA keeps 2030 World Cup at 48 teams, rejects 64-team plan",
+   "claim": "H",
+   "text": "FIFA keeps 2030 World Cup at 48 teams, rejects 64-team plan",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T11:00:31+00:00"
   }
  ]
 }

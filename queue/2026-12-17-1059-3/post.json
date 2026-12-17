@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-17-1059-3",
+ "batch": "2026-12-17-1059",
+ "n": 3,
+ "created": "2026-12-17T11:00:03+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 22% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lutnick says Commerce Department strengthened chip export controls\n\nHoward Lutnick · Politics\n\nLutnick will appear at Thursday's Senate Banking Committee hearing to defend his department's handling of the restrictions. His testimony uses the words \"augmented and enhanced\" for the controls.\n\nEarlier on BoardRead: On 13 Dec: Lutnick to testify on claims he let chips reach China.\n\nReported by Politico; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-17-1059-3\n\nSend this on if you sell AI chips abroad.\n\n#lutnick #semiconductors #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261217/p5#a261217p5"
+ ],
+ "links": [
+  "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
+  "https://www.techmeme.com/261217/p5#a261217p5"
+ ],
+ "headlines": [
+  "Lutnick says Commerce Department strengthened chip export controls"
+ ],
+ "cover": "Lutnick says Commerce strengthened chip export controls",
+ "share_for": "if you sell AI chips abroad",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.557,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Howard Lutnick",
+ "person_role": "American businessman, US Commerce Secretary",
+ "image_query": "semiconductor wafer",
+ "orgs": [
+  "Commerce Department",
+  "Senate Banking Committee"
+ ],
+ "venue": "United States Senate Committee on Banking, Housing, and Urban Affairs",
+ "logo_names": [],
+ "dek": "In written testimony, Commerce Secretary Howard Lutnick says the department strengthened export controls on advanced AI chips.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lutnick will appear at Thursday's Senate Banking Committee hearing to defend his department's handling of the restrictions. His testimony uses the words \"augmented and enhanced\" for the controls.",
+ "supported": "2f1c5f742e7b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Politico",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Politico",
+   "2026-12-17T06:25:04+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-17T10:10:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-13-1849-2/",
+  "ref": "2026-12-13-1849-2",
+  "text": "On 13 Dec: Lutnick to testify on claims he let chips reach China."
+ },
+ "source_urls": [
+  "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T11:00:03+00:00",
+ "story": ""
+}
