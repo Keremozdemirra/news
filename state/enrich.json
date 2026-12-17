@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T23:47:21+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-14/the-close-12-14-2026-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-14/the-close-12-14-2026-video"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-15T00:22:03+00:00",
    "url": "https://www.straitstimes.com/business/oracles-contracted-backlog-falls-despite-us42-billion-in-new-deals",
    "urls": [
@@ -266,8 +258,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
     "https://www.straitstimes.com/business/companies-markets/nvidias-stock-swings-wildly-as-jensen-huang-scrutiny-lingers-over-firm"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-16T01:02:21+00:00",

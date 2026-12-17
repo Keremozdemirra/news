@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-17-0015-1",
+ "batch": "2026-12-17-0015",
+ "n": 1,
+ "created": "2026-12-17T00:15:27+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "West Front of Capitol Sunset (8365553030).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:West_Front_of_Capitol_Sunset_%288365553030%29.jpg",
+    "title": "West Front of Capitol Sunset (8365553030)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Senate votes unanimously for ban on Chinese cars until at least 2042\n\nUnder the bill, which the Senate passed unanimously on Wednesday, Chinese cars would stay out of the United States until at least 2042. Lawmakers want to protect the American auto industry from Chinese electric vehicles.\n\nReported by South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-17-0015-1\n\nSend this on if you make or sell cars in the United States.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/senate-passes-chinese-car-ban-setting-up-final-vote-in-house",
+  "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042"
+ ],
+ "headlines": [
+  "Senate votes unanimously for ban on Chinese cars until at least 2042"
+ ],
+ "share_for": "if you make or sell cars in the United States",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "West Front of Capitol Sunset (8365553030).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "West Front of Capitol Sunset (8365553030).jpg",
+ "score": 9.574,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "electric vehicle",
+ "orgs": [
+  "US Senate",
+  "House"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "Under the bill, which the Senate passed unanimously on Wednesday, Chinese cars would stay out of the United States until at least 2042.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A change to the threshold at which Chinese minority ownership triggers the law's requirements cleared the way for passage. The ban is the most significant vehicle legislation in decades. Lawmakers want to protect the American auto industry from Chinese electric vehicles.",
+ "supported": "2f9cd36a6a11",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-16T23:16:36+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-16T23:32:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042",
+  "https://www.bloomberg.com/news/articles/2026-12-16/senate-passes-chinese-car-ban-setting-up-final-vote-in-house"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "West Front of Capitol Sunset (8365553030).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "West Front of Capitol Sunset (8365553030).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:West_Front_of_Capitol_Sunset_%288365553030%29.jpg",
+  "title": "West Front of Capitol Sunset (8365553030)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T00:15:27+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

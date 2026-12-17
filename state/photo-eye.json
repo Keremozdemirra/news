@@ -5663,6 +5663,48 @@
    "why": "Aerial view of Facebook/Meta's Menlo Park headquarters campus by the bay, per file title.",
    "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
    "at": "2026-12-16T23:41:08+00:00"
+  },
+  "79fa5e1cc1c3b6f18433": {
+   "ok": false,
+   "why": "Cherry blossoms and strolling people; Capitol dome is a tiny background detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-17T00:13:44+00:00"
+  },
+  "1edb5903b144bc0f40aa": {
+   "ok": true,
+   "why": "West Front of the US Capitol, the Senate's home building, at sunset",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-17T00:13:55+00:00"
+  },
+  "fab6c277ff561eb709bb": {
+   "ok": true,
+   "why": "Interior coffered ceiling and atrium of Argentina's Congress palace, the institution's own building.",
+   "file": "Atrio del Palacio del Congreso de la Nación Argentina.jpg",
+   "at": "2026-12-17T00:14:19+00:00"
+  },
+  "fb7dc34437c06f5821ee": {
+   "ok": true,
+   "why": "Bank of Japan branch building exterior, the institution's own premises, clearly visible",
+   "file": "Bank of Japan Shimonoseki branch 230730.jpg",
+   "at": "2026-12-17T00:14:34+00:00"
+  },
+  "f97a1d013a236e0d8e0b": {
+   "ok": false,
+   "why": "Generic aerial of a data center roof with cooling units; no link to Google or Quebec.",
+   "file": "Data center roof.jpg",
+   "at": "2026-12-17T00:14:53+00:00"
+  },
+  "2f2aa78ab4355007eedf": {
+   "ok": false,
+   "why": "Distant Google campus is a small strip amid dry grass, hills and sky.",
+   "file": "Google-headquarters.jpg",
+   "at": "2026-12-17T00:14:57+00:00"
+  },
+  "8c0350c51760832f2af6": {
+   "ok": false,
+   "why": "Fisheye view of server racks with a technician through hex mesh; generic stand-in, unrelated to Google.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-17T00:15:04+00:00"
   }
  },
  "days": {
@@ -5699,6 +5741,11 @@
   "2026-12-16": {
    "calls": 164,
    "refused": 47,
+   "error": 0
+  },
+  "2026-12-17": {
+   "calls": 7,
+   "refused": 4,
    "error": 0
   }
  }
