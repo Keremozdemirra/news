@@ -5525,12 +5525,12 @@
   "2026-12-17-1848-1|og|2026-12-17-1848-1": {
    "post": "2026-12-17-1848-1",
    "platform": "og",
-   "at": "2026-12-17T20:36:02+00:00",
+   "at": "2026-12-17T21:06:05+00:00",
    "sent": "2026-12-17T19:12:40+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-17-1848-1|telegram|271": {
@@ -5584,12 +5584,12 @@
   "2026-12-17-top5|og|2026-12-17-top5": {
    "post": "2026-12-17-top5",
    "platform": "og",
-   "at": "2026-12-17T20:36:02+00:00",
+   "at": "2026-12-17T21:06:05+00:00",
    "sent": "2026-12-17T19:35:16+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 2,
+   "tries": 3,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-17-1700-1|threads|18032228315863880": {
@@ -5822,15 +5822,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-17T12:05:53+00:00",
-   "looked": 6,
-   "ok": 2,
-   "flaw": 0,
-   "unreadable": 4,
-   "acted": 0,
-   "mode": "act"
-  },
-  {
    "at": "2026-12-17T12:35:36+00:00",
    "looked": 1,
    "ok": 0,
@@ -6000,8 +5991,17 @@
    "unreadable": 2,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-17T21:06:05+00:00",
+   "looked": 2,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 2,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-17T20:36:02+00:00"
+ "last_run": "2026-12-17T21:06:05+00:00"
 }
