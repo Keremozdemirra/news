@@ -9,16 +9,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://fortune.com/2026/12/15/why-openais-gpt-6-3-astra-skydive-releases-make-me-more-bullish-on-the-future-of-voice-ai/": {
-  "at": "2026-12-16T07:01:02+00:00",
-  "n": 3,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://arxiv.org/abs/2612.23625": {
-  "at": "2026-12-16T06:25:19+00:00",
-  "n": 2,
-  "why": "x_post: points back 'It', not relevant to the audience"
- },
  "https://www.japantimes.co.jp/business/2026/12/16/companies/smartnews-valuation-ai-power/": {
   "at": "2026-12-16T07:41:27+00:00",
   "n": 2,
@@ -231,6 +221,11 @@
  },
  "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi": {
   "at": "2026-12-17T04:56:41+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nfl/story/_/id/50705161/top-10-super-bowl-catches-history": {
+  "at": "2026-12-17T07:03:45+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

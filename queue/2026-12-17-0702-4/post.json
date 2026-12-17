@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-17-0702-4",
+ "batch": "2026-12-17-0702",
+ "n": 4,
+ "created": "2026-12-17T07:03:00+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Japanese police panel proposes GPS trackers for high-risk stalkers\n\nOffenders who ignored restraining orders would wear the devices for up to six months, and victims and police would get an alert if one came within 1km. The National Police Agency panel released its report on Thursday and called for stalkers to take a program built on cognitive behavioral therapy to prevent repeat offenses.\n\nReported by The Japan Times; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-17-0702-4\n\nSend this on if you follow Japan's stalking laws.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/17/japan/crime-legal/japan-police-stalkers-gps-tracking/"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/news/2026/12/17/japan/crime-legal/japan-police-stalkers-gps-tracking/",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3378409/japanese-police-propose-fitting-gps-trackers-high-risk-stalkers"
+ ],
+ "headlines": [
+  "Japanese police panel proposes GPS trackers for high-risk stalkers"
+ ],
+ "cover": "Japan panel proposes GPS tags for high-risk stalkers",
+ "share_for": "if you follow Japan's stalking laws",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.003,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "ankle monitor",
+ "orgs": [
+  "National Police Agency"
+ ],
+ "venue": "National Police Agency",
+ "logo_names": [],
+ "dek": "Offenders who ignored restraining orders would wear the devices for up to six months, and victims and police would get an alert if one came within 1km.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The National Police Agency panel released its report on Thursday and called for stalkers to take a program built on cognitive behavioral therapy to prevent repeat offenses.",
+ "supported": "240d97e55b80",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-17T04:39:35+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-17T05:57:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/17/japan/crime-legal/japan-police-stalkers-gps-tracking/",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3378409/japanese-police-propose-fitting-gps-trackers-high-risk-stalkers"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T07:03:00+00:00",
+ "story": ""
+}

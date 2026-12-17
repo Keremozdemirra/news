@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-17-0702-1",
+ "batch": "2026-12-17-0702",
+ "n": 1,
+ "created": "2026-12-17T07:02:38+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Oil prices extend gains after new tanker attacks in Strait of Hormuz\n\nPrices rose again on Thursday as ships took one of their heaviest weeks of attacks since the US and Israel launched the latest war. Fresh attacks in the strait heightened supply fears.\n\nBoardRead check: Brent crude was $83.33 a barrel on 15 Dec 2026, against $92.94 a month earlier. Source: EIA.\n\nReported by CNA; Financial Times; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-17-0702-1\n\nSend this on if you trade oil or rely on Hormuz shipping.\n\n#oil #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/oil-prices-extend-gains-middle-east-tanker-attacks-fan-supply-concerns-6721801"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+  "https://www.channelnewsasia.com/business/oil-prices-extend-gains-middle-east-tanker-attacks-fan-supply-concerns-6721801",
+  "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Oil prices extend gains after new tanker attacks in Strait of Hormuz"
+ ],
+ "cover": "Oil prices extend gains after new Hormuz tanker attacks",
+ "share_for": "if you trade oil or rely on Hormuz shipping",
+ "categories": [
+  "news"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.208,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil tanker",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Prices rose again on Thursday as ships took one of their heaviest weeks of attacks since the US and Israel launched the latest war.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Iran has stepped up attacks on tankers around the Strait of Hormuz to squeeze the oil trade, the FT reported. Fresh attacks in the strait heightened supply fears.",
+ "supported": "74c84b63a282",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Financial Times",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-16T16:36:33+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-17T00:00:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-17T01:28:01+00:00"
+  ]
+ ],
+ "consequence": "Oil buyers face higher prices while tanker attacks near the Strait of Hormuz heighten supply concerns.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "Brent crude was $83.33 a barrel on 15 Dec 2026, against $92.94 a month earlier.",
+  "source": "EIA",
+  "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+ },
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/oil-prices-extend-gains-middle-east-tanker-attacks-fan-supply-concerns-6721801",
+  "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+  "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T07:02:38+00:00",
+ "story": ""
+}

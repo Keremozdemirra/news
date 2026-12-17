@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T05:54:10+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T06:41:00+00:00",
-   "checked": 9,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T06:43:37+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,25 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T07:01:49+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T07:03:45+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/15/jpmorgan-adds-microsoft-to-favorite-stocks-list-says-it-is-cheap.html",
-   "headline": "JPMorgan adds Microsoft to favorite stocks, calling it cheap",
-   "claim": "H",
-   "text": "JPMorgan adds Microsoft to favorite stocks, calling it cheap",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T18:09:43+00:00"
-  },
-  {
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "headline": "Google DeepMind says Gemini 4 is helping scientists speed up research",
-   "claim": "H",
-   "text": "Google DeepMind says Gemini 4 is helping scientists speed up research",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T18:09:43+00:00"
-  },
   {
    "url": "https://businessday.ng/news-2/article/cbn-launches-digital-platform-to-fast-track-federation-revenue-reporting/",
    "headline": "Central Bank of Nigeria launches platform to speed revenue reporting",
@@ -3764,6 +3748,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T06:32:38+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+   "headline": "Congress passes bill giving combat-injured veterans full retirement pay",
+   "claim": "H",
+   "text": "Congress passes bill giving combat-injured veterans full retirement pay",
+   "why": "Body says the bill passed the House; not Congress as a whole",
+   "at": "2026-12-17T07:01:49+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/crime-legal/japan-police-stalkers-gps-tracking/",
+   "headline": "Japanese police panel proposes GPS trackers for high-risk stalkers",
+   "claim": "H",
+   "text": "Offenders who ignored restraining orders would wear the devices for up to six months, and victims and police would get an alert if one came within 1km.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T07:01:49+00:00"
   }
  ]
 }

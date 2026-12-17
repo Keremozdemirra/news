@@ -66,12 +66,23 @@
   "company": ""
  },
  "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html": {
-  "at": "2026-12-17T06:27:09+00:00",
+  "at": "2026-12-17T06:59:10+00:00",
   "first": "2026-12-17T04:16:29+00:00",
   "headline": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
   "why": "select: skip topic 'kills at least four'",
   "newsrooms": 4,
-  "score": 10.28,
+  "score": 10.21,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://businessday.ng/africa/article/world-in-brief-russia-ukraine-swap-2000-prisoners-new-york-probes-nvidia-board-anthrax-meat-kills-five-in-kenya-and-other-stories/": {
+  "at": "2026-12-17T06:59:10+00:00",
+  "first": "2026-12-17T06:59:10+00:00",
+  "headline": "WORLD IN BRIEF: Russia, Ukraine swap 2,000 prisoners, New York probes Nvidia board, anthrax meat kills five in Kenya and other stories",
+  "why": "select: skip topic 'kills five'",
+  "newsrooms": 4,
+  "score": 9.56,
   "dek": "",
   "person": "",
   "company": ""

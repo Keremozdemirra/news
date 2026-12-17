@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-17-0702-3",
+ "batch": "2026-12-17-0702",
+ "n": 3,
+ "created": "2026-12-17T07:02:50+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "ECB expected to lift deposit rate to 2.75%, a third hike this year\n\nAll economists Bloomberg polled expect Thursday's move as the Iran war keeps inflation far above the ECB's target. The ECB meets as a turbulent year draws to a close.\n\nOfficial figure: The ECB's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026. Source: European Central Bank.\n\nReported by Bloomberg; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-17-0702-3\n\nSend this on if you track ECB interest rates and inflation.\n\n#interestrates #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-17/ecb-expected-to-hike-for-third-time-this-year-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-17/ecb-expected-to-hike-for-third-time-this-year-video",
+  "https://www.straitstimes.com/business/as-turbulent-year-draws-to-a-close-ecb-to-hike-rates-again"
+ ],
+ "headlines": [
+  "ECB expected to lift deposit rate to 2.75%, a third hike this year"
+ ],
+ "cover": "ECB expected to raise deposit rate to 2.75%",
+ "share_for": "if you track ECB interest rates and inflation",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.588,
+ "figure": "2.75%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Eurotower Frankfurt",
+ "orgs": [
+  "European Central Bank",
+  "Bloomberg"
+ ],
+ "venue": "European Central Bank",
+ "logo_names": [],
+ "dek": "All economists Bloomberg polled expect Thursday's move as the Iran war keeps inflation far above the ECB's target.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The ECB meets as a turbulent year draws to a close.",
+ "supported": "56784e0e7322",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-17T02:38:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-17T06:29:10+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The ECB's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026.",
+   "label": "European Central Bank",
+   "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
+   "evidence": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-12-14T15:22:35.790+00:00 The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
+   "kind": "stat",
+   "src": "ecb",
+   "period": "2026-09-16"
+  },
+  {
+   "text": "The main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.",
+   "label": "European Central Bank",
+   "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV",
+   "evidence": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-12-14T15:22:35.790+00:00 The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
+   "kind": "stat",
+   "src": "ecb",
+   "period": "2026-09-16"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The ECB's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026.",
+  "source": "European Central Bank",
+  "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 37,
+    "s": "2.75%",
+    "quote": "The deposit rate will be raised to 2.75% on Thursday …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-17/ecb-expected-to-hike-for-third-time-this-year-video",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "ECB expected to lift deposit rate to 2.75%, a third hike this year",
+  "figure": "2.75%",
+  "rows": [
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-17/ecb-expected-to-hike-for-third-time-this-year-video",
+    "span": "The deposit rate will be raised to 2.75% on Thursday",
+    "figure": "2.75%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/as-turbulent-year-draws-to-a-close-ecb-to-hike-rates-again",
+    "span": "An increase would lift the benchmark rate to 2.75%",
+    "figure": "2.75%",
+    "verdict": "agree"
+   }
+  ],
+  "primary": {
+   "label": "European Central Bank",
+   "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
+   "span": "The ECB's deposit facility rate has stood at 2.5% since Sep 16",
+   "figure": "2.5%",
+   "verdict": "differ"
+  },
+  "verdict": "differ",
+  "agree": 2,
+  "differ": 1
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-17/ecb-expected-to-hike-for-third-time-this-year-video",
+  "https://www.straitstimes.com/business/as-turbulent-year-draws-to-a-close-ecb-to-hike-rates-again"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T07:02:50+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "European Central Bank building, Frankfurt.jpg",
+  "kind": "place",
+  "why": [
+   "photo file names Frankfurt, which the story does not name"
+  ],
+  "at": "2026-12-17T07:02:54+00:00"
+ }
+}

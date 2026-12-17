@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-17-0702-2",
+ "batch": "2026-12-17-0702",
+ "n": 2,
+ "created": "2026-12-17T07:02:47+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Madrid - Campus Repsol 10.jpg",
+   "credit": "Photo: Zarateman, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Zarateman",
+    "licence": "CC0",
+    "file": "Madrid - Campus Repsol 10.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Campus_Repsol_10.jpg",
+    "title": "Madrid - Campus Repsol 10",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Reliance joins Repsol and ONGC in $7.5 billion Venezuela oil project\n\nRepsol · Business\n\nThe partners aim to lift output to 210,000 barrels a day from fields in Venezuela's Orinoco Belt. ONGC, India's state-owned group, is the third partner in the venture to develop crude reserves.\n\nReported by Financial Times; Mint.\nFull article and sources: boardread.news/s/2026-12-17-0702-2\n\nSend this on if you follow Reliance or Venezuelan oil.\n\n#repsol #reliance #oil\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1",
+  "https://www.livemint.com/companies/news/reliance-enters-venezuelas-oil-exploration-and-production-sector-with-7-5-billion-project-alongside-repsol-ongc-11797477735318.html"
+ ],
+ "headlines": [
+  "Reliance joins Repsol and ONGC in $7.5 billion Venezuela oil project"
+ ],
+ "cover": "Reliance joins $7.5 billion Venezuela oil project",
+ "share_for": "if you follow Reliance or Venezuelan oil",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Madrid - Campus Repsol 10.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Madrid - Campus Repsol 10.jpg",
+ "score": 9.082,
+ "figure": "$7.5B",
+ "company": "Repsol",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil drilling rig",
+ "orgs": [
+  "Reliance Industries",
+  "Repsol",
+  "ONGC"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The partners aim to lift output to 210,000 barrels a day from fields in Venezuela's Orinoco Belt.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "ONGC, India's state-owned group, is the third partner in the venture to develop crude reserves. For Reliance Industries, the project is its way into Venezuela's oil exploration and production sector.",
+ "supported": "40823431d756",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-17T03:30:49+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-17T06:26:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 34,
+    "s": "$7.5 billion",
+    "quote": "… oil exploration and production sector with $7.5 billion project alongside Repsol, ONGC.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/reliance-enters-venezuelas-oil-exploration-and-production-sector-with-7-5-billion-project-alongside-repsol-ongc-11797477735318.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 35,
+    "s": "210,000",
+    "quote": "The partners aim to raise output to 210,000 barrels per day.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/reliance-enters-venezuelas-oil-exploration-and-production-sector-with-7-5-billion-project-alongside-repsol-ongc-11797477735318.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1",
+  "https://www.livemint.com/companies/news/reliance-enters-venezuelas-oil-exploration-and-production-sector-with-7-5-billion-project-alongside-repsol-ongc-11797477735318.html"
+ ],
+ "credit": "Photo: Zarateman, CC0, via Wikimedia Commons",
+ "credit_file": "Madrid - Campus Repsol 10.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Zarateman",
+  "licence": "CC0",
+  "file": "Madrid - Campus Repsol 10.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Campus_Repsol_10.jpg",
+  "title": "Madrid - Campus Repsol 10",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T07:02:47+00:00",
+ "story": "",
+ "qa": {
+  "key": "8d1fc46fcfc4a88d0f3abb59",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-17T07:03:46+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0201,
+  "attempts": 1,
+  "dry": false
+ }
+}

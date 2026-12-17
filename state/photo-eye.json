@@ -5963,6 +5963,18 @@
    "why": "The US Capitol dome against blue sky, the institution's own building, matching the House story.",
    "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
    "at": "2026-12-17T06:31:11+00:00"
+  },
+  "287c16f413bdaff97916": {
+   "ok": true,
+   "why": "Repsol's Campus headquarters building in Madrid, per file title; Repsol is a named company in the story.",
+   "file": "Madrid - Campus Repsol 10.jpg",
+   "at": "2026-12-17T07:02:09+00:00"
+  },
+  "012570c32ece05d0ebe6": {
+   "ok": true,
+   "why": "The European Central Bank's own tower in Frankfurt, seen from below behind a fence.",
+   "file": "European Central Bank building, Frankfurt.jpg",
+   "at": "2026-12-17T07:02:14+00:00"
   }
  },
  "days": {
@@ -6002,7 +6014,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 50,
+   "calls": 52,
    "refused": 20,
    "error": 0
   }
