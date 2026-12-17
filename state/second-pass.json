@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T16:05:59+00:00",
-   "checked": 8,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T16:39:40+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T17:21:06+00:00",
    "checked": 8,
    "held": 1,
@@ -1199,41 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T14:39:42+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T14:40:33+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/canada-brazil-mexico-ties-g20/",
-   "headline": "Canada, Brazil and Mexico launch framework to expand trade and investment",
-   "claim": "H",
-   "text": "Canada, Brazil and Mexico launch framework to expand trade and investment",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T02:14:46+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/pm-hasina-bangladesh-political-divide/",
-   "headline": "Hasina, ousted in 2024, plans to return to Bangladesh",
-   "claim": "H",
-   "text": "Hasina, ousted in 2024, plans to return to Bangladesh",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T02:14:46+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
-   "headline": "Supreme Court turns down Washington teen's plea to bar transgender athletes",
-   "claim": "H",
-   "text": "Supreme Court turns down Washington teen's plea to bar transgender athletes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T02:14:46+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-software-vendor-tecsys-agrees-to-897-million-private-equity-buyout-as/",
-   "headline": "Tecsys agrees to $897 million private equity buyout at $60 a share",
-   "claim": "H",
-   "text": "Tecsys agrees to $897 million private equity buyout at $60 a share",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T02:14:46+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
    "headline": "Oracle shares rise 10% after beating fiscal second-quarter estimates",
@@ -3767,6 +3735,41 @@
    "why": "drops 'this year' qualifier from headline",
    "verdict": "cover dropped",
    "at": "2026-12-17T14:06:42+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+   "headline": "Bank of England holds rate at 4%",
+   "claim": "C",
+   "text": "BoE holds rate at 4% in five-to-four vote",
+   "why": "adds five-to-four vote, which the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T14:39:42+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+   "headline": "ECB raises deposit rate a quarter point to 2.75%, third hike this year",
+   "claim": "W",
+   "text": "Borrowers in the euro area face a third rate rise this year.",
+   "why": "Sources never say borrowers face it; deposit rate was raised.",
+   "verdict": "line dropped",
+   "at": "2026-12-17T14:39:42+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+   "headline": "ECB raises deposit rate a quarter point to 2.75%, third hike this year",
+   "claim": "H",
+   "text": "ECB raises deposit rate a quarter point to 2.75%, third hike this year",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T14:39:42+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
+   "headline": "Israel approves 3,000 West Bank settlement units",
+   "claim": "H",
+   "text": "The government of new prime minister Eisenkot gave official status to three outposts, the first settlement expansion under it.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T14:39:42+00:00"
   }
  ]
 }

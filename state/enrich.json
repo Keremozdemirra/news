@@ -945,6 +945,36 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-17T14:37:05+00:00",
+   "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+   "urls": [
+    "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.",
+     "label": "European Central Bank",
+     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV",
+     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-12-14T15:22:35.790+00:00",
+     "kind": "stat",
+     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=2&format=jsondata",
+     "src": "ecb",
+     "period": "2026-09-16"
+    },
+    {
+     "text": "The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026.",
+     "label": "European Central Bank",
+     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
+     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
+     "kind": "stat",
+     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?lastNObservations=2&format=jsondata",
+     "src": "ecb",
+     "period": "2026-09-16"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-17-1440-1",
+ "batch": "2026-12-17-1440",
+ "n": 1,
+ "created": "2026-12-17T14:40:23+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Israel approves 3,000 West Bank settlement units\n\nThe Guardian says the council gave official status to three outposts, the unauthorized settlements tied to most of the extremist violence against Palestinians. Prime Minister Eisenkot had pledged to rein in settler violence.\n\nReported by Al Jazeera; The Guardian.\nFull article and sources: boardread.news/s/2026-12-17-1440-1\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
+  "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government"
+ ],
+ "headlines": [
+  "Israel approves 3,000 West Bank settlement units"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.105,
+ "figure": "3,000",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Israeli prime minister, former military chief of staff",
+ "image_query": "West Bank settlement",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The government of new prime minister Eisenkot gave official status to three outposts, the first settlement expansion under it.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Guardian says the council gave official status to three outposts, the unauthorized settlements tied to most of the extremist violence against Palestinians. Prime Minister Eisenkot had pledged to rein in settler violence.",
+ "supported": "8bdb67af3e77",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-16T19:45:50+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-17T14:13:23+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 16,
+    "s": "3,000",
+    "quote": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
+  "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T14:40:23+00:00",
+ "story": ""
+}

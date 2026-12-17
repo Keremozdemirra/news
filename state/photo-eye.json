@@ -6239,6 +6239,18 @@
    "why": "The European Central Bank's own tower in Frankfurt, seen from below against sky.",
    "file": "European Central Bank building, Frankfurt.jpg",
    "at": "2026-12-17T14:13:22+00:00"
+  },
+  "7e4b88b8bd28585202dd": {
+   "ok": true,
+   "why": "Official portrait of Vice President Sara Duterte, per file title, smiling in green barong-style attire before the Philippine seal.",
+   "file": "Vice President Sara Z. Duterte (6x9 cropped).jpg",
+   "at": "2026-12-17T14:39:48+00:00"
+  },
+  "d218a9a9a297c062d7c3": {
+   "ok": true,
+   "why": "Bank of England's own building facade in London, at dusk, clearly visible",
+   "file": "Bank of England (24350138772).jpg",
+   "at": "2026-12-17T14:40:03+00:00"
   }
  },
  "days": {
@@ -6278,7 +6290,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 96,
+   "calls": 98,
    "refused": 27,
    "error": 0
   }
