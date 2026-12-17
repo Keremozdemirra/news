@@ -108,6 +108,13 @@
    "url": "https://t.me/boardread/268",
    "at": "2026-12-17T13:03:18+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4uo7uenr32e",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4uo7uenr32e",
+   "at": "2026-12-17T14:17:03+00:00",
+   "format": "image",
+   "alt": "Morgan Stanley calls Array Technologies stock poised to rally in 2027"
   }
  }
 }

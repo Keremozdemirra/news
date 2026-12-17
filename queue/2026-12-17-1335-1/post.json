@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "EU fines TikTok over addictive app design\n\nTikTok · Tech\n\nThe European Commission fined TikTok over design features including infinite scroll, auto play, short videos and personalized feeds. The Commission accuses TikTok of neglecting the harm its addictive design does to users' well-being, especially to young people.\n\nReported by Engadget; ABC News Australia; CNBC; The New York Times.\nFull article and sources: boardread.news/s/2026-12-17-1335-1\n\nSend this on if you run a social media app or use TikTok.\n\n#tiktok #tech #technology\n\nWritten by AI from named newsrooms.",
+ "caption": "EU fines TikTok over addictive app design\n\nTikTok · Tech\n\nThe European Commission fined TikTok over design features including infinite scroll, auto play, short videos and personalized feeds. The Commission accuses TikTok of neglecting the harm its addictive design does to users' well-being, especially to young people.\n\nReported by Engadget; ABC News Australia; CNBC; The New York Times.\nFull article and sources: boardread.news/s/2026-12-17-1335-1\nPhoto: Coolcaesar, CC BY 4.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nSend this on if you run a social media app or use TikTok.\n\n#tiktok #tech #technology\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
@@ -116,7 +116,7 @@
   "title": "TikTok Headquarters",
   "source": "wikimedia-commons"
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-17T13:39:28+00:00",
  "story": "",
  "qa": {
@@ -130,5 +130,25 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 108
+ "issue": 108,
+ "photo_truth": {
+  "at": "2026-12-17T14:15:14+00:00",
+  "files": {
+   "TikTok Headquarters.jpg": {
+    "file": "TikTok Headquarters.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Coolcaesar",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: Coolcaesar, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "e0ae177b9a88a9a0647a0bde97f96a9143e7479a",
+    "checked_at": "2026-12-17T14:15:14+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-17T14:15:15+00:00",
+ "published": "2026-12-17T14:15:35+00:00",
+ "media_id": "17918931777280609",
+ "permalink": "https://www.instagram.com/p/DhDXsMRjDXO/"
 }
