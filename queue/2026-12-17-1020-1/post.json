@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Norway's parliament ousts Nobel Peace Prize committee head\n\nJoergen Watne Frydnes · Politics\n\nJoergen Watne Frydnes, head of the Nobel Peace Prize body, will not serve a second term. The governing party declined to renew Frydnes's candidacy on Dec. 2 and gave no reason.\n\nReported by Bloomberg; The Japan Times.\nFull article and sources: boardread.news/s/2026-12-17-1020-1\n\nSend this on if you follow Norway or the Nobel Prize.\n\n#frydnes #nobelcommittee #politics\n\nWritten by AI from named newsrooms.",
+ "caption": "Norway's parliament ousts Nobel Peace Prize committee head\n\nJoergen Watne Frydnes · Politics\n\nJoergen Watne Frydnes, head of the Nobel Peace Prize body, will not serve a second term. The governing party declined to renew Frydnes's candidacy on Dec. 2 and gave no reason.\n\nReported by Bloomberg; The Japan Times.\nFull article and sources: boardread.news/s/2026-12-17-1020-1\nPhoto: Stortinget,_Oslo,_Norway.jpg: gcardinal from Norway, CC BY 2.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nSend this on if you follow Norway or the Nobel Prize.\n\n#frydnes #nobelcommittee #politics\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.bloomberg.com/news/articles/2026-12-17/norway-votes-out-nobel-peace-prize-head-after-criticism"
@@ -115,7 +115,7 @@
   ],
   "seconds": 8.0
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-17T10:10:54+00:00",
  "story": "",
  "qa": {
@@ -129,5 +129,25 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 107
+ "issue": 107,
+ "photo_truth": {
+  "at": "2026-12-17T10:23:19+00:00",
+  "files": {
+   "Stortinget, Oslo, Norway (cropped).jpg": {
+    "file": "Stortinget, Oslo, Norway (cropped).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Stortinget,_Oslo,_Norway.jpg: gcardinal from Norway",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: Stortinget,_Oslo,_Norway.jpg: gcardinal from Norway, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "8c6639a87e4737b15629ae128a53369aa6d006bc",
+    "checked_at": "2026-12-17T10:23:19+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-17T10:23:20+00:00",
+ "published": "2026-12-17T10:25:04+00:00",
+ "media_id": "18020674652977275",
+ "permalink": "https://www.instagram.com/p/DhC9Q7TgXzb/"
 }
