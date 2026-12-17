@@ -100,14 +100,14 @@
    "dry": 0
   },
   "2026-12-17": {
-   "calls": 9,
+   "calls": 10,
    "pass": 6,
-   "fail": 3,
+   "fail": 4,
    "error": 0,
    "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.217,
-   "seconds": 48.5,
+   "cost_usd": 0.2446,
+   "seconds": 54.9,
    "dry": 0
   }
  },
@@ -2236,6 +2236,33 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0297,
    "seconds": 6.9
+  },
+  "2f5a0cb6b7b66f79f5921d18": {
+   "key": "2f5a0cb6b7b66f79f5921d18",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "cut_text",
+     "frame": "short frame2",
+     "detail": "The burned-in subtitle line reads 'eryone, who works for the', clipped at both the left and right frame edges."
+    },
+    {
+     "code": "cut_text",
+     "frame": "short frame4",
+     "detail": "A second subtitle line at the bottom ('r who works with the stat') is clipped at the left and right edges and sits in the bottom UI zone."
+    },
+    {
+     "code": "cut_text",
+     "frame": "short frame6",
+     "detail": "The bottom subtitle line 'hey will be required to foll' is cut off at both frame edges."
+    }
+   ],
+   "at": "2026-12-17T09:31:46+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0276,
+   "seconds": 6.4
   }
  }
 }
