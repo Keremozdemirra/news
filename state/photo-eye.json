@@ -6011,6 +6011,54 @@
    "why": "Rooppur nuclear plant cooling towers in Bangladesh, not Nigeria; wrong country and not Nigeria's grid.",
    "file": "Cooling Tower of Rooppur Nuclear Power Plant (3).jpg",
    "at": "2026-12-17T08:35:35+00:00"
+  },
+  "33c43ef5c8ebd2dc8961": {
+   "ok": true,
+   "why": "East front of the U.S. Capitol, the Congress building named in the story",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-17T09:11:30+00:00"
+  },
+  "fe64d15873db73dfc2a9": {
+   "ok": true,
+   "why": "US Capitol dome and Senate wing, the institution named in the story",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-17T09:11:34+00:00"
+  },
+  "b2ff856a1d88ef8e4bdb": {
+   "ok": true,
+   "why": "Official portrait of President Trump, named in story, per file title; close-up of man in suit.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-17T09:11:38+00:00"
+  },
+  "ae680c80f55784185b09": {
+   "ok": true,
+   "why": "US Capitol dome in Washington, the institution (Congress) named in the story",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-17T09:11:43+00:00"
+  },
+  "4414930413ee01350ea9": {
+   "ok": true,
+   "why": "East front of the United States Capitol, the institution named in the story",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-17T09:11:46+00:00"
+  },
+  "1b8b60dff8f7a326635b": {
+   "ok": true,
+   "why": "U.S. Capitol dome, the Congress building named in the story, clear daytime view",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-17T09:11:51+00:00"
+  },
+  "e6d2a2bfabe7a5a37b8f": {
+   "ok": true,
+   "why": "US Capitol dome with American flag; the Capitol is named in the story.",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-17T09:11:55+00:00"
+  },
+  "378cfe6c9c42a0f300de": {
+   "ok": true,
+   "why": "West front of the U.S. Capitol at sunset, the institution named in the story.",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-17T09:12:00+00:00"
   }
  },
  "days": {
@@ -6050,7 +6098,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 58,
+   "calls": 66,
    "refused": 24,
    "error": 0
   }

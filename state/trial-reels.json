@@ -498,7 +498,7 @@
    "permalink": "https://www.instagram.com/reel/Dgz9dSEKHbX/",
    "published": "2026-12-11T14:37:16+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-15T19:54:26+00:00"
+   "metrics_at": "2026-12-17T09:16:36+00:00"
   },
   {
    "id": "2026-12-12-0602-trial-2026-12-11-1920-1",
@@ -1410,7 +1410,7 @@
    "permalink": "https://www.instagram.com/reel/Dg7e_weIobc/",
    "published": "2026-12-14T12:45:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-15T19:54:26+00:00"
+   "metrics_at": "2026-12-17T09:16:36+00:00"
   },
   {
    "id": "2026-12-14-1616-trial-2026-12-14-1526-5",
@@ -1887,7 +1887,7 @@
    "permalink": "https://www.instagram.com/reel/Dg-d6NfQlwp/",
    "published": "2026-12-15T16:33:19+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-15T19:54:26+00:00"
+   "metrics_at": "2026-12-17T09:16:36+00:00"
   },
   {
    "id": "2026-12-15-1942-trial-2026-12-15-1553-1",
@@ -2481,7 +2481,87 @@
    "mode": "normal",
    "media_id": "18356523829280530",
    "permalink": "https://www.instagram.com/reel/DhCgpUxhB2l/",
-   "published": "2026-12-17T06:14:12+00:00"
+   "published": "2026-12-17T06:14:12+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-17T09:16:36+00:00"
+  },
+  {
+   "id": "2026-12-17-0911-trial-2026-12-17-0631-1",
+   "post": "2026-12-17-0631-1",
+   "built": "2026-12-17T09:11:21+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 7.58,
+    "parts": {
+     "importance": 3.0,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.58,
+     "audience": 2.0
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Trump vetoes bill forcing release of more Epstein files\n\nDonald Trump · Politics\n\nPresident Donald Trump vetoed the Epstein Files Transparency Act II late Wednesday after the House and Senate passed it earlier this month. Trump called the bill \"patently unconstitutional\" and said it would add no public transparency.\n\nEarlier on BoardRead: BoardRead's 23rd report on Donald Trump in seven days. On 17 Dec: Amazon and Microsoft to sign White House AI safety accord, Trump says.\n\nReported by BBC; The Japan Times; Axios; Bloomberg and 5 more.\nFull article and sources: boardread.news/s/2026-12-17-0631-1\nPhotos: Daniel Torok, Public domain, via Wikimedia Commons; Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; dbking, CC BY 2.0, via Wikimedia Commons, edited; Jomar Thomas jmrthms, CC0, via Wikimedia Commons; CaptMikey9, CC BY 2.0, via Wikimedia Commons, edited; Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you follow Congress or the Justice Department.\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 18.9,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 18.9,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.55,
+      0
+     ],
+     [
+      2.55,
+      5.44,
+      1
+     ],
+     [
+      5.44,
+      8.46,
+      2
+     ],
+     [
+      8.46,
+      11.78,
+      3
+     ],
+     [
+      11.78,
+      15.04,
+      4
+     ],
+     [
+      15.04,
+      18.9,
+      5
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic2.jpg",
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic3.jpg",
+     "photo:pic4.jpg",
+     "photo:pic5.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-17T09:16:36+00:00",
+   "mode": "normal",
+   "media_id": "18086022224731198",
+   "permalink": "https://www.instagram.com/reel/DhC1htJhbeb/",
+   "published": "2026-12-17T09:16:36+00:00"
   }
  ],
  "set_aside": {
