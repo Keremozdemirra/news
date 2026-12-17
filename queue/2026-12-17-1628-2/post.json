@@ -110,6 +110,13 @@
    "url": "https://t.me/boardread/270",
    "at": "2026-12-17T17:04:18+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4v2smns5u2c",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4v2smns5u2c",
+   "at": "2026-12-17T18:02:18+00:00",
+   "format": "image",
+   "alt": "Nvidia lobbying shifted Trump administration export controls, NYT says"
   }
  }
 }
