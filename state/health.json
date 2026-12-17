@@ -31,7 +31,7 @@
   "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/50049493883)). The desk keeps running that code.",
   "site": "The site has not been rebuilt since 2026-12-15 21:36 UTC.",
   "silent-instagram": "Instagram has sent nothing for 3 hours (last at 17 Dec 18:02 UTC).",
-  "missed-instagram-slot": "Instagram feed slot 12:00 UTC passed with no feed post.",
+  "missed-instagram-slot": "Instagram feed slots 12:00, 20:00 UTC passed with no feed post.",
   "big-story-dropped": "Big story dropped and nothing on it is out: Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria (4 newsrooms, dropped as: select: skip topic 'kills at least four').",
   "strong-story-held": "2 strong stories are held and nothing on the story is out: 2026-12-17-0311-1 (9.0) \"Australia's opposition plans a Woolworths cyberattack hearing\": site page held back: empty body; 2026-12-17-0045-1 (8.7) \"ABC extends Jimmy Kimmel's show for one year\": site page held back: empty body.",
   "newsletter-missed": "The newsletter for Thu 17 Dec was not sent by 18:30 UTC.",
