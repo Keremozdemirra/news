@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-17-1020-1",
+ "batch": "2026-12-17-1020",
+ "n": 1,
+ "created": "2026-12-17T10:21:37+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Stortinget, Oslo, Norway (cropped).jpg",
+   "credit": "Photo: Stortinget,_Oslo,_Norway.jpg: gcardinal from Norway, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Stortinget,_Oslo,_Norway.jpg: gcardinal from Norway",
+    "licence": "CC BY 2.0",
+    "file": "Stortinget, Oslo, Norway (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stortinget%2C_Oslo%2C_Norway_%28cropped%29.jpg",
+    "title": "Stortinget, Oslo, Norway (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Norway's parliament ousts Nobel Peace Prize committee head\n\nJoergen Watne Frydnes · Politics\n\nJoergen Watne Frydnes, head of the Nobel Peace Prize body, will not serve a second term. The governing party declined to renew Frydnes's candidacy on Dec. 2 and gave no reason.\n\nReported by Bloomberg; The Japan Times.\nFull article and sources: boardread.news/s/2026-12-17-1020-1\n\nSend this on if you follow Norway or the Nobel Prize.\n\n#frydnes #nobelcommittee #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/norway-votes-out-nobel-peace-prize-head-after-criticism"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/norway-votes-out-nobel-peace-prize-head-after-criticism",
+  "https://www.japantimes.co.jp/news/2026/12/17/world/politics/norway-parliament-nobel-prize-head/"
+ ],
+ "headlines": [
+  "Norway's parliament ousts Nobel Peace Prize committee head"
+ ],
+ "cover": "Norway's parliament ousts Nobel Peace Prize head",
+ "share_for": "if you follow Norway or the Nobel Prize",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Politics",
+ "photo_file": "Stortinget, Oslo, Norway (cropped).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Stortinget, Oslo, Norway (cropped).jpg",
+ "score": 9.441,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Joergen Watne Frydnes",
+ "person_role": "Norwegian lawyer, chair of the Norwegian Nobel Committee",
+ "image_query": "Nobel Peace Prize medal",
+ "orgs": [
+  "Nobel Committee"
+ ],
+ "venue": "Storting",
+ "logo_names": [],
+ "dek": "Joergen Watne Frydnes, head of the Nobel Peace Prize body, will not serve a second term.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The governing party declined to renew Frydnes's candidacy on Dec. 2 and gave no reason. The reshuffle drew criticism over the political independence of the peace award.",
+ "supported": "3d52f331b53a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Japan Times"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-17T03:13:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-17T08:50:52+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/norway-votes-out-nobel-peace-prize-head-after-criticism",
+  "https://www.japantimes.co.jp/news/2026/12/17/world/politics/norway-parliament-nobel-prize-head/"
+ ],
+ "credit": "Photo: Stortinget,_Oslo,_Norway.jpg: gcardinal from Norway, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Stortinget, Oslo, Norway (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Stortinget,_Oslo,_Norway.jpg: gcardinal from Norway",
+  "licence": "CC BY 2.0",
+  "file": "Stortinget, Oslo, Norway (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Stortinget%2C_Oslo%2C_Norway_%28cropped%29.jpg",
+  "title": "Stortinget, Oslo, Norway (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Norway's parliament ousts Nobel Peace Prize committee head",
+  "photo_file": "Stortinget, Oslo, Norway (cropped).jpg",
+  "credit": "Photo: Stortinget,_Oslo,_Norway.jpg: gcardinal from Norway, CC BY 2.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-12-17T10:10:54+00:00",
+ "story": "",
+ "qa": {
+  "key": "b22b52e0fcb8e3606f0110f6",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-17T10:22:01+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0278,
+  "attempts": 1,
+  "dry": false
+ }
+}

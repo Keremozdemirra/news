@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T09:05:33+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T09:51:00+00:00",
-   "checked": 7,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T09:53:13+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T10:20:11+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T10:22:00+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261215/p38#a261215p38",
-   "headline": "Researcher posts hotd0g, an iOS zero-day that reads other apps' data",
-   "claim": "S2",
-   "text": "Apple released iOS 27.3, which expands Siri AI capabilities and updates the Safari, Health and Apple TV apps on iPhones.",
-   "why": "Different event: iOS 27.3 release, not the hotd0g post.",
-   "verdict": "line dropped",
-   "at": "2026-12-15T20:05:25+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261215/p38#a261215p38",
-   "headline": "Researcher posts hotd0g, an iOS zero-day that reads other apps' data",
-   "claim": "H",
-   "text": "Researcher posts hotd0g, an iOS zero-day that reads other apps' data",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T20:05:25+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-tiff-macklem-ai-risks-financial-services-cybersecurity-bank-of-canada/",
-   "headline": "Bank of Canada's Macklem says AI adds to financial stability risks",
-   "claim": "H",
-   "text": "The governor urged banks to adopt the technology with care and called for strong oversight, citing pockets of risk from heavy AI investment and cyber-attack threats.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T20:44:00+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
-   "headline": "Judge throws out Medicare overbilling suit against UnitedHealth",
-   "claim": "H",
-   "text": "The suit accused the insurer of overcharging the federal government by billions of dollars through payments tied to its private Medicare Advantage plans.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T20:44:00+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video",
    "headline": "US and Vietnam sign trade document at G20 summit in Florida",
@@ -3768,6 +3733,41 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T09:44:08+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+   "headline": "Nvidia lobbying drove major shifts in Trump export control policy",
+   "claim": "S1",
+   "text": "The Times describes Nvidia's lobbying effort as intense and says it changed several of the administration's export control policies.",
+   "why": "source says major shifts, copy says several policies",
+   "verdict": "line dropped",
+   "at": "2026-12-17T10:20:11+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+   "headline": "Nepal calls for probe of Israeli strike that killed four UN peacekeepers",
+   "claim": "H",
+   "text": "The four Nepali peacekeepers died when an Israeli shell hit a UN facility in southern Syria on Wednesday, Kathmandu said.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T10:20:11+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+   "headline": "NYT says Iran uses billions in gold to evade sanctions",
+   "claim": "H",
+   "text": "Tehran's central bank, military financiers and firms tied to the supreme leader bring in the metal in bulk, the paper says.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T10:20:11+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
+   "headline": "Chelsea beat OH Leuven 4-0 to reach Women's Champions League quarter-finals",
+   "claim": "H",
+   "text": "Chelsea beat OH Leuven 4-0 to reach Women's Champions League quarter-finals",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T10:22:00+00:00"
   }
  ]
 }

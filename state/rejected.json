@@ -4,16 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R33"
  },
- "https://www.japantimes.co.jp/commentary/2026/12/16/world/ai-encryption-threats-grow/": {
-  "at": "2026-12-16T09:59:17+00:00",
-  "n": 1,
-  "why": "headline: two stories in one (two actions joined by \"and\": 'Prince posts on AI encryption lack evide'), does not fit its"
- },
- "https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment": {
-  "at": "2026-12-16T10:00:18+00:00",
-  "n": 1,
-  "why": "headline: drops the source's hedge ('Man City reach Carabao Cup semifinals -- and it might mean more than any Premier Le"
- },
  "https://www.ft.com/content/bf250e74-7381-4e5f-b029-86b3e13cf5e0?syn-25a6b1a6=1": {
   "at": "2026-12-16T10:31:22+00:00",
   "n": 1,
@@ -223,5 +213,10 @@
   "at": "2026-12-17T09:44:48+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.lemonde.fr/en/international/article/2026/12/17/european-leaders-rally-behind-zelensky-at-express-summit_6806164_4.html": {
+  "at": "2026-12-17T10:20:53+00:00",
+  "n": 2,
+  "why": "repeats recent headline R1"
  }
 }

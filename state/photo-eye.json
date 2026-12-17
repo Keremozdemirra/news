@@ -6065,6 +6065,18 @@
    "why": "Berlaymont building, European Commission seat in Brussels, with EU flags; matches the EU and Brussels setting.",
    "file": "Berlaymont building in Brussels.jpg",
    "at": "2026-12-17T09:44:25+00:00"
+  },
+  "001c175ad69ad6430252": {
+   "ok": true,
+   "why": "Front of the Storting parliament building in Oslo, the institution named in the story",
+   "file": "Stortinget, Oslo, Norway (cropped).jpg",
+   "at": "2026-12-17T10:20:19+00:00"
+  },
+  "b245a8c8d9673952aac0": {
+   "ok": true,
+   "why": "Official portrait of President Trump, per file title, whose administration's policy the story covers.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-17T10:20:48+00:00"
   }
  },
  "days": {
@@ -6104,7 +6116,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 67,
+   "calls": 69,
    "refused": 24,
    "error": 0
   }
