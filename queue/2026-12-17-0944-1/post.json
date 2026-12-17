@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-17-0944-1",
+ "batch": "2026-12-17-0944",
+ "n": 1,
+ "created": "2026-12-17T09:44:45+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Berlaymont building in Brussels.jpg",
+   "credit": "Photo: almathias, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "almathias",
+    "licence": "CC0",
+    "file": "Berlaymont building in Brussels.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_in_Brussels.jpg",
+    "title": "Berlaymont building in Brussels",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Zelenskyy meets EU leaders in Brussels, plans partnership memo\n\nVolodymyr Zelenskyy · World\n\nZelenskyy called the signals dangerous and said they show the US president taking Russia's side. The FT reports accession progress for Ukraine.\n\nEarlier on BoardRead: On 9 Dec: Zelenskyy says Washington does not want Ukraine to win.\n\nReported by The Guardian; Financial Times.\nFull article and sources: boardread.news/s/2026-12-17-0944-1\n\nSend this on if you follow Ukraine or EU policy.\n\n#zelenskyy #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
+ ],
+ "links": [
+  "https://www.ft.com/content/3bcedc95-8710-4d4c-9ae0-a1534aee889b?syn-25a6b1a6=1",
+  "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
+ ],
+ "headlines": [
+  "Zelenskyy meets EU leaders in Brussels, plans partnership memo"
+ ],
+ "cover": "Zelenskyy meets EU leaders, plans partnership memo",
+ "share_for": "if you follow Ukraine or EU policy",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Berlaymont building in Brussels.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "The European Commission's Berlaymont building in Brussels",
+ "photo_alt_file": "Berlaymont building in Brussels.jpg",
+ "score": 8.118,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Volodymyr Zelenskyy",
+ "person_role": "Ukrainian president",
+ "image_query": "Berlaymont building Brussels",
+ "orgs": [
+  "BFM TV"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Ukraine's president will sign a memo on a strategic industrial partnership while seeking support as ties with Washington weaken and EU accession moves forward.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Zelenskyy called the signals dangerous and said they show the US president taking Russia's side. The FT reports accession progress for Ukraine.",
+ "supported": "3c790008ae21",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-17T06:00:06+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-17T09:22:31+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-09-0937-3/",
+  "ref": "2026-12-09-0937-3",
+  "text": "On 9 Dec: Zelenskyy says Washington does not want Ukraine to win."
+ },
+ "source_urls": [
+  "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+  "https://www.ft.com/content/3bcedc95-8710-4d4c-9ae0-a1534aee889b?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: almathias, CC0, via Wikimedia Commons",
+ "credit_file": "Berlaymont building in Brussels.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "almathias",
+  "licence": "CC0",
+  "file": "Berlaymont building in Brussels.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_in_Brussels.jpg",
+  "title": "Berlaymont building in Brussels",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T09:44:45+00:00",
+ "story": ""
+}

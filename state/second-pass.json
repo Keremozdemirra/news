@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T08:26:22+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T09:04:00+00:00",
-   "checked": 7,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T09:05:33+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,35 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T09:44:08+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T09:44:48+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/news-2/article/cbn-launches-digital-platform-to-fast-track-federation-revenue-reporting/",
-   "headline": "Central Bank of Nigeria launches digital platform to speed revenue reporting",
-   "claim": "C",
-   "text": "Central Bank of Nigeria launches revenue platform",
-   "why": "drops 'digital'; 'revenue platform' suggests a revenue-generating platform",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T19:21:24+00:00"
-  },
-  {
-   "url": "https://businessday.ng/news-2/article/cbn-launches-digital-platform-to-fast-track-federation-revenue-reporting/",
-   "headline": "Central Bank of Nigeria launches digital platform to speed revenue reporting",
-   "claim": "H",
-   "text": "Central Bank of Nigeria launches digital platform to speed revenue reporting",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T19:21:24+00:00"
-  },
-  {
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "headline": "Google launches Lyria 4, a music model that outlines a song before rendering",
-   "claim": "H",
-   "text": "Users can edit a single section or instrument, and the model is aimed at working alongside musicians from first idea to finished track.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T19:21:24+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261215/p38#a261215p38",
    "headline": "Researcher posts hotd0g, an iOS zero-day that reads other apps' data",
@@ -3768,6 +3742,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T09:22:42+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/norway-votes-out-nobel-peace-prize-head-after-criticism",
+   "headline": "Norway's parliament ousts head of Nobel Peace Prize committee",
+   "claim": "H",
+   "text": "Norway's parliament ousts head of Nobel Peace Prize committee",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T09:44:08+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+   "headline": "Zelenskyy meets EU leaders in Brussels, plans partnership memo",
+   "claim": "H",
+   "text": "Ukraine's president will sign a memo on a strategic industrial partnership while seeking support as ties with Washington weaken and EU accession moves forward.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T09:44:08+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-17/uk-s-burnham-vows-clear-direction-and-to-restore-hope-video",
+   "headline": "UK prime minister launches 10-year plan for Britain",
+   "claim": "H",
+   "text": "Andy Burnham says the plan is meant to give Britain a clear direction and bring back a feeling of hope.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T09:44:08+00:00"
   }
  ]
 }

@@ -6059,6 +6059,12 @@
    "why": "West front of the U.S. Capitol at sunset, the institution named in the story.",
    "file": "West Front of Capitol Sunset (8365553030).jpg",
    "at": "2026-12-17T09:12:00+00:00"
+  },
+  "fe8c61a8944a95abee40": {
+   "ok": true,
+   "why": "Berlaymont building, European Commission seat in Brussels, with EU flags; matches the EU and Brussels setting.",
+   "file": "Berlaymont building in Brussels.jpg",
+   "at": "2026-12-17T09:44:25+00:00"
   }
  },
  "days": {
@@ -6098,7 +6104,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 66,
+   "calls": 67,
    "refused": 24,
    "error": 0
   }
