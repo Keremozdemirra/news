@@ -180,5 +180,32 @@
     "id": "18114733451240063"
    }
   }
+ },
+ "metrics": {
+  "threads": {
+   "views": 3,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-17T23:01:02+00:00"
+  },
+  "facebook": {
+   "shares": 0,
+   "at": "2026-12-17T23:01:09+00:00"
+  },
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-17T23:01:09+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-17T23:01:12+00:00"
+  }
  }
 }
