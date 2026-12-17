@@ -127,5 +127,14 @@
  },
  "status": "web",
  "published": "2026-12-17T15:18:54+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4vf6gqh7d2e",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4vf6gqh7d2e",
+   "at": "2026-12-17T21:07:52+00:00",
+   "format": "image",
+   "alt": "Google limits logged-out Search users to 30 results on desktop"
+  }
+ }
 }
