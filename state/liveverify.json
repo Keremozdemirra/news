@@ -1,87 +1,5 @@
 {
  "checked": {
-  "2026-12-13-1704-1|youtube|None": {
-   "post": "2026-12-13-1704-1",
-   "platform": "youtube",
-   "at": "2026-12-13T19:35:39+00:00",
-   "sent": "2026-12-13T17:37:26+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "youtube thumbnail",
-     "size": "405x720",
-     "bytes": 58399,
-     "signals": {
-      "white": 0.008,
-      "bottom": 15.3,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
-  },
-  "2026-12-13-1704-1|telegram|220": {
-   "post": "2026-12-13-1704-1",
-   "platform": "telegram",
-   "at": "2026-12-13T19:35:39+00:00",
-   "sent": "2026-12-13T17:43:08+00:00",
-   "findings": [],
-   "assets": [],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "telegram video thumbnail: only 180 px wide: a thumbnail, not the media"
-  },
-  "2026-12-13-1740-1|threads|18124358150081903": {
-   "post": "2026-12-13-1740-1",
-   "platform": "threads",
-   "at": "2026-12-13T18:06:02+00:00",
-   "sent": "2026-12-13T17:44:23+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "threads image 1",
-     "size": "1080x1350",
-     "bytes": 212787,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.025,
-      "bottom": 43.0,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-13-1740-1|og|2026-12-13-1740-1": {
-   "post": "2026-12-13-1740-1",
-   "platform": "og",
-   "at": "2026-12-13T18:06:02+00:00",
-   "sent": "2026-12-13T17:44:23+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "og:image",
-     "size": "1200x630",
-     "bytes": 107738,
-     "signals": {
-      "white": 0.028,
-      "bottom": 36.9,
-      "plate": 0.044,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
   "2026-12-13-1704-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4kzyzso4a25": {
    "post": "2026-12-13-1704-1",
    "platform": "bluesky",
@@ -5601,12 +5519,12 @@
   "2026-12-17-today|og|2026-12-17-today": {
    "post": "2026-12-17-today",
    "platform": "og",
-   "at": "2026-12-17T17:35:52+00:00",
+   "at": "2026-12-17T18:06:19+00:00",
    "sent": "2026-12-17T16:32:15+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-17-1628-2|telegram|270": {
@@ -5636,18 +5554,18 @@
   "2026-12-17-1628-2|og|2026-12-17-1628-2": {
    "post": "2026-12-17-1628-2",
    "platform": "og",
-   "at": "2026-12-17T17:35:52+00:00",
+   "at": "2026-12-17T18:06:19+00:00",
    "sent": "2026-12-17T17:04:18+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 1,
+   "tries": 2,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-17-1700-1|youtube|None": {
    "post": "2026-12-17-1700-1",
    "platform": "youtube",
-   "at": "2026-12-17T17:35:52+00:00",
+   "at": "2026-12-17T18:06:19+00:00",
    "sent": "2026-12-17T17:29:05+00:00",
    "findings": [],
    "assets": [
@@ -5665,19 +5583,91 @@
     }
    ],
    "status": "retry",
-   "tries": 1,
+   "tries": 2,
    "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
   },
   "2026-12-17-1700-1|og|2026-12-17-1700-1": {
    "post": "2026-12-17-1700-1",
    "platform": "og",
-   "at": "2026-12-17T17:35:52+00:00",
+   "at": "2026-12-17T18:06:19+00:00",
    "sent": "2026-12-17T17:29:05+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 2,
+   "detail": "the article page is not on the site yet"
+  },
+  "2026-12-17-data|instagram|18104487149432439": {
+   "post": "2026-12-17-data",
+   "platform": "instagram",
+   "at": "2026-12-17T18:06:19+00:00",
+   "sent": "2026-12-17T18:02:07+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1350",
+     "bytes": 101941,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.011,
+      "bottom": 4.9,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    },
+    {
+     "label": "instagram slide 2",
+     "size": "1080x1350",
+     "bytes": 245618,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.011,
+      "bottom": 9.9,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-17-data|og|2026-12-17-data": {
+   "post": "2026-12-17-data",
+   "platform": "og",
+   "at": "2026-12-17T18:06:19+00:00",
+   "sent": "2026-12-17T18:02:07+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
    "tries": 1,
    "detail": "the article page is not on the site yet"
+  },
+  "2026-12-17-1628-2|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4v2smns5u2c": {
+   "post": "2026-12-17-1628-2",
+   "platform": "bluesky",
+   "at": "2026-12-17T18:06:19+00:00",
+   "sent": "2026-12-17T18:02:18+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "bluesky image 1",
+     "size": "1080x1350",
+     "bytes": 53834,
+     "phash_distance": 6,
+     "signals": {
+      "white": 0.024,
+      "bottom": 38.9,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
   }
  },
  "open": {
@@ -5842,15 +5832,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-17T08:36:02+00:00",
-   "looked": 4,
-   "ok": 1,
-   "flaw": 0,
-   "unreadable": 3,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-17T09:05:43+00:00",
    "looked": 6,
@@ -6021,8 +6002,17 @@
    "unreadable": 4,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-17T18:06:19+00:00",
+   "looked": 7,
+   "ok": 2,
+   "flaw": 0,
+   "unreadable": 5,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-17T17:35:52+00:00"
+ "last_run": "2026-12-17T18:06:19+00:00"
 }
