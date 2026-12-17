@@ -779,13 +779,49 @@
    "video_id": "gVcAtKqwwQI",
    "url": "https://youtube.com/shorts/gVcAtKqwwQI",
    "playlist": "PLfPVkPhyHNVY"
+  },
+  "2026-12-17-1700-1": {
+   "at": "2026-12-17T17:29:05+00:00",
+   "headline": "Von der Leyen speaks in Belgrade with Serbian Acting President Čupić",
+   "structure": "quote",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.1,
+    "parts": {
+     "importance": 1.96,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.54,
+     "audience": 1.6,
+     "pictures": -1.0
+    },
+    "threshold": 15.5,
+    "left": 7,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage": "ecav-i-299703",
+   "footage_seconds": 9.91,
+   "claim": "",
+   "claim_words": 0,
+   "title": "Von der Leyen speaks in Belgrade",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-17-1729-short-2026-12-17-1700-1",
+   "video_id": "44vF7qrmURA",
+   "url": "https://youtube.com/shorts/44vF7qrmURA",
+   "playlist": "not added (409: alreadyExists)"
   }
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
  "build_error": "story: wrong_subject: The footage behind the Belgrade story shows a blue-and-yellow Ukrainian flag next to the EU flag, with no Serbian flag or other sign of Serbia or Belgrade. It looks like a different meeting.; wrong_subject: The cover frame for the Serbia story also shows a Ukrainian flag, so the pictu",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
- "last_structure": "story",
+ "last_structure": "quote",
  "brief_day": "2026-11-29",
  "failures": {
   "2026-12-17": {
