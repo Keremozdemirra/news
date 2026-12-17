@@ -99,5 +99,22 @@
  "held": [
   "stock phrase \"in today's\"",
   "stock phrase \"in today's\""
- ]
+ ],
+ "photo_truth": {
+  "at": "2026-12-17T17:04:09+00:00",
+  "files": {
+   "FCC HQ.jpg": {
+    "file": "FCC HQ.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "The original uploader was Ser Amantio di Nicolao at English Wikipedia.",
+    "licence": "CC BY 3.0",
+    "credit": "Photo: The original uploader was Ser Amantio di Nicolao at English Wikipedia., CC BY 3.0, via Wikimedia Commons",
+    "sha1": "13878b09a46ac1150319d6ba45f8b767b9823818",
+    "checked_at": "2026-12-17T17:04:09+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "reaudits": 1
 }
