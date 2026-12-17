@@ -711,6 +711,40 @@
    "video_id": "RHsJCftQy08",
    "url": "https://youtube.com/shorts/RHsJCftQy08",
    "playlist": "PLMVy9OnA-bZA"
+  },
+  "2026-12-17-0631-1": {
+   "at": "2026-12-17T10:09:05+00:00",
+   "headline": "Trump vetoes bill forcing release of more Epstein files",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 7.58,
+    "parts": {
+     "importance": 3.0,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.58,
+     "audience": 2.0
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "claim": "",
+   "claim_words": 0,
+   "title": "Trump vetoes bill forcing release of more Epstein files",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-17-1009-short-2026-12-17-0631-1",
+   "video_id": "ShWtiosAdi8",
+   "url": "https://youtube.com/shorts/ShWtiosAdi8",
+   "playlist": "PLNfVkKg_xFYE"
   }
  },
  "build_date": "2026-11-28",

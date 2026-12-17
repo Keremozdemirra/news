@@ -1379,9 +1379,9 @@
   }
  },
  "2026-12-17-0631-1": {
-  "file": "2026-12-17-0911-trial-2026-12-17-0631-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-17T09:16:24+00:00",
+  "file": "2026-12-17-1009-short-2026-12-17-0631-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-17T10:09:07+00:00",
   "design": "d-223aa87751",
   "info": {
    "structure": "story",
@@ -1405,14 +1405,6 @@
     "rank": null,
     "why": "every Short is voiced while the credits last"
    },
-   "credits": [
-    "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
-    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
-    "Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited"
-   ],
    "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons | Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons | Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited",
    "beats": [
     [
