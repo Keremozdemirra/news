@@ -745,6 +745,40 @@
    "video_id": "ShWtiosAdi8",
    "url": "https://youtube.com/shorts/ShWtiosAdi8",
    "playlist": "PLNfVkKg_xFYE"
+  },
+  "2026-12-16-2001-1": {
+   "at": "2026-12-17T13:18:31+00:00",
+   "headline": "Google DeepMind details Gemini Titanium for cyber defense",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 1.8,
+    "parts": {
+     "importance": 3.0,
+     "audience": 1.3,
+     "pictures": -2.5
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage": "bluesky-newsfromgoogle-bsky-social-3n4sfqzn5522b",
+   "footage_seconds": 7.86,
+   "lane": "Tech & security",
+   "claim": "",
+   "claim_words": 0,
+   "title": "DeepMind details Gemini Titanium for cyber defense",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-17-1318-short-2026-12-16-2001-1",
+   "video_id": "gVcAtKqwwQI",
+   "url": "https://youtube.com/shorts/gVcAtKqwwQI",
+   "playlist": "PLfPVkPhyHNVY"
   }
  },
  "build_date": "2026-11-28",
