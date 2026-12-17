@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-17-2221-2",
+ "batch": "2026-12-17-2221",
+ "n": 2,
+ "created": "2026-12-17T22:21:34+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "United States Capitol, east front (2014).jpg",
+   "credit": "Photo: Michael Scialdone, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Michael Scialdone",
+    "licence": "CC BY 2.0",
+    "file": "United States Capitol, east front (2014).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol%2C_east_front_%282014%29.jpg",
+    "title": "United States Capitol, east front (2014)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lutnick says he expects ex-Megaspeed executive Alice Huang to be indicted\n\nMegaspeed, Howard Lutnick · Politics\n\nLutnick made the disclosure at a Senate hearing on Thursday, tying the case to a scandal involving Nvidia.\n\nEarlier on BoardRead: BoardRead's 5th report on Howard Lutnick in seven days. On 17 Dec: Lutnick faces Senate hearing over China's access to Nvidia chips.\n\nReported by The New York Times; The Globe and Mail.\nFull article and sources: boardread.news/s/2026-12-17-2221-2\n\nSend this on if you track the Nvidia scandal.\n\n#megaspeed #lutnick #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZWNmNWlrczhHNzYzNFBwcnhBYmlLWERtRlBNaGdGVElNbkJXSnpPcXgzeDNuNGdJLWo2ejdhNzQ2eE9aRXZhZUtEZGxvUE9QQ1YxVVltbEUxemVDZ3lEc0hnbEdZYVJJN0hiYnhwZGRNYWlOejgyd0hoaVE5Vk5MYVk4RnRfTk5mMVZJNE9qYmZMdm9uc2pxLXNpZGplbm9pel9zX190WDVHYlZUOGJ2dWp1WTBVWjV6aHFQcmxxbUJWTnRZV2JRbXprNkJzR2VjT0dyeGFSV3Y2eFFw?oc=5",
+  "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html",
+  "https://www.theglobeandmail.com/world/video-lutnick-says-he-expects-alice-huang-to-be-indicted/"
+ ],
+ "headlines": [
+  "Lutnick says he expects ex-Megaspeed executive Alice Huang to be indicted"
+ ],
+ "share_for": "if you track the Nvidia scandal",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "United States Capitol, east front (2014).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "United States Capitol, east front (2014).jpg",
+ "score": 9.63,
+ "figure": "",
+ "company": "Megaspeed",
+ "ticker": null,
+ "person": "Howard Lutnick",
+ "person_role": "American businessman, US Commerce Secretary",
+ "image_query": "",
+ "orgs": [
+  "Megaspeed",
+  "Nvidia"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "Lutnick made the disclosure at a Senate hearing on Thursday, tying the case to a scandal involving Nvidia.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "22cce532c383",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "The Globe and Mail",
+   "2026-12-17T15:45:53+00:00"
+  ],
+  [
+   "Industrial Equipment News",
+   "2026-12-17T16:17:39+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-17T19:49:58+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-17-1141-1/",
+  "ref": "2026-12-17-1141-1",
+  "text": "BoardRead's 5th report on Howard Lutnick in seven days. On 17 Dec: Lutnick faces Senate hearing over China's access to Nvidia chips."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html",
+  "https://www.theglobeandmail.com/world/video-lutnick-says-he-expects-alice-huang-to-be-indicted/"
+ ],
+ "credit": "Photo: Michael Scialdone, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "United States Capitol, east front (2014).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Michael Scialdone",
+  "licence": "CC BY 2.0",
+  "file": "United States Capitol, east front (2014).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol%2C_east_front_%282014%29.jpg",
+  "title": "United States Capitol, east front (2014)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T22:21:34+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

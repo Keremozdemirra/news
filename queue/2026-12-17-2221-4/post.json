@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-17-2221-4",
+ "batch": "2026-12-17-2221",
+ "n": 4,
+ "created": "2026-12-17T22:21:53+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Egypt to train a new Gaza police force in Board of Peace deal\n\nBoard of Peace · World\n\nPresident Donald Trump's Board of Peace and a US-backed Palestinian administration signed the agreement, the board said Thursday. The US-backed National Committee for the Administration of Gaza, set up to take over from Hamas, opened recruitment for the force in February.\n\nReported by The Guardian; The New York Times; Financial Times.\nFull article and sources: boardread.news/s/2026-12-17-2221-4\n\nSend this on if you follow Gaza's post-war administration.\n\n#boardofpeace #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+ ],
+ "links": [
+  "https://www.ft.com/content/61c2b439-5694-4df3-bb3c-a8453cad800e",
+  "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+  "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+ ],
+ "headlines": [
+  "Egypt to train a new Gaza police force in Board of Peace deal"
+ ],
+ "cover": "Egypt to train Gaza police in Board of Peace deal",
+ "share_for": "if you follow Gaza's post-war administration",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.964,
+ "figure": "",
+ "company": "Board of Peace",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Gaza Strip",
+ "orgs": [
+  "Board of Peace",
+  "National Committee for the Administration of Gaza"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "President Donald Trump's Board of Peace and a US-backed Palestinian administration signed the agreement, the board said Thursday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Egypt will train a civilian police force for Gaza, a step toward security arrangements to replace Hamas rule, the board said. The US-backed National Committee for the Administration of Gaza, set up to take over from Hamas, opened recruitment for the force in February.",
+ "supported": "e0c7ca41f399",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The New York Times",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-17T15:03:19+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-17T17:54:50+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-17T21:58:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+  "https://www.ft.com/content/61c2b439-5694-4df3-bb3c-a8453cad800e",
+  "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T22:21:53+00:00",
+ "story": ""
+}

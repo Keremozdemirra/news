@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-17-2221-1",
+ "batch": "2026-12-17-2221",
+ "n": 1,
+ "created": "2026-12-17T22:21:15+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 18% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Micron forecasts second-quarter revenue above estimates\n\nMicron · Business\n\nMicron shares slipped more than 2% in extended trading after the forecast. Steady demand for memory chips supported the outlook.\n\nReported by The Globe and Mail; CNA; CNBC.\nFull article and sources: boardread.news/s/2026-12-17-2221-1\n\nSend this on if you hold Micron or track memory chips.\n\n#micron #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/investing/article-micron-forecasts-second-quarter-revenue-above-estimates-on-steady/"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/micron-warns-demand-pressures-even-it-forecasts-revenue-above-estimates-6724116",
+  "https://www.theglobeandmail.com/investing/article-micron-forecasts-second-quarter-revenue-above-estimates-on-steady/",
+  "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+ ],
+ "headlines": [
+  "Micron forecasts second-quarter revenue above estimates"
+ ],
+ "share_for": "if you hold Micron or track memory chips",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.35,
+ "figure": "",
+ "company": "Micron",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "memory chip",
+ "orgs": [
+  "Micron"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Micron"
+ ],
+ "dek": "Micron shares slipped more than 2% in extended trading after the forecast.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Steady demand for memory chips supported the outlook.",
+ "supported": "933127dceb15",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "CNA",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-17T21:03:26+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-17T21:28:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 32,
+    "s": "2%",
+    "quote": "Shares dip more than 2% in extended trading",
+    "outlet": "The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/investing/article-micron-forecasts-second-quarter-revenue-above-estimates-on-steady/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theglobeandmail.com/investing/article-micron-forecasts-second-quarter-revenue-above-estimates-on-steady/",
+  "https://www.channelnewsasia.com/business/micron-warns-demand-pressures-even-it-forecasts-revenue-above-estimates-6724116",
+  "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Micron",
+   "file": "Micron Technology logo 2024.svg",
+   "licence": "Public domain",
+   "creator": "Micron Technology, Inc.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Micron_Technology_logo_2024.svg",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-17T22:21:15+00:00",
+ "story": ""
+}

@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-17-2221-3",
+ "batch": "2026-12-17-2221",
+ "n": 3,
+ "created": "2026-12-17T22:21:43+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NYC Council passes act regulating how Amazon hires delivery workers\n\nAmazon (NASDAQ: AMZN) · Politics\n\nThe council voted Thursday, and most of the changes start 360 days after the act is enacted. Mayor Zohran Mamdani backed the legislation, which makes Amazon drop its control of thousands of workers at its delivery contractors.\n\nEarlier on BoardRead: BoardRead's 4th report on Amazon in seven days. On 10 Dec: New York's mayor and City Council reach deal on Amazon delivery bill.\n\nReported by Business Insider; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-17-2221-3\n\nSend this on if you work with Amazon's delivery partners.\n\n#amazon #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261217/p60#a261217p60"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/new-york-city-passes-bill-targeting-amazon-s-delivery-model",
+  "https://www.techmeme.com/261217/p60#a261217p60"
+ ],
+ "headlines": [
+  "NYC Council passes act regulating how Amazon hires delivery workers"
+ ],
+ "cover": "NYC Council passes Amazon delivery worker act",
+ "share_for": "if you work with Amazon's delivery partners",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.623,
+ "figure": "",
+ "company": "Amazon",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "AMZN"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "delivery van",
+ "orgs": [
+  "Amazon",
+  "New York City Council"
+ ],
+ "venue": "New York City Council",
+ "logo_names": [
+  "Amazon"
+ ],
+ "dek": "The council voted Thursday, and most of the changes start 360 days after the act is enacted.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mayor Zohran Mamdani backed the legislation, which makes Amazon drop its control of thousands of workers at its delivery contractors.",
+ "supported": "72c87fd8f7e7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-17T21:21:19+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-17T21:55:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-10-0729-1/",
+  "ref": "2026-12-10-0729-1",
+  "text": "BoardRead's 4th report on Amazon in seven days. On 10 Dec: New York's mayor and City Council reach deal on Amazon delivery bill."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 58,
+    "s": "360",
+    "quote": "… most changes take effect 360 days after enactment …",
+    "outlet": "Business Insider",
+    "url": "https://www.techmeme.com/261217/p60#a261217p60",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/new-york-city-passes-bill-targeting-amazon-s-delivery-model"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Amazon",
+   "file": "Amazon 2024.svg",
+   "licence": "Public domain",
+   "creator": "Amazon.com, Inc., Koto, and NaN (typeface creator)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-17T22:21:43+00:00",
+ "story": ""
+}

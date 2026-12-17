@@ -24,31 +24,6 @@
   "n": 2,
   "why": "headline: title case headline, dek: drama word 'blockbuster', not relevant to the audience"
  },
- "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/": {
-  "at": "2026-12-16T21:18:01+00:00",
-  "n": 3,
-  "why": "repeats recent headline R76"
- },
- "https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal": {
-  "at": "2026-12-16T21:18:01+00:00",
-  "n": 1,
-  "why": "repeats recent headline R2"
- },
- "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/": {
-  "at": "2026-12-16T21:18:01+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.smh.com.au/business/companies/woolworths-boss-says-online-services-may-be-down-for-weeks-20261217-p61n5q.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
-  "at": "2026-12-16T21:47:53+00:00",
-  "n": 2,
-  "why": "repeats recent headline R57"
- },
- "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss": {
-  "at": "2026-12-16T21:47:53+00:00",
-  "n": 1,
-  "why": "repeats recent headline R23"
- },
  "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-16T22:25:14+00:00",
   "n": 2,
@@ -348,5 +323,20 @@
   "at": "2026-12-17T20:43:45+00:00",
   "n": 3,
   "why": "repeats recent headline R2"
+ },
+ "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html": {
+  "at": "2026-12-17T22:20:22+00:00",
+  "n": 5,
+  "why": "repeats recent headline R38"
+ },
+ "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html": {
+  "at": "2026-12-17T22:20:22+00:00",
+  "n": 3,
+  "why": "same event as story 5"
+ },
+ "https://businessday.ng/sports/article/cas-rejects-moroccos-appeal-against-senegals-afcon-2025-title-ruling/": {
+  "at": "2026-12-17T22:20:22+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
