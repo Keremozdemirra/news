@@ -1,96 +1,4 @@
 {
- "2026-12-14-1049-3": {
-  "file": "2026-12-14-1742-short-2026-12-14-1049-3/short.mp4",
-  "lane": "short",
-  "at": "2026-12-14T17:42:53+00:00",
-  "design": "d-cb0f4ec037",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 23.4,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 7.7,
-    "parts": {
-     "importance": 2.73,
-     "people": 1.0,
-     "quotes": 1.0,
-     "complexity": 0.57,
-     "audience": 2.4
-    },
-    "threshold": 13.5,
-    "left": 8,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Aurore Martignoni / European Union, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: Albert Truuväärt, CC BY 3.0, via Wikimedia Commons. Edited",
-    "Photo: EU2017EE Estonian Presidency, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Map: Natural Earth, public domain",
-    "Photo: Trougnouf (Benoit Brummer), CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: KenSwe72, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: Johann A. J. Gutmann (Kaap bij Sneeuw), CC0, via Wikimedia Commons"
-   ],
-   "credit": "Photo: Aurore Martignoni / European Union, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Albert Truuväärt, CC BY 3.0, via Wikimedia Commons. Edited | Photo: EU2017EE Estonian Presidency, CC BY 2.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain | Photo: Trougnouf (Benoit Brummer), CC BY 4.0, via Wikimedia Commons. Edited | Photo: KenSwe72, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Johann A. J. Gutmann (Kaap bij Sneeuw), CC0, via Wikimedia Commons",
-   "beats": [
-    [
-     0.0,
-     2.4,
-     0
-    ],
-    [
-     2.4,
-     4.84,
-     2
-    ],
-    [
-     4.84,
-     9.38,
-     4
-    ],
-    [
-     9.38,
-     12.07,
-     6
-    ],
-    [
-     12.07,
-     15.32,
-     8
-    ],
-    [
-     15.32,
-     17.43,
-     1
-    ],
-    [
-     17.43,
-     19.65,
-     3
-    ],
-    [
-     19.65,
-     23.4,
-     5
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic2.jpg",
-    "photo:pic5.jpg",
-    "card:(49.0, 32.0, 'Ukraine')",
-    "card:Finnish minister Elina Valtonen backed the new sanctions, which include bans on Russian athletes",
-    "photo:pic1.jpg",
-    "photo:pic3.jpg",
-    "photo:pic4.jpg"
-   ],
-   "silent_build": false
-  }
- },
  "2026-12-14-0138-1": {
   "file": "2026-12-14-2206-short-2026-12-14-0138-1/short.mp4",
   "lane": "short",
@@ -1515,6 +1423,76 @@
    "silent_build": false,
    "footage_seconds": 9.91,
    "footage": "ecav-i-299703"
+  }
+ },
+ "2026-12-17-1628-2": {
+  "file": "2026-12-17-2113-trial-2026-12-17-1628-2/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-17T21:19:56+00:00",
+  "design": "d-6a746761f7",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 19.9,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.54,
+    "parts": {
+     "importance": 1.84,
+     "quotes": 1.0,
+     "audience": 1.7000000000000002,
+     "pictures": -1.0
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Daniel Torok, Public domain, via Wikimedia Commons"
+   ],
+   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+   "beats": [
+    [
+     0.0,
+     4.22,
+     0
+    ],
+    [
+     4.22,
+     7.5,
+     4
+    ],
+    [
+     7.5,
+     11.57,
+     1
+    ],
+    [
+     11.57,
+     15.91,
+     5
+    ],
+    [
+     15.91,
+     19.9,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:That's only one part of the story, the Times says",
+    "photo:pic1.jpg",
+    "card:Chip policy. Export controls under the Trump administration shifted as well",
+    "photo:pic0.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
   }
  }
 }

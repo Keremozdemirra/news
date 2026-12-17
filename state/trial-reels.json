@@ -656,7 +656,7 @@
    "permalink": "https://www.instagram.com/reel/Dg1_TEAv7qN/",
    "published": "2026-12-12T09:31:59+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-16T19:47:02+00:00"
+   "metrics_at": "2026-12-17T21:20:08+00:00"
   },
   {
    "id": "2026-12-12-1251-trial-2026-12-11-2031-2",
@@ -1664,7 +1664,7 @@
    "permalink": "https://www.instagram.com/reel/Dg9WIYqzKaF/",
    "published": "2026-12-15T06:06:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-16T14:44:56+00:00"
+   "metrics_at": "2026-12-17T21:20:08+00:00"
   },
   {
    "id": "2026-12-15-1014-trial-2026-12-14-1255-1",
@@ -2219,7 +2219,7 @@
    "permalink": "https://www.instagram.com/reel/DhAjlmsxIob/",
    "published": "2026-12-16T12:01:18+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-16T14:44:56+00:00"
+   "metrics_at": "2026-12-17T21:20:08+00:00"
   },
   {
    "id": "2026-12-16-1436-trial-2026-12-15-2246-3",
@@ -2879,7 +2879,80 @@
    "mode": "normal",
    "media_id": "18137652319756508",
    "permalink": "https://www.instagram.com/reel/DhD0RTezsjd/",
-   "published": "2026-12-17T18:24:04+00:00"
+   "published": "2026-12-17T18:24:04+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-17T21:20:08+00:00"
+  },
+  {
+   "id": "2026-12-17-2113-trial-2026-12-17-1628-2",
+   "post": "2026-12-17-1628-2",
+   "built": "2026-12-17T21:13:47+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.54,
+    "parts": {
+     "importance": 1.84,
+     "quotes": 1.0,
+     "audience": 1.7000000000000002,
+     "pictures": -1.0
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Nvidia lobbying shifted Trump administration export controls, NYT says\n\nNvidia · AI\n\nThe Times says an intense Nvidia lobbying push changed U.S. chip policy, a story that goes beyond Jensen Huang's affair with a woman tied to Chinese intelligence. The Times says the affair is only one part of its account.\n\nEarlier on BoardRead: BoardRead's 13th report on Nvidia in seven days. On 15 Dec: Nvidia suspends shipments of four AI chips to Chinese customers, sources say.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-17-1628-2\nPhotos: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons, edited; Daniel Torok, Public domain, via Wikimedia Commons. Archive photos from before this event. Voice: AI.\n\n#nvidia #ai #generativeai\n\nWritten by AI from named newsrooms.",
+   "seconds": 19.9,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 19.9,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.22,
+      0
+     ],
+     [
+      4.22,
+      7.5,
+      4
+     ],
+     [
+      7.5,
+      11.57,
+      1
+     ],
+     [
+      11.57,
+      15.91,
+      5
+     ],
+     [
+      15.91,
+      19.9,
+      0
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:That's only one part of the story, the Times says",
+     "photo:pic1.jpg",
+     "card:Chip policy. Export controls under the Trump administration shifted as well",
+     "photo:pic0.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-17T21:20:08+00:00",
+   "mode": "normal",
+   "media_id": "17888540745522694",
+   "permalink": "https://www.instagram.com/reel/DhEIUCMpMzu/",
+   "published": "2026-12-17T21:20:08+00:00"
   }
  ],
  "set_aside": {
@@ -2898,7 +2971,8 @@
   "2026-12-16-1455-4": "2026-12-16T17:27:29+00:00",
   "2026-12-16-1845-1": "2026-12-16T19:11:32+00:00",
   "2026-12-16-0959-3": "2026-12-16T19:37:37+00:00",
-  "2026-12-16-2118-2": "2026-12-16T21:27:03+00:00"
+  "2026-12-16-2118-2": "2026-12-16T21:27:03+00:00",
+  "2026-12-17-1848-1": "2026-12-17T21:13:47+00:00"
  },
  "pending": null,
  "refused": {

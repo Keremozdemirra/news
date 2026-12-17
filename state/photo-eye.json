@@ -6617,6 +6617,36 @@
    "why": "Former Bank of England branch building in Manchester, not the London institution's headquarters.",
    "file": "Bank of England building, Manchester.jpg",
    "at": "2026-12-17T20:44:41+00:00"
+  },
+  "f4ad15d86135fbe5f49a": {
+   "ok": true,
+   "why": "Oracle's own building with its sign, at night, in Austin",
+   "file": "Oracle Campus in Austin 2018.jpg",
+   "at": "2026-12-17T21:14:01+00:00"
+  },
+  "0c259e548422708e5819": {
+   "ok": true,
+   "why": "FERC's own headquarters building, with its sign reading Federal Energy Regulatory Commission, the agency in the story.",
+   "file": "Federal Energy Regulatory Commission (55266856943).jpg",
+   "at": "2026-12-17T21:14:07+00:00"
+  },
+  "047602747161a6bd508d": {
+   "ok": true,
+   "why": "FERC headquarters building with its sign, the institution named in the story",
+   "file": "Federal Energy Regulatory Commission (FERC) (55267116765).jpg",
+   "at": "2026-12-17T21:14:13+00:00"
+  },
+  "59843f7089a4e0752083": {
+   "ok": false,
+   "why": "Oracle's California headquarters towers by a lake, not New Mexico pipeline or data center site.",
+   "file": "Oracle Headquarters in Redwood City.jpg",
+   "at": "2026-12-17T21:14:19+00:00"
+  },
+  "261c7080af09848caebf": {
+   "ok": false,
+   "why": "Old 1938 Times newspaper page about Nazi election and Chiang; archival, unrelated to Nvidia story.",
+   "file": "Ausgabe der Tageszeitung The Times, in Mauthausen.JPG",
+   "at": "2026-12-17T21:17:26+00:00"
   }
  },
  "days": {
@@ -6656,8 +6686,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 159,
-   "refused": 53,
+   "calls": 164,
+   "refused": 55,
    "error": 0
   }
  }

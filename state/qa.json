@@ -100,14 +100,14 @@
    "dry": 0
   },
   "2026-12-17": {
-   "calls": 23,
-   "pass": 17,
-   "fail": 6,
+   "calls": 25,
+   "pass": 18,
+   "fail": 7,
    "error": 0,
    "cached": 3,
    "deterministic": 0,
-   "cost_usd": 0.5513,
-   "seconds": 127.5,
+   "cost_usd": 0.6088,
+   "seconds": 140.7,
    "dry": 0
   }
  },
@@ -2423,6 +2423,34 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0203,
    "seconds": 4.6
+  },
+  "2cfae26f8682972b1aa180d5": {
+   "key": "2cfae26f8682972b1aa180d5",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "video frame3",
+     "detail": "The map frame is labelled 'THE PLACE Mexico' with a dot in the country of Mexico, but the story is about New Mexico in the United States."
+    }
+   ],
+   "at": "2026-12-17T21:17:08+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0257,
+   "seconds": 4.4
+  },
+  "5520b0aa91ba73b60d3d55fe": {
+   "key": "5520b0aa91ba73b60d3d55fe",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-17T21:19:47+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0318,
+   "seconds": 8.8
   }
  }
 }
