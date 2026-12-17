@@ -164,5 +164,14 @@
  },
  "attempted": "2026-12-17T07:04:51+00:00",
  "media_id": "18131765953887735",
- "permalink": "https://www.instagram.com/p/DhCmb0ACS_a/"
+ "permalink": "https://www.instagram.com/p/DhCmb0ACS_a/",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4tzdpek6l2z",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4tzdpek6l2z",
+   "at": "2026-12-17T08:03:24+00:00",
+   "format": "image",
+   "alt": "Reliance joins Repsol and ONGC in $7.5 billion Venezuela oil project"
+  }
+ }
 }
