@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T18:30:15+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T18:30:56+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T19:22:07+00:00",
    "checked": 6,
    "held": 0,
@@ -1199,34 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T15:49:55+00:00",
+   "checked": 6,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T15:52:02+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl",
-   "headline": "Asian stocks fall sharply on worries",
-   "claim": "C",
-   "text": "Asian stocks fall sharply on AI, US rate hike worries",
-   "why": "Names AI and rate hikes causes; H says only worries.",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T03:59:06+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/sri-lanka-loses-lawsuit-bondholder-filed-over-2022-debt-default",
-   "headline": "Sri Lanka loses US lawsuit brought by a bondholder over 2022 default",
-   "claim": "H",
-   "text": "Sri Lanka loses US lawsuit brought by a bondholder over 2022 default",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T03:59:06+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
-   "headline": "Supreme Court rejects Washington teen's bid to bar trans athletes",
-   "claim": "H",
-   "text": "Supreme Court rejects Washington teen's bid to bar trans athletes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T03:59:06+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261215/p56#a261215p56",
    "headline": "China's PLA sought Nvidia chips for 304 projects, report says",
@@ -3771,6 +3746,33 @@
    "text": "Bank of England Governor gives pooled broadcast interview on 17 December",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T15:16:49+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877",
+   "headline": "European Commission adopts tentative SAFE allocation of remaining €12.7 billion",
+   "claim": "C",
+   "text": "EU tentatively allocates remaining €12.7 billion",
+   "why": "Names EU as actor; source says European Commission adopted it.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T15:49:55+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261217/p38#a261217p38",
+   "headline": "Micron plans $25 billion advanced packaging plant in New York",
+   "claim": "H",
+   "text": "Micron will build the site in Marcy for high-bandwidth memory chips, its first such US facility, with production set to start in 2031.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T15:49:55+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/brad-stevens-signs-contract-extension-celtics-president-basketball-operations/",
+   "headline": "Brad Stevens signs contract extension with Celtics",
+   "claim": "H",
+   "text": "Stevens will keep running the Celtics' front office as president of basketball operations for years to come under the new deal.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T15:52:02+00:00"
   }
  ]
 }

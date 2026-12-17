@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T15:17:18+00:00",
-   "url": "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016",
-   "urls": [
-    "https://variety.com/2026/digital/news/new-york-times-strikes-ai-partnership-with-google-1236975099/",
-    "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-15T15:52:15+00:00",
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839",
    "urls": [
@@ -280,23 +271,7 @@
    "urls": [
     "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "RTW agreed to a $200,000 civil penalty and a cease-and-desist order without admitting or denying the SEC's findings.",
-     "label": "U.S. Securities and Exchange Commission",
-     "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
-     "evidence": "Without admitting the SEC's findings, RTW agreed to a cease-and-desist order and a civil penalty of $200,000. RTW previously settled charges with the Commission in 2023 involving violations of beneficial ownership reporting requirements.",
-     "kind": "release"
-    },
-    {
-     "text": "RTW had settled earlier SEC charges in 2023 over beneficial ownership reporting, and the Commission weighed its compliance improvements in this resolution.",
-     "label": "U.S. Securities and Exchange Commission",
-     "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
-     "evidence": "RTW previously settled charges with the Commission in 2023 involving violations of beneficial ownership reporting requirements. As part of this resolution, the Commission considered the remedial measures undertaken by RTW to improve its compliance with beneficial ownership filing requirements.",
-     "kind": "release"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-16T15:48:53+00:00",

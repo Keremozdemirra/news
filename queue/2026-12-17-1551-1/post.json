@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-17-1551-1",
+ "batch": "2026-12-17-1551",
+ "n": 1,
+ "created": "2026-12-17T15:51:30+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Korea Investment Management CEO likely to stay despite proposed fine\n\nKorea Investment Management · Business\n\nA record 12 billion won fine has been proposed over how the firm marketed an ETF linked to SpaceX. Bae's term ends at the annual general meeting in March 2027, and his reappointment is widely expected.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-17-1551-1\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10972916"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10972916"
+ ],
+ "headlines": [
+  "Korea Investment Management CEO likely to stay despite proposed fine"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.46,
+ "figure": "12 billion won",
+ "company": "Korea Investment Management",
+ "ticker": null,
+ "person": "",
+ "person_role": "South Korean fund executive, Korea Investment Management CEO",
+ "image_query": "Yeouido Seoul",
+ "orgs": [
+  "Korea Investment Management"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "A record 12 billion won fine has been proposed over how the firm marketed an ETF linked to SpaceX.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bae's term ends at the annual general meeting in March 2027, and his reappointment is widely expected. The company is preparing to restructure, and Bae is seen as a key figure in building South Korea's ETF market.",
+ "supported": "f0d05d8238aa",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-17T15:32:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 9,
+    "s": "12 billion",
+    "quote": "… faces a proposed record 12 billion won …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10972916",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10972916"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T15:51:30+00:00",
+ "story": ""
+}

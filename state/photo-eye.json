@@ -6275,6 +6275,48 @@
    "why": "Google's own building entrance with its sign, 'Google Docks', matching the story's company.",
    "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
    "at": "2026-12-17T15:18:36+00:00"
+  },
+  "980c18673834fa850983": {
+   "ok": true,
+   "why": "Official portrait of the named subject (per file title), woman in green terno before Philippine flag",
+   "file": "VPSD Official Photo (cropped).jpg",
+   "at": "2026-12-17T15:50:05+00:00"
+  },
+  "f3c041c8d55754a23488": {
+   "ok": false,
+   "why": "Generic Seoul Yeouido skyline across the Han River; not the firm's own building or subject.",
+   "file": "Yeouido Han River Seoul Bamseom Pixabay 1602524.jpg",
+   "at": "2026-12-17T15:50:19+00:00"
+  },
+  "d7acd526dc215dcdbe0e": {
+   "ok": false,
+   "why": "Generic Yeouido skyline across river; not the firm's building, CEO, or the ETF.",
+   "file": "Skyline of Yeouido, a prominent finance district in Seoul.jpg",
+   "at": "2026-12-17T15:50:25+00:00"
+  },
+  "cfbbd68c414fd92b09fb": {
+   "ok": false,
+   "why": "A grey heron by a pond in Yeouido Park; unrelated to the investment firm story.",
+   "file": "Yeouido, Seoul - Yeouido2435.jpg",
+   "at": "2026-12-17T15:50:29+00:00"
+  },
+  "7d2df58a39c9e714e749": {
+   "ok": true,
+   "why": "Bank of England building's columned facade with Union flag, the institution's own headquarters in London.",
+   "file": "Bank-of-England.jpg",
+   "at": "2026-12-17T15:50:53+00:00"
+  },
+  "92c23b466494ba0084f0": {
+   "ok": true,
+   "why": "Wall Street sign with American flags before the NYSE building, matching the story about Wall Street analysts",
+   "file": "Wall Street Sign Close-up with American Flags (50849584006).jpg",
+   "at": "2026-12-17T15:51:00+00:00"
+  },
+  "a851329cc21eb0186665": {
+   "ok": true,
+   "why": "Man in suit on sideline; file title identifies Brad Stevens, the story's named subject.",
+   "file": "Brad Stevens on Butler sideline (cropped).jpg",
+   "at": "2026-12-17T15:52:06+00:00"
   }
  },
  "days": {
@@ -6314,8 +6356,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 102,
-   "refused": 28,
+   "calls": 109,
+   "refused": 31,
    "error": 0
   }
  }
