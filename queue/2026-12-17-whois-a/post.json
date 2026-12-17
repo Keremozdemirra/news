@@ -3,7 +3,7 @@
  "kind": "story",
  "created": "2026-12-17T10:52:07+00:00",
  "publish_after": "2026-12-17T10:53:07+00:00",
- "status": "queued",
+ "status": "skipped",
  "story": "story.jpg",
  "render_version": 7,
  "urls": [],
@@ -26,5 +26,6 @@
   "cost_usd": 0.0189,
   "attempts": 1,
   "dry": false
- }
+ },
+ "error": "its question did not go out"
 }
