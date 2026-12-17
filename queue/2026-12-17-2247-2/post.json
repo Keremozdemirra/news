@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "ICC unseals arrest warrants for two Venezuelan security officials\n\nThe court accuses Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga of crimes against humanity. The charges are the ICC's first public ones in Venezuela, and both men remain in government roles, The New York Times reported.\n\nReported by The Guardian; Al Jazeera; The New York Times.\nFull article and sources: boardread.news/s/2026-12-17-2247-2\n\nSend this on if you follow Venezuela or international law.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "caption": "ICC unseals arrest warrants for two Venezuelan security officials\n\nThe court accuses Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga of crimes against humanity. The charges are the ICC's first public ones in Venezuela, and both men remain in government roles, The New York Times reported.\n\nReported by The Guardian; Al Jazeera; The New York Times.\nFull article and sources: boardread.news/s/2026-12-17-2247-2\nPhoto: Tony Webster, CC BY 2.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nSend this on if you follow Venezuela or international law.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
@@ -107,21 +107,7 @@
   "title": "ICC - The International Criminal Court - The Hague",
   "source": "wikimedia-commons"
  },
- "video": {
-  "shape": "card",
-  "file": "video.mp4",
-  "cover": "cover.jpg",
-  "spec": [],
-  "headline": "ICC unseals arrest warrants for two Venezuelan security officials",
-  "photo_file": "ICC - The International Criminal Court - The Hague.jpg",
-  "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
-  "focus": [
-   0.5,
-   0.5
-  ],
-  "seconds": 8.0
- },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-17T22:53:18+00:00",
  "story": "",
  "qa": {
@@ -135,5 +121,27 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 110
+ "issue": 110,
+ "photo_truth": {
+  "at": "2026-12-17T23:24:21+00:00",
+  "files": {
+   "ICC - The International Criminal Court - The Hague.jpg": {
+    "file": "ICC - The International Criminal Court - The Hague.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "ea5e6f8d4c0799fcb957f0988519b7e5113d0188",
+    "checked_at": "2026-12-17T23:24:21+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-17T23:24:21+00:00",
+ "video_error": "container 17878838304692173: ERROR",
+ "video_shape_tried": "card",
+ "published": "2026-12-17T23:25:13+00:00",
+ "media_id": "18145452892617866",
+ "permalink": "https://www.instagram.com/p/DhEWl02GPIX/"
 }
