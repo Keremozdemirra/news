@@ -157,6 +157,19 @@
    "url": "https://www.facebook.com/1508957942295455_122113215807564316",
    "at": "2026-12-17T14:51:00+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4uqp2kgt62z",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4uqp2kgt62z",
+   "at": "2026-12-17T15:01:21+00:00",
+   "format": "image",
+   "alt": "EU fines TikTok over addictive app design"
+  },
+  "telegram": {
+   "id": "269",
+   "url": "https://t.me/boardread/269",
+   "at": "2026-12-17T15:01:24+00:00",
+   "format": "photo"
   }
  }
 }
