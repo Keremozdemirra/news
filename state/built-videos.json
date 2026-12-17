@@ -1441,5 +1441,83 @@
    "footage_seconds": 7.86,
    "footage": "bluesky-newsfromgoogle-bsky-social-3n4sfqzn5522b"
   }
+ },
+ "2026-12-17-0201-4": {
+  "file": "2026-12-17-1554-trial-2026-12-17-0201-4/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-17T16:03:36+00:00",
+  "design": "d-6a746761f7",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 22.78,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.09,
+    "parts": {
+     "importance": 1.99,
+     "quotes": 1.0,
+     "complexity": 0.5,
+     "audience": 1.6,
+     "pictures": -1.0
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: presidencia.gob.ec, Public domain, via Wikimedia Commons",
+    "Photo: Jasonhargrove, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain"
+   ],
+   "credit": "Photo: presidencia.gob.ec, Public domain, via Wikimedia Commons | Photo: Jasonhargrove, CC BY 4.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
+   "beats": [
+    [
+     0.0,
+     3.57,
+     0
+    ],
+    [
+     3.57,
+     7.24,
+     1
+    ],
+    [
+     7.24,
+     11.06,
+     2
+    ],
+    [
+     11.06,
+     14.56,
+     1
+    ],
+    [
+     14.56,
+     18.31,
+     4
+    ],
+    [
+     18.31,
+     22.78,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "card:(1.3, 103.8, 'Singapore')",
+    "photo:pic1.jpg",
+    "card:The growing breadth and depth of ties between the two nations",
+    "photo:pic0.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
+  }
  }
 }

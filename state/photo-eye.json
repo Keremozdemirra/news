@@ -6317,6 +6317,30 @@
    "why": "Man in suit on sideline; file title identifies Brad Stevens, the story's named subject.",
    "file": "Brad Stevens on Butler sideline (cropped).jpg",
    "at": "2026-12-17T15:52:06+00:00"
+  },
+  "194c861845f5dbc0ad19": {
+   "ok": false,
+   "why": "Facade detail of Russia's Foreign Ministry in Moscow, not Singapore's ministry; wrong country.",
+   "file": "Moscow - 2025 - Headquarters of the Ministry of Foreign Affairs of Russia - Facade details1.jpg",
+   "at": "2026-12-17T15:58:55+00:00"
+  },
+  "9fe44dd29b36158774eb": {
+   "ok": false,
+   "why": "Facade of Russia's Foreign Ministry in Moscow, not Singapore's ministry or Canada; generic facade detail.",
+   "file": "Moscow - 2025 - Headquarters of the Ministry of Foreign Affairs of Russia - Facade details2.jpg",
+   "at": "2026-12-17T15:59:00+00:00"
+  },
+  "c5656ea982ba6a1bb825": {
+   "ok": false,
+   "why": "Canadian Tire Centre arena exterior and car park; generic, unrelated to Singapore's high commission story",
+   "file": "Canadian Tire Centre Exterior in October 2024.jpg",
+   "at": "2026-12-17T15:59:06+00:00"
+  },
+  "5146b5638b2948b4db57": {
+   "ok": false,
+   "why": "Statue of Laurier on Parliament Hill with flowers; not Singapore or the foreign ministry.",
+   "file": "Laurier Monument -- Parliament Hill.jpg",
+   "at": "2026-12-17T15:59:15+00:00"
   }
  },
  "days": {
@@ -6356,8 +6380,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 109,
-   "refused": 31,
+   "calls": 113,
+   "refused": 35,
    "error": 0
   }
  }
