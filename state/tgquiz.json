@@ -69,5 +69,17 @@
  "reveal": "<b>Answer: 30</b>\nGoogle limits logged-out Search users to 30 results on desktop (<a href=\"https://boardread.news/s/2026-12-17-1518-1/\">source</a>)\n\nPlay today's games: <a href=\"https://boardread.news/play/\">https://boardread.news/play/</a>",
  "id": "273",
  "url": "https://t.me/boardread/273",
- "at": "2026-12-17T20:13:12+00:00"
+ "at": "2026-12-17T20:13:12+00:00",
+ "reveal_attempted": "2026-12-17T20:22:01+00:00",
+ "votes": {
+  "total": 0,
+  "options": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "revealed": "274",
+ "revealed_at": "2026-12-17T20:22:02+00:00"
 }
