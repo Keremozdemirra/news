@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-17-0201-1",
+ "batch": "2026-12-17-0201",
+ "n": 1,
+ "created": "2026-12-17T02:01:26+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Justice Department confirms breach in AI-powered hacking wave\n\nA hacker or hackers broke into a Justice Department emergency alert system, CNBC reported. The AI-powered hacking wave exploited vulnerable Microsoft systems.\n\nReported by Engadget; CNA; CNBC.\nFull article and sources: boardread.news/s/2026-12-17-0201-1\n\nSend this on if you run Microsoft systems.\n\n#cybersecurity #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/us-justice-department-breached-part-ai-powered-hacking-wave-6721296",
+  "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html",
+  "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/"
+ ],
+ "headlines": [
+  "Justice Department confirms breach in AI-powered hacking wave"
+ ],
+ "share_for": "if you run Microsoft systems",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.954,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Department of Justice building",
+ "orgs": [
+  "Department of Justice",
+  "Microsoft"
+ ],
+ "venue": "United States Department of Justice",
+ "logo_names": [],
+ "dek": "The breach hit a legacy system that was being decommissioned, the department said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A hacker or hackers broke into a Justice Department emergency alert system, CNBC reported. The AI-powered hacking wave exploited vulnerable Microsoft systems.",
+ "supported": "29b05665f0d3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "CNA",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-16T18:47:05+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-16T22:01:35+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-17T01:39:32+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+  "https://www.channelnewsasia.com/business/us-justice-department-breached-part-ai-powered-hacking-wave-6721296",
+  "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T02:01:26+00:00",
+ "story": ""
+}

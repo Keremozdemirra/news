@@ -5753,6 +5753,30 @@
    "why": "Adelaide Oval's roof beside the River Torrens and Riverbank footbridge, the story's venue.",
    "file": "Adelaide Oval (20017702996).jpg",
    "at": "2026-12-17T01:25:32+00:00"
+  },
+  "3218888d1cd6fac079c9": {
+   "ok": false,
+   "why": "Fisheye view of a technician at server racks in an observatory data center; generic stand-in, not Hong Kong.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-17T01:59:59+00:00"
+  },
+  "e593881ef7ffb83d926a": {
+   "ok": true,
+   "why": "Parliament Hill stone government building in Ottawa, the city and seat of government in the story.",
+   "file": "Parliament Hill (Ottawa, ON, 12-17-24).jpg",
+   "at": "2026-12-17T02:00:10+00:00"
+  },
+  "733f5a4a144d60d74bfd": {
+   "ok": false,
+   "why": "Cherry blossom trees and strollers dominate; the Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-17T02:00:19+00:00"
+  },
+  "ac1df3dc07822756bbee": {
+   "ok": true,
+   "why": "Official portrait of the president named in the story, per file title; plain, clear head-and-shoulders.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-17T02:00:25+00:00"
   }
  },
  "days": {
@@ -5792,8 +5816,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 15,
-   "refused": 8,
+   "calls": 19,
+   "refused": 10,
    "error": 0
   }
  }

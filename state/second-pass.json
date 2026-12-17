@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T01:39:44+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T02:13:01+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T02:13:34+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T01:59:30+00:00",
+   "checked": 7,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T02:02:25+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/india-court-pauses-probe-walmarts-myntra-after-potential-535-million-penalty-warning-6717501",
-   "headline": "India court pauses probe of Walmart's Myntra",
-   "claim": "C",
-   "text": "Court pauses Myntra probe after $535M penalty warning",
-   "why": "Adds $535M penalty warning absent from headline; drops 'potential'.",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T11:49:31+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/15/south-african-police-foil-alleged-50000-bid-to-secure-kemi-sebas-release/",
-   "headline": "South African police arrest three",
-   "claim": "C",
-   "text": "Police arrest three over alleged Kemi Seba release bid",
-   "why": "Adds Kemi Seba bid detail absent from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T11:49:31+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
    "headline": "Dionne Warwick, 86, retires from performing after almost 66 years",
@@ -3756,6 +3738,24 @@
    "why": "source says 'already reached', not 'in the morning'",
    "verdict": "line dropped",
    "at": "2026-12-17T01:25:24+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/hong-kong-firms-data-breaches-report-fines-6721796",
+   "headline": "Hong Kong firms must report data breaches within 48 hours",
+   "claim": "H",
+   "text": "The rule follows 345 reported data leaks in the first 11 months of the year, up 53 per cent from a year earlier.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T01:59:30+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/samsung-to-spend-up-to-us133-billion-to-expand-us-chipmaking-operations",
+   "headline": "Samsung plans US chipmaking spending of up to $133 billion",
+   "claim": "H",
+   "text": "The plan would more than triple the company's earlier US investment pledge and gives President Trump a win in his push to revive manufacturing.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T01:59:30+00:00"
   }
  ]
 }

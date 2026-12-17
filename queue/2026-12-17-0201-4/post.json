@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-17-0201-4",
+ "batch": "2026-12-17-0201",
+ "n": 4,
+ "created": "2026-12-17T02:02:01+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Parliament Hill (Ottawa, ON, 12-17-24).jpg",
+   "credit": "Photo: DJLeamen, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "DJLeamen",
+    "licence": "CC0",
+    "file": "Parliament Hill (Ottawa, ON, 12-17-24).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Parliament_Hill_%28Ottawa%2C_ON%2C_12-17-24%29.jpg",
+    "title": "Parliament Hill (Ottawa, ON, 12-17-24)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Singapore to open a high commission in Ottawa next year\n\nSingapore Prime Minister Lawrence Wong announced the post before meeting Canadian Prime Minister Mark Carney. Singapore's Ministry of Foreign Affairs said Thursday that the post reflects the \"growing breadth and depth\" of ties between the two nations.\n\nReported by South China Morning Post; The Globe and Mail.\nFull article and sources: boardread.news/s/2026-12-17-0201-4\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3378392/singapore-open-high-commission-canadian-capital-ottawa-next-year"
+ ],
+ "links": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3378392/singapore-open-high-commission-canadian-capital-ottawa-next-year",
+  "https://www.theglobeandmail.com/canada/article-singapore-pm-visit-to-canada/"
+ ],
+ "headlines": [
+  "Singapore to open a high commission in Ottawa next year"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "World",
+ "photo_file": "Parliament Hill (Ottawa, ON, 12-17-24).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Parliament Hill (Ottawa, ON, 12-17-24).jpg",
+ "score": 8.654,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Singaporean politician, Prime Minister of Singapore",
+ "image_query": "Parliament Hill Ottawa",
+ "orgs": [
+  "Ministry of Foreign Affairs"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Singapore Prime Minister Lawrence Wong announced the post before meeting Canadian Prime Minister Mark Carney.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Singapore's Ministry of Foreign Affairs said Thursday that the post reflects the \"growing breadth and depth\" of ties between the two nations.",
+ "supported": "23528ec2010f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "The Globe and Mail",
+   "2026-12-16T12:28:25+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-17T01:50:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3378392/singapore-open-high-commission-canadian-capital-ottawa-next-year",
+  "https://www.theglobeandmail.com/canada/article-singapore-pm-visit-to-canada/"
+ ],
+ "credit": "Photo: DJLeamen, CC0, via Wikimedia Commons",
+ "credit_file": "Parliament Hill (Ottawa, ON, 12-17-24).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "DJLeamen",
+  "licence": "CC0",
+  "file": "Parliament Hill (Ottawa, ON, 12-17-24).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Parliament_Hill_%28Ottawa%2C_ON%2C_12-17-24%29.jpg",
+  "title": "Parliament Hill (Ottawa, ON, 12-17-24)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T02:02:01+00:00",
+ "story": ""
+}

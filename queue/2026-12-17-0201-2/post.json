@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-17-0201-2",
+ "batch": "2026-12-17-0201",
+ "n": 2,
+ "created": "2026-12-17T02:01:31+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hong Kong firms must report data breaches within 48 hours\n\nThe rule follows 345 reported data leaks in the first 11 months of the year, up 53 per cent from a year earlier.\n\nReported by CNA; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-17-0201-2\n\nSend this on if you run a company in Hong Kong.\n\n#cybersecurity #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/hong-kong-firms-data-breaches-report-fines-6721796"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/hong-kong-firms-data-breaches-report-fines-6721796",
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378371/can-hong-kong-firms-flag-data-breaches-within-48-hours-and-avoid-hk8m-penalties"
+ ],
+ "headlines": [
+  "Hong Kong firms must report data breaches within 48 hours"
+ ],
+ "share_for": "if you run a company in Hong Kong",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.128,
+ "figure": "48 hours",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The rule follows 345 reported data leaks in the first 11 months of the year, up 53 per cent from a year earlier.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "e1d17b3dbfbc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-17T00:30:08+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-17T01:41:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 49,
+    "s": "48",
+    "quote": "… firms must report data breaches within 48 hours or face hefty fines.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/hong-kong-firms-data-breaches-report-fines-6721796",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 17,
+    "s": "345",
+    "quote": "Hong Kong recorded 345 data leak reports in the first 11 months …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/hong-kong-firms-data-breaches-report-fines-6721796",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 54,
+    "s": "11",
+    "quote": "… data leak reports in the first 11 months of this year - …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/hong-kong-firms-data-breaches-report-fines-6721796",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 80,
+    "s": "53 per cent",
+    "quote": "… a 53 per cent year-on-year increase.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/hong-kong-firms-data-breaches-report-fines-6721796",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/hong-kong-firms-data-breaches-report-fines-6721796",
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378371/can-hong-kong-firms-flag-data-breaches-within-48-hours-and-avoid-hk8m-penalties"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T02:01:31+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

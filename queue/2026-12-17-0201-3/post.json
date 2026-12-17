@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-17-0201-3",
+ "batch": "2026-12-17-0201",
+ "n": 3,
+ "created": "2026-12-17T02:01:48+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Atrio del Palacio del Congreso de la Nación Argentina.jpg",
+   "credit": "Photo: Cámara de Diputados de la Nación Argentina, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Cámara de Diputados de la Nación Argentina",
+    "licence": "Public domain",
+    "file": "Atrio del Palacio del Congreso de la Nación Argentina.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Atrio_del_Palacio_del_Congreso_de_la_Naci%C3%B3n_Argentina.jpg",
+    "title": "Atrio del Palacio del Congreso de la Nación Argentina",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Argentina's Congress suspends 2027 primary elections\n\nJavier Milei · Politics\n\nCritics say the suspension could help President Javier Milei by shielding him from early backlash before October's general election. Argentina's Congress suspended the primary contest, the Financial Times reported, as Milei seeks to avoid market turmoil before October's presidential vote.\n\nReported by Al Jazeera; Financial Times.\nFull article and sources: boardread.news/s/2026-12-17-0201-3\n\nSend this on if you invest in Argentina.\n\n#javiermilei #elections #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
+  "https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Argentina's Congress suspends 2027 primary elections"
+ ],
+ "share_for": "if you invest in Argentina",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Atrio del Palacio del Congreso de la Nación Argentina.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Atrio del Palacio del Congreso de la Nación Argentina.jpg",
+ "score": 9.084,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Javier Milei",
+ "person_role": "Argentine President, libertarian economist",
+ "image_query": "Argentine National Congress",
+ "orgs": [],
+ "venue": "Argentine National Congress",
+ "logo_names": [],
+ "dek": "Critics say the suspension could help President Javier Milei by shielding him from early backlash before October's general election.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Argentina's Congress suspended the primary contest, the Financial Times reported, as Milei seeks to avoid market turmoil before October's presidential vote.",
+ "supported": "80d0b49344ae",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-16T21:55:51+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-17T01:24:52+00:00"
+  ]
+ ],
+ "consequence": "Argentine voters lose the primary round that would have come before the general election.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
+  "https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Cámara de Diputados de la Nación Argentina, Public domain, via Wikimedia Commons",
+ "credit_file": "Atrio del Palacio del Congreso de la Nación Argentina.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Cámara de Diputados de la Nación Argentina",
+  "licence": "Public domain",
+  "file": "Atrio del Palacio del Congreso de la Nación Argentina.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Atrio_del_Palacio_del_Congreso_de_la_Naci%C3%B3n_Argentina.jpg",
+  "title": "Atrio del Palacio del Congreso de la Nación Argentina",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T02:01:48+00:00",
+ "story": "",
+ "qa": {
+  "key": "a05e5a0dfbfdeb2bef86eb1f",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-17T02:02:26+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0211,
+  "attempts": 1,
+  "dry": false
+ }
+}
