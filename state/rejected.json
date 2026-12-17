@@ -1,9 +1,4 @@
 {
- "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-16T14:54:44+00:00",
-  "n": 2,
-  "why": "repeats recent headline R33"
- },
  "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html": {
   "at": "2026-12-16T19:28:11+00:00",
   "n": 3,
@@ -13,26 +8,6 @@
   "at": "2026-12-17T09:22:00+00:00",
   "n": 1,
   "why": "repeats recent headline R71"
- },
- "https://www.straitstimes.com/asia/east-asia/dismembered-body-of-infant-found-in-shared-tokyo-house": {
-  "at": "2026-12-16T14:54:44+00:00",
-  "n": 2,
-  "why": "linkedin_post: numbers not in source ['05', '12'], not relevant to the audience"
- },
- "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026": {
-  "at": "2026-12-16T14:54:44+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal": {
-  "at": "2026-12-16T15:15:38+00:00",
-  "n": 1,
-  "why": "repeats recent headline R4"
- },
- "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation": {
-  "at": "2026-12-16T15:15:38+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
  },
  "https://www.channelnewsasia.com/business/saudi-wealth-fund-pif-combines-ea-savvy-create-video-game-giant-6720926": {
   "at": "2026-12-16T15:51:21+00:00",
@@ -175,9 +150,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-17T08:36:37+00:00",
+  "at": "2026-12-17T15:19:22+00:00",
   "n": 1,
-  "why": "not relevant to the audience"
+  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-fresno-state-south-alabama-heat-grizzlies-nba-on-wednesday/": {
   "at": "2026-12-17T09:44:48+00:00",
@@ -303,5 +278,20 @@
   "at": "2026-12-17T14:40:33+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-says-alice-huang-indictment-coming-very-soon-video": {
+  "at": "2026-12-17T15:18:24+00:00",
+  "n": 8,
+  "why": "repeats recent headline R11"
+ },
+ "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html": {
+  "at": "2026-12-17T15:18:24+00:00",
+  "n": 2,
+  "why": "same event as story 2"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-17/ecb-hikes-for-third-time-to-combat-iran-war-boost-to-inflation": {
+  "at": "2026-12-17T15:18:24+00:00",
+  "n": 1,
+  "why": "same event as story 2"
  }
 }

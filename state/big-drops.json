@@ -1,15 +1,4 @@
 {
- "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick": {
-  "at": "2026-12-16T14:49:01+00:00",
-  "first": "2026-12-16T14:02:37+00:00",
-  "headline": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-  "why": "select: skip topic 'murder'",
-  "newsrooms": 4,
-  "score": 9.26,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html": {
   "at": "2026-12-17T00:50:41+00:00",
   "first": "2026-12-16T18:08:40+00:00",
@@ -66,12 +55,12 @@
   "company": ""
  },
  "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html": {
-  "at": "2026-12-17T14:37:05+00:00",
+  "at": "2026-12-17T15:11:54+00:00",
   "first": "2026-12-17T04:16:29+00:00",
   "headline": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
   "why": "select: skip topic 'kills at least four'",
-  "newsrooms": 5,
-  "score": 10.51,
+  "newsrooms": 4,
+  "score": 9.27,
   "dek": "",
   "person": "",
   "company": ""

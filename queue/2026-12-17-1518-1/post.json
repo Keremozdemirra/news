@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-17-1518-1",
+ "batch": "2026-12-17-1518",
+ "n": 1,
+ "created": "2026-12-17T15:18:54+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+   "credit": "Photo: OutreachPete, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "OutreachPete",
+    "licence": "CC BY 2.0",
+    "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg",
+    "title": "Google Headquarters in Ireland Building Front Entrance",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google limits logged-out Search users to 30 results on desktop\n\nGoogle · Tech\n\nSearch users who are not signed in to a Google Account are prompted to sign in after the first three pages of results. Search Engine Roundtable reported the limit, and tests by another outlet confirmed it.\n\nEarlier on BoardRead: BoardRead's 11th report on Google in seven days. On 15 Dec: Google launches Lyria 4, a music model that outlines a song before rendering.\n\nReported by Engadget; The Verge.\nFull article and sources: boardread.news/s/2026-12-17-1518-1\n\nSend this on if you search Google while signed out.\n\n#google #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/"
+ ],
+ "links": [
+  "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/",
+  "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in"
+ ],
+ "headlines": [
+  "Google limits logged-out Search users to 30 results on desktop"
+ ],
+ "share_for": "if you search Google while signed out",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+ "score": 8.135,
+ "figure": "30",
+ "company": "Google",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Googleplex",
+ "orgs": [
+  "Google",
+  "Search Engine Roundtable"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Search users who are not signed in to a Google Account are prompted to sign in after the first three pages of results.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Search Engine Roundtable reported the limit, and tests by another outlet confirmed it.",
+ "supported": "af62ed820cda",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "The Verge"
+ ],
+ "coverage": [
+  [
+   "The Verge",
+   "2026-12-17T11:26:21+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-17T14:59:04+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-1922-1/",
+  "ref": "2026-12-15-1922-1",
+  "text": "BoardRead's 11th report on Google in seven days. On 15 Dec: Google launches Lyria 4, a music model that outlines a song before rendering."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 41,
+    "s": "30",
+    "quote": "You may only see 30 search results for your query unless you're …",
+    "outlet": "Engadget",
+    "url": "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/",
+  "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in"
+ ],
+ "credit": "Photo: OutreachPete, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "OutreachPete",
+  "licence": "CC BY 2.0",
+  "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg",
+  "title": "Google Headquarters in Ireland Building Front Entrance",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T15:18:54+00:00",
+ "story": ""
+}

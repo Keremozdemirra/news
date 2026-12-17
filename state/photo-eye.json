@@ -6251,6 +6251,30 @@
    "why": "Bank of England's own building facade in London, at dusk, clearly visible",
    "file": "Bank of England (24350138772).jpg",
    "at": "2026-12-17T14:40:03+00:00"
+  },
+  "be053ad1bf2c0211f96c": {
+   "ok": true,
+   "why": "The ECB's own headquarters tower in Frankfurt, seen across the river Main.",
+   "file": "Frankfurt - New headquarters for the European Central Bank (ECB) (16334894341).jpg",
+   "at": "2026-12-17T15:17:04+00:00"
+  },
+  "770a61b40f2b509e9960": {
+   "ok": true,
+   "why": "SpaceX Starship rocket igniting at launch tower, the company's own product",
+   "file": "SpaceX Starship ignition during IFT-5.jpg",
+   "at": "2026-12-17T15:17:12+00:00"
+  },
+  "3ec648ba880c842c3228": {
+   "ok": false,
+   "why": "Google campus is only a thin distant strip between dry grass and sky.",
+   "file": "Google-headquarters.jpg",
+   "at": "2026-12-17T15:17:37+00:00"
+  },
+  "2e857ce02b6c8cf5ee96": {
+   "ok": true,
+   "why": "Google's own building entrance with its sign, 'Google Docks', matching the story's company.",
+   "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+   "at": "2026-12-17T15:18:36+00:00"
   }
  },
  "days": {
@@ -6290,8 +6314,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 98,
-   "refused": 27,
+   "calls": 102,
+   "refused": 28,
    "error": 0
   }
  }

@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-17-1518-2",
+ "batch": "2026-12-17-1518",
+ "n": 2,
+ "created": "2026-12-17T15:19:04+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "IKEA plans €1.2 billion expansion of smaller stores, focused on Europe\n\nIKEA · Business\n\nThe €1.2 billion plan covers the next two years and could create up to 9,000 jobs. Up to 300 across Europe.\n\nReported by Euronews; Financial Times.\nFull article and sources: boardread.news/s/2026-12-17-1518-2\n\nSend this on if you sell furniture or lease retail space in Europe.\n\n#ikea #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.euronews.com/2026/12/17/ikea-bets-big-on-smaller-stores-with-more-than-200-set-to-open"
+ ],
+ "links": [
+  "https://www.euronews.com/2026/12/17/ikea-bets-big-on-smaller-stores-with-more-than-200-set-to-open",
+  "https://www.ft.com/content/ecc1e7e5-8c94-4aa6-9e02-9f90ba34d6b9?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "IKEA plans €1.2 billion expansion of smaller stores, focused on Europe"
+ ],
+ "share_for": "if you sell furniture or lease retail space in Europe",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.122,
+ "figure": "€1.2B",
+ "company": "IKEA",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "IKEA store",
+ "orgs": [
+  "IKEA"
+ ],
+ "venue": "",
+ "logo_names": [
+  "IKEA"
+ ],
+ "dek": "The €1.2 billion plan covers the next two years and could create up to 9,000 jobs.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Euronews says IKEA plans more than 200 stores over two years. Up to 300 across Europe.",
+ "supported": "2e2aa58a53e9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Euronews",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-17T12:07:53+00:00"
+  ],
+  [
+   "Euronews",
+   "2026-12-17T14:54:10+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 11,
+    "s": "€1.2 billion",
+    "quote": "The €1.2 billion expansion could create up to 9,000 jobs.",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/17/ikea-bets-big-on-smaller-stores-with-more-than-200-set-to-open",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "€1.2 billion",
+    "quote": "The €1.2 billion expansion could create up to 9,000 jobs.",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/17/ikea-bets-big-on-smaller-stores-with-more-than-200-set-to-open",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 71,
+    "s": "9,000",
+    "quote": "The €1.2 billion expansion could create up to 9,000 jobs.",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/17/ikea-bets-big-on-smaller-stores-with-more-than-200-set-to-open",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 35,
+    "s": "200",
+    "quote": "… bets big on smaller stores with more than 200 set to open.",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/17/ikea-bets-big-on-smaller-stores-with-more-than-200-set-to-open",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 68,
+    "s": "300",
+    "quote": "Ikea to open up to 300 smaller stores across Europe.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/ecc1e7e5-8c94-4aa6-9e02-9f90ba34d6b9?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.euronews.com/2026/12/17/ikea-bets-big-on-smaller-stores-with-more-than-200-set-to-open",
+  "https://www.ft.com/content/ecc1e7e5-8c94-4aa6-9e02-9f90ba34d6b9?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "IKEA",
+   "file": "Ikea logo.svg",
+   "licence": "Public domain",
+   "creator": "IKEA International Group",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ikea_logo.svg",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-17T15:19:04+00:00",
+ "story": ""
+}

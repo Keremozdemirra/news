@@ -1,41 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T14:42:19+00:00",
-   "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
-   "urls": [
-    "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
-    "https://www.channelnewsasia.com/business/insurance-giant-metlife-reveals-data-breach-cyber-hacks-surge-6717701"
-   ],
-   "facts": 1
-  },
-  {
-   "at": "2026-12-15T14:42:19+00:00",
-   "url": "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-15T14:42:19+00:00",
-   "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
-   "urls": [
-    "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
-    "https://www.techmeme.com/261215/p21#a261215p21",
-    "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-15T14:42:19+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/oracle-cloud-revenue-lifts-ai-sentiment-for-high-quality-issuers",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-15/oracle-cloud-revenue-lifts-ai-sentiment-for-high-quality-issuers"
-   ],
-   "facts": 3
-  },
-  {
    "at": "2026-12-15T15:17:18+00:00",
    "url": "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016",
    "urls": [
@@ -298,8 +263,7 @@
     "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
     "https://www.techmeme.com/261216/p37#a261216p37"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-16T14:49:01+00:00",
@@ -308,29 +272,7 @@
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRExURGpIY3B6ZmV3ai10bUpaTTQzWEtjRnpXdzlWUGIwZ3NZVzVwRmYtTVJRUFYxTFRxOTBzRVhDWFBIWjNzd2FsUExzNmwxTUI5anB1akpLeVFPcEtfTGVxQjNLbVNMYTJCV3ZrWUNEUk8zbktjOFFCcTg2SGhTbkh0bDlkQ1FGVlgtOE9rR1A2clF5WU1weXBLWnlGR1ktUjJtdEZEVGllYm5WdVdPZw?oc=5",
     "https://www.channelnewsasia.com/business/adobe-launches-ai-agent-help-brands-sell-personal-shopping-agents-6720741"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Adobe reported revenue of $6.76 billion for the quarter ended Aug 28, 2026, in its 10-Q filed Sep 22, 2026, against $5.99 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/0000796343-26-000156-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0000796343 10-Q filed 2026-09-22: 2026-05-30 to 2026-08-28 val 6760000000; year earlier 2025-05-31 to 2025-08-29 val 5988000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000796343/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-08-28"
-    },
-    {
-     "text": "Adobe reported net income of $1.83 billion for the quarter ended Aug 28, 2026, in its 10-Q filed Sep 22, 2026, against $1.77 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/0000796343-26-000156-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0000796343 10-Q filed 2026-09-22: 2026-05-30 to 2026-08-28 val 1827000000; year earlier 2025-05-31 to 2025-08-29 val 1772000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000796343/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-08-28"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-16T15:11:57+00:00",

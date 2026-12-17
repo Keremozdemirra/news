@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T17:21:06+00:00",
-   "checked": 8,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T17:55:45+00:00",
-   "checked": 8,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T18:30:15+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,61 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T15:16:49+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T15:19:22+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-   "headline": "Oracle shares rise 10% after beating fiscal second-quarter estimates",
-   "claim": "C",
-   "text": "Oracle shares rise 10% after beating estimates",
-   "why": "Drops 'fiscal second-quarter' qualifier from the headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T02:50:54+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-   "headline": "Oracle shares rise 10% after beating fiscal second-quarter estimates",
-   "claim": "S2",
-   "text": "Analysts differed on whether the stock's earlier sell-off offers a buying opportunity.",
-   "why": "Source says sell-off, not 'earlier sell-off'; 'earlier' is added.",
-   "verdict": "line dropped",
-   "at": "2026-12-16T02:50:54+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/swiggy-s-1-billion-rally-needs-profit-proof-to-sustain-revival",
-   "headline": "Swiggy stock rallies by $1 billion in a week",
-   "claim": "H",
-   "text": "The Indian food and instant-delivery firm now has to show it can curb losses and post its first profit since going public.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T02:50:54+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
-   "headline": "Supreme Court rejects Washington teen's bid to bar trans athletes",
-   "claim": "H",
-   "text": "Supreme Court rejects Washington teen's bid to bar trans athletes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T02:50:54+00:00"
-  },
-  {
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "headline": "OpenAI says GPT-6 Cyber got code execution in every trial on NGINX flaw",
-   "claim": "H",
-   "text": "The company used a model that adapts exploits to a live target, and says some flaws may be easier to exploit reliably than believed.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T03:23:31+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
-   "headline": "US Supreme Court rejects Washington teen's bid to bar trans athletes",
-   "claim": "H",
-   "text": "US Supreme Court rejects Washington teen's bid to bar trans athletes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T03:23:31+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl",
    "headline": "Asian stocks fall sharply on worries",
@@ -3770,6 +3718,59 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T14:39:42+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
+   "headline": "ECB raises deposit rate to 2.75% for third time this year",
+   "claim": "W",
+   "text": "Eurozone borrowers now face a policy stance in slightly restrictive territory.",
+   "why": "Borrowers and 'now' are added; sources don't state borrower impact.",
+   "verdict": "line dropped",
+   "at": "2026-12-17T15:16:49+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
+   "headline": "Musk says Trump Account holders could get SpaceX shares Tuesday",
+   "claim": "C",
+   "text": "Musk says SpaceX shares could reach Trump Accounts",
+   "why": "Drops 'Tuesday' timing the headline states.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T15:16:49+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/",
+   "headline": "Google limits logged-out Search users to 30 results on desktop",
+   "claim": "C",
+   "text": "Google limits logged-out Search users to 30 results",
+   "why": "Drops 'on desktop'; Engadget limits only desktop results.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T15:16:49+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/17/ikea-bets-big-on-smaller-stores-with-more-than-200-set-to-open",
+   "headline": "IKEA plans €1.2 billion expansion of smaller stores, focused on Europe",
+   "claim": "C",
+   "text": "IKEA plans €1.2 billion expansion of smaller stores",
+   "why": "Drops 'focused on Europe' qualifier the headline has.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T15:16:49+00:00"
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+   "headline": "Bank of England Governor gives pooled broadcast interview on 17 December",
+   "claim": "C",
+   "text": "Bank of England Governor gives broadcast interview",
+   "why": "Drops 'pooled' and the date the headline states.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T15:16:49+00:00"
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+   "headline": "Bank of England Governor gives pooled broadcast interview on 17 December",
+   "claim": "H",
+   "text": "Bank of England Governor gives pooled broadcast interview on 17 December",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T15:16:49+00:00"
   }
  ]
 }
