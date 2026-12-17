@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T17:32:35+00:00",
-   "url": "https://www.cnbc.com/2026/12/15/jpmorgan-adds-microsoft-to-favorite-stocks-list-says-it-is-cheap.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/15/jpmorgan-adds-microsoft-to-favorite-stocks-list-says-it-is-cheap.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-15T18:07:37+00:00",
    "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-takeover-bid-altria-and-japan-tobacco-ft-reports-6718421",
    "urls": [
@@ -262,8 +254,7 @@
     "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
     "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-16T17:32:01+00:00",
@@ -272,8 +263,7 @@
     "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006",
     "https://www.techmeme.com/261216/p53#a261216p53"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-16T19:22:32+00:00",
@@ -902,6 +892,18 @@
    "url": "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html",
    "urls": [
     "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-17T18:06:24+00:00",
+   "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
+   "urls": [
+    "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+    "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
+    "https://www.theglobeandmail.com/world/video-california-police-chase-uncovers-more-than-us200-million-worth-of/",
+    "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california"
    ],
    "facts": 0,
    "kept": []

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T21:03:59+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T21:06:30+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T21:42:14+00:00",
    "checked": 7,
    "held": 0,
@@ -1199,53 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T18:12:32+00:00",
+   "checked": 8,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T18:15:49+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/16/economy/trade-deficit-november/",
-   "headline": "Japan's November trade deficit widens as imports rise 27.5%",
-   "claim": "C",
-   "text": "Japan's trade deficit widens as imports rise 27.5%",
-   "why": "Drops 'November', the month the deficit widened",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T06:59:33+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/australia-woolworths-online-shopping-delays-cyberattacks-6719796",
-   "headline": "Woolworths keeps online shopping shut until 2027 after cyberattack",
-   "claim": "H",
-   "text": "Woolworths keeps online shopping shut until 2027 after cyberattack",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T06:59:33+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
-   "headline": "Albanese says Australia probes criminal links to wave of cyberattacks",
-   "claim": "H",
-   "text": "Albanese is calling state and federal leaders to a virtual meeting next week as attacks hit firms during the busy pre-Christmas shopping period.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T06:59:33+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-   "headline": "Trump says Putin wants a deal but Zelensky likely does not",
-   "claim": "H",
-   "text": "Speaking after the G20 summit in Florida, Trump called it a gut feeling and said he could be wrong.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T06:59:33+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-   "headline": "Trump tells Xi the US is willing to export more chips, Xinhua says",
-   "claim": "C",
-   "text": "Xinhua: Trump says US willing to export more chips",
-   "why": "Drops 'tells Xi'; the statement's recipient is lost.",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T07:40:16+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/east-asia/china-us-geopolitics-wrap-2027-tariffs-ai-critical-minerals-6719841",
    "headline": "One analyst says China won the year's trade contest with the US",
@@ -3772,6 +3728,51 @@
    "text": "Denis Villeneuve says he wanted Robert Pattinson to play James Bond",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T17:36:45+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "headline": "ECB raises deposit rate to 2.75%, its third hike this year",
+   "claim": "W",
+   "text": "Borrowers in the euro area face higher interest costs after the third increase of the year.",
+   "why": "Sources don't say borrowers face higher interest costs.",
+   "verdict": "line dropped",
+   "at": "2026-12-17T18:12:32+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+   "headline": "Congress passes ban on Chinese cars in the US until at least 2042",
+   "claim": "C",
+   "text": "Congress passes Chinese car ban until at least 2042",
+   "why": "Drops 'in the US' scope; implies a broader ban.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T18:12:32+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/17/ivorian-court-annuls-tidjane-thiams-election-as-pdci-rda-leader/",
+   "headline": "Ivorian court voids Tidjane Thiam's win",
+   "claim": "C",
+   "text": "Ivorian court voids Thiam's win as PDCI-RDA head",
+   "why": "Adds party-leader detail the headline lacks; otherwise identical.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T18:12:32+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+   "headline": "Burnham plans to replace Britain's House of Lords with an elected senate",
+   "claim": "H",
+   "text": "Prime Minister Andy Burnham made the pledge as part of a 10-year plan, and Buckingham Palace issued a rare statement that seemed to voice concern.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T18:12:32+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
+   "headline": "Chelsea beat OH Leuven 4-0 to reach Women's Champions League quarter-finals",
+   "claim": "C",
+   "text": "Chelsea beat OH Leuven 4-0 to reach quarter-finals",
+   "why": "drops 'Women's Champions League' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T18:15:49+00:00"
   }
  ]
 }

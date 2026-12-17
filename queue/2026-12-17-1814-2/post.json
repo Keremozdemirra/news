@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-17-1814-2",
+ "batch": "2026-12-17-1814",
+ "n": 2,
+ "created": "2026-12-17T18:15:10+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ivorian court voids Tidjane Thiam's win\n\nTidjane Thiam · Politics\n\nThe ruling annuls his election as leader of the PDCI-RDA, a historic opposition party. Thiam's legal team plans to appeal, which could open a new phase in the legal and political fight over who leads the party.\n\nReported by Africanews.\nFull article and sources: boardread.news/s/2026-12-17-1814-2\n\nSend this on if you follow Ivorian politics or do business there.\n\n#thiam #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/17/ivorian-court-annuls-tidjane-thiams-election-as-pdci-rda-leader/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/17/ivorian-court-annuls-tidjane-thiams-election-as-pdci-rda-leader/"
+ ],
+ "headlines": [
+  "Ivorian court voids Tidjane Thiam's win"
+ ],
+ "share_for": "if you follow Ivorian politics or do business there",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Tidjane Thiam, 2015, London (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Tidjane Thiam, 2015, London (cropped).jpg",
+ "score": 8.408,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Tidjane Thiam",
+ "person_role": "Ivorian politician, PDCI-RDA leader, former Credit Suisse CEO",
+ "image_query": "Abidjan skyline",
+ "orgs": [
+  "PDCI-RDA"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The ruling annuls his election as leader of the PDCI-RDA, a historic opposition party.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Thiam's legal team plans to appeal, which could open a new phase in the legal and political fight over who leads the party.",
+ "supported": "fd7127f015df",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews"
+ ],
+ "coverage": [
+  [
+   "Africanews",
+   "2026-12-17T17:32:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/17/ivorian-court-annuls-tidjane-thiams-election-as-pdci-rda-leader/"
+ ],
+ "credit": "Photo: flickr.com, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Tidjane Thiam, 2015, London (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "flickr.com",
+  "licence": "CC BY 2.0",
+  "file": "Tidjane Thiam, 2015, London (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Tidjane_Thiam%2C_2015%2C_London_%28cropped%29.jpg",
+  "title": "Tidjane Thiam, 2015, London (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T18:15:10+00:00",
+ "story": ""
+}

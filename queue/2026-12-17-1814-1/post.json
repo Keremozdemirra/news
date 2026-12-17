@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-17-1814-1",
+ "batch": "2026-12-17-1814",
+ "n": 1,
+ "created": "2026-12-17T18:14:54+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump fires deputy UN ambassador Tammy Bruce\n\nTammy Bruce · Politics\n\nBruce wrote on social media Thursday, \"Yesterday was my last day serving in the Trump administration.\" Bruce, a former Fox News host and State Department spokesperson, served under UN Ambassador Mike Waltz.\n\nReported by South China Morning Post; CNBC; The Guardian.\nFull article and sources: boardread.news/s/2026-12-17-1814-1\n\nSend this on if you follow US foreign policy or the UN.\n\n#tammybruce #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3378531/trump-fires-tammy-bruce-his-deputy-un-ambassador-official-says-following-turmoil"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/17/trump-fires-tammy-bruce-deputy-un-ambassador.html",
+  "https://www.scmp.com/news/world/united-states-canada/article/3378531/trump-fires-tammy-bruce-his-deputy-un-ambassador-official-says-following-turmoil",
+  "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador"
+ ],
+ "headlines": [
+  "Trump fires deputy UN ambassador Tammy Bruce"
+ ],
+ "share_for": "if you follow US foreign policy or the UN",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.931,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Tammy Bruce",
+ "person_role": "American commentator, deputy US ambassador to the UN",
+ "image_query": "United Nations Secretariat Building",
+ "orgs": [
+  "United Nations",
+  "State Department",
+  "Fox News"
+ ],
+ "venue": "United Nations Headquarters",
+ "logo_names": [],
+ "dek": "Deputy UN ambassador Tammy Bruce was fired Wednesday, effective immediately, an official said after reports of turmoil at the US mission.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bruce wrote on social media Thursday, \"Yesterday was my last day serving in the Trump administration.\" She said she will tell her story soon, on her own terms. Trump had reportedly grown frustrated with her, and her relationship with officials had been strained for a year. Bruce, a former Fox News host and State Department spokesperson, served under UN Ambassador Mike Waltz.",
+ "supported": "35063bc0edb0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "CNBC",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-17T16:50:31+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-17T17:32:22+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-17T17:40:59+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3378531/trump-fires-tammy-bruce-his-deputy-un-ambassador-official-says-following-turmoil",
+  "https://www.cnbc.com/2026/12/17/trump-fires-tammy-bruce-deputy-un-ambassador.html",
+  "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T18:14:54+00:00",
+ "story": ""
+}
