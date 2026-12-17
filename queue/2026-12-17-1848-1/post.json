@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-17-1848-1",
+ "batch": "2026-12-17-1848",
+ "n": 1,
+ "created": "2026-12-17T18:48:32+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Member of the Federal Energy Regulatory Commission Laura Victoria Swett.jpg",
+   "credit": "Photo: Federal Energy Regulatory Commission, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Federal Energy Regulatory Commission",
+    "licence": "Public domain",
+    "file": "Member of the Federal Energy Regulatory Commission Laura Victoria Swett.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Member_of_the_Federal_Energy_Regulatory_Commission_Laura_Victoria_Swett.jpg",
+    "title": "Member of the Federal Energy Regulatory Commission Laura Victoria Swett",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "FERC approves gas pipeline for Oracle's OpenAI data center in New Mexico\n\nOracle (NYSE: ORCL) · Business\n\nThe 17.8-mile line, called the Green Chile Project, will supply gas to power the $165 billion AI campus Oracle plans for OpenAI. Approval came on Thursday.\n\nReported by Mint; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-17-1848-1\n\nSend this on if you track AI infrastructure or energy supply.\n\n#oracle #openai #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/us-approves-natural-gas-pipeline-for-oracle-openais-165-billion-ai-data-centre-project-11797531075691.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval",
+  "https://www.livemint.com/companies/news/us-approves-natural-gas-pipeline-for-oracle-openais-165-billion-ai-data-centre-project-11797531075691.html"
+ ],
+ "headlines": [
+  "FERC approves gas pipeline for Oracle's OpenAI data center in New Mexico"
+ ],
+ "share_for": "if you track AI infrastructure or energy supply",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "Member of the Federal Energy Regulatory Commission Laura Victoria Swett.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Member of the Federal Energy Regulatory Commission Laura Victoria Swett.jpg",
+ "score": 9.659,
+ "figure": "",
+ "company": "Oracle",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "ORCL"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "natural gas pipeline",
+ "orgs": [
+  "Oracle",
+  "OpenAI",
+  "Federal Energy Regulatory Commission"
+ ],
+ "venue": "Federal Energy Regulatory Commission",
+ "logo_names": [
+  "Oracle"
+ ],
+ "dek": "The 17.8-mile line, called the Green Chile Project, will supply gas to power the $165 billion AI campus Oracle plans for OpenAI.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Approval came on Thursday.",
+ "supported": "6799c7bc7c17",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-17T15:58:12+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-17T18:37:19+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "17.8",
+    "quote": "The Federal Energy Regulatory Commission approved the construction of a 17.8-mile …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/us-approves-natural-gas-pipeline-for-oracle-openais-165-billion-ai-data-centre-project-11797531075691.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 81,
+    "s": "$165 billion",
+    "quote": "… approves natural gas pipeline for Oracle-OpenAI's $165 billion AI data centre project.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/us-approves-natural-gas-pipeline-for-oracle-openais-165-billion-ai-data-centre-project-11797531075691.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/news/us-approves-natural-gas-pipeline-for-oracle-openais-165-billion-ai-data-centre-project-11797531075691.html",
+  "https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval"
+ ],
+ "credit": "Photo: Federal Energy Regulatory Commission, Public domain, via Wikimedia Commons",
+ "credit_file": "Member of the Federal Energy Regulatory Commission Laura Victoria Swett.jpg",
+ "logo_meta": [
+  {
+   "name": "Oracle",
+   "file": "Oracle logo.svg",
+   "licence": "Public domain",
+   "creator": "Oracle Corporation",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Oracle_logo.svg",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Federal Energy Regulatory Commission",
+  "licence": "Public domain",
+  "file": "Member of the Federal Energy Regulatory Commission Laura Victoria Swett.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Member_of_the_Federal_Energy_Regulatory_Commission_Laura_Victoria_Swett.jpg",
+  "title": "Member of the Federal Energy Regulatory Commission Laura Victoria Swett",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T18:48:32+00:00",
+ "story": "",
+ "qa": {
+  "key": "bb80d189641df42feb50d6cc",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-17T18:49:57+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0203,
+  "attempts": 1,
+  "dry": false
+ }
+}

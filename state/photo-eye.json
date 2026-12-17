@@ -6461,6 +6461,48 @@
    "why": "Smiling man in glasses, grey suit, green tie; file title names Tidjane Thiam, the story's subject.",
    "file": "Tidjane Thiam, 2015, London (cropped).jpg",
    "at": "2026-12-17T18:14:32+00:00"
+  },
+  "2c64a6d29d54cb70ffcb": {
+   "ok": true,
+   "why": "The ECB's new Frankfurt headquarters tower, the institution's own building, seen across the Main river.",
+   "file": "Frankfurt - New headquarters for the European Central Bank (ECB) (16334894341).jpg",
+   "at": "2026-12-17T18:46:43+00:00"
+  },
+  "cb8fbee9244bded9b2a6": {
+   "ok": false,
+   "why": "Portrait of a FERC commissioner, not named in the story and not the agency's head.",
+   "file": "Member of the Federal Energy Regulatory Commission David Alan LaCerte.jpg",
+   "at": "2026-12-17T18:46:59+00:00"
+  },
+  "435afa5a34e9f84a04c3": {
+   "ok": true,
+   "why": "Official portrait of FERC member Laura Swett, per file title; FERC is named in the story.",
+   "file": "Member of the Federal Energy Regulatory Commission Laura Victoria Swett.jpg",
+   "at": "2026-12-17T18:47:04+00:00"
+  },
+  "d2815def676e42a3aed8": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers with a sculpture; Capitol dome only a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-17T18:47:18+00:00"
+  },
+  "95619d8fbc7982cfee25": {
+   "ok": true,
+   "why": "The U.S. Capitol dome in clear daylight, the Congress building the story's House vote concerns.",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-17T18:47:26+00:00"
+  },
+  "e372d91d66fa0f2da2be": {
+   "ok": true,
+   "why": "Official portrait of Andy Burnham, the named prime minister, per file title: man in glasses, suit, burgundy tie.",
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped1).jpg",
+   "at": "2026-12-17T18:47:32+00:00"
+  },
+  "ab4a9ec8b05f40d13a86": {
+   "ok": false,
+   "why": "Old black-and-white archive photo of d'Arsonval's laboratory, unrelated to Anthropic's current biology grants news.",
+   "file": "D'Arsonval at work in his laboratory. Wellcome M0014853.jpg",
+   "at": "2026-12-17T18:47:49+00:00"
   }
  },
  "days": {
@@ -6500,8 +6542,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 133,
-   "refused": 43,
+   "calls": 140,
+   "refused": 46,
    "error": 0
   }
  }

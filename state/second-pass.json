@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T21:42:14+00:00",
-   "checked": 7,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T21:47:22+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T22:24:43+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,51 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T18:46:36+00:00",
+   "checked": 9,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T18:49:31+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/china-us-geopolitics-wrap-2027-tariffs-ai-critical-minerals-6719841",
-   "headline": "One analyst says China won the year's trade contest with the US",
-   "claim": "H",
-   "text": "One analyst says China won the year's trade contest with the US",
-   "why": "Analyst's conditional 'if' dropped; headline asserts China won outright.",
-   "at": "2026-12-16T07:40:16+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-   "headline": "Trump tells Xi the US is willing to export more chips, Xinhua says",
-   "claim": "H",
-   "text": "The two leaders met for a private dinner in Miami after the G20, and Xinhua said Trump kept Washington's Taiwan policy unchanged.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T07:40:16+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/uk-andy-burnham-backs-away-rejoining-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "UK's Burnham no longer sure he wants Britain to rejoin the EU",
-   "claim": "H",
-   "text": "UK's Burnham no longer sure he wants Britain to rejoin the EU",
-   "why": "Source limits doubt to 'in his lifetime'; headline drops that qualifier.",
-   "at": "2026-12-16T08:01:05+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe",
-   "headline": "Mark Walter's insurers are told they are no longer a DOJ probe subject",
-   "claim": "H",
-   "text": "Mark Walter's insurers are told they are no longer a DOJ probe subject",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T08:01:05+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/uk-andy-burnham-backs-away-rejoining-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "Burnham says he is no longer sure he wants Britain to rejoin the EU",
-   "claim": "S1",
-   "text": "The prime minister is now unsure Britain will rejoin the EU in his lifetime, a step back from his earlier aim of reversing Brexit.",
-   "why": "source says unsure he wanted rejoining; copy says unsure it will happen",
-   "verdict": "line dropped",
-   "at": "2026-12-16T08:29:31+00:00"
-  },
   {
    "url": "https://www.politico.eu/article/volodymyr-zelenskyy-step-down-vladimir-putin-ends-ukraine-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "headline": "Zelenskyy says he would leave office if Russia stopped fighting",
@@ -3773,6 +3731,50 @@
    "why": "drops 'Women's Champions League' qualifier from headline",
    "verdict": "cover dropped",
    "at": "2026-12-17T18:15:49+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
+   "headline": "Microsoft Copilot seat growth slows to 15% on the quarter, report says",
+   "claim": "W",
+   "text": "Investors tracking Copilot adoption see seat figures only through sources, since Microsoft withheld the count.",
+   "why": "Sources don't say investors rely only on sources; adds generalization.",
+   "verdict": "line dropped",
+   "at": "2026-12-17T18:46:36+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
+   "headline": "Microsoft Copilot seat growth slows to 15% on the quarter, report says",
+   "claim": "C",
+   "text": "Microsoft Copilot seat growth slows to 15%, report says",
+   "why": "drops 'on the quarter', leaving the 15% period unclear",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T18:46:36+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/us-approves-natural-gas-pipeline-for-oracle-openais-165-billion-ai-data-centre-project-11797531075691.html",
+   "headline": "FERC approves gas pipeline for Oracle's OpenAI data center in New Mexico",
+   "claim": "H",
+   "text": "The 17.8-mile line, called the Green Chile Project, will supply gas to power the $165 billion AI campus Oracle plans for OpenAI.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T18:46:36+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
+   "headline": "Microsoft Copilot seat growth slows to 15% on the quarter, report says",
+   "claim": "H",
+   "text": "Microsoft Copilot seat growth slows to 15% on the quarter, report says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T18:46:36+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
+   "headline": "Fleetwood Town play Everton in Carabao Cup quarter-final",
+   "claim": "H",
+   "text": "Fleetwood reached the last eight by beating Arsenal on penalties in the previous round, and Everton now face them in the quarter-final.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T18:49:31+00:00"
   }
  ]
 }

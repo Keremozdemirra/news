@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T18:07:37+00:00",
-   "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-takeover-bid-altria-and-japan-tobacco-ft-reports-6718421",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-15/imperial-rejects-initial-bid-from-altria-japan-tobacco-ft",
-    "https://www.channelnewsasia.com/business/imperial-brands-rejects-takeover-bid-altria-and-japan-tobacco-ft-reports-6718421"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-15T18:07:37+00:00",
-   "url": "https://www.livemint.com/companies/news/who-is-sterling-anderson-meet-the-former-tesla-executive-named-general-motors-new-president-11797355179292.html",
-   "urls": [
-    "https://www.livemint.com/companies/news/who-is-sterling-anderson-meet-the-former-tesla-executive-named-general-motors-new-president-11797355179292.html",
-    "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-15T18:42:07+00:00",
    "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
    "urls": [
@@ -907,6 +889,37 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-17T18:41:36+00:00",
+   "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
+   "urls": [
+    "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
+    "https://www.techmeme.com/261217/p47#a261217p47"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Microsoft reported revenue of $92.28 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $77.67 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000789019 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 92279000000; year earlier 2025-07-01 to 2025-09-30 val 77673000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Microsoft reported net income of $36.63 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $27.75 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0000789019 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 36629000000; year earlier 2025-07-01 to 2025-09-30 val 27747000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }

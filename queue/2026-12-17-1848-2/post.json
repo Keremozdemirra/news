@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-17-1848-2",
+ "batch": "2026-12-17-1848",
+ "n": 2,
+ "created": "2026-12-17T18:48:42+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI posts retail investor job ahead of expected IPO\n\nOpenAI · Business\n\nOpenAI is hiring a person who would report to its head of investor relations. The posting says the hire will explain OpenAI's business and long-term strategy to retail investors.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-17-1848-2\n\nSend this on if you invest in or follow OpenAI.\n\n#openai #ipo #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
+ ],
+ "headlines": [
+  "OpenAI posts retail investor job ahead of expected IPO"
+ ],
+ "share_for": "if you invest in or follow OpenAI",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.225,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "OpenAI"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "OpenAI is hiring a person who would report to its head of investor relations.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The posting says the hire will explain OpenAI's business and long-term strategy to retail investors.",
+ "supported": "eb8ebc5c20f6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-17T18:13:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T18:48:42+00:00",
+ "story": ""
+}
