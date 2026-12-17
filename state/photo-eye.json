@@ -6563,6 +6563,24 @@
    "why": "Bloomberg Tower, the HQ of Bloomberg, a named party in the story; plain but correct.",
    "file": "Bloomberg Tower 006.jpg",
    "at": "2026-12-17T19:32:07+00:00"
+  },
+  "04868a3f7a783fa782d3": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers dominate; Capitol dome is a tiny background detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-17T20:05:44+00:00"
+  },
+  "79b36ec208d601731710": {
+   "ok": true,
+   "why": "U.S. Capitol east front, the institution housing the House and Senate named in the story",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-17T20:05:51+00:00"
+  },
+  "6da1b071daee7deb749b": {
+   "ok": false,
+   "why": "Fisheye view of server racks with a technician in a NOIRLab observatory data center; generic stand-in.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-17T20:06:12+00:00"
   }
  },
  "days": {
@@ -6602,8 +6620,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 150,
-   "refused": 48,
+   "calls": 153,
+   "refused": 50,
    "error": 0
   }
  }

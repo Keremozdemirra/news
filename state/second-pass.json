@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T23:14:15+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T23:14:38+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T23:49:40+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T20:05:31+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T20:06:26+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/ck-hutchison-s-as-watson-is-said-to-plan-ipo-filings-by-year-end",
-   "headline": "A.S. Watson is said to plan Hong Kong and London listing filings",
-   "claim": "C",
-   "text": "A.S. Watson said to plan Hong Kong, London listing",
-   "why": "drops 'filings'; implies listing itself, not just filing.",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T10:30:43+00:00"
-  },
-  {
-   "url": "https://www.bangkokpost.com/business/general/3373519/ai-developers-plan-130-new-us-gasfired-power-plants",
-   "headline": "US data center developers plan at least 130 new gas plants",
-   "claim": "C",
-   "text": "US data center developers plan at least 130 gas plants",
-   "why": "drops 'new'; plants may be existing, not new.",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T10:30:43+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850",
    "headline": "Commissioner Serafin previews Commission points for EU summit",
@@ -3781,6 +3763,23 @@
    "text": "Belgium's FA seeks outside legal advice over Balogun's suspended World Cup ban",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T19:33:10+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+   "headline": "House votes 405-7 to ban Chinese cars until at least 2042",
+   "claim": "H",
+   "text": "The bill passed the Senate unanimously a day earlier, lets Commerce extend the ban indefinitely on security grounds, and now goes to Trump.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T20:05:31+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
+   "headline": "Philippine Senate removes Vice President Sara Duterte over unexplained wealth",
+   "claim": "H",
+   "text": "Philippine Senate removes Vice President Sara Duterte over unexplained wealth",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T20:05:31+00:00"
   }
  ]
 }

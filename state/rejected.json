@@ -1,9 +1,4 @@
 {
- "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html": {
-  "at": "2026-12-16T19:28:11+00:00",
-  "n": 3,
-  "why": "repeats recent headline R56"
- },
  "https://www.theglobeandmail.com/business/article-five-us-states-sue-american-chinese-ai-giants-openai-anthropic-google/": {
   "at": "2026-12-17T09:22:00+00:00",
   "n": 1,
@@ -23,16 +18,6 @@
   "at": "2026-12-17T12:54:07+00:00",
   "n": 1,
   "why": "repeats recent headline R58"
- },
- "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": {
-  "at": "2026-12-16T19:28:11+00:00",
-  "n": 2,
-  "why": "repeats recent headline R1"
- },
- "https://www.smh.com.au/business/consumer-affairs/no-selfies-with-the-mob-italian-town-cracks-down-on-mafia-grave-tourism-20261217-p61n4f.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
-  "at": "2026-12-16T19:28:11+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
  },
  "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review": {
   "at": "2026-12-17T10:59:42+00:00",
@@ -355,13 +340,18 @@
   "why": "not relevant to the audience"
  },
  "https://www.bloomberg.com/news/videos/2026-12-17/opinion-don-t-abolish-the-house-of-lords-video": {
-  "at": "2026-12-17T19:00:33+00:00",
-  "n": 3,
+  "at": "2026-12-17T20:06:13+00:00",
+  "n": 4,
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/": {
   "at": "2026-12-17T19:00:33+00:00",
   "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates": {
+  "at": "2026-12-17T20:06:26+00:00",
+  "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  }
 }
