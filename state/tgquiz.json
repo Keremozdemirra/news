@@ -1,16 +1,10 @@
 {
- "date": "2026-12-16",
- "attempted": "2026-12-16T19:03:24+00:00",
+ "date": "2026-12-17",
+ "attempted": "2026-12-17T20:13:12+00:00",
  "pair": [
-  "2026-12-16-1845-1"
+  "2026-12-17-1518-1"
  ],
  "history": [
-  {
-   "date": "2026-12-02",
-   "pair": [
-    "2026-12-02-1313-3"
-   ]
-  },
   {
    "date": "2026-12-03",
    "pair": [
@@ -64,22 +58,16 @@
    "pair": [
     "2026-12-16-1845-1"
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "pair": [
+    "2026-12-17-1518-1"
+   ]
   }
  ],
- "reveal": "<b>Answer: Google</b>\nGoogle agrees to $1 billion FTC deal, lets schools turn off AI Mode (<a href=\"https://boardread.news/s/2026-12-16-1845-1/\">source</a>)\n\nPlay today's games: <a href=\"https://boardread.news/play/\">https://boardread.news/play/</a>",
- "id": "261",
- "url": "https://t.me/boardread/261",
- "at": "2026-12-16T19:03:24+00:00",
- "reveal_attempted": "2026-12-16T19:31:41+00:00",
- "votes": {
-  "total": 0,
-  "options": [
-   0,
-   0,
-   0,
-   0
-  ]
- },
- "revealed": "262",
- "revealed_at": "2026-12-16T19:31:43+00:00"
+ "reveal": "<b>Answer: 30</b>\nGoogle limits logged-out Search users to 30 results on desktop (<a href=\"https://boardread.news/s/2026-12-17-1518-1/\">source</a>)\n\nPlay today's games: <a href=\"https://boardread.news/play/\">https://boardread.news/play/</a>",
+ "id": "273",
+ "url": "https://t.me/boardread/273",
+ "at": "2026-12-17T20:13:12+00:00"
 }
