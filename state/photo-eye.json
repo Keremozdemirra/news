@@ -6155,6 +6155,18 @@
    "why": "Nvidia's own corporate sign at Scott Blvd, matching the company named in the story.",
    "file": "Nvidia sign.jpg",
    "at": "2026-12-17T11:41:43+00:00"
+  },
+  "630dff967d7b037087c7": {
+   "ok": true,
+   "why": "The Berlaymont building, the European Commission's headquarters in Brussels, the institution named in the story.",
+   "file": "Berlaymont building 2015.jpg",
+   "at": "2026-12-17T12:14:51+00:00"
+  },
+  "6e49cfe1b8b488d66ac6": {
+   "ok": true,
+   "why": "Rayburn House Office Building, home of the House Judiciary Committee, the story's institution.",
+   "file": "Flickr - USCapitol - Rayburn House Office Building (1).jpg",
+   "at": "2026-12-17T12:15:10+00:00"
   }
  },
  "days": {
@@ -6194,7 +6206,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 82,
+   "calls": 84,
    "refused": 26,
    "error": 0
   }

@@ -1,32 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T11:46:56+00:00",
-   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-   "urls": [
-    "https://www.channelnewsasia.com/business/teslas-assisted-driving-system-wins-eu-wide-approval-6717521",
-    "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-15T11:46:56+00:00",
-   "url": "https://www.techmeme.com/261215/p14#a261215p14",
-   "urls": [
-    "https://www.straitstimes.com/business/chinese-executive-shuwei-shao-resigns-after-us-accusations-of-chip-smuggling",
-    "https://www.techmeme.com/261215/p14#a261215p14"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-15T11:46:56+00:00",
-   "url": "https://www.channelnewsasia.com/business/india-court-pauses-probe-walmarts-myntra-after-potential-535-million-penalty-warning-6717501",
-   "urls": [
-    "https://www.channelnewsasia.com/business/india-court-pauses-probe-walmarts-myntra-after-potential-535-million-penalty-warning-6717501"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-15T13:04:02+00:00",
    "url": "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html",
    "urls": [
@@ -765,6 +739,44 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-17T12:11:31+00:00",
+   "url": "https://www.channelnewsasia.com/business/accenture-beats-quarterly-revenue-estimates-consulting-demand-6723151",
+   "urls": [
+    "https://www.channelnewsasia.com/business/accenture-beats-quarterly-revenue-estimates-consulting-demand-6723151"
+   ],
+   "facts": 3,
+   "kept": [
+    {
+     "text": "Accenture reported revenue of $19.44 billion for the quarter ended Nov 30, 2026, in its 10-Q filed Dec 17, 2026, against $18.74 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/0001467373-26-000057-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001467373 10-Q filed 2026-12-17: 2026-09-01 to 2026-11-30 val 19436395000; year earlier 2025-09-01 to 2025-11-30 val 18742125000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001467373/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-11-30"
+    },
+    {
+     "text": "Accenture reported net income of $2.44 billion for the quarter ended Nov 30, 2026, in its 10-Q filed Dec 17, 2026, against $2.21 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/0001467373-26-000057-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001467373 10-Q filed 2026-12-17: 2026-09-01 to 2026-11-30 val 2439118000; year earlier 2025-09-01 to 2025-11-30 val 2211561000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001467373/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-11-30"
+    },
+    {
+     "text": "Accenture filed an 8-K on Dec 17, 2026 under item 2.02: results of operations.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
+     "evidence": "SEC EDGAR submissions CIK0001467373: form 8-K filed 2026-12-17 items 2.02,9.01",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/submissions/CIK0001467373.json"
+    }
+   ]
   }
  ]
 }

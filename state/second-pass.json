@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T11:33:03+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T12:04:52+00:00",
-   "checked": 8,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T12:06:19+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T12:14:38+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T12:15:24+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
-   "headline": "House passes bipartisan Farm Bill",
-   "claim": "S2",
-   "text": "The lame duck Congress adjourns before the Senate's action on the bill is settled.",
-   "why": "Source says Senate fate uncertain, not that adjournment precedes settlement",
-   "verdict": "line dropped",
-   "at": "2026-12-15T22:45:08+00:00"
-  },
-  {
-   "url": "https://www.abc.net.au/news/2026-12-16/calls-for-more-clarity-data-centre-after-new-wa-guidance/107501536",
-   "headline": "Industry and critics want clarity on Western Australia's data center guidance",
-   "claim": "C",
-   "text": "Industry and critics want clarity on WA data centers",
-   "why": "drops 'guidance', broadening subject to all data centres",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T22:45:08+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
-   "headline": "House passes bipartisan Farm Bill",
-   "claim": "H",
-   "text": "The House approved the bill covering crop insurance and range conservation, but its Senate fate before the lame duck Congress ends is unclear.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T22:45:08+00:00"
-  },
-  {
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "headline": "Google DeepMind releases Gemini Decision 2, a decision model",
-   "claim": "H",
-   "text": "Google DeepMind releases Gemini Decision 2, a decision model",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T23:53:38+00:00"
-  },
   {
    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
    "headline": "Goodfire raises $200M at a $2.1B valuation, led by NEA",
@@ -3767,6 +3732,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T11:42:30+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+   "headline": "EU fines TikTok $2 billion",
+   "claim": "H",
+   "text": "The European Commission says TikTok's addictive design harmed users' well-being, and The New York Times calls it a record fine.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T12:14:38+00:00"
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+   "headline": "Bank of England Governor and Chancellor exchange letters on CPI inflation",
+   "claim": "H",
+   "text": "Bank of England Governor and Chancellor exchange letters on CPI inflation",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T12:14:38+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+   "headline": "Reports say at least $1.2 billion in AI chips reached China",
+   "claim": "H",
+   "text": "Reports say at least $1.2 billion in AI chips reached China",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T12:14:38+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
+   "headline": "Jamie Raskin demands interviews with FBI and DOJ",
+   "claim": "H",
+   "text": "Raskin, expected to lead the House judiciary committee, wants answers on why the Trump DoJ failed to investigate the Jensen Huang case.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T12:14:38+00:00"
   }
  ]
 }
