@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T02:48:49+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T03:24:24+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T03:26:23+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,67 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T03:11:16+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T03:12:17+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.batimes.com.ar/news/world/trump-elevates-xi-to-g20-spotlight-while-sidelining-us-allies.phtml",
-   "headline": "Trump puts Xi in the G20 spotlight at his Florida resorts",
-   "claim": "S1",
-   "text": "US equity futures rose after Oracle posted better-than-expected results.",
-   "why": "Market move is a different event than the G20 headline",
-   "verdict": "line dropped",
-   "at": "2026-12-15T13:34:50+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/brazil-s-police-search-ex-governor-s-properties-in-master-probe",
-   "headline": "Brazil authorities search properties linked to ex-governor Ibaneis Rocha",
-   "claim": "H",
-   "text": "Brazil authorities search properties linked to ex-governor Ibaneis Rocha",
-   "why": "Source attributes search to unnamed person; headline states it as fact",
-   "at": "2026-12-15T13:34:50+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "European Parliament backs weaker combustion engine ban",
-   "claim": "H",
-   "text": "European Parliament backs weaker combustion engine ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T13:34:50+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-   "headline": "India's top court asks Air India crash report be confidential",
-   "claim": "H",
-   "text": "India's top court asks Air India crash report be confidential",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T13:34:50+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-   "headline": "Israel's foreign minister promises EU an end to settler violence",
-   "claim": "H",
-   "text": "Yair Lapid told EU foreign policy chief Kaja Kallas that the new government would root out the attacks and repair ties damaged under Netanyahu.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T13:34:50+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "European Parliament agrees to soften combustion engine ban",
-   "claim": "H",
-   "text": "European Parliament agrees to soften combustion engine ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T14:10:05+00:00"
-  },
-  {
-   "url": "https://businessday.ng/energy/article/neiti-uncovers-3-67bn-oil-revenue-gaps-questions-nnpcs-n4-33trn-dividends/",
-   "headline": "NEITI finds $3.67 billion in unresolved oil revenue gaps in Nigeria",
-   "claim": "H",
-   "text": "NEITI finds $3.67 billion in unresolved oil revenue gaps in Nigeria",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T14:10:05+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-15/two-planes-collide-at-jfk-airport-video",
    "headline": "Two planes clip tails on the ground at New York's JFK airport",
@@ -3759,6 +3701,65 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T02:36:29+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
+   "headline": "National Park Service lets visitors carry guns in public buildings",
+   "claim": "C",
+   "text": "Park Service lets visitors carry guns in buildings",
+   "why": "drops 'public' qualifier, implying all buildings",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T03:11:16+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/rising-japanese-yields-spur-comeback-in-retail-yen-investment-products-6721956",
+   "headline": "Retail yen investment products return as Japanese yields rise",
+   "claim": "C",
+   "text": "Retail yen investment products return as yields rise",
+   "why": "drops 'Japanese' qualifier, leaving yields unspecified",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T03:11:16+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/spacex-developing-in-house-ai-chip-with-broadcom-sources-say",
+   "headline": "SpaceX is working with Broadcom on an AI chip, sources say",
+   "claim": "H",
+   "text": "SpaceX is working with Broadcom on an AI chip, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T03:11:16+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
+   "headline": "National Park Service lets visitors carry guns in public buildings",
+   "claim": "H",
+   "text": "National Park Service lets visitors carry guns in public buildings",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T03:11:16+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/crime-legal/eu-myanmar-sanctions-genocide/",
+   "headline": "European Parliament seeks more Myanmar sanctions",
+   "claim": "H",
+   "text": "European Parliament seeks more Myanmar sanctions",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T03:11:16+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/drought-risks-hit-india-bank-stocks-as-nifty-s-record-bid-stalls",
+   "headline": "India's state-run bank shares fall more than 6% this week on drought risk",
+   "claim": "H",
+   "text": "India's state-run bank shares fall more than 6% this week on drought risk",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T03:11:16+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/",
+   "headline": "Trevor Lawrence enters concussion protocol on a short week",
+   "claim": "H",
+   "text": "Mike Evans and Deebo Samuel are listed as questionable for Thursday night, and Bucky Irving was excused from Bucs practice.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T03:12:17+00:00"
   }
  ]
 }

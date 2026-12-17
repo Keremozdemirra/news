@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-17-0311-1",
+ "batch": "2026-12-17-0311",
+ "n": 1,
+ "created": "2026-12-17T03:11:34+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia's opposition plans a Woolworths cyberattack hearing\n\nWoolworths · Politics\n\nThe opposition wants Woolworths executives summoned to attend.\n\nEarlier on BoardRead: BoardRead's 3rd report on Woolworths in seven days. On 13 Dec: Woolworths warns of pre-Christmas produce gaps after cyber-attacks.\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-17-0311-1\n\n#woolworths #cybersecurity #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/australianz/australias-opposition-plans-to-summon-woolworths-executives-over-cyberattack"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/australias-opposition-plans-summon-woolworths-executives-over-cyberattack-6721841",
+  "https://www.straitstimes.com/asia/australianz/australias-opposition-plans-to-summon-woolworths-executives-over-cyberattack"
+ ],
+ "headlines": [
+  "Australia's opposition plans a Woolworths cyberattack hearing"
+ ],
+ "cover": "Opposition plans hearing on Woolworths cyberattack",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.04,
+ "figure": "",
+ "company": "Woolworths",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Woolworths supermarket",
+ "orgs": [
+  "Woolworths"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The opposition wants Woolworths executives summoned to attend.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "bb87d4229e55",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-17T01:43:34+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-17T02:19:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-13-0722-1/",
+  "ref": "2026-12-13-0722-1",
+  "text": "BoardRead's 3rd report on Woolworths in seven days. On 13 Dec: Woolworths warns of pre-Christmas produce gaps after cyber-attacks."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/australianz/australias-opposition-plans-to-summon-woolworths-executives-over-cyberattack",
+  "https://www.channelnewsasia.com/business/australias-opposition-plans-summon-woolworths-executives-over-cyberattack-6721841"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
