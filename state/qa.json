@@ -100,14 +100,14 @@
    "dry": 0
   },
   "2026-12-17": {
-   "calls": 7,
+   "calls": 8,
    "pass": 5,
-   "fail": 2,
+   "fail": 3,
    "error": 0,
    "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.157,
-   "seconds": 33.8,
+   "cost_usd": 0.1873,
+   "seconds": 41.6,
    "dry": 0
   }
  },
@@ -2198,6 +2198,33 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0201,
    "seconds": 3.9
+  },
+  "a95e2e0e8d7eb444663951cd": {
+   "key": "a95e2e0e8d7eb444663951cd",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "short frame1",
+     "detail": "The footage shows a man at a podium with a Maryland flag and a CRAB accessibility sign, which has nothing to do with the Trump arch or the Justice Department appeal, and no caption ties him to the story."
+    },
+    {
+     "code": "other",
+     "frame": "short frame4",
+     "detail": "Faded burned-in subtitles from the unrelated speech ('everyone, who works for the', 'will know the ADA') show under the narration, so the on-screen text is about something other than the arch story."
+    },
+    {
+     "code": "wrong_subject",
+     "frame": "short frame6",
+     "detail": "The same unrelated podium footage is reused while the narration says 'NPR reported the story', and its leftover subtitle 'will know the ADA' points to a different topic."
+    }
+   ],
+   "at": "2026-12-17T09:10:59+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0303,
+   "seconds": 7.8
   }
  }
 }

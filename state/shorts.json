@@ -715,13 +715,13 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "story: qa gate: cut_text: The caption over the photo reads \"of Australians, Services will return in\", which starts mid-sentence and stops mid-phrase, so the sentence is clipped and out of order.",
+ "build_error": "story: wrong_subject: The footage shows a man at a podium with a Maryland flag and a CRAB accessibility sign, which has nothing to do with the Trump arch or the Justice Department appeal, and no caption ties him to the story.; other: Faded burned-in subtitles from the unrelated speech ('everyone, who works",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
-  "2026-12-16": {
-   "story": 3
+  "2026-12-17": {
+   "story": 1
   }
  },
  "gate_skipped": {
