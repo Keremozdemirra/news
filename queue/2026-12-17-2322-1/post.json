@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-17-2322-1",
+ "batch": "2026-12-17-2322",
+ "n": 1,
+ "created": "2026-12-17T23:22:24+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Senate Democrats",
+    "licence": "CC BY 2.0",
+    "file": "U.S. Capitol east front in 2020.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:U.S._Capitol_east_front_in_2020.jpg",
+    "title": "U.S. Capitol east front in 2020",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US House passes Chinese car ban by 405-7, sending it to Trump\n\nUS House · Politics\n\nThe House voted 405-7 on Thursday, a day after the Senate approved the bill unanimously. The bill now goes to President Donald Trump.\n\nReported by Al Jazeera; CNA; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-17-2322-1\n\n#ushouse #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+  "https://www.channelnewsasia.com/business/us-house-votes-overwhelmingly-approve-chinese-car-ban-6723621",
+  "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump"
+ ],
+ "headlines": [
+  "US House passes Chinese car ban by 405-7, sending it to Trump"
+ ],
+ "cover": "US House passes Chinese car ban by 405-7",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "U.S. Capitol east front in 2020.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "U.S. Capitol east front in 2020.jpg",
+ "score": 9.898,
+ "figure": "405-7",
+ "company": "US House",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "electric car",
+ "orgs": [
+  "Commerce Department",
+  "US House",
+  "Senate"
+ ],
+ "venue": "United States Capitol",
+ "logo_names": [],
+ "dek": "The House voted 405-7 on Thursday, a day after the Senate approved the bill unanimously.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The bill rests on national security and job concerns. The bill now goes to President Donald Trump.",
+ "supported": "b3a09576fe68",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "CNA",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-17T16:37:24+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-17T18:11:21+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-17T19:16:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 16,
+    "s": "405",
+    "quote": "… approved by the House on a 405-7 vote was unanimously ‌approved by …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+  "https://www.channelnewsasia.com/business/us-house-votes-overwhelmingly-approve-chinese-car-ban-6723621",
+  "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump"
+ ],
+ "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "U.S. Capitol east front in 2020.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Senate Democrats",
+  "licence": "CC BY 2.0",
+  "file": "U.S. Capitol east front in 2020.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:U.S._Capitol_east_front_in_2020.jpg",
+  "title": "U.S. Capitol east front in 2020",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T23:22:24+00:00",
+ "story": "",
+ "qa": {
+  "key": "520509842397d150b3fd0435",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-17T23:23:26+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0192,
+  "attempts": 1,
+  "dry": false
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "id": "2026-12-17-2322-2",
+ "batch": "2026-12-17-2322",
+ "n": 2,
+ "created": "2026-12-17T23:22:28+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bank of Japan Shimonoseki branch 230730.jpg",
+   "credit": "Photo: Umako, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Umako",
+    "licence": "CC0",
+    "file": "Bank of Japan Shimonoseki branch 230730.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Shimonoseki_branch_230730.jpg",
+    "title": "Bank of Japan Shimonoseki branch 230730",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bank of Japan plans to raise rates to a 31-year high\n\nBank of Japan · Economy\n\nThe policy rate would reach its highest in 31 years yet stay well below the Federal Reserve's 4.00% to 4.25% range. The gap with the Federal Reserve's range leaves the yen vulnerable to selling, CNA says.\n\nOfficial figure: The Federal Reserve's target range for the federal funds rate has been 4.00% to 4.25% since Dec 10, 2026. Source: Federal Reserve Board via FRED.\n\nReported by CNA.\nFull article and sources: boardread.news/s/2026-12-17-2322-2\n\n#bankofjapan #interestrates #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111"
+ ],
+ "headlines": [
+  "Bank of Japan plans to raise rates to a 31-year high"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Bank of Japan Shimonoseki branch 230730.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bank of Japan Shimonoseki branch 230730.jpg",
+ "score": 8.258,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Japanese yen banknotes",
+ "orgs": [
+  "Bank of Japan",
+  "Federal Reserve"
+ ],
+ "venue": "Bank of Japan",
+ "logo_names": [
+  "Bank of Japan"
+ ],
+ "dek": "The policy rate would reach its highest in 31 years yet stay well below the Federal Reserve's 4.00% to 4.25% range.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The gap with the Federal Reserve's range leaves the yen vulnerable to selling, CNA says.",
+ "supported": "ea605a9e56bb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-17T21:47:05+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Federal Reserve's target range for the federal funds rate has been 4.00% to 4.25% since Dec 10, 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-17 4.00; DFEDTARU 2026-12-17 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-17"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-17 4.00; DFEDTARU 2026-12-17 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Federal Reserve's target range for the federal funds rate has been 4.00% to 4.25% since Dec 10, 2026.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 40,
+    "s": "31",
+    "quote": "Bank of Japan to raise rates to 31-year high, signal more hikes.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 94,
+    "s": "4.00%",
+    "quote": "… remain well below the Federal Reserve's 4.00-4.25 percent, leaving the yen vulnerable …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111",
+    "primary": {
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+    },
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 103,
+    "s": "4.25%",
+    "quote": "… remain well below the Federal Reserve's 4.00-4.25 percent, leaving the yen vulnerable …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111",
+    "primary": {
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+    },
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111"
+ ],
+ "credit": "Photo: Umako, CC0, via Wikimedia Commons",
+ "credit_file": "Bank of Japan Shimonoseki branch 230730.jpg",
+ "logo_meta": [
+  {
+   "name": "Bank of Japan",
+   "file": "日本銀行ロゴ.svg",
+   "licence": "Public domain",
+   "creator": "日本銀行",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%E3%83%AD%E3%82%B4.svg",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Umako",
+  "licence": "CC0",
+  "file": "Bank of Japan Shimonoseki branch 230730.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Shimonoseki_branch_230730.jpg",
+  "title": "Bank of Japan Shimonoseki branch 230730",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T23:22:28+00:00",
+ "story": ""
+}

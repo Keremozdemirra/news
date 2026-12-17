@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T02:10:37+00:00",
-   "checked": 9,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T02:12:24+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T02:44:21+00:00",
    "checked": 5,
    "held": 2,
@@ -1199,26 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T23:21:24+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T23:23:25+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/tennis/story/_/id/50797679/ex-croatian-tennis-ceo-banned-18-years-corrupt-wild-cards",
-   "headline": "Former Croatian tennis chief banned 18 years",
-   "claim": "H",
-   "text": "Former Croatian tennis chief banned 18 years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T12:58:07+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
-   "headline": "European Commission refers Spain to EU court over motorway concessions",
-   "claim": "C",
-   "text": "Commission refers Spain to EU court over concessions",
-   "why": "drops 'motorway', so 'concessions' is broader than sourced",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T13:36:52+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
    "headline": "Travelodge ends new bookings for rough sleepers",
@@ -3783,6 +3766,22 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T22:45:44+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+   "headline": "Australia extradites ex-Marine pilot Daniel Duggan to face US charges",
+   "claim": "H",
+   "text": "Australia extradites ex-Marine pilot Daniel Duggan to face US charges",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T23:21:24+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Raymond Smith beats third seed Gerwyn Price in PDC World Championship opener",
+   "claim": "H",
+   "text": "Raymond Smith beats third seed Gerwyn Price in PDC World Championship opener",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T23:23:25+00:00"
   }
  ]
 }

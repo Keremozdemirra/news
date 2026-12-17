@@ -6779,6 +6779,30 @@
    "why": "Blue International Criminal Court sign with logo outside the court's building, matching the story's institution.",
    "file": "ICC - The International Criminal Court - The Hague.jpg",
    "at": "2026-12-17T22:47:17+00:00"
+  },
+  "5876bd6338e19ae0d078": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers dominate; the Capitol dome is a tiny distant sliver.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-17T23:21:31+00:00"
+  },
+  "97391e1bdb94ef78673d": {
+   "ok": true,
+   "why": "US Capitol east front, the institution's own building where the House voted.",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-17T23:21:40+00:00"
+  },
+  "6a5c191db9e3f1794443": {
+   "ok": true,
+   "why": "Official portrait of Vice President Sara Duterte, per file title, in front of official flag and seal.",
+   "file": "VPSD Official Photo (cropped).jpg",
+   "at": "2026-12-17T23:21:54+00:00"
+  },
+  "36121eea1c063ccf6f1f": {
+   "ok": true,
+   "why": "Bank of Japan's own Shimonoseki branch building, a clear view of the institution's premises",
+   "file": "Bank of Japan Shimonoseki branch 230730.jpg",
+   "at": "2026-12-17T23:22:11+00:00"
   }
  },
  "days": {
@@ -6818,8 +6842,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 186,
-   "refused": 61,
+   "calls": 190,
+   "refused": 62,
    "error": 0
   }
  }

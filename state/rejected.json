@@ -4,11 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R71"
  },
- "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": {
-  "at": "2026-12-16T23:01:05+00:00",
-  "n": 1,
-  "why": "repeats recent headline R29"
- },
  "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html": {
   "at": "2026-12-17T16:28:10+00:00",
   "n": 3,
@@ -255,7 +250,7 @@
   "why": "repeats recent headline R1"
  },
  "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2879": {
-  "at": "2026-12-17T17:00:31+00:00",
+  "at": "2026-12-17T23:22:12+00:00",
   "n": 1,
   "why": "not relevant to the audience"
  },
@@ -348,5 +343,25 @@
   "at": "2026-12-17T22:47:05+00:00",
   "n": 1,
   "why": "dek: states an allegation as fact; say who alleges it: 'The Ontario Securities Commission banned the man known as the Ch"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video": {
+  "at": "2026-12-17T23:22:12+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.scmp.com/news/world/united-states-canada/article/3378536/jacky-liang-killing-us-judge-releases-15-year-old-girl-arrested-after-subway-beating": {
+  "at": "2026-12-17T23:22:12+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://businessday.ng/sports/article/belgium-seeks-legal-action-against-fifa-over-baloguns-world-cup-ban/": {
+  "at": "2026-12-17T23:22:12+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-17T23:23:25+00:00",
+  "n": 2,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  }
 }
