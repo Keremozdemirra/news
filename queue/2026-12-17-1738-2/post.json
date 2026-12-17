@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-17-1738-2",
+ "batch": "2026-12-17-1738",
+ "n": 2,
+ "created": "2026-12-17T17:39:14+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Senator Andy Kim calls on Lutnick to resign\n\nAndy Kim · Politics\n\nKim, a New Jersey Democrat, made the call at the end of his questioning as Lutnick testified before the Senate Banking Committee. Howard Lutnick is the US Commerce Secretary.\n\nReported by Bloomberg; Fortune.\nFull article and sources: boardread.news/s/2026-12-17-1738-2\n\n#andykim #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-17/democratic-senator-kim-calls-on-lutnick-to-resign-video"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/",
+  "https://www.bloomberg.com/news/videos/2026-12-17/democratic-senator-kim-calls-on-lutnick-to-resign-video",
+  "https://www.bloomberg.com/news/videos/2026-12-17/senator-kim-calls-for-lutnick-s-resignation-video"
+ ],
+ "headlines": [
+  "Senator Andy Kim calls on Lutnick to resign"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.591,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Andy Kim",
+ "person_role": "American senator from New Jersey, Democrat",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "Senate Banking Committee"
+ ],
+ "venue": "United States Senate Committee on Banking, Housing, and Urban Affairs",
+ "logo_names": [],
+ "dek": "Kim, a New Jersey Democrat, made the call at the end of his questioning as Lutnick testified before the Senate Banking Committee.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Howard Lutnick is the US Commerce Secretary.",
+ "supported": "c6d11fcb9a10",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Fortune"
+ ],
+ "coverage": [
+  [
+   "Fortune",
+   "2026-12-17T16:23:07+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-17T16:38:06+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-17/democratic-senator-kim-calls-on-lutnick-to-resign-video",
+  "https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/",
+  "https://www.bloomberg.com/news/videos/2026-12-17/senator-kim-calls-for-lutnick-s-resignation-video"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T17:39:14+00:00",
+ "story": ""
+}

@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T16:58:42+00:00",
-   "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
-   "urls": [
-    "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSS1HVnY2bnpqa2RvLUVzVncydmx0ZHhhd3YtamNHbkxVUy14SVBSVHdXcTBtVGtUZXg0b3ZEUVRDU2ViREFlNDF6VGxKT1RiQk9fRXZUMTlyMkx5b3BSY2k5S0lBZ096aHZONk9sdTBvckdlNmNPYmNLT2NZdVJsb1JqSXdpSzI1RENhU1VBMTlzUVdnQlhQTENzSFUxYXEtYU0wZDdUZThnTXJ5LU9NV2h5cUNLOTNuSGFwdXQwWQ?oc=5"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-15T17:32:35+00:00",
    "url": "https://www.cnbc.com/2026/12/15/jpmorgan-adds-microsoft-to-favorite-stocks-list-says-it-is-cheap.html",
    "urls": [
@@ -896,6 +887,24 @@
      "period": "2026-11-01"
     }
    ]
+  },
+  {
+   "at": "2026-12-17T17:31:34+00:00",
+   "url": "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12",
+   "urls": [
+    "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-17T17:31:34+00:00",
+   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

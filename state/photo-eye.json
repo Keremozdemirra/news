@@ -6377,6 +6377,54 @@
    "why": "Stadio Olimpico exterior in Rome, Lazio's home ground, with mosaic plaza in foreground",
    "file": "Stadio Olimpico - panoramio (2).jpg",
    "at": "2026-12-17T17:02:13+00:00"
+  },
+  "ddc8c9f394dccf9c4477": {
+   "ok": true,
+   "why": "The ECB's own headquarters tower in Frankfurt, seen across the river Main.",
+   "file": "Frankfurt - New headquarters for the European Central Bank (ECB) (16334894341).jpg",
+   "at": "2026-12-17T17:36:55+00:00"
+  },
+  "cfb83ef0c658a7b139ae": {
+   "ok": false,
+   "why": "Generic empty restaurant table with chairs and plant; no Resy branding or platform connection.",
+   "file": "An empty table in a restaurant.jpg",
+   "at": "2026-12-17T17:37:39+00:00"
+  },
+  "bc02da08199e868c01a5": {
+   "ok": false,
+   "why": "A Lyon restaurant storefront, 'Une Table au Soleil', unrelated to Resy's reservation platform.",
+   "file": "Une Table au soleil (Lyon), restaurant en juin 2019.jpg",
+   "at": "2026-12-17T17:37:45+00:00"
+  },
+  "a2c1791d2284a318d4e1": {
+   "ok": false,
+   "why": "An American Table family restaurant in Perrysburg, Ohio, which is not Resy and unrelated to the story.",
+   "file": "American Table Restaurant.jpg",
+   "at": "2026-12-17T17:37:49+00:00"
+  },
+  "1d2ffd31c4c5d8307e2d": {
+   "ok": false,
+   "why": "Fisheye view of a technician at server racks at an observatory; generic data center stand-in.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-17T17:37:58+00:00"
+  },
+  "5c7bf48b2df75088db75": {
+   "ok": true,
+   "why": "Meta's own Menlo Park office campus, per file title, beside a bayside marsh",
+   "file": "Facebook Offices Menlo Park California (34183281176).jpg",
+   "at": "2026-12-17T17:38:13+00:00"
+  },
+  "462d9bf164cfa5eb339a": {
+   "ok": false,
+   "why": "Cherry blossoms and a sculpture; the Capitol dome is only a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-17T17:38:23+00:00"
+  },
+  "cc9f3d97ed2ed3a993e9": {
+   "ok": true,
+   "why": "The U.S. Capitol dome against a clear blue sky, the institution Congress's own building.",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-17T17:38:31+00:00"
   }
  },
  "days": {
@@ -6416,8 +6464,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 119,
-   "refused": 35,
+   "calls": 127,
+   "refused": 40,
    "error": 0
   }
  }

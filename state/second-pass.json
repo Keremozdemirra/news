@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T20:30:09+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T20:34:50+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T21:03:59+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,71 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T17:36:45+00:00",
+   "checked": 9,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T17:39:46+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
-   "headline": "US Supreme Court denies Washington teen's request to ban trans athletes",
-   "claim": "H",
-   "text": "The court's refusal leaves in place a Washington state law that has let transgender athletes join public school sports by gender identity for almost 20 years.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T05:14:16+00:00"
-  },
-  {
-   "url": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
-   "headline": "House passes amended Protect College Sports Act 218-205",
-   "claim": "H",
-   "text": "The amended bill goes back to the Senate, which has to approve it before it can be signed into law, and time is short.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T05:17:24+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612160095.html",
-   "headline": "NEITI finds $3.67bn gap in Nigeria's oil and gas payment records",
-   "claim": "H",
-   "text": "NEITI finds $3.67bn gap in Nigeria's oil and gas payment records",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T05:47:58+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261216/p6#a261216p6",
-   "headline": "Xinhua: Trump tells Xi US willing to export more chips",
-   "claim": "S2",
-   "text": "Xinhua says the leaders agreed to cooperate on chips and Trump reaffirmed that Washington's Taiwan policy remains unchanged.",
-   "why": "Bloomberg attributes chips deal to Chinese state media, not Xinhua",
-   "verdict": "line dropped",
-   "at": "2026-12-16T06:24:50+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/sara-duterte-philippine-vice-president-impeachment-6719711",
-   "headline": "Philippine VP Duterte's spokesperson says she proved her innocence",
-   "claim": "H",
-   "text": "Her camp says she made her case ahead of the verdict, and a conviction could remove her and bar her from future office.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T06:24:50+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261216/p6#a261216p6",
-   "headline": "Xinhua: Trump tells Xi US willing to export more chips",
-   "claim": "H",
-   "text": "The two leaders met for a fourth time this year at a Miami dinner after the G20, and Trump said Taiwan policy stays the same.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T06:24:50+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/australia-woolworths-online-shopping-delays-cyberattacks-6719796",
-   "headline": "Woolworths keeps online shopping shut until 2027 after cyberattack",
-   "claim": "S1",
-   "text": "Australia's Woolworths had planned to bring online shopping back sooner, as CNA describes a delayed restart.",
-   "why": "No source says Woolworths had planned an earlier restart",
-   "verdict": "line dropped",
-   "at": "2026-12-16T06:59:33+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/business/2026/12/16/economy/trade-deficit-november/",
    "headline": "Japan's November trade deficit widens as imports rise 27.5%",
@@ -3774,6 +3712,66 @@
    "text": "Congress passes bill banning Chinese cars until at least 2042",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T16:59:54+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "headline": "ECB raises deposit rate to 2.75%, third hike this year",
+   "claim": "W",
+   "text": "Households and businesses borrowing in euros face a higher policy rate.",
+   "why": "Sources never say households or businesses borrow or face higher rates.",
+   "verdict": "line dropped",
+   "at": "2026-12-17T17:36:45+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-five-us-states-sue-american-chinese-ai-giants-openai-anthropic-google/",
+   "headline": "Four U.S. states sue AI developers",
+   "claim": "C",
+   "text": "Four U.S. states sue AI developers over safety risks",
+   "why": "Adds 'over safety risks', which the headline does not say.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T17:36:45+00:00"
+  },
+  {
+   "url": "https://www.techradar.com/ai-platforms-assistants/i-cant-get-angrier-meta-caught-red-handed-secretly-destroying-rare-books-to-train-ai-models-and-authors-are-furious",
+   "headline": "Lawsuits say Meta destroys books it scans to train AI models",
+   "claim": "S1",
+   "text": "AI companies have scanned millions of books for months, many of them rare, often destroying them in the process.",
+   "why": "Source dates the knowledge, not the scanning, to a few months.",
+   "verdict": "line dropped",
+   "at": "2026-12-17T17:36:45+00:00"
+  },
+  {
+   "url": "https://variety.com/2026/film/features/denis-villeneuve-lance-oppenheim-dune-3-nathan-fielder-bond-robert-pattinson-1236976218/",
+   "headline": "Denis Villeneuve says he wanted Robert Pattinson to play James Bond",
+   "claim": "S1",
+   "text": "Villeneuve and filmmaker Lance Oppenheim discussed \"Dune: Part Three\" and Elizabeth Holmes in a Variety conversation.",
+   "why": "Variety conversation is a different event than the headline's.",
+   "verdict": "line dropped",
+   "at": "2026-12-17T17:36:45+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261217/p44#a261217p44",
+   "headline": "Appeals court overturns Kove's $525 million patent award against AWS",
+   "claim": "H",
+   "text": "Appeals court overturns Kove's $525 million patent award against AWS",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T17:36:45+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html",
+   "headline": "JPMorgan names Microsoft, Meta and Broadcom top picks",
+   "claim": "H",
+   "text": "JPMorgan names Microsoft, Meta and Broadcom top picks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T17:36:45+00:00"
+  },
+  {
+   "url": "https://variety.com/2026/film/features/denis-villeneuve-lance-oppenheim-dune-3-nathan-fielder-bond-robert-pattinson-1236976218/",
+   "headline": "Denis Villeneuve says he wanted Robert Pattinson to play James Bond",
+   "claim": "H",
+   "text": "Denis Villeneuve says he wanted Robert Pattinson to play James Bond",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T17:36:45+00:00"
   }
  ]
 }

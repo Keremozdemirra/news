@@ -14,11 +14,6 @@
   "n": 1,
   "why": "repeats recent headline R29"
  },
- "https://mexiconewsdaily.com/north-central-pacific-coast/mnd-local-puerto-vallarta-politics/": {
-  "at": "2026-12-16T17:35:37+00:00",
-  "n": 1,
-  "why": "headline: title case headline, not relevant to the audience"
- },
  "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html": {
   "at": "2026-12-17T16:28:10+00:00",
   "n": 3,
@@ -155,9 +150,9 @@
   "why": "repeats recent headline R1"
  },
  "https://www.euronews.com/2026/12/17/oil-prices-climb-for-second-day-as-tanker-attacks-fuel-supply-fears": {
-  "at": "2026-12-17T10:59:42+00:00",
+  "at": "2026-12-17T17:38:32+00:00",
   "n": 2,
-  "why": "repeats recent headline R12"
+  "why": "repeats recent headline R33"
  },
  "https://www.scmp.com/week-asia/lifestyle-culture/article/3378499/backlash-japan-restaurant-bans-singaporeans-over-last-minute-cancellation": {
   "at": "2026-12-17T10:59:42+00:00",
@@ -338,5 +333,10 @@
   "at": "2026-12-17T17:00:31+00:00",
   "n": 1,
   "why": "same event as story 5"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-17/secretary-lutnick-says-huang-should-not-be-indicted-video": {
+  "at": "2026-12-17T17:38:32+00:00",
+  "n": 4,
+  "why": "repeats recent headline R20"
  }
 }

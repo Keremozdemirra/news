@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-17-1738-1",
+ "batch": "2026-12-17-1738",
+ "n": 1,
+ "created": "2026-12-17T17:39:05+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Resy restores service after taking its platform offline\n\nResy · Business\n\nResy said it took the platform offline on Wednesday after detecting \"suspicious activity\" and that service returned Thursday morning. Resy's outage left restaurants and diners in limbo during the busy holiday season.\n\nReported by The New York Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-17-1738-1\n\nSend this on if you run a restaurant or book tables on Resy.\n\n#resy #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/resy-s-outage-wreaks-havoc-for-diners-restaurants-during-busy-holiday-season",
+  "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html"
+ ],
+ "headlines": [
+  "Resy restores service after taking its platform offline"
+ ],
+ "share_for": "if you run a restaurant or book tables on Resy",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.082,
+ "figure": "",
+ "company": "Resy",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "restaurant table",
+ "orgs": [
+  "Resy"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Resy said it took the platform offline on Wednesday after detecting \"suspicious activity\" and that service returned Thursday morning.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Resy's outage left restaurants and diners in limbo during the busy holiday season.",
+ "supported": "996f9c07d11d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-17T16:37:28+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-17T16:59:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+  "https://www.bloomberg.com/news/articles/2026-12-17/resy-s-outage-wreaks-havoc-for-diners-restaurants-during-busy-holiday-season"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T17:39:05+00:00",
+ "story": ""
+}
