@@ -1,18 +1,8 @@
 {
- "https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html": {
-  "at": "2026-12-16T09:14:53+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-16T14:54:44+00:00",
   "n": 2,
   "why": "repeats recent headline R33"
- },
- "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx": {
-  "at": "2026-12-16T09:14:53+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.japantimes.co.jp/commentary/2026/12/16/world/ai-encryption-threats-grow/": {
   "at": "2026-12-16T09:59:17+00:00",
@@ -50,9 +40,9 @@
   "why": "repeats recent headline R65"
  },
  "https://www.theglobeandmail.com/business/article-five-us-states-sue-american-chinese-ai-giants-openai-anthropic-google/": {
-  "at": "2026-12-17T03:11:26+00:00",
+  "at": "2026-12-17T09:22:00+00:00",
   "n": 1,
-  "why": "repeats recent headline R51"
+  "why": "repeats recent headline R71"
  },
  "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack": {
   "at": "2026-12-16T13:37:41+00:00",

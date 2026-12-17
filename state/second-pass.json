@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T07:53:37+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T08:24:17+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T08:26:22+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,34 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T09:21:34+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T09:22:42+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
-   "headline": "Drug makers cut off from ingredients now manufacture their own",
-   "claim": "H",
-   "text": "Drug makers cut off from ingredients now manufacture their own",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T18:44:56+00:00"
-  },
-  {
-   "url": "https://businessday.ng/news-2/article/cbn-launches-digital-platform-to-fast-track-federation-revenue-reporting/",
-   "headline": "Central Bank of Nigeria launches platform for faster revenue reporting",
-   "claim": "H",
-   "text": "Central Bank of Nigeria launches platform for faster revenue reporting",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T18:44:56+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-   "headline": "Sequoia raises new Stripe-only fund valuing Stripe at $159 billion",
-   "claim": "C",
-   "text": "Sequoia raises Stripe fund valuing it at $159 billion",
-   "why": "drops 'Stripe-only' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T19:21:24+00:00"
-  },
   {
    "url": "https://businessday.ng/news-2/article/cbn-launches-digital-platform-to-fast-track-federation-revenue-reporting/",
    "headline": "Central Bank of Nigeria launches digital platform to speed revenue reporting",
@@ -3766,6 +3741,33 @@
    "text": "Anthropic seeks $17 billion financing deal for Nvidia chips",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T08:35:26+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/military/article/3378458/us-bid-deny-beijing-element-surprise-taiwan-conflict-stalls-congress",
+   "headline": "Draft US defense bill calls for Taiwan warning strategy, no task force",
+   "claim": "C",
+   "text": "US bill seeks Taiwan warning strategy, no task force",
+   "why": "drops 'Draft' qualifier; bill is only proposed",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T09:21:34+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+   "headline": "Nepal calls for probe after Israeli shell kills four UN peacekeepers in Syria",
+   "claim": "H",
+   "text": "The four Nepali peacekeepers died in southern Syria on Wednesday when the shell hit a United Nations facility, Kathmandu said.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T09:21:34+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/",
+   "headline": "Trevor Lawrence enters concussion protocol on a short week",
+   "claim": "H",
+   "text": "Mike Evans and Deebo Samuel are listed as questionable for Thursday night, as the Lions and Bucs deal with practice absences.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T09:22:42+00:00"
   }
  ]
 }
