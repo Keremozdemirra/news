@@ -135,6 +135,12 @@
    "at": "2026-12-17T21:07:52+00:00",
    "format": "image",
    "alt": "Google limits logged-out Search users to 30 results on desktop"
+  },
+  "telegram": {
+   "id": "274",
+   "url": "https://t.me/boardread/274",
+   "at": "2026-12-17T22:33:47+00:00",
+   "found_live": true
   }
  }
 }
