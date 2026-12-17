@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-17-0835-1",
+ "batch": "2026-12-17-0835",
+ "n": 1,
+ "created": "2026-12-17T08:36:08+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Auckland mayor Wayne Brown apologizes for threat to kill journalist\n\nWayne Brown · Politics\n\nAuckland Mayor Wayne Brown apologized Thursday and will take conflict resolution training after swearing at a journalist. Brown described the episode as \"not my finest moment.\"\n\nReported by BBC; The Straits Times; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-17-0835-1\n\n#waynebrown #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+  "https://www.scmp.com/news/asia/australasia/article/3378396/auckland-mayor-apologises-threat-kill-journalist-over-useful-idiot-jibe",
+  "https://www.straitstimes.com/asia/australianz/not-my-finest-moment-new-zealand-mayor-sorry-for-threat-to-kill-journalist"
+ ],
+ "headlines": [
+  "Auckland mayor Wayne Brown apologizes for threat to kill journalist"
+ ],
+ "cover": "Auckland mayor apologizes for threat to kill journalist",
+ "share_for": "if you follow New Zealand politics or China relations",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.21,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Wayne Brown",
+ "person_role": "New Zealand politician, Mayor of Auckland",
+ "image_query": "Auckland Sky Tower",
+ "orgs": [],
+ "venue": "Auckland Council",
+ "logo_names": [],
+ "dek": "Auckland Mayor Wayne Brown apologized Thursday and will take conflict resolution training after swearing at a journalist.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Brown unleashed a string of expletives and called her an idiot. Brown described the episode as \"not my finest moment.\"",
+ "supported": "d5495dac2b0e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "The Straits Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-17T02:30:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-17T02:41:35+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-17T07:58:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+  "https://www.scmp.com/news/asia/australasia/article/3378396/auckland-mayor-apologises-threat-kill-journalist-over-useful-idiot-jibe",
+  "https://www.straitstimes.com/asia/australianz/not-my-finest-moment-new-zealand-mayor-sorry-for-threat-to-kill-journalist"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T08:36:08+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Wayne Brown 2024 (cropped).jpg",
+  "kind": "person",
+  "why": [
+   "photo of Wayne Brown, whom the cover headline does not name"
+  ],
+  "at": "2026-12-17T08:36:13+00:00"
+ }
+}

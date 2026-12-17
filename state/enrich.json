@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T08:01:33+00:00",
-   "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
-   "urls": [
-    "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates"
-   ],
-   "facts": 1
-  },
-  {
    "at": "2026-12-15T11:46:56+00:00",
    "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
    "urls": [

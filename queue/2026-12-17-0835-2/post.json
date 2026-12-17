@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-17-0835-2",
+ "batch": "2026-12-17-0835",
+ "n": 2,
+ "created": "2026-12-17T08:36:18+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 36% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nigeria's national grid collapses, output falls to 0.5 megawatts\n\nPower generation plunged to 0.50 megawatts from 2,830.75 megawatts within one hour on Wednesday. Nigeria's grid has collapsed before, and Wednesday brought another nationwide blackout.\n\nWhy it matters: Households and businesses across Nigeria lose supply from the national grid.\n\nReported by BBC; AllAfrica.\nFull article and sources: boardread.news/s/2026-12-17-0835-2\n\nSend this on if you run a business or invest in Nigeria.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612170119.html",
+  "https://allafrica.com/stories/202612170127.html",
+  "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "Nigeria's national grid collapses, output falls to 0.5 megawatts"
+ ],
+ "cover": "Nigeria grid collapses, output falls to 0.5 megawatts",
+ "share_for": "if you run a business or invest in Nigeria",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.12,
+ "figure": "0.50MW",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "electricity pylon",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Power generation plunged to 0.50 megawatts from 2,830.75 megawatts within one hour on Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nigeria's grid has collapsed before, and Wednesday brought another nationwide blackout. The BBC says the collapse exposes long-standing challenges in the electricity sector.",
+ "supported": "366e4552dc9e",
+ "by_source": [],
+ "so_what": "Households and businesses across Nigeria lose supply from the national grid.",
+ "sources": [
+  "BBC",
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-17T05:29:04+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-17T08:13:32+00:00"
+  ]
+ ],
+ "consequence": "Households and businesses across Nigeria lose supply from the national grid.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": {
+  "type": "why",
+  "label": "Why it matters",
+  "text": "Households and businesses across Nigeria lose supply from the national grid.",
+  "source": "",
+  "url": ""
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 51,
+    "s": "0.5",
+    "quote": "… National Grid Collapses Again, Drops to 0.5mw. [Vanguard] Nigeria was thrown into …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612170127.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 28,
+    "s": "0.50",
+    "quote": "… with power generation plunging to 0.50 megawatts …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612170127.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+  "https://allafrica.com/stories/202612170119.html",
+  "https://allafrica.com/stories/202612170127.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T08:36:18+00:00",
+ "story": ""
+}

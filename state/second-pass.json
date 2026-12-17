@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T07:16:50+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T07:51:02+00:00",
-   "checked": 13,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T07:53:37+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,26 +1187,21 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T08:35:26+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T08:36:37+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc",
-   "headline": "Judge sets January 19 deposition for Trump in $10 billion BBC suit",
-   "claim": "S3",
-   "text": "A federal judge then set a December 11 deadline and later pushed it back.",
-   "why": "Dec 11 deadline is a separate, earlier event than the January setting.",
-   "verdict": "line dropped",
-   "at": "2026-12-15T18:44:56+00:00"
-  },
-  {
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "headline": "Google launches Lyria 4 music model with editable song outlines",
-   "claim": "H",
-   "text": "Google launches Lyria 4 music model with editable song outlines",
-   "why": "Sources say users edit a section or instrument, not the outline.",
-   "at": "2026-12-15T18:44:56+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
    "headline": "Drug makers cut off from ingredients now manufacture their own",
@@ -3766,6 +3749,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T08:00:45+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/malaysia-pm-says-bid-to-topple-government-on-hold",
+   "headline": "Malaysia's Anwar says bid to topple his government is on hold",
+   "claim": "H",
+   "text": "Anwar said the plot failed to win majority backing inside the party behind it, which he did not name, after talk of a coalition bloc pulling out.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T08:35:26+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-17/the-asia-trade-12-17-2026-video",
+   "headline": "Anthropic seeks $17 billion financing deal for Nvidia chips",
+   "claim": "H",
+   "text": "Anthropic seeks $17 billion financing deal for Nvidia chips",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T08:35:26+00:00"
   }
  ]
 }

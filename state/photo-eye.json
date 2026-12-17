@@ -5999,6 +5999,18 @@
    "why": "Icelandic town with a cell tower; wrong country, generic stand-in unrelated to Irancell or MTN.",
    "file": "Cell Tower in Stykkishólmur.jpg",
    "at": "2026-12-17T07:59:47+00:00"
+  },
+  "731821cc0e090f2d5d6a": {
+   "ok": true,
+   "why": "Smiling bearded man in glasses and suit; file title identifies Wayne Brown, the story's subject.",
+   "file": "Wayne Brown 2024 (cropped).jpg",
+   "at": "2026-12-17T08:35:31+00:00"
+  },
+  "e5cbcf4459505a746a5b": {
+   "ok": false,
+   "why": "Rooppur nuclear plant cooling towers in Bangladesh, not Nigeria; wrong country and not Nigeria's grid.",
+   "file": "Cooling Tower of Rooppur Nuclear Power Plant (3).jpg",
+   "at": "2026-12-17T08:35:35+00:00"
   }
  },
  "days": {
@@ -6038,8 +6050,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 56,
-   "refused": 23,
+   "calls": 58,
+   "refused": 24,
    "error": 0
   }
  }

@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-17-0835-3",
+ "batch": "2026-12-17-0835",
+ "n": 3,
+ "created": "2026-12-17T08:36:26+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia's Anwar says bid to topple his government is on hold\n\nAnwar said the plot failed to win majority backing inside the party behind it, which he did not name, after talk of a coalition bloc pulling out.\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-17-0835-3\n\nSend this on if you follow Malaysian politics.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/malaysia-pm-says-bid-to-topple-government-on-hold"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/malaysia-anwar-plot-topple-government-failed-6722541",
+  "https://www.straitstimes.com/asia/malaysia-pm-says-bid-to-topple-government-on-hold"
+ ],
+ "headlines": [
+  "Malaysia's Anwar says bid to topple his government is on hold"
+ ],
+ "cover": "Anwar says bid to topple his government is on hold",
+ "share_for": "if you follow Malaysian politics",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.074,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Malaysian politician, Prime Minister of Malaysia",
+ "image_query": "Parliament House Kuala Lumpur",
+ "orgs": [],
+ "venue": "Parliament of Malaysia",
+ "logo_names": [],
+ "dek": "Anwar said the plot failed to win majority backing inside the party behind it, which he did not name, after talk of a coalition bloc pulling out.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "93eb37ce8341",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-17T07:28:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-17T07:56:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/malaysia-pm-says-bid-to-topple-government-on-hold",
+  "https://www.channelnewsasia.com/asia/malaysia-anwar-plot-topple-government-failed-6722541"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T08:36:26+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
