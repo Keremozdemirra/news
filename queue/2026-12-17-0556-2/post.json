@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-17-0556-2",
+ "batch": "2026-12-17-0556",
+ "n": 2,
+ "created": "2026-12-17T05:56:35+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sergey Brin's AI role at Google shifts focus to commercial goals, FT says\n\nGoogle, Sergey Brin · AI\n\nJeff Dean and Noam Shazeer are among the executives who left as Brin's role grew, according to sources. Brin, a Google co-founder, has become a key figure in the company's AI strategy, which has turned away from pursuing knowledge.\n\nReported by Financial Times.\nFull article and sources: boardread.news/s/2026-12-17-0556-2\n\nSend this on if you work in AI or follow Google.\n\n#google #sergeybrin #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261217/p1#a261217p1"
+ ],
+ "links": [
+  "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
+  "https://www.techmeme.com/261217/p1#a261217p1"
+ ],
+ "headlines": [
+  "Sergey Brin's AI role at Google shifts focus to commercial goals, FT says"
+ ],
+ "share_for": "if you work in AI or follow Google",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "Sergey Brin Ted 2010 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Sergey Brin Ted 2010 (cropped).jpg",
+ "score": 8.138,
+ "figure": "",
+ "company": "Google",
+ "ticker": null,
+ "person": "Sergey Brin",
+ "person_role": "American computer scientist, Google co-founder",
+ "image_query": "Googleplex",
+ "orgs": [
+  "Google",
+  "Financial Times"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Jeff Dean and Noam Shazeer are among the executives who left as Brin's role grew, according to sources.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Brin, a Google co-founder, has become a key figure in the company's AI strategy, which has turned away from pursuing knowledge.",
+ "supported": "fac45c278428",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-17T05:00:09+00:00"
+  ],
+  [
+   "Financial Times",
+   "2026-12-17T05:40:07+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Steve Jurvetson, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Sergey Brin Ted 2010 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Steve Jurvetson",
+  "licence": "CC BY 2.0",
+  "file": "Sergey Brin Ted 2010 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Sergey_Brin_Ted_2010_%28cropped%29.jpg",
+  "title": "Sergey Brin Ted 2010 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T05:56:35+00:00",
+ "story": ""
+}

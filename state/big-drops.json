@@ -1,15 +1,4 @@
 {
- "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss": {
-  "at": "2026-12-16T05:47:10+00:00",
-  "first": "2026-12-16T03:21:56+00:00",
-  "headline": "US Border Patrol agent charged with murder of Alex Pretti",
-  "why": "select: skip topic 'murder'",
-  "newsrooms": 4,
-  "score": 9.21,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick": {
   "at": "2026-12-16T14:49:01+00:00",
   "first": "2026-12-16T14:02:37+00:00",
@@ -77,12 +66,12 @@
   "company": ""
  },
  "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html": {
-  "at": "2026-12-17T04:52:38+00:00",
+  "at": "2026-12-17T05:52:04+00:00",
   "first": "2026-12-17T04:16:29+00:00",
   "headline": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
   "why": "select: skip topic 'kills at least four'",
   "newsrooms": 4,
-  "score": 10.53,
+  "score": 10.37,
   "dek": "",
   "person": "",
   "company": ""

@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-17-0556-1",
+ "batch": "2026-12-17-0556",
+ "n": 1,
+ "created": "2026-12-17T05:56:11+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Insee says France's economy stays weak through mid-2027\n\nInsee · Economy\n\nBusiness investment has fallen as the heavily indebted state pulls back support and raises taxes, with high energy and borrowing costs adding to the drag.\n\nReported by Financial Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-17-0556-1\n\nSend this on if you run a business in France.\n\n#insee #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/ecc6c0b0-adfa-4df7-9a6f-2a48f7b89ad3?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election",
+  "https://www.ft.com/content/ecc6c0b0-adfa-4df7-9a6f-2a48f7b89ad3?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Insee says France's economy stays weak through mid-2027"
+ ],
+ "share_for": "if you run a business in France",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.53,
+ "figure": "",
+ "company": "Insee",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Insee"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Business investment has fallen as the heavily indebted state pulls back support and raises taxes, with high energy and borrowing costs adding to the drag.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "5ff0223b49fd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-16T16:00:00+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-17T05:00:09+00:00"
+  ]
+ ],
+ "consequence": "French companies operate with less state support and higher taxes while investment falls.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/ecc6c0b0-adfa-4df7-9a6f-2a48f7b89ad3?syn-25a6b1a6=1",
+  "https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T05:56:11+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

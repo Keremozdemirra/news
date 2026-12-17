@@ -5855,6 +5855,24 @@
    "why": "Generic Seoul skyline across a river; not the statistics ministry or the surveyed firms.",
    "file": "Skyline of Yeouido, a prominent finance district in Seoul.jpg",
    "at": "2026-12-17T04:56:00+00:00"
+  },
+  "490fab28f70be7baa292": {
+   "ok": true,
+   "why": "Close-up portrait of a blonde woman in dark jacket; file title identifies her as Marine Le Pen, the named subject.",
+   "file": "Marine Le Pen (2017-03-24) 01 cropped.jpg",
+   "at": "2026-12-17T05:55:20+00:00"
+  },
+  "db36bfd00e45d7f3c66e": {
+   "ok": true,
+   "why": "Close-up portrait of the story's named subject, per the file title; plain but correct.",
+   "file": "Sergey Brin Ted 2010 (cropped).jpg",
+   "at": "2026-12-17T05:55:44+00:00"
+  },
+  "38f51d58edc9cc976643": {
+   "ok": true,
+   "why": "Woori Bank headquarters tower with its logo and signage, the story's named company.",
+   "file": "Woori Bank-HQ.jpg",
+   "at": "2026-12-17T05:55:50+00:00"
   }
  },
  "days": {
@@ -5894,7 +5912,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 32,
+   "calls": 35,
    "refused": 14,
    "error": 0
   }

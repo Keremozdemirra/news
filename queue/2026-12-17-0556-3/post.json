@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-17-0556-3",
+ "batch": "2026-12-17-0556",
+ "n": 3,
+ "created": "2026-12-17T05:56:54+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "France's top court rejects Marine Le Pen's challenge to her conviction\n\nMarine Le Pen · Politics\n\nThe ruling clears the way for her appeal in March, with a verdict likely just weeks before the April presidential vote.\n\nReported by Al Jazeera; Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-17-0556-3\n\nSend this on if you follow French politics.\n\n#marinelepen #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+  "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html"
+ ],
+ "headlines": [
+  "France's top court rejects Marine Le Pen's challenge to her conviction"
+ ],
+ "cover": "France's top court rejects Le Pen conviction challenge",
+ "share_for": "if you follow French politics",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Marine Le Pen (2017-03-24) 01 cropped.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Marine Le Pen (2017-03-24) 01 cropped.jpg",
+ "score": 9.161,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Marine Le Pen",
+ "person_role": "French politician, far-right presidential candidate",
+ "image_query": "",
+ "orgs": [],
+ "venue": "Constitutional Council (France)",
+ "logo_names": [],
+ "dek": "The ruling clears the way for her appeal in March, with a verdict likely just weeks before the April presidential vote.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "af13883ae122",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "Le Monde in English",
+   "2026-12-16T21:35:48+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-17T02:30:51+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+  "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html"
+ ],
+ "credit": "Photo: The Russian Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Marine Le Pen (2017-03-24) 01 cropped.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "The Russian Presidential Press and Information Office",
+  "licence": "CC BY 4.0",
+  "file": "Marine Le Pen (2017-03-24) 01 cropped.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_%282017-03-24%29_01_cropped.jpg",
+  "title": "Marine Le Pen (2017-03-24) 01 cropped",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T05:56:54+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

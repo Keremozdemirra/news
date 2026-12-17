@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T05:14:34+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T05:23:45+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T05:24:47+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,61 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T05:54:41+00:00",
+   "checked": 7,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T05:57:18+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html",
-   "headline": "Morgan Stanley says Eli Lilly stock has room to rise on new launches",
-   "claim": "H",
-   "text": "Morgan Stanley expects the drugmaker's rollout of several weight-loss and diabetes products in different markets to lift the shares.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T15:20:39+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "European Parliament backs weaker combustion engine ban",
-   "claim": "H",
-   "text": "The vote sets Parliament's negotiating stance on the European Commission's Automotive Package.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T15:20:39+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
-   "headline": "BP cuts oil output in a strategy overhaul under CEO Meg O'Neill",
-   "claim": "H",
-   "text": "O'Neill presented the plan at a capital markets day in New York.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T15:20:39+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/mercuria-loses-case-over-baltic-exchange-iran-war-tanker-rates",
-   "headline": "Mercuria loses court fight",
-   "claim": "C",
-   "text": "Mercuria loses court fight over main tanker rate",
-   "why": "adds 'over main tanker rate', not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T16:39:41+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2836",
-   "headline": "Latvia, Lithuania and Romania receive more than €2.1 billion under SAFE",
-   "claim": "H",
-   "text": "Latvia, Lithuania and Romania receive more than €2.1 billion under SAFE",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T16:39:41+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/ai-proposal-would-ease-chile-tech-rules-in-bid-for-investment",
-   "headline": "Chile seeks to scrap its proposed AI regulations",
-   "claim": "H",
-   "text": "Chile seeks to scrap its proposed AI regulations",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T17:00:35+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2836",
    "headline": "Latvia, Lithuania and Romania receive more than €2.1 billion under SAFE",
@@ -3761,6 +3709,58 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T04:55:24+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+   "headline": "France's top court rejects Marine Le Pen's challenge to her conviction",
+   "claim": "W",
+   "text": "French voters learn the outcome of her appeal shortly before the April presidential election.",
+   "why": "source says ruling only expected; copy states outcome as certain",
+   "verdict": "line dropped",
+   "at": "2026-12-17T05:54:41+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+   "headline": "Congress clears full retirement pay for combat-injured veterans",
+   "claim": "H",
+   "text": "Congress clears full retirement pay for combat-injured veterans",
+   "why": "source body says only the House passed it",
+   "at": "2026-12-17T05:54:41+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/ecc6c0b0-adfa-4df7-9a6f-2a48f7b89ad3?syn-25a6b1a6=1",
+   "headline": "Insee says France's economy stays weak through mid-2027",
+   "claim": "H",
+   "text": "Business investment has fallen as the heavily indebted state pulls back support and raises taxes, with high energy and borrowing costs adding to the drag.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T05:54:41+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+   "headline": "France's top court rejects Marine Le Pen's challenge to her conviction",
+   "claim": "H",
+   "text": "The ruling clears the way for her appeal in March, with a verdict likely just weeks before the April presidential vote.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T05:54:41+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video",
+   "headline": "Iran widens attacks on merchant ships while oil flows hold",
+   "claim": "H",
+   "text": "Iran widens attacks on merchant ships while oil flows hold",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T05:54:41+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10972833",
+   "headline": "Woori Bank hit by suspected AI-powered cyberattack, 14,175 records exposed",
+   "claim": "H",
+   "text": "The breach hit a partner-services system and exposed 13,437 employee records and 738 others, adding to a run of hacks at South Korean lenders.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T05:54:41+00:00"
   }
  ]
 }
