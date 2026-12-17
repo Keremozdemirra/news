@@ -6113,6 +6113,12 @@
    "why": "The U.S. Treasury Building in Washington, the institution's own building, clearly visible.",
    "file": "Us-treasury-building.jpg",
    "at": "2026-12-17T10:59:41+00:00"
+  },
+  "90702ca4b2c6dbf28e02": {
+   "ok": true,
+   "why": "Close-up of a man at microphones, identified by file title as Javier Milei, named in story",
+   "file": "Javier Milei in 2026 (cropped 1).jpg",
+   "at": "2026-12-17T11:18:28+00:00"
   }
  },
  "days": {
@@ -6152,7 +6158,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 75,
+   "calls": 76,
    "refused": 25,
    "error": 0
   }

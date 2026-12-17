@@ -1450,5 +1450,89 @@
    "footage_seconds": 0,
    "footage": ""
   }
+ },
+ "2026-12-17-0201-3": {
+  "file": "2026-12-17-1112-trial-2026-12-17-0201-3/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-17T11:23:47+00:00",
+  "design": "d-223aa87751",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 21.31,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.89,
+    "parts": {
+     "importance": 2.31,
+     "people": 1.0,
+     "complexity": 0.58,
+     "audience": 2.0
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Cancillería Argentina, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Cámara de Diputados de la Nación Argentina, Public domain, via Wikimedia Commons",
+    "Map: Natural Earth, public domain",
+    "Photo: Elekes Andor, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Cancillería Argentina, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Cámara de Diputados de la Nación Argentina, Public domain, via Wikimedia Commons | Map: Natural Earth, public domain | Photo: Elekes Andor, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.48,
+     0
+    ],
+    [
+     2.48,
+     5.31,
+     1
+    ],
+    [
+     5.31,
+     7.93,
+     3
+    ],
+    [
+     7.93,
+     10.4,
+     0
+    ],
+    [
+     10.4,
+     12.95,
+     2
+    ],
+    [
+     12.95,
+     17.61,
+     1
+    ],
+    [
+     17.61,
+     21.31,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "card:(-34.0, -64.0, 'Argentina')",
+    "photo:pic0.jpg",
+    "photo:pic2.jpg",
+    "photo:pic1.jpg",
+    "photo:pic0.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
+  }
  }
 }
