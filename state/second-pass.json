@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T01:03:38+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T01:37:53+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T01:39:44+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T01:24:10+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T01:25:24+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.engadget.com/2346269/star-trek-chief-alex-kurtzman-officially-steps-down/",
-   "headline": "Alex Kurtzman leaves CBS Studios at the end of the year",
-   "claim": "H",
-   "text": "Kurtzman has overseen nearly all of Star Trek's streaming era and is leaving to pursue new opportunities.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T09:59:18+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-   "headline": "Dionne Warwick, 86, retires from performing after almost 66 years",
-   "claim": "C",
-   "text": "Dionne Warwick, 86, retires after almost 66 years",
-   "why": "Drops 'from performing', broadening the retirement claim.",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T11:49:31+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/india-court-pauses-probe-walmarts-myntra-after-potential-535-million-penalty-warning-6717501",
    "headline": "India court pauses probe of Walmart's Myntra",
@@ -3757,6 +3739,23 @@
    "text": "France's top court rejects Marine Le Pen's constitutional challenge",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T00:52:46+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "headline": "Most analysts expect rates to rise from 4% to 4.25% on Thursday",
+   "claim": "H",
+   "text": "Most analysts expect rates to rise from 4% to 4.25% on Thursday",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T01:24:10+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates",
+   "headline": "Four key bowlers ruled out of Australia v New Zealand Test in Adelaide",
+   "claim": "S2",
+   "text": "The temperature in Adelaide reached 28C in the morning, with a high of 30C expected through the day.",
+   "why": "source says 'already reached', not 'in the morning'",
+   "verdict": "line dropped",
+   "at": "2026-12-17T01:25:24+00:00"
   }
  ]
 }

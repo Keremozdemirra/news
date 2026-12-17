@@ -33,12 +33,12 @@
   "company": ""
  },
  "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-16T18:42:19+00:00",
+  "at": "2026-12-17T01:22:30+00:00",
   "first": "2026-12-16T18:42:19+00:00",
-  "headline": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+  "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
   "why": "select: skip topic 'killed'",
   "newsrooms": 4,
-  "score": 9.55,
+  "score": 10.59,
   "dek": "",
   "person": "",
   "company": ""
@@ -66,12 +66,12 @@
   "company": ""
  },
  "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss": {
-  "at": "2026-12-17T00:50:41+00:00",
+  "at": "2026-12-17T01:22:30+00:00",
   "first": "2026-12-17T00:41:54+00:00",
   "headline": "Outrage after Israeli strike on UN facility in Syria kills four",
   "why": "select: skip topic 'kills four'",
   "newsrooms": 4,
-  "score": 10.56,
+  "score": 10.48,
   "dek": "",
   "person": "",
   "company": ""

@@ -4,11 +4,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
-  "at": "2026-12-16T00:30:23+00:00",
-  "n": 3,
-  "why": "not relevant to the audience"
- },
  "https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html": {
   "at": "2026-12-16T09:14:53+00:00",
   "n": 2,
@@ -268,5 +263,10 @@
   "at": "2026-12-16T23:42:42+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-17/how-japan-plans-to-unlock-investment-with-a-bigger-corporate-bond-market": {
+  "at": "2026-12-17T01:24:42+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

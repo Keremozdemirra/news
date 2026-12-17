@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-17-0125-1",
+ "batch": "2026-12-17-0125",
+ "n": 1,
+ "created": "2026-12-17T01:25:47+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Adelaide Oval (20017702996).jpg",
+   "credit": "Photo: TheLeadSA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "TheLeadSA",
+    "licence": "CC BY 2.0",
+    "file": "Adelaide Oval (20017702996).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Adelaide_Oval_%2820017702996%29.jpg",
+    "title": "Adelaide Oval (20017702996)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Four key bowlers ruled out of Australia v New Zealand Test in Adelaide\n\nInjuries across both sides remove four key bowlers from the second men's Test, which began with Australia fielding at Adelaide Oval. The pitch at Adelaide Oval has a tinge of green.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-17-0125-1\n\nSend this on if you follow Australia or New Zealand cricket.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates"
+ ],
+ "headlines": [
+  "Four key bowlers ruled out of Australia v New Zealand Test in Adelaide"
+ ],
+ "cover": "Four key bowlers ruled out of Adelaide Test",
+ "share_for": "if you follow Australia or New Zealand cricket",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Adelaide Oval (20017702996).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Adelaide Oval (20017702996).jpg",
+ "score": 8.132,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Adelaide Oval",
+ "orgs": [],
+ "venue": "Adelaide Oval",
+ "logo_names": [],
+ "dek": "Injuries across both sides remove four key bowlers from the second men's Test, which began with Australia fielding at Adelaide Oval.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Australia batted first in the opening Test in Perth. The pitch at Adelaide Oval has a tinge of green.",
+ "supported": "bd4b30e9e425",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-16T09:13:43+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-17T01:08:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates",
+  "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: TheLeadSA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Adelaide Oval (20017702996).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "TheLeadSA",
+  "licence": "CC BY 2.0",
+  "file": "Adelaide Oval (20017702996).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Adelaide_Oval_%2820017702996%29.jpg",
+  "title": "Adelaide Oval (20017702996)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T01:25:47+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

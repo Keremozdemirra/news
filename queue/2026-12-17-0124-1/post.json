@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-17-0124-1",
+ "batch": "2026-12-17-0124",
+ "n": 1,
+ "created": "2026-12-17T01:24:46+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Pipeline and Mountains Alaska Oil Pipeline (4597397875).jpg",
+   "credit": "Photo: Malcolm Manners from Lakeland FL, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Malcolm Manners from Lakeland FL, USA",
+    "licence": "CC BY 2.0",
+    "file": "Pipeline and Mountains Alaska Oil Pipeline (4597397875).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Pipeline_and_Mountains_Alaska_Oil_Pipeline_%284597397875%29.jpg",
+    "title": "Pipeline and Mountains Alaska Oil Pipeline (4597397875)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Six large US pipeline operators ask Congress for long-term shipping contracts\n\nThe operators say contracts on existing infrastructure would encourage investment in aging crude pipelines. The six run oil and fuel pipelines and want Congress to overhaul US transport rules.\n\nBoardRead check: Brent crude was $83.33 a barrel on 15 Dec 2026, against $92.94 a month earlier. Source: EIA.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-17-0124-1\n\nSend this on if you ship crude or invest in pipelines.\n\n#congress #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/pipeline-firms-push-congress-to-overhaul-us-transport-rules"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/pipeline-firms-push-congress-to-overhaul-us-transport-rules"
+ ],
+ "headlines": [
+  "Six large US pipeline operators ask Congress for long-term shipping contracts"
+ ],
+ "cover": "Six pipeline firms ask Congress for long-term contracts",
+ "share_for": "if you ship crude or invest in pipelines",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Pipeline and Mountains Alaska Oil Pipeline (4597397875).jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Pipeline and Mountains Alaska Oil Pipeline (4597397875).jpg",
+ "score": 8.221,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil pipeline",
+ "orgs": [
+  "Congress"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The operators say contracts on existing infrastructure would encourage investment in aging crude pipelines.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The six run oil and fuel pipelines and want Congress to overhaul US transport rules.",
+ "supported": "6a6aa1f731c7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-16T23:36:41+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "Brent crude was $83.33 a barrel on 15 Dec 2026, against $92.94 a month earlier.",
+  "source": "EIA",
+  "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-16/pipeline-firms-push-congress-to-overhaul-us-transport-rules"
+ ],
+ "credit": "Photo: Malcolm Manners from Lakeland FL, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Pipeline and Mountains Alaska Oil Pipeline (4597397875).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Malcolm Manners from Lakeland FL, USA",
+  "licence": "CC BY 2.0",
+  "file": "Pipeline and Mountains Alaska Oil Pipeline (4597397875).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Pipeline_and_Mountains_Alaska_Oil_Pipeline_%284597397875%29.jpg",
+  "title": "Pipeline and Mountains Alaska Oil Pipeline (4597397875)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T01:24:46+00:00",
+ "story": ""
+}
