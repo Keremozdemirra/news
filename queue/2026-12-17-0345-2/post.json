@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-17-0345-2",
+ "batch": "2026-12-17-0345",
+ "n": 2,
+ "created": "2026-12-17T03:45:50+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "National Park Service lets visitors carry guns into public facilities\n\nNational Park Service · Politics\n\nThe rule took effect Wednesday and covers areas like visitor centers and exhibit halls, with firearm laws of each level of government still applying. The Justice Department's Office of Legal Counsel issued a legal opinion earlier this year, before the service changed the rule.\n\nReported by The New York Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-17-0345-2\n\nSend this on if you visit US national parks.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
+  "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms"
+ ],
+ "headlines": [
+  "National Park Service lets visitors carry guns into public facilities"
+ ],
+ "share_for": "if you visit US national parks",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.153,
+ "figure": "",
+ "company": "National Park Service",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "national park visitor center",
+ "orgs": [
+  "National Park Service",
+  "US Department of Justice"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The rule took effect Wednesday and covers areas like visitor centers and exhibit halls, with firearm laws of each level of government still applying.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Justice Department's Office of Legal Counsel issued a legal opinion earlier this year, before the service changed the rule.",
+ "supported": "9dc11254d732",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-16T23:20:51+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-17T03:35:06+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
+  "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T03:45:50+00:00",
+ "story": ""
+}

@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T03:18:13+00:00",
-   "url": "https://www.livemint.com/companies/nvidia-acquires-14-04-stake-in-l-t-subsidiary-ltn-compute-for-rs-218-6-crore-to-boost-ai-infra-in-india-11797303324414.html",
-   "urls": [
-    "https://www.livemint.com/companies/nvidia-acquires-14-04-stake-in-l-t-subsidiary-ltn-compute-for-rs-218-6-crore-to-boost-ai-infra-in-india-11797303324414.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-15T05:06:41+00:00",
    "url": "https://www.koreaherald.com/article/10970042",
    "urls": [
@@ -269,8 +261,7 @@
     "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
     "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-16T04:37:25+00:00",

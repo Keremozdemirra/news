@@ -5819,6 +5819,18 @@
    "why": "Official portrait of Mike Johnson, the named subject, per file title; Capitol view behind.",
    "file": "Speaker Mike Johnson Official Portrait (cropped)(b).jpg",
    "at": "2026-12-17T02:39:07+00:00"
+  },
+  "5952a62cfe7c4ff79c4d": {
+   "ok": true,
+   "why": "SpaceX headquarters building with its sign, the company the story is about.",
+   "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+   "at": "2026-12-17T03:45:10+00:00"
+  },
+  "5f8402fb39fdc56b8d89": {
+   "ok": true,
+   "why": "Peace Palace in The Hague, the International Court of Justice's seat, shown clearly",
+   "file": "Den Haag Peace Palace (1).jpg",
+   "at": "2026-12-17T03:45:21+00:00"
   }
  },
  "days": {
@@ -5858,7 +5870,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 26,
+   "calls": 28,
    "refused": 11,
    "error": 0
   }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T03:26:23+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T03:58:08+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T03:59:21+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,59 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T03:44:49+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T03:46:28+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/two-planes-collide-at-jfk-airport-video",
-   "headline": "Two planes clip tails on the ground at New York's JFK airport",
-   "claim": "C",
-   "text": "Two planes clip tails at New York's JFK airport",
-   "why": "drops 'on the ground' from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T14:47:28+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
-   "headline": "Venezuela pardons more than 1,000 people held",
-   "claim": "C",
-   "text": "Venezuela pardons more than 1,000 protest detainees",
-   "why": "adds 'protest'; NYT and Guardian say political prisoners",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T14:47:28+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html",
-   "headline": "Morgan Stanley says Eli Lilly stock should rise",
-   "claim": "H",
-   "text": "Morgan Stanley says Eli Lilly stock should rise",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T14:47:28+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "European Parliament backs weaker combustion engine ban",
-   "claim": "H",
-   "text": "European Parliament backs weaker combustion engine ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T14:47:28+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3378207/xi-jinping-joins-donald-trump-centre-g20-family-photos-allies-further-back",
-   "headline": "Xi Jinping stands beside Donald Trump in the G20 family photo in Miami",
-   "claim": "H",
-   "text": "Xi Jinping stands beside Donald Trump in the G20 family photo in Miami",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T14:47:28+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/radiant-world-founder-blames-glencore-for-unusual-document-trail",
-   "headline": "Radiant World founder denies fraud, says Glencore asked for the documents",
-   "claim": "H",
-   "text": "Radiant World founder denies fraud, says Glencore asked for the documents",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T14:47:28+00:00"
-  },
   {
    "url": "https://businessday.ng/energy/article/neiti-uncovers-3-67bn-oil-revenue-gaps-questions-nnpcs-n4-33trn-dividends/",
    "headline": "Nigeria's NEITI reports $3.67 billion in unresolved oil revenue gaps",
@@ -3760,6 +3710,59 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T03:12:17+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
+   "headline": "National Park Service lets visitors carry guns into public facilities",
+   "claim": "C",
+   "text": "National Park Service allows guns in public facilities",
+   "why": "drops 'visitors'; implies guns allowed generally, not for visitors.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T03:44:49+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/auric-unveils-441m-earnings-blueprint-for-wa-gold-hub-20261217-p61nbc.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Auric Mining forecasts $441M EBITDA from standalone WA gold production",
+   "claim": "C",
+   "text": "Auric Mining forecasts $441M EBITDA for WA gold",
+   "why": "drops 'standalone'; sources tie the forecast to standalone production.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T03:44:49+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/spacex-developing-in-house-ai-chip-with-broadcom-sources-say",
+   "headline": "SpaceX is developing an AI chip with Broadcom, sources say",
+   "claim": "H",
+   "text": "The chip would be made by TSMC rather than Terafab starting around mid-2028, though the design may not be finished until 2029.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T03:44:49+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
+   "headline": "National Park Service lets visitors carry guns into public facilities",
+   "claim": "H",
+   "text": "The rule took effect Wednesday and covers areas like visitor centers and exhibit halls, with firearm laws of each level of government still applying.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T03:44:49+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/crime-legal/eu-myanmar-sanctions-genocide/",
+   "headline": "European Parliament seeks more Myanmar sanctions",
+   "claim": "H",
+   "text": "Lawmakers want added penalties after the International Court of Justice found last month that Myanmar committed genocide against the Rohingya in Rakhine state.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T03:44:49+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/auric-unveils-441m-earnings-blueprint-for-wa-gold-hub-20261217-p61nbc.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Auric Mining forecasts $441M EBITDA from standalone WA gold production",
+   "claim": "H",
+   "text": "Auric Mining forecasts $441M EBITDA from standalone WA gold production",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T03:44:49+00:00"
   }
  ]
 }

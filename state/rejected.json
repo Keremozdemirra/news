@@ -14,16 +14,6 @@
   "n": 3,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://businessday.ng/africa/article/world-in-brief-zelenskiy-offers-to-quit-for-peace-nvidia-halts-china-chip-shipments-ghana-revives-anti-lgbtq-bill-and-other-stories/": {
-  "at": "2026-12-16T03:23:51+00:00",
-  "n": 5,
-  "why": "repeats recent headline R69"
- },
- "https://www.bloomberg.com/news/articles/2026-12-16/solar-group-gcl-shares-tumble-on-probe-by-chinese-regulator": {
-  "at": "2026-12-16T03:23:51+00:00",
-  "n": 1,
-  "why": "repeats recent headline R10"
- },
  "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss": {
   "at": "2026-12-16T05:15:49+00:00",
   "n": 3,
@@ -258,5 +248,10 @@
   "at": "2026-12-17T02:38:51+00:00",
   "n": 2,
   "why": "same event as story 5"
+ },
+ "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss": {
+  "at": "2026-12-17T03:45:24+00:00",
+  "n": 2,
+  "why": "repeats recent headline R69"
  }
 }

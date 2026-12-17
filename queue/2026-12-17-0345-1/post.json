@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-17-0345-1",
+ "batch": "2026-12-17-0345",
+ "n": 1,
+ "created": "2026-12-17T03:45:40+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thailand approves 50% export duty on some scrap metal\n\nThe duty applies to scrap of iron, steel, copper and aluminum. The cabinet gave the approval, and the Customs Department announced it on Thursday.\n\nBoardRead check: Copper averaged $13,109 a tonne in November 2026, against $14,508 in October. Source: World Bank.\n\nReported by Bangkok Post; CNA.\nFull article and sources: boardread.news/s/2026-12-17-0345-1\n\nSend this on if you trade or export scrap metal.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bangkokpost.com/business/general/3374034/cabinet-approves-50-export-duty-on-some-scrap-metal"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3374034/cabinet-approves-50-export-duty-on-some-scrap-metal",
+  "https://www.channelnewsasia.com/business/thailand-approves-50-export-duty-some-scrap-metal-6722011"
+ ],
+ "headlines": [
+  "Thailand approves 50% export duty on some scrap metal"
+ ],
+ "share_for": "if you trade or export scrap metal",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.106,
+ "figure": "50%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "scrap metal",
+ "orgs": [
+  "Customs Department"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The duty applies to scrap of iron, steel, copper and aluminum.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The cabinet gave the approval, and the Customs Department announced it on Thursday.",
+ "supported": "bc5b4b11b726",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bangkok Post",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-17T02:49:46+00:00"
+  ],
+  [
+   "Bangkok Post",
+   "2026-12-17T03:18:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "Copper averaged $13,109 a tonne in November 2026, against $14,508 in October.",
+  "source": "World Bank",
+  "url": "https://www.worldbank.org/en/research/commodity-markets"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 18,
+    "s": "50%",
+    "quote": "Cabinet approves 50% export duty on some scrap metal.",
+    "outlet": "Bangkok Post",
+    "url": "https://www.bangkokpost.com/business/general/3374034/cabinet-approves-50-export-duty-on-some-scrap-metal",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bangkokpost.com/business/general/3374034/cabinet-approves-50-export-duty-on-some-scrap-metal",
+  "https://www.channelnewsasia.com/business/thailand-approves-50-export-duty-some-scrap-metal-6722011"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T03:45:40+00:00",
+ "story": ""
+}
