@@ -587,6 +587,13 @@ def used_stories(st):
     return ids, heads
 
 
+def _only_no_visual(post):
+    """True when the one thing keeping a post off the platforms is that its cover shows no picture (a desk clip is the picture), and the
+    judge has not failed it for good. The Reel lane (trialreel.candidates) still uses this narrower test."""
+    q = post.get("qa") or {}
+    return all(r.startswith("no visual:") for r in desk.social_blocks(post)) and not (q.get("verdict") == "fail" and q.get("final"))
+
+
 MISSING_REPORT = "copy check: no report under the dek"
 
 
