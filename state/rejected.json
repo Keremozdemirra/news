@@ -353,5 +353,15 @@
   "at": "2026-12-17T18:48:03+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-17/opinion-don-t-abolish-the-house-of-lords-video": {
+  "at": "2026-12-17T19:00:33+00:00",
+  "n": 3,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/": {
+  "at": "2026-12-17T19:00:33+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

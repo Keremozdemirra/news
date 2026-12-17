@@ -1,0 +1,166 @@
+{
+ "id": "2026-12-17-1900-1",
+ "batch": "2026-12-17-1900",
+ "n": 1,
+ "created": "2026-12-17T19:00:47+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+   "credit": "Photo: Jiaqian AirplaneFan, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jiaqian AirplaneFan",
+    "licence": "CC BY 3.0",
+    "file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Building_92_of_Microsoft_Redmond_Campus_-_panoramio.jpg",
+    "title": "Building 92 of Microsoft Redmond Campus - panoramio",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Microsoft 365 Copilot seats grow 15% on quarter, The Information says\n\nMicrosoft · Business\n\nPaid seat growth slowed sharply to 15% quarter on quarter, according to The Information. Microsoft did not disclose the seat count in its October report.\n\nReported by CNA; The Information.\nFull article and sources: boardread.news/s/2026-12-17-1900-1\n\nSend this on if you hold Microsoft or buy Copilot seats.\n\n#microsoft #information #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
+  "https://www.techmeme.com/261217/p47#a261217p47"
+ ],
+ "headlines": [
+  "Microsoft 365 Copilot seats grow 15% on quarter, The Information says"
+ ],
+ "cover": "Copilot seats grow 15% on quarter, The Information says",
+ "share_for": "if you hold Microsoft or buy Copilot seats",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+ "score": 8.086,
+ "figure": "15%",
+ "company": "Microsoft",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Microsoft Redmond campus",
+ "orgs": [
+  "Microsoft",
+  "The Information"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Paid seat growth slowed sharply to 15% quarter on quarter, according to The Information.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Microsoft did not disclose the seat count in its October report.",
+ "supported": "1253a7bc37cc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Information"
+ ],
+ "coverage": [
+  [
+   "The Information",
+   "2026-12-17T17:55:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-17T18:23:25+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [
+  {
+   "text": "Revenue for the quarter ended Sep 30, 2026 came to $92.28 billion, compared with $77.67 billion a year earlier, Microsoft's 10-Q filed Oct 28, 2026 shows.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+   "evidence": "Microsoft reported revenue of $92.28 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $77.67 billion a year earlier. SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000789019 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 92279000000; year earlier 2025-07-01 to 2025-09-30 val 77673000000 Microsoft reported net income of $36.63 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $27.75 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0000789019 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 36629000000; year earlier 2025-07-01 to 2025-09-30 val 27747000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "Net income for the same quarter was $36.63 billion, up from $27.75 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+   "evidence": "Microsoft reported revenue of $92.28 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $77.67 billion a year earlier. SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000789019 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 92279000000; year earlier 2025-07-01 to 2025-09-30 val 77673000000 Microsoft reported net income of $36.63 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $27.75 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0000789019 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 36629000000; year earlier 2025-07-01 to 2025-09-30 val 27747000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 10,
+    "s": "365",
+    "quote": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 33,
+    "s": "15%",
+    "quote": "… October report as growth slowed sharply to 15% QoQ (Aaron Holmes/The Information).",
+    "outlet": "The Information",
+    "url": "https://www.techmeme.com/261217/p47#a261217p47",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 35,
+    "s": "15%",
+    "quote": "… October report as growth slowed sharply to 15% QoQ (Aaron Holmes/The Information).",
+    "outlet": "The Information",
+    "url": "https://www.techmeme.com/261217/p47#a261217p47",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876"
+ ],
+ "credit": "Photo: Jiaqian AirplaneFan, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jiaqian AirplaneFan",
+  "licence": "CC BY 3.0",
+  "file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Building_92_of_Microsoft_Redmond_Campus_-_panoramio.jpg",
+  "title": "Building 92 of Microsoft Redmond Campus - panoramio",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T19:00:47+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

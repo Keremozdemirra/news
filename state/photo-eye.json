@@ -6503,6 +6503,36 @@
    "why": "Old black-and-white archive photo of d'Arsonval's laboratory, unrelated to Anthropic's current biology grants news.",
    "file": "D'Arsonval at work in his laboratory. Wellcome M0014853.jpg",
    "at": "2026-12-17T18:47:49+00:00"
+  },
+  "726952b80de430027bf1": {
+   "ok": true,
+   "why": "Official portrait of Vice President Sara Duterte, per file title, the person the story names.",
+   "file": "Vice President Sara Z. Duterte (6x9 cropped).jpg",
+   "at": "2026-12-17T18:58:43+00:00"
+  },
+  "bf06158387e60ba04ca4": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers dominate; the Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-17T18:59:22+00:00"
+  },
+  "3b28dd70017033360647": {
+   "ok": true,
+   "why": "US Capitol dome, the House's own building, under clear blue sky",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-17T18:59:34+00:00"
+  },
+  "c4a3a77b1c8a47d0a1d4": {
+   "ok": true,
+   "why": "Blue-lit entrance of JPMorgan Chase Tower in Houston, the bank's own named building.",
+   "file": "JPMorgan Chase Tower 0.jpg",
+   "at": "2026-12-17T19:00:21+00:00"
+  },
+  "45556e96476b934f71fd": {
+   "ok": true,
+   "why": "Microsoft's own campus building with the Microsoft logo sign clearly visible",
+   "file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+   "at": "2026-12-17T19:00:32+00:00"
   }
  },
  "days": {
@@ -6542,8 +6572,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 140,
-   "refused": 46,
+   "calls": 145,
+   "refused": 47,
    "error": 0
   }
  }

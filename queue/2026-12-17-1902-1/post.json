@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-17-1902-1",
+ "batch": "2026-12-17-1902",
+ "n": 1,
+ "created": "2026-12-17T19:02:11+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Masked man climbs floodlight at Bayern Munich training ground\n\nBayern Munich, Joshua Kimmich · Sport\n\nSky Sport News in Germany broadcast footage of the man, barefoot, at least 10 meters up the floodlight above the field where Bayern players had been training. Reporter Torben Hoffmann said the man wanted to speak to Kimmich.\n\nReported by The Guardian; ESPN.\nFull article and sources: boardread.news/s/2026-12-17-1902-1\n\nSend this on if you follow Bayern Munich.\n\n#bayernmunich #kimmich #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground"
+ ],
+ "links": [
+  "https://www.espn.com/soccer/story/_/id/50810299/bayern-munich-police-training-masked-man",
+  "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground"
+ ],
+ "headlines": [
+  "Masked man climbs floodlight at Bayern Munich training ground"
+ ],
+ "cover": "Masked man climbs floodlight at Bayern training ground",
+ "share_for": "if you follow Bayern Munich",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.114,
+ "figure": "",
+ "company": "Bayern Munich",
+ "ticker": null,
+ "person": "Joshua Kimmich",
+ "person_role": "German footballer, midfielder, Bayern Munich",
+ "image_query": "Allianz Arena",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Sky Sport News in Germany broadcast footage of the man, barefoot, at least 10 meters up the floodlight above the field where Bayern players had been training.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Reporter Torben Hoffmann said the man wanted to speak to Kimmich. Reports say he had a firelighter in his hand.",
+ "supported": "eb4ce015535b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-17T17:33:02+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-17T18:33:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
+  "https://www.espn.com/soccer/story/_/id/50810299/bayern-munich-police-training-masked-man"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T19:02:11+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

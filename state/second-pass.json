@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T22:24:43+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T22:27:16+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T23:01:49+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T18:58:35+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T19:01:30+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.politico.eu/article/volodymyr-zelenskyy-step-down-vladimir-putin-ends-ukraine-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "Zelenskyy says he would leave office if Russia stopped fighting",
-   "claim": "H",
-   "text": "Ukraine's president accused Putin of casting doubt on his legitimacy as a way to dodge peace talks, calling the messages crazy.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T08:29:31+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-   "headline": "Xinhua says Trump told Xi the U.S. is willing to sell China more chips",
-   "claim": "H",
-   "text": "Xinhua says Trump told Xi the U.S. is willing to sell China more chips",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T08:29:31+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/uk-andy-burnham-backs-away-rejoining-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "Burnham says he is no longer sure he wants Britain to rejoin the EU",
-   "claim": "H",
-   "text": "The prime minister, speaking of a changing Europe and the need to be pragmatic, backed off his earlier goal of reversing Brexit.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T08:29:31+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe",
-   "headline": "Prosecutors tell Mark Walter's insurers they are no longer a probe subject",
-   "claim": "H",
-   "text": "Prosecutors had been examining the firms' failure to disclose billions of dollars in loans between affiliated companies.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T08:29:31+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/bank-korea-governor-warns-relocation-seoul-would-undermine-independence-credibility-6720071",
-   "headline": "Bank of Korea governor warns moving out of Seoul would hurt independence",
-   "claim": "H",
-   "text": "Bank of Korea governor warns moving out of Seoul would hurt independence",
-   "why": "source says 'could undermine trust'; headline drops the hedge",
-   "at": "2026-12-16T09:14:32+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2848",
-   "headline": "European Commission lists first non-OECD countries allowed to receive EU waste",
-   "claim": "H",
-   "text": "European Commission lists first non-OECD countries allowed to receive EU waste",
-   "why": "source limits to certain non-hazardous waste; headline says all EU waste",
-   "at": "2026-12-16T09:14:32+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261216/p13#a261216p13",
    "headline": "STMicroelectronics signs multibillion-dollar laser chip supply deal with AWS",
@@ -3775,6 +3724,58 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T18:49:31+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
+   "headline": "US House votes 405-7 to ban Chinese cars until at least 2042",
+   "claim": "C",
+   "text": "US House votes 405-7 to ban Chinese cars",
+   "why": "drops 'until at least 2042' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T18:58:35+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
+   "headline": "Microsoft 365 Copilot seats grow 15% on quarter, The Information says",
+   "claim": "W",
+   "text": "Investors tracking Copilot adoption lack an official seat count from Microsoft.",
+   "why": "Sources never mention investors; copy adds that audience",
+   "verdict": "line dropped",
+   "at": "2026-12-17T18:58:35+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
+   "headline": "US House votes 405-7 to ban Chinese cars until at least 2042",
+   "claim": "H",
+   "text": "Congress cleared the bill after the Senate passed it unanimously a day earlier, and Commerce could extend the ban indefinitely on security grounds.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T18:58:35+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+   "headline": "Lutnick blames Bessent and other officials for Nvidia chips reaching China",
+   "claim": "H",
+   "text": "Lutnick said Bessent was wrong about how he handled the export blacklist, while the attorney general doubted his claim of a coming indictment.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T18:58:35+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+   "headline": "Nvidia proposes to share revenue with cloud providers",
+   "claim": "H",
+   "text": "Nvidia proposes to share revenue with cloud providers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T18:58:35+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
+   "headline": "Belgian FA considers legal action",
+   "claim": "H",
+   "text": "Belgian FA considers legal action",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T19:01:30+00:00"
   }
  ]
 }

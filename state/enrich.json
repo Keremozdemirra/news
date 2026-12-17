@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T18:42:07+00:00",
-   "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
-   ],
-   "facts": 3
-  },
-  {
-   "at": "2026-12-15T18:42:07+00:00",
-   "url": "https://www.livemint.com/companies/principal-financial-restores-systems-after-nearly-two-week-cyber-disruption-11797359497421.html",
-   "urls": [
-    "https://www.channelnewsasia.com/business/principal-financial-restores-systems-after-nearly-two-week-cyber-disruption-6718526",
-    "https://www.livemint.com/companies/principal-financial-restores-systems-after-nearly-two-week-cyber-disruption-11797359497421.html"
-   ],
-   "facts": 3
-  },
-  {
    "at": "2026-12-15T19:17:48+00:00",
    "url": "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video",
    "urls": [
@@ -920,6 +903,26 @@
      "period": "2026-09-30"
     }
    ]
+  },
+  {
+   "at": "2026-12-17T18:54:18+00:00",
+   "url": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+   "urls": [
+    "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+    "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+    "https://www.techmeme.com/261217/p42#a261217p42"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-17T18:54:18+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }
