@@ -23,13 +23,13 @@
  "gate_version": 4,
  "audit_version": 11,
  "render_version": 7,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Reliance joins Repsol and ONGC in $7.5 billion Venezuela oil project\n\nRepsol · Business\n\nThe partners aim to lift output to 210,000 barrels a day from fields in Venezuela's Orinoco Belt. ONGC, India's state-owned group, is the third partner in the venture to develop crude reserves.\n\nReported by Financial Times; Mint.\nFull article and sources: boardread.news/s/2026-12-17-0702-2\n\nSend this on if you follow Reliance or Venezuelan oil.\n\n#repsol #reliance #oil\n\nWritten by AI from named newsrooms.",
+ "caption": "Reliance joins Repsol and ONGC in $7.5 billion Venezuela oil project\n\nRepsol · Business\n\nThe partners aim to lift output to 210,000 barrels a day from fields in Venezuela's Orinoco Belt. ONGC, India's state-owned group, is the third partner in the venture to develop crude reserves.\n\nReported by Financial Times; Mint.\nFull article and sources: boardread.news/s/2026-12-17-0702-2\nPhoto: Zarateman, CC0, via Wikimedia Commons. Archive photo from before this event.\n\nSend this on if you follow Reliance or Venezuelan oil.\n\n#repsol #reliance #oil\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1"
@@ -130,8 +130,8 @@
   "title": "Madrid - Campus Repsol 10",
   "source": "wikimedia-commons"
  },
- "status": "web",
- "published": "2026-12-17T07:02:47+00:00",
+ "status": "published",
+ "published": "2026-12-17T07:05:12+00:00",
  "story": "",
  "qa": {
   "key": "8d1fc46fcfc4a88d0f3abb59",
@@ -143,5 +143,26 @@
   "cost_usd": 0.0201,
   "attempts": 1,
   "dry": false
- }
+ },
+ "publish_after": "2026-12-17T07:04:45+00:00",
+ "slot_fill": true,
+ "photo_truth": {
+  "at": "2026-12-17T07:04:51+00:00",
+  "files": {
+   "Madrid - Campus Repsol 10.jpg": {
+    "file": "Madrid - Campus Repsol 10.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Zarateman",
+    "licence": "CC0",
+    "credit": "Photo: Zarateman, CC0, via Wikimedia Commons",
+    "sha1": "cb36157b8231c1983bb2cfbcbe88a3751ad7261a",
+    "checked_at": "2026-12-17T07:04:51+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-17T07:04:51+00:00",
+ "media_id": "18131765953887735",
+ "permalink": "https://www.instagram.com/p/DhCmb0ACS_a/"
 }
