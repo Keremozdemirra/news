@@ -5717,6 +5717,30 @@
    "why": "Kimmel shares the frame with Kamala Harris, who is unnamed in the story and as large as him.",
    "file": "Vice President Kamala Harris with Jimmy Kimmel June 4 2024-01.jpg",
    "at": "2026-12-17T00:45:52+00:00"
+  },
+  "c815dbd51aae4a8b6aa2": {
+   "ok": false,
+   "why": "Kyoto Tower at dusk from a bus terminal; no Nidec building, sign or product visible.",
+   "file": "Nidec Kyoto Tower 2024-08.jpg",
+   "at": "2026-12-17T00:52:58+00:00"
+  },
+  "709e4242cc91b7a384d9": {
+   "ok": false,
+   "why": "Aerial Kyoto skyline with Kyoto Tower; generic city view, not Nidec's own building or sign.",
+   "file": "Nidec-Kyoto-Tower.jpg",
+   "at": "2026-12-17T00:53:03+00:00"
+  },
+  "ec8f10a74134fd3ba640": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers with a small distant Capitol dome; the dome is a small strip, not the subject.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-17T00:53:37+00:00"
+  },
+  "0d4b35bbc6bdf962ae46": {
+   "ok": true,
+   "why": "US Capitol dome at dusk, the Senate's own building, clearly visible and relevant.",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-17T00:54:00+00:00"
   }
  },
  "days": {
@@ -5756,8 +5780,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 9,
-   "refused": 5,
+   "calls": 13,
+   "refused": 8,
    "error": 0
   }
  }

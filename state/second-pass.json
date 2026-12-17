@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T00:29:42+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T01:02:43+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T01:03:38+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,52 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T00:52:46+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T00:54:18+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.skysports.com/cricket/news/12040/13623984/david-warner-opens-up-on-relationship-with-australia-captain-pat-cummins-and-toll-of-sandpapergate-narrative",
-   "headline": "David Warner says he sought professional help",
-   "claim": "C",
-   "text": "Warner says he sought help after Sandpapergate",
-   "why": "adds 'after Sandpapergate', which the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T08:52:30+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-49ers-nfc-west-afc-nfc-wild-card-race/",
-   "headline": "49ers clinch the NFC West",
-   "claim": "H",
-   "text": "49ers clinch the NFC West",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T08:52:30+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/memory-chip-prices-could-fall-from-2028-as-supply-overtakes-demand",
-   "headline": "SK Hynix sees tight memory chip supply through 2030",
-   "claim": "H",
-   "text": "SK Hynix expects supply to stay tight through 2030, though memory prices could start falling in 2028 if supply catches up with demand.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T09:23:36+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2834",
-   "headline": "Hoekstra addresses European Parliament on the automotive package",
-   "claim": "H",
-   "text": "Commissioner Hoekstra spoke in Strasbourg on the package the Commission adopted a year ago, which targets climate neutrality by 2050.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T09:59:18+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
-   "headline": "UK average earnings growth falls to 3.3%",
-   "claim": "H",
-   "text": "UK average earnings growth falls to 3.3%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T09:59:18+00:00"
-  },
   {
    "url": "https://www.engadget.com/2346269/star-trek-chief-alex-kurtzman-officially-steps-down/",
    "headline": "Alex Kurtzman leaves CBS Studios at the end of the year",
@@ -3758,6 +3715,48 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T00:46:33+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nidec-rises-on-profit-outlook-despite-lack-of-auditor-sign-off",
+   "headline": "Nidec shares rise on higher guidance",
+   "claim": "C",
+   "text": "Nidec shares rise despite no auditor sign-off",
+   "why": "C adds auditor sign-off, which the headline omits",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T00:52:46+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/mitch-mcconnell-retires-senate.html",
+   "headline": "Mitch McConnell leaves the Senate",
+   "claim": "C",
+   "text": "Mitch McConnell leaves the Senate after historic tenure",
+   "why": "C adds 'after historic tenure', which the headline omits",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T00:52:46+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-6721766",
+   "headline": "Trump says Amazon and Microsoft can sign the White House Accord",
+   "claim": "H",
+   "text": "Trump says Amazon and Microsoft can sign the White House Accord",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T00:52:46+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "headline": "Most analysts expect interest rates to rise to 4.25% on Thursday",
+   "claim": "H",
+   "text": "Most analysts expect interest rates to rise to 4.25% on Thursday",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T00:52:46+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html",
+   "headline": "France's top court rejects Marine Le Pen's constitutional challenge",
+   "claim": "H",
+   "text": "France's top court rejects Marine Le Pen's constitutional challenge",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T00:52:46+00:00"
   }
  ]
 }
