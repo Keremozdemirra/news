@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-17-1335-4",
+ "batch": "2026-12-17-1335",
+ "n": 4,
+ "created": "2026-12-17T13:36:19+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bank of England Facade.jpg",
+   "credit": "Photo: Michael, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Michael",
+    "licence": "Public domain",
+    "file": "Bank of England Facade.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_England_Facade.jpg",
+    "title": "Bank of England Facade",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bank of England Governor and Chancellor swap letters on CPI inflation\n\nThe Bank of England published the exchange, which is dated December 2026.\n\nReported by Bank of England.\nFull article and sources: boardread.news/s/2026-12-17-1335-4\n\n#inflation #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026"
+ ],
+ "links": [
+  "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026"
+ ],
+ "headlines": [
+  "Bank of England Governor and Chancellor swap letters on CPI inflation"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Bank of England Facade.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bank of England Facade.jpg",
+ "score": 9.269,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bank of England building",
+ "orgs": [],
+ "venue": "Bank of England",
+ "logo_names": [],
+ "dek": "The Bank of England published the exchange, which is dated December 2026.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "dd20291b9ad2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bank of England"
+ ],
+ "coverage": [
+  [
+   "Bank of England",
+   "2026-12-17T12:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026"
+ ],
+ "credit": "Photo: Michael, Public domain, via Wikimedia Commons",
+ "credit_file": "Bank of England Facade.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Michael",
+  "licence": "Public domain",
+  "file": "Bank of England Facade.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_England_Facade.jpg",
+  "title": "Bank of England Facade",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T13:36:19+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

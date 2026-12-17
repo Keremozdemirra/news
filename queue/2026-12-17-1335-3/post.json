@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-17-1335-3",
+ "batch": "2026-12-17-1335",
+ "n": 3,
+ "created": "2026-12-17T13:36:03+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 22% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "DR Congo suspends TV5Monde for 78 days\n\nTV5Monde · World\n\nKinshasa set the suspension of the French broadcaster at 78 days and responded to the Belgian probe itself.\n\nReported by Africanews; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-17-1335-3\n\nSend this on if you follow DR Congo politics.\n\n#tv5monde #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/17/congo-suspends-tv5monde-over-report-on-probe-into-presidents-family/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/17/congo-suspends-tv5monde-over-report-on-probe-into-presidents-family/",
+  "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss"
+ ],
+ "headlines": [
+  "DR Congo suspends TV5Monde for 78 days"
+ ],
+ "share_for": "if you follow DR Congo politics",
+ "categories": [
+  "policy"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.475,
+ "figure": "78 days",
+ "company": "TV5Monde",
+ "ticker": null,
+ "person": "",
+ "person_role": "Congolese president, DR Congo head of state",
+ "image_query": "",
+ "orgs": [
+  "TV5Monde"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Kinshasa set the suspension of the French broadcaster at 78 days and responded to the Belgian probe itself.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "252621e60d1b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-17T10:49:08+00:00"
+  ],
+  [
+   "Africanews",
+   "2026-12-17T12:14:06+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 31,
+    "s": "78",
+    "quote": "… also suspends French broadcaster TV5Monde for 78 days over its reporting on …",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 57,
+    "s": "78",
+    "quote": "… also suspends French broadcaster TV5Monde for 78 days over its reporting on …",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/17/congo-suspends-tv5monde-over-report-on-probe-into-presidents-family/",
+  "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T13:36:03+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

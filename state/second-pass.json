@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T12:56:26+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T13:34:01+00:00",
-   "checked": 11,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T13:37:23+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,59 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T13:33:39+00:00",
+   "checked": 11,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T13:37:07+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/15/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "headline": "Dow falls nearly 800 points on Tuesday",
-   "claim": "H",
-   "text": "Dow falls nearly 800 points on Tuesday",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T01:05:31+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/economy/imf-unlocks-us900-million-for-argentina-in-programme-review.phtml",
-   "headline": "IMF board approves Argentina review, releasing about $900 million",
-   "claim": "H",
-   "text": "IMF board approves Argentina review, releasing about $900 million",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T01:05:31+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/bankers-who-rode-asia-data-centre-boom-brace-for-sharp-slowdown",
-   "headline": "Bankers behind Southeast Asia's data center boom brace for slowdown",
-   "claim": "H",
-   "text": "Bankers behind Southeast Asia's data center boom brace for slowdown",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T01:05:31+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
-   "headline": "EU proposes ban on using AI to discipline or fire workers",
-   "claim": "H",
-   "text": "The bloc proposes giving workers across the EU a right to disconnect from their jobs.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T01:05:31+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/asia/australasia/article/3378232/criminal-elements-behind-wave-australian-cyberattacks-albanese-says",
-   "headline": "Australia probes criminal links to company cyberattacks, Albanese says",
-   "claim": "H",
-   "text": "Albanese said the attacks hit firms in the busy run-up to Christmas, and he called for strong safeguards around artificial intelligence.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T01:39:50+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/pm-hasina-bangladesh-political-divide/",
-   "headline": "Ousted Bangladesh leader Hasina plans return, deepening political divide",
-   "claim": "H",
-   "text": "Ousted Bangladesh leader Hasina plans return, deepening political divide",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T01:39:50+00:00"
-  },
   {
    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
    "headline": "Google DeepMind calls Gemini Decision 2 a frontier decision model",
@@ -3766,6 +3716,56 @@
    "text": "Japan plans to expand redistribution of Tokyo's tax revenue",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T12:53:04+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/17/congo-suspends-tv5monde-over-report-on-probe-into-presidents-family/",
+   "headline": "DR Congo suspends TV5Monde for 78 days",
+   "claim": "C",
+   "text": "DR Congo suspends TV5Monde for 78 days over report",
+   "why": "Adds cause 'over report', which the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T13:33:39+00:00"
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+   "headline": "Bank of England Governor and Chancellor swap letters on CPI inflation",
+   "claim": "C",
+   "text": "Bank of England Governor and Chancellor swap letters",
+   "why": "Drops 'on CPI inflation' qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T13:33:39+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+   "headline": "Burnham says elected senate will replace House of Lords",
+   "claim": "H",
+   "text": "Burnham says elected senate will replace House of Lords",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T13:33:39+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-hikes-for-third-time-to-combat-iran-war-boost-to-inflation",
+   "headline": "ECB raises rates for a third time this year",
+   "claim": "H",
+   "text": "ECB raises rates for a third time this year",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T13:33:39+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/britain-considers-advising-smartphone-ban-under-11s-6723201",
+   "headline": "Britain weighs smartphone ban advice for under-11s",
+   "claim": "H",
+   "text": "Britain weighs smartphone ban advice for under-11s",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T13:33:39+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/eu-sanctions-kyrgyzstans-biggest-private-bank-over-russia-sanctions-evasion",
+   "headline": "EU bans transactions with Kyrgyzstan's MBank",
+   "claim": "H",
+   "text": "EU bans transactions with Kyrgyzstan's MBank",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T13:33:39+00:00"
   }
  ]
 }

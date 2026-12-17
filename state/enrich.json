@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T13:04:02+00:00",
-   "url": "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html"
-   ],
-   "facts": 3
-  },
-  {
    "at": "2026-12-15T13:32:36+00:00",
    "url": "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "urls": [
@@ -271,8 +263,7 @@
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnU5TkNmdmlMQWtMeTlaY29sYjBhM0RtRDhzMnd1UWhYNDlrSXJWZlB0cnRCc1otWnIzejljR2F1cDZsR25wV1UzT0V2cFNpTUhPdFpzd3Q0SGYxMU4yRWFZenAtbzMwaFhWX21pZUs0eVA2NmRXY0ZReUdJc3d6MTVUV09Qa3M3WElaWEYybFBaT0s4aDZqM0tYaWRJVXFSMnhZ?oc=5",
     "https://www.cnbc.com/2026/12/16/caterpillar-stock-barclays-upgrade.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-16T12:52:14+00:00",
@@ -280,8 +271,7 @@
    "urls": [
     "https://allafrica.com/stories/202612160441.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-16T13:32:09+00:00",
@@ -804,6 +794,45 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-17T13:26:59+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-hikes-for-third-time-to-combat-iran-war-boost-to-inflation",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-17/ecb-hikes-for-third-time-to-combat-iran-war-boost-to-inflation"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-17T13:26:59+00:00",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-17/bloomberg-brief-12-17-2026-video",
+   "urls": [
+    "https://www.bloomberg.com/news/videos/2026-12-17/bloomberg-brief-12-17-2026-video"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.",
+     "label": "European Central Bank",
+     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV",
+     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-12-14T15:22:35.790+00:00",
+     "kind": "stat",
+     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=2&format=jsondata",
+     "src": "ecb",
+     "period": "2026-09-16"
+    },
+    {
+     "text": "The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026.",
+     "label": "European Central Bank",
+     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
+     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
+     "kind": "stat",
+     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?lastNObservations=2&format=jsondata",
+     "src": "ecb",
+     "period": "2026-09-16"
+    }
+   ]
   }
  ]
 }

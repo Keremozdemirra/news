@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-17-1335-1",
+ "batch": "2026-12-17-1335",
+ "n": 1,
+ "created": "2026-12-17T13:35:42+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "TikTok Headquarters.jpg",
+   "credit": "Photo: Coolcaesar, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Coolcaesar",
+    "licence": "CC BY 4.0",
+    "file": "TikTok Headquarters.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:TikTok_Headquarters.jpg",
+    "title": "TikTok Headquarters",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU fines TikTok over addictive app design\n\nTikTok · Tech\n\nThe European Commission fined TikTok over design features including infinite scroll, auto play, short videos and personalized feeds. The Commission accuses TikTok of neglecting the harm its addictive design does to users' well-being, especially to young people.\n\nReported by Engadget; ABC News Australia; CNBC; The New York Times.\nFull article and sources: boardread.news/s/2026-12-17-1335-1\n\nSend this on if you run a social media app or use TikTok.\n\n#tiktok #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
+ ],
+ "links": [
+  "https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502",
+  "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+  "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/",
+  "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
+ ],
+ "headlines": [
+  "EU fines TikTok over addictive app design"
+ ],
+ "share_for": "if you run a social media app or use TikTok",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "TikTok Headquarters.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "TikTok Headquarters.jpg",
+ "score": 10.532,
+ "figure": "",
+ "company": "TikTok",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "smartphone",
+ "orgs": [
+  "TikTok",
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The European Commission fined TikTok over design features including infinite scroll, auto play, short videos and personalized feeds.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Commission accuses TikTok of neglecting the harm its addictive design does to users' well-being, especially to young people.",
+ "supported": "d927bf53135e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "ABC News Australia",
+  "CNBC",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "ABC News Australia",
+   "2026-12-17T12:15:34+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-17T12:17:23+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-17T12:33:15+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-17T12:45:19+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/",
+  "https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502",
+  "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+  "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
+ ],
+ "credit": "Photo: Coolcaesar, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "TikTok Headquarters.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Coolcaesar",
+  "licence": "CC BY 4.0",
+  "file": "TikTok Headquarters.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:TikTok_Headquarters.jpg",
+  "title": "TikTok Headquarters",
+  "source": "wikimedia-commons"
+ },
+ "status": "queued",
+ "publish_after": "2026-12-17T13:39:28+00:00",
+ "story": "",
+ "qa": {
+  "key": "4680ec233d91d7f07600d3d7",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-17T13:37:36+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0197,
+  "attempts": 1,
+  "dry": false
+ }
+}

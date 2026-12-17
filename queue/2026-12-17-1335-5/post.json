@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-17-1335-5",
+ "batch": "2026-12-17-1335",
+ "n": 5,
+ "created": "2026-12-17T13:36:38+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "FBI Headquarters - J. Edgar Hoover Building (53840035941) b.jpg",
+   "credit": "Photo: File:FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg: ajay_suresh\nderivative work: Georgfotoart, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "File:FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg: ajay_suresh\nderivative work: Georgfotoart",
+    "licence": "CC BY 2.0",
+    "file": "FBI Headquarters - J. Edgar Hoover Building (53840035941) b.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29_b.jpg",
+    "title": "FBI Headquarters - J. Edgar Hoover Building (53840035941) b",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Raskin probes DOJ and FBI handling of Nvidia CEO Jensen Huang case\n\nNvidia (NASDAQ: NVDA), Jamie Raskin · Politics\n\nRaskin says the agencies knew of threats from Huang's affair with a suspected Chinese spy yet failed to protect U.S. security.\n\nEarlier on BoardRead: BoardRead's 12th report on Nvidia in seven days. On 16 Dec: New York attorney general probes what Nvidia's board knew of Huang's affairs.\n\nReported by The Globe and Mail; Financial Times.\nFull article and sources: boardread.news/s/2026-12-17-1335-5\n\n#nvidia #jamieraskin #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/business/international-business/article-us-democrat-probes-doj-fbi-jensen-huang-nvidia-chip-smuggling/"
+ ],
+ "links": [
+  "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
+  "https://www.theglobeandmail.com/business/international-business/article-us-democrat-probes-doj-fbi-jensen-huang-nvidia-chip-smuggling/"
+ ],
+ "headlines": [
+  "Raskin probes DOJ and FBI handling of Nvidia CEO Jensen Huang case"
+ ],
+ "cover": "Raskin probes DOJ, FBI handling of Huang case",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "FBI Headquarters - J. Edgar Hoover Building (53840035941) b.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "FBI Headquarters - J. Edgar Hoover Building (53840035941) b.jpg",
+ "score": 9.014,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "Jamie Raskin",
+ "person_role": "American congressman, Maryland Democrat, House Judiciary Committee",
+ "image_query": "J. Edgar Hoover Building",
+ "orgs": [
+  "Nvidia",
+  "FBI"
+ ],
+ "venue": "United States House Committee on the Judiciary",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "Raskin says the agencies knew of threats from Huang's affair with a suspected Chinese spy yet failed to protect U.S. security.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "b4f0fe98e0e1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-17T09:45:06+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-17T12:28:52+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-16-2037-1/",
+  "ref": "2026-12-16-2037-1",
+  "text": "BoardRead's 12th report on Nvidia in seven days. On 16 Dec: New York attorney general probes what Nvidia's board knew of Huang's affairs."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theglobeandmail.com/business/international-business/article-us-democrat-probes-doj-fbi-jensen-huang-nvidia-chip-smuggling/",
+  "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: File:FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg: ajay_suresh\nderivative work: Georgfotoart, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "FBI Headquarters - J. Edgar Hoover Building (53840035941) b.jpg",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "photo_meta": {
+  "creator": "File:FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg: ajay_suresh\nderivative work: Georgfotoart",
+  "licence": "CC BY 2.0",
+  "file": "FBI Headquarters - J. Edgar Hoover Building (53840035941) b.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29_b.jpg",
+  "title": "FBI Headquarters - J. Edgar Hoover Building (53840035941) b",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T13:36:38+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

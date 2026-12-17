@@ -6185,6 +6185,36 @@
    "why": "Morgan Stanley's own building sign in gold lettering; the bank is named in the story.",
    "file": "Morgan Stanley Headquarters (5903796680).jpg",
    "at": "2026-12-17T12:54:01+00:00"
+  },
+  "49cb56537129a5978040": {
+   "ok": true,
+   "why": "Official portrait of Sara Duterte, the named subject, in green dress before flag and seal.",
+   "file": "VPSD Official Photo (cropped).jpg",
+   "at": "2026-12-17T13:33:52+00:00"
+  },
+  "05e889a629e0aae3e3b8": {
+   "ok": true,
+   "why": "TikTok's own office building with visible TikTok signage, matching the company in the story.",
+   "file": "TikTok Headquarters.jpg",
+   "at": "2026-12-17T13:34:13+00:00"
+  },
+  "c7a73598e0da81f0e63c": {
+   "ok": true,
+   "why": "The FBI's J. Edgar Hoover Building headquarters in Washington, D.C., the institution named in the story.",
+   "file": "FBI Headquarters - J. Edgar Hoover Building (53840035941) b.jpg",
+   "at": "2026-12-17T13:34:39+00:00"
+  },
+  "0241e410a3dde8d86c4b": {
+   "ok": true,
+   "why": "Bank of England's own building facade in London, clear daylight view of the institution",
+   "file": "Bank of England Facade.jpg",
+   "at": "2026-12-17T13:34:59+00:00"
+  },
+  "d5d57cd171f46cda6aa6": {
+   "ok": true,
+   "why": "Tottenham Hotspur Stadium pitch with grow lights and stands, the team's ground",
+   "file": "Grow lights over the pitch at Tottenham Hotspur Stadium.jpg",
+   "at": "2026-12-17T13:37:19+00:00"
   }
  },
  "days": {
@@ -6224,7 +6254,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 87,
+   "calls": 92,
    "refused": 27,
    "error": 0
   }

@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-17-board",
+ "kind": "story",
+ "created": "2026-12-17T13:26:58+00:00",
+ "publish_after": "2026-12-17T13:26:58+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Politics this week"
+ ],
+ "refs": [
+  "2026-12-17-0631-1",
+  "2026-12-12-2233-1",
+  "2026-12-11-1920-1",
+  "2026-12-10-2304-1"
+ ],
+ "topic": "Politics",
+ "photo_of": "2026-12-17-0631-1",
+ "qa": {
+  "key": "0f504b41c868bd2d6fd419d7",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-17T13:37:40+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0171,
+  "attempts": 1,
+  "dry": false
+ }
+}

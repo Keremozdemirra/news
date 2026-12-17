@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-17-1335-2",
+ "batch": "2026-12-17-1335",
+ "n": 2,
+ "created": "2026-12-17T13:35:52+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU prosecutors search Madrid headquarters of Spain's far-right Vox\n\nVox · Politics\n\nThe prosecutors announced the search on Thursday morning, and Spain's National Police unit for economic and tax crime supported it. The inquiry appears to concern contracts for assistants in Vox's parliamentary delegation.\n\nReported by Financial Times; Le Monde in English; Politico Europe; The Guardian and 1 more.\nFull article and sources: boardread.news/s/2026-12-17-1335-2\n\nSend this on if you follow Spanish politics.\n\n#vox #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/dcc14dd8-9463-4a51-ac23-97449b39a261?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/dcc14dd8-9463-4a51-ac23-97449b39a261?syn-25a6b1a6=1",
+  "https://www.lemonde.fr/en/international/article/2026/12/17/eu-anti-graft-prosecutors-search-madrid-office-of-spanish-far-right-party-vox_6806198_4.html",
+  "https://www.politico.eu/article/eu-prosecutors-raid-vox-madrid-hq-after-seeking-lift-immunity-party-heavyweight/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
+  "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss"
+ ],
+ "headlines": [
+  "EU prosecutors search Madrid headquarters of Spain's far-right Vox"
+ ],
+ "share_for": "if you follow Spanish politics",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 11.064,
+ "figure": "",
+ "company": "Vox",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "European Public Prosecutor's Office",
+  "Vox"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The prosecutors announced the search on Thursday morning, and Spain's National Police unit for economic and tax crime supported it.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The inquiry appears to concern contracts for assistants in Vox's parliamentary delegation. Vox dismisses the investigation as politically motivated. The search came on the day of key coalition talks for Vox.",
+ "supported": "4face5f7f2cd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Le Monde in English",
+  "Politico Europe",
+  "The Guardian",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Le Monde in English",
+   "2026-12-17T11:00:59+00:00"
+  ],
+  [
+   "Politico Europe",
+   "2026-12-17T11:16:47+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-17T11:23:09+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-17T12:57:30+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.ft.com/content/dcc14dd8-9463-4a51-ac23-97449b39a261?syn-25a6b1a6=1",
+  "https://www.lemonde.fr/en/international/article/2026/12/17/eu-anti-graft-prosecutors-search-madrid-office-of-spanish-far-right-party-vox_6806198_4.html",
+  "https://www.politico.eu/article/eu-prosecutors-raid-vox-madrid-hq-after-seeking-lift-immunity-party-heavyweight/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
+  "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T13:35:52+00:00",
+ "story": ""
+}
