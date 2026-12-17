@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-17-0631-1",
+ "batch": "2026-12-17-0631",
+ "n": 1,
+ "created": "2026-12-17T06:31:31+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "The dome of the United States Capitol building.jpg",
+   "credit": "Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "peakfocus.agency",
+    "licence": "CC BY 4.0",
+    "file": "The dome of the United States Capitol building.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_dome_of_the_United_States_Capitol_building.jpg",
+    "title": "The dome of the United States Capitol building",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump vetoes bill forcing release of more Epstein files\n\nDonald Trump · Politics\n\nPresident Donald Trump vetoed the Epstein Files Transparency Act II late Wednesday after the House and Senate passed it earlier this month. Trump called the bill \"patently unconstitutional\" and said it would add no public transparency.\n\nEarlier on BoardRead: BoardRead's 23rd report on Donald Trump in seven days. On 17 Dec: Amazon and Microsoft to sign White House AI safety accord, Trump says.\n\nReported by BBC; The Japan Times; Axios; Bloomberg and 5 more.\nFull article and sources: boardread.news/s/2026-12-17-0631-1\n\nSend this on if you follow Congress or the Justice Department.\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+  "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
+  "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-17/trump-vetoes-bill-to-compel-the-release-of-more-epstein-files",
+  "https://www.japantimes.co.jp/news/2026/12/17/world/politics/trump-epstein-files-deadline/",
+  "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+  "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+  "https://www.scmp.com/news/world/united-states-canada/article/3378427/trump-vetoes-bill-release-epstein-files-old-yesterdays-news",
+  "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto"
+ ],
+ "headlines": [
+  "Trump vetoes bill forcing release of more Epstein files"
+ ],
+ "share_for": "if you follow Congress or the Justice Department",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "The dome of the United States Capitol building.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "The dome of the United States Capitol building.jpg",
+ "score": 11.9,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American businessman, 47th US president",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "Justice Department",
+  "Senate"
+ ],
+ "venue": "United States Capitol",
+ "logo_names": [],
+ "dek": "President Donald Trump vetoed the Epstein Files Transparency Act II late Wednesday after the House and Senate passed it earlier this month.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump called the bill \"patently unconstitutional\" and said it would add no public transparency. The bill passed with overwhelming bipartisan support.",
+ "supported": "bf01e9da4c2b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "The Japan Times",
+  "Axios",
+  "Bloomberg",
+  "The Guardian",
+  "Al Jazeera",
+  "NPR",
+  "South China Morning Post",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-17T00:10:00+00:00"
+  ],
+  [
+   "Axios",
+   "2026-12-17T04:49:58+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-17T04:53:09+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-17T04:53:54+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-17T05:09:15+00:00"
+  ],
+  [
+   "NPR",
+   "2026-12-17T05:26:09+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-17T05:50:35+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-17T06:08:54+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-17T06:10:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-17-0239-1/",
+  "ref": "2026-12-17-0239-1",
+  "text": "BoardRead's 23rd report on Donald Trump in seven days. On 17 Dec: Amazon and Microsoft to sign White House AI safety accord, Trump says."
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+  "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
+  "https://www.bloomberg.com/news/articles/2026-12-17/trump-vetoes-bill-to-compel-the-release-of-more-epstein-files",
+  "https://www.japantimes.co.jp/news/2026/12/17/world/politics/trump-epstein-files-deadline/"
+ ],
+ "credit": "Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "The dome of the United States Capitol building.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "peakfocus.agency",
+  "licence": "CC BY 4.0",
+  "file": "The dome of the United States Capitol building.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_dome_of_the_United_States_Capitol_building.jpg",
+  "title": "The dome of the United States Capitol building",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T06:31:31+00:00",
+ "story": "",
+ "qa": {
+  "key": "7b296b57baaaa32f5ff42188",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-17T06:32:41+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0204,
+  "attempts": 1,
+  "dry": false
+ }
+}

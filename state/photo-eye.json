@@ -5915,6 +5915,54 @@
    "why": "Peace Tower of Canada's Parliament Centre Block in Ottawa, the national institution's own building.",
    "file": "Centre Block and Centennial Flame (14766251442) (cropped to Peace Tower).jpg",
    "at": "2026-12-17T06:09:30+00:00"
+  },
+  "8700199602cbf205e8b4": {
+   "ok": false,
+   "why": "Cherry blossoms and pedestrians dominate; Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-17T06:30:23+00:00"
+  },
+  "e90ebd17662b4d70257a": {
+   "ok": true,
+   "why": "US Capitol dome at dusk, the Congress building named in the story",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-17T06:30:28+00:00"
+  },
+  "b77a38e081e9543dd9ea": {
+   "ok": false,
+   "why": "Tilted view of a Shenzhen office tower named for an insurance venture, not COFCO's grain trading arm.",
+   "file": "SZ 深圳 Shenzhen 南山區 Nanshan 前海 Qianhai 桂灣二街 Guiwan 2nd Street AVIVA COFCO Tower November 2026 R12S 06.jpg",
+   "at": "2026-12-17T06:30:38+00:00"
+  },
+  "d1af3de5573459ff1789": {
+   "ok": false,
+   "why": "Generic glass office tower in Shenzhen, no visible COFCO signage; insurance building, unrelated to Australian wheat case.",
+   "file": "SZ 深圳 Shenzhen 南山區 Nanshan 前海 Qianhai 樞紐八街 Shuniu 8th Street n 深商街 51 ShenShang Street 中英人壽大廈 AVIVA COFCO Tower November 2026 N13P 01.jpg",
+   "at": "2026-12-17T06:30:43+00:00"
+  },
+  "5a7a9be8176e32e03c5e": {
+   "ok": false,
+   "why": "Shenzhen Aviva-COFCO insurance tower sign, a cluttered reflection; not the grain trader or the Australian court.",
+   "file": "SZ 深圳 Shenzhen 南山區 Nanshan 前海 Qianhai 樞紐八街 Shuniu 8th Street n 深商街 51 ShenShang Street 中英人壽大廈 AVIVA COFCO Tower November 2026 N13P 04.jpg",
+   "at": "2026-12-17T06:30:49+00:00"
+  },
+  "d4e2a1a672f3d4042359": {
+   "ok": false,
+   "why": "Empty tables in a Shenzhen mall restaurant; COFCO branding is minor and unrelated to Australian wheat trading.",
+   "file": "SZ 深圳 Shenzhen 南山區 Nanshan 前海 Qianhai 中粮前海創新中心 COFCO Qianhai Innovation Center at Base Commercial Street mall shop 五谷倉 Wugu Store Restaurant November 2026 R12S 03.jpg",
+   "at": "2026-12-17T06:30:58+00:00"
+  },
+  "ded1a6194dc7ee2c261d": {
+   "ok": false,
+   "why": "Cherry blossom trees and pedestrians dominate; the Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-17T06:31:07+00:00"
+  },
+  "bd7ad31e19a180709f7e": {
+   "ok": true,
+   "why": "The US Capitol dome against blue sky, the institution's own building, matching the House story.",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-17T06:31:11+00:00"
   }
  },
  "days": {
@@ -5954,8 +6002,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 42,
-   "refused": 14,
+   "calls": 50,
+   "refused": 20,
    "error": 0
   }
  }

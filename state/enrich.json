@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T06:16:36+00:00",
-   "url": "https://www.techmeme.com/261215/p5#a261215p5",
-   "urls": [
-    "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
-    "https://www.techmeme.com/261215/p5#a261215p5"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-15T06:16:36+00:00",
-   "url": "https://www.techmeme.com/261215/p2#a261215p2",
-   "urls": [
-    "https://www.channelnewsasia.com/business/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-6716876",
-    "https://www.techmeme.com/261215/p2#a261215p2"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-15T08:01:33+00:00",
    "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
    "urls": [
@@ -689,6 +671,17 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-17/carney-fined-69-for-not-disclosing-friendship-with-telesat-ceo",
     "https://www.scmp.com/news/world/united-states-canada/article/3378394/canadas-carney-hit-us69-ethics-fine-not-disclosing-friendship-telesat-ceo"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-17T06:27:09+00:00",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/17/ai-chip-thefts-mount-as-police-recover-200m-in-stolen-nvidia-hardware/",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
+    "https://www.theglobeandmail.com/world/article-stolen-nvidia-chips-california-chase/",
+    "https://www.thenationalnews.com/future/technology/2026/12/17/ai-chip-thefts-mount-as-police-recover-200m-in-stolen-nvidia-hardware/"
    ],
    "facts": 0,
    "kept": []

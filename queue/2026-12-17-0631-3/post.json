@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-17-0631-3",
+ "batch": "2026-12-17-0631",
+ "n": 3,
+ "created": "2026-12-17T06:31:43+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Iran broadens attacks on merchant ships in the Middle East\n\nFour or more vessels reported being attacked earlier this week, the most in one day since November. Oil flows from the region remain strong even as Iran targets ship-to-ship transfers more often.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-17-0631-3\n\nSend this on if you ship or trade Middle East oil.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video"
+ ],
+ "headlines": [
+  "Iran broadens attacks on merchant ships in the Middle East"
+ ],
+ "share_for": "if you ship or trade Middle East oil",
+ "categories": [
+  "business"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.11,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil tanker",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Four or more vessels reported being attacked earlier this week, the most in one day since November.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Oil flows from the region remain strong even as Iran targets ship-to-ship transfers more often.",
+ "supported": "e63a52f317f2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-17T05:16:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T06:31:43+00:00",
+ "story": ""
+}

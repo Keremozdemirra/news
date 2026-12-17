@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T05:24:47+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T05:53:24+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T05:54:10+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,51 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T06:30:15+00:00",
+   "checked": 6,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T06:32:38+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2836",
-   "headline": "Latvia, Lithuania and Romania receive more than €2.1 billion under SAFE",
-   "claim": "H",
-   "text": "Latvia, Lithuania and Romania receive more than €2.1 billion under SAFE",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T17:00:35+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-sp-global-maintains-canadas-aaa-credit-rating/",
-   "headline": "S&P Global keeps Canada's AAA credit rating",
-   "claim": "H",
-   "text": "The agency expects the country's creditworthiness to stay strong despite tariffs and geopolitical uncertainty.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T17:00:35+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/ai-proposal-would-ease-chile-tech-rules-in-bid-for-investment",
-   "headline": "Chile's government seeks to scrap proposed AI regulations",
-   "claim": "H",
-   "text": "Chile's government seeks to scrap proposed AI regulations",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T17:34:39+00:00"
-  },
-  {
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "headline": "Google DeepMind says Gemini 4 is helping scientists speed up research",
-   "claim": "C",
-   "text": "DeepMind says Gemini 4 speeds up scientists' research",
-   "why": "drops 'is helping' hedge; asserts speed-up outright",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T18:09:43+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
-   "headline": "Drug traffickers start making their own ingredients",
-   "claim": "H",
-   "text": "Drug traffickers start making their own ingredients",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T18:09:43+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/15/jpmorgan-adds-microsoft-to-favorite-stocks-list-says-it-is-cheap.html",
    "headline": "JPMorgan adds Microsoft to favorite stocks, calling it cheap",
@@ -3761,6 +3719,51 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T05:54:41+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+   "headline": "Trump vetoes bill forcing release of more Epstein files",
+   "claim": "S2",
+   "text": "The bill would reverse two years of Justice Department work to protect victim identities, Trump said.",
+   "why": "Source doesn't attribute this to Trump; copy adds 'Trump said'.",
+   "verdict": "line dropped",
+   "at": "2026-12-17T06:30:15+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban",
+   "headline": "Mini-fracking approved at West Newton site despite UK fracking ban",
+   "claim": "S2",
+   "text": "A Conservative government first banned fracking in 2019.",
+   "why": "'first' is added; source doesn't say the ban was earlier.",
+   "verdict": "line dropped",
+   "at": "2026-12-17T06:30:15+00:00"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-12-17/cofco-fined-15-million-for-illegal-australian-wheat-market-moves/107510778",
+   "headline": "Australia's Federal Court fines COFCO $15 million over 2022 wheat trading",
+   "claim": "C",
+   "text": "Australian court fines COFCO $15M over wheat trading",
+   "why": "Drops '2022' and 'Federal' from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T06:30:15+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/science-health/jaxa-mars-photos/",
+   "headline": "Japan's Mars-bound probe photographs Mars, Jupiter and Uranus",
+   "claim": "C",
+   "text": "Japan's Mars probe photographs Mars, Jupiter and Uranus",
+   "why": "Drops 'Mars-bound'; 'Mars probe' implies it is already at Mars.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T06:30:15+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner",
+   "headline": "NBA expected to award Seattle team to Kraken owner Samantha Holloway",
+   "claim": "H",
+   "text": "The league is set to give its Las Vegas expansion franchise to Walmart heiress Nancy Walton Laurie and her husband, sources told ESPN.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T06:32:38+00:00"
   }
  ]
 }
