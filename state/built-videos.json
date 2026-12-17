@@ -1,176 +1,4 @@
 {
- "2026-12-13-1849-1": {
-  "file": "2026-12-13-2112-short-2026-12-13-1849-1/short.mp4",
-  "lane": "short",
-  "at": "2026-12-13T21:12:52+00:00",
-  "design": "d-cb0f4ec037",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 20.14,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 5.36,
-    "parts": {
-     "importance": 2.36,
-     "people": 1.0,
-     "audience": 2.0
-    },
-    "threshold": 3.5,
-    "left": 6,
-    "late": true,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
-    "Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
-    "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Map: Natural Earth, public domain"
-   ],
-   "credit": "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Daniel Torok, Public domain, via Wikimedia Commons | Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited | Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
-   "beats": [
-    [
-     0.0,
-     2.91,
-     0
-    ],
-    [
-     2.91,
-     5.81,
-     1
-    ],
-    [
-     5.81,
-     7.68,
-     2
-    ],
-    [
-     7.68,
-     9.43,
-     3
-    ],
-    [
-     9.43,
-     11.43,
-     4
-    ],
-    [
-     11.43,
-     14.23,
-     5
-    ],
-    [
-     14.23,
-     16.96,
-     6
-    ],
-    [
-     16.96,
-     20.14,
-     8
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
-    "photo:pic2.jpg",
-    "photo:pic3.jpg",
-    "photo:pic4.jpg",
-    "photo:pic5.jpg",
-    "card:(31.0, 35.0, 'Israel')",
-    "card:Axios and Bloomberg reported the story"
-   ],
-   "silent_build": false
-  }
- },
- "2026-12-13-1849-2": {
-  "file": "2026-12-13-2113-trial-2026-12-13-1849-2/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-13T21:17:27+00:00",
-  "design": "d-cb0f4ec037",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 25.02,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 6.02,
-    "parts": {
-     "importance": 1.95,
-     "people": 1.0,
-     "complexity": 0.67,
-     "audience": 2.4
-    },
-    "threshold": 3.5,
-    "left": 6,
-    "late": true,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: North Carolina General Assembly, Public domain, via Wikimedia Commons",
-    "Map: Natural Earth, public domain",
-    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: United States Senate Photography, Public domain, via Wikimedia Commons",
-    "Photo: willbuckner, CC BY 2.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: North Carolina General Assembly, Public domain, via Wikimedia Commons | Map: Natural Earth, public domain | Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: United States Senate Photography, Public domain, via Wikimedia Commons | Photo: willbuckner, CC BY 2.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     3.79,
-     0
-    ],
-    [
-     3.79,
-     7.85,
-     4
-    ],
-    [
-     7.85,
-     11.31,
-     3
-    ],
-    [
-     11.31,
-     14.62,
-     2
-    ],
-    [
-     14.62,
-     17.99,
-     7
-    ],
-    [
-     17.99,
-     21.66,
-     1
-    ],
-    [
-     21.66,
-     25.02,
-     8
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:(35.844722222222224, 103.45194444444445, \"People's Republic of China\")",
-    "photo:pic2.jpg",
-    "photo:pic3.jpg",
-    "card:On that committee, sits among the senators who will question him",
-    "photo:pic1.jpg",
-    "card:The Guardian and NPR reported the story"
-   ],
-   "silent_build": false
-  }
- },
  "2026-12-14-0103-1": {
   "file": "2026-12-14-0614-trial-2026-12-14-0103-1/reel.mp4",
   "lane": "trial",
@@ -1532,6 +1360,106 @@
     "photo:pic5.jpg",
     "photo:pic4.jpg",
     "photo:pic7.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
+  }
+ },
+ "2026-12-17-0239-3": {
+  "file": "2026-12-17-0602-trial-2026-12-17-0239-3/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-17T06:14:01+00:00",
+  "design": "d-223aa87751",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 26.56,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 7.13,
+    "parts": {
+     "importance": 2.35,
+     "people": 1.0,
+     "complexity": 1.38,
+     "audience": 2.4
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Jasonhargrove, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Policy Exchange, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Prime Minister of Canada, CC BY 3.0, via Wikimedia Commons. Edited",
+    "Photo: UK Prime Minister, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Simon Dawson / Number 10, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: QueerGLAM, CC0, via Wikimedia Commons",
+    "Photo: Tony Webster from Portland, Oregon, United States, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Jasonhargrove, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Policy Exchange, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Prime Minister of Canada, CC BY 3.0, via Wikimedia Commons. Edited | Photo: UK Prime Minister, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Simon Dawson / Number 10, CC BY 2.0, via Wikimedia Commons. Edited | Photo: QueerGLAM, CC0, via Wikimedia Commons | Photo: Tony Webster from Portland, Oregon, United States, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.04,
+     0
+    ],
+    [
+     2.04,
+     4.27,
+     2
+    ],
+    [
+     4.27,
+     6.67,
+     4
+    ],
+    [
+     6.67,
+     9.38,
+     6
+    ],
+    [
+     9.38,
+     12.58,
+     8
+    ],
+    [
+     12.58,
+     16.31,
+     1
+    ],
+    [
+     16.31,
+     19.29,
+     3
+    ],
+    [
+     19.29,
+     22.52,
+     5
+    ],
+    [
+     22.52,
+     26.56,
+     7
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic2.jpg",
+    "photo:pic4.jpg",
+    "photo:pic6.jpg",
+    "photo:pic7.jpg",
+    "photo:pic1.jpg",
+    "photo:pic3.jpg",
+    "photo:pic5.jpg",
+    "photo:pic8.jpg"
    ],
    "silent_build": false,
    "footage_seconds": 0,

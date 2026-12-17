@@ -279,7 +279,7 @@
    "permalink": "https://www.instagram.com/reel/DgxFF3fIPbc/",
    "published": "2026-12-10T11:45:45+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-15T16:33:19+00:00"
+   "metrics_at": "2026-12-17T06:14:12+00:00"
   },
   {
    "id": "2026-12-10-1726-trial-2026-12-10-1326-1",
@@ -1333,7 +1333,7 @@
    "permalink": "https://www.instagram.com/reel/Dg6zTm_i0Yx/",
    "published": "2026-12-14T06:23:20+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-15T16:33:19+00:00"
+   "metrics_at": "2026-12-17T06:14:12+00:00"
   },
   {
    "id": "2026-12-14-1237-trial-2026-12-14-0716-1",
@@ -1814,7 +1814,7 @@
    "permalink": "https://www.instagram.com/reel/Dg-FjkgBIGR/",
    "published": "2026-12-15T13:00:35+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-15T16:33:19+00:00"
+   "metrics_at": "2026-12-17T06:14:12+00:00"
   },
   {
    "id": "2026-12-15-1622-trial-2026-12-15-1448-3",
@@ -2384,7 +2384,104 @@
    "mode": "normal",
    "media_id": "18151298212604988",
    "permalink": "https://www.instagram.com/reel/DhBY3wTK3us/",
-   "published": "2026-12-16T19:47:02+00:00"
+   "published": "2026-12-16T19:47:02+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-17T06:14:12+00:00"
+  },
+  {
+   "id": "2026-12-17-0602-trial-2026-12-17-0239-3",
+   "post": "2026-12-17-0239-3",
+   "built": "2026-12-17T06:02:41+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 7.13,
+    "parts": {
+     "importance": 2.35,
+     "people": 1.0,
+     "complexity": 1.38,
+     "audience": 2.4
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Canada's ethics commissioner fines Carney C$100 over Telesat friendship\n\nTelesat, Mark Carney · Politics\n\nEthics Commissioner Konrad von Finckenstein fined Prime Minister Mark Carney C$100 ($69) under the Conflict of Interest Act. Von Finckenstein found Carney left his friendship with Telesat chief executive Daniel Goldberg off a confidential report.\n\nEarlier on BoardRead: On 10 Dec: Carney says Canada will launch a foreign spy agency.\n\nReported by South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-17-0239-3\nPhotos: Jasonhargrove, CC BY 4.0, via Wikimedia Commons, edited; Policy Exchange, CC BY 2.0, via Wikimedia Commons, edited; Prime Minister of Canada, CC BY 3.0, via Wikimedia Commons, edited; UK Prime Minister, CC BY 2.0, via Wikimedia Commons, edited; Simon Dawson / Number 10, CC BY 2.0, via Wikimedia Commons, edited; QueerGLAM, CC0, via Wikimedia Commons; Tony Webster from Portland, Oregon, United States, CC BY 2.0, via Wikimedia Commons, edited; Tony Webster, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you follow Canada's government or Telesat.\n\n#telesat #markcarney #politics\n\nWritten by AI from named newsrooms.",
+   "seconds": 26.56,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 26.56,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.04,
+      0
+     ],
+     [
+      2.04,
+      4.27,
+      2
+     ],
+     [
+      4.27,
+      6.67,
+      4
+     ],
+     [
+      6.67,
+      9.38,
+      6
+     ],
+     [
+      9.38,
+      12.58,
+      8
+     ],
+     [
+      12.58,
+      16.31,
+      1
+     ],
+     [
+      16.31,
+      19.29,
+      3
+     ],
+     [
+      19.29,
+      22.52,
+      5
+     ],
+     [
+      22.52,
+      26.56,
+      7
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic2.jpg",
+     "photo:pic4.jpg",
+     "photo:pic6.jpg",
+     "photo:pic7.jpg",
+     "photo:pic1.jpg",
+     "photo:pic3.jpg",
+     "photo:pic5.jpg",
+     "photo:pic8.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-17T06:14:12+00:00",
+   "mode": "normal",
+   "media_id": "18356523829280530",
+   "permalink": "https://www.instagram.com/reel/DhCgpUxhB2l/",
+   "published": "2026-12-17T06:14:12+00:00"
   }
  ],
  "set_aside": {

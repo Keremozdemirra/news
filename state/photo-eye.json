@@ -5873,6 +5873,48 @@
    "why": "Woori Bank headquarters tower with its logo and signage, the story's named company.",
    "file": "Woori Bank-HQ.jpg",
    "at": "2026-12-17T05:55:50+00:00"
+  },
+  "3e1a163bf3c1c9ce7ddc": {
+   "ok": true,
+   "why": "Man in suit speaking at a microphone, file titled Mark Carney, the story's named subject",
+   "file": "Mark Carney.jpg",
+   "at": "2026-12-17T06:08:39+00:00"
+  },
+  "7daff16e19736edba879": {
+   "ok": true,
+   "why": "Centre Block of Canada's Parliament in Ottawa, the institution named in the story",
+   "file": "Centre Block - Canadian Parliament (14579970598).jpg",
+   "at": "2026-12-17T06:08:49+00:00"
+  },
+  "d99c22ebce449fcdeec0": {
+   "ok": true,
+   "why": "Single man in navy blazer outdoors; file title identifies him as PM Mark Carney, the story's subject.",
+   "file": "PM Mark Carney Canada Day Message (cropped).jpg",
+   "at": "2026-12-17T06:08:56+00:00"
+  },
+  "117599dc95beb320569f": {
+   "ok": true,
+   "why": "Centre Block and Peace Tower, Parliament of Canada, the institution named in the story.",
+   "file": "Centre Block (15298604113).jpg",
+   "at": "2026-12-17T06:09:06+00:00"
+  },
+  "d50e953f0130fcdda3e7": {
+   "ok": true,
+   "why": "Close-up portrait of an older man in suit and tie; file title names Prime Minister Mark Carney, the story's subject.",
+   "file": "Prime Minister Mark Carney - 2025 (54591686189) (cropped).jpg",
+   "at": "2026-12-17T06:09:13+00:00"
+  },
+  "9cc274132342ed67201f": {
+   "ok": true,
+   "why": "Close-up portrait of a man in suit and tie; file title names PM Mark Carney, the story's subject.",
+   "file": "Prime Minister Mark Carney - 2025 (54591686189) (cropped2).jpg",
+   "at": "2026-12-17T06:09:20+00:00"
+  },
+  "06a534a1dd8d305215be": {
+   "ok": true,
+   "why": "Peace Tower of Canada's Parliament Centre Block in Ottawa, the national institution's own building.",
+   "file": "Centre Block and Centennial Flame (14766251442) (cropped to Peace Tower).jpg",
+   "at": "2026-12-17T06:09:30+00:00"
   }
  },
  "days": {
@@ -5912,7 +5954,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 35,
+   "calls": 42,
    "refused": 14,
    "error": 0
   }
