@@ -1,32 +1,4 @@
 {
- "https://www.theglobeandmail.com/world/article-us-justice-department-targeted-by-ai-powered-cyberattacks-forbes/": {
-  "at": "2026-12-16T19:28:12+00:00",
-  "n": 2
- },
- "https://www.ft.com/content/b5c2cded-f5ce-4ff4-a9eb-906b76d774f8?syn-25a6b1a6=1": {
-  "at": "2026-12-16T20:37:07+00:00",
-  "n": 2
- },
- "https://www.channelnewsasia.com/business/italy-joins-global-crackdown-childrens-social-media-use-6721421": {
-  "at": "2026-12-16T20:37:07+00:00",
-  "n": 2
- },
- "https://www.bloomberg.com/news/articles/2026-12-16/alaska-ends-probe-of-us-senate-race-challenged-by-trump-s-doj": {
-  "at": "2026-12-16T20:37:07+00:00",
-  "n": 1
- },
- "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html": {
-  "at": "2026-12-16T21:18:01+00:00",
-  "n": 2
- },
- "https://www.bloomberg.com/news/articles/2026-12-16/argentina-suspends-primaries-in-boost-to-milei-s-reelection-bid": {
-  "at": "2026-12-16T21:18:01+00:00",
-  "n": 1
- },
- "https://businessday.ng/business-economy/article/fg-states-lgs-share-n2-32trn-november-revenue-as-vat-receipts-decline/": {
-  "at": "2026-12-16T21:18:01+00:00",
-  "n": 1
- },
  "https://www.batimes.com.ar/news/economy/argentina-enters-technical-recession-as-signs-of-recovery-emerge.phtml": {
   "at": "2026-12-17T04:19:05+00:00",
   "n": 2
@@ -289,6 +261,18 @@
  },
  "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html": {
   "at": "2026-12-17T19:00:33+00:00",
+  "n": 2
+ },
+ "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": {
+  "at": "2026-12-17T21:44:45+00:00",
+  "n": 2
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-nvidia-risks-penalties-huang-affair-merits-probe": {
+  "at": "2026-12-17T21:44:45+00:00",
+  "n": 1
+ },
+ "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-17T21:46:57+00:00",
   "n": 2
  }
 }

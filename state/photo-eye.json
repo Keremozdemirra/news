@@ -6647,6 +6647,66 @@
    "why": "Old 1938 Times newspaper page about Nazi election and Chiang; archival, unrelated to Nvidia story.",
    "file": "Ausgabe der Tageszeitung The Times, in Mauthausen.JPG",
    "at": "2026-12-17T21:17:26+00:00"
+  },
+  "f3e7be9ac943a16cac9c": {
+   "ok": true,
+   "why": "The ECB's own headquarters tower in Frankfurt, seen across the river Main.",
+   "file": "Frankfurt - New headquarters for the European Central Bank (ECB) (16334894341).jpg",
+   "at": "2026-12-17T21:43:07+00:00"
+  },
+  "348a526b3efcf7362fc2": {
+   "ok": true,
+   "why": "Aerial view of Meta's (Facebook's) own Menlo Park campus buildings, per the file title.",
+   "file": "Facebook Campus, Menlo Park, CA.jpg",
+   "at": "2026-12-17T21:43:28+00:00"
+  },
+  "cbe0742e90e8dc411a85": {
+   "ok": false,
+   "why": "Fisheye view of a technician at server racks at an observatory; generic stand-in, wrong organisation.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-17T21:43:40+00:00"
+  },
+  "effedc1297b34d87025b": {
+   "ok": false,
+   "why": "Livestock market scene with goats and shoppers; generic, no link to envoy appointment story.",
+   "file": "Hargeisa Cattle Market.jpg",
+   "at": "2026-12-17T21:43:49+00:00"
+  },
+  "a3674d437deae7a1793f": {
+   "ok": true,
+   "why": "Aerial view of Hargeisa, the Somaliland capital, labeled with its name",
+   "file": "Hargeisa capital of Somaliland.jpg",
+   "at": "2026-12-17T21:43:52+00:00"
+  },
+  "8c1d8b4cafbc0c54171e": {
+   "ok": true,
+   "why": "Coal-fired power plant stacks with a large dark emission cloud, on-topic for a global coal story.",
+   "file": "Coal-Fired Power Plant Emissions Obscuring Solar Radiation.jpg",
+   "at": "2026-12-17T21:44:12+00:00"
+  },
+  "53327c8d294dad44f438": {
+   "ok": true,
+   "why": "SpaceX headquarters building with company sign, the company the story is about",
+   "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+   "at": "2026-12-17T21:44:43+00:00"
+  },
+  "6a57c62928cb26d2693a": {
+   "ok": true,
+   "why": "Nvidia's own corporate sign at Scott Blvd, and Nvidia is named in the story.",
+   "file": "Nvidia sign.jpg",
+   "at": "2026-12-17T21:44:58+00:00"
+  },
+  "b8693079a35ce59a86f7": {
+   "ok": true,
+   "why": "Facebook/Meta's own Menlo Park campus buildings seen across a lagoon, matching the company in the story.",
+   "file": "Facebook Offices Menlo Park California (34183281176).jpg",
+   "at": "2026-12-17T21:45:33+00:00"
+  },
+  "ba861fa68b29489be78d": {
+   "ok": true,
+   "why": "Tottenham Hotspur Stadium home dressing room with shirts on pegs; the team's own ground.",
+   "file": "Home dressing room at Tottenham Hotspur Stadium.jpg",
+   "at": "2026-12-17T21:46:54+00:00"
   }
  },
  "days": {
@@ -6686,8 +6746,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 164,
-   "refused": 55,
+   "calls": 174,
+   "refused": 57,
    "error": 0
   }
  }

@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-17-2144-4",
+ "batch": "2026-12-17-2144",
+ "n": 4,
+ "created": "2026-12-17T21:46:07+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+   "credit": "Photo: SpaceX, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "SpaceX",
+    "licence": "CC0",
+    "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:SpaceX_Headquarters%2C_Hawthorne%2C_CA.jpg",
+    "title": "SpaceX Headquarters, Hawthorne, CA",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Senate Democrats question perceived SpaceX favoritism in broadband program\n\nSpaceX · Politics\n\nThe $42.5 billion program aims to bring internet access to underserved areas. The senators asked Commerce Secretary Howard Lutnick and the head of the program to answer for the perceived favoritism.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-17-2144-4\n\nSend this on if you follow SpaceX or federal broadband funding.\n\n#spacex #senate #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/senators-probe-favored-spacex-treatment-in-broadband-program"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/senators-probe-favored-spacex-treatment-in-broadband-program"
+ ],
+ "headlines": [
+  "Senate Democrats question perceived SpaceX favoritism in broadband program"
+ ],
+ "share_for": "if you follow SpaceX or federal broadband funding",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+ "score": 8.349,
+ "figure": "$42.5B",
+ "company": "SpaceX",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Starlink dish",
+ "orgs": [
+  "SpaceX",
+  "Senate"
+ ],
+ "venue": "",
+ "logo_names": [
+  "SpaceX"
+ ],
+ "dek": "The $42.5 billion program aims to bring internet access to underserved areas.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The senators asked Commerce Secretary Howard Lutnick and the head of the program to answer for the perceived favoritism.",
+ "supported": "2ff69dbcc37d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-17T20:40:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "$42.5 billion",
+    "quote": "… perceived favoritism toward SpaceX in a $42.5 billion effort to provide internet …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/senators-probe-favored-spacex-treatment-in-broadband-program",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/senators-probe-favored-spacex-treatment-in-broadband-program"
+ ],
+ "credit": "Photo: SpaceX, CC0, via Wikimedia Commons",
+ "credit_file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+ "logo_meta": [
+  {
+   "name": "SpaceX",
+   "file": "SpaceX logo black.svg",
+   "licence": "Public domain",
+   "creator": "SpaceX",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "photo_meta": {
+  "creator": "SpaceX",
+  "licence": "CC0",
+  "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:SpaceX_Headquarters%2C_Hawthorne%2C_CA.jpg",
+  "title": "SpaceX Headquarters, Hawthorne, CA",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T21:46:07+00:00",
+ "story": ""
+}

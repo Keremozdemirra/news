@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-17-2144-5",
+ "batch": "2026-12-17-2144",
+ "n": 5,
+ "created": "2026-12-17T21:46:14+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Coal-Fired Power Plant Emissions Obscuring Solar Radiation.jpg",
+   "credit": "Photo: PlainVector, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "PlainVector",
+    "licence": "CC0",
+    "file": "Coal-Fired Power Plant Emissions Obscuring Solar Radiation.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Coal-Fired_Power_Plant_Emissions_Obscuring_Solar_Radiation.jpg",
+    "title": "Coal-Fired Power Plant Emissions Obscuring Solar Radiation",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Global coal use hits a record 8.9 billion metric tons in 2026\n\nCoal use reached a record 8.9 billion metric tons in 2026, a year that was supposed to bring a decline. Demand rose despite global efforts to reduce reliance on coal, the dirtiest fossil fuel.\n\nReported by Fortune; The New York Times.\nFull article and sources: boardread.news/s/2026-12-17-2144-5\n\nSend this on if you work in energy or climate policy.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://fortune.com/2026/12/17/iran-war-increased-coal-demand-record-8-9-billion-metric-tons/"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/17/iran-war-increased-coal-demand-record-8-9-billion-metric-tons/",
+  "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html"
+ ],
+ "headlines": [
+  "Global coal use hits a record 8.9 billion metric tons in 2026"
+ ],
+ "share_for": "if you work in energy or climate policy",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "Coal-Fired Power Plant Emissions Obscuring Solar Radiation.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Coal-Fired Power Plant Emissions Obscuring Solar Radiation.jpg",
+ "score": 8.096,
+ "figure": "8.9 billion",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "coal power plant",
+ "orgs": [
+  "International Energy Agency"
+ ],
+ "venue": "International Energy Agency",
+ "logo_names": [],
+ "dek": "Coal use reached a record 8.9 billion metric tons in 2026, a year that was supposed to bring a decline.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Demand rose despite global efforts to reduce reliance on coal, the dirtiest fossil fuel.",
+ "supported": "3cb7c008b11d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Fortune",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-17T06:00:06+00:00"
+  ],
+  [
+   "Fortune",
+   "2026-12-17T21:09:38+00:00"
+  ]
+ ],
+ "consequence": "Governments pursuing coal reduction see global demand reach a record instead of falling.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 30,
+    "s": "8.9 billion",
+    "quote": "Instead, it hit a record 8.9 billion metric tons because of the …",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/17/iran-war-increased-coal-demand-record-8-9-billion-metric-tons/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 26,
+    "s": "8.9 billion",
+    "quote": "Instead, it hit a record 8.9 billion metric tons because of the …",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/17/iran-war-increased-coal-demand-record-8-9-billion-metric-tons/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://fortune.com/2026/12/17/iran-war-increased-coal-demand-record-8-9-billion-metric-tons/",
+  "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html"
+ ],
+ "credit": "Photo: PlainVector, CC0, via Wikimedia Commons",
+ "credit_file": "Coal-Fired Power Plant Emissions Obscuring Solar Radiation.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "PlainVector",
+  "licence": "CC0",
+  "file": "Coal-Fired Power Plant Emissions Obscuring Solar Radiation.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Coal-Fired_Power_Plant_Emissions_Obscuring_Solar_Radiation.jpg",
+  "title": "Coal-Fired Power Plant Emissions Obscuring Solar Radiation",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T21:46:14+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

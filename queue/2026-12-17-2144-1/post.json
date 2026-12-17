@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-17-2144-1",
+ "batch": "2026-12-17-2144",
+ "n": 1,
+ "created": "2026-12-17T21:45:13+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Nvidia sign.jpg",
+   "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Will Buckner",
+    "licence": "CC BY 2.0",
+    "file": "Nvidia sign.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+    "title": "Nvidia sign",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mistral launches Nano and Flash, first models in its Mistral 5 family\n\nMistral AI · AI\n\nMistral built the open-weight models with Nvidia and is releasing them as a preview. The company claims the pair are the best open models ever released for their size.\n\nReported by SiliconANGLE; Mistral Blog.\nFull article and sources: boardread.news/s/2026-12-17-2144-1\n\nSend this on if you build on open-weight AI models.\n\n#mistralai #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/"
+ ],
+ "links": [
+  "https://mistral.ai/news/mistral-5/",
+  "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/",
+  "https://www.techmeme.com/261217/p51#a261217p51"
+ ],
+ "headlines": [
+  "Mistral launches Nano and Flash, first models in its Mistral 5 family"
+ ],
+ "cover": "Mistral launches Nano and Flash Mistral 5 models",
+ "share_for": "if you build on open-weight AI models",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "Nvidia sign.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Nvidia sign.jpg",
+ "score": 12.055,
+ "figure": "",
+ "company": "Mistral AI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "server rack",
+ "orgs": [
+  "Mistral AI",
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Mistral AI"
+ ],
+ "dek": "Mistral built the open-weight models with Nvidia and is releasing them as a preview.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The company claims the pair are the best open models ever released for their size.",
+ "supported": "41b9d15186f3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "SiliconANGLE",
+  "Mistral Blog"
+ ],
+ "coverage": [
+  [
+   "HN Front Page",
+   "2026-12-17T18:33:57+00:00"
+  ],
+  [
+   "Mistral Blog",
+   "2026-12-17T19:10:01+00:00"
+  ],
+  [
+   "SiliconANGLE",
+   "2026-12-17T20:25:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/",
+  "https://mistral.ai/news/mistral-5/"
+ ],
+ "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Nvidia sign.jpg",
+ "logo_meta": [
+  {
+   "name": "Mistral AI",
+   "file": "Mistral AI logo (2025–).svg",
+   "licence": "Public domain",
+   "creator": "Original: Mistral AI Vector:  Pantarch",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mistral_AI_logo_%282025%E2%80%93%29.svg",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Will Buckner",
+  "licence": "CC BY 2.0",
+  "file": "Nvidia sign.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+  "title": "Nvidia sign",
+  "source": "wikimedia-commons"
+ },
+ "event_capped": true,
+ "status": "web",
+ "published": "2026-12-17T21:45:13+00:00",
+ "story": ""
+}

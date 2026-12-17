@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T21:17:30+00:00",
-   "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
-   "urls": [
-    "https://variety.com/2026/tv/news/johnny-depp-netflix-documentary-1236975596/",
-    "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-15T23:52:26+00:00",
    "url": "https://www.straitstimes.com/business/companies-markets/nvidias-stock-swings-wildly-as-jensen-huang-scrutiny-lingers-over-firm",
    "urls": [
@@ -226,27 +217,7 @@
    "urls": [
     "https://www.businessinsider.com/where-applovin-criteo-bid-leaves-adtech-market-2026-12"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "AppLovin reported revenue of $5.48 billion for the year ended Dec 31, 2025, in its 10-K filed Feb 19, 2026, against $3.22 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000010/0001751008-26-000010-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001751008 10-K filed 2026-02-19: 2025-01-01 to 2025-12-31 val 5480717000; year earlier 2024-01-01 to 2024-12-31 val 3224058000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001751008/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2025-12-31"
-    },
-    {
-     "text": "AppLovin filed an 8-K on Dec 16, 2026 under items 1.01, 7.01: an entry into a material agreement, a Regulation FD disclosure.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
-     "evidence": "SEC EDGAR submissions CIK0001751008: form 8-K filed 2026-12-16 items 1.01,7.01,9.01",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/submissions/CIK0001751008.json"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-16T21:11:36+00:00",
@@ -254,8 +225,7 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-16T21:11:36+00:00",
@@ -265,8 +235,7 @@
     "https://www.techmeme.com/261216/p59#a261216p59",
     "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-16T22:21:10+00:00",
@@ -957,6 +926,33 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-17T21:36:51+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-nvidia-risks-penalties-huang-affair-merits-probe",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-nvidia-risks-penalties-huang-affair-merits-probe"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-17T21:36:51+00:00",
+   "url": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
+   "urls": [
+    "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "Block filed an 8-K on Dec 17, 2026 under item 8.01: other events.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026080049/0001628280-26-080049-index.htm",
+     "evidence": "SEC EDGAR submissions CIK0001512673: form 8-K filed 2026-12-17 items 8.01",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/submissions/CIK0001512673.json"
+    }
+   ]
   }
  ]
 }

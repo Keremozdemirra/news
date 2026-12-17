@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-17-2144-2",
+ "batch": "2026-12-17-2144",
+ "n": 2,
+ "created": "2026-12-17T21:45:26+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Meta opens Muse Realtime Voice speech model to developers via API\n\nMeta · AI\n\nMeta Platforms made the model available to developers on Thursday through its API. The model ranks #5 on Artificial Analysis' Speech to Speech Index.\n\nEarlier on BoardRead: BoardRead's 9th report on Meta in seven days. On 16 Dec: Meta starts US beta rollout of Muse on its AI smart glasses.\n\nReported by SiliconANGLE; TechCrunch; The New Stack.\nFull article and sources: boardread.news/s/2026-12-17-2144-2\n\nSend this on if you build voice features into apps.\n\n#meta #metaplatforms #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/"
+ ],
+ "links": [
+  "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/",
+  "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+  "https://www.techmeme.com/261217/p49#a261217p49"
+ ],
+ "headlines": [
+  "Meta opens Muse Realtime Voice speech model to developers via API"
+ ],
+ "share_for": "if you build voice features into apps",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.265,
+ "figure": "",
+ "company": "Meta",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "studio microphone",
+ "orgs": [
+  "Meta",
+  "Meta Platforms",
+  "Artificial Analysis"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Meta"
+ ],
+ "dek": "The speech-to-speech model that powers Meta's Muse agent starts replying to spoken requests in a few hundred milliseconds.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Meta Platforms made the model available to developers on Thursday through its API. The model ranks #5 on Artificial Analysis' Speech to Speech Index.",
+ "supported": "d59c53a25149",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "SiliconANGLE",
+  "TechCrunch",
+  "The New Stack"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-17T18:00:31+00:00"
+  ],
+  [
+   "The New Stack",
+   "2026-12-17T19:01:09+00:00"
+  ],
+  [
+   "SiliconANGLE",
+   "2026-12-17T21:23:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-16-2118-1/",
+  "ref": "2026-12-16-2118-1",
+  "text": "BoardRead's 9th report on Meta in seven days. On 16 Dec: Meta starts US beta rollout of Muse on its AI smart glasses."
+ },
+ "source_urls": [
+  "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/",
+  "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Meta",
+   "file": "Meta Platforms Inc. logo.svg",
+   "licence": "Public domain",
+   "creator": "Meta Platforms",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-17T21:45:26+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Facebook Campus, Menlo Park, CA.jpg",
+  "kind": "company",
+  "why": [
+   "photo file names Facebook Campus, which the story does not name",
+   "photo file names Facebook, which the story does not name"
+  ],
+  "at": "2026-12-17T21:45:37+00:00"
+ }
+}
