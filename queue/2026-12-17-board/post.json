@@ -3,7 +3,7 @@
  "kind": "story",
  "created": "2026-12-17T13:26:58+00:00",
  "publish_after": "2026-12-17T13:26:58+00:00",
- "status": "queued",
+ "status": "published",
  "story": "story.jpg",
  "render_version": 7,
  "urls": [],
@@ -28,5 +28,13 @@
   "cost_usd": 0.0171,
   "attempts": 1,
   "dry": false
+ },
+ "attempted": "2026-12-17T13:40:53+00:00",
+ "published": "2026-12-17T13:40:53+00:00",
+ "media_id": "18108609269359032",
+ "fb_story": {
+  "id": "4499087163684561",
+  "url": "https://www.facebook.com/4499087163684561",
+  "at": "2026-12-17T13:41:12+00:00"
  }
 }
