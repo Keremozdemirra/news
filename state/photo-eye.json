@@ -5777,6 +5777,48 @@
    "why": "Official portrait of the president named in the story, per file title; plain, clear head-and-shoulders.",
    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
    "at": "2026-12-17T02:00:25+00:00"
+  },
+  "d280a3279786c59d7c94": {
+   "ok": true,
+   "why": "Centre Block of Parliament of Canada in Ottawa, the institution named in the story",
+   "file": "Parliament of Canada Building.jpg",
+   "at": "2026-12-17T02:36:50+00:00"
+  },
+  "e0f05495fca48b2860d5": {
+   "ok": true,
+   "why": "Amazon Robotics blue drive unit with Amazon branding, the company's own product",
+   "file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+   "at": "2026-12-17T02:37:13+00:00"
+  },
+  "9deff9a35fd4fd3adcd2": {
+   "ok": true,
+   "why": "Tokyo Stock Exchange main building with JPX sign, clear daytime view of the institution's own building",
+   "file": "Tokyo Stock Exchange.JPG",
+   "at": "2026-12-17T02:37:24+00:00"
+  },
+  "0f0c62fb777058af5047": {
+   "ok": false,
+   "why": "A local Amagasaki post office; story is about city's court ruling, so image is irrelevant.",
+   "file": "Amagasaki Nanamatsu Post office.jpg",
+   "at": "2026-12-17T02:38:38+00:00"
+  },
+  "5ca12a2143eb521d1f5a": {
+   "ok": true,
+   "why": "Amagasaki City Hall building, the institution appealing the ruling, with bicycles parked in front.",
+   "file": "Amagasaki City Hall.JPG",
+   "at": "2026-12-17T02:38:42+00:00"
+  },
+  "b777245601886a429be4": {
+   "ok": true,
+   "why": "The UN Security Council chamber, the institution's own meeting room, shown empty.",
+   "file": "UN Security Council Nov 16 2023.jpg",
+   "at": "2026-12-17T02:38:50+00:00"
+  },
+  "55b514da16edeac3ea30": {
+   "ok": true,
+   "why": "Official portrait of Mike Johnson, the named subject, per file title; Capitol view behind.",
+   "file": "Speaker Mike Johnson Official Portrait (cropped)(b).jpg",
+   "at": "2026-12-17T02:39:07+00:00"
   }
  },
  "days": {
@@ -5816,8 +5858,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 19,
-   "refused": 10,
+   "calls": 26,
+   "refused": 11,
    "error": 0
   }
  }

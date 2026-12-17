@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-17-0239-4",
+ "batch": "2026-12-17-0239",
+ "n": 4,
+ "created": "2026-12-17T02:40:05+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Speaker Mike Johnson Official Portrait (cropped)(b).jpg",
+   "credit": "Photo: United States Congress, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "United States Congress",
+    "licence": "Public domain",
+    "file": "Speaker Mike Johnson Official Portrait (cropped)(b).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Speaker_Mike_Johnson_Official_Portrait_%28cropped%29%28b%29.jpg",
+    "title": "Speaker Mike Johnson Official Portrait (cropped)(b)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mike Johnson gives last floor speech\n\nMike Johnson · Politics\n\nJohnson spoke as outgoing speaker after three years in the role, with his tenure marked by dysfunction and division. The New York Times said the chamber was in chaos until the very end of his time as speaker.\n\nReported by The New York Times; NPR.\nFull article and sources: boardread.news/s/2026-12-17-0239-4\n\n#mikejohnson #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html"
+ ],
+ "links": [
+  "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
+  "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html"
+ ],
+ "headlines": [
+  "Mike Johnson gives last floor speech"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Speaker Mike Johnson Official Portrait (cropped)(b).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Speaker Mike Johnson Official Portrait (cropped)(b).jpg",
+ "score": 8.149,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Mike Johnson",
+ "person_role": "American politician, Speaker of the US House",
+ "image_query": "United States Capitol",
+ "orgs": [],
+ "venue": "United States House of Representatives",
+ "logo_names": [],
+ "dek": "Johnson spoke as outgoing speaker after three years in the role, with his tenure marked by dysfunction and division.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The New York Times said the chamber was in chaos until the very end of his time as speaker. He used the speech to reflect on the three years he held the job.",
+ "supported": "8e4f983ee34a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "NPR"
+ ],
+ "coverage": [
+  [
+   "NPR",
+   "2026-12-16T09:04:12+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-17T02:25:04+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html",
+  "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech"
+ ],
+ "credit": "Photo: United States Congress, Public domain, via Wikimedia Commons",
+ "credit_file": "Speaker Mike Johnson Official Portrait (cropped)(b).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "United States Congress",
+  "licence": "Public domain",
+  "file": "Speaker Mike Johnson Official Portrait (cropped)(b).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Speaker_Mike_Johnson_Official_Portrait_%28cropped%29%28b%29.jpg",
+  "title": "Speaker Mike Johnson Official Portrait (cropped)(b)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T02:40:05+00:00",
+ "story": ""
+}

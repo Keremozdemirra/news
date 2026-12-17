@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-17-0239-1",
+ "batch": "2026-12-17-0239",
+ "n": 1,
+ "created": "2026-12-17T02:39:20+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+   "credit": "Photo: Auledas, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Auledas",
+    "licence": "CC BY 4.0",
+    "file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:BRS2_Amazon_fulfilment_centre_drive_unit_robot.jpg",
+    "title": "BRS2 Amazon fulfilment centre drive unit robot",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Amazon and Microsoft to sign White House AI safety accord, Trump says\n\nAmazon, Donald Trump · AI\n\nPresident Donald Trump said Wednesday that Amazon and Microsoft will sign the White House Accord on Super Intelligence. Nvidia, OpenAI, Meta and others signed it in September.\n\nEarlier on BoardRead: BoardRead's 22nd report on Donald Trump in seven days. On 15 Dec: Trump says he does not like some of his fellow G20 leaders.\n\nReported by CNBC; Reuters; NPR; CNA.\nFull article and sources: boardread.news/s/2026-12-17-0239-1\n\nSend this on if you buy AI from Amazon or Microsoft.\n\n#amazon #donaldtrump #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+  "https://www.techmeme.com/261216/p70#a261216p70",
+  "https://www.channelnewsasia.com/business/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-6721766",
+  "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house"
+ ],
+ "headlines": [
+  "Amazon and Microsoft to sign White House AI safety accord, Trump says"
+ ],
+ "cover": "Trump says Amazon, Microsoft will sign AI safety accord",
+ "share_for": "if you buy AI from Amazon or Microsoft",
+ "categories": [
+  "policy"
+ ],
+ "topic": "AI",
+ "photo_file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+ "score": 8.483,
+ "figure": "",
+ "company": "Amazon",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American businessman, President of the United States",
+ "image_query": "Microsoft Redmond campus",
+ "orgs": [
+  "Amazon",
+  "Microsoft",
+  "OpenAI"
+ ],
+ "venue": "White House",
+ "logo_names": [],
+ "dek": "President Donald Trump said Wednesday that Amazon and Microsoft will sign the White House Accord on Super Intelligence.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nvidia, OpenAI, Meta and others signed it in September. CNBC says Amazon and Microsoft join six other tech companies in the pact.",
+ "supported": "b80a008114b0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Reuters",
+  "NPR",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "Reuters",
+   "2026-12-17T01:15:02+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-17T01:22:57+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-1523-3/",
+  "ref": "2026-12-15-1523-3",
+  "text": "BoardRead's 22nd report on Donald Trump in seven days. On 15 Dec: Trump says he does not like some of his fellow G20 leaders."
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+  "https://www.channelnewsasia.com/business/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-6721766",
+  "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house"
+ ],
+ "credit": "Photo: Auledas, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Auledas",
+  "licence": "CC BY 4.0",
+  "file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:BRS2_Amazon_fulfilment_centre_drive_unit_robot.jpg",
+  "title": "BRS2 Amazon fulfilment centre drive unit robot",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T02:39:20+00:00",
+ "story": ""
+}

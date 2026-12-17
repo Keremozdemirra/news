@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-17-0239-3",
+ "batch": "2026-12-17-0239",
+ "n": 3,
+ "created": "2026-12-17T02:39:52+00:00",
+ "layout": "place",
+ "photos": [
+  {
+   "file": "Parliament of Canada Building.jpg",
+   "credit": "Photo: QueerGLAM, CC0, via Wikimedia Commons",
+   "name": "Place",
+   "meta": {
+    "creator": "QueerGLAM",
+    "licence": "CC0",
+    "file": "Parliament of Canada Building.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Parliament_of_Canada_Building.jpg",
+    "title": "Parliament of Canada Building",
+    "source": "wikimedia-commons"
+   }
+  },
+  {
+   "file": "PM Mark Carney Canada Day Message (cropped).jpg",
+   "credit": "Photo: Prime Minister of Canada, CC BY 3.0, via Wikimedia Commons",
+   "name": "Mark Carney",
+   "meta": {
+    "creator": "Prime Minister of Canada",
+    "licence": "CC BY 3.0",
+    "file": "PM Mark Carney Canada Day Message (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:PM_Mark_Carney_Canada_Day_Message_%28cropped%29.jpg",
+    "title": "PM Mark Carney Canada Day Message (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Canada's ethics commissioner fines Carney C$100 over Telesat friendship\n\nTelesat, Mark Carney · Politics\n\nEthics Commissioner Konrad von Finckenstein fined Prime Minister Mark Carney C$100 ($69) under the Conflict of Interest Act. Von Finckenstein found Carney left his friendship with Telesat chief executive Daniel Goldberg off a confidential report.\n\nEarlier on BoardRead: On 10 Dec: Carney says Canada will launch a foreign spy agency.\n\nReported by South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-17-0239-3\n\nSend this on if you follow Canada's government or Telesat.\n\n#telesat #markcarney #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3378394/canadas-carney-hit-us69-ethics-fine-not-disclosing-friendship-telesat-ceo"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/carney-fined-69-for-not-disclosing-friendship-with-telesat-ceo",
+  "https://www.scmp.com/news/world/united-states-canada/article/3378394/canadas-carney-hit-us69-ethics-fine-not-disclosing-friendship-telesat-ceo"
+ ],
+ "headlines": [
+  "Canada's ethics commissioner fines Carney C$100 over Telesat friendship"
+ ],
+ "cover": "Carney fined C$100 over undisclosed Telesat friendship",
+ "share_for": "if you follow Canada's government or Telesat",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Parliament of Canada Building.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Parliament of Canada Building.jpg",
+ "score": 9.129,
+ "figure": "C$100",
+ "company": "Telesat",
+ "ticker": null,
+ "person": "Mark Carney",
+ "person_role": "Canadian prime minister, former central banker",
+ "image_query": "Telesat satellite",
+ "orgs": [
+  "Telesat",
+  "Conflict of Interest and Ethics Commissioner"
+ ],
+ "venue": "Parliament of Canada",
+ "logo_names": [],
+ "dek": "Ethics Commissioner Konrad von Finckenstein fined Prime Minister Mark Carney C$100 ($69) under the Conflict of Interest Act.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Von Finckenstein found Carney left his friendship with Telesat chief executive Daniel Goldberg off a confidential report. The finding appears in a public notice on the commissioner's website. Telesat, Canada's largest satellite company, has received significant government support and contracts, Bloomberg reports.",
+ "supported": "482704046bcc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-17T00:36:48+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-17T02:17:36+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-10-1849-2/",
+  "ref": "2026-12-10-1849-2",
+  "text": "On 10 Dec: Carney says Canada will launch a foreign spy agency."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 44,
+    "s": "100",
+    "quote": "Prime Minister Mark Carney was fined C$100 …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/carney-fined-69-for-not-disclosing-friendship-with-telesat-ceo",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 79,
+    "s": "100",
+    "quote": "Prime Minister Mark Carney was fined C$100 …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/carney-fined-69-for-not-disclosing-friendship-with-telesat-ceo",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 84,
+    "s": "$69",
+    "quote": "Canada’s Carney hit with US$69 ethics fine for not disclosing friendship with …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378394/canadas-carney-hit-us69-ethics-fine-not-disclosing-friendship-telesat-ceo",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3378394/canadas-carney-hit-us69-ethics-fine-not-disclosing-friendship-telesat-ceo",
+  "https://www.bloomberg.com/news/articles/2026-12-17/carney-fined-69-for-not-disclosing-friendship-with-telesat-ceo"
+ ],
+ "credit": "Photo: QueerGLAM, CC0, via Wikimedia Commons",
+ "credit_file": "Parliament of Canada Building.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "QueerGLAM",
+  "licence": "CC0",
+  "file": "Parliament of Canada Building.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Parliament_of_Canada_Building.jpg",
+  "title": "Parliament of Canada Building",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T02:39:52+00:00",
+ "story": "",
+ "qa": {
+  "key": "d9b54be1e2c61df64263c8fb",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-17T02:40:37+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0214,
+  "attempts": 1,
+  "dry": false
+ }
+}

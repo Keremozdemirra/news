@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T02:13:34+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T02:47:36+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T02:48:49+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,49 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T02:36:29+00:00",
+   "checked": 8,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T02:40:36+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-   "headline": "Dionne Warwick, 86, retires from performing after almost 66 years",
-   "claim": "H",
-   "text": "Dionne Warwick, 86, retires from performing after almost 66 years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T11:49:31+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/india-court-pauses-probe-walmarts-myntra-after-potential-535-million-penalty-warning-6717501",
-   "headline": "India court pauses probe of Walmart's Myntra",
-   "claim": "H",
-   "text": "India court pauses probe of Walmart's Myntra",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T11:49:31+00:00"
-  },
-  {
-   "url": "https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/",
-   "headline": "France's antitrust regulator fines Meta €275 million ($295 million)",
-   "claim": "H",
-   "text": "France's antitrust regulator fines Meta €275 million ($295 million)",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T12:23:53+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-   "headline": "India's top court asks for Air India crash report in confidence",
-   "claim": "H",
-   "text": "India's top court asks for Air India crash report in confidence",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T13:06:25+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/video/2026/12/15/bp-ceo-meg-oaneill-we-are-making-portfolio-decisions-to-increase-earnings-capacity.html",
-   "headline": "BP CEO Meg O'Neill says portfolio decisions aim to raise earnings capacity",
-   "claim": "H",
-   "text": "BP CEO Meg O'Neill says portfolio decisions aim to raise earnings capacity",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T13:06:25+00:00"
-  },
   {
    "url": "https://www.batimes.com.ar/news/world/trump-elevates-xi-to-g20-spotlight-while-sidelining-us-allies.phtml",
    "headline": "Trump puts Xi in the G20 spotlight at his Florida resorts",
@@ -3756,6 +3716,49 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T01:59:30+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/17/economy/global-funds-favor-japan-stocks/",
+   "headline": "Global strategists and money managers favor Japanese stocks for 2027",
+   "claim": "C",
+   "text": "Global investors favor Japanese stocks for 2027",
+   "why": "Broadens 'strategists and money managers' to all global investors.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T02:36:29+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/17/a-same-sex-french-japanese-couple-is-at-the-forefront-of-japan-s-fight-for-marriage-equality_6805900_4.html",
+   "headline": "Japan's Amagasaki decides to appeal ruling on same-sex marriage certificate",
+   "claim": "C",
+   "text": "Amagasaki to appeal ruling on same-sex marriage",
+   "why": "Drops 'certificate', implying the ruling concerns marriage generally.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T02:36:29+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australias-opposition-plans-to-summon-woolworths-executives-over-cyberattack",
+   "headline": "Australia's opposition plans hearing with Woolworths executives on cyberattack",
+   "claim": "H",
+   "text": "Australia's opposition plans hearing with Woolworths executives on cyberattack",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T02:36:29+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/spacex-developing-in-house-ai-chip-with-broadcom-sources-say",
+   "headline": "Sources say SpaceX is developing an AI chip with Broadcom",
+   "claim": "H",
+   "text": "Sources say SpaceX is developing an AI chip with Broadcom",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T02:36:29+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+   "headline": "UN Security Council straw poll fails to pick next secretary-general",
+   "claim": "H",
+   "text": "Wednesday's vote showed rifts among the five permanent members, and the UN is preparing for a caretaker leader after Guterres.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T02:36:29+00:00"
   }
  ]
 }

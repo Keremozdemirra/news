@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-17-0239-5",
+ "batch": "2026-12-17-0239",
+ "n": 5,
+ "created": "2026-12-17T02:40:17+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Amagasaki City Hall.JPG",
+   "credit": "Photo: KishujiRapid, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "KishujiRapid",
+    "licence": "CC0",
+    "file": "Amagasaki City Hall.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Amagasaki_City_Hall.JPG",
+    "title": "Amagasaki City Hall",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Japan's Amagasaki decides to appeal ruling on same-sex marriage certificate\n\nAmagasaki · Politics\n\nThe city decided on December 15 to challenge an early December ruling requiring it to recognize the couple's marriage certificate. Japan does not legalize same-sex marriage, and the court ordered the city to register a same-sex marriage from France.\n\nReported by Le Monde in English; The New York Times.\nFull article and sources: boardread.news/s/2026-12-17-0239-5\n\nSend this on if you work in Japan or follow marriage equality.\n\n#amagasaki #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/17/a-same-sex-french-japanese-couple-is-at-the-forefront-of-japan-s-fight-for-marriage-equality_6805900_4.html"
+ ],
+ "links": [
+  "https://www.lemonde.fr/en/international/article/2026/12/17/a-same-sex-french-japanese-couple-is-at-the-forefront-of-japan-s-fight-for-marriage-equality_6805900_4.html",
+  "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html"
+ ],
+ "headlines": [
+  "Japan's Amagasaki decides to appeal ruling on same-sex marriage certificate"
+ ],
+ "share_for": "if you work in Japan or follow marriage equality",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Amagasaki City Hall.JPG",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Amagasaki City Hall.JPG",
+ "score": 8.117,
+ "figure": "",
+ "company": "Amagasaki",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Amagasaki City Hall",
+ "orgs": [
+  "Amagasaki"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The city decided on December 15 to challenge an early December ruling requiring it to recognize the couple's marriage certificate.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Japan does not legalize same-sex marriage, and the court ordered the city to register a same-sex marriage from France.",
+ "supported": "bcc78c8f69cd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-16T23:15:04+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-17T02:13:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/17/a-same-sex-french-japanese-couple-is-at-the-forefront-of-japan-s-fight-for-marriage-equality_6805900_4.html",
+  "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html"
+ ],
+ "credit": "Photo: KishujiRapid, CC0, via Wikimedia Commons",
+ "credit_file": "Amagasaki City Hall.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "KishujiRapid",
+  "licence": "CC0",
+  "file": "Amagasaki City Hall.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Amagasaki_City_Hall.JPG",
+  "title": "Amagasaki City Hall",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T02:40:17+00:00",
+ "story": ""
+}

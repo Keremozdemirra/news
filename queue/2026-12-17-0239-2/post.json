@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-17-0239-2",
+ "batch": "2026-12-17-0239",
+ "n": 2,
+ "created": "2026-12-17T02:39:32+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Tokyo Stock Exchange.JPG",
+   "credit": "Photo: EXECUTOR, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "EXECUTOR",
+    "licence": "Public domain",
+    "file": "Tokyo Stock Exchange.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange.JPG",
+    "title": "Tokyo Stock Exchange",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Global strategists and money managers favor Japanese stocks for 2027\n\nJapanese stocks are outshining Asian peers in strategists' picks for next year as the search for returns broadens beyond AI. A tech-led rally in Asia gave way to a selloff, and global investors are rethinking the region.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-17-0239-2\n\nSend this on if you invest in Japanese or Asian stocks.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/17/economy/global-funds-favor-japan-stocks/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/global-funds-favor-japan-stocks-as-2027-playbooks-move-beyond-ai",
+  "https://www.japantimes.co.jp/business/2026/12/17/economy/global-funds-favor-japan-stocks/"
+ ],
+ "headlines": [
+  "Global strategists and money managers favor Japanese stocks for 2027"
+ ],
+ "share_for": "if you invest in Japanese or Asian stocks",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "Tokyo Stock Exchange.JPG",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Tokyo Stock Exchange.JPG",
+ "score": 8.395,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Tokyo Stock Exchange",
+ "orgs": [],
+ "venue": "Tokyo Stock Exchange",
+ "logo_names": [],
+ "dek": "Japanese stocks are outshining Asian peers in strategists' picks for next year as the search for returns broadens beyond AI.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A tech-led rally in Asia gave way to a selloff, and global investors are rethinking the region.",
+ "supported": "5c981d224980",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-17T00:07:42+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-17T02:05:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/17/economy/global-funds-favor-japan-stocks/",
+  "https://www.bloomberg.com/news/articles/2026-12-17/global-funds-favor-japan-stocks-as-2027-playbooks-move-beyond-ai"
+ ],
+ "credit": "Photo: EXECUTOR, Public domain, via Wikimedia Commons",
+ "credit_file": "Tokyo Stock Exchange.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "EXECUTOR",
+  "licence": "Public domain",
+  "file": "Tokyo Stock Exchange.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange.JPG",
+  "title": "Tokyo Stock Exchange",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T02:39:32+00:00",
+ "story": ""
+}
