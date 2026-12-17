@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T04:34:48+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T05:11:37+00:00",
-   "checked": 12,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T05:14:34+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,54 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T04:55:24+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T04:56:41+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-   "headline": "Microsoft resolves most of an Azure outage a month",
-   "claim": "C",
-   "text": "Microsoft resolves most of an Azure outage",
-   "why": "drops 'a month', losing which outage is meant",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T15:20:39+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-   "headline": "Microsoft resolves most of an Azure outage a month",
-   "claim": "S1",
-   "text": "Microsoft 365 was hit, and the company worked to restore Teams, SharePoint, OneDrive and other services.",
-   "why": "source describes Microsoft 365 outage, not the Azure outage",
-   "verdict": "line dropped",
-   "at": "2026-12-15T15:20:39+00:00"
-  },
-  {
-   "url": "https://www.bangkokpost.com/business/general/3373004/thailand-expects-smaller-budget-deficit-in-2028",
-   "headline": "Thailand projects a 653 billion baht deficit for fiscal 2028",
-   "claim": "W",
-   "text": "Thai consumers and businesses see no VAT increase in the government's next-year budget plan.",
-   "why": "adds consumers and businesses impact not stated in sources",
-   "verdict": "line dropped",
-   "at": "2026-12-15T15:20:39+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016",
-   "headline": "New York Times licenses its journalism to Google for AI platforms",
-   "claim": "H",
-   "text": "The agreement is the Times' second AI licensing deal, after one with Amazon last year, and it follows the paper's lawsuits against OpenAI and another AI firm.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T15:20:39+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-   "headline": "Microsoft resolves most of an Azure outage a month",
-   "claim": "H",
-   "text": "Microsoft said the Azure problems did not appear to stem from a security breach, and Meta services were briefly down.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T15:20:39+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html",
    "headline": "Morgan Stanley says Eli Lilly stock has room to rise on new launches",
@@ -3763,6 +3718,49 @@
    "text": "Auric Mining forecasts $441M EBITDA at WA gold hub",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T04:18:52+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/science/article/3378401/j-20-designers-win-legal-battle-over-vertical-take-aircraft-chinas-supreme-court",
+   "headline": "China's Supreme People's Court dismisses appeal over J-20 designer's patent",
+   "claim": "S2",
+   "text": "Fu challenged the originality of the technology through a series of legal proceedings before the case reached China's highest court.",
+   "why": "Source does not say the proceedings came before the highest court.",
+   "verdict": "line dropped",
+   "at": "2026-12-17T04:55:24+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+   "headline": "Congress passes bill giving combat-injured veterans full retirement pay",
+   "claim": "C",
+   "text": "Congress gives combat-injured veterans full retirement",
+   "why": "Source says only the House passed it; copy says Congress.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T04:55:24+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+   "headline": "Congress passes bill giving combat-injured veterans full retirement pay",
+   "claim": "H",
+   "text": "Congress passes bill giving combat-injured veterans full retirement pay",
+   "why": "Source says only the House passed it, not Congress.",
+   "at": "2026-12-17T04:55:24+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+   "headline": "France's top court rejects Marine Le Pen's challenge to her conviction",
+   "claim": "H",
+   "text": "France's top court rejects Marine Le Pen's challenge to her conviction",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T04:55:24+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/auric-unveils-441m-earnings-blueprint-for-wa-gold-hub-20261217-p61nbc.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Auric Mining reports 155,400-ounce ore reserve for WA gold hub",
+   "claim": "H",
+   "text": "The company says the reserve supports a path to standalone production and a forecast EBITDA of $441M.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T04:55:24+00:00"
   }
  ]
 }

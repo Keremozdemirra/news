@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-17-0456-1",
+ "batch": "2026-12-17-0456",
+ "n": 1,
+ "created": "2026-12-17T04:56:31+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korean firms' pre-tax profit rises 26% in 2025\n\nSurveyed firms excluding finance and insurance earned 229 trillion won ($169.5 billion) pre-tax, up from 182 trillion won a year earlier. Pre-tax profit rose 26% from a year earlier, the Ministry of Data and Statistics said Thursday.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-17-0456-1\n\nSend this on if you invest in or sell to South Korean companies.\n\n#earnings #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10972704"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10972704"
+ ],
+ "headlines": [
+  "South Korean firms' pre-tax profit rises 26% in 2025"
+ ],
+ "share_for": "if you invest in or sell to South Korean companies",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.3,
+ "figure": "26%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Seoul skyline",
+ "orgs": [
+  "Ministry of Data and Statistics"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Surveyed firms excluding finance and insurance earned 229 trillion won ($169.5 billion) pre-tax, up from 182 trillion won a year earlier.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Pre-tax profit rose 26% from a year earlier, the Ministry of Data and Statistics said Thursday.",
+ "supported": "9d61cf9caf98",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-17T13:51:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 41,
+    "s": "26%",
+    "quote": "Major businesses' pre-tax net profit up 26% in 2025: data.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10972704",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 54,
+    "s": "229 trillion",
+    "quote": "… came to 229 trillion won …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10972704",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 72,
+    "s": "$169.5 billion",
+    "quote": "… $169.5 billion …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10972704",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 105,
+    "s": "182 trillion",
+    "quote": "… up from 182 trillion won tallied a year earlier …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10972704",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 20,
+    "s": "26%",
+    "quote": "Major businesses' pre-tax net profit up 26% in 2025: data.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10972704",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.koreaherald.com/article/10972704"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T04:56:31+00:00",
+ "story": ""
+}

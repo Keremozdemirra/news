@@ -5837,6 +5837,24 @@
    "why": "The UN Security Council chamber, the institution's own meeting room, empty with horseshoe table and mural.",
    "file": "UN Security Council Nov 16 2023.jpg",
    "at": "2026-12-17T04:18:57+00:00"
+  },
+  "2f47bd9df179ccc3511a": {
+   "ok": false,
+   "why": "Generic Seoul skyline across the Han River; no firm, ministry or statistics subject.",
+   "file": "Han River Seoul skyline Pixabay 1214950.jpg",
+   "at": "2026-12-17T04:55:50+00:00"
+  },
+  "1720dcfb8ca63612bfba": {
+   "ok": false,
+   "why": "Generic Seoul skyline with jet skis on the Han River; no link to statistics ministry.",
+   "file": "여의도에서 서울의 스카이 라인 Seoul Skyline from Hangang Park - panoramio.jpg",
+   "at": "2026-12-17T04:55:55+00:00"
+  },
+  "b739610f44d062390643": {
+   "ok": false,
+   "why": "Generic Seoul skyline across a river; not the statistics ministry or the surveyed firms.",
+   "file": "Skyline of Yeouido, a prominent finance district in Seoul.jpg",
+   "at": "2026-12-17T04:56:00+00:00"
   }
  },
  "days": {
@@ -5876,8 +5894,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 29,
-   "refused": 11,
+   "calls": 32,
+   "refused": 14,
    "error": 0
   }
  }
