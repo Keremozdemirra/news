@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T13:37:23+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T14:04:16+00:00",
-   "checked": 6,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T14:55:15+00:00",
    "checked": 7,
    "held": 5,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T14:06:42+00:00",
+   "checked": 7,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T14:08:04+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "headline": "Google DeepMind calls Gemini Decision 2 a frontier decision model",
-   "claim": "C",
-   "text": "DeepMind calls Gemini Decision 2 a frontier model",
-   "why": "Drops 'decision' from 'frontier decision model'",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T02:14:46+00:00"
-  },
-  {
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "headline": "Google DeepMind calls Gemini Decision 2 a frontier decision model",
-   "claim": "H",
-   "text": "Google DeepMind calls Gemini Decision 2 a frontier decision model",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T02:14:46+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/canada-brazil-mexico-ties-g20/",
    "headline": "Canada, Brazil and Mexico launch framework to expand trade and investment",
@@ -3766,6 +3749,24 @@
    "text": "EU bans transactions with Kyrgyzstan's MBank",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T13:33:39+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-17/ecb-raises-interest-rates-for-third-time-this-year-video",
+   "headline": "ECB raises deposit rate to 2.75%, its third increase this year",
+   "claim": "W",
+   "text": "Banks that park cash at the European Central Bank earn a higher deposit rate.",
+   "why": "Sources don't say banks park cash or earn deposit rate",
+   "verdict": "line dropped",
+   "at": "2026-12-17T14:06:42+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-17/ecb-raises-interest-rates-for-third-time-this-year-video",
+   "headline": "ECB raises deposit rate to 2.75%, its third increase this year",
+   "claim": "C",
+   "text": "ECB raises deposit rate to 2.75% a third time",
+   "why": "drops 'this year' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T14:06:42+00:00"
   }
  ]
 }

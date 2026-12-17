@@ -14,16 +14,6 @@
   "n": 1,
   "why": "repeats recent headline R71"
  },
- "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack": {
-  "at": "2026-12-16T13:37:41+00:00",
-  "n": 3,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety": {
-  "at": "2026-12-16T14:04:42+00:00",
-  "n": 3,
-  "why": "repeats recent headline R1"
- },
  "https://www.straitstimes.com/asia/east-asia/dismembered-body-of-infant-found-in-shared-tokyo-house": {
   "at": "2026-12-16T14:54:44+00:00",
   "n": 2,
@@ -257,6 +247,21 @@
  "https://www.cbssports.com/nfl/news/drew-allar-will-howard-2027-nfl-draft-steelers-complicated-qb-future/": {
   "at": "2026-12-17T13:37:21+00:00",
   "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html": {
+  "at": "2026-12-17T14:07:38+00:00",
+  "n": 4,
+  "why": "same event as story 2"
+ },
+ "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html": {
+  "at": "2026-12-17T14:07:38+00:00",
+  "n": 1,
+  "why": "same event as story 2"
+ },
+ "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl": {
+  "at": "2026-12-17T14:08:04+00:00",
+  "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-17-1407-1",
+ "batch": "2026-12-17-1407",
+ "n": 1,
+ "created": "2026-12-17T14:07:43+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Italy bans social media for children under 13\n\nItaly bars anyone under 13 from social media; children aged 13 to 14 may use it only through accounts linked to their parents. Other countries are making similar efforts to keep children off social media.\n\nReported by The Japan Times; The New York Times.\nFull article and sources: boardread.news/s/2026-12-17-1407-1\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/17/world/society/italy-social-ban-u13/"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/news/2026/12/17/world/society/italy-social-ban-u13/",
+  "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html"
+ ],
+ "headlines": [
+  "Italy bans social media for children under 13"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.33,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "smartphone",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Italy bars anyone under 13 from social media; children aged 13 to 14 may use it only through accounts linked to their parents.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Other countries are making similar efforts to keep children off social media.",
+ "supported": "cea77d6be9df",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-16T11:21:08+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-17T11:52:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 43,
+    "s": "13",
+    "quote": "Italy bans social media for under-13s.",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/17/world/society/italy-social-ban-u13/",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 24,
+    "s": "13",
+    "quote": "Italy bans social media for under-13s.",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/17/world/society/italy-social-ban-u13/",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 60,
+    "s": "13",
+    "quote": "Italy bans social media for under-13s.",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/17/world/society/italy-social-ban-u13/",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/17/world/society/italy-social-ban-u13/",
+  "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T14:07:43+00:00",
+ "story": ""
+}

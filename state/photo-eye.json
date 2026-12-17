@@ -6215,6 +6215,24 @@
    "why": "Tottenham Hotspur Stadium pitch with grow lights and stands, the team's ground",
    "file": "Grow lights over the pitch at Tottenham Hotspur Stadium.jpg",
    "at": "2026-12-17T13:37:19+00:00"
+  },
+  "d3b6cae68efc585ac6b8": {
+   "ok": true,
+   "why": "Official portrait of Sara Duterte, the named subject, smiling in green dress before official seal.",
+   "file": "Vice President Sara Z. Duterte (6x9 cropped).jpg",
+   "at": "2026-12-17T14:06:50+00:00"
+  },
+  "690af74855cb64117dfc": {
+   "ok": true,
+   "why": "The European Central Bank's own tower in Frankfurt, clearly visible against the sky.",
+   "file": "European Central Bank building, Frankfurt.jpg",
+   "at": "2026-12-17T14:07:12+00:00"
+  },
+  "6d51c3318e0a58d81a80": {
+   "ok": true,
+   "why": "Thames Water branded 'Trunk sewers' sign with logo, the company's own signage and subject matter.",
+   "file": "Thames Water Trunk sewers sign.jpg",
+   "at": "2026-12-17T14:07:27+00:00"
   }
  },
  "days": {
@@ -6254,7 +6272,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 92,
+   "calls": 95,
    "refused": 27,
    "error": 0
   }
