@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-17-0419-1",
+ "batch": "2026-12-17-0419",
+ "n": 1,
+ "created": "2026-12-17T04:19:16+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "UN Security Council Nov 16 2023.jpg",
+   "credit": "Photo: Wikiweeki, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Wikiweeki",
+    "licence": "CC BY 4.0",
+    "file": "UN Security Council Nov 16 2023.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg",
+    "title": "UN Security Council Nov 16 2023",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UN Security Council fails for an 11th time to pick next secretary-general\n\nUN Security Council · World\n\nCouncil members could not agree on a candidate in Wednesday's straw poll, and Secretary-General Antonio Guterres leaves in two weeks. Wednesday's straw poll reflects divisions among the Council's five permanent members.\n\nReported by DW; Financial Times; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-17-0419-1\n\nSend this on if you follow the UN or global diplomacy.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+  "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf",
+  "https://www.ft.com/content/4a46e451-5f82-49b5-827e-83351083409d?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "UN Security Council fails for an 11th time to pick next secretary-general"
+ ],
+ "cover": "Security Council fails 11th time to pick UN chief",
+ "share_for": "if you follow the UN or global diplomacy",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "UN Security Council Nov 16 2023.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "UN Security Council Nov 16 2023.jpg",
+ "score": 8.904,
+ "figure": "",
+ "company": "UN Security Council",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "UN Security Council",
+  "United Nations"
+ ],
+ "venue": "United Nations Security Council",
+ "logo_names": [],
+ "dek": "Council members could not agree on a candidate in Wednesday's straw poll, and Secretary-General Antonio Guterres leaves in two weeks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Wednesday's straw poll reflects divisions among the Council's five permanent members. Council members face pressure to prevent a vacuum before Guterres leaves.",
+ "supported": "22d09fe93cdf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "DW",
+  "Financial Times",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-16T22:27:17+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-17T01:48:50+00:00"
+  ],
+  [
+   "DW",
+   "2026-12-17T03:41:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf",
+  "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+  "https://www.ft.com/content/4a46e451-5f82-49b5-827e-83351083409d?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Wikiweeki, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "UN Security Council Nov 16 2023.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Wikiweeki",
+  "licence": "CC BY 4.0",
+  "file": "UN Security Council Nov 16 2023.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg",
+  "title": "UN Security Council Nov 16 2023",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T04:19:16+00:00",
+ "story": "",
+ "qa": {
+  "key": "a09b74a4d9f65c6cf58c1112",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "other",
+    "frame": "card",
+    "detail": "The photo is CC BY 4.0, and the cover says the credit belongs in the caption. The caption to be sent has no 'Photo: Wikiweeki, CC BY 4.0, via Wikimedia Commons' line, so attribution is missing."
+   }
+  ],
+  "at": "2026-12-17T04:20:39+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0233,
+  "attempts": 2,
+  "dry": false,
+  "redrawn": "drawn again in the current look",
+  "final": true
+ },
+ "restyled": "2026-12-17T04:20:39+00:00"
+}

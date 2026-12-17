@@ -100,14 +100,14 @@
    "dry": 0
   },
   "2026-12-17": {
-   "calls": 2,
+   "calls": 4,
    "pass": 2,
-   "fail": 0,
+   "fail": 2,
    "error": 0,
    "cached": 0,
    "deterministic": 0,
-   "cost_usd": 0.0425,
-   "seconds": 9.1,
+   "cost_usd": 0.0881,
+   "seconds": 20.3,
    "dry": 0
   }
  },
@@ -2131,6 +2131,40 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0214,
    "seconds": 4.5
+  },
+  "0c9fc5b5873b5b55097b8d0e": {
+   "key": "0c9fc5b5873b5b55097b8d0e",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "card",
+     "detail": "The cover carries no photo credit, and the caption has no 'Photo: Wikiweeki, CC BY 4.0, via Wikimedia Commons' line, so the CC BY 4.0 photo is published without attribution."
+    }
+   ],
+   "at": "2026-12-17T04:20:29+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0223,
+   "seconds": 5.2
+  },
+  "a09b74a4d9f65c6cf58c1112": {
+   "key": "a09b74a4d9f65c6cf58c1112",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "card",
+     "detail": "The photo is CC BY 4.0, and the cover says the credit belongs in the caption. The caption to be sent has no 'Photo: Wikiweeki, CC BY 4.0, via Wikimedia Commons' line, so attribution is missing."
+    }
+   ],
+   "at": "2026-12-17T04:20:39+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0233,
+   "seconds": 6.0
   }
  }
 }

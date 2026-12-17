@@ -5831,6 +5831,12 @@
    "why": "Peace Palace in The Hague, the International Court of Justice's seat, shown clearly",
    "file": "Den Haag Peace Palace (1).jpg",
    "at": "2026-12-17T03:45:21+00:00"
+  },
+  "d73fca4916932d8411af": {
+   "ok": true,
+   "why": "The UN Security Council chamber, the institution's own meeting room, empty with horseshoe table and mural.",
+   "file": "UN Security Council Nov 16 2023.jpg",
+   "at": "2026-12-17T04:18:57+00:00"
   }
  },
  "days": {
@@ -5870,7 +5876,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 28,
+   "calls": 29,
    "refused": 11,
    "error": 0
   }

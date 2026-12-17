@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T03:59:21+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T04:33:23+00:00",
-   "checked": 6,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T04:34:48+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T04:18:52+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T04:20:04+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/energy/article/neiti-uncovers-3-67bn-oil-revenue-gaps-questions-nnpcs-n4-33trn-dividends/",
-   "headline": "Nigeria's NEITI reports $3.67 billion in unresolved oil revenue gaps",
-   "claim": "H",
-   "text": "Nigeria's NEITI reports $3.67 billion in unresolved oil revenue gaps",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T14:47:28+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
    "headline": "Microsoft resolves most of an Azure outage a month",
@@ -3763,6 +3755,14 @@
    "text": "Auric Mining forecasts $441M EBITDA from standalone WA gold production",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T03:44:49+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/auric-unveils-441m-earnings-blueprint-for-wa-gold-hub-20261217-p61nbc.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Auric Mining forecasts $441M EBITDA at WA gold hub",
+   "claim": "H",
+   "text": "Auric Mining forecasts $441M EBITDA at WA gold hub",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T04:18:52+00:00"
   }
  ]
 }
