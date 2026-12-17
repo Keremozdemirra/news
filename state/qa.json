@@ -100,14 +100,14 @@
    "dry": 0
   },
   "2026-12-17": {
-   "calls": 20,
+   "calls": 21,
    "pass": 15,
-   "fail": 5,
+   "fail": 6,
    "error": 0,
    "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.4696,
-   "seconds": 107.4,
+   "cost_usd": 0.4992,
+   "seconds": 114.4,
    "dry": 0
   }
  },
@@ -2379,6 +2379,28 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0124,
    "seconds": 1.7
+  },
+  "fad693225e736dc5872d1756": {
+   "key": "fad693225e736dc5872d1756",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "short frame3",
+     "detail": "The footage behind the Belgrade story shows a blue-and-yellow Ukrainian flag next to the EU flag, with no Serbian flag or other sign of Serbia or Belgrade. It looks like a different meeting."
+    },
+    {
+     "code": "wrong_subject",
+     "frame": "short frame1",
+     "detail": "The cover frame for the Serbia story also shows a Ukrainian flag, so the picture does not match the story's place."
+    }
+   ],
+   "at": "2026-12-17T17:12:15+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0296,
+   "seconds": 7.0
   }
  }
 }

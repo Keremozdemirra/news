@@ -783,13 +783,13 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "story: cut_text: The burned-in subtitle line reads 'eryone, who works for the', clipped at both the left and right frame edges.; cut_text: A second subtitle line at the bottom ('r who works with the stat') is clipped at the left and right edges and sits in the bottom UI zone.; cut_text: The bottom subtitle",
+ "build_error": "story: wrong_subject: The footage behind the Belgrade story shows a blue-and-yellow Ukrainian flag next to the EU flag, with no Serbian flag or other sign of Serbia or Belgrade. It looks like a different meeting.; wrong_subject: The cover frame for the Serbia story also shows a Ukrainian flag, so the pictu",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
   "2026-12-17": {
-   "story": 2
+   "story": 3
   }
  },
  "gate_skipped": {

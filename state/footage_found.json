@@ -250,6 +250,29 @@
    "alt": "Introducing Gemini Titanium, a cybersecurity model built to help vetted defenders find and fix software flaws before attackers can exploit them.",
    "desk": true,
    "checked": "2026-12-17"
+  },
+  {
+   "id": "ecav-i-299703",
+   "source": "ecav",
+   "url": "https://vod.prd.commavservices.eu/03/299703/01a28351-4dcf-752e-b5c1-0eb096a01c99/1080p-qaa.mp4?latest=0011697193",
+   "file": "I-299703",
+   "licence": "CC BY 4.0",
+   "author": "European Union",
+   "page": "https://audiovisual.ec.europa.eu/en/video/I-299703",
+   "date": "2026-12-17",
+   "start": 10.0,
+   "seconds": 34,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Von der Leyen speaks in Belgrade with Serbian Acting President \u010cupi\u0107"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "European Council President Ant\u00f3nio COSTA, President of the European Council and European Commission President Ursula von der LEYEN receives the President of Ukraine Volodymyr ZELENSKYY: Roundtable Ant",
+   "desk": true,
+   "checked": "2026-12-17"
   }
  ]
 }
