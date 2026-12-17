@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T16:37:15+00:00",
-   "url": "https://www.theglobeandmail.com/business/article-sp-global-maintains-canadas-aaa-credit-rating/",
-   "urls": [
-    "https://www.theglobeandmail.com/business/article-sp-global-maintains-canadas-aaa-credit-rating/"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-15T16:58:42+00:00",
    "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
    "urls": [
@@ -270,8 +262,7 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-16/texas-approves-chevron-power-plant-for-microsoft-data-center"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-16T17:32:01+00:00",

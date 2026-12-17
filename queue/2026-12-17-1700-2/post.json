@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-17-1700-2",
+ "batch": "2026-12-17-1700",
+ "n": 2,
+ "created": "2026-12-17T17:00:53+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "FCC HQ.jpg",
+   "credit": "Photo: The original uploader was Ser Amantio di Nicolao at English Wikipedia., CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "The original uploader was Ser Amantio di Nicolao at English Wikipedia.",
+    "licence": "CC BY 3.0",
+    "file": "FCC HQ.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg",
+    "title": "FCC HQ",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "FCC votes to relax ownership limits on broadcast TV and radio stations\n\nThe Federal Communications Commission voted Thursday to loosen rules that stop broadcast TV and radio stations from consolidating. The FCC said the change aims to help local stations \"compete effectively in today's media marketplace\".\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-17-1700-2\n\nSend this on if you own or invest in TV and radio stations.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/fcc-loosens-anti-consolidation-rules-for-broadcast-stations"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/fcc-loosens-anti-consolidation-rules-for-broadcast-stations"
+ ],
+ "headlines": [
+  "FCC votes to relax ownership limits on broadcast TV and radio stations"
+ ],
+ "share_for": "if you own or invest in TV and radio stations",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "FCC HQ.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "FCC HQ.jpg",
+ "score": 8.465,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "radio tower",
+ "orgs": [
+  "Federal Communications Commission"
+ ],
+ "venue": "Federal Communications Commission",
+ "logo_names": [],
+ "dek": "The Federal Communications Commission voted Thursday to loosen rules that stop broadcast TV and radio stations from consolidating.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The FCC said the change aims to help local stations \"compete effectively in today's media marketplace\".",
+ "supported": "911eed3b141b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-17T16:43:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/fcc-loosens-anti-consolidation-rules-for-broadcast-stations"
+ ],
+ "credit": "Photo: The original uploader was Ser Amantio di Nicolao at English Wikipedia., CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "FCC HQ.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "The original uploader was Ser Amantio di Nicolao at English Wikipedia.",
+  "licence": "CC BY 3.0",
+  "file": "FCC HQ.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg",
+  "title": "FCC HQ",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "stock phrase \"in today's\"",
+  "stock phrase \"in today's\""
+ ]
+}

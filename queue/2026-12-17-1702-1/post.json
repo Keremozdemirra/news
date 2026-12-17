@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-17-1702-1",
+ "batch": "2026-12-17-1702",
+ "n": 1,
+ "created": "2026-12-17T17:02:25+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Stadio Olimpico - panoramio (2).jpg",
+   "credit": "Photo: Mister No, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Mister No",
+    "licence": "CC BY 3.0",
+    "file": "Stadio Olimpico - panoramio (2).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_-_panoramio_%282%29.jpg",
+    "title": "Stadio Olimpico - panoramio (2)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lazio top Serie A and aim for first title since 2000\n\nLazio · Sport\n\nLazio lead the Serie A table after a spell of fan boycotts of home matches and fears of relegation. The team suffered a humiliating cup exit, and the club was described as in crisis.\n\nReported by BBC Sport.\nFull article and sources: boardread.news/s/2026-12-17-1702-1\n\nSend this on if you follow Lazio or Serie A.\n\n#lazio #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "Lazio top Serie A and aim for first title since 2000"
+ ],
+ "share_for": "if you follow Lazio or Serie A",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Stadio Olimpico - panoramio (2).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Stadio Olimpico - panoramio (2).jpg",
+ "score": 8.425,
+ "figure": "",
+ "company": "Lazio",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Stadio Olimpico",
+ "orgs": [],
+ "venue": "Stadio Olimpico",
+ "logo_names": [],
+ "dek": "Lazio lead the Serie A table after a spell of fan boycotts of home matches and fears of relegation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The team suffered a humiliating cup exit, and the club was described as in crisis.",
+ "supported": "76c40a04d6e8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-17T16:29:22+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Mister No, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Stadio Olimpico - panoramio (2).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Mister No",
+  "licence": "CC BY 3.0",
+  "file": "Stadio Olimpico - panoramio (2).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_-_panoramio_%282%29.jpg",
+  "title": "Stadio Olimpico - panoramio (2)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T17:02:25+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

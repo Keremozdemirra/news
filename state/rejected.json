@@ -313,5 +313,30 @@
   "at": "2026-12-17T16:29:31+00:00",
   "n": 1,
   "why": "headline: drops the source's hedge ('Latest on Anthony Davis trade speculation'): 'CBS Sports rumor roundup covers Antho"
+ },
+ "https://www.cnbc.com/2026/12/17/josh-brown-says-this-best-stock-is-the-perfect-combination-of-secular-growth-and-defensiveness.html": {
+  "at": "2026-12-17T17:00:31+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/": {
+  "at": "2026-12-17T17:00:31+00:00",
+  "n": 2,
+  "why": "repeats recent headline R1"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2879": {
+  "at": "2026-12-17T17:00:31+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/business/us-house-votes-overwhelmingly-approve-chinese-car-ban-6723621": {
+  "at": "2026-12-17T17:00:31+00:00",
+  "n": 1,
+  "why": "same event as story 5"
+ },
+ "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-17T17:00:31+00:00",
+  "n": 1,
+  "why": "same event as story 5"
  }
 }

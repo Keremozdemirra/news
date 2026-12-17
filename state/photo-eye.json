@@ -6353,6 +6353,30 @@
    "why": "Official presidential portrait of Trump, whose administration's export controls the story covers.",
    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
    "at": "2026-12-17T16:27:57+00:00"
+  },
+  "04d5012ae713f40c3248": {
+   "ok": true,
+   "why": "Euro sign sculpture with gold star outside ECB headquarters in Frankfurt, the institution's own landmark.",
+   "file": "European Central Bank, Frankfurt, Germany (6620592883).jpg",
+   "at": "2026-12-17T17:00:05+00:00"
+  },
+  "e946d043f5a46c1f7d2c": {
+   "ok": true,
+   "why": "Close portrait of a blonde woman speaking, matching the file title's Ursula von der Leyen.",
+   "file": "Ursel gut frisiert.jpg",
+   "at": "2026-12-17T17:00:23+00:00"
+  },
+  "e4f8a1858628d50962a5": {
+   "ok": true,
+   "why": "Exterior of the FCC headquarters building in Washington, the institution's own building",
+   "file": "FCC HQ.jpg",
+   "at": "2026-12-17T17:00:30+00:00"
+  },
+  "10d62b92f3f7307f7ed7": {
+   "ok": true,
+   "why": "Stadio Olimpico exterior in Rome, Lazio's home ground, with mosaic plaza in foreground",
+   "file": "Stadio Olimpico - panoramio (2).jpg",
+   "at": "2026-12-17T17:02:13+00:00"
   }
  },
  "days": {
@@ -6392,7 +6416,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 115,
+   "calls": 119,
    "refused": 35,
    "error": 0
   }

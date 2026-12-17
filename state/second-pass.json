@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T19:59:27+00:00",
-   "checked": 6,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T20:04:06+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T20:30:09+00:00",
    "checked": 4,
    "held": 0,
@@ -1199,51 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T16:59:54+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T17:01:23+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
-   "headline": "TSMC picks site for $22.6 billion chip plant in Texas",
-   "claim": "H",
-   "text": "Texas will give the Taiwanese chipmaker more than $260 million in grants for the plant, which is part of a major US chipmaking expansion.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T05:14:16+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612160071.html",
-   "headline": "UN General Assembly president urges clear-eyed look at AI risks",
-   "claim": "H",
-   "text": "Speaking Tuesday, the assembly president said AI could speed development, but unequal access and rising safety worries threaten its benefits.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T05:14:16+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/economy/argentina-monthly-inflation-hits-lowest-level-of-milei-era.phtml",
-   "headline": "Argentina's monthly inflation in November matches Milei-era low",
-   "claim": "H",
-   "text": "Argentina's monthly inflation in November matches Milei-era low",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T05:14:16+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612160095.html",
-   "headline": "NEITI flags $3.67 billion gap in Nigeria's oil and gas payment records",
-   "claim": "H",
-   "text": "NEITI flags $3.67 billion gap in Nigeria's oil and gas payment records",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T05:14:16+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/sri-lanka-loses-lawsuit-bondholder-filed-over-2022-debt-default",
-   "headline": "Sri Lanka loses lawsuit filed by bondholder over 2022 debt default",
-   "claim": "H",
-   "text": "Sri Lanka loses lawsuit filed by bondholder over 2022 debt default",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T05:14:16+00:00"
-  },
   {
    "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
    "headline": "US Supreme Court denies Washington teen's request to ban trans athletes",
@@ -3773,6 +3731,49 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T16:29:30+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "headline": "ECB raises deposit rate to 2.75% for the third time this year",
+   "claim": "W",
+   "text": "The eurozone's policy rate now sits in slightly restrictive territory for borrowers and lenders.",
+   "why": "Adds 'for borrowers and lenders'; source only says expected move.",
+   "verdict": "line dropped",
+   "at": "2026-12-17T16:59:54+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "headline": "ECB raises deposit rate to 2.75% for the third time this year",
+   "claim": "C",
+   "text": "ECB raises deposit rate to 2.75% for third time",
+   "why": "Drops 'this year'; reads as overall third time.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T16:59:54+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
+   "headline": "Philippine Senate removes Vice President Sara Duterte from office",
+   "claim": "S1",
+   "text": "The Straits Times, tracing her path from Davao mayor, says an open political war with Marcos dominated her next two years in office.",
+   "why": "Source says 'would dominate'; copy states it as fact.",
+   "verdict": "line dropped",
+   "at": "2026-12-17T16:59:54+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/resy-s-outage-wreaks-havoc-for-diners-restaurants-during-busy-holiday-season",
+   "headline": "Resy says service is back after Wednesday outage",
+   "claim": "H",
+   "text": "Resy says service is back after Wednesday outage",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T16:59:54+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+   "headline": "Congress passes bill banning Chinese cars until at least 2042",
+   "claim": "H",
+   "text": "Congress passes bill banning Chinese cars until at least 2042",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T16:59:54+00:00"
   }
  ]
 }
