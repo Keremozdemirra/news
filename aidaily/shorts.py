@@ -587,11 +587,28 @@ def used_stories(st):
     return ids, heads
 
 
-def _only_no_visual(post):
-    """True when the one thing keeping a post off the platforms is that its cover shows no picture (a desk clip is the picture), and the
-    judge has not failed it for good."""
+MISSING_REPORT = "copy check: no report under the dek"
+
+
+def _desk_candidate(post, clip):
+    """Only an event clip matched by videodesk.to_clip can stand in for a missing report."""
     q = post.get("qa") or {}
-    return all(r.startswith("no visual:") for r in desk.social_blocks(post)) and not (q.get("verdict") == "fail" and q.get("final"))
+    if not clip or (q.get("verdict") == "fail" and q.get("final")):
+        return None
+    blocks = [r for r in desk.social_blocks(post) if not r.startswith("no visual:")]
+    if not blocks:
+        return post
+    if (blocks == [MISSING_REPORT] and clip.get("desk") and clip.get("age") == "event"
+            and clip.get("id") and post["headlines"][0] in (clip.get("for") or [])):
+        return dict(post, _report_clip=clip["id"])
+    return None
+
+
+def _check_report_clip(post, info):
+    # A failed fetch, shared build or gate rebuild can leave the final cut on photos alone.
+    if post and (required := post.get("_report_clip")):
+        if info.get("footage") != required or not (info.get("footage_seconds") or 0) > 0:
+            raise ValueError(f"{MISSING_REPORT}, missing primary footage {required}")
 
 
 def candidates():
@@ -609,15 +626,19 @@ def candidates():
         # clip is its picture (videodesk.py, step 2b; 13 Dec 2026: the Carney trade-deal story was 16 hours old, had no photo, so the site
         # filed it under "no visual: the cover shows no picture", and the Prime Minister had posted his own video of the signing)
         from . import videodesk
-        on_desk = bool(videodesk.pick(p))
+        desk_clip = videodesk.pick(p)
+        on_desk = bool(desk_clip)
 
         def drop(why, p=p, on_desk=on_desk):
             # a story the video desk holds footage of never leaves the Short lane without saying why (15 Dec 2026)
             if on_desk:
                 print(f"shorts: {p['id']} has its own clip but is no candidate: {why}")
-        if not desk.video_allowed(p) and not (on_desk and _only_no_visual(p)):
-            drop("not allowed on video: " + "; ".join(desk.social_blocks(p))[:160])
-            continue
+        if not desk.video_allowed(p):
+            eligible = _desk_candidate(p, desk_clip)
+            if not eligible:
+                drop("not allowed on video: " + "; ".join(desk.social_blocks(p))[:160])
+                continue
+            p = eligible
         if p["id"] in refused:
             drop(f"set aside today: {refused[p['id']][:120]}")
             continue
@@ -1223,6 +1244,7 @@ def run(http=_http, render=build):
                 if info_g is not info:  # rebuilt: the new file and the facts of the new build
                     mp4, info = mp4_g, info_g
                     credit = info.get("credit") or credit
+                _check_report_clip(post, info)
                 gate = qa_gate(job, post, mp4)
                 if gate:
                     raise ValueError("qa gate: " + gate)

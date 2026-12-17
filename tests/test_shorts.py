@@ -489,6 +489,25 @@ class FootageFirst(unittest.TestCase):
                     mock.patch.object(SH.ownshort, "element", return_value=None), mock.patch.object(SH, "urgent", return_value=False):
                 self.assertEqual([p["id"] for p in SH.candidates()], want)
 
+    def test_only_the_matching_primary_clip_can_supply_the_missing_report(self):
+        post = {"id": "p1", "headlines": ["Canada and India agree to cut tariffs"]}
+        clip = {"id": "official-1", "desk": True, "age": "event", "for": post["headlines"]}
+        missing = "copy check: no report under the dek"
+        for reasons in ([missing], ["no visual: the cover shows no picture", missing]):
+            with mock.patch.object(desk, "social_blocks", return_value=reasons):
+                candidate = SH._desk_candidate(post, clip)
+                self.assertNotIn("_report_clip", post)
+                SH._check_report_clip(candidate, {"footage": "official-1", "footage_seconds": 3.2})
+                for info in ({}, {"footage": "other", "footage_seconds": 3}, {"footage": "official-1", "footage_seconds": 0}):
+                    with self.assertRaisesRegex(ValueError, "missing primary footage"):
+                        SH._check_report_clip(candidate, info)
+                for other in (None, dict(clip, desk=False), dict(clip, age="archive"), dict(clip, **{"for": ["Another story"]})):
+                    self.assertIsNone(SH._desk_candidate(post, other))
+                self.assertIsNone(SH._desk_candidate(dict(post, qa={"verdict": "fail", "final": True}), clip))
+        for reasons in ([missing + "; repeated dek"], [missing, "withdrawn: removed"], ["copy check: repeated dek"]):
+            with mock.patch.object(desk, "social_blocks", return_value=reasons):
+                self.assertIsNone(SH._desk_candidate(post, clip))
+
     def test_off_outside_the_live_step(self):
         with mock.patch.dict("os.environ", {}, clear=False), mock.patch("aidaily.broll.discover") as d:
             __import__("os").environ.pop("SHORTS_FOOTAGE_FIRST", None)

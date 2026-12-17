@@ -300,5 +300,48 @@ class FootagePost(unittest.TestCase):
         self.assertIn("fmt = video_shape()", src)
 
 
+class FootageFraming(unittest.TestCase):
+    def test_subtitles_survive_both_edges_and_clean_footage_keeps_cover(self):
+        import shutil
+        import subprocess
+        import tempfile
+        from pathlib import Path
+        from aidaily import newsshort
+
+        if not (shutil.which("ffmpeg") and shutil.which("ffprobe")):
+            self.skipTest("needs ffmpeg and ffprobe")
+        # A bitmap subtitle keeps the fixture independent of installed fonts and drawtext.
+        glyphs = {"H": [17, 17, 17, 31, 17, 17, 17], "E": [31, 16, 16, 30, 16, 16, 31],
+                  "L": [16, 16, 16, 16, 16, 16, 31], "O": [14, 17, 17, 17, 17, 17, 14]}
+        plain = (bytes([32]) * 210 + bytes([160]) * 220 + bytes([32]) * 210) * 360
+        caption = bytearray(plain)
+        for start in (8, 516):
+            for i, char in enumerate("HELLO"):
+                for y, bits in enumerate(glyphs[char]):
+                    for x in range(5):
+                        if bits & (16 >> x):
+                            for dy in range(4):
+                                k = (300 + y * 4 + dy) * 640 + start + i * 24 + x * 4
+                                caption[k:k + 4] = bytes([255]) * 4
+
+        def ffmpeg(*args, data=None):
+            return subprocess.run(["ffmpeg", "-v", "error", *args], input=data, capture_output=True, check=True).stdout
+
+        with tempfile.TemporaryDirectory() as tmp:
+            src, base = Path(tmp) / "in.mp4", Path(tmp) / "overlay.png"
+            ffmpeg("-f", "rawvideo", "-pix_fmt", "gray", "-s", "640x360", "-r", "10", "-i", "-",
+                   "-pix_fmt", "yuv420p", "-c:v", "libx264", str(src), data=plain * 10 + caption * 10)
+            ffmpeg("-f", "lavfi", "-i", "color=black@0:s=1080x1920,format=rgba", "-frames:v", "1", str(base))
+            for offset in (0, 1):
+                out = newsshort.clip_beat(tmp, f"beat{offset}", {"path": src}, offset, 0.5, base, [])
+                pixels = ffmpeg("-i", str(out), "-frames:v", "1", "-vf", "scale=640:1138,format=gray", "-f", "rawvideo", "-")
+                for x in (8, 516):
+                    patch = [pixels[y * 640 + x:y * 640 + x + 116] for y in range(567, 595)]
+                    if offset:
+                        self.assertGreater(sum(v > 210 for row in patch for v in row), 650)
+                    else:
+                        self.assertTrue(all(145 < v < 175 for row in patch for v in row))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -263,7 +263,8 @@ def clip_beat(tmp, name, clip_path, seconds, overlay_png):
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-t", f"{seconds + 0.3:.3f}", "-i", str(clip_path),
            "-f", "lavfi", "-t", f"{seconds:.3f}", "-i", f"color=c={BG}:s={W}x{H}:r={FPS}",
            "-loop", "1", "-framerate", str(FPS), "-t", f"{seconds:.3f}", "-i", str(overlay_png)]
-    chain = [f"[0:v]fps={FPS},scale={W}:{wh}:force_original_aspect_ratio=increase,crop={W}:{wh},setsar=1[c]",
+    from . import broll
+    chain = [broll.background(sw, sh, W, wh, seconds, FPS, out="[c]", path=clip_path),
              f"[1:v]format=yuv420p[g];[g][c]overlay=x=0:y={WIN_Y}:format=auto:shortest=0[a];[a][2:v]overlay=0:0:format=auto[b]",
              f"[b]trim=duration={seconds:.3f},setpts=PTS-STARTPTS,format=yuv420p[v]"]
     run(cmd + ["-filter_complex", ";".join(chain), "-map", "[v]", "-t", f"{seconds:.3f}"] + BEAT_ENC + [str(out)])

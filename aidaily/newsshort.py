@@ -1003,7 +1003,7 @@ def beat_video(tmp, name, ph, move, seconds, layers):
 
 
 def clip_beat(tmp, name, clip, offset, seconds, base, layers, fx=0.5):
-    """One beat of the story's own footage: the clip from `offset`, cover-cropped to the frame (it moves on its own, so no camera
+    """One beat of the story's own footage: the clip from `offset`, fitted when the crop would cut text (it moves on its own, so no camera
     move), the base layer and the timed layers on top, exactly as beat_video lays them."""
     from . import broll
     out = Path(tmp) / f"{name}.mp4"
@@ -1013,7 +1013,9 @@ def clip_beat(tmp, name, clip, offset, seconds, base, layers, fx=0.5):
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{offset:.3f}", "-i", str(clip["path"])] + n() + ["-i", str(base)]
     for png, *_ in layers:
         cmd += n() + ["-i", str(png)]
-    bg = broll.background(sw, sh_, W, H, round(seconds + 0.2, 3), FPS, fx, src="[0:v]tpad=stop_mode=clone:stop_duration=6,", out="[win]")
+    # Leave room for our lower third below the source subtitles and the wordmark above.
+    bg = broll.background(sw, sh_, W, H, round(seconds + 0.2, 3), FPS, fx, src="[0:v]tpad=stop_mode=clone:stop_duration=6,",
+                          out="[win]", path=clip["path"], offset=offset, fit_top=WORDMARK_TOP + 90)
     chain = [bg, "[1:v]format=rgba[bl]",
              "[win][bl]overlay=0:0:format=auto[b0]"]
     last = "b0"

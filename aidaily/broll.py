@@ -233,9 +233,52 @@ def fetch(clip, dest, seconds):
     raise RuntimeError(f"footage {clip['id']}: {p.stderr[-200:]}")
 
 
-def background(src_w, src_h, w, h, seconds, fps=30, fx=0.5, src="[0:v]", out="[bg]"):
-    """The filter chain that fills the canvas with input 0: cover-crop around fx, held to `seconds`, RGBA. The
-    footage moves on its own; no camera move is added."""
+def _letters_outside(frame, width, box):
+    """Look for a band of high-contrast letter strokes extending outside the crop."""
+    left, top, right, bottom = box
+    # Allow two anti-aliased pixels between ink and background. Architecture often
+    # repeats vertical edges but rarely has this many short, contrasting strokes.
+    streak = 0
+    for y in range(len(frame) // width):
+        row = frame[y * width:(y + 1) * width]
+        edges = [m.start() for m in re.finditer(rb"[\x00-\x50][\x51-\xae]{0,2}[\xaf-\xff]", row)
+                 if row[m.end() - 1] - row[m.start()] >= 125]
+        ink = any(b - a <= 135 and (a < left or b >= right or y < top or y >= bottom)
+                  for a, b in zip(edges, edges[6:]))
+        streak = streak + 1 if ink else 0
+        if streak >= 4:
+            return True
+    return False
+
+
+def cuts_text(path, sw, sh, w, h, seconds, fx=0.5, offset=0):
+    """Sample the segment being played. Measure against its actual crop, including off-centre focus."""
+    aw = min(sw, sh * w / h)
+    ah = aw * h / w
+    if sw - aw < 2 and sh - ah < 2:
+        return False
+    x = min(max(fx * sw - aw / 2, 0), sw - aw)
+    y = (sh - ah) / 2
+    scale = 640 / max(sw, sh)
+    width, height = round(sw * scale), round(sh * scale)
+    box = tuple(round(v * scale) for v in (x, y, x + aw, y + ah))
+    frames = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(offset), "-t", str(seconds), "-i", str(path),
+                             "-vf", f"fps=3:round=up,scale={width}:{height}:flags=area,format=gray",
+                             "-f", "rawvideo", "-"], capture_output=True, check=True, timeout=30).stdout
+    size = width * height
+    return any(_letters_outside(frames[i:i + size], width, box) for i in range(0, len(frames), size))
+
+
+def background(src_w, src_h, w, h, seconds, fps=30, fx=0.5, src="[0:v]", out="[bg]", path=None, offset=0, fit_top=None):
+    """Cover the window unless it would cut lettering. Keep both layers on the same clock."""
+    if path and cuts_text(path, src_w, src_h, w, h, seconds, fx, offset):
+        y = "(H-h)/2" if fit_top is None else f"min({fit_top},(H-h)/2)"
+        return (f"{src}fps={fps},trim=duration={seconds},setpts=PTS-STARTPTS,split[ground][whole];"
+                f"[ground]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setsar=1,"
+                f"scale=108:192:flags=area,gblur=sigma=4,scale={w}:{h}:flags=bicubic,setsar=1,"
+                "eq=brightness=-0.28:saturation=0.8[soft];"
+                f"[whole]scale={w}:{h}:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1[fit];"
+                f"[soft][fit]overlay=(W-w)/2:'{y}',format=rgba{out}")
     aw = min(src_w, src_h * w / h)
     ah = aw * h / w
     ax = min(max(fx * src_w - aw / 2, 0), src_w - aw)

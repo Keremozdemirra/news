@@ -264,7 +264,7 @@ def build(story, out_mp4, shape="card", seconds=SECONDS, footage=None, layout=No
         cmd += ["-i", str(audio.track(Path(tmp) / "sound.wav", seconds, footage))]
         if footage:
             from . import broll
-            chain = [broll.background(*probe_size(footage), W, h, seconds, FPS)]
+            chain = [broll.background(*probe_size(footage), W, h, seconds, FPS, path=footage)]
         else:
             chain = [camera(sw, sh, h - room, fx, fy, seconds, origin=origin)]
             if room:
@@ -406,7 +406,7 @@ def build_sequence(out_mp4, pages, total, band, photo=None, focus_xy=(0.5, 0.5),
         if footage:
             from . import broll
             # a clip shorter than the video holds its last frame; the end frame covers the tail anyway
-            chain = [broll.background(*probe_size(footage), W, bh, total, FPS, out="[clip]"),
+            chain = [broll.background(*probe_size(footage), W, bh, total, FPS, out="[clip]", path=footage),
                      f"[clip]tpad=stop_mode=clone:stop_duration={total},trim=duration={total},setpts=PTS-STARTPTS[cam]"]
         elif photo and bh > 0:
             sw_, sh_ = probe_size(photo)
