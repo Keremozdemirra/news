@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T23:49:40+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T23:50:43+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T00:23:20+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,75 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T20:42:56+00:00",
+   "checked": 8,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T20:45:25+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850",
-   "headline": "Commissioner Serafin previews Commission points for EU summit",
-   "claim": "H",
-   "text": "Commissioner Serafin previews Commission points for EU summit",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T10:30:43+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261216/p13#a261216p13",
-   "headline": "STMicro signs multibillion-dollar laser chip supply deal with AWS",
-   "claim": "H",
-   "text": "STMicro signs multibillion-dollar laser chip supply deal with AWS",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T10:30:43+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/britains-tesco-trial-grocery-deliveries-drone-6720126",
-   "headline": "Tesco plans a trial of drone grocery deliveries",
-   "claim": "H",
-   "text": "Tesco plans a trial of drone grocery deliveries",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T10:30:43+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/indonesian-police-probe-presidential-palace-circle-in-treason-case",
-   "headline": "Presidential Palace circle under police investigation in Indonesian treason case",
-   "claim": "H",
-   "text": "Presidential Palace circle under police investigation in Indonesian treason case",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T10:30:43+00:00"
-  },
-  {
-   "url": "https://www.bangkokpost.com/business/general/3373519/ai-developers-plan-130-new-us-gasfired-power-plants",
-   "headline": "US data center developers plan at least 130 new gas plants",
-   "claim": "H",
-   "text": "US data center developers plan at least 130 new gas plants",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T10:30:43+00:00"
-  },
-  {
-   "url": "https://www.bangkokpost.com/business/general/3373544/tesco-to-trial-grocery-delivery-by-drone-in-uk",
-   "headline": "Tesco plans drone grocery delivery trial in northwest England",
-   "claim": "C",
-   "text": "Tesco plans grocery drone trial in northwest England",
-   "why": "drops 'plans' is fine; headline says 'plans' but cover adds nothing, see note",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T11:05:54+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
-   "headline": "Global stocks near erasing 2026 gains",
-   "claim": "C",
-   "text": "Global stocks near erasing 2026 gains on AI worries",
-   "why": "cover adds 'on AI worries', which sources attribute to the AI trade unwinding",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T11:05:54+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/economy/article/2026/12/16/eurozone-business-activity-growth-slows-to-six-month-low-in-december_6805141_19.html",
-   "headline": "Eurozone PMI falls to 51.3 in December, a six-month low",
-   "claim": "H",
-   "text": "Eurozone PMI falls to 51.3 in December, a six-month low",
-   "why": "sources say 51.3 from 51.9 in November; 'six-month low' not stated",
-   "at": "2026-12-16T11:05:54+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850",
    "headline": "Commissioner Serafin outlines Commission points for 17-18 December summit",
@@ -3780,6 +3714,73 @@
    "text": "Philippine Senate removes Vice President Sara Duterte over unexplained wealth",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T20:05:31+00:00"
+  },
+  {
+   "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/",
+   "headline": "Mistral launches Mistral 5 preview with Nano and Flash models",
+   "claim": "C",
+   "text": "Mistral launches Nano and Flash Mistral 5 models",
+   "why": "drops 'preview' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T20:42:56+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+   "headline": "Bank of England holds rate at 4% against hike expectations",
+   "claim": "C",
+   "text": "Bank of England holds rate at 4% against expectations",
+   "why": "drops 'hike' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T20:42:56+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "headline": "ECB raises its deposit rate to 2.75%",
+   "claim": "W",
+   "text": "Eurozone borrowers face tighter monetary policy, with the ECB now in slightly restrictive territory.",
+   "why": "sources never mention borrowers or borrowing costs",
+   "verdict": "line dropped",
+   "at": "2026-12-17T20:42:56+00:00"
+  },
+  {
+   "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/",
+   "headline": "Mistral launches Mistral 5 preview with Nano and Flash models",
+   "claim": "H",
+   "text": "Mistral launches Mistral 5 preview with Nano and Flash models",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T20:42:56+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+   "headline": "ICC unseals arrest warrants for two Venezuelan security officials",
+   "claim": "H",
+   "text": "ICC unseals arrest warrants for two Venezuelan security officials",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T20:42:56+00:00"
+  },
+  {
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "headline": "Fed Board proposes updating more than 20 thresholds in bank rules",
+   "claim": "H",
+   "text": "Fed Board proposes updating more than 20 thresholds in bank rules",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T20:42:56+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/samsung-to-end-oven-production-in-mexico-in-wake-of-tax-ruling",
+   "headline": "Samsung decides to end oven production in Mexico",
+   "claim": "H",
+   "text": "Samsung decides to end oven production in Mexico",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T20:42:56+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
+   "headline": "Two men charged over alleged gun threat to Tottenham's Destiny Udogie",
+   "claim": "H",
+   "text": "Two men charged over alleged gun threat to Tottenham's Destiny Udogie",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T20:45:25+00:00"
   }
  ]
 }

@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-17-2043-1",
+ "batch": "2026-12-17-2043",
+ "n": 1,
+ "created": "2026-12-17T20:44:37+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "number.jpg"
+ ],
+ "caption": "Bank of England holds rate at 4% against hike expectations\n\nThe Monetary Policy Committee voted five to four to leave the rate at 4% after oil prices fell. Minutes show another increase early next year remains possible, particularly if the violence in the Iran war does not ease.\n\nBoardRead check: Brent crude was $83.33 a barrel on 15 Dec 2026, against $92.94 a month earlier. Source: EIA.\n\nReported by Financial Times; Bloomberg; The Globe and Mail; Euronews.\nFull article and sources: boardread.news/s/2026-12-17-2043-1\n\nSend this on if you borrow in pounds.\n\n#bankofengland #centralbanks #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible",
+  "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
+  "https://www.ft.com/content/8350bdbc-fb23-4391-a493-c7a3f94c9f21",
+  "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+  "https://www.theglobeandmail.com/business/article-bank-of-england-holds-interest-rates-4/"
+ ],
+ "headlines": [
+  "Bank of England holds rate at 4% against hike expectations"
+ ],
+ "share_for": "if you borrow in pounds",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.032,
+ "figure": "4%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Bank of England",
+  "Monetary Policy Committee"
+ ],
+ "venue": "Bank of England",
+ "logo_names": [],
+ "dek": "The Monetary Policy Committee voted five to four to leave the rate at 4% after oil prices fell.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Markets had expected a second straight rise. Minutes show another increase early next year remains possible, particularly if the violence in the Iran war does not ease.",
+ "supported": "0e983aa12d7f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Bloomberg",
+  "The Globe and Mail",
+  "Euronews"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-17T12:00:04+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-17T12:25:25+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-17T12:44:12+00:00"
+  ],
+  [
+   "Euronews",
+   "2026-12-17T12:45:33+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "Brent crude was $83.33 a barrel on 15 Dec 2026, against $92.94 a month earlier.",
+  "source": "EIA",
+  "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 30,
+    "s": "4%",
+    "quote": "Bank of England holds rates steady at 4%.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 4
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Bank of England holds rate at 4% against hike expectations",
+  "figure": "4%",
+  "rows": [
+   {
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+    "span": "Bank of England holds rates steady at 4%.",
+    "figure": "4%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
+    "span": "The Bank of England holds 4% interest rate in surprise move.",
+    "figure": "4%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible",
+    "span": "expectations by holding interest rates at 4%",
+    "figure": "4%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/business/article-bank-of-england-holds-interest-rates-4/",
+    "span": "Bank of England holds interest rates at 4% as energy prices ease.",
+    "figure": "4%",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 4,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+  "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible",
+  "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
+  "https://www.ft.com/content/8350bdbc-fb23-4391-a493-c7a3f94c9f21",
+  "https://www.theglobeandmail.com/business/article-bank-of-england-holds-interest-rates-4/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "story": "",
+ "published": "2026-12-17T20:44:41+00:00",
+ "photo_dropped": {
+  "file": "Bank of England (24350138772).jpg",
+  "kind": "company",
+  "why": [
+   "photo 'Bank of England (24350138772).jpg' shows something of Bank of England's, not its premises"
+  ],
+  "at": "2026-12-17T20:44:48+00:00"
+ }
+}

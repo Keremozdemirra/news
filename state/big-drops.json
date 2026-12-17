@@ -21,17 +21,6 @@
   "person": "",
   "company": ""
  },
- "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria": {
-  "at": "2026-12-16T20:32:35+00:00",
-  "first": "2026-12-16T20:32:35+00:00",
-  "headline": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
-  "why": "select: skip topic 'kills four'",
-  "newsrooms": 4,
-  "score": 10.61,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss": {
   "at": "2026-12-17T03:41:39+00:00",
   "first": "2026-12-17T00:41:54+00:00",
@@ -44,12 +33,12 @@
   "company": ""
  },
  "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html": {
-  "at": "2026-12-17T20:02:03+00:00",
+  "at": "2026-12-17T20:37:23+00:00",
   "first": "2026-12-17T04:16:29+00:00",
   "headline": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
   "why": "select: skip topic 'kills at least four'",
   "newsrooms": 4,
-  "score": 10.27,
+  "score": 10.18,
   "dek": "",
   "person": "",
   "company": ""

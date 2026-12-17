@@ -6581,6 +6581,42 @@
    "why": "Fisheye view of server racks with a technician in a NOIRLab observatory data center; generic stand-in.",
    "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
    "at": "2026-12-17T20:06:12+00:00"
+  },
+  "29eab7d42982241cf954": {
+   "ok": false,
+   "why": "Cherry blossoms, people and a sculpture; the Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-17T20:43:06+00:00"
+  },
+  "d6d6ecc581c02debaea3": {
+   "ok": true,
+   "why": "East front of the US Capitol, the institution's own building, clear daytime view",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-17T20:43:12+00:00"
+  },
+  "d7b936f9197a23be1592": {
+   "ok": true,
+   "why": "Bank of England's own building facade in London, matching the institution in the story.",
+   "file": "Bank of England (24350138772).jpg",
+   "at": "2026-12-17T20:43:30+00:00"
+  },
+  "e327195c7a24d13db7d3": {
+   "ok": true,
+   "why": "The ECB's new headquarters tower in Frankfurt, the institution's own building, clearly visible.",
+   "file": "Frankfurt - New headquarters for the European Central Bank (ECB) (16334894341).jpg",
+   "at": "2026-12-17T20:43:36+00:00"
+  },
+  "2c53ed5de1687380ee57": {
+   "ok": false,
+   "why": "Fisheye view of generic data center server racks with a technician at an observatory, unrelated to Kove or AWS",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-17T20:43:44+00:00"
+  },
+  "a7c867a75b4b26410016": {
+   "ok": false,
+   "why": "Former Bank of England branch building in Manchester, not the London institution's headquarters.",
+   "file": "Bank of England building, Manchester.jpg",
+   "at": "2026-12-17T20:44:41+00:00"
   }
  },
  "days": {
@@ -6620,8 +6656,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 153,
-   "refused": 50,
+   "calls": 159,
+   "refused": 53,
    "error": 0
   }
  }

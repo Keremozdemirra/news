@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T20:02:31+00:00",
-   "url": "https://www.techmeme.com/261215/p38#a261215p38",
-   "urls": [
-    "https://www.techmeme.com/261215/p38#a261215p38",
-    "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-15T21:17:30+00:00",
    "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
    "urls": [
@@ -909,6 +900,60 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-17T20:37:23+00:00",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "urls": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+   ],
+   "facts": 4,
+   "kept": [
+    {
+     "text": "The public comment period closes 60 days after the proposal is published in the Federal Register.",
+     "label": "Federal Reserve Board",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+     "evidence": "This proposal establishes a sustainable framework that keeps our regulations appropriately scaled as the economy evolves.\" Comments on the proposal are due 60 days after it publishes in the Federal Register .",
+     "kind": "release"
+    },
+    {
+     "text": "The proposal aims to keep the thresholds in proportion to overall U.S. economic activity.",
+     "label": "Federal Reserve Board",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+     "evidence": "This proposal would maintain a proportional relationship between the thresholds and overall U.S. economic activity, and would establish an automatic indexing mechanism that adjusts these thresholds every five years.",
+     "kind": "release"
+    },
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-17 4.00; DFEDTARU 2026-12-17 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-17"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-17T20:37:23+00:00",
+   "url": "https://www.techmeme.com/261217/p53#a261217p53",
+   "urls": [
+    "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "https://www.techmeme.com/261217/p53#a261217p53"
    ],
    "facts": 0,
    "kept": []
