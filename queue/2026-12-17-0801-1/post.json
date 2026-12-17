@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-17-0801-1",
+ "batch": "2026-12-17-0801",
+ "n": 1,
+ "created": "2026-12-17T08:01:15+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NBA expected to add Las Vegas team for $10.5 billion\n\nNBA · Sport\n\nSeattle is poised to bring back the SuperSonics in 2029, which would give the NBA 32 teams for the first time. The Seattle process will go into 2027.\n\nEarlier on BoardRead: BoardRead's 7th report on NBA in seven days. On 12 Dec: Adam Silver says NBA governors meet next week on expansion.\n\nReported by The Guardian; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-17-0801-1\n\nSend this on if you follow the NBA or live in Seattle.\n\n#nba #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029"
+ ],
+ "links": [
+  "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/",
+  "https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029"
+ ],
+ "headlines": [
+  "NBA expected to add Las Vegas team for $10.5 billion"
+ ],
+ "share_for": "if you follow the NBA or live in Seattle",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.687,
+ "figure": "$10.5 billion",
+ "company": "NBA",
+ "ticker": null,
+ "person": "",
+ "person_role": "American heiress, Walmart family, Las Vegas NBA expansion bidder",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Walmart heiress Nancy Walton Laurie and her husband Bill are the expected owners, with the board of governors due to vote next week.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Owners heard presentations from prospective ownership groups in Las Vegas and Seattle. Seattle is poised to bring back the SuperSonics in 2029, which would give the NBA 32 teams for the first time. The Seattle process will go into 2027.",
+ "supported": "c6091d2894cf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-16T21:02:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-17T00:48:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-12-0343-2/",
+  "ref": "2026-12-12-0343-2",
+  "text": "BoardRead's 7th report on NBA in seven days. On 12 Dec: Adam Silver says NBA governors meet next week on expansion."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 39,
+    "s": "$10.5 billion",
+    "quote": "NBA expected to approve Las Vegas expansion team for $10.5 billion …",
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 169,
+    "s": "32",
+    "quote": "… 2029 Expansion would take NBA to 32 teams for first time NBA …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "NBA expected to add Las Vegas team for $10.5 billion",
+  "figure": "$10.5 billion",
+  "rows": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029",
+    "span": "for $13bn – $10.5bn for the club plus $2.5bn for a new",
+    "figure": "$10.5 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/",
+    "span": "NBA expected to approve Las Vegas expansion team for $10.5 billion",
+    "figure": "$10.5 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029",
+  "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T08:01:15+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

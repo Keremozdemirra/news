@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-17-0801-2",
+ "batch": "2026-12-17-0801",
+ "n": 2,
+ "created": "2026-12-17T08:01:25+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 33% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "England name four quicks for first Test in Johannesburg\n\nEngland · Sport\n\nPlay at the Wanderers started at 8am GMT. South Africa have Lhuan-dre Pretorius, 20, in the middle order.\n\nReported by Sky Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-17-0801-2\n\nSend this on if you follow Test cricket.\n\n#england #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/cricket/south-africa-v-england/scorecard/58574bf7-5ca2-598e-aa36-02413c99fe41"
+ ],
+ "links": [
+  "https://www.skysports.com/cricket/south-africa-v-england/scorecard/58574bf7-5ca2-598e-aa36-02413c99fe41",
+  "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates"
+ ],
+ "headlines": [
+  "England name four quicks for first Test in Johannesburg"
+ ],
+ "share_for": "if you follow Test cricket",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.151,
+ "figure": "",
+ "company": "England",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Wanderers Stadium",
+ "orgs": [],
+ "venue": "Wanderers Stadium",
+ "logo_names": [],
+ "dek": "England field four quick bowlers, with Sonny Baker in his second Test, on day one of the series opener against South Africa.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Play at the Wanderers started at 8am GMT. South Africa have Lhuan-dre Pretorius, 20, in the middle order. He has scored a century in every international format.",
+ "supported": "83bb02ff0fa6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-17T07:47:09+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-17T07:50:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 81,
+    "s": "20",
+    "quote": "… 20 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.skysports.com/cricket/south-africa-v-england/scorecard/58574bf7-5ca2-598e-aa36-02413c99fe41",
+  "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T08:01:25+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

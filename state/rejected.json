@@ -9,11 +9,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.japantimes.co.jp/business/2026/12/16/companies/smartnews-valuation-ai-power/": {
-  "at": "2026-12-16T07:41:27+00:00",
-  "n": 2,
-  "why": "dek: points back 'The news', x_post: points back 'The news', does not fit its slot, not relevant to the audience"
- },
  "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-16T14:54:44+00:00",
   "n": 2,
@@ -226,6 +221,16 @@
  },
  "https://www.espn.com/nfl/story/_/id/50705161/top-10-super-bowl-catches-history": {
   "at": "2026-12-17T07:03:45+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "http://www.africanews.com/2026/12/17/psg-beat-mamelodi-sundowns-to-win-intercontinental-cup/": {
+  "at": "2026-12-17T07:59:47+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "http://www.boj.or.jp/en/research/research_data/reri/index.htm": {
+  "at": "2026-12-17T07:59:47+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

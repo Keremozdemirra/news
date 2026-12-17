@@ -5975,6 +5975,30 @@
    "why": "The European Central Bank's own tower in Frankfurt, seen from below behind a fence.",
    "file": "European Central Bank building, Frankfurt.jpg",
    "at": "2026-12-17T07:02:14+00:00"
+  },
+  "e67f8d9a4b4d80968d92": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers dominate; Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-17T07:59:25+00:00"
+  },
+  "d987b32663ad4d463fcf": {
+   "ok": true,
+   "why": "Dome of the United States Capitol, the institution the story is about, against blue sky.",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-17T07:59:29+00:00"
+  },
+  "f0dba55f9833b276d640": {
+   "ok": false,
+   "why": "Generic cell tower in Janesville, Wisconsin, US; not Irancell, MTN, or Iran/South Africa.",
+   "file": "Janesville Cell Tower - panoramio.jpg",
+   "at": "2026-12-17T07:59:44+00:00"
+  },
+  "5167ae7af23c271e14c9": {
+   "ok": false,
+   "why": "Icelandic town with a cell tower; wrong country, generic stand-in unrelated to Irancell or MTN.",
+   "file": "Cell Tower in Stykkishólmur.jpg",
+   "at": "2026-12-17T07:59:47+00:00"
   }
  },
  "days": {
@@ -6014,8 +6038,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 52,
-   "refused": 20,
+   "calls": 56,
+   "refused": 23,
    "error": 0
   }
  }
