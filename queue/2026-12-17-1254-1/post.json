@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-17-1254-1",
+ "batch": "2026-12-17-1254",
+ "n": 1,
+ "created": "2026-12-17T12:54:22+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Morgan Stanley Headquarters (5903796680).jpg",
+   "credit": "Photo: Alex Proimos from Sydney, Australia, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Alex Proimos from Sydney, Australia",
+    "licence": "CC BY 2.0",
+    "file": "Morgan Stanley Headquarters (5903796680).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Morgan_Stanley_Headquarters_%285903796680%29.jpg",
+    "title": "Morgan Stanley Headquarters (5903796680)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Morgan Stanley calls Array Technologies stock poised to rally in 2027\n\nArray Technologies · Markets\n\nArray Technologies stock has had a weak 2026, yet Morgan Stanley sees it on the verge of a comeback. Array Technologies is lined up to gain from several solar industry tailwinds, in the bank's view.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-17-1254-1\n\nSend this on if you hold Array Technologies or solar stocks.\n\n#array #morganstanley #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html"
+ ],
+ "headlines": [
+  "Morgan Stanley calls Array Technologies stock poised to rally in 2027"
+ ],
+ "share_for": "if you hold Array Technologies or solar stocks",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "Morgan Stanley Headquarters (5903796680).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Morgan Stanley Headquarters (5903796680).jpg",
+ "score": 8.347,
+ "figure": "",
+ "company": "Array Technologies",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "solar tracker array",
+ "orgs": [
+  "Array Technologies",
+  "Morgan Stanley"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Array Technologies stock has had a weak 2026, yet Morgan Stanley sees it on the verge of a comeback.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Array Technologies is lined up to gain from several solar industry tailwinds, in the bank's view.",
+ "supported": "85fe170e28ed",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-17T12:01:45+00:00"
+  ],
+  [
+   "CNBC Investing",
+   "2026-12-17T12:01:45+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html"
+ ],
+ "credit": "Photo: Alex Proimos from Sydney, Australia, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Morgan Stanley Headquarters (5903796680).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Alex Proimos from Sydney, Australia",
+  "licence": "CC BY 2.0",
+  "file": "Morgan Stanley Headquarters (5903796680).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Morgan_Stanley_Headquarters_%285903796680%29.jpg",
+  "title": "Morgan Stanley Headquarters (5903796680)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T12:54:22+00:00",
+ "story": ""
+}

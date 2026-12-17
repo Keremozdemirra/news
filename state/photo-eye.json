@@ -6167,6 +6167,24 @@
    "why": "Rayburn House Office Building, home of the House Judiciary Committee, the story's institution.",
    "file": "Flickr - USCapitol - Rayburn House Office Building (1).jpg",
    "at": "2026-12-17T12:15:10+00:00"
+  },
+  "8ab477f42842ba3e5ebc": {
+   "ok": true,
+   "why": "Official portrait of Sara Duterte, per file title, smiling in green terno before Philippine seal.",
+   "file": "Vice President Sara Z. Duterte (6x9 cropped).jpg",
+   "at": "2026-12-17T12:53:12+00:00"
+  },
+  "7cfe48fcff2c38ad468b": {
+   "ok": false,
+   "why": "Tilted upward view of Manhattan skyscrapers with a plane; generic skyline, not Array Technologies.",
+   "file": "A great day in Manhattan, NYC. (2954323611).jpg",
+   "at": "2026-12-17T12:53:56+00:00"
+  },
+  "3895eef1e9827928f40c": {
+   "ok": true,
+   "why": "Morgan Stanley's own building sign in gold lettering; the bank is named in the story.",
+   "file": "Morgan Stanley Headquarters (5903796680).jpg",
+   "at": "2026-12-17T12:54:01+00:00"
   }
  },
  "days": {
@@ -6206,8 +6224,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 84,
-   "refused": 26,
+   "calls": 87,
+   "refused": 27,
    "error": 0
   }
  }

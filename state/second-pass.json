@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T12:06:19+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T12:55:19+00:00",
-   "checked": 6,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T12:56:26+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,102 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T12:53:04+00:00",
+   "checked": 10,
+   "held": 6,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T12:54:37+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "headline": "Goodfire raises $200M at a $2.1B valuation, led by NEA",
-   "claim": "H",
-   "text": "The interpretability startup, founded in 2024, is among a few firms OpenAI just hired to help it understand and control its models.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T23:53:38+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "headline": "Google makes Gemini computer use free in its Mac app",
-   "claim": "H",
-   "text": "Google makes Gemini computer use free in its Mac app",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T23:53:38+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
-   "headline": "EU proposes ban on AI to discipline or fire employees",
-   "claim": "H",
-   "text": "EU proposes ban on AI to discipline or fire employees",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T23:53:38+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/15/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "headline": "Dow drops nearly 800 points on Tuesday, turning negative for the year",
-   "claim": "S1",
-   "text": "Senator Elizabeth Warren is set to appear on CNBC on Wednesday.",
-   "why": "Warren appearance is a different event than the Dow drop.",
-   "verdict": "line dropped",
-   "at": "2026-12-16T00:29:59+00:00"
-  },
-  {
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "headline": "Google DeepMind introduces Gemini Decision 2 model",
-   "claim": "H",
-   "text": "Google DeepMind introduces Gemini Decision 2 model",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T00:29:59+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
-   "headline": "EU proposes ban on using AI to discipline or fire employees",
-   "claim": "H",
-   "text": "EU proposes ban on using AI to discipline or fire employees",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T00:29:59+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261215/p49#a261215p49",
-   "headline": "Nvidia's Jensen Huang admitted more affairs with foreign nationals, NYT says",
-   "claim": "C",
-   "text": "Nvidia's Huang admitted more affairs, NYT says",
-   "why": "drops 'with foreign nationals' scope the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T01:05:31+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/bankers-who-rode-asia-data-centre-boom-brace-for-sharp-slowdown",
-   "headline": "Bankers behind Southeast Asia's data center boom brace for slowdown",
-   "claim": "S1",
-   "text": "Bankers who earned the most from the boom fret about smaller bonuses.",
-   "why": "source says 'beginning to fret'; copy drops that hedge",
-   "verdict": "line dropped",
-   "at": "2026-12-16T01:05:31+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "G20 declaration omits Ukraine for first time since full-scale war began",
-   "claim": "C",
-   "text": "G20 declaration omits Ukraine for first time",
-   "why": "drops 'since full-scale war began' qualifier from 'first time'",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T01:05:31+00:00"
-  },
-  {
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "headline": "Google DeepMind introduces Gemini Decision 2 model",
-   "claim": "H",
-   "text": "Google DeepMind introduces Gemini Decision 2 model",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T01:05:31+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
-   "headline": "Trump calls $500 billion India trade deal one of the biggest ever",
-   "claim": "H",
-   "text": "Trump calls $500 billion India trade deal one of the biggest ever",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T01:05:31+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/15/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
    "headline": "Dow falls nearly 800 points on Tuesday",
@@ -3766,6 +3673,99 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T12:14:38+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
+   "headline": "Philippine Senate removes Sara Duterte as vice president",
+   "claim": "S3",
+   "text": "An open political war with Ferdinand Marcos dominated two years of her time in office.",
+   "why": "source forecasts war would dominate; copy states it as past fact",
+   "verdict": "line dropped",
+   "at": "2026-12-17T12:53:04+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+   "headline": "EU fines TikTok a record amount",
+   "claim": "C",
+   "text": "EU fines TikTok a record sum over addictive design",
+   "why": "adds 'over addictive design', which H does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T12:53:04+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+   "headline": "Nepal asks for probe after Israeli strike kills four UN peacekeepers in Syria",
+   "claim": "C",
+   "text": "Nepal wants probe after strike kills four peacekeepers",
+   "why": "drops 'Israeli', naming who carried out the strike",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T12:53:04+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html",
+   "headline": "Morgan Stanley calls Array Technologies stock poised to rally in 2027",
+   "claim": "C",
+   "text": "Morgan Stanley says Array is poised to rally",
+   "why": "drops 'in 2027' timing qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T12:53:04+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+   "headline": "EU fines TikTok a record amount",
+   "claim": "H",
+   "text": "EU fines TikTok a record amount",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T12:53:04+00:00"
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+   "headline": "Bank of England governor and Chancellor exchange letters on CPI inflation",
+   "claim": "H",
+   "text": "Bank of England governor and Chancellor exchange letters on CPI inflation",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T12:53:04+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+   "headline": "Reports say network sent at least $1.2 billion of AI chips to China via Taiwan",
+   "claim": "H",
+   "text": "Reports say network sent at least $1.2 billion of AI chips to China via Taiwan",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T12:53:04+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/britain-considers-advising-smartphone-ban-under-11s-6723201",
+   "headline": "Britain weighs advising a smartphone ban for children under 11",
+   "claim": "H",
+   "text": "Britain weighs advising a smartphone ban for children under 11",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T12:53:04+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/eu-sanctions-kyrgyzstans-biggest-private-bank-over-russia-sanctions-evasion",
+   "headline": "EU bans transactions with Kyrgyzstan's largest private bank, MBank",
+   "claim": "H",
+   "text": "EU bans transactions with Kyrgyzstan's largest private bank, MBank",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T12:53:04+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/china-fines-kuaishou-417-million-yuan-for-food-safety-violations",
+   "headline": "China fines Kuaishou 417 million yuan ($62.2 million) over food safety",
+   "claim": "H",
+   "text": "China's market regulator fined Kuaishou 417 million yuan for not vetting food delivery merchants as a food safety crackdown widens.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T12:53:04+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/tokyo-tax-revenue/",
+   "headline": "Japan plans to expand redistribution of Tokyo's tax revenue",
+   "claim": "H",
+   "text": "Japan plans to expand redistribution of Tokyo's tax revenue",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T12:53:04+00:00"
   }
  ]
 }

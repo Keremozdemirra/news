@@ -90,9 +90,9 @@
   "why": "same event as story 8"
  },
  "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/": {
-  "at": "2026-12-16T18:51:21+00:00",
-  "n": 3,
-  "why": "repeats recent headline R1"
+  "at": "2026-12-17T12:54:07+00:00",
+  "n": 1,
+  "why": "repeats recent headline R58"
  },
  "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": {
   "at": "2026-12-16T19:28:11+00:00",
@@ -228,5 +228,20 @@
   "at": "2026-12-17T12:15:12+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html": {
+  "at": "2026-12-17T12:54:07+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028": {
+  "at": "2026-12-17T12:54:07+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026": {
+  "at": "2026-12-17T12:54:37+00:00",
+  "n": 1,
+  "why": "dek: drops the source's hedge ('Which coordinators could get head coach interest?'): \"ESPN's Fowler and Graziano talk ab"
  }
 }

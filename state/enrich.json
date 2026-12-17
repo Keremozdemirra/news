@@ -262,29 +262,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/16/procter-gamble-stock-piper-sandler-upgrade.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "PROCTER & GAMBLE reported revenue of $23.28 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $22.39 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000256/0000080424-26-000256-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0000080424 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 23276000000; year earlier 2025-07-01 to 2025-09-30 val 22386000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000080424/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "PROCTER & GAMBLE reported net income of $4.73 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $4.75 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000256/0000080424-26-000256-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0000080424 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 4731000000; year earlier 2025-07-01 to 2025-09-30 val 4750000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000080424/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-16T12:52:14+00:00",
@@ -777,6 +755,55 @@
      "data_url": "https://data.sec.gov/submissions/CIK0001467373.json"
     }
    ]
+  },
+  {
+   "at": "2026-12-17T12:47:04+00:00",
+   "url": "https://www.theglobeandmail.com/business/international-business/article-us-democrat-probes-doj-fbi-jensen-huang-nvidia-chip-smuggling/",
+   "urls": [
+    "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
+    "https://www.theglobeandmail.com/business/international-business/article-us-democrat-probes-doj-fbi-jensen-huang-nvidia-chip-smuggling/"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-17T12:47:04+00:00",
+   "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-16 4.00; DFEDTARU 2026-12-16 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-16"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-17T12:47:04+00:00",
+   "url": "https://www.cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }
