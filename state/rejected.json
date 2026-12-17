@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R33"
  },
- "https://www.espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu": {
-  "at": "2026-12-16T11:10:42+00:00",
-  "n": 1,
-  "why": "x_post: points back 'They', does not fit its slot, not relevant to the audience"
- },
  "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html": {
   "at": "2026-12-16T19:28:11+00:00",
   "n": 3,
@@ -223,5 +218,10 @@
   "at": "2026-12-17T10:59:42+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://fortune.com/2026/12/17/stocks-santa-rally-death-cross-rate-hike-cycle-yield-curve-inversion/": {
+  "at": "2026-12-17T11:41:25+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

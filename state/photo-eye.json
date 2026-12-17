@@ -6119,6 +6119,42 @@
    "why": "Close-up of a man at microphones, identified by file title as Javier Milei, named in story",
    "file": "Javier Milei in 2026 (cropped 1).jpg",
    "at": "2026-12-17T11:18:28+00:00"
+  },
+  "c4152bde154be80a75e3": {
+   "ok": true,
+   "why": "TikTok's own headquarters building, with visible TikTok signage on the facade.",
+   "file": "TikTok Headquarters.jpg",
+   "at": "2026-12-17T11:40:02+00:00"
+  },
+  "b24c50c842debe08dd69": {
+   "ok": true,
+   "why": "Nvidia's own sign on a brick wall at its Toronto office",
+   "file": "NVIDIATorontoOffice.jpg",
+   "at": "2026-12-17T11:40:18+00:00"
+  },
+  "1d8af88e1c839dd5f6ab": {
+   "ok": false,
+   "why": "Cherry blossoms and strolling people; the Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-17T11:40:32+00:00"
+  },
+  "b332d1dfd5478aac3c3d": {
+   "ok": true,
+   "why": "Portrait of Xi Jinping per file title, in front of Chinese flag, matches the story's named subject.",
+   "file": "Xi Jinping on August 18, 2026 (cropped).jpg",
+   "at": "2026-12-17T11:41:15+00:00"
+  },
+  "15bb3c2e67d3cdbd8081": {
+   "ok": true,
+   "why": "Chinese carrier Liaoning (hull number 16) at sea with a helicopter overhead, the story's subject.",
+   "file": "A PLAN Harbin Z-9 flying over Chinese aircraft carrier PLANS Liaoning (CV-16) 20220508.jpg",
+   "at": "2026-12-17T11:41:21+00:00"
+  },
+  "65715a7e3a16a2c7bdec": {
+   "ok": true,
+   "why": "Nvidia's own corporate sign at Scott Blvd, matching the company named in the story.",
+   "file": "Nvidia sign.jpg",
+   "at": "2026-12-17T11:41:43+00:00"
   }
  },
  "days": {
@@ -6158,8 +6194,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 76,
-   "refused": 25,
+   "calls": 82,
+   "refused": 26,
    "error": 0
   }
  }

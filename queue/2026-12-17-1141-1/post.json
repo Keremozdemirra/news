@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-17-1141-1",
+ "batch": "2026-12-17-1141",
+ "n": 1,
+ "created": "2026-12-17T11:41:39+00:00",
+ "layout": "photo",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lutnick faces Senate hearing over China's access to Nvidia chips\n\nNvidia (NASDAQ: NVDA), Howard Lutnick · Politics\n\nCommerce Secretary Howard Lutnick appears Thursday before the Senate banking committee over his family's ties to Cantor Fitzgerald. Lutnick's former firm is tied to $1 billion in Nvidia stock, and its clients have financial ties to the chipmaker.\n\nEarlier on BoardRead: BoardRead's 12th report on Nvidia in seven days. On 15 Dec: Nvidia suspends shipments of four AI chips to Chinese customers, sources say.\n\nReported by The Guardian; BBC; NPR.\nFull article and sources: boardread.news/s/2026-12-17-1141-1\n\nSend this on if you hold Nvidia or sell chips to China.\n\n#nvidia #lutnick #semiconductors\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+  "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+  "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
+ ],
+ "headlines": [
+  "Lutnick faces Senate hearing over China's access to Nvidia chips"
+ ],
+ "share_for": "if you hold Nvidia or sell chips to China",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Nvidia sign.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Nvidia sign.jpg",
+ "score": 9.404,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "Howard Lutnick",
+ "person_role": "American businessman, US Commerce Secretary",
+ "image_query": "Nvidia GPU chip",
+ "orgs": [
+  "Nvidia",
+  "Cantor Fitzgerald",
+  "Senate banking committee"
+ ],
+ "venue": "United States Senate Committee on Banking, Housing, and Urban Affairs",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "Commerce Secretary Howard Lutnick appears Thursday before the Senate banking committee over his family's ties to Cantor Fitzgerald.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lutnick's former firm is tied to $1 billion in Nvidia stock, and its clients have financial ties to the chipmaker. Members of the committee say they are prepared to escalate if Lutnick fails to address their concerns. Senators are expected to press him on when the department first learned Nvidia's advanced chips were reaching China and how export controls were enforced.",
+ "supported": "dbd6b11da986",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC",
+  "NPR"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-17T02:23:09+00:00"
+  ],
+  [
+   "NPR",
+   "2026-12-17T10:00:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-17T11:00:40+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-0620-1/",
+  "ref": "2026-12-15-0620-1",
+  "text": "BoardRead's 12th report on Nvidia in seven days. On 15 Dec: Nvidia suspends shipments of four AI chips to Chinese customers, sources say."
+ },
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+  "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+  "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+ ],
+ "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Nvidia sign.jpg",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Will Buckner",
+  "licence": "CC BY 2.0",
+  "file": "Nvidia sign.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+  "title": "Nvidia sign",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T11:41:39+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "NVIDIATorontoOffice.jpg",
+  "now": "Nvidia sign.jpg",
+  "at": "2026-12-17T11:41:47+00:00"
+ }
+}

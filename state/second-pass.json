@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T10:50:44+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T11:31:23+00:00",
-   "checked": 8,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T11:33:03+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,45 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T11:39:54+00:00",
+   "checked": 8,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T11:42:30+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.batimes.com.ar/news/economy/argentina-monthly-inflation-hits-lowest-level-of-milei-era.phtml",
-   "headline": "Argentina's November inflation matches lowest monthly rate under Milei",
-   "claim": "W",
-   "text": "Argentine consumers see prices rise at the slowest monthly pace since Milei took office.",
-   "why": "Source never says consumers perceive prices; that is added",
-   "verdict": "line dropped",
-   "at": "2026-12-15T22:45:08+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/economy/argentina-monthly-inflation-hits-lowest-level-of-milei-era.phtml",
-   "headline": "Argentina's November inflation matches lowest monthly rate under Milei",
-   "claim": "C",
-   "text": "Argentina inflation matches lowest rate under Milei",
-   "why": "drops 'November' and 'monthly' qualifiers from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T22:45:08+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
-   "headline": "House passes bipartisan Farm Bill",
-   "claim": "W",
-   "text": "Farmers who rely on crop insurance and range conservation funding wait on whether the Senate acts before adjournment.",
-   "why": "Source never says farmers rely on these programs",
-   "verdict": "line dropped",
-   "at": "2026-12-15T22:45:08+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
-   "headline": "House passes bipartisan Farm Bill",
-   "claim": "C",
-   "text": "House passes bipartisan Farm Bill, Senate uncertain",
-   "why": "adds 'Senate uncertain', which the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T22:45:08+00:00"
-  },
   {
    "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
    "headline": "House passes bipartisan Farm Bill",
@@ -3768,6 +3732,41 @@
    "text": "FIFA keeps 2030 World Cup at 48 teams, rejects 64-team plan",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T11:00:31+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
+   "headline": "DR Congo suspends TV5Monde for 78 days",
+   "claim": "C",
+   "text": "DR Congo suspends TV5Monde for 78 days over reporting",
+   "why": "adds 'over reporting', which the H headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T11:39:54+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/xi-charms-trump/",
+   "headline": "Xi Jinping faces tougher test from US Congress after four Trump summits",
+   "claim": "H",
+   "text": "Xi's bet on Trump paid off with a fragile trade truce held up by the summits, but a more aggressive Congress is now the harder problem to restrain.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T11:39:54+00:00"
+  },
+  {
+   "url": "https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety",
+   "headline": "Widening US AI lead challenges push to accelerate to beat China",
+   "claim": "H",
+   "text": "Widening US AI lead challenges push to accelerate to beat China",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T11:39:54+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
+   "headline": "Chelsea beat OH Leuven 4-0 to reach Women's Champions League quarter-finals",
+   "claim": "H",
+   "text": "Teenagers Nelly Las and Lola Brown scored in the win over the Belgian champions, who had no answer as Chelsea booked their last-eight place.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T11:42:30+00:00"
   }
  ]
 }

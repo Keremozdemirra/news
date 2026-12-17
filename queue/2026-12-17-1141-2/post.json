@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-17-1141-2",
+ "batch": "2026-12-17-1141",
+ "n": 2,
+ "created": "2026-12-17T11:41:57+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "A PLAN Harbin Z-9 flying over Chinese aircraft carrier PLANS Liaoning (CV-16) 20220508.jpg",
+   "credit": "Photo: 日本防衛省・統合幕僚監部, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "日本防衛省・統合幕僚監部",
+    "licence": "CC BY 4.0",
+    "file": "A PLAN Harbin Z-9 flying over Chinese aircraft carrier PLANS Liaoning (CV-16) 20220508.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:A_PLAN_Harbin_Z-9_flying_over_Chinese_aircraft_carrier_PLANS_Liaoning_%28CV-16%29_20220508.jpg",
+    "title": "A PLAN Harbin Z-9 flying over Chinese aircraft carrier PLANS Liaoning (CV-16) 20220508",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Liaoning sets China's longest carrier deployment record\n\nLiaoning · World\n\nThe carrier has been at sea since mid-October, at least two months, with its task group training in the western Pacific. The idea comes from the USS Abraham Lincoln, which stayed at sea for 265 consecutive days during the Iran war.\n\nReported by The Straits Times; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-17-1141-2\n\nSend this on if you follow China's navy or Pacific security.\n\n#liaoning #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/chinas-liaoning-aircraft-carrier-sets-record-with-over-two-months-of-far-sea-training-state-media"
+ ],
+ "links": [
+  "https://www.scmp.com/news/china/military/article/3378348/liaoning-sets-record-chinas-longest-aircraft-carrier-deployment",
+  "https://www.straitstimes.com/asia/east-asia/chinas-liaoning-aircraft-carrier-sets-record-with-over-two-months-of-far-sea-training-state-media"
+ ],
+ "headlines": [
+  "Liaoning sets China's longest carrier deployment record"
+ ],
+ "share_for": "if you follow China's navy or Pacific security",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "A PLAN Harbin Z-9 flying over Chinese aircraft carrier PLANS Liaoning (CV-16) 20220508.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "A PLAN Harbin Z-9 flying over Chinese aircraft carrier PLANS Liaoning (CV-16) 20220508.jpg",
+ "score": 8.125,
+ "figure": "",
+ "company": "Liaoning",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Liaoning aircraft carrier",
+ "orgs": [
+  "Liaoning",
+  "USS Abraham Lincoln"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The carrier has been at sea since mid-October, at least two months, with its task group training in the western Pacific.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Military analysts quoted by the South China Morning Post say the deployment mainly tests how much the crew can mentally endure. The idea comes from the USS Abraham Lincoln, which stayed at sea for 265 consecutive days during the Iran war.",
+ "supported": "d082b84e71a8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-17T03:00:08+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-17T11:19:31+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 197,
+    "s": "265",
+    "quote": "… drawn from the USS Abraham Lincoln’s 265 consecutive days at sea during …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/china/military/article/3378348/liaoning-sets-record-chinas-longest-aircraft-carrier-deployment",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/chinas-liaoning-aircraft-carrier-sets-record-with-over-two-months-of-far-sea-training-state-media",
+  "https://www.scmp.com/news/china/military/article/3378348/liaoning-sets-record-chinas-longest-aircraft-carrier-deployment"
+ ],
+ "credit": "Photo: 日本防衛省・統合幕僚監部, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "A PLAN Harbin Z-9 flying over Chinese aircraft carrier PLANS Liaoning (CV-16) 20220508.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "日本防衛省・統合幕僚監部",
+  "licence": "CC BY 4.0",
+  "file": "A PLAN Harbin Z-9 flying over Chinese aircraft carrier PLANS Liaoning (CV-16) 20220508.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:A_PLAN_Harbin_Z-9_flying_over_Chinese_aircraft_carrier_PLANS_Liaoning_%28CV-16%29_20220508.jpg",
+  "title": "A PLAN Harbin Z-9 flying over Chinese aircraft carrier PLANS Liaoning (CV-16) 20220508",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T11:41:57+00:00",
+ "story": ""
+}
