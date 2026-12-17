@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-17-1932-1",
+ "batch": "2026-12-17-1932",
+ "n": 1,
+ "created": "2026-12-17T19:32:26+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic launches quick write in beta and adds live translation\n\nAnthropic (NASDAQ: ANT) · AI\n\nQuick write in the Claude desktop app lets users dictate into almost any app instead of typing. Users can chat with Claude in more languages.\n\nEarlier on BoardRead: BoardRead's 8th report on Anthropic in seven days. On 14 Dec: Anthropic lets Claude build custom widgets for iOS and Android home screens.\n\nReported by Claude; Engadget.\nFull article and sources: boardread.news/s/2026-12-17-1932-1\n\nSend this on if you use Claude on desktop or mobile.\n\n#anthropic #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261217/p52#a261217p52"
+ ],
+ "links": [
+  "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
+  "https://www.techmeme.com/261217/p52#a261217p52"
+ ],
+ "headlines": [
+  "Anthropic launches quick write in beta and adds live translation"
+ ],
+ "cover": "Anthropic launches quick write beta, live translation",
+ "share_for": "if you use Claude on desktop or mobile",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.466,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "smartphone",
+ "orgs": [
+  "Anthropic",
+  "Claude"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "Quick write in the Claude desktop app lets users dictate into almost any app instead of typing.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The mobile app adds live translation, which translates conversations out loud. Users can chat with Claude in more languages. The update brings more voice controls.",
+ "supported": "6640d83e0bc4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Claude",
+  "Engadget"
+ ],
+ "coverage": [
+  [
+   "Engadget",
+   "2026-12-17T19:05:41+00:00"
+  ],
+  [
+   "Claude",
+   "2026-12-17T19:25:02+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-14-2145-3/",
+  "ref": "2026-12-14-2145-3",
+  "text": "BoardRead's 8th report on Anthropic in seven days. On 14 Dec: Anthropic lets Claude build custom widgets for iOS and Android home screens."
+ },
+ "source_urls": [
+  "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-17T19:32:26+00:00",
+ "story": ""
+}

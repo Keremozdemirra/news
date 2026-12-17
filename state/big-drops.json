@@ -21,17 +21,6 @@
   "person": "",
   "company": ""
  },
- "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss": {
-  "at": "2026-12-16T19:22:32+00:00",
-  "first": "2026-12-16T18:48:11+00:00",
-  "headline": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
-  "why": "select: skip topic 'killed'",
-  "newsrooms": 4,
-  "score": 9.48,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria": {
   "at": "2026-12-16T20:32:35+00:00",
   "first": "2026-12-16T20:32:35+00:00",
@@ -55,12 +44,12 @@
   "company": ""
  },
  "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html": {
-  "at": "2026-12-17T18:54:18+00:00",
+  "at": "2026-12-17T19:26:53+00:00",
   "first": "2026-12-17T04:16:29+00:00",
   "headline": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
   "why": "select: skip topic 'kills at least four'",
   "newsrooms": 4,
-  "score": 10.44,
+  "score": 10.36,
   "dek": "",
   "person": "",
   "company": ""

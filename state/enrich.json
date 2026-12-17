@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T19:17:48+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation",
-    "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video",
-    "https://www.theglobeandmail.com/business/article-federal-reserve-john-williams-monetary-policy-2027/"
-   ],
-   "facts": 4
-  },
-  {
    "at": "2026-12-15T20:02:31+00:00",
    "url": "https://www.techmeme.com/261215/p38#a261215p38",
    "urls": [
@@ -237,8 +227,7 @@
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUJ6aURobURQWXhLUTd5WVNLTmpEV0w1amY1b2RRcndrMFBIYVhRa2F0RWJNa1RyWXozb1pzaUlFTlRBbzNuS0pVOVhUWDRXWlRtTUUyNzNrVUR1OEpJQzVudXBvZDNoY096WWVmWV9BNk12M0QwbVhzRXIxdWJMb1MwVHZtYUVxS1hlNTNlMWhBWlBjaVk2NW9WYnlwY0hGV2paZ2hMczRaRXJSS3BGR1hVbDlBLUVvcnNNRjJydkpfTTVDRnFj?oc=5",
     "https://www.theglobeandmail.com/business/article-new-york-attorney-general-probing-nvidia-board-knowledge-huang-affairs/"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-16T21:11:36+00:00",

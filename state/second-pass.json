@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T23:01:49+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T23:03:35+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T23:14:15+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,75 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T19:30:23+00:00",
+   "checked": 7,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T19:33:10+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261216/p13#a261216p13",
-   "headline": "STMicroelectronics signs multibillion-dollar laser chip supply deal with AWS",
-   "claim": "H",
-   "text": "STMicroelectronics signs multibillion-dollar laser chip supply deal with AWS",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T09:14:32+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/269c762d-e1bb-415d-a677-e065a96e9872?syn-25a6b1a6=1",
-   "headline": "UK PM Burnham warns an AI cyberattack could block cash withdrawals",
-   "claim": "C",
-   "text": "Burnham warns AI cyberattack could block withdrawals",
-   "why": "drops 'cash'; 'withdrawals' now covers any withdrawal",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T09:56:46+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261216/p13#a261216p13",
-   "headline": "STMicroelectronics signs multibillion-dollar laser chip deal with AWS",
-   "claim": "C",
-   "text": "STMicro signs multibillion-dollar chip deal with AWS",
-   "why": "drops 'laser'; 'chip deal' is broader than laser chips",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T09:56:46+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/269c762d-e1bb-415d-a677-e065a96e9872?syn-25a6b1a6=1",
-   "headline": "UK PM Burnham warns an AI cyberattack could block cash withdrawals",
-   "claim": "H",
-   "text": "UK PM Burnham warns an AI cyberattack could block cash withdrawals",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T09:56:46+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/britains-tesco-trial-grocery-deliveries-drone-6720126",
-   "headline": "Tesco plans a grocery delivery trial using drones",
-   "claim": "H",
-   "text": "Tesco plans a grocery delivery trial using drones",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T09:56:46+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/politics/article/3378317/taipei-mayor-vows-annual-shanghai-forum-will-continue-amid-cross-strait-chill",
-   "headline": "Taipei mayor Chiang says annual forum with Shanghai will continue",
-   "claim": "H",
-   "text": "Taipei mayor Chiang says annual forum with Shanghai will continue",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T09:56:46+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/16/nx-s1-6078225/veterans-await-vote-on-benefits-bill",
-   "headline": "Veterans benefits bill passes Senate, awaits House vote",
-   "claim": "H",
-   "text": "Veterans benefits bill passes Senate, awaits House vote",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T09:56:46+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss",
-   "headline": "Imane Khelif wins her first professional bout",
-   "claim": "H",
-   "text": "Imane Khelif wins her first professional bout",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T10:00:18+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-16/ck-hutchison-s-as-watson-is-said-to-plan-ipo-filings-by-year-end",
    "headline": "A.S. Watson is said to plan Hong Kong and London listing filings",
@@ -3776,6 +3710,77 @@
    "text": "Belgian FA considers legal action",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T19:01:30+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "headline": "ECB raises deposit rate to 2.75% for the third time in 2026",
+   "claim": "W",
+   "text": "Borrowers across the eurozone face higher interest costs after a third increase this year.",
+   "why": "sources cite deposit rate, not borrowers' costs",
+   "verdict": "line dropped",
+   "at": "2026-12-17T19:30:23+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "headline": "ECB raises deposit rate to 2.75% for the third time in 2026",
+   "claim": "C",
+   "text": "ECB raises deposit rate to 2.75% for third time",
+   "why": "drops 'in 2026' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T19:30:23+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
+   "headline": "Philippine Senate removes Vice President Sara Duterte from office",
+   "claim": "S3",
+   "text": "An open political war with President Ferdinand Marcos Jnr, a former ally, dominated two years of her time in office.",
+   "why": "source says 'would dominate' next two years; copy states as fact",
+   "verdict": "line dropped",
+   "at": "2026-12-17T19:30:23+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261217/p44#a261217p44",
+   "headline": "US appeals court overturns Kove's $525 million verdict against AWS",
+   "claim": "C",
+   "text": "Court overturns Kove's $525M verdict against AWS",
+   "why": "drops 'US appeals' qualifier, naming only 'Court'",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T19:30:23+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261217/p50#a261217p50",
+   "headline": "Nvidia proposes non-US cloud providers a revenue split, Bloomberg says",
+   "claim": "C",
+   "text": "Nvidia proposes cloud revenue split, Bloomberg says",
+   "why": "drops 'non-US' qualifier; sources limit split to non-US providers",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T19:30:23+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261217/p44#a261217p44",
+   "headline": "US appeals court overturns Kove's $525 million verdict against AWS",
+   "claim": "H",
+   "text": "A federal appeals panel threw out the award Kove won over claims that Amazon's cloud unit infringed three of its data storage patents.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T19:30:23+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
+   "headline": "Belgium's FA seeks outside legal advice over Balogun's suspended World Cup ban",
+   "claim": "C",
+   "text": "Belgium's FA seeks legal advice over Balogun ban",
+   "why": "drops 'outside' and 'suspended' from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T19:33:10+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
+   "headline": "Belgium's FA seeks outside legal advice over Balogun's suspended World Cup ban",
+   "claim": "H",
+   "text": "Belgium's FA seeks outside legal advice over Balogun's suspended World Cup ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T19:33:10+00:00"
   }
  ]
 }
