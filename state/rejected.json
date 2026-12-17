@@ -263,5 +263,25 @@
   "at": "2026-12-17T14:08:04+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd": {
+  "at": "2026-12-17T14:13:24+00:00",
+  "n": 2,
+  "why": "same event as story 2"
+ },
+ "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission": {
+  "at": "2026-12-17T14:13:24+00:00",
+  "n": 1,
+  "why": "repeats recent headline R7"
+ },
+ "https://www.cbssports.com/nfl/news/it-wouldnt-shock-me-nfl-week-15-commander-nfc-east-bucs-bucky-irving/": {
+  "at": "2026-12-17T14:13:37+00:00",
+  "n": 1,
+  "why": "x_post: points back 'They', does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nba/news/nba-rumors-nikola-jokic-nuggets-free-agency-slow-start/": {
+  "at": "2026-12-17T14:13:37+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

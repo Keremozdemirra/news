@@ -926,6 +926,25 @@
      "period": "2026-09-16"
     }
    ]
+  },
+  {
+   "at": "2026-12-17T14:10:37+00:00",
+   "url": "https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd",
+   "urls": [
+    "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
+    "https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-17T14:10:37+00:00",
+   "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+   "urls": [
+    "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

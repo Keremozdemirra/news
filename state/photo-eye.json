@@ -6233,6 +6233,12 @@
    "why": "Thames Water branded 'Trunk sewers' sign with logo, the company's own signage and subject matter.",
    "file": "Thames Water Trunk sewers sign.jpg",
    "at": "2026-12-17T14:07:27+00:00"
+  },
+  "c06bd7977458a90d38d6": {
+   "ok": true,
+   "why": "The European Central Bank's own tower in Frankfurt, seen from below against sky.",
+   "file": "European Central Bank building, Frankfurt.jpg",
+   "at": "2026-12-17T14:13:22+00:00"
   }
  },
  "days": {
@@ -6272,7 +6278,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 95,
+   "calls": 96,
    "refused": 27,
    "error": 0
   }
