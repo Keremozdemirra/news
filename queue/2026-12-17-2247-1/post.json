@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-17-2247-1",
+ "batch": "2026-12-17-2247",
+ "n": 1,
+ "created": "2026-12-17T22:47:18+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nasdaq jumps about 4% in a tech-led stock rally\n\nNasdaq · Markets\n\nNvidia shares rose about 12%, their best day since Nov 23, and technology led all 11 major S&P 500 sectors.\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-17-2247-1\n\nSend this on if you hold tech stocks or Nvidia.\n\n#nasdaq #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/companies-markets/stocks-surge-nasdaq-jumps-about-4-as-tech-powers-rally"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/stocks-surge-nasdaq-jumps-about-4-tech-powers-rally-6724121",
+  "https://www.straitstimes.com/business/companies-markets/stocks-surge-nasdaq-jumps-about-4-as-tech-powers-rally"
+ ],
+ "headlines": [
+  "Nasdaq jumps about 4% in a tech-led stock rally"
+ ],
+ "share_for": "if you hold tech stocks or Nvidia",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "NASDAQ Market Site 201506.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "NASDAQ Market Site 201506.jpg",
+ "score": 8.303,
+ "figure": "",
+ "company": "Nasdaq",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Nasdaq MarketSite Times Square",
+ "orgs": [
+  "Nasdaq",
+  "Nvidia",
+  "S&P 500"
+ ],
+ "venue": "Nasdaq",
+ "logo_names": [],
+ "dek": "Nvidia shares rose about 12%, their best day since Nov 23, and technology led all 11 major S&P 500 sectors.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "14d343f8c430",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-17T21:23:55+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-17T21:39:59+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Nasdaq reported revenue of $2.39 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.98 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019326000020/0001120193-26-000020-index.htm",
+   "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001120193 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 2393000000; year earlier 2025-07-01 to 2025-09-30 val 1979000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "Nasdaq reported net income of $540.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $423.0 million a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019326000020/0001120193-26-000020-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001120193 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 540000000; year earlier 2025-07-01 to 2025-09-30 val 423000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 19,
+    "s": "4%",
+    "quote": "Stocks surge, Nasdaq jumps about 4% as tech powers rally.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/companies-markets/stocks-surge-nasdaq-jumps-about-4-as-tech-powers-rally",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 25,
+    "s": "12%",
+    "quote": "Nvidia shares surged about 12% for their biggest daily percentage gain since …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/companies-markets/stocks-surge-nasdaq-jumps-about-4-as-tech-powers-rally",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 82,
+    "s": "11",
+    "quote": "… index was also the biggest gainer of the 11 major S&P sectors.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/stocks-surge-nasdaq-jumps-about-4-tech-powers-rally-6724121",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Nasdaq jumps about 4% in a tech-led stock rally",
+  "figure": "4%",
+  "rows": [
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/companies-markets/stocks-surge-nasdaq-jumps-about-4-as-tech-powers-rally",
+    "span": "Nasdaq jumps about 4% as tech powers rally.",
+    "figure": "4%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/stocks-surge-nasdaq-jumps-about-4-tech-powers-rally-6724121",
+    "span": "Nasdaq jumps about 4% as tech powers rally.",
+    "figure": "4%",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.straitstimes.com/business/companies-markets/stocks-surge-nasdaq-jumps-about-4-as-tech-powers-rally",
+  "https://www.channelnewsasia.com/business/stocks-surge-nasdaq-jumps-about-4-tech-powers-rally-6724121"
+ ],
+ "credit": "Photo: Luca Marfè at Italia all'ONU, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "NASDAQ Market Site 201506.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Luca Marfè at Italia all'ONU",
+  "licence": "CC BY 2.0",
+  "file": "NASDAQ Market Site 201506.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:NASDAQ_Market_Site_201506.jpg",
+  "title": "NASDAQ Market Site 201506",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

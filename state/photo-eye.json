@@ -6743,6 +6743,42 @@
    "why": "Amazon office building in Hyderabad, India; story concerns New York City, so wrong place.",
    "file": "Amazon Hyderabad Campus.jpg",
    "at": "2026-12-17T22:20:49+00:00"
+  },
+  "4f467399dbb16ff987fd": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers dominate; the Capitol dome is a tiny background detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-17T22:45:57+00:00"
+  },
+  "cc7f11187a5f5a61794f": {
+   "ok": true,
+   "why": "U.S. Capitol east front, the House's own building, clear daytime view",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-17T22:46:05+00:00"
+  },
+  "2c40e9c011c0b2d0ab84": {
+   "ok": false,
+   "why": "Conference panel in an ornate room; generic event, nothing tied to the warrants or Venezuelan officials.",
+   "file": "10th Anniversary of the International Criminal Court (7413310314).jpg",
+   "at": "2026-12-17T22:46:28+00:00"
+  },
+  "c273b7d22f6667664ead": {
+   "ok": true,
+   "why": "Nasdaq MarketSite studio with Nasdaq signage and screens showing Nasdaq index, matching the story's institution.",
+   "file": "NASDAQ Market Site 201506.jpg",
+   "at": "2026-12-17T22:46:57+00:00"
+  },
+  "bf87533c535eae159e88": {
+   "ok": true,
+   "why": "Official portrait of Andy Burnham, the named PM, in suit and glasses against grey backdrop.",
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped1).jpg",
+   "at": "2026-12-17T22:47:03+00:00"
+  },
+  "b04bafb068ec5ef49865": {
+   "ok": true,
+   "why": "Blue International Criminal Court sign with logo outside the court's building, matching the story's institution.",
+   "file": "ICC - The International Criminal Court - The Hague.jpg",
+   "at": "2026-12-17T22:47:17+00:00"
   }
  },
  "days": {
@@ -6782,8 +6818,8 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 180,
-   "refused": 59,
+   "calls": 186,
+   "refused": 61,
    "error": 0
   }
  }

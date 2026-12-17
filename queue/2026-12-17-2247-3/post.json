@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-17-2247-3",
+ "batch": "2026-12-17-2247",
+ "n": 3,
+ "created": "2026-12-17T22:48:34+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped1).jpg",
+   "credit": "Photo: House of Commons, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "House of Commons",
+    "licence": "CC BY 3.0",
+    "file": "Official portrait of Andy Burnham MP 2026 (cropped1).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Andy_Burnham_MP_2026_%28cropped1%29.jpg",
+    "title": "Official portrait of Andy Burnham MP 2026 (cropped1)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Prime Minister Andy Burnham pledges to replace House of Lords by 2030\n\nHouse of Lords, Andy Burnham · Politics\n\nBurnham set out the proposal on Thursday in his 10-year plan for Britain, one of its most radical measures. Burnham is preparing for a showdown with King Charles and the unelected peers, The Guardian said.\n\nEarlier on BoardRead: BoardRead's 8th report on Andy Burnham in seven days. On 16 Dec: Burnham warns AI cyberattack could block cash access.\n\nReported by The Guardian; The New York Times.\nFull article and sources: boardread.news/s/2026-12-17-2247-3\n\n#houseoflords #andyburnham #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+  "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan"
+ ],
+ "headlines": [
+  "Prime Minister Andy Burnham pledges to replace House of Lords by 2030"
+ ],
+ "cover": "Burnham pledges to replace House of Lords by 2030",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Official portrait of Andy Burnham MP 2026 (cropped1).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Official portrait of Andy Burnham MP 2026 (cropped1).jpg",
+ "score": 8.082,
+ "figure": "",
+ "company": "House of Lords",
+ "ticker": null,
+ "person": "Andy Burnham",
+ "person_role": "British prime minister, Labour leader",
+ "image_query": "House of Lords chamber",
+ "orgs": [
+  "House of Lords"
+ ],
+ "venue": "House of Lords",
+ "logo_names": [],
+ "dek": "Prime Minister Andy Burnham says a senate of the nations and regions elected at general elections would replace the unelected peers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Burnham set out the proposal on Thursday in his 10-year plan for Britain, one of its most radical measures. He says he is \"prepared to run through treacle\" to make it happen. Burnham is preparing for a showdown with King Charles and the unelected peers, The Guardian said.",
+ "supported": "6d5f5c5f809e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-17T17:53:11+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-17T18:46:24+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-16-1031-1/",
+  "ref": "2026-12-16-1031-1",
+  "text": "BoardRead's 8th report on Andy Burnham in seven days. On 16 Dec: Burnham warns AI cyberattack could block cash access."
+ },
+ "source_urls": [
+  "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
+  "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+ ],
+ "credit": "Photo: House of Commons, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Official portrait of Andy Burnham MP 2026 (cropped1).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "House of Commons",
+  "licence": "CC BY 3.0",
+  "file": "Official portrait of Andy Burnham MP 2026 (cropped1).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Andy_Burnham_MP_2026_%28cropped1%29.jpg",
+  "title": "Official portrait of Andy Burnham MP 2026 (cropped1)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T22:48:34+00:00",
+ "story": ""
+}

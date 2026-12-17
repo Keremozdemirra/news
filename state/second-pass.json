@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T01:33:18+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T01:34:19+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T02:10:37+00:00",
    "checked": 9,
    "held": 6,
@@ -1199,43 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T22:45:44+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T22:49:00+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/uk-regulator-sets-tv-style-content-rules-netflix-disney-and-other-streamers-6720331",
-   "headline": "UK regulator imposes TV-style content rules on streaming services",
-   "claim": "H",
-   "text": "UK regulator imposes TV-style content rules on streaming services",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T11:45:21+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
-   "headline": "Matheesha Pathirana becomes the record signing in an IPL auction",
-   "claim": "H",
-   "text": "Matheesha Pathirana becomes the record signing in an IPL auction",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T11:47:07+00:00"
-  },
-  {
-   "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
-   "headline": "Four states sue OpenAI, Anthropic and other labs to halt frontier AI work",
-   "claim": "C",
-   "text": "Four states sue OpenAI, Anthropic to halt AI work",
-   "why": "Drops 'frontier' and 'other labs'; 'AI work' broadens scope",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T12:20:02+00:00"
-  },
-  {
-   "url": "https://www.espn.com/tennis/story/_/id/50797679/ex-croatian-tennis-ceo-banned-18-years-corrupt-wild-cards",
-   "headline": "Former Croatian tennis chief banned 18 years",
-   "claim": "C",
-   "text": "Croatian tennis ex-chief banned 18 years for wild cards",
-   "why": "Adds 'for wild cards', which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T12:58:07+00:00"
-  },
   {
    "url": "https://www.espn.com/tennis/story/_/id/50797679/ex-croatian-tennis-ceo-banned-18-years-corrupt-wild-cards",
    "headline": "Former Croatian tennis chief banned 18 years",
@@ -3782,6 +3748,41 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T22:22:29+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+   "headline": "House passes bill banning Chinese cars until at least 2042",
+   "claim": "W",
+   "text": "Chinese automakers lose access to the US market until at least 2042.",
+   "why": "Bill only sent to Trump; sources say 'would' ban, 'could' keep out.",
+   "verdict": "line dropped",
+   "at": "2026-12-17T22:45:44+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "headline": "ECB raises deposit rate to 2.75% for third time this year",
+   "claim": "C",
+   "text": "ECB raises deposit rate to 2.75% for third time",
+   "why": "Drops 'this year'; 'third time' loses its 2026 scope.",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T22:45:44+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111",
+   "headline": "Bank of Japan plans to raise its policy rate to a 31-year high",
+   "claim": "H",
+   "text": "Bank of Japan plans to raise its policy rate to a 31-year high",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T22:45:44+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/companies-markets/stocks-surge-nasdaq-jumps-about-4-as-tech-powers-rally",
+   "headline": "Nasdaq jumps about 4% in a tech-led stock rally",
+   "claim": "H",
+   "text": "Nvidia shares rose about 12%, their best day since Nov 23, and technology led all 11 major S&P 500 sectors.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T22:45:44+00:00"
   }
  ]
 }

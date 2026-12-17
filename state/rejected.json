@@ -24,11 +24,6 @@
   "n": 2,
   "why": "headline: title case headline, dek: drama word 'blockbuster', not relevant to the audience"
  },
- "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-16T22:25:14+00:00",
-  "n": 2,
-  "why": "repeats recent headline R9"
- },
  "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html": {
   "at": "2026-12-16T23:40:28+00:00",
   "n": 3,
@@ -338,5 +333,20 @@
   "at": "2026-12-17T22:20:22+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.scmp.com/news/china/diplomacy/article/3378534/why-howard-lutnick-testifying-us-congress-about-nvidia-5-key-takeaways": {
+  "at": "2026-12-17T22:47:05+00:00",
+  "n": 4,
+  "why": "repeats recent headline R43"
+ },
+ "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/": {
+  "at": "2026-12-17T22:47:05+00:00",
+  "n": 6,
+  "why": "repeats recent headline R3"
+ },
+ "https://www.theglobeandmail.com/business/article-weizhen-tang-chinese-warren-buffett-sentenced-jail-breaching-osc/": {
+  "at": "2026-12-17T22:47:05+00:00",
+  "n": 1,
+  "why": "dek: states an allegation as fact; say who alleges it: 'The Ontario Securities Commission banned the man known as the Ch"
  }
 }

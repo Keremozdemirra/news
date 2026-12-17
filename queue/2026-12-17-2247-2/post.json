@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-17-2247-2",
+ "batch": "2026-12-17-2247",
+ "n": 2,
+ "created": "2026-12-17T22:48:10+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "ICC - The International Criminal Court - The Hague.jpg",
+   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0",
+    "file": "ICC - The International Criminal Court - The Hague.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:ICC_-_The_International_Criminal_Court_-_The_Hague.jpg",
+    "title": "ICC - The International Criminal Court - The Hague",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "ICC unseals arrest warrants for two Venezuelan security officials\n\nThe court accuses Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga of crimes against humanity. The charges are the ICC's first public ones in Venezuela, and both men remain in government roles, The New York Times reported.\n\nReported by The Guardian; Al Jazeera; The New York Times.\nFull article and sources: boardread.news/s/2026-12-17-2247-2\n\nSend this on if you follow Venezuela or international law.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+  "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+ ],
+ "headlines": [
+  "ICC unseals arrest warrants for two Venezuelan security officials"
+ ],
+ "share_for": "if you follow Venezuela or international law",
+ "categories": [
+  "policy"
+ ],
+ "topic": "World",
+ "photo_file": "ICC - The International Criminal Court - The Hague.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "ICC - The International Criminal Court - The Hague.jpg",
+ "score": 8.992,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "International Criminal Court building",
+ "orgs": [
+  "International Criminal Court"
+ ],
+ "venue": "International Criminal Court",
+ "logo_names": [],
+ "dek": "The court accuses Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga of crimes against humanity.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The warrants were issued last year, before a US military operation deposed former President Nicolás Maduro. The charges are the ICC's first public ones in Venezuela, and both men remain in government roles, The New York Times reported.",
+ "supported": "11790e06b35c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Al Jazeera",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-17T16:51:48+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-17T17:34:05+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-17T19:21:42+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+  "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html"
+ ],
+ "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "ICC - The International Criminal Court - The Hague.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Tony Webster",
+  "licence": "CC BY 2.0",
+  "file": "ICC - The International Criminal Court - The Hague.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:ICC_-_The_International_Criminal_Court_-_The_Hague.jpg",
+  "title": "ICC - The International Criminal Court - The Hague",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "ICC unseals arrest warrants for two Venezuelan security officials",
+  "photo_file": "ICC - The International Criminal Court - The Hague.jpg",
+  "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-12-17T22:53:18+00:00",
+ "story": "",
+ "qa": {
+  "key": "233c6acd47360d17194de473",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-17T22:49:01+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0287,
+  "attempts": 1,
+  "dry": false
+ }
+}
