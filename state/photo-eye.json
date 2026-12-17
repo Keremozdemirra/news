@@ -6341,6 +6341,18 @@
    "why": "Statue of Laurier on Parliament Hill with flowers; not Singapore or the foreign ministry.",
    "file": "Laurier Monument -- Parliament Hill.jpg",
    "at": "2026-12-17T15:59:15+00:00"
+  },
+  "c532c80f10897f3befdd": {
+   "ok": true,
+   "why": "The ECB's own headquarters tower in Frankfurt, matching the story's institution.",
+   "file": "Frankfurt - New headquarters for the European Central Bank (ECB) (16334894341).jpg",
+   "at": "2026-12-17T16:27:44+00:00"
+  },
+  "483bb659799ff69fd2e6": {
+   "ok": true,
+   "why": "Official presidential portrait of Trump, whose administration's export controls the story covers.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-17T16:27:57+00:00"
   }
  },
  "days": {
@@ -6380,7 +6392,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 113,
+   "calls": 115,
    "refused": 35,
    "error": 0
   }

@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-17-1628-2",
+ "batch": "2026-12-17-1628",
+ "n": 2,
+ "created": "2026-12-17T16:28:50+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel Torok",
+    "licence": "Public domain",
+    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg",
+    "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia lobbying shifted Trump administration export controls, NYT says\n\nNvidia · AI\n\nThe Times says an intense Nvidia lobbying push changed U.S. chip policy, a story that goes beyond Jensen Huang's affair with a woman tied to Chinese intelligence. The Times says the affair is only one part of its account.\n\nEarlier on BoardRead: BoardRead's 13th report on Nvidia in seven days. On 15 Dec: Nvidia suspends shipments of four AI chips to Chinese customers, sources say.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-17-1628-2\n\n#nvidia #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html"
+ ],
+ "headlines": [
+  "Nvidia lobbying shifted Trump administration export controls, NYT says"
+ ],
+ "cover": "Nvidia lobbying shifted Trump export controls, NYT says",
+ "categories": [
+  "policy"
+ ],
+ "topic": "AI",
+ "photo_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "score": 8.447,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "",
+ "person_role": "Taiwanese-American businessman, Nvidia CEO",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Times says an intense Nvidia lobbying push changed U.S. chip policy, a story that goes beyond Jensen Huang's affair with a woman tied to Chinese intelligence.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Times says the affair is only one part of its account.",
+ "supported": "62d24d05fc12",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-17T16:02:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-0620-1/",
+  "ref": "2026-12-15-0620-1",
+  "text": "BoardRead's 13th report on Nvidia in seven days. On 15 Dec: Nvidia suspends shipments of four AI chips to Chinese customers, sources say."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html"
+ ],
+ "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+ "credit_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel Torok",
+  "licence": "Public domain",
+  "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg",
+  "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-17T16:28:50+00:00",
+ "story": ""
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-14T19:22:07+00:00",
-   "checked": 6,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T19:25:32+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T19:59:27+00:00",
    "checked": 6,
    "held": 0,
@@ -1199,79 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T16:27:32+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T16:29:30+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261215/p56#a261215p56",
-   "headline": "China's PLA sought Nvidia chips for 304 projects, report says",
-   "claim": "H",
-   "text": "China's PLA sought Nvidia chips for 304 projects, report says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T04:39:08+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
-   "headline": "Supreme Court denies Washington teen's request to ban trans athletes",
-   "claim": "H",
-   "text": "Supreme Court denies Washington teen's request to ban trans athletes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T04:39:08+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612160071.html",
-   "headline": "UN General Assembly president urges clear-eyed look at AI risks",
-   "claim": "C",
-   "text": "UN Assembly president urges clear-eyed look at AI risks",
-   "why": "drops 'General' from 'UN General Assembly'",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T05:14:16+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612160071.html",
-   "headline": "UN General Assembly president urges clear-eyed look at AI risks",
-   "claim": "S1",
-   "text": "Artificial intelligence has immense potential to speed up development in countries and regions.",
-   "why": "source says 'accelerate development'; 'countries and regions' is added",
-   "verdict": "line dropped",
-   "at": "2026-12-16T05:14:16+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/economy/argentina-monthly-inflation-hits-lowest-level-of-milei-era.phtml",
-   "headline": "Argentina's monthly inflation in November matches Milei-era low",
-   "claim": "C",
-   "text": "Argentina's November inflation matches Milei-era low",
-   "why": "drops 'monthly', so it reads as general inflation",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T05:14:16+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612160095.html",
-   "headline": "NEITI flags $3.67 billion gap in Nigeria's oil and gas payment records",
-   "claim": "C",
-   "text": "NEITI flags $3.67 billion gap in Nigeria oil payments",
-   "why": "says gap is in payments, not records; drops 'and gas'",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T05:14:16+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
-   "headline": "US Supreme Court denies Washington teen's request to ban trans athletes",
-   "claim": "C",
-   "text": "Supreme Court denies teen's bid to ban trans athletes",
-   "why": "drops 'US' and 'Washington', losing which court and teen",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T05:14:16+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/china-xi-us-allies-ai-rules/",
-   "headline": "Xi invites G20 countries to join China's AI organization",
-   "claim": "H",
-   "text": "Xi used the Group of 20 summit hosted by Trump to court some of America's closest allies on AI, without antagonizing his host.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T05:14:16+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
    "headline": "TSMC picks site for $22.6 billion chip plant in Texas",
@@ -3773,6 +3703,76 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T15:52:02+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
+   "headline": "Philippine Senate removes Vice President Sara Duterte from office",
+   "claim": "S2",
+   "text": "An open political war with her former ally, President Ferdinand Marcos Jnr., dominated two years of her term in office.",
+   "why": "source predicts 'would dominate' next two years; copy states it happened",
+   "verdict": "line dropped",
+   "at": "2026-12-17T16:27:32+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261217/p41#a261217p41",
+   "headline": "Spotify lets users upload their own audio and share it with up to 10 people",
+   "claim": "C",
+   "text": "Spotify lets users upload and share their own audio",
+   "why": "drops 'up to 10 people' limit",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T16:27:32+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-five-us-states-sue-american-chinese-ai-giants-openai-anthropic-google/",
+   "headline": "Four U.S. states sue AI companies to block new systems without oversight",
+   "claim": "C",
+   "text": "Four U.S. states sue AI companies over new systems",
+   "why": "drops 'to block ... without oversight' qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T16:27:32+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "headline": "ECB raises deposit rate to 2.75% for the third time this year",
+   "claim": "H",
+   "text": "The bank blamed an energy shock from the Iran war for keeping inflation high, and Pablo Hernández de Cos takes over from Lagarde in February.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T16:27:32+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+   "headline": "Nvidia lobbying shifted Trump administration export controls, NYT says",
+   "claim": "H",
+   "text": "The Times says an intense Nvidia lobbying push changed U.S. chip policy, a story that goes beyond Jensen Huang's affair with a woman tied to Chinese intelligence.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T16:27:32+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-five-us-states-sue-american-chinese-ai-giants-openai-anthropic-google/",
+   "headline": "Four U.S. states sue AI companies to block new systems without oversight",
+   "claim": "H",
+   "text": "Four U.S. states sue AI companies to block new systems without oversight",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T16:27:32+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c34gnnre8rpzo?at_medium=RSS&at_campaign=rss",
+   "headline": "Jersey beat Canada by 47 runs in Cricket World Cup Qualifier play-off",
+   "claim": "H",
+   "text": "Jersey beat Canada by 47 runs in Cricket World Cup Qualifier play-off",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T16:29:30+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/boxing/news/12040/13624715/martin-bakole-signs-with-zuffa-boxing-and-will-fight-on-sky-sports-i-will-take-over-the-heavyweight-division",
+   "headline": "Martin Bakole signs multi-fight deal with Zuffa Boxing",
+   "claim": "H",
+   "text": "The heavyweight's new promotional deal with Zuffa Boxing means his fights will be shown on Sky Sports.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T16:29:30+00:00"
   }
  ]
 }

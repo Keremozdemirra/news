@@ -9,20 +9,10 @@
   "n": 1,
   "why": "repeats recent headline R71"
  },
- "https://www.channelnewsasia.com/business/saudi-wealth-fund-pif-combines-ea-savvy-create-video-game-giant-6720926": {
-  "at": "2026-12-16T15:51:21+00:00",
-  "n": 3,
-  "why": "repeats recent headline R12"
- },
  "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": {
   "at": "2026-12-16T23:01:05+00:00",
   "n": 1,
   "why": "repeats recent headline R29"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861": {
-  "at": "2026-12-16T16:28:50+00:00",
-  "n": 1,
-  "why": "same event as story 0"
  },
  "https://mexiconewsdaily.com/north-central-pacific-coast/mnd-local-puerto-vallarta-politics/": {
   "at": "2026-12-16T17:35:37+00:00",
@@ -30,9 +20,9 @@
   "why": "headline: title case headline, not relevant to the audience"
  },
  "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html": {
-  "at": "2026-12-16T18:13:06+00:00",
+  "at": "2026-12-17T16:28:10+00:00",
   "n": 3,
-  "why": "same event as story 0"
+  "why": "repeats recent headline R71"
  },
  "https://fortune.com/2026/12/16/states-sue-american-chinese-ai-companies-seeking-immediate-pause-on-development-of-high-risk-models/": {
   "at": "2026-12-16T18:13:06+00:00",
@@ -293,5 +283,35 @@
   "at": "2026-12-17T15:18:24+00:00",
   "n": 1,
   "why": "same event as story 2"
+ },
+ "https://www.theglobeandmail.com/world/video-lutnick-says-he-expects-alice-huang-to-be-indicted/": {
+  "at": "2026-12-17T16:28:10+00:00",
+  "n": 6,
+  "why": "repeats recent headline R15"
+ },
+ "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm": {
+  "at": "2026-12-17T16:28:10+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps/": {
+  "at": "2026-12-17T16:28:10+00:00",
+  "n": 3,
+  "why": "x_post: stock verb 'sets the stage', linkedin_post: stock verb 'sets the stage', not relevant to the audience"
+ },
+ "https://www.ft.com/content/e44f611b-d37f-4a7d-be80-e13a223b8f09?syn-25a6b1a6=1": {
+  "at": "2026-12-17T16:28:10+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://allafrica.com/stories/202612170532.html": {
+  "at": "2026-12-17T16:28:10+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-wizards-sixers-celtics-aaron-gordon-clippers-kawhi-leonard/": {
+  "at": "2026-12-17T16:29:31+00:00",
+  "n": 1,
+  "why": "headline: drops the source's hedge ('Latest on Anthony Davis trade speculation'): 'CBS Sports rumor roundup covers Antho"
  }
 }

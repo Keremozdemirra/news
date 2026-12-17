@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-17-1628-3",
+ "batch": "2026-12-17-1628",
+ "n": 3,
+ "created": "2026-12-17T16:28:59+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Spotify lets users upload their own audio and share it with up to 10 people\n\nSpotify · Tech\n\nFree users are capped at 10 hours of uploads and Premium users at 100; up to ten other people can stream them. YouTube Music and Apple Music already let users upload and access personal music libraries across devices.\n\nReported by The Verge; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-17-1628-3\n\nSend this on if you use Spotify or Apple Music.\n\n#spotify #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261217/p41#a261217p41"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+  "https://www.techmeme.com/261217/p41#a261217p41"
+ ],
+ "headlines": [
+  "Spotify lets users upload their own audio and share it with up to 10 people"
+ ],
+ "share_for": "if you use Spotify or Apple Music",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.152,
+ "figure": "",
+ "company": "Spotify",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Spotify app",
+ "orgs": [
+  "Spotify",
+  "YouTube Music",
+  "Apple Music"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Spotify"
+ ],
+ "dek": "Free users are capped at 10 hours of uploads and Premium users at 100; up to ten other people can stream them.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Uploads can go into public playlists. YouTube Music and Apple Music already let users upload and access personal music libraries across devices.",
+ "supported": "4e705b6125a7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-17T14:39:21+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-17T16:15:04+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 66,
+    "s": "100",
+    "quote": "… uploads are capped at 10 hours on Free and 100 on Premium …",
+    "outlet": "The Verge",
+    "url": "https://www.techmeme.com/261217/p41#a261217p41",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Spotify",
+   "file": "Spotify logo with text.svg",
+   "licence": "Public domain",
+   "creator": "Spotify",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Spotify_logo_with_text.svg",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-17T16:28:59+00:00",
+ "story": ""
+}

@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-17-1628-1",
+ "batch": "2026-12-17-1628",
+ "n": 1,
+ "created": "2026-12-17T16:28:38+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OYO challenges Zostel's claim to equity stake in Delhi High Court\n\nOYO · Business\n\nOYO argues that a 2015 term sheet was not binding on a deal that was never completed. The case returns to court a day before PRISM's ₹3,350 crore IPO listing.\n\nReported by Mint.\nFull article and sources: boardread.news/s/2026-12-17-1628-1\n\nSend this on if you follow OYO or PRISM's IPO.\n\n#oyo #zostel #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/zostels-unfinished-oyo-deal-returns-to-court-a-day-before-prism-s-rs-3-350-crore-ipo-listing-11797521532212.html"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/news/zostels-unfinished-oyo-deal-returns-to-court-a-day-before-prism-s-rs-3-350-crore-ipo-listing-11797521532212.html"
+ ],
+ "headlines": [
+  "OYO challenges Zostel's claim to equity stake in Delhi High Court"
+ ],
+ "cover": "OYO challenges Zostel's equity stake claim in court",
+ "share_for": "if you follow OYO or PRISM's IPO",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.45,
+ "figure": "",
+ "company": "OYO",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Delhi High Court",
+ "orgs": [
+  "OYO",
+  "Zostel",
+  "PRISM"
+ ],
+ "venue": "Delhi High Court",
+ "logo_names": [
+  "OYO"
+ ],
+ "dek": "OYO argues that a 2015 term sheet was not binding on a deal that was never completed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The case returns to court a day before PRISM's ₹3,350 crore IPO listing.",
+ "supported": "6917d450ce33",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-17T16:03:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 48,
+    "s": "3,350",
+    "quote": "… deal returns to court a day before PRISM’s ₹3,350 crore IPO listing.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/zostels-unfinished-oyo-deal-returns-to-court-a-day-before-prism-s-rs-3-350-crore-ipo-listing-11797521532212.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/news/zostels-unfinished-oyo-deal-returns-to-court-a-day-before-prism-s-rs-3-350-crore-ipo-listing-11797521532212.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "OYO",
+   "file": "OYO Rooms (logo).png",
+   "licence": "Public domain",
+   "creator": "OYO Rooms",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:OYO_Rooms_%28logo%29.png",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-17T16:28:38+00:00",
+ "story": ""
+}

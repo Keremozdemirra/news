@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-17-today",
+ "kind": "story",
+ "created": "2026-12-17T16:22:12+00:00",
+ "publish_after": "2026-12-17T16:22:12+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Today on BoardRead: EU fines TikTok over addictive app design; Trump vetoes bill forcing release of more Epstein files; Norway's parliament ousts Nobel Peace Prize committee head; Canada's ethics commissioner fines Carney C$100 over Telesat friendship"
+ ],
+ "refs": [
+  "2026-12-17-1335-1",
+  "2026-12-17-0631-1",
+  "2026-12-17-1020-1",
+  "2026-12-17-0239-3"
+ ],
+ "qa": {
+  "key": "ad381c00b2ba9da9ea44378e",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-17T16:29:33+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0124,
+  "attempts": 1,
+  "dry": false
+ }
+}
