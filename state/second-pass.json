@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T02:44:21+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T02:45:32+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T03:20:04+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T23:55:54+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T23:57:34+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-   "headline": "Travelodge ends new bookings for rough sleepers",
-   "claim": "H",
-   "text": "Travelodge ends new bookings for rough sleepers",
-   "why": "DEK limits the ban to long-term street homelessness, not all rough sleepers",
-   "at": "2026-12-16T13:36:52+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
-   "headline": "Infosys raises minimum daily office hours to six from January 2027",
-   "claim": "C",
-   "text": "Infosys raises daily office minimum to six hours",
-   "why": "drops 'from January 2027', implying the change already applies",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T13:36:52+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
    "headline": "Modi accused of conflict of interest over Toronto rally funding",
@@ -3782,6 +3765,22 @@
    "text": "Raymond Smith beats third seed Gerwyn Price in PDC World Championship opener",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T23:23:25+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/us-appeals-court-overturns-us525-million-patent-verdict-against-amazon",
+   "headline": "Appeals court voids $525 million patent verdict against Amazon",
+   "claim": "H",
+   "text": "Appeals court voids $525 million patent verdict against Amazon",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T23:55:54+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/japans-core-consumer-inflation-jumps-in-november-6724371",
+   "headline": "Japan's core inflation hits a one-year high in November",
+   "claim": "H",
+   "text": "Japan's core inflation hits a one-year high in November",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T23:55:54+00:00"
   }
  ]
 }

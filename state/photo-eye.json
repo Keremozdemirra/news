@@ -6803,6 +6803,18 @@
    "why": "Bank of Japan's own Shimonoseki branch building, a clear view of the institution's premises",
    "file": "Bank of Japan Shimonoseki branch 230730.jpg",
    "at": "2026-12-17T23:22:11+00:00"
+  },
+  "7aac8932a748c9c12e3e": {
+   "ok": true,
+   "why": "ECB's own headquarters tower in Frankfurt, prominent beside the river, matching the file title.",
+   "file": "Frankfurt - New headquarters for the European Central Bank (ECB) (16334894341).jpg",
+   "at": "2026-12-17T23:56:01+00:00"
+  },
+  "f4d014b721a221ccd1ec": {
+   "ok": true,
+   "why": "Official portrait of Vice President Sara Duterte, per file title, in formal attire before government seal.",
+   "file": "Vice President Sara Z. Duterte (6x9 cropped).jpg",
+   "at": "2026-12-17T23:56:17+00:00"
   }
  },
  "days": {
@@ -6842,7 +6854,7 @@
    "error": 0
   },
   "2026-12-17": {
-   "calls": 190,
+   "calls": 192,
    "refused": 62,
    "error": 0
   }

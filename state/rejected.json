@@ -19,11 +19,6 @@
   "n": 2,
   "why": "headline: title case headline, dek: drama word 'blockbuster', not relevant to the audience"
  },
- "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html": {
-  "at": "2026-12-16T23:40:28+00:00",
-  "n": 3,
-  "why": "repeats recent headline R12"
- },
  "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-17T05:57:18+00:00",
   "n": 2,
@@ -363,5 +358,10 @@
   "at": "2026-12-17T23:23:25+00:00",
   "n": 2,
   "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj": {
+  "at": "2026-12-17T23:56:20+00:00",
+  "n": 1,
+  "why": "same event as story 4"
  }
 }

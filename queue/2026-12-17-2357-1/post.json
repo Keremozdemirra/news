@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-17-2357-1",
+ "batch": "2026-12-17-2357",
+ "n": 1,
+ "created": "2026-12-17T23:57:54+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "FIFA says it is surprised Belgium FA is weighing legal action over Balogun\n\nFIFA, Folarin Balogun · Sport\n\nFIFA says the Belgian FA's statement surprised it as it keeps pressing for answers on US striker Folarin Balogun. The Belgian FA says it has received no answers on the suspended ban for Balogun at the World Cup.\n\nReported by ESPN; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-17-2357-1\n\nSend this on if you follow US soccer or the World Cup.\n\n#fifa #balogun #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban"
+ ],
+ "headlines": [
+  "FIFA says it is surprised Belgium FA is weighing legal action over Balogun"
+ ],
+ "cover": "FIFA says Belgium FA weighing legal action surprises it",
+ "share_for": "if you follow US soccer or the World Cup",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.099,
+ "figure": "",
+ "company": "FIFA",
+ "ticker": null,
+ "person": "Folarin Balogun",
+ "person_role": "American footballer, striker, US national team",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "FIFA says the Belgian FA's statement surprised it as it keeps pressing for answers on US striker Folarin Balogun.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Belgian FA says it has received no answers on the suspended ban for Balogun at the World Cup.",
+ "supported": "78f7ca2d226a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-17T11:05:43+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-17T23:25:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
+  "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T23:57:54+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

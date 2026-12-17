@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-17-2356-1",
+ "batch": "2026-12-17-2356",
+ "n": 1,
+ "created": "2026-12-17T23:56:27+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Daniel Duggan is extradited from Australia to face US charges\n\nDaniel Duggan · World\n\nDuggan became an Australian citizen in 2012 and was flown to the US on Thursday, his wife said in a statement.\n\nReported by The Guardian; BBC; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-17-2356-1\n\n#duggan #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+  "https://www.scmp.com/news/asia/australasia/article/3378453/ex-us-marine-duggan-extradited-australia-face-chinese-training-charges",
+  "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb"
+ ],
+ "headlines": [
+  "Daniel Duggan is extradited from Australia to face US charges"
+ ],
+ "cover": "Daniel Duggan extradited from Australia to US",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.838,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Daniel Duggan",
+ "person_role": "Australian citizen, former US Marine pilot",
+ "image_query": "aircraft carrier deck",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Duggan became an Australian citizen in 2012 and was flown to the US on Thursday, his wife said in a statement.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "c5f26852d31d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-17T06:05:08+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-17T07:37:42+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-17T22:51:33+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+  "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+  "https://www.scmp.com/news/asia/australasia/article/3378453/ex-us-marine-duggan-extradited-australia-face-chinese-training-charges"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
