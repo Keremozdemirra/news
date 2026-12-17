@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T00:22:03+00:00",
-   "url": "https://www.straitstimes.com/business/oracles-contracted-backlog-falls-despite-us42-billion-in-new-deals",
-   "urls": [
-    "https://www.channelnewsasia.com/business/oracles-contracted-backlog-falls-despite-42-billion-in-new-deals-6716081",
-    "https://www.straitstimes.com/business/oracles-contracted-backlog-falls-despite-us42-billion-in-new-deals"
-   ],
-   "facts": 3
-  },
-  {
    "at": "2026-12-15T00:57:19+00:00",
    "url": "https://www.straitstimes.com/business/sk-hynix-to-build-semiconductor-facility-in-japan-report",
    "urls": [

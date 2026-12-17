@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-17-0045-1",
+ "batch": "2026-12-17-0045",
+ "n": 1,
+ "created": "2026-12-17T00:45:54+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "ABC extends Jimmy Kimmel's show for one year\n\nABC, Jimmy Kimmel · Culture\n\nKimmel struck a deal with Disney and ABC that keeps the show on air through at least May 2028.\n\nReported by The New York Times; CNBC; CNA.\nFull article and sources: boardread.news/s/2026-12-17-0045-1\n\n#abc #jimmykimmel #entertainment\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/disneys-abc-extends-jimmy-kimmels-late-night-run-through-may-2028-6721561",
+  "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+  "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html"
+ ],
+ "headlines": [
+  "ABC extends Jimmy Kimmel's show for one year"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.686,
+ "figure": "",
+ "company": "ABC",
+ "ticker": null,
+ "person": "Jimmy Kimmel",
+ "person_role": "American television host, Jimmy Kimmel Live",
+ "image_query": "El Capitan Theatre",
+ "orgs": [
+  "ABC",
+  "Disney"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Kimmel struck a deal with Disney and ABC that keeps the show on air through at least May 2028.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "fd4f3e4cee93",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "CNBC",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-16T21:00:15+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-16T22:03:21+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-16T22:42:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
+  "https://www.channelnewsasia.com/business/disneys-abc-extends-jimmy-kimmels-late-night-run-through-may-2028-6721561",
+  "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

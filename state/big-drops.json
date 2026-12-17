@@ -22,12 +22,12 @@
   "company": ""
  },
  "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html": {
-  "at": "2026-12-17T00:07:53+00:00",
+  "at": "2026-12-17T00:41:54+00:00",
   "first": "2026-12-16T18:08:40+00:00",
   "headline": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
   "why": "select: skip topic 'Kills Four'",
   "newsrooms": 4,
-  "score": 10.2,
+  "score": 10.12,
   "dek": "",
   "person": "",
   "company": ""
@@ -61,6 +61,17 @@
   "why": "select: skip topic 'kills four'",
   "newsrooms": 4,
   "score": 10.61,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss": {
+  "at": "2026-12-17T00:41:54+00:00",
+  "first": "2026-12-17T00:41:54+00:00",
+  "headline": "Outrage after Israeli strike on UN facility in Syria kills four",
+  "why": "select: skip topic 'kills four'",
+  "newsrooms": 4,
+  "score": 10.59,
   "dek": "",
   "person": "",
   "company": ""

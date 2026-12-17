@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-13T23:50:22+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-14T00:27:42+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-14T00:29:42+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,94 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T00:45:00+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-17T00:46:33+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/sports/2026/12/15/more-sports/eu-sanctions-olympics-russia/",
-   "headline": "EU sanctions on Russian athletes expected to hit LA 2028 events",
-   "claim": "C",
-   "text": "EU sanctions on Russian athletes expected to hit events",
-   "why": "drops 'LA 2028' qualifier, widening scope to all events",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T07:29:40+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/sports/2026/12/15/more-sports/eu-sanctions-olympics-russia/",
-   "headline": "EU sanctions on Russian athletes expected to hit LA 2028 events",
-   "claim": "H",
-   "text": "Hundreds of qualifying events for the 2028 Los Angeles Games, many held in Europe, will run over the next 18 months across all sports.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T07:29:40+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy",
-   "headline": "Britain's equality watchdog takes no action against Greens over Zionism motion",
-   "claim": "W",
-   "text": "The Greens keep the policy in place without facing action from the regulator.",
-   "why": "Sources don't say the policy stays in place",
-   "verdict": "line dropped",
-   "at": "2026-12-15T08:04:41+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry",
-   "headline": "Trump to host Xi at G20 in Florida",
-   "claim": "C",
-   "text": "Trump to host Xi as trade truce nears expiry",
-   "why": "Adds trade truce expiry, which H does not state",
-   "verdict": "cover dropped",
-   "at": "2026-12-15T08:04:41+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
-   "headline": "UK real wage growth stalls",
-   "claim": "H",
-   "text": "UK real wage growth stalls",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T08:04:41+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy",
-   "headline": "Britain's equality watchdog takes no action against Greens over Zionism motion",
-   "claim": "H",
-   "text": "Britain's equality watchdog takes no action against Greens over Zionism motion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T08:04:41+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261215/p7#a261215p7",
-   "headline": "OpenAI hires Chinese ad agencies to lift revenue ahead of 2027 IPO",
-   "claim": "H",
-   "text": "OpenAI hires Chinese ad agencies to lift revenue ahead of 2027 IPO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T08:04:41+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-49ers-nfc-west-afc-nfc-wild-card-race/",
-   "headline": "49ers clinch the NFC West title",
-   "claim": "H",
-   "text": "49ers clinch the NFC West title",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T08:06:35+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
-   "headline": "UK earnings growth falls to 3.3%",
-   "claim": "H",
-   "text": "UK earnings growth falls to 3.3%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-15T08:50:01+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/virtusa-picks-kotak-to-lead-india-ipo-7-billion-valuation-11797316876932.html",
-   "headline": "Virtusa hires Kotak to lead India IPO at potential $7 billion value",
-   "claim": "H",
-   "text": "The Massachusetts IT services firm, with about 47,000 staff worldwide, is preparing a 2027 listing and is still weighing where to base its holding company.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-15T08:50:01+00:00"
-  },
   {
    "url": "https://www.skysports.com/cricket/news/12040/13623984/david-warner-opens-up-on-relationship-with-australia-captain-pat-cummins-and-toll-of-sandpapergate-narrative",
    "headline": "David Warner says he sought professional help",
@@ -3757,6 +3672,92 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-17T00:13:26+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10972169",
+   "headline": "Korean Air's debt could weigh on profit after Asiana merger, experts say",
+   "claim": "C",
+   "text": "Korean Air debt could weigh on profit, experts say",
+   "why": "drops 'after Asiana merger' qualifier, broadening the claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T00:45:00+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nidec-rises-on-profit-outlook-despite-lack-of-auditor-sign-off",
+   "headline": "Nidec shares rise on higher profit guidance",
+   "claim": "C",
+   "text": "Nidec shares rise despite no auditor sign-off",
+   "why": "adds auditor sign-off claim absent from H headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T00:45:00+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html",
+   "headline": "France's highest court rejects Marine Le Pen's constitutional challenge",
+   "claim": "C",
+   "text": "France's top court rejects Le Pen's challenge",
+   "why": "drops 'constitutional' qualifier from the challenge",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T00:45:00+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/china-trump-chips-xi-dinner/",
+   "headline": "China says Trump agreed to cooperate with Xi on chips",
+   "claim": "H",
+   "text": "Chinese state media said the two leaders pledged joint work on chips after their fourth meeting this year, while Congress weighs export curbs.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T00:45:00+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10972169",
+   "headline": "Korean Air's debt could weigh on profit after Asiana merger, experts say",
+   "claim": "H",
+   "text": "Korean Air's debt could weigh on profit after Asiana merger, experts say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T00:45:00+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nidec-rises-on-profit-outlook-despite-lack-of-auditor-sign-off",
+   "headline": "Nidec shares rise on higher profit guidance",
+   "claim": "H",
+   "text": "Nidec shares rise on higher profit guidance",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T00:45:00+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "headline": "Most analysts expect interest rates to rise from 4% to 4.25%",
+   "claim": "H",
+   "text": "Most analysts expect interest rates to rise from 4% to 4.25%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T00:45:00+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html",
+   "headline": "France's highest court rejects Marine Le Pen's constitutional challenge",
+   "claim": "H",
+   "text": "France's highest court rejects Marine Le Pen's constitutional challenge",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-17T00:45:00+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
+   "headline": "Arsenal win the title with a league-high 102 injuries, a report finds",
+   "claim": "C",
+   "text": "Arsenal win title with 102 injuries, report finds",
+   "why": "drops 'league-high' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-17T00:46:33+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
+   "headline": "Arsenal win the title with a league-high 102 injuries, a report finds",
+   "claim": "H",
+   "text": "Arsenal topped the injury table and still won the league, with Chelsea next on 71 and Liverpool third on 65 over the same year.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-17T00:46:33+00:00"
   }
  ]
 }

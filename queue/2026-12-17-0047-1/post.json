@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-17-0047-1",
+ "batch": "2026-12-17-0047",
+ "n": 1,
+ "created": "2026-12-17T00:47:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Timber scores as Crystal Palace beat Sunderland 1-0 in Carabao Cup\n\nCrystal Palace, Quinten Timber · Sport\n\nQuinten Timber's strike gives Crystal Palace a 1-0 win and a first League Cup semi-final in 15 years. Palace manager Thomas Frank said beforehand that adding two more games to the schedule is a \"horrendous\" prospect.\n\nReported by The Guardian; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-17-0047-1\n\nSend this on if you follow Crystal Palace or the Carabao Cup.\n\n#crystalpalace #timber #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report"
+ ],
+ "links": [
+  "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048",
+  "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report"
+ ],
+ "headlines": [
+  "Timber scores as Crystal Palace beat Sunderland 1-0 in Carabao Cup"
+ ],
+ "share_for": "if you follow Crystal Palace or the Carabao Cup",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.709,
+ "figure": "1-0",
+ "company": "Crystal Palace",
+ "ticker": null,
+ "person": "Quinten Timber",
+ "person_role": "Dutch footballer, Crystal Palace midfielder",
+ "image_query": "Selhurst Park",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Quinten Timber's strike gives Crystal Palace a 1-0 win and a first League Cup semi-final in 15 years.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Palace won back-to-back games for the first time since September. Palace won the FA Cup and the Conference League in the last two seasons. Palace manager Thomas Frank said beforehand that adding two more games to the schedule is a \"horrendous\" prospect.",
+ "supported": "1e2009bf6745",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-16T21:36:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-16T21:41:46+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 92,
+    "s": "15",
+    "quote": "… Cup for the first time in 15 years and the opportunity to …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
+  "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-17T00:47:23+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
