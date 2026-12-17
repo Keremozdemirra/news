@@ -5678,12 +5678,12 @@
   "2026-12-17-markets|og|2026-12-17-markets": {
    "post": "2026-12-17-markets",
    "platform": "og",
-   "at": "2026-12-17T23:05:37+00:00",
+   "at": "2026-12-17T23:35:41+00:00",
    "sent": "2026-12-17T22:32:04+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 2,
+   "tries": 3,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-17-2144-3|threads|17922948648468715": {
@@ -5713,12 +5713,12 @@
   "2026-12-17-2144-3|og|2026-12-17-2144-3": {
    "post": "2026-12-17-2144-3",
    "platform": "og",
-   "at": "2026-12-17T23:05:37+00:00",
+   "at": "2026-12-17T23:35:41+00:00",
    "sent": "2026-12-17T22:33:46+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 1,
+   "tries": 2,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-17-1518-1|telegram|274": {
@@ -5758,8 +5758,64 @@
   "2026-12-17-markets-b|og|2026-12-17-markets-b": {
    "post": "2026-12-17-markets-b",
    "platform": "og",
-   "at": "2026-12-17T23:05:37+00:00",
+   "at": "2026-12-17T23:35:41+00:00",
    "sent": "2026-12-17T23:00:46+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 2,
+   "detail": "the article page is not on the site yet"
+  },
+  "2026-12-17-2247-2|instagram|18145452892617866": {
+   "post": "2026-12-17-2247-2",
+   "platform": "instagram",
+   "at": "2026-12-17T23:35:41+00:00",
+   "sent": "2026-12-17T23:25:13+00:00",
+   "findings": [
+    {
+     "code": "old_design",
+     "detail": "the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it too (the render, not the platform, is stale)",
+     "severity": "flaw",
+     "asset": "instagram slide 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1350",
+     "bytes": 220685,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.021,
+      "bottom": 34.8,
+      "plate": 0.056,
+      "chip": false
+     },
+     "had_reference": true
+    },
+    {
+     "label": "instagram slide 2",
+     "size": "1080x1350",
+     "bytes": 201601,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.009,
+      "bottom": 3.9,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "flaw",
+   "detail": "instagram slide 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it too (the render, not the platform, is stale)",
+   "action": "manual: 2026-12-17-2247-2: the API cannot delete this post. Open https://www.instagram.com/p/DhEWl02GPIX/ in the Instagram app, tap the three dots, Delete. Then run the delete workflow again for 2026-12-17-2247-2 with confirmed=true, which checks the permalink logged out and marks the record."
+  },
+  "2026-12-17-2247-2|og|2026-12-17-2247-2": {
+   "post": "2026-12-17-2247-2",
+   "platform": "og",
+   "at": "2026-12-17T23:35:41+00:00",
+   "sent": "2026-12-17T23:25:13+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
@@ -5845,6 +5901,18 @@
    "detail": "bluesky image 1: the old design is live: a boxed plate holds the headline (5% of the height); the rendered file has it too (the render, not the platform, is stale)",
    "state": "breaker",
    "url": "https://bsky.app/profile/boardread.news/post/3n4skbufxjj2e"
+  },
+  "2026-12-17-2247-2|instagram": {
+   "post": "2026-12-17-2247-2",
+   "platform": "instagram",
+   "since": "2026-12-17T23:35:41+00:00",
+   "codes": [
+    "old_design"
+   ],
+   "detail": "instagram slide 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it too (the render, not the platform, is stale)",
+   "state": "manual",
+   "url": "https://www.instagram.com/p/DhEWl02GPIX/",
+   "action": "2026-12-17-2247-2: the API cannot delete this post. Open https://www.instagram.com/p/DhEWl02GPIX/ in the Instagram app, tap the three dots, Delete. Then run the delete workflow again for 2026-12-17-2247-2 with confirmed=true, which checks the permalink logged out and marks the record."
   }
  },
  "actions": [
@@ -5926,18 +5994,17 @@
    "delete": "deleted",
    "detail": "deleted (unconfirmed: permalink HTTP 200 (a login wall cannot tell live from deleted))",
    "resend": "not sent again: the rendered file is flawed too"
+  },
+  {
+   "at": "2026-12-17T23:35:41+00:00",
+   "post": "2026-12-17-2247-2",
+   "platform": "instagram",
+   "delete": "manual",
+   "detail": "2026-12-17-2247-2: the API cannot delete this post. Open https://www.instagram.com/p/DhEWl02GPIX/ in the Instagram app, tap the three dots, Delete. Then run the delete workflow again for 2026-12-17-2247-2 with confirmed=true, which checks the permalink logged out and marks the record.",
+   "resend": ""
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-17T14:36:11+00:00",
-   "looked": 8,
-   "ok": 3,
-   "flaw": 0,
-   "unreadable": 5,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-17T15:05:45+00:00",
    "looked": 5,
@@ -6108,8 +6175,17 @@
    "unreadable": 3,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-17T23:35:41+00:00",
+   "looked": 5,
+   "ok": 0,
+   "flaw": 1,
+   "unreadable": 4,
+   "acted": 1,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-17T23:05:37+00:00"
+ "last_run": "2026-12-17T23:35:41+00:00"
 }

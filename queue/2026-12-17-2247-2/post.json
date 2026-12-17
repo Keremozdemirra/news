@@ -143,5 +143,11 @@
  "video_shape_tried": "card",
  "published": "2026-12-17T23:25:13+00:00",
  "media_id": "18145452892617866",
- "permalink": "https://www.instagram.com/p/DhEWl02GPIX/"
+ "permalink": "https://www.instagram.com/p/DhEWl02GPIX/",
+ "takedown": {
+  "state": "manual",
+  "requested": "2026-12-17T23:35:41+00:00",
+  "permalink": "https://www.instagram.com/p/DhEWl02GPIX/",
+  "step": "Open https://www.instagram.com/p/DhEWl02GPIX/ in the Instagram app, tap the three dots, Delete. Then run the delete workflow again for 2026-12-17-2247-2 with confirmed=true, which checks the permalink logged out and marks the record."
+ }
 }
