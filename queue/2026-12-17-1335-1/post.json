@@ -170,6 +170,15 @@
    "url": "https://t.me/boardread/269",
    "at": "2026-12-17T15:01:24+00:00",
    "format": "photo"
+  },
+  "threads": {
+   "id": "18003014307101922",
+   "url": "https://www.threads.com/@boardread/post/DhDk820Ea6Y",
+   "at": "2026-12-17T16:12:36+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18114733451240063"
+   }
   }
  }
 }
