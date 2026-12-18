@@ -26,7 +26,7 @@
  "clear_since": null,
  "active": {
   "trial-unavailable": "Trial unavailable, posting normal Reels: Meta refused trial_params since 2026-12-08T20:14 UTC (POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission fo). Trial Reels need roughly 200 followers. The lane tries trial again on 2026-12-23T06:14 UTC and returns to it when accepted.",
-  "wf-site": "The site workflow failed 2 times recently ([latest run](https://github.com/Keremozdemirra/news/actions/runs/50378051297)).",
+  "wf-site": "The site workflow failed 2 times recently ([latest run](https://github.com/Keremozdemirra/news/actions/runs/50379667848)).",
   "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/50049493883)). The desk keeps running that code.",
   "site": "The site has not been rebuilt since 2026-12-15 21:36 UTC.",
   "missed-instagram-slot": "Instagram feed slots 07:00, 12:00 UTC passed with no feed post.",
