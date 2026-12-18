@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T03:20:04+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T03:21:38+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T03:53:46+00:00",
    "checked": 3,
    "held": 2,
@@ -1199,34 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T00:36:50+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T00:40:02+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
-   "headline": "Modi accused of conflict of interest over Toronto rally funding",
-   "claim": "C",
-   "text": "Modi accused of conflict of interest over rally funding",
-   "why": "drops 'Toronto', so the rally is unidentified",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T13:36:52+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
-   "headline": "European Commission refers Spain to EU court over motorway concessions",
-   "claim": "H",
-   "text": "European Commission refers Spain to EU court over motorway concessions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T13:36:52+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
-   "headline": "Infosys raises minimum daily office hours to six from January 2027",
-   "claim": "H",
-   "text": "Infosys raises minimum daily office hours to six from January 2027",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T13:36:52+00:00"
-  },
   {
    "url": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1",
    "headline": "Turkey threatens retaliation against EU's Made in Europe rules",
@@ -3781,6 +3756,32 @@
    "text": "Japan's core inflation hits a one-year high in November",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-17T23:55:54+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
+   "headline": "Philippines' Senate ousts Vice President Sara Duterte",
+   "claim": "S2",
+   "text": "A political war with Ferdinand Marcos, openly fought, dominated the following two years of her time in office.",
+   "why": "source says 'would dominate' (prospective); copy states it as past fact",
+   "verdict": "line dropped",
+   "at": "2026-12-18T00:36:50+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/us-appeals-court-overturns-us525-million-patent-verdict-against-amazon",
+   "headline": "US appeals court overturns $525 million patent verdict against Amazon",
+   "claim": "H",
+   "text": "Chicago-based Kove had sued Amazon in federal court in Illinois in 2018, and the appeals court has now thrown out the award.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T00:36:50+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "headline": "Japan's headline inflation rises to 2.5% from 2.3%",
+   "claim": "H",
+   "text": "Japan's headline inflation rises to 2.5% from 2.3%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T00:36:50+00:00"
   }
  ]
 }

@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-18-0038-4",
+ "batch": "2026-12-18-0038",
+ "n": 4,
+ "created": "2026-12-18T00:39:34+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thailand's Trade Competition Commission delays ride-hailing fee rules\n\nPublic hearings on the draft ended last month, but the commission has not yet finalized it. The draft notification covers fee structures for both ride-hailing and on-demand delivery platforms.\n\nReported by Bangkok Post.\nFull article and sources: boardread.news/s/2026-12-18-0038-4\n\nSend this on if you run a ride-hailing or delivery platform in Thailand.\n\n#trade #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bangkokpost.com/business/general/3374385/ridehailing-platform-rules-face-delay"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3374385/ridehailing-platform-rules-face-delay"
+ ],
+ "headlines": [
+  "Thailand's Trade Competition Commission delays ride-hailing fee rules"
+ ],
+ "cover": "Thai regulator delays ride-hailing platform fee rules",
+ "share_for": "if you run a ride-hailing or delivery platform in Thailand",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.416,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bangkok motorcycle taxi",
+ "orgs": [
+  "Trade Competition Commission of Thailand"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Public hearings on the draft ended last month, but the commission has not yet finalized it.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The draft notification covers fee structures for both ride-hailing and on-demand delivery platforms.",
+ "supported": "adfad45d37d2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bangkok Post"
+ ],
+ "coverage": [
+  [
+   "Bangkok Post",
+   "2026-12-18T00:01:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bangkokpost.com/business/general/3374385/ridehailing-platform-rules-face-delay"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T00:39:34+00:00",
+ "story": ""
+}

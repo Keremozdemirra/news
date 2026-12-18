@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-18-0038-3",
+ "batch": "2026-12-18-0038",
+ "n": 3,
+ "created": "2026-12-18T00:39:26+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UN loss and damage fund approves first $84 million for five countries\n\nArmenia, Somalia, Jamaica, Ivory Coast and Vanuatu get the money, which campaigners say meets under 3 percent of demand.\n\nReported by Al Jazeera; BBC.\nFull article and sources: boardread.news/s/2026-12-18-0038-3\n\nSend this on if you work in climate finance.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "UN loss and damage fund approves first $84 million for five countries"
+ ],
+ "cover": "UN fund approves first $84 million for five countries",
+ "share_for": "if you work in climate finance",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.083,
+ "figure": "$84M",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "flood damage",
+ "orgs": [
+  "UN"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu get the money, which campaigners say meets under 3 percent of demand.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "acfb29e8f4c4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-17T16:38:34+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-17T23:59:52+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 100,
+    "s": "3 percent",
+    "quote": "… Ivory Coast and Vanuatu meet less than 3 percent of demand …",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T00:39:26+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

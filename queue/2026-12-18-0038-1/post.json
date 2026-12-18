@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-18-0038-1",
+ "batch": "2026-12-18-0038",
+ "n": 1,
+ "created": "2026-12-18T00:38:56+00:00",
+ "layout": "photo",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US appeals court overturns $525 million patent verdict against Amazon\n\nAmazon (NASDAQ: AMZN) · Business\n\nChicago-based Kove had sued Amazon in federal court in Illinois in 2018, and the appeals court has now thrown out the award.\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-18-0038-1\n\nSend this on if you follow Amazon or patent litigation.\n\n#amazon #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/us-appeals-court-overturns-us525-million-patent-verdict-against-amazon"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/us-appeals-court-overturns-525-million-patent-verdict-against-amazon-6723716",
+  "https://www.straitstimes.com/business/us-appeals-court-overturns-us525-million-patent-verdict-against-amazon"
+ ],
+ "headlines": [
+  "US appeals court overturns $525 million patent verdict against Amazon"
+ ],
+ "cover": "Appeals court overturns $525 million Amazon verdict",
+ "share_for": "if you follow Amazon or patent litigation",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Amazon Hyderabad Campus.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Amazon Hyderabad Campus.jpg",
+ "score": 9.551,
+ "figure": "$525M",
+ "company": "Amazon",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "AMZN"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Amazon headquarters Seattle",
+ "orgs": [
+  "Amazon",
+  "Kove",
+  "US District Court for the Northern District of Illinois"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Amazon"
+ ],
+ "dek": "Chicago-based Kove had sued Amazon in federal court in Illinois in 2018, and the appeals court has now thrown out the award.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "9fb7d8e8b261",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-17T17:05:49+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-17T23:48:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 27,
+    "s": "$525 million",
+    "quote": "US appeals court overturns US$525 million patent verdict against Amazon.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/us-appeals-court-overturns-us525-million-patent-verdict-against-amazon",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/business/us-appeals-court-overturns-us525-million-patent-verdict-against-amazon",
+  "https://www.channelnewsasia.com/business/us-appeals-court-overturns-525-million-patent-verdict-against-amazon-6723716"
+ ],
+ "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+ "credit_file": "Amazon Hyderabad Campus.jpg",
+ "logo_meta": [
+  {
+   "name": "Amazon",
+   "file": "Amazon 2024.svg",
+   "licence": "Public domain",
+   "creator": "Amazon.com, Inc., Koto, and NaN (typeface creator)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Kavali Chandrakanth KCK",
+  "licence": "CC0",
+  "file": "Amazon Hyderabad Campus.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Amazon_Hyderabad_Campus.jpg",
+  "title": "Amazon Hyderabad Campus",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T00:38:56+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "Amazon Spheres under construction, August 2016 (30676330475).jpg",
+  "now": "Amazon Hyderabad Campus.jpg",
+  "at": "2026-12-18T00:39:07+00:00"
+ },
+ "web_reason": "copy check: no report under the dek"
+}

@@ -6815,6 +6815,48 @@
    "why": "Official portrait of Vice President Sara Duterte, per file title, in formal attire before government seal.",
    "file": "Vice President Sara Z. Duterte (6x9 cropped).jpg",
    "at": "2026-12-17T23:56:17+00:00"
+  },
+  "4caf30021dcfc00ab3f0": {
+   "ok": true,
+   "why": "Amazon Spheres, Amazon's own Seattle headquarters landmark, under construction",
+   "file": "Amazon Spheres under construction, August 2016 (30676330475).jpg",
+   "at": "2026-12-18T00:37:09+00:00"
+  },
+  "8f18e05afd2e7f6a1162": {
+   "ok": true,
+   "why": "ECB's euro sculpture with gold star outside its Frankfurt headquarters, the institution's own landmark",
+   "file": "European Central Bank, Frankfurt, Germany (6620592883).jpg",
+   "at": "2026-12-18T00:37:30+00:00"
+  },
+  "b67af60e8402dbe8e31e": {
+   "ok": true,
+   "why": "Official portrait of Sara Duterte, the named vice president, per file title, in formal setting.",
+   "file": "VPSD Official Photo (cropped).jpg",
+   "at": "2026-12-18T00:37:57+00:00"
+  },
+  "3c1a4ede8459c25b22d8": {
+   "ok": false,
+   "why": "An unnamed motorcycle taxi rider stands before a coffee shop; no commission or ride-hailing link is visible.",
+   "file": "Bangkok - the Win Motorcycle (motorcycle taxis) in Soi Ngam Du Phli, Bangkok (2026) - IMG 03.jpg",
+   "at": "2026-12-18T00:38:13+00:00"
+  },
+  "e5c15f7d783208a1fcb4": {
+   "ok": false,
+   "why": "Unnamed street motorcycle-taxi rider seen from behind, in a cluttered scene; no ride-hailing or commission link.",
+   "file": "Bangkok - the Win Motorcycle (motorcycle taxis) in Soi Ngam Du Phli, Bangkok (2026) - IMG 06.jpg",
+   "at": "2026-12-18T00:38:19+00:00"
+  },
+  "af4aa3349a151e20ef73": {
+   "ok": true,
+   "why": "Citic Securities' own signage on its Shenzhen building, the sponsor named in the story.",
+   "file": "SZ 深圳 Shenzhen 福田 Futian 深南中路 Shennan Middle Road 中信証劵 Citic Securities 中信大廈 Citic International Tower May 2026 N13P 05.jpg",
+   "at": "2026-12-18T00:38:34+00:00"
+  },
+  "7b97a1412ddc7d26b7dc": {
+   "ok": true,
+   "why": "Amazon-branded office building (Hyderabad campus) with visible Amazon sign, the company the story is about",
+   "file": "Amazon Hyderabad Campus.jpg",
+   "at": "2026-12-18T00:39:01+00:00"
   }
  },
  "days": {
@@ -6856,6 +6898,11 @@
   "2026-12-17": {
    "calls": 192,
    "refused": 62,
+   "error": 0
+  },
+  "2026-12-18": {
+   "calls": 7,
+   "refused": 2,
    "error": 0
   }
  }

@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-18-0038-2",
+ "batch": "2026-12-18-0038",
+ "n": 2,
+ "created": "2026-12-18T00:39:18+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "C919 supplier Zhejiang Xizi Aviation completes pre-IPO tutoring\n\nZhejiang Xizi Aviation Industry · Business\n\nSponsor Citic Securities finished the mandatory pre-listing step of due diligence checks and executive training, a statement says. Beijing is working to stabilize the stock market in support of China's strategic industries.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-18-0038-2\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/business/china-business/article/3378537/c919-jet-supplier-zhejiang-xizi-paves-way-ipo-amid-china-aviation-boom"
+ ],
+ "links": [
+  "https://www.scmp.com/business/china-business/article/3378537/c919-jet-supplier-zhejiang-xizi-paves-way-ipo-amid-china-aviation-boom"
+ ],
+ "headlines": [
+  "C919 supplier Zhejiang Xizi Aviation completes pre-IPO tutoring"
+ ],
+ "cover": "C919 supplier Zhejiang Xizi completes IPO tutoring",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.275,
+ "figure": "",
+ "company": "Zhejiang Xizi Aviation Industry",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "COMAC C919",
+ "orgs": [
+  "Zhejiang Xizi Aviation Industry",
+  "Citic Securities"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Sponsor Citic Securities finished the mandatory pre-listing step of due diligence checks and executive training, a statement says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Beijing is working to stabilize the stock market in support of China's strategic industries. The C919 is a single-aisle passenger jet.",
+ "supported": "289e33f6c87f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-18T00:22:41+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/business/china-business/article/3378537/c919-jet-supplier-zhejiang-xizi-paves-way-ipo-amid-china-aviation-boom"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T00:39:18+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "SZ 深圳 Shenzhen 福田 Futian 深南中路 Shennan Middle Road 中信証劵 Citic Securities 中信大廈 Citic International Tower May 2026 N13P 05.jpg",
+  "kind": "company",
+  "why": [
+   "photo file names Shenzhen, which the story does not name"
+  ],
+  "at": "2026-12-18T00:39:22+00:00"
+ }
+}
