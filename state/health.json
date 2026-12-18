@@ -13,6 +13,7 @@
  "reported": [
   "live-verify-flaw",
   "live-verify-unreadable",
+  "missed-instagram-slot",
   "qa-gate-kept",
   "site",
   "strong-story-held",
