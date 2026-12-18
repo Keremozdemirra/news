@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T05:48:38+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T06:24:50+00:00",
    "checked": 5,
    "held": 0,
@@ -1199,43 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T20:13:20+00:00",
+   "checked": 3,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner",
-   "headline": "NBA expected to award Seattle team to Kraken owner Samantha Holloway",
-   "claim": "H",
-   "text": "The league is set to give its Las Vegas expansion franchise to Walmart heiress Nancy Walton Laurie and her husband, sources told ESPN.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T06:32:38+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
-   "headline": "Congress passes bill giving combat-injured veterans full retirement pay",
-   "claim": "H",
-   "text": "Congress passes bill giving combat-injured veterans full retirement pay",
-   "why": "Body says the bill passed the House; not Congress as a whole",
-   "at": "2026-12-17T07:01:49+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/crime-legal/japan-police-stalkers-gps-tracking/",
-   "headline": "Japanese police panel proposes GPS trackers for high-risk stalkers",
-   "claim": "H",
-   "text": "Offenders who ignored restraining orders would wear the devices for up to six months, and victims and police would get an alert if one came within 1km.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T07:01:49+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/the-asia-trade-12-17-2026-video",
-   "headline": "Anthropic seeks $17 billion financing for Nvidia chips",
-   "claim": "H",
-   "text": "Anthropic seeks $17 billion financing for Nvidia chips",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T07:59:18+00:00"
-  },
   {
    "url": "https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029",
    "headline": "NBA expected to add Las Vegas team for $10.5 billion",
@@ -3793,6 +3759,39 @@
    "text": "Investor says Imperial Brands should seek £52 a share or walk away",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T19:38:42+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211",
+   "headline": "Investor says Imperial Brands should seek £52 a share or walk away",
+   "claim": "C",
+   "text": "Investor says Imperial should seek £52 or walk away",
+   "why": "drops 'a share' from the £52 figure",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T20:13:20+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211",
+   "headline": "Investor says Imperial Brands should seek £52 a share or walk away",
+   "claim": "H",
+   "text": "Investor says Imperial Brands should seek £52 a share or walk away",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T20:13:20+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
+   "headline": "Anthropic prepares to join the Nasdaq-100",
+   "claim": "H",
+   "text": "Anthropic prepares to join the Nasdaq-100",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T20:13:20+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/18/canada-s-supreme-court-strikes-down-random-traffic-stops-over-racial-profiling_6807650_4.html",
+   "headline": "Canada's Supreme Court voids Québec rule on random traffic stops",
+   "claim": "H",
+   "text": "Canada's Supreme Court voids Québec rule on random traffic stops",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T20:13:20+00:00"
   }
  ]
 }

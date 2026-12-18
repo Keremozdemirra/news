@@ -9,16 +9,6 @@
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.bloomberg.com/news/videos/2026-12-17/opinion-don-t-abolish-the-house-of-lords-video": {
-  "at": "2026-12-17T20:06:13+00:00",
-  "n": 4,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates": {
-  "at": "2026-12-17T20:06:26+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/": {
   "at": "2026-12-17T20:43:45+00:00",
   "n": 3,
@@ -318,5 +308,10 @@
   "at": "2026-12-18T19:39:42+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.scmp.com/news/us/article/3378680/5-key-moments-chinese-subway-attack-victim-jacky-liangs-new-york-funeral": {
+  "at": "2026-12-18T20:13:20+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }
