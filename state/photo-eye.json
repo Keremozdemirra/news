@@ -6887,6 +6887,36 @@
    "why": "Close-up of white line markings on a clay tennis court, illustrating the sport itself.",
    "file": "Tennis line markings (Unsplash).jpg",
    "at": "2026-12-18T01:09:47+00:00"
+  },
+  "1f0b336e34bddcf75e33": {
+   "ok": false,
+   "why": "Stack of toy wooden building blocks; generic stand-in sharing only the word 'block'.",
+   "file": "Block tower on narrow base.jpg",
+   "at": "2026-12-18T01:45:20+00:00"
+  },
+  "1526c97366ed188b43f4": {
+   "ok": true,
+   "why": "The Justice Department's own building (RFK building), the institution named in the story.",
+   "file": "US Department of Justice building with road.jpg",
+   "at": "2026-12-18T01:45:32+00:00"
+  },
+  "09fa8f9b11a6d6d92346": {
+   "ok": false,
+   "why": "Audi México plant inauguration crowd in Mexico; story concerns Scout Motors' US plant, no named person.",
+   "file": "Inauguración del Camino de Acceso a la Zona Industrial de San José Chiapa. (21201144506).jpg",
+   "at": "2026-12-18T01:45:43+00:00"
+  },
+  "29dd3c6b7bbe34484819": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers; the Capitol is a tiny dome in the distance.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-18T01:46:11+00:00"
+  },
+  "a1fa5a54545d2d9bea44": {
+   "ok": true,
+   "why": "Portrait of Donald Trump, named in the story, per the file title; plain close-up in suit and tie.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-18T01:46:17+00:00"
   }
  },
  "days": {
@@ -6931,8 +6961,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 12,
-   "refused": 2,
+   "calls": 17,
+   "refused": 5,
    "error": 0
   }
  }

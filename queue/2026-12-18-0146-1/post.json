@@ -1,0 +1,171 @@
+{
+ "id": "2026-12-18-0146-1",
+ "batch": "2026-12-18-0146",
+ "n": 1,
+ "created": "2026-12-18T01:46:30+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Block to pay $964M to settle Justice Department Cash App probe\n\nBlock · Business\n\nJack Dorsey's payments firm agreed to the nearly $1 billion deal with the Justice Department on Thursday. Block admits criminal conduct over failures to stop transactions that financed offences, including child exploitation.\n\nReported by Reuters; Financial Times.\nFull article and sources: boardread.news/s/2026-12-18-0146-1\n\nSend this on if you use Cash App or hold Block shares.\n\n#block #cashapp #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261217/p62#a261217p62"
+ ],
+ "links": [
+  "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
+  "https://www.techmeme.com/261217/p62#a261217p62"
+ ],
+ "headlines": [
+  "Block to pay $964M to settle Justice Department Cash App probe"
+ ],
+ "cover": "Block to pay $964M to settle Cash App probe",
+ "share_for": "if you use Cash App or hold Block shares",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "US Department of Justice building with road.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "US Department of Justice building with road.jpg",
+ "score": 9.182,
+ "figure": "$964M",
+ "company": "Block",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Department of Justice building",
+ "orgs": [
+  "Block",
+  "Justice Department",
+  "Cash App"
+ ],
+ "venue": "United States Department of Justice",
+ "logo_names": [
+  "Block",
+  "Cash App"
+ ],
+ "dek": "Jack Dorsey's payments firm agreed to the nearly $1 billion deal with the Justice Department on Thursday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Block admits criminal conduct over failures to stop transactions that financed offences, including child exploitation.",
+ "supported": "7d6f89ea2c23",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-17T22:18:24+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-17T22:30:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 13,
+    "s": "$964M",
+    "quote": "Block agrees to pay $964M to settle a DOJ probe over claims …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261217/p62#a261217p62",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 49,
+    "s": "$1 billion",
+    "quote": "… (XYZ.N) agreed Thursday to a nearly $1 billion settlement with the Justice …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261217/p62#a261217p62",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Block to pay $964M to settle Justice Department Cash App probe",
+  "figure": "$964M",
+  "rows": [
+   {
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261217/p62#a261217p62",
+    "span": "Block agrees to pay $964M to settle a DOJ probe over claims",
+    "figure": "$964M",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
+    "span": "Cash App owner Block pays nearly $1bn to settle US money laundering",
+    "figure": "$1bn",
+    "verdict": "differ"
+   }
+  ],
+  "primary": null,
+  "verdict": "differ",
+  "agree": 1,
+  "differ": 1
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: VOA, Public domain, via Wikimedia Commons",
+ "credit_file": "US Department of Justice building with road.jpg",
+ "logo_meta": [
+  {
+   "name": "Block",
+   "file": "Block-lockup black.svg",
+   "licence": "Public domain",
+   "creator": "Block, Inc.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Block-lockup_black.svg",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "name": "Cash App",
+   "file": "Square Cash app logo.svg",
+   "licence": "Public domain",
+   "creator": "Square, Inc",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Square_Cash_app_logo.svg",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "photo_meta": {
+  "creator": "VOA",
+  "licence": "Public domain",
+  "file": "US Department of Justice building with road.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:US_Department_of_Justice_building_with_road.jpg",
+  "title": "US Department of Justice building with road",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: headline: headline figure 964 million contradicts the 1 billion the dek and report state"
+ ]
+}

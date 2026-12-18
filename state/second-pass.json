@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T05:09:14+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T05:10:06+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T05:45:49+00:00",
    "checked": 7,
    "held": 1,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T01:45:00+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T01:47:30+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
-   "headline": "European Commission refers Spain to EU court",
-   "claim": "C",
-   "text": "Commission refers Spain to EU court over two motorways",
-   "why": "adds 'over two motorways', which the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T14:04:31+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
-   "headline": "Infosys raises minimum daily office hours from 3.5 to six",
-   "claim": "C",
-   "text": "Infosys raises minimum office hours from 3.5 to six",
-   "why": "drops 'daily', changing the hours metric",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T14:04:31+00:00"
-  },
   {
    "url": "http://www.africanews.com/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-it-meant-russia-ends-the-war/",
    "headline": "Zelenskyy says he would step down if Russia ends the war",
@@ -3785,6 +3767,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-18T01:09:39+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
+   "headline": "California board bans fabrication of artificial stone with more than 1% silica",
+   "claim": "C",
+   "text": "California bans artificial stone over 1% silica",
+   "why": "drops board; attributes ban to California, not the Cal/Osha board",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T01:45:00+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/argentina/senate-approves-mileis-2027-budget.phtml",
+   "headline": "Argentina's Senate approves Milei's 2027 budget",
+   "claim": "H",
+   "text": "Argentina's Senate approves Milei's 2027 budget",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T01:45:00+00:00"
   }
  ]
 }

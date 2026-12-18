@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-18-0146-3",
+ "batch": "2026-12-18-0146",
+ "n": 3,
+ "created": "2026-12-18T01:46:46+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "California board bans fabrication of artificial stone with more than 1% silica\n\nThe Cal/Osha standards board voted unanimously Thursday, as silicosis cases climb among mostly Latino countertop installers. The first-in-the-nation rule bars fabrication and installation of products with more than 1% crystalline silica.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-18-0146-3\n\nSend this on if you install countertops or sell stone surfaces.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis"
+ ],
+ "links": [
+  "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis"
+ ],
+ "headlines": [
+  "California board bans fabrication of artificial stone with more than 1% silica"
+ ],
+ "share_for": "if you install countertops or sell stone surfaces",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.464,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "stone countertop",
+ "orgs": [
+  "Cal/Osha",
+  "California Occupational Safety and Health Standards Board"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Cal/Osha standards board voted unanimously Thursday, as silicosis cases climb among mostly Latino countertop installers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The first-in-the-nation rule bars fabrication and installation of products with more than 1% crystalline silica.",
+ "supported": "82bbb748fcc7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-18T01:28:32+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 69,
+    "s": "1%",
+    "quote": "… and installation of artificial stone products containing more than 1% crystalline silica.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 90,
+    "s": "1%",
+    "quote": "… and installation of artificial stone products containing more than 1% crystalline silica.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T01:46:46+00:00",
+ "story": ""
+}

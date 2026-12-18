@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-18-0146-2",
+ "batch": "2026-12-18-0146",
+ "n": 2,
+ "created": "2026-12-18T01:46:40+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Scout Motors to build a new Audi at its US plant\n\nScout Motors · Business\n\nThursday's announcement describes the Audi as an off-road model for the US market, TechCrunch reports. Scout Motors is an electric vehicle startup that spun off from Volkswagen.\n\nReported by Engadget; CNBC; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-18-0146-2\n\nSend this on if you follow Volkswagen or US auto manufacturing.\n\n#scout #audi #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+  "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+  "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/"
+ ],
+ "headlines": [
+  "Scout Motors to build a new Audi at its US plant"
+ ],
+ "share_for": "if you follow Volkswagen or US auto manufacturing",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.645,
+ "figure": "",
+ "company": "Scout Motors",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Audi SUV",
+ "orgs": [
+  "Scout Motors",
+  "Audi",
+  "Volkswagen Group"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The vehicle will be the first Audi made in the US, and Scout Motors takes on a new role as a contract manufacturer.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Volkswagen Group owns both Scout Motors and Audi. Thursday's announcement describes the Audi as an off-road model for the US market, TechCrunch reports. Scout Motors is an electric vehicle startup that spun off from Volkswagen.",
+ "supported": "c54bd83ddfdb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "CNBC",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-17T18:10:00+00:00"
+  ],
+  [
+   "TechCrunch",
+   "2026-12-17T21:03:48+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-17T23:25:27+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/",
+  "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+  "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T01:46:40+00:00",
+ "story": ""
+}
