@@ -235,8 +235,7 @@
     "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
     "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-17T10:16:44+00:00",
@@ -244,8 +243,7 @@
    "urls": [
     "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-17T10:16:44+00:00",
@@ -253,8 +251,7 @@
    "urls": [
     "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-17T10:16:44+00:00",
@@ -262,8 +259,7 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-17T10:52:08+00:00",
@@ -1060,6 +1056,15 @@
    "url": "https://www.scmp.com/business/banking-finance/article/3378551/nomura-out-capitalise-hong-kong-ipo-rebound-hiring-pnb-paribas-parekh-sources",
    "urls": [
     "https://www.scmp.com/business/banking-finance/article/3378551/nomura-out-capitalise-hong-kong-ipo-rebound-hiring-pnb-paribas-parekh-sources"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-18T10:46:35+00:00",
+   "url": "https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source",
+   "urls": [
+    "https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source"
    ],
    "facts": 0,
    "kept": []

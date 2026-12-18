@@ -7277,6 +7277,30 @@
    "why": "Entrance of the Bank of Korea building with Korean and English signage, matching the story's institution.",
    "file": "Bank of Korea Changwon.jpg",
    "at": "2026-12-18T10:30:03+00:00"
+  },
+  "3b00881545f64bd6dfb1": {
+   "ok": true,
+   "why": "Lloyd's building in London, the Lloyd's market's own headquarters, shot from below.",
+   "file": "Lloyd's building, London 2013-05-27.jpg",
+   "at": "2026-12-18T10:50:37+00:00"
+  },
+  "085b3402a7d23d8d6d28": {
+   "ok": true,
+   "why": "Close-up portrait of a man in suit and tie, file title names Anwar Ibrahim, the story's subject.",
+   "file": "Anwar Ibrahim, Deputy Prime Minister, Malaysia (1993-98) (14452317635) (cropped).jpg",
+   "at": "2026-12-18T10:50:57+00:00"
+  },
+  "81ab5bcea8ef6a9a4911": {
+   "ok": true,
+   "why": "The Berlaymont building, European Commission headquarters in Brussels, the institution named in the story.",
+   "file": "Berlaymont building 2015.jpg",
+   "at": "2026-12-18T10:51:09+00:00"
+  },
+  "e11eacb273636e80564e": {
+   "ok": true,
+   "why": "Man in glasses and blue shirt speaking, file titled Anwar Ibrahim, the story's named prime minister",
+   "file": "Anwar Ibrahim.jpg",
+   "at": "2026-12-18T10:51:49+00:00"
   }
  },
  "days": {
@@ -7321,7 +7345,7 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 77,
+   "calls": 81,
    "refused": 30,
    "error": 0
   }

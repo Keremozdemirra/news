@@ -19,11 +19,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.lemonde.fr/en/international/article/2026/12/17/european-leaders-rally-behind-zelensky-at-express-summit_6806164_4.html": {
-  "at": "2026-12-17T10:20:53+00:00",
-  "n": 2,
-  "why": "repeats recent headline R1"
- },
  "https://www.euronews.com/2026/12/17/oil-prices-climb-for-second-day-as-tanker-attacks-fuel-supply-fears": {
   "at": "2026-12-17T17:38:32+00:00",
   "n": 2,
@@ -428,5 +423,10 @@
   "at": "2026-12-18T10:16:08+00:00",
   "n": 1,
   "why": "repeats recent headline R33"
+ },
+ "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b": {
+  "at": "2026-12-18T10:51:13+00:00",
+  "n": 1,
+  "why": "repeats recent headline R23"
  }
 }

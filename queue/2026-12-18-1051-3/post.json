@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-18-1051-3",
+ "batch": "2026-12-18-1051",
+ "n": 3,
+ "created": "2026-12-18T10:51:42+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Umno denies plotting to oust Malaysian Prime Minister Anwar Ibrahim\n\nUmno, Anwar Ibrahim · Politics\n\nThe party that helped Anwar form his government rejects the claim and wants names, after he said a government ally tried and failed to depose him. Analysts read his remarks as a warning to a restless partner that lacks the numbers to oust him.\n\nReported by South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-18-1051-3\n\nSend this on if you invest in Malaysia or follow its politics.\n\n#umno #ibrahim #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/week-asia/politics/article/3378634/who-tried-oust-malaysias-anwar-umno-denies-plot-and-demands-names"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/anwar-faces-pushback-as-umno-denies-plot-to-oust-him-as-premier",
+  "https://www.scmp.com/week-asia/politics/article/3378634/who-tried-oust-malaysias-anwar-umno-denies-plot-and-demands-names"
+ ],
+ "headlines": [
+  "Umno denies plotting to oust Malaysian Prime Minister Anwar Ibrahim"
+ ],
+ "cover": "Umno denies plot to oust Malaysia's Anwar",
+ "share_for": "if you invest in Malaysia or follow its politics",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.043,
+ "figure": "",
+ "company": "Umno",
+ "ticker": null,
+ "person": "Anwar Ibrahim",
+ "person_role": "Malaysian prime minister, Pakatan Harapan leader",
+ "image_query": "Parliament of Malaysia building",
+ "orgs": [
+  "Umno"
+ ],
+ "venue": "Parliament of Malaysia",
+ "logo_names": [],
+ "dek": "The party that helped Anwar form his government rejects the claim and wants names, after he said a government ally tried and failed to depose him.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Analysts read his remarks as a warning to a restless partner that lacks the numbers to oust him.",
+ "supported": "57143b999e46",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-18T09:54:39+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-18T09:59:46+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/week-asia/politics/article/3378634/who-tried-oust-malaysias-anwar-umno-denies-plot-and-demands-names",
+  "https://www.bloomberg.com/news/articles/2026-12-18/anwar-faces-pushback-as-umno-denies-plot-to-oust-him-as-premier"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T10:51:42+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Anwar Ibrahim, Deputy Prime Minister, Malaysia (1993-98) (14452317635) (cropped).jpg",
+  "kind": "person",
+  "why": [
+   "photo of Anwar Ibrahim, whom the cover headline does not name"
+  ],
+  "at": "2026-12-18T10:51:52+00:00"
+ }
+}

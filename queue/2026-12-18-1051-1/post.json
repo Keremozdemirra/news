@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-18-1051-1",
+ "batch": "2026-12-18-1051",
+ "n": 1,
+ "created": "2026-12-18T10:51:28+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Lloyd's building, London 2013-05-27.jpg",
+   "credit": "Photo: Gary Campbell-Hall, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Gary Campbell-Hall",
+    "licence": "CC BY 2.0",
+    "file": "Lloyd's building, London 2013-05-27.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lloyd%27s_building%2C_London_2013-05-27.jpg",
+    "title": "Lloyd's building, London 2013-05-27",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "PRA, FCA and Lloyd's agree new approach to Lloyd's market appointments\n\nThe approach covers senior management function appointments at Lloyd's managing agents and follows a successfully completed pilot.\n\nReported by Bank of England.\nFull article and sources: boardread.news/s/2026-12-18-1051-1\n\nSend this on if you work at a Lloyd's managing agent.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market"
+ ],
+ "links": [
+  "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market"
+ ],
+ "headlines": [
+  "PRA, FCA and Lloyd's agree new approach to Lloyd's market appointments"
+ ],
+ "cover": "PRA, FCA and Lloyd's agree new appointments approach",
+ "share_for": "if you work at a Lloyd's managing agent",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Lloyd's building, London 2013-05-27.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Lloyd's building, London 2013-05-27.jpg",
+ "score": 9.874,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Lloyd's building London",
+ "orgs": [
+  "Prudential Regulation Authority",
+  "Financial Conduct Authority"
+ ],
+ "venue": "Bank of England",
+ "logo_names": [],
+ "dek": "The approach covers senior management function appointments at Lloyd's managing agents and follows a successfully completed pilot.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "2bad373ec924",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bank of England"
+ ],
+ "coverage": [
+  [
+   "Bank of England",
+   "2026-12-18T10:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market"
+ ],
+ "credit": "Photo: Gary Campbell-Hall, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Lloyd's building, London 2013-05-27.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Gary Campbell-Hall",
+  "licence": "CC BY 2.0",
+  "file": "Lloyd's building, London 2013-05-27.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Lloyd%27s_building%2C_London_2013-05-27.jpg",
+  "title": "Lloyd's building, London 2013-05-27",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T10:51:28+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

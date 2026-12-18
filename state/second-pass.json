@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T19:21:24+00:00",
-   "checked": 7,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T19:24:02+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T20:05:25+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,95 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T10:50:23+00:00",
+   "checked": 10,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T10:52:16+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html",
-   "headline": "France's top court rejects Marine Le Pen's constitutional challenge",
-   "claim": "H",
-   "text": "France's top court rejects Marine Le Pen's constitutional challenge",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T21:47:19+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
-   "headline": "Alaska officials find no evidence of crime in same-name US Senate race",
-   "claim": "H",
-   "text": "Critics said Democrats recruited a candidate who shares a name with the Republican, but officials found no sign any law was broken.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T21:47:19+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/brazils-senate-approves-bill-expanding-watchdog-powers-oversee-big-tech-6721551",
-   "headline": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
-   "claim": "C",
-   "text": "Brazil's Senate approves Big Tech watchdog powers bill",
-   "why": "drops 'expanding'; bill now reads as merely about watchdog powers",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T22:24:41+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html",
-   "headline": "Hackers break into Justice Department emergency alert system",
-   "claim": "H",
-   "text": "Hackers break into Justice Department emergency alert system",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T22:24:41+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/brazils-senate-approves-bill-expanding-watchdog-powers-oversee-big-tech-6721551",
-   "headline": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
-   "claim": "H",
-   "text": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T22:24:41+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261216/p66#a261216p66",
-   "headline": "Sources say SpaceX is developing an AI chip with Broadcom",
-   "claim": "H",
-   "text": "TSMC would make the chip as early as mid-2028, and the move could cut SpaceX's reliance on Nvidia.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T22:24:41+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
-   "headline": "Bayern Munich beat Barça 4-2 in Women's Champions League finale",
-   "claim": "S1",
-   "text": "Arsenal won 6-1 at Inter, and Arsenal and City go into the playoffs.",
-   "why": "Different event from headline (Bayern-Barça); sentence is about Arsenal-Inter",
-   "verdict": "line dropped",
-   "at": "2026-12-16T22:25:45+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
-   "headline": "Bayern Munich beat Barça 4-2 in Women's Champions League finale",
-   "claim": "H",
-   "text": "Chelsea sealed a top-four place with a 4-0 win at Leuven, while Arsenal beat Inter 6-1 on the same night of league-phase finales.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T22:25:45+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
-   "headline": "ABC keeps Jimmy Kimmel on air until at least May 2028",
-   "claim": "H",
-   "text": "ABC keeps Jimmy Kimmel on air until at least May 2028",
-   "why": "dek/report say one year; headline says until May 2028",
-   "at": "2026-12-16T23:00:30+00:00"
-  },
-  {
-   "url": "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41",
-   "headline": "Sen. Mark Warner plans 60-day AI sprint",
-   "claim": "C",
-   "text": "Warner plans 60-day AI sprint at Senate Intelligence",
-   "why": "adds 'at Senate Intelligence', not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T23:00:30+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html",
    "headline": "France's highest court rejects Marine Le Pen's constitutional challenge",
@@ -3793,6 +3707,92 @@
    "text": "China investigates sale of sick-pig meat in Harbin food safety probe",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T10:15:10+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "headline": "UN envoys demand accountability after Israeli strike kills 4 peacekeepers",
+   "claim": "C",
+   "text": "UN envoys demand accountability over 4 peacekeepers",
+   "why": "drops Israeli attribution of the strike",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T10:50:23+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "headline": "Google bars AI agents from its ad platforms from January 2027",
+   "claim": "C",
+   "text": "Google bars AI agents from ad platforms in January",
+   "why": "drops year; says January, not January 2027",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T10:50:23+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "headline": "Google bars AI agents from its ad platforms from January 2027",
+   "claim": "H",
+   "text": "Google bars AI agents from its ad platforms from January 2027",
+   "why": "source limits ban to access without permission",
+   "at": "2026-12-18T10:50:23+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/india-aviation-plan-local-smaller-jets-foreign-planes-6725326",
+   "headline": "India weighs $3.6 billion plan for airlines to buy Indian-made small jets",
+   "claim": "C",
+   "text": "India weighs $3.6 billion plan for Indian-made jets",
+   "why": "drops 'small' and airlines as the buyers",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T10:50:23+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/saudi-e-commerce-firm-eyes-ipo-despite-war-and-regulatory-shifts",
+   "headline": "Saudi e-commerce firm Salla plans Riyadh IPO as early",
+   "claim": "C",
+   "text": "Salla plans Riyadh IPO as early as next year",
+   "why": "adds 'next year' timing not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T10:50:23+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "headline": "UN envoys demand accountability after Israeli strike kills 4 peacekeepers",
+   "claim": "H",
+   "text": "The four Nepalese troops died in Syria, Israel's military voiced regret over what it called an unintended strike, and Israel has ordered a probe.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T10:50:23+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+   "headline": "Japan approves broad revisions to its security policy",
+   "claim": "H",
+   "text": "Japan approves broad revisions to its security policy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T10:50:23+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/week-asia/politics/article/3378634/who-tried-oust-malaysias-anwar-umno-denies-plot-and-demands-names",
+   "headline": "Umno denies plotting to oust Malaysian Prime Minister Anwar Ibrahim",
+   "claim": "H",
+   "text": "The party that helped Anwar form his government rejects the claim and wants names, after he said a government ally tried and failed to depose him.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T10:50:23+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/india-aviation-plan-local-smaller-jets-foreign-planes-6725326",
+   "headline": "India weighs $3.6 billion plan for airlines to buy Indian-made small jets",
+   "claim": "H",
+   "text": "India weighs $3.6 billion plan for airlines to buy Indian-made small jets",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T10:50:23+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/china-investigates-sale-of-sick-pig-meat-in-food-safety-probe",
+   "headline": "China investigates sale of sick-pig meat to Harbin slaughterhouses",
+   "claim": "H",
+   "text": "China investigates sale of sick-pig meat to Harbin slaughterhouses",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T10:50:23+00:00"
   }
  ]
 }

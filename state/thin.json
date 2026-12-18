@@ -1,12 +1,4 @@
 {
- "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html": {
-  "at": "2026-12-17T10:20:53+00:00",
-  "n": 2
- },
- "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html": {
-  "at": "2026-12-17T10:20:53+00:00",
-  "n": 1
- },
  "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2872": {
   "at": "2026-12-17T10:59:42+00:00",
   "n": 1
@@ -233,6 +225,14 @@
  },
  "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html": {
   "at": "2026-12-18T10:16:08+00:00",
+  "n": 1
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852": {
+  "at": "2026-12-18T10:51:14+00:00",
+  "n": 1
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-18/saudi-e-commerce-firm-eyes-ipo-despite-war-and-regulatory-shifts": {
+  "at": "2026-12-18T10:51:14+00:00",
   "n": 1
  }
 }

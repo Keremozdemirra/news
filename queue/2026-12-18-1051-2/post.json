@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-18-1051-2",
+ "batch": "2026-12-18-1051",
+ "n": 2,
+ "created": "2026-12-18T10:51:31+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China asks EU to exempt three investment types from subsidy rules, source says\n\nChina asks in the current round of trade talks that Brussels adjust the tool it uses to scrutinize Chinese investment in Europe, a source with knowledge of the matter says. Analysts say the bloc is unlikely to budge.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-18-1051-2\n\nSend this on if you run Chinese investments in Europe.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source"
+ ],
+ "links": [
+  "https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source"
+ ],
+ "headlines": [
+  "China asks EU to exempt three investment types from subsidy rules, source says"
+ ],
+ "cover": "China seeks EU subsidy rule exemptions, source says",
+ "share_for": "if you run Chinese investments in Europe",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.375,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "container port",
+ "orgs": [
+  "EU"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Beijing names greenfield investments and existing investments that have completed the required procedures among the three types.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "China asks in the current round of trade talks that Brussels adjust the tool it uses to scrutinize Chinese investment in Europe, a source with knowledge of the matter says. Analysts say the bloc is unlikely to budge.",
+ "supported": "4b7d5ba0937a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-18T10:00:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T10:51:31+00:00",
+ "story": ""
+}
