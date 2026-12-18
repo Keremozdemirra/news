@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T23:32:43+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-17T01:22:30+00:00",
    "url": "https://www.techmeme.com/261216/p70#a261216p70",
    "urls": [
@@ -383,37 +375,7 @@
    "urls": [
     "https://www.theglobeandmail.com/business/technology/article-blackberry-third-quarter-earnings-john-giamatteo/"
    ],
-   "facts": 3,
-   "kept": [
-    {
-     "text": "BLACKBERRY reported revenue of $163.3 million for the quarter ended Aug 31, 2026, in its 10-Q filed Sep 24, 2026, against $129.6 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000115/0001070235-26-000115-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001070235 10-Q filed 2026-09-24: 2026-06-01 to 2026-08-31 val 163300000; year earlier 2025-06-01 to 2025-08-31 val 129600000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001070235/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-08-31"
-    },
-    {
-     "text": "BLACKBERRY reported net income of $33.9 million for the quarter ended Aug 31, 2026, in its 10-Q filed Sep 24, 2026, against $13.3 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000115/0001070235-26-000115-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001070235 10-Q filed 2026-09-24: 2026-06-01 to 2026-08-31 val 33900000; year earlier 2025-06-01 to 2025-08-31 val 13300000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001070235/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-08-31"
-    },
-    {
-     "text": "BLACKBERRY filed an 8-K on Dec 17, 2026 under item 2.02: results of operations.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/0001070235-26-000164-index.htm",
-     "evidence": "SEC EDGAR submissions CIK0001070235: form 8-K filed 2026-12-17 items 2.02,9.01",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/submissions/CIK0001070235.json"
-    }
-   ]
+   "facts": 3
   },
   {
    "at": "2026-12-17T23:51:39+00:00",
@@ -676,6 +638,39 @@
    "urls": [
     "https://www.channelnewsasia.com/world/megaspeed-indonesia-us-blacklist-nvidia-6726436",
     "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-18T23:37:47+00:00",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "urls": [
+    "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The rescission takes effect 180 days after the adopting release is published in the Federal Register, giving market participants a transition period.",
+     "label": "U.S. Securities and Exchange Commission",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+     "evidence": "The amendments will become effective 180 days after the date of publication in the Federal Register. While preparing during the transition period, market participants can contact SEC staff in the Division of Trading and Markets directly with questions by emailing tradingandmarkets@sec.gov or calling 202-551-5777.",
+     "kind": "release"
+    },
+    {
+     "text": "The SEC also amended the definition of NBBO and the order size benchmark, to address the benchmark's continued integrity and accessibility.",
+     "label": "U.S. Securities and Exchange Commission",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+     "evidence": "Amend the definition of NBBO and \u201corder size benchmark.\u201d This will address concerns regarding the continued integrity and accessibility of the NBBO and its significance as a regulatory benchmark. Make conforming changes to other related provisions.",
+     "kind": "release"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-18T23:37:47+00:00",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+   "urls": [
+    "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss"
    ],
    "facts": 0,
    "kept": []

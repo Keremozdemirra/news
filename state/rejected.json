@@ -1,9 +1,4 @@
 {
- "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2879": {
-  "at": "2026-12-17T23:22:12+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.scmp.com/news/china/diplomacy/article/3378534/why-howard-lutnick-testifying-us-congress-about-nvidia-5-key-takeaways": {
   "at": "2026-12-18T08:30:27+00:00",
   "n": 4,
@@ -13,26 +8,6 @@
   "at": "2026-12-18T04:56:30+00:00",
   "n": 5,
   "why": "repeats recent headline R20"
- },
- "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video": {
-  "at": "2026-12-17T23:22:12+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.scmp.com/news/world/united-states-canada/article/3378536/jacky-liang-killing-us-judge-releases-15-year-old-girl-arrested-after-subway-beating": {
-  "at": "2026-12-17T23:22:12+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://businessday.ng/sports/article/belgium-seeks-legal-action-against-fifa-over-baloguns-world-cup-ban/": {
-  "at": "2026-12-17T23:22:12+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-17T23:23:25+00:00",
-  "n": 2,
-  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  },
  "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj": {
   "at": "2026-12-17T23:56:20+00:00",
@@ -303,5 +278,15 @@
   "at": "2026-12-18T23:03:58+00:00",
   "n": 2,
   "why": "repeats recent headline R6"
+ },
+ "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html": {
+  "at": "2026-12-18T23:39:57+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.skysports.com/football/news/12040/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid": {
+  "at": "2026-12-18T23:41:33+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

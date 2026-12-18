@@ -7649,6 +7649,12 @@
    "why": "Smiling man in navy suit and blue striped tie; file title names Donald Trump, the story's subject.",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
    "at": "2026-12-18T22:28:24+00:00"
+  },
+  "4f35b76196a0e164df2e": {
+   "ok": true,
+   "why": "International Space Station in orbit above Earth, the destination the story's astronaut will not reach",
+   "file": "International Space Station after undocking of STS-132.jpg",
+   "at": "2026-12-18T23:39:45+00:00"
   }
  },
  "days": {
@@ -7693,7 +7699,7 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 139,
+   "calls": 140,
    "refused": 46,
    "error": 0
   }

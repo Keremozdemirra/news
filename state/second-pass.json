@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T10:00:18+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T10:30:43+00:00",
-   "checked": 11,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T10:33:10+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,36 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T23:39:38+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T23:41:33+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/uk-s-burnham-vows-clear-direction-and-to-restore-hope-video",
-   "headline": "UK prime minister launches 10-year plan for Britain",
-   "claim": "H",
-   "text": "Andy Burnham says the plan is meant to give Britain a clear direction and bring back a feeling of hope.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T09:44:08+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
-   "headline": "Nvidia lobbying drove major shifts in Trump export control policy",
-   "claim": "S1",
-   "text": "The Times describes Nvidia's lobbying effort as intense and says it changed several of the administration's export control policies.",
-   "why": "source says major shifts, copy says several policies",
-   "verdict": "line dropped",
-   "at": "2026-12-17T10:20:11+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
-   "headline": "Nepal calls for probe of Israeli strike that killed four UN peacekeepers",
-   "claim": "H",
-   "text": "The four Nepali peacekeepers died when an Israeli shell hit a UN facility in southern Syria on Wednesday, Kathmandu said.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T10:20:11+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
    "headline": "NYT says Iran uses billions in gold to evade sanctions",
@@ -3790,6 +3763,31 @@
    "text": "Lazio score six goals against Frosinone",
    "why": "Sources give no score; 'for six' is an idiom, not six goals",
    "at": "2026-12-18T23:04:45+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+   "headline": "US sanctions Cuba's financial services, manufacturing and energy",
+   "claim": "H",
+   "text": "US sanctions Cuba's financial services, manufacturing and energy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T23:39:38+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+   "headline": "Gannon Ken Van Dyke is convicted of wire fraud in Polymarket case",
+   "claim": "H",
+   "text": "A jury cleared the soldier on four other counts; the special forces operative made over $400,000 betting on the Venezuela raid.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T23:39:38+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+   "headline": "Lazio score six against Frosinone",
+   "claim": "H",
+   "text": "Lazio score six against Frosinone",
+   "why": "Source gives idiom 'hit for six'; no goal total stated",
+   "at": "2026-12-18T23:41:33+00:00"
   }
  ]
 }

@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-18-2339-1",
+ "batch": "2026-12-18-2339",
+ "n": 1,
+ "created": "2026-12-18T23:40:50+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "International Space Station after undocking of STS-132.jpg",
+   "credit": "Photo: NASA/Crew of STS-132, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "NASA/Crew of STS-132",
+    "licence": "Public domain",
+    "file": "International Space Station after undocking of STS-132.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:International_Space_Station_after_undocking_of_STS-132.jpg",
+    "title": "International Space Station after undocking of STS-132",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia fails to reach funding deal with ESA for astronaut flight\n\nScience minister Tim Ayres says the government's offer to the European Space Agency reflects the “challenging fiscal environment”. The European agency rejected Australia's final bid, ABC News Australia reported.\n\nReported by The Guardian; ABC News Australia.\nFull article and sources: boardread.news/s/2026-12-18-2339-1\n\n#dealmaking #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station"
+ ],
+ "links": [
+  "https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318",
+  "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station"
+ ],
+ "headlines": [
+  "Australia fails to reach funding deal with ESA for astronaut flight"
+ ],
+ "cover": "Australia fails to reach ESA funding deal for astronaut",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "International Space Station after undocking of STS-132.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "International Space Station after undocking of STS-132.jpg",
+ "score": 8.979,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Australian astronaut, Australian of the Year",
+ "image_query": "International Space Station",
+ "orgs": [
+  "European Space Agency",
+  "Australian government"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Astronaut Katherine Bennell-Pegg, Australian of the Year, will not go to the International Space Station after the funding talks failed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Science minister Tim Ayres says the government's offer to the European Space Agency reflects the “challenging fiscal environment”. The European agency rejected Australia's final bid, ABC News Australia reported.",
+ "supported": "22f2fe3efed0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "ABC News Australia"
+ ],
+ "coverage": [
+  [
+   "ABC News Australia",
+   "2026-12-18T06:05:33+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-18T22:26:37+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+  "https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318"
+ ],
+ "credit": "Photo: NASA/Crew of STS-132, Public domain, via Wikimedia Commons",
+ "credit_file": "International Space Station after undocking of STS-132.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "NASA/Crew of STS-132",
+  "licence": "Public domain",
+  "file": "International Space Station after undocking of STS-132.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:International_Space_Station_after_undocking_of_STS-132.jpg",
+  "title": "International Space Station after undocking of STS-132",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Australia fails to reach funding deal with ESA for astronaut flight",
+  "photo_file": "International Space Station after undocking of STS-132.jpg",
+  "credit": "Photo: NASA/Crew of STS-132, Public domain, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-12-18T23:43:57+00:00",
+ "story": "",
+ "qa": {
+  "key": "b884151bdf057cfcf734f918",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-18T23:41:34+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0277,
+  "attempts": 1,
+  "dry": false
+ }
+}
