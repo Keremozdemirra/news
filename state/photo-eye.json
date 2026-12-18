@@ -6935,6 +6935,24 @@
    "why": "Official portrait of Sara Duterte, the named vice president, per file title, in a green dress.",
    "file": "VPSD Official Photo (cropped).jpg",
    "at": "2026-12-18T02:02:59+00:00"
+  },
+  "8822513827666d390051": {
+   "ok": true,
+   "why": "ECB's new headquarters tower in Frankfurt, the institution's own building, per file title",
+   "file": "Frankfurt - New headquarters for the European Central Bank (ECB) (16334894341).jpg",
+   "at": "2026-12-18T02:36:37+00:00"
+  },
+  "abc4685ee186a4f41798": {
+   "ok": false,
+   "why": "Cherry blossom trees and strollers, with the Capitol dome tiny in the distance; blossoms dominate.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-18T02:37:08+00:00"
+  },
+  "1f4197bdc57a8b3e6756": {
+   "ok": true,
+   "why": "Close portrait of man in suit and blue tie; file title names Donald Trump, the story's subject.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-18T02:37:20+00:00"
   }
  },
  "days": {
@@ -6979,8 +6997,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 20,
-   "refused": 6,
+   "calls": 23,
+   "refused": 7,
    "error": 0
   }
  }

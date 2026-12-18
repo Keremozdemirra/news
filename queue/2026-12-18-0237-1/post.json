@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-18-0237-1",
+ "batch": "2026-12-18-0237",
+ "n": 1,
+ "created": "2026-12-18T02:37:38+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "More than a dozen Australian retailers disclose data leaks tied to Yotpo\n\nYotpo · Tech\n\nBloomberg traces a growing run of Australian business hacks to Yotpo, a third-party service provider few people in the country know.\n\nReported by The Straits Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-18-0237-1\n\nSend this on if you run an Australian retailer or use Yotpo.\n\n#yotpo #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/australianz/how-one-obscure-hack-compromised-a-long-list-of-australian-brands"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands",
+  "https://www.straitstimes.com/asia/australianz/how-one-obscure-hack-compromised-a-long-list-of-australian-brands"
+ ],
+ "headlines": [
+  "More than a dozen Australian retailers disclose data leaks tied to Yotpo"
+ ],
+ "cover": "Over a dozen Australian retailers disclose Yotpo leaks",
+ "share_for": "if you run an Australian retailer or use Yotpo",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.083,
+ "figure": "",
+ "company": "Yotpo",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Yotpo"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Yotpo"
+ ],
+ "dek": "Bloomberg traces a growing run of Australian business hacks to Yotpo, a third-party service provider few people in the country know.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "7669c72fb12e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-18T00:20:47+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-18T02:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/australianz/how-one-obscure-hack-compromised-a-long-list-of-australian-brands",
+  "https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Yotpo",
+   "file": "Yotpo-logo.svg",
+   "licence": "Public domain",
+   "creator": "Yotpo Inc",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yotpo-logo.svg",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-18T02:37:38+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

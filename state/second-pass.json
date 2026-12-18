@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T06:54:54+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T07:29:40+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T08:04:41+00:00",
    "checked": 7,
    "held": 3,
@@ -1199,94 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T02:36:10+00:00",
+   "checked": 8,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T02:38:13+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
-   "headline": "European Commission refers Spain to EU court",
-   "claim": "H",
-   "text": "European Commission refers Spain to EU court",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T14:04:31+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
-   "headline": "Infosys raises minimum daily office hours from 3.5 to six",
-   "claim": "H",
-   "text": "Infosys raises minimum daily office hours from 3.5 to six",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T14:04:31+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1",
-   "headline": "Turkey threatens retaliation against EU Made in Europe rules",
-   "claim": "H",
-   "text": "Turkey threatens retaliation against EU Made in Europe rules",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T14:04:31+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
-   "headline": "Modi accused of conflict of interest over Toronto diaspora rally funding",
-   "claim": "H",
-   "text": "Modi accused of conflict of interest over Toronto diaspora rally funding",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T14:04:31+00:00"
-  },
-  {
-   "url": "https://www.espn.com/tennis/story/_/id/50797679/ex-croatian-tennis-ceo-banned-18-years-corrupt-wild-cards",
-   "headline": "Former Croatian tennis chief gets 18-year ban",
-   "claim": "H",
-   "text": "The former Croatian tennis association head gave out wild cards and set schedules that helped a criminal network manipulate matches.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T14:05:46+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/us-led-consortium-proposes-us32-billion-plan-acquire-and-revive-indias-spicejet-6720571",
-   "headline": "Cow Group consortium proposes $3.2 billion bid to buy SpiceJet",
-   "claim": "C",
-   "text": "Cow Group proposes $3.2 billion plan to buy SpiceJet",
-   "why": "drops 'consortium'; source says US-led consortium proposes",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T14:52:42+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
-   "headline": "Infosys raises minimum daily office hours to six from January 2027",
-   "claim": "C",
-   "text": "Infosys raises minimum office hours to six a day",
-   "why": "drops January 2027 start date; implies change takes effect now",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T14:52:42+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-   "headline": "Supreme Court to hear Trump appeal of $83 million Carroll payment",
-   "claim": "H",
-   "text": "The justices will review the award a Manhattan federal jury gave the writer in 2024 after finding Trump defamed her.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T14:52:42+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-it-meant-russia-ends-the-war/",
-   "headline": "Zelenskyy says he would leave office if Russia stops the war",
-   "claim": "H",
-   "text": "Zelenskyy says he would step down if it ended the war, and accuses Putin of raising his legitimacy to dodge peace talks.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T14:52:42+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/databricks-valued-236-billion-in-latest-funding-round-6720701",
-   "headline": "Databricks raises new funding at a $236 billion valuation",
-   "claim": "H",
-   "text": "Databricks raises new funding at a $236 billion valuation",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T14:52:42+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
    "headline": "European Commission refers Spain to EU court",
@@ -3784,6 +3699,92 @@
    "text": "Argentina's Senate approves Milei's 2027 budget",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T02:02:25+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "headline": "ECB raises its deposit rate to 2.75% for a third time this year",
+   "claim": "W",
+   "text": "Borrowers in the eurozone face a slightly restrictive policy stance from the central bank.",
+   "why": "Sources say restrictive territory, not that borrowers face it",
+   "verdict": "line dropped",
+   "at": "2026-12-18T02:36:10+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "headline": "ECB raises its deposit rate to 2.75% for a third time this year",
+   "claim": "C",
+   "text": "ECB raises deposit rate to 2.75% for third time",
+   "why": "drops 'this year', a time qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T02:36:10+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/hong-kong-finance-elite-snap-up-luxury-homes-video",
+   "headline": "Hong Kong records 155 new-home sales above HK$100 million through November",
+   "claim": "C",
+   "text": "Hong Kong sees 155 new-home sales over HK$100 million",
+   "why": "drops 'through November', the period the headline states",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T02:36:10+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html",
+   "headline": "D.C. sues to stop federal board from approving three Trump projects",
+   "claim": "H",
+   "text": "D.C. sues to stop federal board from approving three Trump projects",
+   "why": "Sources say block rushed votes, not approval itself",
+   "at": "2026-12-18T02:36:10+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/how-one-obscure-hack-compromised-a-long-list-of-australian-brands",
+   "headline": "More than a dozen Australian retailers disclose data leaks tied to Yotpo",
+   "claim": "H",
+   "text": "Bloomberg traces a growing run of Australian business hacks to Yotpo, a third-party service provider few people in the country know.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T02:36:10+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/",
+   "headline": "House and Senate override Trump's veto of the Epstein bill",
+   "claim": "H",
+   "text": "The quick votes were an extraordinary act of defiance, and lawmakers grilled Commerce Secretary Lutnick and derailed a loyalist nominee.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T02:36:10+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10973818",
+   "headline": "Hyundai signs 10 trillion won ($7.47 billion) AI data center deal",
+   "claim": "H",
+   "text": "Hyundai signs 10 trillion won ($7.47 billion) AI data center deal",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T02:36:10+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/hong-kong-finance-elite-snap-up-luxury-homes-video",
+   "headline": "Hong Kong records 155 new-home sales above HK$100 million through November",
+   "claim": "H",
+   "text": "Hong Kong records 155 new-home sales above HK$100 million through November",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T02:36:10+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/argentina/senate-approves-mileis-2027-budget.phtml",
+   "headline": "Argentina's Senate approves Milei's 2027 budget",
+   "claim": "H",
+   "text": "Argentina's Senate approves Milei's 2027 budget",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T02:36:10+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/nba-expansion-draft-roster-building-proposals-las-vegas-seattle/",
+   "headline": "NBA vote on a Las Vegas franchise is expected next week",
+   "claim": "H",
+   "text": "A vote to admit Las Vegas is set for next week, and Seattle would join the league after that, in 2027.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T02:38:13+00:00"
   }
  ]
 }
