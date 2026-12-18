@@ -277,29 +277,7 @@
     "https://www.bloomberg.com/news/videos/2026-12-17/ecb-raises-interest-rates-for-third-time-this-year-video",
     "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.",
-     "label": "European Central Bank",
-     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV",
-     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-12-14T15:22:35.790+00:00",
-     "kind": "stat",
-     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=2&format=jsondata",
-     "src": "ecb",
-     "period": "2026-09-16"
-    },
-    {
-     "text": "The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026.",
-     "label": "European Central Bank",
-     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
-     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
-     "kind": "stat",
-     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?lastNObservations=2&format=jsondata",
-     "src": "ecb",
-     "period": "2026-09-16"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-17T14:02:03+00:00",
@@ -308,49 +286,7 @@
     "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
     "https://www.straitstimes.com/business/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah"
    ],
-   "facts": 4,
-   "kept": [
-    {
-     "text": "The Office for National Statistics puts annual consumer price inflation at 3.6% for November 2026, against 3.6% in October 2026.",
-     "label": "UK Office for National Statistics",
-     "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23",
-     "evidence": "ONS D7G7 CPI ANNUAL RATE 00: ALL ITEMS 2015=100: 2026 OCT 3.6; 2026 NOV 3.6; updated 2026-12-16T00:00:00.000Z",
-     "kind": "stat",
-     "data_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23/data",
-     "src": "ons",
-     "period": "2026-11"
-    },
-    {
-     "text": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.",
-     "label": "European Central Bank",
-     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV",
-     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-12-14T15:22:35.790+00:00",
-     "kind": "stat",
-     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=2&format=jsondata",
-     "src": "ecb",
-     "period": "2026-09-16"
-    },
-    {
-     "text": "The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026.",
-     "label": "European Central Bank",
-     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
-     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
-     "kind": "stat",
-     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?lastNObservations=2&format=jsondata",
-     "src": "ecb",
-     "period": "2026-09-16"
-    },
-    {
-     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-     "evidence": "FRED DFEDTARL 2026-12-17 4.00; DFEDTARU 2026-12-17 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-     "src": "fred:DFEDTAR",
-     "period": "2026-12-17"
-    }
-   ]
+   "facts": 4
   },
   {
    "at": "2026-12-17T14:02:03+00:00",
@@ -358,29 +294,7 @@
    "urls": [
     "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.",
-     "label": "European Central Bank",
-     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV",
-     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-12-14T15:22:35.790+00:00",
-     "kind": "stat",
-     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=2&format=jsondata",
-     "src": "ecb",
-     "period": "2026-09-16"
-    },
-    {
-     "text": "The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026.",
-     "label": "European Central Bank",
-     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
-     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
-     "kind": "stat",
-     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?lastNObservations=2&format=jsondata",
-     "src": "ecb",
-     "period": "2026-09-16"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-17T14:10:37+00:00",
@@ -389,8 +303,7 @@
     "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
     "https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-17T14:10:37+00:00",
@@ -398,8 +311,7 @@
    "urls": [
     "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-17T14:37:05+00:00",
@@ -976,6 +888,24 @@
      "data_url": "https://data.sec.gov/submissions/CIK0000940944.json"
     }
    ]
+  },
+  {
+   "at": "2026-12-18T14:27:24+00:00",
+   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "urls": [
+    "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-18T14:27:24+00:00",
+   "url": "https://www.theglobeandmail.com/business/article-south-bow-to-buy-interest-in-grand-rapids-pipeline-from-petrochina/",
+   "urls": [
+    "https://www.theglobeandmail.com/business/article-south-bow-to-buy-interest-in-grand-rapids-pipeline-from-petrochina/"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

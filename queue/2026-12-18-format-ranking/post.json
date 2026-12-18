@@ -1,0 +1,65 @@
+{
+ "id": "2026-12-18-format-ranking",
+ "kind": "data",
+ "format": "ranking",
+ "batch": "2026-12-18-format-ranking",
+ "n": 1,
+ "created": "2026-12-18T14:30:51+00:00",
+ "tier": "instagram",
+ "status": "queued",
+ "publish_after": "2026-12-18T14:30:51+00:00",
+ "cards": [
+  "cover.jpg",
+  "list.jpg"
+ ],
+ "caption": "The biggest 30-day moves in the markets we track, as of 18 Dec 2026\n\n1. WTI: −15.5%, $91.96/bbl on 13 Nov, $77.73/bbl on 15 Dec\n2. US gasoline: −15.1%, $3.995/gal on 9 Nov, $3.393/gal on 14 Dec\n3. Brent: −12.4%, $95.17/bbl on 13 Nov, $83.33/bbl on 15 Dec\n4. GBP/USD: −3.2%, 1.3191 on 17 Nov, 1.2774 on 17 Dec\n5. EUR/USD: −2.5%, 1.0989 on 17 Nov, 1.0711 on 17 Dec\n6. USD/JPY: +1.2%, 159.30 on 17 Nov, 161.19 on 17 Dec\n\nSource: U.S. Energy Information Administration; ECB euro reference rates, cross rate calculated by BoardRead; ECB euro reference rates. Dates and links:\nWTI: U.S. Energy Information Administration, 2026-12-15, https://www.eia.gov/dnav/\nUS gasoline: U.S. Energy Information Administration, 2026-12-14, https://www.eia.gov/dnav/\nBrent: U.S. Energy Information Administration, 2026-12-15, https://www.eia.gov/dnav/\nGBP/USD: ECB euro reference rates, cross rate calculated by BoardRead, 2026-12-17, https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html\nEUR/USD: ECB euro reference rates, 2026-12-17, https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html\nUSD/JPY: ECB euro reference rates, cross rate calculated by BoardRead, 2026-12-17, https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html\n\nMoves are the change between two readings of the same series, as published. Prices are spot prices or reference rates, and none is a forecast.\n\nPhotos: Kidfly182, CC BY 4.0, via Wikimedia Commons, edited; ajay_suresh, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event.\n\nWritten by AI from named sources.",
+ "urls": [],
+ "headlines": [
+  "The biggest 30-day moves in the markets we track, as of 18 Dec 2026"
+ ],
+ "topic": "Markets",
+ "story": "",
+ "alts": [
+  "The biggest 30-day moves in the markets we track, as of 18 Dec 2026. Number one: WTI, −15.5%.",
+  "1. WTI −15.5%; 2. US gasoline −15.1%; 3. Brent −12.4%; 4. GBP/USD −3.2%; 5. EUR/USD −2.5%; 6. USD/JPY +1.2%."
+ ],
+ "format_sources": [
+  {
+   "publisher": "U.S. Energy Information Administration",
+   "title": "The spot price of West Texas Intermediate, the main US oil benchmark.",
+   "date": "2026-12-15",
+   "url": "https://www.eia.gov/dnav/"
+  },
+  {
+   "publisher": "U.S. Energy Information Administration",
+   "title": "The average US retail price of regular gasoline, weekly.",
+   "date": "2026-12-14",
+   "url": "https://www.eia.gov/dnav/"
+  },
+  {
+   "publisher": "U.S. Energy Information Administration",
+   "title": "The spot price of Brent crude, the benchmark for oil sold outside the United States.",
+   "date": "2026-12-15",
+   "url": "https://www.eia.gov/dnav/"
+  },
+  {
+   "publisher": "ECB euro reference rates, cross rate calculated by BoardRead",
+   "title": "How many US dollars one pound sterling buys.",
+   "date": "2026-12-17",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  },
+  {
+   "publisher": "ECB euro reference rates",
+   "title": "How many US dollars one euro buys, the ECB's daily reference rate.",
+   "date": "2026-12-17",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  },
+  {
+   "publisher": "ECB euro reference rates, cross rate calculated by BoardRead",
+   "title": "How many Japanese yen one US dollar buys.",
+   "date": "2026-12-17",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  }
+ ],
+ "refs": []
+}

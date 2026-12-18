@@ -7391,6 +7391,18 @@
    "why": "Old Trafford exterior with Manchester United sign, the team's ground named in the story",
    "file": "Outside Old Trafford (3) (7712950584).jpg",
    "at": "2026-12-18T13:57:35+00:00"
+  },
+  "a2570c8f9782efa93572": {
+   "ok": true,
+   "why": "Low-angle view of the NYMEX headquarters building in Battery Park City, beneath trees and sky.",
+   "file": "New York Mercantile Exchange 034.jpg",
+   "at": "2026-12-18T14:30:56+00:00"
+  },
+  "93ba524a24ece439071a": {
+   "ok": true,
+   "why": "Front entrance of the James Forrestal Building, name legible on the facade, matching the story's subject.",
+   "file": "James Forrestal Building (53839146837).jpg",
+   "at": "2026-12-18T14:31:03+00:00"
   }
  },
  "days": {
@@ -7435,7 +7447,7 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 96,
+   "calls": 98,
    "refused": 37,
    "error": 0
   }

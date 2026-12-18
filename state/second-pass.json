@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T23:24:36+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T23:53:38+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T00:29:59+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,35 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T14:30:18+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T14:31:16+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nidec-rises-on-profit-outlook-despite-lack-of-auditor-sign-off",
-   "headline": "Nidec shares rise on higher guidance",
-   "claim": "C",
-   "text": "Nidec shares rise despite no auditor sign-off",
-   "why": "C adds auditor sign-off, which the headline omits",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T00:52:46+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/mitch-mcconnell-retires-senate.html",
-   "headline": "Mitch McConnell leaves the Senate",
-   "claim": "C",
-   "text": "Mitch McConnell leaves the Senate after historic tenure",
-   "why": "C adds 'after historic tenure', which the headline omits",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T00:52:46+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-6721766",
-   "headline": "Trump says Amazon and Microsoft can sign the White House Accord",
-   "claim": "H",
-   "text": "Trump says Amazon and Microsoft can sign the White House Accord",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T00:52:46+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
    "headline": "Most analysts expect interest rates to rise to 4.25% on Thursday",
@@ -3787,6 +3761,33 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-18T13:57:12+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+   "headline": "Uber Eats gets exclusive Olive Garden delivery in Darden deal",
+   "claim": "H",
+   "text": "Uber will carry Olive Garden delivery on its platform alone, and Darden's fiscal second quarter showed same-store sales up 3%.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T14:30:18+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-south-bow-to-buy-interest-in-grand-rapids-pipeline-from-petrochina/",
+   "headline": "South Bow agrees to buy PetroChina's 50% stake in Alberta pipeline",
+   "claim": "H",
+   "text": "The purchase of the remaining half of the pipeline settles the ownership disputes, litigation and pending arbitration between the two companies.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T14:30:18+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+   "headline": "Meta loses challenge to Ofcom's power to fine on global revenue",
+   "claim": "H",
+   "text": "Meta lost its case against the Online Safety Act fines, having called the regulator's global revenue basis for penalties disproportionate.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T14:30:18+00:00"
   }
  ]
 }
