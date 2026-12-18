@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-18-0642-1",
+ "batch": "2026-12-18-0642",
+ "n": 1,
+ "created": "2026-12-18T06:42:50+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "SoFi Stadium (50051309366).jpg",
+   "credit": "Photo: Don Norris from Manhattan Beach, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Don Norris from Manhattan Beach, USA",
+    "licence": "CC BY 2.0",
+    "file": "SoFi Stadium (50051309366).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:SoFi_Stadium_%2850051309366%29.jpg",
+    "title": "SoFi Stadium (50051309366)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "49ers beat Chargers 31-21 with three Brock Purdy touchdowns\n\nSan Francisco 49ers, Brock Purdy · Sport\n\nThe NFC West champion 49ers improved to 13-1 with their seventh straight win. The 13-1 mark is the franchise's third such start.\n\nReported by Sky Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-18-0642-1\n\n#brockpurdy #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/nfl/news/12040/13625181/nfl-brock-purdy-leads-san-francisco-49ers-past-los-angeles-chargers-to-close-in-on-steve-youngs-touchdown-record"
+ ],
+ "links": [
+  "https://www.skysports.com/nfl/news/12040/13625181/nfl-brock-purdy-leads-san-francisco-49ers-past-los-angeles-chargers-to-close-in-on-steve-youngs-touchdown-record",
+  "https://www.theguardian.com/sport/2026/dec/18/san-francisco-49ers-los-angeles-chargers-brock-purdy"
+ ],
+ "headlines": [
+  "49ers beat Chargers 31-21 with three Brock Purdy touchdowns"
+ ],
+ "cover": "49ers beat Chargers 31-21 with three Purdy touchdowns",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "SoFi Stadium (50051309366).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "SoFi Stadium (50051309366).jpg",
+ "score": 8.07,
+ "figure": "31-21",
+ "company": "San Francisco 49ers",
+ "ticker": null,
+ "person": "Brock Purdy",
+ "person_role": "American NFL quarterback, San Francisco 49ers",
+ "image_query": "SoFi Stadium",
+ "orgs": [],
+ "venue": "SoFi Stadium",
+ "logo_names": [],
+ "dek": "Quarterback Brock Purdy reached a career-high 32 touchdown passes for the season as San Francisco beat Los Angeles on Thursday night.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The NFC West champion 49ers improved to 13-1 with their seventh straight win. The 13-1 mark is the franchise's third such start. The game was at SoFi Stadium, where San Francisco hopes to play in the Super Bowl in February. Red-clad 49ers fans filled the stands, which resembled Levi's Stadium in the Bay Area.",
+ "supported": "cf4bc29473da",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-18T05:51:47+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-18T06:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 20,
+    "s": "31",
+    "quote": "… San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night.",
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/nfl/news/12040/13625181/nfl-brock-purdy-leads-san-francisco-49ers-past-los-angeles-chargers-to-close-in-on-steve-youngs-touchdown-record",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 46,
+    "s": "32",
+    "quote": "… lift his tally to a career-high 32 on the season as the …",
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/nfl/news/12040/13625181/nfl-brock-purdy-leads-san-francisco-49ers-past-los-angeles-chargers-to-close-in-on-steve-youngs-touchdown-record",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 40,
+    "s": "13",
+    "quote": "… touchdowns NFC West champions improve to 13-1 Brock Purdy threw for three …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/18/san-francisco-49ers-los-angeles-chargers-brock-purdy",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 82,
+    "s": "13",
+    "quote": "… win, the Niners notched their third 13-1 start in franchise history on …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/18/san-francisco-49ers-los-angeles-chargers-brock-purdy",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.skysports.com/nfl/news/12040/13625181/nfl-brock-purdy-leads-san-francisco-49ers-past-los-angeles-chargers-to-close-in-on-steve-youngs-touchdown-record",
+  "https://www.theguardian.com/sport/2026/dec/18/san-francisco-49ers-los-angeles-chargers-brock-purdy"
+ ],
+ "credit": "Photo: Don Norris from Manhattan Beach, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "SoFi Stadium (50051309366).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Don Norris from Manhattan Beach, USA",
+  "licence": "CC BY 2.0",
+  "file": "SoFi Stadium (50051309366).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:SoFi_Stadium_%2850051309366%29.jpg",
+  "title": "SoFi Stadium (50051309366)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T06:42:50+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

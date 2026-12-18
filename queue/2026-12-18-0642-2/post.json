@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-18-0642-2",
+ "batch": "2026-12-18-0642",
+ "n": 2,
+ "created": "2026-12-18T06:42:58+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Alexandra Palace (2025).jpg",
+   "credit": "Photo: Robert-brook, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Robert-brook",
+    "licence": "CC0",
+    "file": "Alexandra Palace (2025).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Alexandra_Palace_%282025%29.jpg",
+    "title": "Alexandra Palace (2025)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Raymond Smith beats Gerwyn Price 3-2 in World Darts first round\n\nWorld Darts Championship, Raymond Smith · Sport\n\nHe mixed 167 checkouts with 18-dart legs. Sky Sports Darts' Wayne Mardle says Price will be \"livid\".\n\nReported by Sky Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-18-0642-2\n\nSend this on if you follow the World Darts Championship.\n\n#smith #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/darts/news/12040/13625039/gerwyn-price-will-be-livid-after-shock-defeat-to-raymond-smith-at-the-world-darts-championship"
+ ],
+ "links": [
+  "https://www.skysports.com/darts/news/12040/13625039/gerwyn-price-will-be-livid-after-shock-defeat-to-raymond-smith-at-the-world-darts-championship",
+  "https://www.skysports.com/watch/video/13625150/gerwyn-price-vs-raymond-smith-world-darts-championship-highlights",
+  "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts"
+ ],
+ "headlines": [
+  "Raymond Smith beats Gerwyn Price 3-2 in World Darts first round"
+ ],
+ "share_for": "if you follow the World Darts Championship",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Alexandra Palace (2025).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Alexandra Palace (2025).jpg",
+ "score": 8.07,
+ "figure": "3-2",
+ "company": "World Darts Championship",
+ "ticker": null,
+ "person": "Raymond Smith",
+ "person_role": "Australian professional darts player",
+ "image_query": "Alexandra Palace",
+ "orgs": [],
+ "venue": "Alexandra Palace",
+ "logo_names": [],
+ "dek": "Australian Raymond Smith, ranked No. 135 in the world, knocked out No. 3 seed Gerwyn Price in the opening round.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Smith won 3-2 at Alexandra Palace. Price won the world title in 2021 and arrived as the Grand Slam of Darts winner. He mixed 167 checkouts with 18-dart legs. Sky Sports Darts' Wayne Mardle says Price will be \"livid\".",
+ "supported": "886706d1c5c8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-17T22:31:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-17T23:00:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 37,
+    "s": "135",
+    "quote": "… ranked No 135 in the world …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 125,
+    "s": "167",
+    "quote": "… of an inconsistent Price, who mixed 167 checkouts with 18-dart legs in …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 144,
+    "s": "18",
+    "quote": "… Price, who mixed 167 checkouts with 18-dart legs in a performance that …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.skysports.com/darts/news/12040/13625039/gerwyn-price-will-be-livid-after-shock-defeat-to-raymond-smith-at-the-world-darts-championship",
+  "https://www.skysports.com/watch/video/13625150/gerwyn-price-vs-raymond-smith-world-darts-championship-highlights",
+  "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts"
+ ],
+ "credit": "Photo: Robert-brook, CC0, via Wikimedia Commons",
+ "credit_file": "Alexandra Palace (2025).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Robert-brook",
+  "licence": "CC0",
+  "file": "Alexandra Palace (2025).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Alexandra_Palace_%282025%29.jpg",
+  "title": "Alexandra Palace (2025)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T06:42:58+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

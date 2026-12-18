@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T13:06:25+00:00",
-   "checked": 7,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T13:34:50+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T14:10:05+00:00",
    "checked": 6,
    "held": 2,
@@ -1199,51 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T06:39:35+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T06:41:54+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html",
-   "headline": "Google agrees to $1 billion FTC deal, lets schools turn off AI Mode",
-   "claim": "C",
-   "text": "Google pays $1 billion, lets schools disable AI Mode",
-   "why": "says Google pays; sources say it agreed to pay",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T18:44:51+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "headline": "Cognition buys Zellic, its second cyber acquisition in two months",
-   "claim": "C",
-   "text": "Cognition buys Zellic, its second cyber purchase",
-   "why": "drops 'in two months' qualifier from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T18:44:51+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/house-democrats-release-their-ai-bill-of-rights-2026-12",
-   "headline": "House Democrats release 10-point AI bill of rights",
-   "claim": "H",
-   "text": "House Democrats release 10-point AI bill of rights",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T18:44:51+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "headline": "Cognition buys Zellic, its second cyber acquisition in two months",
-   "claim": "H",
-   "text": "Cognition buys Zellic, its second cyber acquisition in two months",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T18:44:51+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/economy/article/2026/12/16/france-s-economy-set-to-rebound-at-year-s-end-after-recession-insee-says_6805603_19.html",
-   "headline": "France's statistics institute expects GDP to grow 0.3% in fourth quarter",
-   "claim": "H",
-   "text": "France's statistics institute expects GDP to grow 0.3% in fourth quarter",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T18:44:51+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/economy/article/2026/12/16/france-s-economy-set-to-rebound-at-year-s-end-after-recession-insee-says_6805603_19.html",
    "headline": "France's statistics institute expects 0.3% GDP growth in fourth quarter",
@@ -3796,6 +3754,50 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-18T06:05:50+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+   "headline": "Royal commission finds flawed process let Bondi gunmen get firearms",
+   "claim": "H",
+   "text": "The final report found no intelligence failure and detailed how widespread antisemitism is in Australia, where Jewish people remain at risk.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T06:39:35+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/",
+   "headline": "US says China quoted Trump inaccurately on Taiwan",
+   "claim": "H",
+   "text": "The State Department said Washington's Taiwan policy has not changed, after Beijing described Trump as opposing the Taiwanese leader's views and actions.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T06:39:35+00:00"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318",
+   "headline": "European Space Agency rejects final bid to send Australian astronaut to space",
+   "claim": "H",
+   "text": "European Space Agency rejects final bid to send Australian astronaut to space",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T06:39:35+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612180080.html",
+   "headline": "Uganda proposes Shs79.22 trillion budget for 2027/28",
+   "claim": "H",
+   "text": "Finance Minister Henry Musasizi tabled the plan, and Parliament has barred MPs from foreign travel in January so they can examine the spending.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T06:39:35+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/darts/news/12040/13625039/gerwyn-price-will-be-livid-after-shock-defeat-to-raymond-smith-at-the-world-darts-championship",
+   "headline": "Raymond Smith beats Gerwyn Price 3-2 in World Darts first round",
+   "claim": "C",
+   "text": "Raymond Smith beats Gerwyn Price 3-2 in first round",
+   "why": "drops 'World Darts' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T06:41:54+00:00"
   }
  ]
 }

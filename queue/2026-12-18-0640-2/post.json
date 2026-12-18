@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-18-0640-2",
+ "batch": "2026-12-18-0640",
+ "n": 2,
+ "created": "2026-12-18T06:40:51+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+    "licence": "CC BY 2.5",
+    "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped_%28trimmed%29.jpg",
+    "title": "Donald Trump (29273256122) - Cropped (trimmed)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US says China quoted Trump inaccurately on Taiwan\n\nDonald Trump · Politics\n\nThe State Department said Washington's Taiwan policy has not changed, after Beijing described Trump as opposing the Taiwanese leader's views and actions. Chinese President Xi Jinping dined with Trump in Miami on Tuesday.\n\nEarlier on BoardRead: BoardRead's 26th report on Donald Trump in seven days. On 16 Dec: G20 leaders work around Trump, with several talking to Xi Jinping.\n\nReported by The Japan Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-18-0640-2\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/",
+  "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate"
+ ],
+ "headlines": [
+  "US says China quoted Trump inaccurately on Taiwan"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "score": 8.025,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American businessman, US president",
+ "image_query": "",
+ "orgs": [
+  "State Department"
+ ],
+ "venue": "United States Department of State",
+ "logo_names": [],
+ "dek": "The State Department said Washington's Taiwan policy has not changed, after Beijing described Trump as opposing the Taiwanese leader's views and actions.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Chinese President Xi Jinping dined with Trump in Miami on Tuesday. China's foreign ministry said Trump told Xi that Washington does not back the stance and conduct of Taiwan's leader. The remarks drew outrage in Taiwan, The Guardian reported.",
+ "supported": "9a77becc6ad8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-18T03:33:59+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-18T05:43:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-16-0106-2/",
+  "ref": "2026-12-16-0106-2",
+  "text": "BoardRead's 26th report on Donald Trump in seven days. On 16 Dec: G20 leaders work around Trump, with several talking to Xi Jinping."
+ },
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/",
+  "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate"
+ ],
+ "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+ "credit_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+  "licence": "CC BY 2.5",
+  "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped_%28trimmed%29.jpg",
+  "title": "Donald Trump (29273256122) - Cropped (trimmed)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T06:40:51+00:00",
+ "story": ""
+}

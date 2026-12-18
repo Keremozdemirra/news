@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-18-0640-1",
+ "batch": "2026-12-18-0640",
+ "n": 1,
+ "created": "2026-12-18T06:40:40+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Royal commission finds flawed process let Bondi gunmen get firearms\n\nThe final report found no intelligence failure and detailed how widespread antisemitism is in Australia, where Jewish people remain at risk. The killings stirred wide anger over a failure to protect Jewish Australians.\n\nReported by The New York Times; The Straits Times; The Japan Times.\nFull article and sources: boardread.news/s/2026-12-18-0640-1\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
+  "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+  "https://www.straitstimes.com/asia/australianz/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report"
+ ],
+ "headlines": [
+  "Royal commission finds flawed process let Bondi gunmen get firearms"
+ ],
+ "cover": "Inquiry: flawed process let Bondi gunmen get firearms",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.445,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bondi Beach",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The final report found no intelligence failure and detailed how widespread antisemitism is in Australia, where Jewish people remain at risk.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The killings stirred wide anger over a failure to protect Jewish Australians.",
+ "supported": "1e41d5c42c2d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "The Straits Times",
+  "The Japan Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-18T00:48:22+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-18T03:14:00+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-18T06:16:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+  "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
+  "https://www.straitstimes.com/asia/australianz/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T06:40:40+00:00",
+ "story": ""
+}

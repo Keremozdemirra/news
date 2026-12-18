@@ -408,5 +408,15 @@
   "at": "2026-12-18T06:07:28+00:00",
   "n": 2,
   "why": "does not fit its slot"
+ },
+ "https://www.ft.com/content/65975ddb-d1e3-4793-b190-9b1b9c5dfd93?syn-25a6b1a6=1": {
+  "at": "2026-12-18T06:40:23+00:00",
+  "n": 2,
+  "why": "repeats recent headline R2"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-18/the-asia-trade-12-18-2026-video": {
+  "at": "2026-12-18T06:40:23+00:00",
+  "n": 1,
+  "why": "repeats recent headline R29"
  }
 }

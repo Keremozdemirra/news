@@ -7181,6 +7181,42 @@
    "why": "US Capitol building, east front with dome, the institution where the House voted.",
    "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
    "at": "2026-12-18T06:17:59+00:00"
+  },
+  "47d5db77bb5039ee69cc": {
+   "ok": false,
+   "why": "Portrait of Pam Bondi, a US official who only shares the name Bondi; not in the story.",
+   "file": "Pam Bondi official photo (cropped).jpg",
+   "at": "2026-12-18T06:39:49+00:00"
+  },
+  "c26a4d988c8c7670b244": {
+   "ok": true,
+   "why": "Close-up portrait of the man named in the file title as Donald Trump, who the story names.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-18T06:40:04+00:00"
+  },
+  "715c7739ba46dd636d59": {
+   "ok": false,
+   "why": "Four unnamed people posing with a booklet; no budget, Parliament building, or named minister.",
+   "file": "2 May 2012 - Ugandan Parliament - 2 Mai 2012 - Senedd UgandaVisit (7999785956).jpg",
+   "at": "2026-12-18T06:40:10+00:00"
+  },
+  "21b8d694d02dfb0fde7e": {
+   "ok": false,
+   "why": "Hungarian Parliament Building in Budapest at night, not Uganda's Parliament.",
+   "file": "Hungarian Parliament Building 2023-9.jpg",
+   "at": "2026-12-18T06:40:16+00:00"
+  },
+  "489b8247c131c7c33665": {
+   "ok": true,
+   "why": "SoFi Stadium exterior at night, lit blue; the named venue, dark but discernible.",
+   "file": "SoFi Stadium (50051309366).jpg",
+   "at": "2026-12-18T06:42:06+00:00"
+  },
+  "ac4562adedac4f5f6227": {
+   "ok": true,
+   "why": "Exterior of Alexandra Palace, the named venue of the World Darts Championship, with its broadcast mast.",
+   "file": "Alexandra Palace (2025).jpg",
+   "at": "2026-12-18T06:42:38+00:00"
   }
  },
  "days": {
@@ -7225,8 +7261,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 61,
-   "refused": 23,
+   "calls": 67,
+   "refused": 26,
    "error": 0
   }
  }
