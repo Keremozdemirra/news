@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-18-1830-1",
+ "batch": "2026-12-18-1830",
+ "n": 1,
+ "created": "2026-12-18T18:30:55+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "G92 NVIDIA GPU.jpg",
+   "credit": "Photo: cpradi, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "cpradi",
+    "licence": "CC BY 2.0",
+    "file": "G92 NVIDIA GPU.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:G92_NVIDIA_GPU.jpg",
+    "title": "G92 NVIDIA GPU",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US puts 47 entities on trade blacklist over chip diversion concerns\n\nMegaspeed Indonesia · Economy\n\nThe Commerce Department named the 47 entities, located in China and other countries. The department has faced criticism over the diversion of advanced Nvidia chips to China.\n\nReported by Reuters; CNBC.\nFull article and sources: boardread.news/s/2026-12-18-1830-1\n\nSend this on if you sell chips into China or Indonesia.\n\n#semiconductors #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261218/p25#a261218p25"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+  "https://www.techmeme.com/261218/p25#a261218p25"
+ ],
+ "headlines": [
+  "US puts 47 entities on trade blacklist over chip diversion concerns"
+ ],
+ "cover": "US puts 47 entities on trade blacklist",
+ "share_for": "if you sell chips into China or Indonesia",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "G92 NVIDIA GPU.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "G92 NVIDIA GPU.jpg",
+ "score": 8.155,
+ "figure": "47",
+ "company": "Megaspeed Indonesia",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Nvidia GPU",
+ "orgs": [
+  "Commerce Department",
+  "Megaspeed Indonesia"
+ ],
+ "venue": "United States Department of Commerce",
+ "logo_names": [],
+ "dek": "The Commerce Department named the 47 entities, located in China and other countries.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The department has faced criticism over the diversion of advanced Nvidia chips to China.",
+ "supported": "d713f155b22b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-18T18:09:50+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-18T18:21:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 8,
+    "s": "47",
+    "quote": "The US Commerce Department adds 47 entities in China and other countries …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261218/p25#a261218p25",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 34,
+    "s": "47",
+    "quote": "The US Commerce Department adds 47 entities in China and other countries …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261218/p25#a261218p25",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+ ],
+ "credit": "Photo: cpradi, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "G92 NVIDIA GPU.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "cpradi",
+  "licence": "CC BY 2.0",
+  "file": "G92 NVIDIA GPU.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:G92_NVIDIA_GPU.jpg",
+  "title": "G92 NVIDIA GPU",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T18:30:55+00:00",
+ "story": ""
+}

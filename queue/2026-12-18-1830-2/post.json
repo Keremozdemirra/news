@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-18-1830-2",
+ "batch": "2026-12-18-1830",
+ "n": 2,
+ "created": "2026-12-18T18:31:08+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Close-up US Capitol Photo.jpg",
+   "credit": "Photo: Antny08, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Antny08",
+    "licence": "CC0",
+    "file": "Close-up US Capitol Photo.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Close-up_US_Capitol_Photo.jpg",
+    "title": "Close-up US Capitol Photo",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "House panel sends Rep. Cory Mills case to Justice Department\n\nCory Mills · Politics\n\nThe House Ethics Committee asked for a potential criminal inquiry into Rep. Cory Mills, a Florida Republican who lost his August primary. The bipartisan committee made the referral on Friday and did not pursue formal House sanctions, given that Mills leaves Congress in January.\n\nReported by Axios.\nFull article and sources: boardread.news/s/2026-12-18-1830-2\n\n#corymills #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct"
+ ],
+ "headlines": [
+  "House panel sends Rep. Cory Mills case to Justice Department"
+ ],
+ "cover": "House panel sends Cory Mills case to Justice Department",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Close-up US Capitol Photo.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Close-up US Capitol Photo.jpg",
+ "score": 8.09,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Cory Mills",
+ "person_role": "American Republican congressman from Florida",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "House Ethics Committee",
+  "Justice Department"
+ ],
+ "venue": "United States House Committee on Ethics",
+ "logo_names": [],
+ "dek": "The House Ethics Committee asked for a potential criminal inquiry into Rep. Cory Mills, a Florida Republican who lost his August primary.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The bipartisan committee made the referral on Friday and did not pursue formal House sanctions, given that Mills leaves Congress in January.",
+ "supported": "d21ac4046a05",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-18T15:48:06+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct"
+ ],
+ "credit": "Photo: Antny08, CC0, via Wikimedia Commons",
+ "credit_file": "Close-up US Capitol Photo.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Antny08",
+  "licence": "CC0",
+  "file": "Close-up US Capitol Photo.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Close-up_US_Capitol_Photo.jpg",
+  "title": "Close-up US Capitol Photo",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T18:31:08+00:00",
+ "story": ""
+}

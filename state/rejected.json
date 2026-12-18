@@ -9,26 +9,6 @@
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony": {
-  "at": "2026-12-17T18:14:33+00:00",
-  "n": 5,
-  "why": "repeats recent headline R22"
- },
- "https://arxiv.org/abs/2612.26960": {
-  "at": "2026-12-17T18:14:33+00:00",
-  "n": 3,
-  "why": "not relevant to the audience"
- },
- "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12": {
-  "at": "2026-12-17T18:14:33+00:00",
-  "n": 1,
-  "why": "repeats recent headline R22"
- },
- "https://www.ft.com/content/61c2b439-5694-4df3-bb3c-a8453cad800e": {
-  "at": "2026-12-17T18:14:33+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/": {
   "at": "2026-12-17T18:48:03+00:00",
   "n": 2,
@@ -318,5 +298,15 @@
   "at": "2026-12-18T17:54:14+00:00",
   "n": 1,
   "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-18/jensen-safe-as-nvidia-ceo-after-lutnick-testimony-ives-video": {
+  "at": "2026-12-18T18:30:36+00:00",
+  "n": 4,
+  "why": "repeats recent headline R58"
+ },
+ "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-18T18:32:18+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
  }
 }

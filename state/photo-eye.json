@@ -7499,6 +7499,30 @@
    "why": "Generic aerial skyline of Caracas; not the Stock Exchange building or anything the story covers.",
    "file": "Caracas desde el ávila.jpg",
    "at": "2026-12-18T17:53:09+00:00"
+  },
+  "43fcab2ef8787eea4d59": {
+   "ok": false,
+   "why": "Close-up of an obsolete Nvidia GeForce2 MX chip, a generic stand-in unrelated to the blacklist story.",
+   "file": "Nvidia GeForce2 MX GPU.jpg",
+   "at": "2026-12-18T18:29:49+00:00"
+  },
+  "8741639171e77490c089": {
+   "ok": true,
+   "why": "Close-up of an NVIDIA GPU chip, the kind of product at issue in the chip-diversion story.",
+   "file": "G92 NVIDIA GPU.jpg",
+   "at": "2026-12-18T18:29:56+00:00"
+  },
+  "20e0adae8ba20dcb71a8": {
+   "ok": true,
+   "why": "Nintendo's own headquarters building, with company name visible on the facade",
+   "file": "Nintendo Headquarters - panoramio.jpg",
+   "at": "2026-12-18T18:30:12+00:00"
+  },
+  "68873c5778e5b1ae7404": {
+   "ok": true,
+   "why": "US Capitol building, seat of the House whose Ethics Committee the story concerns.",
+   "file": "Close-up US Capitol Photo.jpg",
+   "at": "2026-12-18T18:30:35+00:00"
   }
  },
  "days": {
@@ -7543,8 +7567,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 114,
-   "refused": 41,
+   "calls": 118,
+   "refused": 42,
    "error": 0
   }
  }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T04:00:02+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T04:39:08+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T04:40:51+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T18:29:32+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T18:32:01+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.smh.com.au/business/companies/auric-unveils-441m-earnings-blueprint-for-wa-gold-hub-20261217-p61nbc.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Auric Mining reports 155,400-ounce ore reserve for WA gold hub",
-   "claim": "H",
-   "text": "The company says the reserve supports a path to standalone production and a forecast EBITDA of $441M.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T04:55:24+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
    "headline": "France's top court rejects Marine Le Pen's challenge to her conviction",
@@ -3794,6 +3785,14 @@
    "text": "Henry Coates beats Peter Wright 3-1 in World Darts Championship first round",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T17:54:14+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/mexico-freezes-89-million-in-accounts-tied-to-corruption-probe",
+   "headline": "Mexico freezes more than 1.8 billion pesos in accounts in corruption probe",
+   "claim": "H",
+   "text": "Mexico freezes more than 1.8 billion pesos in accounts in corruption probe",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T18:29:32+00:00"
   }
  ]
 }
