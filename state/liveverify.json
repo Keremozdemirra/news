@@ -1,65 +1,5 @@
 {
  "checked": {
-  "2026-12-14-0358-1|instagram|17925713328463413": {
-   "post": "2026-12-14-0358-1",
-   "platform": "instagram",
-   "at": "2026-12-14T07:35:47+00:00",
-   "sent": "2026-12-14T07:21:08+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "instagram slide 1",
-     "size": "1080x1350",
-     "bytes": 251855,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.055,
-      "bottom": 41.7,
-      "plate": 0.033,
-      "chip": false
-     },
-     "had_reference": true
-    },
-    {
-     "label": "instagram slide 2",
-     "size": "1080x1350",
-     "bytes": 182253,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.015,
-      "bottom": 14.7,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-14-0358-1|og|2026-12-14-0358-1": {
-   "post": "2026-12-14-0358-1",
-   "platform": "og",
-   "at": "2026-12-14T08:06:01+00:00",
-   "sent": "2026-12-14T07:21:08+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "og:image",
-     "size": "1200x630",
-     "bytes": 90844,
-     "signals": {
-      "white": 0.04,
-      "bottom": 24.5,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
   "2026-12-14-0358-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4mif3b6ed2r": {
    "post": "2026-12-14-0358-1",
    "platform": "bluesky",
@@ -5767,12 +5707,12 @@
   "2026-12-18-last12|og|2026-12-18-last12": {
    "post": "2026-12-18-last12",
    "platform": "og",
-   "at": "2026-12-18T07:19:01+00:00",
+   "at": "2026-12-18T07:35:39+00:00",
    "sent": "2026-12-18T06:43:54+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 2,
+   "tries": 3,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-17-2322-2|telegram|276": {
@@ -5802,12 +5742,12 @@
   "2026-12-17-2322-2|og|2026-12-17-2322-2": {
    "post": "2026-12-17-2322-2",
    "platform": "og",
-   "at": "2026-12-18T07:19:01+00:00",
+   "at": "2026-12-18T07:35:39+00:00",
    "sent": "2026-12-18T07:01:48+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 2,
+   "tries": 3,
    "detail": "the article page is not on the site yet"
   }
  },
@@ -5994,15 +5934,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-17T22:35:56+00:00",
-   "looked": 4,
-   "ok": 1,
-   "flaw": 0,
-   "unreadable": 3,
-   "acted": 0,
-   "mode": "act"
-  },
-  {
    "at": "2026-12-17T23:05:37+00:00",
    "looked": 6,
    "ok": 3,
@@ -6172,8 +6103,17 @@
    "unreadable": 2,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-18T07:35:39+00:00",
+   "looked": 2,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 2,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-18T07:19:01+00:00"
+ "last_run": "2026-12-18T07:35:39+00:00"
 }
