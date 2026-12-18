@@ -124,6 +124,13 @@
    "url": "https://t.me/boardread/285",
    "at": "2026-12-18T19:51:49+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4xrzwk6vr2e",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4xrzwk6vr2e",
+   "at": "2026-12-18T20:03:18+00:00",
+   "format": "image",
+   "alt": "Amazon SageMaker AI inference recommendations accept numeric targets"
   }
  }
 }

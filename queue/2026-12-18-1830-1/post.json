@@ -145,6 +145,15 @@
    "url": "https://t.me/boardread/282",
    "at": "2026-12-18T18:34:04+00:00",
    "format": "photo"
+  },
+  "threads": {
+   "id": "18081185168766232",
+   "url": "https://www.threads.com/@boardread/post/DhGkI0an-Q_",
+   "at": "2026-12-18T20:03:14+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18101097611448397"
+   }
   }
  }
 }
