@@ -5896,12 +5896,12 @@
   "2026-12-18-0607-3|telegram|278": {
    "post": "2026-12-18-0607-3",
    "platform": "telegram",
-   "at": "2026-12-18T11:05:43+00:00",
+   "at": "2026-12-18T11:35:49+00:00",
    "sent": "2026-12-18T10:02:10+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "telegram video thumbnail: only 180 px wide: a thumbnail, not the media"
   },
   "2026-12-18-1016-1|instagram|18114062308942186": {
@@ -5943,12 +5943,12 @@
   "2026-12-18-1016-1|og|2026-12-18-1016-1": {
    "post": "2026-12-18-1016-1",
    "platform": "og",
-   "at": "2026-12-18T11:05:43+00:00",
+   "at": "2026-12-18T11:35:49+00:00",
    "sent": "2026-12-18T10:22:44+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 2,
+   "tries": 3,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-17-2247-2|threads|18001996899021246": {
@@ -6012,6 +6012,71 @@
    ],
    "status": "ok",
    "detail": ""
+  },
+  "2026-12-18-1016-1|threads|17887498191627157": {
+   "post": "2026-12-18-1016-1",
+   "platform": "threads",
+   "at": "2026-12-18T11:35:49+00:00",
+   "sent": "2026-12-18T11:12:07+00:00",
+   "findings": [
+    {
+     "code": "dead_space",
+     "detail": "an empty band 24% of the height",
+     "severity": "note",
+     "asset": "threads image 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "threads image 1",
+     "size": "640x800",
+     "bytes": 20885,
+     "signals": {
+      "white": 0.001,
+      "bottom": 0.7,
+      "plate": 0.015,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-18-quiz|instagram|17959395219035415": {
+   "post": "2026-12-18-quiz",
+   "platform": "instagram",
+   "at": "2026-12-18T11:35:49+00:00",
+   "sent": "2026-12-18T11:31:13+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1920",
+     "bytes": 135990,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.046,
+      "bottom": 12.7,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-18-quiz|og|2026-12-18-quiz": {
+   "post": "2026-12-18-quiz",
+   "platform": "og",
+   "at": "2026-12-18T11:35:49+00:00",
+   "sent": "2026-12-18T11:31:13+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
+   "detail": "the article page is not on the site yet"
   }
  },
  "open": {
@@ -6232,15 +6297,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-18T02:05:52+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
-  {
    "at": "2026-12-18T02:35:36+00:00",
    "looked": 0,
    "ok": 0,
@@ -6410,8 +6466,17 @@
    "unreadable": 5,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-18T11:35:49+00:00",
+   "looked": 5,
+   "ok": 2,
+   "flaw": 0,
+   "unreadable": 3,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-18T11:05:43+00:00"
+ "last_run": "2026-12-18T11:35:49+00:00"
 }
