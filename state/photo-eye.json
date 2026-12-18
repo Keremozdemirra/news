@@ -7367,6 +7367,30 @@
    "why": "Power pylon in Nizhny Novgorod Oblast, Russia, not Nigeria; generic stand-in for grid story.",
    "file": "Power transmission lines - panoramio.jpg",
    "at": "2026-12-18T13:20:13+00:00"
+  },
+  "4725a80adf5ee000db2f": {
+   "ok": false,
+   "why": "Uniformed personnel walking through a shrine gate, backlit and dim; generic, unnamed people, no clear link to policy story.",
+   "file": "Japan Self-Defense Forces @ YASUKUNI shrine. (2992305042).jpg",
+   "at": "2026-12-18T13:56:16+00:00"
+  },
+  "e6b319bfcf16f0c634f2": {
+   "ok": true,
+   "why": "Uniformed Japan Self-Defense Forces personnel walking in a group, matching the defense policy story.",
+   "file": "Japan Self-Defense Forces @ YASUKUNI shrine. (2992302546).jpg",
+   "at": "2026-12-18T13:56:20+00:00"
+  },
+  "a9eca32bb98665823de5": {
+   "ok": true,
+   "why": "A white TP-Link router with visible TP-Link logo, the company's own product.",
+   "file": "TP-Link TL-WR740N router HS2.jpg",
+   "at": "2026-12-18T13:56:30+00:00"
+  },
+  "0cba264890678eb04da5": {
+   "ok": true,
+   "why": "Old Trafford exterior with Manchester United sign, the team's ground named in the story",
+   "file": "Outside Old Trafford (3) (7712950584).jpg",
+   "at": "2026-12-18T13:57:35+00:00"
   }
  },
  "days": {
@@ -7411,8 +7435,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 92,
-   "refused": 36,
+   "calls": 96,
+   "refused": 37,
    "error": 0
   }
  }

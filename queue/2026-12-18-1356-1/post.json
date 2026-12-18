@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-18-1356-1",
+ "batch": "2026-12-18-1356",
+ "n": 1,
+ "created": "2026-12-18T13:56:38+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Japan Self-Defense Forces @ YASUKUNI shrine. (2992302546).jpg",
+   "credit": "Photo: MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN",
+    "licence": "CC BY 2.0",
+    "file": "Japan Self-Defense Forces @ YASUKUNI shrine. (2992302546).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Japan_Self-Defense_Forces_%40_YASUKUNI_shrine._%282992302546%29.jpg",
+    "title": "Japan Self-Defense Forces @ YASUKUNI shrine. (2992302546)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Japan approves a broad revision of its security policy\n\nJapan has approved wide defense revisions, and Prime Minister Sanae Takaichi has already sought a large rise in security spending. The revised policy cites a \"strong sense of crisis\" about how well Japan can protect its interests as the world changes quickly.\n\nReported by The Japan Times; Financial Times.\nFull article and sources: boardread.news/s/2026-12-18-1356-1\n\nSend this on if you sell to Japan's defense sector.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/"
+ ],
+ "links": [
+  "https://www.ft.com/content/6692743e-56d1-4f27-9b7e-f1ea9cd19da5?syn-25a6b1a6=1",
+  "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/"
+ ],
+ "headlines": [
+  "Japan approves a broad revision of its security policy"
+ ],
+ "share_for": "if you sell to Japan's defense sector",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Japan Self-Defense Forces @ YASUKUNI shrine. (2992302546).jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Japan Self-Defense Forces @ YASUKUNI shrine. (2992302546).jpg",
+ "score": 8.409,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Japanese Prime Minister, Liberal Democratic Party leader",
+ "image_query": "Japan Self-Defense Forces",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Japan has approved wide defense revisions, and Prime Minister Sanae Takaichi has already sought a large rise in security spending.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The revised policy cites a \"strong sense of crisis\" about how well Japan can protect its interests as the world changes quickly.",
+ "supported": "81d44f518ab4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-18T08:25:55+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-18T08:36:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+  "https://www.ft.com/content/6692743e-56d1-4f27-9b7e-f1ea9cd19da5?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Japan Self-Defense Forces @ YASUKUNI shrine. (2992302546).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN",
+  "licence": "CC BY 2.0",
+  "file": "Japan Self-Defense Forces @ YASUKUNI shrine. (2992302546).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Japan_Self-Defense_Forces_%40_YASUKUNI_shrine._%282992302546%29.jpg",
+  "title": "Japan Self-Defense Forces @ YASUKUNI shrine. (2992302546)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T13:56:38+00:00",
+ "story": ""
+}

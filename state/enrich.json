@@ -1,30 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T13:32:09+00:00",
-   "url": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
-   "urls": [
-    "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-16T13:32:09+00:00",
-   "url": "https://www.cnbc.com/2026/12/16/hsbc-upgrades-general-motors-stock-buy.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/16/hsbc-upgrades-general-motors-stock-buy.html"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-16T13:32:09+00:00",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
-   "urls": [
-    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690"
-   ],
-   "facts": 1
-  },
-  {
    "at": "2026-12-16T14:49:01+00:00",
    "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
    "urls": [
@@ -284,8 +260,7 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-17/ecb-hikes-for-third-time-to-combat-iran-war-boost-to-inflation"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-17T13:26:59+00:00",
@@ -293,29 +268,7 @@
    "urls": [
     "https://www.bloomberg.com/news/videos/2026-12-17/bloomberg-brief-12-17-2026-video"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.",
-     "label": "European Central Bank",
-     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV",
-     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-12-14T15:22:35.790+00:00",
-     "kind": "stat",
-     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=2&format=jsondata",
-     "src": "ecb",
-     "period": "2026-09-16"
-    },
-    {
-     "text": "The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026.",
-     "label": "European Central Bank",
-     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
-     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
-     "kind": "stat",
-     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?lastNObservations=2&format=jsondata",
-     "src": "ecb",
-     "period": "2026-09-16"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-17T14:02:03+00:00",
@@ -1002,6 +955,25 @@
      "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
      "src": "fred:FEDFUNDS",
      "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-18T13:52:26+00:00",
+   "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-18/uber-darden-ink-exclusive-deal-to-offer-olive-garden-delivery-on-uber-eats",
+    "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "Darden Restaurants filed an 8-K on Dec 18, 2026 under item 2.02: results of operations.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/0000940944-26-000079-index.htm",
+     "evidence": "SEC EDGAR submissions CIK0000940944: form 8-K filed 2026-12-18 items 2.02,9.01",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/submissions/CIK0000940944.json"
     }
    ]
   }

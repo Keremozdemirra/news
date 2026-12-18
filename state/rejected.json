@@ -14,31 +14,6 @@
   "n": 2,
   "why": "repeats recent headline R33"
  },
- "https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html": {
-  "at": "2026-12-17T13:35:07+00:00",
-  "n": 2,
-  "why": "repeats recent headline R3"
- },
- "https://www.theglobeandmail.com/world/article-european-union-leaders-zelensky-us-russia-putin/": {
-  "at": "2026-12-17T13:35:07+00:00",
-  "n": 2,
-  "why": "repeats recent headline R6"
- },
- "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html": {
-  "at": "2026-12-17T13:35:07+00:00",
-  "n": 1,
-  "why": "same event as story 10"
- },
- "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss": {
-  "at": "2026-12-17T13:35:07+00:00",
-  "n": 1,
-  "why": "same event as story 1"
- },
- "https://www.cbssports.com/nfl/news/drew-allar-will-howard-2027-nfl-draft-steelers-complicated-qb-future/": {
-  "at": "2026-12-17T13:37:21+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html": {
   "at": "2026-12-17T20:43:45+00:00",
   "n": 3,
@@ -403,5 +378,15 @@
   "at": "2026-12-18T13:21:12+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html": {
+  "at": "2026-12-18T13:56:31+00:00",
+  "n": 3,
+  "why": "headline: states an allegation as fact; say who alleges it: 'Elizabeth Holmes asks court to void fraud conviction', an a"
+ },
+ "https://www.scmp.com/news/hong-kong/society/article/3378661/eye-exam-smart-glasses-banned-dse-violators-disqualified": {
+  "at": "2026-12-18T13:56:31+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-18-1357-1",
+ "batch": "2026-12-18-1357",
+ "n": 1,
+ "created": "2026-12-18T13:58:00+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Arsenal draw Paris St-Germain in Women's Champions League play-offs\n\nArsenal · Sport\n\nArsenal meet Paris St-Germain in the knockout phase play-offs, which take place in early February. The play-off winners advance to the quarterfinals, which begin in late March.\n\nEarlier on BoardRead: BoardRead's 5th report on Arsenal in seven days. On 12 Dec: Arsenal beat Everton in Women's Super League with four goals.\n\nReported by CBS Sports; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-18-1357-1\n\n#arsenal #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-arsenal-face-psg-man-city-take-on-benfica-before-potential-barcelona-clash/"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+  "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-arsenal-face-psg-man-city-take-on-benfica-before-potential-barcelona-clash/"
+ ],
+ "headlines": [
+  "Arsenal draw Paris St-Germain in Women's Champions League play-offs"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.036,
+ "figure": "",
+ "company": "Arsenal",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Emirates Stadium",
+ "orgs": [],
+ "venue": "Emirates Stadium",
+ "logo_names": [],
+ "dek": "Arsenal meet Paris St-Germain in the knockout phase play-offs, which take place in early February.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The play-off winners advance to the quarterfinals, which begin in late March.",
+ "supported": "65e5f57491e7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-18T12:57:18+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-18T13:03:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-12-1353-2/",
+  "ref": "2026-12-12-1353-2",
+  "text": "BoardRead's 5th report on Arsenal in seven days. On 12 Dec: Arsenal beat Everton in Women's Super League with four goals."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-arsenal-face-psg-man-city-take-on-benfica-before-potential-barcelona-clash/",
+  "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T13:58:01+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

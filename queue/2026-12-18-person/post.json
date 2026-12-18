@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-18-person",
+ "kind": "story",
+ "created": "2026-12-18T13:52:25+00:00",
+ "publish_after": "2026-12-18T13:52:25+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "In the news: Benjamin Netanyahu"
+ ],
+ "refs": [
+  "2026-12-18-1016-3"
+ ],
+ "photo_of": "2026-12-18-1016-3",
+ "qa": {
+  "key": "d7be02d253a995662c4ca826",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-18T13:58:01+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0159,
+  "attempts": 1,
+  "dry": false
+ }
+}
