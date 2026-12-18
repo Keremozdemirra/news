@@ -7037,6 +7037,18 @@
    "why": "Bank of Japan's own Kobe Branch building, per the file title; an institution building.",
    "file": "Bank of Japan Kobe Branch.jpg",
    "at": "2026-12-18T03:46:36+00:00"
+  },
+  "e473801edf494accd89d": {
+   "ok": true,
+   "why": "ECB's own headquarters tower in Frankfurt, per file title, seen across the river.",
+   "file": "Frankfurt - New headquarters for the European Central Bank (ECB) (16334894341).jpg",
+   "at": "2026-12-18T04:18:26+00:00"
+  },
+  "5e90c53e940f6465cff1": {
+   "ok": true,
+   "why": "Crowded concourse inside Tottenham Hotspur Stadium, the named place and team's ground in the story.",
+   "file": "Concourse inside the Tottenham Hotspur Stadium.jpg",
+   "at": "2026-12-18T04:19:37+00:00"
   }
  },
  "days": {
@@ -7081,7 +7093,7 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 37,
+   "calls": 39,
    "refused": 15,
    "error": 0
   }

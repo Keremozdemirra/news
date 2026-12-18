@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-18-0418-1",
+ "batch": "2026-12-18-0418",
+ "n": 1,
+ "created": "2026-12-18T04:18:45+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SMBC Nikko set to top yen bond rankings for first time since 2020\n\nSMBC Nikko · Markets\n\nSMBC Nikko, the brokerage arm of Sumitomo Mitsui Financial Group, is set to take the top spot from Mizuho Securities. Mizuho Securities led the rankings for the past three years and is poised to slip to fourth.\n\nBoardRead check: One US dollar bought 161.19 yen on 17 Dec 2026, against 159.97 a month earlier. Source: ECB reference rates.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-18-0418-1\n\nSend this on if you issue yen bonds or invest in them.\n\n#smbcnikko #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/smbc-nikko-set-to-regain-top-yen-bond-ranking-after-six-years",
+  "https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/"
+ ],
+ "headlines": [
+  "SMBC Nikko set to top yen bond rankings for first time since 2020"
+ ],
+ "share_for": "if you issue yen bonds or invest in them",
+ "categories": [
+  "news"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.961,
+ "figure": "",
+ "company": "SMBC Nikko",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Japanese yen banknotes",
+ "orgs": [
+  "SMBC Nikko",
+  "Mizuho Securities",
+  "Sumitomo Mitsui Financial Group"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "SMBC Nikko, the brokerage arm of Sumitomo Mitsui Financial Group, is set to take the top spot from Mizuho Securities.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mizuho Securities led the rankings for the past three years and is poised to slip to fourth.",
+ "supported": "60423d13c553",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-18T00:09:03+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-18T02:58:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "One US dollar bought 161.19 yen on 17 Dec 2026, against 159.97 a month earlier.",
+  "source": "ECB reference rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/",
+  "https://www.bloomberg.com/news/articles/2026-12-18/smbc-nikko-set-to-regain-top-yen-bond-ranking-after-six-years"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T04:18:45+00:00",
+ "story": ""
+}

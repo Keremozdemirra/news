@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T09:23:36+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T09:24:31+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T09:59:18+00:00",
    "checked": 5,
    "held": 1,
@@ -1199,34 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T04:18:05+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T04:19:25+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/technology/article-google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-ftc-settlement/",
-   "headline": "Google to pay $1 billion in FTC settlement",
-   "claim": "H",
-   "text": "The settlement requires Google to let parents and schools switch children's searches to a web search mode in place of AI mode.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T16:27:56+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election",
-   "headline": "Insee says French economy will stay sluggish through first half of 2027",
-   "claim": "H",
-   "text": "Insee says French economy will stay sluggish through first half of 2027",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T16:27:56+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
-   "headline": "Supreme Court agrees to review bans on high-capacity gun magazines",
-   "claim": "H",
-   "text": "Supreme Court agrees to review bans on high-capacity gun magazines",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T16:27:56+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
    "headline": "Supreme Court to review bans on high-capacity gun magazines",
@@ -3786,6 +3761,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-18T03:45:46+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/",
+   "headline": "SMBC Nikko set to top yen bond rankings for first time since 2020",
+   "claim": "C",
+   "text": "SMBC Nikko set to top yen bond rankings",
+   "why": "drops 'first time since 2020' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T04:18:05+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+   "headline": "Rayson Hi-Tech jumps as much",
+   "claim": "H",
+   "text": "Shares reached HK$332 against an offer price of HK$218, with the retail offering 713 times oversubscribed.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T04:18:05+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1",
+   "headline": "Chinese IPO applications fall 94% in the second half",
+   "claim": "H",
+   "text": "Chinese IPO applications fall 94% in the second half",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T04:18:05+00:00"
   }
  ]
 }
