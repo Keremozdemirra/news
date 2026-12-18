@@ -6857,6 +6857,36 @@
    "why": "Amazon-branded office building (Hyderabad campus) with visible Amazon sign, the company the story is about",
    "file": "Amazon Hyderabad Campus.jpg",
    "at": "2026-12-18T00:39:01+00:00"
+  },
+  "a08abd895cc8a8bbc8b6": {
+   "ok": true,
+   "why": "A Bank of Japan branch building (Matsumoto), the institution's own premises, though a regional branch.",
+   "file": "Bank of Japan(Matsumoto branch).jpg",
+   "at": "2026-12-18T01:08:15+00:00"
+  },
+  "5f86f1ac4adbd0f33de4": {
+   "ok": true,
+   "why": "Euro sculpture with gold star outside the ECB building in Frankfurt, the institution's own landmark",
+   "file": "European Central Bank, Frankfurt, Germany (6620592883).jpg",
+   "at": "2026-12-18T01:08:30+00:00"
+  },
+  "9358a46c67c119cd3279": {
+   "ok": true,
+   "why": "Official portrait of Sara Duterte, per file title, in green dress beside flag and emblem.",
+   "file": "VPSD Official Photo (cropped).jpg",
+   "at": "2026-12-18T01:08:36+00:00"
+  },
+  "46109ef6380645e233b6": {
+   "ok": true,
+   "why": "Stone office building identified as a Bank of Japan branch, the institution's own building.",
+   "file": "Bank of Japan Kobe Branch.jpg",
+   "at": "2026-12-18T01:08:51+00:00"
+  },
+  "2cd1ea13db549705168d": {
+   "ok": true,
+   "why": "Close-up of white line markings on a clay tennis court, illustrating the sport itself.",
+   "file": "Tennis line markings (Unsplash).jpg",
+   "at": "2026-12-18T01:09:47+00:00"
   }
  },
  "days": {
@@ -6901,7 +6931,7 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 7,
+   "calls": 12,
    "refused": 2,
    "error": 0
   }

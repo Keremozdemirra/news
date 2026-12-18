@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-18-0108-1",
+ "batch": "2026-12-18-0108",
+ "n": 1,
+ "created": "2026-12-18T01:08:46+00:00",
+ "layout": "photo",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Japan's core consumer inflation rises to a one-year high in November\n\nCore inflation reached a one-year high in November, and a Bank of Japan rate hike is widely expected; the narrower gauge held at 2.2%.\n\nReported by The Straits Times; CNA; CNBC.\nFull article and sources: boardread.news/s/2026-12-18-0108-1\n\nSend this on if you follow Japan's economy or the Bank of Japan.\n\n#inflation #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/japans-core-consumer-inflation-jumps-in-november"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/japans-core-consumer-inflation-jumps-in-november-6724371",
+  "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+  "https://www.straitstimes.com/business/japans-core-consumer-inflation-jumps-in-november"
+ ],
+ "headlines": [
+  "Japan's core consumer inflation rises to a one-year high in November"
+ ],
+ "share_for": "if you follow Japan's economy or the Bank of Japan",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "Bank of Japan Kobe Branch.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bank of Japan Kobe Branch.jpg",
+ "score": 9.92,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Tokyo supermarket",
+ "orgs": [
+  "Bank of Japan"
+ ],
+ "venue": "Bank of Japan",
+ "logo_names": [],
+ "dek": "Core inflation reached a one-year high in November, and a Bank of Japan rate hike is widely expected; the narrower gauge held at 2.2%.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "4af08949faa2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-17T23:45:11+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-18T00:00:10+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-18T00:37:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 129,
+    "s": "2.2%",
+    "quote": "… held steady at 2.2%.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/business/japans-core-consumer-inflation-jumps-in-november",
+  "https://www.channelnewsasia.com/business/japans-core-consumer-inflation-jumps-in-november-6724371",
+  "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+ ],
+ "credit": "Photo: Suikotei, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Bank of Japan Kobe Branch.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Suikotei",
+  "licence": "CC BY 4.0",
+  "file": "Bank of Japan Kobe Branch.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Kobe_Branch.jpg",
+  "title": "Bank of Japan Kobe Branch",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T01:08:46+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "Bank of Japan(Matsumoto branch).jpg",
+  "now": "Bank of Japan Kobe Branch.jpg",
+  "at": "2026-12-18T01:08:57+00:00"
+ },
+ "web_reason": "copy check: no report under the dek"
+}

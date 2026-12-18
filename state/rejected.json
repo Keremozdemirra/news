@@ -363,5 +363,15 @@
   "at": "2026-12-17T23:56:20+00:00",
   "n": 1,
   "why": "same event as story 4"
+ },
+ "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html": {
+  "at": "2026-12-18T01:08:38+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-49ers-vs-chargers-nfl-week-15-thursday-night-football/": {
+  "at": "2026-12-18T01:09:48+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

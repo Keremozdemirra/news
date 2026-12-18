@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T03:53:46+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T04:33:29+00:00",
-   "checked": 5,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T05:09:14+00:00",
    "checked": 5,
    "held": 2,
@@ -1199,42 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T01:08:09+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T01:09:39+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1",
-   "headline": "Turkey threatens retaliation against EU's Made in Europe rules",
-   "claim": "H",
-   "text": "Turkey threatens retaliation against EU's Made in Europe rules",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T13:36:52+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
-   "headline": "Modi accused of conflict of interest over Toronto rally funding",
-   "claim": "H",
-   "text": "Modi accused of conflict of interest over Toronto rally funding",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T13:36:52+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss",
-   "headline": "Four key bowlers miss second Test in Adelaide for Australia and New Zealand",
-   "claim": "C",
-   "text": "Injuries rule out four key bowlers in Adelaide Test",
-   "why": "adds injuries as the cause, which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T13:39:00+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss",
-   "headline": "Four key bowlers miss second Test in Adelaide for Australia and New Zealand",
-   "claim": "H",
-   "text": "Four key bowlers miss second Test in Adelaide for Australia and New Zealand",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T13:39:00+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
    "headline": "European Commission refers Spain to EU court",
@@ -3782,6 +3749,42 @@
    "text": "Japan's headline inflation rises to 2.5% from 2.3%",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T00:36:50+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
+   "headline": "Philippine Senate removes Sara Duterte as vice president",
+   "claim": "S2",
+   "text": "An open political war with Ferdinand Marcos came to dominate two years of her time in office.",
+   "why": "source says Marcos war 'would dominate'; copy states it happened",
+   "verdict": "line dropped",
+   "at": "2026-12-18T01:08:09+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/japans-core-consumer-inflation-jumps-in-november",
+   "headline": "Japan's core consumer inflation rises to a one-year high in November",
+   "claim": "H",
+   "text": "Core inflation reached a one-year high in November, and a Bank of Japan rate hike is widely expected; the narrower gauge held at 2.2%.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T01:08:09+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/18/marketa-vondrousova-doping-ban-barred-from-attending-australian-open-2027",
+   "headline": "Tennis anti-doping body bars Marketa Vondrousova from Australian Open",
+   "claim": "S1",
+   "text": "The Czech player is 27 and was suspended in June after she would not open her door to a doping control officer in December 2025.",
+   "why": "source says banned for four years, copy says suspended",
+   "verdict": "line dropped",
+   "at": "2026-12-18T01:09:39+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/18/marketa-vondrousova-doping-ban-barred-from-attending-australian-open-2027",
+   "headline": "Tennis anti-doping body bars Marketa Vondrousova from Australian Open",
+   "claim": "H",
+   "text": "The 2023 Wimbledon champion, serving a four-year doping ban for refusing a test, cannot attend even as a fan, while her partner plays doubles.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T01:09:39+00:00"
   }
  ]
 }
