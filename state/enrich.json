@@ -302,29 +302,7 @@
     "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
     "https://www.techmeme.com/261217/p47#a261217p47"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Microsoft reported revenue of $92.28 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $77.67 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
-     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000789019 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 92279000000; year earlier 2025-07-01 to 2025-09-30 val 77673000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Microsoft reported net income of $36.63 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $27.75 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0000789019 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 36629000000; year earlier 2025-07-01 to 2025-09-30 val 27747000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-17T18:54:18+00:00",
@@ -334,8 +312,7 @@
     "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
     "https://www.techmeme.com/261217/p42#a261217p42"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-17T18:54:18+00:00",
@@ -343,8 +320,7 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-17T20:37:23+00:00",

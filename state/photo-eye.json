@@ -7523,6 +7523,36 @@
    "why": "US Capitol building, seat of the House whose Ethics Committee the story concerns.",
    "file": "Close-up US Capitol Photo.jpg",
    "at": "2026-12-18T18:30:35+00:00"
+  },
+  "bd99435f2061ca29dad7": {
+   "ok": false,
+   "why": "Cherry blossom trees and strollers; Capitol dome is a tiny distant detail, blossoms dominate.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-18T19:03:38+00:00"
+  },
+  "94480281b6f162957996": {
+   "ok": true,
+   "why": "The U.S. Capitol building, dome and Senate side, which the story names.",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-18T19:03:47+00:00"
+  },
+  "1c62921c5a2556c3fe2c": {
+   "ok": true,
+   "why": "Exterior of the Banco de la República building in Barranquilla, the institution's own building.",
+   "file": "Barranquilla Banco de la República.jpg",
+   "at": "2026-12-18T19:04:03+00:00"
+  },
+  "99600d6bc7dd6c5ab1ac": {
+   "ok": true,
+   "why": "Amazon Spheres under construction in Seattle, Amazon's own headquarters building, matching the story's company.",
+   "file": "Amazon Spheres under construction, August 2016 (30676330475).jpg",
+   "at": "2026-12-18T19:04:12+00:00"
+  },
+  "2eb645ad6b89bb1d605a": {
+   "ok": true,
+   "why": "Amazon-branded office building with visible Amazon sign, the company named in the story",
+   "file": "Amazon Hyderabad Campus.jpg",
+   "at": "2026-12-18T19:04:40+00:00"
   }
  },
  "days": {
@@ -7567,8 +7597,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 118,
-   "refused": 42,
+   "calls": 123,
+   "refused": 43,
    "error": 0
   }
  }

@@ -9,19 +9,9 @@
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/": {
-  "at": "2026-12-17T18:48:03+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.bloomberg.com/news/videos/2026-12-17/opinion-don-t-abolish-the-house-of-lords-video": {
   "at": "2026-12-17T20:06:13+00:00",
   "n": 4,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/": {
-  "at": "2026-12-17T19:00:33+00:00",
-  "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates": {
@@ -308,5 +298,20 @@
   "at": "2026-12-18T18:32:18+00:00",
   "n": 1,
   "why": "does not fit its slot"
+ },
+ "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html": {
+  "at": "2026-12-18T19:04:14+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/": {
+  "at": "2026-12-18T19:04:14+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-18T19:04:58+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

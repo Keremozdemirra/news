@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T04:40:51+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T05:14:16+00:00",
-   "checked": 8,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T05:17:24+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T19:03:25+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T19:04:58+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
-   "headline": "France's top court rejects Marine Le Pen's challenge to her conviction",
-   "claim": "W",
-   "text": "French voters learn the outcome of her appeal shortly before the April presidential election.",
-   "why": "source says ruling only expected; copy states outcome as certain",
-   "verdict": "line dropped",
-   "at": "2026-12-17T05:54:41+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
-   "headline": "Congress clears full retirement pay for combat-injured veterans",
-   "claim": "H",
-   "text": "Congress clears full retirement pay for combat-injured veterans",
-   "why": "source body says only the House passed it",
-   "at": "2026-12-17T05:54:41+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/ecc6c0b0-adfa-4df7-9a6f-2a48f7b89ad3?syn-25a6b1a6=1",
-   "headline": "Insee says France's economy stays weak through mid-2027",
-   "claim": "H",
-   "text": "Business investment has fallen as the heavily indebted state pulls back support and raises taxes, with high energy and borrowing costs adding to the drag.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T05:54:41+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
-   "headline": "France's top court rejects Marine Le Pen's challenge to her conviction",
-   "claim": "H",
-   "text": "The ruling clears the way for her appeal in March, with a verdict likely just weeks before the April presidential vote.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T05:54:41+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video",
    "headline": "Iran widens attacks on merchant ships while oil flows hold",
@@ -3793,6 +3758,41 @@
    "text": "Mexico freezes more than 1.8 billion pesos in accounts in corruption probe",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T18:29:32+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/",
+   "headline": "Schumer says AI guardrails will top Democrats' agenda in new Congress",
+   "claim": "C",
+   "text": "Schumer says AI guardrails top Democrats' agenda",
+   "why": "drops 'will' and 'in new Congress' timing qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T19:03:25+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/18/canada-s-supreme-court-strikes-down-random-traffic-stops-over-racial-profiling_6807650_4.html",
+   "headline": "Canada's Supreme Court strikes down Québec rule on random traffic stops",
+   "claim": "C",
+   "text": "Canada's Supreme Court voids Québec traffic stop rule",
+   "why": "drops 'random', broadening the rule voided",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T19:03:25+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/",
+   "headline": "Schumer says AI guardrails will top Democrats' agenda in new Congress",
+   "claim": "H",
+   "text": "The party is preparing a wave of AI bills that would break sharply with the approach Republicans have taken on the technology.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T19:03:25+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/18/canada-s-supreme-court-strikes-down-random-traffic-stops-over-racial-profiling_6807650_4.html",
+   "headline": "Canada's Supreme Court strikes down Québec rule on random traffic stops",
+   "claim": "H",
+   "text": "Canada's Supreme Court strikes down Québec rule on random traffic stops",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T19:03:25+00:00"
   }
  ]
 }

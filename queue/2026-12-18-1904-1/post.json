@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-18-1904-1",
+ "batch": "2026-12-18-1904",
+ "n": 1,
+ "created": "2026-12-18T19:04:34+00:00",
+ "layout": "photo",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Quebec asks banks to review bond processes after Alphabet, Amazon deals\n\nAlphabet · Markets\n\nThe request aims to avoid a potential collision on future bond deals. A wave of financing by US hyperscalers had disrupted Canada's relatively small market.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-18-1904-1\n\n#alphabet #amazon #banking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/quebec-asks-banks-to-review-processes-after-alphabet-amazon-bond-deals"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/quebec-asks-banks-to-review-processes-after-alphabet-amazon-bond-deals"
+ ],
+ "headlines": [
+  "Quebec asks banks to review bond processes after Alphabet, Amazon deals"
+ ],
+ "cover": "Quebec asks banks to review bond processes",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "Amazon Hyderabad Campus.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Amazon Hyderabad Campus.jpg",
+ "score": 8.219,
+ "figure": "",
+ "company": "Alphabet",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Alphabet",
+  "Amazon"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Alphabet",
+  "Amazon"
+ ],
+ "dek": "The request aims to avoid a potential collision on future bond deals.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A wave of financing by US hyperscalers had disrupted Canada's relatively small market.",
+ "supported": "c9b2574ec936",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-18T17:15:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/quebec-asks-banks-to-review-processes-after-alphabet-amazon-bond-deals"
+ ],
+ "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+ "credit_file": "Amazon Hyderabad Campus.jpg",
+ "logo_meta": [
+  {
+   "name": "Alphabet",
+   "file": "Alphabet Inc Logo 2015.svg",
+   "licence": "Public domain",
+   "creator": "Alphabet Inc.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Alphabet_Inc_Logo_2015.svg",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "name": "Amazon",
+   "file": "Amazon 2024.svg",
+   "licence": "Public domain",
+   "creator": "Amazon.com, Inc., Koto, and NaN (typeface creator)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Kavali Chandrakanth KCK",
+  "licence": "CC0",
+  "file": "Amazon Hyderabad Campus.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Amazon_Hyderabad_Campus.jpg",
+  "title": "Amazon Hyderabad Campus",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T19:04:34+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "Amazon Spheres under construction, August 2016 (30676330475).jpg",
+  "now": "Amazon Hyderabad Campus.jpg",
+  "at": "2026-12-18T19:04:46+00:00"
+ }
+}
