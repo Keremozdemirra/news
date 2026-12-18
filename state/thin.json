@@ -1,20 +1,4 @@
 {
- "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2872": {
-  "at": "2026-12-17T10:59:42+00:00",
-  "n": 1
- },
- "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat": {
-  "at": "2026-12-17T10:59:42+00:00",
-  "n": 1
- },
- "https://www.bloomberg.com/news/articles/2026-12-17/temasek-backed-ust-global-said-to-weigh-1-billion-ipo-in-india": {
-  "at": "2026-12-17T10:59:42+00:00",
-  "n": 1
- },
- "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html": {
-  "at": "2026-12-17T10:59:42+00:00",
-  "n": 1
- },
  "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/xi-charms-trump/": {
   "at": "2026-12-17T11:41:25+00:00",
   "n": 2
@@ -233,6 +217,14 @@
  },
  "https://www.bloomberg.com/news/articles/2026-12-18/saudi-e-commerce-firm-eyes-ipo-despite-war-and-regulatory-shifts": {
   "at": "2026-12-18T10:51:14+00:00",
+  "n": 1
+ },
+ "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades": {
+  "at": "2026-12-18T11:24:35+00:00",
+  "n": 2
+ },
+ "https://businessday.ng/politics/article/supreme-court-affirms-ndcs-registration-by-inec/": {
+  "at": "2026-12-18T11:24:35+00:00",
   "n": 1
  }
 }

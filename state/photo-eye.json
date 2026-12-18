@@ -7301,6 +7301,12 @@
    "why": "Man in glasses and blue shirt speaking, file titled Anwar Ibrahim, the story's named prime minister",
    "file": "Anwar Ibrahim.jpg",
    "at": "2026-12-18T10:51:49+00:00"
+  },
+  "c2da233ed2d7c08ca5ef": {
+   "ok": false,
+   "why": "Container ship at the Baltic Container Terminal in Gdynia, Poland, not Malaysia.",
+   "file": "Baltic Container Terminal in Gdynia.jpg",
+   "at": "2026-12-18T11:24:26+00:00"
   }
  },
  "days": {
@@ -7345,8 +7351,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 81,
-   "refused": 30,
+   "calls": 82,
+   "refused": 31,
    "error": 0
   }
  }

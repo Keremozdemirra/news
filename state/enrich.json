@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T11:02:28+00:00",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2847",
-   "urls": [
-    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2847"
-   ],
-   "facts": 1
-  },
-  {
-   "at": "2026-12-16T11:02:28+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
-    "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
-    "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
-   ],
-   "facts": 1
-  },
-  {
    "at": "2026-12-16T12:17:50+00:00",
    "url": "https://www.cnbc.com/2026/12/16/procter-gamble-stock-piper-sandler-upgrade.html",
    "urls": [
@@ -267,23 +249,7 @@
    "urls": [
     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Member States could back irrigation expansion in water-stressed areas only if water use falls at the same time, and water investments would qualify for higher EU co-financing.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869",
-     "evidence": "Member States will also benefit from new possibilities to support the expansion of irrigation in areas suffering from water stress, only when water use is reduced at the same time. The proposed amendments to the CAP also reduce administrative burdens.",
-     "kind": "release"
-    },
-    {
-     "text": "The Commission's first support package, adopted in July 2026, targeted farmers hit by the sharp rise in fertiliser prices.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869",
-     "evidence": "In July 2026, the Commission adopted a first support package . It targeted farmers affected by the sharp increase in fertiliser prices. The urgent need to address the impact of the ongoing Middle East crisis, and the need for additional climate and water resilience, has prompted the Commission to propose further targeted measures.",
-     "kind": "release"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-17T10:52:08+00:00",
@@ -291,8 +257,7 @@
    "urls": [
     "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-17T11:36:09+00:00",

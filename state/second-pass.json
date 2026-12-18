@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T20:05:25+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T20:07:06+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T20:44:00+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,42 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T11:24:17+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T11:24:50+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html",
-   "headline": "France's highest court rejects Marine Le Pen's constitutional challenge",
-   "claim": "C",
-   "text": "France's top court rejects Marine Le Pen's challenge",
-   "why": "drops 'constitutional' qualifier from the challenge",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T23:00:30+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1",
-   "headline": "Argentina's Congress suspends 2027 primary elections",
-   "claim": "H",
-   "text": "Argentina's Congress suspends 2027 primary elections",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T23:00:30+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/brazils-senate-approves-bill-expanding-watchdog-powers-oversee-big-tech-6721551",
-   "headline": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
-   "claim": "H",
-   "text": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T23:00:30+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html",
-   "headline": "France's highest court rejects Marine Le Pen's constitutional challenge",
-   "claim": "H",
-   "text": "France's highest court rejects Marine Le Pen's constitutional challenge",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T23:00:30+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/article-google-asks-quebec-regulator-to-reject-data-centre-electricity-rate/",
    "headline": "Google asks Quebec regulator to reject data center power rate increase",
@@ -3793,6 +3760,38 @@
    "text": "China investigates sale of sick-pig meat to Harbin slaughterhouses",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T10:50:23+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "headline": "Google bans AI agents from its ad platforms from January 2027",
+   "claim": "H",
+   "text": "Google bans AI agents from its ad platforms from January 2027",
+   "why": "Sources say ban covers access without permission; headline omits this.",
+   "at": "2026-12-18T11:24:17+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "headline": "Israeli strike kills four Nepalese UN peacekeepers in Syria",
+   "claim": "H",
+   "text": "Israeli strike kills four Nepalese UN peacekeepers in Syria",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T11:24:17+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/dutch-economy-growing-faster-on-ai-chip-boom-central-bank-says",
+   "headline": "Dutch central bank raises 2026 growth forecast on AI chip demand",
+   "claim": "H",
+   "text": "Dutch central bank raises 2026 growth forecast on AI chip demand",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T11:24:17+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+   "headline": "Japan approves overhaul of its defense policy",
+   "claim": "H",
+   "text": "Japan approves overhaul of its defense policy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T11:24:17+00:00"
   }
  ]
 }

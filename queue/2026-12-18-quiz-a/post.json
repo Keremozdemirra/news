@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-18-quiz-a",
+ "kind": "story",
+ "created": "2026-12-18T11:22:32+00:00",
+ "publish_after": "2026-12-18T11:23:32+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Guess the company answer"
+ ],
+ "after": "2026-12-18-quiz",
+ "refs": [
+  "2026-12-16-1845-1"
+ ],
+ "qa": {
+  "key": "a82700d93e10cffd34e3638e",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-18T11:24:52+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.016,
+  "attempts": 1,
+  "dry": false
+ }
+}
