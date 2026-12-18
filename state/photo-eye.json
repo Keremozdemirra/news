@@ -7307,6 +7307,36 @@
    "why": "Container ship at the Baltic Container Terminal in Gdynia, Poland, not Malaysia.",
    "file": "Baltic Container Terminal in Gdynia.jpg",
    "at": "2026-12-18T11:24:26+00:00"
+  },
+  "02ca393915cbfc979ead": {
+   "ok": false,
+   "why": "Protester holding a 2009 Monopoly-themed poster; main subject is an unnamed man, not the bank.",
+   "file": "Flickr - NewsPhoto! - Omsingel De Nederlandsche Bank (1).jpg",
+   "at": "2026-12-18T12:36:09+00:00"
+  },
+  "618ba72ff828e37d1d6d": {
+   "ok": false,
+   "why": "2009 protest crowd with 'Belast de rijken' posters; not the bank building, a different subject.",
+   "file": "Flickr - NewsPhoto! - Omsingel De Nederlandsche Bank (11).jpg",
+   "at": "2026-12-18T12:36:12+00:00"
+  },
+  "1210bd6eceab7f0c7819": {
+   "ok": false,
+   "why": "Man speaking at a protest rally podium; unnamed person, not the bank's head or building.",
+   "file": "Flickr - NewsPhoto! - Omsingel De Nederlandsche Bank (3).jpg",
+   "at": "2026-12-18T12:36:15+00:00"
+  },
+  "e6b6d95f432818ce755e": {
+   "ok": false,
+   "why": "2009 protest at the bank: unnamed speaker and anti-crisis banner dominate, unrelated to the forecast story.",
+   "file": "Flickr - NewsPhoto! - Omsingel De Nederlandsche Bank (4).jpg",
+   "at": "2026-12-18T12:36:20+00:00"
+  },
+  "d1159841ae161c4f2b1f": {
+   "ok": true,
+   "why": "Portrait of Jensen Huang per file title, in leather jacket, matching the story's named subject.",
+   "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+   "at": "2026-12-18T12:37:04+00:00"
   }
  },
  "days": {
@@ -7351,8 +7381,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 82,
-   "refused": 31,
+   "calls": 87,
+   "refused": 35,
    "error": 0
   }
  }

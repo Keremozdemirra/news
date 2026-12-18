@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T21:19:06+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T21:59:55+00:00",
    "checked": 4,
    "held": 3,
@@ -1199,52 +1193,15 @@
    "checked": 5,
    "held": 5,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T12:36:03+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/article-google-asks-quebec-regulator-to-reject-data-centre-electricity-rate/",
-   "headline": "Google asks Quebec regulator to reject data center power rate increase",
-   "claim": "H",
-   "text": "Google asks Quebec regulator to reject data center power rate increase",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T23:37:41+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/brazils-senate-approves-bill-expanding-watchdog-powers-oversee-big-tech-6721551",
-   "headline": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
-   "claim": "H",
-   "text": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T23:37:41+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042",
-   "headline": "Senate votes unanimously for ban on Chinese cars until at least 2042",
-   "claim": "C",
-   "text": "Senate votes to ban Chinese cars until at least 2042",
-   "why": "drops 'unanimously' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T00:13:26+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/environment/article/2026/12/17/scientists-warn-of-pending-global-bleaching-event_6805834_114.html",
-   "headline": "Study: around 75 percent of reefs in three regions face severe bleaching risk",
-   "claim": "C",
-   "text": "Study: around 75% of reefs face severe bleaching risk",
-   "why": "drops 'in three regions' scope qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T00:13:26+00:00"
-  },
-  {
-   "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
-   "headline": "Bank of Japan issues preliminary flow of funds figures for Q3 2026",
-   "claim": "C",
-   "text": "Bank of Japan issues preliminary flow of funds figures",
-   "why": "drops 'for Q3 2026' period",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T00:13:26+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/article-google-asks-quebec-regulator-to-reject-data-centre-electricity-rate/",
    "headline": "Google urges Quebec regulator to turn down data center power rate hike",
@@ -3789,6 +3746,49 @@
    "text": "Nvidia shares jump nearly 12% after Lutnick says Huang should not face charges",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T11:59:05+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
+   "headline": "Lutnick says Nvidia CEO Jensen Huang should not face criminal charges",
+   "claim": "S2",
+   "text": "Nvidia is reportedly offering cloud providers a new model that shares revenue.",
+   "why": "source says 'pitching' a model to cloud providers; copy says 'offering'",
+   "verdict": "line dropped",
+   "at": "2026-12-18T12:36:03+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "headline": "Israeli strike kills four Nepalese peacekeepers in Syria",
+   "claim": "H",
+   "text": "Israeli strike kills four Nepalese peacekeepers in Syria",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T12:36:03+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/dutch-economy-growing-faster-on-ai-chip-boom-central-bank-says",
+   "headline": "Dutch central bank raises 2026 growth forecast",
+   "claim": "H",
+   "text": "A global AI investment boom is lifting demand for Dutch semiconductor products, which pushed the bank to lift its outlook for next year.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T12:36:03+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+   "headline": "Japan approves revisions to its security policy",
+   "claim": "H",
+   "text": "Japan approves revisions to its security policy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T12:36:03+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "German states approve a step toward possibly banning far-right AfD",
+   "claim": "H",
+   "text": "Even some political opponents of the far-right party worry that a ban effort could backfire.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T12:36:03+00:00"
   }
  ]
 }
