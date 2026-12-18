@@ -7577,6 +7577,12 @@
    "why": "Amazon's own office building with visible Amazon sign, Hyderabad campus, matching the company in the story.",
    "file": "Amazon Hyderabad Campus.jpg",
    "at": "2026-12-18T19:39:58+00:00"
+  },
+  "b46564775a6e5c638460": {
+   "ok": true,
+   "why": "The European Central Bank's own tower in Frankfurt, seen from below behind a fence.",
+   "file": "European Central Bank building, Frankfurt.jpg",
+   "at": "2026-12-18T20:43:10+00:00"
   }
  },
  "days": {
@@ -7621,7 +7627,7 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 127,
+   "calls": 128,
    "refused": 46,
    "error": 0
   }
