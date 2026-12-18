@@ -7553,6 +7553,30 @@
    "why": "Amazon-branded office building with visible Amazon sign, the company named in the story",
    "file": "Amazon Hyderabad Campus.jpg",
    "at": "2026-12-18T19:04:40+00:00"
+  },
+  "1e3f7a4f48f5106dee7f": {
+   "ok": false,
+   "why": "Solar panels beside a Czech nuclear plant's cooling tower, not Cuba or Chinese panels.",
+   "file": "Solar panels near Dukovany Nuclear Power Station near Dukovany, Třebíč District.jpg",
+   "at": "2026-12-18T19:39:06+00:00"
+  },
+  "72b679cfd81981758a43": {
+   "ok": false,
+   "why": "Amazon Spheres under construction, scaffolding visible; old construction scene, unrelated to a SageMaker software story.",
+   "file": "Amazon Spheres under construction, August 2016 (30676330475).jpg",
+   "at": "2026-12-18T19:39:30+00:00"
+  },
+  "59a3b9ce16298a27817e": {
+   "ok": false,
+   "why": "Fisheye view of a person among server racks at an observatory; generic, not Amazon.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-18T19:39:38+00:00"
+  },
+  "3e9cc3c7d9d00bd5e4bb": {
+   "ok": true,
+   "why": "Amazon's own office building with visible Amazon sign, Hyderabad campus, matching the company in the story.",
+   "file": "Amazon Hyderabad Campus.jpg",
+   "at": "2026-12-18T19:39:58+00:00"
   }
  },
  "days": {
@@ -7597,8 +7621,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 123,
-   "refused": 43,
+   "calls": 127,
+   "refused": 46,
    "error": 0
   }
  }

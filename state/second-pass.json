@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T05:17:24+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T05:47:58+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T05:48:38+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,62 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T19:38:42+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T19:40:48+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video",
-   "headline": "Iran widens attacks on merchant ships while oil flows hold",
-   "claim": "H",
-   "text": "Iran widens attacks on merchant ships while oil flows hold",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T05:54:41+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10972833",
-   "headline": "Woori Bank hit by suspected AI-powered cyberattack, 14,175 records exposed",
-   "claim": "H",
-   "text": "The breach hit a partner-services system and exposed 13,437 employee records and 738 others, adding to a run of hacks at South Korean lenders.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T05:54:41+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-   "headline": "Trump vetoes bill forcing release of more Epstein files",
-   "claim": "S2",
-   "text": "The bill would reverse two years of Justice Department work to protect victim identities, Trump said.",
-   "why": "Source doesn't attribute this to Trump; copy adds 'Trump said'.",
-   "verdict": "line dropped",
-   "at": "2026-12-17T06:30:15+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban",
-   "headline": "Mini-fracking approved at West Newton site despite UK fracking ban",
-   "claim": "S2",
-   "text": "A Conservative government first banned fracking in 2019.",
-   "why": "'first' is added; source doesn't say the ban was earlier.",
-   "verdict": "line dropped",
-   "at": "2026-12-17T06:30:15+00:00"
-  },
-  {
-   "url": "https://www.abc.net.au/news/2026-12-17/cofco-fined-15-million-for-illegal-australian-wheat-market-moves/107510778",
-   "headline": "Australia's Federal Court fines COFCO $15 million over 2022 wheat trading",
-   "claim": "C",
-   "text": "Australian court fines COFCO $15M over wheat trading",
-   "why": "Drops '2022' and 'Federal' from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T06:30:15+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/science-health/jaxa-mars-photos/",
-   "headline": "Japan's Mars-bound probe photographs Mars, Jupiter and Uranus",
-   "claim": "C",
-   "text": "Japan's Mars probe photographs Mars, Jupiter and Uranus",
-   "why": "Drops 'Mars-bound'; 'Mars probe' implies it is already at Mars.",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T06:30:15+00:00"
-  },
   {
    "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner",
    "headline": "NBA expected to award Seattle team to Kraken owner Samantha Holloway",
@@ -3793,6 +3740,59 @@
    "text": "Canada's Supreme Court strikes down Québec rule on random traffic stops",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T19:03:25+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211",
+   "headline": "Investor says Imperial Brands should seek £52 a share or walk away",
+   "claim": "C",
+   "text": "Investor says Imperial should seek £52 or walk away",
+   "why": "drops 'a share', leaving £52 unit unclear",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T19:38:42+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+   "headline": "Poncle releases Vampire Party, free on Steam until December 18",
+   "claim": "C",
+   "text": "Poncle releases Vampire Party, free until December 18",
+   "why": "drops 'on Steam' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T19:38:42+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/new-us-sanctions-target-cuba-s-reliance-on-chinese-solar-panels",
+   "headline": "US sanctions Cuba's solar industry, which relies on Chinese panels",
+   "claim": "C",
+   "text": "US sanctions Cuba's Chinese solar panel reliance",
+   "why": "sanctions object changed from Cuba's solar industry to reliance",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T19:38:42+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/mexico-freezes-89-million-in-accounts-tied-to-corruption-probe",
+   "headline": "Mexico freezes $89 million in bank accounts tied to a corruption probe",
+   "claim": "C",
+   "text": "Mexico freezes $89 million in corruption probe accounts",
+   "why": "drops 'tied to' hedge; accounts not shown to belong to probe",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T19:38:42+00:00"
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+   "headline": "Amazon SageMaker AI inference recommendations accept numeric targets",
+   "claim": "C",
+   "text": "SageMaker AI recommendations accept numeric targets",
+   "why": "drops 'inference', broadening scope to all SageMaker recommendations",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T19:38:42+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211",
+   "headline": "Investor says Imperial Brands should seek £52 a share or walk away",
+   "claim": "H",
+   "text": "Investor says Imperial Brands should seek £52 a share or walk away",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T19:38:42+00:00"
   }
  ]
 }

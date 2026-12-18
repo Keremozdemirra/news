@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T19:22:32+00:00",
-   "url": "https://www.theglobeandmail.com/business/article-new-york-attorney-general-probing-nvidia-board-knowledge-huang-affairs/",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUJ6aURobURQWXhLUTd5WVNLTmpEV0w1amY1b2RRcndrMFBIYVhRa2F0RWJNa1RyWXozb1pzaUlFTlRBbzNuS0pVOVhUWDRXWlRtTUUyNzNrVUR1OEpJQzVudXBvZDNoY096WWVmWV9BNk12M0QwbVhzRXIxdWJMb1MwVHZtYUVxS1hlNTNlMWhBWlBjaVk2NW9WYnlwY0hGV2paZ2hMczRaRXJSS3BGR1hVbDlBLUVvcnNNRjJydkpfTTVDRnFj?oc=5",
-    "https://www.theglobeandmail.com/business/article-new-york-attorney-general-probing-nvidia-board-knowledge-huang-affairs/"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-16T21:11:36+00:00",
    "url": "https://www.businessinsider.com/where-applovin-criteo-bid-leaves-adtech-market-2026-12",
    "urls": [
@@ -834,6 +825,36 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-18T19:36:46+00:00",
+   "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+   "urls": [
+    "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Nasdaq reported revenue of $2.39 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.98 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019326000020/0001120193-26-000020-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001120193 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 2393000000; year earlier 2025-07-01 to 2025-09-30 val 1979000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001120193/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Nasdaq reported net income of $540.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $423.0 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019326000020/0001120193-26-000020-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001120193 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 540000000; year earlier 2025-07-01 to 2025-09-30 val 423000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001120193/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }

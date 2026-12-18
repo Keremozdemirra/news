@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-18-1940-2",
+ "batch": "2026-12-18-1940",
+ "n": 2,
+ "created": "2026-12-18T19:40:34+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Poncle releases Vampire Party, free on Steam until December 18\n\nPoncle · Culture\n\nThe retro-style game, in which players throw rocks at opponents, is free until 11AM ET on December 18th, then costs $1.99. Poncle, the developer of Vampire Survivors, put the game on Steam without advance notice.\n\nReported by The Verge; Polygon.\nFull article and sources: boardread.news/s/2026-12-18-1940-2\n\nSend this on if you play Steam games.\n\n#poncle #steam #entertainment\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"
+ ],
+ "links": [
+  "https://www.polygon.com/vampire-party-survivors-dev-poncle-free-game-steam/",
+  "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"
+ ],
+ "headlines": [
+  "Poncle releases Vampire Party, free on Steam until December 18"
+ ],
+ "share_for": "if you play Steam games",
+ "categories": [
+  "news"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.074,
+ "figure": "$1.99",
+ "company": "Poncle",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Poncle",
+  "Steam",
+  "Nintendo"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The retro-style game, in which players throw rocks at opponents, is free until 11AM ET on December 18th, then costs $1.99.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Poncle, the developer of Vampire Survivors, put the game on Steam without advance notice.",
+ "supported": "b4e5918a994f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "Polygon"
+ ],
+ "coverage": [
+  [
+   "Polygon",
+   "2026-12-18T18:52:05+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-18T19:01:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+  "https://www.polygon.com/vampire-party-survivors-dev-poncle-free-game-steam/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T19:40:34+00:00",
+ "story": ""
+}

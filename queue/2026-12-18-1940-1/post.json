@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-18-1940-1",
+ "batch": "2026-12-18-1940",
+ "n": 1,
+ "created": "2026-12-18T19:40:23+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Amazon Hyderabad Campus.jpg",
+   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kavali Chandrakanth KCK",
+    "licence": "CC0",
+    "file": "Amazon Hyderabad Campus.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Amazon_Hyderabad_Campus.jpg",
+    "title": "Amazon Hyderabad Campus",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Amazon SageMaker AI inference recommendations accept numeric targets\n\nAmazon (NASDAQ: AMZN) · AI\n\nUsers set an exact latency, throughput or cost number instead of optimizing toward lowest cost or lowest latency. Recommendations come ranked and deployment-ready, marked MET or NOT_MET against the target.\n\nReported by AWS Machine Learning Blog.\nFull article and sources: boardread.news/s/2026-12-18-1940-1\n\nSend this on if you deploy models on SageMaker.\n\n#amazon #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/"
+ ],
+ "links": [
+  "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxONXM5aEM0dWRQcm1Dc0RzSWVfa3l4alZGYm9iNHdUZEZOTVFIZ0FHNFdDWThfUlhSVmlPVG9YVWVnRmFVS3NWdjk2NjlFLTVVSWFFVV9XTjYwbHRkcXVxTnQxOGs1LVlfcHdfN1dlaUw0bFdRbHRjVzItcmRpaDFRTHJuS181QzFtNGc1MGw4R05ZWkpDN2tpQmk2anoxM2JEVEVKdzM1NVBZckxjV3pYcmJNQzRPZw?oc=5"
+ ],
+ "headlines": [
+  "Amazon SageMaker AI inference recommendations accept numeric targets"
+ ],
+ "share_for": "if you deploy models on SageMaker",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "Amazon Hyderabad Campus.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Amazon Hyderabad Campus.jpg",
+ "score": 8.031,
+ "figure": "",
+ "company": "Amazon",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "AMZN"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Amazon",
+  "Amazon SageMaker AI"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Amazon"
+ ],
+ "dek": "Users set an exact latency, throughput or cost number instead of optimizing toward lowest cost or lowest latency.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Recommendations come ranked and deployment-ready, marked MET or NOT_MET against the target.",
+ "supported": "d2783bfcf0b0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "AWS Machine Learning Blog"
+ ],
+ "coverage": [
+  [
+   "Amazon Web Services",
+   "2026-12-18T18:44:55+00:00"
+  ],
+  [
+   "AWS Machine Learning Blog",
+   "2026-12-18T18:44:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/"
+ ],
+ "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+ "credit_file": "Amazon Hyderabad Campus.jpg",
+ "logo_meta": [
+  {
+   "name": "Amazon",
+   "file": "Amazon 2024.svg",
+   "licence": "Public domain",
+   "creator": "Amazon.com, Inc., Koto, and NaN (typeface creator)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Kavali Chandrakanth KCK",
+  "licence": "CC0",
+  "file": "Amazon Hyderabad Campus.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Amazon_Hyderabad_Campus.jpg",
+  "title": "Amazon Hyderabad Campus",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T19:40:23+00:00",
+ "story": ""
+}

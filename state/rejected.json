@@ -210,7 +210,7 @@
   "why": "repeats recent headline R58"
  },
  "https://www.skysports.com/nfl/news/12040/13625211/the-manchester-united-of-the-nfl-aden-durde-tells-gareth-southgate-how-dallas-cowboys-prepared-him-for-super-bowl-success-with-seattle-seahawks": {
-  "at": "2026-12-18T13:21:12+00:00",
+  "at": "2026-12-18T19:40:48+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -313,5 +313,10 @@
   "at": "2026-12-18T19:04:58+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html": {
+  "at": "2026-12-18T19:39:42+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
