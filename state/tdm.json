@@ -165,13 +165,13 @@
   "reserved": false,
   "how": "",
   "readable": true,
-  "checked": "2026-12-10T02:20:22+00:00"
+  "checked": "2026-12-18T02:20:12+00:00"
  },
  "ecb.europa.eu": {
   "reserved": false,
   "how": "",
   "readable": true,
-  "checked": "2026-12-10T02:20:22+00:00"
+  "checked": "2026-12-18T02:20:12+00:00"
  },
  "economist.com": {
   "reserved": false,
@@ -188,8 +188,8 @@
  "espn.com": {
   "reserved": false,
   "how": "",
-  "readable": true,
-  "checked": "2026-12-10T02:20:22+00:00"
+  "readable": false,
+  "checked": "2026-12-18T02:20:12+00:00"
  },
  "espncricinfo.com": {
   "reserved": false,
@@ -399,7 +399,7 @@
   "reserved": false,
   "how": "",
   "readable": true,
-  "checked": "2026-12-10T02:20:22+00:00"
+  "checked": "2026-12-18T02:20:12+00:00"
  },
  "research.google": {
   "reserved": false,
@@ -459,7 +459,7 @@
   "reserved": false,
   "how": "",
   "readable": true,
-  "checked": "2026-12-10T02:20:22+00:00"
+  "checked": "2026-12-18T02:20:12+00:00"
  },
  "smh.com.au": {
   "reserved": false,
@@ -488,8 +488,8 @@
  "technologyreview.com": {
   "reserved": false,
   "how": "",
-  "readable": false,
-  "checked": "2026-12-16T02:20:19+00:00"
+  "readable": true,
+  "checked": "2026-12-18T02:20:12+00:00"
  },
  "techradar.com": {
   "reserved": false,
@@ -597,7 +597,7 @@
   "reserved": false,
   "how": "",
   "readable": true,
-  "checked": "2026-12-10T02:20:22+00:00"
+  "checked": "2026-12-18T02:20:12+00:00"
  },
  "reuters.com": {
   "reserved": false,
@@ -610,5 +610,11 @@
   "how": "",
   "readable": true,
   "checked": "2026-12-16T02:20:19+00:00"
+ },
+ "mistral.ai": {
+  "reserved": false,
+  "how": "",
+  "readable": true,
+  "checked": "2026-12-18T02:20:12+00:00"
  }
 }
