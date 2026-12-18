@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-18-1606-2",
+ "batch": "2026-12-18-1606",
+ "n": 2,
+ "created": "2026-12-18T16:07:20+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 33% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "France plans 70,000 police for Saturday protests\n\nThe Interior Ministry plans to ban protests in city centers, while police unions warn that riot units are worn out since high school protests began in September. Authorities say the aim is to prevent riots and looting during demonstrations over the high cost of living.\n\nReported by Le Monde in English; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-18-1606-2\n\nSend this on if you work or travel in French cities.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/france/article/2026/12/18/french-police-to-deploy-massively-for-protests-on-saturday_6807419_7.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/french-police-gear-up-for-another-day-of-protests-on-saturday",
+  "https://www.lemonde.fr/en/france/article/2026/12/18/french-police-to-deploy-massively-for-protests-on-saturday_6807419_7.html"
+ ],
+ "headlines": [
+  "France plans 70,000 police for Saturday protests"
+ ],
+ "share_for": "if you work or travel in French cities",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.591,
+ "figure": "70,000",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "French police van",
+ "orgs": [
+  "Interior Ministry"
+ ],
+ "venue": "Ministry of the Interior (France)",
+ "logo_names": [],
+ "dek": "The Interior Ministry plans to ban protests in city centers, while police unions warn that riot units are worn out since high school protests began in September.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Authorities say the aim is to prevent riots and looting during demonstrations over the high cost of living.",
+ "supported": "c81335d8f851",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-18T07:56:52+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-18T15:32:37+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 13,
+    "s": "70,000",
+    "quote": "The Interior Ministry plans to deploy 70,000 law enforcement officers and ban …",
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/france/article/2026/12/18/french-police-to-deploy-massively-for-protests-on-saturday_6807419_7.html",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.lemonde.fr/en/france/article/2026/12/18/french-police-to-deploy-massively-for-protests-on-saturday_6807419_7.html",
+  "https://www.bloomberg.com/news/articles/2026-12-18/french-police-gear-up-for-another-day-of-protests-on-saturday"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T16:07:20+00:00",
+ "story": ""
+}

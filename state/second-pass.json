@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T01:07:37+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T01:39:50+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T02:14:46+00:00",
    "checked": 5,
    "held": 5,
@@ -1199,68 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T16:05:25+00:00",
+   "checked": 6,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T16:07:49+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/rising-japanese-yields-spur-comeback-in-retail-yen-investment-products-6721956",
-   "headline": "Retail yen investment products return as Japanese yields rise",
-   "claim": "C",
-   "text": "Retail yen investment products return as yields rise",
-   "why": "drops 'Japanese' qualifier, leaving yields unspecified",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T03:11:16+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/spacex-developing-in-house-ai-chip-with-broadcom-sources-say",
-   "headline": "SpaceX is working with Broadcom on an AI chip, sources say",
-   "claim": "H",
-   "text": "SpaceX is working with Broadcom on an AI chip, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T03:11:16+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
-   "headline": "National Park Service lets visitors carry guns in public buildings",
-   "claim": "H",
-   "text": "National Park Service lets visitors carry guns in public buildings",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T03:11:16+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/crime-legal/eu-myanmar-sanctions-genocide/",
-   "headline": "European Parliament seeks more Myanmar sanctions",
-   "claim": "H",
-   "text": "European Parliament seeks more Myanmar sanctions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T03:11:16+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/drought-risks-hit-india-bank-stocks-as-nifty-s-record-bid-stalls",
-   "headline": "India's state-run bank shares fall more than 6% this week on drought risk",
-   "claim": "H",
-   "text": "India's state-run bank shares fall more than 6% this week on drought risk",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T03:11:16+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/",
-   "headline": "Trevor Lawrence enters concussion protocol on a short week",
-   "claim": "H",
-   "text": "Mike Evans and Deebo Samuel are listed as questionable for Thursday night, and Bucky Irving was excused from Bucs practice.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T03:12:17+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
-   "headline": "National Park Service lets visitors carry guns into public facilities",
-   "claim": "C",
-   "text": "National Park Service allows guns in public facilities",
-   "why": "drops 'visitors'; implies guns allowed generally, not for visitors.",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T03:44:49+00:00"
-  },
   {
    "url": "https://www.smh.com.au/business/companies/auric-unveils-441m-earnings-blueprint-for-wa-gold-hub-20261217-p61nbc.html?ref=rss&utm_medium=rss&utm_source=rss_business",
    "headline": "Auric Mining forecasts $441M EBITDA from standalone WA gold production",
@@ -3787,6 +3728,69 @@
    "text": "England are 349-9 after 88 overs against South Africa",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T15:32:58+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "headline": "New York Fed's Williams says AI-driven demand likely needs higher rates",
+   "claim": "C",
+   "text": "Fed's Williams says AI demand likely needs higher rates",
+   "why": "drops 'New York', leaving ambiguous 'Fed's' Williams",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T16:05:25+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
+   "headline": "Argentine opposition lawmaker tears up UK flag in Falklands debate",
+   "claim": "C",
+   "text": "Argentine lawmaker tears up UK flag in Falklands debate",
+   "why": "drops 'opposition', a qualifier of the lawmaker",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T16:05:25+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "headline": "New York Fed's Williams says AI-driven demand likely needs higher rates",
+   "claim": "H",
+   "text": "Williams told CNBC that AI is generating demand that pushes prices up, and Bloomberg says he sees rates climbing further to balance the economy.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T16:05:25+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "headline": "SEC says IPO and follow-on offering proceeds rose",
+   "claim": "H",
+   "text": "The SEC's economic analysis division released updated capital markets data and charts showing a notable rise in money raised through IPOs and follow-ons.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T16:05:25+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/france/article/2026/12/18/french-police-to-deploy-massively-for-protests-on-saturday_6807419_7.html",
+   "headline": "France plans 70,000 police for Saturday protests",
+   "claim": "H",
+   "text": "The Interior Ministry plans to ban protests in city centers, while police unions warn that riot units are worn out since high school protests began in September.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T16:05:25+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+   "headline": "Congress votes for year-round E15 gasoline in farm bill",
+   "claim": "H",
+   "text": "The farm bill provision could trim gasoline costs slightly and gives the agricultural sector a lift.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T16:05:25+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
+   "headline": "Arteta backs Pochettino to keep Manchester United up",
+   "claim": "H",
+   "text": "United have won no road league game this season, yet Arteta warns Arsenal not to underrate them before Sunday's match at the Emirates.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T16:07:49+00:00"
   }
  ]
 }

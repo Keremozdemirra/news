@@ -7433,6 +7433,42 @@
    "why": "Palace of Westminster, home of the House of Lords, with Elizabeth Tower, in daylight.",
    "file": "Houses of Parliament in 2022 (cropped).jpg",
    "at": "2026-12-18T15:32:33+00:00"
+  },
+  "04ca86752ca901d0b80b": {
+   "ok": true,
+   "why": "Federal Reserve Bank of New York building entrance, the institution's own building, per file title.",
+   "file": "Federal Reserve Bank of New York Building - Entrance (48126532156).jpg",
+   "at": "2026-12-18T16:05:36+00:00"
+  },
+  "dedaddad3271010ac12b": {
+   "ok": true,
+   "why": "The SEC's own headquarters building in Washington, D.C., with seal and flags visible.",
+   "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+   "at": "2026-12-18T16:05:49+00:00"
+  },
+  "832fe8756263e1ef6276": {
+   "ok": true,
+   "why": "US Capitol building east front with dome, the institution's own building, clearly visible.",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-18T16:06:08+00:00"
+  },
+  "8cbd4be70e7e200f490c": {
+   "ok": true,
+   "why": "Berlaymont building, European Commission headquarters, the institution that approved the deal",
+   "file": "Berlaymont building 2015.jpg",
+   "at": "2026-12-18T16:06:35+00:00"
+  },
+  "9c6b5d7ffc7a777f05f7": {
+   "ok": true,
+   "why": "The SEC's own headquarters building, with 'U.S. Securities and Exchange Commission' lettering and seal visible.",
+   "file": "US Security and Exchange Commission Office photo Don Ramey Logan.jpg",
+   "at": "2026-12-18T16:07:09+00:00"
+  },
+  "0523adf6a5364a9e6c1a": {
+   "ok": true,
+   "why": "Foreground Arsenal player in red, labeled Mikel Arteta, during a match; older but correct.",
+   "file": "Mikel Arteta.jpg",
+   "at": "2026-12-18T16:08:09+00:00"
   }
  },
  "days": {
@@ -7477,7 +7513,7 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 103,
+   "calls": 109,
    "refused": 37,
    "error": 0
   }

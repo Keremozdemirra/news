@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-18-1606-1",
+ "batch": "2026-12-18-1606",
+ "n": 1,
+ "created": "2026-12-18T16:07:05+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SEC says IPO and follow-on offering proceeds rose\n\nSEC · Markets\n\nThe SEC's economic analysis division released updated capital markets data and charts showing a notable rise in money raised through IPOs and follow-ons.\n\nReported by US SEC.\nFull article and sources: boardread.news/s/2026-12-18-1606-1\n\n#sec #ipo #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
+ ],
+ "links": [
+  "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
+ ],
+ "headlines": [
+  "SEC says IPO and follow-on offering proceeds rose"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.656,
+ "figure": "",
+ "company": "SEC",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Securities and Exchange Commission headquarters",
+ "orgs": [
+  "SEC",
+  "Division of Economic and Risk Analysis"
+ ],
+ "venue": "U.S. Securities and Exchange Commission",
+ "logo_names": [],
+ "dek": "The SEC's economic analysis division released updated capital markets data and charts showing a notable rise in money raised through IPOs and follow-ons.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "8e3b35bd011a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "US SEC"
+ ],
+ "coverage": [
+  [
+   "US SEC",
+   "2026-12-18T13:50:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T16:07:05+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+  "kind": "place",
+  "why": [
+   "photo file names Exchange Commission, which the story does not name"
+  ],
+  "at": "2026-12-18T16:07:14+00:00"
+ },
+ "web_reason": "copy check: no report under the dek"
+}
