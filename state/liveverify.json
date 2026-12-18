@@ -5706,12 +5706,12 @@
   "2026-12-18-number-sofar|og|2026-12-18-number-sofar": {
    "post": "2026-12-18-number-sofar",
    "platform": "og",
-   "at": "2026-12-18T10:35:37+00:00",
+   "at": "2026-12-18T11:05:43+00:00",
    "sent": "2026-12-18T09:11:18+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-17-2247-2|threads|18081680081732748": {
@@ -5773,7 +5773,7 @@
   "2026-12-18-0607-3|youtube|None": {
    "post": "2026-12-18-0607-3",
    "platform": "youtube",
-   "at": "2026-12-18T10:35:37+00:00",
+   "at": "2026-12-18T11:05:43+00:00",
    "sent": "2026-12-18T09:21:02+00:00",
    "findings": [],
    "assets": [
@@ -5790,19 +5790,19 @@
      "had_reference": false
     }
    ],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
   },
   "2026-12-18-0607-3|og|2026-12-18-0607-3": {
    "post": "2026-12-18-0607-3",
    "platform": "og",
-   "at": "2026-12-18T10:35:37+00:00",
+   "at": "2026-12-18T11:05:43+00:00",
    "sent": "2026-12-18T09:21:02+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-17-2247-2|threads|18002075210833759": {
@@ -5896,12 +5896,12 @@
   "2026-12-18-0607-3|telegram|278": {
    "post": "2026-12-18-0607-3",
    "platform": "telegram",
-   "at": "2026-12-18T10:35:37+00:00",
+   "at": "2026-12-18T11:05:43+00:00",
    "sent": "2026-12-18T10:02:10+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 2,
+   "tries": 3,
    "detail": "telegram video thumbnail: only 180 px wide: a thumbnail, not the media"
   },
   "2026-12-18-1016-1|instagram|18114062308942186": {
@@ -5943,12 +5943,12 @@
   "2026-12-18-1016-1|og|2026-12-18-1016-1": {
    "post": "2026-12-18-1016-1",
    "platform": "og",
-   "at": "2026-12-18T10:35:37+00:00",
+   "at": "2026-12-18T11:05:43+00:00",
    "sent": "2026-12-18T10:22:44+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 1,
+   "tries": 2,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-17-2247-2|threads|18001996899021246": {
@@ -6232,15 +6232,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-18T01:44:16+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
-  {
    "at": "2026-12-18T02:05:52+00:00",
    "looked": 0,
    "ok": 0,
@@ -6410,8 +6401,17 @@
    "unreadable": 5,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-18T11:05:43+00:00",
+   "looked": 5,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 5,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-18T10:35:37+00:00"
+ "last_run": "2026-12-18T11:05:43+00:00"
 }
