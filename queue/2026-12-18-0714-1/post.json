@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-18-0714-1",
+ "batch": "2026-12-18-0714",
+ "n": 1,
+ "created": "2026-12-18T07:14:35+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 28% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Marketa Vondrousova is barred from the Australian Open as a fan\n\nAustralian Open, Marketa Vondrousova · Sport\n\nFormer Wimbledon champion Marketa Vondrousova, 27, was banned for four years in June for refusing to open the door to a doping officer. Vondrousova has criticized the tennis doping watchdog for barring her from attending next year's Australian Open as a fan.\n\nEarlier on BoardRead: BoardRead's 5th report on Australian Open in seven days. On 4 Dec: Niemann leads Australian Open at halfway, McIlroy six shots back.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-18-0714-1\n\nSend this on if you follow Vondrousova or the Australian Open.\n\n#australianopen #vondrousova #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/18/marketa-vondrousova-doping-ban-barred-from-attending-australian-open-2027"
+ ],
+ "links": [
+  "https://www.theguardian.com/sport/2026/dec/18/marketa-vondrousova-doping-ban-barred-from-attending-australian-open-2027"
+ ],
+ "headlines": [
+  "Marketa Vondrousova is barred from the Australian Open as a fan"
+ ],
+ "cover": "Vondrousova barred from Australian Open as a fan",
+ "share_for": "if you follow Vondrousova or the Australian Open",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.43,
+ "figure": "",
+ "company": "Australian Open",
+ "ticker": null,
+ "person": "Marketa Vondrousova",
+ "person_role": "Czech tennis player, 2023 Wimbledon champion",
+ "image_query": "Melbourne Park",
+ "orgs": [],
+ "venue": "Melbourne Park",
+ "logo_names": [],
+ "dek": "Former Wimbledon champion Marketa Vondrousova, 27, was banned for four years in June for refusing to open the door to a doping officer.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Vondrousova has criticized the tennis doping watchdog for barring her from attending next year's Australian Open as a fan.",
+ "supported": "eee8f9da61eb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-17T23:15:41+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-04-1334-1/",
+  "ref": "2026-12-04-1334-1",
+  "text": "BoardRead's 5th report on Australian Open in seven days. On 4 Dec: Niemann leads Australian Open at halfway, McIlroy six shots back."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 47,
+    "s": "27",
+    "quote": "The 27-year-old Czech …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/18/marketa-vondrousova-doping-ban-barred-from-attending-australian-open-2027",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/18/marketa-vondrousova-doping-ban-barred-from-attending-australian-open-2027"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T07:14:35+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

@@ -19,11 +19,6 @@
   "n": 2,
   "why": "headline: title case headline, dek: drama word 'blockbuster', not relevant to the audience"
  },
- "https://www.espn.com/nfl/story/_/id/50705161/top-10-super-bowl-catches-history": {
-  "at": "2026-12-17T07:03:45+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "http://www.africanews.com/2026/12/17/psg-beat-mamelodi-sundowns-to-win-intercontinental-cup/": {
   "at": "2026-12-17T07:59:47+00:00",
   "n": 2,
@@ -345,7 +340,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-49ers-vs-chargers-nfl-week-15-thursday-night-football/": {
-  "at": "2026-12-18T01:09:48+00:00",
+  "at": "2026-12-18T07:14:16+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -418,5 +413,10 @@
   "at": "2026-12-18T06:40:23+00:00",
   "n": 1,
   "why": "repeats recent headline R29"
+ },
+ "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-18T07:13:07+00:00",
+  "n": 2,
+  "why": "repeats recent headline R45"
  }
 }

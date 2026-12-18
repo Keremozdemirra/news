@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T14:10:05+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T14:12:06+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T14:47:28+00:00",
    "checked": 12,
    "held": 5,
@@ -1199,26 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T07:12:58+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T07:14:07+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/economy/article/2026/12/16/france-s-economy-set-to-rebound-at-year-s-end-after-recession-insee-says_6805603_19.html",
-   "headline": "France's statistics institute expects 0.3% GDP growth in fourth quarter",
-   "claim": "C",
-   "text": "France's statistics institute expects 0.3% GDP growth",
-   "why": "drops 'fourth quarter' qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T18:50:22+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/economy/article/2026/12/16/france-s-economy-set-to-rebound-at-year-s-end-after-recession-insee-says_6805603_19.html",
-   "headline": "France's statistics institute expects 0.3% GDP growth in fourth quarter",
-   "claim": "H",
-   "text": "France's statistics institute expects 0.3% GDP growth in fourth quarter",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T18:50:22+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/ramps-valuation-soars-to-78-billion-as-investors-bet-big-on-ai-fintech-11797447201525.html",
    "headline": "Ramp's valuation rises to $78 billion",
@@ -3798,6 +3781,23 @@
    "why": "drops 'World Darts' qualifier from headline",
    "verdict": "cover dropped",
    "at": "2026-12-18T06:41:54+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10974039",
+   "headline": "Finance Ministry official calls Bank of Korea strike vote push excessive",
+   "claim": "C",
+   "text": "Finance official calls Bank of Korea strike excessive",
+   "why": "Copy says the strike is excessive; headline says the vote push is",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T07:12:58+00:00"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318",
+   "headline": "Australia and European Space Agency fail to agree astronaut funding",
+   "claim": "H",
+   "text": "Australia and European Space Agency fail to agree astronaut funding",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T07:12:58+00:00"
   }
  ]
 }

@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-18-0713-1",
+ "batch": "2026-12-18-0713",
+ "n": 1,
+ "created": "2026-12-18T07:13:25+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "The Bank of Korea Chungbuk Branch.jpg",
+   "credit": "Photo: Neoalpha, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Neoalpha",
+    "licence": "CC0",
+    "file": "The Bank of Korea Chungbuk Branch.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_Bank_of_Korea_Chungbuk_Branch.jpg",
+    "title": "The Bank of Korea Chungbuk Branch",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Finance Ministry official calls Bank of Korea strike vote push excessive\n\nBank of Korea · Economy\n\nFirst Vice Finance Minister Kwon Dae-young says no official relocation announcement has been made, so strike talk is excessive. Kwon, speaking in Sejong on Friday, called for calm as the government prepares to announce next steps in the relocation plan.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-18-0713-1\n\n#bankofkorea #financeministry #centralbanks\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10974039"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10974039"
+ ],
+ "headlines": [
+  "Finance Ministry official calls Bank of Korea strike vote push excessive"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "The Bank of Korea Chungbuk Branch.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "The Bank of Korea Chungbuk Branch.jpg",
+ "score": 8.3,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "South Korean First Vice Finance Minister",
+ "image_query": "",
+ "orgs": [
+  "Bank of Korea",
+  "Finance Ministry"
+ ],
+ "venue": "Bank of Korea",
+ "logo_names": [
+  "Bank of Korea"
+ ],
+ "dek": "First Vice Finance Minister Kwon Dae-young says no official relocation announcement has been made, so strike talk is excessive.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Kwon, speaking in Sejong on Friday, called for calm as the government prepares to announce next steps in the relocation plan.",
+ "supported": "36219a782cf8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-18T14:01:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.koreaherald.com/article/10974039"
+ ],
+ "credit": "Photo: Neoalpha, CC0, via Wikimedia Commons",
+ "credit_file": "The Bank of Korea Chungbuk Branch.jpg",
+ "logo_meta": [
+  {
+   "name": "Bank of Korea",
+   "file": "Bank of Korea Logo.svg",
+   "licence": "Public domain",
+   "creator": "Bank of Korea",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bank_of_Korea_Logo.svg",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Neoalpha",
+  "licence": "CC0",
+  "file": "The Bank of Korea Chungbuk Branch.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_Bank_of_Korea_Chungbuk_Branch.jpg",
+  "title": "The Bank of Korea Chungbuk Branch",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T07:13:25+00:00",
+ "story": ""
+}

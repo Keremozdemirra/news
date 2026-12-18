@@ -7217,6 +7217,18 @@
    "why": "Exterior of Alexandra Palace, the named venue of the World Darts Championship, with its broadcast mast.",
    "file": "Alexandra Palace (2025).jpg",
    "at": "2026-12-18T06:42:38+00:00"
+  },
+  "83886e95a6ea265a6e2e": {
+   "ok": true,
+   "why": "Bank of Korea's own building, with the 한국은행 sign visible on the facade.",
+   "file": "The Bank of Korea Chungbuk Branch.jpg",
+   "at": "2026-12-18T07:13:05+00:00"
+  },
+  "e2adb688c161c3eadae7": {
+   "ok": false,
+   "why": "A carved wooden sculpture on grass; no tennis, player or Australian Open link visible.",
+   "file": "AUS Melbourne, Central Business District, Melbourne Park 016.jpg",
+   "at": "2026-12-18T07:14:12+00:00"
   }
  },
  "days": {
@@ -7261,8 +7273,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 67,
-   "refused": 26,
+   "calls": 69,
+   "refused": 27,
    "error": 0
   }
  }
