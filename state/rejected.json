@@ -19,11 +19,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-fresno-state-south-alabama-heat-grizzlies-nba-on-wednesday/": {
-  "at": "2026-12-17T09:44:48+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.lemonde.fr/en/international/article/2026/12/17/european-leaders-rally-behind-zelensky-at-express-summit_6806164_4.html": {
   "at": "2026-12-17T10:20:53+00:00",
   "n": 2,
@@ -428,5 +423,10 @@
   "at": "2026-12-18T09:40:26+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.euronews.com/2026/12/18/us-congress-backs-15-year-ban-on-chinese-cars-after-last-minute-change-benefits-mercedes-b": {
+  "at": "2026-12-18T10:16:08+00:00",
+  "n": 1,
+  "why": "repeats recent headline R33"
  }
 }

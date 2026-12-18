@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-18-1016-2",
+ "batch": "2026-12-18-1016",
+ "n": 2,
+ "created": "2026-12-18T10:17:15+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 27% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Prosecutors ask life sentence for Luigi Mangione in Brian Thompson killing\n\nUnitedHealthcare, Luigi Mangione · Politics\n\nMangione pleaded guilty, and his defense wants a term of no more than 25 years as he faces sentencing before Judge Margaret Garnett. The case has dominated US headlines for two years.\n\nReported by NPR; BBC; The Guardian.\nFull article and sources: boardread.news/s/2026-12-18-1016-2\n\n#mangione #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+  "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+  "https://www.npr.org/2026/12/18/nx-s1-6081535/luigi-mangione-to-be-sentenced-in-federal-court-over-health-care-executives-killing",
+  "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
+ ],
+ "headlines": [
+  "Prosecutors ask life sentence for Luigi Mangione in Brian Thompson killing"
+ ],
+ "cover": "Prosecutors ask life term for Luigi Mangione",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.968,
+ "figure": "",
+ "company": "UnitedHealthcare",
+ "ticker": null,
+ "person": "Luigi Mangione",
+ "person_role": "American defendant in the killing of a UnitedHealthcare CEO",
+ "image_query": "federal courthouse Manhattan",
+ "orgs": [
+  "UnitedHealthcare"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Mangione pleaded guilty, and his defense wants a term of no more than 25 years as he faces sentencing before Judge Margaret Garnett.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Prosecutors describe the killing as a political execution. Letters from Thompson's family and from Mangione's relatives describe personal devastation. The case has dominated US headlines for two years.",
+ "supported": "cb192173975b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "NPR",
+  "BBC",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-18T03:13:59+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-18T08:00:03+00:00"
+  ],
+  [
+   "NPR",
+   "2026-12-18T09:05:40+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 70,
+    "s": "25",
+    "quote": "… Mangione’s defense requested a prison term of no more than 25 years.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+  "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+  "https://www.npr.org/2026/12/18/nx-s1-6081535/luigi-mangione-to-be-sentenced-in-federal-court-over-health-care-executives-killing",
+  "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T10:17:15+00:00",
+ "story": ""
+}

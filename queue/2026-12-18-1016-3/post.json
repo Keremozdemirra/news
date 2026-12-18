@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-18-1016-3",
+ "batch": "2026-12-18-1016",
+ "n": 3,
+ "created": "2026-12-18T10:17:30+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Benjamin Netanyahu 2019 (cropped).jpg",
+   "credit": "Photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Subur Martiana / U.S. Embassy Jerusalem",
+    "licence": "CC BY 2.0",
+    "file": "Benjamin Netanyahu 2019 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_2019_%28cropped%29.jpg",
+    "title": "Benjamin Netanyahu 2019 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Israel arrests 11 after violent right-wing, pro-Netanyahu protests\n\nBenjamin Netanyahu · World\n\nIsrael's new government says former Prime Minister Benjamin Netanyahu bears responsibility for \"rampant\" post-election violence. Israel's Arab citizens have been targeted.\n\nReported by Al Jazeera; The Japan Times.\nFull article and sources: boardread.news/s/2026-12-18-1016-3\n\n#netanyahu #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+  "https://www.japantimes.co.jp/news/2026/12/18/world/politics/israel-protests-turn-violent/"
+ ],
+ "headlines": [
+  "Israel arrests 11 after violent right-wing, pro-Netanyahu protests"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Benjamin Netanyahu 2019 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Benjamin Netanyahu 2019 (cropped).jpg",
+ "score": 8.01,
+ "figure": "11",
+ "company": "",
+ "ticker": null,
+ "person": "Benjamin Netanyahu",
+ "person_role": "Israeli politician, former prime minister",
+ "image_query": "Israel police vehicle",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Israel's new government says former Prime Minister Benjamin Netanyahu bears responsibility for \"rampant\" post-election violence.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Israel arrested 11 people as protesters, including members of its ousted government, clashed with police. Israel's Arab citizens have been targeted.",
+ "supported": "5f7251eea684",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Japan Times"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-18T02:31:00+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-18T09:12:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 15,
+    "s": "11",
+    "quote": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 16,
+    "s": "11",
+    "quote": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+  "https://www.japantimes.co.jp/news/2026/12/18/world/politics/israel-protests-turn-violent/"
+ ],
+ "credit": "Photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Benjamin Netanyahu 2019 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Subur Martiana / U.S. Embassy Jerusalem",
+  "licence": "CC BY 2.0",
+  "file": "Benjamin Netanyahu 2019 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_2019_%28cropped%29.jpg",
+  "title": "Benjamin Netanyahu 2019 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T10:17:30+00:00",
+ "story": ""
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T18:44:56+00:00",
-   "checked": 7,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T18:46:26+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T19:21:24+00:00",
    "checked": 7,
    "held": 1,
@@ -1199,77 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T10:15:10+00:00",
+   "checked": 10,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T10:17:45+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/robinhood-seeks-us-regulatory-approval-national-trust-bank-6721461",
-   "headline": "Robinhood applies for US regulatory approval of a national trust bank",
-   "claim": "C",
-   "text": "Robinhood applies for US trust bank approval",
-   "why": "Drops the 'national' qualifier from 'trust bank'",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T21:16:33+00:00"
-  },
-  {
-   "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
-   "headline": "Meta starts US beta rollout of Muse on its AI smart glasses",
-   "claim": "H",
-   "text": "Wearers must pick between Muse and Meta AI on the glasses, and Muse can't yet do everything Meta AI does, though it adds a custom wake word.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T21:16:33+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/ramps-valuation-soars-to-78-billion-as-investors-bet-big-on-ai-fintech-11797447201525.html",
-   "headline": "Ramp reaches a $78 billion valuation",
-   "claim": "H",
-   "text": "Ramp reaches a $78 billion valuation",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T21:16:33+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/economy/argentina-enters-technical-recession-as-signs-of-recovery-emerge.phtml",
-   "headline": "Argentina's economy enters a technical recession in third quarter",
-   "claim": "H",
-   "text": "Argentina's economy enters a technical recession in third quarter",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T21:16:33+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/world/united-nations-faces-prospect-of-interim-secretary-general-with-deadlock.phtml",
-   "headline": "UN may need an interim secretary-general for the first time in 65 years",
-   "claim": "H",
-   "text": "UN may need an interim secretary-general for the first time in 65 years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T21:16:33+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/robinhood-seeks-us-regulatory-approval-national-trust-bank-6721461",
-   "headline": "Robinhood applies for US regulatory approval of a national trust bank",
-   "claim": "H",
-   "text": "Robinhood applies for US regulatory approval of a national trust bank",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T21:16:33+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html",
-   "headline": "France's top court rejects Marine Le Pen's constitutional challenge",
-   "claim": "C",
-   "text": "France's top court rejects Marine Le Pen's challenge",
-   "why": "drops 'constitutional'; challenge type no longer specified",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T21:47:19+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/robinhood-seeks-us-regulatory-approval-national-trust-bank-6721461",
-   "headline": "Robinhood asks US regulators to approve a national trust bank",
-   "claim": "C",
-   "text": "Robinhood asks US regulators to approve trust bank",
-   "why": "drops 'national'; trust bank no longer specified as national",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T21:47:19+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html",
    "headline": "France's top court rejects Marine Le Pen's constitutional challenge",
@@ -3794,6 +3726,73 @@
    "text": "Israel arrests 11 in violent right-wing protests",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T09:39:19+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "headline": "Google bans AI agents from ad platforms in January 2027",
+   "claim": "H",
+   "text": "Google bans AI agents from ad platforms in January 2027",
+   "why": "Source bans AI access only without permission; headline omits this.",
+   "at": "2026-12-18T10:15:10+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "headline": "Israeli strike kills four Nepalese UN peacekeepers in Syria",
+   "claim": "H",
+   "text": "Israeli strike kills four Nepalese UN peacekeepers in Syria",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T10:15:10+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "headline": "Ukraine strikes Crimean Bridge, Russian-installed official says",
+   "claim": "H",
+   "text": "Traffic on the span is suspended and emergency crews are at the scene, a month after an earlier Ukrainian strike brought down a section.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T10:15:10+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+   "headline": "Prosecutors ask life sentence for Luigi Mangione in Brian Thompson killing",
+   "claim": "H",
+   "text": "Mangione pleaded guilty, and his defense wants a term of no more than 25 years as he faces sentencing before Judge Margaret Garnett.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T10:15:10+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+   "headline": "Japan approves overhaul of its security policy",
+   "claim": "H",
+   "text": "Japan approves overhaul of its security policy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T10:15:10+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/thailand-thais-russia-ukraine-war-recruits-6725356",
+   "headline": "Thailand says at least 35 Thais recruited in Russia's war with Ukraine",
+   "claim": "H",
+   "text": "Foreign Minister Sihasak Phuangketkeow says one Thai is confirmed dead and another is missing, and Bangkok has asked Moscow to help locate the rest.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T10:15:10+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/india-aviation-plan-local-smaller-jets-foreign-planes-6725326",
+   "headline": "India weighs $3.6 billion plan to push airlines to buy local small jets",
+   "claim": "H",
+   "text": "India weighs $3.6 billion plan to push airlines to buy local small jets",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T10:15:10+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/china-investigates-sale-of-sick-pig-meat-in-food-safety-probe",
+   "headline": "China investigates sale of sick-pig meat in Harbin food safety probe",
+   "claim": "H",
+   "text": "China investigates sale of sick-pig meat in Harbin food safety probe",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T10:15:10+00:00"
   }
  ]
 }

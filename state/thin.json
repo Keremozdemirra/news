@@ -1,8 +1,4 @@
 {
- "https://www.bloomberg.com/news/videos/2026-12-17/uk-s-burnham-vows-clear-direction-and-to-restore-hope-video": {
-  "at": "2026-12-17T09:44:28+00:00",
-  "n": 1
- },
  "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html": {
   "at": "2026-12-17T10:20:53+00:00",
   "n": 2
@@ -229,6 +225,14 @@
  },
  "https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318": {
   "at": "2026-12-18T07:47:42+00:00",
+  "n": 1
+ },
+ "https://www.channelnewsasia.com/asia/thailand-thais-russia-ukraine-war-recruits-6725356": {
+  "at": "2026-12-18T10:16:08+00:00",
+  "n": 2
+ },
+ "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html": {
+  "at": "2026-12-18T10:16:08+00:00",
   "n": 1
  }
 }

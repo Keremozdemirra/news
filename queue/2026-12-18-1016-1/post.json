@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-18-1016-1",
+ "batch": "2026-12-18-1016",
+ "n": 1,
+ "created": "2026-12-18T10:17:04+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "RA2 on Crimean Bridge 1.jpg",
+   "credit": "Photo: Пресс-служба Президента РФ, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Пресс-служба Президента РФ",
+    "licence": "CC BY 4.0",
+    "file": "RA2 on Crimean Bridge 1.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:RA2_on_Crimean_Bridge_1.jpg",
+    "title": "RA2 on Crimean Bridge 1",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ukraine strikes Crimean Bridge, Russian-installed official says\n\nTraffic on the span is suspended and emergency crews are at the scene, a month after an earlier Ukrainian strike brought down a section. Damage has not been established.\n\nReported by BBC; Politico Europe.\nFull article and sources: boardread.news/s/2026-12-18-1016-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+  "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "Ukraine strikes Crimean Bridge, Russian-installed official says"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "RA2 on Crimean Bridge 1.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "RA2 on Crimean Bridge 1.jpg",
+ "score": 9.059,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Crimean Bridge",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Traffic on the span is suspended and emergency crews are at the scene, a month after an earlier Ukrainian strike brought down a section.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Damage has not been established.",
+ "supported": "3f5cd5025444",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Politico Europe"
+ ],
+ "coverage": [
+  [
+   "Politico Europe",
+   "2026-12-18T08:50:33+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-18T09:30:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+  "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "Photo: Пресс-служба Президента РФ, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "RA2 on Crimean Bridge 1.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Пресс-служба Президента РФ",
+  "licence": "CC BY 4.0",
+  "file": "RA2 on Crimean Bridge 1.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:RA2_on_Crimean_Bridge_1.jpg",
+  "title": "RA2 on Crimean Bridge 1",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Ukraine strikes Crimean Bridge, Russian-installed official says",
+  "photo_file": "RA2 on Crimean Bridge 1.jpg",
+  "credit": "Photo: Пресс-служба Президента РФ, CC BY 4.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-12-18T10:17:19+00:00",
+ "story": "",
+ "qa": {
+  "key": "43e53d415074d44ffa0ed1da",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-18T10:17:46+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0289,
+  "attempts": 1,
+  "dry": false
+ }
+}

@@ -7241,6 +7241,30 @@
    "why": "Generic night skyline of Hong Kong Central towers; no banking association or clearing agency shown.",
    "file": "Hong Kong Central District Night View 201305.jpg",
    "at": "2026-12-18T08:30:24+00:00"
+  },
+  "d5cc37a59e133da456a0": {
+   "ok": true,
+   "why": "Train on the Crimean Bridge, the named place the story is about; plain but correct archive image.",
+   "file": "RA2 on Crimean Bridge 1.jpg",
+   "at": "2026-12-18T10:15:22+00:00"
+  },
+  "a3758891c30ab2915c6a": {
+   "ok": true,
+   "why": "Portrait of the man in a suit before Israeli flag; file title identifies Netanyahu, the story's subject.",
+   "file": "Benjamin Netanyahu 2019 (cropped).jpg",
+   "at": "2026-12-18T10:15:44+00:00"
+  },
+  "d0510f8aac8b85c354bf": {
+   "ok": false,
+   "why": "Commemorative CIA 65th anniversary medallion in a box; a souvenir item, not markets or AI.",
+   "file": "Medallion commemorating observance of CIA's 65 anniversary at the New York Stock Exchange - Flickr - The Central Intelligence Agency.jpg",
+   "at": "2026-12-18T10:16:00+00:00"
+  },
+  "2be27e9609e36ef6ae14": {
+   "ok": true,
+   "why": "New York Stock Exchange building facade with columns, pediment and flags, on Wall Street.",
+   "file": "New York Stock Exchange (10197531115).jpg",
+   "at": "2026-12-18T10:16:07+00:00"
   }
  },
  "days": {
@@ -7285,8 +7309,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 71,
-   "refused": 29,
+   "calls": 75,
+   "refused": 30,
    "error": 0
   }
  }
