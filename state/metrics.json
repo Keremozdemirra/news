@@ -2442,18 +2442,18 @@
    "alarms": []
   },
   "2026-12-18": {
-   "attempted": 134,
-   "rejected": 61,
+   "attempted": 136,
+   "rejected": 63,
    "voice_rejected": 6,
-   "copied_cut": 78,
+   "copied_cut": 80,
    "rejected_by": {
-    "other": 52,
+    "other": 54,
     "voice_tells": 6,
     "fact_mismatch": 2,
     "headline_copy": 2
    },
    "models": {
-    "claude-sonnet-5-5": 134
+    "claude-sonnet-5-5": 136
    }
   }
  },
