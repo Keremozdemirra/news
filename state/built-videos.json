@@ -1489,5 +1489,76 @@
    "footage_seconds": 0,
    "footage": ""
   }
+ },
+ "2026-12-18-0607-3": {
+  "file": "2026-12-18-0811-trial-2026-12-18-0607-3/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-18T08:20:18+00:00",
+  "design": "d-6a746761f7",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 18.29,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.44,
+    "parts": {
+     "importance": 2.94,
+     "people": 1.0,
+     "quotes": 1.0,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Office of the Vice President of the Philippines, Public domain, via Wikimedia Commons",
+    "Map: Natural Earth, public domain"
+   ],
+   "credit": "Photo: Office of the Vice President of the Philippines, Public domain, via Wikimedia Commons | Map: Natural Earth, public domain",
+   "beats": [
+    [
+     0.0,
+     2.95,
+     0
+    ],
+    [
+     2.95,
+     5.99,
+     4
+    ],
+    [
+     5.99,
+     10.07,
+     1
+    ],
+    [
+     10.07,
+     14.2,
+     0
+    ],
+    [
+     14.2,
+     18.29,
+     5
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:The Senate, sitting as an impeachment court, has barred Sara Duterte from politics for life",
+    "card:(12.0, 123.0, 'Philippines')",
+    "photo:pic0.jpg",
+    "card:She adds that she did not lobby for votes"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
+  }
  }
 }

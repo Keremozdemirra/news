@@ -1333,7 +1333,7 @@
    "permalink": "https://www.instagram.com/reel/Dg6zTm_i0Yx/",
    "published": "2026-12-14T06:23:20+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T06:14:12+00:00"
+   "metrics_at": "2026-12-18T08:20:30+00:00"
   },
   {
    "id": "2026-12-14-1237-trial-2026-12-14-0716-1",
@@ -1814,7 +1814,7 @@
    "permalink": "https://www.instagram.com/reel/Dg-FjkgBIGR/",
    "published": "2026-12-15T13:00:35+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T06:14:12+00:00"
+   "metrics_at": "2026-12-18T08:20:30+00:00"
   },
   {
    "id": "2026-12-15-1622-trial-2026-12-15-1448-3",
@@ -2386,7 +2386,7 @@
    "permalink": "https://www.instagram.com/reel/DhBY3wTK3us/",
    "published": "2026-12-16T19:47:02+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T06:14:12+00:00"
+   "metrics_at": "2026-12-18T08:20:30+00:00"
   },
   {
    "id": "2026-12-17-0602-trial-2026-12-17-0239-3",
@@ -3023,7 +3023,81 @@
    "mode": "normal",
    "media_id": "18581506990078357",
    "permalink": "https://www.instagram.com/reel/DhFGW0aBzBe/",
-   "published": "2026-12-18T06:22:14+00:00"
+   "published": "2026-12-18T06:22:14+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-18T08:20:30+00:00"
+  },
+  {
+   "id": "2026-12-18-0811-trial-2026-12-18-0607-3",
+   "post": "2026-12-18-0607-3",
+   "built": "2026-12-18T08:11:50+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.44,
+    "parts": {
+     "importance": 2.94,
+     "people": 1.0,
+     "quotes": 1.0,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Sara Duterte is ousted as Philippine vice president after conviction\n\nSara Duterte · Politics\n\nPhilippine Vice President Sara Duterte, 48, is barred from politics for life after the Senate impeachment court convicts her. Duterte says she accepts the conviction and did not lobby for votes.\n\nEarlier on BoardRead: BoardRead's 3rd report on Sara Duterte in seven days. On 16 Dec: Philippine Senate to rule Thursday in Sara Duterte impeachment trial.\n\nReported by The Straits Times; Bloomberg; BBC.\nFull article and sources: boardread.news/s/2026-12-18-0607-3\nPhotos: Office of the Vice President of the Philippines, Public domain, via Wikimedia Commons; Map: Natural Earth, public domain. Archive photos from before this event. Voice: AI.\n\n#saraduterte #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 18.29,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 18.29,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.95,
+      0
+     ],
+     [
+      2.95,
+      5.99,
+      4
+     ],
+     [
+      5.99,
+      10.07,
+      1
+     ],
+     [
+      10.07,
+      14.2,
+      0
+     ],
+     [
+      14.2,
+      18.29,
+      5
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:The Senate, sitting as an impeachment court, has barred Sara Duterte from politics for life",
+     "card:(12.0, 123.0, 'Philippines')",
+     "photo:pic0.jpg",
+     "card:She adds that she did not lobby for votes"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-18T08:20:30+00:00",
+   "mode": "normal",
+   "media_id": "18022529360978685",
+   "permalink": "https://www.instagram.com/reel/DhFT4kBBiv4/",
+   "published": "2026-12-18T08:20:30+00:00"
   }
  ],
  "set_aside": {
