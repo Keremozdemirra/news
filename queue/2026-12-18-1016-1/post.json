@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Ukraine strikes Crimean Bridge, Russian-installed official says\n\nTraffic on the span is suspended and emergency crews are at the scene, a month after an earlier Ukrainian strike brought down a section. Damage has not been established.\n\nReported by BBC; Politico Europe.\nFull article and sources: boardread.news/s/2026-12-18-1016-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "caption": "Ukraine strikes Crimean Bridge, Russian-installed official says\n\nTraffic on the span is suspended and emergency crews are at the scene, a month after an earlier Ukrainian strike brought down a section. Damage has not been established.\n\nReported by BBC; Politico Europe.\nFull article and sources: boardread.news/s/2026-12-18-1016-1\nPhoto: Пресс-служба Президента РФ, CC BY 4.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
@@ -112,7 +112,7 @@
   ],
   "seconds": 8.0
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-18T10:17:19+00:00",
  "story": "",
  "qa": {
@@ -126,5 +126,25 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 111
+ "issue": 111,
+ "photo_truth": {
+  "at": "2026-12-18T10:20:57+00:00",
+  "files": {
+   "RA2 on Crimean Bridge 1.jpg": {
+    "file": "RA2 on Crimean Bridge 1.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Пресс-служба Президента РФ",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: Пресс-служба Президента РФ, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "36633ddcc73a333f9070440661dfdba79d99b4bd",
+    "checked_at": "2026-12-18T10:20:57+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-18T10:20:58+00:00",
+ "published": "2026-12-18T10:22:44+00:00",
+ "media_id": "18114062308942186",
+ "permalink": "https://www.instagram.com/p/DhFhztcD6YZ/"
 }
