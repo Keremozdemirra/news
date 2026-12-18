@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T02:14:46+00:00",
-   "checked": 5,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T02:50:54+00:00",
-   "checked": 7,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T02:53:25+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T16:40:28+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T16:41:53+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.smh.com.au/business/companies/auric-unveils-441m-earnings-blueprint-for-wa-gold-hub-20261217-p61nbc.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Auric Mining forecasts $441M EBITDA from standalone WA gold production",
-   "claim": "C",
-   "text": "Auric Mining forecasts $441M EBITDA for WA gold",
-   "why": "drops 'standalone'; sources tie the forecast to standalone production.",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T03:44:49+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/spacex-developing-in-house-ai-chip-with-broadcom-sources-say",
-   "headline": "SpaceX is developing an AI chip with Broadcom, sources say",
-   "claim": "H",
-   "text": "The chip would be made by TSMC rather than Terafab starting around mid-2028, though the design may not be finished until 2029.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T03:44:49+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
    "headline": "National Park Service lets visitors carry guns into public facilities",
@@ -3791,6 +3773,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-18T16:07:49+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885",
+   "headline": "EU and UK agree 2027 fishing opportunities worth more than €1.55 billion",
+   "claim": "H",
+   "text": "The deal gives the EU fleet about 337,248 tonnes of fish, valued at that sum using EU wholesale prices.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T16:40:28+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-injury-update-jaguars-qb-out-texans-concussion-quinn-ewers/",
+   "headline": "Quinn Ewers starts for Jaguars as Trevor Lawrence sits with concussion",
+   "claim": "H",
+   "text": "Lawrence is still in concussion protocol and misses the Houston game, where Jacksonville can clinch the AFC South.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T16:41:53+00:00"
   }
  ]
 }
