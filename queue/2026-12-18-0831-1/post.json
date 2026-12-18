@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-18-0831-1",
+ "batch": "2026-12-18-0831",
+ "n": 1,
+ "created": "2026-12-18T08:31:39+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Endrick says he wants to leave Real Madrid\n\nReal Madrid, Endrick · Sport\n\nBrazil striker Endrick has started only two games for Real Madrid this season and hopes to go in January or late December. Endrick made his wish for a January move public after struggling for playing time.\n\nReported by BBC Sport; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-18-0831-1\n\nSend this on if you follow Real Madrid or AC Milan.\n\n#realmadrid #endrick #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
+  "https://www.cbssports.com/soccer/news/endrick-says-he-wants-to-leave-real-madrid-but-will-jose-mourinho-let-him-whats-next-in-the-transfer-saga/"
+ ],
+ "headlines": [
+  "Endrick says he wants to leave Real Madrid"
+ ],
+ "share_for": "if you follow Real Madrid or AC Milan",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.104,
+ "figure": "",
+ "company": "Real Madrid",
+ "ticker": null,
+ "person": "Endrick",
+ "person_role": "Brazilian footballer, Real Madrid striker",
+ "image_query": "Santiago Bernabéu Stadium",
+ "orgs": [],
+ "venue": "Santiago Bernabéu Stadium",
+ "logo_names": [],
+ "dek": "Brazil striker Endrick has started only two games for Real Madrid this season and hopes to go in January or late December.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Endrick made his wish for a January move public after struggling for playing time.",
+ "supported": "e701613329fb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-18T00:56:22+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-18T08:02:40+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
+  "https://www.cbssports.com/soccer/news/endrick-says-he-wants-to-leave-real-madrid-but-will-jose-mourinho-let-him-whats-next-in-the-transfer-saga/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T08:31:39+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

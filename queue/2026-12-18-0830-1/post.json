@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-18-0830-1",
+ "batch": "2026-12-18-0830",
+ "n": 1,
+ "created": "2026-12-18T08:30:45+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hong Kong Association of Banks suspends website\n\nHong Kong Association of Banks · Tech\n\nHKAB is adding security measures and wants normal operations back soon. Hong Kong Interbank Clearing said its other services remain unaffected.\n\nReported by South China Morning Post; CNA.\nFull article and sources: boardread.news/s/2026-12-18-0830-1\n\nSend this on if you work at a Hong Kong bank.\n\n#banking #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/business/banking-finance/article/3378593/hong-kong-banking-body-clearing-agency-briefly-suspend-websites-amid-cybersecurity-worries"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/hong-kong-interbank-suspends-website-cybersecurity-6724991",
+  "https://www.scmp.com/business/banking-finance/article/3378593/hong-kong-banking-body-clearing-agency-briefly-suspend-websites-amid-cybersecurity-worries"
+ ],
+ "headlines": [
+  "Hong Kong Association of Banks suspends website"
+ ],
+ "cover": "Hong Kong Association of Banks suspends website",
+ "share_for": "if you work at a Hong Kong bank",
+ "categories": [
+  "business"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.941,
+ "figure": "",
+ "company": "Hong Kong Association of Banks",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Hong Kong Central",
+ "orgs": [
+  "Hong Kong Association of Banks",
+  "Hong Kong Interbank Clearing"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The banking body saw unusual activity and took its site offline while it added security measures, as the clearing agency paused its own.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "HKAB is adding security measures and wants normal operations back soon. Hong Kong Interbank Clearing said its other services remain unaffected.",
+ "supported": "a89899fa70e7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-18T05:24:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-18T07:00:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/business/banking-finance/article/3378593/hong-kong-banking-body-clearing-agency-briefly-suspend-websites-amid-cybersecurity-worries",
+  "https://www.channelnewsasia.com/business/hong-kong-interbank-suspends-website-cybersecurity-6724991"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T08:30:45+00:00",
+ "story": ""
+}

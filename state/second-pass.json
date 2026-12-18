@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T15:53:12+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T15:54:00+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T16:39:41+00:00",
    "checked": 5,
    "held": 1,
@@ -1199,17 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T08:30:01+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T08:31:08+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/article-new-york-attorney-general-probing-nvidia-board-knowledge-huang-affairs/",
-   "headline": "New York AG probes Nvidia board's knowledge of Huang's affairs, source says",
-   "claim": "H",
-   "text": "New York AG probes Nvidia board's knowledge of Huang's affairs, source says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T19:27:10+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/world/article-us-justice-department-targeted-by-ai-powered-cyberattacks-forbes/",
    "headline": "AI-powered cyberattacks target U.S. Justice Department, Forbes reports",
@@ -3799,6 +3791,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-18T07:47:30+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3378593/hong-kong-banking-body-clearing-agency-briefly-suspend-websites-amid-cybersecurity-worries",
+   "headline": "Hong Kong Association of Banks suspends website",
+   "claim": "H",
+   "text": "The banking body saw unusual activity and took its site offline while it added security measures, as the clearing agency paused its own.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T08:30:01+00:00"
   }
  ]
 }

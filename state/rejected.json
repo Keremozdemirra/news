@@ -19,16 +19,6 @@
   "n": 2,
   "why": "headline: title case headline, dek: drama word 'blockbuster', not relevant to the audience"
  },
- "http://www.africanews.com/2026/12/17/psg-beat-mamelodi-sundowns-to-win-intercontinental-cup/": {
-  "at": "2026-12-17T07:59:47+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "http://www.boj.or.jp/en/research/research_data/reri/index.htm": {
-  "at": "2026-12-17T07:59:47+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-17T15:19:22+00:00",
   "n": 1,
@@ -295,9 +285,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.scmp.com/news/china/diplomacy/article/3378534/why-howard-lutnick-testifying-us-congress-about-nvidia-5-key-takeaways": {
-  "at": "2026-12-18T04:56:30+00:00",
-  "n": 3,
-  "why": "repeats recent headline R60"
+  "at": "2026-12-18T08:30:27+00:00",
+  "n": 4,
+  "why": "repeats recent headline R73"
  },
  "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/": {
   "at": "2026-12-18T04:56:30+00:00",
@@ -418,5 +408,10 @@
   "at": "2026-12-18T07:47:42+00:00",
   "n": 3,
   "why": "repeats recent headline R47"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-18/ishihara-japan-firms-can-absorb-further-rate-hikes-video": {
+  "at": "2026-12-18T08:30:27+00:00",
+  "n": 1,
+  "why": "repeats recent headline R15"
  }
 }
