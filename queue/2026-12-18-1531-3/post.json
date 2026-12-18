@@ -130,5 +130,19 @@
   "cost_usd": 0.0203,
   "attempts": 1,
   "dry": false
+ },
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4xcyutdx526",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4xcyutdx526",
+   "at": "2026-12-18T15:34:17+00:00",
+   "format": "link"
+  },
+  "telegram": {
+   "id": "281",
+   "url": "https://t.me/boardread/281",
+   "at": "2026-12-18T15:34:20+00:00",
+   "format": "photo"
+  }
  }
 }
