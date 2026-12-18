@@ -579,7 +579,7 @@
    "permalink": "https://www.instagram.com/reel/Dg1n5vkB1_S/",
    "published": "2026-12-12T06:07:32+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T16:03:48+00:00"
+   "metrics_at": "2026-12-18T18:56:19+00:00"
   },
   {
    "id": "2026-12-12-0931-trial-2026-12-12-0148-1",
@@ -1967,7 +1967,7 @@
    "permalink": "https://www.instagram.com/reel/Dg-06lSB2X2/",
    "published": "2026-12-15T19:54:26+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T13:19:09+00:00"
+   "metrics_at": "2026-12-18T18:56:19+00:00"
   },
   {
    "id": "2026-12-16-0602-trial-2026-12-16-0106-1",
@@ -2648,7 +2648,7 @@
    "permalink": "https://www.instagram.com/reel/DhDEGgsg9VR/",
    "published": "2026-12-17T11:24:00+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T13:19:09+00:00"
+   "metrics_at": "2026-12-18T18:56:19+00:00"
   },
   {
    "id": "2026-12-17-1318-trial-2026-12-16-2001-1",
@@ -3393,7 +3393,94 @@
    "mode": "normal",
    "media_id": "18292703356291845",
    "permalink": "https://www.instagram.com/reel/DhGO7QZhSSs/",
-   "published": "2026-12-18T16:55:51+00:00"
+   "published": "2026-12-18T16:55:51+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-18T18:56:19+00:00"
+  },
+  {
+   "id": "2026-12-18-1856-trial-2026-12-17-1700-1",
+   "post": "2026-12-17-1700-1",
+   "built": "2026-12-18T18:56:01+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.1,
+    "parts": {
+     "importance": 1.96,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.54,
+     "audience": 1.6,
+     "pictures": -1.0
+    },
+    "threshold": 15.5,
+    "left": 7,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Von der Leyen speaks in Belgrade with Serbian Acting President Čupić\n\nUrsula von der Leyen · World\n\nPresident von der Leyen gave the statement in Belgrade on 17 December 2026 alongside Serbian Acting President Aleksandar Čupić. In the Commission's statement, von der Leyen recalls that at the entrance Čupić said \"friends are here to help each other in difficult times\".\n\nEarlier on BoardRead: BoardRead's 3rd report on Ursula von der Leyen in seven days. On 14 Dec: Von der Leyen and Costa meet Xi Jinping on the sidelines of the G20 in Miami.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-17-1700-1\nPhotos: Video: European Union, CC BY 4.0, via the European Commission Audiovisual Service, edited; Map: Natural Earth, public domain; European Parliament, CC BY 4.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\n#leyen #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+   "seconds": 21.73,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 21.73,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.56,
+      0
+     ],
+     [
+      4.56,
+      7.1,
+      2
+     ],
+     [
+      7.1,
+      9.87,
+      1
+     ],
+     [
+      9.87,
+      12.35,
+      0
+     ],
+     [
+      12.35,
+      14.91,
+      4
+     ],
+     [
+      14.91,
+      18.86,
+      1
+     ],
+     [
+      18.86,
+      21.73,
+      0
+     ]
+    ],
+    "beat_keys": [
+     "photo:clip.jpg",
+     "card:(44.81777777777778, 20.456944444444446, 'Belgrade')",
+     "photo:pic0.jpg",
+     "photo:clip.jpg",
+     "card:At the entrance, Čupić said friends are here to help each other in difficult times",
+     "photo:pic0.jpg",
+     "photo:clip.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "ecav-i-299703",
+   "footage_seconds": 9.91,
+   "attempted": "2026-12-18T18:56:19+00:00",
+   "mode": "normal",
+   "media_id": "18112293212341280",
+   "permalink": "https://www.instagram.com/reel/DhGcqVph-cK/",
+   "published": "2026-12-18T18:56:19+00:00"
   }
  ],
  "set_aside": {
