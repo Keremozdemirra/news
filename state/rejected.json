@@ -413,5 +413,20 @@
   "at": "2026-12-18T08:30:27+00:00",
   "n": 1,
   "why": "repeats recent headline R15"
+ },
+ "https://www.theguardian.com/australia-news/2026/dec/18/alan-jones-trial-travel-verdict-indecent-assault-case-ntwnfb": {
+  "at": "2026-12-18T09:05:35+00:00",
+  "n": 1,
+  "why": "an allegation with no response from the accused in any source: held, not relevant to the audience"
+ },
+ "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSk1ocXFqSWdnbTJLMFc2OWFkLUhyYWlPVGtGbWZGdEhfQ0xEbm85SWRyeDJEeGVGVW12V3pGVXA2NE5mRGVvSHBRdC1EeEdPbVFHR0ZKMkZCS3h0VkhOZjkyREdZUU1fckJBSWRuZ1I3QV9STXJSTF9uRFBaRVo4NkRXQTNJU2twT0xTaEpodUVMTk9Sa0psdkgydHZ1bC1pUHpR?oc=5": {
+  "at": "2026-12-18T09:05:35+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates": {
+  "at": "2026-12-18T09:06:08+00:00",
+  "n": 2,
+  "why": "does not fit its slot"
  }
 }

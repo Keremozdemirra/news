@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T16:39:41+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T17:00:35+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T17:34:39+00:00",
    "checked": 5,
    "held": 1,
@@ -1199,51 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T09:05:33+00:00",
+   "checked": 6,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T09:06:08+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/world/article-us-justice-department-targeted-by-ai-powered-cyberattacks-forbes/",
-   "headline": "AI-powered cyberattacks target U.S. Justice Department, Forbes reports",
-   "claim": "H",
-   "text": "Attackers using AI tools hit several federal agencies, including the Justice Department, by exploiting weak points in Microsoft systems.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T19:27:10+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/b5c2cded-f5ce-4ff4-a9eb-906b76d774f8?syn-25a6b1a6=1",
-   "headline": "Justice Department accuses Wall Street banks of debanking, finds no violations",
-   "claim": "H",
-   "text": "Justice Department accuses Wall Street banks of debanking, finds no violations",
-   "why": "source says no legal violations; headline drops 'legal'",
-   "at": "2026-12-16T20:00:08+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/argentina-entered-technical-recession-as-signs-of-recovery-emerge",
-   "headline": "Argentina's economy falls into technical recession in third quarter",
-   "claim": "C",
-   "text": "Argentina's economy falls into technical recession",
-   "why": "drops 'in third quarter' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T20:00:08+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html",
-   "headline": "UBS names SpaceX among its top stock picks for 2027",
-   "claim": "H",
-   "text": "UBS names SpaceX among its top stock picks for 2027",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T20:00:08+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/argentina-entered-technical-recession-as-signs-of-recovery-emerge",
-   "headline": "Argentina's economy falls into technical recession in third quarter",
-   "claim": "H",
-   "text": "Argentina's economy falls into technical recession in third quarter",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T20:00:08+00:00"
-  },
   {
    "url": "https://www.ft.com/content/b5c2cded-f5ce-4ff4-a9eb-906b76d774f8?syn-25a6b1a6=1",
    "headline": "Justice Department alleges political bias in Wall Street account closures",
@@ -3800,6 +3758,46 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-18T08:30:01+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "headline": "Google bars AI agents from its ad platforms starting January 2027",
+   "claim": "H",
+   "text": "Google bars AI agents from its ad platforms starting January 2027",
+   "why": "Sources say the ban applies only to access without permission",
+   "at": "2026-12-18T09:05:33+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "headline": "UN envoys seek accountability for Israeli strike that killed 4 peacekeepers",
+   "claim": "H",
+   "text": "UN envoys seek accountability for Israeli strike that killed 4 peacekeepers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T09:05:33+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/china-investigates-sale-of-sick-pig-meat-in-food-safety-probe",
+   "headline": "China probes alleged sale of dying pigs in Harbin",
+   "claim": "H",
+   "text": "China probes alleged sale of dying pigs in Harbin",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T09:05:33+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "Russian authorities say new Ukrainian strike hit the Crimean Bridge",
+   "claim": "H",
+   "text": "Russian authorities say new Ukrainian strike hit the Crimean Bridge",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T09:05:33+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+   "headline": "Japan approves broad revisions to its security policy",
+   "claim": "H",
+   "text": "Japan approves broad revisions to its security policy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T09:05:33+00:00"
   }
  ]
 }
