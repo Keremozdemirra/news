@@ -3259,6 +3259,67 @@
    "media_id": "18199265569403109",
    "permalink": "https://www.instagram.com/reel/DhFyuGvh93B/",
    "published": "2026-12-18T12:49:56+00:00"
+  },
+  {
+   "id": "2026-12-18-1433-trial-2026-12-16-2001-1",
+   "post": "2026-12-16-2001-1",
+   "built": "2026-12-18T14:33:45+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 1.8,
+    "parts": {
+     "importance": 3.0,
+     "audience": 1.3,
+     "pictures": -2.5
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Google DeepMind details Gemini Titanium for cyber defense\n\nGoogle DeepMind's blog post covers its work on frontier cyber defense with Gemini Titanium.\n\nReported by Google DeepMind Blog; Google AI Blog.\nFull article and sources: boardread.news/s/2026-12-16-2001-1\nPhoto: Video: Google, on Bluesky. Archive photo from before this event. Voice: AI.\n\nSend this on if you work in cybersecurity.\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+   "seconds": 14.52,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 14.52,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.34,
+      0
+     ],
+     [
+      4.34,
+      7.76,
+      3
+     ],
+     [
+      7.76,
+      11.28,
+      0
+     ],
+     [
+      11.28,
+      14.52,
+      2
+     ]
+    ],
+    "beat_keys": [
+     "photo:clip.jpg",
+     "card:Google DeepMind's blog post covers its work on frontier cyber defense with Gemini Titanium",
+     "photo:clip.jpg",
+     "card:Google DeepMind Blog and Google AI Blog reported the story"
+    ],
+    "silent_build": false
+   },
+   "footage": "bluesky-newsfromgoogle-bsky-social-3n4sfqzn5522b",
+   "footage_seconds": 7.86,
+   "attempted": "2026-12-18T14:40:43+00:00",
+   "error": "container 17878965981692173: ERROR"
   }
  ],
  "set_aside": {
@@ -3295,10 +3356,11 @@
   "error_days": [
    "2026-12-08",
    "2026-12-10",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-18"
   ],
-  "reset_at": "2026-12-13T14:59:40+00:00",
-  "reset_why": "container 17877870177692173: ERROR"
+  "reset_at": "2026-12-18T14:40:43+00:00",
+  "reset_why": "container 17878965981692173: ERROR"
  },
  "failed_ticks": {
   "day": "2026-12-16",
