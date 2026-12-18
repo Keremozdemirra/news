@@ -191,5 +191,18 @@
    "format": "image",
    "alt": "Bank of Japan plans to raise rates to a 31-year high"
   }
+ },
+ "metrics": {
+  "bluesky": {
+   "likes": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-18T23:12:09+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-18T23:12:12+00:00"
+  }
  }
 }

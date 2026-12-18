@@ -132,5 +132,18 @@
    "format": "image",
    "alt": "Amazon SageMaker AI inference recommendations accept numeric targets"
   }
+ },
+ "metrics": {
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-18T23:12:09+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-18T23:12:12+00:00"
+  }
  }
 }
