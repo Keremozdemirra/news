@@ -1,176 +1,4 @@
 {
- "2026-12-15-1523-1": {
-  "file": "2026-12-15-1752-short-2026-12-15-1523-1/short.mp4",
-  "lane": "short",
-  "at": "2026-12-15T17:52:21+00:00",
-  "design": "d-b26411c5e3",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 21.98,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 4.05,
-    "parts": {
-     "importance": 2.35,
-     "audience": 1.7000000000000002
-    },
-    "threshold": 15.5,
-    "left": 7,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
-    "Photo: Dan DeLuca, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: razvan.orendovici, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Jdforrester, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: Anthony Quintano from Mount Laurel, United States, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Eden, Janine and Jim, CC BY 2.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons | Photo: Dan DeLuca, CC BY 2.0, via Wikimedia Commons. Edited | Photo: razvan.orendovici, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jdforrester, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Anthony Quintano from Mount Laurel, United States, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Eden, Janine and Jim, CC BY 2.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     2.4,
-     0
-    ],
-    [
-     2.4,
-     4.48,
-     1
-    ],
-    [
-     4.48,
-     6.82,
-     8
-    ],
-    [
-     6.82,
-     8.71,
-     2
-    ],
-    [
-     8.71,
-     11.33,
-     3
-    ],
-    [
-     11.33,
-     13.44,
-     4
-    ],
-    [
-     13.44,
-     15.83,
-     5
-    ],
-    [
-     15.83,
-     18.51,
-     6
-    ],
-    [
-     18.51,
-     21.98,
-     7
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
-    "photo:pic8.jpg",
-    "photo:pic2.jpg",
-    "photo:pic3.jpg",
-    "photo:pic4.jpg",
-    "photo:pic5.jpg",
-    "photo:pic6.jpg",
-    "photo:pic7.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
- "2026-12-15-1553-1": {
-  "file": "2026-12-15-1942-trial-2026-12-15-1553-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-15T19:54:16+00:00",
-  "design": "d-b26411c5e3",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 19.03,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 3.7,
-    "parts": {
-     "importance": 2.2,
-     "people": 1.0,
-     "quotes": 1.0,
-     "audience": 2.0,
-     "pictures": -2.5
-    },
-    "threshold": 3.5,
-    "left": 6,
-    "late": true,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: European Commission Audiovisual Service, CC BY 4.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: European Commission Audiovisual Service, CC BY 4.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     2.77,
-     0
-    ],
-    [
-     2.77,
-     5.03,
-     4
-    ],
-    [
-     5.03,
-     8.81,
-     5
-    ],
-    [
-     8.81,
-     12.74,
-     0
-    ],
-    [
-     12.74,
-     16.44,
-     6
-    ],
-    [
-     16.44,
-     19.03,
-     0
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:A European Commission executive vice-president has spoken on the Quality Jobs Act",
-    "card:Mînzatu says the rules on work must keep pace with AI",
-    "photo:pic0.jpg",
-    "card:Twenty years ago, the world had neither AI nor today's always-on culture",
-    "photo:pic0.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
  "2026-12-16-0106-1": {
   "file": "2026-12-16-0755-short-2026-12-16-0106-1/short.mp4",
   "lane": "short",
@@ -1569,6 +1397,99 @@
    "silent_build": false,
    "footage_seconds": 10.77,
    "footage": "bluesky-playstation-com-3n4x2m2ndrs2k"
+  }
+ },
+ "2026-12-18-1830-2": {
+  "file": "2026-12-18-2114-trial-2026-12-18-1830-2/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-18T21:21:15+00:00",
+  "design": "d-6a746761f7",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 20.74,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.13,
+    "parts": {
+     "importance": 1.57,
+     "people": 1.0,
+     "complexity": 0.56,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 4,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
+    "Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: USCapitol, Public domain, via Wikimedia Commons",
+    "Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons | Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited | Photo: USCapitol, Public domain, via Wikimedia Commons | Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     1.68,
+     0
+    ],
+    [
+     1.68,
+     4.22,
+     1
+    ],
+    [
+     4.22,
+     6.76,
+     2
+    ],
+    [
+     6.76,
+     10.52,
+     3
+    ],
+    [
+     10.52,
+     12.56,
+     4
+    ],
+    [
+     12.56,
+     14.93,
+     5
+    ],
+    [
+     14.93,
+     18.26,
+     6
+    ],
+    [
+     18.26,
+     20.74,
+     7
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "photo:pic2.jpg",
+    "photo:pic3.jpg",
+    "photo:pic4.jpg",
+    "photo:pic5.jpg",
+    "photo:pic6.jpg",
+    "photo:pic7.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
   }
  }
 }

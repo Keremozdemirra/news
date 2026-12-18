@@ -816,7 +816,7 @@
    "permalink": "https://www.instagram.com/reel/Dg4Mm1qB6Ae/",
    "published": "2026-12-13T06:06:46+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T16:03:48+00:00"
+   "metrics_at": "2026-12-18T21:21:29+00:00"
   },
   {
    "id": "2026-12-13-0851-trial-2026-12-13-0722-1",
@@ -2054,7 +2054,7 @@
    "permalink": "https://www.instagram.com/reel/Dg_77PhB4sV/",
    "published": "2026-12-16T06:14:50+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T16:03:48+00:00"
+   "metrics_at": "2026-12-18T21:21:29+00:00"
   },
   {
    "id": "2026-12-16-0853-trial-2026-12-16-0440-1",
@@ -2714,7 +2714,7 @@
    "permalink": "https://www.instagram.com/reel/DhDRRBmBpa9/",
    "published": "2026-12-17T13:19:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T16:03:48+00:00"
+   "metrics_at": "2026-12-18T21:21:29+00:00"
   },
   {
    "id": "2026-12-17-1554-trial-2026-12-17-0201-4",
@@ -3480,7 +3480,98 @@
    "mode": "normal",
    "media_id": "18112293212341280",
    "permalink": "https://www.instagram.com/reel/DhGcqVph-cK/",
-   "published": "2026-12-18T18:56:19+00:00"
+   "published": "2026-12-18T18:56:19+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-18T21:21:29+00:00"
+  },
+  {
+   "id": "2026-12-18-2114-trial-2026-12-18-1830-2",
+   "post": "2026-12-18-1830-2",
+   "built": "2026-12-18T21:14:45+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.13,
+    "parts": {
+     "importance": 1.57,
+     "people": 1.0,
+     "complexity": 0.56,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 4,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "House panel sends Rep. Cory Mills case to Justice Department\n\nCory Mills · Politics\n\nThe House Ethics Committee asked for a potential criminal inquiry into Rep. Cory Mills, a Florida Republican who lost his August primary. The bipartisan committee made the referral on Friday and did not pursue formal House sanctions, given that Mills leaves Congress in January.\n\nReported by Axios.\nFull article and sources: boardread.news/s/2026-12-18-1830-2\nPhotos: Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; dbking, CC BY 2.0, via Wikimedia Commons, edited; Jomar Thomas jmrthms, CC0, via Wikimedia Commons; CaptMikey9, CC BY 2.0, via Wikimedia Commons, edited; Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons, edited; USCapitol, Public domain, via Wikimedia Commons; peakfocus.agency, CC BY 4.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\n#corymills #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 20.74,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 20.74,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      1.68,
+      0
+     ],
+     [
+      1.68,
+      4.22,
+      1
+     ],
+     [
+      4.22,
+      6.76,
+      2
+     ],
+     [
+      6.76,
+      10.52,
+      3
+     ],
+     [
+      10.52,
+      12.56,
+      4
+     ],
+     [
+      12.56,
+      14.93,
+      5
+     ],
+     [
+      14.93,
+      18.26,
+      6
+     ],
+     [
+      18.26,
+      20.74,
+      7
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "photo:pic3.jpg",
+     "photo:pic4.jpg",
+     "photo:pic5.jpg",
+     "photo:pic6.jpg",
+     "photo:pic7.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-18T21:21:29+00:00",
+   "mode": "normal",
+   "media_id": "17876016282648536",
+   "permalink": "https://www.instagram.com/reel/DhGtUs7RxLA/",
+   "published": "2026-12-18T21:21:29+00:00"
   }
  ],
  "set_aside": {
