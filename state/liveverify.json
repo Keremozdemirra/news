@@ -1,88 +1,5 @@
 {
  "checked": {
-  "2026-12-14-number-sofar|instagram|17888607867693066": {
-   "post": "2026-12-14-number-sofar",
-   "platform": "instagram",
-   "at": "2026-12-14T10:06:08+00:00",
-   "sent": "2026-12-14T09:26:41+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "instagram slide 1",
-     "size": "1080x1920",
-     "bytes": 437333,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.022,
-      "bottom": 7.9,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-14-number-sofar|og|2026-12-14-number-sofar": {
-   "post": "2026-12-14-number-sofar",
-   "platform": "og",
-   "at": "2026-12-14T11:35:39+00:00",
-   "sent": "2026-12-14T09:26:41+00:00",
-   "findings": [],
-   "assets": [],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "the article page is not on the site yet"
-  },
-  "2026-12-14-0358-1|threads|18085800224772867": {
-   "post": "2026-12-14-0358-1",
-   "platform": "threads",
-   "at": "2026-12-14T10:06:08+00:00",
-   "sent": "2026-12-14T09:26:53+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "threads image 1",
-     "size": "1080x1350",
-     "bytes": 251855,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.055,
-      "bottom": 41.7,
-      "plate": 0.033,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-14-0358-1|telegram|226": {
-   "post": "2026-12-14-0358-1",
-   "platform": "telegram",
-   "at": "2026-12-14T10:06:08+00:00",
-   "sent": "2026-12-14T09:26:56+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "telegram photo",
-     "size": "640x800",
-     "bytes": 82662,
-     "phash_distance": 5,
-     "signals": {
-      "white": 0.056,
-      "bottom": 42.0,
-      "plate": 0.03,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
   "2026-12-14-whois-sofar|instagram|18142675945731306": {
    "post": "2026-12-14-whois-sofar",
    "platform": "instagram",
@@ -5754,12 +5671,138 @@
   "2026-12-18-0713-1|og|2026-12-18-0713-1": {
    "post": "2026-12-18-0713-1",
    "platform": "og",
-   "at": "2026-12-18T09:06:03+00:00",
+   "at": "2026-12-18T09:35:59+00:00",
    "sent": "2026-12-18T08:01:49+00:00",
    "findings": [],
    "assets": [],
+   "status": "unverified",
+   "tries": 4,
+   "detail": "the article page is not on the site yet"
+  },
+  "2026-12-18-number-sofar|instagram|17918513865486199": {
+   "post": "2026-12-18-number-sofar",
+   "platform": "instagram",
+   "at": "2026-12-18T09:35:59+00:00",
+   "sent": "2026-12-18T09:11:18+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1920",
+     "bytes": 326911,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.019,
+      "bottom": 8.7,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-18-number-sofar|og|2026-12-18-number-sofar": {
+   "post": "2026-12-18-number-sofar",
+   "platform": "og",
+   "at": "2026-12-18T09:35:59+00:00",
+   "sent": "2026-12-18T09:11:18+00:00",
+   "findings": [],
+   "assets": [],
    "status": "retry",
-   "tries": 3,
+   "tries": 1,
+   "detail": "the article page is not on the site yet"
+  },
+  "2026-12-17-2247-2|threads|18081680081732748": {
+   "post": "2026-12-17-2247-2",
+   "platform": "threads",
+   "at": "2026-12-18T09:35:59+00:00",
+   "sent": "2026-12-18T09:12:47+00:00",
+   "findings": [
+    {
+     "code": "old_design",
+     "detail": "the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it too (the render, not the platform, is stale)",
+     "severity": "flaw",
+     "asset": "threads image 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "threads image 1",
+     "size": "1080x1350",
+     "bytes": 220685,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.021,
+      "bottom": 34.8,
+      "plate": 0.056,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "flaw",
+   "detail": "threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it too (the render, not the platform, is stale)",
+   "action": "deleted: deleted (unconfirmed: permalink HTTP 200 (a login wall cannot tell live from deleted))"
+  },
+  "2026-12-18-0713-1|telegram|277": {
+   "post": "2026-12-18-0713-1",
+   "platform": "telegram",
+   "at": "2026-12-18T09:35:59+00:00",
+   "sent": "2026-12-18T09:12:58+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "telegram photo",
+     "size": "640x800",
+     "bytes": 97743,
+     "phash_distance": 8,
+     "signals": {
+      "white": 0.03,
+      "bottom": 48.0,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-18-0607-3|youtube|None": {
+   "post": "2026-12-18-0607-3",
+   "platform": "youtube",
+   "at": "2026-12-18T09:35:59+00:00",
+   "sent": "2026-12-18T09:21:02+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "youtube thumbnail",
+     "size": "405x720",
+     "bytes": 55759,
+     "signals": {
+      "white": 0.008,
+      "bottom": 21.4,
+      "plate": 0.073,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "retry",
+   "tries": 1,
+   "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
+  },
+  "2026-12-18-0607-3|og|2026-12-18-0607-3": {
+   "post": "2026-12-18-0607-3",
+   "platform": "og",
+   "at": "2026-12-18T09:35:59+00:00",
+   "sent": "2026-12-18T09:21:02+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
    "detail": "the article page is not on the site yet"
   }
  },
@@ -5942,18 +5985,17 @@
    "delete": "manual",
    "detail": "2026-12-17-2247-2: the API cannot delete this post. Open https://www.instagram.com/p/DhEWl02GPIX/ in the Instagram app, tap the three dots, Delete. Then run the delete workflow again for 2026-12-17-2247-2 with confirmed=true, which checks the permalink logged out and marks the record.",
    "resend": ""
+  },
+  {
+   "at": "2026-12-18T09:35:59+00:00",
+   "post": "2026-12-17-2247-2",
+   "platform": "threads",
+   "delete": "deleted",
+   "detail": "deleted (unconfirmed: permalink HTTP 200 (a login wall cannot tell live from deleted))",
+   "resend": "not sent again: the rendered file is flawed too"
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-18T00:36:00+00:00",
-   "looked": 3,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 3,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-18T01:06:10+00:00",
    "looked": 1,
@@ -6124,8 +6166,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-18T09:35:59+00:00",
+   "looked": 7,
+   "ok": 2,
+   "flaw": 1,
+   "unreadable": 4,
+   "acted": 1,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-18T09:06:03+00:00"
+ "last_run": "2026-12-18T09:35:59+00:00"
 }

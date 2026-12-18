@@ -150,15 +150,22 @@
   "permalink": "https://www.instagram.com/p/DhEWl02GPIX/",
   "step": "Open https://www.instagram.com/p/DhEWl02GPIX/ in the Instagram app, tap the three dots, Delete. Then run the delete workflow again for 2026-12-17-2247-2 with confirmed=true, which checks the permalink logged out and marks the record."
  },
- "platforms": {
-  "threads": {
-   "id": "18081680081732748",
-   "url": "https://www.threads.com/@boardread/post/DhFZtPdkTs_",
-   "at": "2026-12-18T09:12:47+00:00",
-   "format": "photo",
-   "reply": {
-    "id": "18159026029541417"
-   }
+ "platforms": {},
+ "live_verify": {
+  "replaced": {
+   "threads": [
+    {
+     "id": "18081680081732748",
+     "url": "https://www.threads.com/@boardread/post/DhFZtPdkTs_",
+     "at": "2026-12-18T09:12:47+00:00",
+     "format": "photo",
+     "reply": {
+      "id": "18159026029541417"
+     },
+     "removed": "2026-12-18T09:35:59+00:00",
+     "removal": "unconfirmed"
+    }
+   ]
   }
  }
 }
