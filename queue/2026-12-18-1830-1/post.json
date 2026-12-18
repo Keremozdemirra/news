@@ -131,5 +131,20 @@
  },
  "status": "web",
  "published": "2026-12-18T18:30:55+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4xn27iuss2c",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4xn27iuss2c",
+   "at": "2026-12-18T18:33:59+00:00",
+   "format": "image",
+   "alt": "US puts 47 entities on trade blacklist over chip diversion concerns"
+  },
+  "telegram": {
+   "id": "282",
+   "url": "https://t.me/boardread/282",
+   "at": "2026-12-18T18:34:04+00:00",
+   "format": "photo"
+  }
+ }
 }
