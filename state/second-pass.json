@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T02:53:25+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T03:23:31+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T03:24:25+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T17:13:30+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T17:14:10+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
-   "headline": "National Park Service lets visitors carry guns into public facilities",
-   "claim": "H",
-   "text": "The rule took effect Wednesday and covers areas like visitor centers and exhibit halls, with firearm laws of each level of government still applying.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T03:44:49+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/crime-legal/eu-myanmar-sanctions-genocide/",
-   "headline": "European Parliament seeks more Myanmar sanctions",
-   "claim": "H",
-   "text": "Lawmakers want added penalties after the International Court of Justice found last month that Myanmar committed genocide against the Rohingya in Rakhine state.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T03:44:49+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/auric-unveils-441m-earnings-blueprint-for-wa-gold-hub-20261217-p61nbc.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Auric Mining forecasts $441M EBITDA from standalone WA gold production",
-   "claim": "H",
-   "text": "Auric Mining forecasts $441M EBITDA from standalone WA gold production",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T03:44:49+00:00"
-  },
   {
    "url": "https://www.smh.com.au/business/companies/auric-unveils-441m-earnings-blueprint-for-wa-gold-hub-20261217-p61nbc.html?ref=rss&utm_medium=rss&utm_source=rss_business",
    "headline": "Auric Mining forecasts $441M EBITDA at WA gold hub",
@@ -3791,6 +3765,33 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-18T16:41:53+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html",
+   "headline": "Congress passes first long-term farm bill in nearly a decade",
+   "claim": "C",
+   "text": "Congress passes first farm bill in nearly a decade",
+   "why": "Drops 'long-term' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T17:13:30+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-wellington-altus-barrantagh-investment-management-acquisition/",
+   "headline": "Wellington-Altus to buy Barrantagh",
+   "claim": "H",
+   "text": "The acquisition lifts Wellington-Altus into the same tier of Canadian independent wealth managers as its biggest rival, Canaccord Genuity Wealth Management.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T17:13:30+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+   "headline": "European Commission revises steel tariff quota shares for trade partners",
+   "claim": "H",
+   "text": "A new implementing act published in Brussels on Dec. 18 changes how quotas were split among partners under the June 2026 act.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T17:13:30+00:00"
   }
  ]
 }

@@ -7469,6 +7469,12 @@
    "why": "Foreground Arsenal player in red, labeled Mikel Arteta, during a match; older but correct.",
    "file": "Mikel Arteta.jpg",
    "at": "2026-12-18T16:08:09+00:00"
+  },
+  "61435a2ff2eb413c78cd": {
+   "ok": true,
+   "why": "The US Capitol building, clearly visible, the institution's own building and named place in the story.",
+   "file": "Close-up US Capitol Photo.jpg",
+   "at": "2026-12-18T17:13:41+00:00"
   }
  },
  "days": {
@@ -7513,7 +7519,7 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 109,
+   "calls": 110,
    "refused": 37,
    "error": 0
   }
