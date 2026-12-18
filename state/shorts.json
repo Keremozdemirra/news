@@ -815,13 +815,47 @@
    "video_id": "44vF7qrmURA",
    "url": "https://youtube.com/shorts/44vF7qrmURA",
    "playlist": "not added (409: alreadyExists)"
+  },
+  "2026-12-18-0607-3": {
+   "at": "2026-12-18T09:21:02+00:00",
+   "headline": "Sara Duterte is ousted as Philippine vice president after conviction",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.44,
+    "parts": {
+     "importance": 2.94,
+     "people": 1.0,
+     "quotes": 1.0,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "claim": "",
+   "claim_words": 0,
+   "title": "Sara Duterte ousted as Philippine vice president",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-18-0921-short-2026-12-18-0607-3",
+   "video_id": "3pO5bzj1sZU",
+   "url": "https://youtube.com/shorts/3pO5bzj1sZU",
+   "playlist": "PLNfVkKg_xFYE"
   }
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
  "build_error": "story: wrong_subject: The footage behind the Belgrade story shows a blue-and-yellow Ukrainian flag next to the EU flag, with no Serbian flag or other sign of Serbia or Belgrade. It looks like a different meeting.; wrong_subject: The cover frame for the Serbia story also shows a Ukrainian flag, so the pictu",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
- "last_structure": "quote",
+ "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
   "2026-12-17": {

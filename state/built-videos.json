@@ -1491,9 +1491,9 @@
   }
  },
  "2026-12-18-0607-3": {
-  "file": "2026-12-18-0811-trial-2026-12-18-0607-3/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-18T08:20:18+00:00",
+  "file": "2026-12-18-0921-short-2026-12-18-0607-3/short.mp4",
+  "lane": "short",
+  "at": "2026-12-18T09:21:05+00:00",
   "design": "d-6a746761f7",
   "info": {
    "structure": "story",
@@ -1517,10 +1517,6 @@
     "rank": null,
     "why": "every Short is voiced while the credits last"
    },
-   "credits": [
-    "Photo: Office of the Vice President of the Philippines, Public domain, via Wikimedia Commons",
-    "Map: Natural Earth, public domain"
-   ],
    "credit": "Photo: Office of the Vice President of the Philippines, Public domain, via Wikimedia Commons | Map: Natural Earth, public domain",
    "beats": [
     [
