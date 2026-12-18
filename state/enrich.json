@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T17:32:01+00:00",
-   "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-    "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-16T17:32:01+00:00",
-   "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006",
-   "urls": [
-    "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006",
-    "https://www.techmeme.com/261216/p53#a261216p53"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-16T19:22:32+00:00",
    "url": "https://www.theglobeandmail.com/business/article-new-york-attorney-general-probing-nvidia-board-knowledge-huang-affairs/",
    "urls": [
@@ -292,8 +274,7 @@
    "urls": [
     "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-17T17:31:34+00:00",
@@ -301,8 +282,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-17T18:06:24+00:00",

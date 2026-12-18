@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T03:24:25+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T03:59:06+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T04:00:02+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,51 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T17:52:39+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T17:54:14+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.smh.com.au/business/companies/auric-unveils-441m-earnings-blueprint-for-wa-gold-hub-20261217-p61nbc.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Auric Mining forecasts $441M EBITDA at WA gold hub",
-   "claim": "H",
-   "text": "Auric Mining forecasts $441M EBITDA at WA gold hub",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T04:18:52+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/science/article/3378401/j-20-designers-win-legal-battle-over-vertical-take-aircraft-chinas-supreme-court",
-   "headline": "China's Supreme People's Court dismisses appeal over J-20 designer's patent",
-   "claim": "S2",
-   "text": "Fu challenged the originality of the technology through a series of legal proceedings before the case reached China's highest court.",
-   "why": "Source does not say the proceedings came before the highest court.",
-   "verdict": "line dropped",
-   "at": "2026-12-17T04:55:24+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
-   "headline": "Congress passes bill giving combat-injured veterans full retirement pay",
-   "claim": "C",
-   "text": "Congress gives combat-injured veterans full retirement",
-   "why": "Source says only the House passed it; copy says Congress.",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T04:55:24+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
-   "headline": "Congress passes bill giving combat-injured veterans full retirement pay",
-   "claim": "H",
-   "text": "Congress passes bill giving combat-injured veterans full retirement pay",
-   "why": "Source says only the House passed it, not Congress.",
-   "at": "2026-12-17T04:55:24+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
-   "headline": "France's top court rejects Marine Le Pen's challenge to her conviction",
-   "claim": "H",
-   "text": "France's top court rejects Marine Le Pen's challenge to her conviction",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T04:55:24+00:00"
-  },
   {
    "url": "https://www.smh.com.au/business/companies/auric-unveils-441m-earnings-blueprint-for-wa-gold-hub-20261217-p61nbc.html?ref=rss&utm_medium=rss&utm_source=rss_business",
    "headline": "Auric Mining reports 155,400-ounce ore reserve for WA gold hub",
@@ -3792,6 +3750,50 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-18T17:13:30+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+   "headline": "OpenAI replaces Advanced Voice Mode with GPT-Live-1.2 voice model",
+   "claim": "W",
+   "text": "Developers building voice apps get live video input through OpenAI's API.",
+   "why": "adds 'building voice apps'; sources don't say so.",
+   "verdict": "line dropped",
+   "at": "2026-12-18T17:52:39+00:00"
+  },
+  {
+   "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+   "headline": "US current-account deficit widens to $361.4 billion in third quarter",
+   "claim": "C",
+   "text": "US current-account deficit widens to $361.4 billion",
+   "why": "drops 'in third quarter' qualifier the headline has.",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T17:52:39+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+   "headline": "OpenAI replaces Advanced Voice Mode with GPT-Live-1.2 voice model",
+   "claim": "H",
+   "text": "The new model reads live camera and screen video as it talks, adds 15 voices, and gives developers full-duplex video through the API.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T17:52:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/africa/article/3378678/mauritius-says-it-has-agreed-chagos-islands-road-map-uk",
+   "headline": "Mauritius says it has agreed a Chagos Islands road map with Britain",
+   "claim": "H",
+   "text": "Prime Minister Ramgoolam said the plan follows a pause in April, when Trump denounced the 2025 return deal covering the base on Diego Garcia.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T17:52:39+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss",
+   "headline": "Henry Coates beats Peter Wright 3-1 in World Darts Championship first round",
+   "claim": "H",
+   "text": "Henry Coates beats Peter Wright 3-1 in World Darts Championship first round",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T17:54:14+00:00"
   }
  ]
 }

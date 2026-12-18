@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-18-1753-2",
+ "batch": "2026-12-18-1753",
+ "n": 2,
+ "created": "2026-12-18T17:53:45+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mauritius says it has agreed a Chagos Islands road map with Britain\n\nPrime Minister Ramgoolam said the plan follows a pause in April, when Trump denounced the 2025 return deal covering the base on Diego Garcia. US President Donald Trump denounced the deal, and it was paused in April this year.\n\nReported by South China Morning Post; Politico Europe.\nFull article and sources: boardread.news/s/2026-12-18-1753-2\n\nSend this on if you track UK foreign policy or Indian Ocean security.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/africa/article/3378678/mauritius-says-it-has-agreed-chagos-islands-road-map-uk"
+ ],
+ "links": [
+  "https://www.politico.eu/article/mauritius-push-chagos-islands-deal-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.scmp.com/news/world/africa/article/3378678/mauritius-says-it-has-agreed-chagos-islands-road-map-uk"
+ ],
+ "headlines": [
+  "Mauritius says it has agreed a Chagos Islands road map with Britain"
+ ],
+ "cover": "Mauritius says it agreed Chagos road map with UK",
+ "share_for": "if you track UK foreign policy or Indian Ocean security",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.164,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Mauritian prime minister",
+ "image_query": "Diego Garcia",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Prime Minister Ramgoolam said the plan follows a pause in April, when Trump denounced the 2025 return deal covering the base on Diego Garcia.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "US President Donald Trump denounced the deal, and it was paused in April this year. Mauritius wants a deal early in the new year, Politico Europe reported.",
+ "supported": "154317f890f6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Politico Europe"
+ ],
+ "coverage": [
+  [
+   "Politico Europe",
+   "2026-12-18T15:35:12+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-18T17:47:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/world/africa/article/3378678/mauritius-says-it-has-agreed-chagos-islands-road-map-uk",
+  "https://www.politico.eu/article/mauritius-push-chagos-islands-deal-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T17:53:45+00:00",
+ "story": ""
+}

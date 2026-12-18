@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-18-1753-1",
+ "batch": "2026-12-18-1753",
+ "n": 1,
+ "created": "2026-12-18T17:53:36+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Venezuela's first venture capital fund starts trading in Caracas\n\nInvestors can enter the fund, dedicated to tech and transportation, for $1 in an IPO on the Caracas Stock Exchange. The listing is the latest sign of a revival in Venezuela's capital markets after years of financial isolation.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-18-1753-1\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-venture-fund-draws-investors-in-ipo-with-1-entry"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-venture-fund-draws-investors-in-ipo-with-1-entry"
+ ],
+ "headlines": [
+  "Venezuela's first venture capital fund starts trading in Caracas"
+ ],
+ "cover": "Venezuela's first venture capital fund starts trading",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.12,
+ "figure": "$1",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Caracas skyline",
+ "orgs": [
+  "Caracas Stock Exchange"
+ ],
+ "venue": "Caracas Stock Exchange",
+ "logo_names": [],
+ "dek": "Investors can enter the fund, dedicated to tech and transportation, for $1 in an IPO on the Caracas Stock Exchange.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The fund began trading this week. The listing is the latest sign of a revival in Venezuela's capital markets after years of financial isolation.",
+ "supported": "a5a7d272fe9d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-18T16:43:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 72,
+    "s": "$1",
+    "quote": "Venezuela Venture Fund Draws Investors in IPO With $1 Entry.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-venture-fund-draws-investors-in-ipo-with-1-entry",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-venture-fund-draws-investors-in-ipo-with-1-entry"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T17:53:36+00:00",
+ "story": ""
+}

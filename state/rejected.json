@@ -1,9 +1,4 @@
 {
- "https://www.euronews.com/2026/12/17/oil-prices-climb-for-second-day-as-tanker-attacks-fuel-supply-fears": {
-  "at": "2026-12-17T17:38:32+00:00",
-  "n": 2,
-  "why": "repeats recent headline R33"
- },
  "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html": {
   "at": "2026-12-17T20:43:45+00:00",
   "n": 3,
@@ -13,11 +8,6 @@
   "at": "2026-12-17T23:22:12+00:00",
   "n": 1,
   "why": "not relevant to the audience"
- },
- "https://www.bloomberg.com/news/videos/2026-12-17/secretary-lutnick-says-huang-should-not-be-indicted-video": {
-  "at": "2026-12-17T17:38:32+00:00",
-  "n": 4,
-  "why": "repeats recent headline R20"
  },
  "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony": {
   "at": "2026-12-17T18:14:33+00:00",
@@ -313,5 +303,20 @@
   "at": "2026-12-18T17:14:10+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire": {
+  "at": "2026-12-18T17:53:11+00:00",
+  "n": 1,
+  "why": "repeats recent headline R17"
+ },
+ "https://www.cbssports.com/nfl/news/tom-brady-miami-dolphins-home-field-advantage/": {
+  "at": "2026-12-18T17:54:14+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action": {
+  "at": "2026-12-18T17:54:14+00:00",
+  "n": 1,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  }
 }
