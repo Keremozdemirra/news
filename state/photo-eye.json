@@ -7337,6 +7337,18 @@
    "why": "Portrait of Jensen Huang per file title, in leather jacket, matching the story's named subject.",
    "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
    "at": "2026-12-18T12:37:04+00:00"
+  },
+  "3c7c6b6f51a451ddb1c4": {
+   "ok": true,
+   "why": "Palace of Westminster, home of the House of Lords, shown from the river side.",
+   "file": "Eckflügels des Palace of Westminster Houses of Parliament Mohammad Nemat Zadeh.jpg",
+   "at": "2026-12-18T12:47:24+00:00"
+  },
+  "eabc7942ced8289197ae": {
+   "ok": true,
+   "why": "Houses of Parliament at Westminster, home of the House of Lords, from the Thames",
+   "file": "Houses of Parliament in 2022 (cropped).jpg",
+   "at": "2026-12-18T12:47:28+00:00"
   }
  },
  "days": {
@@ -7381,7 +7393,7 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 87,
+   "calls": 89,
    "refused": 35,
    "error": 0
   }

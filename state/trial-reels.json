@@ -1074,7 +1074,7 @@
    "permalink": "https://www.instagram.com/reel/Dg5dJn8OTGW/",
    "published": "2026-12-13T17:50:12+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T11:24:00+00:00"
+   "metrics_at": "2026-12-18T12:49:56+00:00"
   },
   {
    "id": "2026-12-13-1931-trial-2026-12-13-1849-1",
@@ -1498,7 +1498,7 @@
    "permalink": "https://www.instagram.com/reel/Dg74VRLiVWF/",
    "published": "2026-12-14T16:25:47+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T11:24:00+00:00"
+   "metrics_at": "2026-12-18T12:49:56+00:00"
   },
   {
    "id": "2026-12-14-1952-trial-2026-12-13-1849-1",
@@ -2483,7 +2483,7 @@
    "permalink": "https://www.instagram.com/reel/DhCgpUxhB2l/",
    "published": "2026-12-17T06:14:12+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T09:16:36+00:00"
+   "metrics_at": "2026-12-18T12:49:56+00:00"
   },
   {
    "id": "2026-12-17-0911-trial-2026-12-17-0631-1",
@@ -3177,7 +3177,88 @@
    "mode": "normal",
    "media_id": "17990158113109024",
    "permalink": "https://www.instagram.com/reel/DhFjNrNIhEK/",
-   "published": "2026-12-18T10:34:25+00:00"
+   "published": "2026-12-18T10:34:25+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-18T12:49:56+00:00"
+  },
+  {
+   "id": "2026-12-18-1241-trial-2026-12-17-2247-3",
+   "post": "2026-12-17-2247-3",
+   "built": "2026-12-18T12:41:28+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.77,
+    "parts": {
+     "importance": 1.56,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.81,
+     "audience": 2.4,
+     "pictures": -1.0
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Prime Minister Andy Burnham pledges to replace House of Lords by 2030\n\nHouse of Lords, Andy Burnham · Politics\n\nBurnham set out the proposal on Thursday in his 10-year plan for Britain, one of its most radical measures. Burnham is preparing for a showdown with King Charles and the unelected peers, The Guardian said.\n\nEarlier on BoardRead: BoardRead's 8th report on Andy Burnham in seven days. On 16 Dec: Burnham warns AI cyberattack could block cash access.\n\nReported by The Guardian; The New York Times.\nFull article and sources: boardread.news/s/2026-12-17-2247-3\nPhotos: M-nemat, CC0, via Wikimedia Commons; TerryDOtt, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\n#houseoflords #andyburnham #politics\n\nWritten by AI from named newsrooms.",
+   "seconds": 21.6,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 21.6,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.16,
+      0
+     ],
+     [
+      4.16,
+      8.02,
+      4
+     ],
+     [
+      8.02,
+      10.19,
+      0
+     ],
+     [
+      10.19,
+      12.87,
+      1
+     ],
+     [
+      12.87,
+      17.0,
+      2
+     ],
+     [
+      17.0,
+      21.6,
+      0
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:A senate of the nations and regions, elected at general elections, would replace the unelected peers",
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "card:“prepared to run through treacle”",
+     "photo:pic0.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-18T12:49:56+00:00",
+   "mode": "normal",
+   "media_id": "18199265569403109",
+   "permalink": "https://www.instagram.com/reel/DhFyuGvh93B/",
+   "published": "2026-12-18T12:49:56+00:00"
   }
  ],
  "set_aside": {
@@ -3199,7 +3280,8 @@
   "2026-12-16-2118-2": "2026-12-16T21:27:03+00:00",
   "2026-12-17-1848-1": "2026-12-17T21:13:47+00:00",
   "2026-12-17-2144-3": "2026-12-18T10:25:16+00:00",
-  "2026-12-17-2144-4": "2026-12-18T10:25:16+00:00"
+  "2026-12-17-2144-4": "2026-12-18T10:25:16+00:00",
+  "2026-12-17-1932-2": "2026-12-18T12:41:28+00:00"
  },
  "pending": null,
  "refused": {
