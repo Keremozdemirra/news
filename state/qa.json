@@ -111,14 +111,14 @@
    "dry": 0
   },
   "2026-12-18": {
-   "calls": 13,
+   "calls": 14,
    "pass": 13,
-   "fail": 0,
+   "fail": 1,
    "error": 0,
    "cached": 3,
    "deterministic": 0,
-   "cost_usd": 0.3125,
-   "seconds": 70.2,
+   "cost_usd": 0.3433,
+   "seconds": 78.6,
    "dry": 0
   }
  },
@@ -2627,6 +2627,28 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0341,
    "seconds": 11.1
+  },
+  "7108735401d666e6c4fe2e05": {
+   "key": "7108735401d666e6c4fe2e05",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "short frame4",
+     "detail": "Two subtitle lines ('strong video game' and 'Friday discounts also') are stacked with different styling over the footage's 'BEST ART DIRECTION' banner. The sentence is garbled and its words are out of order."
+    },
+    {
+     "code": "other",
+     "frame": "short frame6",
+     "detail": "The subtitle 'helped lift demand.' sits on top of the footage's 'BEST AUDIO DESIGN' banner, which is itself clipped at the right edge, so the layout looks broken."
+    }
+   ],
+   "at": "2026-12-18T17:07:34+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0308,
+   "seconds": 8.4
   }
  }
 }

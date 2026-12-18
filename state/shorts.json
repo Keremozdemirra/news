@@ -886,13 +886,13 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "story: wrong_subject: The footage behind the Belgrade story shows a blue-and-yellow Ukrainian flag next to the EU flag, with no Serbian flag or other sign of Serbia or Belgrade. It looks like a different meeting.; wrong_subject: The cover frame for the Serbia story also shows a Ukrainian flag, so the pictu",
+ "build_error": "figure: other: Two subtitle lines ('strong video game' and 'Friday discounts also') are stacked with different styling over the footage's 'BEST ART DIRECTION' banner. The sentence is garbled and its words are out of order.; other: The subtitle 'helped lift demand.' sits on top of the footage's 'BEST AUDIO D",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
-  "2026-12-17": {
-   "story": 3
+  "2026-12-18": {
+   "figure": 1
   }
  },
  "gate_skipped": {
