@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T00:29:59+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T00:31:02+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,69 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T14:51:31+00:00",
+   "checked": 6,
+   "held": 5,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "headline": "Most analysts expect interest rates to rise to 4.25% on Thursday",
-   "claim": "H",
-   "text": "Most analysts expect interest rates to rise to 4.25% on Thursday",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T00:52:46+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html",
-   "headline": "France's top court rejects Marine Le Pen's constitutional challenge",
-   "claim": "H",
-   "text": "France's top court rejects Marine Le Pen's constitutional challenge",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T00:52:46+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "headline": "Most analysts expect rates to rise from 4% to 4.25% on Thursday",
-   "claim": "H",
-   "text": "Most analysts expect rates to rise from 4% to 4.25% on Thursday",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T01:24:10+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates",
-   "headline": "Four key bowlers ruled out of Australia v New Zealand Test in Adelaide",
-   "claim": "S2",
-   "text": "The temperature in Adelaide reached 28C in the morning, with a high of 30C expected through the day.",
-   "why": "source says 'already reached', not 'in the morning'",
-   "verdict": "line dropped",
-   "at": "2026-12-17T01:25:24+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/hong-kong-firms-data-breaches-report-fines-6721796",
-   "headline": "Hong Kong firms must report data breaches within 48 hours",
-   "claim": "H",
-   "text": "The rule follows 345 reported data leaks in the first 11 months of the year, up 53 per cent from a year earlier.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T01:59:30+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/samsung-to-spend-up-to-us133-billion-to-expand-us-chipmaking-operations",
-   "headline": "Samsung plans US chipmaking spending of up to $133 billion",
-   "claim": "H",
-   "text": "The plan would more than triple the company's earlier US investment pledge and gives President Trump a win in his push to revive manufacturing.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T01:59:30+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/17/economy/global-funds-favor-japan-stocks/",
-   "headline": "Global strategists and money managers favor Japanese stocks for 2027",
-   "claim": "C",
-   "text": "Global investors favor Japanese stocks for 2027",
-   "why": "Broadens 'strategists and money managers' to all global investors.",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T02:36:29+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/international/article/2026/12/17/a-same-sex-french-japanese-couple-is-at-the-forefront-of-japan-s-fight-for-marriage-equality_6805900_4.html",
    "headline": "Japan's Amagasaki decides to appeal ruling on same-sex marriage certificate",
@@ -3788,6 +3728,64 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-18T14:30:18+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "headline": "New York Fed's Williams says rates likely must rise",
+   "claim": "C",
+   "text": "Williams says AI demand likely forces higher rates",
+   "why": "Adds AI-demand cause, which the headline does not state.",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T14:51:31+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate",
+   "headline": "Britain's Lords debate peers' outside income",
+   "claim": "C",
+   "text": "Lords debate peers' outside income after lobbying bans",
+   "why": "Adds 'after lobbying bans', which the headline does not state.",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T14:51:31+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "headline": "New York Fed's Williams says rates likely must rise",
+   "claim": "H",
+   "text": "New York Fed's Williams says rates likely must rise",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T14:51:31+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate",
+   "headline": "Britain's Lords debate peers' outside income",
+   "claim": "H",
+   "text": "Britain's Lords debate peers' outside income",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T14:51:31+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+   "headline": "Anthropic is set to enter the Nasdaq-100 index",
+   "claim": "H",
+   "text": "Anthropic is set to enter the Nasdaq-100 index",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T14:51:31+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+   "headline": "US stocks fluctuate after Micron's outlook dampens AI enthusiasm",
+   "claim": "H",
+   "text": "US stocks fluctuate after Micron's outlook dampens AI enthusiasm",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T14:51:31+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/people/who-is-sanjay-khanna-aviation-veteran-with-30-years-of-experience-appointed-noida-international-airport-ceo-11797591075740.html",
+   "headline": "Noida International Airport appoints Sanjay Khanna",
+   "claim": "H",
+   "text": "Noida International Airport appoints Sanjay Khanna",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T14:51:31+00:00"
   }
  ]
 }
