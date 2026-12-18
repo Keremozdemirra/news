@@ -149,5 +149,14 @@
   "cost_usd": 0.0223,
   "attempts": 1,
   "dry": false
+ },
+ "platforms": {
+  "telegram": {
+   "id": "278",
+   "url": "https://t.me/boardread/278",
+   "at": "2026-12-18T10:02:10+00:00",
+   "video": true,
+   "format": "video"
+  }
  }
 }

@@ -183,6 +183,13 @@
    "url": "https://t.me/boardread/276",
    "at": "2026-12-18T07:01:48+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4wqgsuw6d2c",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4wqgsuw6d2c",
+   "at": "2026-12-18T10:02:04+00:00",
+   "format": "image",
+   "alt": "Bank of Japan plans to raise rates to a 31-year high"
   }
  }
 }
