@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T09:59:18+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T10:33:56+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T11:07:34+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,93 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T04:55:26+00:00",
+   "checked": 8,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T04:57:28+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
-   "headline": "Supreme Court to review bans on high-capacity gun magazines",
-   "claim": "S1",
-   "text": "The question in that matter is whether state and local bans on the rifles conflict with the Second Amendment.",
-   "why": "rifle-ban case is separate, not magazine review",
-   "verdict": "line dropped",
-   "at": "2026-12-16T17:01:03+00:00"
-  },
-  {
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "headline": "Google launches Gemini Titanium cybersecurity model for approved partners",
-   "claim": "C",
-   "text": "Google launches Gemini Titanium cybersecurity model",
-   "why": "drops 'for approved partners' restriction from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T17:01:03+00:00"
-  },
-  {
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "headline": "Google launches Gemini Titanium cybersecurity model for approved partners",
-   "claim": "S1",
-   "text": "Raluca Ada Popa, a distinguished research scientist at Google DeepMind, is credited with the announcement.",
-   "why": "Popa's name is a photo credit, not announcement credit",
-   "verdict": "line dropped",
-   "at": "2026-12-16T17:01:03+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261216/p51#a261216p51",
-   "headline": "Google agrees to pay $1 billion in largest COPPA settlement, FTC says",
-   "claim": "H",
-   "text": "Google agrees to pay $1 billion in largest COPPA settlement, FTC says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T17:01:03+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-   "headline": "Adobe adds a setting to turn off generative AI in Photoshop and Lightroom",
-   "claim": "H",
-   "text": "Adobe adds a setting to turn off generative AI in Photoshop and Lightroom",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T17:01:03+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
-   "headline": "Supreme Court to review bans on high-capacity gun magazines",
-   "claim": "H",
-   "text": "Supreme Court to review bans on high-capacity gun magazines",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T17:01:03+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election",
-   "headline": "Insee says France's economy stays listless in first half of 2027",
-   "claim": "H",
-   "text": "Insee says France's economy stays listless in first half of 2027",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T17:01:03+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
-   "headline": "Iran steps up attacks on tankers near the Strait of Hormuz",
-   "claim": "H",
-   "text": "Iran steps up attacks on tankers near the Strait of Hormuz",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T17:01:03+00:00"
-  },
-  {
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "headline": "Google launches Gemini Titanium cybersecurity model for approved partners",
-   "claim": "H",
-   "text": "Google launches Gemini Titanium cybersecurity model for approved partners",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T17:01:03+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
-   "headline": "TNT Sports keeps Premier League and Prem Rugby in UK next season",
-   "claim": "C",
-   "text": "TNT keeps Premier League and Prem Rugby next season",
-   "why": "drops the 'in UK' scope qualifier from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T17:02:16+00:00"
-  },
   {
    "url": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
    "headline": "TNT Sports keeps Premier League and Prem Rugby in UK next season",
@@ -3787,6 +3703,95 @@
    "text": "Chinese IPO applications fall 94% in the second half",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T04:18:05+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
+   "headline": "Australian inquiry clears intelligence agencies",
+   "claim": "C",
+   "text": "Inquiry clears intelligence agencies over Bondi attack",
+   "why": "Adds 'over Bondi attack'; drops 'Australian' from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T04:55:26+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1",
+   "headline": "China accepts only 15 IPO bids for review in second half",
+   "claim": "C",
+   "text": "China accepts only 15 IPO bids in second half",
+   "why": "Drops 'for review', changing what the 15 bids were.",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T04:55:26+00:00"
+  },
+  {
+   "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+   "headline": "Bank of Japan amends terms of its Complementary Deposit Facility",
+   "claim": "C",
+   "text": "Bank of Japan amends deposit facility terms",
+   "why": "Drops 'Complementary', broadening to any deposit facility.",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T04:55:26+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/fee-squeeze-leaves-bankers-with-little-to-cheer-india-ipo-boom",
+   "headline": "India's equity bankers earn smaller fees in a record IPO year",
+   "claim": "C",
+   "text": "India's bankers earn smaller fees in record IPO year",
+   "why": "Drops 'equity', broadening claim to all bankers.",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T04:55:26+00:00"
+  },
+  {
+   "url": "https://businessday.ng/sports/article/fgs-proposed-n1trn-sports-bond-hinges-on-investor-appetite-cash-flow/",
+   "headline": "Nigeria proposes a N1 trillion sports infrastructure bond",
+   "claim": "C",
+   "text": "Nigeria proposes a N1 trillion sports bond",
+   "why": "Drops 'infrastructure', changing what the bond is.",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T04:55:26+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
+   "headline": "Australian inquiry clears intelligence agencies",
+   "claim": "H",
+   "text": "Australian inquiry clears intelligence agencies",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T04:55:26+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1",
+   "headline": "China accepts only 15 IPO bids for review in second half",
+   "claim": "H",
+   "text": "The count is a 94% drop in listing applications as regulators try to limit offerings and support the market.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T04:55:26+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "headline": "ECB raises deposit rate to 2.75% for third time in 2026",
+   "claim": "H",
+   "text": "The ECB cited an energy shock from the Iran war, with Pablo Hernández de Cos due to succeed Christine Lagarde in February.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T04:55:26+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/malaysia-pm-anwar-wants-corporate-mafia-probe-to-continue-progress-to-be-reported-to-cabinet",
+   "headline": "Anwar says the corporate mafia probe must continue",
+   "claim": "H",
+   "text": "The prime minister wants progress on the effort to uncover financial crimes reported to the Cabinet.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T04:55:26+00:00"
+  },
+  {
+   "url": "https://businessday.ng/sports/article/fgs-proposed-n1trn-sports-bond-hinges-on-investor-appetite-cash-flow/",
+   "headline": "Nigeria proposes a N1 trillion sports infrastructure bond",
+   "claim": "H",
+   "text": "Concerns are growing over whether investors will want the bond and whether cash flow can support it.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T04:55:26+00:00"
   }
  ]
 }

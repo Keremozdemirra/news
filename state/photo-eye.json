@@ -7049,6 +7049,36 @@
    "why": "Crowded concourse inside Tottenham Hotspur Stadium, the named place and team's ground in the story.",
    "file": "Concourse inside the Tottenham Hotspur Stadium.jpg",
    "at": "2026-12-18T04:19:37+00:00"
+  },
+  "970aa8283d71f1240b4f": {
+   "ok": false,
+   "why": "Generic aerial skyline of Kuala Lumpur, a stand-in not tied to the corporate probe story.",
+   "file": "Kuala Lumpur, Malaysia, Skyline 2.jpg",
+   "at": "2026-12-18T04:56:00+00:00"
+  },
+  "26d2d12dfd2df3b2a747": {
+   "ok": false,
+   "why": "Generic Kuala Lumpur skyline at dusk; no person, institution or probe subject shown.",
+   "file": "Kuala Lumpur skyline long exposure.jpg",
+   "at": "2026-12-18T04:56:05+00:00"
+  },
+  "ad77d6b57c07e63bb4ab": {
+   "ok": false,
+   "why": "Generic dim skyline of Kuala Lumpur at dusk, 2014; no person, not specific to the story.",
+   "file": "Kuala Lumpur skyline (18969916942).jpg",
+   "at": "2026-12-18T04:56:10+00:00"
+  },
+  "90b105509ae6a55e970a": {
+   "ok": true,
+   "why": "Bank of Japan's own branch building in Matsumoto, a plain but correct institution picture.",
+   "file": "Bank of Japan(Matsumoto branch).jpg",
+   "at": "2026-12-18T04:56:17+00:00"
+  },
+  "0e3e84cbc782e4641704": {
+   "ok": true,
+   "why": "Bombay Stock Exchange building (Phiroze Jeejeebhoy Towers) in Mumbai, fitting a story on India's IPO market.",
+   "file": "Bombay stock exchange market.jpg",
+   "at": "2026-12-18T04:56:27+00:00"
   }
  },
  "days": {
@@ -7093,8 +7123,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 39,
-   "refused": 15,
+   "calls": 44,
+   "refused": 18,
    "error": 0
   }
  }
