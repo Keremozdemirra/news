@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-18-0939-2",
+ "batch": "2026-12-18-0939",
+ "n": 2,
+ "created": "2026-12-18T09:39:54+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Grand Theft Auto VI lifts Great Britain retail volumes 0.3% in November\n\nThe Office for National Statistics says volumes rose 0.3% on the month in November, against economists' forecast of a 0.2% fall. Black Friday discounts helped lift demand, the BBC said.\n\nReported by BBC; Financial Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-18-0939-2\n\nSend this on if you run a retailer in Britain.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/d1f5b15b-8c13-4bec-b45e-6bd25a439330?syn-25a6b1a6=1",
+  "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi"
+ ],
+ "headlines": [
+  "Grand Theft Auto VI lifts Great Britain retail volumes 0.3% in November"
+ ],
+ "share_for": "if you run a retailer in Britain",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.273,
+ "figure": "0.3%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "video game console",
+ "orgs": [
+  "Office for National Statistics"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Office for National Statistics says volumes rose 0.3% on the month in November, against economists' forecast of a 0.2% fall.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Strong video game sales drove part of the rise, the ONS said. Black Friday discounts helped lift demand, the BBC said.",
+ "supported": "8839d20b7e5d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Financial Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-18T07:49:42+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-18T09:10:01+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-18T09:26:43+00:00"
+  ]
+ ],
+ "consequence": "Retailers in Great Britain sell more goods by volume as video game demand offsets weaker food sales.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 55,
+    "s": "0.3%",
+    "quote": "… and sales volumes rose 0.3% in November from the previous month.",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 53,
+    "s": "0.3%",
+    "quote": "… and sales volumes rose 0.3% in November from the previous month.",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 118,
+    "s": "0.2%",
+    "quote": "… defying economists’ expectations of a 0.2% fall.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Grand Theft Auto VI lifts Great Britain retail volumes 0.3% in November",
+  "figure": "0.3%",
+  "rows": [
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+    "span": "and sales volumes rose 0.3% in November from the previous month.",
+    "figure": "0.3%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+    "span": "Volume of goods rose 0.3% in November",
+    "figure": "0.3%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/d1f5b15b-8c13-4bec-b45e-6bd25a439330?syn-25a6b1a6=1",
+    "span": "ONS says 0.3% increase in November driven in part by strong video",
+    "figure": "0.3%",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 3,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/d1f5b15b-8c13-4bec-b45e-6bd25a439330?syn-25a6b1a6=1",
+  "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T09:39:54+00:00",
+ "story": ""
+}

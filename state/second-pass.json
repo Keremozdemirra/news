@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T17:34:39+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T18:09:43+00:00",
-   "checked": 8,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T18:44:56+00:00",
    "checked": 7,
    "held": 3,
@@ -1199,62 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T09:39:19+00:00",
+   "checked": 7,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T09:40:22+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/b5c2cded-f5ce-4ff4-a9eb-906b76d774f8?syn-25a6b1a6=1",
-   "headline": "Justice Department alleges political bias in Wall Street account closures",
-   "claim": "H",
-   "text": "The department's probe says banks shut accounts over customers' political and religious views, though the FT says it found no legal violations.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T20:36:44+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/world/united-nations-faces-prospect-of-interim-secretary-general-with-deadlock.phtml",
-   "headline": "UN officials face prospect of first interim secretary-general in 65 years",
-   "claim": "H",
-   "text": "UN officials face prospect of first interim secretary-general in 65 years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T20:36:44+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/italy-joins-global-crackdown-childrens-social-media-use-6721421",
-   "headline": "Italy bars children under 13 from using social media",
-   "claim": "H",
-   "text": "Italy joins other countries limiting kids online, and it is still unclear whether such bans will work.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T20:36:44+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/alaska-ends-probe-of-us-senate-race-challenged-by-trump-s-doj",
-   "headline": "Alaska closes probe into second Dan Sullivan on Senate ballot, finds no crime",
-   "claim": "H",
-   "text": "State officials found no criminal conduct in how the second Sullivan got on the ballot against the Republican incumbent, a race Trump's DOJ had challenged.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T20:36:44+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-   "headline": "Apple is scaling back Vision Pro sales, Bloomberg reports",
-   "claim": "S3",
-   "text": "A rumored less expensive version of the headset likely isn't launching any time soon.",
-   "why": "Source cut off at 'any time'; 'soon' is unverified",
-   "verdict": "line dropped",
-   "at": "2026-12-16T21:16:33+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/argentina-suspends-primaries-in-boost-to-milei-s-reelection-bid",
-   "headline": "Argentina's Congress approves electoral reform that suspends primaries",
-   "claim": "C",
-   "text": "Argentina's Congress votes to suspend party primaries",
-   "why": "Adds 'party'; source says only 'primaries'",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T21:16:33+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/robinhood-seeks-us-regulatory-approval-national-trust-bank-6721461",
    "headline": "Robinhood applies for US regulatory approval of a national trust bank",
@@ -3798,6 +3745,55 @@
    "text": "Japan approves broad revisions to its security policy",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T09:05:33+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "headline": "Ukraine strikes Crimean Bridge again, Russian-installed official says",
+   "claim": "C",
+   "text": "Ukraine strikes Crimean Bridge again, official says",
+   "why": "drops 'Russian-installed' qualifier on official",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T09:39:19+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "headline": "Google to bar AI agents from its ad platforms in January 2027",
+   "claim": "H",
+   "text": "Google to bar AI agents from its ad platforms in January 2027",
+   "why": "Source bars agents only 'without permission'; headline omits that",
+   "at": "2026-12-18T09:39:19+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "headline": "UN envoys demand accountability for four peacekeepers killed in Syria",
+   "claim": "H",
+   "text": "UN envoys demand accountability for four peacekeepers killed in Syria",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T09:39:19+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "headline": "Ukraine strikes Crimean Bridge again, Russian-installed official says",
+   "claim": "H",
+   "text": "Ukraine strikes Crimean Bridge again, Russian-installed official says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T09:39:19+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+   "headline": "Japan approves broad overhaul of its security policy",
+   "claim": "H",
+   "text": "Japan approves broad overhaul of its security policy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T09:39:19+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+   "headline": "Israel arrests 11 in violent right-wing protests",
+   "claim": "H",
+   "text": "Israel arrests 11 in violent right-wing protests",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T09:39:19+00:00"
   }
  ]
 }

@@ -1,9 +1,4 @@
 {
- "https://www.theglobeandmail.com/business/article-five-us-states-sue-american-chinese-ai-giants-openai-anthropic-google/": {
-  "at": "2026-12-17T09:22:00+00:00",
-  "n": 1,
-  "why": "repeats recent headline R71"
- },
  "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html": {
   "at": "2026-12-17T16:28:10+00:00",
   "n": 3,
@@ -428,5 +423,10 @@
   "at": "2026-12-18T09:06:08+00:00",
   "n": 2,
   "why": "does not fit its slot"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live": {
+  "at": "2026-12-18T09:40:26+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

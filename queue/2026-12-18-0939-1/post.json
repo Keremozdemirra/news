@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-18-0939-1",
+ "batch": "2026-12-18-0939",
+ "n": 1,
+ "created": "2026-12-18T09:39:43+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Investors see little reason to buy China stocks\n\nThe retreat reverses the 2025 rush into Chinese tech stocks, and investors are selling into the slump. The exception is Beijing's push for technological self-sufficiency.\n\nReported by The Straits Times; Bangkok Post.\nFull article and sources: boardread.news/s/2026-12-18-0939-1\n\nSend this on if you hold Chinese stocks.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3374730/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
+  "https://www.straitstimes.com/business/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality"
+ ],
+ "headlines": [
+  "Investors see little reason to buy China stocks"
+ ],
+ "cover": "Investors see little reason to buy China stocks",
+ "share_for": "if you hold Chinese stocks",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.411,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The retreat reverses the 2025 rush into Chinese tech stocks, and investors are selling into the slump.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Investors are cutting exposure to the world's second-biggest stock market. The exception is Beijing's push for technological self-sufficiency.",
+ "supported": "c20a3a9bdd80",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bangkok Post"
+ ],
+ "coverage": [
+  [
+   "Bangkok Post",
+   "2026-12-18T09:12:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-18T09:15:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.straitstimes.com/business/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
+  "https://www.bangkokpost.com/business/general/3374730/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T09:39:43+00:00",
+ "story": ""
+}
