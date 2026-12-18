@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T21:59:55+00:00",
-   "checked": 4,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T22:01:04+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T22:45:08+00:00",
    "checked": 6,
    "held": 0,
@@ -1199,72 +1187,21 @@
    "checked": 6,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T13:19:39+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T13:21:12+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/article-google-asks-quebec-regulator-to-reject-data-centre-electricity-rate/",
-   "headline": "Google urges Quebec regulator to turn down data center power rate hike",
-   "claim": "C",
-   "text": "Google urges Quebec to refuse data center power hike",
-   "why": "says Quebec, not its regulator, is the target",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T00:13:26+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/brazils-senate-approves-bill-expanding-watchdog-powers-oversee-big-tech-6721551",
-   "headline": "Brazil's Senate passes bill to widen watchdog's oversight of Big Tech",
-   "claim": "C",
-   "text": "Brazil's Senate passes bill widening Big Tech oversight",
-   "why": "drops 'watchdog'; implies general Big Tech oversight",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T00:13:26+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/environment/article/2026/12/17/scientists-warn-of-pending-global-bleaching-event_6805834_114.html",
-   "headline": "Study: around 75 percent of reefs in three regions face severe bleaching risk",
-   "claim": "H",
-   "text": "The forecast covers the Coral Triangle, the Great Barrier Reef and the Indian Ocean, with the risk running from now through May 2027.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T00:13:26+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-google-asks-quebec-regulator-to-reject-data-centre-electricity-rate/",
-   "headline": "Google urges Quebec regulator to turn down data center power rate hike",
-   "claim": "H",
-   "text": "The company says the proposed rate, which would roughly double what big power customers like data centres pay, should be rejected.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T00:13:26+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10972169",
-   "headline": "Korean Air's debt could weigh on profit after Asiana merger, experts say",
-   "claim": "C",
-   "text": "Korean Air debt could weigh on profit, experts say",
-   "why": "drops 'after Asiana merger' qualifier, broadening the claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T00:45:00+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nidec-rises-on-profit-outlook-despite-lack-of-auditor-sign-off",
-   "headline": "Nidec shares rise on higher profit guidance",
-   "claim": "C",
-   "text": "Nidec shares rise despite no auditor sign-off",
-   "why": "adds auditor sign-off claim absent from H headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T00:45:00+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html",
-   "headline": "France's highest court rejects Marine Le Pen's constitutional challenge",
-   "claim": "C",
-   "text": "France's top court rejects Le Pen's challenge",
-   "why": "drops 'constitutional' qualifier from the challenge",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T00:45:00+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/china-trump-chips-xi-dinner/",
    "headline": "China says Trump agreed to cooperate with Xi on chips",
@@ -3789,6 +3726,66 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-18T12:36:03+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "headline": "UN envoys demand accountability after Israeli attack kills four peacekeepers",
+   "claim": "C",
+   "text": "UN envoys demand accountability for four deaths",
+   "why": "drops Israeli attack as cause; no attacker named",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T13:19:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378597/ai-talking-toys-land-us-retailers-naughty-list-sex-talk-dangerous-advice",
+   "headline": "Amazon, Walmart and Macy's stop selling some AI talking toys",
+   "claim": "C",
+   "text": "Amazon, Walmart and Macy's pull some AI toys",
+   "why": "drops 'talking', widening scope to all AI toys",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T13:19:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378597/ai-talking-toys-land-us-retailers-naughty-list-sex-talk-dangerous-advice",
+   "headline": "Amazon, Walmart and Macy's stop selling some AI talking toys",
+   "claim": "S2",
+   "text": "Critics say the conversations could harm children's development.",
+   "why": "source attributes harm to toys, not critics",
+   "verdict": "line dropped",
+   "at": "2026-12-18T13:19:39+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "headline": "UN envoys demand accountability after Israeli attack kills four peacekeepers",
+   "claim": "H",
+   "text": "UN envoys demand accountability after Israeli attack kills four peacekeepers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T13:19:39+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+   "headline": "Meta loses challenge to Ofcom fines under Britain's Online Safety Act",
+   "claim": "H",
+   "text": "Meta loses challenge to Ofcom fines under Britain's Online Safety Act",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T13:19:39+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+   "headline": "Arsenal will face Paris St-Germain in Women's Champions League play-off",
+   "claim": "C",
+   "text": "Arsenal will face PSG in Women's Champions League",
+   "why": "drops 'play-off' qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T13:21:12+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+   "headline": "Arsenal will face Paris St-Germain in Women's Champions League play-off",
+   "claim": "H",
+   "text": "Arsenal will face Paris St-Germain in Women's Champions League play-off",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T13:21:12+00:00"
   }
  ]
 }

@@ -7355,6 +7355,18 @@
    "why": "Aerial view of the Crimean Bridge, the very structure the story is about.",
    "file": "Крымский мост 13 сентября 2019 года (1).jpg",
    "at": "2026-12-18T13:07:44+00:00"
+  },
+  "ef394fac8a49f57b47bb": {
+   "ok": true,
+   "why": "Walmart's own store sign, clearly legible, matching a company named in the story.",
+   "file": "Walmart sign - Quincy, FL.jpg",
+   "at": "2026-12-18T13:19:53+00:00"
+  },
+  "d95e674c5df4c86acce6": {
+   "ok": false,
+   "why": "Power pylon in Nizhny Novgorod Oblast, Russia, not Nigeria; generic stand-in for grid story.",
+   "file": "Power transmission lines - panoramio.jpg",
+   "at": "2026-12-18T13:20:13+00:00"
   }
  },
  "days": {
@@ -7399,8 +7411,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 90,
-   "refused": 35,
+   "calls": 92,
+   "refused": 36,
    "error": 0
   }
  }
