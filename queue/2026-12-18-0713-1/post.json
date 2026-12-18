@@ -122,6 +122,16 @@
    "url": "https://t.me/boardread/277",
    "at": "2026-12-18T09:12:58+00:00",
    "format": "photo"
+  },
+  "threads": {
+   "id": "17917871730487501",
+   "url": "https://www.threads.com/@boardread/post/DhGeWZcxRGB",
+   "at": "2026-12-18T19:12:33+00:00",
+   "reply": {
+    "id": "18027337409951527"
+   },
+   "video": true,
+   "format": "video"
   }
  }
 }
