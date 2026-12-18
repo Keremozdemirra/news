@@ -97,5 +97,17 @@
  },
  "status": "web",
  "published": "2026-12-18T18:31:08+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "18130127024319008",
+   "url": "https://www.threads.com/@boardread/post/DhGx9dlNihe",
+   "at": "2026-12-18T22:03:54+00:00",
+   "reply": {
+    "id": "18024224615949980"
+   },
+   "video": true,
+   "format": "video"
+  }
+ }
 }
