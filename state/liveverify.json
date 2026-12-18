@@ -5943,12 +5943,12 @@
   "2026-12-18-1016-1|og|2026-12-18-1016-1": {
    "post": "2026-12-18-1016-1",
    "platform": "og",
-   "at": "2026-12-18T11:35:49+00:00",
+   "at": "2026-12-18T12:06:06+00:00",
    "sent": "2026-12-18T10:22:44+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-17-2247-2|threads|18001996899021246": {
@@ -6070,13 +6070,82 @@
   "2026-12-18-quiz|og|2026-12-18-quiz": {
    "post": "2026-12-18-quiz",
    "platform": "og",
-   "at": "2026-12-18T11:35:49+00:00",
+   "at": "2026-12-18T12:06:06+00:00",
    "sent": "2026-12-18T11:31:13+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 2,
+   "detail": "the article page is not on the site yet"
+  },
+  "2026-12-18-quiz-a|instagram|18114588863609342": {
+   "post": "2026-12-18-quiz-a",
+   "platform": "instagram",
+   "at": "2026-12-18T12:06:06+00:00",
+   "sent": "2026-12-18T12:01:29+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1920",
+     "bytes": 124670,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.046,
+      "bottom": 18.3,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-18-quiz-a|og|2026-12-18-quiz-a": {
+   "post": "2026-12-18-quiz-a",
+   "platform": "og",
+   "at": "2026-12-18T12:06:06+00:00",
+   "sent": "2026-12-18T12:01:29+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
    "tries": 1,
    "detail": "the article page is not on the site yet"
+  },
+  "2026-12-18-1016-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4wx53zf442g": {
+   "post": "2026-12-18-1016-1",
+   "platform": "bluesky",
+   "at": "2026-12-18T12:06:06+00:00",
+   "sent": "2026-12-18T12:01:54+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "bluesky video thumbnail",
+     "size": "1080x1350",
+     "bytes": 42906,
+     "signals": {
+      "white": 0.001,
+      "bottom": 0.7,
+      "plate": 0.007,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-18-1016-1|telegram|279": {
+   "post": "2026-12-18-1016-1",
+   "platform": "telegram",
+   "at": "2026-12-18T12:06:06+00:00",
+   "sent": "2026-12-18T12:01:59+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
+   "detail": "telegram video thumbnail: only 256 px wide: a thumbnail, not the media"
   }
  },
  "open": {
@@ -6297,15 +6366,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-18T02:35:36+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
-  {
    "at": "2026-12-18T03:06:11+00:00",
    "looked": 0,
    "ok": 0,
@@ -6475,8 +6535,17 @@
    "unreadable": 3,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-18T12:06:06+00:00",
+   "looked": 6,
+   "ok": 2,
+   "flaw": 0,
+   "unreadable": 4,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-18T11:35:49+00:00"
+ "last_run": "2026-12-18T12:06:06+00:00"
 }
