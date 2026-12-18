@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-18-0346-1",
+ "batch": "2026-12-18-0346",
+ "n": 1,
+ "created": "2026-12-18T03:46:32+00:00",
+ "layout": "photo",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bank of Japan raises its benchmark rate for the third time in 2026\n\nBank of Japan · Economy\n\nThe Bank of Japan's three increases in 2026 are the most since 1989. Before that came years of attempts by the Bank of Japan to coax inflation higher.\n\nReported by Bloomberg; Bank of Japan; CNA.\nFull article and sources: boardread.news/s/2026-12-18-0346-1\n\nSend this on if you borrow in yen or invest in Japan.\n\n#bankofjapan #interestrates #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989"
+ ],
+ "links": [
+  "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+  "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+  "https://www.channelnewsasia.com/business/investors-react-bojs-decision-raise-rates-6724706",
+  "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+  "https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989",
+  "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision"
+ ],
+ "headlines": [
+  "Bank of Japan raises its benchmark rate for the third time in 2026"
+ ],
+ "cover": "Bank of Japan raises rate for third time in 2026",
+ "share_for": "if you borrow in yen or invest in Japan",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Bank of Japan Kobe Branch.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bank of Japan Kobe Branch.jpg",
+ "score": 8.368,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bank of Japan Head Office",
+ "orgs": [
+  "Bank of Japan"
+ ],
+ "venue": "Bank of Japan",
+ "logo_names": [
+  "Bank of Japan"
+ ],
+ "dek": "The Bank of Japan's three increases in 2026 are the most since 1989.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Bank of Japan now focuses on stabilizing inflation around its target. Before that came years of attempts by the Bank of Japan to coax inflation higher.",
+ "supported": "95d2b5c260d8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Bank of Japan",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-18T02:17:19+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989",
+  "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+  "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+  "https://www.channelnewsasia.com/business/investors-react-bojs-decision-raise-rates-6724706",
+  "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf"
+ ],
+ "credit": "Photo: Suikotei, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Bank of Japan Kobe Branch.jpg",
+ "logo_meta": [
+  {
+   "name": "Bank of Japan",
+   "file": "日本銀行ロゴ.svg",
+   "licence": "Public domain",
+   "creator": "日本銀行",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%E3%83%AD%E3%82%B4.svg",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Suikotei",
+  "licence": "CC BY 4.0",
+  "file": "Bank of Japan Kobe Branch.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Kobe_Branch.jpg",
+  "title": "Bank of Japan Kobe Branch",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T03:46:32+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "Bank of Japan(Matsumoto branch).jpg",
+  "now": "Bank of Japan Kobe Branch.jpg",
+  "at": "2026-12-18T03:46:39+00:00"
+ }
+}

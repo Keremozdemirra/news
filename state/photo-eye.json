@@ -7019,6 +7019,24 @@
    "why": "Silhouetted oil pumpjack in Texas field; story is about a gas power plant, a generic stand-in.",
    "file": "Hockley County Levelland Texas crude oil pump facilities 2025 (2).jpg",
    "at": "2026-12-18T03:12:29+00:00"
+  },
+  "6c4d3529a2fefa8a7524": {
+   "ok": true,
+   "why": "Exterior of a Bank of Japan branch building (Matsumoto), the institution's own premises.",
+   "file": "Bank of Japan(Matsumoto branch).jpg",
+   "at": "2026-12-18T03:46:21+00:00"
+  },
+  "37fbe4d5589ad718ad00": {
+   "ok": true,
+   "why": "Argentine Senate chamber interior during a session, the institution named in the story.",
+   "file": "Argentine Senate, November 16, 2022.jpg",
+   "at": "2026-12-18T03:46:26+00:00"
+  },
+  "50532af37c83184f09ef": {
+   "ok": true,
+   "why": "Bank of Japan's own Kobe Branch building, per the file title; an institution building.",
+   "file": "Bank of Japan Kobe Branch.jpg",
+   "at": "2026-12-18T03:46:36+00:00"
   }
  },
  "days": {
@@ -7063,7 +7081,7 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 34,
+   "calls": 37,
    "refused": 15,
    "error": 0
   }

@@ -24,11 +24,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss": {
-  "at": "2026-12-17T03:45:24+00:00",
-  "n": 2,
-  "why": "repeats recent headline R69"
- },
  "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi": {
   "at": "2026-12-17T04:56:41+00:00",
   "n": 1,
@@ -388,5 +383,20 @@
   "at": "2026-12-18T03:12:10+00:00",
   "n": 1,
   "why": "same event as story 7"
+ },
+ "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf": {
+  "at": "2026-12-18T03:46:27+00:00",
+  "n": 3,
+  "why": "same event as story 7"
+ },
+ "https://www.channelnewsasia.com/business/investors-react-bojs-decision-raise-rates-6724706": {
+  "at": "2026-12-18T03:46:27+00:00",
+  "n": 1,
+  "why": "same event as story 4"
+ },
+ "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf": {
+  "at": "2026-12-18T03:46:27+00:00",
+  "n": 1,
+  "why": "same event as story 4"
  }
 }

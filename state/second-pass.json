@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T08:50:01+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T08:52:30+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T09:23:36+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,61 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T03:45:46+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T03:46:56+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
-   "headline": "Supreme Court agrees to review high-capacity gun magazine bans",
-   "claim": "C",
-   "text": "Supreme Court agrees to review magazine bans",
-   "why": "Drops the 'high-capacity' qualifier from the headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T15:50:57+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
-   "headline": "Supreme Court agrees to review high-capacity gun magazine bans",
-   "claim": "H",
-   "text": "Supreme Court agrees to review high-capacity gun magazine bans",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T15:50:57+00:00"
-  },
-  {
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "headline": "Google launches Gemini Titanium, a cybersecurity model",
-   "claim": "S2",
-   "text": "Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote the announcement.",
-   "why": "Sources don't say she wrote the announcement; name is a credit.",
-   "verdict": "line dropped",
-   "at": "2026-12-16T16:27:56+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/16/buy-these-underperforming-dogs-for-a-new-year-bounce-trade-says-wolfe-research.html",
-   "headline": "Wolfe Research says beaten-down small and mid caps could rebound",
-   "claim": "C",
-   "text": "Wolfe Research says small and mid caps could rebound",
-   "why": "Drops 'beaten-down'; implies all small and mid caps could rebound.",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T16:27:56+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election",
-   "headline": "Insee says French economy will stay sluggish through first half of 2027",
-   "claim": "S1",
-   "text": "Companies are hesitant to invest as uncertainty builds before the presidential election.",
-   "why": "Source says 'hesitant investment', not that companies are hesitant.",
-   "verdict": "line dropped",
-   "at": "2026-12-16T16:27:56+00:00"
-  },
-  {
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "headline": "Google launches Gemini Titanium, a cybersecurity model",
-   "claim": "H",
-   "text": "Google launches Gemini Titanium, a cybersecurity model",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T16:27:56+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/technology/article-google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-ftc-settlement/",
    "headline": "Google to pay $1 billion in FTC settlement",
@@ -3785,6 +3733,59 @@
    "text": "Argentina's Senate approves Milei's 2027 budget",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T03:10:47+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+   "headline": "Rayson Hi-Tech shares rise as much",
+   "claim": "C",
+   "text": "Rayson rises up to 52% in Hong Kong debut",
+   "why": "adds Hong Kong debut and 52% figure absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T03:45:46+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/",
+   "headline": "SMBC Nikko is set to top yen bond rankings for the first time since 2020",
+   "claim": "C",
+   "text": "SMBC Nikko is set to top yen bond rankings",
+   "why": "drops 'for the first time since 2020' qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T03:45:46+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "headline": "ECB raises deposit rate to 2.75%, its third hike of 2026",
+   "claim": "W",
+   "text": "Households and businesses in the eurozone operate under higher benchmark rates while energy costs keep inflation high.",
+   "why": "households, businesses not in sources; consequence added",
+   "verdict": "line dropped",
+   "at": "2026-12-18T03:45:46+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+   "headline": "Rayson Hi-Tech shares rise as much",
+   "claim": "H",
+   "text": "The memory chipmaker jumped up to 52% on its Hong Kong debut, with its retail offering 713 times oversubscribed.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T03:45:46+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/",
+   "headline": "SMBC Nikko is set to top yen bond rankings for the first time since 2020",
+   "claim": "H",
+   "text": "SMBC Nikko is set to top yen bond rankings for the first time since 2020",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T03:45:46+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "headline": "ECB raises deposit rate to 2.75%, its third hike of 2026",
+   "claim": "H",
+   "text": "Policymakers pointed to an energy shock from the Iran war, and Pablo Hernández de Cos is due to replace Lagarde in February.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T03:45:46+00:00"
   }
  ]
 }
