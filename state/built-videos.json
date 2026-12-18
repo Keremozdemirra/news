@@ -1,150 +1,4 @@
 {
- "2026-12-15-0730-2": {
-  "file": "2026-12-15-1014-short-2026-12-15-0730-2/short.mp4",
-  "lane": "short",
-  "at": "2026-12-15T10:14:17+00:00",
-  "design": "d-b26411c5e3",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 22.54,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 5.38,
-    "parts": {
-     "importance": 2.38,
-     "quotes": 1.0,
-     "audience": 2.0
-    },
-    "threshold": 7.5,
-    "left": 11,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Neoalpha, CC0, via Wikimedia Commons",
-    "Photo: iTurtle, CC BY 3.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Neoalpha, CC0, via Wikimedia Commons | Photo: iTurtle, CC BY 3.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     4.14,
-     0
-    ],
-    [
-     4.14,
-     6.83,
-     5
-    ],
-    [
-     6.83,
-     10.89,
-     2
-    ],
-    [
-     10.89,
-     14.54,
-     1
-    ],
-    [
-     14.54,
-     18.91,
-     2
-    ],
-    [
-     18.91,
-     22.54,
-     6
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:In its biannual price report on Tuesday",
-    "photo:pic2.jpg",
-    "photo:pic1.jpg",
-    "photo:pic2.jpg",
-    "card:The Korea Herald and CNA reported the story"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
- "2026-12-14-1255-1": {
-  "file": "2026-12-15-1014-trial-2026-12-14-1255-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-15T10:17:18+00:00",
-  "design": "d-b26411c5e3",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 15.59,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 4.95,
-    "parts": {
-     "importance": 1.55,
-     "people": 1.0,
-     "audience": 2.4
-    },
-    "threshold": 9.5,
-    "left": 10,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Video: Mark Carney, on Bluesky",
-    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
-    "Map: Natural Earth, public domain",
-    "Photo: Daniel Torok, Public domain, via Wikimedia Commons"
-   ],
-   "credit": "Video: Mark Carney, on Bluesky | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited | Map: Natural Earth, public domain | Photo: Daniel Torok, Public domain, via Wikimedia Commons",
-   "beats": [
-    [
-     0.0,
-     3.96,
-     0
-    ],
-    [
-     3.96,
-     6.83,
-     2
-    ],
-    [
-     6.83,
-     9.87,
-     3
-    ],
-    [
-     9.87,
-     12.64,
-     0
-    ],
-    [
-     12.64,
-     15.59,
-     1
-    ]
-   ],
-   "beat_keys": [
-    "photo:clip.jpg",
-    "photo:pic1.jpg",
-    "card:(28.133333333333, -81.631666666667, 'Florida')",
-    "photo:clip.jpg",
-    "photo:pic0.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 6.73,
-   "footage": "bluesky-mark-carney-bsky-social-3n4n5mit4ik2s"
-  }
- },
  "2026-12-15-1000-2": {
   "file": "2026-12-15-1357-short-2026-12-15-1000-2/short.mp4",
   "lane": "short",
@@ -1551,6 +1405,84 @@
     "card:(12.0, 123.0, 'Philippines')",
     "photo:pic0.jpg",
     "card:She adds that she did not lobby for votes"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
+  }
+ },
+ "2026-12-18-0713-1": {
+  "file": "2026-12-18-1025-trial-2026-12-18-0713-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-18T10:34:14+00:00",
+  "design": "d-6a746761f7",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 19.67,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.74,
+    "parts": {
+     "importance": 1.73,
+     "breaking": 1.5,
+     "quotes": 1.0,
+     "complexity": 0.51,
+     "audience": 2.0
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Neoalpha, CC0, via Wikimedia Commons",
+    "Photo: iTurtle, CC BY 3.0, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain"
+   ],
+   "credit": "Photo: Neoalpha, CC0, via Wikimedia Commons | Photo: iTurtle, CC BY 3.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
+   "beats": [
+    [
+     0.0,
+     3.96,
+     0
+    ],
+    [
+     3.96,
+     7.16,
+     1
+    ],
+    [
+     7.16,
+     9.22,
+     2
+    ],
+    [
+     9.22,
+     11.38,
+     3
+    ],
+    [
+     11.38,
+     15.49,
+     2
+    ],
+    [
+     15.49,
+     19.67,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "photo:pic2.jpg",
+    "card:(36.487002, 127.282234, 'Sejong')",
+    "photo:pic2.jpg",
+    "photo:pic0.jpg"
    ],
    "silent_build": false,
    "footage_seconds": 0,

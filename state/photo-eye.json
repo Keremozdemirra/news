@@ -7265,6 +7265,18 @@
    "why": "New York Stock Exchange building facade with columns, pediment and flags, on Wall Street.",
    "file": "New York Stock Exchange (10197531115).jpg",
    "at": "2026-12-18T10:16:07+00:00"
+  },
+  "90eb0badba6c5667624d": {
+   "ok": true,
+   "why": "Bank of Korea building with its name sign visible, the institution in the story.",
+   "file": "Bank of Korea Gwangju Jeonnam Headquarter.jpg",
+   "at": "2026-12-18T10:29:58+00:00"
+  },
+  "8dc0884222b1e2b3c84f": {
+   "ok": true,
+   "why": "Entrance of the Bank of Korea building with Korean and English signage, matching the story's institution.",
+   "file": "Bank of Korea Changwon.jpg",
+   "at": "2026-12-18T10:30:03+00:00"
   }
  },
  "days": {
@@ -7309,7 +7321,7 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 75,
+   "calls": 77,
    "refused": 30,
    "error": 0
   }
