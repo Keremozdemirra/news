@@ -7403,6 +7403,36 @@
    "why": "Front entrance of the James Forrestal Building, name legible on the facade, matching the story's subject.",
    "file": "James Forrestal Building (53839146837).jpg",
    "at": "2026-12-18T14:31:03+00:00"
+  },
+  "f57d3680b7c5d63ebbbd": {
+   "ok": true,
+   "why": "Federal Reserve building in Washington with its name carved above the entrance, matching the 'Fed' headline",
+   "file": "The Federal Reserve - Washington DC.jpg",
+   "at": "2026-12-18T15:30:47+00:00"
+  },
+  "f2d41da4602c18a8eca4": {
+   "ok": true,
+   "why": "Facade of the Bundesrat building in Berlin, the institution's own building, clearly visible.",
+   "file": "Bundesrat Berlin facade.jpg",
+   "at": "2026-12-18T15:30:53+00:00"
+  },
+  "0b813999cd38264d0aa3": {
+   "ok": true,
+   "why": "Argentine Senate chamber interior, the institution's own building, with senators in session.",
+   "file": "Argentine Senate, November 16, 2022.jpg",
+   "at": "2026-12-18T15:31:16+00:00"
+  },
+  "0c681a2b46b99f1a84c4": {
+   "ok": true,
+   "why": "Palace of Westminster, the House of Lords' own building, seen from the river.",
+   "file": "Eckflügels des Palace of Westminster Houses of Parliament Mohammad Nemat Zadeh.jpg",
+   "at": "2026-12-18T15:31:42+00:00"
+  },
+  "43e11d900df4efcbaa52": {
+   "ok": true,
+   "why": "Palace of Westminster, home of the House of Lords, with Elizabeth Tower, in daylight.",
+   "file": "Houses of Parliament in 2022 (cropped).jpg",
+   "at": "2026-12-18T15:32:33+00:00"
   }
  },
  "days": {
@@ -7447,7 +7477,7 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 98,
+   "calls": 103,
    "refused": 37,
    "error": 0
   }

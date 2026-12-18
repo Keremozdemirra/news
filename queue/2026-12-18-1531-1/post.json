@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-18-1531-1",
+ "batch": "2026-12-18-1531",
+ "n": 1,
+ "created": "2026-12-18T15:31:57+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "IO Interactive confirms 007 First Light sequel\n\nIO Interactive · Culture\n\nIO Interactive and Amazon MGM Studios say the follow-up to the 2026 James Bond game is in active development. IO Interactive CEO Hakan Abrak says the studio is proud of what it achieved with 007 First Light.\n\nReported by The Verge; IGN; Polygon; Variety.\nFull article and sources: boardread.news/s/2026-12-18-1531-1\n\nSend this on if you follow video games or the Bond franchise.\n\n#iointeractive #entertainment #culture\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/entertainment/1059072/007-first-light-sequel"
+ ],
+ "links": [
+  "https://variety.com/2026/gaming/news/007-first-light-sequel-storyline-details-1236978766/",
+  "https://www.ign.com/articles/007-first-light-sequel-in-the-works-will-build-on-original-story-of-first-game",
+  "https://www.polygon.com/007-first-light-sequel-james-bond-game-io-interactive/",
+  "https://www.theverge.com/entertainment/1059072/007-first-light-sequel"
+ ],
+ "headlines": [
+  "IO Interactive confirms 007 First Light sequel"
+ ],
+ "share_for": "if you follow video games or the Bond franchise",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.632,
+ "figure": "",
+ "company": "IO Interactive",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "video game controller",
+ "orgs": [
+  "IO Interactive",
+  "Amazon MGM Studios"
+ ],
+ "venue": "",
+ "logo_names": [
+  "IO Interactive"
+ ],
+ "dek": "IO Interactive and Amazon MGM Studios say the follow-up to the 2026 James Bond game is in active development.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "IO Interactive CEO Hakan Abrak says the studio is proud of what it achieved with 007 First Light. The sequel will build on the original story of the first game. James Bond returns in an all-new adventure. The studio has shared few other details so far.",
+ "supported": "e0b892ccb55b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "IGN",
+  "Polygon",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "IGN",
+   "2026-12-18T14:00:00+00:00"
+  ],
+  [
+   "Polygon",
+   "2026-12-18T14:59:30+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-18T15:02:15+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-18T15:22:32+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+  "https://variety.com/2026/gaming/news/007-first-light-sequel-storyline-details-1236978766/",
+  "https://www.ign.com/articles/007-first-light-sequel-in-the-works-will-build-on-original-story-of-first-game",
+  "https://www.polygon.com/007-first-light-sequel-james-bond-game-io-interactive/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "IO Interactive",
+   "file": "IO Interactive full logo.svg",
+   "licence": "Public domain",
+   "creator": "IO Interactive",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:IO_Interactive_full_logo.svg",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-18T15:31:57+00:00",
+ "story": ""
+}

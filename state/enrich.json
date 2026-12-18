@@ -1,34 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T14:49:01+00:00",
-   "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
-    "https://www.channelnewsasia.com/business/micron-apple-sign-85-billion-deal-us-made-memory-chips-6720786",
-    "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-    "https://www.techmeme.com/261216/p37#a261216p37"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-16T14:49:01+00:00",
-   "url": "https://www.channelnewsasia.com/business/adobe-launches-ai-agent-help-brands-sell-personal-shopping-agents-6720741",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRExURGpIY3B6ZmV3ai10bUpaTTQzWEtjRnpXdzlWUGIwZ3NZVzVwRmYtTVJRUFYxTFRxOTBzRVhDWFBIWjNzd2FsUExzNmwxTUI5anB1akpLeVFPcEtfTGVxQjNLbVNMYTJCV3ZrWUNEUk8zbktjOFFCcTg2SGhTbkh0bDlkQ1FGVlgtOE9rR1A2clF5WU1weXBLWnlGR1ktUjJtdEZEVGllYm5WdVdPZw?oc=5",
-    "https://www.channelnewsasia.com/business/adobe-launches-ai-agent-help-brands-sell-personal-shopping-agents-6720741"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-16T15:11:57+00:00",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
-   "urls": [
-    "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-16T15:48:53+00:00",
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859",
    "urls": [

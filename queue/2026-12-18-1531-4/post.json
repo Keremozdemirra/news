@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-18-1531-4",
+ "batch": "2026-12-18-1531",
+ "n": 4,
+ "created": "2026-12-18T15:32:30+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lords debates peers' conduct\n\nTwo businessmen calling themselves property developers wanted to hire Richard Dannatt, a former head of the British army, and asked on a video call if his connections could promote their firm inside parliament. Dannatt looked defensive at first, with his arms folded tight across his chest.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-18-1531-4\n\nSend this on if you lobby Parliament or track UK politics.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate"
+ ],
+ "links": [
+  "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate"
+ ],
+ "headlines": [
+  "Lords debates peers' conduct"
+ ],
+ "share_for": "if you lobby Parliament or track UK politics",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.328,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "House of Lords chamber",
+ "orgs": [],
+ "venue": "House of Lords",
+ "logo_names": [],
+ "dek": "The Lords debate peers' conduct after recent lobbying bans, with outside income and conflicts of interest the worry.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Two businessmen calling themselves property developers wanted to hire Richard Dannatt, a former head of the British army, and asked on a video call if his connections could promote their firm inside parliament. Dannatt looked defensive at first, with his arms folded tight across his chest.",
+ "supported": "5c832f14cf9f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-18T14:23:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T15:32:30+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Eckflügels des Palace of Westminster Houses of Parliament Mohammad Nemat Zadeh.jpg",
+  "kind": "place",
+  "why": [
+   "photo 'Eckflügels des Palace of Westminster Houses of Parliament Mohammad Nemat Zadeh.jpg' shows nothing the headline or dek names"
+  ],
+  "at": "2026-12-18T15:32:38+00:00"
+ }
+}

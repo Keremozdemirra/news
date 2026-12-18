@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-18-1531-2",
+ "batch": "2026-12-18-1531",
+ "n": 2,
+ "created": "2026-12-18T15:32:10+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Daniela Amodei is America's richest self-made woman\n\nAnthropic, Daniela Amodei · Business\n\nAnthropic co-founder and president Daniela Amodei is worth roughly $32 billion, CNBC says; Mint puts the figure at $32.8 billion. Anthropic is the company behind the Claude AI model.\n\nEarlier on BoardRead: BoardRead's 8th report on Anthropic in seven days. On 11 Dec: Anthropic co-founder Tom Brown to gift shares to children via Trump Accounts.\n\nReported by Mint; CNBC.\nFull article and sources: boardread.news/s/2026-12-18-1531-2\n\nSend this on if you follow Anthropic or AI company valuations.\n\n#anthropic #amodei #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/people/meet-daniela-amodei-anthropic-co-founder-is-now-america-s-richest-self-made-woman-with-32-8-billion-net-worth-11797604250427.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+  "https://www.livemint.com/companies/people/meet-daniela-amodei-anthropic-co-founder-is-now-america-s-richest-self-made-woman-with-32-8-billion-net-worth-11797604250427.html"
+ ],
+ "headlines": [
+  "Daniela Amodei is America's richest self-made woman"
+ ],
+ "share_for": "if you follow Anthropic or AI company valuations",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.085,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": null,
+ "person": "Daniela Amodei",
+ "person_role": "American businesswoman, Anthropic co-founder and president",
+ "image_query": "data center",
+ "orgs": [
+  "Anthropic",
+  "CNBC"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Anthropic co-founder and president Daniela Amodei is worth roughly $32 billion, CNBC says; Mint puts the figure at $32.8 billion.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Anthropic is the company behind the Claude AI model. Its value has risen rapidly, and Amodei's wealth is linked to that rise.",
+ "supported": "ee675aee011d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-17T20:56:22+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-18T14:56:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-11-1656-2/",
+  "ref": "2026-12-11-1656-2",
+  "text": "BoardRead's 8th report on Anthropic in seven days. On 11 Dec: Anthropic co-founder Tom Brown to gift shares to children via Trump Accounts."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 67,
+    "s": "$32 billion",
+    "quote": "… worth roughly $32 billion.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 115,
+    "s": "$32.8 billion",
+    "quote": "… co-founder is now America’s richest self-made woman with $32.8 billion net worth.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/people/meet-daniela-amodei-anthropic-co-founder-is-now-america-s-richest-self-made-woman-with-32-8-billion-net-worth-11797604250427.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.livemint.com/companies/people/meet-daniela-amodei-anthropic-co-founder-is-now-america-s-richest-self-made-woman-with-32-8-billion-net-worth-11797604250427.html",
+  "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T15:32:10+00:00",
+ "story": ""
+}

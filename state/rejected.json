@@ -4,11 +4,6 @@
   "n": 3,
   "why": "repeats recent headline R71"
  },
- "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-17T15:19:22+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.euronews.com/2026/12/17/oil-prices-climb-for-second-day-as-tanker-attacks-fuel-supply-fears": {
   "at": "2026-12-17T17:38:32+00:00",
   "n": 2,
@@ -18,41 +13,6 @@
   "at": "2026-12-17T20:43:45+00:00",
   "n": 3,
   "why": "same event as story 3"
- },
- "https://www.techmeme.com/261217/p34#a261217p34": {
-  "at": "2026-12-17T14:40:06+00:00",
-  "n": 5,
-  "why": "repeats recent headline R10"
- },
- "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1": {
-  "at": "2026-12-17T14:40:06+00:00",
-  "n": 1,
-  "why": "same event as story 3"
- },
- "https://www.cbssports.com/nfl/news/nfl-week-15-playoff-picture-2026-postseason/": {
-  "at": "2026-12-17T14:40:33+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/week-15-super-bowl-stock-report-playoff-picture-seahawks-rams/": {
-  "at": "2026-12-17T14:40:33+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-says-alice-huang-indictment-coming-very-soon-video": {
-  "at": "2026-12-17T15:18:24+00:00",
-  "n": 8,
-  "why": "repeats recent headline R11"
- },
- "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html": {
-  "at": "2026-12-17T15:18:24+00:00",
-  "n": 2,
-  "why": "same event as story 2"
- },
- "https://www.bloomberg.com/news/articles/2026-12-17/ecb-hikes-for-third-time-to-combat-iran-war-boost-to-inflation": {
-  "at": "2026-12-17T15:18:24+00:00",
-  "n": 1,
-  "why": "same event as story 2"
  },
  "https://www.theglobeandmail.com/world/video-lutnick-says-he-expects-alice-huang-to-be-indicted/": {
   "at": "2026-12-17T16:28:10+00:00",
@@ -368,5 +328,10 @@
   "at": "2026-12-18T14:31:16+00:00",
   "n": 1,
   "why": "headline too long, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-18T15:31:17+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

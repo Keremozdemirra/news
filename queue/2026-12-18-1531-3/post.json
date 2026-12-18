@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-18-1531-3",
+ "batch": "2026-12-18-1531",
+ "n": 3,
+ "created": "2026-12-18T15:32:22+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bundesrat Berlin facade.jpg",
+   "credit": "Photo: Jensens, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jensens",
+    "licence": "Public domain",
+    "file": "Bundesrat Berlin facade.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bundesrat_Berlin_facade.jpg",
+    "title": "Bundesrat Berlin facade",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Germany's Bundesrat votes to study a ban on the AfD\n\nBundesrat · Politics\n\nTwelve of the 16 states voted yes on Friday, though some fear a ban could bolster support for the far-right party. The Bundesrat wants to learn whether a ban bid would succeed under Germany's 1949 constitution.\n\nReported by The Guardian; Financial Times.\nFull article and sources: boardread.news/s/2026-12-18-1531-3\n\nSend this on if you follow German politics.\n\n#bundesrat #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
+ ],
+ "links": [
+  "https://www.ft.com/content/dff0ff5b-b3d4-4e4a-8aaa-b961c20a4b65?syn-25a6b1a6=1",
+  "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
+ ],
+ "headlines": [
+  "Germany's Bundesrat votes to study a ban on the AfD"
+ ],
+ "share_for": "if you follow German politics",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Bundesrat Berlin facade.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bundesrat Berlin facade.jpg",
+ "score": 9.04,
+ "figure": "",
+ "company": "Bundesrat",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bundesrat Berlin",
+ "orgs": [
+  "Bundesrat",
+  "Alternative für Deutschland"
+ ],
+ "venue": "Bundesrat of Germany",
+ "logo_names": [],
+ "dek": "Twelve of the 16 states voted yes on Friday, though some fear a ban could bolster support for the far-right party.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The motion expresses great concern over the party's ongoing radicalisation. The Bundesrat wants to learn whether a ban bid would succeed under Germany's 1949 constitution.",
+ "supported": "f0df388ea033",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-18T12:05:03+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-18T14:39:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 14,
+    "s": "16",
+    "quote": "Twelve of the 16 federal states vote in the Bundesrat to explore …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
+  "https://www.ft.com/content/dff0ff5b-b3d4-4e4a-8aaa-b961c20a4b65?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Jensens, Public domain, via Wikimedia Commons",
+ "credit_file": "Bundesrat Berlin facade.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jensens",
+  "licence": "Public domain",
+  "file": "Bundesrat Berlin facade.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bundesrat_Berlin_facade.jpg",
+  "title": "Bundesrat Berlin facade",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T15:32:22+00:00",
+ "story": "",
+ "qa": {
+  "key": "31c648fa9a7745a28cad88b1",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-18T15:32:59+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0203,
+  "attempts": 1,
+  "dry": false
+ }
+}

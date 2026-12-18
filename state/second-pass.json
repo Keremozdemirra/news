@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T00:31:02+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T01:05:31+00:00",
-   "checked": 9,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T01:07:37+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,52 +1187,21 @@
    "checked": 6,
    "held": 5,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T15:30:14+00:00",
+   "checked": 6,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T15:32:58+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/17/a-same-sex-french-japanese-couple-is-at-the-forefront-of-japan-s-fight-for-marriage-equality_6805900_4.html",
-   "headline": "Japan's Amagasaki decides to appeal ruling on same-sex marriage certificate",
-   "claim": "C",
-   "text": "Amagasaki to appeal ruling on same-sex marriage",
-   "why": "Drops 'certificate', implying the ruling concerns marriage generally.",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T02:36:29+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/australias-opposition-plans-to-summon-woolworths-executives-over-cyberattack",
-   "headline": "Australia's opposition plans hearing with Woolworths executives on cyberattack",
-   "claim": "H",
-   "text": "Australia's opposition plans hearing with Woolworths executives on cyberattack",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T02:36:29+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/spacex-developing-in-house-ai-chip-with-broadcom-sources-say",
-   "headline": "Sources say SpaceX is developing an AI chip with Broadcom",
-   "claim": "H",
-   "text": "Sources say SpaceX is developing an AI chip with Broadcom",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T02:36:29+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
-   "headline": "UN Security Council straw poll fails to pick next secretary-general",
-   "claim": "H",
-   "text": "Wednesday's vote showed rifts among the five permanent members, and the UN is preparing for a caretaker leader after Guterres.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T02:36:29+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
-   "headline": "National Park Service lets visitors carry guns in public buildings",
-   "claim": "C",
-   "text": "Park Service lets visitors carry guns in buildings",
-   "why": "drops 'public' qualifier, implying all buildings",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T03:11:16+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/rising-japanese-yields-spur-comeback-in-retail-yen-investment-products-6721956",
    "headline": "Retail yen investment products return as Japanese yields rise",
@@ -3786,6 +3743,50 @@
    "text": "Noida International Airport appoints Sanjay Khanna",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T14:51:31+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "headline": "Fed's Williams says rates likely have to rise",
+   "claim": "C",
+   "text": "Fed's Williams says rates likely rise on AI demand",
+   "why": "adds 'on AI demand', a cause the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T15:30:14+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate",
+   "headline": "Lords debates peers' conduct",
+   "claim": "C",
+   "text": "Lords debates peers' conduct after lobbying rule bans",
+   "why": "adds 'after lobbying rule bans' framing absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T15:30:14+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "headline": "Fed's Williams says rates likely have to rise",
+   "claim": "H",
+   "text": "Williams told CNBC that AI is boosting demand and pushing up prices, which he expects to call for higher interest rates.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T15:30:14+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate",
+   "headline": "Lords debates peers' conduct",
+   "claim": "H",
+   "text": "The Lords debate peers' conduct after recent lobbying bans, with outside income and conflicts of interest the worry.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T15:30:14+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+   "headline": "England are 349-9 after 88 overs against South Africa",
+   "claim": "H",
+   "text": "England are 349-9 after 88 overs against South Africa",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T15:32:58+00:00"
   }
  ]
 }
