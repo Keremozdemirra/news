@@ -907,7 +907,7 @@
    "permalink": "https://www.instagram.com/reel/Dg4gHKnh4ND/",
    "published": "2026-12-13T08:57:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-16T19:47:02+00:00"
+   "metrics_at": "2026-12-18T06:22:14+00:00"
   },
   {
    "id": "2026-12-13-1453-trial-2026-12-13-1447-1",
@@ -1736,7 +1736,7 @@
    "permalink": "https://www.instagram.com/reel/Dg9y9fhB7Ba/",
    "published": "2026-12-15T10:17:27+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-16T19:47:02+00:00"
+   "metrics_at": "2026-12-18T06:22:14+00:00"
   },
   {
    "id": "2026-12-15-1252-trial-2026-12-15-1000-2",
@@ -2302,7 +2302,7 @@
    "permalink": "https://www.instagram.com/reel/DhA2W02iig7/",
    "published": "2026-12-16T14:44:56+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-16T19:47:02+00:00"
+   "metrics_at": "2026-12-18T06:22:14+00:00"
   },
   {
    "id": "2026-12-16-1937-trial-2026-12-16-1928-1",
@@ -2952,7 +2952,78 @@
    "mode": "normal",
    "media_id": "17888540745522694",
    "permalink": "https://www.instagram.com/reel/DhEIUCMpMzu/",
-   "published": "2026-12-17T21:20:08+00:00"
+   "published": "2026-12-17T21:20:08+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-18T06:22:14+00:00"
+  },
+  {
+   "id": "2026-12-18-0611-trial-2026-12-17-2322-1",
+   "post": "2026-12-17-2322-1",
+   "built": "2026-12-18T06:11:29+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.32,
+    "parts": {
+     "importance": 2.92,
+     "audience": 2.4
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "US House passes Chinese car ban by 405-7, sending it to Trump\n\nUS House · Politics\n\nThe House voted 405-7 on Thursday, a day after the Senate approved the bill unanimously. The bill now goes to President Donald Trump.\n\nReported by Al Jazeera; CNA; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-17-2322-1\nPhotos: Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; dbking, CC BY 2.0, via Wikimedia Commons, edited; CaptMikey9, CC BY 2.0, via Wikimedia Commons, edited; Jomar Thomas jmrthms, CC0, via Wikimedia Commons; USCapitol, Public domain, via Wikimedia Commons. Archive photos from before this event. Voice: AI.\n\n#ushouse #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 17.07,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 17.07,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.2,
+      0
+     ],
+     [
+      3.2,
+      6.7,
+      1
+     ],
+     [
+      6.7,
+      9.27,
+      3
+     ],
+     [
+      9.27,
+      12.5,
+      2
+     ],
+     [
+      12.5,
+      17.07,
+      5
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic3.jpg",
+     "photo:pic2.jpg",
+     "photo:pic5.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-18T06:22:14+00:00",
+   "mode": "normal",
+   "media_id": "18581506990078357",
+   "permalink": "https://www.instagram.com/reel/DhFGW0aBzBe/",
+   "published": "2026-12-18T06:22:14+00:00"
   }
  ],
  "set_aside": {

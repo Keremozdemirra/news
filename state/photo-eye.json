@@ -7127,6 +7127,60 @@
    "why": "Hong Kong skyline with International Finance Centre tower; generic stand-in, not Rayson Hi-Tech or the exchange.",
    "file": "HK International Finance Centre 200809.jpg",
    "at": "2026-12-18T06:07:44+00:00"
+  },
+  "4876823238954c69ecf5": {
+   "ok": true,
+   "why": "US Capitol building, dome and East Front, the institution where the House voted",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-18T06:17:27+00:00"
+  },
+  "8a7d0f323075d9d98a47": {
+   "ok": true,
+   "why": "The US Capitol dome in Washington, the institution's own building, where the House voted.",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-18T06:17:31+00:00"
+  },
+  "0826eac28fced9d0b556": {
+   "ok": true,
+   "why": "US Capitol east front with dome, the House's own building, clear daytime view",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-18T06:17:35+00:00"
+  },
+  "972332a5e4686e685e0b": {
+   "ok": true,
+   "why": "The US Capitol dome in Washington, the institution's own building, where the House voted.",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-18T06:17:39+00:00"
+  },
+  "d1cf4dd0c058d022201f": {
+   "ok": true,
+   "why": "US Capitol dome with American flag; the institution's own building, where the House voted.",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-18T06:17:43+00:00"
+  },
+  "e5120cffda5e67521666": {
+   "ok": true,
+   "why": "West front of the US Capitol at sunset, the House and Senate's own building.",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-18T06:17:47+00:00"
+  },
+  "4fed0e4c0aac2ea6e4f9": {
+   "ok": true,
+   "why": "US Capitol dome and building at dusk, the institution's own building, clearly visible.",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-18T06:17:50+00:00"
+  },
+  "e97f1d6094fa46450224": {
+   "ok": true,
+   "why": "US Capitol dome in clear daylight, the institution's own building the story names.",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-18T06:17:54+00:00"
+  },
+  "08ed6ef6c0301ab755ff": {
+   "ok": true,
+   "why": "US Capitol building, east front with dome, the institution where the House voted.",
+   "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
+   "at": "2026-12-18T06:17:59+00:00"
   }
  },
  "days": {
@@ -7171,7 +7225,7 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 52,
+   "calls": 61,
    "refused": 23,
    "error": 0
   }
