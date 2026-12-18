@@ -849,6 +849,39 @@
    "video_id": "3pO5bzj1sZU",
    "url": "https://youtube.com/shorts/3pO5bzj1sZU",
    "playlist": "PLNfVkKg_xFYE"
+  },
+  "2026-12-18-1016-1": {
+   "at": "2026-12-18T13:11:53+00:00",
+   "headline": "Ukraine strikes Crimean Bridge, Russian-installed official says",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 2.89,
+    "parts": {
+     "importance": 2.29,
+     "breaking": 1.5,
+     "audience": 1.6,
+     "pictures": -2.5
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "claim": "",
+   "claim_words": 0,
+   "title": "Ukraine strikes Crimean Bridge, Russian-installed official says",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-18-1311-short-2026-12-18-1016-1",
+   "video_id": "rJbFuW7lmnM",
+   "url": "https://youtube.com/shorts/rJbFuW7lmnM",
+   "playlist": "PLF-ETdqthwto"
   }
  },
  "build_date": "2026-11-28",

@@ -1566,5 +1566,81 @@
    "footage_seconds": 0,
    "footage": ""
   }
+ },
+ "2026-12-18-1016-1": {
+  "file": "2026-12-18-1311-short-2026-12-18-1016-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-18T13:11:55+00:00",
+  "design": "d-6a746761f7",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 19.96,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 2.89,
+    "parts": {
+     "importance": 2.29,
+     "breaking": 1.5,
+     "audience": 1.6,
+     "pictures": -2.5
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Росавтодор, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain"
+   ],
+   "credit": "Photo: Росавтодор, CC BY 4.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
+   "beats": [
+    [
+     0.0,
+     3.15,
+     0
+    ],
+    [
+     3.15,
+     6.35,
+     1
+    ],
+    [
+     6.35,
+     9.64,
+     0
+    ],
+    [
+     9.64,
+     12.99,
+     4
+    ],
+    [
+     12.99,
+     16.27,
+     0
+    ],
+    [
+     16.27,
+     19.96,
+     3
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:(49.0, 32.0, 'Ukraine')",
+    "photo:pic0.jpg",
+    "card:A Ukrainian strike a month ago had already brought down one section of the bridge",
+    "photo:pic0.jpg",
+    "card:BBC and Politico Europe reported the story"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
+  }
  }
 }
