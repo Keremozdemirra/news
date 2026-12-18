@@ -108,5 +108,14 @@
  },
  "status": "web",
  "published": "2026-12-18T07:13:25+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4wjpsobcm2e",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4wjpsobcm2e",
+   "at": "2026-12-18T08:01:49+00:00",
+   "format": "image",
+   "alt": "Finance Ministry official calls Bank of Korea strike vote push excessive"
+  }
+ }
 }
