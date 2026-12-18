@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T11:49:31+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T12:23:53+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T13:06:25+00:00",
    "checked": 7,
    "held": 2,
@@ -1199,44 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T06:05:50+00:00",
+   "checked": 9,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T06:08:49+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "headline": "Google agrees to $1 billion FTC settlement, lets schools opt out of AI",
-   "claim": "H",
-   "text": "Google agrees to $1 billion FTC settlement, lets schools opt out of AI",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T18:12:37+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
-   "headline": "Iran attacks tankers near Strait of Hormuz in one of the war's heaviest weeks",
-   "claim": "H",
-   "text": "Strikes on ships have squeezed oil trade around the strait, and the week ranks among the worst since the US and Israel began the latest war.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T18:12:37+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "headline": "Cognition buys Zellic, its second cybersecurity acquisition in two months",
-   "claim": "H",
-   "text": "The maker of the Devin AI coding agent is expanding its security offerings with the purchase of another startup.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T18:12:37+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election",
-   "headline": "Insee sees French economy staying weak through first half of 2027",
-   "claim": "H",
-   "text": "Insee says high energy and borrowing costs and cautious investment weigh on growth as uncertainty builds ahead of the elections.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T18:12:37+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html",
    "headline": "Google agrees to $1 billion FTC deal, lets schools turn off AI Mode",
@@ -3795,6 +3760,42 @@
    "text": "Foxconn cooperates with probe of reported Nvidia chip theft at Ingrasys",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T05:29:19+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612180040.html",
+   "headline": "Zimbabwe High Court rejects forensic audit of Mana Pools safari operator",
+   "claim": "C",
+   "text": "Zimbabwe court rejects audit of Mana Pools operator",
+   "why": "Drops 'forensic' from the headline's audit",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T06:05:50+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/foxconn-cooperating-with-probe-after-report-of-nvidia-chip-theft",
+   "headline": "Foxconn cooperates with probe into reported chip theft",
+   "claim": "H",
+   "text": "Foxconn says it is helping investigators after TVBS said nearly 100 Nvidia chips vanished from its Ingrasys unit and went to China.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T06:05:50+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+   "headline": "Rayson Hi-Tech rises as much",
+   "claim": "H",
+   "text": "The memory chip maker jumped as much as 52% in Hong Kong, and its retail offering was 713 times oversubscribed.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T06:05:50+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/dff0ff5b-b3d4-4e4a-8aaa-b961c20a4b65?syn-25a6b1a6=1",
+   "headline": "Germany's Bundesrat votes to review far-right AfD ban",
+   "claim": "H",
+   "text": "German states voted to formally examine whether the AfD can be banned under the 1949 Constitution.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T06:05:50+00:00"
   }
  ]
 }

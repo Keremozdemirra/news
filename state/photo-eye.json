@@ -7097,6 +7097,36 @@
    "why": "2012 meeting of four people with a handshake; none identified as the finance minister or story's subject.",
    "file": "2 May 2012 - Ugandan Parliament - 2 Mai 2012 - Senedd UgandaVisit (7999785956).jpg",
    "at": "2026-12-18T05:30:05+00:00"
+  },
+  "4cd460d55166e34a946d": {
+   "ok": true,
+   "why": "Official portrait of Sara Duterte, the named subject, per file title, smiling in green dress.",
+   "file": "Vice President Sara Z. Duterte (6x9 cropped).jpg",
+   "at": "2026-12-18T06:05:54+00:00"
+  },
+  "c092c91505a041c218b5": {
+   "ok": true,
+   "why": "The European Central Bank's own headquarters tower in Frankfurt, seen across the river Main.",
+   "file": "Frankfurt - New headquarters for the European Central Bank (ECB) (16334894341).jpg",
+   "at": "2026-12-18T06:06:23+00:00"
+  },
+  "36a012961acc2b107aea": {
+   "ok": false,
+   "why": "Four unnamed people posing with a booklet; 2012 Welsh-Ugandan meeting, not the budget presentation.",
+   "file": "2 May 2012 - Ugandan Parliament - 2 Mai 2012 - Senedd UgandaVisit (7999785956).jpg",
+   "at": "2026-12-18T06:06:37+00:00"
+  },
+  "a64d2087c3cf5c7148e4": {
+   "ok": false,
+   "why": "Dark arched passage with a small street glimpse; no recognisable Bundesrat identity for readers.",
+   "file": "20220811 Bundesrat building 02.jpg",
+   "at": "2026-12-18T06:07:21+00:00"
+  },
+  "d37b40d26508c66fdc5a": {
+   "ok": false,
+   "why": "Hong Kong skyline with International Finance Centre tower; generic stand-in, not Rayson Hi-Tech or the exchange.",
+   "file": "HK International Finance Centre 200809.jpg",
+   "at": "2026-12-18T06:07:44+00:00"
   }
  },
  "days": {
@@ -7141,8 +7171,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 47,
-   "refused": 20,
+   "calls": 52,
+   "refused": 23,
    "error": 0
   }
  }

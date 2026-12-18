@@ -19,11 +19,6 @@
   "n": 2,
   "why": "headline: title case headline, dek: drama word 'blockbuster', not relevant to the audience"
  },
- "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-17T05:57:18+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.espn.com/nfl/story/_/id/50705161/top-10-super-bowl-catches-history": {
   "at": "2026-12-17T07:03:45+00:00",
   "n": 1,
@@ -408,5 +403,10 @@
   "at": "2026-12-18T05:30:09+00:00",
   "n": 1,
   "why": "repeats recent headline R15"
+ },
+ "https://businessday.ng/africa/article/world-in-brief-us-congress-defies-trump-on-epstein-files-burnham-targets-lords-south-africa-rebukes-nigeria-kenya-over-g20-silence-and-other-stories/": {
+  "at": "2026-12-18T06:07:28+00:00",
+  "n": 2,
+  "why": "does not fit its slot"
  }
 }

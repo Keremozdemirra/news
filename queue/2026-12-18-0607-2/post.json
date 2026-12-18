@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-18-0607-2",
+ "batch": "2026-12-18-0607",
+ "n": 2,
+ "created": "2026-12-18T06:08:13+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Rayson Hi-Tech rises as much\n\nRayson Hi-Tech · Markets\n\nThe memory chip maker jumped as much as 52% in Hong Kong, and its retail offering was 713 times oversubscribed.\n\nReported by South China Morning Post; CNA.\nFull article and sources: boardread.news/s/2026-12-18-0607-2\n\n#raysonhitech #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/rayson-hi-tech-hong-kong-ipo-6724586",
+  "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million"
+ ],
+ "headlines": [
+  "Rayson Hi-Tech rises as much"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.047,
+ "figure": "",
+ "company": "Rayson Hi-Tech",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "semiconductor memory chip",
+ "orgs": [
+  "Rayson Hi-Tech"
+ ],
+ "venue": "Stock Exchange of Hong Kong",
+ "logo_names": [],
+ "dek": "The memory chip maker jumped as much as 52% in Hong Kong, and its retail offering was 713 times oversubscribed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "d772e6acf08b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-18T02:09:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-18T03:17:14+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 40,
+    "s": "52%",
+    "quote": "Chinese chipmaker Rayson soars 52% in Hong Kong debut after raising US$129 …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 86,
+    "s": "713",
+    "quote": "The company’s retail offering was 713 times oversubscribed …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+  "https://www.channelnewsasia.com/business/rayson-hi-tech-hong-kong-ipo-6724586"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T06:08:13+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

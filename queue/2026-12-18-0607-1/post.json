@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-18-0607-1",
+ "batch": "2026-12-18-0607",
+ "n": 1,
+ "created": "2026-12-18T06:08:03+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Foxconn cooperates with probe into reported chip theft\n\nFoxconn (HKEX: 2038) · Tech\n\nFoxconn says it is helping investigators after TVBS said nearly 100 Nvidia chips vanished from its Ingrasys unit and went to China. The media report alleges that Foxconn employees took advanced Nvidia chips and sent them on to China.\n\nReported by The Straits Times; Bangkok Post.\nFull article and sources: boardread.news/s/2026-12-18-0607-1\n\nSend this on if you buy Nvidia chips or work with Foxconn.\n\n#foxconn #semiconductors #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/foxconn-cooperating-with-probe-after-report-of-nvidia-chip-theft"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3374689/foxconn-cooperating-with-probe-after-report-of-nvidia-chip-theft",
+  "https://www.straitstimes.com/asia/east-asia/foxconn-cooperating-with-probe-after-report-of-nvidia-chip-theft"
+ ],
+ "headlines": [
+  "Foxconn cooperates with probe into reported chip theft"
+ ],
+ "share_for": "if you buy Nvidia chips or work with Foxconn",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.491,
+ "figure": "",
+ "company": "Foxconn",
+ "ticker": {
+  "exchange": "HKEX",
+  "symbol": "2038"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Nvidia GPU",
+ "orgs": [
+  "Foxconn",
+  "Nvidia",
+  "Ingrasys"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Foxconn"
+ ],
+ "dek": "Foxconn says it is helping investigators after TVBS said nearly 100 Nvidia chips vanished from its Ingrasys unit and went to China.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The media report alleges that Foxconn employees took advanced Nvidia chips and sent them on to China.",
+ "supported": "5cd7ae4f76d9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bangkok Post"
+ ],
+ "coverage": [
+  [
+   "Bangkok Post",
+   "2026-12-18T04:45:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-18T04:55:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 64,
+    "s": "100",
+    "quote": "Taiwan's TVBS reported that nearly 100 Nvidia chips were stolen from Foxconn …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/east-asia/foxconn-cooperating-with-probe-after-report-of-nvidia-chip-theft",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/foxconn-cooperating-with-probe-after-report-of-nvidia-chip-theft",
+  "https://www.bangkokpost.com/business/general/3374689/foxconn-cooperating-with-probe-after-report-of-nvidia-chip-theft"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Foxconn",
+   "file": "Foxconn Logo.svg",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Foxconn_Logo.svg",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-18T06:08:03+00:00",
+ "story": ""
+}

@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-18-0607-4",
+ "batch": "2026-12-18-0607",
+ "n": 4,
+ "created": "2026-12-18T06:08:31+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Alibaba's annualized AI revenue passes 30 billion yuan\n\nAlibaba · AI\n\nAnnualized recurring revenue from AI models and application services passed 30 billion yuan ($4.47 billion). HappyWan was billed as the world's first AI video model that can generate 45-second clips in one continuous run.\n\nBoardRead check: One US dollar bought 6.71 yuan on 17 Dec 2026, against 6.67 a month earlier. Source: ECB reference rates.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-18-0607-4\n\nSend this on if you track Alibaba or Chinese AI video models.\n\n#alibaba #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target"
+ ],
+ "links": [
+  "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target"
+ ],
+ "headlines": [
+  "Alibaba's annualized AI revenue passes 30 billion yuan"
+ ],
+ "share_for": "if you track Alibaba or Chinese AI video models",
+ "categories": [
+  "markets"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.207,
+ "figure": "30 billion yuan",
+ "company": "Alibaba",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Alibaba headquarters Hangzhou",
+ "orgs": [
+  "Alibaba",
+  "Alibaba Group Holding"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Alibaba"
+ ],
+ "dek": "Annualized recurring revenue from AI models and application services passed 30 billion yuan ($4.47 billion).",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "HappyWan was billed as the world's first AI video model that can generate 45-second clips in one continuous run.",
+ "supported": "2538a5a10f02",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-18T05:27:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "One US dollar bought 6.71 yuan on 17 Dec 2026, against 6.67 a month earlier.",
+  "source": "ECB reference rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 39,
+    "s": "30 billion",
+    "quote": "… from artificial intelligence models and application services has surpassed 30 billion yuan …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 76,
+    "s": "30 billion",
+    "quote": "… from artificial intelligence models and application services has surpassed 30 billion yuan …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 93,
+    "s": "$4.47 billion",
+    "quote": "… US$4.47 billion …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 74,
+    "s": "45",
+    "quote": "… AI video model capable of generating 45-second clips in one continuous run.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Alibaba",
+   "file": "Alibaba en logo.svg",
+   "licence": "Public domain",
+   "creator": "Alibaba Group Holding Limited",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Alibaba_en_logo.svg",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-18T06:08:31+00:00",
+ "story": ""
+}

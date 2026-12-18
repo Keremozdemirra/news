@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-18-0607-3",
+ "batch": "2026-12-18-0607",
+ "n": 3,
+ "created": "2026-12-18T06:08:22+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Vice President Sara Z. Duterte (6x9 cropped).jpg",
+   "credit": "Photo: Office of the Vice President of the Philippines, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Office of the Vice President of the Philippines",
+    "licence": "Public domain",
+    "file": "Vice President Sara Z. Duterte (6x9 cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vice_President_Sara_Z._Duterte_%286x9_cropped%29.jpg",
+    "title": "Vice President Sara Z. Duterte (6x9 cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sara Duterte is ousted as Philippine vice president after conviction\n\nSara Duterte · Politics\n\nPhilippine Vice President Sara Duterte, 48, is barred from politics for life after the Senate impeachment court convicts her. Duterte says she accepts the conviction and did not lobby for votes.\n\nEarlier on BoardRead: BoardRead's 3rd report on Sara Duterte in seven days. On 16 Dec: Philippine Senate to rule Thursday in Sara Duterte impeachment trial.\n\nReported by The Straits Times; Bloomberg; BBC.\nFull article and sources: boardread.news/s/2026-12-18-0607-3\n\n#saraduterte #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/se-asia/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-17/duterte-poised-to-be-ousted-as-philippine-vice-president-barred-from-politics",
+  "https://www.bloomberg.com/news/videos/2026-12-18/sara-duterte-ousted-as-philippines-vp-video",
+  "https://www.straitstimes.com/asia/philippine-v-p-duterte-ousted-in-impeachment-trial-upending-2028-presidential-race",
+  "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
+  "https://www.straitstimes.com/asia/se-asia/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes"
+ ],
+ "headlines": [
+  "Sara Duterte is ousted as Philippine vice president after conviction"
+ ],
+ "cover": "Sara Duterte ousted as Philippine vice president",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Vice President Sara Z. Duterte (6x9 cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Vice President Sara Z. Duterte (6x9 cropped).jpg",
+ "score": 9.924,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sara Duterte",
+ "person_role": "Filipino politician, Vice President of the Philippines",
+ "image_query": "Philippine Senate building",
+ "orgs": [
+  "Senate impeachment court"
+ ],
+ "venue": "Senate of the Philippines",
+ "logo_names": [],
+ "dek": "Philippine Vice President Sara Duterte, 48, is barred from politics for life after the Senate impeachment court convicts her.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Duterte says she accepts the conviction and did not lobby for votes.",
+ "supported": "c1d09c0a0f2a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-17T08:58:31+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-17T08:59:10+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-17T11:20:14+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-16-2340-2/",
+  "ref": "2026-12-16-2340-2",
+  "text": "BoardRead's 3rd report on Sara Duterte in seven days. On 16 Dec: Philippine Senate to rule Thursday in Sara Duterte impeachment trial."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 40,
+    "s": "48",
+    "quote": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/se-asia/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes",
+  "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-17/duterte-poised-to-be-ousted-as-philippine-vice-president-barred-from-politics",
+  "https://www.bloomberg.com/news/videos/2026-12-18/sara-duterte-ousted-as-philippines-vp-video",
+  "https://www.straitstimes.com/asia/philippine-v-p-duterte-ousted-in-impeachment-trial-upending-2028-presidential-race"
+ ],
+ "credit": "Photo: Office of the Vice President of the Philippines, Public domain, via Wikimedia Commons",
+ "credit_file": "Vice President Sara Z. Duterte (6x9 cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Office of the Vice President of the Philippines",
+  "licence": "Public domain",
+  "file": "Vice President Sara Z. Duterte (6x9 cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Vice_President_Sara_Z._Duterte_%286x9_cropped%29.jpg",
+  "title": "Vice President Sara Z. Duterte (6x9 cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-18T06:08:22+00:00",
+ "story": "",
+ "qa": {
+  "key": "2cfead03d97ff20e9147e355",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-18T06:08:51+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0223,
+  "attempts": 1,
+  "dry": false
+ }
+}
