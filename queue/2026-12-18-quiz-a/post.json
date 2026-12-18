@@ -3,7 +3,7 @@
  "kind": "story",
  "created": "2026-12-18T11:22:32+00:00",
  "publish_after": "2026-12-18T11:23:32+00:00",
- "status": "queued",
+ "status": "published",
  "story": "story.jpg",
  "render_version": 7,
  "urls": [],
@@ -29,5 +29,8 @@
   "id": "1305210385159443",
   "url": "https://www.facebook.com/1305210385159443",
   "at": "2026-12-18T11:41:01+00:00"
- }
+ },
+ "attempted": "2026-12-18T12:01:29+00:00",
+ "published": "2026-12-18T12:01:29+00:00",
+ "media_id": "18114588863609342"
 }

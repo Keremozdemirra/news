@@ -157,6 +157,20 @@
    },
    "video": true,
    "format": "video"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4wx53zf442g",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4wx53zf442g",
+   "at": "2026-12-18T12:01:54+00:00",
+   "video": true,
+   "format": "video"
+  },
+  "telegram": {
+   "id": "279",
+   "url": "https://t.me/boardread/279",
+   "at": "2026-12-18T12:01:59+00:00",
+   "video": true,
+   "format": "video"
   }
  }
 }
