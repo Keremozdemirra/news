@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-18-0530-3",
+ "batch": "2026-12-18-0530",
+ "n": 3,
+ "created": "2026-12-18T05:30:52+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Atiku demands NNPC publish bids and terms of refineries stake deal\n\nNNPC · Politics\n\nThe former vice president wants independent asset valuations released for the 51 per cent holding granted to the Sanjiang-New Future Consortium. Atiku said the public must know what the Port Harcourt and Warri refineries are worth and what the country gains from the transaction.\n\nEarlier on BoardRead: On 16 Dec: NNPC to keep 49% of Warri and Port Harcourt refineries in Chinese deal.\n\nReported by AllAfrica.\nFull article and sources: boardread.news/s/2026-12-18-0530-3\n\nSend this on if you follow Nigerian energy or politics.\n\n#nnpc #dealmaking #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://allafrica.com/stories/202612180048.html"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612180048.html"
+ ],
+ "headlines": [
+  "Atiku demands NNPC publish bids and terms of refineries stake deal"
+ ],
+ "share_for": "if you follow Nigerian energy or politics",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.4,
+ "figure": "51%",
+ "company": "NNPC",
+ "ticker": null,
+ "person": "",
+ "person_role": "Nigerian politician, former vice president",
+ "image_query": "oil refinery",
+ "orgs": [
+  "NNPC",
+  "Sanjiang-New Future Consortium"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The former vice president wants independent asset valuations released for the 51 per cent holding granted to the Sanjiang-New Future Consortium.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Atiku said the public must know what the Port Harcourt and Warri refineries are worth and what the country gains from the transaction.",
+ "supported": "3f347c175ce6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-18T04:49:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-16-0915-2/",
+  "ref": "2026-12-16-0915-2",
+  "text": "On 16 Dec: NNPC to keep 49% of Warri and Port Harcourt refineries in Chinese deal."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 78,
+    "s": "51 per cent",
+    "quote": "… granting the Sanjiang-New Future Consortium a 51 per cent stake in the …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612180048.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://allafrica.com/stories/202612180048.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T05:30:52+00:00",
+ "story": ""
+}

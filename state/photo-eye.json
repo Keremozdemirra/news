@@ -7079,6 +7079,24 @@
    "why": "Bombay Stock Exchange building (Phiroze Jeejeebhoy Towers) in Mumbai, fitting a story on India's IPO market.",
    "file": "Bombay stock exchange market.jpg",
    "at": "2026-12-18T04:56:27+00:00"
+  },
+  "b447bc9e06a7eafba52c": {
+   "ok": true,
+   "why": "Bank of Korea's own building, with 한국은행 sign visible, a regional branch in Cheongju.",
+   "file": "The Bank of Korea Chungbuk Branch.jpg",
+   "at": "2026-12-18T05:29:47+00:00"
+  },
+  "790f1c94ac9c7dda90f8": {
+   "ok": false,
+   "why": "Four unnamed protesters with petition boxes before Netflix sign; unrelated film-cancellation protest, not World Cup news",
+   "file": "Netflix - “Porta dos Fundos” (EEUU).jpg",
+   "at": "2026-12-18T05:29:58+00:00"
+  },
+  "3df79f4697ff477b4edf": {
+   "ok": false,
+   "why": "2012 meeting of four people with a handshake; none identified as the finance minister or story's subject.",
+   "file": "2 May 2012 - Ugandan Parliament - 2 Mai 2012 - Senedd UgandaVisit (7999785956).jpg",
+   "at": "2026-12-18T05:30:05+00:00"
   }
  },
  "days": {
@@ -7123,8 +7141,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 44,
-   "refused": 18,
+   "calls": 47,
+   "refused": 20,
    "error": 0
   }
  }

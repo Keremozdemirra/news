@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-18-0530-1",
+ "batch": "2026-12-18-0530",
+ "n": 1,
+ "created": "2026-12-18T05:30:41+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "detail slide: ink within 72 px of the left edge: 6 px at x 69 to 69, y 640 to 645"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nomura hires BNP Paribas banker Mrinal Parekh for Asia ECM, sources say\n\nBNP Paribas, Mrinal Parekh · Business\n\nMrinal Parekh, BNP Paribas's ex-head of Asia-Pacific ECM, joins as Nomura rebuilds its Hong Kong team, sources say. Parekh was a managing director at BNP Paribas before leaving this month.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-18-0530-1\n\n#bnpparibas #parekh #banking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/business/banking-finance/article/3378551/nomura-out-capitalise-hong-kong-ipo-rebound-hiring-pnb-paribas-parekh-sources"
+ ],
+ "links": [
+  "https://www.scmp.com/business/banking-finance/article/3378551/nomura-out-capitalise-hong-kong-ipo-rebound-hiring-pnb-paribas-parekh-sources"
+ ],
+ "headlines": [
+  "Nomura hires BNP Paribas banker Mrinal Parekh for Asia ECM, sources say"
+ ],
+ "cover": "Nomura hires BNP's Parekh for Asia ECM, sources say",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.228,
+ "figure": "",
+ "company": "BNP Paribas",
+ "ticker": null,
+ "person": "Mrinal Parekh",
+ "person_role": "Banker, former BNP Paribas head of Asia-Pacific equity capital markets",
+ "image_query": "",
+ "orgs": [
+  "Nomura Holdings",
+  "BNP Paribas"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Mrinal Parekh, BNP Paribas's ex-head of Asia-Pacific ECM, joins as Nomura rebuilds its Hong Kong team, sources say.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Parekh was a managing director at BNP Paribas before leaving this month.",
+ "supported": "eb25942be16d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-18T05:00:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/business/banking-finance/article/3378551/nomura-out-capitalise-hong-kong-ipo-rebound-hiring-pnb-paribas-parekh-sources"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T05:30:41+00:00",
+ "story": ""
+}

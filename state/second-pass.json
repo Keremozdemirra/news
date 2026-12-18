@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T11:07:34+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T11:07:51+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T11:49:31+00:00",
    "checked": 5,
    "held": 2,
@@ -1199,59 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T05:29:19+00:00",
+   "checked": 10,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T05:31:10+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
-   "headline": "TNT Sports keeps Premier League and Prem Rugby in UK next season",
-   "claim": "H",
-   "text": "Paramount Skydance kept the channel after its takeover of Warner Bros Discovery, but Champions League games look set to move to Paramount+.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T17:02:16+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006",
-   "headline": "Anthropic is in talks to raise about $17 billion for Nvidia chips",
-   "claim": "S1",
-   "text": "Bloomberg's sources say Anthropic is negotiating with lenders directly.",
-   "why": "Source says talks with lenders; 'directly' is not stated.",
-   "verdict": "line dropped",
-   "at": "2026-12-16T17:35:24+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-   "headline": "Google agrees to pay $1 billion to settle FTC claims",
-   "claim": "H",
-   "text": "Google agrees to pay $1 billion to settle FTC claims",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T17:35:24+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
-   "headline": "Iran steps up attacks on tankers near Strait of Hormuz",
-   "claim": "H",
-   "text": "Iran steps up attacks on tankers near Strait of Hormuz",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T17:35:24+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-bloomberg-news-reports-6721006",
-   "headline": "Anthropic is in talks to raise about $17 billion for Nvidia chips",
-   "claim": "H",
-   "text": "Anthropic is in talks to raise about $17 billion for Nvidia chips",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T17:35:24+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-16/doj-ends-probe-of-guggenheim-mark-walter-s-insurers-video",
-   "headline": "US prosecutors drop investigations of Guggenheim and Mark Walter's insurers",
-   "claim": "H",
-   "text": "US prosecutors drop investigations of Guggenheim and Mark Walter's insurers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T17:35:24+00:00"
-  },
   {
    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
    "headline": "Google agrees to $1 billion FTC settlement, lets schools opt out of AI",
@@ -3792,6 +3742,59 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-18T04:55:26+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
+   "headline": "Australian inquiry says Jewish Australians remain at risk",
+   "claim": "C",
+   "text": "Bondi inquiry says Jewish Australians remain at risk",
+   "why": "Adds 'Bondi', which H lacks; H says 'Australian inquiry'.",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T05:29:19+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10974039",
+   "headline": "South Korea's finance vice minister calls Bank of Korea strike talk excessive",
+   "claim": "C",
+   "text": "Korea finance vice minister calls BOK strike excessive",
+   "why": "Says strike itself excessive; H and source say talk of strike.",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T05:29:19+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
+   "headline": "Australian inquiry says Jewish Australians remain at risk",
+   "claim": "H",
+   "text": "A commission cleared intelligence agencies but found a flawed process let one Bondi gunman get a firearms license; 16 people died.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T05:29:19+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612180080.html",
+   "headline": "Uganda proposes a Shs79.22 trillion budget for 2027/28",
+   "claim": "H",
+   "text": "Finance Minister Henry Musasizi tabled the plan as Parliament barred MPs from foreign travel in January so they can review the spending.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T05:29:19+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/newsom-says-time-is-running-out-to-decide-on-white-house-bid",
+   "headline": "Newsom says his window to decide on a White House bid is closing",
+   "claim": "H",
+   "text": "The California governor, who calls himself a future ex-governor, says time is short to make up his mind about running.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T05:29:19+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/foxconn-cooperating-with-probe-after-report-of-nvidia-chip-theft",
+   "headline": "Foxconn cooperates with probe of reported Nvidia chip theft at Ingrasys",
+   "claim": "H",
+   "text": "Foxconn cooperates with probe of reported Nvidia chip theft at Ingrasys",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T05:29:19+00:00"
   }
  ]
 }

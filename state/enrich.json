@@ -1116,6 +1116,24 @@
      "period": "2026-09-30"
     }
    ]
+  },
+  {
+   "at": "2026-12-18T05:26:31+00:00",
+   "url": "https://www.straitstimes.com/asia/east-asia/foxconn-cooperating-with-probe-after-report-of-nvidia-chip-theft",
+   "urls": [
+    "https://www.straitstimes.com/asia/east-asia/foxconn-cooperating-with-probe-after-report-of-nvidia-chip-theft"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-18T05:26:31+00:00",
+   "url": "https://www.scmp.com/business/banking-finance/article/3378551/nomura-out-capitalise-hong-kong-ipo-rebound-hiring-pnb-paribas-parekh-sources",
+   "urls": [
+    "https://www.scmp.com/business/banking-finance/article/3378551/nomura-out-capitalise-hong-kong-ipo-rebound-hiring-pnb-paribas-parekh-sources"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

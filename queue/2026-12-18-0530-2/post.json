@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-18-0530-2",
+ "batch": "2026-12-18-0530",
+ "n": 2,
+ "created": "2026-12-18T05:30:47+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Netflix gets exclusive US rights to the 2030 and 2034 men's World Cups\n\nNetflix · Business\n\nAll 104 matches of both tournaments will stream on Netflix. The rights cover English and Spanish broadcasts in the United States.\n\nReported by The Verge; CNA; CNBC.\nFull article and sources: boardread.news/s/2026-12-18-0530-2\n\nSend this on if you work in sports media or streaming.\n\n#netflix #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/netflix-wins-us-rights-2030-2034-world-cup-6724216",
+  "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+  "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034"
+ ],
+ "headlines": [
+  "Netflix gets exclusive US rights to the 2030 and 2034 men's World Cups"
+ ],
+ "share_for": "if you work in sports media or streaming",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.106,
+ "figure": "",
+ "company": "Netflix",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "World Cup trophy",
+ "orgs": [
+  "Netflix",
+  "FIFA"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Netflix"
+ ],
+ "dek": "All 104 matches of both tournaments will stream on Netflix.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The rights cover English and Spanish broadcasts in the United States. Netflix announced the purchase, and FIFA confirmed it.",
+ "supported": "fb49bae77668",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "CNA",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-17T22:01:00+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-17T22:55:07+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-17T23:04:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "104",
+    "quote": "As part of the deal, all 104 matches of both World Cups …",
+    "outlet": "The Verge",
+    "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+  "https://www.channelnewsasia.com/business/netflix-wins-us-rights-2030-2034-world-cup-6724216",
+  "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Netflix",
+   "file": "Netflix 2015 logo.svg",
+   "licence": "Public domain",
+   "creator": "TM/®Netflix Inc.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Netflix_2015_logo.svg",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-18T05:30:47+00:00",
+ "story": ""
+}

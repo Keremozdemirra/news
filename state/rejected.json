@@ -24,11 +24,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi": {
-  "at": "2026-12-17T04:56:41+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.espn.com/nfl/story/_/id/50705161/top-10-super-bowl-catches-history": {
   "at": "2026-12-17T07:03:45+00:00",
   "n": 1,
@@ -408,5 +403,10 @@
   "at": "2026-12-18T04:56:30+00:00",
   "n": 1,
   "why": "repeats recent headline R2"
+ },
+ "https://www.lemonde.fr/en/international/article/2026/12/18/congress-passes-ban-on-us-imports-of-chinese-autos_6806890_4.html": {
+  "at": "2026-12-18T05:30:09+00:00",
+  "n": 1,
+  "why": "repeats recent headline R15"
  }
 }
