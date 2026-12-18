@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T14:47:28+00:00",
-   "checked": 12,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T14:49:54+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T15:20:39+00:00",
    "checked": 8,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T07:47:30+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T07:47:59+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/ramps-valuation-soars-to-78-billion-as-investors-bet-big-on-ai-fintech-11797447201525.html",
-   "headline": "Ramp's valuation rises to $78 billion",
-   "claim": "H",
-   "text": "Ramp's valuation rises to $78 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T19:27:10+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/article-new-york-attorney-general-probing-nvidia-board-knowledge-huang-affairs/",
    "headline": "New York AG probes Nvidia board's knowledge of Huang's affairs, source says",
@@ -3798,6 +3790,15 @@
    "text": "Australia and European Space Agency fail to agree astronaut funding",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T07:12:58+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-investigates-sale-of-sick-pig-meat-in-food-safety-probe",
+   "headline": "China investigates alleged sale of meat from sick and dying pigs",
+   "claim": "H",
+   "text": "The food safety scare lands on an already struggling pork industry just as demand for the meat peaks.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T07:47:30+00:00"
   }
  ]
 }

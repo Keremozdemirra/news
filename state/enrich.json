@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T07:37:09+00:00",
-   "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
-    "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates"
-   ],
-   "facts": 1
-  },
-  {
    "at": "2026-12-16T09:12:01+00:00",
    "url": "https://www.techmeme.com/261216/p13#a261216p13",
    "urls": [
