@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T20:44:00+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T21:19:06+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,52 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T11:59:05+00:00",
+   "checked": 5,
+   "held": 5,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/article-google-asks-quebec-regulator-to-reject-data-centre-electricity-rate/",
-   "headline": "Google asks Quebec regulator to reject data center power rate increase",
-   "claim": "C",
-   "text": "Google asks Quebec to reject data center rate hike",
-   "why": "Targets Quebec itself, not the Quebec regulator.",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T23:37:41+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/brazils-senate-approves-bill-expanding-watchdog-powers-oversee-big-tech-6721551",
-   "headline": "Brazil's Senate approves bill expanding watchdog powers over Big Tech",
-   "claim": "C",
-   "text": "Brazil's Senate approves Big Tech watchdog powers bill",
-   "why": "Drops 'expanding', so powers no longer grow.",
-   "verdict": "cover dropped",
-   "at": "2026-12-16T23:37:41+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1",
-   "headline": "Argentina's Congress suspends 2027 primary elections",
-   "claim": "H",
-   "text": "Argentina's Congress suspends 2027 primary elections",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T23:37:41+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work",
-   "headline": "Banksy confirms Newport vape shop mural is his work",
-   "claim": "H",
-   "text": "Banksy confirms Newport vape shop mural is his work",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T23:37:41+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/philippines-set-to-hike-rate-to-tame-inflation-despite-weak-growth-uncertainty",
-   "headline": "Philippine central bank set to raise key rate for a fifth straight meeting",
-   "claim": "H",
-   "text": "Policymakers are expected to act against sticky core inflation even as growth slows and the vice president's impeachment trial nears its end.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T23:37:41+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/article-google-asks-quebec-regulator-to-reject-data-centre-electricity-rate/",
    "headline": "Google asks Quebec regulator to reject data center power rate increase",
@@ -3792,6 +3749,46 @@
    "text": "Japan approves overhaul of its defense policy",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T11:24:17+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "headline": "Google bans AI agents from its ad platforms starting January 2027",
+   "claim": "H",
+   "text": "Google bans AI agents from its ad platforms starting January 2027",
+   "why": "source bans AI agents only without permission; headline drops that",
+   "at": "2026-12-18T11:59:05+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/dutch-economy-growing-faster-on-ai-chip-boom-central-bank-says",
+   "headline": "Dutch central bank raises 2026 growth forecast on AI chip demand",
+   "claim": "H",
+   "text": "Dutch central bank raises 2026 growth forecast on AI chip demand",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T11:59:05+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "headline": "UN envoys demand accountability for Israeli strike that killed 4 peacekeepers",
+   "claim": "H",
+   "text": "UN envoys demand accountability for Israeli strike that killed 4 peacekeepers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T11:59:05+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+   "headline": "Japan approves overhaul of national security policy",
+   "claim": "H",
+   "text": "Japan approves overhaul of national security policy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T11:59:05+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
+   "headline": "Nvidia shares jump nearly 12% after Lutnick says Huang should not face charges",
+   "claim": "H",
+   "text": "Nvidia shares jump nearly 12% after Lutnick says Huang should not face charges",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T11:59:05+00:00"
   }
  ]
 }
