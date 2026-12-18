@@ -24,11 +24,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.channelnewsasia.com/business/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-6721766": {
-  "at": "2026-12-17T02:38:51+00:00",
-  "n": 2,
-  "why": "same event as story 5"
- },
  "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss": {
   "at": "2026-12-17T03:45:24+00:00",
   "n": 2,
@@ -383,5 +378,15 @@
   "at": "2026-12-18T02:37:21+00:00",
   "n": 2,
   "why": "repeats recent headline R68"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents": {
+  "at": "2026-12-18T03:12:10+00:00",
+  "n": 3,
+  "why": "same event as story 8"
+ },
+ "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf": {
+  "at": "2026-12-18T03:12:10+00:00",
+  "n": 1,
+  "why": "same event as story 7"
  }
 }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T08:04:41+00:00",
-   "checked": 7,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T08:06:35+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T08:50:01+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,70 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T03:10:47+00:00",
+   "checked": 7,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T03:13:05+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
-   "headline": "European Commission refers Spain to EU court",
-   "claim": "H",
-   "text": "Brussels took the step on 16 December over breaches of public procurement rules tied to two motorway concessions.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T14:52:42+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-meta-launching-teen-safety-controls-for-instagram-facebook-in-us/",
-   "headline": "Meta launches teen safety controls on Instagram and Facebook in US",
-   "claim": "H",
-   "text": "Meta rolled out the controls after an August deal with several states that settled claims its apps were designed to addict teens.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T14:52:42+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/adobe-launches-ai-agent-help-brands-sell-personal-shopping-agents-6720741",
-   "headline": "Adobe adds AI agent for brands selling through personal shopping agents",
-   "claim": "H",
-   "text": "Adobe adds AI agent for brands selling through personal shopping agents",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T14:52:42+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/us-led-consortium-proposes-us32-billion-plan-acquire-and-revive-indias-spicejet-6720571",
-   "headline": "Cow Group consortium proposes $3.2 billion bid to buy SpiceJet",
-   "claim": "H",
-   "text": "Cow Group consortium proposes $3.2 billion bid to buy SpiceJet",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T14:52:42+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1",
-   "headline": "Turkey threatens retaliation over EU Made in Europe rules",
-   "claim": "H",
-   "text": "Erdoğan told Merz and Macron he fears the EU plans would severely damage Turkish industry, and Ankara is threatening to retaliate.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T14:52:42+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
-   "headline": "Modi accused of conflict of interest over sponsor of Toronto rally",
-   "claim": "H",
-   "text": "The rally's sponsor heads a conglomerate that won clearance to take a controlling stake in a major Indian bank.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-16T14:52:42+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
-   "headline": "Supreme Court agrees to review high-capacity gun magazine bans",
-   "claim": "W",
-   "text": "State and local governments with magazine bans see those laws go before the nation's highest court.",
-   "why": "Sources never say magazine bans are state or local.",
-   "verdict": "line dropped",
-   "at": "2026-12-16T15:50:57+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
    "headline": "Supreme Court agrees to review high-capacity gun magazine bans",
@@ -3785,6 +3724,67 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-18T02:38:13+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6081715/citing-sovereign-immunity-venezuelas-maduro-urges-u-s-judge-to-end-his-criminal-case",
+   "headline": "Maduro asks US judge to dismiss charges, citing head-of-state immunity",
+   "claim": "C",
+   "text": "Maduro asks US judge to dismiss charges",
+   "why": "drops 'citing head-of-state immunity' reason from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T03:10:47+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html",
+   "headline": "D.C. sues to block federal board's rushed votes on Trump projects",
+   "claim": "C",
+   "text": "D.C. sues to block votes on Trump projects",
+   "why": "drops 'rushed', a qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T03:10:47+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "headline": "ECB raises deposit rate to 2.75%, its third hike of 2026",
+   "claim": "H",
+   "text": "ECB raises deposit rate to 2.75%, its third hike of 2026",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T03:10:47+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6081715/citing-sovereign-immunity-venezuelas-maduro-urges-u-s-judge-to-end-his-criminal-case",
+   "headline": "Maduro asks US judge to dismiss charges, citing head-of-state immunity",
+   "claim": "H",
+   "text": "Maduro and his wife appeared in a Manhattan courtroom, where his lawyer argued a sitting head of state cannot be prosecuted in foreign courts.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T03:10:47+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10973818",
+   "headline": "Hyundai Motor Group signs deal for 10 trillion won AI data center",
+   "claim": "H",
+   "text": "is set for March 2027 and operations for 2029, earlier than the prior target, while the cost rose from 5.8 trillion won.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T03:10:47+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html",
+   "headline": "D.C. sues to block federal board's rushed votes on Trump projects",
+   "claim": "H",
+   "text": "The city filed the lawsuit Thursday over three projects the federal planning board was pushing toward approval at the last minute.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T03:10:47+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/argentina/senate-approves-mileis-2027-budget.phtml",
+   "headline": "Argentina's Senate approves Milei's 2027 budget",
+   "claim": "H",
+   "text": "Argentina's Senate approves Milei's 2027 budget",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T03:10:47+00:00"
   }
  ]
 }

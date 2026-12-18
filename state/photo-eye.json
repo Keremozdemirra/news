@@ -6953,6 +6953,72 @@
    "why": "Close portrait of man in suit and blue tie; file title names Donald Trump, the story's subject.",
    "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
    "at": "2026-12-18T02:37:20+00:00"
+  },
+  "0d61dc5e14a4a4d5e4cf": {
+   "ok": true,
+   "why": "Portrait of a man in suit and tie, file title identifies Nicolás Maduro, the story's subject",
+   "file": "Nicolás Maduro 2022 (cropped).jpeg",
+   "at": "2026-12-18T03:10:55+00:00"
+  },
+  "45e4168a224a0f2fbe26": {
+   "ok": false,
+   "why": "Aerial view of a solar farm near Austin, not the story's gas-fired plant.",
+   "file": "Webberville Solar Farm Near Austin Texas from the Air.JPG",
+   "at": "2026-12-18T03:11:10+00:00"
+  },
+  "4131c627864093620fcb": {
+   "ok": false,
+   "why": "Football match in Mokdong Stadium; unrelated to Hyundai or an AI data center.",
+   "file": "Mokdong Stadium3.JPG",
+   "at": "2026-12-18T03:11:22+00:00"
+  },
+  "5080a6819965202e16bd": {
+   "ok": false,
+   "why": "Tilted view of a generic building facade, likely a department store, not the AI data center.",
+   "file": "Apgujeong 20170825 173841.jpg",
+   "at": "2026-12-18T03:11:26+00:00"
+  },
+  "23973ee1d73873a7029b": {
+   "ok": false,
+   "why": "Doughnut shop display case with pastries; unrelated to Hyundai's AI data center story.",
+   "file": "비비드크로넛 (BeeBeede), 현대백화점 무역센터점 1.jpg",
+   "at": "2026-12-18T03:11:29+00:00"
+  },
+  "508964c1e414cf3b72a5": {
+   "ok": false,
+   "why": "Doughnut shop display case in a Hyundai department store; unrelated to AI data center story.",
+   "file": "비비드크로넛 (BeeBeede), 현대백화점 무역센터점 2.jpg",
+   "at": "2026-12-18T03:11:32+00:00"
+  },
+  "325ea99a0fe4fe27e0c8": {
+   "ok": false,
+   "why": "Fisheye view of a technician among server racks at an observatory; generic stand-in, unrelated to Hyundai.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-18T03:11:40+00:00"
+  },
+  "946ec544053f6b123a3b": {
+   "ok": false,
+   "why": "Gray concrete building, a regional Matsumoto branch, not the Bank of Japan's headquarters; reads as a generic building.",
+   "file": "Bank of Japan(Matsumoto branch).jpg",
+   "at": "2026-12-18T03:11:52+00:00"
+  },
+  "1b72e48778b9e10cd435": {
+   "ok": true,
+   "why": "Exterior of a Bank of Japan branch building, the institution's own premises, clearly visible.",
+   "file": "Bank of Japan Kofu Branch.jpg",
+   "at": "2026-12-18T03:11:58+00:00"
+  },
+  "5e3ac6198f98eb6b732a": {
+   "ok": true,
+   "why": "Close-up portrait of Donald Trump (per file title), the person named in the headline.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-18T03:12:09+00:00"
+  },
+  "f9417ed9d7c2e663f4e8": {
+   "ok": false,
+   "why": "Silhouetted oil pumpjack in Texas field; story is about a gas power plant, a generic stand-in.",
+   "file": "Hockley County Levelland Texas crude oil pump facilities 2025 (2).jpg",
+   "at": "2026-12-18T03:12:29+00:00"
   }
  },
  "days": {
@@ -6997,8 +7063,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 23,
-   "refused": 7,
+   "calls": 34,
+   "refused": 15,
    "error": 0
   }
  }
