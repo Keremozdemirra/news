@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-18-2228-1",
+ "batch": "2026-12-18-2228",
+ "n": 1,
+ "created": "2026-12-18T22:28:25+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump says a meeting with Kim Jong-un will be scheduled next year\n\nDonald Trump · Politics\n\nSpeaking as he met South Korea's president Lee Jae Myung, Trump said US troops could leave South Korea without a fair deal.\n\nEarlier on BoardRead: BoardRead's 25th report on Donald Trump in seven days. On 16 Dec: Trump says Putin wants a deal but Zelensky likely does not.\n\nReported by South China Morning Post; The Straits Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-18-2228-1\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/trump-floats-potential-meeting-with-north-korea-s-kim-next-year",
+  "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
+  "https://www.straitstimes.com/asia/trump-says-a-meeting-with-north-korean-leader-will-be-scheduled-next-year"
+ ],
+ "headlines": [
+  "Trump says a meeting with Kim Jong-un will be scheduled next year"
+ ],
+ "cover": "Trump says Kim meeting will be scheduled next year",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "score": 8.989,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American politician, President of the United States",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Speaking as he met South Korea's president Lee Jae Myung, Trump said US troops could leave South Korea without a fair deal.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "5cf9f003d1d5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-18T21:52:27+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-18T21:58:01+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-18T22:22:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-16-0702-3/",
+  "ref": "2026-12-16-0702-3",
+  "text": "BoardRead's 25th report on Donald Trump in seven days. On 16 Dec: Trump says Putin wants a deal but Zelensky likely does not."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
+  "https://www.bloomberg.com/news/articles/2026-12-18/trump-floats-potential-meeting-with-north-korea-s-kim-next-year",
+  "https://www.straitstimes.com/asia/trump-says-a-meeting-with-north-korean-leader-will-be-scheduled-next-year"
+ ],
+ "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Presidency of Ukraine",
+  "licence": "CC BY 4.0",
+  "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29_%28b%29.jpg",
+  "title": "Donald Trump in the Oval Office, June 2017 (cropped) (b)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

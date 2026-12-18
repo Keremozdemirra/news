@@ -1,19 +1,7 @@
 {
- "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": {
-  "at": "2026-12-17T21:44:45+00:00",
-  "n": 2
- },
- "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-nvidia-risks-penalties-huang-affair-merits-probe": {
-  "at": "2026-12-17T21:44:45+00:00",
-  "n": 1
- },
  "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-18T04:19:39+00:00",
   "n": 2
- },
- "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": {
-  "at": "2026-12-17T22:20:23+00:00",
-  "n": 1
  },
  "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-18T04:57:53+00:00",
@@ -238,5 +226,9 @@
  "https://www.lemonde.fr/en/international/article/2026/12/18/canada-s-supreme-court-strikes-down-random-traffic-stops-over-racial-profiling_6807650_4.html": {
   "at": "2026-12-18T20:43:16+00:00",
   "n": 1
+ },
+ "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211": {
+  "at": "2026-12-18T22:28:06+00:00",
+  "n": 2
  }
 }

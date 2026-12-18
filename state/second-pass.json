@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T08:01:05+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T08:29:31+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T09:14:32+00:00",
    "checked": 6,
    "held": 3,
@@ -1199,27 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T22:27:48+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T22:28:47+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/news/china/military/article/3378458/us-bid-deny-beijing-element-surprise-taiwan-conflict-stalls-congress",
-   "headline": "Draft US defense bill calls for Taiwan warning strategy, no task force",
-   "claim": "C",
-   "text": "US bill seeks Taiwan warning strategy, no task force",
-   "why": "drops 'Draft' qualifier; bill is only proposed",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T09:21:34+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
-   "headline": "Nepal calls for probe after Israeli shell kills four UN peacekeepers in Syria",
-   "claim": "H",
-   "text": "The four Nepali peacekeepers died in southern Syria on Wednesday when the shell hit a United Nations facility, Kathmandu said.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T09:21:34+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/",
    "headline": "Trevor Lawrence enters concussion protocol on a short week",
@@ -3791,6 +3773,24 @@
    "text": "Investor says Imperial Brands should demand £52 a share or walk away",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T21:52:34+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
+   "headline": "Dow rises 1.23% to 49,574.63",
+   "claim": "C",
+   "text": "Dow rises 1.23% to 49,574.63 for a third day",
+   "why": "Adds 'for a third day', which the headline does not say.",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T22:27:48+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
+   "headline": "Trump says a meeting with Kim Jong-un will be scheduled next year",
+   "claim": "H",
+   "text": "Speaking as he met South Korea's president Lee Jae Myung, Trump said US troops could leave South Korea without a fair deal.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-18T22:27:48+00:00"
   }
  ]
 }

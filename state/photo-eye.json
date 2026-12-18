@@ -7643,6 +7643,12 @@
    "why": "US Capitol building, East Front with dome, home of the House of Representatives",
    "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
    "at": "2026-12-18T21:16:05+00:00"
+  },
+  "90ac2c9627c3776c53bc": {
+   "ok": true,
+   "why": "Smiling man in navy suit and blue striped tie; file title names Donald Trump, the story's subject.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "at": "2026-12-18T22:28:24+00:00"
   }
  },
  "days": {
@@ -7687,7 +7693,7 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 138,
+   "calls": 139,
    "refused": 46,
    "error": 0
   }
