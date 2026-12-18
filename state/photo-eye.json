@@ -6917,6 +6917,24 @@
    "why": "Portrait of Donald Trump, named in the story, per the file title; plain close-up in suit and tie.",
    "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
    "at": "2026-12-18T01:46:17+00:00"
+  },
+  "aebfaef7f6d91b05dcd1": {
+   "ok": false,
+   "why": "Cherry blossom trees and strollers dominate; the Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-18T02:02:40+00:00"
+  },
+  "8da61fcb3a59e7936c24": {
+   "ok": true,
+   "why": "The US Capitol building, the institution where Congress voted, clearly shown with dome and facade.",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-18T02:02:48+00:00"
+  },
+  "b10b46562ec33c389f77": {
+   "ok": true,
+   "why": "Official portrait of Sara Duterte, the named vice president, per file title, in a green dress.",
+   "file": "VPSD Official Photo (cropped).jpg",
+   "at": "2026-12-18T02:02:59+00:00"
   }
  },
  "days": {
@@ -6961,8 +6979,8 @@
    "error": 0
   },
   "2026-12-18": {
-   "calls": 17,
-   "refused": 5,
+   "calls": 20,
+   "refused": 6,
    "error": 0
   }
  }

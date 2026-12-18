@@ -373,5 +373,10 @@
   "at": "2026-12-18T01:47:36+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.nytimes.com/2026/12/17/us/politics/california-quartz-counters-ban.html": {
+  "at": "2026-12-18T02:03:00+00:00",
+  "n": 1,
+  "why": "repeats recent headline R1"
  }
 }

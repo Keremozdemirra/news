@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-15T05:45:49+00:00",
-   "checked": 7,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-15T06:19:32+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-15T06:54:54+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T02:02:25+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T02:03:18+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.africanews.com/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-it-meant-russia-ends-the-war/",
-   "headline": "Zelenskyy says he would step down if Russia ends the war",
-   "claim": "H",
-   "text": "Zelenskyy says he would step down if Russia ends the war",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-16T14:04:31+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
    "headline": "European Commission refers Spain to EU court",
@@ -3784,6 +3776,14 @@
    "text": "Argentina's Senate approves Milei's 2027 budget",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-18T01:45:00+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/argentina/senate-approves-mileis-2027-budget.phtml",
+   "headline": "Argentina's Senate approves Milei's 2027 budget",
+   "claim": "H",
+   "text": "Argentina's Senate approves Milei's 2027 budget",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T02:02:25+00:00"
   }
  ]
 }
