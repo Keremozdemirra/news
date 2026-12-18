@@ -1,147 +1,4 @@
 {
- "2026-12-15-1000-2": {
-  "file": "2026-12-15-1357-short-2026-12-15-1000-2/short.mp4",
-  "lane": "short",
-  "at": "2026-12-15T13:57:15+00:00",
-  "design": "d-b26411c5e3",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 19.39,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 5.33,
-    "parts": {
-     "importance": 2.33,
-     "quotes": 1.0,
-     "audience": 2.0
-    },
-    "threshold": 11.5,
-    "left": 9,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credit": "Photo: 7TV - AZACTU, CC BY 3.0, via Wikimedia Commons. Edited | Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons. Edited | Photo: International Monetary Fund, Public domain, via Wikimedia Commons",
-   "beats": [
-    [
-     0.0,
-     4.66,
-     0
-    ],
-    [
-     4.66,
-     7.46,
-     1
-    ],
-    [
-     7.46,
-     10.32,
-     3
-    ],
-    [
-     10.32,
-     13.16,
-     4
-    ],
-    [
-     13.16,
-     16.02,
-     3
-    ],
-    [
-     16.02,
-     19.39,
-     6
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic2.jpg",
-    "photo:pic3.jpg",
-    "card:$2.2",
-    "photo:pic3.jpg",
-    "card:Africanews and Bloomberg reported the story"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
- "2026-12-15-1448-3": {
-  "file": "2026-12-15-1622-trial-2026-12-15-1448-3/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-15T16:33:08+00:00",
-  "design": "d-b26411c5e3",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 19.51,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 5.38,
-    "parts": {
-     "importance": 1.82,
-     "quotes": 1.0,
-     "complexity": 0.56,
-     "audience": 2.0
-    },
-    "threshold": 13.5,
-    "left": 8,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Almondox, CC BY 3.0, via Wikimedia Commons. Edited",
-    "Map: Natural Earth, public domain",
-    "Photo: Nils Huenerfuerst, CC0, via Wikimedia Commons",
-    "Photo: Nicolapps, CC BY 4.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Almondox, CC BY 3.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain | Photo: Nils Huenerfuerst, CC0, via Wikimedia Commons | Photo: Nicolapps, CC BY 4.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     4.01,
-     0
-    ],
-    [
-     4.01,
-     7.68,
-     3
-    ],
-    [
-     7.68,
-     12.34,
-     1
-    ],
-    [
-     12.34,
-     16.04,
-     2
-    ],
-    [
-     16.04,
-     19.51,
-     5
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:(29.762777777778, -95.383055555556, 'Houston')",
-    "photo:pic1.jpg",
-    "photo:pic2.jpg",
-    "card:The Verge and CNBC reported the story"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
  "2026-12-15-1523-1": {
   "file": "2026-12-15-1752-short-2026-12-15-1523-1/short.mp4",
   "lane": "short",
@@ -1641,6 +1498,77 @@
    "silent_build": false,
    "footage_seconds": 0,
    "footage": ""
+  }
+ },
+ "2026-12-18-0939-2": {
+  "file": "2026-12-18-1644-trial-2026-12-18-0939-2/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-18T16:55:38+00:00",
+  "design": "d-6a746761f7",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 17.95,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.94,
+    "parts": {
+     "importance": 2.45,
+     "quotes": 1.0,
+     "complexity": 0.99,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 17.5,
+    "left": 6,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Video: PlayStation, on Bluesky",
+    "Map: Natural Earth, public domain"
+   ],
+   "credit": "Video: PlayStation, on Bluesky | Map: Natural Earth, public domain",
+   "beats": [
+    [
+     0.0,
+     4.53,
+     0
+    ],
+    [
+     4.53,
+     8.28,
+     1
+    ],
+    [
+     8.28,
+     11.41,
+     0
+    ],
+    [
+     11.41,
+     14.84,
+     3
+    ],
+    [
+     14.84,
+     17.95,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:clip.jpg",
+    "card:(53.833333333333, -2.4166666666667, 'Great Britain')",
+    "photo:clip.jpg",
+    "card:Sales drove part of the rise. The BBC says Black Friday discounts also helped lift demand",
+    "photo:clip.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 10.77,
+   "footage": "bluesky-playstation-com-3n4x2m2ndrs2k"
   }
  }
 }

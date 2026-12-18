@@ -732,7 +732,7 @@
    "permalink": "https://www.instagram.com/reel/Dg2WjEuvDrG/",
    "published": "2026-12-12T12:55:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T13:19:09+00:00"
+   "metrics_at": "2026-12-18T16:55:51+00:00"
   },
   {
    "id": "2026-12-13-0601-trial-2026-12-13-0242-2",
@@ -1162,7 +1162,7 @@
    "permalink": "https://www.instagram.com/reel/Dg5pcxJTRJk/",
    "published": "2026-12-13T19:36:57+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T13:19:09+00:00"
+   "metrics_at": "2026-12-18T16:55:51+00:00"
   },
   {
    "id": "2026-12-13-2113-trial-2026-12-13-1849-2",
@@ -2563,7 +2563,7 @@
    "permalink": "https://www.instagram.com/reel/DhC1htJhbeb/",
    "published": "2026-12-17T09:16:36+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T11:24:00+00:00"
+   "metrics_at": "2026-12-18T16:55:51+00:00"
   },
   {
    "id": "2026-12-17-1112-trial-2026-12-17-0201-3",
@@ -3258,7 +3258,9 @@
    "mode": "normal",
    "media_id": "18199265569403109",
    "permalink": "https://www.instagram.com/reel/DhFyuGvh93B/",
-   "published": "2026-12-18T12:49:56+00:00"
+   "published": "2026-12-18T12:49:56+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-18T16:55:51+00:00"
   },
   {
    "id": "2026-12-18-1433-trial-2026-12-16-2001-1",
@@ -3320,6 +3322,78 @@
    "footage_seconds": 7.86,
    "attempted": "2026-12-18T14:40:43+00:00",
    "error": "container 17878965981692173: ERROR"
+  },
+  {
+   "id": "2026-12-18-1644-trial-2026-12-18-0939-2",
+   "post": "2026-12-18-0939-2",
+   "built": "2026-12-18T16:44:50+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.94,
+    "parts": {
+     "importance": 2.45,
+     "quotes": 1.0,
+     "complexity": 0.99,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 17.5,
+    "left": 6,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Grand Theft Auto VI lifts Great Britain retail volumes 0.3% in November\n\nThe Office for National Statistics says volumes rose 0.3% on the month in November, against economists' forecast of a 0.2% fall. Black Friday discounts helped lift demand, the BBC said.\n\nReported by BBC; Financial Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-18-0939-2\nPhotos: Video: PlayStation, on Bluesky; Map: Natural Earth, public domain. Archive photos from before this event. Voice: AI.\n\nSend this on if you run a retailer in Britain.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+   "seconds": 17.95,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 17.95,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.53,
+      0
+     ],
+     [
+      4.53,
+      8.28,
+      1
+     ],
+     [
+      8.28,
+      11.41,
+      0
+     ],
+     [
+      11.41,
+      14.84,
+      3
+     ],
+     [
+      14.84,
+      17.95,
+      0
+     ]
+    ],
+    "beat_keys": [
+     "photo:clip.jpg",
+     "card:(53.833333333333, -2.4166666666667, 'Great Britain')",
+     "photo:clip.jpg",
+     "card:Sales drove part of the rise. The BBC says Black Friday discounts also helped lift demand",
+     "photo:clip.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "bluesky-playstation-com-3n4x2m2ndrs2k",
+   "footage_seconds": 10.77,
+   "attempted": "2026-12-18T16:55:51+00:00",
+   "mode": "normal",
+   "media_id": "18292703356291845",
+   "permalink": "https://www.instagram.com/reel/DhGO7QZhSSs/",
+   "published": "2026-12-18T16:55:51+00:00"
   }
  ],
  "set_aside": {

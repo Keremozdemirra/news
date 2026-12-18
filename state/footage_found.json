@@ -273,6 +273,29 @@
    "alt": "European Council President Ant\u00f3nio COSTA, President of the European Council and European Commission President Ursula von der LEYEN receives the President of Ukraine Volodymyr ZELENSKYY: Roundtable Ant",
    "desk": true,
    "checked": "2026-12-17"
+  },
+  {
+   "id": "bluesky-playstation-com-3n4x2m2ndrs2k",
+   "source": "bluesky",
+   "url": "https://video.bsky.app/watch/did%3Aplc%3A3nfshkzomgboapasu6amkhui/bafkreig2rj7iw6opbuby645brhw7r5ckrq4gkyflpidqxrz7hc6f4up5pm/playlist.m3u8",
+   "file": "playstation.com/3n4x2m2ndrs2k",
+   "licence": "the account's own post",
+   "author": "PlayStation",
+   "page": "https://bsky.app/profile/playstation.com/post/3n4x2m2ndrs2k",
+   "date": "2026-12-18",
+   "start": 3.0,
+   "seconds": 20,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "Grand Theft Auto VI lifts Great Britain retail volumes 0.3% in November"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "Congratulations to Grand Theft Auto VI, which won 9 Platinum trophies at the PlayStation Blog GOTY awards, including:\n\n\ud83c\udfc6 Best New Character\n\ud83c\udfc6 Best Graphical Showcase\n\ud83c\udfc6 Best Use of DualSense\n\ud83c\udfc6 Best Soundtrack\n\n...and more. All the winners play.st/4leA4ky",
+   "desk": true,
+   "checked": "2026-12-18"
   }
  ]
 }
