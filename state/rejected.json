@@ -14,11 +14,6 @@
   "n": 5,
   "why": "repeats recent headline R20"
  },
- "https://www.theglobeandmail.com/business/article-weizhen-tang-chinese-warren-buffett-sentenced-jail-breaching-osc/": {
-  "at": "2026-12-17T22:47:05+00:00",
-  "n": 1,
-  "why": "dek: states an allegation as fact; say who alleges it: 'The Ontario Securities Commission banned the man known as the Ch"
- },
  "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video": {
   "at": "2026-12-17T23:22:12+00:00",
   "n": 2,
@@ -230,9 +225,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": {
-  "at": "2026-12-18T17:13:45+00:00",
-  "n": 2,
-  "why": "repeats recent headline R69"
+  "at": "2026-12-18T23:03:58+00:00",
+  "n": 4,
+  "why": "repeats recent headline R77"
  },
  "https://www.cbssports.com/nba/news/nba-rumors-joel-embiid-trade-cavaliers-donovan-mitchell-evan-mobley/": {
   "at": "2026-12-18T17:14:10+00:00",
@@ -298,5 +293,15 @@
   "at": "2026-12-18T22:28:47+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-18/guggenheim-s-siegel-on-nike-earnings-turnaround-plans-video": {
+  "at": "2026-12-18T23:03:58+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/world/megaspeed-indonesia-us-blacklist-nvidia-6726436": {
+  "at": "2026-12-18T23:03:58+00:00",
+  "n": 2,
+  "why": "repeats recent headline R6"
  }
 }

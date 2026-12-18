@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T09:14:32+00:00",
-   "checked": 6,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T09:56:46+00:00",
-   "checked": 10,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T10:00:18+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,35 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T23:03:44+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-18T23:04:45+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/",
-   "headline": "Trevor Lawrence enters concussion protocol on a short week",
-   "claim": "H",
-   "text": "Mike Evans and Deebo Samuel are listed as questionable for Thursday night, as the Lions and Bucs deal with practice absences.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T09:22:42+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/norway-votes-out-nobel-peace-prize-head-after-criticism",
-   "headline": "Norway's parliament ousts head of Nobel Peace Prize committee",
-   "claim": "H",
-   "text": "Norway's parliament ousts head of Nobel Peace Prize committee",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T09:44:08+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-   "headline": "Zelenskyy meets EU leaders in Brussels, plans partnership memo",
-   "claim": "H",
-   "text": "Ukraine's president will sign a memo on a strategic industrial partnership while seeking support as ties with Washington weaken and EU accession moves forward.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T09:44:08+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-17/uk-s-burnham-vows-clear-direction-and-to-restore-hope-video",
    "headline": "UK prime minister launches 10-year plan for Britain",
@@ -3791,6 +3765,31 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-18T22:27:48+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
+   "headline": "Dow rises 1.23% to 49,574.63 for a third straight session",
+   "claim": "C",
+   "text": "Dow rises 1.23% to 49,574.63 for third session",
+   "why": "drops 'straight'; headline means consecutive sessions",
+   "verdict": "cover dropped",
+   "at": "2026-12-18T23:03:44+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+   "headline": "China reportedly cancels first Dune: Part Three screenings",
+   "claim": "H",
+   "text": "China reportedly cancels first Dune: Part Three screenings",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-18T23:03:44+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+   "headline": "Lazio score six goals against Frosinone",
+   "claim": "H",
+   "text": "Lazio score six goals against Frosinone",
+   "why": "Sources give no score; 'for six' is an idiom, not six goals",
+   "at": "2026-12-18T23:04:45+00:00"
   }
  ]
 }

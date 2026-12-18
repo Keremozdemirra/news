@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-18-2304-1",
+ "batch": "2026-12-18-2304",
+ "n": 1,
+ "created": "2026-12-18T23:04:07+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Dow rises 1.23% to 49,574.63 for a third straight session\n\nMicron Technology's weak outlook held back chip stocks, yet the Dow still added 600.84 points on the day. Bloomberg said they brushed off the Micron news.\n\nReported by The Straits Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-18-2304-1\n\nSend this on if you hold US stocks or Micron shares.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+  "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally"
+ ],
+ "headlines": [
+  "Dow rises 1.23% to 49,574.63 for a third straight session"
+ ],
+ "share_for": "if you hold US stocks or Micron shares",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.34,
+ "figure": "1.23%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "stock exchange trading floor",
+ "orgs": [
+  "Micron Technology",
+  "Dow Jones Industrial Average"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Micron Technology's weak outlook held back chip stocks, yet the Dow still added 600.84 points on the day.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Traders took in largely positive updates on artificial intelligence projects throughout the week. Bloomberg said they brushed off the Micron news.",
+ "supported": "5c42cc3881eb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-17T22:19:55+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-18T22:13:44+00:00"
+  ]
+ ],
+ "consequence": "Holders of chip stocks saw Micron's outlook hold back the sector while the broader market rose.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 80,
+    "s": "600.84",
+    "quote": "The Dow Jones Industrial Average rose 600.84 points, or 1.23%, to 49,574.63.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
+  "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-18T23:04:07+00:00",
+ "story": ""
+}
