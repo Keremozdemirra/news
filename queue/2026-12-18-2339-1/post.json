@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Australia fails to reach funding deal with ESA for astronaut flight\n\nScience minister Tim Ayres says the government's offer to the European Space Agency reflects the “challenging fiscal environment”. The European agency rejected Australia's final bid, ABC News Australia reported.\n\nReported by The Guardian; ABC News Australia.\nFull article and sources: boardread.news/s/2026-12-18-2339-1\n\n#dealmaking #politics #government\n\nWritten by AI from named newsrooms.",
+ "caption": "Australia fails to reach funding deal with ESA for astronaut flight\n\nScience minister Tim Ayres says the government's offer to the European Space Agency reflects the “challenging fiscal environment”. The European agency rejected Australia's final bid, ABC News Australia reported.\n\nReported by The Guardian; ABC News Australia.\nFull article and sources: boardread.news/s/2026-12-18-2339-1\nPhoto: NASA/Crew of STS-132, Public domain, via Wikimedia Commons. Archive photo from before this event.\n\n#dealmaking #politics #government\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station"
@@ -115,7 +115,7 @@
   ],
   "seconds": 8.0
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-18T23:43:57+00:00",
  "story": "",
  "qa": {
@@ -129,5 +129,25 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 114
+ "issue": 114,
+ "photo_truth": {
+  "at": "2026-12-18T23:50:46+00:00",
+  "files": {
+   "International Space Station after undocking of STS-132.jpg": {
+    "file": "International Space Station after undocking of STS-132.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "NASA/Crew of STS-132",
+    "licence": "Public domain",
+    "credit": "Photo: NASA/Crew of STS-132, Public domain, via Wikimedia Commons",
+    "sha1": "cdd21e48e1b2e3571e79dd54e4218ba174b65810",
+    "checked_at": "2026-12-18T23:50:46+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-18T23:50:47+00:00",
+ "published": "2026-12-18T23:52:04+00:00",
+ "media_id": "18124640572767509",
+ "permalink": "https://www.instagram.com/p/DhG-aiygOGx/"
 }
