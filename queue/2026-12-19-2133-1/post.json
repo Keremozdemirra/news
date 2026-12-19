@@ -101,5 +101,16 @@
  },
  "status": "web",
  "published": "2026-12-19T21:33:51+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "18189338572430320",
+   "url": "https://www.threads.com/@boardread/post/DhJUW_lgX7l",
+   "at": "2026-12-19T21:43:05+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18141096979632331"
+   }
+  }
+ }
 }
