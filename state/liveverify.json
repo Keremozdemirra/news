@@ -1,73 +1,5 @@
 {
  "checked": {
-  "2026-12-15-0730-2|instagram|18121713845026841": {
-   "post": "2026-12-15-0730-2",
-   "platform": "instagram",
-   "at": "2026-12-15T08:06:04+00:00",
-   "sent": "2026-12-15T07:33:25+00:00",
-   "findings": [
-    {
-     "code": "old_design",
-     "detail": "the old design is live: a boxed plate holds the headline (9% of the height); the rendered file has it too (the render, not the platform, is stale)",
-     "severity": "flaw",
-     "asset": "instagram slide 1"
-    }
-   ],
-   "assets": [
-    {
-     "label": "instagram slide 1",
-     "size": "1080x1350",
-     "bytes": 217871,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.024,
-      "bottom": 35.7,
-      "plate": 0.089,
-      "chip": false
-     },
-     "had_reference": true
-    },
-    {
-     "label": "instagram slide 2",
-     "size": "1080x1350",
-     "bytes": 191134,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.026,
-      "bottom": 7.7,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "flaw",
-   "detail": "instagram slide 1: the old design is live: a boxed plate holds the headline (9% of the height); the rendered file has it too (the render, not the platform, is stale)",
-   "action": "manual: 2026-12-15-0730-2: the API cannot delete this post. Open https://www.instagram.com/p/Dg9gBUeF4I1/ in the Instagram app, tap the three dots, Delete. Then run the delete workflow again for 2026-12-15-0730-2 with confirmed=true, which checks the permalink logged out and marks the record."
-  },
-  "2026-12-15-0730-2|og|2026-12-15-0730-2": {
-   "post": "2026-12-15-0730-2",
-   "platform": "og",
-   "at": "2026-12-15T08:06:04+00:00",
-   "sent": "2026-12-15T07:33:25+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "og:image",
-     "size": "1200x630",
-     "bytes": 99459,
-     "signals": {
-      "white": 0.036,
-      "bottom": 36.7,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
   "2026-12-14-2145-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4oyteluxx26": {
    "post": "2026-12-14-2145-1",
    "platform": "bluesky",
@@ -5904,15 +5836,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-18T22:42:45+00:00",
-   "looked": 3,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 3,
-   "acted": 0,
-   "mode": "act"
-  },
-  {
    "at": "2026-12-18T23:06:03+00:00",
    "looked": 3,
    "ok": 0,
@@ -6082,8 +6005,17 @@
    "unreadable": 0,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-19T07:35:44+00:00",
+   "looked": 0,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 0,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-19T07:05:38+00:00"
+ "last_run": "2026-12-19T07:35:44+00:00"
 }
