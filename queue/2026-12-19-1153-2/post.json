@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-19-1153-2",
+ "batch": "2026-12-19-1153",
+ "n": 2,
+ "created": "2026-12-19T11:53:58+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "David",
+    "licence": "CC BY 2.0",
+    "file": "US Capitol Building, East Front-Senate Side.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building%2C_East_Front-Senate_Side.jpg",
+    "title": "US Capitol Building, East Front-Senate Side",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US advances nearly $7 billion in arms sales to Israel\n\nSenior Democrats say the Trump administration waited until the holidays, leaving Congress little time to act before the new session begins. The State Department is pushing the nearly $7 billion in offensive weapons sales through over Democrats' objections.\n\nReported by Al Jazeera; The New York Times.\nFull article and sources: boardread.news/s/2026-12-19-1153-2\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html"
+ ],
+ "headlines": [
+  "US advances nearly $7 billion in arms sales to Israel"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "US Capitol Building, East Front-Senate Side.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "US Capitol Building, East Front-Senate Side.jpg",
+ "score": 8.067,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "State Department"
+ ],
+ "venue": "United States Congress",
+ "logo_names": [],
+ "dek": "Senior Democrats say the Trump administration waited until the holidays, leaving Congress little time to act before the new session begins.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The State Department is pushing the nearly $7 billion in offensive weapons sales through over Democrats' objections.",
+ "supported": "fb737c808523",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-19T00:58:50+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-19T07:49:57+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 19,
+    "s": "$7 billion",
+    "quote": "… Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel.",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 43,
+    "s": "$7 billion",
+    "quote": "… Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel.",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "US advances nearly $7 billion in arms sales to Israel",
+  "figure": "$7 billion",
+  "rows": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+    "span": "until the holidays to push through nearly $7bn in weapons to Israel.",
+    "figure": "$7 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+    "span": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to",
+    "figure": "$7 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html"
+ ],
+ "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "US Capitol Building, East Front-Senate Side.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "David",
+  "licence": "CC BY 2.0",
+  "file": "US Capitol Building, East Front-Senate Side.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building%2C_East_Front-Senate_Side.jpg",
+  "title": "US Capitol Building, East Front-Senate Side",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-19T11:53:58+00:00",
+ "story": ""
+}

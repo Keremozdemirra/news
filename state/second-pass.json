@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T23:00:30+00:00",
-   "checked": 8,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T23:02:51+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T23:37:41+00:00",
    "checked": 10,
    "held": 4,
@@ -1199,25 +1187,21 @@
    "checked": 4,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T11:53:22+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T11:54:27+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/resy-s-outage-wreaks-havoc-for-diners-restaurants-during-busy-holiday-season",
-   "headline": "Resy says service is back after Wednesday outage",
-   "claim": "H",
-   "text": "Resy says service is back after Wednesday outage",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T16:59:54+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
-   "headline": "Congress passes bill banning Chinese cars until at least 2042",
-   "claim": "H",
-   "text": "Congress passes bill banning Chinese cars until at least 2042",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T16:59:54+00:00"
-  },
   {
    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
    "headline": "ECB raises deposit rate to 2.75%, third hike this year",
@@ -3781,6 +3765,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-19T11:18:26+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+   "headline": "Rubio clears deportation of thousands of Somali refugees without green cards",
+   "claim": "C",
+   "text": "Rubio clears deporting thousands of Somali refugees",
+   "why": "drops 'without green cards' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-19T11:53:22+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+   "headline": "Rubio clears deportation of thousands of Somali refugees without green cards",
+   "claim": "S1",
+   "text": "The State Department says Somali refugees present a \"persistent terrorist threat\" to the US.",
+   "why": "BBC source says 'claims', copy says 'says'",
+   "verdict": "line dropped",
+   "at": "2026-12-19T11:53:22+00:00"
   }
  ]
 }

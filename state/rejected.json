@@ -1,9 +1,4 @@
 {
- "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b": {
-  "at": "2026-12-18T11:24:34+00:00",
-  "n": 2,
-  "why": "repeats recent headline R26"
- },
  "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/": {
   "at": "2026-12-18T13:20:14+00:00",
   "n": 1,
@@ -208,5 +203,10 @@
   "at": "2026-12-19T10:45:37+00:00",
   "n": 3,
   "why": "repeats recent headline R76"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live": {
+  "at": "2026-12-19T11:54:31+00:00",
+  "n": 2,
+  "why": "headline: numbers not in source ['12', '30'], x_post: numbers not in source ['12', '30'], headline: title case headline,"
  }
 }

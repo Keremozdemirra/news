@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-19-1153-1",
+ "batch": "2026-12-19-1153",
+ "n": 1,
+ "created": "2026-12-19T11:53:53+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Rubio clears deportation of thousands of Somali refugees without green cards\n\nMarco Rubio · Politics\n\nUS Secretary of State Marco Rubio acted on Somalis without green cards, and more than 4,400 could be forced to leave.\n\nReported by Al Jazeera; The New York Times; BBC.\nFull article and sources: boardread.news/s/2026-12-19-1153-1\n\nSend this on if you work on US immigration or refugee policy.\n\n#marcorubio #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html"
+ ],
+ "headlines": [
+  "Rubio clears deportation of thousands of Somali refugees without green cards"
+ ],
+ "share_for": "if you work on US immigration or refugee policy",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.481,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Marco Rubio",
+ "person_role": "American politician, US Secretary of State",
+ "image_query": "",
+ "orgs": [
+  "State Department"
+ ],
+ "venue": "United States Department of State",
+ "logo_names": [],
+ "dek": "US Secretary of State Marco Rubio acted on Somalis without green cards, and more than 4,400 could be forced to leave.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "5f391b1fbaf0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The New York Times",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-19T04:05:07+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-19T07:27:23+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-19T08:27:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 86,
+    "s": "4,400",
+    "quote": "More than 4,400 Somalis without green cards could be forced to leave …",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
