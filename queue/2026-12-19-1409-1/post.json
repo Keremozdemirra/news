@@ -97,5 +97,22 @@
  "story": "",
  "held": [
   "the source line ran into the report"
- ]
+ ],
+ "photo_truth": {
+  "at": "2026-12-19T14:11:01+00:00",
+  "files": {
+   "PLAN Shenyang J-15 carrier-based fighter aircraft 20220504.jpg": {
+    "file": "PLAN Shenyang J-15 carrier-based fighter aircraft 20220504.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "日本防衛省・統合幕僚監部",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: 日本防衛省・統合幕僚監部, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "4e1b29b22d2708c68c81ed32cc0da64f40e74ae9",
+    "checked_at": "2026-12-19T14:11:01+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "reaudits": 1
 }
