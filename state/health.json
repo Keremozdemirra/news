@@ -38,6 +38,6 @@
   "silent-ig-stories": "No story went out on Instagram for 6 hours (last 19 Dec 17:53 UTC).",
   "silent-fb-stories": "No story went out on the Page for 10 hours (last 19 Dec 13:52 UTC).",
   "live-verify-flaw": "The live check found 9 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-16-1516-2 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (5% of the height); the rendered file has it t; 2026-12-16-1516-2 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (4% of the height); the rendered file has it to; 2026-12-16-1516-2 on bluesky (old_design, breaker): bluesky image 1: the old design is live: a boxed plate holds the headline (5% of the height); the rendered file has it t; and 6 more. Trace: state/liveverify.json.",
-  "live-verify-unreadable": "85 platform copies could not be read back in 4 tries (e.g. 2026-12-15-markets-b|og|2026-12-15-markets-b); nothing was verified or deleted for them."
+  "live-verify-unreadable": "84 platform copies could not be read back in 4 tries (e.g. 2026-12-16-last12|og|2026-12-16-last12); nothing was verified or deleted for them."
  }
 }
