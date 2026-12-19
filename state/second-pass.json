@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T22:25:45+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T23:00:30+00:00",
    "checked": 8,
    "held": 4,
@@ -1199,36 +1193,15 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T11:18:26+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
-   "headline": "ECB raises deposit rate to 2.75% for the third time this year",
-   "claim": "W",
-   "text": "The eurozone's policy rate now sits in slightly restrictive territory for borrowers and lenders.",
-   "why": "Adds 'for borrowers and lenders'; source only says expected move.",
-   "verdict": "line dropped",
-   "at": "2026-12-17T16:59:54+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
-   "headline": "ECB raises deposit rate to 2.75% for the third time this year",
-   "claim": "C",
-   "text": "ECB raises deposit rate to 2.75% for third time",
-   "why": "Drops 'this year'; reads as overall third time.",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T16:59:54+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
-   "headline": "Philippine Senate removes Vice President Sara Duterte from office",
-   "claim": "S1",
-   "text": "The Straits Times, tracing her path from Davao mayor, says an open political war with Marcos dominated her next two years in office.",
-   "why": "Source says 'would dominate'; copy states it as fact.",
-   "verdict": "line dropped",
-   "at": "2026-12-17T16:59:54+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/resy-s-outage-wreaks-havoc-for-diners-restaurants-during-busy-holiday-season",
    "headline": "Resy says service is back after Wednesday outage",
@@ -3781,6 +3754,33 @@
    "text": "Bayern bounce back with a win over Bremen",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T10:47:23+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime",
+   "headline": "Malaysian banks cap some digital payments at RM10,000 ($2,400) per transaction",
+   "claim": "C",
+   "text": "Malaysian banks cap some digital payments at RM10,000",
+   "why": "drops 'per transaction' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-19T11:18:26+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+   "headline": "Nvidia's board tells Senator Cory Booker why Jensen Huang came back",
+   "claim": "H",
+   "text": "In a letter, the company laid out some of its dealings with Trump administration officials as it explained the quick return of its embattled chief.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T11:18:26+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime",
+   "headline": "Malaysian banks cap some digital payments at RM10,000 ($2,400) per transaction",
+   "claim": "H",
+   "text": "The temporary limit took effect Saturday and covers DuitNow Transfer, DuitNow QR and Instant Transfer for all retail and corporate customers, as cyberthreats rise.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T11:18:26+00:00"
   }
  ]
 }

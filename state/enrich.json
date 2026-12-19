@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T10:52:08+00:00",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869",
-   "urls": [
-    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-17T10:52:08+00:00",
-   "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
-   "urls": [
-    "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-17T11:36:09+00:00",
    "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
    "urls": [
@@ -328,8 +312,7 @@
    "urls": [
     "https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-18T11:57:16+00:00",
@@ -653,6 +636,16 @@
      "period": "2026-11"
     }
    ]
+  },
+  {
+   "at": "2026-12-19T11:17:00+00:00",
+   "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+   "urls": [
+    "https://fortune.com/2026/12/19/nvidia-jensen-huang-board-seat-reinstated-ceo-independence/",
+    "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

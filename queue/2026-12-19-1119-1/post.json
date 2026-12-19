@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-19-1119-1",
+ "batch": "2026-12-19-1119",
+ "n": 1,
+ "created": "2026-12-19T11:20:09+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysian banks cap some digital payments at RM10,000 ($2,400) per transaction\n\nThe temporary limit took effect Saturday and covers DuitNow Transfer, DuitNow QR and Instant Transfer for all retail and corporate customers, as cyberthreats rise. A joint statement described the measure as a precautionary step to safeguard customers, The Star reported.\n\nReported by South China Morning Post; CNA.\nFull article and sources: boardread.news/s/2026-12-19-1119-1\n\n#banking #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/malaysia-banks-duitnow-limit-digital-payment-cyberthreats-6726951",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime"
+ ],
+ "headlines": [
+  "Malaysian banks cap some digital payments at RM10,000 ($2,400) per transaction"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.108,
+ "figure": "RM10,000",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "The Star"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The temporary limit took effect Saturday and covers DuitNow Transfer, DuitNow QR and Instant Transfer for all retail and corporate customers, as cyberthreats rise.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A joint statement described the measure as a precautionary step to safeguard customers, The Star reported. Cyberthreats against the financial sector are rising.",
+ "supported": "9f549e51cadd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-19T09:19:16+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-19T10:54:30+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 55,
+    "s": "$2,400",
+    "quote": "… Malaysia have imposed a temporary RM10,000 (US$2,400) limit per transaction on selected …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Malaysian banks cap some digital payments at RM10,000 ($2,400) per transaction",
+  "figure": "$2,400",
+  "rows": [
+   {
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime",
+    "span": "Banks and financial institutions in Malaysia have imposed a temporary RM10,000 (US$2,400)",
+    "figure": "$2,400",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/asia/malaysia-banks-duitnow-limit-digital-payment-cyberthreats-6726951",
+    "span": "Malaysian banks impose temporary US$2,400 limit on some digital payment services amid",
+    "figure": "$2,400",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime",
+  "https://www.channelnewsasia.com/asia/malaysia-banks-duitnow-limit-digital-payment-cyberthreats-6726951"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-19T11:20:09+00:00",
+ "story": ""
+}
