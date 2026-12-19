@@ -7673,6 +7673,12 @@
    "why": "Museum mount of a dire wolf skeleton, the species the story is about.",
    "file": "Dire Wolf Skeleton.jpg",
    "at": "2026-12-19T01:24:24+00:00"
+  },
+  "44d1629f9da50e1db51e": {
+   "ok": true,
+   "why": "Air traffic control tower at Daniel K. Inouye airport; relevant to FAA air traffic control story.",
+   "file": "Daniel K. Inouye International Airport Air Traffic Control Tower 2025.jpg",
+   "at": "2026-12-19T04:17:45+00:00"
   }
  },
  "days": {
@@ -7722,7 +7728,7 @@
    "error": 0
   },
   "2026-12-19": {
-   "calls": 3,
+   "calls": 4,
    "refused": 0,
    "error": 0
   }

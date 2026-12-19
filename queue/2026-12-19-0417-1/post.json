@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-19-0417-1",
+ "batch": "2026-12-19-0417",
+ "n": 1,
+ "created": "2026-12-19T04:18:00+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Daniel K. Inouye International Airport Air Traffic Control Tower 2025.jpg",
+   "credit": "Photo: Michael Voss, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Michael Voss",
+    "licence": "CC0",
+    "file": "Daniel K. Inouye International Airport Air Traffic Control Tower 2025.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Daniel_K._Inouye_International_Airport_Air_Traffic_Control_Tower_2025.jpg",
+    "title": "Daniel K. Inouye International Airport Air Traffic Control Tower 2025",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "FAA officials push for AI to direct high-altitude aircraft, sources say\n\nFAA · AI\n\nA senior official told air traffic leaders at a recent meeting about a plan to use human controllers only by exception for high-altitude traffic.\n\nReported by The New York Times; CNA.\nFull article and sources: boardread.news/s/2026-12-19-0417-1\n\nSend this on if you work in aviation or air traffic control.\n\n#faa #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261218/p48#a261218p48"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53djZNVEc2TEFYd191UmZfZHFsSFMzWGk0YWNGNlN1SkVCamxlRWNhU3VsRzRKUmotTWIyTDYxMjRaeHN4YTI3OTdENTdNZlk1T20xRV9JMy1KR2UtZTV0ZzFXNA?oc=5",
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5",
+  "https://www.channelnewsasia.com/business/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741",
+  "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+  "https://www.techmeme.com/261218/p48#a261218p48"
+ ],
+ "headlines": [
+  "FAA officials push for AI to direct high-altitude aircraft, sources say"
+ ],
+ "share_for": "if you work in aviation or air traffic control",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "Daniel K. Inouye International Airport Air Traffic Control Tower 2025.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Daniel K. Inouye International Airport Air Traffic Control Tower 2025.jpg",
+ "score": 10.139,
+ "figure": "",
+ "company": "FAA",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "air traffic control tower",
+ "orgs": [
+  "FAA"
+ ],
+ "venue": "Federal Aviation Administration",
+ "logo_names": [],
+ "dek": "A senior official told air traffic leaders at a recent meeting about a plan to use human controllers only by exception for high-altitude traffic.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "a6e264243b9d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-19T03:21:01+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-19T03:42:33+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-19T03:42:48+00:00"
+  ],
+  [
+   "Forth.News",
+   "2026-12-19T03:47:11+00:00"
+  ],
+  [
+   "New York Times",
+   "2026-12-19T04:05:06+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741",
+  "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html"
+ ],
+ "credit": "Photo: Michael Voss, CC0, via Wikimedia Commons",
+ "credit_file": "Daniel K. Inouye International Airport Air Traffic Control Tower 2025.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Michael Voss",
+  "licence": "CC0",
+  "file": "Daniel K. Inouye International Airport Air Traffic Control Tower 2025.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Daniel_K._Inouye_International_Airport_Air_Traffic_Control_Tower_2025.jpg",
+  "title": "Daniel K. Inouye International Airport Air Traffic Control Tower 2025",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-19T04:18:00+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
