@@ -886,14 +886,14 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "story: qa gate: other: The on-screen sentence reads \"Science minister Tim The Guardian and\", which is garbled and missing the surname \"Ayres\", so the subtitle text is broken.",
+ "build_error": "story: wrong_subject: The Commons title and categories describe an ISS photo from STS-132, but the frames show a studio portrait of a bearded man in glasses and a suit, so the photo does not match its stated source or credit.; other: The credit 'NASA/Crew of STS-132, Public domain' cannot belong to this po",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
   "2026-12-19": {
    "figure": 2,
-   "story": 1
+   "story": 2
   }
  },
  "gate_skipped": {

@@ -122,14 +122,14 @@
    "dry": 0
   },
   "2026-12-19": {
-   "calls": 2,
+   "calls": 3,
    "pass": 1,
-   "fail": 1,
+   "fail": 2,
    "error": 0,
    "cached": 0,
    "deterministic": 0,
-   "cost_usd": 0.0589,
-   "seconds": 14.1,
+   "cost_usd": 0.0898,
+   "seconds": 22.8,
    "dry": 0
   }
  },
@@ -2710,6 +2710,28 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0304,
    "seconds": 8.1
+  },
+  "3cb39b7c74ddfc587ee32b05": {
+   "key": "3cb39b7c74ddfc587ee32b05",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "short frame1",
+     "detail": "The Commons title and categories describe an ISS photo from STS-132, but the frames show a studio portrait of a bearded man in glasses and a suit, so the photo does not match its stated source or credit."
+    },
+    {
+     "code": "other",
+     "frame": "short frame1",
+     "detail": "The credit 'NASA/Crew of STS-132, Public domain' cannot belong to this portrait, and nothing on the frames connects the man to the story's named people (Bennell-Pegg, or Ayres only by a text card)."
+    }
+   ],
+   "at": "2026-12-19T10:09:54+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0309,
+   "seconds": 8.7
   }
  }
 }
