@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-19-0808-1",
+ "batch": "2026-12-19-0808",
+ "n": 1,
+ "created": "2026-12-19T08:08:49+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+   "credit": "Photo: Chad Davis, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Chad Davis",
+    "licence": "CC BY 2.0",
+    "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Data_Center%2C_Council_Bluffs_Iowa_%2849062863796%29.jpg",
+    "title": "Google Data Center, Council Bluffs Iowa (49062863796)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Second Google engineer resigns publicly, with AI concerns raised\n\nGoogle · AI\n\nMint reports the resignation is the second such public exit by an engineer at Google.\n\nReported by Mint.\nFull article and sources: boardread.news/s/2026-12-19-0808-1\n\n#google #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/second-google-engineer-resigns-publicly-amid-ai-concerns-11797645453062.html"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNHM3MVpPQ1I3OHZBam5Vc0h0dHJCOWc1WVNVNnhER3Z1SjdZZDV3aldhU1ZFNlRYOVVGMjA2TkRfbUpFUWlxMHdRSVJJTkJuUDhFT1R4NWVSLVVMRDhaa1VJcGJzSWkxYXU5cVE5TTdpT0FOVjJHY2htY21tVXZLbkF4R1ZIaUxxQ0xWanFFRUJQUENGWUpCdG5NVENGZmhOazdEeDNMbW8wdzDSAbMBQVVfeXFMUHBqVjZQSTNrOFlOdFNTMkk5VDJ6aV9fU2lfdTJyY0ZwNmM4UVN6YlJxeGxvRTRidkdkQXVkemFxN2ZnZnRLQ0hBSlFsZTh2eXMwRzhPbWxDeXpNSGxDeVZUNmQ1emViYjV4YzFCY2lMOXoxUVdTU1daejBkYVBfWU14Yy04TGdXSEV1VXVLRjVESV82UkNVaXlLemRLclpxZk91RWF5dk4wbW4yeW85NWNZam8?oc=5",
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaW1fT1V5QmM1VDdxZEdTaXZ5QktHel9WcjhsU3dja1gybGNEa1VyeURwdEN6M2tJUDVXeTlncEZrX2JSQ3N4MEpfS1RocERhVkJUVkVQUkdhaTNQU1d2REJncExtS0RyR2tPNUpxNnRzUWIwMWhhMjIxU3hURmdUUnU5RWpPY0docDZHLWdYVXhNOGkwQWoyVFJNV3g5ZGhrYTM3UUtXV0szTmloQUgtYzNRMnE2UmU3LXc0TWZOYXhWS1dCelE?oc=5",
+  "https://www.livemint.com/companies/second-google-engineer-resigns-publicly-amid-ai-concerns-11797645453062.html"
+ ],
+ "headlines": [
+  "Second Google engineer resigns publicly, with AI concerns raised"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+ "score": 9.926,
+ "figure": "",
+ "company": "Google",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Google"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Mint reports the resignation is the second such public exit by an engineer at Google.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "f5d01e473867",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "U.S. News & World Report",
+   "2026-12-19T01:56:00+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-19T01:57:32+00:00"
+  ],
+  [
+   "NBC4 Washington",
+   "2026-12-19T07:39:32+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/second-google-engineer-resigns-publicly-amid-ai-concerns-11797645453062.html"
+ ],
+ "credit": "Photo: Chad Davis, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Chad Davis",
+  "licence": "CC BY 2.0",
+  "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Google_Data_Center%2C_Council_Bluffs_Iowa_%2849062863796%29.jpg",
+  "title": "Google Data Center, Council Bluffs Iowa (49062863796)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-19T08:08:49+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

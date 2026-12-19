@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T19:27:10+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T20:00:08+00:00",
    "checked": 6,
    "held": 3,
@@ -1199,18 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T08:08:00+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
-   "headline": "ECB raises deposit rate a quarter point to 2.75%, third hike this year",
-   "claim": "W",
-   "text": "Borrowers in the euro area face a third rate rise this year.",
-   "why": "Sources never say borrowers face it; deposit rate was raised.",
-   "verdict": "line dropped",
-   "at": "2026-12-17T14:39:42+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
    "headline": "ECB raises deposit rate a quarter point to 2.75%, third hike this year",
@@ -3785,6 +3776,15 @@
    "text": "Anthropic staff discuss whether sentient AI might have rights",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T07:38:49+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+   "headline": "China reportedly cancels Dune: Part Three previews",
+   "claim": "H",
+   "text": "Regulators in Beijing told cinemas to call off weekend screenings after the costume designer said chalamet's outfit drew on the Dalai Lama.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T08:08:00+00:00"
   }
  ]
 }
