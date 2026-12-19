@@ -1679,6 +1679,86 @@
    "notes": {
     "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
    }
+  },
+  "2026-12-19": {
+   "at": "2026-12-19T23:02:06+00:00",
+   "platforms": {
+    "instagram": {
+     "posts": 1,
+     "followers": 21,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "threads": {
+     "posts": 5,
+     "followers": 2,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 274,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "facebook": {
+     "posts": 2,
+     "followers": null,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": 0
+    },
+    "bluesky": {
+     "posts": 0,
+     "followers": 14,
+     "photo_less": 0,
+     "photo_less_share": null,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "telegram": {
+     "posts": 0,
+     "followers": 3,
+     "photo_less": 0,
+     "photo_less_share": null,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "youtube": {
+     "posts": 1,
+     "narrated": 1,
+     "views": 4,
+     "likes": 0,
+     "comments": 0,
+     "shares": null,
+     "followers": 18,
+     "source": "api"
+    }
+   },
+   "photo_repeat_share": 0.0,
+   "errors": {
+    "instagram": {
+     "count": 1,
+     "first": "instagram insights refused on https://graph.facebook.com: the token needs instagram_manage_insights (Instagram API with Unified/Facebook Login, graph.facebook.com), and the Instagram account must be a",
+     "refused": true
+    },
+    "facebook": {
+     "count": 1,
+     "first": "facebook followers: Meta answered {\"followers_count\": 0, \"fan_count\": 0} for the Page, which cannot be right for a Page that posts; the Page token may lack pages_read_engagement"
+    }
+   },
+   "notes": {
+    "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
+   }
   }
  },
  "writer": {
@@ -2974,10 +3054,15 @@
     "views_72h": {
      "hours": 86,
      "source": "api"
+    },
+    "views_7d": {
+     "hours": 181,
+     "source": "api"
     }
    },
    "views_48h": 740,
-   "views_72h": 740
+   "views_72h": 740,
+   "views_7d": 743
   },
   "TkD_t-DMN68": {
    "at": "2026-12-12T22:49:06+00:00",
@@ -3000,10 +3085,15 @@
     "views_72h": {
      "hours": 72,
      "source": "api"
+    },
+    "views_7d": {
+     "hours": 168,
+     "source": "api"
     }
    },
    "views_48h": 1893,
-   "views_72h": 1915
+   "views_72h": 1915,
+   "views_7d": 1930
   },
   "HsrBp-SoK2o": {
    "at": "2026-12-13T17:37:26+00:00",
@@ -3273,9 +3363,14 @@
     "views_48h": {
      "hours": 63,
      "source": "api"
+    },
+    "views_72h": {
+     "hours": 87,
+     "source": "api"
     }
    },
-   "views_48h": 800
+   "views_48h": 800,
+   "views_72h": 802
   },
   "ShWtiosAdi8": {
    "at": "2026-12-17T10:09:05+00:00",
@@ -3290,8 +3385,13 @@
     "views_24h": {
      "hours": 37,
      "source": "api"
+    },
+    "views_48h": {
+     "hours": 60,
+     "source": "api"
     }
-   }
+   },
+   "views_48h": 1314
   },
   "gVcAtKqwwQI": {
    "at": "2026-12-17T13:18:31+00:00",
@@ -3307,8 +3407,13 @@
     "views_24h": {
      "hours": 33,
      "source": "api"
+    },
+    "views_48h": {
+     "hours": 57,
+     "source": "api"
     }
-   }
+   },
+   "views_48h": 27
   },
   "44vF7qrmURA": {
    "at": "2026-12-17T17:29:05+00:00",
@@ -3322,6 +3427,43 @@
    "read": {
     "views_24h": {
      "hours": 29,
+     "source": "api"
+    },
+    "views_48h": {
+     "hours": 53,
+     "source": "api"
+    }
+   },
+   "views_48h": 6484
+  },
+  "3pO5bzj1sZU": {
+   "at": "2026-12-18T09:21:02+00:00",
+   "per_day": 4,
+   "structure": "story",
+   "recognised": 0,
+   "claim_words": 0,
+   "consequence": false,
+   "title_chars": 48,
+   "views_24h": 1457,
+   "read": {
+    "views_24h": {
+     "hours": 37,
+     "source": "api"
+    }
+   }
+  },
+  "rJbFuW7lmnM": {
+   "at": "2026-12-18T13:11:53+00:00",
+   "per_day": 4,
+   "structure": "story",
+   "recognised": 0,
+   "claim_words": 0,
+   "consequence": false,
+   "title_chars": 63,
+   "views_24h": 2197,
+   "read": {
+    "views_24h": {
+     "hours": 33,
      "source": "api"
     }
    }
