@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T17:02:16+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T17:35:24+00:00",
-   "checked": 6,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T17:37:21+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 3,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T06:42:34+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T06:43:22+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
-   "headline": "Bank of England Governor and Chancellor swap letters on CPI inflation",
-   "claim": "C",
-   "text": "Bank of England Governor and Chancellor swap letters",
-   "why": "Drops 'on CPI inflation' qualifier from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T13:33:39+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-   "headline": "Burnham says elected senate will replace House of Lords",
-   "claim": "H",
-   "text": "Burnham says elected senate will replace House of Lords",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T13:33:39+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-hikes-for-third-time-to-combat-iran-war-boost-to-inflation",
    "headline": "ECB raises rates for a third time this year",
@@ -3787,6 +3770,22 @@
    "text": "Judge orders Trump administration to restore more than $7 billion in grants",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T06:03:53+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "headline": "SEC adopts amendments that rescind two Regulation NMS rules",
+   "claim": "H",
+   "text": "SEC adopts amendments that rescind two Regulation NMS rules",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T06:42:34+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+   "headline": "Judge orders Trump administration to restore more than $7 billion in grants",
+   "claim": "H",
+   "text": "Judge orders Trump administration to restore more than $7 billion in grants",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T06:42:34+00:00"
   }
  ]
 }

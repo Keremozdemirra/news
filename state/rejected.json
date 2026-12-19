@@ -9,21 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://businessday.ng/africa/article/world-in-brief-us-congress-defies-trump-on-epstein-files-burnham-targets-lords-south-africa-rebukes-nigeria-kenya-over-g20-silence-and-other-stories/": {
-  "at": "2026-12-18T06:07:28+00:00",
-  "n": 2,
-  "why": "does not fit its slot"
- },
- "https://www.ft.com/content/65975ddb-d1e3-4793-b190-9b1b9c5dfd93?syn-25a6b1a6=1": {
-  "at": "2026-12-18T06:40:23+00:00",
-  "n": 2,
-  "why": "repeats recent headline R2"
- },
- "https://www.bloomberg.com/news/videos/2026-12-18/the-asia-trade-12-18-2026-video": {
-  "at": "2026-12-18T06:40:23+00:00",
-  "n": 1,
-  "why": "repeats recent headline R29"
- },
  "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-18T07:47:42+00:00",
   "n": 3,
@@ -220,7 +205,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.skysports.com/darts/news/12040/13625415/michael-van-gerwen-says-winning-fourth-world-darts-championship-is-my-destiny-after-reaching-second-round": {
-  "at": "2026-12-19T00:16:06+00:00",
+  "at": "2026-12-19T06:43:22+00:00",
   "n": 1,
   "why": "not relevant to the audience"
  },
@@ -253,5 +238,10 @@
   "at": "2026-12-19T06:04:00+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-19T06:43:22+00:00",
+  "n": 1,
+  "why": "x_post: points back 'They', does not fit its slot, not relevant to the audience"
  }
 }

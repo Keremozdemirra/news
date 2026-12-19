@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T06:27:09+00:00",
-   "url": "https://www.thenationalnews.com/future/technology/2026/12/17/ai-chip-thefts-mount-as-police-recover-200m-in-stolen-nvidia-hardware/",
-   "urls": [
-    "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
-    "https://www.theglobeandmail.com/world/article-stolen-nvidia-chips-california-chase/",
-    "https://www.thenationalnews.com/future/technology/2026/12/17/ai-chip-thefts-mount-as-police-recover-200m-in-stolen-nvidia-hardware/"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-17T06:59:10+00:00",
    "url": "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1",
    "urls": [

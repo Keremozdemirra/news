@@ -7685,6 +7685,12 @@
    "why": "Stadio Olimpico in Rome, Lazio's home ground, exterior view of the stadium",
    "file": "Stadio Olimpico - Fontana del Globo - panoramio.jpg",
    "at": "2026-12-19T05:29:42+00:00"
+  },
+  "b88667847a904dc4ceec": {
+   "ok": false,
+   "why": "Distant campus buildings across dry grass hills; small strip, generic, no visible Google sign.",
+   "file": "Google-headquarters.jpg",
+   "at": "2026-12-19T06:42:57+00:00"
   }
  },
  "days": {
@@ -7734,8 +7740,8 @@
    "error": 0
   },
   "2026-12-19": {
-   "calls": 5,
-   "refused": 0,
+   "calls": 6,
+   "refused": 1,
    "error": 0
   }
  }
