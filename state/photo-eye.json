@@ -7985,6 +7985,18 @@
    "why": "Close portrait of a man in a navy polo, filed as Steve McClaren, the story's subject.",
    "file": "Steve McClaren 2012 1 (cropped).jpg",
    "at": "2026-12-19T22:07:41+00:00"
+  },
+  "02486607e6863239b5d7": {
+   "ok": false,
+   "why": "Empty road and sky with a hoarding; the stadium is only a side wall, not identifiable.",
+   "file": "Anfield Road, Liverpool (12969738395).jpg",
+   "at": "2026-12-19T22:43:47+00:00"
+  },
+  "21f4f9e662772e1ad4d1": {
+   "ok": true,
+   "why": "Anfield's 'You'll Never Walk Alone' gates with Liverpool crest, the stadium named in the story",
+   "file": "This is Anfield (6) (24202790019).jpg",
+   "at": "2026-12-19T22:43:52+00:00"
   }
  },
  "days": {
@@ -8034,8 +8046,8 @@
    "error": 0
   },
   "2026-12-19": {
-   "calls": 55,
-   "refused": 14,
+   "calls": 57,
+   "refused": 15,
    "error": 0
   }
  }

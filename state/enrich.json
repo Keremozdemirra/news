@@ -1,56 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T21:36:51+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-nvidia-risks-penalties-huang-affair-merits-probe",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-nvidia-risks-penalties-huang-affair-merits-probe"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-17T21:36:51+00:00",
-   "url": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1"
-   ],
-   "facts": 1
-  },
-  {
-   "at": "2026-12-17T22:12:32+00:00",
-   "url": "https://www.techmeme.com/261217/p60#a261217p60",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-17/new-york-city-passes-bill-targeting-amazon-s-delivery-model",
-    "https://www.techmeme.com/261217/p60#a261217p60"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-17T22:12:32+00:00",
-   "url": "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111",
-   "urls": [
-    "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-17T22:12:32+00:00",
-   "url": "https://www.straitstimes.com/business/companies-markets/stocks-surge-nasdaq-jumps-about-4-as-tech-powers-rally",
-   "urls": [
-    "https://www.channelnewsasia.com/business/stocks-surge-nasdaq-jumps-about-4-tech-powers-rally-6724121",
-    "https://www.straitstimes.com/business/companies-markets/stocks-surge-nasdaq-jumps-about-4-as-tech-powers-rally"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-17T22:12:32+00:00",
-   "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
-   ],
-   "facts": 1
-  },
-  {
    "at": "2026-12-17T22:42:20+00:00",
    "url": "https://www.scmp.com/news/china/diplomacy/article/3378534/why-howard-lutnick-testifying-us-congress-about-nvidia-5-key-takeaways",
    "urls": [
@@ -404,6 +354,24 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-19T22:42:05+00:00",
+   "url": "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
+   "urls": [
+    "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
+    "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "The national median existing-home price was $409,400 in November, down 0.1% from a year earlier, the second straight month of annual price declines.",
+     "label": "nar.realtor",
+     "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november?mf_ct_campaign=graytv-syndication&utm_source=chatgpt.com",
+     "evidence": "Median Sales Price in November $409,400: Median existing-home price 3 for all housing types 0.1% decrease from one year ago ($410,000), the second consecutive month of year-over-year price declines. Revised data show October prices fell 0.2% from a year earlier.",
+     "kind": "release"
+    }
+   ]
   }
  ]
 }

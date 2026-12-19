@@ -14,16 +14,6 @@
   "n": 1,
   "why": "does not fit its slot"
  },
- "https://www.engadget.com/2350220/where-to-stream-2026-college-football-playoff-game-first-round/": {
-  "at": "2026-12-18T22:28:05+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-18T22:28:47+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.bloomberg.com/news/videos/2026-12-18/guggenheim-s-siegel-on-nike-earnings-turnaround-plans-video": {
   "at": "2026-12-18T23:03:58+00:00",
   "n": 1,
@@ -196,6 +186,11 @@
  },
  "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-bills-bears-miami-texas-tech-eagles-seahawks-nfl/": {
   "at": "2026-12-19T21:33:54+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/sport/2026/dec/19/aja-wilson-bam-adebayo-pregnancy-first-child-wnba-nba": {
+  "at": "2026-12-19T22:43:53+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

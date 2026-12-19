@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-19-2243-1",
+ "batch": "2026-12-19-2243",
+ "n": 1,
+ "created": "2026-12-19T22:44:06+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "This is Anfield (6) (24202790019).jpg",
+   "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel from Glasgow, United Kingdom",
+    "licence": "CC BY 2.0",
+    "file": "This is Anfield (6) (24202790019).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:This_is_Anfield_%286%29_%2824202790019%29.jpg",
+    "title": "This is Anfield (6) (24202790019)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "De Zerbi says Spurs were denied a clear penalty in 2-1 loss at Liverpool\n\nRoberto De Zerbi · Sport\n\nTottenham head coach Roberto De Zerbi questions VAR after Liverpool won 2-1 at Anfield to move third in the Premier League. De Zerbi says Bradley Barcola made slight contact with Destiny Udogie two minutes before Gakpo's late winner, and that Tottenham should have had a penalty.\n\nEarlier on BoardRead: On 15 Dec: De Zerbi says Tottenham gave Hull a gift in 2-0 loss.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-19-2243-1\n\nSend this on if you follow Tottenham or Liverpool.\n\n#zerbi #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool"
+ ],
+ "headlines": [
+  "De Zerbi says Spurs were denied a clear penalty in 2-1 loss at Liverpool"
+ ],
+ "cover": "De Zerbi says Spurs denied clear penalty at Liverpool",
+ "share_for": "if you follow Tottenham or Liverpool",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "This is Anfield (6) (24202790019).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "This is Anfield (6) (24202790019).jpg",
+ "score": 8.022,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Roberto De Zerbi",
+ "person_role": "Italian football manager, Tottenham Hotspur head coach",
+ "image_query": "Anfield",
+ "orgs": [],
+ "venue": "Anfield",
+ "logo_names": [],
+ "dek": "Tottenham head coach Roberto De Zerbi questions VAR after Liverpool won 2-1 at Anfield to move third in the Premier League.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "De Zerbi says Bradley Barcola made slight contact with Destiny Udogie two minutes before Gakpo's late winner, and that Tottenham should have had a penalty. The Italian confronted the referee after the match. He defended Solanke, who missed two good chances.",
+ "supported": "d6d1ab68b114",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-19T20:41:48+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-19T21:47:37+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-0924-2/",
+  "ref": "2026-12-15-0924-2",
+  "text": "On 15 Dec: De Zerbi says Tottenham gave Hull a gift in 2-0 loss."
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+  "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "This is Anfield (6) (24202790019).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel from Glasgow, United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "This is Anfield (6) (24202790019).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:This_is_Anfield_%286%29_%2824202790019%29.jpg",
+  "title": "This is Anfield (6) (24202790019)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-19T22:44:07+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

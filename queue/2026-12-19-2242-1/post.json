@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-19-2242-1",
+ "batch": "2026-12-19-2242",
+ "n": 1,
+ "created": "2026-12-19T22:43:02+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US housing starts fall nearly 10% year on year in November\n\nLennar · Economy\n\nSingle-family construction sank to its weakest level since the 2020 pandemic freeze, and homebuilder Lennar's quarterly profit fell 97% to $14 million. Lennar, the second-largest US homebuilder, reported on Wednesday that its profit fell 97% to $14 million.\n\nReported by Fortune; Axios.\nFull article and sources: boardread.news/s/2026-12-19-2242-1\n\nSend this on if you work in homebuilding or real estate.\n\n#lennar #housing #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
+  "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates"
+ ],
+ "headlines": [
+  "US housing starts fall nearly 10% year on year in November"
+ ],
+ "share_for": "if you work in homebuilding or real estate",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.409,
+ "figure": "",
+ "company": "Lennar",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "house under construction",
+ "orgs": [
+  "Lennar"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Single-family construction sank to its weakest level since the 2020 pandemic freeze, and homebuilder Lennar's quarterly profit fell 97% to $14 million.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lennar, the second-largest US homebuilder, reported on Wednesday that its profit fell 97% to $14 million. Housing ended the year in far rougher shape than expected in January. Fortune says housing typically leads the economy, which makes the weakness a warning sign for conditions next year.",
+ "supported": "11c45902c032",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Fortune",
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-18T12:20:04+00:00"
+  ],
+  [
+   "Fortune",
+   "2026-12-19T17:25:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 30,
+    "s": "10%",
+    "quote": "… down nearly 10% from a year earlier …",
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 132,
+    "s": "97%",
+    "quote": "Profit fell 97%, to $14 million, in the fourth",
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 139,
+    "s": "$14 million",
+    "quote": "Profit fell 97%, to $14 million, in the fourth",
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 86,
+    "s": "97%",
+    "quote": "Profit fell 97%, to $14 million, in the fourth",
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 93,
+    "s": "$14 million",
+    "quote": "Profit fell 97%, to $14 million, in the fourth",
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
+  "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-19T22:43:02+00:00",
+ "story": ""
+}
