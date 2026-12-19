@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T18:44:51+00:00",
-   "checked": 4,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T18:50:22+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T19:27:10+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,44 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T07:38:49+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T07:39:30+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/eu-sanctions-kyrgyzstans-biggest-private-bank-over-russia-sanctions-evasion",
-   "headline": "EU bans transactions with Kyrgyzstan's MBank",
-   "claim": "H",
-   "text": "EU bans transactions with Kyrgyzstan's MBank",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T13:33:39+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/ecb-raises-interest-rates-for-third-time-this-year-video",
-   "headline": "ECB raises deposit rate to 2.75%, its third increase this year",
-   "claim": "W",
-   "text": "Banks that park cash at the European Central Bank earn a higher deposit rate.",
-   "why": "Sources don't say banks park cash or earn deposit rate",
-   "verdict": "line dropped",
-   "at": "2026-12-17T14:06:42+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/ecb-raises-interest-rates-for-third-time-this-year-video",
-   "headline": "ECB raises deposit rate to 2.75%, its third increase this year",
-   "claim": "C",
-   "text": "ECB raises deposit rate to 2.75% a third time",
-   "why": "drops 'this year' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T14:06:42+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-   "headline": "Bank of England holds rate at 4%",
-   "claim": "C",
-   "text": "BoE holds rate at 4% in five-to-four vote",
-   "why": "adds five-to-four vote, which the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T14:39:42+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
    "headline": "ECB raises deposit rate a quarter point to 2.75%, third hike this year",
@@ -3786,6 +3751,40 @@
    "text": "Judge orders return of over $7 billion in grants cut by Trump administration",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T07:18:42+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+   "headline": "Judge orders Trump administration to restore more than $7 billion in grants",
+   "claim": "C",
+   "text": "Judge orders restoring more than $7 billion in grants",
+   "why": "omits the Trump administration as the party ordered to restore",
+   "verdict": "cover dropped",
+   "at": "2026-12-19T07:38:49+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261219/p5#a261219p5",
+   "headline": "Anthropic staff discuss whether sentient AI might have rights",
+   "claim": "C",
+   "text": "Anthropic staff ask if sentient AI might have rights",
+   "why": "says staff asked; sources say they discussed the question",
+   "verdict": "cover dropped",
+   "at": "2026-12-19T07:38:49+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "headline": "SEC ends Rule 611 trade-through limits for NMS stocks",
+   "claim": "H",
+   "text": "SEC ends Rule 611 trade-through limits for NMS stocks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T07:38:49+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261219/p5#a261219p5",
+   "headline": "Anthropic staff discuss whether sentient AI might have rights",
+   "claim": "H",
+   "text": "Anthropic staff discuss whether sentient AI might have rights",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T07:38:49+00:00"
   }
  ]
 }

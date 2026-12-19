@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-19-0739-1",
+ "batch": "2026-12-19-0739",
+ "n": 1,
+ "created": "2026-12-19T07:39:49+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bc Place (248990795).jpeg",
+   "credit": "Photo: Ian Spence, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ian Spence",
+    "licence": "CC BY 3.0",
+    "file": "Bc Place (248990795).jpeg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bc_Place_%28248990795%29.jpeg",
+    "title": "Bc Place (248990795)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Vancouver Whitecaps beat New England Revolution 1-0 for first MLS Cup\n\nVancouver Whitecaps, Thomas Müller · Sport\n\nSubstitute Mathías Laborda scores the winner in the 1-0 final, the Whitecaps' first MLS Cup. Former Germany forward Thomas Müller wins the 14th league title of his career.\n\nReported by BBC Sport; CBS Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-19-0739-1\n\nSend this on if you follow the Whitecaps or MLS.\n\n#muller #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+  "https://www.cbssports.com/soccer/news/mls-cup-predictions-how-to-watch-new-england-revolution-vancouver-whitecaps/",
+  "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score"
+ ],
+ "headlines": [
+  "Vancouver Whitecaps beat New England Revolution 1-0 for first MLS Cup"
+ ],
+ "cover": "Whitecaps beat Revolution 1-0 for first MLS Cup",
+ "share_for": "if you follow the Whitecaps or MLS",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Bc Place (248990795).jpeg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bc Place (248990795).jpeg",
+ "score": 8.995,
+ "figure": "1-0",
+ "company": "Vancouver Whitecaps",
+ "ticker": null,
+ "person": "Thomas Müller",
+ "person_role": "German forward, Vancouver Whitecaps, former Germany international",
+ "image_query": "BC Place",
+ "orgs": [],
+ "venue": "BC Place",
+ "logo_names": [],
+ "dek": "Substitute Mathías Laborda scores the winner in the 1-0 final, the Whitecaps' first MLS Cup.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Former Germany forward Thomas Müller wins the 14th league title of his career.",
+ "supported": "4d520fd7c905",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "CBS Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-18T22:35:48+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-19T04:28:21+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-19T07:34:41+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+  "https://www.cbssports.com/soccer/news/mls-cup-predictions-how-to-watch-new-england-revolution-vancouver-whitecaps/",
+  "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score"
+ ],
+ "credit": "Photo: Ian Spence, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Bc Place (248990795).jpeg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ian Spence",
+  "licence": "CC BY 3.0",
+  "file": "Bc Place (248990795).jpeg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bc_Place_%28248990795%29.jpeg",
+  "title": "Bc Place (248990795)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-19T07:39:49+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
