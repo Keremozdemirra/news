@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T04:18:52+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T04:20:04+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T04:55:24+00:00",
    "checked": 5,
    "held": 2,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T17:49:42+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T17:50:44+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261217/p44#a261217p44",
-   "headline": "US appeals court overturns Kove's $525 million verdict against AWS",
-   "claim": "H",
-   "text": "A federal appeals panel threw out the award Kove won over claims that Amazon's cloud unit infringed three of its data storage patents.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T19:30:23+00:00"
-  },
   {
    "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
    "headline": "Belgium's FA seeks outside legal advice over Balogun's suspended World Cup ban",
@@ -3778,6 +3769,15 @@
    "text": "Newcastle rate as the Premier League's best away team",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T17:43:26+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/burnley-vs-stoke-city/report/560752",
+   "headline": "Burnley twice come from behind to draw 3-3 with Stoke",
+   "claim": "H",
+   "text": "Burnley fought back twice at Turf Moor on Saturday to take a point in a Championship game against Stoke that ended 3-3.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T17:50:44+00:00"
   }
  ]
 }
