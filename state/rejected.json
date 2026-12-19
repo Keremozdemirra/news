@@ -9,11 +9,6 @@
   "n": 5,
   "why": "repeats recent headline R20"
  },
- "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj": {
-  "at": "2026-12-17T23:56:20+00:00",
-  "n": 1,
-  "why": "same event as story 4"
- },
  "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html": {
   "at": "2026-12-18T01:08:38+00:00",
   "n": 1,
@@ -220,9 +215,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action": {
-  "at": "2026-12-18T17:54:14+00:00",
+  "at": "2026-12-19T00:16:06+00:00",
   "n": 1,
-  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
+  "why": "not relevant to the audience"
  },
  "https://www.bloomberg.com/news/videos/2026-12-18/jensen-safe-as-nvidia-ceo-after-lutnick-testimony-ives-video": {
   "at": "2026-12-18T18:30:36+00:00",
@@ -288,5 +283,10 @@
   "at": "2026-12-18T23:41:33+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.skysports.com/darts/news/12040/13625415/michael-van-gerwen-says-winning-fourth-world-darts-championship-is-my-destiny-after-reaching-second-round": {
+  "at": "2026-12-19T00:16:06+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

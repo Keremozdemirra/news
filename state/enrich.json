@@ -384,29 +384,7 @@
     "https://www.channelnewsasia.com/business/us-appeals-court-overturns-525-million-patent-verdict-against-amazon-6723716",
     "https://www.straitstimes.com/business/us-appeals-court-overturns-us525-million-patent-verdict-against-amazon"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Amazon Com reported revenue of $201.94 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $180.17 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
-     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001018724 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 201944000000; year earlier 2025-07-01 to 2025-09-30 val 180169000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Amazon Com reported net income of $134.78 billion for the year ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $76.48 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001018724 10-Q filed 2026-10-30: 2025-10-01 to 2026-09-30 val 134779000000; year earlier 2024-10-01 to 2025-09-30 val 76482000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-18T05:26:31+00:00",
@@ -671,6 +649,16 @@
    "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
    "urls": [
     "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-19T00:12:03+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNamJVSWlxaWhTd1BSRWxySHpxSldsVGlQZWJudXA1b1NPZDBNd0IyazlpVGdyOUE1cWhrUERaRlBwY2J5X1F6SDB3NkNkMVBvdklPZ0dWV3VXZmM1ZW5tTEt5R2VxbEt1RkhCcEhiemw5OEhsd2RhdFdQN2M2eEFsb1llMmw0a0FpRXRxNk1wVTdCblg4akdVNWl1cVV1M0dWRkh0aUhDbl9hdFdHaHF1cWUwN2NrN2ZfT25ta2kzazZmTVF2V2h2TGtB?oc=5",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNamJVSWlxaWhTd1BSRWxySHpxSldsVGlQZWJudXA1b1NPZDBNd0IyazlpVGdyOUE1cWhrUERaRlBwY2J5X1F6SDB3NkNkMVBvdklPZ0dWV3VXZmM1ZW5tTEt5R2VxbEt1RkhCcEhiemw5OEhsd2RhdFdQN2M2eEFsb1llMmw0a0FpRXRxNk1wVTdCblg4akdVNWl1cVV1M0dWRkh0aUhDbl9hdFdHaHF1cWUwN2NrN2ZfT25ta2kzazZmTVF2V2h2TGtB?oc=5",
+    "https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/"
    ],
    "facts": 0,
    "kept": []

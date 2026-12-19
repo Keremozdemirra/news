@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T10:33:10+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T11:05:54+00:00",
-   "checked": 9,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T11:10:42+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T00:14:10+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T00:16:06+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-   "headline": "NYT says Iran uses billions in gold to evade sanctions",
-   "claim": "H",
-   "text": "Tehran's central bank, military financiers and firms tied to the supreme leader bring in the metal in bulk, the paper says.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T10:20:11+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
-   "headline": "Chelsea beat OH Leuven 4-0 to reach Women's Champions League quarter-finals",
-   "claim": "H",
-   "text": "Chelsea beat OH Leuven 4-0 to reach Women's Champions League quarter-finals",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T10:22:00+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
-   "headline": "Nepal calls for probe after Israeli shell kills four UN peacekeepers",
-   "claim": "S1",
-   "text": "Nepal's call for an investigation came on Dec 17, a day after the strike.",
-   "why": "Source gives strike as Wednesday; 'a day after' is inferred, not stated.",
-   "verdict": "line dropped",
-   "at": "2026-12-17T10:57:13+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat",
-   "headline": "House Democrat accuses DOJ and FBI of ignoring risks in Jensen Huang affair",
-   "claim": "S1",
-   "text": "The accusation prompted a probe of the FBI and the Justice Department by the lawmaker.",
-   "why": "Source says Nvidia fallout prompted the probe, not the accusation.",
-   "verdict": "line dropped",
-   "at": "2026-12-17T10:57:13+00:00"
-  },
   {
    "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
    "headline": "At least $1.2 billion in AI chips reached China via Taiwan, reports say",
@@ -3788,6 +3753,40 @@
    "text": "Lazio score six against Frosinone",
    "why": "Source gives idiom 'hit for six'; no goal total stated",
    "at": "2026-12-18T23:41:33+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+   "headline": "US soldier is found guilty of wire fraud over $400,000 Maduro bet",
+   "claim": "W",
+   "text": "Bettors on prediction markets can face criminal wire fraud convictions over their trades.",
+   "why": "generalizes one conviction to all prediction-market bettors",
+   "verdict": "line dropped",
+   "at": "2026-12-19T00:14:10+00:00"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNamJVSWlxaWhTd1BSRWxySHpxSldsVGlQZWJudXA1b1NPZDBNd0IyazlpVGdyOUE1cWhrUERaRlBwY2J5X1F6SDB3NkNkMVBvdklPZ0dWV3VXZmM1ZW5tTEt5R2VxbEt1RkhCcEhiemw5OEhsd2RhdFdQN2M2eEFsb1llMmw0a0FpRXRxNk1wVTdCblg4akdVNWl1cVV1M0dWRkh0aUhDbl9hdFdHaHF1cWUwN2NrN2ZfT25ta2kzazZmTVF2V2h2TGtB?oc=5",
+   "headline": "Court documents say Meta planned to scan and destroy millions of books for AI",
+   "claim": "C",
+   "text": "Documents say Meta planned to destroy millions of books",
+   "why": "drops 'for AI' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-19T00:14:10+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "headline": "SEC adopts amendments ending Rules 611 and 610(e) of Regulation NMS",
+   "claim": "H",
+   "text": "SEC adopts amendments ending Rules 611 and 610(e) of Regulation NMS",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T00:14:10+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+   "headline": "US soldier is found guilty of wire fraud over $400,000 Maduro bet",
+   "claim": "H",
+   "text": "US soldier is found guilty of wire fraud over $400,000 Maduro bet",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T00:14:10+00:00"
   }
  ]
 }

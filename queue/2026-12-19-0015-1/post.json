@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-19-0015-1",
+ "batch": "2026-12-19-0015",
+ "n": 1,
+ "created": "2026-12-19T00:15:41+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Presidency of Ukraine",
+    "licence": "CC BY 4.0",
+    "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29.jpg",
+    "title": "Donald Trump in the Oval Office, June 2017 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Appeals court keeps block on Trump's Harvard student ban for now\n\nDonald Trump · Politics\n\nThe appeals court said it could do nothing at this stage because the executive order at issue in the fight has expired. Bloomberg says the case goes back to the Boston judge for a fresh review.\n\nEarlier on BoardRead: BoardRead's 25th report on Donald Trump in seven days. On 16 Dec: Supreme Court to hear Trump appeal of $83 million Carroll payment.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-19-0015-1\n\nSend this on if you are an international student at Harvard.\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/trump-s-foreign-student-ban-sent-back-to-judge-for-fresh-review"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/trump-s-foreign-student-ban-sent-back-to-judge-for-fresh-review"
+ ],
+ "headlines": [
+  "Appeals court keeps block on Trump's Harvard student ban for now"
+ ],
+ "cover": "Appeals court keeps Trump Harvard ban blocked for now",
+ "share_for": "if you are an international student at Harvard",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+ "score": 8.401,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American politician, US president",
+ "image_query": "Harvard University",
+ "orgs": [
+  "Harvard University"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The appeals court said it could do nothing at this stage because the executive order at issue in the fight has expired.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bloomberg says the case goes back to the Boston judge for a fresh review.",
+ "supported": "941bb5082b14",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-18T23:35:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-16-1455-2/",
+  "ref": "2026-12-16-1455-2",
+  "text": "BoardRead's 25th report on Donald Trump in seven days. On 16 Dec: Supreme Court to hear Trump appeal of $83 million Carroll payment."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/trump-s-foreign-student-ban-sent-back-to-judge-for-fresh-review"
+ ],
+ "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Presidency of Ukraine",
+  "licence": "CC BY 4.0",
+  "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29.jpg",
+  "title": "Donald Trump in the Oval Office, June 2017 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-19T00:15:41+00:00",
+ "story": ""
+}
