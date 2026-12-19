@@ -1,17 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T18:06:24+00:00",
-   "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
-   "urls": [
-    "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-    "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
-    "https://www.theglobeandmail.com/world/video-california-police-chase-uncovers-more-than-us200-million-worth-of/",
-    "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-17T18:41:36+00:00",
    "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
    "urls": [
