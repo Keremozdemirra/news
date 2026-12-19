@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-19-0453-1",
+ "batch": "2026-12-19-0453",
+ "n": 1,
+ "created": "2026-12-19T04:53:31+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic widens Claude safeguards on AI research\n\nAnthropic · AI\n\nCNA reports that Anthropic is expanding the safeguards in place for its Claude model on AI research.\n\nEarlier on BoardRead: BoardRead's 7th report on Anthropic in seven days. On 10 Dec: Anthropic launches Claude Duet in more than 150 countries with no waitlist.\n\nReported by CNA.\nFull article and sources: boardread.news/s/2026-12-19-0453-1\n\n#anthropic #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601"
+ ],
+ "links": [
+  "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601"
+ ],
+ "headlines": [
+  "Anthropic widens Claude safeguards on AI research"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.3,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "CNA reports that Anthropic is expanding the safeguards in place for its Claude model on AI research.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "2c0f9b8ff26e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "HN Front Page",
+   "2026-12-19T01:45:19+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-19T02:01:04+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-10-2040-2/",
+  "ref": "2026-12-10-2040-2",
+  "text": "BoardRead's 7th report on Anthropic in seven days. On 10 Dec: Anthropic launches Claude Duet in more than 150 countries with no waitlist."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601",
+  "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-19T04:53:31+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

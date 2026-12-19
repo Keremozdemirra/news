@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T15:50:57+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T16:27:56+00:00",
    "checked": 9,
    "held": 3,
@@ -1199,25 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T04:52:59+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
-   "headline": "Reports say network sent at least $1.2 billion of AI chips to China via Taiwan",
-   "claim": "H",
-   "text": "Reports say network sent at least $1.2 billion of AI chips to China via Taiwan",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T12:53:04+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/britain-considers-advising-smartphone-ban-under-11s-6723201",
-   "headline": "Britain weighs advising a smartphone ban for children under 11",
-   "claim": "H",
-   "text": "Britain weighs advising a smartphone ban for children under 11",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T12:53:04+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/eu-sanctions-kyrgyzstans-biggest-private-bank-over-russia-sanctions-evasion",
    "headline": "EU bans transactions with Kyrgyzstan's largest private bank, MBank",
@@ -3787,6 +3771,23 @@
    "text": "Tsinghua researcher says OpenAI banned his account",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T04:17:36+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "headline": "SEC adopts amendments rescinding Regulation NMS Rules 611 and 610(e)",
+   "claim": "W",
+   "text": "Trading firms no longer face the Rule 611 restriction on trade-throughs once the rescission takes effect.",
+   "why": "Sources don't mention trading firms or the rescission's effective date.",
+   "verdict": "line dropped",
+   "at": "2026-12-19T04:52:59+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "headline": "SEC adopts amendments rescinding Regulation NMS Rules 611 and 610(e)",
+   "claim": "H",
+   "text": "SEC adopts amendments rescinding Regulation NMS Rules 611 and 610(e)",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T04:52:59+00:00"
   }
  ]
 }
