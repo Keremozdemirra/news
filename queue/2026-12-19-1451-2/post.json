@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-19-1451-2",
+ "batch": "2026-12-19-1451",
+ "n": 2,
+ "created": "2026-12-19T14:51:38+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Skydance, Xbox expand partnership to develop Halo movie, Warcraft series\n\nXbox · Business\n\nThe Halo film and a Warcraft series drawing on both the strategy games and the MMO were announced late Friday, with Jonathan Nolan involved.\n\nReported by Polygon; Variety; IGN.\nFull article and sources: boardread.news/s/2026-12-19-1451-2\n\nSend this on if you follow Xbox or Skydance.\n\n#xbox #skydance #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.polygon.com/halo-movie-warcraft-show/"
+ ],
+ "links": [
+  "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
+  "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+  "https://www.polygon.com/halo-movie-warcraft-show/"
+ ],
+ "headlines": [
+  "Skydance, Xbox expand partnership to develop Halo movie, Warcraft series"
+ ],
+ "share_for": "if you follow Xbox or Skydance",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Xbox series X (50648958937).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Xbox series X (50648958937).jpg",
+ "score": 8.18,
+ "figure": "",
+ "company": "Xbox",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Xbox Series X",
+ "orgs": [
+  "Xbox",
+  "Skydance"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Halo film and a Warcraft series drawing on both the strategy games and the MMO were announced late Friday, with Jonathan Nolan involved.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "274790aead32",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Polygon",
+  "Variety",
+  "IGN"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-19T01:51:27+00:00"
+  ],
+  [
+   "IGN",
+   "2026-12-19T02:25:34+00:00"
+  ],
+  [
+   "Polygon",
+   "2026-12-19T14:39:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.polygon.com/halo-movie-warcraft-show/",
+  "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
+  "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance"
+ ],
+ "credit": "Photo: Ian Hughes, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Xbox series X (50648958937).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ian Hughes",
+  "licence": "CC BY 2.0",
+  "file": "Xbox series X (50648958937).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Xbox_series_X_%2850648958937%29.jpg",
+  "title": "Xbox series X (50648958937)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

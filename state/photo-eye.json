@@ -7877,6 +7877,18 @@
    "why": "US Capitol dome in clear daylight, the institution's own building, matching the Congress story.",
    "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
    "at": "2026-12-19T14:35:32+00:00"
+  },
+  "7054a5657fa55743281b": {
+   "ok": true,
+   "why": "Xbox Series X retail box, the company's own product, clearly visible and centered.",
+   "file": "Xbox series X (50648958937).jpg",
+   "at": "2026-12-19T14:50:45+00:00"
+  },
+  "cc22e55e323bdb31d445": {
+   "ok": false,
+   "why": "Nova Scotia law courts in Halifax, Canada; story concerns Nigeria's Supreme Court.",
+   "file": "Nova Scotia Court of Appeal building.jpg",
+   "at": "2026-12-19T14:51:07+00:00"
   }
  },
  "days": {
@@ -7926,8 +7938,8 @@
    "error": 0
   },
   "2026-12-19": {
-   "calls": 37,
-   "refused": 6,
+   "calls": 39,
+   "refused": 7,
    "error": 0
   }
  }

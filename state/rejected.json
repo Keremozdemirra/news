@@ -1,38 +1,8 @@
 {
- "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/": {
-  "at": "2026-12-18T13:20:14+00:00",
-  "n": 1,
-  "why": "repeats recent headline R51"
- },
- "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": {
-  "at": "2026-12-18T13:20:14+00:00",
-  "n": 3,
-  "why": "repeats recent headline R58"
- },
  "https://www.skysports.com/nfl/news/12040/13625211/the-manchester-united-of-the-nfl-aden-durde-tells-gareth-southgate-how-dallas-cowboys-prepared-him-for-super-bowl-success-with-seattle-seahawks": {
   "at": "2026-12-18T19:40:48+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html": {
-  "at": "2026-12-18T13:56:31+00:00",
-  "n": 3,
-  "why": "headline: states an allegation as fact; say who alleges it: 'Elizabeth Holmes asks court to void fraud conviction', an a"
- },
- "https://www.scmp.com/news/hong-kong/society/article/3378661/eye-exam-smart-glasses-banned-dse-violators-disqualified": {
-  "at": "2026-12-18T13:56:31+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html": {
-  "at": "2026-12-18T14:30:50+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/josh-allen-caleb-williams-bears-bills-showcase-of-nfls-most-elusive-star-qbs/": {
-  "at": "2026-12-18T14:31:16+00:00",
-  "n": 1,
-  "why": "headline too long, not relevant to the audience"
  },
  "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-18T15:31:17+00:00",
@@ -213,5 +183,25 @@
   "at": "2026-12-19T13:04:40+00:00",
   "n": 2,
   "why": "repeats recent headline R5"
+ },
+ "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case": {
+  "at": "2026-12-19T14:51:09+00:00",
+  "n": 1,
+  "why": "headline: states an allegation as fact; say who alleges it: 'Sudanese refugee in Hull starts legal bid after police clos"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887": {
+  "at": "2026-12-19T14:51:09+00:00",
+  "n": 1,
+  "why": "repeats recent headline R3"
+ },
+ "https://www.lemonde.fr/en/france/article/2026/12/19/france-deploys-mass-police-presence-for-protests-as-year-end-rush-begins_6808243_7.html": {
+  "at": "2026-12-19T14:51:09+00:00",
+  "n": 1,
+  "why": "repeats recent headline R31"
+ },
+ "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-college-football-playoff-bills-bears-nfl-saturday/": {
+  "at": "2026-12-19T14:51:40+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

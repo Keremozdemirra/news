@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T00:52:46+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T00:54:18+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T01:24:10+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,62 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T14:50:19+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T14:51:40+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-   "headline": "Burnham plans to replace Britain's House of Lords with an elected senate",
-   "claim": "H",
-   "text": "Prime Minister Andy Burnham made the pledge as part of a 10-year plan, and Buckingham Palace issued a rare statement that seemed to voice concern.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T18:12:32+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
-   "headline": "Chelsea beat OH Leuven 4-0 to reach Women's Champions League quarter-finals",
-   "claim": "C",
-   "text": "Chelsea beat OH Leuven 4-0 to reach quarter-finals",
-   "why": "drops 'Women's Champions League' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T18:15:49+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
-   "headline": "Microsoft Copilot seat growth slows to 15% on the quarter, report says",
-   "claim": "W",
-   "text": "Investors tracking Copilot adoption see seat figures only through sources, since Microsoft withheld the count.",
-   "why": "Sources don't say investors rely only on sources; adds generalization.",
-   "verdict": "line dropped",
-   "at": "2026-12-17T18:46:36+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
-   "headline": "Microsoft Copilot seat growth slows to 15% on the quarter, report says",
-   "claim": "C",
-   "text": "Microsoft Copilot seat growth slows to 15%, report says",
-   "why": "drops 'on the quarter', leaving the 15% period unclear",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T18:46:36+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/us-approves-natural-gas-pipeline-for-oracle-openais-165-billion-ai-data-centre-project-11797531075691.html",
-   "headline": "FERC approves gas pipeline for Oracle's OpenAI data center in New Mexico",
-   "claim": "H",
-   "text": "The 17.8-mile line, called the Green Chile Project, will supply gas to power the $165 billion AI campus Oracle plans for OpenAI.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T18:46:36+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
-   "headline": "Microsoft Copilot seat growth slows to 15% on the quarter, report says",
-   "claim": "H",
-   "text": "Microsoft Copilot seat growth slows to 15% on the quarter, report says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T18:46:36+00:00"
-  },
   {
    "url": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
    "headline": "Fleetwood Town play Everton in Carabao Cup quarter-final",
@@ -3782,6 +3729,58 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-19T14:08:38+00:00"
+  },
+  {
+   "url": "https://www.polygon.com/halo-movie-warcraft-show/",
+   "headline": "Skydance, Xbox expand partnership to develop Halo movie, Warcraft series",
+   "claim": "C",
+   "text": "Skydance, Xbox to develop Halo movie, Warcraft series",
+   "why": "drops 'expand partnership'; reads as a new deal",
+   "verdict": "cover dropped",
+   "at": "2026-12-19T14:50:19+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+   "headline": "Anthropic releases Rattle, a Rust-inspired language that verifies code",
+   "claim": "H",
+   "text": "The research project aims at a future where AI writes most code and its safety must be provable, and Anthropic says Rattle is unfit for production use.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T14:50:19+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+   "headline": "OpenAI launches Skydive, live video computer control in ChatGPT",
+   "claim": "H",
+   "text": "The ChatGPT macOS and Windows apps now process a live video feed of the screen, and Pro users in Europe are shut out at launch.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T14:50:19+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
+   "headline": "S&P 500 is about to pull off a feat it has never done before",
+   "claim": "H",
+   "text": "S&P 500 is about to pull off a feat it has never done before",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T14:50:19+00:00"
+  },
+  {
+   "url": "https://www.polygon.com/halo-movie-warcraft-show/",
+   "headline": "Skydance, Xbox expand partnership to develop Halo movie, Warcraft series",
+   "claim": "H",
+   "text": "The Halo film and a Warcraft series drawing on both the strategy games and the MMO were announced late Friday, with Jonathan Nolan involved.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T14:50:19+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "headline": "SEC rescinds two Regulation NMS rules, including its trade-through limit",
+   "claim": "H",
+   "text": "SEC rescinds two Regulation NMS rules, including its trade-through limit",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T14:50:19+00:00"
   }
  ]
 }

@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-19-1451-1",
+ "batch": "2026-12-19-1451",
+ "n": 1,
+ "created": "2026-12-19T14:51:37+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic releases Rattle, a Rust-inspired language that verifies code\n\nAnthropic (NASDAQ: ANT) · AI\n\nThe research project aims at a future where AI writes most code and its safety must be provable, and Anthropic says Rattle is unfit for production use.\n\nReported by The Decoder.\nFull article and sources: boardread.news/s/2026-12-19-1451-1\n\nSend this on if you write software with AI models.\n\n#anthropic #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/"
+ ],
+ "links": [
+  "https://github.com/anthropics/rattle",
+  "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/"
+ ],
+ "headlines": [
+  "Anthropic releases Rattle, a Rust-inspired language that verifies code"
+ ],
+ "cover": "Anthropic releases Rattle, a Rust-inspired language",
+ "share_for": "if you write software with AI models",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 11.578,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "computer source code",
+ "orgs": [
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "The research project aims at a future where AI writes most code and its safety must be provable, and Anthropic says Rattle is unfit for production use.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "8d26a9024278",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Decoder"
+ ],
+ "coverage": [
+  [
+   "HN Front Page",
+   "2026-12-18T16:15:01+00:00"
+  ],
+  [
+   "The Decoder",
+   "2026-12-19T14:17:14+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+  "https://github.com/anthropics/rattle"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-19"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-19T14:51:38+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

@@ -1,31 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T14:10:37+00:00",
-   "url": "https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd",
-   "urls": [
-    "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
-    "https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-17T14:10:37+00:00",
-   "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "urls": [
-    "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-17T14:37:05+00:00",
-   "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-17T16:22:12+00:00",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
    "urls": [
@@ -270,8 +245,7 @@
    "urls": [
     "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-18T14:27:24+00:00",
@@ -279,8 +253,7 @@
    "urls": [
     "https://www.theglobeandmail.com/business/article-south-bow-to-buy-interest-in-grand-rapids-pipeline-from-petrochina/"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-18T14:47:40+00:00",
