@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T08:35:26+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T08:36:37+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T09:21:34+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T21:32:53+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T21:33:54+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
-   "headline": "Philippine Senate removes Vice President Sara Duterte over unexplained wealth",
-   "claim": "H",
-   "text": "Philippine Senate removes Vice President Sara Duterte over unexplained wealth",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T20:05:31+00:00"
-  },
-  {
-   "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/",
-   "headline": "Mistral launches Mistral 5 preview with Nano and Flash models",
-   "claim": "C",
-   "text": "Mistral launches Nano and Flash Mistral 5 models",
-   "why": "drops 'preview' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T20:42:56+00:00"
-  },
   {
    "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
    "headline": "Bank of England holds rate at 4% against hike expectations",
@@ -3778,6 +3761,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-19T20:41:51+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/19/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments_6808474_4.html",
+   "headline": "Cuba's Diaz-Canel says a US attack would bring hell on Earth",
+   "claim": "H",
+   "text": "Diaz-Canel said an attack would unleash hell, a day after Trump predicted dramatic change in Cuba within two years.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T21:32:53+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+   "headline": "NYC passes a surveillance pricing ban on December 12",
+   "claim": "H",
+   "text": "The city passed its ban on December 12 as a separate measure, and Kathy Hochul's veto looks like good news for it.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T21:32:53+00:00"
   }
  ]
 }

@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-19-2133-1",
+ "batch": "2026-12-19-2133",
+ "n": 1,
+ "created": "2026-12-19T21:33:51+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Miguel Diaz Canel.jpg",
+   "credit": "Photo: flickr.com, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "flickr.com",
+    "licence": "CC0",
+    "file": "Miguel Diaz Canel.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz_Canel.jpg",
+    "title": "Miguel Diaz Canel",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cuba's Diaz-Canel says a US attack would bring hell on Earth\n\nMiguel Diaz-Canel · World\n\nDiaz-Canel said an attack would unleash hell, a day after Trump predicted dramatic change in Cuba within two years. Cuba has stepped up its preparations for a possible US attack and says it will defend itself if one comes.\n\nReported by Le Monde in English; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-19-2133-1\n\n#diazcanel #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/19/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments_6808474_4.html"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+  "https://www.lemonde.fr/en/international/article/2026/12/19/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments_6808474_4.html"
+ ],
+ "headlines": [
+  "Cuba's Diaz-Canel says a US attack would bring hell on Earth"
+ ],
+ "cover": "Diaz-Canel says US attack would bring hell on Earth",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Miguel Diaz Canel.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Miguel Diaz Canel.jpg",
+ "score": 8.147,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Miguel Diaz-Canel",
+ "person_role": "Cuban president, head of state of Cuba",
+ "image_query": "Havana skyline",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Diaz-Canel said an attack would unleash hell, a day after Trump predicted dramatic change in Cuba within two years.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Cuba has stepped up its preparations for a possible US attack and says it will defend itself if one comes.",
+ "supported": "ab8c85e19669",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-19T20:56:48+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-19T21:23:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/19/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments_6808474_4.html",
+  "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss"
+ ],
+ "credit": "Photo: flickr.com, CC0, via Wikimedia Commons",
+ "credit_file": "Miguel Diaz Canel.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "flickr.com",
+  "licence": "CC0",
+  "file": "Miguel Diaz Canel.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz_Canel.jpg",
+  "title": "Miguel Diaz Canel",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-19T21:33:51+00:00",
+ "story": ""
+}

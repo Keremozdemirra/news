@@ -7967,6 +7967,18 @@
    "why": "Generic movie theater concession stand in Georgia; no Marvel, Disney or Avengers connection visible.",
    "file": "A movie theater concession stand in Hiawassee, Georgia.jpg",
    "at": "2026-12-19T19:32:54+00:00"
+  },
+  "b2b2fd0c33262dfd6849": {
+   "ok": true,
+   "why": "Smiling gray-haired man in white shirt; file title identifies him as Miguel Diaz-Canel, the story's subject.",
+   "file": "Miguel Diaz Canel.jpg",
+   "at": "2026-12-19T21:33:04+00:00"
+  },
+  "3cb73274a523885116a4": {
+   "ok": true,
+   "why": "New York City Hall building, the city council's seat, matching the NYC ban story.",
+   "file": "New York City Hall November 2025.jpg",
+   "at": "2026-12-19T21:33:36+00:00"
   }
  },
  "days": {
@@ -8016,7 +8028,7 @@
    "error": 0
   },
   "2026-12-19": {
-   "calls": 52,
+   "calls": 54,
    "refused": 14,
    "error": 0
   }
