@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T12:11:31+00:00",
-   "url": "https://www.channelnewsasia.com/business/accenture-beats-quarterly-revenue-estimates-consulting-demand-6723151",
-   "urls": [
-    "https://www.channelnewsasia.com/business/accenture-beats-quarterly-revenue-estimates-consulting-demand-6723151"
-   ],
-   "facts": 3
-  },
-  {
    "at": "2026-12-17T12:47:04+00:00",
    "url": "https://www.theglobeandmail.com/business/international-business/article-us-democrat-probes-doj-fbi-jensen-huang-nvidia-chip-smuggling/",
    "urls": [
@@ -310,8 +302,7 @@
     "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
     "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-18T12:32:42+00:00",
