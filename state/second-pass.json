@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T02:36:29+00:00",
-   "checked": 8,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T02:40:36+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T03:11:16+00:00",
    "checked": 6,
    "held": 4,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T16:32:43+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T16:33:11+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
-   "headline": "ECB raises deposit rate to 2.75% for the third time in 2026",
-   "claim": "W",
-   "text": "Borrowers across the eurozone face higher interest costs after a third increase this year.",
-   "why": "sources cite deposit rate, not borrowers' costs",
-   "verdict": "line dropped",
-   "at": "2026-12-17T19:30:23+00:00"
-  },
   {
    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
    "headline": "ECB raises deposit rate to 2.75% for the third time in 2026",
@@ -3781,6 +3772,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-19T16:01:13+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "headline": "SEC adopts amendments to rescind two Regulation NMS rules",
+   "claim": "H",
+   "text": "SEC adopts amendments to rescind two Regulation NMS rules",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T16:32:43+00:00"
   }
  ]
 }

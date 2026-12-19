@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T16:22:12+00:00",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-   "urls": [
-    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-17T17:31:34+00:00",
    "url": "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12",
    "urls": [
@@ -271,8 +262,7 @@
    "urls": [
     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2863"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-18T19:36:46+00:00",

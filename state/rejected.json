@@ -4,21 +4,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-18T16:06:44+00:00",
-  "n": 2,
-  "why": "repeats recent headline R2"
- },
- "https://www.nytimes.com/2026/12/17/us/politics/the-docket-supreme-court-christmas.html": {
-  "at": "2026-12-18T16:06:44+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "http://www.africanews.com/2026/12/18/south-africa-kemi-seba-hearing-postponed-after-judge-steps-down-citing-safety-fears/": {
-  "at": "2026-12-18T16:06:44+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.bloomberg.com/news/articles/2026-12-18/germany-far-right-party-ban-efforts-gain-momentum-as-calls-grow": {
   "at": "2026-12-18T16:41:28+00:00",
   "n": 1,
@@ -213,5 +198,15 @@
   "at": "2026-12-19T16:00:48+00:00",
   "n": 2,
   "why": "repeats recent headline R6"
+ },
+ "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons": {
+  "at": "2026-12-19T16:32:43+00:00",
+  "n": 3,
+  "why": "repeats recent headline R4"
+ },
+ "https://www.bbc.co.uk/iplayer/episode/m00361tx?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-19T16:33:31+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

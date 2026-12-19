@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-19-1633-1",
+ "batch": "2026-12-19-1633",
+ "n": 1,
+ "created": "2026-12-19T16:34:02+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "MLB bans Pride Night uniforms and caps for all 30 teams\n\nMajor League Baseball · Sport\n\nCommissioner Rob Manfred sent a memo to team owners and executives on Friday, and clubs may still host Pride Night events. The Dodgers and Giants had held special uniform exemptions for Pride Night since 2023, and those exceptions are now gone.\n\nReported by CBS Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-19-1633-1\n\nSend this on if you follow the Dodgers or Giants.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/mlb/news/mlb-prohibits-pride-night-uniforms-controversy/"
+ ],
+ "links": [
+  "https://www.cbssports.com/mlb/news/mlb-prohibits-pride-night-uniforms-controversy/",
+  "https://www.theguardian.com/sport/2026/dec/19/mlb-pride-night-rainbow-caps-uniforms-ban-giants"
+ ],
+ "headlines": [
+  "MLB bans Pride Night uniforms and caps for all 30 teams"
+ ],
+ "share_for": "if you follow the Dodgers or Giants",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.018,
+ "figure": "30",
+ "company": "Major League Baseball",
+ "ticker": null,
+ "person": "",
+ "person_role": "American baseball executive, MLB commissioner",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Commissioner Rob Manfred sent a memo to team owners and executives on Friday, and clubs may still host Pride Night events.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Dodgers and Giants had held special uniform exemptions for Pride Night since 2023, and those exceptions are now gone.",
+ "supported": "eef1453983a0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-19T15:04:50+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-19T15:35:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 47,
+    "s": "30",
+    "quote": "… Manfred sent a memo to all 30 team owners and executives on …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/19/mlb-pride-night-rainbow-caps-uniforms-ban-giants",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cbssports.com/mlb/news/mlb-prohibits-pride-night-uniforms-controversy/",
+  "https://www.theguardian.com/sport/2026/dec/19/mlb-pride-night-rainbow-caps-uniforms-ban-giants"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue",
+ "held": [
+  "report opens leaning on a sentence that is not there: 'The Dodgers and Giants had held special uniform exemptions for Pride Night since 2023, and those exceptions are now gone.'"
+ ]
+}
