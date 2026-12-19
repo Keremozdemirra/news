@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-19-1409-1",
+ "batch": "2026-12-19-1409",
+ "n": 1,
+ "created": "2026-12-19T14:09:15+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "PLAN Shenyang J-15 carrier-based fighter aircraft 20220504.jpg",
+   "credit": "Photo: 日本防衛省・統合幕僚監部, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "日本防衛省・統合幕僚監部",
+    "licence": "CC BY 4.0",
+    "file": "PLAN Shenyang J-15 carrier-based fighter aircraft 20220504.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:PLAN_Shenyang_J-15_carrier-based_fighter_aircraft_20220504.jpg",
+    "title": "PLAN Shenyang J-15 carrier-based fighter aircraft 20220504",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China appears to arm carrier fighters with YJ-15 anti-ship missile\n\nCCTV footage from December 10 showed a J-15T jet carrying the missile, which could let Chinese carrier aircraft threaten warships from farther away. China's naval aviation strike capabilities expand a further step, the South China Morning Post says.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-19-1409-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile"
+ ],
+ "links": [
+  "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile"
+ ],
+ "headlines": [
+  "China appears to arm carrier fighters with YJ-15 anti-ship missile"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "World",
+ "photo_file": "PLAN Shenyang J-15 carrier-based fighter aircraft 20220504.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "PLAN Shenyang J-15 carrier-based fighter aircraft 20220504.jpg",
+ "score": 8.28,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "J-15 fighter",
+ "orgs": [
+  "PLA Navy",
+  "CCTV"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "CCTV footage from December 10 showed a J-15T jet carrying the missile, which could let Chinese carrier aircraft threaten warships from farther away.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "China's naval aviation strike capabilities expand a further step, the South China Morning Post says. Source: South China Morning Post",
+ "supported": "7a11dc5a1478",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-19T14:00:10+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile"
+ ],
+ "credit": "Photo: 日本防衛省・統合幕僚監部, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "PLAN Shenyang J-15 carrier-based fighter aircraft 20220504.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "日本防衛省・統合幕僚監部",
+  "licence": "CC BY 4.0",
+  "file": "PLAN Shenyang J-15 carrier-based fighter aircraft 20220504.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:PLAN_Shenyang_J-15_carrier-based_fighter_aircraft_20220504.jpg",
+  "title": "PLAN Shenyang J-15 carrier-based fighter aircraft 20220504",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "the source line ran into the report"
+ ]
+}

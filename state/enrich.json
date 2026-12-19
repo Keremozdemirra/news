@@ -1,32 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T14:02:03+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/ecb-raises-interest-rates-for-third-time-this-year-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-17/ecb-raises-interest-rates-for-third-time-this-year-video",
-    "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-17T14:02:03+00:00",
-   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-    "https://www.straitstimes.com/business/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-17T14:02:03+00:00",
-   "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-   "urls": [
-    "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-17T14:10:37+00:00",
    "url": "https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd",
    "urls": [
@@ -288,17 +262,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-18/uber-darden-ink-exclusive-deal-to-offer-olive-garden-delivery-on-uber-eats",
     "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
    ],
-   "facts": 1,
-   "kept": [
-    {
-     "text": "Darden Restaurants filed an 8-K on Dec 18, 2026 under item 2.02: results of operations.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/0000940944-26-000079-index.htm",
-     "evidence": "SEC EDGAR submissions CIK0000940944: form 8-K filed 2026-12-18 items 2.02,9.01",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/submissions/CIK0000940944.json"
-    }
-   ]
+   "facts": 1
   },
   {
    "at": "2026-12-18T14:27:24+00:00",
@@ -572,6 +536,36 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-19T14:07:38+00:00",
+   "url": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Bank Of America Corp /De/ reported revenue of $29.96 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $29.04 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000548/0000070858-26-000548-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0000070858 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 29958000000; year earlier 2025-07-01 to 2025-09-30 val 29040000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000070858/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Bank Of America Corp /De/ reported net income of $6.93 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $8.33 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000548/0000070858-26-000548-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0000070858 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 6933000000; year earlier 2025-07-01 to 2025-09-30 val 8332000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000070858/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }

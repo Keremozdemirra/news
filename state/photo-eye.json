@@ -7817,6 +7817,18 @@
    "why": "US Capitol dome, the Senate's home building, which the story's institution occupies.",
    "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
    "at": "2026-12-19T13:38:18+00:00"
+  },
+  "dd71348b1d60ffb336a0": {
+   "ok": true,
+   "why": "Glass office tower with visible Bank of America sign, the company's own building",
+   "file": "Bank of America building in Chattanooga, Tennessee.jpg",
+   "at": "2026-12-19T14:08:45+00:00"
+  },
+  "5a80ad4520a062166e19": {
+   "ok": true,
+   "why": "Two Chinese PLAN J-15 carrier fighters in flight, the aircraft the story concerns.",
+   "file": "PLAN Shenyang J-15 carrier-based fighter aircraft 20220504.jpg",
+   "at": "2026-12-19T14:09:01+00:00"
   }
  },
  "days": {
@@ -7866,7 +7878,7 @@
    "error": 0
   },
   "2026-12-19": {
-   "calls": 27,
+   "calls": 29,
    "refused": 6,
    "error": 0
   }

@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T00:46:33+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T00:52:46+00:00",
    "checked": 5,
    "held": 3,
@@ -1199,18 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T14:08:38+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.africanews.com/2026/12/17/ivorian-court-annuls-tidjane-thiams-election-as-pdci-rda-leader/",
-   "headline": "Ivorian court voids Tidjane Thiam's win",
-   "claim": "C",
-   "text": "Ivorian court voids Thiam's win as PDCI-RDA head",
-   "why": "Adds party-leader detail the headline lacks; otherwise identical.",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T18:12:32+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
    "headline": "Burnham plans to replace Britain's House of Lords with an elected senate",
@@ -3782,6 +3773,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-19T13:37:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
+   "headline": "China appears to arm carrier fighters with YJ-15 anti-ship missile",
+   "claim": "H",
+   "text": "CCTV footage from December 10 showed a J-15T jet carrying the missile, which could let Chinese carrier aircraft threaten warships from farther away.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T14:08:38+00:00"
   }
  ]
 }
