@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T20:00:08+00:00",
-   "checked": 6,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T20:36:44+00:00",
    "checked": 7,
    "held": 1,
@@ -1199,35 +1193,15 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T08:48:00+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
-   "headline": "ECB raises deposit rate a quarter point to 2.75%, third hike this year",
-   "claim": "H",
-   "text": "ECB raises deposit rate a quarter point to 2.75%, third hike this year",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T14:39:42+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
-   "headline": "Israel approves 3,000 West Bank settlement units",
-   "claim": "H",
-   "text": "The government of new prime minister Eisenkot gave official status to three outposts, the first settlement expansion under it.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T14:39:42+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
-   "headline": "ECB raises deposit rate to 2.75% for third time this year",
-   "claim": "W",
-   "text": "Eurozone borrowers now face a policy stance in slightly restrictive territory.",
-   "why": "Borrowers and 'now' are added; sources don't state borrower impact.",
-   "verdict": "line dropped",
-   "at": "2026-12-17T15:16:49+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
    "headline": "Musk says Trump Account holders could get SpaceX shares Tuesday",
@@ -3785,6 +3759,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-19T08:08:00+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+   "headline": "Rubio clears the way to deport thousands of Somali refugees",
+   "claim": "S1",
+   "text": "The State Department describes Somali refugees as an ongoing terrorist danger to the US.",
+   "why": "source says State Dept claims it; copy states it as fact",
+   "verdict": "line dropped",
+   "at": "2026-12-19T08:48:00+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+   "headline": "Rubio clears the way to deport thousands of Somali refugees",
+   "claim": "H",
+   "text": "Rubio clears the way to deport thousands of Somali refugees",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T08:48:00+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected",
+   "headline": "France's prime minister secures final 2027 budget approval",
+   "claim": "H",
+   "text": "Far-left censure motions came a hundred votes short after other opposition parties declined to topple the government and force new elections.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T08:48:00+00:00"
   }
  ]
 }
