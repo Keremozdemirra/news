@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T21:47:19+00:00",
-   "checked": 7,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T22:24:41+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T22:25:45+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,97 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T10:44:15+00:00",
+   "checked": 6,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T10:47:23+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261217/p38#a261217p38",
-   "headline": "Micron plans $25 billion advanced packaging plant in New York",
-   "claim": "H",
-   "text": "Micron will build the site in Marcy for high-bandwidth memory chips, its first such US facility, with production set to start in 2031.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T15:49:55+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nba/news/brad-stevens-signs-contract-extension-celtics-president-basketball-operations/",
-   "headline": "Brad Stevens signs contract extension with Celtics",
-   "claim": "H",
-   "text": "Stevens will keep running the Celtics' front office as president of basketball operations for years to come under the new deal.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T15:52:02+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
-   "headline": "Philippine Senate removes Vice President Sara Duterte from office",
-   "claim": "S2",
-   "text": "An open political war with her former ally, President Ferdinand Marcos Jnr., dominated two years of her term in office.",
-   "why": "source predicts 'would dominate' next two years; copy states it happened",
-   "verdict": "line dropped",
-   "at": "2026-12-17T16:27:32+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261217/p41#a261217p41",
-   "headline": "Spotify lets users upload their own audio and share it with up to 10 people",
-   "claim": "C",
-   "text": "Spotify lets users upload and share their own audio",
-   "why": "drops 'up to 10 people' limit",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T16:27:32+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-five-us-states-sue-american-chinese-ai-giants-openai-anthropic-google/",
-   "headline": "Four U.S. states sue AI companies to block new systems without oversight",
-   "claim": "C",
-   "text": "Four U.S. states sue AI companies over new systems",
-   "why": "drops 'to block ... without oversight' qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T16:27:32+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
-   "headline": "ECB raises deposit rate to 2.75% for the third time this year",
-   "claim": "H",
-   "text": "The bank blamed an energy shock from the Iran war for keeping inflation high, and Pablo Hernández de Cos takes over from Lagarde in February.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T16:27:32+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
-   "headline": "Nvidia lobbying shifted Trump administration export controls, NYT says",
-   "claim": "H",
-   "text": "The Times says an intense Nvidia lobbying push changed U.S. chip policy, a story that goes beyond Jensen Huang's affair with a woman tied to Chinese intelligence.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T16:27:32+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-five-us-states-sue-american-chinese-ai-giants-openai-anthropic-google/",
-   "headline": "Four U.S. states sue AI companies to block new systems without oversight",
-   "claim": "H",
-   "text": "Four U.S. states sue AI companies to block new systems without oversight",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T16:27:32+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/c34gnnre8rpzo?at_medium=RSS&at_campaign=rss",
-   "headline": "Jersey beat Canada by 47 runs in Cricket World Cup Qualifier play-off",
-   "claim": "H",
-   "text": "Jersey beat Canada by 47 runs in Cricket World Cup Qualifier play-off",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T16:29:30+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/boxing/news/12040/13624715/martin-bakole-signs-with-zuffa-boxing-and-will-fight-on-sky-sports-i-will-take-over-the-heavyweight-division",
-   "headline": "Martin Bakole signs multi-fight deal with Zuffa Boxing",
-   "claim": "H",
-   "text": "The heavyweight's new promotional deal with Zuffa Boxing means his fights will be shown on Sky Sports.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T16:29:30+00:00"
-  },
   {
    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
    "headline": "ECB raises deposit rate to 2.75% for the third time this year",
@@ -3783,6 +3695,92 @@
    "text": "Lazio score six against Frosinone",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T09:58:38+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
+   "headline": "US soldier convicted of wire fraud",
+   "claim": "C",
+   "text": "US soldier convicted of wire fraud over Maduro bets",
+   "why": "adds 'over Maduro bets' not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-19T10:44:15+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+   "headline": "US clears way to deport thousands of Somali refugees without green cards",
+   "claim": "C",
+   "text": "US clears way to deport thousands of Somali refugees",
+   "why": "drops 'without green cards' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-19T10:44:15+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "headline": "SEC rescinds Regulation NMS Rules 611 and 610(e) on trade-throughs",
+   "claim": "H",
+   "text": "SEC rescinds Regulation NMS Rules 611 and 610(e) on trade-throughs",
+   "why": "610(e) covers locking and crossing, not trade-throughs",
+   "at": "2026-12-19T10:44:15+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+   "headline": "ECB and Bank of Japan raise rates a week",
+   "claim": "C",
+   "text": "ECB, BOJ raise rates a week after the Fed",
+   "why": "adds 'after the Fed' not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-19T10:44:15+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+   "headline": "Supreme Court memo on Dobbs leak inquiry shows dispute with Justice Department",
+   "claim": "C",
+   "text": "Supreme Court memo shows Dobbs leak probe dispute",
+   "why": "drops 'with Justice Department' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-19T10:44:15+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+   "headline": "US clears way to deport thousands of Somali refugees without green cards",
+   "claim": "H",
+   "text": "US clears way to deport thousands of Somali refugees without green cards",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T10:44:15+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+   "headline": "ECB and Bank of Japan raise rates a week",
+   "claim": "H",
+   "text": "ECB and Bank of Japan raise rates a week",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T10:44:15+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "Romania says drones hit three cargo ships in its Black Sea waters",
+   "claim": "H",
+   "text": "The Friday strikes mark a serious escalation near Romania's coast, and President Nicuşor Dan is being briefed on Saturday morning.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T10:44:15+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cvrlgl3rg905o?at_medium=RSS&at_campaign=rss",
+   "headline": "Cacace, the WBA super-featherweight champion, fights Ball in Belfast Saturday",
+   "claim": "H",
+   "text": "The pre-Christmas bout pairs Cacace with Nick Ball, with the pair set to settle a world title storm in Belfast.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T10:47:23+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+   "headline": "Bayern bounce back with a win over Bremen",
+   "claim": "H",
+   "text": "Bayern bounce back with a win over Bremen",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T10:47:23+00:00"
   }
  ]
 }

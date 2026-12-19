@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-19-1045-2",
+ "batch": "2026-12-19-1045",
+ "n": 2,
+ "created": "2026-12-19T10:46:08+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Cargo ship at dusk (15953825200).jpg",
+   "credit": "Photo: Ian Gratton from Sutton-n-Craven, North Yorkshire, England, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ian Gratton from Sutton-n-Craven, North Yorkshire, England",
+    "licence": "CC BY 2.0",
+    "file": "Cargo ship at dusk (15953825200).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cargo_ship_at_dusk_%2815953825200%29.jpg",
+    "title": "Cargo ship at dusk (15953825200)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Romania says drones hit three cargo ships in its Black Sea waters\n\nThe Friday strikes mark a serious escalation near Romania's coast, and President Nicuşor Dan is being briefed on Saturday morning. Bloomberg says the Friday strikes mark a serious escalation of incidents near the Romanian coast since Russia began its war on Ukraine almost five years ago.\n\nReported by Politico Europe; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-19-1045-2\n\nSend this on if you ship cargo through the Black Sea.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
+  "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "Romania says drones hit three cargo ships in its Black Sea waters"
+ ],
+ "cover": "Romania says drones hit three ships in Black Sea",
+ "share_for": "if you ship cargo through the Black Sea",
+ "categories": [
+  "launch"
+ ],
+ "topic": "World",
+ "photo_file": "Cargo ship at dusk (15953825200).jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Cargo ship at dusk (15953825200).jpg",
+ "score": 8.37,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "cargo ship",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Friday strikes mark a serious escalation near Romania's coast, and President Nicuşor Dan is being briefed on Saturday morning.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bloomberg says the Friday strikes mark a serious escalation of incidents near the Romanian coast since Russia began its war on Ukraine almost five years ago.",
+ "supported": "34374c64ea12",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Politico Europe",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-18T19:36:58+00:00"
+  ],
+  [
+   "Politico Europe",
+   "2026-12-19T10:05:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea"
+ ],
+ "credit": "Photo: Ian Gratton from Sutton-n-Craven, North Yorkshire, England, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Cargo ship at dusk (15953825200).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ian Gratton from Sutton-n-Craven, North Yorkshire, England",
+  "licence": "CC BY 2.0",
+  "file": "Cargo ship at dusk (15953825200).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Cargo_ship_at_dusk_%2815953825200%29.jpg",
+  "title": "Cargo ship at dusk (15953825200)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-19T10:46:08+00:00",
+ "story": ""
+}

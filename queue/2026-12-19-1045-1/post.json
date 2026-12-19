@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-19-1045-1",
+ "batch": "2026-12-19-1045",
+ "n": 1,
+ "created": "2026-12-19T10:45:56+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 18% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US soldier convicted of wire fraud\n\nPolymarket · Politics\n\nSpecial Forces master sergeant Gannon Ken Van Dyke, who made more than $400,000, was acquitted on four other charges. The trades were placed on a prediction market.\n\nReported by Engadget; Financial Times; BBC; Wired and 1 more.\nFull article and sources: boardread.news/s/2026-12-19-1045-1\n\nSend this on if you trade on prediction markets.\n\n#polymarket #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+  "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
+  "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+  "https://www.techmeme.com/261218/p45#a261218p45"
+ ],
+ "headlines": [
+  "US soldier convicted of wire fraud"
+ ],
+ "share_for": "if you trade on prediction markets",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 11.085,
+ "figure": "",
+ "company": "Polymarket",
+ "ticker": null,
+ "person": "",
+ "person_role": "American US Army Special Forces master sergeant",
+ "image_query": "courthouse",
+ "orgs": [
+  "Polymarket",
+  "US Army"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Special Forces master sergeant Gannon Ken Van Dyke, who made more than $400,000, was acquitted on four other charges.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The trades were placed on a prediction market. The jury convicted him for using classified information on the bets but cleared him of commodities fraud.",
+ "supported": "fe1ae5cdec08",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "Financial Times",
+  "BBC",
+  "Wired",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-18T23:30:31+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-19T00:12:39+00:00"
+  ],
+  [
+   "Wired",
+   "2026-12-19T02:15:01+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-19T04:28:46+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-19T10:10:37+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 71,
+    "s": "$400,000",
+    "quote": "… forces soldier who made more than $400,000 betting on Nicolás Maduro's capture …",
+    "outlet": "Wired",
+    "url": "https://www.techmeme.com/261218/p45#a261218p45",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
+  "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+  "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-19T10:45:56+00:00",
+ "story": ""
+}

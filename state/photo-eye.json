@@ -7709,6 +7709,48 @@
    "why": "Aerial view of a Google data center in Council Bluffs, Iowa; the company's own facility.",
    "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
    "at": "2026-12-19T08:08:20+00:00"
+  },
+  "53859cefc11fe85a4648": {
+   "ok": false,
+   "why": "Barge on the Scheldt canal in Belgium, not Romanian Black Sea waters or the attacked ships.",
+   "file": "Cargo ship Esqurude about to pass under IJzerbrugweg, Avelgem and Mont-de-l'Enclus, 2026.jpg",
+   "at": "2026-12-19T10:44:44+00:00"
+  },
+  "62ae3805a7ffe779d01e": {
+   "ok": false,
+   "why": "Cargo ship crew in Persian Gulf, Iran (2011), not Romania's Black Sea; two unnamed men prominent.",
+   "file": "Friendly cargo ship crew (6536721243).jpg",
+   "at": "2026-12-19T10:44:50+00:00"
+  },
+  "362497381ec0a2cce18c": {
+   "ok": true,
+   "why": "Silhouetted cargo ship at sea under a sunset sky, matching the story's cargo ships.",
+   "file": "Cargo ship at dusk (15953825200).jpg",
+   "at": "2026-12-19T10:44:59+00:00"
+  },
+  "4fe18f615c5b0fdd8fbe": {
+   "ok": true,
+   "why": "Supreme Court Building exterior under scaffolding with crowd in front; the institution's own building.",
+   "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+   "at": "2026-12-19T10:45:35+00:00"
+  },
+  "1065108a93ec76838c85": {
+   "ok": true,
+   "why": "The European Central Bank's own tower in Frankfurt, seen from below against a cloudy sky.",
+   "file": "European Central Bank building, Frankfurt.jpg",
+   "at": "2026-12-19T10:46:22+00:00"
+  },
+  "c37fbaac8425dc6a2574": {
+   "ok": true,
+   "why": "ECB's euro sculpture with gold star in front of Frankfurt towers, the institution's own landmark",
+   "file": "European Central Bank, Frankfurt, Germany (6620592883).jpg",
+   "at": "2026-12-19T10:46:27+00:00"
+  },
+  "d9d7a34022c37d7c6e53": {
+   "ok": true,
+   "why": "ECB's own twisted glass headquarters tower in Frankfurt, seen across the river Main",
+   "file": "Frankfurt - New headquarters for the European Central Bank (ECB) (16334894341).jpg",
+   "at": "2026-12-19T10:46:32+00:00"
   }
  },
  "days": {
@@ -7758,8 +7800,8 @@
    "error": 0
   },
   "2026-12-19": {
-   "calls": 9,
-   "refused": 1,
+   "calls": 16,
+   "refused": 3,
    "error": 0
   }
  }
