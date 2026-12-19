@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T17:01:03+00:00",
-   "checked": 9,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T17:02:16+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,26 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T06:03:53+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/tokyo-tax-revenue/",
-   "headline": "Japan plans to expand redistribution of Tokyo's tax revenue",
-   "claim": "H",
-   "text": "Japan plans to expand redistribution of Tokyo's tax revenue",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T12:53:04+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/17/congo-suspends-tv5monde-over-report-on-probe-into-presidents-family/",
-   "headline": "DR Congo suspends TV5Monde for 78 days",
-   "claim": "C",
-   "text": "DR Congo suspends TV5Monde for 78 days over report",
-   "why": "Adds cause 'over report', which the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T13:33:39+00:00"
-  },
   {
    "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
    "headline": "Bank of England Governor and Chancellor swap letters on CPI inflation",
@@ -3788,6 +3771,22 @@
    "why": "source says 'remained' (past); copy says 'remains' (present)",
    "verdict": "line dropped",
    "at": "2026-12-19T05:28:28+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "headline": "SEC drops trade-through restriction for national market system stocks",
+   "claim": "H",
+   "text": "SEC drops trade-through restriction for national market system stocks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T06:03:53+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+   "headline": "Judge orders Trump administration to restore more than $7 billion in grants",
+   "claim": "H",
+   "text": "Judge orders Trump administration to restore more than $7 billion in grants",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T06:03:53+00:00"
   }
  ]
 }

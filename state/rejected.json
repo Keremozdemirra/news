@@ -9,11 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.lemonde.fr/en/international/article/2026/12/18/congress-passes-ban-on-us-imports-of-chinese-autos_6806890_4.html": {
-  "at": "2026-12-18T05:30:09+00:00",
-  "n": 1,
-  "why": "repeats recent headline R15"
- },
  "https://businessday.ng/africa/article/world-in-brief-us-congress-defies-trump-on-epstein-files-burnham-targets-lords-south-africa-rebukes-nigeria-kenya-over-g20-silence-and-other-stories/": {
   "at": "2026-12-18T06:07:28+00:00",
   "n": 2,
@@ -215,7 +210,7 @@
   "why": "repeats recent headline R6"
  },
  "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html": {
-  "at": "2026-12-18T23:39:57+00:00",
+  "at": "2026-12-19T06:04:00+00:00",
   "n": 2,
   "why": "not relevant to the audience"
  },
@@ -248,5 +243,15 @@
   "at": "2026-12-19T05:28:02+00:00",
   "n": 4,
   "why": "repeats recent headline R15"
+ },
+ "https://www.japantimes.co.jp/sports/2026/12/19/soccer/whitecaps-win-mls-cup/": {
+  "at": "2026-12-19T06:04:00+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b": {
+  "at": "2026-12-19T06:04:00+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

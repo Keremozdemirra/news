@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-19-0604-1",
+ "batch": "2026-12-19-0604",
+ "n": 1,
+ "created": "2026-12-19T06:04:15+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Marsh receives 141 US cyber insurance claims in one week\n\nMarsh · Business\n\nMarsh, the world's biggest insurance broker, saw claims run at more than 10 times its 2025 weekly average of 13. US cyber insurance claims hit a record after a surge in AI-powered attacks.\n\nReported by Financial Times.\nFull article and sources: boardread.news/s/2026-12-19-0604-1\n\nSend this on if you buy cyber insurance or underwrite it.\n\n#marsh #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261219/p1#a261219p1"
+ ],
+ "links": [
+  "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94?syn-25a6b1a6=1",
+  "https://www.techmeme.com/261219/p1#a261219p1"
+ ],
+ "headlines": [
+  "Marsh receives 141 US cyber insurance claims in one week"
+ ],
+ "share_for": "if you buy cyber insurance or underwrite it",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.137,
+ "figure": "141",
+ "company": "Marsh",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Marsh",
+  "Financial Times"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Marsh, the world's biggest insurance broker, saw claims run at more than 10 times its 2025 weekly average of 13.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "US cyber insurance claims hit a record after a surge in AI-powered attacks.",
+ "supported": "cb9f28df3dbd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-18T05:00:22+00:00"
+  ],
+  [
+   "Financial Times",
+   "2026-12-19T05:50:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 15,
+    "s": "141",
+    "quote": "World's biggest insurance broker Marsh received 141 US cyber insurance claims last …",
+    "outlet": "Financial Times",
+    "url": "https://www.techmeme.com/261219/p1#a261219p1",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 109,
+    "s": "13",
+    "quote": "… 10x+ its 2025 weekly average of 13 …",
+    "outlet": "Financial Times",
+    "url": "https://www.techmeme.com/261219/p1#a261219p1",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-19T06:04:15+00:00",
+ "story": ""
+}
