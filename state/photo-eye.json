@@ -7979,6 +7979,12 @@
    "why": "New York City Hall building, the city council's seat, matching the NYC ban story.",
    "file": "New York City Hall November 2025.jpg",
    "at": "2026-12-19T21:33:36+00:00"
+  },
+  "454feba183d1f6ccb8d9": {
+   "ok": true,
+   "why": "Close portrait of a man in a navy polo, filed as Steve McClaren, the story's subject.",
+   "file": "Steve McClaren 2012 1 (cropped).jpg",
+   "at": "2026-12-19T22:07:41+00:00"
   }
  },
  "days": {
@@ -8028,7 +8034,7 @@
    "error": 0
   },
   "2026-12-19": {
-   "calls": 54,
+   "calls": 55,
    "refused": 14,
    "error": 0
   }

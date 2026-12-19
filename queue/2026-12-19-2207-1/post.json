@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-19-2207-1",
+ "batch": "2026-12-19-2207",
+ "n": 1,
+ "created": "2026-12-19T22:07:51+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Steve McClaren 2012 1 (cropped).jpg",
+   "credit": "Photo: Thomas Rodenbücher, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Thomas Rodenbücher",
+    "licence": "CC BY 2.0",
+    "file": "Steve McClaren 2012 1 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Steve_McClaren_2012_1_%28cropped%29.jpg",
+    "title": "Steve McClaren 2012 1 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Rotherham replace sacked Alex Bruce with Steve McClaren on interim basis\n\nRotherham United, Steve McClaren · Sport\n\nFormer England manager Steve McClaren, 65, takes over after Rotherham dismissed Alex Bruce following a 3-1 defeat at Port Vale. Rotherham sit bottom of League Two, having won three of 19 games this season after two relegations in three seasons.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-19-2207-1\n\nSend this on if you follow Rotherham or League Two.\n\n#rotherhamunited #mcclaren #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club"
+ ],
+ "headlines": [
+  "Rotherham replace sacked Alex Bruce with Steve McClaren on interim basis"
+ ],
+ "cover": "Rotherham replace sacked Bruce with interim McClaren",
+ "share_for": "if you follow Rotherham or League Two",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Steve McClaren 2012 1 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Steve McClaren 2012 1 (cropped).jpg",
+ "score": 8.065,
+ "figure": "",
+ "company": "Rotherham United",
+ "ticker": null,
+ "person": "Steve McClaren",
+ "person_role": "English football manager, Rotherham head of football",
+ "image_query": "AESSEAL New York Stadium",
+ "orgs": [],
+ "venue": "AESSEAL New York Stadium",
+ "logo_names": [],
+ "dek": "Former England manager Steve McClaren, 65, takes over after Rotherham dismissed Alex Bruce following a 3-1 defeat at Port Vale.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "McClaren has been Rotherham's head of football since May. He is tasked with helping steer the club to safety. Rotherham sit bottom of League Two, having won three of 19 games this season after two relegations in three seasons.",
+ "supported": "aecdc1042b3f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-19T20:35:02+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-19T21:28:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 39,
+    "s": "65",
+    "quote": "… to McClaren after sacking Alex Bruce 65-year-old manager is club’s head of …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 166,
+    "s": "19",
+    "quote": "… and have recorded just three wins this season from 19 games.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
+  "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Thomas Rodenbücher, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Steve McClaren 2012 1 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Thomas Rodenbücher",
+  "licence": "CC BY 2.0",
+  "file": "Steve McClaren 2012 1 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Steve_McClaren_2012_1_%28cropped%29.jpg",
+  "title": "Steve McClaren 2012 1 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-19T22:07:51+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

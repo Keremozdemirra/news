@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T09:21:34+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T09:22:42+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T22:07:13+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
-   "headline": "Bank of England holds rate at 4% against hike expectations",
-   "claim": "C",
-   "text": "Bank of England holds rate at 4% against expectations",
-   "why": "drops 'hike' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T20:42:56+00:00"
-  },
   {
    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
    "headline": "ECB raises its deposit rate to 2.75%",
@@ -3779,6 +3770,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-19T21:32:53+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
+   "headline": "Rotherham replace sacked Alex Bruce with Steve McClaren on interim basis",
+   "claim": "S3",
+   "text": "Assistant Steve Agnew was dismissed along with Bruce, who lasted less than five months in the job, BBC Sport said.",
+   "why": "Agnew dismissal is in Guardian only; BBC Sport source omits it.",
+   "verdict": "line dropped",
+   "at": "2026-12-19T22:07:13+00:00"
   }
  ]
 }
