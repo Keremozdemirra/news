@@ -1,55 +1,11 @@
 {
- "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html": {
-  "at": "2026-12-17T00:50:41+00:00",
-  "first": "2026-12-16T18:08:40+00:00",
-  "headline": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
-  "why": "select: skip topic 'Kills Four'",
-  "newsrooms": 4,
-  "score": 10.1,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-17T04:16:29+00:00",
-  "first": "2026-12-16T18:42:19+00:00",
-  "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-  "why": "select: skip topic 'killed'",
-  "newsrooms": 4,
-  "score": 10.15,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss": {
-  "at": "2026-12-17T03:41:39+00:00",
-  "first": "2026-12-17T00:41:54+00:00",
-  "headline": "Outrage after Israeli strike on UN facility in Syria kills four",
-  "why": "select: skip topic 'kills four'",
-  "newsrooms": 4,
-  "score": 10.14,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html": {
-  "at": "2026-12-17T21:36:51+00:00",
-  "first": "2026-12-17T04:16:29+00:00",
-  "headline": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
-  "why": "select: skip topic 'kills at least four'",
-  "newsrooms": 4,
-  "score": 10.05,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://businessday.ng/africa/article/world-in-brief-russia-ukraine-swap-2000-prisoners-new-york-probes-nvidia-board-anthrax-meat-kills-five-in-kenya-and-other-stories/": {
-  "at": "2026-12-17T06:59:10+00:00",
-  "first": "2026-12-17T06:59:10+00:00",
-  "headline": "WORLD IN BRIEF: Russia, Ukraine swap 2,000 prisoners, New York probes Nvidia board, anthrax meat kills five in Kenya and other stories",
-  "why": "select: skip topic 'kills five'",
-  "newsrooms": 4,
-  "score": 9.56,
+ "https://www.lemonde.fr/en/international/article/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-2024-murder-of-unitedhealthcare-ceo-in-new-york_6807814_4.html": {
+  "at": "2026-12-19T01:22:21+00:00",
+  "first": "2026-12-19T01:22:21+00:00",
+  "headline": "Luigi Mangione sentenced to 35 years in prison over 2024 murder of UnitedHealthcare CEO in New York",
+  "why": "select: skip topic 'murder'",
+  "newsrooms": 10,
+  "score": 13.34,
   "dek": "",
   "person": "",
   "company": ""

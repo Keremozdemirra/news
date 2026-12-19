@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-19-0124-1",
+ "batch": "2026-12-19-0124",
+ "n": 1,
+ "created": "2026-12-19T01:24:53+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump warns South Korea he will pull US troops over trade deficit\n\nDonald Trump · Politics\n\nUS President Donald Trump said at Mar-a-Lago that troops leave unless Seoul cuts the deficit and takes on more of the financial burden. Trump said he plans to meet North Korean leader Kim Jong-un sometime next year.\n\nEarlier on BoardRead: BoardRead's 25th report on Donald Trump in seven days. On 15 Dec: Trump says he does not like some of his fellow G20 leaders.\n\nReported by The Guardian; Bloomberg; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-19-0124-1\n\nSend this on if you trade with South Korea or follow US alliances.\n\n#donaldtrump #trade #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
+  "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+ ],
+ "headlines": [
+  "Trump warns South Korea he will pull US troops over trade deficit"
+ ],
+ "cover": "Trump warns of US troop pullout from South Korea",
+ "share_for": "if you trade with South Korea or follow US alliances",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.986,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American businessman, 47th President of the United States",
+ "image_query": "Mar-a-Lago",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "US President Donald Trump said at Mar-a-Lago that troops leave unless Seoul cuts the deficit and takes on more of the financial burden.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump made the remarks in a meeting with South Korean President Lee Jae Myung. Trump has threatened such a withdrawal since his first term. Trump said he plans to meet North Korean leader Kim Jong-un sometime next year.",
+ "supported": "c115132b0463",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Bloomberg",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-18T22:57:06+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-19T00:52:41+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-19T01:17:07+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-1523-3/",
+  "ref": "2026-12-15-1523-3",
+  "text": "BoardRead's 25th report on Donald Trump in seven days. On 15 Dec: Trump says he does not like some of his fellow G20 leaders."
+ },
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-19T01:24:53+00:00",
+ "story": ""
+}
