@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T13:26:59+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-hikes-for-third-time-to-combat-iran-war-boost-to-inflation",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-17/ecb-hikes-for-third-time-to-combat-iran-war-boost-to-inflation"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-17T13:26:59+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/bloomberg-brief-12-17-2026-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-17/bloomberg-brief-12-17-2026-video"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-17T14:02:03+00:00",
    "url": "https://www.bloomberg.com/news/videos/2026-12-17/ecb-raises-interest-rates-for-third-time-this-year-video",
    "urls": [

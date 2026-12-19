@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-19-person",
+ "kind": "story",
+ "created": "2026-12-19T13:36:48+00:00",
+ "publish_after": "2026-12-19T13:36:48+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "In the news: Donald Trump"
+ ],
+ "refs": [
+  "2026-12-19-0015-1"
+ ],
+ "photo_of": "2026-12-19-0015-1",
+ "qa": {
+  "key": "ba26716852b8b17c97157ae7",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-19T13:38:20+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0142,
+  "attempts": 1,
+  "dry": false
+ }
+}

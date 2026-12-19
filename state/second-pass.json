@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T00:45:00+00:00",
-   "checked": 6,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T00:46:33+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,18 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T13:37:39+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-   "headline": "Congress passes ban on Chinese cars in the US until at least 2042",
-   "claim": "C",
-   "text": "Congress passes Chinese car ban until at least 2042",
-   "why": "Drops 'in the US' scope; implies a broader ban.",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T18:12:32+00:00"
-  },
   {
    "url": "http://www.africanews.com/2026/12/17/ivorian-court-annuls-tidjane-thiams-election-as-pdci-rda-leader/",
    "headline": "Ivorian court voids Tidjane Thiam's win",
@@ -3782,6 +3773,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-19T13:03:50+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
+   "headline": "Coons expects Senate hearing on how Trump took US to war in Iran",
+   "claim": "H",
+   "text": "Coons said a hearing on the war's origins is coming, and he named the conflict as an example of the administration failing to work with longtime partners.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T13:37:39+00:00"
   }
  ]
 }
