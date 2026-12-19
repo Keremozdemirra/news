@@ -98,5 +98,6 @@
  "web_reason": "Sport is a website-only topic and may not enter a social queue",
  "held": [
   "report opens leaning on a sentence that is not there: 'The Dodgers and Giants had held special uniform exemptions for Pride Night since 2023, and those exceptions are now gone.'"
- ]
+ ],
+ "reaudits": 1
 }
