@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T01:24:10+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T01:25:24+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T01:59:30+00:00",
    "checked": 7,
    "held": 0,
@@ -1199,45 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T15:22:59+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T15:24:08+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
-   "headline": "Fleetwood Town play Everton in Carabao Cup quarter-final",
-   "claim": "H",
-   "text": "Fleetwood reached the last eight by beating Arsenal on penalties in the previous round, and Everton now face them in the quarter-final.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T18:49:31+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
-   "headline": "US House votes 405-7 to ban Chinese cars until at least 2042",
-   "claim": "C",
-   "text": "US House votes 405-7 to ban Chinese cars",
-   "why": "drops 'until at least 2042' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T18:58:35+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
-   "headline": "Microsoft 365 Copilot seats grow 15% on quarter, The Information says",
-   "claim": "W",
-   "text": "Investors tracking Copilot adoption lack an official seat count from Microsoft.",
-   "why": "Sources never mention investors; copy adds that audience",
-   "verdict": "line dropped",
-   "at": "2026-12-17T18:58:35+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
-   "headline": "US House votes 405-7 to ban Chinese cars until at least 2042",
-   "claim": "H",
-   "text": "Congress cleared the bill after the Senate passed it unanimously a day earlier, and Commerce could extend the ban indefinitely on security grounds.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T18:58:35+00:00"
-  },
   {
    "url": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
    "headline": "Lutnick blames Bessent and other officials for Nvidia chips reaching China",
@@ -3781,6 +3745,41 @@
    "text": "SEC rescinds two Regulation NMS rules, including its trade-through limit",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T14:50:19+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/-avengers-and-dune-eye-box-office-records-video",
+   "headline": "Avengers: Doomsday earns $75 million in previews, a record",
+   "claim": "S1",
+   "text": "Bloomberg's Chris Palmeri says disappointing reviews could affect the future of Disney's Marvel franchise.",
+   "why": "Describes a Bloomberg segment, not the previews record event",
+   "verdict": "line dropped",
+   "at": "2026-12-19T15:22:59+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/-avengers-and-dune-eye-box-office-records-video",
+   "headline": "Avengers: Doomsday earns $75 million in previews, a record",
+   "claim": "S2",
+   "text": "The discussion covered the competition for premium IMAX screens and Hollywood's reliance on big-budget blockbusters.",
+   "why": "Describes segment topics, not the previews record event",
+   "verdict": "line dropped",
+   "at": "2026-12-19T15:22:59+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
+   "headline": "Joe Terranova says the market this week shows stabilization",
+   "claim": "H",
+   "text": "Terranova described the market as abnormal yet resilient, and said the S&P 500 is about to do something it has never done before.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T15:22:59+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "headline": "SEC rescinds trade-through rule for national market system stocks",
+   "claim": "H",
+   "text": "SEC rescinds trade-through rule for national market system stocks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T15:22:59+00:00"
   }
  ]
 }

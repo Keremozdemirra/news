@@ -7889,6 +7889,36 @@
    "why": "Nova Scotia law courts in Halifax, Canada; story concerns Nigeria's Supreme Court.",
    "file": "Nova Scotia Court of Appeal building.jpg",
    "at": "2026-12-19T14:51:07+00:00"
+  },
+  "3b03e66760d3798794ec": {
+   "ok": true,
+   "why": "Theater exterior with a visible IMAX sign, matching the story's IMAX and film-release subject.",
+   "file": "Paccar IMAX Theater 04.jpg",
+   "at": "2026-12-19T15:23:08+00:00"
+  },
+  "0a762d7acad4920387c0": {
+   "ok": false,
+   "why": "Commemorative CIA 65th anniversary medallion in NYSE Euronext box; unrelated to Terranova or S&P 500 market story",
+   "file": "Medallion commemorating observance of CIA's 65 anniversary at the New York Stock Exchange - Flickr - The Central Intelligence Agency.jpg",
+   "at": "2026-12-19T15:23:18+00:00"
+  },
+  "6ab63d79be1cac0946bc": {
+   "ok": true,
+   "why": "New York Stock Exchange building facade with flags, the institution's own building named in the story.",
+   "file": "New York Stock Exchange (10197531115).jpg",
+   "at": "2026-12-19T15:23:23+00:00"
+  },
+  "2b20f5145e4a07c897bf": {
+   "ok": true,
+   "why": "Manchester City dressing room with crest and shirts at the Etihad Stadium, the team's ground",
+   "file": "Etihad Stadium (31322336197).jpg",
+   "at": "2026-12-19T15:24:16+00:00"
+  },
+  "dd0c0efcce036f55cd59": {
+   "ok": true,
+   "why": "Batter in whites with 'HEAD 62' on shirt at a cricket match, matching file title.",
+   "file": "1 21 Travis Head.jpg",
+   "at": "2026-12-19T15:24:21+00:00"
   }
  },
  "days": {
@@ -7938,8 +7968,8 @@
    "error": 0
   },
   "2026-12-19": {
-   "calls": 39,
-   "refused": 7,
+   "calls": 44,
+   "refused": 8,
    "error": 0
   }
  }

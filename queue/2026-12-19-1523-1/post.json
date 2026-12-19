@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-19-1523-1",
+ "batch": "2026-12-19-1523",
+ "n": 1,
+ "created": "2026-12-19T15:23:30+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Iraq offers new oil contracts to win back US companies\n\nIraq's leaders say the contracts will boost revenue and help fund pipelines that bypass the Strait of Hormuz. Iraq is courting Exxon and Chevron for its vast crude fields.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-19-1523-1\n\nSend this on if you follow Exxon or Chevron.\n\n#oil #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour"
+ ],
+ "headlines": [
+  "Iraq offers new oil contracts to win back US companies"
+ ],
+ "share_for": "if you follow Exxon or Chevron",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.233,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil field",
+ "orgs": [
+  "Exxon",
+  "Chevron",
+  "OPEC"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Iraq's leaders say the contracts will boost revenue and help fund pipelines that bypass the Strait of Hormuz.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Iraq is courting Exxon and Chevron for its vast crude fields. Relations between Iraq and OPEC are souring, and the contracts could raise tensions with the group.",
+ "supported": "737ad80863d0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-19T14:56:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-19T15:23:30+00:00",
+ "story": ""
+}

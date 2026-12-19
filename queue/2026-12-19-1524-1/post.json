@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-19-1524-1",
+ "batch": "2026-12-19-1524",
+ "n": 1,
+ "created": "2026-12-19T15:24:37+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Etihad Stadium (31322336197).jpg",
+   "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel from Glasgow, United Kingdom",
+    "licence": "CC BY 2.0",
+    "file": "Etihad Stadium (31322336197).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium_%2831322336197%29.jpg",
+    "title": "Etihad Stadium (31322336197)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Rayan Cherki starts for Man City against Hull in Premier League\n\nManchester City, Rayan Cherki · Sport\n\nRayan Cherki last started a Premier League game in City's defeat at Nottingham Forest on 7 November. Man City start Donnarumma, Khusanov, Dias, Guehi, Gvardiol, Fernandez, Anderson, Ndiaye, Cherki, Doku and Haaland in a 4-2-3-1.\n\nReported by The Guardian; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-19-1524-1\n\nSend this on if you follow Manchester City or Hull.\n\n#manchestercity #rayancherki #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates"
+ ],
+ "links": [
+  "https://www.skysports.com/football/leeds-united-vs-fulham/live/559599",
+  "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates"
+ ],
+ "headlines": [
+  "Rayan Cherki starts for Man City against Hull in Premier League"
+ ],
+ "cover": "Rayan Cherki starts for Man City against Hull",
+ "share_for": "if you follow Manchester City or Hull",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Etihad Stadium (31322336197).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Etihad Stadium (31322336197).jpg",
+ "score": 9.628,
+ "figure": "",
+ "company": "Manchester City",
+ "ticker": null,
+ "person": "Rayan Cherki",
+ "person_role": "French footballer, Manchester City midfielder",
+ "image_query": "Etihad Stadium",
+ "orgs": [],
+ "venue": "Etihad Stadium",
+ "logo_names": [],
+ "dek": "Rayan Cherki last started a Premier League game in City's defeat at Nottingham Forest on 7 November.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Hull bring in Mohamed Belloumi for the injured Oli McBurnie. Man City start Donnarumma, Khusanov, Dias, Guehi, Gvardiol, Fernandez, Anderson, Ndiaye, Cherki, Doku and Haaland in a 4-2-3-1.",
+ "supported": "b996c81431a3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-19T13:00:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-19T15:01:27+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
+  "https://www.skysports.com/football/leeds-united-vs-fulham/live/559599"
+ ],
+ "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Etihad Stadium (31322336197).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel from Glasgow, United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "Etihad Stadium (31322336197).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium_%2831322336197%29.jpg",
+  "title": "Etihad Stadium (31322336197)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-19T15:24:37+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
