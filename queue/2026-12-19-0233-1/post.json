@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-19-0233-1",
+ "batch": "2026-12-19-0233",
+ "n": 1,
+ "created": "2026-12-19T02:33:33+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Jaguars will be without Trevor Lawrence for Week 15\n\nJacksonville Jaguars, Trevor Lawrence · Sport\n\nJahmyr Gibbs of the Lions is back in action. Myles Garrett of the Rams is questionable.\n\nReported by CBS Sports.\nFull article and sources: boardread.news/s/2026-12-19-0233-1\n\nSend this on if you follow the Jaguars or the Lions.\n\n#lawrence #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/"
+ ],
+ "headlines": [
+  "Jaguars will be without Trevor Lawrence for Week 15"
+ ],
+ "share_for": "if you follow the Jaguars or the Lions",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.416,
+ "figure": "",
+ "company": "Jacksonville Jaguars",
+ "ticker": null,
+ "person": "Trevor Lawrence",
+ "person_role": "American quarterback, Jacksonville Jaguars",
+ "image_query": "EverBank Stadium",
+ "orgs": [],
+ "venue": "EverBank Stadium",
+ "logo_names": [],
+ "dek": "Jacksonville Jaguars quarterback Trevor Lawrence is out with a concussion, the NFL Week 15 injury report says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Jahmyr Gibbs of the Lions is back in action. Myles Garrett of the Rams is questionable.",
+ "supported": "9e047206012b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-19T02:00:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-19T02:33:33+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}
