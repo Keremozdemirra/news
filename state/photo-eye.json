@@ -7679,6 +7679,12 @@
    "why": "Air traffic control tower at Daniel K. Inouye airport; relevant to FAA air traffic control story.",
    "file": "Daniel K. Inouye International Airport Air Traffic Control Tower 2025.jpg",
    "at": "2026-12-19T04:17:45+00:00"
+  },
+  "80820e6759ed00d4313f": {
+   "ok": true,
+   "why": "Stadio Olimpico in Rome, Lazio's home ground, exterior view of the stadium",
+   "file": "Stadio Olimpico - Fontana del Globo - panoramio.jpg",
+   "at": "2026-12-19T05:29:42+00:00"
   }
  },
  "days": {
@@ -7728,7 +7734,7 @@
    "error": 0
   },
   "2026-12-19": {
-   "calls": 4,
+   "calls": 5,
    "refused": 0,
    "error": 0
   }

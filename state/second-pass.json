@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T16:27:56+00:00",
-   "checked": 9,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T16:31:41+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T17:01:03+00:00",
    "checked": 9,
    "held": 6,
@@ -1199,26 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T05:28:02+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T05:28:28+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/eu-sanctions-kyrgyzstans-biggest-private-bank-over-russia-sanctions-evasion",
-   "headline": "EU bans transactions with Kyrgyzstan's largest private bank, MBank",
-   "claim": "H",
-   "text": "EU bans transactions with Kyrgyzstan's largest private bank, MBank",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T12:53:04+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/china-fines-kuaishou-417-million-yuan-for-food-safety-violations",
-   "headline": "China fines Kuaishou 417 million yuan ($62.2 million) over food safety",
-   "claim": "H",
-   "text": "China's market regulator fined Kuaishou 417 million yuan for not vetting food delivery merchants as a food safety crackdown widens.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T12:53:04+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/tokyo-tax-revenue/",
    "headline": "Japan plans to expand redistribution of Tokyo's tax revenue",
@@ -3788,6 +3771,23 @@
    "text": "SEC adopts amendments rescinding Regulation NMS Rules 611 and 610(e)",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T04:52:59+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/second-google-engineer-resigns-publicly-amid-ai-concerns-11797645453062.html",
+   "headline": "A second Google engineer quits publicly over AI concerns",
+   "claim": "H",
+   "text": "A second Google engineer quits publicly over AI concerns",
+   "why": "source says 'amid', headline says 'over', asserting causation",
+   "at": "2026-12-19T05:28:02+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+   "headline": "Lazio beat Frosinone 6-2 in Serie A as Rovella scores twice",
+   "claim": "S1",
+   "text": "Gennaro Gattuso's side remains the only unbeaten team in Europe's top five leagues.",
+   "why": "source says 'remained' (past); copy says 'remains' (present)",
+   "verdict": "line dropped",
+   "at": "2026-12-19T05:28:28+00:00"
   }
  ]
 }

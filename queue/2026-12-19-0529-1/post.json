@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-19-0529-1",
+ "batch": "2026-12-19-0529",
+ "n": 1,
+ "created": "2026-12-19T05:29:54+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Stadio Olimpico - Fontana del Globo - panoramio.jpg",
+   "credit": "Photo: Mister No, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Mister No",
+    "licence": "CC BY 3.0",
+    "file": "Stadio Olimpico - Fontana del Globo - panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_-_Fontana_del_Globo_-_panoramio.jpg",
+    "title": "Stadio Olimpico - Fontana del Globo - panoramio",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lazio beat Frosinone 6-2 in Serie A as Rovella scores twice\n\nLazio, Nicolò Rovella · Sport\n\nNicolò Rovella scored twice as Lazio won 6-2 at sixth-placed Frosinone on Friday. Lazio, expected to struggle with a fan boycott and transfer market restrictions, lead Serie A on 42 points at the winter break.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-19-0529-1\n\nSend this on if you follow Lazio or Serie A.\n\n#lazio #rovella #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen"
+ ],
+ "headlines": [
+  "Lazio beat Frosinone 6-2 in Serie A as Rovella scores twice"
+ ],
+ "cover": "Lazio beat Frosinone 6-2 as Rovella scores twice",
+ "share_for": "if you follow Lazio or Serie A",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Stadio Olimpico - Fontana del Globo - panoramio.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Stadio Olimpico - Fontana del Globo - panoramio.jpg",
+ "score": 7.515,
+ "figure": "6-2",
+ "company": "Lazio",
+ "ticker": null,
+ "person": "Nicolò Rovella",
+ "person_role": "Italian footballer, Lazio midfielder",
+ "image_query": "Stadio Olimpico",
+ "orgs": [],
+ "venue": "Stadio Olimpico",
+ "logo_names": [],
+ "dek": "Nicolò Rovella scored twice as Lazio won 6-2 at sixth-placed Frosinone on Friday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lazio, expected to struggle with a fan boycott and transfer market restrictions, lead Serie A on 42 points at the winter break.",
+ "supported": "54b26b13d28c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-18T22:16:41+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 97,
+    "s": "42",
+    "quote": "… and enter the winter break on 42 points.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen"
+ ],
+ "credit": "Photo: Mister No, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Stadio Olimpico - Fontana del Globo - panoramio.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Mister No",
+  "licence": "CC BY 3.0",
+  "file": "Stadio Olimpico - Fontana del Globo - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_-_Fontana_del_Globo_-_panoramio.jpg",
+  "title": "Stadio Olimpico - Fontana del Globo - panoramio",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-19T05:29:54+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

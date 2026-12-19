@@ -4,25 +4,10 @@
   "n": 4,
   "why": "repeats recent headline R73"
  },
- "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/": {
-  "at": "2026-12-18T04:56:30+00:00",
-  "n": 5,
-  "why": "repeats recent headline R20"
- },
  "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-49ers-vs-chargers-nfl-week-15-thursday-night-football/": {
   "at": "2026-12-18T07:14:16+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bloomberg.com/news/videos/2026-12-18/boj-s-inflation-concerns-merit-hawkish-stance-analyst-video": {
-  "at": "2026-12-18T04:56:30+00:00",
-  "n": 1,
-  "why": "repeats recent headline R2"
- },
- "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf": {
-  "at": "2026-12-18T04:56:30+00:00",
-  "n": 1,
-  "why": "repeats recent headline R2"
  },
  "https://www.lemonde.fr/en/international/article/2026/12/18/congress-passes-ban-on-us-imports-of-chinese-autos_6806890_4.html": {
   "at": "2026-12-18T05:30:09+00:00",
@@ -258,5 +243,10 @@
   "at": "2026-12-19T04:17:47+00:00",
   "n": 2,
   "why": "repeats recent headline R55"
+ },
+ "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html": {
+  "at": "2026-12-19T05:28:02+00:00",
+  "n": 4,
+  "why": "repeats recent headline R15"
  }
 }
