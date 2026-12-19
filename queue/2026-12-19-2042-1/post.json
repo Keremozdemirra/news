@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-19-2042-1",
+ "batch": "2026-12-19-2042",
+ "n": 1,
+ "created": "2026-12-19T20:42:22+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Leeds beat 10-man Fulham 3-0 to move up to fifth\n\nLeeds United, Dominic Calvert-Lewin · Sport\n\nDominic Calvert-Lewin scored twice and missed a penalty, and Leeds extended their top-flight best unbeaten home run to 12 games. Fulham's Antonee Robinson received two cards for fouls before Kenny Tete gave Leeds a penalty.\n\nReported by BBC Sport; Sky Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-19-2042-1\n\nSend this on if you follow Leeds or Fulham.\n\n#leedsunited #calvertlewin #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/watch/video/13625827/leeds-3-0-fulham-premier-league-highlights",
+  "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report"
+ ],
+ "headlines": [
+  "Leeds beat 10-man Fulham 3-0 to move up to fifth"
+ ],
+ "share_for": "if you follow Leeds or Fulham",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.889,
+ "figure": "3-0",
+ "company": "Leeds United",
+ "ticker": null,
+ "person": "Dominic Calvert-Lewin",
+ "person_role": "English footballer, Leeds United striker",
+ "image_query": "Elland Road",
+ "orgs": [],
+ "venue": "Elland Road",
+ "logo_names": [],
+ "dek": "Dominic Calvert-Lewin scored twice and missed a penalty, and Leeds extended their top-flight best unbeaten home run to 12 games.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Fulham's Antonee Robinson received two cards for fouls before Kenny Tete gave Leeds a penalty.",
+ "supported": "9a9345f940a9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-19T17:24:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-19T17:34:56+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-19T20:00:31+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 119,
+    "s": "12",
+    "quote": "Leeds are 12 unbeaten at home in the Premier League …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/watch/video/13625827/leeds-3-0-fulham-premier-league-highlights",
+  "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-19T20:42:22+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

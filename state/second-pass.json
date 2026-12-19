@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T07:03:45+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T07:59:18+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,18 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T20:41:51+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
-   "headline": "House votes 405-7 to ban Chinese cars until at least 2042",
-   "claim": "H",
-   "text": "The bill passed the Senate unanimously a day earlier, lets Commerce extend the ban indefinitely on security grounds, and now goes to Trump.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T20:05:31+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
    "headline": "Philippine Senate removes Vice President Sara Duterte over unexplained wealth",
@@ -3778,6 +3769,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-19T19:32:38+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+   "headline": "Leeds beat 10-man Fulham 3-0 to move up to fifth",
+   "claim": "H",
+   "text": "Dominic Calvert-Lewin scored twice and missed a penalty, and Leeds extended their top-flight best unbeaten home run to 12 games.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T20:41:51+00:00"
   }
  ]
 }
