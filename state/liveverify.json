@@ -5268,12 +5268,12 @@
   "2026-12-19-format-guide|og|2026-12-19-format-guide": {
    "post": "2026-12-19-format-guide",
    "platform": "og",
-   "at": "2026-12-19T12:05:39+00:00",
+   "at": "2026-12-19T12:35:40+00:00",
    "sent": "2026-12-19T10:51:57+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-19-0015-1|threads|18023628332961098": {
@@ -5309,12 +5309,12 @@
   "2026-12-19-0015-1|og|2026-12-19-0015-1": {
    "post": "2026-12-19-0015-1",
    "platform": "og",
-   "at": "2026-12-19T12:05:39+00:00",
+   "at": "2026-12-19T12:35:40+00:00",
    "sent": "2026-12-19T11:02:23+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   }
  },
@@ -5503,15 +5503,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-19T03:06:03+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
-  {
    "at": "2026-12-19T03:35:34+00:00",
    "looked": 0,
    "ok": 0,
@@ -5681,8 +5672,17 @@
    "unreadable": 3,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-19T12:35:40+00:00",
+   "looked": 2,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 2,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-19T12:05:39+00:00"
+ "last_run": "2026-12-19T12:35:40+00:00"
 }
