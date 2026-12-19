@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T11:10:42+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T11:45:21+00:00",
-   "checked": 7,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T11:47:07+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,25 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T00:49:06+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T00:50:09+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
-   "headline": "At least $1.2 billion in AI chips reached China via Taiwan, reports say",
-   "claim": "H",
-   "text": "At least $1.2 billion in AI chips reached China via Taiwan, reports say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T10:57:13+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/eu-membership-negotiations-ukraine/",
-   "headline": "EU leaders agree to open all remaining membership talks with Ukraine",
-   "claim": "H",
-   "text": "EU leaders agree to open all remaining membership talks with Ukraine",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T10:57:13+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/temasek-backed-ust-global-said-to-weigh-1-billion-ipo-in-india",
    "headline": "Temasek-backed UST Global reportedly weighs India IPO of up to $1 billion",
@@ -3787,6 +3771,23 @@
    "text": "US soldier is found guilty of wire fraud over $400,000 Maduro bet",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T00:14:10+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+   "headline": "US soldier found guilty of wire fraud over $400,000 Polymarket bets on Maduro",
+   "claim": "H",
+   "text": "US soldier found guilty of wire fraud over $400,000 Polymarket bets on Maduro",
+   "why": "sources say one $400,000 bet; headline says over $400,000 bets",
+   "at": "2026-12-19T00:49:06+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
+   "headline": "Diagonal Therapeutics files to go public in the US",
+   "claim": "H",
+   "text": "The Sanofi-backed drug developer could be among the first companies to list in the new year, after submitting its IPO paperwork.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T00:49:06+00:00"
   }
  ]
 }
