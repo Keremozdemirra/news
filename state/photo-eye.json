@@ -7919,6 +7919,12 @@
    "why": "Batter in whites with 'HEAD 62' on shirt at a cricket match, matching file title.",
    "file": "1 21 Travis Head.jpg",
    "at": "2026-12-19T15:24:21+00:00"
+  },
+  "82f53efca39394222230": {
+   "ok": true,
+   "why": "Close-up of Mary Earps per the file title, in an older Wolfsburg training top.",
+   "file": "Mary Earps 20181118.jpg",
+   "at": "2026-12-19T16:01:18+00:00"
   }
  },
  "days": {
@@ -7968,7 +7974,7 @@
    "error": 0
   },
   "2026-12-19": {
-   "calls": 44,
+   "calls": 45,
    "refused": 8,
    "error": 0
   }

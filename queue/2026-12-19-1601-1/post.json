@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-19-1601-1",
+ "batch": "2026-12-19-1601",
+ "n": 1,
+ "created": "2026-12-19T16:01:30+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mary Earps saves a penalty\n\nLondon City Lionesses, Mary Earps · Sport\n\nThe London City goalkeeper stopped Lynn Wilms before halftime, her sixth penalty save in four days, and Jana Fernández headed the 1-0 win at Aston Villa.\n\nReported by The Guardian; BBC Sport; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-19-1601-1\n\nSend this on if you follow the Women's Super League.\n\n#maryearps #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa"
+ ],
+ "links": [
+  "https://www.bbc.co.ukundefined/?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/aston-villa-women-vs-london-city-lionesses/report/575840",
+  "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa"
+ ],
+ "headlines": [
+  "Mary Earps saves a penalty"
+ ],
+ "share_for": "if you follow the Women's Super League",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Mary Earps 20181118.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Mary Earps 20181118.jpg",
+ "score": 8.937,
+ "figure": "",
+ "company": "London City Lionesses",
+ "ticker": null,
+ "person": "Mary Earps",
+ "person_role": "English goalkeeper, London City Lionesses, former England",
+ "image_query": "Villa Park",
+ "orgs": [],
+ "venue": "Villa Park",
+ "logo_names": [],
+ "dek": "The London City goalkeeper stopped Lynn Wilms before halftime, her sixth penalty save in four days, and Jana Fernández headed the 1-0 win at Aston Villa.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "a1069cdff2ce",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-19T14:36:55+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-19T15:30:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-19T15:36:58+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+  "https://www.bbc.co.ukundefined/?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/aston-villa-women-vs-london-city-lionesses/report/575840"
+ ],
+ "credit": "Photo: EL Loko, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Mary Earps 20181118.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "EL Loko",
+  "licence": "CC BY 4.0",
+  "file": "Mary Earps 20181118.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Mary_Earps_20181118.jpg",
+  "title": "Mary Earps 20181118",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

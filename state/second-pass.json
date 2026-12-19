@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T01:59:30+00:00",
-   "checked": 7,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T02:02:25+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T02:36:29+00:00",
    "checked": 8,
    "held": 2,
@@ -1199,34 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T16:00:48+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T16:01:13+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
-   "headline": "Lutnick blames Bessent and other officials for Nvidia chips reaching China",
-   "claim": "H",
-   "text": "Lutnick said Bessent was wrong about how he handled the export blacklist, while the attorney general doubted his claim of a coming indictment.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T18:58:35+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
-   "headline": "Nvidia proposes to share revenue with cloud providers",
-   "claim": "H",
-   "text": "Nvidia proposes to share revenue with cloud providers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T18:58:35+00:00"
-  },
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
-   "headline": "Belgian FA considers legal action",
-   "claim": "H",
-   "text": "Belgian FA considers legal action",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T19:01:30+00:00"
-  },
   {
    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
    "headline": "ECB raises deposit rate to 2.75% for the third time in 2026",
@@ -3780,6 +3755,32 @@
    "text": "SEC rescinds trade-through rule for national market system stocks",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T15:22:59+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "headline": "SEC adopts amendments to drop two Regulation NMS trading rules",
+   "claim": "H",
+   "text": "SEC adopts amendments to drop two Regulation NMS trading rules",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T16:00:48+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+   "headline": "Mary Earps saves a penalty",
+   "claim": "C",
+   "text": "Earps saves penalty as London City beat Villa 1-0",
+   "why": "Adds London City's 1-0 win, which headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-19T16:01:13+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+   "headline": "Mary Earps saves a penalty",
+   "claim": "H",
+   "text": "The London City goalkeeper stopped Lynn Wilms before halftime, her sixth penalty save in four days, and Jana Fernández headed the 1-0 win at Aston Villa.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T16:01:13+00:00"
   }
  ]
 }
