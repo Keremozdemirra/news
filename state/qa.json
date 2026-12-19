@@ -122,14 +122,14 @@
    "dry": 0
   },
   "2026-12-19": {
-   "calls": 1,
+   "calls": 2,
    "pass": 1,
-   "fail": 0,
+   "fail": 1,
    "error": 0,
    "cached": 0,
    "deterministic": 0,
-   "cost_usd": 0.0285,
-   "seconds": 6.0,
+   "cost_usd": 0.0589,
+   "seconds": 14.1,
    "dry": 0
   }
  },
@@ -2693,6 +2693,23 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0285,
    "seconds": 6.0
+  },
+  "58421c91e8a02e64d2ed5556": {
+   "key": "58421c91e8a02e64d2ed5556",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "short frame4",
+     "detail": "The on-screen sentence reads \"Science minister Tim The Guardian and\", which is garbled and missing the surname \"Ayres\", so the subtitle text is broken."
+    }
+   ],
+   "at": "2026-12-19T09:49:48+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0304,
+   "seconds": 8.1
   }
  }
 }

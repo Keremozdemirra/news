@@ -886,13 +886,14 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "figure: other: Two subtitle lines ('strong video game' and 'Friday discounts also') are stacked with different styling over the footage's 'BEST ART DIRECTION' banner. The sentence is garbled and its words are out of order.; other: The subtitle 'helped lift demand.' sits on top of the footage's 'BEST AUDIO D",
+ "build_error": "story: qa gate: other: The on-screen sentence reads \"Science minister Tim The Guardian and\", which is garbled and missing the surname \"Ayres\", so the subtitle text is broken.",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
   "2026-12-19": {
-   "figure": 2
+   "figure": 2,
+   "story": 1
   }
  },
  "gate_skipped": {
