@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T10:22:00+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T10:57:13+00:00",
-   "checked": 10,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T11:00:31+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T23:47:41+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T23:48:12+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
-   "headline": "Two men charged over alleged gun threat to Tottenham's Destiny Udogie",
-   "claim": "H",
-   "text": "Two men charged over alleged gun threat to Tottenham's Destiny Udogie",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T20:45:25+00:00"
-  },
-  {
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-   "headline": "Federal Reserve proposes updating more than 20 dollar thresholds in bank rules",
-   "claim": "C",
-   "text": "Fed proposes updating more than 20 bank rule thresholds",
-   "why": "Drops 'dollar', the qualifier present in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T21:42:12+00:00"
-  },
   {
    "url": "https://fortune.com/2026/12/17/iran-war-increased-coal-demand-record-8-9-billion-metric-tons/",
    "headline": "Global coal use hits a record 8.9 billion metric tons in 2026",
@@ -3781,6 +3764,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-19T23:17:35+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+   "headline": "Judge orders Energy Department to restore more than $1 billion in grants",
+   "claim": "H",
+   "text": "The money is a slice of over $7 billion in grants the department cut, which it tied to states that did not back Trump in the vote.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T23:47:41+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o?at_medium=RSS&at_campaign=rss",
+   "headline": "Cacace beats Ball on points to keep WBA super-featherweight title",
+   "claim": "C",
+   "text": "Cacace beats Ball to keep WBA super-featherweight title",
+   "why": "drops 'on points' qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-19T23:48:12+00:00"
   }
  ]
 }

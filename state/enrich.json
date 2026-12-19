@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T23:18:11+00:00",
-   "url": "https://www.theglobeandmail.com/business/technology/article-blackberry-third-quarter-earnings-john-giamatteo/",
-   "urls": [
-    "https://www.theglobeandmail.com/business/technology/article-blackberry-third-quarter-earnings-john-giamatteo/"
-   ],
-   "facts": 3
-  },
-  {
    "at": "2026-12-17T23:51:39+00:00",
    "url": "https://www.straitstimes.com/business/us-appeals-court-overturns-us525-million-patent-verdict-against-amazon",
    "urls": [
@@ -142,23 +134,7 @@
    "urls": [
     "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The rescission takes effect 180 days after the adopting release is published in the Federal Register, giving market participants a transition period.",
-     "label": "U.S. Securities and Exchange Commission",
-     "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-     "evidence": "The amendments will become effective 180 days after the date of publication in the Federal Register. While preparing during the transition period, market participants can contact SEC staff in the Division of Trading and Markets directly with questions by emailing tradingandmarkets@sec.gov or calling 202-551-5777.",
-     "kind": "release"
-    },
-    {
-     "text": "The SEC also amended the definition of NBBO and the order size benchmark, to address the benchmark's continued integrity and accessibility.",
-     "label": "U.S. Securities and Exchange Commission",
-     "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-     "evidence": "Amend the definition of NBBO and \u201corder size benchmark.\u201d This will address concerns regarding the continued integrity and accessibility of the NBBO and its significance as a regulatory benchmark. Make conforming changes to other related provisions.",
-     "kind": "release"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-18T23:37:47+00:00",
@@ -166,8 +142,7 @@
    "urls": [
     "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-19T00:12:03+00:00",
