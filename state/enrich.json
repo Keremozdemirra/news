@@ -1,33 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T18:41:36+00:00",
-   "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
-   "urls": [
-    "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
-    "https://www.techmeme.com/261217/p47#a261217p47"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-17T18:54:18+00:00",
-   "url": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
-    "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
-    "https://www.techmeme.com/261217/p42#a261217p42"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-17T18:54:18+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-17T20:37:23+00:00",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
    "urls": [

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T05:54:41+00:00",
-   "checked": 7,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T05:57:18+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T06:30:15+00:00",
    "checked": 6,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T18:57:48+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T18:58:27+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
-   "headline": "Belgium's FA seeks outside legal advice over Balogun's suspended World Cup ban",
-   "claim": "C",
-   "text": "Belgium's FA seeks legal advice over Balogun ban",
-   "why": "drops 'outside' and 'suspended' from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T19:33:10+00:00"
-  },
   {
    "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
    "headline": "Belgium's FA seeks outside legal advice over Balogun's suspended World Cup ban",
@@ -3778,6 +3769,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-19T17:50:44+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/anglo-ordered-to-shut-chile-mine-for-10-days-after-new-spill-11797705486048.html",
+   "headline": "Anglo American's Los Bronces mine is ordered shut for 10 days after spills",
+   "claim": "H",
+   "text": "Anglo American's Los Bronces mine is ordered shut for 10 days after spills",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T18:57:48+00:00"
   }
  ]
 }
