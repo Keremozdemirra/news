@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T20:37:51+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T21:16:33+00:00",
-   "checked": 11,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T21:47:19+00:00",
    "checked": 7,
    "held": 1,
@@ -1199,44 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T09:58:08+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T09:58:38+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.euronews.com/2026/12/17/ikea-bets-big-on-smaller-stores-with-more-than-200-set-to-open",
-   "headline": "IKEA plans €1.2 billion expansion of smaller stores, focused on Europe",
-   "claim": "C",
-   "text": "IKEA plans €1.2 billion expansion of smaller stores",
-   "why": "Drops 'focused on Europe' qualifier the headline has.",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T15:16:49+00:00"
-  },
-  {
-   "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-   "headline": "Bank of England Governor gives pooled broadcast interview on 17 December",
-   "claim": "C",
-   "text": "Bank of England Governor gives broadcast interview",
-   "why": "Drops 'pooled' and the date the headline states.",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T15:16:49+00:00"
-  },
-  {
-   "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-   "headline": "Bank of England Governor gives pooled broadcast interview on 17 December",
-   "claim": "H",
-   "text": "Bank of England Governor gives pooled broadcast interview on 17 December",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T15:16:49+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877",
-   "headline": "European Commission adopts tentative SAFE allocation of remaining €12.7 billion",
-   "claim": "C",
-   "text": "EU tentatively allocates remaining €12.7 billion",
-   "why": "Names EU as actor; source says European Commission adopted it.",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T15:49:55+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261217/p38#a261217p38",
    "headline": "Micron plans $25 billion advanced packaging plant in New York",
@@ -3784,6 +3749,40 @@
    "text": "Rubio clears way to deport thousands of Somali refugees",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T09:22:35+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+   "headline": "Rubio clears way to deport thousands of Somali refugees",
+   "claim": "H",
+   "text": "Rubio clears way to deport thousands of Somali refugees",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T09:58:08+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/malaysia-banks-duitnow-limit-digital-payment-cyberthreats-6726951",
+   "headline": "Malaysian banks cap some digital payments at RM10,000 (US$2,400)",
+   "claim": "H",
+   "text": "The temporary limit took effect Dec 19 and covers DuitNow Transfer, DuitNow QR and Instant Transfer for retail and corporate customers.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T09:58:08+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
+   "headline": "Aurobindo Pharma's US arm buys 70% of Lightning Intermediate for $115.5 million",
+   "claim": "H",
+   "text": "Vespyr Brands, owned by Aurobindo Pharma USA, signed a definitive agreement on 18 December to buy the membership interest in the supplements firm.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T09:58:08+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+   "headline": "Lazio score six against Frosinone",
+   "claim": "H",
+   "text": "Lazio score six against Frosinone",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T09:58:38+00:00"
   }
  ]
 }
