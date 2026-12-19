@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T03:11:16+00:00",
-   "checked": 6,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T03:12:17+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T03:44:49+00:00",
    "checked": 6,
    "held": 1,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T17:08:05+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T17:08:16+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
-   "headline": "ECB raises deposit rate to 2.75% for the third time in 2026",
-   "claim": "C",
-   "text": "ECB raises deposit rate to 2.75% for third time",
-   "why": "drops 'in 2026' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T19:30:23+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
    "headline": "Philippine Senate removes Vice President Sara Duterte from office",
@@ -3780,6 +3771,14 @@
    "text": "SEC adopts amendments to rescind two Regulation NMS rules",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T16:32:43+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+   "headline": "Judge orders Trump administration to restore more than $7 billion in grants",
+   "claim": "H",
+   "text": "Judge orders Trump administration to restore more than $7 billion in grants",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T17:08:05+00:00"
   }
  ]
 }

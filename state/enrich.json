@@ -487,6 +487,16 @@
      "period": "2026-09-30"
     }
    ]
+  },
+  {
+   "at": "2026-12-19T17:06:56+00:00",
+   "url": "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sNDlRTmZLbFFsLWM5ZDN3bnBtSHBuNVcxNmpuU25NdDN2OE1uMEFPYXBFODJ0SU9wRHQ4cEJVbHB6dHJId3hidFFfM3hNU0t0VTZEUjlTbGpTOXotMnppUWdNUDRzUEViWS12TUt1THgtZkdxTHhxYXFBVFhPbDQ?oc=5",
+    "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

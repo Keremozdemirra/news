@@ -4,16 +4,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bloomberg.com/news/articles/2026-12-18/germany-far-right-party-ban-efforts-gain-momentum-as-calls-grow": {
-  "at": "2026-12-18T16:41:28+00:00",
-  "n": 1,
-  "why": "repeats recent headline R5"
- },
- "https://www.skysports.com/nfl/news/12040/13624478/j-j-mccarthy-and-shedeur-sanders-out-to-silence-critics-dk-metcalf-hates-losing-and-the-jacksonville-jaguars-chase-division-title-nfl-gameday-guide": {
-  "at": "2026-12-18T16:41:54+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": {
   "at": "2026-12-18T23:03:58+00:00",
   "n": 4,
@@ -208,5 +198,10 @@
   "at": "2026-12-19T16:33:31+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306": {
+  "at": "2026-12-19T17:08:05+00:00",
+  "n": 1,
+  "why": "repeats recent headline R17"
  }
 }
