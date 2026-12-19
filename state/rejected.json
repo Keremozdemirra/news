@@ -9,11 +9,6 @@
   "n": 4,
   "why": "repeats recent headline R77"
  },
- "https://www.cbssports.com/nba/news/nba-rumors-joel-embiid-trade-cavaliers-donovan-mitchell-evan-mobley/": {
-  "at": "2026-12-18T17:14:10+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire": {
   "at": "2026-12-18T17:53:11+00:00",
   "n": 1,
@@ -203,5 +198,10 @@
   "at": "2026-12-19T17:08:05+00:00",
   "n": 1,
   "why": "repeats recent headline R17"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live": {
+  "at": "2026-12-19T17:43:26+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

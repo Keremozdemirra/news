@@ -7925,6 +7925,24 @@
    "why": "Close-up of Mary Earps per the file title, in an older Wolfsburg training top.",
    "file": "Mary Earps 20181118.jpg",
    "at": "2026-12-19T16:01:18+00:00"
+  },
+  "648ad023f87bae5cf5ba": {
+   "ok": false,
+   "why": "Former courthouse in Abbeyleix, Ireland; unrelated to the US Energy Department story.",
+   "file": "Former courthouse in Abbeyleix.jpg",
+   "at": "2026-12-19T17:42:23+00:00"
+  },
+  "7e2eff422e85bd4e2a2f": {
+   "ok": false,
+   "why": "Colonial-era courthouse in Maine; unrelated to Energy Department or the grants story.",
+   "file": "Pownalborough Courthouse in 2023.jpg",
+   "at": "2026-12-19T17:42:27+00:00"
+  },
+  "9054543fe6d7b68a5d83": {
+   "ok": false,
+   "why": "A Michigan county courthouse; story is about the Energy Department, so it's an unrelated building.",
+   "file": "Lenawee County Courthouse Adrian Michigan.JPG",
+   "at": "2026-12-19T17:42:32+00:00"
   }
  },
  "days": {
@@ -7974,8 +7992,8 @@
    "error": 0
   },
   "2026-12-19": {
-   "calls": 45,
-   "refused": 8,
+   "calls": 48,
+   "refused": 11,
    "error": 0
   }
  }

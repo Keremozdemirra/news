@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T17:31:34+00:00",
-   "url": "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12",
-   "urls": [
-    "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-17T17:31:34+00:00",
-   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-17T18:06:24+00:00",
    "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
    "urls": [
