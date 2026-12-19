@@ -1491,5 +1491,77 @@
    "footage_seconds": 0,
    "footage": ""
   }
+ },
+ "2026-12-19-0015-1": {
+  "file": "2026-12-19-0611-trial-2026-12-19-0015-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-19T06:18:51+00:00",
+  "design": "d-6a746761f7",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 17.06,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.8,
+    "parts": {
+     "importance": 1.8,
+     "people": 1.0,
+     "quotes": 1.0,
+     "audience": 2.0,
+     "pictures": -1.0
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain"
+   ],
+   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
+   "beats": [
+    [
+     0.0,
+     4.34,
+     0
+    ],
+    [
+     4.34,
+     7.47,
+     4
+    ],
+    [
+     7.47,
+     10.46,
+     1
+    ],
+    [
+     10.46,
+     13.81,
+     2
+    ],
+    [
+     13.81,
+     17.06,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:An appeals court said it could do nothing at this stage",
+    "photo:pic1.jpg",
+    "card:(42.360277777777775, -71.05777777777777, 'Boston')",
+    "photo:pic0.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
+  }
  }
 }

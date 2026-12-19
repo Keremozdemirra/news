@@ -1245,7 +1245,7 @@
    "permalink": "https://www.instagram.com/reel/Dg502HHNW4D/",
    "published": "2026-12-13T21:17:34+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T18:24:04+00:00"
+   "metrics_at": "2026-12-19T06:19:01+00:00"
   },
   {
    "id": "2026-12-14-0614-trial-2026-12-14-0103-1",
@@ -1586,7 +1586,7 @@
    "permalink": "https://www.instagram.com/reel/Dg8P93IsVA7/",
    "published": "2026-12-14T19:53:06+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T18:24:04+00:00"
+   "metrics_at": "2026-12-19T06:19:01+00:00"
   },
   {
    "id": "2026-12-15-0605-trial-2026-12-14-0138-1",
@@ -2133,7 +2133,7 @@
    "permalink": "https://www.instagram.com/reel/DhAPP-kIzP5/",
    "published": "2026-12-16T09:03:45+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T18:24:04+00:00"
+   "metrics_at": "2026-12-19T06:19:01+00:00"
   },
   {
    "id": "2026-12-16-1158-trial-2026-12-15-2246-2",
@@ -3571,7 +3571,81 @@
    "mode": "normal",
    "media_id": "17876016282648536",
    "permalink": "https://www.instagram.com/reel/DhGtUs7RxLA/",
-   "published": "2026-12-18T21:21:29+00:00"
+   "published": "2026-12-18T21:21:29+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-19T06:19:01+00:00"
+  },
+  {
+   "id": "2026-12-19-0611-trial-2026-12-19-0015-1",
+   "post": "2026-12-19-0015-1",
+   "built": "2026-12-19T06:11:57+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.8,
+    "parts": {
+     "importance": 1.8,
+     "people": 1.0,
+     "quotes": 1.0,
+     "audience": 2.0,
+     "pictures": -1.0
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Appeals court keeps block on Trump's Harvard student ban for now\n\nDonald Trump · Politics\n\nThe appeals court said it could do nothing at this stage because the executive order at issue in the fight has expired. Bloomberg says the case goes back to the Boston judge for a fresh review.\n\nEarlier on BoardRead: BoardRead's 25th report on Donald Trump in seven days. On 16 Dec: Supreme Court to hear Trump appeal of $83 million Carroll payment.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-19-0015-1\nPhotos: Daniel Torok, Public domain, via Wikimedia Commons; Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons, edited; Map: Natural Earth, public domain. Archive photos from before this event. Voice: AI.\n\nSend this on if you are an international student at Harvard.\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 17.06,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 17.06,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.34,
+      0
+     ],
+     [
+      4.34,
+      7.47,
+      4
+     ],
+     [
+      7.47,
+      10.46,
+      1
+     ],
+     [
+      10.46,
+      13.81,
+      2
+     ],
+     [
+      13.81,
+      17.06,
+      0
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:An appeals court said it could do nothing at this stage",
+     "photo:pic1.jpg",
+     "card:(42.360277777777775, -71.05777777777777, 'Boston')",
+     "photo:pic0.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-19T06:19:01+00:00",
+   "mode": "normal",
+   "media_id": "18092493617299376",
+   "permalink": "https://www.instagram.com/reel/DhHqxzUBmYp/",
+   "published": "2026-12-19T06:19:01+00:00"
   }
  ],
  "set_aside": {
