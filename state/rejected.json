@@ -110,9 +110,9 @@
   "why": "headline: states an allegation as fact; say who alleges it: 'Sudanese refugee in Hull starts legal bid after police clos"
  },
  "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887": {
-  "at": "2026-12-19T14:51:09+00:00",
+  "at": "2026-12-19T21:01:01+00:00",
   "n": 1,
-  "why": "repeats recent headline R3"
+  "why": "repeats recent headline R9"
  },
  "https://www.lemonde.fr/en/france/article/2026/12/19/france-deploys-mass-police-presence-for-protests-as-year-end-rush-begins_6808243_7.html": {
   "at": "2026-12-19T14:51:09+00:00",
@@ -187,6 +187,11 @@
  "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-19T20:42:00+00:00",
   "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-19T21:01:04+00:00",
+  "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
 }
