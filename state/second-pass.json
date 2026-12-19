@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T09:44:48+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T10:20:11+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T10:22:00+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,25 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T23:17:09+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T23:17:35+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-   "headline": "Fed Board proposes updating more than 20 thresholds in bank rules",
-   "claim": "H",
-   "text": "Fed Board proposes updating more than 20 thresholds in bank rules",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T20:42:56+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/samsung-to-end-oven-production-in-mexico-in-wake-of-tax-ruling",
-   "headline": "Samsung decides to end oven production in Mexico",
-   "claim": "H",
-   "text": "Samsung decides to end oven production in Mexico",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T20:42:56+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
    "headline": "Two men charged over alleged gun threat to Tottenham's Destiny Udogie",
@@ -3780,6 +3764,23 @@
    "text": "India's Nitin Kumar upsets Mike De Dekker at darts World Championship",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T22:43:38+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+   "headline": "Southern Command says Pacific boat strike leaves three survivors",
+   "claim": "H",
+   "text": "Southern Command says Pacific boat strike leaves three survivors",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T23:17:09+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
+   "headline": "Nitin Kumar upsets Mike De Dekker at darts World Championship",
+   "claim": "H",
+   "text": "His win extends a record run for Asian players at the event, while Chisnall beat Lisa Ashton, leaving Beau Greaves as the last woman.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T23:17:35+00:00"
   }
  ]
 }

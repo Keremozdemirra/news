@@ -1,38 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T22:42:20+00:00",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3378534/why-howard-lutnick-testifying-us-congress-about-nvidia-5-key-takeaways",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnhxaUVuLXlac3FLZ09uN25ET0ZWS1FZNzd0a3liSmZwalJvaGpkaGFyX3JmejZqSk0yc1NKRVkwN1g2eENlX19lMEk0emc5ejI2dFhKazc5eUFXMVZBaFpOMEVTUUVkWkg4RnNib3JtRkx4WWhBdnk4aVJ5ZmtmZ2Q2N2Y0eDFJdmVSLWZqcHBLenJaaGJvaHFSeUF6UHlTQlJHeEZoTlZ6MWZpNnlF?oc=5",
-    "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/",
-    "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
-    "https://www.scmp.com/news/china/diplomacy/article/3378534/why-howard-lutnick-testifying-us-congress-about-nvidia-5-key-takeaways",
-    "https://www.theglobeandmail.com/world/article-lutnick-testify-us-senate-nvidia-chips-china/"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-17T22:42:20+00:00",
-   "url": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
-   "urls": [
-    "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-    "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
-    "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-17T22:42:20+00:00",
-   "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
-   "urls": [
-    "https://variety.com/2026/tv/news/netflix-announces-fifa-men-world-cup-deal-2030-2034-1236978381/",
-    "https://www.channelnewsasia.com/business/netflix-wins-us-rights-2030-and-2034-world-cup-fifa-confirms-6724216",
-    "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-17T23:18:11+00:00",
    "url": "https://www.theglobeandmail.com/business/technology/article-blackberry-third-quarter-earnings-john-giamatteo/",
    "urls": [
@@ -157,17 +125,7 @@
    "urls": [
     "https://www.bloomberg.com/news/videos/2026-12-18/guggenheim-s-siegel-on-nike-earnings-turnaround-plans-video"
    ],
-   "facts": 1,
-   "kept": [
-    {
-     "text": "NIKE filed an 8-K on Dec 17, 2026 under item 2.02: results of operations.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/0000320187-26-000222-index.htm",
-     "evidence": "SEC EDGAR submissions CIK0000320187: form 8-K filed 2026-12-17 items 2.02,9.01",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/submissions/CIK0000320187.json"
-    }
-   ]
+   "facts": 1
   },
   {
    "at": "2026-12-18T23:01:57+00:00",
@@ -176,8 +134,7 @@
     "https://www.channelnewsasia.com/world/megaspeed-indonesia-us-blacklist-nvidia-6726436",
     "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-18T23:37:47+00:00",

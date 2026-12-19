@@ -1,9 +1,4 @@
 {
- "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": {
-  "at": "2026-12-18T23:03:58+00:00",
-  "n": 4,
-  "why": "repeats recent headline R77"
- },
  "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action": {
   "at": "2026-12-19T00:16:06+00:00",
   "n": 1,
@@ -13,16 +8,6 @@
   "at": "2026-12-19T07:19:22+00:00",
   "n": 1,
   "why": "does not fit its slot"
- },
- "https://www.bloomberg.com/news/videos/2026-12-18/guggenheim-s-siegel-on-nike-earnings-turnaround-plans-video": {
-  "at": "2026-12-18T23:03:58+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.channelnewsasia.com/world/megaspeed-indonesia-us-blacklist-nvidia-6726436": {
-  "at": "2026-12-18T23:03:58+00:00",
-  "n": 2,
-  "why": "repeats recent headline R6"
  },
  "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html": {
   "at": "2026-12-19T06:04:00+00:00",
@@ -191,6 +176,11 @@
  },
  "https://www.theguardian.com/sport/2026/dec/19/aja-wilson-bam-adebayo-pregnancy-first-child-wnba-nba": {
   "at": "2026-12-19T22:43:53+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-19T23:17:59+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
