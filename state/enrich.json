@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T06:59:10+00:00",
-   "url": "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1",
-    "https://www.livemint.com/companies/news/reliance-enters-venezuelas-oil-exploration-and-production-sector-with-7-5-billion-project-alongside-repsol-ongc-11797477735318.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-17T06:59:10+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/ecb-expected-to-hike-for-third-time-this-year-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-17/ecb-expected-to-hike-for-third-time-this-year-video",
-    "https://www.straitstimes.com/business/as-turbulent-year-draws-to-a-close-ecb-to-hike-rates-again"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-17T10:16:44+00:00",
    "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
    "urls": [

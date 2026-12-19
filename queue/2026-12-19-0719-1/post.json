@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-19-0719-1",
+ "batch": "2026-12-19-0719",
+ "n": 1,
+ "created": "2026-12-19T07:19:11+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "RBI approves Kotak Mahindra Bank stake of up to 9.99% in IndusInd Bank\n\nKotak Mahindra Bank · Business\n\nThe Reserve Bank of India cleared the proposal today, according to regulatory filings. The stake covers up to 9.99% of IndusInd Bank's paid-up share capital or voting rights.\n\nReported by Mint.\nFull article and sources: boardread.news/s/2026-12-19-0719-1\n\nSend this on if you hold Kotak or IndusInd shares.\n\n#indusindbank #banking #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+ ],
+ "headlines": [
+  "RBI approves Kotak Mahindra Bank stake of up to 9.99% in IndusInd Bank"
+ ],
+ "cover": "RBI approves Kotak stake of up to 9.99% in IndusInd",
+ "share_for": "if you hold Kotak or IndusInd shares",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.405,
+ "figure": "",
+ "company": "Kotak Mahindra Bank",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Kotak Mahindra Bank",
+  "IndusInd Bank",
+  "Reserve Bank of India"
+ ],
+ "venue": "Reserve Bank of India",
+ "logo_names": [],
+ "dek": "The Reserve Bank of India cleared the proposal today, according to regulatory filings.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The stake covers up to 9.99% of IndusInd Bank's paid-up share capital or voting rights.",
+ "supported": "3430ff40fa59",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-19T06:42:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 48,
+    "s": "9.99%",
+    "quote": "… Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 23,
+    "s": "9.99%",
+    "quote": "… Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-19T07:19:11+00:00",
+ "story": ""
+}
