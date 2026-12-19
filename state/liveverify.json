@@ -4844,12 +4844,12 @@
   "2026-12-19-follow|og|2026-12-19-follow": {
    "post": "2026-12-19-follow",
    "platform": "og",
-   "at": "2026-12-19T19:05:57+00:00",
+   "at": "2026-12-19T19:35:42+00:00",
    "sent": "2026-12-19T17:53:06+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   }
  },
@@ -5023,15 +5023,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-19T10:35:40+00:00",
-   "looked": 1,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 1,
-   "acted": 0,
-   "mode": "act"
-  },
-  {
    "at": "2026-12-19T11:05:57+00:00",
    "looked": 5,
    "ok": 2,
@@ -5201,8 +5192,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-19T19:35:42+00:00",
+   "looked": 1,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 1,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-19T19:05:57+00:00"
+ "last_run": "2026-12-19T19:35:42+00:00"
 }
