@@ -7829,6 +7829,54 @@
    "why": "Two Chinese PLAN J-15 carrier fighters in flight, the aircraft the story concerns.",
    "file": "PLAN Shenyang J-15 carrier-based fighter aircraft 20220504.jpg",
    "at": "2026-12-19T14:09:01+00:00"
+  },
+  "2a9061f8332ed505fd46": {
+   "ok": true,
+   "why": "U.S. Capitol east front, the institution's own building, clear daytime view",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-19T14:35:03+00:00"
+  },
+  "85f451c434e53eaa69dc": {
+   "ok": true,
+   "why": "US Capitol dome in Washington, the institution (Congress) the story is about",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-19T14:35:10+00:00"
+  },
+  "327f12be0eac3e158b68": {
+   "ok": true,
+   "why": "US Capitol east front, the institution's own building, matching the Congress story",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-19T14:35:13+00:00"
+  },
+  "0b388555d8ec79f40782": {
+   "ok": true,
+   "why": "The U.S. Capitol dome, the Congress building the story is about, clearly shown.",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-19T14:35:17+00:00"
+  },
+  "c5cfe43cc2991d3ac454": {
+   "ok": true,
+   "why": "US Capitol dome with American flag, the institution's own building, Congress.",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-19T14:35:21+00:00"
+  },
+  "79b7f25aa36693382c6c": {
+   "ok": true,
+   "why": "West front of the US Capitol at sunset, the Congress building named in the story.",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-19T14:35:25+00:00"
+  },
+  "936c2793892e8c621793": {
+   "ok": true,
+   "why": "US Capitol dome at dusk, the Congress building the story is about",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-19T14:35:28+00:00"
+  },
+  "6d640734a68756da88c4": {
+   "ok": true,
+   "why": "US Capitol dome in clear daylight, the institution's own building, matching the Congress story.",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-19T14:35:32+00:00"
   }
  },
  "days": {
@@ -7878,7 +7926,7 @@
    "error": 0
   },
   "2026-12-19": {
-   "calls": 29,
+   "calls": 37,
    "refused": 6,
    "error": 0
   }

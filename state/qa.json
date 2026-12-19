@@ -122,14 +122,14 @@
    "dry": 0
   },
   "2026-12-19": {
-   "calls": 5,
+   "calls": 6,
    "pass": 3,
-   "fail": 2,
+   "fail": 3,
    "error": 0,
    "cached": 0,
    "deterministic": 0,
-   "cost_usd": 0.1335,
-   "seconds": 33.9,
+   "cost_usd": 0.1606,
+   "seconds": 39.9,
    "dry": 0
   }
  },
@@ -2754,6 +2754,23 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0142,
    "seconds": 3.3
+  },
+  "43ef5a84f984c73685b93810": {
+   "key": "43ef5a84f984c73685b93810",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "text_on_face",
+     "frame": "video frame1",
+     "detail": "The headline 'US advances nearly $7 billion in arms sales to Israel' is drawn over the lower face of the portrait, across the mouth and chin area."
+    }
+   ],
+   "at": "2026-12-19T14:40:34+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0271,
+   "seconds": 6.0
   }
  }
 }
