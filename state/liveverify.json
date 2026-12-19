@@ -1,76 +1,5 @@
 {
  "checked": {
-  "2026-12-15-0730-2|youtube|None": {
-   "post": "2026-12-15-0730-2",
-   "platform": "youtube",
-   "at": "2026-12-15T12:06:12+00:00",
-   "sent": "2026-12-15T10:14:14+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "youtube thumbnail",
-     "size": "405x720",
-     "bytes": 67357,
-     "signals": {
-      "white": 0.007,
-      "bottom": 16.2,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
-  },
-  "2026-12-15-0805-2|telegram|243": {
-   "post": "2026-12-15-0805-2",
-   "platform": "telegram",
-   "at": "2026-12-15T10:35:41+00:00",
-   "sent": "2026-12-15T10:22:08+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "telegram photo",
-     "size": "640x800",
-     "bytes": 94176,
-     "phash_distance": 8,
-     "signals": {
-      "white": 0.031,
-      "bottom": 36.9,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-15-0805-2|og|2026-12-15-0805-2": {
-   "post": "2026-12-15-0805-2",
-   "platform": "og",
-   "at": "2026-12-15T10:35:41+00:00",
-   "sent": "2026-12-15T10:22:08+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "og:image",
-     "size": "1200x630",
-     "bytes": 91536,
-     "signals": {
-      "white": 0.032,
-      "bottom": 34.4,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
   "2026-12-15-1000-2|threads|18422643823082200": {
    "post": "2026-12-15-1000-2",
    "platform": "threads",
@@ -5387,6 +5316,30 @@
    ],
    "status": "ok",
    "detail": ""
+  },
+  "2026-12-18-2339-1|youtube|None": {
+   "post": "2026-12-18-2339-1",
+   "platform": "youtube",
+   "at": "2026-12-19T10:35:40+00:00",
+   "sent": "2026-12-19T10:28:32+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "youtube thumbnail",
+     "size": "405x720",
+     "bytes": 69215,
+     "signals": {
+      "white": 0.002,
+      "bottom": 21.5,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "retry",
+   "tries": 1,
+   "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
   }
  },
  "open": {
@@ -5585,15 +5538,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-19T01:35:41+00:00",
-   "looked": 1,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 1,
-   "acted": 0,
-   "mode": "act"
-  },
-  {
    "at": "2026-12-19T01:43:28+00:00",
    "looked": 0,
    "ok": 0,
@@ -5763,8 +5707,17 @@
    "unreadable": 0,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-19T10:35:40+00:00",
+   "looked": 1,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 1,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-19T10:05:50+00:00"
+ "last_run": "2026-12-19T10:35:40+00:00"
 }
