@@ -19,21 +19,6 @@
   "n": 1,
   "why": "does not fit its slot"
  },
- "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html": {
-  "at": "2026-12-18T19:04:14+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/": {
-  "at": "2026-12-18T19:04:14+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-18T19:04:58+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html": {
   "at": "2026-12-18T19:39:42+00:00",
   "n": 1,
@@ -203,5 +188,15 @@
   "at": "2026-12-19T18:57:48+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://businessday.ng/sports/article/mourinho-rules-out-endrick-departure-amid-playing-time-concerns/": {
+  "at": "2026-12-19T19:33:05+00:00",
+  "n": 2,
+  "why": "repeats recent headline R54"
+ },
+ "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-for-college-football-playoff-bills-bears-nfl-saturday/": {
+  "at": "2026-12-19T19:34:12+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-19-1933-1",
+ "batch": "2026-12-19-1933",
+ "n": 1,
+ "created": "2026-12-19T19:34:02+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Chile orders Anglo American's Los Bronces copper mine shut for 10 days\n\nAnglo American (LSE: AAL) · Business\n\nThe order follows a string of spills into drinking water sources for Santiago, and the environmental watchdog issued it after the latest one. The mine sits east of Santiago.\n\nBoardRead check: Copper averaged $13,109 a tonne in November 2026, against $14,508 in October. Source: World Bank.\n\nReported by BBC; Bloomberg; Mint.\nFull article and sources: boardread.news/s/2026-12-19-1933-1\n\nSend this on if you hold Anglo American or buy copper.\n\n#angloamerican #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+  "https://www.livemint.com/companies/anglo-ordered-to-shut-chile-mine-for-10-days-after-new-spill-11797705486048.html"
+ ],
+ "headlines": [
+  "Chile orders Anglo American's Los Bronces copper mine shut for 10 days"
+ ],
+ "cover": "Chile orders Anglo American copper mine shut 10 days",
+ "share_for": "if you hold Anglo American or buy copper",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.933,
+ "figure": "10 days",
+ "company": "Anglo American",
+ "ticker": {
+  "exchange": "LSE",
+  "symbol": "AAL"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Los Bronces mine",
+ "orgs": [
+  "Anglo American",
+  "Chile's environmental watchdog"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anglo American"
+ ],
+ "dek": "The order follows a string of spills into drinking water sources for Santiago, and the environmental watchdog issued it after the latest one.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The mine sits east of Santiago.",
+ "supported": "ddf9c7365546",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Bloomberg",
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-19T14:01:45+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-19T18:38:05+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-19T19:07:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "Copper averaged $13,109 a tonne in November 2026, against $14,508 in October.",
+  "source": "World Bank",
+  "url": "https://www.worldbank.org/en/research/commodity-markets"
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+  "https://www.livemint.com/companies/anglo-ordered-to-shut-chile-mine-for-10-days-after-new-spill-11797705486048.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anglo American",
+   "file": "Anglo American logo.JPG",
+   "licence": "Public domain",
+   "creator": "Anglo American plc",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anglo_American_logo.JPG",
+   "retrieved": "2026-12-19"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-19T19:34:02+00:00",
+ "story": ""
+}

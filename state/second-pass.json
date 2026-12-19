@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T06:30:15+00:00",
-   "checked": 6,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T06:32:38+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T07:01:49+00:00",
    "checked": 5,
    "held": 1,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T19:32:38+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T19:34:12+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
-   "headline": "Belgium's FA seeks outside legal advice over Balogun's suspended World Cup ban",
-   "claim": "H",
-   "text": "Belgium's FA seeks outside legal advice over Balogun's suspended World Cup ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T19:33:10+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
    "headline": "House votes 405-7 to ban Chinese cars until at least 2042",
@@ -3777,6 +3769,15 @@
    "text": "Anglo American's Los Bronces mine is ordered shut for 10 days after spills",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T18:57:48+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+   "headline": "Chile orders Anglo American's Los Bronces copper mine shut for 10 days",
+   "claim": "H",
+   "text": "The order follows a string of spills into drinking water sources for Santiago, and the environmental watchdog issued it after the latest one.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T19:32:38+00:00"
   }
  ]
 }
