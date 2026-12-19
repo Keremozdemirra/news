@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-19-0310-1",
+ "batch": "2026-12-19-0310",
+ "n": 1,
+ "created": "2026-12-19T03:10:52+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Skydance delays raises and bonuses until March, plans February layoffs\n\nSkydance · Business\n\nCEO David Ellison's Skydance is delaying raises and bonuses until March, a report says, after Paramount and Warner Bros. Two high-level leaders told Business Insider that the company is targeting layoffs in February.\n\nEarlier on BoardRead: On 10 Dec: James Cameron signs with Skydance to direct two big-budget films.\n\nReported by Mint; Business Insider.\nFull article and sources: boardread.news/s/2026-12-19-0310-1\n\n#skydance #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/newly-formed-skydance-planning-to-delay-salary-hikes-bonuses-till-march-may-begin-layoffs-in-february-report-11797647459256.html"
+ ],
+ "links": [
+  "https://www.businessinsider.com/skydance-raise-bonus-march-plans-february-layoffs-paramount-wbd-ellison-2026-12",
+  "https://www.livemint.com/companies/news/newly-formed-skydance-planning-to-delay-salary-hikes-bonuses-till-march-may-begin-layoffs-in-february-report-11797647459256.html"
+ ],
+ "headlines": [
+  "Skydance delays raises and bonuses until March, plans February layoffs"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.098,
+ "figure": "",
+ "company": "Skydance",
+ "ticker": null,
+ "person": "",
+ "person_role": "American media executive, Skydance chief executive",
+ "image_query": "",
+ "orgs": [
+  "Skydance",
+  "Paramount",
+  "Warner Bros. Discovery"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "CEO David Ellison's Skydance is delaying raises and bonuses until March, a report says, after Paramount and Warner Bros. Discovery merged.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Staff hoping for a raise before the holidays have a few months to wait. Two high-level leaders told Business Insider that the company is targeting layoffs in February.",
+ "supported": "41bc3230e46c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "Business Insider"
+ ],
+ "coverage": [
+  [
+   "Business Insider",
+   "2026-12-18T19:22:08+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-19T02:40:54+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-10-2151-1/",
+  "ref": "2026-12-10-2151-1",
+  "text": "On 10 Dec: James Cameron signs with Skydance to direct two big-budget films."
+ },
+ "source_urls": [
+  "https://www.livemint.com/companies/news/newly-formed-skydance-planning-to-delay-salary-hikes-bonuses-till-march-may-begin-layoffs-in-february-report-11797647459256.html",
+  "https://www.businessinsider.com/skydance-raise-bonus-march-plans-february-layoffs-paramount-wbd-ellison-2026-12"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-19T03:10:52+00:00",
+ "story": ""
+}

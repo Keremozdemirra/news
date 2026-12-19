@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T02:32:41+00:00",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378394/canadas-carney-hit-us69-ethics-fine-not-disclosing-friendship-telesat-ceo",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-17/carney-fined-69-for-not-disclosing-friendship-with-telesat-ceo",
-    "https://www.scmp.com/news/world/united-states-canada/article/3378394/canadas-carney-hit-us69-ethics-fine-not-disclosing-friendship-telesat-ceo"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-17T06:27:09+00:00",
    "url": "https://www.thenationalnews.com/future/technology/2026/12/17/ai-chip-thefts-mount-as-police-recover-200m-in-stolen-nvidia-hardware/",
    "urls": [
@@ -659,6 +650,26 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-18/boj-faces-tougher-path-ahead-in-face-of-hawkish-fed-weak-yen",
     "https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-19T03:07:14+00:00",
+   "url": "https://www.livemint.com/companies/news/newly-formed-skydance-planning-to-delay-salary-hikes-bonuses-till-march-may-begin-layoffs-in-february-report-11797647459256.html",
+   "urls": [
+    "https://www.businessinsider.com/skydance-raise-bonus-march-plans-february-layoffs-paramount-wbd-ellison-2026-12",
+    "https://www.livemint.com/companies/news/newly-formed-skydance-planning-to-delay-salary-hikes-bonuses-till-march-may-begin-layoffs-in-february-report-11797647459256.html"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-19T03:07:14+00:00",
+   "url": "https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-18/nvidia-s-madison-huang-turns-on-charm-to-rebuild-father-s-status",
+    "https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/"
    ],
    "facts": 0,
    "kept": []
