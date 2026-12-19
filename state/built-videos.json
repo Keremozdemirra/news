@@ -1,257 +1,4 @@
 {
- "2026-12-15-2246-2": {
-  "file": "2026-12-16-1158-trial-2026-12-15-2246-2/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-16T12:01:08+00:00",
-  "design": "d-b26411c5e3",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 24.13,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 3.4,
-    "parts": {
-     "importance": 1.91,
-     "people": 1.0,
-     "complexity": 0.99,
-     "audience": 2.0,
-     "pictures": -2.5
-    },
-    "threshold": 9.5,
-    "left": 10,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: MDGovpics, CC BY 4.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: MDGovpics, CC BY 4.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     2.84,
-     0
-    ],
-    [
-     2.84,
-     5.65,
-     5
-    ],
-    [
-     5.65,
-     9.3,
-     6
-    ],
-    [
-     9.3,
-     12.86,
-     0
-    ],
-    [
-     12.86,
-     15.42,
-     7
-    ],
-    [
-     15.42,
-     19.88,
-     0
-    ],
-    [
-     19.88,
-     24.13,
-     8
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:Governor Kathy Hochul put three hundred fifty million dollars toward new subway fare gates",
-    "card:She announced it Tuesday at Broadway-Lafayette Street station",
-    "photo:pic0.jpg",
-    "card:And this money adds fifty more to the list",
-    "photo:pic0.jpg",
-    "card:The Guardian and South China Morning Post reported the story"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
- "2026-12-15-2246-3": {
-  "file": "2026-12-16-1436-trial-2026-12-15-2246-3/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-16T14:44:43+00:00",
-  "design": "d-223aa87751",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 21.08,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 3.8,
-    "parts": {
-     "importance": 1.8,
-     "audience": 2.0
-    },
-    "threshold": 11.5,
-    "left": 9,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
-    "Photo: USCapitol, Public domain, via Wikimedia Commons",
-    "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited | Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons | Photo: USCapitol, Public domain, via Wikimedia Commons | Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited | Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     2.19,
-     0
-    ],
-    [
-     2.19,
-     6.71,
-     1
-    ],
-    [
-     6.71,
-     10.35,
-     3
-    ],
-    [
-     10.35,
-     12.95,
-     2
-    ],
-    [
-     12.95,
-     15.71,
-     5
-    ],
-    [
-     15.71,
-     18.55,
-     4
-    ],
-    [
-     18.55,
-     21.08,
-     7
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
-    "photo:pic3.jpg",
-    "photo:pic2.jpg",
-    "photo:pic5.jpg",
-    "photo:pic4.jpg",
-    "photo:pic7.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
- "2026-12-16-1928-1": {
-  "file": "2026-12-16-1937-trial-2026-12-16-1928-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-16T19:46:50+00:00",
-  "design": "d-223aa87751",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 21.68,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 5.15,
-    "parts": {
-     "importance": 1.75,
-     "people": 1.0,
-     "audience": 2.4
-    },
-    "threshold": 3.5,
-    "left": 8,
-    "late": true,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
-    "Photo: USCapitol, Public domain, via Wikimedia Commons",
-    "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited | Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons | Photo: USCapitol, Public domain, via Wikimedia Commons | Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited | Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     3.5,
-     0
-    ],
-    [
-     3.5,
-     6.95,
-     1
-    ],
-    [
-     6.95,
-     9.06,
-     3
-    ],
-    [
-     9.06,
-     12.71,
-     2
-    ],
-    [
-     12.71,
-     16.06,
-     5
-    ],
-    [
-     16.06,
-     18.79,
-     4
-    ],
-    [
-     18.79,
-     21.68,
-     7
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
-    "photo:pic3.jpg",
-    "photo:pic2.jpg",
-    "photo:pic5.jpg",
-    "photo:pic4.jpg",
-    "photo:pic7.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
  "2026-12-17-0239-3": {
   "file": "2026-12-17-0602-trial-2026-12-17-0239-3/reel.mp4",
   "lane": "trial",
@@ -1487,6 +1234,84 @@
     "card:Science minister Tim Ayres says the government's offer reflects the challenging fiscal environment",
     "photo:pic0.jpg",
     "photo:pic1.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
+  }
+ },
+ "2026-12-19-2133-1": {
+  "file": "2026-12-19-2145-trial-2026-12-19-2133-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-19T21:49:06+00:00",
+  "design": "d-6a746761f7",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 21.29,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.21,
+    "parts": {
+     "importance": 1.61,
+     "breaking": 1.5,
+     "people": 1.0,
+     "quotes": 1.0,
+     "audience": 1.6,
+     "pictures": -2.5
+    },
+    "threshold": 3.5,
+    "left": 9,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: flickr.com, CC0, via Wikimedia Commons",
+    "Map: Natural Earth, public domain"
+   ],
+   "credit": "Photo: flickr.com, CC0, via Wikimedia Commons | Map: Natural Earth, public domain",
+   "beats": [
+    [
+     0.0,
+     3.85,
+     0
+    ],
+    [
+     3.85,
+     6.18,
+     1
+    ],
+    [
+     6.18,
+     9.37,
+     0
+    ],
+    [
+     9.37,
+     13.52,
+     4
+    ],
+    [
+     13.52,
+     16.95,
+     0
+    ],
+    [
+     16.95,
+     21.29,
+     3
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:(22.0, -79.5, 'Cuba')",
+    "photo:pic0.jpg",
+    "card:Cuba has stepped up its preparations for a possible attack of that kind",
+    "photo:pic0.jpg",
+    "card:Le Monde in English and Al Jazeera reported the story"
    ],
    "silent_build": false,
    "footage_seconds": 0,

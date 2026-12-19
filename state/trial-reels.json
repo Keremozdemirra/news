@@ -907,7 +907,7 @@
    "permalink": "https://www.instagram.com/reel/Dg4gHKnh4ND/",
    "published": "2026-12-13T08:57:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T06:22:14+00:00"
+   "metrics_at": "2026-12-19T21:49:16+00:00"
   },
   {
    "id": "2026-12-13-1453-trial-2026-12-13-1447-1",
@@ -1736,7 +1736,7 @@
    "permalink": "https://www.instagram.com/reel/Dg9y9fhB7Ba/",
    "published": "2026-12-15T10:17:27+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T06:22:14+00:00"
+   "metrics_at": "2026-12-19T21:49:16+00:00"
   },
   {
    "id": "2026-12-15-1252-trial-2026-12-15-1000-2",
@@ -2881,7 +2881,7 @@
    "permalink": "https://www.instagram.com/reel/DhD0RTezsjd/",
    "published": "2026-12-17T18:24:04+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-17T21:20:08+00:00"
+   "metrics_at": "2026-12-19T21:49:16+00:00"
   },
   {
    "id": "2026-12-17-2113-trial-2026-12-17-1628-2",
@@ -3719,7 +3719,88 @@
    "mode": "normal",
    "media_id": "18135934726878487",
    "permalink": "https://www.instagram.com/reel/DhIHeiwOHFn/",
-   "published": "2026-12-19T10:28:59+00:00"
+   "published": "2026-12-19T10:28:59+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-19T21:49:16+00:00"
+  },
+  {
+   "id": "2026-12-19-2145-trial-2026-12-19-2133-1",
+   "post": "2026-12-19-2133-1",
+   "built": "2026-12-19T21:45:23+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.21,
+    "parts": {
+     "importance": 1.61,
+     "breaking": 1.5,
+     "people": 1.0,
+     "quotes": 1.0,
+     "audience": 1.6,
+     "pictures": -2.5
+    },
+    "threshold": 3.5,
+    "left": 9,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Cuba's Diaz-Canel says a US attack would bring hell on Earth\n\nMiguel Diaz-Canel · World\n\nDiaz-Canel said an attack would unleash hell, a day after Trump predicted dramatic change in Cuba within two years. Cuba has stepped up its preparations for a possible US attack and says it will defend itself if one comes.\n\nReported by Le Monde in English; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-19-2133-1\nPhotos: flickr.com, CC0, via Wikimedia Commons; Map: Natural Earth, public domain. Archive photos from before this event. Voice: AI.\n\n#diazcanel #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+   "seconds": 21.29,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 21.29,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.85,
+      0
+     ],
+     [
+      3.85,
+      6.18,
+      1
+     ],
+     [
+      6.18,
+      9.37,
+      0
+     ],
+     [
+      9.37,
+      13.52,
+      4
+     ],
+     [
+      13.52,
+      16.95,
+      0
+     ],
+     [
+      16.95,
+      21.29,
+      3
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:(22.0, -79.5, 'Cuba')",
+     "photo:pic0.jpg",
+     "card:Cuba has stepped up its preparations for a possible attack of that kind",
+     "photo:pic0.jpg",
+     "card:Le Monde in English and Al Jazeera reported the story"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-19T21:49:16+00:00",
+   "mode": "normal",
+   "media_id": "18120795503029616",
+   "permalink": "https://www.instagram.com/reel/DhJVQPLhmPG/",
+   "published": "2026-12-19T21:49:16+00:00"
   }
  ],
  "set_aside": {
