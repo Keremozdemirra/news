@@ -7775,6 +7775,36 @@
    "why": "US Capitol building, east front with dome; the story's Congress institution's own building.",
    "file": "US Capitol Building, East Front-Senate Side.jpg",
    "at": "2026-12-19T11:53:43+00:00"
+  },
+  "2f34853aadbe96937ce5": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers with a tiny distant Capitol dome; blossoms dominate, Capitol barely visible.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-19T13:04:00+00:00"
+  },
+  "c5f3193cbf71cb48bd49": {
+   "ok": true,
+   "why": "Dome of the United States Capitol, the institution's own building, named in the story.",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-19T13:04:08+00:00"
+  },
+  "b0fb3691725b5282a167": {
+   "ok": false,
+   "why": "Cherry blossoms and strolling tourists with the Capitol dome tiny in the distance; not Massie.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-19T13:04:18+00:00"
+  },
+  "a113d2a0fd0170cf225e": {
+   "ok": true,
+   "why": "U.S. Capitol dome, the House of Representatives' own building, clear daytime exterior shot",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-19T13:04:28+00:00"
+  },
+  "b3b4334f958cedd0afb1": {
+   "ok": true,
+   "why": "Bank of Japan head office building, an institution named in the story",
+   "file": "Bank of Japan building (16972).jpg",
+   "at": "2026-12-19T13:04:39+00:00"
   }
  },
  "days": {
@@ -7824,8 +7854,8 @@
    "error": 0
   },
   "2026-12-19": {
-   "calls": 20,
-   "refused": 3,
+   "calls": 25,
+   "refused": 5,
    "error": 0
   }
  }

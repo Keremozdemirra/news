@@ -190,9 +190,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-19T06:43:22+00:00",
+  "at": "2026-12-19T13:04:50+00:00",
   "n": 1,
-  "why": "x_post: points back 'They', does not fit its slot, not relevant to the audience"
+  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours": {
   "at": "2026-12-19T09:58:38+00:00",
@@ -208,5 +208,10 @@
   "at": "2026-12-19T11:54:31+00:00",
   "n": 2,
   "why": "headline: numbers not in source ['12', '30'], x_post: numbers not in source ['12', '30'], headline: title case headline,"
+ },
+ "https://www.lemonde.fr/en/opinion/article/2026/12/19/france-adopts-2027-budget-but-compromise-remains-elusive_6808210_23.html": {
+  "at": "2026-12-19T13:04:40+00:00",
+  "n": 2,
+  "why": "repeats recent headline R5"
  }
 }

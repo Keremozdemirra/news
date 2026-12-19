@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T00:13:26+00:00",
-   "checked": 6,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T00:15:53+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T00:45:00+00:00",
    "checked": 6,
    "held": 4,
@@ -1199,42 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T13:03:50+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T13:04:50+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261217/p44#a261217p44",
-   "headline": "Appeals court overturns Kove's $525 million patent award against AWS",
-   "claim": "H",
-   "text": "Appeals court overturns Kove's $525 million patent award against AWS",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T17:36:45+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html",
-   "headline": "JPMorgan names Microsoft, Meta and Broadcom top picks",
-   "claim": "H",
-   "text": "JPMorgan names Microsoft, Meta and Broadcom top picks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T17:36:45+00:00"
-  },
-  {
-   "url": "https://variety.com/2026/film/features/denis-villeneuve-lance-oppenheim-dune-3-nathan-fielder-bond-robert-pattinson-1236976218/",
-   "headline": "Denis Villeneuve says he wanted Robert Pattinson to play James Bond",
-   "claim": "H",
-   "text": "Denis Villeneuve says he wanted Robert Pattinson to play James Bond",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T17:36:45+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
-   "headline": "ECB raises deposit rate to 2.75%, its third hike this year",
-   "claim": "W",
-   "text": "Borrowers in the euro area face higher interest costs after the third increase of the year.",
-   "why": "Sources don't say borrowers face higher interest costs.",
-   "verdict": "line dropped",
-   "at": "2026-12-17T18:12:32+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
    "headline": "Congress passes ban on Chinese cars in the US until at least 2042",
@@ -3780,6 +3747,41 @@
    "text": "ECB and Bank of Japan raise rates a week after the Fed",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T12:28:41+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
+   "headline": "Congress overrides Trump's veto of Epstein Files Transparency Act",
+   "claim": "S1",
+   "text": "Nvidia stock climbed almost 12% on Thursday, its best single day since November, when Jensen Huang's return as CEO was announced.",
+   "why": "Sentence reports Nvidia stock, a different event than the veto headline",
+   "verdict": "line dropped",
+   "at": "2026-12-19T13:03:50+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
+   "headline": "Congress overrides Trump's veto of Epstein Files Transparency Act",
+   "claim": "H",
+   "text": "Lawmakers voted to overturn the veto after Trump accused them of having the \"Epstein yips,\" and the week brought a tough Nvidia hearing for Lutnick.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T13:03:50+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
+   "headline": "Coons expects Senate hearing on origins of the Iran war",
+   "claim": "H",
+   "text": "Coons expects Senate hearing on origins of the Iran war",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-19T13:03:50+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
+   "headline": "Thomas Massie leaves Congress in January after 14 years",
+   "claim": "H",
+   "text": "The Kentucky Republican, nicknamed \"Mr No,\" departs after fights with Trump over Pete Hegseth and the Epstein files, and colleagues in both parties praised his push.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T13:03:50+00:00"
   }
  ]
 }
