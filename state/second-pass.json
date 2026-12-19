@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-16T14:05:46+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-16T14:52:42+00:00",
-   "checked": 12,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-16T14:56:39+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,36 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T03:43:52+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-19T03:44:37+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
-   "headline": "Philippine Senate removes Sara Duterte as vice president",
-   "claim": "S3",
-   "text": "An open political war with Ferdinand Marcos dominated two years of her time in office.",
-   "why": "source forecasts war would dominate; copy states it as past fact",
-   "verdict": "line dropped",
-   "at": "2026-12-17T12:53:04+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
-   "headline": "EU fines TikTok a record amount",
-   "claim": "C",
-   "text": "EU fines TikTok a record sum over addictive design",
-   "why": "adds 'over addictive design', which H does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T12:53:04+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
-   "headline": "Nepal asks for probe after Israeli strike kills four UN peacekeepers in Syria",
-   "claim": "C",
-   "text": "Nepal wants probe after strike kills four peacekeepers",
-   "why": "drops 'Israeli', naming who carried out the strike",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T12:53:04+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html",
    "headline": "Morgan Stanley calls Array Technologies stock poised to rally in 2027",
@@ -3786,6 +3759,33 @@
    "text": "A Google engineer resigns in public, the second to do so with AI concerns",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-19T03:10:14+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
+   "headline": "Hackers steal $6.3 billion from Binance after fake job interview",
+   "claim": "W",
+   "text": "Engineers who download files during interviews with unfamiliar firms are a route attackers used to reach Binance.",
+   "why": "Generalizes one incident to all engineers; sources don't state that",
+   "verdict": "line dropped",
+   "at": "2026-12-19T03:43:52+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
+   "headline": "Hackers steal $6.3 billion from Binance after fake job interview",
+   "claim": "H",
+   "text": "A software engineer was tricked into installing malware during an interview with a made-up company, Binance has said.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T03:43:52+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+   "headline": "Bayern beat Bremen",
+   "claim": "H",
+   "text": "Bayern bounced back with a win over Bremen in the latest European round-up, while Lazio thrashed Frosinone by six goals.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-19T03:44:37+00:00"
   }
  ]
 }

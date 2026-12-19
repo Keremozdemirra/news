@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-19-0344-1",
+ "batch": "2026-12-19-0344",
+ "n": 1,
+ "created": "2026-12-19T03:44:23+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 25% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hackers steal $6.3 billion from Binance after fake job interview\n\nBinance · Tech\n\nA software engineer was tricked into installing malware during an interview with a made-up company, Binance has said. Bloomberg calls it the mystery firm behind the heist, and Mint's coverage points to links with North Korea.\n\nReported by Mint; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-19-0344-1\n\nSend this on if you hold crypto or run security at an exchange.\n\n#binance #cybersecurity #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
+  "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html"
+ ],
+ "headlines": [
+  "Hackers steal $6.3 billion from Binance after fake job interview"
+ ],
+ "cover": "Hackers steal $6.3 billion from Binance",
+ "share_for": "if you hold crypto or run security at an exchange",
+ "categories": [
+  "business"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.126,
+ "figure": "$6.3B",
+ "company": "Binance",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "cryptocurrency coins",
+ "orgs": [
+  "Binance",
+  "CITA Lab"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Binance"
+ ],
+ "dek": "A software engineer was tricked into installing malware during an interview with a made-up company, Binance has said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bloomberg calls it the mystery firm behind the heist, and Mint's coverage points to links with North Korea.",
+ "supported": "ef1060a38f0d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-18T19:00:09+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-19T03:25:43+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 14,
+    "s": "$6.3 billion",
+    "quote": "… North Korea links behind $6.3 billion theft.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Hackers steal $6.3 billion from Binance after fake job interview",
+  "figure": "$6.3 billion",
+  "rows": [
+   {
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
+    "span": "North Korea links behind $6.3 billion theft.",
+    "figure": "$6.3 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
+    "span": "just weeks before hackers stole $6.3 billion from the crypto exchange Binance",
+    "figure": "$6.3 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
+  "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Binance",
+   "file": "Binance logo.svg",
+   "licence": "Public domain",
+   "creator": "Kripto Borsaları",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Binance_logo.svg",
+   "retrieved": "2026-12-19"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-19T03:44:23+00:00",
+ "story": ""
+}
