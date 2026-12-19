@@ -882,6 +882,40 @@
    "video_id": "rJbFuW7lmnM",
    "url": "https://youtube.com/shorts/rJbFuW7lmnM",
    "playlist": "PLF-ETdqthwto"
+  },
+  "2026-12-18-2339-1": {
+   "at": "2026-12-19T10:28:32+00:00",
+   "headline": "Australia fails to reach funding deal with ESA for astronaut flight",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.93,
+    "parts": {
+     "importance": 2.23,
+     "quotes": 1.0,
+     "complexity": 0.7,
+     "audience": 2.0,
+     "pictures": -1.0
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "claim": "",
+   "claim_words": 0,
+   "title": "Australia fails to reach ESA funding deal for astronaut",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-19-1028-short-2026-12-18-2339-1",
+   "video_id": "jvFuJAW_GZg",
+   "url": "https://youtube.com/shorts/jvFuJAW_GZg",
+   "playlist": "PLNfVkKg_xFYE"
   }
  },
  "build_date": "2026-11-28",
