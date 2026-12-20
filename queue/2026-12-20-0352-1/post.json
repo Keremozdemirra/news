@@ -147,6 +147,13 @@
    "reply_plain": true,
    "video": true,
    "format": "video"
+  },
+  "facebook": {
+   "id": "1193983749840087",
+   "url": "https://www.facebook.com/1508957942295455/videos/1193983749840087",
+   "at": "2026-12-20T10:16:13+00:00",
+   "video": true,
+   "format": "video"
   }
  }
 }
