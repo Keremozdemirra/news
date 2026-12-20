@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T03:46:56+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T04:18:05+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T04:19:25+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T21:02:30+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T21:03:09+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/newsom-says-time-is-running-out-to-decide-on-white-house-bid",
-   "headline": "Newsom says his window to decide on a White House bid is closing",
-   "claim": "H",
-   "text": "The California governor, who calls himself a future ex-governor, says time is short to make up his mind about running.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T05:29:19+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/east-asia/foxconn-cooperating-with-probe-after-report-of-nvidia-chip-theft",
    "headline": "Foxconn cooperates with probe of reported Nvidia chip theft at Ingrasys",
@@ -3778,6 +3769,15 @@
    "why": "source says Ipswich 'appearing to' adapt quickly; copy states it as fact",
    "verdict": "line dropped",
    "at": "2026-12-20T20:27:33+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
+   "headline": "Arsenal beat Manchester United 3-2 to leave them bottom of the league",
+   "claim": "H",
+   "text": "Kai Havertz helped put Arsenal 3-1 up early in the second half, and the win restored a six-point lead over Manchester City at the top.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T21:03:09+00:00"
   }
  ]
 }

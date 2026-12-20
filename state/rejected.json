@@ -1,9 +1,4 @@
 {
- "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887": {
-  "at": "2026-12-19T21:01:01+00:00",
-  "n": 1,
-  "why": "repeats recent headline R9"
- },
  "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-20T17:39:52+00:00",
   "n": 2,
@@ -203,5 +198,10 @@
   "at": "2026-12-20T20:26:54+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.theguardian.com/football/2026/dec/20/manchester-united-bruno-fernandes-mauricio-pochettino-arsenal-premier-league": {
+  "at": "2026-12-20T21:03:43+00:00",
+  "n": 2,
+  "why": "same event as story 0"
  }
 }
