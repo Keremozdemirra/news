@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T15:16:49+00:00",
-   "checked": 6,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T15:19:22+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T15:49:55+00:00",
    "checked": 6,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T05:16:54+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T05:17:48+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-   "headline": "Australia extradites ex-Marine pilot Daniel Duggan to face US charges",
-   "claim": "H",
-   "text": "Australia extradites ex-Marine pilot Daniel Duggan to face US charges",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T23:21:24+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
    "headline": "Raymond Smith beats third seed Gerwyn Price in PDC World Championship opener",
@@ -3779,6 +3771,15 @@
    "text": "Haney and Paro meet in San Francisco to unify welterweight titles",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-20T04:44:14+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+   "headline": "Australia's Home Affairs department says it suffered a cyberattack",
+   "claim": "S1",
+   "text": "The attack affected its online services.",
+   "why": "source says only limited, non-core online services affected",
+   "verdict": "line dropped",
+   "at": "2026-12-20T05:16:54+00:00"
   }
  ]
 }

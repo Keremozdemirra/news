@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-20-0517-1",
+ "batch": "2026-12-20-0517",
+ "n": 1,
+ "created": "2026-12-20T05:18:10+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 19% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Devin Haney and Liam Paro fight in San Francisco to unify welterweight belts\n\nDevin Haney · Sport\n\nDevin Haney and Liam Paro meet Saturday with the WBO and IBF 147-pound titles at stake; a Vada dispute overshadowed the buildup. The referee gave the final instructions before the fighters made their entrances.\n\nReported by The Guardian; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-20-0517-1\n\nSend this on if you follow welterweight boxing.\n\n#devinhaney #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates"
+ ],
+ "links": [
+  "https://www.cbssports.com/boxing/news/devin-haney-vs-liam-paro-fight-predictions-odds-start-time-undercard/",
+  "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates"
+ ],
+ "headlines": [
+  "Devin Haney and Liam Paro fight in San Francisco to unify welterweight belts"
+ ],
+ "cover": "Haney and Paro fight to unify welterweight belts",
+ "share_for": "if you follow welterweight boxing",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.12,
+ "figure": "147lb",
+ "company": "",
+ "ticker": null,
+ "person": "Devin Haney",
+ "person_role": "American boxer, welterweight champion",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Devin Haney and Liam Paro meet Saturday with the WBO and IBF 147-pound titles at stake; a Vada dispute overshadowed the buildup.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The referee gave the final instructions before the fighters made their entrances. Both men are welterweight champions.",
+ "supported": "8a138660c18c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-20T00:16:18+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-20T04:58:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 61,
+    "s": "147",
+    "quote": "Haney and Paro meet to unify 147lb title belts Vada dispute overshadows …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates",
+  "https://www.cbssports.com/boxing/news/devin-haney-vs-liam-paro-fight-predictions-odds-start-time-undercard/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T05:18:10+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

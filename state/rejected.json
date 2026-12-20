@@ -150,9 +150,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/sport/2026/dec/19/aja-wilson-bam-adebayo-pregnancy-first-child-wnba-nba": {
-  "at": "2026-12-19T22:43:53+00:00",
+  "at": "2026-12-20T05:17:50+00:00",
   "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "not relevant to the audience"
  },
  "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-19T23:17:59+00:00",
@@ -208,5 +208,10 @@
   "at": "2026-12-20T04:43:47+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://businessday.ng/life/article/debt-poor-tax-revenue-insecurity-experts-prescribe-good-governance-for-west-africa/": {
+  "at": "2026-12-20T05:17:06+00:00",
+  "n": 1,
+  "why": "x_post: points back 'They', not relevant to the audience"
  }
 }
