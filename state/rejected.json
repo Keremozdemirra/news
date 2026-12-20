@@ -4,16 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R9"
  },
- "https://www.cbssports.com/mlb/news/shoki-oda-mlb-japanese-pitching-phenom-npb-yomiuri-giants/": {
-  "at": "2026-12-19T18:22:27+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years": {
-  "at": "2026-12-19T18:57:48+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://businessday.ng/sports/article/mourinho-rules-out-endrick-departure-amid-playing-time-concerns/": {
   "at": "2026-12-19T19:33:05+00:00",
   "n": 2,
@@ -145,9 +135,9 @@
   "why": "does not fit its slot"
  },
  "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html": {
-  "at": "2026-12-20T12:43:55+00:00",
+  "at": "2026-12-20T19:22:22+00:00",
   "n": 2,
-  "why": "repeats recent headline R3"
+  "why": "repeats recent headline R15"
  },
  "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates": {
   "at": "2026-12-20T12:44:05+00:00",
@@ -208,5 +198,15 @@
   "at": "2026-12-20T18:16:12+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.theguardian.com/sport/live/2026/dec/20/pdc-world-darts-second-round-beau-greaves-and-luke-littler-in-action-live": {
+  "at": "2026-12-20T19:22:40+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/iplayer/episode/m00361vh?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-20T19:22:40+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
