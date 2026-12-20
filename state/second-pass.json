@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T14:13:00+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T14:13:37+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T14:39:42+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,18 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T04:09:22+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T04:10:19+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss",
-   "headline": "Alex Dunne says his Formula 1 goal is not finished",
-   "claim": "H",
-   "text": "The Formula 2 champion is looking at a possible dual role that would sit alongside his confirmed IndyCar schedule.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T22:22:29+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
    "headline": "House passes bill banning Chinese cars until at least 2042",
@@ -3781,6 +3772,14 @@
    "text": "Hong Kong's IPO boom slows with 600 deals waiting",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-20T02:42:46+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates",
+   "headline": "Haney and Paro fight to unify WBO and IBF welterweight titles in San Francisco",
+   "claim": "H",
+   "text": "Haney and Paro fight to unify WBO and IBF welterweight titles in San Francisco",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T04:10:19+00:00"
   }
  ]
 }
