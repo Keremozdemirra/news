@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-20-chart",
+ "kind": "story",
+ "created": "2026-12-20T15:47:32+00:00",
+ "publish_after": "2026-12-20T15:47:32+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Chart: WTI"
+ ],
+ "series": "wti",
+ "chart_last": {
+  "date": "2026-12-15",
+  "value": 77.73
+ },
+ "qa": {
+  "key": "314342c9d6bc959e0fb71338",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-20T15:51:07+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0132,
+  "attempts": 1,
+  "dry": false
+ }
+}

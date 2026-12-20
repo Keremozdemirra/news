@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T22:49:00+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T23:21:24+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T23:23:25+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,26 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T15:50:03+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T15:51:06+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
-   "headline": "Rayson Hi-Tech jumps as much",
-   "claim": "H",
-   "text": "Shares reached HK$332 against an offer price of HK$218, with the retail offering 713 times oversubscribed.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T04:18:05+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1",
-   "headline": "Chinese IPO applications fall 94% in the second half",
-   "claim": "H",
-   "text": "Chinese IPO applications fall 94% in the second half",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T04:18:05+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
    "headline": "Australian inquiry clears intelligence agencies",
@@ -3783,6 +3766,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T14:32:27+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/senate-blocks-trump-ftc-nominee-in-push-for-bipartisan-agency",
+   "headline": "Senate rejects Trump's nominee for Federal Trade Commission",
+   "claim": "H",
+   "text": "The vote leaves Democrats a chance next year to restore a bipartisan commission at the antitrust and consumer protection agency.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T15:50:03+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+   "headline": "US Senate passes export controls on advanced AI chips",
+   "claim": "H",
+   "text": "The bill, aimed at limiting China's access to the technology after the Nvidia CEO controversy, now goes to the House for votes.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T15:50:03+00:00"
   }
  ]
 }

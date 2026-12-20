@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-20-1550-1",
+ "batch": "2026-12-20-1550",
+ "n": 1,
+ "created": "2026-12-20T15:50:47+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China approves arrests of 15 people in Harbin sick-pig meat investigation\n\nChinese authorities said 60 people were placed under criminal compulsory measures in the case. Prosecutors in the northeastern city gave the approval, according to a local news report.\n\nReported by The Straits Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-20-1550-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/china-approves-arrests-of-15-suspects-in-harbin-sick-pig-meat-probe"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says",
+  "https://www.straitstimes.com/asia/east-asia/china-approves-arrests-of-15-suspects-in-harbin-sick-pig-meat-probe"
+ ],
+ "headlines": [
+  "China approves arrests of 15 people in Harbin sick-pig meat investigation"
+ ],
+ "cover": "China approves 15 arrests in Harbin sick-pig meat probe",
+ "categories": [
+  "policy"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.469,
+ "figure": "15",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "pig farm",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Chinese authorities said 60 people were placed under criminal compulsory measures in the case.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Prosecutors in the northeastern city gave the approval, according to a local news report.",
+ "supported": "adad1f2bb72b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-20T11:31:22+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-20T14:32:14+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 26,
+    "s": "15",
+    "quote": "China approves arrests of 15 suspects in Harbin sick-pig meat probe.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/east-asia/china-approves-arrests-of-15-suspects-in-harbin-sick-pig-meat-probe",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 25,
+    "s": "60",
+    "quote": "Chinese authorities also said 60 people had been placed under “criminal compulsory …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/east-asia/china-approves-arrests-of-15-suspects-in-harbin-sick-pig-meat-probe",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/china-approves-arrests-of-15-suspects-in-harbin-sick-pig-meat-probe",
+  "https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T15:50:47+00:00",
+ "story": ""
+}

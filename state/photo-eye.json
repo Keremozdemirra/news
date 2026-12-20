@@ -8285,6 +8285,24 @@
    "why": "Smiling man in suit and blue tie, titled as Trump in the Oval Office, head of the administration named in the story.",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
    "at": "2026-12-20T12:54:14+00:00"
+  },
+  "654d7c5703df87d0a72a": {
+   "ok": true,
+   "why": "Federal Trade Commission's own building in Washington, shown from the street corner, per the file title",
+   "file": "Federal Trade Commission Building (53839143157).jpg",
+   "at": "2026-12-20T15:50:10+00:00"
+  },
+  "6614214ea3f134f7846c": {
+   "ok": false,
+   "why": "Cherry blossoms along a path with pedestrians; Capitol dome tiny in the distance.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-20T15:50:22+00:00"
+  },
+  "e957aee5ecad8ecaa102": {
+   "ok": true,
+   "why": "US Capitol building, home of the Senate, clearly visible with fountain and visitors.",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-20T15:50:30+00:00"
   }
  },
  "days": {
@@ -8339,8 +8357,8 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 48,
-   "refused": 18,
+   "calls": 51,
+   "refused": 19,
    "error": 1
   }
  }
