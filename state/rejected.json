@@ -9,11 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-bills-bears-miami-texas-tech-eagles-seahawks-nfl/": {
-  "at": "2026-12-19T21:33:54+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.theguardian.com/sport/2026/dec/19/aja-wilson-bam-adebayo-pregnancy-first-child-wnba-nba": {
   "at": "2026-12-20T05:17:50+00:00",
   "n": 1,
@@ -203,5 +198,10 @@
   "at": "2026-12-20T21:03:43+00:00",
   "n": 2,
   "why": "same event as story 0"
+ },
+ "https://www.scmp.com/news/world/united-states-canada/article/3378780/fuel-leak-halts-launch-countdown-spacexs-supersized-starship": {
+  "at": "2026-12-20T22:12:23+00:00",
+  "n": 1,
+  "why": "repeats recent headline R1"
  }
 }

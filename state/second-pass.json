@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T04:57:28+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T05:29:19+00:00",
-   "checked": 10,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T05:31:10+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T22:12:23+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T22:13:22+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/foxconn-cooperating-with-probe-after-report-of-nvidia-chip-theft",
-   "headline": "Foxconn cooperates with probe into reported chip theft",
-   "claim": "H",
-   "text": "Foxconn says it is helping investigators after TVBS said nearly 100 Nvidia chips vanished from its Ingrasys unit and went to China.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T06:05:50+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
-   "headline": "Rayson Hi-Tech rises as much",
-   "claim": "H",
-   "text": "The memory chip maker jumped as much as 52% in Hong Kong, and its retail offering was 713 times oversubscribed.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T06:05:50+00:00"
-  },
   {
    "url": "https://www.ft.com/content/dff0ff5b-b3d4-4e4a-8aaa-b961c20a4b65?syn-25a6b1a6=1",
    "headline": "Germany's Bundesrat votes to review far-right AfD ban",
@@ -3779,6 +3761,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T21:38:54+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
+   "headline": "Sunderland earn a point against Crystal Palace after trailing 2-0",
+   "claim": "H",
+   "text": "Kevin Danso headed in a late equaliser at the Stadium of Light, ending a relegation-rivals match in which Palace let another two-goal lead go.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T22:13:22+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+   "headline": "Joe Root says England are still miles off after 218-run win",
+   "claim": "H",
+   "text": "The England captain wants his side to build on the first Test win in Johannesburg and aims to win the series and top the world rankings.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T22:13:22+00:00"
   }
  ]
 }

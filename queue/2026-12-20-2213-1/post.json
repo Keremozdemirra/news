@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-20-2213-1",
+ "batch": "2026-12-20-2213",
+ "n": 1,
+ "created": "2026-12-20T22:14:07+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Joe Root says England are still miles off after 218-run win\n\nJoe Root · Sport\n\nThe England captain wants his side to build on the first Test win in Johannesburg and aims to win the series and top the world rankings. England aim to win the series and then take top spot in the world rankings from South Africa.\n\nReported by BBC Sport; The Guardian.\nFull article and sources: boardread.news/s/2026-12-20-2213-1\n\nSend this on if you follow England or South Africa cricket.\n\n#joeroot #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/20/joe-root-england-south-africa-first-test-victory-wanderers-cricket"
+ ],
+ "headlines": [
+  "Joe Root says England are still miles off after 218-run win"
+ ],
+ "cover": "Root says England still miles off after 218-run win",
+ "share_for": "if you follow England or South Africa cricket",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.52,
+ "figure": "218",
+ "company": "",
+ "ticker": null,
+ "person": "Joe Root",
+ "person_role": "English cricketer, England Test captain",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The England captain wants his side to build on the first Test win in Johannesburg and aims to win the series and top the world rankings.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "England aim to win the series and then take top spot in the world rankings from South Africa. Root said England have a amount of work to do and can learn from how South Africa rallied.",
+ "supported": "a982c064cac7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-20T17:36:12+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-20T17:47:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 48,
+    "s": "218",
+    "quote": "… get carried away by their dominant 218-run victory against South Africa in …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/20/joe-root-england-south-africa-first-test-victory-wanderers-cricket",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/20/joe-root-england-south-africa-first-test-victory-wanderers-cricket"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T22:14:07+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
