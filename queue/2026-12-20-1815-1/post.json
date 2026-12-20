@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-20-1815-1",
+ "batch": "2026-12-20-1815",
+ "n": 1,
+ "created": "2026-12-20T18:15:45+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tens of thousands of Hezbollah supporters protest in central Beirut\n\nHezbollah · World\n\nThe rally against the Lebanese government is one of the largest in weeks of protests by supporters of the Iranian-backed group. The BBC calls the standoff between Hezbollah and the Lebanese state the worst in almost two decades.\n\nEarlier on BoardRead: On 9 Dec: Hezbollah supporters block Lebanon roads in standoff with government.\n\nReported by BBC; The New York Times.\nFull article and sources: boardread.news/s/2026-12-20-1815-1\n\n#hezbollah #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+ ],
+ "headlines": [
+  "Tens of thousands of Hezbollah supporters protest in central Beirut"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.128,
+ "figure": "",
+ "company": "Hezbollah",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Beirut skyline",
+ "orgs": [
+  "Hezbollah",
+  "Lebanese government"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The rally against the Lebanese government is one of the largest in weeks of protests by supporters of the Iranian-backed group.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The BBC calls the standoff between Hezbollah and the Lebanese state the worst in almost two decades.",
+ "supported": "1fdf961f25ec",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-20T16:23:27+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-20T17:45:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-09-1825-4/",
+  "ref": "2026-12-09-1825-4",
+  "text": "On 9 Dec: Hezbollah supporters block Lebanon roads in standoff with government."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T18:15:45+00:00",
+ "story": ""
+}
