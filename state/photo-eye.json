@@ -8057,6 +8057,72 @@
    "why": "Exterior of the US Supreme Court building, the institution in the story, with crowd.",
    "file": "Flickr - USCapitol - Supreme Court Building.jpg",
    "at": "2026-12-20T04:43:38+00:00"
+  },
+  "ca574c532226939957e0": {
+   "ok": false,
+   "why": "Generic server room with racks of computers, unrelated to Home Affairs, Aldi or Kmart.",
+   "file": "Centaur server room (2293424530).jpg",
+   "at": "2026-12-20T05:53:08+00:00"
+  },
+  "885c08baa5df87a5d981": {
+   "ok": false,
+   "why": "MSC container ship at Gdynia, Poland terminal; story is about Essar Ports in India.",
+   "file": "Baltic Container Terminal in Gdynia.jpg",
+   "at": "2026-12-20T05:53:25+00:00"
+  },
+  "e79b88cb514e5788fb4c": {
+   "ok": false,
+   "why": "Generic night skyline of Hong Kong harbour, not the Stock Exchange building itself.",
+   "file": "Hong Kong Skyline (108827031).jpeg",
+   "at": "2026-12-20T05:53:33+00:00"
+  },
+  "78bc277a78ba547c991a": {
+   "ok": false,
+   "why": "Statue of Themis at Court of Final Appeal, not the Stock Exchange; unrelated to IPO story.",
+   "file": "The Lady of good counsel looks over the Hong Kong skyline.jpg",
+   "at": "2026-12-20T05:53:37+00:00"
+  },
+  "57ab4cdb47c306413053": {
+   "ok": false,
+   "why": "Generic Hong Kong skyline with residential and office towers, not the Stock Exchange building.",
+   "file": "Hong Kong skyline (7772603702).jpg",
+   "at": "2026-12-20T05:53:40+00:00"
+  },
+  "cb202cca9a50a2e0108c": {
+   "ok": false,
+   "why": "Generic Hong Kong skyline at dusk, not the Stock Exchange of Hong Kong.",
+   "file": "Hong kong skyline.jpg",
+   "at": "2026-12-20T05:53:47+00:00"
+  },
+  "2af84b67985fe1fa0026": {
+   "ok": false,
+   "why": "Generic Hong Kong skyline and ferry pier, not the Stock Exchange of Hong Kong building.",
+   "file": "Hong Kong Skyline1.jpg",
+   "at": "2026-12-20T05:54:22+00:00"
+  },
+  "3e7befcdafaa1747bafd": {
+   "ok": false,
+   "why": "Generic Hong Kong harbour skyline with boats; not the Stock Exchange building.",
+   "file": "Hong Kong Skyline 20180529.jpg",
+   "at": "2026-12-20T05:54:25+00:00"
+  },
+  "74ab2de919632507aeff": {
+   "ok": true,
+   "why": "New York State Capitol building in Albany, seat of the Legislature and governor's government.",
+   "file": "New York State Capitol Building.jpg",
+   "at": "2026-12-20T05:54:33+00:00"
+  },
+  "c81f8ea11832c4007915": {
+   "ok": true,
+   "why": "Coles supermarket storefront with red Coles sign and flower displays, the company's own store",
+   "file": "Coles supermarket in Manuka August 2026.jpg",
+   "at": "2026-12-20T05:54:41+00:00"
+  },
+  "bd76ff934fb240a39884": {
+   "ok": false,
+   "why": "Hong Kong skyline with International Finance Centre tower, not the Stock Exchange building; generic skyline stand-in.",
+   "file": "HK International Finance Centre 200809.jpg",
+   "at": "2026-12-20T05:55:07+00:00"
   }
  },
  "days": {
@@ -8111,8 +8177,8 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 9,
-   "refused": 2,
+   "calls": 20,
+   "refused": 11,
    "error": 0
   }
  }

@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-20-0555-1",
+ "batch": "2026-12-20-0555",
+ "n": 1,
+ "created": "2026-12-20T05:55:18+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia's Home Affairs department says cyberattack hit online services\n\nThe department said the attack affected a limited number of non-core services, and Aldi and Kmart are among others hit. Home Affairs took some online forms and portals offline and posted an apology on its website on Sunday morning.\n\nReported by BBC; The Straits Times; Al Jazeera; The Guardian.\nFull article and sources: boardread.news/s/2026-12-20-0555-1\n\nSend this on if you run a business in Australia.\n\n#cybersecurity #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+  "https://www.straitstimes.com/asia/australianz/australias-home-affairs-hit-by-cyberattack-on-online-services",
+  "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+ ],
+ "headlines": [
+  "Australia's Home Affairs department says cyberattack hit online services"
+ ],
+ "share_for": "if you run a business in Australia",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.576,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "server room",
+ "orgs": [
+  "Department of Home Affairs",
+  "Aldi",
+  "Kmart"
+ ],
+ "venue": "Department of Home Affairs (Australia)",
+ "logo_names": [],
+ "dek": "The department said the attack affected a limited number of non-core services, and Aldi and Kmart are among others hit.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Home Affairs took some online forms and portals offline and posted an apology on its website on Sunday morning. A string of cyberattacks has affected organizations across Australia in recent weeks. The country is bracing for more.",
+ "supported": "8d8a49a783a1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "The Straits Times",
+  "Al Jazeera",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-20T02:01:35+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-20T03:55:02+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-20T05:14:36+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-20T05:26:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+  "https://www.straitstimes.com/asia/australianz/australias-home-affairs-hit-by-cyberattack-on-online-services",
+  "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T05:55:18+00:00",
+ "story": ""
+}

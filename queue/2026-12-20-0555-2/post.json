@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-20-0555-2",
+ "batch": "2026-12-20-0555",
+ "n": 2,
+ "created": "2026-12-20T05:55:27+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Essar Ports wins bid to build logistics hub at Dadri in India\n\nEssar Ports · Business\n\nEssar Ports won the contract for an integrated hub in northern India, with about 80 billion rupees ($867 million) of investment. Essar Ports expands beyond seaports into inland freight and logistics with the contract.\n\nReported by Bloomberg; Mint.\nFull article and sources: boardread.news/s/2026-12-20-0555-2\n\nSend this on if you ship cargo or invest in India logistics.\n\n#essarports #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
+  "https://www.livemint.com/companies/news/essar-ports-wins-bid-to-develop-rs-8-000-crore-indias-largest-multi-modal-logistics-hub-in-greater-noida-11797689914872.html"
+ ],
+ "headlines": [
+  "Essar Ports wins bid to build logistics hub at Dadri in India"
+ ],
+ "share_for": "if you ship cargo or invest in India logistics",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.585,
+ "figure": "",
+ "company": "Essar Ports",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "container terminal",
+ "orgs": [
+  "Essar Ports"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Essar Ports won the contract for an integrated hub in northern India, with about 80 billion rupees ($867 million) of investment.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Essar Ports expands beyond seaports into inland freight and logistics with the contract. Mint called it India's largest multimodal logistics hub.",
+ "supported": "4a205cf9f794",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-19T15:06:10+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-20T05:20:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 81,
+    "s": "80 billion",
+    "quote": "… India with an investment of about 80 billion rupees ($867 million), expanding …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 100,
+    "s": "$867 million",
+    "quote": "… $867 million …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
+  "https://www.livemint.com/companies/news/essar-ports-wins-bid-to-develop-rs-8-000-crore-indias-largest-multi-modal-logistics-hub-in-greater-noida-11797689914872.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T05:55:27+00:00",
+ "story": ""
+}

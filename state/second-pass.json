@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T15:49:55+00:00",
-   "checked": 6,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T15:52:02+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,42 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T05:53:02+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
-   "headline": "Raymond Smith beats third seed Gerwyn Price in PDC World Championship opener",
-   "claim": "H",
-   "text": "Raymond Smith beats third seed Gerwyn Price in PDC World Championship opener",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T23:23:25+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/us-appeals-court-overturns-us525-million-patent-verdict-against-amazon",
-   "headline": "Appeals court voids $525 million patent verdict against Amazon",
-   "claim": "H",
-   "text": "Appeals court voids $525 million patent verdict against Amazon",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T23:55:54+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/japans-core-consumer-inflation-jumps-in-november-6724371",
-   "headline": "Japan's core inflation hits a one-year high in November",
-   "claim": "H",
-   "text": "Japan's core inflation hits a one-year high in November",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T23:55:54+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
-   "headline": "Philippines' Senate ousts Vice President Sara Duterte",
-   "claim": "S2",
-   "text": "A political war with Ferdinand Marcos, openly fought, dominated the following two years of her time in office.",
-   "why": "source says 'would dominate' (prospective); copy states it as past fact",
-   "verdict": "line dropped",
-   "at": "2026-12-18T00:36:50+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/us-appeals-court-overturns-us525-million-patent-verdict-against-amazon",
    "headline": "US appeals court overturns $525 million patent verdict against Amazon",
@@ -3780,6 +3747,42 @@
    "why": "source says only limited, non-core online services affected",
    "verdict": "line dropped",
    "at": "2026-12-20T05:16:54+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+   "headline": "Australia's Home Affairs department says cyberattack hit online services",
+   "claim": "C",
+   "text": "Australia's Home Affairs says cyberattack hit services",
+   "why": "drops 'online' from 'online services', broadening the claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-20T05:53:02+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261220/p1#a261220p1",
+   "headline": "New York Governor Kathy Hochul vetoes surveillance pricing ban",
+   "claim": "S1",
+   "text": "New York City passed a separate ban on December 12, and TechCrunch reads the veto as good news for that city law.",
+   "why": "source hedges 'looks like' good news; copy drops the hedge",
+   "verdict": "line dropped",
+   "at": "2026-12-20T05:53:02+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/coles-eyes-20-percent-revenue-bump-as-rivals-hacks-attract-flood-of-shoppers-20261220-p61ns7.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Coles looks at 20% more revenue",
+   "claim": "C",
+   "text": "Coles looks at 20% more revenue as rival hacks",
+   "why": "adds 'as rival hacks', which the H headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-20T05:53:02+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261220/p1#a261220p1",
+   "headline": "New York Governor Kathy Hochul vetoes surveillance pricing ban",
+   "claim": "H",
+   "text": "Hochul rejected the bill the Legislature passed in June after tech companies lobbied to kill or weaken it; New York City passed its own ban on December 12.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T05:53:02+00:00"
   }
  ]
 }
