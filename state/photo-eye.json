@@ -8015,6 +8015,12 @@
    "why": "Facade of the Supreme Court of Canada building in Ottawa, the institution in the story.",
    "file": "Supreme Court of Canada Facade.jpg",
    "at": "2026-12-20T00:59:11+00:00"
+  },
+  "6e676fbe9d13173cf47c": {
+   "ok": true,
+   "why": "Newcastle United's St James' Park stand with club and sponsor signage, the team's ground",
+   "file": "St James Park (1) (18262992079).jpg",
+   "at": "2026-12-20T01:32:19+00:00"
   }
  },
  "days": {
@@ -8069,7 +8075,7 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 2,
+   "calls": 3,
    "refused": 0,
    "error": 0
   }

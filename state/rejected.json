@@ -14,11 +14,6 @@
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score": {
-  "at": "2026-12-19T01:25:16+00:00",
-  "n": 2,
-  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
- },
  "https://www.straitstimes.com/asia/australianz/australian-retailer-kmart-apologises-after-customers-hit-in-cyberattack": {
   "at": "2026-12-19T04:17:47+00:00",
   "n": 2,
@@ -188,5 +183,10 @@
   "at": "2026-12-20T00:59:52+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/20/asia-pacific/china-dune-dalai-lama/": {
+  "at": "2026-12-20T01:31:51+00:00",
+  "n": 3,
+  "why": "repeats recent headline R20"
  }
 }
