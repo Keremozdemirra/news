@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T16:29:30+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T16:59:54+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T17:01:23+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T08:16:56+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T08:17:22+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
-   "headline": "Philippine Senate removes Sara Duterte as vice president",
-   "claim": "S2",
-   "text": "An open political war with Ferdinand Marcos came to dominate two years of her time in office.",
-   "why": "source says Marcos war 'would dominate'; copy states it happened",
-   "verdict": "line dropped",
-   "at": "2026-12-18T01:08:09+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/japans-core-consumer-inflation-jumps-in-november",
    "headline": "Japan's core consumer inflation rises to a one-year high in November",
@@ -3784,6 +3775,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T07:07:55+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811",
+   "headline": "Malaysia's communications minister says no bank savings stolen in cyberattacks",
+   "claim": "C",
+   "text": "Malaysia says no bank savings stolen in cyberattacks",
+   "why": "drops 'communications minister' attribution from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-20T08:16:56+00:00"
   }
  ]
 }

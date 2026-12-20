@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-20-0817-1",
+ "batch": "2026-12-20-0817",
+ "n": 1,
+ "created": "2026-12-20T08:17:09+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 21% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia's communications minister says no bank savings stolen in cyberattacks\n\nFahmi Fadzil said the National Cyber Security Agency briefs him almost daily and none of the attacks it tracked has drained savings.\n\nReported by CNA; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-20-0817-1\n\nSend this on if you bank in Malaysia or follow its cybersecurity.\n\n#banking #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3378742/malaysia-calms-cyberattack-fears-says-no-bank-savings-stolen"
+ ],
+ "headlines": [
+  "Malaysia's communications minister says no bank savings stolen in cyberattacks"
+ ],
+ "share_for": "if you bank in Malaysia or follow its cybersecurity",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.094,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Malaysian Communications Minister",
+ "image_query": "bank branch",
+ "orgs": [
+  "National Cyber Security Agency"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Fahmi Fadzil said the National Cyber Security Agency briefs him almost daily and none of the attacks it tracked has drained savings.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "92d0ed8e4331",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-20T05:57:19+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-20T07:48:51+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3378742/malaysia-calms-cyberattack-fears-says-no-bank-savings-stolen"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T08:17:09+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
