@@ -1333,7 +1333,7 @@
    "permalink": "https://www.instagram.com/reel/Dg6zTm_i0Yx/",
    "published": "2026-12-14T06:23:20+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T08:20:30+00:00"
+   "metrics_at": "2026-12-20T06:07:06+00:00"
   },
   {
    "id": "2026-12-14-1237-trial-2026-12-14-0716-1",
@@ -2302,7 +2302,7 @@
    "permalink": "https://www.instagram.com/reel/DhA2W02iig7/",
    "published": "2026-12-16T14:44:56+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T06:22:14+00:00"
+   "metrics_at": "2026-12-20T06:07:06+00:00"
   },
   {
    "id": "2026-12-16-1937-trial-2026-12-16-1928-1",
@@ -2954,7 +2954,7 @@
    "permalink": "https://www.instagram.com/reel/DhEIUCMpMzu/",
    "published": "2026-12-17T21:20:08+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T06:22:14+00:00"
+   "metrics_at": "2026-12-20T06:07:06+00:00"
   },
   {
    "id": "2026-12-18-0611-trial-2026-12-17-2322-1",
@@ -3800,7 +3800,87 @@
    "mode": "normal",
    "media_id": "18120795503029616",
    "permalink": "https://www.instagram.com/reel/DhJVQPLhmPG/",
-   "published": "2026-12-19T21:49:16+00:00"
+   "published": "2026-12-19T21:49:16+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-20T06:07:06+00:00"
+  },
+  {
+   "id": "2026-12-20-0602-trial-2026-12-20-0352-1",
+   "post": "2026-12-20-0352-1",
+   "built": "2026-12-20T06:02:08+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.63,
+    "parts": {
+     "importance": 1.97,
+     "people": 1.0,
+     "complexity": 0.66,
+     "audience": 2.0,
+     "pictures": -1.0
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Nvidia board says it consulted Trump officials before Huang's return as CEO\n\nNvidia (NASDAQ: NVDA), Jensen Huang · Business\n\nThe board cited national security concerns for the decision, according to its letter to Congress. Nvidia addressed the letter to Senator Cory Booker.\n\nReported by Mint; The New York Times.\nFull article and sources: boardread.news/s/2026-12-20-0352-1\nPhoto: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons, edited. Archive photo from before this event. Voice: AI.\n\nSend this on if you hold Nvidia or follow its leadership.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+   "seconds": 21.39,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 21.39,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.26,
+      0
+     ],
+     [
+      2.26,
+      4.74,
+      1
+     ],
+     [
+      4.74,
+      9.09,
+      4
+     ],
+     [
+      9.09,
+      13.68,
+      1
+     ],
+     [
+      13.68,
+      18.03,
+      5
+     ],
+     [
+      18.03,
+      21.39,
+      0
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "card:It says national security concerns drove the decision to bring him back",
+     "photo:pic1.jpg",
+     "card:Questions about Trump's own role in it are still unanswered",
+     "photo:pic0.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-20T06:07:06+00:00",
+   "mode": "normal",
+   "media_id": "18135673108871511",
+   "permalink": "https://www.instagram.com/reel/DhKONvtNbuq/",
+   "published": "2026-12-20T06:07:06+00:00"
   }
  ],
  "set_aside": {

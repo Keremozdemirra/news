@@ -1317,5 +1317,81 @@
    "footage_seconds": 0,
    "footage": ""
   }
+ },
+ "2026-12-20-0352-1": {
+  "file": "2026-12-20-0602-trial-2026-12-20-0352-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-20T06:06:54+00:00",
+  "design": "d-6a746761f7",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 21.39,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.63,
+    "parts": {
+     "importance": 1.97,
+     "people": 1.0,
+     "complexity": 0.66,
+     "audience": 2.0,
+     "pictures": -1.0
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.26,
+     0
+    ],
+    [
+     2.26,
+     4.74,
+     1
+    ],
+    [
+     4.74,
+     9.09,
+     4
+    ],
+    [
+     9.09,
+     13.68,
+     1
+    ],
+    [
+     13.68,
+     18.03,
+     5
+    ],
+    [
+     18.03,
+     21.39,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "card:It says national security concerns drove the decision to bring him back",
+    "photo:pic1.jpg",
+    "card:Questions about Trump's own role in it are still unanswered",
+    "photo:pic0.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
+  }
  }
 }
