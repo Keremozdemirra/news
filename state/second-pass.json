@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T22:22:29+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T22:45:44+00:00",
    "checked": 6,
    "held": 1,
@@ -1199,61 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T13:58:10+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.batimes.com.ar/news/argentina/senate-approves-mileis-2027-budget.phtml",
-   "headline": "Argentina's Senate approves Milei's 2027 budget",
-   "claim": "H",
-   "text": "Argentina's Senate approves Milei's 2027 budget",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T03:10:47+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
-   "headline": "Rayson Hi-Tech shares rise as much",
-   "claim": "C",
-   "text": "Rayson rises up to 52% in Hong Kong debut",
-   "why": "adds Hong Kong debut and 52% figure absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T03:45:46+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/",
-   "headline": "SMBC Nikko is set to top yen bond rankings for the first time since 2020",
-   "claim": "C",
-   "text": "SMBC Nikko is set to top yen bond rankings",
-   "why": "drops 'for the first time since 2020' qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T03:45:46+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
-   "headline": "ECB raises deposit rate to 2.75%, its third hike of 2026",
-   "claim": "W",
-   "text": "Households and businesses in the eurozone operate under higher benchmark rates while energy costs keep inflation high.",
-   "why": "households, businesses not in sources; consequence added",
-   "verdict": "line dropped",
-   "at": "2026-12-18T03:45:46+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
-   "headline": "Rayson Hi-Tech shares rise as much",
-   "claim": "H",
-   "text": "The memory chipmaker jumped up to 52% on its Hong Kong debut, with its retail offering 713 times oversubscribed.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T03:45:46+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/",
-   "headline": "SMBC Nikko is set to top yen bond rankings for the first time since 2020",
-   "claim": "H",
-   "text": "SMBC Nikko is set to top yen bond rankings for the first time since 2020",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T03:45:46+00:00"
-  },
   {
    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
    "headline": "ECB raises deposit rate to 2.75%, its third hike of 2026",
@@ -3784,6 +3732,58 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T13:23:40+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+   "headline": "Gulf pipeline expansions will cut Strait of Hormuz dependence in 2027",
+   "claim": "C",
+   "text": "Gulf pipelines will cut Hormuz dependence in 2027",
+   "why": "drops 'expansions', broadens to all Gulf pipelines",
+   "verdict": "cover dropped",
+   "at": "2026-12-20T13:58:10+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+   "headline": "US Senate passes export controls on advanced AI chips, sends bill to House",
+   "claim": "C",
+   "text": "US Senate passes AI chip export controls",
+   "why": "drops 'advanced', broadening scope to all AI chips",
+   "verdict": "cover dropped",
+   "at": "2026-12-20T13:58:10+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+   "headline": "Saudi-led coalition says Houthi drone hit Jeddah gas company Khazeen",
+   "claim": "H",
+   "text": "The drone strike came hours after the Houthis warned they would target Saudi ports along the Red Sea.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T13:58:10+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+   "headline": "Gulf pipeline expansions will cut Strait of Hormuz dependence in 2027",
+   "claim": "H",
+   "text": "Gulf states are investing heavily in east-west routes after the Iran war badly shook trust in the Hormuz passage.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T13:58:10+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+   "headline": "US Senate passes export controls on advanced AI chips, sends bill to House",
+   "claim": "H",
+   "text": "US Senate passes export controls on advanced AI chips, sends bill to House",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T13:58:10+00:00"
+  },
+  {
+   "url": "https://businessday.ng/companies/article/boi-financing-spv-lists-n274-19bn-bond-on-ngx/",
+   "headline": "BOI Financing SPV lists N274.19bn five-year bond on Nigerian Exchange",
+   "claim": "H",
+   "text": "BOI Financing SPV lists N274.19bn five-year bond on Nigerian Exchange",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T13:58:10+00:00"
   }
  ]
 }

@@ -11,10 +11,6 @@
   "at": "2026-12-19T20:07:29+00:00",
   "n": 1
  },
- "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html": {
-  "at": "2026-12-19T13:38:20+00:00",
-  "n": 2
- },
  "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html": {
   "at": "2026-12-19T14:09:02+00:00",
   "n": 2
@@ -106,5 +102,9 @@
  "https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says": {
   "at": "2026-12-20T13:23:59+00:00",
   "n": 1
+ },
+ "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html": {
+  "at": "2026-12-20T13:58:22+00:00",
+  "n": 2
  }
 }

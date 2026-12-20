@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-20-1358-2",
+ "batch": "2026-12-20-1358",
+ "n": 2,
+ "created": "2026-12-20T13:58:42+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Saudi-led coalition says Houthi drone hit Jeddah gas company Khazeen\n\nKhazeen · World\n\nThe drone strike came hours after the Houthis warned they would target Saudi ports along the Red Sea.\n\nReported by CNBC; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-20-1358-2\n\nSend this on if you operate in Saudi Red Sea ports.\n\n#khazeen #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+  "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
+ ],
+ "headlines": [
+  "Saudi-led coalition says Houthi drone hit Jeddah gas company Khazeen"
+ ],
+ "cover": "Coalition says Houthi drone hit Jeddah gas company",
+ "share_for": "if you operate in Saudi Red Sea ports",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.089,
+ "figure": "",
+ "company": "Khazeen",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "gas storage tank",
+ "orgs": [
+  "Khazeen",
+  "Houthis",
+  "Saudi-led coalition"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The drone strike came hours after the Houthis warned they would target Saudi ports along the Red Sea.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "7e499001c8be",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-20T09:24:33+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-20T13:26:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+  "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T13:58:42+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

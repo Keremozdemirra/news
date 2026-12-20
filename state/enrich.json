@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T13:52:26+00:00",
-   "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-18/uber-darden-ink-exclusive-deal-to-offer-olive-garden-delivery-on-uber-eats",
-    "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
-   ],
-   "facts": 1
-  },
-  {
    "at": "2026-12-18T14:27:24+00:00",
    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
    "urls": [
