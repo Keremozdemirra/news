@@ -17,6 +17,7 @@
  "reported": [
   "live-verify-flaw",
   "live-verify-unreadable",
+  "qa-gate-kept",
   "silent-bluesky",
   "silent-fb-stories",
   "silent-ig-stories",
