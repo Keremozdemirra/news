@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T22:45:44+00:00",
-   "checked": 6,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T22:49:00+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,27 +1193,15 @@
    "checked": 5,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T14:32:27+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
-   "headline": "ECB raises deposit rate to 2.75%, its third hike of 2026",
-   "claim": "H",
-   "text": "Policymakers pointed to an energy shock from the Iran war, and Pablo Hernández de Cos is due to replace Lagarde in February.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T03:45:46+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/",
-   "headline": "SMBC Nikko set to top yen bond rankings for first time since 2020",
-   "claim": "C",
-   "text": "SMBC Nikko set to top yen bond rankings",
-   "why": "drops 'first time since 2020' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T04:18:05+00:00"
-  },
   {
    "url": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
    "headline": "Rayson Hi-Tech jumps as much",
@@ -3784,6 +3766,23 @@
    "text": "BOI Financing SPV lists N274.19bn five-year bond on Nigerian Exchange",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-20T13:58:10+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+   "headline": "US Senate passes export controls on advanced AI chips",
+   "claim": "H",
+   "text": "US Senate passes export controls on advanced AI chips",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T14:32:27+00:00"
+  },
+  {
+   "url": "https://businessday.ng/companies/article/boi-financing-spv-lists-n274-19bn-bond-on-ngx/",
+   "headline": "BOI Financing SPV lists N274.19 billion bond on Nigerian Exchange",
+   "claim": "H",
+   "text": "The five-year Series 1 bond carries a fixed rate of 17.60 percent.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T14:32:27+00:00"
   }
  ]
 }
