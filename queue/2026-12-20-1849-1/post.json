@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-20-1849-1",
+ "batch": "2026-12-20-1849",
+ "n": 1,
+ "created": "2026-12-20T18:50:05+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Brighton beat Ipswich 4-0 as Diego Gómez scores twice\n\nDiego Gómez · Sport\n\nBrighton scored four unanswered goals at the Amex Stadium on Sunday, and Ipswich manager Gary O'Neil heard chants from the visiting fans. Ipswich chief executive Mark Ashton said earlier this week: \"We're not afraid to make difficult decisions when we need to.\"\n\nReported by The Guardian; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-20-1849-1\n\nSend this on if you follow Ipswich or Brighton.\n\n#diegogomez #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/20/brighton-ipswich-premier-league-match-report"
+ ],
+ "links": [
+  "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597",
+  "https://www.theguardian.com/football/2026/dec/20/brighton-ipswich-premier-league-match-report"
+ ],
+ "headlines": [
+  "Brighton beat Ipswich 4-0 as Diego Gómez scores twice"
+ ],
+ "share_for": "if you follow Ipswich or Brighton",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.768,
+ "figure": "4-0",
+ "company": "",
+ "ticker": null,
+ "person": "Diego Gómez",
+ "person_role": "Paraguayan footballer, Brighton midfielder",
+ "image_query": "Falmer Stadium",
+ "orgs": [],
+ "venue": "Falmer Stadium",
+ "logo_names": [],
+ "dek": "Brighton scored four unanswered goals at the Amex Stadium on Sunday, and Ipswich manager Gary O'Neil heard chants from the visiting fans.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ipswich's traveling supporters sang that O'Neil's football is poor right after Diego Gómez scored the second goal. Ipswich chief executive Mark Ashton said earlier this week: \"We're not afraid to make difficult decisions when we need to.\"",
+ "supported": "9b54e62e3448",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-20T16:00:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-20T16:11:17+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/20/brighton-ipswich-premier-league-match-report",
+  "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T18:50:05+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

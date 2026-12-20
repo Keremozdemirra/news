@@ -8423,6 +8423,18 @@
    "why": "Exterior of the U.S. Supreme Court Building, the institution named in the story.",
    "file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
    "at": "2026-12-20T18:15:27+00:00"
+  },
+  "fc0a1dd7df9db90b00dc": {
+   "ok": true,
+   "why": "The U.S. Capitol dome, the institution's own building, clear daytime shot.",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-20T18:48:16+00:00"
+  },
+  "37985bd254ae79551031": {
+   "ok": true,
+   "why": "Close-up portrait of a man in glasses and dark blazer, file titled as Andy Burnham.",
+   "file": "Andy Burnham on 13 August 2024 (cropped 2).jpg",
+   "at": "2026-12-20T18:48:36+00:00"
   }
  },
  "days": {
@@ -8477,7 +8489,7 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 71,
+   "calls": 73,
    "refused": 23,
    "error": 1
   }

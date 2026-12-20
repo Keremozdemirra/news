@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-20-1848-2",
+ "batch": "2026-12-20-1848",
+ "n": 2,
+ "created": "2026-12-20T18:49:08+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Andy Burnham on 13 August 2024 (cropped 2).jpg",
+   "credit": "Photo: Scottish Government, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Scottish Government",
+    "licence": "CC BY 2.0",
+    "file": "Andy Burnham on 13 August 2024 (cropped 2).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Andy_Burnham_on_13_August_2024_%28cropped_2%29.jpg",
+    "title": "Andy Burnham on 13 August 2024 (cropped 2)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Burnham says briefings against King Charles must stop\n\nAndy Burnham · Politics\n\nThe prime minister's office issued the demand after Buckingham Palace voiced concern over his plan to scrap the Lords, and he rejected calls for a leak inquiry. Burnham announced the plan on Thursday to replace Parliament's centuries-old, unelected upper chamber with a \"senate of the nations and regions\".\n\nEarlier on BoardRead: BoardRead's 8th report on Andy Burnham in seven days. On 17 Dec: Prime Minister Andy Burnham pledges to replace House of Lords by 2030.\n\nReported by South China Morning Post; The Guardian.\nFull article and sources: boardread.news/s/2026-12-20-1848-2\n\n#andyburnham #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/europe/article/3378777/uk-pm-burnham-says-briefings-against-king-charles-over-house-lords-abolition-must-stop"
+ ],
+ "links": [
+  "https://www.scmp.com/news/world/europe/article/3378777/uk-pm-burnham-says-briefings-against-king-charles-over-house-lords-abolition-must-stop",
+  "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+ ],
+ "headlines": [
+  "Burnham says briefings against King Charles must stop"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Andy Burnham on 13 August 2024 (cropped 2).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Andy Burnham on 13 August 2024 (cropped 2).jpg",
+ "score": 8.108,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Andy Burnham",
+ "person_role": "British politician, UK Prime Minister, Labour leader",
+ "image_query": "Buckingham Palace",
+ "orgs": [
+  "Buckingham Palace",
+  "House of Lords",
+  "Labour"
+ ],
+ "venue": "House of Lords",
+ "logo_names": [],
+ "dek": "The prime minister's office issued the demand after Buckingham Palace voiced concern over his plan to scrap the Lords, and he rejected calls for a leak inquiry.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Burnham announced the plan on Thursday to replace Parliament's centuries-old, unelected upper chamber with a \"senate of the nations and regions\". Buckingham Palace made a rare intervention on the proposal that appeared to express concern. Anonymous government sources were quoted as critical of that intervention. Opposition figures call for a leak inquiry, which Burnham resists.",
+ "supported": "fc35299d5aa5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-19T20:11:49+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-20T18:23:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-17-2247-3/",
+  "ref": "2026-12-17-2247-3",
+  "text": "BoardRead's 8th report on Andy Burnham in seven days. On 17 Dec: Prime Minister Andy Burnham pledges to replace House of Lords by 2030."
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/world/europe/article/3378777/uk-pm-burnham-says-briefings-against-king-charles-over-house-lords-abolition-must-stop",
+  "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+ ],
+ "credit": "Photo: Scottish Government, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Andy Burnham on 13 August 2024 (cropped 2).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Scottish Government",
+  "licence": "CC BY 2.0",
+  "file": "Andy Burnham on 13 August 2024 (cropped 2).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Andy_Burnham_on_13_August_2024_%28cropped_2%29.jpg",
+  "title": "Andy Burnham on 13 August 2024 (cropped 2)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-20T18:49:09+00:00",
+ "story": ""
+}

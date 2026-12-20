@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-20-1848-1",
+ "batch": "2026-12-20-1848",
+ "n": 1,
+ "created": "2026-12-20T18:48:53+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "credit": "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ron Cogswell from Arlington, Virginia, USA",
+    "licence": "CC BY 2.0",
+    "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Restored_Dome_of_the_U.S._Capitol_%28West_Front%29_Washington_%28DC%29_October_2016_%2829766573323%29.jpg",
+    "title": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Congress overrides Trump's veto of Epstein Files Transparency Act\n\nPresident Donald Trump had accused lawmakers of having the \"Epstein yips\" before Congress overrode his veto. Republican strategist Leslie Shedd and Democratic strategist Ravi Gupta debated on Bloomberg whether the vote shows growing Republican independence from the White House.\n\nReported by Bloomberg; NPR.\nFull article and sources: boardread.news/s/2026-12-20-1848-1\n\nSend this on if you follow Congress and the White House.\n\n#congress #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-20/trump-s-epstein-veto-override-tests-gop-unity-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-20/trump-s-epstein-veto-override-tests-gop-unity-video",
+  "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia"
+ ],
+ "headlines": [
+  "Congress overrides Trump's veto of Epstein Files Transparency Act"
+ ],
+ "share_for": "if you follow Congress and the White House",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+ "score": 8.415,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "Congress",
+  "Nvidia"
+ ],
+ "venue": "United States Congress",
+ "logo_names": [],
+ "dek": "President Donald Trump had accused lawmakers of having the \"Epstein yips\" before Congress overrode his veto.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Republican strategist Leslie Shedd and Democratic strategist Ravi Gupta debated on Bloomberg whether the vote shows growing Republican independence from the White House.",
+ "supported": "66df7956a8a2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "NPR"
+ ],
+ "coverage": [
+  [
+   "NPR",
+   "2026-12-19T12:37:24+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-20T17:10:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-20/trump-s-epstein-veto-override-tests-gop-unity-video",
+  "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia"
+ ],
+ "credit": "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ron Cogswell from Arlington, Virginia, USA",
+  "licence": "CC BY 2.0",
+  "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Restored_Dome_of_the_U.S._Capitol_%28West_Front%29_Washington_%28DC%29_October_2016_%2829766573323%29.jpg",
+  "title": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-20T18:48:53+00:00",
+ "story": ""
+}
