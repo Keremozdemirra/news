@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-20-0708-1",
+ "batch": "2026-12-20-0708",
+ "n": 1,
+ "created": "2026-12-20T07:08:49+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "credit": "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jomar Thomas jmrthms",
+    "licence": "CC0",
+    "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Hill%2C_Washington%2C_United_States_%28Unsplash%29.jpg",
+    "title": "Capitol Hill, Washington, United States (Unsplash)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Congress gives final approval to college sports bill\n\nThe Senate passed the legislation, which now goes to President Trump for his signature. Lawmakers describe the bill as an effort to stem chaos in the world of college sports.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-20-0708-1\n\nSend this on if you work in college sports.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
+ ],
+ "headlines": [
+  "Congress gives final approval to college sports bill"
+ ],
+ "share_for": "if you work in college sports",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+ "score": 8.458,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "United States Capitol",
+ "orgs": [],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "The Senate passed the legislation, which now goes to President Trump for his signature.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lawmakers describe the bill as an effort to stem chaos in the world of college sports.",
+ "supported": "1abcc7b33a84",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-20T06:51:42+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
+ ],
+ "credit": "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
+ "credit_file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jomar Thomas jmrthms",
+  "licence": "CC0",
+  "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Hill%2C_Washington%2C_United_States_%28Unsplash%29.jpg",
+  "title": "Capitol Hill, Washington, United States (Unsplash)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-20T07:08:49+00:00",
+ "story": ""
+}

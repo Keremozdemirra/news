@@ -8135,6 +8135,18 @@
    "why": "Portrait of a man in a navy suit; file title names Timothée Chalamet, the story's subject.",
    "file": "Timothée Chalamet 2025 2 (cropped).jpg",
    "at": "2026-12-20T06:32:38+00:00"
+  },
+  "7f3bfbc26e6703a4a903": {
+   "ok": false,
+   "why": "Aerial of a data center rooftop with cooling units; location unknown, generic stand-in, not India-specific.",
+   "file": "Data center roof.jpg",
+   "at": "2026-12-20T07:08:04+00:00"
+  },
+  "8bc776d0ba528204c537": {
+   "ok": false,
+   "why": "Cherry blossoms and strolling pedestrians; the Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-20T07:08:27+00:00"
   }
  },
  "days": {
@@ -8189,9 +8201,9 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 22,
-   "refused": 11,
-   "error": 0
+   "calls": 25,
+   "refused": 13,
+   "error": 1
   }
  }
 }

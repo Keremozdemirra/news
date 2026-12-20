@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T16:27:32+00:00",
-   "checked": 6,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T16:29:30+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,17 +1193,15 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T07:07:55+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "headline": "Japan's headline inflation rises to 2.5% from 2.3%",
-   "claim": "H",
-   "text": "Japan's headline inflation rises to 2.5% from 2.3%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T00:36:50+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/se-asia/from-davao-mayor-to-ousted-v-p-the-precipitous-fall-of-philippines-sara-duterte",
    "headline": "Philippine Senate removes Sara Duterte as vice president",
@@ -3783,6 +3775,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T06:32:17+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261220/p9#a261220p9",
+   "headline": "S&P Global says 60% to 80% of India data centers could face water stress",
+   "claim": "H",
+   "text": "India is Asia's second-largest data center market, and the water shortages behind the estimate are feeding public backlash over AI build-out.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T07:07:55+00:00"
   }
  ]
 }
