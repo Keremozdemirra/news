@@ -1074,7 +1074,7 @@
    "permalink": "https://www.instagram.com/reel/Dg5dJn8OTGW/",
    "published": "2026-12-13T17:50:12+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T12:49:56+00:00"
+   "metrics_at": "2026-12-20T16:20:11+00:00"
   },
   {
    "id": "2026-12-13-1931-trial-2026-12-13-1849-1",
@@ -1498,7 +1498,7 @@
    "permalink": "https://www.instagram.com/reel/Dg74VRLiVWF/",
    "published": "2026-12-14T16:25:47+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T12:49:56+00:00"
+   "metrics_at": "2026-12-20T16:20:11+00:00"
   },
   {
    "id": "2026-12-14-1952-trial-2026-12-13-1849-1",
@@ -2483,7 +2483,7 @@
    "permalink": "https://www.instagram.com/reel/DhCgpUxhB2l/",
    "published": "2026-12-17T06:14:12+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T12:49:56+00:00"
+   "metrics_at": "2026-12-20T16:20:11+00:00"
   },
   {
    "id": "2026-12-17-0911-trial-2026-12-17-0631-1",
@@ -4035,7 +4035,85 @@
    "mode": "normal",
    "media_id": "17934704571431296",
    "permalink": "https://www.instagram.com/reel/DhK9FpUhql9/",
-   "published": "2026-12-20T12:56:41+00:00"
+   "published": "2026-12-20T12:56:41+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-20T16:20:11+00:00"
+  },
+  {
+   "id": "2026-12-20-1612-trial-2026-12-20-0208-2",
+   "post": "2026-12-20-0208-2",
+   "built": "2026-12-20T16:12:17+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.6,
+    "parts": {
+     "importance": 1.6,
+     "quotes": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Malaysia says BTS concerts are not a direct source of flu, Covid-19\n\nBTS · World\n\nMalaysia's health ministry said Saturday that infections after the December 12 and 13 Kuala Lumpur shows cannot be attributed to the event. Over 180,000 people attended the two concerts at Bukit Jalil National Stadium.\n\nReported by South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-20-0208-2\nPhotos: PeaceSeekers, CC BY 4.0, via Wikimedia Commons, edited; Map: Natural Earth, public domain; Phalinn Ooi, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you plan events or travel in Malaysia.\n\n#bts #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+   "seconds": 23.09,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 23.09,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.69,
+      1
+     ],
+     [
+      4.69,
+      8.43,
+      3
+     ],
+     [
+      8.43,
+      11.33,
+      2
+     ],
+     [
+      11.33,
+      14.96,
+      5
+     ],
+     [
+      14.96,
+      18.6,
+      0
+     ],
+     [
+      18.6,
+      23.09,
+      6
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic1.jpg",
+     "photo:pic3.jpg",
+     "photo:pic2.jpg",
+     "card:(3.1477777777778, 101.69527777778, 'Kuala Lumpur')",
+     "photo:pic0.jpg",
+     "card:They filled Bukit Jalil National Stadium two nights running"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-20T16:20:11+00:00",
+   "mode": "normal",
+   "media_id": "17970860640217923",
+   "permalink": "https://www.instagram.com/reel/DhLUYjIth1z/",
+   "published": "2026-12-20T16:20:11+00:00"
   }
  ],
  "set_aside": {
@@ -4063,7 +4141,8 @@
   "2026-12-18-1356-1": "2026-12-18T20:56:33+00:00",
   "2026-12-18-1830-1": "2026-12-18T20:56:33+00:00",
   "2026-12-19-1045-2": "2026-12-19T14:34:24+00:00",
-  "2026-12-19-1153-2": "2026-12-19T14:34:24+00:00"
+  "2026-12-19-1153-2": "2026-12-19T14:34:24+00:00",
+  "2026-12-20-0852-1": "2026-12-20T16:12:17+00:00"
  },
  "pending": null,
  "refused": {

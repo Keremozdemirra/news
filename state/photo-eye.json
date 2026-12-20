@@ -8303,6 +8303,48 @@
    "why": "US Capitol building, home of the Senate, clearly visible with fountain and visitors.",
    "file": "United States Capitol, east front (2014).jpg",
    "at": "2026-12-20T15:50:30+00:00"
+  },
+  "bc428331e772646c1b07": {
+   "ok": false,
+   "why": "Kuala Lumpur airport terminal and control tower, not the BTS concerts or a concert venue.",
+   "file": "KLIA MTB&Tower.jpg",
+   "at": "2026-12-20T16:14:45+00:00"
+  },
+  "2812ef937c233e6d0121": {
+   "ok": false,
+   "why": "Dark, blurry night crowd at a tented gate marked 'A'; subject unclear, no visible stadium or BTS link.",
+   "file": "Pagar A Stadium Nasional Bukit Jalil.jpg",
+   "at": "2026-12-20T16:15:09+00:00"
+  },
+  "fa41d11bf2d8d193e348": {
+   "ok": true,
+   "why": "Gate B entrance tents with crowd at Bukit Jalil National Stadium, the concert venue named.",
+   "file": "Pagar B Stadium Nasional Bukit Jalil.jpg",
+   "at": "2026-12-20T16:15:14+00:00"
+  },
+  "b62521eb07fbb9be8402": {
+   "ok": true,
+   "why": "Night view of Gate E entrance tents at Bukit Jalil National Stadium, the concert venue.",
+   "file": "Pagar E Stadium Nasional Bukit Jalil.jpg",
+   "at": "2026-12-20T16:15:23+00:00"
+  },
+  "f53b3d13d0221e3f5acf": {
+   "ok": true,
+   "why": "Keris monument outside Bukit Jalil National Stadium at night, the story's named venue.",
+   "file": "Tugu keris Stadium Nasional Bukit Jalil.jpg",
+   "at": "2026-12-20T16:15:32+00:00"
+  },
+  "20d7ba87b914cea816e0": {
+   "ok": false,
+   "why": "Painted electrical boxes on a grassy slope at night; no visible link to BTS or concerts.",
+   "file": "Painted electrical boxes in Stadium Nasional Bukit Jalil.jpg",
+   "at": "2026-12-20T16:15:40+00:00"
+  },
+  "5e416a47b8809cae3de4": {
+   "ok": true,
+   "why": "Dense crowd in yellow outside Bukit Jalil National Stadium gates at night, matching the concert event.",
+   "file": "Pagar C Stadium Nasional Bukit Jalil.jpg",
+   "at": "2026-12-20T16:15:44+00:00"
   }
  },
  "days": {
@@ -8357,8 +8399,8 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 51,
-   "refused": 19,
+   "calls": 58,
+   "refused": 22,
    "error": 1
   }
  }
