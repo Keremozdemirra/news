@@ -8441,6 +8441,12 @@
    "why": "Emirates Stadium exterior with Arsenal crest and name sign, the story's ground",
    "file": "Emirates Stadium 2016.jpg",
    "at": "2026-12-20T19:54:34+00:00"
+  },
+  "e049c73175f4fff5d489": {
+   "ok": false,
+   "why": "Statue of Kevin Beattie, a former player not named in the story; no ground or O'Neil visible.",
+   "file": "Kevin Beattie; Portman Road Stadium; Ipswich - 54744514583.jpg",
+   "at": "2026-12-20T20:27:44+00:00"
   }
  },
  "days": {
@@ -8495,8 +8501,8 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 74,
-   "refused": 23,
+   "calls": 75,
+   "refused": 24,
    "error": 1
   }
  }

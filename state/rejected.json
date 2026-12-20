@@ -4,16 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R9"
  },
- "https://businessday.ng/sports/article/mourinho-rules-out-endrick-departure-amid-playing-time-concerns/": {
-  "at": "2026-12-19T19:33:05+00:00",
-  "n": 2,
-  "why": "repeats recent headline R54"
- },
- "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-for-college-football-playoff-bills-bears-nfl-saturday/": {
-  "at": "2026-12-19T19:34:12+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-20T17:39:52+00:00",
   "n": 2,
@@ -208,5 +198,10 @@
   "at": "2026-12-20T19:22:40+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964": {
+  "at": "2026-12-20T20:26:54+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

@@ -191,6 +191,25 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-20T20:26:12+00:00",
+   "url": "https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeXVaLTZXMTEwcllteXJSNWNLTzRaazNlWnNZZGdsX1V1SzlQVDI1TVVWTE9EUEVQOEcyLTdHT3V3N2kxSkwxbUxnX1h5V3VqZ2JEMU9jOGszTEhST1NVbkEzREtZQXJPaE9tWVlvSzFpYVY5aU1oSkNDQndONG9RdkxlZXZ3bXktZ1djajFMS3phUjNWV0w5NFAtT21faFNJcGx5VzdCY3A3UkZHYm9B?oc=5",
+    "https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "People filed an 8-K on Dec 18, 2026 under item 8.01: other events.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1800227/000110465926138922/0001104659-26-138922-index.htm",
+     "evidence": "SEC EDGAR submissions CIK0001800227: form 8-K filed 2026-12-18 items 8.01",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/submissions/CIK0001800227.json"
+    }
+   ]
   }
  ]
 }

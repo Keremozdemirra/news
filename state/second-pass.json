@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T03:13:05+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T03:45:46+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T03:46:56+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T20:26:54+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T20:27:33+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
-   "headline": "Australian inquiry says Jewish Australians remain at risk",
-   "claim": "H",
-   "text": "A commission cleared intelligence agencies but found a flawed process let one Bondi gunman get a firearms license; 16 people died.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T05:29:19+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612180080.html",
-   "headline": "Uganda proposes a Shs79.22 trillion budget for 2027/28",
-   "claim": "H",
-   "text": "Finance Minister Henry Musasizi tabled the plan as Parliament barred MPs from foreign travel in January so they can review the spending.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T05:29:19+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/newsom-says-time-is-running-out-to-decide-on-white-house-bid",
    "headline": "Newsom says his window to decide on a White House bid is closing",
@@ -3779,6 +3761,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T18:48:05+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/20/over-120-migrants-from-myanmar-and-bangladesh-found-on-thai-island_6808936_4.html",
+   "headline": "Thai police find more than 120 migrants on island off Krabi",
+   "claim": "H",
+   "text": "Thai police find more than 120 migrants on island off Krabi",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T20:26:54+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+   "headline": "Ipswich sack head coach Gary O'Neil after six months",
+   "claim": "S3",
+   "text": "O'Neil's tenure began well, with Ipswich settling quickly in the Premier League after last season's return.",
+   "why": "source says Ipswich 'appearing to' adapt quickly; copy states it as fact",
+   "verdict": "line dropped",
+   "at": "2026-12-20T20:27:33+00:00"
   }
  ]
 }
