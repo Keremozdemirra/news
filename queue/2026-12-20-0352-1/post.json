@@ -155,5 +155,33 @@
    "video": true,
    "format": "video"
   }
+ },
+ "metrics": {
+  "threads": {
+   "views": 23,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-20T23:01:40+00:00"
+  },
+  "facebook": {
+   "comments": 0,
+   "reactions": 0,
+   "at": "2026-12-20T23:01:45+00:00"
+  },
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-20T23:01:46+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-20T23:01:47+00:00"
+  }
  }
 }
