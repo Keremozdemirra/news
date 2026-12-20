@@ -296,6 +296,28 @@
    "alt": "Congratulations to Grand Theft Auto VI, which won 9 Platinum trophies at the PlayStation Blog GOTY awards, including:\n\n\ud83c\udfc6 Best New Character\n\ud83c\udfc6 Best Graphical Showcase\n\ud83c\udfc6 Best Use of DualSense\n\ud83c\udfc6 Best Soundtrack\n\n...and more. All the winners play.st/4leA4ky",
    "desk": true,
    "checked": "2026-12-18"
+  },
+  {
+   "id": "nasa-ksc-20261212-mh-rtd01-0001-spacex-super-heavy-booster-ksc-ar",
+   "source": "nasa",
+   "url": "https://images-assets.nasa.gov/video/KSC-20261212-MH-RTD01-0001-SpaceX_Super_Heavy_Booster_KSC_Arrival_Turn_Basin-M28878/KSC-20261212-MH-RTD01-0001-SpaceX_Super_Heavy_Booster_KSC_Arrival_Turn_Basin-M28878~large.mp4",
+   "file": "KSC-20261212-MH-RTD01-0001-SpaceX_Super_Heavy_Booster_KSC_Arrival_Turn_Basin-M28878",
+   "licence": "NASA media, not subject to copyright in the US",
+   "author": "NASA/Ryan Darden",
+   "page": "https://images.nasa.gov/details/KSC-20261212-MH-RTD01-0001-SpaceX_Super_Heavy_Booster_KSC_Arrival_Turn_Basin-M28878",
+   "date": "2026-12-12",
+   "start": 5.4,
+   "seconds": 95,
+   "people": false,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "SpaceX aborts Starship test flight after ground system leak"
+   ],
+   "age": "archive",
+   "audio": false,
+   "alt": "SpaceX Super Heavy Booster KSC Arrival",
+   "checked": "2026-12-20"
   }
  ]
 }
