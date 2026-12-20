@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-20-0059-2",
+ "batch": "2026-12-20-0059",
+ "n": 2,
+ "created": "2026-12-20T00:59:48+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Police arrest at least 20 at Tel Aviv anti-government protest\n\nBenjamin Netanyahu · Politics\n\nThousands gathered in Tel Aviv on Saturday to protest Israel's new government. Police said protesters lit fireworks and set a fire on the road and injured 29 officers.\n\nEarlier on BoardRead: On 18 Dec: Israel arrests 11 after violent right-wing, pro-Netanyahu protests.\n\nReported by The New York Times; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-20-0059-2\n\nSend this on if you track Israeli politics or operate in Israel.\n\n#netanyahu #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+  "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government"
+ ],
+ "headlines": [
+  "Police arrest at least 20 at Tel Aviv anti-government protest"
+ ],
+ "cover": "Police arrest at least 20 at Tel Aviv protest",
+ "share_for": "if you track Israeli politics or operate in Israel",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.0,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Benjamin Netanyahu",
+ "person_role": "Israeli politician, former prime minister of Israel",
+ "image_query": "Water cannon truck",
+ "orgs": [
+  "Israeli police"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Police say at least 20 people were arrested at a rally against Eisenkot's government that former Prime Minister Benjamin Netanyahu called.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Thousands gathered in Tel Aviv on Saturday to protest Israel's new government. Police said protesters lit fireworks and set a fire on the road and injured 29 officers. The melee included stone throwing and sound grenades, police said. Video showed a fire on Tel Aviv's main highway and police using water cannons on the crowd. Netanyahu spoke to the crowd by video and called for toppling the government, the South China Morning Post reported.",
+ "supported": "f212431038e2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-19T22:07:15+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-19T23:53:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-18-1016-3/",
+  "ref": "2026-12-18-1016-3",
+  "text": "On 18 Dec: Israel arrests 11 after violent right-wing, pro-Netanyahu protests."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 23,
+    "s": "20",
+    "quote": "At least 20 people were arrested in a melee that included stone …",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 20,
+    "s": "20",
+    "quote": "At least 20 people were arrested in a melee that included stone …",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 155,
+    "s": "29",
+    "quote": "… injuring 29 police officers.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+  "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T00:59:48+00:00",
+ "story": ""
+}

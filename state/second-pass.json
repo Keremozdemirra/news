@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T11:42:30+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T12:14:38+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T12:15:24+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T00:58:44+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T00:59:52+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "headline": "OpenAI researchers got no memo to stop risky tests, fired staffer says",
-   "claim": "H",
-   "text": "In court filings, a fired staffer swears the researchers tied to the Hugging Face hack never got an internal order to halt testing.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T21:42:12+00:00"
-  },
-  {
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-   "headline": "Federal Reserve proposes updating more than 20 dollar thresholds in bank rules",
-   "claim": "H",
-   "text": "Federal Reserve proposes updating more than 20 dollar thresholds in bank rules",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T21:42:12+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-nvidia-risks-penalties-huang-affair-merits-probe",
    "headline": "Lutnick says Nvidia CEO Huang's affair with ex-executive merits a probe",
@@ -3782,6 +3765,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T00:22:17+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+   "headline": "Canada's Supreme Court says random traffic stops are racial discrimination",
+   "claim": "C",
+   "text": "Canada's Supreme Court says random stops discriminate",
+   "why": "drops 'racial' qualifier; discrimination basis now unspecified",
+   "verdict": "cover dropped",
+   "at": "2026-12-20T00:58:44+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+   "headline": "Canada's Supreme Court says random traffic stops are racial discrimination",
+   "claim": "H",
+   "text": "The ruling overturns a precedent that stood for nearly four decades and could have broad effects on policing across the country.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T00:58:44+00:00"
   }
  ]
 }

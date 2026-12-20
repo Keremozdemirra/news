@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-20-0059-1",
+ "batch": "2026-12-20-0059",
+ "n": 1,
+ "created": "2026-12-20T00:59:41+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Prince William names Sydney\n\nPrince William · World\n\nPrince William, the Prince of Wales, takes the award he founded to Australia in 2027. The 2027 event is being hailed as a celebration of the Pacific Islands, Australia and New Zealand.\n\nReported by The Straits Times; BBC; The Guardian.\nFull article and sources: boardread.news/s/2026-12-20-0059-1\n\nSend this on if you work on climate innovation.\n\n#william #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/australianz/britains-prince-william-takes-his-earthshot-prize-to-australia-in-2027"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+  "https://www.straitstimes.com/asia/australianz/britains-prince-william-takes-his-earthshot-prize-to-australia-in-2027",
+  "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation"
+ ],
+ "headlines": [
+  "Prince William names Sydney"
+ ],
+ "cover": "Prince William names Sydney 2027 Earthshot Prize host",
+ "share_for": "if you work on climate innovation",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.979,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Prince William",
+ "person_role": "British royal, Prince of Wales, Earthshot Prize founder",
+ "image_query": "Sydney Opera House",
+ "orgs": [
+  "Earthshot Prize"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Prince William, the Prince of Wales, takes the award he founded to Australia in 2027.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The prize seeks innovations that address climate change and other environmental problems. The 2027 event is being hailed as a celebration of the Pacific Islands, Australia and New Zealand. William said the region \"is on the frontline of so many of the challenges our planet faces.\"",
+ "supported": "7adfac5e0624",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "BBC",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-19T13:01:23+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-19T23:39:51+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-20T00:49:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/australianz/britains-prince-william-takes-his-earthshot-prize-to-australia-in-2027",
+  "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T00:59:41+00:00",
+ "story": ""
+}

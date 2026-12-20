@@ -8009,6 +8009,12 @@
    "why": "Sydney Opera House and Harbour Bridge at sunset, the named host city Sydney",
    "file": "Sunset over the Sydney Opera House.jpg",
    "at": "2026-12-20T00:22:25+00:00"
+  },
+  "ef825327edae2df28774": {
+   "ok": true,
+   "why": "Facade of the Supreme Court of Canada building in Ottawa, the institution in the story.",
+   "file": "Supreme Court of Canada Facade.jpg",
+   "at": "2026-12-20T00:59:11+00:00"
   }
  },
  "days": {
@@ -8063,7 +8069,7 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 1,
+   "calls": 2,
    "refused": 0,
    "error": 0
   }
