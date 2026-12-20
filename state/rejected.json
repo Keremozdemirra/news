@@ -1,14 +1,4 @@
 {
- "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-19T13:04:50+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.lemonde.fr/en/opinion/article/2026/12/19/france-adopts-2027-budget-but-compromise-remains-elusive_6808210_23.html": {
-  "at": "2026-12-19T13:04:40+00:00",
-  "n": 2,
-  "why": "repeats recent headline R5"
- },
  "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case": {
   "at": "2026-12-19T14:51:09+00:00",
   "n": 1,
@@ -216,6 +206,11 @@
  },
  "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates": {
   "at": "2026-12-20T12:44:05+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html": {
+  "at": "2026-12-20T13:23:59+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T21:46:43+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T22:18:23+00:00",
-   "checked": 10,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T22:22:29+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T13:23:40+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T13:24:34+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
-   "headline": "ECB raises deposit rate to 2.75%, its third hike of 2026",
-   "claim": "H",
-   "text": "ECB raises deposit rate to 2.75%, its third hike of 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T03:10:47+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6081715/citing-sovereign-immunity-venezuelas-maduro-urges-u-s-judge-to-end-his-criminal-case",
-   "headline": "Maduro asks US judge to dismiss charges, citing head-of-state immunity",
-   "claim": "H",
-   "text": "Maduro and his wife appeared in a Manhattan courtroom, where his lawyer argued a sitting head of state cannot be prosecuted in foreign courts.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T03:10:47+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10973818",
-   "headline": "Hyundai Motor Group signs deal for 10 trillion won AI data center",
-   "claim": "H",
-   "text": "is set for March 2027 and operations for 2029, earlier than the prior target, while the cost rose from 5.8 trillion won.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T03:10:47+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html",
-   "headline": "D.C. sues to block federal board's rushed votes on Trump projects",
-   "claim": "H",
-   "text": "The city filed the lawsuit Thursday over three projects the federal planning board was pushing toward approval at the last minute.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T03:10:47+00:00"
-  },
   {
    "url": "https://www.batimes.com.ar/news/argentina/senate-approves-mileis-2027-budget.phtml",
    "headline": "Argentina's Senate approves Milei's 2027 budget",
@@ -3784,6 +3749,41 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T12:42:54+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research",
+   "headline": "Researchers warn DEA ban on five psychedelics could hamper new treatments",
+   "claim": "C",
+   "text": "Researchers warn DEA ban could hamper new treatments",
+   "why": "drops 'five psychedelics', a count the headline states",
+   "verdict": "cover dropped",
+   "at": "2026-12-20T13:23:40+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/pakistan-and-india-in-diplomatic-spat-over-border-killing-6727896",
+   "headline": "India and Pakistan summon diplomats over border killing",
+   "claim": "H",
+   "text": "Each side lodged protests after Pakistan said Indian forces killed an unarmed farmer, while India says the man was an armed intruder carrying narcotics.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T13:23:40+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+   "headline": "Gulf pipeline expansions to cut Strait of Hormuz reliance in 2027",
+   "claim": "H",
+   "text": "Gulf pipeline expansions to cut Strait of Hormuz reliance in 2027",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T13:23:40+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says",
+   "headline": "Chinese prosecutors approve 15 arrests in Harbin sick-pig meat probe",
+   "claim": "H",
+   "text": "The arrests widen a probe into claims that sick and dying pigs were slaughtered for meat in the northeastern city, a local news report says.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T13:23:40+00:00"
   }
  ]
 }

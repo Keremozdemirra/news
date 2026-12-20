@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-20-1324-1",
+ "batch": "2026-12-20-1324",
+ "n": 1,
+ "created": "2026-12-20T13:24:15+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Researchers warn DEA ban on five psychedelics could hamper new treatments\n\nThe DEA moved in September to put 4-OH-DiPT, 5-MeO-AMT, 5-MeO-MiPT, 5-MeO-DET and DiPT in Schedule I over a public health risk. The DEA cited a risk to public health from the drugs' hallucinogenic properties.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-20-1324-1\n\nSend this on if you work in psychiatric drug research.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research"
+ ],
+ "links": [
+  "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research"
+ ],
+ "headlines": [
+  "Researchers warn DEA ban on five psychedelics could hamper new treatments"
+ ],
+ "share_for": "if you work in psychiatric drug research",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.44,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "DEA headquarters",
+ "orgs": [
+  "Drug Enforcement Administration"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The DEA moved in September to put 4-OH-DiPT, 5-MeO-AMT, 5-MeO-MiPT, 5-MeO-DET and DiPT in Schedule I over a public health risk.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Scientists say the proposed federal ban could hamper work on new psychiatric treatments and research into debilitating auditory disorders. The DEA cited a risk to public health from the drugs' hallucinogenic properties.",
+ "supported": "f30279668377",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-20T13:00:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T13:24:15+00:00",
+ "story": ""
+}

@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-20-1324-2",
+ "batch": "2026-12-20-1324",
+ "n": 2,
+ "created": "2026-12-20T13:24:56+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Africa are 177-2 in chase of 551 against England in first Test\n\nSouth Africa need 551 to win on day four in Johannesburg and have 177-2 after 35 overs, with Ackerman on 117. Ackerman hits Atkinson over the midwicket boundary for six in the 34th over, taking South Africa to 174-2 with Bavuma on 21.\n\nReported by The Guardian; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-20-1324-2\n\nSend this on if you follow South Africa or England cricket.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live"
+ ],
+ "links": [
+  "https://www.skysports.com/cricket/live-blog/12040/13625975/south-africa-vs-england-first-test-day-four-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-push-for-win-in-johannesburg",
+  "https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates",
+  "https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates",
+  "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live"
+ ],
+ "headlines": [
+  "South Africa are 177-2 in chase of 551 against England in first Test"
+ ],
+ "cover": "South Africa 177-2 chasing 551 against England",
+ "share_for": "if you follow South Africa or England cricket",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.158,
+ "figure": "551",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Wanderers Stadium",
+ "orgs": [],
+ "venue": "Wanderers Stadium",
+ "logo_names": [],
+ "dek": "South Africa need 551 to win on day four in Johannesburg and have 177-2 after 35 overs, with Ackerman on 117.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ackerman hits Atkinson over the midwicket boundary for six in the 34th over, taking South Africa to 174-2 with Bavuma on 21.",
+ "supported": "84485cfcb831",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-19T16:09:16+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-20T07:30:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 17,
+    "s": "177",
+    "quote": "… South Africa 177-2 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 35,
+    "s": "551",
+    "quote": "… GMT start in Johannesburg, hosts need 551 to win Sign up for …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 18,
+    "s": "551",
+    "quote": "… GMT start in Johannesburg, hosts need 551 to win Sign up for …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 66,
+    "s": "177",
+    "quote": "… South Africa 177-2 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 78,
+    "s": "35",
+    "quote": "… | Share your thoughts with Tim 35th over: South Africa 177-2 (Ackerman …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 105,
+    "s": "117",
+    "quote": "… Ackerman 117 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 100,
+    "s": "174",
+    "quote": "34th over: South Africa 174-2 (Ackerman 117, Bavuma 21) Here we go!",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 121,
+    "s": "21",
+    "quote": "34th over: South Africa 174-2 (Ackerman 117, Bavuma 21) Here we go!",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+  "https://www.skysports.com/cricket/live-blog/12040/13625975/south-africa-vs-england-first-test-day-four-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-push-for-win-in-johannesburg",
+  "https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates",
+  "https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T13:24:56+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
