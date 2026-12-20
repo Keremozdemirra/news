@@ -1,6 +1,6 @@
 {
  "latest": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "feeds": {
    "EconSky": {
     "page": "https://bsky.app/profile/paulgp.com/feed/aaabqfmu2zuck",
@@ -13,14 +13,14 @@
     "page": "https://bsky.app/profile/did:plc:u7et7kmw7evmiefdmlf2gztd/feed/aaai6g5vh2irq",
     "uri": "at://did:plc:u7et7kmw7evmiefdmlf2gztd/app.bsky.feed.generator/aaai6g5vh2irq",
     "likes": 114,
-    "read": 100,
+    "read": 99,
     "boardread_posts": []
    },
    "Trading": {
     "page": "https://bsky.app/profile/did:plc:vo7tbj7e6pzsvjf2ghihkjun/feed/aaafqx3dmqud2",
     "uri": "at://did:plc:vo7tbj7e6pzsvjf2ghihkjun/app.bsky.feed.generator/aaafqx3dmqud2",
     "likes": 74,
-    "read": 94,
+    "read": 100,
     "boardread_posts": []
    },
    "Financial News": {
@@ -34,13 +34,13 @@
     "page": "https://bsky.app/profile/did:plc:xqzu2eazvxb5fohoc4nap33y/feed/aaab5ctu4u4fc",
     "uri": "at://did:plc:xqzu2eazvxb5fohoc4nap33y/app.bsky.feed.generator/aaab5ctu4u4fc",
     "likes": 76,
-    "read": 100,
+    "read": 62,
     "boardread_posts": []
    },
    "aendra News": {
     "page": "https://bsky.app/profile/aendra.com/feed/verified-news",
     "uri": "at://did:plc:kkf4naxqmweop7dv4l2iqqf5/app.bsky.feed.generator/verified-news",
-    "likes": 24013,
+    "likes": 24011,
     "read": 100,
     "boardread_posts": []
    },
@@ -48,7 +48,7 @@
     "page": "https://bsky.app/profile/did:plc:t26pw5zbvjkx5z5eo3axomoc/feed/trending-finance",
     "uri": "at://did:plc:t26pw5zbvjkx5z5eo3axomoc/app.bsky.feed.generator/trending-finance",
     "likes": 52,
-    "read": 100,
+    "read": 56,
     "boardread_posts": []
    },
    "Finance": {
@@ -62,14 +62,14 @@
     "page": "https://bsky.app/profile/did:plc:fl67s5eg6pugdspdhnhqexww/feed/business-news",
     "uri": "at://did:plc:fl67s5eg6pugdspdhnhqexww/app.bsky.feed.generator/business-news",
     "likes": 1,
-    "read": 100,
+    "read": 99,
     "boardread_posts": []
    },
    "Stocks": {
     "page": "https://bsky.app/profile/did:plc:t26pw5zbvjkx5z5eo3axomoc/feed/stock-market",
     "uri": "at://did:plc:t26pw5zbvjkx5z5eo3axomoc/app.bsky.feed.generator/stock-market",
     "likes": 57,
-    "read": 100,
+    "read": 40,
     "boardread_posts": []
    }
   }
@@ -171,6 +171,11 @@
   },
   {
    "date": "2026-12-19",
+   "feeds_read": 10,
+   "feeds_with_boardread": []
+  },
+  {
+   "date": "2026-12-20",
    "feeds_read": 10,
    "feeds_with_boardread": []
   }
