@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T19:01:30+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T19:30:23+00:00",
-   "checked": 7,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T19:33:10+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,60 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T10:53:16+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T10:54:34+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/hong-kong-finance-elite-snap-up-luxury-homes-video",
-   "headline": "Hong Kong records 155 new-home sales above HK$100 million through November",
-   "claim": "C",
-   "text": "Hong Kong sees 155 new-home sales over HK$100 million",
-   "why": "drops 'through November', the period the headline states",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T02:36:10+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html",
-   "headline": "D.C. sues to stop federal board from approving three Trump projects",
-   "claim": "H",
-   "text": "D.C. sues to stop federal board from approving three Trump projects",
-   "why": "Sources say block rushed votes, not approval itself",
-   "at": "2026-12-18T02:36:10+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/how-one-obscure-hack-compromised-a-long-list-of-australian-brands",
-   "headline": "More than a dozen Australian retailers disclose data leaks tied to Yotpo",
-   "claim": "H",
-   "text": "Bloomberg traces a growing run of Australian business hacks to Yotpo, a third-party service provider few people in the country know.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T02:36:10+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/",
-   "headline": "House and Senate override Trump's veto of the Epstein bill",
-   "claim": "H",
-   "text": "The quick votes were an extraordinary act of defiance, and lawmakers grilled Commerce Secretary Lutnick and derailed a loyalist nominee.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T02:36:10+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10973818",
-   "headline": "Hyundai signs 10 trillion won ($7.47 billion) AI data center deal",
-   "claim": "H",
-   "text": "Hyundai signs 10 trillion won ($7.47 billion) AI data center deal",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T02:36:10+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/hong-kong-finance-elite-snap-up-luxury-homes-video",
-   "headline": "Hong Kong records 155 new-home sales above HK$100 million through November",
-   "claim": "H",
-   "text": "Hong Kong records 155 new-home sales above HK$100 million through November",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T02:36:10+00:00"
-  },
   {
    "url": "https://www.batimes.com.ar/news/argentina/senate-approves-mileis-2027-budget.phtml",
    "headline": "Argentina's Senate approves Milei's 2027 budget",
@@ -3784,6 +3733,59 @@
    "text": "Iran's gaming regulator bans GTA 6 sale",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-20T10:22:43+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "headline": "Iran's gaming regulator bans GTA 6 sales",
+   "claim": "C",
+   "text": "Iran bans GTA 6 sales over violence and nudity",
+   "why": "adds 'over violence and nudity' reason; H lacks it",
+   "verdict": "cover dropped",
+   "at": "2026-12-20T10:53:16+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/politics/article/2026/12/20/authorities-ban-and-block-demonstrations-across-france-protesters-form-small-spontaneous-gatherings_6808771_5.html",
+   "headline": "Paris protesters form small mobile groups",
+   "claim": "C",
+   "text": "Paris protesters form small groups after rally ban",
+   "why": "adds 'after rally ban', which H doesn't state",
+   "verdict": "cover dropped",
+   "at": "2026-12-20T10:53:16+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/politics/article/2026/12/20/authorities-ban-and-block-demonstrations-across-france-protesters-form-small-spontaneous-gatherings_6808771_5.html",
+   "headline": "Paris protesters form small mobile groups",
+   "claim": "S1",
+   "text": "Paris authorities ordered that gatherings stay in place, which discouraged some demonstrators from joining.",
+   "why": "source says discouraged some demonstrators; 'from joining' is added",
+   "verdict": "line dropped",
+   "at": "2026-12-20T10:53:16+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "headline": "Iran's gaming regulator bans GTA 6 sales",
+   "claim": "H",
+   "text": "The regulator cited violence, nudity and what it called unconventional relationships as unsuitable for children in barring the game's sale.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T10:53:16+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
+   "headline": "Army divers join search for about eight missing miners at India coal mine",
+   "claim": "H",
+   "text": "Army divers join search for about eight missing miners at India coal mine",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T10:53:16+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/politics/article/2026/12/20/authorities-ban-and-block-demonstrations-across-france-protesters-form-small-spontaneous-gatherings_6808771_5.html",
+   "headline": "Paris protesters form small mobile groups",
+   "claim": "H",
+   "text": "Authorities banned and blocked marches across France, and the day passed largely without major incidents despite warnings of a repeat of October 17.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T10:53:16+00:00"
   }
  ]
 }

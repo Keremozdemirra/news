@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-20-1054-1",
+ "batch": "2026-12-20-1054",
+ "n": 1,
+ "created": "2026-12-20T10:54:18+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Supreme_Court_Building.jpg",
+    "title": "Flickr - USCapitol - Supreme Court Building",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [
+  "detail slide: ink within 72 px of the left edge: 6 px at x 69 to 69, y 540 to 545"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Supreme Court clashes with Justice Department\n\nA court memo on the Dobbs leak inquiry says the justices pushed prosecutors to limit the questions they asked. The court hired its own outside lawyer, a sign of how strong its concern had become.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-20-1054-1\n\n#supremecourt #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
+ ],
+ "headlines": [
+  "Supreme Court clashes with Justice Department"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Flickr - USCapitol - Supreme Court Building.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Flickr - USCapitol - Supreme Court Building.jpg",
+ "score": 8.051,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Supreme Court building",
+ "orgs": [
+  "Supreme Court"
+ ],
+ "venue": "Supreme Court of the United States",
+ "logo_names": [],
+ "dek": "A court memo on the Dobbs leak inquiry says the justices pushed prosecutors to limit the questions they asked.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The court hired its own outside lawyer, a sign of how strong its concern had become.",
+ "supported": "696f6a4592a8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-20T07:56:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Flickr - USCapitol - Supreme Court Building.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Supreme_Court_Building.jpg",
+  "title": "Flickr - USCapitol - Supreme Court Building",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: detail slide: ink within 72 px of the left edge: 6 px at x 69 to 69, y 540 to 545"
+ ]
+}

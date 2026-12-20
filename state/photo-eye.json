@@ -8243,6 +8243,18 @@
    "why": "US Capitol building east front, where the Senate sits; clear and recognisable.",
    "file": "U.S. Capitol east front in 2020.jpg",
    "at": "2026-12-20T10:11:24+00:00"
+  },
+  "c18f4695cc604557d934": {
+   "ok": false,
+   "why": "Supreme Court of Canada building in Ottawa, not the US Supreme Court the story concerns.",
+   "file": "Supreme Court of Canada Facade.jpg",
+   "at": "2026-12-20T10:53:50+00:00"
+  },
+  "c777f69b488cc2f55b0f": {
+   "ok": true,
+   "why": "Exterior of the U.S. Supreme Court building with crowd in front, scaffolding on sides",
+   "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+   "at": "2026-12-20T10:54:01+00:00"
   }
  },
  "days": {
@@ -8297,8 +8309,8 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 41,
-   "refused": 13,
+   "calls": 43,
+   "refused": 14,
    "error": 1
   }
  }
