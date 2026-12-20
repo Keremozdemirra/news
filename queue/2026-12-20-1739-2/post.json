@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-20-1739-2",
+ "batch": "2026-12-20-1739",
+ "n": 2,
+ "created": "2026-12-20T17:39:21+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "United States Capitol, east front (2014).jpg",
+   "credit": "Photo: Michael Scialdone, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Michael Scialdone",
+    "licence": "CC BY 2.0",
+    "file": "United States Capitol, east front (2014).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol%2C_east_front_%282014%29.jpg",
+    "title": "United States Capitol, east front (2014)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Senate passes three AI chip export bills, with a House vote expected Monday\n\nThe Senate passed the AI OVERWATCH, MATCH and Chip Security Acts early Sunday in a fast-track process. The legislation would strengthen semiconductor export controls and restrict China's access to advanced AI chips.\n\nReported by Yahoo; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-20-1739-2\n\nSend this on if you sell AI chips or work on export rules.\n\n#semiconductors #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261220/p14#a261220p14"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-20/senate-passes-bill-to-tighten-ai-chip-export-controls-video",
+  "https://www.techmeme.com/261220/p14#a261220p14"
+ ],
+ "headlines": [
+  "Senate passes three AI chip export bills, with a House vote expected Monday"
+ ],
+ "cover": "Senate passes three AI chip export bills",
+ "share_for": "if you sell AI chips or work on export rules",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "United States Capitol, east front (2014).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "United States Capitol, east front (2014).jpg",
+ "score": 9.639,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "semiconductor wafer",
+ "orgs": [
+  "US Senate",
+  "Nvidia"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "The Senate passed the AI OVERWATCH, MATCH and Chip Security Acts early Sunday in a fast-track process.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The legislation would strengthen semiconductor export controls and restrict China's access to advanced AI chips.",
+ "supported": "4c7af5a31afc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Yahoo",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-20T16:33:22+00:00"
+  ],
+  [
+   "Yahoo Finance",
+   "2026-12-20T17:25:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-20/senate-passes-bill-to-tighten-ai-chip-export-controls-video"
+ ],
+ "credit": "Photo: Michael Scialdone, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "United States Capitol, east front (2014).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Michael Scialdone",
+  "licence": "CC BY 2.0",
+  "file": "United States Capitol, east front (2014).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol%2C_east_front_%282014%29.jpg",
+  "title": "United States Capitol, east front (2014)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-20T17:39:21+00:00",
+ "story": "",
+ "qa": {
+  "key": "9e54adad01abb5b3e6d1a84b",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-20T17:39:53+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0199,
+  "attempts": 1,
+  "dry": false
+ }
+}

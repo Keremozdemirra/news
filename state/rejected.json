@@ -4,11 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R9"
  },
- "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306": {
-  "at": "2026-12-19T17:08:05+00:00",
-  "n": 1,
-  "why": "repeats recent headline R17"
- },
  "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live": {
   "at": "2026-12-19T17:43:26+00:00",
   "n": 1,
@@ -40,7 +35,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-19T20:42:00+00:00",
+  "at": "2026-12-20T17:39:52+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -130,7 +125,7 @@
   "why": "not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-20T08:17:22+00:00",
+  "at": "2026-12-20T17:39:52+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -208,5 +203,10 @@
   "at": "2026-12-20T17:03:07+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html": {
+  "at": "2026-12-20T17:38:59+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

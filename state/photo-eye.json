@@ -8345,6 +8345,24 @@
    "why": "Dense crowd in yellow outside Bukit Jalil National Stadium gates at night, matching the concert event.",
    "file": "Pagar C Stadium Nasional Bukit Jalil.jpg",
    "at": "2026-12-20T16:15:44+00:00"
+  },
+  "139b0becba768a020a31": {
+   "ok": true,
+   "why": "Portrait of a man in a navy suit; file title identifies him as Timothée Chalamet, the story's subject.",
+   "file": "Timothée Chalamet 2025 2 (cropped).jpg",
+   "at": "2026-12-20T17:38:20+00:00"
+  },
+  "a814e228d564825458ec": {
+   "ok": false,
+   "why": "Cherry blossoms, strollers and a sculpture, with the Capitol dome small in the distance.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-20T17:38:47+00:00"
+  },
+  "5e2868cf26f1072692db": {
+   "ok": true,
+   "why": "The US Capitol east front, home of the Senate and Congress, clearly visible.",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-20T17:38:57+00:00"
   }
  },
  "days": {
@@ -8399,8 +8417,8 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 58,
-   "refused": 22,
+   "calls": 61,
+   "refused": 23,
    "error": 1
   }
  }

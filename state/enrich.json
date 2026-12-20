@@ -130,8 +130,7 @@
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sNDlRTmZLbFFsLWM5ZDN3bnBtSHBuNVcxNmpuU25NdDN2OE1uMEFPYXBFODJ0SU9wRHQ4cEJVbHB6dHJId3hidFFfM3hNU0t0VTZEUjlTbGpTOXotMnppUWdNUDRzUEViWS12TUt1THgtZkdxTHhxYXFBVFhPbDQ?oc=5",
     "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-19T22:42:05+00:00",
@@ -187,6 +186,16 @@
    "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
    "urls": [
     "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-20T17:36:27+00:00",
+   "url": "https://www.techmeme.com/261220/p14#a261220p14",
+   "urls": [
+    "https://www.bloomberg.com/news/videos/2026-12-20/senate-passes-bill-to-tighten-ai-chip-export-controls-video",
+    "https://www.techmeme.com/261220/p14#a261220p14"
    ],
    "facts": 0,
    "kept": []
