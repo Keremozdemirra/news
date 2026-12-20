@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T18:49:31+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T18:58:35+00:00",
-   "checked": 7,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T19:01:30+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,27 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T10:22:43+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T10:23:05+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
-   "headline": "ECB raises its deposit rate to 2.75% for a third time this year",
-   "claim": "W",
-   "text": "Borrowers in the eurozone face a slightly restrictive policy stance from the central bank.",
-   "why": "Sources say restrictive territory, not that borrowers face it",
-   "verdict": "line dropped",
-   "at": "2026-12-18T02:36:10+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
-   "headline": "ECB raises its deposit rate to 2.75% for a third time this year",
-   "claim": "C",
-   "text": "ECB raises deposit rate to 2.75% for third time",
-   "why": "drops 'this year', a time qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T02:36:10+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-18/hong-kong-finance-elite-snap-up-luxury-homes-video",
    "headline": "Hong Kong records 155 new-home sales above HK$100 million through November",
@@ -3785,6 +3767,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T10:12:07+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "headline": "Iran's gaming regulator bans GTA 6 sale",
+   "claim": "C",
+   "text": "Iran regulator bans GTA 6 sale over violence, nudity",
+   "why": "adds reasons (violence, nudity) the headline does not state",
+   "verdict": "cover dropped",
+   "at": "2026-12-20T10:22:43+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "headline": "Iran's gaming regulator bans GTA 6 sale",
+   "claim": "H",
+   "text": "Iran's gaming regulator bans GTA 6 sale",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T10:22:43+00:00"
   }
  ]
 }
