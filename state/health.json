@@ -14,6 +14,7 @@
  "reported": [
   "live-verify-flaw",
   "live-verify-unreadable",
+  "missed-instagram-slot",
   "qa-gate-kept",
   "silent-instagram",
   "site",
