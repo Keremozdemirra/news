@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-20-1954-1",
+ "batch": "2026-12-20-1954",
+ "n": 1,
+ "created": "2026-12-20T19:54:37+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Arsenal beat Man Utd 3-2 at the Emirates Stadium\n\nArsenal · Sport\n\nManchester United sit bottom of the table going into Christmas after the defeat in north London.\n\nEarlier on BoardRead: BoardRead's 5th report on Arsenal in seven days. On 18 Dec: Arteta backs Pochettino to keep Manchester United up.\n\nReported by The Telegraph; Sky Sports; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-20-1954-1\n\nSend this on if you follow Arsenal or Man Utd.\n\n#arsenal #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.telegraph.co.uk/football/2026/12/20/arsenal-vs-man-utd-live-score-premier-league-latest-updates/"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594",
+  "https://www.skysports.com/watch/video/13626255/arsenal-3-2-manchester-united-premier-league-highlights",
+  "https://www.telegraph.co.uk/football/2026/12/20/arsenal-vs-man-utd-live-score-premier-league-latest-updates/"
+ ],
+ "headlines": [
+  "Arsenal beat Man Utd 3-2 at the Emirates Stadium"
+ ],
+ "share_for": "if you follow Arsenal or Man Utd",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Emirates Stadium 2016.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Emirates Stadium 2016.jpg",
+ "score": 8.946,
+ "figure": "3-2",
+ "company": "Arsenal",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Emirates Stadium",
+ "orgs": [],
+ "venue": "Emirates Stadium",
+ "logo_names": [],
+ "dek": "Manchester United sit bottom of the table going into Christmas after the defeat in north London.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "1377a0ef8a30",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Telegraph",
+  "Sky Sports",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-20T18:30:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-20T18:53:52+00:00"
+  ],
+  [
+   "The Telegraph",
+   "2026-12-20T19:33:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-18-1608-1/",
+  "ref": "2026-12-18-1608-1",
+  "text": "BoardRead's 5th report on Arsenal in seven days. On 18 Dec: Arteta backs Pochettino to keep Manchester United up."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.telegraph.co.uk/football/2026/12/20/arsenal-vs-man-utd-live-score-premier-league-latest-updates/",
+  "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594",
+  "https://www.skysports.com/watch/video/13626255/arsenal-3-2-manchester-united-premier-league-highlights"
+ ],
+ "credit": "Photo: Photo2023, CC0, via Wikimedia Commons",
+ "credit_file": "Emirates Stadium 2016.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Photo2023",
+  "licence": "CC0",
+  "file": "Emirates Stadium 2016.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_2016.jpg",
+  "title": "Emirates Stadium 2016",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

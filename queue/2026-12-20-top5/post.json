@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-20-top5",
+ "kind": "story",
+ "created": "2026-12-20T19:53:32+00:00",
+ "publish_after": "2026-12-20T19:53:32+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Today's top 3"
+ ],
+ "refs": [
+  "2026-12-20-1848-2",
+  "2026-12-20-1739-2",
+  "2026-12-20-0352-1"
+ ],
+ "qa": {
+  "key": "16b569b14a1ccae1e8f1849a",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-20T19:54:37+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0143,
+  "attempts": 1,
+  "dry": false
+ }
+}

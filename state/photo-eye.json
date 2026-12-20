@@ -8435,6 +8435,12 @@
    "why": "Close-up portrait of a man in glasses and dark blazer, file titled as Andy Burnham.",
    "file": "Andy Burnham on 13 August 2024 (cropped 2).jpg",
    "at": "2026-12-20T18:48:36+00:00"
+  },
+  "a0aa10a3eced0654e4bf": {
+   "ok": true,
+   "why": "Emirates Stadium exterior with Arsenal crest and name sign, the story's ground",
+   "file": "Emirates Stadium 2016.jpg",
+   "at": "2026-12-20T19:54:34+00:00"
   }
  },
  "days": {
@@ -8489,7 +8495,7 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 73,
+   "calls": 74,
    "refused": 23,
    "error": 1
   }
