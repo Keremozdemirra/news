@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-20-0352-1",
+ "batch": "2026-12-20-0352",
+ "n": 1,
+ "created": "2026-12-20T03:52:58+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Anders Eidesvik",
+    "licence": "CC BY 4.0",
+    "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_008_%28cropped%29.jpg",
+    "title": "Jensen huang stanford 2026-04-30 008 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia board says it consulted Trump officials before Huang's return as CEO\n\nNvidia (NASDAQ: NVDA), Jensen Huang · Business\n\nThe board cited national security concerns for the decision, according to its letter to Congress. Nvidia addressed the letter to Senator Cory Booker.\n\nReported by Mint; The New York Times.\nFull article and sources: boardread.news/s/2026-12-20-0352-1\n\nSend this on if you hold Nvidia or follow its leadership.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/nvidia-consulted-trump-administration-officials-before-reinstating-jensen-huang-as-ceo-what-board-told-congress-11797736786311.html"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/news/nvidia-consulted-trump-administration-officials-before-reinstating-jensen-huang-as-ceo-what-board-told-congress-11797736786311.html",
+  "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
+ ],
+ "headlines": [
+  "Nvidia board says it consulted Trump officials before Huang's return as CEO"
+ ],
+ "cover": "Nvidia board says it consulted Trump officials on Huang",
+ "share_for": "if you hold Nvidia or follow its leadership",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+ "score": 8.621,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "Jensen Huang",
+ "person_role": "American businessman, Nvidia co-founder and CEO",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia",
+  "Treasury",
+  "Congress"
+ ],
+ "venue": "United States Department of the Treasury",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "The board cited national security concerns for the decision, according to its letter to Congress.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nvidia addressed the letter to Senator Cory Booker. Nvidia's account of why Huang returned so quickly details some of its interactions with administration officials. The letter leaves questions about Trump's involvement unanswered.",
+ "supported": "11ffc2fc0363",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-18T20:11:04+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-20T03:33:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.livemint.com/companies/news/nvidia-consulted-trump-administration-officials-before-reinstating-jensen-huang-as-ceo-what-board-told-congress-11797736786311.html",
+  "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
+ ],
+ "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-20"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Anders Eidesvik",
+  "licence": "CC BY 4.0",
+  "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_008_%28cropped%29.jpg",
+  "title": "Jensen huang stanford 2026-04-30 008 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-20T03:52:58+00:00",
+ "story": ""
+}

@@ -2702,16 +2702,16 @@
    "alarms": []
   },
   "2026-12-20": {
-   "attempted": 21,
-   "rejected": 12,
+   "attempted": 24,
+   "rejected": 14,
    "voice_rejected": 2,
-   "copied_cut": 10,
+   "copied_cut": 11,
    "rejected_by": {
-    "other": 10,
+    "other": 12,
     "voice_tells": 2
    },
    "models": {
-    "claude-sonnet-5-5": 21
+    "claude-sonnet-5-5": 24
    }
   }
  },
