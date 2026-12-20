@@ -155,6 +155,12 @@
    "kind": "failed",
    "source": "token:secrets_pat",
    "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
+  },
+  {
+   "at": "2026-12-20T07:10:24+00:00",
+   "kind": "failed",
+   "source": "token:secrets_pat",
+   "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
   }
  ]
 }
