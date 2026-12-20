@@ -14,11 +14,6 @@
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-19T23:17:59+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout": {
   "at": "2026-12-20T00:22:27+00:00",
   "n": 3,
@@ -165,7 +160,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html": {
-  "at": "2026-12-20T17:38:59+00:00",
+  "at": "2026-12-20T23:53:30+00:00",
   "n": 2,
   "why": "not relevant to the audience"
  },
@@ -213,5 +208,20 @@
   "at": "2026-12-20T23:17:51+00:00",
   "n": 5,
   "why": "repeats recent headline R34"
+ },
+ "https://www.boj.or.jp/en/statistics/bis/repo/index.htm": {
+  "at": "2026-12-20T23:53:30+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-lions-vikings-sunday-night-football/": {
+  "at": "2026-12-20T23:54:52+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nfl/news/nfl-week-15-winners-losers-panthers-jaguars-hot-seat-coaches-reach-new-lows/": {
+  "at": "2026-12-20T23:54:52+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
  }
 }

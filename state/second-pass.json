@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T06:41:54+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T07:12:58+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T07:14:07+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T23:53:00+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T23:54:27+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.skysports.com/darts/news/12040/13625039/gerwyn-price-will-be-livid-after-shock-defeat-to-raymond-smith-at-the-world-darts-championship",
-   "headline": "Raymond Smith beats Gerwyn Price 3-2 in World Darts first round",
-   "claim": "C",
-   "text": "Raymond Smith beats Gerwyn Price 3-2 in first round",
-   "why": "drops 'World Darts' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T06:41:54+00:00"
-  },
   {
    "url": "https://www.koreaherald.com/article/10974039",
    "headline": "Finance Ministry official calls Bank of Korea strike vote push excessive",
@@ -3778,6 +3769,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T23:17:33+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+   "headline": "Iran bans Grand Theft Auto VI",
+   "claim": "H",
+   "text": "Iran bans Grand Theft Auto VI",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T23:53:00+00:00"
   }
  ]
 }

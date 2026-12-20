@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-20-2353-1",
+ "batch": "2026-12-20-2353",
+ "n": 1,
+ "created": "2026-12-20T23:53:46+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Rochester sues Trump over order renaming Lake Ontario\n\nDonald Trump · Politics\n\nTwo upstate New York local governments are challenging the Trump administration's renaming of the lake to Lake America, calling it petty and unlawful. Trump signed the executive order in August, during a trade war with Canada, and told the interior department to change the name within 30 days.\n\nReported by The Guardian; The New York Times.\nFull article and sources: boardread.news/s/2026-12-20-2353-1\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
+  "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
+ ],
+ "headlines": [
+  "Rochester sues Trump over order renaming Lake Ontario"
+ ],
+ "cover": "Rochester sues Trump over Lake Ontario renaming",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.549,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American politician, US President",
+ "image_query": "Lake Ontario",
+ "orgs": [
+  "Trump administration"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Two upstate New York local governments are challenging the Trump administration's renaming of the lake to Lake America, calling it petty and unlawful.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump signed the executive order in August, during a trade war with Canada, and told the interior department to change the name within 30 days. The city's suit argues the order was illegal.",
+ "supported": "b8c79372a1e6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-19T16:52:54+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-20T23:07:02+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 135,
+    "s": "30",
+    "quote": "… of the five Great Lakes on the US-Canadian border “within 30 days”.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+  "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T23:53:46+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Lake Ontario Shoreline.jpg",
+  "kind": "place",
+  "why": [
+   "photo 'Lake Ontario Shoreline.jpg' shows nothing the headline or dek names"
+  ],
+  "at": "2026-12-20T23:53:51+00:00"
+ }
+}
