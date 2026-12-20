@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T23:51:39+00:00",
-   "url": "https://www.straitstimes.com/business/us-appeals-court-overturns-us525-million-patent-verdict-against-amazon",
-   "urls": [
-    "https://www.channelnewsasia.com/business/us-appeals-court-overturns-525-million-patent-verdict-against-amazon-6723716",
-    "https://www.straitstimes.com/business/us-appeals-court-overturns-us525-million-patent-verdict-against-amazon"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-18T05:26:31+00:00",
    "url": "https://www.straitstimes.com/asia/east-asia/foxconn-cooperating-with-probe-after-report-of-nvidia-chip-theft",
    "urls": [
@@ -151,8 +142,7 @@
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxNamJVSWlxaWhTd1BSRWxySHpxSldsVGlQZWJudXA1b1NPZDBNd0IyazlpVGdyOUE1cWhrUERaRlBwY2J5X1F6SDB3NkNkMVBvdklPZ0dWV3VXZmM1ZW5tTEt5R2VxbEt1RkhCcEhiemw5OEhsd2RhdFdQN2M2eEFsb1llMmw0a0FpRXRxNk1wVTdCblg4akdVNWl1cVV1M0dWRkh0aUhDbl9hdFdHaHF1cWUwN2NrN2ZfT25ta2kzazZmTVF2V2h2TGtB?oc=5",
     "https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-19T00:46:40+00:00",

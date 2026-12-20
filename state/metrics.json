@@ -2700,6 +2700,18 @@
     "median_report_words": 19.0
    },
    "alarms": []
+  },
+  "2026-12-20": {
+   "attempted": 4,
+   "rejected": 3,
+   "voice_rejected": 0,
+   "copied_cut": 2,
+   "rejected_by": {
+    "other": 3
+   },
+   "models": {
+    "claude-sonnet-5-5": 4
+   }
   }
  },
  "shorts": {

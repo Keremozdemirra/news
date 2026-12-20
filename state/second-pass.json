@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T11:00:31+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T11:39:54+00:00",
-   "checked": 8,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T11:42:30+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T00:22:17+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T00:22:30+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://fortune.com/2026/12/17/iran-war-increased-coal-demand-record-8-9-billion-metric-tons/",
-   "headline": "Global coal use hits a record 8.9 billion metric tons in 2026",
-   "claim": "C",
-   "text": "Global coal use hits record 8.9 billion metric tons",
-   "why": "Drops 'in 2026', the time qualifier in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T21:42:12+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
-   "headline": "ECB raises deposit rate to 2.75%, its third hike of 2026",
-   "claim": "H",
-   "text": "The ECB lifted rates again, blaming the Iran war's energy shock for high inflation and forecasting higher prices next year.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T21:42:12+00:00"
-  },
   {
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
    "headline": "OpenAI researchers got no memo to stop risky tests, fired staffer says",
@@ -3782,6 +3764,24 @@
    "why": "drops 'on points' qualifier the headline has",
    "verdict": "cover dropped",
    "at": "2026-12-19T23:48:12+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+   "headline": "Prince William names Sydney host of 2027 Earthshot Prize",
+   "claim": "S1",
+   "text": "Organizers describe the event as a celebration of Australia, New Zealand and the Pacific Islands.",
+   "why": "Source says event is hailed; doesn't attribute it to organizers",
+   "verdict": "line dropped",
+   "at": "2026-12-20T00:22:17+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+   "headline": "Prince William names Sydney host of 2027 Earthshot Prize",
+   "claim": "H",
+   "text": "The awards will celebrate Australia, New Zealand and the Pacific Islands, a region William says faces many of the planet's biggest environmental challenges.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T00:22:17+00:00"
   }
  ]
 }
