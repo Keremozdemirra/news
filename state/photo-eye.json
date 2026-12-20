@@ -8123,6 +8123,18 @@
    "why": "Hong Kong skyline with International Finance Centre tower, not the Stock Exchange building; generic skyline stand-in.",
    "file": "HK International Finance Centre 200809.jpg",
    "at": "2026-12-20T05:55:07+00:00"
+  },
+  "93e91885ced4c479ce24": {
+   "ok": true,
+   "why": "New York State Capitol building, the seat of the governor and legislature named in the story.",
+   "file": "New York State Capitol Building.jpg",
+   "at": "2026-12-20T06:32:23+00:00"
+  },
+  "0d5a4b5b45f0508acb9c": {
+   "ok": true,
+   "why": "Portrait of a man in a navy suit; file title names Timothée Chalamet, the story's subject.",
+   "file": "Timothée Chalamet 2025 2 (cropped).jpg",
+   "at": "2026-12-20T06:32:38+00:00"
   }
  },
  "days": {
@@ -8177,7 +8189,7 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 20,
+   "calls": 22,
    "refused": 11,
    "error": 0
   }

@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-20-0632-1",
+ "batch": "2026-12-20-0632",
+ "n": 1,
+ "created": "2026-12-20T06:32:55+00:00",
+ "layout": "place",
+ "photos": [
+  {
+   "file": "New York State Capitol Building.jpg",
+   "credit": "Photo: A.S., CC0, via Wikimedia Commons",
+   "name": "Place",
+   "meta": {
+    "creator": "A.S.",
+    "licence": "CC0",
+    "file": "New York State Capitol Building.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:New_York_State_Capitol_Building.jpg",
+    "title": "New York State Capitol Building",
+    "source": "wikimedia-commons"
+   }
+  },
+  {
+   "file": "Metropolitan Transportation Authority, Federal Security Funding, October 2025, Kathy Hochul speaking hands open (Hochul cropped).jpg",
+   "credit": "Photo: Marc A. Hermann / Metropolitan Transportation Authority, CC BY 4.0, via Wikimedia Commons",
+   "name": "Kathy Hochul",
+   "meta": {
+    "creator": "Marc A. Hermann / Metropolitan Transportation Authority",
+    "licence": "CC BY 4.0",
+    "file": "Metropolitan Transportation Authority, Federal Security Funding, October 2025, Kathy Hochul speaking hands open (Hochul cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Metropolitan_Transportation_Authority%2C_Federal_Security_Funding%2C_October_2025%2C_Kathy_Hochul_speaking_hands_open_%28Hochul_cropped%29.jpg",
+    "title": "Metropolitan Transportation Authority, Federal Security Funding, October 2025, Kathy Hochul speaking hands open (Hochul cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hochul vetoes New York bill banning surveillance pricing\n\nKathy Hochul · Politics\n\nNew York Governor Kathy Hochul rejected a bill that the State Legislature passed in June. New York City passed a separate ban on December 12.\n\nEarlier on BoardRead: On 15 Dec: Hochul pledges $350 million for subway fare gates.\n\nReported by The New York Times; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-20-0632-1\n\nSend this on if you sell online or work in tech policy.\n\n#kathyhochul #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261220/p1#a261220p1"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+  "https://www.techmeme.com/261220/p1#a261220p1"
+ ],
+ "headlines": [
+  "Hochul vetoes New York bill banning surveillance pricing"
+ ],
+ "cover": "Hochul vetoes New York surveillance pricing ban",
+ "share_for": "if you sell online or work in tech policy",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "New York State Capitol Building.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "New York State Capitol Building.jpg",
+ "score": 9.557,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Kathy Hochul",
+ "person_role": "American politician, Governor of New York",
+ "image_query": "",
+ "orgs": [
+  "New York Times"
+ ],
+ "venue": "New York State Capitol",
+ "logo_names": [],
+ "dek": "New York Governor Kathy Hochul rejected a bill that the State Legislature passed in June.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Hochul had sent significant changes to its sponsors this week. New York City passed a separate ban on December 12.",
+ "supported": "2397cd5e45d7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-19T21:26:42+00:00"
+  ],
+  [
+   "New York Times",
+   "2026-12-20T05:50:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-2246-2/",
+  "ref": "2026-12-15-2246-2",
+  "text": "On 15 Dec: Hochul pledges $350 million for subway fare gates."
+ },
+ "source_urls": [
+  "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+ ],
+ "credit": "Photo: A.S., CC0, via Wikimedia Commons",
+ "credit_file": "New York State Capitol Building.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "A.S.",
+  "licence": "CC0",
+  "file": "New York State Capitol Building.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:New_York_State_Capitol_Building.jpg",
+  "title": "New York State Capitol Building",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-20T06:32:55+00:00",
+ "story": "",
+ "qa": {
+  "key": "489593db8a026f02f61517b7",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "other",
+    "frame": "card",
+    "detail": "The cover is two photographs side by side (a podium shot and the Capitol) split by a vertical divider, not the approved single full-bleed photograph running to all four edges."
+   }
+  ],
+  "at": "2026-12-20T06:32:56+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0224,
+  "attempts": 1,
+  "dry": false,
+  "final": true
+ }
+}

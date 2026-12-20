@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T15:52:02+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T16:27:32+00:00",
    "checked": 6,
    "held": 1,
@@ -1199,18 +1193,15 @@
    "checked": 5,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T06:32:17+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/us-appeals-court-overturns-us525-million-patent-verdict-against-amazon",
-   "headline": "US appeals court overturns $525 million patent verdict against Amazon",
-   "claim": "H",
-   "text": "Chicago-based Kove had sued Amazon in federal court in Illinois in 2018, and the appeals court has now thrown out the award.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T00:36:50+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
    "headline": "Japan's headline inflation rises to 2.5% from 2.3%",
@@ -3783,6 +3774,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T05:53:02+00:00"
+  },
+  {
+   "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
+   "headline": "Timothée Chalamet calls for AI guardrails in SNL closing speech",
+   "claim": "H",
+   "text": "Chalamet spoke to the cast, Charli XCX, and his Dune: Part Three co-stars Anya Taylor-Joy and Jason Momoa as the show ended.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T06:32:17+00:00"
   }
  ]
 }

@@ -4,30 +4,10 @@
   "n": 1,
   "why": "does not fit its slot"
  },
- "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html": {
-  "at": "2026-12-19T06:04:00+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.skysports.com/darts/news/12040/13625415/michael-van-gerwen-says-winning-fourth-world-darts-championship-is-my-destiny-after-reaching-second-round": {
   "at": "2026-12-19T06:43:22+00:00",
   "n": 1,
   "why": "not relevant to the audience"
- },
- "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html": {
-  "at": "2026-12-19T05:28:02+00:00",
-  "n": 4,
-  "why": "repeats recent headline R15"
- },
- "https://www.japantimes.co.jp/sports/2026/12/19/soccer/whitecaps-win-mls-cup/": {
-  "at": "2026-12-19T06:04:00+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b": {
-  "at": "2026-12-19T06:04:00+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-19T13:04:50+00:00",
@@ -213,5 +193,15 @@
   "at": "2026-12-20T05:17:06+00:00",
   "n": 1,
   "why": "x_post: points back 'They', not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/business/faa-officials-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741": {
+  "at": "2026-12-20T06:32:40+00:00",
+  "n": 1,
+  "why": "repeats recent headline R36"
+ },
+ "https://www.scmp.com/news/hong-kong/society/article/3378744/hong-kong-prosecute-5-contractors-over-construction-site-smoking-ban-breaches": {
+  "at": "2026-12-20T06:32:40+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
