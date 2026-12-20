@@ -8159,6 +8159,66 @@
    "why": "Exterior of Chase Center arena with signage, the story's named venue in San Francisco",
    "file": "Chase Center (51655522350).jpg",
    "at": "2026-12-20T08:53:52+00:00"
+  },
+  "cb375a2749a679464836": {
+   "ok": true,
+   "why": "U.S. Capitol building east front, the institution's own building, matching the Congress story.",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-20T09:24:43+00:00"
+  },
+  "67027cc092f79d79dd70": {
+   "ok": true,
+   "why": "US Capitol building, Senate side, the institution's own building, matching the Senate story.",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-20T09:24:51+00:00"
+  },
+  "d9cb76bfc3f0b43a8f0a": {
+   "ok": true,
+   "why": "The U.S. Capitol dome, home of Congress and the Senate, clearly visible against sky.",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-20T09:24:57+00:00"
+  },
+  "28acd68a86badfab6171": {
+   "ok": true,
+   "why": "US Capitol east front, the Congress building where the Senate passed the bill",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-20T09:25:02+00:00"
+  },
+  "21e3e94c6b3cb3bdfea6": {
+   "ok": true,
+   "why": "US Capitol dome, the building where Congress and the Senate meet and passed the bill.",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-20T09:25:08+00:00"
+  },
+  "ab8a2e4403593f2c98d1": {
+   "ok": true,
+   "why": "US Capitol dome with American flag; the Congress building where the Senate sits.",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-20T09:25:14+00:00"
+  },
+  "1b74e35477140de03d21": {
+   "ok": true,
+   "why": "US Capitol building at sunset, the institution where the Senate sits",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-20T09:25:19+00:00"
+  },
+  "0a6f5bacb52b7f2bfa0c": {
+   "ok": true,
+   "why": "The US Capitol dome and building at dusk, the institution's own building where Congress sits.",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-20T09:25:25+00:00"
+  },
+  "0d048674cb11f5e07ed1": {
+   "ok": true,
+   "why": "The U.S. Capitol dome, home of Congress and the Senate, which passed the bill.",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-20T09:25:31+00:00"
+  },
+  "d8189dc41ad207215c02": {
+   "ok": true,
+   "why": "The US Capitol building, east front with dome, home of Congress and the Senate.",
+   "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
+   "at": "2026-12-20T09:25:37+00:00"
   }
  },
  "days": {
@@ -8213,7 +8273,7 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 27,
+   "calls": 37,
    "refused": 13,
    "error": 1
   }

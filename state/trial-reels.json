@@ -1814,7 +1814,7 @@
    "permalink": "https://www.instagram.com/reel/Dg-FjkgBIGR/",
    "published": "2026-12-15T13:00:35+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T08:20:30+00:00"
+   "metrics_at": "2026-12-20T09:30:42+00:00"
   },
   {
    "id": "2026-12-15-1622-trial-2026-12-15-1448-3",
@@ -2386,7 +2386,7 @@
    "permalink": "https://www.instagram.com/reel/DhBY3wTK3us/",
    "published": "2026-12-16T19:47:02+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T08:20:30+00:00"
+   "metrics_at": "2026-12-20T09:30:42+00:00"
   },
   {
    "id": "2026-12-17-0602-trial-2026-12-17-0239-3",
@@ -3025,7 +3025,7 @@
    "permalink": "https://www.instagram.com/reel/DhFGW0aBzBe/",
    "published": "2026-12-18T06:22:14+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T08:20:30+00:00"
+   "metrics_at": "2026-12-20T09:30:42+00:00"
   },
   {
    "id": "2026-12-18-0811-trial-2026-12-18-0607-3",
@@ -3880,7 +3880,84 @@
    "mode": "normal",
    "media_id": "18135673108871511",
    "permalink": "https://www.instagram.com/reel/DhKONvtNbuq/",
-   "published": "2026-12-20T06:07:06+00:00"
+   "published": "2026-12-20T06:07:06+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-20T09:30:42+00:00"
+  },
+  {
+   "id": "2026-12-20-0924-trial-2026-12-20-0708-1",
+   "post": "2026-12-20-0708-1",
+   "built": "2026-12-20T09:24:29+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.84,
+    "parts": {
+     "importance": 1.84,
+     "audience": 2.0
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Congress gives final approval to college sports bill\n\nThe Senate passed the legislation, which now goes to President Trump for his signature. Lawmakers describe the bill as an effort to stem chaos in the world of college sports.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-20-0708-1\nPhotos: Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; dbking, CC BY 2.0, via Wikimedia Commons, edited; Jomar Thomas jmrthms, CC0, via Wikimedia Commons; Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons, edited; CaptMikey9, CC BY 2.0, via Wikimedia Commons, edited; peakfocus.agency, CC BY 4.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you work in college sports.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+   "seconds": 19.8,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 19.8,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.0,
+      0
+     ],
+     [
+      2.0,
+      5.97,
+      1
+     ],
+     [
+      5.97,
+      8.86,
+      2
+     ],
+     [
+      8.86,
+      12.31,
+      4
+     ],
+     [
+      12.31,
+      15.36,
+      3
+     ],
+     [
+      15.36,
+      19.8,
+      7
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "photo:pic4.jpg",
+     "photo:pic3.jpg",
+     "photo:pic7.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-20T09:30:42+00:00",
+   "mode": "normal",
+   "media_id": "18093071960296953",
+   "permalink": "https://www.instagram.com/reel/DhKlg_yJCuu/",
+   "published": "2026-12-20T09:30:42+00:00"
   }
  ],
  "set_aside": {
