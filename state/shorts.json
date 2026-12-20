@@ -916,6 +916,37 @@
    "video_id": "jvFuJAW_GZg",
    "url": "https://youtube.com/shorts/jvFuJAW_GZg",
    "playlist": "PLNfVkKg_xFYE"
+  },
+  "2026-12-20-1739-2": {
+   "at": "2026-12-20T17:53:56+00:00",
+   "headline": "Senate passes three AI chip export bills, with a House vote expected Monday",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.73,
+    "parts": {
+     "importance": 2.73,
+     "audience": 2.0
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "claim": "",
+   "claim_words": 0,
+   "title": "Senate passes three AI chip export bills",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-20-1753-short-2026-12-20-1739-2",
+   "video_id": "gKBXipugWOc",
+   "url": "https://youtube.com/shorts/gKBXipugWOc",
+   "playlist": "PLNfVkKg_xFYE"
   }
  },
  "build_date": "2026-11-28",

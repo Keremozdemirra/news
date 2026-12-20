@@ -8363,6 +8363,60 @@
    "why": "The US Capitol east front, home of the Senate and Congress, clearly visible.",
    "file": "United States Capitol, east front (2014).jpg",
    "at": "2026-12-20T17:38:57+00:00"
+  },
+  "c5d138ccbfea9a8f156a": {
+   "ok": true,
+   "why": "U.S. Capitol building, east front, home of the Senate and House the story names",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-20T17:47:36+00:00"
+  },
+  "858378336a2033f6a090": {
+   "ok": true,
+   "why": "US Capitol building, Senate side, the institution's own building, clearly visible",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-20T17:47:43+00:00"
+  },
+  "972ec36ac9f6a7763d8e": {
+   "ok": true,
+   "why": "US Capitol dome in Washington, the building where the Senate sits, matching the story.",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-20T17:47:49+00:00"
+  },
+  "a140af66985757f80c76": {
+   "ok": true,
+   "why": "U.S. Capitol dome in Washington, the building where the Senate sits and passed the bills.",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-20T17:48:00+00:00"
+  },
+  "8e2ab12d0dde7d86d5b5": {
+   "ok": true,
+   "why": "US Capitol dome with American flag; the Senate's own building, fits a Senate story",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-20T17:48:06+00:00"
+  },
+  "7caa5a47711e2d66162e": {
+   "ok": true,
+   "why": "West front of the US Capitol, home of the Senate, at sunset.",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-20T17:48:13+00:00"
+  },
+  "23dbd47f911dac8e7f46": {
+   "ok": true,
+   "why": "US Capitol dome at dusk, the Congress building where the Senate sits",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-20T17:48:19+00:00"
+  },
+  "683c8d03a1d8a9c52c0c": {
+   "ok": true,
+   "why": "US Capitol dome in Washington, home of the Senate, which the story names.",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-20T17:48:26+00:00"
+  },
+  "0ae7be57cb58954280fa": {
+   "ok": true,
+   "why": "US Capitol building, home of the Senate, clearly shown in daylight",
+   "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
+   "at": "2026-12-20T17:48:33+00:00"
   }
  },
  "days": {
@@ -8417,7 +8471,7 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 61,
+   "calls": 70,
    "refused": 23,
    "error": 1
   }
