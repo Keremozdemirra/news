@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T17:01:23+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T17:36:45+00:00",
-   "checked": 9,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T17:39:46+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T08:52:33+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T08:53:45+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/japans-core-consumer-inflation-jumps-in-november",
-   "headline": "Japan's core consumer inflation rises to a one-year high in November",
-   "claim": "H",
-   "text": "Core inflation reached a one-year high in November, and a Bank of Japan rate hike is widely expected; the narrower gauge held at 2.2%.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T01:08:09+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/18/marketa-vondrousova-doping-ban-barred-from-attending-australian-open-2027",
-   "headline": "Tennis anti-doping body bars Marketa Vondrousova from Australian Open",
-   "claim": "S1",
-   "text": "The Czech player is 27 and was suspended in June after she would not open her door to a doping control officer in December 2025.",
-   "why": "source says banned for four years, copy says suspended",
-   "verdict": "line dropped",
-   "at": "2026-12-18T01:09:39+00:00"
-  },
   {
    "url": "https://www.theguardian.com/sport/2026/dec/18/marketa-vondrousova-doping-ban-barred-from-attending-australian-open-2027",
    "headline": "Tennis anti-doping body bars Marketa Vondrousova from Australian Open",
@@ -3784,6 +3766,24 @@
    "why": "drops 'communications minister' attribution from the headline",
    "verdict": "cover dropped",
    "at": "2026-12-20T08:16:56+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
+   "headline": "JAC recalls 25,321 Maextro luxury EVs",
+   "claim": "C",
+   "text": "JAC recalls 25,321 Maextro EVs over brake pedal flaw",
+   "why": "Adds 'over brake pedal flaw', which the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-20T08:52:33+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
+   "headline": "JAC recalls 25,321 Maextro luxury EVs",
+   "claim": "H",
+   "text": "Regulators confirmed a brake pedal design flaw in the JAC vehicles, which include 21,161 S800 saloons built from April last year to September.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T08:52:33+00:00"
   }
  ]
 }

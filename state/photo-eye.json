@@ -8147,6 +8147,18 @@
    "why": "Cherry blossoms and strolling pedestrians; the Capitol dome is a tiny distant detail.",
    "file": "Capitol and Blossoms (3378311493).jpg",
    "at": "2026-12-20T07:08:27+00:00"
+  },
+  "e95845d21cbc4417b0c8": {
+   "ok": true,
+   "why": "Side view of a Maextro S800 luxury saloon at a JAC auto show stand.",
+   "file": "Maextro S800 005.jpg",
+   "at": "2026-12-20T08:52:42+00:00"
+  },
+  "a23bfeba9b97af850f2f": {
+   "ok": true,
+   "why": "Exterior of Chase Center arena with signage, the story's named venue in San Francisco",
+   "file": "Chase Center (51655522350).jpg",
+   "at": "2026-12-20T08:53:52+00:00"
   }
  },
  "days": {
@@ -8201,7 +8213,7 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 25,
+   "calls": 27,
    "refused": 13,
    "error": 1
   }

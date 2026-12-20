@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-20-0854-1",
+ "batch": "2026-12-20-0854",
+ "n": 1,
+ "created": "2026-12-20T08:54:14+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bills beat Bears 34-28 to clinch AFC East title\n\nBuffalo came back from 14 points down to beat Chicago 34-28 on Saturday night, with Josh Allen throwing four touchdown passes. Khalil Shakir and Keon Coleman scored for Buffalo.\n\nReported by The Guardian; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-20-0854-1\n\nSend this on if you follow the Bills or the AFC East.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-buffalo-bills-chicago-bears-josh-allen-seahawks-eagles"
+ ],
+ "links": [
+  "https://www.skysports.com/nfl/news/12040/13625981/nfl-buffalo-bills-clinch-afc-east-title-with-win-over-chicago-bears-as-seattle-seahawks-beat-philadelphia-eagles",
+  "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-buffalo-bills-chicago-bears-josh-allen-seahawks-eagles"
+ ],
+ "headlines": [
+  "Bills beat Bears 34-28 to clinch AFC East title"
+ ],
+ "share_for": "if you follow the Bills or the AFC East",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.931,
+ "figure": "34-28",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "American NFL quarterback, Buffalo Bills",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Buffalo came back from 14 points down to beat Chicago 34-28 on Saturday night, with Josh Allen throwing four touchdown passes.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Buffalo clinched its sixth AFC East title in seven years and its eighth consecutive playoff berth. Khalil Shakir and Keon Coleman scored for Buffalo.",
+ "supported": "cea47731cd6a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-20T07:02:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-20T07:22:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 17,
+    "s": "34",
+    "quote": "… from 14 points down to win 34-28 Bills secure eighth consecutive playoff …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-buffalo-bills-chicago-bears-josh-allen-seahawks-eagles",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 23,
+    "s": "14",
+    "quote": "Buffalo rally from 14 points down to win 34-28 Bills secure eighth …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-buffalo-bills-chicago-bears-josh-allen-seahawks-eagles",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 54,
+    "s": "34",
+    "quote": "… from 14 points down to win 34-28 Bills secure eighth consecutive playoff …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-buffalo-bills-chicago-bears-josh-allen-seahawks-eagles",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-buffalo-bills-chicago-bears-josh-allen-seahawks-eagles",
+  "https://www.skysports.com/nfl/news/12040/13625981/nfl-buffalo-bills-clinch-afc-east-title-with-win-over-chicago-bears-as-seattle-seahawks-beat-philadelphia-eagles"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T08:54:14+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

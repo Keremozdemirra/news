@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-20-0852-1",
+ "batch": "2026-12-20-0852",
+ "n": 1,
+ "created": "2026-12-20T08:53:11+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Maextro S800 005.jpg",
+   "credit": "Photo: JustAnotherCarDesigner, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "JustAnotherCarDesigner",
+    "licence": "CC0",
+    "file": "Maextro S800 005.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Maextro_S800_005.jpg",
+    "title": "Maextro S800 005",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "JAC recalls 25,321 Maextro luxury EVs\n\nJAC · Business\n\nRegulators confirmed a brake pedal design flaw in the JAC vehicles, which include 21,161 S800 saloons built from April last year to September. The rest are 3,667 V800 MPVs and 493 V680s, produced from July to October.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-20-0852-1\n\nSend this on if you own a Maextro or follow China's EV market.\n\n#jac #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw"
+ ],
+ "links": [
+  "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw"
+ ],
+ "headlines": [
+  "JAC recalls 25,321 Maextro luxury EVs"
+ ],
+ "share_for": "if you own a Maextro or follow China's EV market",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Maextro S800 005.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Maextro S800 005.jpg",
+ "score": 8.444,
+ "figure": "25,321",
+ "company": "JAC",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Maextro S800",
+ "orgs": [
+  "Anhui Jianghuai Automobile Group",
+  "JAC",
+  "Huawei"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Regulators confirmed a brake pedal design flaw in the JAC vehicles, which include 21,161 S800 saloons built from April last year to September.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The rest are 3,667 V800 MPVs and 493 V680s, produced from July to October.",
+ "supported": "20deb25ece28",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-20T08:31:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 12,
+    "s": "25,321",
+    "quote": "The recall covers 25,321 vehicles under the Maextro marque, including 21,161 S800 …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 82,
+    "s": "21,161",
+    "quote": "… vehicles under the Maextro marque, including 21,161 S800 luxury saloons manufactured between …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 13,
+    "s": "3,667",
+    "quote": "… September this year, as well as 3,667 V800 multipurpose vehicles (MPVs) and …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 33,
+    "s": "493",
+    "quote": "… and 493 V680s produced between July and October...",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw"
+ ],
+ "credit": "Photo: JustAnotherCarDesigner, CC0, via Wikimedia Commons",
+ "credit_file": "Maextro S800 005.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "JustAnotherCarDesigner",
+  "licence": "CC0",
+  "file": "Maextro S800 005.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Maextro_S800_005.jpg",
+  "title": "Maextro S800 005",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-20T08:53:11+00:00",
+ "story": ""
+}
