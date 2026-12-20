@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T23:23:25+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T23:55:54+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T23:57:34+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,36 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T16:28:18+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T16:29:26+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
-   "headline": "Australian inquiry clears intelligence agencies",
-   "claim": "C",
-   "text": "Inquiry clears intelligence agencies over Bondi attack",
-   "why": "Adds 'over Bondi attack'; drops 'Australian' from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T04:55:26+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1",
-   "headline": "China accepts only 15 IPO bids for review in second half",
-   "claim": "C",
-   "text": "China accepts only 15 IPO bids in second half",
-   "why": "Drops 'for review', changing what the 15 bids were.",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T04:55:26+00:00"
-  },
-  {
-   "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
-   "headline": "Bank of Japan amends terms of its Complementary Deposit Facility",
-   "claim": "C",
-   "text": "Bank of Japan amends deposit facility terms",
-   "why": "Drops 'Complementary', broadening to any deposit facility.",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T04:55:26+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/fee-squeeze-leaves-bankers-with-little-to-cheer-india-ipo-boom",
    "headline": "India's equity bankers earn smaller fees in a record IPO year",
@@ -3784,6 +3757,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T15:50:03+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
+   "headline": "European Commission calls Jordan's executions regrettable",
+   "claim": "C",
+   "text": "Commission calls Jordan's executions deeply regrettable",
+   "why": "Adds 'deeply', which the headline lacks.",
+   "verdict": "cover dropped",
+   "at": "2026-12-20T16:28:18+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "headline": "Tens of thousands of Hezbollah supporters protest in central Beirut",
+   "claim": "H",
+   "text": "Tens of thousands of Hezbollah supporters protest in central Beirut",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T16:28:18+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
+   "headline": "European Commission calls Jordan's executions regrettable",
+   "claim": "H",
+   "text": "A joint statement from Kallas, Suica and Lahbib says the 19 December hangings followed terrorism convictions the EU found abhorrent.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T16:28:18+00:00"
   }
  ]
 }

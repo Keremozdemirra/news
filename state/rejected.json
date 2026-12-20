@@ -4,11 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R9"
  },
- "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships": {
-  "at": "2026-12-19T16:00:48+00:00",
-  "n": 2,
-  "why": "repeats recent headline R6"
- },
  "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons": {
   "at": "2026-12-19T16:32:43+00:00",
   "n": 3,
@@ -203,5 +198,10 @@
   "at": "2026-12-20T15:51:06+00:00",
   "n": 1,
   "why": "report: states a cause the sources do not state as fact: no source sentence states that cause: 'A plain white door at th"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates": {
+  "at": "2026-12-20T16:29:26+00:00",
+  "n": 1,
+  "why": "dek: numbers not in source ['30', '4'], x_post: numbers not in source ['30', '4'], headline: title case headline, does n"
  }
 }

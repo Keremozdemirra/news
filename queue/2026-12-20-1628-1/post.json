@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-20-1628-1",
+ "batch": "2026-12-20-1628",
+ "n": 1,
+ "created": "2026-12-20T16:29:05+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pete Davidson plays Howard Lutnick in Saturday Night Live cold open\n\nPete Davidson · Business\n\nFormer cast member Pete Davidson spoofed the commerce secretary's Senate Banking Committee hearing on Nvidia in the Dec. 19 episode. Lutnick faced questions from the Senate Banking Committee on Dec. 17 about Nvidia's scandal.\n\nReported by Business Insider; Variety.\nFull article and sources: boardread.news/s/2026-12-20-1628-1\n\n#davidson #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/snl-saturday-night-live-pete-davidson-howard-lutnick-jensen-huang-2026-12"
+ ],
+ "links": [
+  "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/",
+  "https://www.businessinsider.com/snl-saturday-night-live-pete-davidson-howard-lutnick-jensen-huang-2026-12"
+ ],
+ "headlines": [
+  "Pete Davidson plays Howard Lutnick in Saturday Night Live cold open"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.634,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Pete Davidson",
+ "person_role": "American comedian, Saturday Night Live alumnus",
+ "image_query": "",
+ "orgs": [
+  "NBC",
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Former cast member Pete Davidson spoofed the commerce secretary's Senate Banking Committee hearing on Nvidia in the Dec. 19 episode.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lutnick faced questions from the Senate Banking Committee on Dec. 17 about Nvidia's scandal. The sketch had Davidson's Lutnick discuss Nvidia and Jensen Huang. In one line, Davidson's Lutnick joked about Trump and the release of the Epstein files.",
+ "supported": "ec49c1558028",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-20T04:53:38+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-20T16:13:46+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.businessinsider.com/snl-saturday-night-live-pete-davidson-howard-lutnick-jensen-huang-2026-12",
+  "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T16:29:05+00:00",
+ "story": ""
+}
