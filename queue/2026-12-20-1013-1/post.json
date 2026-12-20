@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-20-1013-1",
+ "batch": "2026-12-20-1013",
+ "n": 1,
+ "created": "2026-12-20T10:13:13+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NBA fines Bucks $15 million over Trent Jr. signing\n\nMilwaukee Bucks · Sport\n\nThe NBA fined Milwaukee $15 million (£11.7 million) and took two first-round picks for breaking salary cap rules. The league will void the $64 million contract of Gary Trent Jr. after the season.\n\nReported by BBC Sport; CBS Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-20-1013-1\n\nSend this on if you follow the Bucks or the NBA.\n\n#milwaukeebucks #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss",
+  "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-salary-cap-circumvention/",
+  "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch"
+ ],
+ "headlines": [
+  "NBA fines Bucks $15 million over Trent Jr. signing"
+ ],
+ "share_for": "if you follow the Bucks or the NBA",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.953,
+ "figure": "$15m",
+ "company": "Milwaukee Bucks",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Fiserv Forum",
+ "orgs": [],
+ "venue": "Fiserv Forum",
+ "logo_names": [],
+ "dek": "The NBA fined Milwaukee $15 million (£11.7 million) and took two first-round picks for breaking salary cap rules.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The NBA announced the penalties on Saturday night. The league will void the $64 million contract of Gary Trent Jr. after the season. Klutch Sports, Trent's agency, was fined $750,000 over a prohibited agreement.",
+ "supported": "e5ce75c514cd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "CBS Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-20T02:34:37+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-20T02:39:37+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-20T09:50:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 174,
+    "s": "$750,000",
+    "quote": "… banned until August Klutch Sports fined $750,000 over prohibited agreement The Milwaukee …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "NBA fines Bucks $15 million over Trent Jr. signing",
+  "figure": "$15 million",
+  "rows": [
+   {
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss",
+    "span": "The Milwaukee Bucks are fined $15m (£11.7m) by the NBA for breaching",
+    "figure": "$15 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch",
+    "span": "agreement The Milwaukee Bucks were fined $15m and will forfeit two first-round",
+    "figure": "$15 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-salary-cap-circumvention/",
+    "span": "fined $15M for circumventing salary cap.",
+    "figure": "$15 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 3,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss",
+  "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-salary-cap-circumvention/",
+  "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T10:13:14+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T18:15:49+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T18:46:36+00:00",
-   "checked": 9,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T18:49:31+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,25 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T10:08:51+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T10:12:07+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.batimes.com.ar/news/argentina/senate-approves-mileis-2027-budget.phtml",
-   "headline": "Argentina's Senate approves Milei's 2027 budget",
-   "claim": "H",
-   "text": "Argentina's Senate approves Milei's 2027 budget",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T01:45:00+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/argentina/senate-approves-mileis-2027-budget.phtml",
-   "headline": "Argentina's Senate approves Milei's 2027 budget",
-   "claim": "H",
-   "text": "Argentina's Senate approves Milei's 2027 budget",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T02:02:25+00:00"
-  },
   {
    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
    "headline": "ECB raises its deposit rate to 2.75% for a third time this year",
@@ -3783,6 +3767,24 @@
    "text": "Nigeria's House of Representatives passes confidence vote on agency chief",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-20T09:34:07+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
+   "headline": "European Commission calls Jordan's executions regrettable",
+   "claim": "H",
+   "text": "Brussels says Jordan's 19 December executions of convicted criminals are regrettable, while calling the terrorism those convicts committed abhorrent.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T10:08:51+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/boxing/news/12040/13625992/devin-haney-calls-out-ryan-garcia-after-defeating-liam-paro-by-unanimous-decision-to-wbo-ibf-welterweight-world-boxing-titles",
+   "headline": "Devin Haney beats Liam Paro to unify welterweight titles",
+   "claim": "H",
+   "text": "Haney floored Paro in the fifth round and won all three scorecards at Chase Center, then named Ryan Garcia as the rematch he wants.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T10:12:07+00:00"
   }
  ]
 }

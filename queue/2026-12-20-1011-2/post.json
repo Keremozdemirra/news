@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-20-1011-2",
+ "batch": "2026-12-20-1011",
+ "n": 2,
+ "created": "2026-12-20T10:11:18+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US Senate fails to advance defense bill, ending 65-year run\n\nThe bill, estimated at US$1 trillion, fell short of the 60 votes needed to advance early on Sunday, largely along party lines. The annual package sets pay rises for troops and other military priorities, and a last-minute push to revive it failed.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-20-1011-2\n\nSend this on if you follow US defense policy or military pay.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget"
+ ],
+ "links": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget"
+ ],
+ "headlines": [
+  "US Senate fails to advance defense bill, ending 65-year run"
+ ],
+ "cover": "Senate fails to advance defense bill after 65 years",
+ "share_for": "if you follow US defense policy or military pay",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.479,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "United States Senate"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "The bill, estimated at US$1 trillion, fell short of the 60 votes needed to advance early on Sunday, largely along party lines.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The annual package sets pay rises for troops and other military priorities, and a last-minute push to revive it failed.",
+ "supported": "31fc44bd9ba3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-20T09:59:52+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 48,
+    "s": "65",
+    "quote": "… for now what has been a 65-year record of Congress approving the …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 26,
+    "s": "1 trillion",
+    "quote": "… Senate failed to advance an estimated US$1 trillion defence policy bill early …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 56,
+    "s": "60",
+    "quote": "… unable to reach the 60-vote threshold needed to advance.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T10:11:18+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "United States Capitol, east front (2014).jpg",
+  "kind": "place",
+  "why": [
+   "photo 'United States Capitol, east front (2014).jpg' shows nothing the headline or dek names"
+  ],
+  "at": "2026-12-20T10:11:27+00:00"
+ }
+}

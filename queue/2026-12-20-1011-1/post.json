@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-20-1011-1",
+ "batch": "2026-12-20-1011",
+ "n": 1,
+ "created": "2026-12-20T10:11:09+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel Torok",
+    "licence": "Public domain",
+    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg",
+    "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump administration's funding overhaul disrupts National Cancer Institute\n\nNational Cancer Institute · Politics\n\nThe institute is caught in the push to overhaul science funding at a moment of major breakthroughs in cancer research. Grants have been lost at the National Cancer Institute, The New York Times reports.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-20-1011-1\n\nSend this on if you fund or run cancer research.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
+ ],
+ "headlines": [
+  "Trump administration's funding overhaul disrupts National Cancer Institute"
+ ],
+ "share_for": "if you fund or run cancer research",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Politics",
+ "photo_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "score": 8.48,
+ "figure": "",
+ "company": "National Cancer Institute",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "National Cancer Institute"
+ ],
+ "venue": "National Cancer Institute",
+ "logo_names": [
+  "National Cancer Institute"
+ ],
+ "dek": "The institute is caught in the push to overhaul science funding at a moment of major breakthroughs in cancer research.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Grants have been lost at the National Cancer Institute, The New York Times reports. Rules for science funding have changed under the Trump administration.",
+ "supported": "f19612f427de",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-20T10:00:19+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
+ ],
+ "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+ "credit_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "logo_meta": [
+  {
+   "name": "National Cancer Institute",
+   "file": "Logo Institut national du cancer (2025).svg",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Logo_Institut_national_du_cancer_%282025%29.svg",
+   "retrieved": "2026-12-20"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Daniel Torok",
+  "licence": "Public domain",
+  "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg",
+  "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-20T10:11:09+00:00",
+ "story": ""
+}
