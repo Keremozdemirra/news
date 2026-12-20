@@ -101,7 +101,7 @@
   "visual gate: detail slide: ink within 72 px of the left edge: 6 px at x 69 to 69, y 540 to 545"
  ],
  "photo_truth": {
-  "at": "2026-12-20T11:21:34+00:00",
+  "at": "2026-12-20T11:30:45+00:00",
   "files": {
    "Flickr - USCapitol - Supreme Court Building.jpg": {
     "file": "Flickr - USCapitol - Supreme Court Building.jpg",
@@ -111,10 +111,10 @@
     "licence": "Public domain",
     "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
     "sha1": "c20ef2d9905f59f84c13bbb2799b1a698d6c63fe",
-    "checked_at": "2026-12-20T11:21:34+00:00"
+    "checked_at": "2026-12-20T11:30:45+00:00"
    }
   },
   "drawn_sha256": "f463a7620b69c1d48c193632f63cb5a1ecb51ca44c3ac8d951ff6ba27ec2cb59"
  },
- "reaudits": 2
+ "reaudits": 3
 }
