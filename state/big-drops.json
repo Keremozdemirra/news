@@ -1,12 +1,12 @@
 {
- "https://www.lemonde.fr/en/international/article/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-2024-murder-of-unitedhealthcare-ceo-in-new-york_6807814_4.html": {
-  "at": "2026-12-19T01:58:03+00:00",
-  "first": "2026-12-19T01:22:21+00:00",
-  "headline": "Luigi Mangione sentenced to 35 years in prison over 2024 murder of UnitedHealthcare CEO in New York",
-  "why": "select: skip topic 'murder'",
-  "newsrooms": 10,
-  "score": 13.24,
-  "dek": "",
+ "https://www.channelnewsasia.com/asia/pakistan-and-india-in-diplomatic-spat-over-border-killing-6727896": {
+  "at": "2026-12-20T12:43:56+00:00",
+  "first": "2026-12-20T12:43:56+00:00",
+  "headline": "Pakistan and India trade protests over a border killing",
+  "why": "skip topic",
+  "newsrooms": 4,
+  "score": 9.5,
+  "dek": "India says the dead man was an armed intruder carrying narcotics, while Pakistan says he was an unarmed farmer.",
   "person": "",
   "company": ""
  }

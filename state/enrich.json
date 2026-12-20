@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T12:32:42+00:00",
-   "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-   "urls": [
-    "https://www.businessinsider.com/howard-lutnick-senate-hearing-reactions-nvidia-china-smart-people-say-2026-12",
-    "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
-    "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-18T12:32:42+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-18T13:52:26+00:00",
    "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
    "urls": [

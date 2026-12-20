@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T20:45:25+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T21:42:12+00:00",
-   "checked": 12,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T21:46:43+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T12:42:54+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T12:44:05+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6081715/citing-sovereign-immunity-venezuelas-maduro-urges-u-s-judge-to-end-his-criminal-case",
-   "headline": "Maduro asks US judge to dismiss charges, citing head-of-state immunity",
-   "claim": "C",
-   "text": "Maduro asks US judge to dismiss charges",
-   "why": "drops 'citing head-of-state immunity' reason from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T03:10:47+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html",
-   "headline": "D.C. sues to block federal board's rushed votes on Trump projects",
-   "claim": "C",
-   "text": "D.C. sues to block votes on Trump projects",
-   "why": "drops 'rushed', a qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T03:10:47+00:00"
-  },
   {
    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
    "headline": "ECB raises deposit rate to 2.75%, its third hike of 2026",
@@ -3785,6 +3767,23 @@
    "text": "India summons Pakistani diplomat over border killing",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-20T12:07:21+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+   "headline": "Gulf pipeline expansions will reduce reliance on Strait of Hormuz in 2027",
+   "claim": "H",
+   "text": "Gulf pipeline expansions will reduce reliance on Strait of Hormuz in 2027",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T12:42:54+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+   "headline": "Berkshire Hathaway lifts Delta Air Lines stake above 10%",
+   "claim": "H",
+   "text": "A Friday filing showed Berkshire added over 5 million Delta shares after the third quarter ended on September 30.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T12:42:54+00:00"
   }
  ]
 }

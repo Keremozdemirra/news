@@ -208,5 +208,15 @@
   "at": "2026-12-20T12:07:55+00:00",
   "n": 2,
   "why": "does not fit its slot"
+ },
+ "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html": {
+  "at": "2026-12-20T12:43:55+00:00",
+  "n": 2,
+  "why": "repeats recent headline R3"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates": {
+  "at": "2026-12-20T12:44:05+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
