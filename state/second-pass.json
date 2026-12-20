@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T13:33:39+00:00",
-   "checked": 11,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T13:37:07+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1193,15 @@
    "checked": 4,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T02:42:46+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-   "headline": "Adobe adds setting to turn off generative AI in Photoshop and Lightroom",
-   "claim": "C",
-   "text": "Adobe adds setting to disable generative AI",
-   "why": "Drops Photoshop and Lightroom scope, broadening the claim to all of Adobe's AI.",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T22:18:23+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss",
    "headline": "Alex Dunne says his Formula 1 goal is not finished",
@@ -3782,6 +3773,14 @@
    "text": "Zelenskyy says Japan will send Ukraine $3.5 billion more for its budget",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-20T02:08:21+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+   "headline": "Hong Kong's IPO boom slows with 600 deals waiting",
+   "claim": "H",
+   "text": "Hong Kong's IPO boom slows with 600 deals waiting",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T02:42:46+00:00"
   }
  ]
 }

@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-20-0243-2",
+ "batch": "2026-12-20-0243",
+ "n": 2,
+ "created": "2026-12-20T02:44:13+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Senate Democrats",
+    "licence": "CC BY 2.0",
+    "file": "U.S. Capitol east front in 2020.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:U.S._Capitol_east_front_in_2020.jpg",
+    "title": "U.S. Capitol east front in 2020",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Coons says Senate will probe origins of Iran war\n\nChris Coons · Politics\n\nCoons expects a hearing on how the war began and cited it as one example of the administration failing to work with long-term partners.\n\nReported by The Japan Times; CNBC.\nFull article and sources: boardread.news/s/2026-12-20-0243-2\n\n#chriscoons #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/20/world/politics/us-senate-probe-trump-iran-war/"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
+  "https://www.japantimes.co.jp/news/2026/12/20/world/politics/us-senate-probe-trump-iran-war/"
+ ],
+ "headlines": [
+  "Coons says Senate will probe origins of Iran war"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "U.S. Capitol east front in 2020.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "U.S. Capitol east front in 2020.jpg",
+ "score": 9.127,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Chris Coons",
+ "person_role": "American senator, Delaware Democrat, Senate Foreign Relations",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "U.S. Senate"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "Coons expects a hearing on how the war began and cited it as one example of the administration failing to work with long-term partners.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "5b052bdf1fde",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-19T12:20:21+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-19T23:06:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/20/world/politics/us-senate-probe-trump-iran-war/",
+  "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html"
+ ],
+ "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "U.S. Capitol east front in 2020.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Senate Democrats",
+  "licence": "CC BY 2.0",
+  "file": "U.S. Capitol east front in 2020.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:U.S._Capitol_east_front_in_2020.jpg",
+  "title": "U.S. Capitol east front in 2020",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-20T02:44:13+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
