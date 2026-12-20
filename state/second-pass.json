@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T12:54:37+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T13:33:39+00:00",
    "checked": 11,
    "held": 4,
@@ -1199,35 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T02:08:21+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-nvidia-risks-penalties-huang-affair-merits-probe",
-   "headline": "Lutnick says Nvidia CEO Huang's affair with ex-executive merits a probe",
-   "claim": "H",
-   "text": "Lutnick said the Huang affair deserves investigation and that Nvidia risks big penalties if it failed to properly vet customers.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-17T21:42:12+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/17/deel-termination-service-layoffs-as-a-service-backlash-party-emoji/",
-   "headline": "Deel keeps offboarding service after apologizing for party emoji",
-   "claim": "H",
-   "text": "Deel keeps offboarding service after apologizing for party emoji",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-17T21:42:12+00:00"
-  },
-  {
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-   "headline": "Fed invites comment on updating more than 20 fixed-dollar thresholds",
-   "claim": "C",
-   "text": "Fed seeks comment on more than 20 dollar thresholds",
-   "why": "Drops 'updating' and 'fixed', so it reads as commenting on thresholds generally.",
-   "verdict": "cover dropped",
-   "at": "2026-12-17T22:18:23+00:00"
-  },
   {
    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
    "headline": "Adobe adds setting to turn off generative AI in Photoshop and Lightroom",
@@ -3783,6 +3757,31 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T00:58:44+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/japan-ukraine-budget-aid/",
+   "headline": "Zelenskyy says Japan will send Ukraine $3.5 billion more for its budget",
+   "claim": "C",
+   "text": "Zelenskyy says Japan will send Ukraine $3.5 billion",
+   "why": "drops 'more' qualifier; headline says additional aid",
+   "verdict": "cover dropped",
+   "at": "2026-12-20T02:08:21+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/us-senate-probe-trump-iran-war/",
+   "headline": "Coons expects Senate hearing on how US went to war in Iran",
+   "claim": "H",
+   "text": "Coons expects Senate hearing on how US went to war in Iran",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T02:08:21+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/japan-ukraine-budget-aid/",
+   "headline": "Zelenskyy says Japan will send Ukraine $3.5 billion more for its budget",
+   "claim": "H",
+   "text": "Zelenskyy says Japan will send Ukraine $3.5 billion more for its budget",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T02:08:21+00:00"
   }
  ]
 }

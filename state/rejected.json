@@ -188,5 +188,10 @@
   "at": "2026-12-20T01:31:51+00:00",
   "n": 3,
   "why": "repeats recent headline R20"
+ },
+ "https://www.livemint.com/companies/news/cow-group-all-you-need-to-know-about-the-us-based-firm-eyeing-3-billion-acquisition-of-troubled-spicejet-11797728809351.html": {
+  "at": "2026-12-20T02:08:31+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

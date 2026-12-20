@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-20-0208-2",
+ "batch": "2026-12-20-0208",
+ "n": 2,
+ "created": "2026-12-20T02:08:59+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "National Stadium Bukit Jalil 2014 AFF Suzuki Cup final.jpg",
+   "credit": "Photo: Phalinn Ooi, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Phalinn Ooi",
+    "licence": "CC BY 2.0",
+    "file": "National Stadium Bukit Jalil 2014 AFF Suzuki Cup final.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:National_Stadium_Bukit_Jalil_2014_AFF_Suzuki_Cup_final.jpg",
+    "title": "National Stadium Bukit Jalil 2014 AFF Suzuki Cup final",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia says BTS concerts are not a direct source of flu, Covid-19\n\nBTS · World\n\nMalaysia's health ministry said Saturday that infections after the December 12 and 13 Kuala Lumpur shows cannot be attributed to the event. Over 180,000 people attended the two concerts at Bukit Jalil National Stadium.\n\nReported by South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-20-0208-2\n\nSend this on if you plan events or travel in Malaysia.\n\n#bts #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3378734/malaysia-says-bts-concerts-not-direct-source-flu-covid-19-infections"
+ ],
+ "links": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3378734/malaysia-says-bts-concerts-not-direct-source-flu-covid-19-infections",
+  "https://www.straitstimes.com/asia/se-asia/influenza-covid-19-infections-cant-be-directly-linked-to-bts-concerts-malaysias-health-ministry"
+ ],
+ "headlines": [
+  "Malaysia says BTS concerts are not a direct source of flu, Covid-19"
+ ],
+ "cover": "Malaysia says BTS concerts not direct source of flu",
+ "share_for": "if you plan events or travel in Malaysia",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "National Stadium Bukit Jalil 2014 AFF Suzuki Cup final.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "National Stadium Bukit Jalil 2014 AFF Suzuki Cup final.jpg",
+ "score": 8.128,
+ "figure": "",
+ "company": "BTS",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bukit Jalil National Stadium",
+ "orgs": [
+  "BTS"
+ ],
+ "venue": "National Stadium, Bukit Jalil",
+ "logo_names": [],
+ "dek": "Malaysia's health ministry said Saturday that infections after the December 12 and 13 Kuala Lumpur shows cannot be attributed to the event.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Over 180,000 people attended the two concerts at Bukit Jalil National Stadium.",
+ "supported": "78acd63781da",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-19T08:28:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-20T01:51:19+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 83,
+    "s": "13",
+    "quote": "… BTS concert on December 12 and 13 in Kuala Lumpur cannot attribute …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378734/malaysia-says-bts-concerts-not-direct-source-flu-covid-19-infections",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 5,
+    "s": "180,000",
+    "quote": "Over 180,000 people attended two large-scale concerts by BTS at the Bukit …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/se-asia/influenza-covid-19-infections-cant-be-directly-linked-to-bts-concerts-malaysias-health-ministry",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3378734/malaysia-says-bts-concerts-not-direct-source-flu-covid-19-infections",
+  "https://www.straitstimes.com/asia/se-asia/influenza-covid-19-infections-cant-be-directly-linked-to-bts-concerts-malaysias-health-ministry"
+ ],
+ "credit": "Photo: Phalinn Ooi, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "National Stadium Bukit Jalil 2014 AFF Suzuki Cup final.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Phalinn Ooi",
+  "licence": "CC BY 2.0",
+  "file": "National Stadium Bukit Jalil 2014 AFF Suzuki Cup final.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:National_Stadium_Bukit_Jalil_2014_AFF_Suzuki_Cup_final.jpg",
+  "title": "National Stadium Bukit Jalil 2014 AFF Suzuki Cup final",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-20T02:08:59+00:00",
+ "story": ""
+}

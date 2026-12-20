@@ -8021,6 +8021,12 @@
    "why": "Newcastle United's St James' Park stand with club and sponsor signage, the team's ground",
    "file": "St James Park (1) (18262992079).jpg",
    "at": "2026-12-20T01:32:19+00:00"
+  },
+  "08da0f017196e8a952f5": {
+   "ok": true,
+   "why": "Interior of National Stadium Bukit Jalil, the story's named concert venue, during a match.",
+   "file": "National Stadium Bukit Jalil 2014 AFF Suzuki Cup final.jpg",
+   "at": "2026-12-20T02:08:29+00:00"
   }
  },
  "days": {
@@ -8075,7 +8081,7 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 3,
+   "calls": 4,
    "refused": 0,
    "error": 0
   }
