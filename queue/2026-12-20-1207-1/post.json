@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-20-1207-1",
+ "batch": "2026-12-20-1207",
+ "n": 1,
+ "created": "2026-12-20T12:07:41+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI says AI model proves weak form of Birch and Swinnerton-Dyer conjecture\n\nOpenAI · AI\n\nOpenAI says an internal model wrote the proof for a Millennium Prize Problem that has gone unsolved for more than 60 years. A Lean formalization and a natural-language version of the proof are available on GitHub.\n\nReported by The Verge; The Decoder.\nFull article and sources: boardread.news/s/2026-12-20-1207-1\n\nSend this on if you work in AI or follow mathematics research.\n\n#openai #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+ ],
+ "links": [
+  "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+  "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+ ],
+ "headlines": [
+  "OpenAI says AI model proves weak form of Birch and Swinnerton-Dyer conjecture"
+ ],
+ "cover": "OpenAI says AI model proves weak form of conjecture",
+ "share_for": "if you work in AI or follow mathematics research",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.15,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "OpenAI",
+  "GitHub"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "OpenAI says an internal model wrote the proof for a Millennium Prize Problem that has gone unsolved for more than 60 years.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A Lean formalization and a natural-language version of the proof are available on GitHub. Nobody has peer-reviewed the proof yet. If verified, the result would add to a growing series of AI achievements in mathematics that mathematicians have struggled to follow. Some of the world's best mathematicians have failed to solve the problem for decades.",
+ "supported": "8dbfaa27bbaa",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "The Decoder"
+ ],
+ "coverage": [
+  [
+   "The Decoder",
+   "2026-12-20T11:15:08+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-20T11:59:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 114,
+    "s": "60",
+    "quote": "… a Millennium Prize Problem that's gone unsolved for more than 60 years.",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-20T12:07:42+00:00",
+ "story": ""
+}

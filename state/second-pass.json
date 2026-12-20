@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T20:06:26+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T20:42:56+00:00",
-   "checked": 8,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T20:45:25+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,18 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T12:07:21+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T12:07:55+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nba/news/nba-expansion-draft-roster-building-proposals-las-vegas-seattle/",
-   "headline": "NBA vote on a Las Vegas franchise is expected next week",
-   "claim": "H",
-   "text": "A vote to admit Las Vegas is set for next week, and Seattle would join the league after that, in 2027.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T02:38:13+00:00"
-  },
   {
    "url": "https://www.npr.org/2026/12/17/nx-s1-6081715/citing-sovereign-immunity-venezuelas-maduro-urges-u-s-judge-to-end-his-criminal-case",
    "headline": "Maduro asks US judge to dismiss charges, citing head-of-state immunity",
@@ -3786,6 +3777,14 @@
    "text": "Army divers join search at India coal mine where explosion killed 50",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-20T11:27:20+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/pakistan-and-india-in-diplomatic-spat-over-border-killing-6727896",
+   "headline": "India summons Pakistani diplomat over border killing",
+   "claim": "H",
+   "text": "India summons Pakistani diplomat over border killing",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T12:07:21+00:00"
   }
  ]
 }
