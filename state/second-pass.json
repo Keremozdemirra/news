@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-17T19:33:10+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-17T20:05:31+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-17T20:06:26+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T11:27:20+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T11:27:38+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.batimes.com.ar/news/argentina/senate-approves-mileis-2027-budget.phtml",
-   "headline": "Argentina's Senate approves Milei's 2027 budget",
-   "claim": "H",
-   "text": "Argentina's Senate approves Milei's 2027 budget",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T02:36:10+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nba/news/nba-expansion-draft-roster-building-proposals-las-vegas-seattle/",
    "headline": "NBA vote on a Las Vegas franchise is expected next week",
@@ -3786,6 +3778,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T10:53:16+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
+   "headline": "Army divers join search at India coal mine where explosion killed 50",
+   "claim": "H",
+   "text": "Army divers join search at India coal mine where explosion killed 50",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T11:27:20+00:00"
   }
  ]
 }
