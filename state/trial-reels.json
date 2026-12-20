@@ -2563,7 +2563,7 @@
    "permalink": "https://www.instagram.com/reel/DhC1htJhbeb/",
    "published": "2026-12-17T09:16:36+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T16:55:51+00:00"
+   "metrics_at": "2026-12-20T19:44:53+00:00"
   },
   {
    "id": "2026-12-17-1112-trial-2026-12-17-0201-3",
@@ -3179,7 +3179,7 @@
    "permalink": "https://www.instagram.com/reel/DhFjNrNIhEK/",
    "published": "2026-12-18T10:34:25+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T12:49:56+00:00"
+   "metrics_at": "2026-12-20T19:44:53+00:00"
   },
   {
    "id": "2026-12-18-1241-trial-2026-12-17-2247-3",
@@ -3260,7 +3260,7 @@
    "permalink": "https://www.instagram.com/reel/DhFyuGvh93B/",
    "published": "2026-12-18T12:49:56+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T16:55:51+00:00"
+   "metrics_at": "2026-12-20T19:44:53+00:00"
   },
   {
    "id": "2026-12-18-1433-trial-2026-12-16-2001-1",
@@ -4113,7 +4113,90 @@
    "mode": "normal",
    "media_id": "17970860640217923",
    "permalink": "https://www.instagram.com/reel/DhLUYjIth1z/",
-   "published": "2026-12-20T16:20:11+00:00"
+   "published": "2026-12-20T16:20:11+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-20T19:44:53+00:00"
+  },
+  {
+   "id": "2026-12-20-1942-trial-2026-12-20-1739-2",
+   "post": "2026-12-20-1739-2",
+   "built": "2026-12-20T19:42:15+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.73,
+    "parts": {
+     "importance": 2.73,
+     "audience": 2.0
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Senate passes three AI chip export bills, with a House vote expected Monday\n\nThe Senate passed the AI OVERWATCH, MATCH and Chip Security Acts early Sunday in a fast-track process. The legislation would strengthen semiconductor export controls and restrict China's access to advanced AI chips.\n\nReported by Yahoo; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-20-1739-2\nPhotos: Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; Jomar Thomas jmrthms, CC0, via Wikimedia Commons; dbking, CC BY 2.0, via Wikimedia Commons, edited; Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons, edited; CaptMikey9, CC BY 2.0, via Wikimedia Commons, edited; USCapitol, Public domain, via Wikimedia Commons. Archive photos from before this event. Voice: AI.\n\nSend this on if you sell AI chips or work on export rules.\n\n#semiconductors #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 23.91,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 23.91,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.3,
+      0
+     ],
+     [
+      4.3,
+      7.86,
+      2
+     ],
+     [
+      7.86,
+      11.29,
+      1
+     ],
+     [
+      11.29,
+      13.88,
+      4
+     ],
+     [
+      13.88,
+      17.95,
+      3
+     ],
+     [
+      17.95,
+      20.86,
+      6
+     ],
+     [
+      20.86,
+      23.91,
+      5
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic2.jpg",
+     "photo:pic1.jpg",
+     "photo:pic4.jpg",
+     "photo:pic3.jpg",
+     "photo:pic6.jpg",
+     "photo:pic5.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-20T19:44:53+00:00",
+   "mode": "normal",
+   "media_id": "18139553392590413",
+   "permalink": "https://www.instagram.com/reel/DhLrzo_tfIg/",
+   "published": "2026-12-20T19:44:53+00:00"
   }
  ],
  "set_aside": {
