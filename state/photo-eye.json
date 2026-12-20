@@ -8051,6 +8051,12 @@
    "why": "Portrait of a gray-haired man in glasses and leather jacket; file title names Jensen Huang, the story's subject.",
    "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
    "at": "2026-12-20T03:52:28+00:00"
+  },
+  "a358d7f19a31eb9884e8": {
+   "ok": true,
+   "why": "Exterior of the US Supreme Court building, the institution in the story, with crowd.",
+   "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+   "at": "2026-12-20T04:43:38+00:00"
   }
  },
  "days": {
@@ -8105,7 +8111,7 @@
    "error": 0
   },
   "2026-12-20": {
-   "calls": 8,
+   "calls": 9,
    "refused": 2,
    "error": 0
   }
