@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T06:08:49+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T06:39:35+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T06:41:54+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T23:17:33+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T23:18:08+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://allafrica.com/stories/202612180080.html",
-   "headline": "Uganda proposes Shs79.22 trillion budget for 2027/28",
-   "claim": "H",
-   "text": "Finance Minister Henry Musasizi tabled the plan, and Parliament has barred MPs from foreign travel in January so they can examine the spending.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T06:39:35+00:00"
-  },
   {
    "url": "https://www.skysports.com/darts/news/12040/13625039/gerwyn-price-will-be-livid-after-shock-defeat-to-raymond-smith-at-the-world-darts-championship",
    "headline": "Raymond Smith beats Gerwyn Price 3-2 in World Darts first round",
@@ -3778,6 +3769,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T22:54:00+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
+   "headline": "Lenders impose stricter terms on OpenAI, Financial Times sources say",
+   "claim": "H",
+   "text": "Lenders are tightening terms for OpenAI as doubts about its creditworthiness grow, after it put off an IPO and Anthropic listed during a selloff.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T23:17:33+00:00"
   }
  ]
 }

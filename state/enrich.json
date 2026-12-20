@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T23:01:57+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/guggenheim-s-siegel-on-nike-earnings-turnaround-plans-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-18/guggenheim-s-siegel-on-nike-earnings-turnaround-plans-video"
-   ],
-   "facts": 1
-  },
-  {
-   "at": "2026-12-18T23:01:57+00:00",
-   "url": "https://www.channelnewsasia.com/world/megaspeed-indonesia-us-blacklist-nvidia-6726436",
-   "urls": [
-    "https://www.channelnewsasia.com/world/megaspeed-indonesia-us-blacklist-nvidia-6726436",
-    "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-18T23:37:47+00:00",
    "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
    "urls": [
