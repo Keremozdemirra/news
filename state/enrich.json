@@ -131,16 +131,7 @@
     "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
     "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates"
    ],
-   "facts": 1,
-   "kept": [
-    {
-     "text": "The national median existing-home price was $409,400 in November, down 0.1% from a year earlier, the second straight month of annual price declines.",
-     "label": "nar.realtor",
-     "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november?mf_ct_campaign=graytv-syndication&utm_source=chatgpt.com",
-     "evidence": "Median Sales Price in November $409,400: Median existing-home price 3 for all housing types 0.1% decrease from one year ago ($410,000), the second consecutive month of year-over-year price declines. Revised data show October prices fell 0.2% from a year earlier.",
-     "kind": "release"
-    }
-   ]
+   "facts": 1
   },
   {
    "at": "2026-12-20T07:07:07+00:00",

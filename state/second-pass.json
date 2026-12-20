@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T05:31:10+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T06:05:50+00:00",
-   "checked": 9,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T06:08:49+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T22:52:57+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-20T22:54:00+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/dff0ff5b-b3d4-4e4a-8aaa-b961c20a4b65?syn-25a6b1a6=1",
-   "headline": "Germany's Bundesrat votes to review far-right AfD ban",
-   "claim": "H",
-   "text": "German states voted to formally examine whether the AfD can be banned under the 1949 Constitution.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T06:05:50+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
-   "headline": "Royal commission finds flawed process let Bondi gunmen get firearms",
-   "claim": "H",
-   "text": "The final report found no intelligence failure and detailed how widespread antisemitism is in Australia, where Jewish people remain at risk.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T06:39:35+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/",
-   "headline": "US says China quoted Trump inaccurately on Taiwan",
-   "claim": "H",
-   "text": "The State Department said Washington's Taiwan policy has not changed, after Beijing described Trump as opposing the Taiwanese leader's views and actions.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T06:39:35+00:00"
-  },
-  {
-   "url": "https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318",
-   "headline": "European Space Agency rejects final bid to send Australian astronaut to space",
-   "claim": "H",
-   "text": "European Space Agency rejects final bid to send Australian astronaut to space",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T06:39:35+00:00"
-  },
   {
    "url": "https://allafrica.com/stories/202612180080.html",
    "headline": "Uganda proposes Shs79.22 trillion budget for 2027/28",
@@ -3779,6 +3744,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-20T22:13:22+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
+   "headline": "Lenders impose stricter terms on OpenAI, sources tell the Financial Times",
+   "claim": "H",
+   "text": "Lenders impose stricter terms on OpenAI, sources tell the Financial Times",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T22:52:57+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts/",
+   "headline": "Titans rule out Carnell Tate",
+   "claim": "C",
+   "text": "Titans rule out Carnell Tate after first-quarter injury",
+   "why": "adds first-quarter injury, not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-20T22:54:00+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
+   "headline": "Arsenal beat Manchester United 3-2, sending them bottom of the Premier League",
+   "claim": "H",
+   "text": "Arsenal beat Manchester United 3-2, sending them bottom of the Premier League",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-20T22:54:00+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts/",
+   "headline": "Titans rule out Carnell Tate",
+   "claim": "H",
+   "text": "The Titans lost the rookie receiving leader and Offensive Rookie of the Year favorite to injury after he caught three passes for 21 yards against the Colts.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-20T22:54:00+00:00"
   }
  ]
 }
