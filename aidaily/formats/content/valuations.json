@@ -1,7 +1,7 @@
 {
-  "_note": "Latest priced round per company, from the company's own announcement or a named newsroom. 'reported' is true when the figure comes from a press report that the company has not confirmed. Dates are the dates of the source. Read 2026-12-01. Euro figures are not converted. Add a row only with a source row that carries publisher, https url and date.",
+  "_note": "A hand-made list, not the whole market: it claimed the most valuable companies while DeepSeek (over $50B, June 2026) was missing, so the title makes no such claim. Latest priced round per company, from the company's own announcement or a named newsroom. 'reported' is true when the figure comes from a press report that the company has not confirmed. Dates are the dates of the source. Read 2026-12-01. Euro figures are not converted. Add a row only with a source row that carries publisher, https url and date.",
   "key": "private-ai-valuations",
-  "title": "The most valuable private AI companies, by their latest priced round",
+  "title": "How five private AI companies were valued in their latest priced round",
   "read": "2026-12-01",
   "rows": [
     {"name": "OpenAI", "value_num": 1250, "value_text": "$1.25T", "note": "first $11B of a new round", "reported": true,

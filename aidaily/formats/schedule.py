@@ -36,7 +36,7 @@ PLAN = {0: ("ranking", "14:00"), 1: ("quote", "17:00"), 2: ("explainer", "12:00"
 DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
 MAX_STORY_AGE_HOURS = 30
 STORY_TRIES = 8
-VALUATIONS_MAX_AGE_DAYS = 30   # the valuations file is read by hand; a stale one is not posted
+VALUATIONS_MAX_AGE_DAYS = 14   # the valuations file is read by hand; a stale one is not posted (the same list went out on 14 and 21 Dec 2026)
 
 
 def state_path():
