@@ -4,16 +4,6 @@
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1": {
-  "at": "2026-12-20T22:52:57+00:00",
-  "n": 3,
-  "why": "x_post: points back 'It', does not fit its slot"
- },
- "https://www.scmp.com/news/world/middle-east/article/3378781/israels-pm-eisenkot-condemns-anti-government-protest-turned-violent": {
-  "at": "2026-12-20T23:17:51+00:00",
-  "n": 5,
-  "why": "repeats recent headline R34"
- },
  "https://www.boj.or.jp/en/statistics/bis/repo/index.htm": {
   "at": "2026-12-20T23:53:30+00:00",
   "n": 1,
@@ -388,5 +378,10 @@
   "at": "2026-12-21T22:20:17+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-21T23:25:47+00:00",
+  "n": 3,
+  "why": "same event as story 0"
  }
 }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T07:39:30+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T08:08:00+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T08:48:00+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,61 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T23:24:47+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T23:26:16+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
-   "headline": "Mary Earps saves a penalty",
-   "claim": "C",
-   "text": "Earps saves penalty as London City beat Villa 1-0",
-   "why": "Adds London City's 1-0 win, which headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T16:01:13+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
-   "headline": "Mary Earps saves a penalty",
-   "claim": "H",
-   "text": "The London City goalkeeper stopped Lynn Wilms before halftime, her sixth penalty save in four days, and Jana Fernández headed the 1-0 win at Aston Villa.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T16:01:13+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-   "headline": "SEC adopts amendments to rescind two Regulation NMS rules",
-   "claim": "H",
-   "text": "SEC adopts amendments to rescind two Regulation NMS rules",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T16:32:43+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
-   "headline": "Judge orders Trump administration to restore more than $7 billion in grants",
-   "claim": "H",
-   "text": "Judge orders Trump administration to restore more than $7 billion in grants",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T17:08:05+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
-   "headline": "Judge orders restoration of more than $7 billion in grants to blue states",
-   "claim": "C",
-   "text": "Judge orders return of more than $7 billion in grants",
-   "why": "drops the headline's 'to blue states' recipient qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T17:42:12+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
-   "headline": "Judge orders restoration of more than $7 billion in grants to blue states",
-   "claim": "H",
-   "text": "The Energy Department told the court it cut the funding because the money was headed to states that did not vote for Trump.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T17:42:12+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
    "headline": "Newcastle rate as the Premier League's best away team",
@@ -3753,6 +3701,57 @@
    "text": "Epic Games bans AI training on its game code and content",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T22:50:44+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+   "headline": "Imperial Brands rejects fourth Altria and Japan Tobacco bid of £29bn",
+   "claim": "W",
+   "text": "Imperial Brands shareholders do not receive the offer while the board stays open to a higher proposal.",
+   "why": "Sources never mention shareholders; 'stays open' is a forward-looking inference.",
+   "verdict": "line dropped",
+   "at": "2026-12-21T23:24:47+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "House votes 331-0 to tighten AI chip export rules",
+   "claim": "H",
+   "text": "Lawmakers cited Chinese firms dodging U.S. controls to get chips for AI training, and the bill would make companies track certain chips.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T23:24:47+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
+   "headline": "SpaceX launches Starship to try returning both stages",
+   "claim": "H",
+   "text": "SpaceX launches Starship to try returning both stages",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T23:24:47+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+   "headline": "Epic Games bans AI training on its game code, content",
+   "claim": "H",
+   "text": "Epic Games bans AI training on its game code, content",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T23:24:47+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+   "headline": "Aston Villa beat Chelsea with 10 men",
+   "claim": "C",
+   "text": "Alysson scores twice as 10-man Villa beat Chelsea",
+   "why": "Adds Alysson's two goals, which the headline doesn't say.",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T23:26:16+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+   "headline": "Aston Villa beat Chelsea with 10 men",
+   "claim": "H",
+   "text": "Aston Villa beat Chelsea with 10 men",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T23:26:16+00:00"
   }
  ]
 }

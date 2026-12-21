@@ -1,17 +1,5 @@
 {
  "cache": {
-  "0ab231e86a40677dee85": {
-   "ok": true,
-   "why": "The FBI's own J. Edgar Hoover headquarters building, the institution named in the story.",
-   "file": "FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg",
-   "at": "2026-12-10T17:40:52+00:00"
-  },
-  "73110742313a77cf8c0f": {
-   "ok": false,
-   "why": "Generic Musashi dispensing robot at a trade show; unrelated to Black Forest Labs or Mimic.",
-   "file": "Industrial automation setup shows robotic arm and equipment for laboratory tasks.jpg",
-   "at": "2026-12-10T17:41:10+00:00"
-  },
   "40e35884d01a33884298": {
    "ok": true,
    "why": "IBM Quantum System One cryostat, IBM's own quantum computing product, clearly visible",
@@ -8999,6 +8987,18 @@
    "why": "Altria Group's headquarters building at 120 Park Avenue, New York, seen from street level",
    "file": "Altria Building (8156028882).jpg",
    "at": "2026-12-21T22:51:46+00:00"
+  },
+  "dddf8ecd9278cea99db3": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers dominate; the Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-21T23:25:05+00:00"
+  },
+  "12a747fd19159bc2c140": {
+   "ok": true,
+   "why": "U.S. Capitol west front at sunset, the House's own building",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-21T23:25:16+00:00"
   }
  },
  "days": {
@@ -9058,9 +9058,9 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 136,
-   "refused": 37,
-   "error": 0
+   "calls": 139,
+   "refused": 38,
+   "error": 1
   }
  }
 }
