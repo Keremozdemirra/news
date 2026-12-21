@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-21-1746-4",
+ "batch": "2026-12-21-1746",
+ "n": 4,
+ "created": "2026-12-21T17:48:26+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Benjamin Netanyahu (51111961984) (cropped).jpg",
+   "credit": "Photo: U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense",
+    "licence": "CC BY 2.0",
+    "file": "Benjamin Netanyahu (51111961984) (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_%2851111961984%29_%28cropped%29.jpg",
+    "title": "Benjamin Netanyahu (51111961984) (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Netanyahu says he ordered Iran strike before Eisenkot took office\n\nBenjamin Netanyahu · World\n\nNetanyahu spoke Monday and said the military was told to prepare a unilateral strike for a few days after his order. Al Jazeera adds that he urges Israel to hit Iran with or without US support.\n\nEarlier on BoardRead: BoardRead's 3rd report on Benjamin Netanyahu in seven days. On 20 Dec: Police arrest at least 20 at Tel Aviv anti-government protest.\n\nReported by Axios; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-21-1746-4\n\nSend this on if you follow Israeli politics or Iran policy.\n\n#netanyahu #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+  "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot"
+ ],
+ "headlines": [
+  "Netanyahu says he ordered Iran strike before Eisenkot took office"
+ ],
+ "share_for": "if you follow Israeli politics or Iran policy",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Benjamin Netanyahu (51111961984) (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Benjamin Netanyahu (51111961984) (cropped).jpg",
+ "score": 9.157,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Benjamin Netanyahu",
+ "person_role": "Israeli politician, former prime minister of Israel",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Netanyahu says the new government canceled the strike once in office, a claim Prime Minister Gadi Eisenkot denies.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Netanyahu spoke Monday and said the military was told to prepare a unilateral strike for a few days after his order. Al Jazeera adds that he urges Israel to hit Iran with or without US support.",
+ "supported": "d53f234fb046",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-21T16:08:03+00:00"
+  ],
+  [
+   "Axios",
+   "2026-12-21T17:36:57+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-20-0059-2/",
+  "ref": "2026-12-20-0059-2",
+  "text": "BoardRead's 3rd report on Benjamin Netanyahu in seven days. On 20 Dec: Police arrest at least 20 at Tel Aviv anti-government protest."
+ },
+ "source_urls": [
+  "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss"
+ ],
+ "credit": "Photo: U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Benjamin Netanyahu (51111961984) (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense",
+  "licence": "CC BY 2.0",
+  "file": "Benjamin Netanyahu (51111961984) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_%2851111961984%29_%28cropped%29.jpg",
+  "title": "Benjamin Netanyahu (51111961984) (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T17:48:26+00:00",
+ "story": "",
+ "qa": {
+  "key": "d043c0602d8ed8a814ebccfa",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-21T17:48:38+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0227,
+  "attempts": 1,
+  "dry": false
+ }
+}

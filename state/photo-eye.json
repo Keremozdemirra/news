@@ -1,41 +1,5 @@
 {
  "cache": {
-  "a946728551666cc4ca0e": {
-   "ok": true,
-   "why": "Supreme Court of Japan building exterior in Tokyo, the institution named in the story.",
-   "file": "Supreme Court of Japan building seen from the street in Chiyoda, Tokyo.jpg",
-   "at": "2026-12-10T12:39:22+00:00"
-  },
-  "83b542c29e4ad463d285": {
-   "ok": false,
-   "why": "Office building at 731 Lexington Avenue, New York; generic stand-in, not an EU institution.",
-   "file": "731 Lexington Avenue (55272623112).jpg",
-   "at": "2026-12-10T13:02:57+00:00"
-  },
-  "44cfc3029ea25a08d367": {
-   "ok": false,
-   "why": "Bloomberg's London office building; story is about EU digital euro, so it's a generic office block.",
-   "file": "Bloomberg European Headquarters, London.jpg",
-   "at": "2026-12-10T13:03:05+00:00"
-  },
-  "ad49743d6497956dfcfd": {
-   "ok": false,
-   "why": "Headphones on a 'Reserved Press' sheet; generic stand-in, no clear link to digital euro.",
-   "file": "Headphones used for simultaneous interpretation in the European Parliament.jpg",
-   "at": "2026-12-10T13:03:37+00:00"
-  },
-  "c43ca9212d23ac01cd77": {
-   "ok": true,
-   "why": "Wall plaque reading 'European Parliament' in many EU languages, with EU flag; the institution's own building.",
-   "file": "European Parliament languages.jpg",
-   "at": "2026-12-10T13:03:52+00:00"
-  },
-  "0857843d19afee4ce49d": {
-   "ok": false,
-   "why": "Two people seated equally large; the second is unnamed in the story and the title.",
-   "file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-02).jpg",
-   "at": "2026-12-10T13:04:47+00:00"
-  },
   "9e58dc30a8edf3479a95": {
    "ok": true,
    "why": "Glass facade of the European Parliament's Espace Léopold complex in Brussels, an institution named in the story.",
@@ -8999,6 +8963,42 @@
    "why": "U.S. Capitol dome, the Senate's institutional home, relevant to a Senate seat story",
    "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
    "at": "2026-12-21T17:30:34+00:00"
+  },
+  "d6fea5b8f8a7f8875ce0": {
+   "ok": true,
+   "why": "Close-up portrait of Benjamin Netanyahu, the named subject, per file title; plain but correct.",
+   "file": "Benjamin Netanyahu (51111961984) (cropped).jpg",
+   "at": "2026-12-21T17:44:47+00:00"
+  },
+  "d6a2b2320c1766cdf184": {
+   "ok": true,
+   "why": "Altria's own headquarters building at 120 Park Avenue, New York, per the file title.",
+   "file": "Altria Building (8156028882).jpg",
+   "at": "2026-12-21T17:45:14+00:00"
+  },
+  "1ffd5502ce759dc95434": {
+   "ok": true,
+   "why": "AT&T authorized retailer storefront with clear AT&T logo, the company named in the story.",
+   "file": "An AT&T wireless retail store in Asheville, North Carolina 01.jpg",
+   "at": "2026-12-21T17:45:28+00:00"
+  },
+  "b95167a172d3ba2a22b9": {
+   "ok": true,
+   "why": "Berlaymont building in Brussels, the European Commission's headquarters, with EU flags in front.",
+   "file": "Berlaymont building in Brussels.jpg",
+   "at": "2026-12-21T17:45:43+00:00"
+  },
+  "65d6371f6f2b7653b6b2": {
+   "ok": false,
+   "why": "Architectural rendering of a neoclassical building, not a photo; ballroom project is unrelated to the AI jobs story.",
+   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+   "at": "2026-12-21T17:45:52+00:00"
+  },
+  "38444db19eda484bedbe": {
+   "ok": true,
+   "why": "The White House north facade and lawn, the named institution's own building.",
+   "file": "White House side view (2024).jpg",
+   "at": "2026-12-21T17:45:58+00:00"
   }
  },
  "days": {
@@ -9058,8 +9058,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 92,
-   "refused": 25,
+   "calls": 98,
+   "refused": 26,
    "error": 0
   }
  }

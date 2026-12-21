@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-21-1746-3",
+ "batch": "2026-12-21-1746",
+ "n": 3,
+ "created": "2026-12-21T17:48:09+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Fidelity Bank Ghana lists after 1.6 billion cedi ($135 million) IPO\n\nFidelity Bank Ghana · Markets\n\nThe 1.6 billion cedi offer was the largest by a bank in the West African nation. Fidelity Bank Ghana Plc. listed on the Ghana Stock Exchange on Monday.\n\nWhy it matters: Investors gain access to Fidelity Bank Ghana shares on the Ghana Stock Exchange.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-21-1746-3\n\nSend this on if you invest in West Africa or follow bank listings.\n\n#ipo #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/ghana-fidelity-bank-lists-on-bourse-in-ghana-s-largest-bank-ipo"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/ghana-fidelity-bank-lists-on-bourse-in-ghana-s-largest-bank-ipo"
+ ],
+ "headlines": [
+  "Fidelity Bank Ghana lists after 1.6 billion cedi ($135 million) IPO"
+ ],
+ "cover": "Fidelity Bank Ghana lists after 1.6 billion cedi IPO",
+ "share_for": "if you invest in West Africa or follow bank listings",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.242,
+ "figure": "1.6 billion cedi",
+ "company": "Fidelity Bank Ghana",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Accra",
+ "orgs": [
+  "Fidelity Bank Ghana Plc.",
+  "Ghana Stock Exchange"
+ ],
+ "venue": "Ghana Stock Exchange",
+ "logo_names": [],
+ "dek": "The 1.6 billion cedi offer was the largest by a bank in the West African nation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Fidelity Bank Ghana Plc. listed on the Ghana Stock Exchange on Monday.",
+ "supported": "7736053e04ba",
+ "by_source": [],
+ "so_what": "Investors gain access to Fidelity Bank Ghana shares on the Ghana Stock Exchange.",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-21T17:20:23+00:00"
+  ]
+ ],
+ "consequence": "Investors gain access to Fidelity Bank Ghana shares on the Ghana Stock Exchange.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": {
+  "type": "why",
+  "label": "Why it matters",
+  "text": "Investors gain access to Fidelity Bank Ghana shares on the Ghana Stock Exchange.",
+  "source": "",
+  "url": ""
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 32,
+    "s": "1.6 billion",
+    "quote": "… Stock Exchange on Monday following a 1.6 billion cedi ($135 million) initial …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/ghana-fidelity-bank-lists-on-bourse-in-ghana-s-largest-bank-ipo",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 50,
+    "s": "$135 million",
+    "quote": "… $135 million …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/ghana-fidelity-bank-lists-on-bourse-in-ghana-s-largest-bank-ipo",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "1.6 billion",
+    "quote": "… Stock Exchange on Monday following a 1.6 billion cedi ($135 million) initial …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/ghana-fidelity-bank-lists-on-bourse-in-ghana-s-largest-bank-ipo",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/ghana-fidelity-bank-lists-on-bourse-in-ghana-s-largest-bank-ipo"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T17:48:09+00:00",
+ "story": ""
+}

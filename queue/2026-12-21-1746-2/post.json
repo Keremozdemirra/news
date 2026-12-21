@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-21-1746-2",
+ "batch": "2026-12-21-1746",
+ "n": 2,
+ "created": "2026-12-21T17:47:52+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "An AT&T wireless retail store in Asheville, North Carolina 01.jpg",
+   "credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Harrison Keely",
+    "licence": "CC BY 4.0",
+    "file": "An AT&T wireless retail store in Asheville, North Carolina 01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:An_AT%26T_wireless_retail_store_in_Asheville%2C_North_Carolina_01.jpg",
+    "title": "An AT&T wireless retail store in Asheville, North Carolina 01",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "AT&T agrees to spend $75M on cybersecurity and pay $15M to settle FCC probe\n\nAT&T (NYSE: T) · Politics\n\nThe FCC probe covered AT&T's 2024 data breach, and the $15 million payment goes to the US Treasury.\n\nReported by Reuters; CNA.\nFull article and sources: boardread.news/s/2026-12-21-1746-2\n\nSend this on if you use AT&T or hold its stock.\n\n#att #fcc #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261221/p29#a261221p29"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/att-invest-75-million-in-cybersecurity-efforts-resolve-us-probe-6730356",
+  "https://www.techmeme.com/261221/p29#a261221p29"
+ ],
+ "headlines": [
+  "AT&T agrees to spend $75M on cybersecurity and pay $15M to settle FCC probe"
+ ],
+ "cover": "AT&T agrees to pay $15M, spend $75M on cybersecurity",
+ "share_for": "if you use AT&T or hold its stock",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Politics",
+ "photo_file": "An AT&T wireless retail store in Asheville, North Carolina 01.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "An AT&T wireless retail store in Asheville, North Carolina 01.jpg",
+ "score": 9.571,
+ "figure": "$75M",
+ "company": "AT&T",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "T"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "cell tower",
+ "orgs": [
+  "AT&T",
+  "FCC",
+  "US Treasury"
+ ],
+ "venue": "Federal Communications Commission",
+ "logo_names": [
+  "AT&T"
+ ],
+ "dek": "The FCC probe covered AT&T's 2024 data breach, and the $15 million payment goes to the US Treasury.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "c87fd8ac35f6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-21T16:53:07+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-21T17:05:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 21,
+    "s": "$75M",
+    "quote": "… says AT&T has agreed to invest $75M in new cybersecurity enhancements and …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261221/p29#a261221p29",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 51,
+    "s": "$15M",
+    "quote": "… in new cybersecurity enhancements and pay $15M to US Treasury to resolve …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261221/p29#a261221p29",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/att-invest-75-million-in-cybersecurity-efforts-resolve-us-probe-6730356"
+ ],
+ "credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "An AT&T wireless retail store in Asheville, North Carolina 01.jpg",
+ "logo_meta": [
+  {
+   "name": "AT&T",
+   "file": "AT&T logo 2016.svg",
+   "licence": "Public domain",
+   "creator": "AT&T",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:AT%26T_logo_2016.svg",
+   "retrieved": "2026-12-21"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Harrison Keely",
+  "licence": "CC BY 4.0",
+  "file": "An AT&T wireless retail store in Asheville, North Carolina 01.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:An_AT%26T_wireless_retail_store_in_Asheville%2C_North_Carolina_01.jpg",
+  "title": "An AT&T wireless retail store in Asheville, North Carolina 01",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T17:47:52+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
