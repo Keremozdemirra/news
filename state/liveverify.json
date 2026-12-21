@@ -3715,12 +3715,12 @@
   "2026-12-21-0029-1|og|2026-12-21-0029-1": {
    "post": "2026-12-21-0029-1",
    "platform": "og",
-   "at": "2026-12-21T08:05:44+00:00",
+   "at": "2026-12-21T08:35:41+00:00",
    "sent": "2026-12-21T07:13:00+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-21-0453-1|instagram|18117681335123804": {
@@ -3769,12 +3769,12 @@
   "2026-12-21-0453-1|og|2026-12-21-0453-1": {
    "post": "2026-12-21-0453-1",
    "platform": "og",
-   "at": "2026-12-21T08:05:44+00:00",
+   "at": "2026-12-21T08:35:41+00:00",
    "sent": "2026-12-21T07:22:29+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-21-0029-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5632vykmh2q": {
@@ -3800,6 +3800,41 @@
    ],
    "status": "ok",
    "detail": ""
+  },
+  "2026-12-21-last12|instagram|18186665140426702": {
+   "post": "2026-12-21-last12",
+   "platform": "instagram",
+   "at": "2026-12-21T08:35:41+00:00",
+   "sent": "2026-12-21T08:22:50+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1920",
+     "bytes": 190782,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.048,
+      "bottom": 19.5,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-21-last12|og|2026-12-21-last12": {
+   "post": "2026-12-21-last12",
+   "platform": "og",
+   "at": "2026-12-21T08:35:41+00:00",
+   "sent": "2026-12-21T08:22:50+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
+   "detail": "the article page is not on the site yet"
   }
  },
  "open": {
@@ -3906,15 +3941,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-20T23:35:33+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-21T00:06:08+00:00",
    "looked": 0,
@@ -4085,8 +4111,17 @@
    "unreadable": 2,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-21T08:35:41+00:00",
+   "looked": 4,
+   "ok": 1,
+   "flaw": 0,
+   "unreadable": 3,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-21T08:05:44+00:00"
+ "last_run": "2026-12-21T08:35:41+00:00"
 }
