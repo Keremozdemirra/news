@@ -8519,6 +8519,78 @@
    "why": "Man in suit speaking at a podium; file title identifies him as Sen. Vicente Sotto, the story's subject.",
    "file": "Sen. Pres Vicente Sotto (cropped).jpg",
    "at": "2026-12-21T04:53:10+00:00"
+  },
+  "6208d726504baf933f88": {
+   "ok": true,
+   "why": "Aerial view of Microsoft's West Campus, the company's own buildings, per file title.",
+   "file": "Aerial Microsoft West Campus August 2009.jpg",
+   "at": "2026-12-21T06:05:15+00:00"
+  },
+  "bea8204ce8086e1fa2d6": {
+   "ok": true,
+   "why": "JPMorgan Chase Tower skyscraper in Houston, per file title; the bank named in the story",
+   "file": "JPMorgan Chase Tower, Houston Texas.jpg",
+   "at": "2026-12-21T06:05:25+00:00"
+  },
+  "edad987a8674b825df29": {
+   "ok": true,
+   "why": "Microsoft's own campus building with the Microsoft sign, matching the story's company.",
+   "file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+   "at": "2026-12-21T06:05:38+00:00"
+  },
+  "79abd5eb6b6864a55409": {
+   "ok": true,
+   "why": "Microsoft campus office building in snow, per file title; the company's own building.",
+   "file": "Microsoft campus, ice and slush.jpg",
+   "at": "2026-12-21T06:05:44+00:00"
+  },
+  "227970989bc5464d1ea9": {
+   "ok": true,
+   "why": "Microsoft's own office building entrance, per file title, with steps and glass facade.",
+   "file": "Microsoft building 17 front door.jpg",
+   "at": "2026-12-21T06:05:50+00:00"
+  },
+  "8773756e333e1b47f81b": {
+   "ok": true,
+   "why": "Nvidia's own company sign at its Scott Blvd. headquarters, matching a named company in the story",
+   "file": "Nvidia sign.jpg",
+   "at": "2026-12-21T06:10:00+00:00"
+  },
+  "a4ad0b2b6c0cb75de0d5": {
+   "ok": true,
+   "why": "Marine One helicopter on the White House South Lawn, matching the story's White House setting.",
+   "file": "Marine One on the South Lawn of the White House.jpg",
+   "at": "2026-12-21T06:10:16+00:00"
+  },
+  "85d4e5f96b24a59759b8": {
+   "ok": true,
+   "why": "U.S. Capitol east front, the institution's own building, matching Congress story.",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-21T06:10:35+00:00"
+  },
+  "214596fcece7cf31a942": {
+   "ok": true,
+   "why": "US Capitol building, east front with dome, the institution's own building",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-21T06:10:40+00:00"
+  },
+  "05563204ccf752f8c362": {
+   "ok": true,
+   "why": "US Capitol east front with dome and fountain, the institution's own building",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-21T06:10:50+00:00"
+  },
+  "be440c3e3599b4c3a074": {
+   "ok": true,
+   "why": "US Capitol dome with American flag; the institution's own building, Congress.",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-21T06:11:00+00:00"
+  },
+  "362ca4b816b344b05254": {
+   "ok": true,
+   "why": "US Capitol building's west front at sunset, the institution's own building, Congress.",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-21T06:11:05+00:00"
   }
  },
  "days": {
@@ -8578,7 +8650,7 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 9,
+   "calls": 21,
    "refused": 3,
    "error": 0
   }

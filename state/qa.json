@@ -144,14 +144,14 @@
    "dry": 0
   },
   "2026-12-21": {
-   "calls": 2,
+   "calls": 4,
    "pass": 2,
-   "fail": 0,
+   "fail": 2,
    "error": 0,
    "cached": 0,
    "deterministic": 0,
-   "cost_usd": 0.0442,
-   "seconds": 11.5,
+   "cost_usd": 0.1039,
+   "seconds": 27.2,
    "dry": 0
   }
  },
@@ -2931,6 +2931,40 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0213,
    "seconds": 5.4
+  },
+  "925abf7fee9309c210e2e03c": {
+   "key": "925abf7fee9309c210e2e03c",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "video frame1",
+     "detail": "The caption has no photo credit line, though the cover photo is CC BY 2.0 (OFFICIAL LEWEB PHOTOS) and the approved look puts the credit in the caption, not on the picture."
+    }
+   ],
+   "at": "2026-12-21T06:09:34+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0325,
+   "seconds": 9.8
+  },
+  "69e245b2161156ec4ffaf61d": {
+   "key": "69e245b2161156ec4ffaf61d",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "video frame2",
+     "detail": "The frame is labelled 'Nvidia' and shows an Nvidia sign, but the story is about Congress and the Epstein Files Transparency Act and Nvidia is not named anywhere in it."
+    }
+   ],
+   "at": "2026-12-21T06:14:52+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0272,
+   "seconds": 5.9
   }
  }
 }
