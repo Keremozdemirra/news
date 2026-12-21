@@ -42,7 +42,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Microsoft's Nadella urges AI labs to offer cyber defense at compute cost alone\n\nMicrosoft, Satya Nadella · AI\n\nHe agrees with Jamie Dimon's fire extinguisher jab and wants security teams to get new models early, as cheap Chinese tools reach hackers. Chinese models such as Deepseek are freely available and becoming increasingly affordable tools for hackers.\n\nReported by Mint; The Decoder.\nFull article and sources: boardread.news/s/2026-12-21-0029-1\n\nSend this on if you run cybersecurity or buy from AI labs.\n\n#microsoft #nadella #ai\n\nWritten by AI from named newsrooms.",
+ "caption": "Microsoft's Nadella urges AI labs to offer cyber defense at compute cost alone\n\nMicrosoft, Satya Nadella · AI\n\nHe agrees with Jamie Dimon's fire extinguisher jab and wants security teams to get new models early, as cheap Chinese tools reach hackers. Chinese models such as Deepseek are freely available and becoming increasingly affordable tools for hackers.\n\nReported by Mint; The Decoder.\nFull article and sources: boardread.news/s/2026-12-21-0029-1\nPhotos: Derrick Coetzee, Public domain, via Wikimedia Commons; OFFICIAL LEWEB PHOTOS, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event.\n\nSend this on if you run cybersecurity or buy from AI labs.\n\n#microsoft #nadella #ai\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.livemint.com/companies/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense-11797811721607.html"
@@ -122,8 +122,8 @@
   "title": "Satya Nadella",
   "source": "wikimedia-commons"
  },
- "status": "queued",
- "published": "2026-12-21T00:29:53+00:00",
+ "status": "published",
+ "published": "2026-12-21T10:31:32+00:00",
  "story": "",
  "qa": {
   "key": "6798ea912c73c0e3a3fbb2ec",
@@ -152,5 +152,34 @@
   }
  },
  "publish_after": "2026-12-21T10:10:46+00:00",
- "slot_fill": true
+ "slot_fill": true,
+ "photo_truth": {
+  "at": "2026-12-21T10:31:09+00:00",
+  "files": {
+   "Satya Nadella.jpg": {
+    "file": "Satya Nadella.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "OFFICIAL LEWEB PHOTOS",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: OFFICIAL LEWEB PHOTOS, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "92a584bfe473ed386ddcd491aa723467501b67d0",
+    "checked_at": "2026-12-21T10:31:09+00:00"
+   },
+   "Microsoft building 17 front door.jpg": {
+    "file": "Microsoft building 17 front door.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Derrick Coetzee",
+    "licence": "Public domain",
+    "credit": "Photo: Derrick Coetzee, Public domain, via Wikimedia Commons",
+    "sha1": "4139558183ad044bf6dc4f84d0714c4551c6fd53",
+    "checked_at": "2026-12-21T10:31:09+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-21T10:31:10+00:00",
+ "media_id": "18143061163730854",
+ "permalink": "https://www.instagram.com/p/DhNROmmFVfR/"
 }
