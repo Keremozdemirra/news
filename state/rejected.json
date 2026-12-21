@@ -200,7 +200,7 @@
   "why": "not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-21T07:05:30+00:00",
+  "at": "2026-12-21T15:31:56+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -338,5 +338,20 @@
   "at": "2026-12-21T14:56:14+00:00",
   "n": 2,
   "why": "repeats recent headline R25"
+ },
+ "https://openai.com/index/voyager": {
+  "at": "2026-12-21T15:30:16+00:00",
+  "n": 1,
+  "why": "repeats recent headline R3"
+ },
+ "https://www.cnbc.com/2026/12/21/cinemark-netflix-stock-john-huber.html": {
+  "at": "2026-12-21T15:30:16+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-21T15:31:56+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

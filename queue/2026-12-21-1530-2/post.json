@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-21-1530-2",
+ "batch": "2026-12-21-1530",
+ "n": 2,
+ "created": "2026-12-21T15:30:46+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "SpiceJet Boeing 737-8GJ VT-SPJ (21751944195).jpg",
+   "credit": "Photo: Kambui, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kambui",
+    "licence": "CC BY 2.0",
+    "file": "SpiceJet Boeing 737-8GJ VT-SPJ (21751944195).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:SpiceJet_Boeing_737-8GJ_VT-SPJ_%2821751944195%29.jpg",
+    "title": "SpiceJet Boeing 737-8GJ VT-SPJ (21751944195)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "More than 500 SpiceJet employees protest unpaid salaries at headquarters\n\nSpiceJet · Business\n\nSpiceJet was once India's second-largest domestic airline, and the protest is the latest public sign of discontent there. The pilots' association cites safety risks in its call to the regulator.\n\nReported by Mint; CNA.\nFull article and sources: boardread.news/s/2026-12-21-1530-2\n\nSend this on if you fly SpiceJet or work in aviation.\n\n#spicejet #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/spicejet-employees-protest-alpa-dgca-grounded-flights-dues-11797857711762.html"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/indias-spicejet-employees-protest-airlines-headquarters-over-unpaid-salaries-6729691",
+  "https://www.livemint.com/companies/spicejet-employees-protest-alpa-dgca-grounded-flights-dues-11797857711762.html"
+ ],
+ "headlines": [
+  "More than 500 SpiceJet employees protest unpaid salaries at headquarters"
+ ],
+ "share_for": "if you fly SpiceJet or work in aviation",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "SpiceJet Boeing 737-8GJ VT-SPJ (21751944195).jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "SpiceJet Boeing 737-8GJ VT-SPJ (21751944195).jpg",
+ "score": 8.595,
+ "figure": "",
+ "company": "SpiceJet",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "SpiceJet Boeing 737",
+ "orgs": [
+  "SpiceJet"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Employees from several departments joined the demonstration, which followed months of unpaid salaries and other dues.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "SpiceJet was once India's second-largest domestic airline, and the protest is the latest public sign of discontent there. The pilots' association cites safety risks in its call to the regulator.",
+ "supported": "66c5f09a1381",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-21T11:10:24+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-21T14:59:10+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 10,
+    "s": "500",
+    "quote": "More than 500 SpiceJet employees protested over months of unpaid salaries and …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/spicejet-employees-protest-alpa-dgca-grounded-flights-dues-11797857711762.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.livemint.com/companies/spicejet-employees-protest-alpa-dgca-grounded-flights-dues-11797857711762.html",
+  "https://www.channelnewsasia.com/asia/indias-spicejet-employees-protest-airlines-headquarters-over-unpaid-salaries-6729691"
+ ],
+ "credit": "Photo: Kambui, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "SpiceJet Boeing 737-8GJ VT-SPJ (21751944195).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Kambui",
+  "licence": "CC BY 2.0",
+  "file": "SpiceJet Boeing 737-8GJ VT-SPJ (21751944195).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:SpiceJet_Boeing_737-8GJ_VT-SPJ_%2821751944195%29.jpg",
+  "title": "SpiceJet Boeing 737-8GJ VT-SPJ (21751944195)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T15:30:46+00:00",
+ "story": ""
+}

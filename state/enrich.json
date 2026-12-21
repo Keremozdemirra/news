@@ -363,6 +363,15 @@
      "data_url": "https://data.sec.gov/submissions/CIK0001683606.json"
     }
    ]
+  },
+  {
+   "at": "2026-12-21T15:26:49+00:00",
+   "url": "https://www.cnbc.com/2026/12/21/cinemark-netflix-stock-john-huber.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/21/cinemark-netflix-stock-john-huber.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

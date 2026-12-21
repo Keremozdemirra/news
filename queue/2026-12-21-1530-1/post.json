@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-21-1530-1",
+ "batch": "2026-12-21-1530",
+ "n": 1,
+ "created": "2026-12-21T15:30:34+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Two physics preprints credit GPT-Ada with help on decades-old problems\n\nThe papers describe the AI tool helping researchers model an accelerating universe and edge toward simulating the Standard Model in real time.\n\nReported by OpenAI Blog.\nFull article and sources: boardread.news/s/2026-12-21-1530-1\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://openai.com/index/gpt-ada-physics"
+ ],
+ "links": [
+  "https://openai.com/index/gpt-ada-physics",
+  "https://openai.com/index/gpt-ada-physics/"
+ ],
+ "headlines": [
+  "Two physics preprints credit GPT-Ada with help on decades-old problems"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.907,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The papers describe the AI tool helping researchers model an accelerating universe and edge toward simulating the Standard Model in real time.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "1b0594c84a6e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "OpenAI Blog"
+ ],
+ "coverage": [
+  [
+   "OpenAI Blog",
+   "2026-12-21T06:00:00+00:00"
+  ],
+  [
+   "HN Front Page",
+   "2026-12-21T13:56:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://openai.com/index/gpt-ada-physics",
+  "https://openai.com/index/gpt-ada-physics/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T15:30:34+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

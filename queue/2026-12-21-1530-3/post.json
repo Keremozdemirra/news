@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-21-1530-3",
+ "batch": "2026-12-21-1530",
+ "n": 3,
+ "created": "2026-12-21T15:31:01+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Capital One Headquarters (53890423203).jpg",
+   "credit": "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "ajay_suresh",
+    "licence": "CC BY 2.0",
+    "file": "Capital One Headquarters (53890423203).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Capital_One_Headquarters_%2853890423203%29.jpg",
+    "title": "Capital One Headquarters (53890423203)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Capital One agrees to buy Cars.com for about $993 million in cash\n\nCapital One (NYSE: COF) · Business\n\nCapital One announced the agreement on Monday. Cars.com serves more than 24 million car buyers and sellers a month.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-21-1530-3\n\nSend this on if you hold Cars.com stock.\n\n#capitalone #carscom #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261221/p23#a261221p23"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+  "https://www.techmeme.com/261221/p23#a261221p23"
+ ],
+ "headlines": [
+  "Capital One agrees to buy Cars.com for about $993 million in cash"
+ ],
+ "share_for": "if you hold Cars.com stock",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "Capital One Headquarters (53890423203).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Capital One Headquarters (53890423203).jpg",
+ "score": 8.4,
+ "figure": "",
+ "company": "Capital One",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "COF"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Capital One headquarters",
+ "orgs": [
+  "Capital One",
+  "Cars.com"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Capital One"
+ ],
+ "dek": "Capital One announced the agreement on Monday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Cars.com serves more than 24 million car buyers and sellers a month.",
+ "supported": "054f67d26258",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-21T14:43:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 45,
+    "s": "$993 million",
+    "quote": "… Capital One agrees to acquire Cars.com for ~$993M in cash …",
+    "outlet": "CNBC",
+    "url": "https://www.techmeme.com/261221/p23#a261221p23",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+ ],
+ "credit": "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Capital One Headquarters (53890423203).jpg",
+ "logo_meta": [
+  {
+   "name": "Capital One",
+   "file": "Capital One logo.svg",
+   "licence": "Public domain",
+   "creator": "Capital One",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Capital_One_logo.svg",
+   "retrieved": "2026-12-21"
+  }
+ ],
+ "photo_meta": {
+  "creator": "ajay_suresh",
+  "licence": "CC BY 2.0",
+  "file": "Capital One Headquarters (53890423203).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Capital_One_Headquarters_%2853890423203%29.jpg",
+  "title": "Capital One Headquarters (53890423203)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "risk class merger or acquisition needs two newsrooms"
+ ]
+}

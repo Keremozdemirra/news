@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T23:04:45+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T23:39:38+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T23:41:33+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,52 +1187,21 @@
    "checked": 4,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T15:29:10+00:00",
+   "checked": 9,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T15:31:56+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261219/p5#a261219p5",
-   "headline": "Anthropic staff discuss whether sentient AI might have rights",
-   "claim": "C",
-   "text": "Anthropic staff ask if sentient AI might have rights",
-   "why": "says staff asked; sources say they discussed the question",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T07:38:49+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-   "headline": "SEC ends Rule 611 trade-through limits for NMS stocks",
-   "claim": "H",
-   "text": "SEC ends Rule 611 trade-through limits for NMS stocks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T07:38:49+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261219/p5#a261219p5",
-   "headline": "Anthropic staff discuss whether sentient AI might have rights",
-   "claim": "H",
-   "text": "Anthropic staff discuss whether sentient AI might have rights",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T07:38:49+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-   "headline": "China reportedly cancels Dune: Part Three previews",
-   "claim": "H",
-   "text": "Regulators in Beijing told cinemas to call off weekend screenings after the costume designer said chalamet's outfit drew on the Dalai Lama.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T08:08:00+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-   "headline": "Rubio clears the way to deport thousands of Somali refugees",
-   "claim": "S1",
-   "text": "The State Department describes Somali refugees as an ongoing terrorist danger to the US.",
-   "why": "source says State Dept claims it; copy states it as fact",
-   "verdict": "line dropped",
-   "at": "2026-12-19T08:48:00+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
    "headline": "Rubio clears the way to deport thousands of Somali refugees",
@@ -3762,6 +3719,48 @@
    "text": "Jersey earn one-day international status",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T14:59:09+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html",
+   "headline": "PC Jeweller approves up to ₹750 crore for new jewelry subsidiary",
+   "claim": "H",
+   "text": "PC Jeweller approves up to ₹750 crore for new jewelry subsidiary",
+   "why": "Subsidiary is existing; the new business is the jewellery line",
+   "at": "2026-12-21T15:29:10+00:00"
+  },
+  {
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "headline": "Two physics preprints credit GPT-Ada with help on decades-old problems",
+   "claim": "H",
+   "text": "The papers describe the AI tool helping researchers model an accelerating universe and edge toward simulating the Standard Model in real time.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T15:29:10+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+   "headline": "Russia denies role in deadly Serbian factory blasts",
+   "claim": "H",
+   "text": "Moscow rejected the link as EU investigators opened a probe, while US intelligence has suggested Russia was behind the explosions at the Baric plant.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T15:29:10+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/london-police-arrested-three-more-in-probe-into-digital-unit",
+   "headline": "City of London Police arrest three more in Police Digital Service probe",
+   "claim": "H",
+   "text": "City of London Police arrest three more in Police Digital Service probe",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T15:29:10+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Jersey get one-day international status",
+   "claim": "H",
+   "text": "Jersey get one-day international status",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T15:31:56+00:00"
   }
  ]
 }

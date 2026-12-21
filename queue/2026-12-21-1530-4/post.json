@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-21-1530-4",
+ "batch": "2026-12-21-1530",
+ "n": 4,
+ "created": "2026-12-21T15:31:23+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "David",
+    "licence": "CC BY 2.0",
+    "file": "US Capitol Building, East Front-Senate Side.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building%2C_East_Front-Senate_Side.jpg",
+    "title": "US Capitol Building, East Front-Senate Side",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Klobuchar chooses Rep. Kelly Morrison for her Senate seat\n\nAmy Klobuchar · Politics\n\nMinnesota Sen. Amy Klobuchar named Rep. Kelly Morrison, a physician, as her successor after winning the governor's race this fall. Klobuchar announced the pick Monday in a video on social media.\n\nReported by The New York Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-21-1530-4\n\nSend this on if you follow Minnesota politics.\n\n#klobuchar #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
+  "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement"
+ ],
+ "headlines": [
+  "Klobuchar chooses Rep. Kelly Morrison for her Senate seat"
+ ],
+ "cover": "Klobuchar chooses Rep. Kelly Morrison for Senate seat",
+ "share_for": "if you follow Minnesota politics",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "US Capitol Building, East Front-Senate Side.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "US Capitol Building, East Front-Senate Side.jpg",
+ "score": 9.596,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Amy Klobuchar",
+ "person_role": "American politician, Minnesota senator and governor-elect",
+ "image_query": "",
+ "orgs": [],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "Minnesota Sen. Amy Klobuchar named Rep. Kelly Morrison, a physician, as her successor after winning the governor's race this fall.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Klobuchar announced the pick Monday in a video on social media. Morrison is a Democrat.",
+ "supported": "122f2a872968",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-21T14:54:25+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-21T14:59:32+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
+  "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement"
+ ],
+ "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "US Capitol Building, East Front-Senate Side.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "David",
+  "licence": "CC BY 2.0",
+  "file": "US Capitol Building, East Front-Senate Side.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building%2C_East_Front-Senate_Side.jpg",
+  "title": "US Capitol Building, East Front-Senate Side",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T15:31:23+00:00",
+ "story": "",
+ "qa": {
+  "key": "da4ad73fe10e5c04a5ecd3ed",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-21T15:31:57+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0199,
+  "attempts": 1,
+  "dry": false
+ }
+}
