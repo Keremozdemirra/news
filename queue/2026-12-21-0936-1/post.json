@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-21-0936-1",
+ "batch": "2026-12-21-0936",
+ "n": 1,
+ "created": "2026-12-21T09:36:31+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia shares rise 1.9% pre-market despite Senate chip export bill\n\nNvidia (NASDAQ: NVDA) · Markets\n\nNvidia shares are up 1.9% at $143.92 in pre-market trading, after the US Senate passed the new curbs overnight. The commentary says the prospect revives concern over how much of the Chinese market chipmakers can reach.\n\nEarlier on BoardRead: BoardRead's 14th report on Nvidia in seven days. On 17 Dec: Nvidia lobbying shifted Trump administration export controls, NYT says.\n\nReported by The Guardian; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-21-0936-1\n\nSend this on if you hold Nvidia or AMD.\n\n#nvidia #semiconductors #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-21/insight-with-haslinda-amin-12-21-2026-video",
+  "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates"
+ ],
+ "headlines": [
+  "Nvidia shares rise 1.9% pre-market despite Senate chip export bill"
+ ],
+ "share_for": "if you hold Nvidia or AMD",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Markets",
+ "photo_file": "Nvidia sign.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Nvidia sign.jpg",
+ "score": 8.587,
+ "figure": "1.9%",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Nvidia GPU",
+ "orgs": [
+  "Nvidia",
+  "AMD",
+  "US Senate"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "Nvidia shares are up 1.9% at $143.92 in pre-market trading, after the US Senate passed the new curbs overnight.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A commentator quoted in the coverage says fresh restrictions on chip exports to China put Nvidia and AMD back under regulatory pressure. The commentary says the prospect revives concern over how much of the Chinese market chipmakers can reach. Asian investors shrugged off the new restrictions.",
+ "supported": "72c1938e7e3c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-21T08:22:58+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-21T09:02:33+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-17-1628-2/",
+  "ref": "2026-12-17-1628-2",
+  "text": "BoardRead's 14th report on Nvidia in seven days. On 17 Dec: Nvidia lobbying shifted Trump administration export controls, NYT says."
+ },
+ "source_urls": [
+  "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+  "https://www.bloomberg.com/news/videos/2026-12-21/insight-with-haslinda-amin-12-21-2026-video"
+ ],
+ "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Nvidia sign.jpg",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-21"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Will Buckner",
+  "licence": "CC BY 2.0",
+  "file": "Nvidia sign.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+  "title": "Nvidia sign",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T09:36:31+00:00",
+ "story": ""
+}

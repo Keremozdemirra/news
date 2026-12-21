@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T16:40:28+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T16:41:53+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T17:13:30+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,53 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T09:35:36+00:00",
+   "checked": 7,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T09:37:20+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/article-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/",
-   "headline": "Schumer says AI guardrails will top Democrats' agenda in new Congress",
-   "claim": "H",
-   "text": "The party is preparing a wave of AI bills that would break sharply with the approach Republicans have taken on the technology.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T19:03:25+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/18/canada-s-supreme-court-strikes-down-random-traffic-stops-over-racial-profiling_6807650_4.html",
-   "headline": "Canada's Supreme Court strikes down Québec rule on random traffic stops",
-   "claim": "H",
-   "text": "Canada's Supreme Court strikes down Québec rule on random traffic stops",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T19:03:25+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211",
-   "headline": "Investor says Imperial Brands should seek £52 a share or walk away",
-   "claim": "C",
-   "text": "Investor says Imperial should seek £52 or walk away",
-   "why": "drops 'a share', leaving £52 unit unclear",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T19:38:42+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-   "headline": "Poncle releases Vampire Party, free on Steam until December 18",
-   "claim": "C",
-   "text": "Poncle releases Vampire Party, free until December 18",
-   "why": "drops 'on Steam' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T19:38:42+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/new-us-sanctions-target-cuba-s-reliance-on-chinese-solar-panels",
-   "headline": "US sanctions Cuba's solar industry, which relies on Chinese panels",
-   "claim": "C",
-   "text": "US sanctions Cuba's Chinese solar panel reliance",
-   "why": "sanctions object changed from Cuba's solar industry to reliance",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T19:38:42+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/mexico-freezes-89-million-in-accounts-tied-to-corruption-probe",
    "headline": "Mexico freezes $89 million in bank accounts tied to a corruption probe",
@@ -3767,6 +3723,46 @@
    "text": "Jersey secure one-day international cricket status",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T09:31:06+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
+   "headline": "Oil prices rise as Middle East attacks raise supply uncertainty",
+   "claim": "H",
+   "text": "Oil prices rise as Middle East attacks raise supply uncertainty",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T09:35:36+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/hong-kong-banking-regulator-forms-group-tackle-quantum-computing-risks-6729281",
+   "headline": "Hong Kong Monetary Authority forms expert group on quantum computing risks",
+   "claim": "H",
+   "text": "Hong Kong Monetary Authority forms expert group on quantum computing risks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T09:35:36+00:00"
+  },
+  {
+   "url": "https://www.bangkokpost.com/business/general/3376281/china-to-replace-over-20-airports-in-next-decade-to-build-regional-hubs-unlock-urban-land",
+   "headline": "China to expand or replace at least 20 airports",
+   "claim": "H",
+   "text": "China to expand or replace at least 20 airports",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T09:35:36+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
+   "headline": "Japan's Supreme Court dismisses a former inmate's appeal for voting rights",
+   "claim": "H",
+   "text": "Japan's Supreme Court dismisses a former inmate's appeal for voting rights",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T09:35:36+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Jersey gain one-day international status",
+   "claim": "H",
+   "text": "Jersey gain one-day international status",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T09:37:20+00:00"
   }
  ]
 }

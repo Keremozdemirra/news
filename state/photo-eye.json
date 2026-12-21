@@ -8717,6 +8717,24 @@
    "why": "Entrance of the Bank of Japan's Matsuyama branch, per file title; the institution's own building.",
    "file": "Bank of Japan Matsuyama Branch 20260517.jpg",
    "at": "2026-12-21T08:56:57+00:00"
+  },
+  "60960295f4eb86ec8354": {
+   "ok": true,
+   "why": "Nvidia's own company sign with logo, on Scott Blvd., clearly legible and relevant.",
+   "file": "Nvidia sign.jpg",
+   "at": "2026-12-21T09:35:45+00:00"
+  },
+  "c75cea976c588dd29fdf": {
+   "ok": true,
+   "why": "Official portrait of Ursula von der Leyen, the named person, per file title; smiling woman in pink blazer.",
+   "file": "Ursula von der Leyen 2024.jpg",
+   "at": "2026-12-21T09:36:04+00:00"
+  },
+  "84d2b34c864b0c8600ac": {
+   "ok": false,
+   "why": "Calm container ship with tug at Koper (Slovenia), not burning, not Yemen; generic stand-in.",
+   "file": "Container ship in Koper 2013.jpg",
+   "at": "2026-12-21T09:36:10+00:00"
   }
  },
  "days": {
@@ -8776,8 +8794,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 42,
-   "refused": 9,
+   "calls": 45,
+   "refused": 10,
    "error": 0
   }
  }
