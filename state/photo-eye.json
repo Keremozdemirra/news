@@ -8513,6 +8513,12 @@
    "why": "Aerial view of Lincoln Financial Field, the Eagles' home stadium named in the story.",
    "file": "Lincoln Financial Field (Aerial view).jpg",
    "at": "2026-12-21T02:34:45+00:00"
+  },
+  "91959309d7dd0809ff5f": {
+   "ok": true,
+   "why": "Man in suit speaking at a podium; file title identifies him as Sen. Vicente Sotto, the story's subject.",
+   "file": "Sen. Pres Vicente Sotto (cropped).jpg",
+   "at": "2026-12-21T04:53:10+00:00"
   }
  },
  "days": {
@@ -8572,7 +8578,7 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 8,
+   "calls": 9,
    "refused": 3,
    "error": 0
   }

@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-21-0453-1",
+ "batch": "2026-12-21-0453",
+ "n": 1,
+ "created": "2026-12-21T04:53:38+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Sen. Pres Vicente Sotto (cropped).jpg",
+   "credit": "Photo: Avito C. Dalan for the Philippine News Agency, edited by LOR, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Avito C. Dalan for the Philippine News Agency, edited by LOR",
+    "licence": "Public domain",
+    "file": "Sen. Pres Vicente Sotto (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sen._Pres_Vicente_Sotto_%28cropped%29.jpg",
+    "title": "Sen. Pres Vicente Sotto (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Marcos nominates Senator Vicente Sotto as Philippine vice president\n\nVicente Sotto · Politics\n\nPhilippine President Ferdinand Marcos Jr. announced the nomination in a video on Monday. Senator-judges found Duterte guilty in the impeachment trial last week, and she was removed from the post.\n\nReported by South China Morning Post; CNA.\nFull article and sources: boardread.news/s/2026-12-21-0453-1\n\nSend this on if you follow Philippine politics.\n\n#sotto #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/philippines-marcos-nominates-vicente-sotto-vice-president-duterte-impeached-6728861",
+  "https://www.scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting"
+ ],
+ "headlines": [
+  "Marcos nominates Senator Vicente Sotto as Philippine vice president"
+ ],
+ "cover": "Marcos nominates Sotto for Philippine vice president",
+ "share_for": "if you follow Philippine politics",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Sen. Pres Vicente Sotto (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Sen. Pres Vicente Sotto (cropped).jpg",
+ "score": 9.136,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Vicente Sotto",
+ "person_role": "Filipino senator and former comedian",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Philippine President Ferdinand Marcos Jr. announced the nomination in a video on Monday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The pick is subject to confirmation by both houses of the legislature. Senator-judges found Duterte guilty in the impeachment trial last week, and she was removed from the post.",
+ "supported": "5b93506e3ada",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-21T03:33:01+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-21T04:39:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting",
+  "https://www.channelnewsasia.com/asia/philippines-marcos-nominates-vicente-sotto-vice-president-duterte-impeached-6728861"
+ ],
+ "credit": "Photo: Avito C. Dalan for the Philippine News Agency, edited by LOR, Public domain, via Wikimedia Commons",
+ "credit_file": "Sen. Pres Vicente Sotto (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Avito C. Dalan for the Philippine News Agency, edited by LOR",
+  "licence": "Public domain",
+  "file": "Sen. Pres Vicente Sotto (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Sen._Pres_Vicente_Sotto_%28cropped%29.jpg",
+  "title": "Sen. Pres Vicente Sotto (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T04:53:38+00:00",
+ "story": "",
+ "qa": {
+  "key": "66730ba5138544109a9c40e3",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-21T04:54:09+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0213,
+  "attempts": 1,
+  "dry": false
+ }
+}

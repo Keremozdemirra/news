@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T10:52:16+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T11:24:17+00:00",
-   "checked": 6,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T11:24:50+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,33 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T04:53:04+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T04:54:08+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "headline": "UN envoys demand accountability for Israeli strike that killed 4 peacekeepers",
-   "claim": "H",
-   "text": "UN envoys demand accountability for Israeli strike that killed 4 peacekeepers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T11:59:05+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
-   "headline": "Japan approves overhaul of national security policy",
-   "claim": "H",
-   "text": "Japan approves overhaul of national security policy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T11:59:05+00:00"
-  },
-  {
-   "url": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
-   "headline": "Nvidia shares jump nearly 12% after Lutnick says Huang should not face charges",
-   "claim": "H",
-   "text": "Nvidia shares jump nearly 12% after Lutnick says Huang should not face charges",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T11:59:05+00:00"
-  },
   {
    "url": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
    "headline": "Lutnick says Nvidia CEO Jensen Huang should not face criminal charges",
@@ -3783,6 +3759,31 @@
    "text": "Arsenal beat Manchester United 3-2 to go six points clear of City",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T04:19:07+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-sons-may-appoint-chandrasekaran-as-additional-director-amid-uncertainty-over-agm-as-december-31-deadline-looms-11797825778855.html",
+   "headline": "Tata Sons may appoint chairman Chandrasekaran",
+   "claim": "C",
+   "text": "Tata Sons may name Chandrasekaran additional director",
+   "why": "Says additional director, which the headline does not.",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T04:53:04+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-sons-may-appoint-chandrasekaran-as-additional-director-amid-uncertainty-over-agm-as-december-31-deadline-looms-11797825778855.html",
+   "headline": "Tata Sons may appoint chairman Chandrasekaran",
+   "claim": "H",
+   "text": "Tata Sons may appoint chairman Chandrasekaran",
+   "why": "Source says appointment as Additional Director, not chairman.",
+   "at": "2026-12-21T04:53:04+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
+   "headline": "Amon-Ra St. Brown is out against Vikings with a rib injury",
+   "claim": "H",
+   "text": "Amon-Ra St. Brown is out against Vikings with a rib injury",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T04:54:08+00:00"
   }
  ]
 }
