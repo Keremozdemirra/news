@@ -36,7 +36,7 @@
  "gate_version": 4,
  "audit_version": 11,
  "render_version": 7,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
@@ -122,7 +122,7 @@
   "title": "Satya Nadella",
   "source": "wikimedia-commons"
  },
- "status": "web",
+ "status": "queued",
  "published": "2026-12-21T00:29:53+00:00",
  "story": "",
  "qa": {
@@ -150,5 +150,7 @@
    "format": "image",
    "alt": "Microsoft's Nadella urges AI labs to offer cyber defense at compute cost alone"
   }
- }
+ },
+ "publish_after": "2026-12-21T10:10:46+00:00",
+ "slot_fill": true
 }

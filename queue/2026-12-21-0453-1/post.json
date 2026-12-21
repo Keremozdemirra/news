@@ -158,6 +158,20 @@
    },
    "video": true,
    "format": "video"
+  },
+  "facebook": {
+   "id": "1522723543110502",
+   "url": "https://www.facebook.com/1508957942295455/videos/1522723543110502",
+   "at": "2026-12-21T10:11:11+00:00",
+   "video": true,
+   "format": "video"
+  },
+  "telegram": {
+   "id": "293",
+   "url": "https://t.me/boardread/293",
+   "at": "2026-12-21T10:11:18+00:00",
+   "video": true,
+   "format": "video"
   }
  }
 }
