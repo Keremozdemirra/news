@@ -318,5 +318,20 @@
   "at": "2026-12-21T13:03:44+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-video": {
+  "at": "2026-12-21T14:14:13+00:00",
+  "n": 1,
+  "why": "repeats recent headline R25"
+ },
+ "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates": {
+  "at": "2026-12-21T14:14:13+00:00",
+  "n": 3,
+  "why": "repeats recent headline R37"
+ },
+ "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-bulls-hornets-nets-thunder-raptors-nuggets-dec-21/": {
+  "at": "2026-12-21T14:15:16+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

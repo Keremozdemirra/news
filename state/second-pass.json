@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T21:52:48+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T22:27:48+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T22:28:47+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,78 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T14:14:07+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T14:15:16+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-   "headline": "Bayern beat Bremen",
-   "claim": "H",
-   "text": "Bayern bounced back with a win over Bremen in the latest European round-up, while Lazio thrashed Frosinone by six goals.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T03:44:37+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
-   "headline": "Tsinghua researcher says OpenAI banned his account",
-   "claim": "S2",
-   "text": "The preprint has not been peer reviewed, and it feeds a growing global dispute over US tech company limits on AI-assisted cryptography research.",
-   "why": "Source frames it as whether restrictions could impede research; hedge dropped.",
-   "verdict": "line dropped",
-   "at": "2026-12-19T04:17:36+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261218/p48#a261218p48",
-   "headline": "FAA officials push for AI to direct high-altitude aircraft, sources say",
-   "claim": "H",
-   "text": "A senior official told air traffic leaders at a recent meeting about a plan to use human controllers only by exception for high-altitude traffic.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T04:17:36+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
-   "headline": "Tsinghua researcher says OpenAI banned his account",
-   "claim": "H",
-   "text": "Tsinghua researcher says OpenAI banned his account",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T04:17:36+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-   "headline": "SEC adopts amendments rescinding Regulation NMS Rules 611 and 610(e)",
-   "claim": "W",
-   "text": "Trading firms no longer face the Rule 611 restriction on trade-throughs once the rescission takes effect.",
-   "why": "Sources don't mention trading firms or the rescission's effective date.",
-   "verdict": "line dropped",
-   "at": "2026-12-19T04:52:59+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-   "headline": "SEC adopts amendments rescinding Regulation NMS Rules 611 and 610(e)",
-   "claim": "H",
-   "text": "SEC adopts amendments rescinding Regulation NMS Rules 611 and 610(e)",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T04:52:59+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/second-google-engineer-resigns-publicly-amid-ai-concerns-11797645453062.html",
-   "headline": "A second Google engineer quits publicly over AI concerns",
-   "claim": "H",
-   "text": "A second Google engineer quits publicly over AI concerns",
-   "why": "source says 'amid', headline says 'over', asserting causation",
-   "at": "2026-12-19T05:28:02+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
-   "headline": "Lazio beat Frosinone 6-2 in Serie A as Rovella scores twice",
-   "claim": "S1",
-   "text": "Gennaro Gattuso's side remains the only unbeaten team in Europe's top five leagues.",
-   "why": "source says 'remained' (past); copy says 'remains' (present)",
-   "verdict": "line dropped",
-   "at": "2026-12-19T05:28:28+00:00"
-  },
   {
    "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
    "headline": "SEC drops trade-through restriction for national market system stocks",
@@ -3759,6 +3690,75 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-21T13:42:48+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/openai-anthropic-float-selling-access-unreleased-models-in-multi-million-dollar-deals-axios-reports-6730036",
+   "headline": "OpenAI, Anthropic float deals for unreleased AI models",
+   "claim": "S2",
+   "text": "Deal structures are bespoke and vary with the partner and usage.",
+   "why": "source attributes this to the sources; copy drops attribution",
+   "verdict": "line dropped",
+   "at": "2026-12-21T14:14:07+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/21/dollar-store-upgraded-as-consumers-trade-down-with-budgets-tightening.html",
+   "headline": "Stifel upgrades Dollar General",
+   "claim": "C",
+   "text": "Stifel upgrades Dollar General as affluent shoppers",
+   "why": "adds 'as affluent shoppers' clause, absent from H",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T14:14:07+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/21/dollar-store-upgraded-as-consumers-trade-down-with-budgets-tightening.html",
+   "headline": "Stifel upgrades Dollar General",
+   "claim": "S1",
+   "text": "Dollar General is likely to get a sales boost from the arrival of more affluent customers in its stores.",
+   "why": "source says 'boost'; copy adds 'sales'",
+   "verdict": "line dropped",
+   "at": "2026-12-21T14:14:07+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/openai-anthropic-float-selling-access-unreleased-models-in-multi-million-dollar-deals-axios-reports-6730036",
+   "headline": "OpenAI, Anthropic float deals for unreleased AI models",
+   "claim": "H",
+   "text": "Some businesses see the proposals as coercive, and a few talks involved nine-figure sums, with OpenAI rolling out a program called Voyager.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T14:14:07+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/21/dollar-store-upgraded-as-consumers-trade-down-with-budgets-tightening.html",
+   "headline": "Stifel upgrades Dollar General",
+   "claim": "H",
+   "text": "Stifel upgrades Dollar General",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T14:14:07+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html",
+   "headline": "PC Jeweller approves up to ₹750 crore for new jewelry business",
+   "claim": "H",
+   "text": "PC Jeweller approves up to ₹750 crore for new jewelry business",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T14:14:07+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/big-pharma-deals-to-keep-biotech-ipo-activity-soaring-in-2027",
+   "headline": "Big Pharma M&A spree is poised to lift US biotech IPOs in 2027",
+   "claim": "H",
+   "text": "Large drug developers' buying spree should extend a run in which newly listed biotech companies posted double-digit returns over the past year.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T14:14:07+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+   "headline": "Bills and 49ers lead the No. 1 seed races with four divisions clinched",
+   "claim": "H",
+   "text": "Bills and 49ers lead the No. 1 seed races with four divisions clinched",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T14:15:16+00:00"
   }
  ]
 }

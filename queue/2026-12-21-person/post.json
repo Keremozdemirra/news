@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-21-person",
+ "kind": "story",
+ "created": "2026-12-21T14:12:02+00:00",
+ "publish_after": "2026-12-21T14:12:02+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "In the news: Lance Henriksen"
+ ],
+ "refs": [
+  "2026-12-21-1340-3"
+ ],
+ "photo_of": "2026-12-21-1340-3",
+ "qa": {
+  "key": "9646615ff8c08dc4bde5797c",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-21T14:15:17+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.019,
+  "attempts": 1,
+  "dry": false
+ }
+}
