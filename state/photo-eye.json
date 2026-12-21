@@ -8747,6 +8747,54 @@
    "why": "Nvidia's own corporate sign at 2800 & 2806 Scott Blvd, clearly legible; Nvidia is named in story.",
    "file": "Nvidia sign.jpg",
    "at": "2026-12-21T10:05:36+00:00"
+  },
+  "5778314bb242b3970b5d": {
+   "ok": true,
+   "why": "Aerial of the European Commission's own representation building in Sofia, centred in frame.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-21T11:22:57+00:00"
+  },
+  "624c913339339cb66a49": {
+   "ok": false,
+   "why": "Generic tropical beach with tree and rocks; no link to migrants, captivity or rescue story.",
+   "file": "Krabi Island - panoramio.jpg",
+   "at": "2026-12-21T11:23:01+00:00"
+  },
+  "e98a16eb583c1158ba7e": {
+   "ok": true,
+   "why": "The European Central Bank's own tower in Frankfurt, seen from below through a fence.",
+   "file": "European Central Bank building, Frankfurt.jpg",
+   "at": "2026-12-21T11:23:14+00:00"
+  },
+  "07c209a993095c05316d": {
+   "ok": false,
+   "why": "Generic grey office block in Koblenz, no Telekom branding visible, wall and car in foreground.",
+   "file": "Kobelenz Telekom.jpg",
+   "at": "2026-12-21T11:23:31+00:00"
+  },
+  "354fdc743703618de07c": {
+   "ok": false,
+   "why": "Net-wrapped office block in Dresden, no Telekom branding visible; reads as a generic building, not Bavaria.",
+   "file": "Telekomgebäude am Postplatz eingehüllt.jpg",
+   "at": "2026-12-21T11:23:37+00:00"
+  },
+  "fe06189877545c380583": {
+   "ok": false,
+   "why": "Telekom building in Dresden, Saxony; story concerns Bavaria and an AI data center, so wrong place.",
+   "file": "Telekomgebäude Postplatz Panorama.jpg",
+   "at": "2026-12-21T11:23:41+00:00"
+  },
+  "6a2c80a624dcdc270cd7": {
+   "ok": false,
+   "why": "Fisheye view of a technician at server racks in an observatory data center; generic stand-in, unrelated to Telekom/Bavaria.",
+   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
+   "at": "2026-12-21T11:23:48+00:00"
+  },
+  "8435ec426f53d14214df": {
+   "ok": false,
+   "why": "Aerial view of a city street with a glass-faceted building in Bulgaria, not La Poste or France.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-21T11:24:27+00:00"
   }
  },
  "days": {
@@ -8806,8 +8854,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 47,
-   "refused": 10,
+   "calls": 55,
+   "refused": 16,
    "error": 0
   }
  }

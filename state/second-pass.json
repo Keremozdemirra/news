@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T18:29:32+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T18:32:01+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T19:03:25+00:00",
    "checked": 5,
    "held": 1,
@@ -1199,59 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T11:22:41+00:00",
+   "checked": 13,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T11:26:03+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-   "headline": "Lazio score six against Frosinone",
-   "claim": "H",
-   "text": "Lazio score six against Frosinone",
-   "why": "Source gives idiom 'hit for six'; no goal total stated",
-   "at": "2026-12-18T23:41:33+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-   "headline": "US soldier is found guilty of wire fraud over $400,000 Maduro bet",
-   "claim": "W",
-   "text": "Bettors on prediction markets can face criminal wire fraud convictions over their trades.",
-   "why": "generalizes one conviction to all prediction-market bettors",
-   "verdict": "line dropped",
-   "at": "2026-12-19T00:14:10+00:00"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNamJVSWlxaWhTd1BSRWxySHpxSldsVGlQZWJudXA1b1NPZDBNd0IyazlpVGdyOUE1cWhrUERaRlBwY2J5X1F6SDB3NkNkMVBvdklPZ0dWV3VXZmM1ZW5tTEt5R2VxbEt1RkhCcEhiemw5OEhsd2RhdFdQN2M2eEFsb1llMmw0a0FpRXRxNk1wVTdCblg4akdVNWl1cVV1M0dWRkh0aUhDbl9hdFdHaHF1cWUwN2NrN2ZfT25ta2kzazZmTVF2V2h2TGtB?oc=5",
-   "headline": "Court documents say Meta planned to scan and destroy millions of books for AI",
-   "claim": "C",
-   "text": "Documents say Meta planned to destroy millions of books",
-   "why": "drops 'for AI' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T00:14:10+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-   "headline": "SEC adopts amendments ending Rules 611 and 610(e) of Regulation NMS",
-   "claim": "H",
-   "text": "SEC adopts amendments ending Rules 611 and 610(e) of Regulation NMS",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T00:14:10+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-   "headline": "US soldier is found guilty of wire fraud over $400,000 Maduro bet",
-   "claim": "H",
-   "text": "US soldier is found guilty of wire fraud over $400,000 Maduro bet",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T00:14:10+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-   "headline": "US soldier found guilty of wire fraud over $400,000 Polymarket bets on Maduro",
-   "claim": "H",
-   "text": "US soldier found guilty of wire fraud over $400,000 Polymarket bets on Maduro",
-   "why": "sources say one $400,000 bet; headline says over $400,000 bets",
-   "at": "2026-12-19T00:49:06+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
    "headline": "Diagonal Therapeutics files to go public in the US",
@@ -3759,6 +3709,55 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-21T10:46:21+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+   "headline": "Ukraine says new strikes on Crimean Bridge stopped rail traffic",
+   "claim": "H",
+   "text": "Ukraine says new strikes on Crimean Bridge stopped rail traffic",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T11:22:41+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/chip-smuggler-helps-doj-commerce-megaspeed-nvidia-china-investigations-2026-12",
+   "headline": "Fixer who admitted faking a warehouse helps DOJ in Nvidia chip probe",
+   "claim": "H",
+   "text": "Fixer who admitted faking a warehouse helps DOJ in Nvidia chip probe",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T11:22:41+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/jetsynthesys-listing-24-months-expects-revenue-to-double-in-fy27-11797584816252.html",
+   "headline": "JetSynthesys looks to go public within 24 months",
+   "claim": "H",
+   "text": "The Tendulkar-backed gaming, esports and music firm expects its revenue to double in FY27 and eyes a listing in 18 to 24 months.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T11:22:41+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
+   "headline": "Japan's Supreme Court rejects former inmate's voting rights appeal",
+   "claim": "H",
+   "text": "Japan's Supreme Court rejects former inmate's voting rights appeal",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T11:22:41+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+   "headline": "Trabzonspor agree to buy Richarlison from Tottenham for about £10m",
+   "claim": "H",
+   "text": "Trabzonspor agree to buy Richarlison from Tottenham for about £10m",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T11:26:03+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Jersey gain one-day international status, nearer the 2027 World Cup",
+   "claim": "H",
+   "text": "Jersey gain one-day international status, nearer the 2027 World Cup",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T11:26:03+00:00"
   }
  ]
 }

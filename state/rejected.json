@@ -263,5 +263,10 @@
   "at": "2026-12-21T10:46:53+00:00",
   "n": 1,
   "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theglobeandmail.com/business/commentary/article-quebec-new-brunswick-should-lift-bans-shale-gas-fracking/": {
+  "at": "2026-12-21T11:23:53+00:00",
+  "n": 1,
+  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
  }
 }

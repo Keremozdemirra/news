@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-21-1124-4",
+ "batch": "2026-12-21-1124",
+ "n": 4,
+ "created": "2026-12-21T11:24:48+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Two Bangladeshi men swim to a Thai village and alert authorities\n\nThe rescue of 240 migrants began after the men reached a village in Krabi province and said they had been held captive for weeks. On Sunday, dozens of migrants held on an island off southern Thailand jumped into the sea and swam to approaching rescue boats.\n\nReported by Bloomberg; The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-21-1124-4\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/thailand-uncovers-migrant-ransom-camps-on-southern-islands"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/thailand-uncovers-migrant-ransom-camps-on-southern-islands",
+  "https://www.channelnewsasia.com/asia/thailand-rescue-bangladesh-rohingya-migrants-human-trafficking-ring-6729131",
+  "https://www.straitstimes.com/asia/se-asia/thailand-rescues-240-migrants-from-island-camps-probes-human-trafficking-ring"
+ ],
+ "headlines": [
+  "Two Bangladeshi men swim to a Thai village and alert authorities"
+ ],
+ "cover": "Two Bangladeshi men swim to village, alert authorities",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.77,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Krabi island",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The rescue of 240 migrants began after the men reached a village in Krabi province and said they had been held captive for weeks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "On Sunday, dozens of migrants held on an island off southern Thailand jumped into the sea and swam to approaching rescue boats. Warrants have been issued for three Thai nationals.",
+ "supported": "a6d6340ea7ed",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-21T06:33:06+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-21T07:17:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-21T09:50:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 14,
+    "s": "240",
+    "quote": "Thailand rescues 240 migrants from island camps, probes human trafficking ring.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/asia/thailand-rescue-bangladesh-rohingya-migrants-human-trafficking-ring-6729131",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/thailand-uncovers-migrant-ransom-camps-on-southern-islands",
+  "https://www.channelnewsasia.com/asia/thailand-rescue-bangladesh-rohingya-migrants-human-trafficking-ring-6729131",
+  "https://www.straitstimes.com/asia/se-asia/thailand-rescues-240-migrants-from-island-camps-probes-human-trafficking-ring"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T11:24:48+00:00",
+ "story": ""
+}

@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-21-1124-3",
+ "batch": "2026-12-21-1124",
+ "n": 3,
+ "created": "2026-12-21T11:24:41+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU simplified deforestation rules start to apply on December 30\n\nThe European Commission says the revised EU Deforestation Regulation, or EUDR, applies from December 30, 2026.\n\nFrom the release: The regulation took effect in June 2023, and the Commission says it has since worked to reduce paperwork for companies. Source: European Commission.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-21-1124-3\n\nSend this on if you run a company covered by EU deforestation rules.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893"
+ ],
+ "headlines": [
+  "EU simplified deforestation rules start to apply on December 30"
+ ],
+ "share_for": "if you run a company covered by EU deforestation rules",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "The European Commission in Bulgaria (37850509161).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "The European Commission in Bulgaria (37850509161).jpg",
+ "score": 8.858,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "tropical deforestation",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The European Commission says the revised EU Deforestation Regulation, or EUDR, applies from December 30, 2026.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "d9342f9edc5e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-21T10:24:02+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The regulation took effect in June 2023, and the Commission says it has since worked to reduce paperwork for companies.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893",
+   "evidence": "The Regulation entered into force in June 2023, and the Commission says it has worked since then to cut paperwork for companies. The Commission is in contact with Member States, partner countries and stakeholders to ensure the timely and correct implementation of the EUDR and has worked since the entry into force of the Regulation in June 2023 to reduce administrative burden for companies. Environment Commissioner Jessika Roswall urged companies to get ready and sign up in the Information System before the rules apply. I call on companies to prepare for the Regulation's entry into application and register in the Information System – together, we can protect our forests and honour our international commitments.” You can find more information on the entry into application of the EU Deforestation Regulation online.",
+   "kind": "release"
+  },
+  {
+   "text": "Environment Commissioner Jessika Roswall urged companies to prepare and register in the Information System before the rules apply.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893",
+   "evidence": "The Regulation entered into force in June 2023, and the Commission says it has worked since then to cut paperwork for companies. The Commission is in contact with Member States, partner countries and stakeholders to ensure the timely and correct implementation of the EUDR and has worked since the entry into force of the Regulation in June 2023 to reduce administrative burden for companies. Environment Commissioner Jessika Roswall urged companies to get ready and sign up in the Information System before the rules apply. I call on companies to prepare for the Regulation's entry into application and register in the Information System – together, we can protect our forests and honour our international commitments.” You can find more information on the entry into application of the EU Deforestation Regulation online.",
+   "kind": "release"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the release",
+  "text": "The regulation took effect in June 2023, and the Commission says it has since worked to reduce paperwork for companies.",
+  "source": "European Commission",
+  "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893"
+ },
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893"
+ ],
+ "credit": "Photo: Deensel, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "The European Commission in Bulgaria (37850509161).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Deensel",
+  "licence": "CC BY 2.0",
+  "file": "The European Commission in Bulgaria (37850509161).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_European_Commission_in_Bulgaria_%2837850509161%29.jpg",
+  "title": "The European Commission in Bulgaria (37850509161)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

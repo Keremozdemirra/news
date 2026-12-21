@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-21-1124-5",
+ "batch": "2026-12-21-1124",
+ "n": 5,
+ "created": "2026-12-21T11:24:56+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "European Commission approves €3 billion French aid for La Poste\n\nLa Poste · Politics\n\nThe Commission cleared the plans under EU State aid rules for the period 2026 to 2030. The Commission says the €3 billion compensates La Poste for three missions: the universal postal service, territorial presence, and press transport and distribution.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-21-1124-5\n\nSend this on if you deal with La Poste.\n\n#laposte #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881"
+ ],
+ "headlines": [
+  "European Commission approves €3 billion French aid for La Poste"
+ ],
+ "cover": "EU approves €3 billion French aid for La Poste",
+ "share_for": "if you deal with La Poste",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.517,
+ "figure": "€3B",
+ "company": "La Poste",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "La Poste mailbox",
+ "orgs": [
+  "European Commission",
+  "La Poste"
+ ],
+ "venue": "European Commission",
+ "logo_names": [
+  "La Poste"
+ ],
+ "dek": "The Commission cleared the plans under EU State aid rules for the period 2026 to 2030.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Commission says the €3 billion compensates La Poste for three missions: the universal postal service, territorial presence, and press transport and distribution.",
+ "supported": "3116b8274391",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-20T23:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 29,
+    "s": "€3 billion",
+    "quote": "Commission clears €3 billion French compensation for La Poste's three public service …",
+    "outlet": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 24,
+    "s": "€3 billion",
+    "quote": "Commission clears €3 billion French compensation for La Poste's three public service …",
+    "outlet": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "La Poste",
+   "file": "La Poste Logo.svg",
+   "licence": "Public domain",
+   "creator": "La Poste S.A.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:La_Poste_Logo.svg",
+   "retrieved": "2026-12-21"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-21T11:24:56+00:00",
+ "story": ""
+}

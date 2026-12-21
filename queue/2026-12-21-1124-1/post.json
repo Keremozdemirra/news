@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-21-1124-1",
+ "batch": "2026-12-21-1124",
+ "n": 1,
+ "created": "2026-12-21T11:24:35+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Part of Nscale's West Virginia data center collapses, FT reports\n\nNscale · Business\n\nThe site is a development for Anthropic. Financing and environmental problems have held the project up.\n\nEarlier on BoardRead: On 10 Dec: Nscale is in talks to raise capital, including selling West Virginia site.\n\nReported by Financial Times; CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-21-1124-1\n\nSend this on if you work with Nscale or Anthropic.\n\n#nscale #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261221/p14#a261221p14"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/nscale-s-data-center-for-anthropic-damaged-before-pause-ft-says",
+  "https://www.channelnewsasia.com/business/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports-6729076",
+  "https://www.techmeme.com/261221/p14#a261221p14"
+ ],
+ "headlines": [
+  "Part of Nscale's West Virginia data center collapses, FT reports"
+ ],
+ "cover": "Nscale data center collapses in part, FT reports",
+ "share_for": "if you work with Nscale or Anthropic",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.308,
+ "figure": "",
+ "company": "Nscale",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center construction",
+ "orgs": [
+  "Nscale",
+  "Anthropic",
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The structure fell days before Nscale paused construction over financing, according to sources and drone footage.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The site is a development for Anthropic. Financing and environmental problems have held the project up. Nvidia backs Nscale, an AI infrastructure company.",
+ "supported": "734e5e57d718",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "CNA",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-21T05:52:28+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-21T07:07:58+00:00"
+  ],
+  [
+   "Financial Times",
+   "2026-12-21T10:05:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-10-2040-1/",
+  "ref": "2026-12-10-2040-1",
+  "text": "On 10 Dec: Nscale is in talks to raise capital, including selling West Virginia site."
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/nscale-s-data-center-for-anthropic-damaged-before-pause-ft-says",
+  "https://www.channelnewsasia.com/business/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports-6729076"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T11:24:35+00:00",
+ "story": ""
+}
