@@ -180,5 +180,33 @@
    "format": "link",
    "video_error": "bluesky video: fetch image: HTTP 403: Package size exceeded the configured limit of 50 MB. Try https://github.com/Keremozdemirra/news/tree/bfe09c00b28351548f06393508d82327c8cd7ccb/2026-12-21-0453-1/video.mp4 instead."
   }
+ },
+ "metrics": {
+  "threads": {
+   "views": 10,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-21T23:01:07+00:00"
+  },
+  "facebook": {
+   "comments": 0,
+   "reactions": 0,
+   "at": "2026-12-21T23:01:16+00:00"
+  },
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-21T23:01:16+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-21T23:01:17+00:00"
+  }
  }
 }
