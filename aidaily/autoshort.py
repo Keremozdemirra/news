@@ -104,7 +104,7 @@ VIDEO_DESIGN = design_stamp()  # once, at import: one process never changes its 
 
 # what the video gate (videogate.py) needs to judge a shared file again: the beat plan, what each beat shows, and how it was built
 REGISTER_KEYS = ("structure", "layout", "seconds", "narrated", "voice", "voice_plan", "credits", "credit", "beats", "beat_keys", "silent_build",
-                 "footage_seconds", "footage", "clip_audio", "window", "transcript", "label", "sound")
+                 "footage_seconds", "footage", "clip_audio", "window", "transcript", "label", "sound", "files")
 CLIP_KEY = "photo:clip.jpg"  # beat_keys of a beat that plays the story's own footage (story_clip's still is clip.jpg)
 
 
@@ -213,9 +213,7 @@ def script_for(post, script=None, write=None):
                 sents.append(_ended(sent))
             if len(sents) >= 5:
                 break
-    outlets = shorts.outlets_line(post)
-    if outlets and not any(o.lower() in " ".join(sents).lower() for o in (post.get("sources") or [])[:1]) and len(post.get("sources") or []) <= 2:
-        sents.append(f"{outlets} reported the story.")
+    # no "X reported the story." at the end (20 of 32 Shorts closed on it, 21 Dec 2026): the description names the outlets
     return sents[:8]
 
 
@@ -416,6 +414,14 @@ GENERIC = {"navy", "army", "air force", "marines", "marine corps", "coast guard"
            "supreme court", "democrat", "democrats", "republican", "republicans", "labour", "conservatives"}
 
 
+def recent_places(post_id):
+    """The place and company photographs of the videos built in the last days (the register's three): every Congress story opened on the same
+    first Capitol photographs of a fixed list."""
+    reg = desk._load(desk.STATE / "built-videos.json", {})
+    return {f["file"] for pid, r in reg.items() if pid != post_id for f in (r.get("info") or {}).get("files") or []
+            if f.get("file") and f.get("kind") not in ("person", "footage")}
+
+
 def gather(post, tmp, fetch=True, story_day=None, texts=()):
     """Up to MAX_PICTURES picture dicts for newsshort, in the order they should be shown: the named person first, then places, then more
     of the person. Every one passed newsshort.fetch_photo's licence read; none is a repeat."""
@@ -426,6 +432,7 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
     tmp = Path(tmp)
     story_day = story_day or (post.get("created") or desk.now().isoformat())[:10]
     taken, pics = set(), []
+    shown = recent_places(post.get("id"))
     # every person the script or the dek names in full gets their own licensed portrait (the desk's picker: current role, the face of that
     # name, no wire copy), and the company or institution named gets its premises; then the story's own subject lookups fill what is left
     people = named = named_people(" ".join([*texts, post.get("dek") or ""]))
@@ -465,7 +472,10 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
             if len(pics) >= MAX_PICTURES or got_n >= count:
                 break
             try:
-                found = E.fresh_photo([subject], set(taken), fetch=fetch, allow=head_text + " " + " ".join(texts))
+                allow = head_text + " " + " ".join(texts)
+                found = E.fresh_photo([subject], taken | shown, fetch=fetch, allow=allow) if kind != "person" and shown else None
+                if not found or not found[2]:  # every picture of the subject was shown lately: one of them again
+                    found = E.fresh_photo([subject], set(taken), fetch=fetch, allow=allow)
             except Exception as e:  # noqa: BLE001
                 print(f"autoshort: {label}: {str(e)[:100]}")
                 break
@@ -694,6 +704,33 @@ def card_candidates(sentences, post):
     return out
 
 
+PRONOUN = re.compile(r"^\W*(?:he|she|his|her|they|their)\b", re.I)
+
+
+def keep_faces_to_their_lines(taken, slots, sentences, post, pics):
+    """In place: another person's face shows only on a line that names them and does not open on "he" or "she". Eisenkot stood on "He also urges
+    Israel to hit Iran", said of Netanyahu (Dec 2026). The beat takes the story's own person or a place instead, never a guess at who "he" is."""
+    main = (post.get("person") or "").strip()
+    if not main:
+        return
+
+    def surname(k):
+        p = pics[k] if k < len(pics) else {}
+        return (p.get("anchor_name") or "").split()[-1:] if p.get("kind") == "person" else []
+
+    def wrong(idx):
+        name = surname(taken[idx]["pic"])
+        text = sentences[slots[idx][0]]
+        return bool(name) and name[0].lower() != main.split()[-1].lower() and (name[0].lower() not in text.lower() or bool(PRONOUN.match(text)))
+    safe = [k for k, p in enumerate(pics) if p.get("kind") != "person" or surname(k)[:1] == main.split()[-1:]]
+    for idx in range(len(slots)):
+        if not wrong(idx) or not safe:
+            continue
+        near = {taken[j]["pic"] for j in (idx - 1, idx + 1) if 0 <= j < len(slots)}
+        uses = {k: sum(t["pic"] == k for t in taken) for k in safe}
+        taken[idx] = {"pic": min(safe, key=lambda k: (k in near, uses[k], k))}
+
+
 def plan_beats(sentences, post, pics):
     """(shots, cards): newsshort's [(text, [shot, ...])] and the [(kind, big, small)] cards to draw (their picture indices follow the pictures').
     Every line gets as many beats as keep each under MAX_BEAT (the hook at least two). A picture goes at the line that says its subject (a person's
@@ -782,6 +819,7 @@ def plan_beats(sentences, post, pics):
             else:
                 taken[idx] = last or {"pic": 0}                      # nothing left: the picture on screen holds
         last = taken[idx]
+    keep_faces_to_their_lines(taken, slots, sentences, post, pics)
     out, figure_done = [], any(c[0] == "figure" for c in cards)
     for i, text in enumerate(sentences):
         shots = [dict(pic=taken[idx]["pic"], callout=None) for idx, (si, _) in enumerate(slots) if si == i]

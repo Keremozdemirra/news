@@ -10,6 +10,16 @@ def words(text, step=0.3, t0=0.0):
     return [(w, t0 + i * step, t0 + i * step + step * 0.8) for i, w in enumerate(text.split())]
 
 
+class CaptionRuns(unittest.TestCase):
+    def test_no_caption_crosses_a_text_card(self):
+        words = [("friends", 1.0, 1.4), ("card", 2.0, 2.4), ("Von", 3.0, 3.2), ("der", 3.2, 3.4)]
+        self.assertEqual([[w[0] for w in r] for r in N.runs_of(words, [(1.9, 2.9)])], [["friends"], ["Von", "der"]])
+
+    def test_a_full_stop_inside_the_quote_marks_ends_the_caption(self):
+        got = N.chunks([("as", 0, 1), ("friends.\u201d", 1, 2), ("She", 2, 3), ("left.", 3, 4)])
+        self.assertEqual([[w[0] for w in c] for c in got], [["as", "friends.\u201d"], ["She", "left."]])
+
+
 class Captions(unittest.TestCase):
     def test_a_chunk_never_passes_two_lines_of_the_column(self):
         w = words("Democratic lawmakers are pressing for answers over $345 million deposited in that account.")
@@ -342,7 +352,7 @@ class NoRepeats(unittest.TestCase):
                 mock.patch.object(N, "shoot_all", side_effect=lambda t_, js: {n: Path(n) for n, _ in js}), \
                 mock.patch.object(N.BM, "canvas", side_effect=lambda src, out, wh, ww=1080: (2160, 2880)), \
                 mock.patch.object(N, "beat_video", lambda t_, name, ph, move, seconds, timed: Path(t_) / f"{name}.mp4"), \
-                mock.patch.object(N, "caption_stream", side_effect=lambda t_, w, total: captured.setdefault("w", w)), \
+                mock.patch.object(N, "caption_stream", side_effect=lambda t_, w, total, hidden=(): captured.setdefault("w", [x for r in N.runs_of(w, hidden) for x in r])), \
                 mock.patch.object(N, "assemble"), mock.patch.object(N, "cached_cutout", return_value=None):
             info = N.build(spec, Path(tmp) / "o.mp4", "k", tmp=Path(tmp) / "w", keep=True)
         card = info["beats"][1]                                     # sync_cards redraws it with the words being spoken, so its index is a new one

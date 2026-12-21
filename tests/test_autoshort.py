@@ -22,8 +22,8 @@ class Script(unittest.TestCase):
     def test_the_post_s_published_copy_is_the_script_when_no_spoken_script_is_written(self):
         out = A.script_for(POST, write=lambda post: ("", ["not written"]))
         self.assertEqual(out[0], "Reserve Bank keeps cash rate at 4.85%.")
-        self.assertGreaterEqual(len(out), 3)                   # the hook, at least one published sentence, the outlet
-        self.assertEqual(out[-1], "The Guardian reported the story.")
+        self.assertGreaterEqual(len(out), 2)                   # the hook, at least one published sentence
+        self.assertFalse(out[-1].endswith("reported the story."))
 
     def test_a_script_that_passed_the_gate_is_used_as_written(self):
         out = A.script_for(POST, write=lambda post: ("The bank held rates. The Guardian reported it.", []))
@@ -33,6 +33,24 @@ class Script(unittest.TestCase):
         def boom(post):
             raise RuntimeError("claude exited 1")
         self.assertGreater(len(A.script_for(POST, write=boom)), 1)
+
+
+class FacesOnTheirLines(unittest.TestCase):
+    LINES = ["Netanyahu ordered strikes on Tehran.", "He also urges Israel to hit Iran again.", "He gave that order before Eisenkot took office.",
+             "Eisenkot now leads the government."]
+
+    def test_another_persons_face_stays_on_the_line_that_names_them(self):
+        pics = [{"anchor_name": n, "kind": "person"} for n in ("Benjamin Netanyahu", "Gadi Eisenkot", "Benjamin Netanyahu", "Gadi Eisenkot")]
+        out, _ = A.plan_beats(self.LINES, {"id": "x", "headlines": [self.LINES[0]], "person": "Benjamin Netanyahu"}, pics)
+        for text, shots in out[:3]:
+            for sh in shots:
+                self.assertTrue(sh["pic"] >= len(pics) or "Netanyahu" in pics[sh["pic"]]["anchor_name"], (text, sh))
+
+    def test_a_place_shown_lately_is_known(self):
+        reg = {"a": {"info": {"files": [{"file": "Capitol.jpg", "kind": "company"}, {"file": "P.jpg", "kind": "person"}]}}, "b": {"info": {}}}
+        with mock.patch.object(A.desk, "_load", return_value=reg):
+            self.assertEqual(A.recent_places("b"), {"Capitol.jpg"})
+            self.assertEqual(A.recent_places("a"), set())
 
 
 class Cards(unittest.TestCase):
