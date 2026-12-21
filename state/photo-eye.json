@@ -1,11 +1,5 @@
 {
  "cache": {
-  "7bc2fbbbc21a7c721734": {
-   "ok": false,
-   "why": "Historic brick building in Ogden, Utah, not the Federal Reserve's Washington headquarters; only the name matches.",
-   "file": "Eccles Building Ogden Utah.jpeg",
-   "at": "2026-12-10T17:06:27+00:00"
-  },
   "de54aa77d12e449a17d3": {
    "ok": false,
    "why": "Old black-and-white archive photo of a plague house street in Bombay; unrelated to Tata Sons listing news.",
@@ -8999,6 +8993,12 @@
    "why": "Interior of Etihad Stadium, Manchester City's ground, showing pitch and stands.",
    "file": "Etihad Stadium (31322336477).jpg",
    "at": "2026-12-21T21:45:23+00:00"
+  },
+  "0902cecb238d194d6d40": {
+   "ok": false,
+   "why": "Old archive newspaper page with Nazi-era headlines, unrelated to SpaceX, Musk or Trump Accounts.",
+   "file": "Ausgabe der Tageszeitung The Times, in Mauthausen.JPG",
+   "at": "2026-12-21T22:06:40+00:00"
   }
  },
  "days": {
@@ -9058,8 +9058,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 127,
-   "refused": 33,
+   "calls": 128,
+   "refused": 34,
    "error": 0
   }
  }
