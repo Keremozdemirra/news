@@ -14,11 +14,6 @@
   "n": 2,
   "why": "repeats recent headline R15"
  },
- "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates": {
-  "at": "2026-12-20T12:44:05+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html": {
   "at": "2026-12-20T15:50:31+00:00",
   "n": 3,
@@ -280,8 +275,8 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theglobeandmail.com/business/international-business/us-business/article-us-senate-passes-export-control-legislation-amid-nvidia-concerns/": {
-  "at": "2026-12-21T12:28:40+00:00",
-  "n": 3,
+  "at": "2026-12-21T13:03:44+00:00",
+  "n": 4,
   "why": "repeats recent headline R36"
  },
  "https://www.theglobeandmail.com/business/international-business/european-business/article-imperial-brands-considers-sweetened-us38-billion-takeover-bid/": {
@@ -308,5 +303,20 @@
   "at": "2026-12-21T12:28:40+00:00",
   "n": 3,
   "why": "repeats recent headline R27"
+ },
+ "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-21T13:03:44+00:00",
+  "n": 3,
+  "why": "repeats recent headline R36"
+ },
+ "https://businessday.ng/news-2/article/fg-targets-may-2027-completion-of-enugu-onitsha-expressway-rehabilitation/": {
+  "at": "2026-12-21T13:03:44+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/21/scotts-miracle-gro-underperformed-in-2026-jpmorgan-says-its-a-buy.html": {
+  "at": "2026-12-21T13:03:44+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

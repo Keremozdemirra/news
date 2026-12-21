@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-21-1304-1",
+ "batch": "2026-12-21-1304",
+ "n": 1,
+ "created": "2026-12-21T13:04:37+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Satellite image shows fourth catapult on China's Type 004 carrier\n\nAn image dated December 17 shows a second catapult on the angled deck of the Dalian-built ship, one more than the Fujian has. The Type 004 would have one more catapult than the Fujian, which could bring its launch capacity nearer to that of US supercarriers.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-21-1304-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/china/military/article/3378881/fourth-catapult-chinas-type-004-signals-bid-match-us-supercarriers"
+ ],
+ "links": [
+  "https://www.scmp.com/news/china/military/article/3378881/fourth-catapult-chinas-type-004-signals-bid-match-us-supercarriers"
+ ],
+ "headlines": [
+  "Satellite image shows fourth catapult on China's Type 004 carrier"
+ ],
+ "cover": "Image shows fourth catapult on China's Type 004",
+ "categories": [
+  "launch"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.296,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Chinese aircraft carrier Fujian",
+ "orgs": [
+  "Dalian Shipyard"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "An image dated December 17 shows a second catapult on the angled deck of the Dalian-built ship, one more than the Fujian has.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The newly visible catapult position sits on the port side of the angled flight deck. The Type 004 would have one more catapult than the Fujian, which could bring its launch capacity nearer to that of US supercarriers.",
+ "supported": "1576742d7de0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-21T13:00:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/china/military/article/3378881/fourth-catapult-chinas-type-004-signals-bid-match-us-supercarriers"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T13:04:37+00:00",
+ "story": ""
+}

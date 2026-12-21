@@ -8825,6 +8825,12 @@
    "why": "Vintage cartoon postcard of Soldier Field, an old drawing/advert, on current football news.",
    "file": "Soldier Field . . . And I Got the Best Seat - Famous Chicago Attractions Postcard (11447946755).jpg",
    "at": "2026-12-21T11:57:46+00:00"
+  },
+  "39bd06ac998f2b1fbc48": {
+   "ok": true,
+   "why": "Lambeau Field, the Packers' home stadium, shown empty with field and stands.",
+   "file": "Lambeau Field - panoramio (1).jpg",
+   "at": "2026-12-21T13:05:43+00:00"
   }
  },
  "days": {
@@ -8884,7 +8890,7 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 60,
+   "calls": 61,
    "refused": 18,
    "error": 0
   }
