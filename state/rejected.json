@@ -14,11 +14,6 @@
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-for-miami-texas-tech-bills-bears-nfl-saturday/": {
-  "at": "2026-12-20T03:17:15+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cbssports.com/college-football/news/arch-manning-texas-football-future-nfl-draft-transfer-portal/": {
   "at": "2026-12-20T04:10:19+00:00",
   "n": 1,
@@ -228,5 +223,10 @@
   "at": "2026-12-21T03:04:25+00:00",
   "n": 3,
   "why": "repeats recent headline R66"
+ },
+ "https://www.abc.net.au/news/2026-12-21/ndis-owners-banned-after-investigation/107513748": {
+  "at": "2026-12-21T03:43:51+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

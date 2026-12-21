@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T09:40:22+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T10:15:10+00:00",
-   "checked": 10,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T10:17:45+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,33 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T03:43:26+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T03:44:19+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "headline": "Israeli strike kills four Nepalese UN peacekeepers in Syria",
-   "claim": "H",
-   "text": "Israeli strike kills four Nepalese UN peacekeepers in Syria",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T11:24:17+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/dutch-economy-growing-faster-on-ai-chip-boom-central-bank-says",
-   "headline": "Dutch central bank raises 2026 growth forecast on AI chip demand",
-   "claim": "H",
-   "text": "Dutch central bank raises 2026 growth forecast on AI chip demand",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T11:24:17+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
-   "headline": "Japan approves overhaul of its defense policy",
-   "claim": "H",
-   "text": "Japan approves overhaul of its defense policy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T11:24:17+00:00"
-  },
   {
    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
    "headline": "Google bans AI agents from its ad platforms starting January 2027",
@@ -3782,6 +3758,31 @@
    "text": "Araghchi says Iranians will not bow to US sanctions",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T03:04:16+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+   "headline": "Iran bans sale of Grand Theft Auto VI over violence and nudity",
+   "claim": "H",
+   "text": "Iran bans sale of Grand Theft Auto VI over violence and nudity",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T03:43:26+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/21/tokyo-condo-price-cuts-record-margin/",
+   "headline": "Tokyo condo sellers cut listing prices by a record 8.5% in November",
+   "claim": "H",
+   "text": "Tokyo condo sellers cut listing prices by a record 8.5% in November",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T03:43:26+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
+   "headline": "WeDoctor considers reviving Hong Kong IPO of up to $1 billion, sources say",
+   "claim": "H",
+   "text": "The Hangzhou-based, Tencent-backed digital healthcare platform has lined up new advisers and could list in the second half of next year.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T03:43:26+00:00"
   }
  ]
 }

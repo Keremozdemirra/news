@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T03:07:14+00:00",
-   "url": "https://www.livemint.com/companies/news/newly-formed-skydance-planning-to-delay-salary-hikes-bonuses-till-march-may-begin-layoffs-in-february-report-11797647459256.html",
-   "urls": [
-    "https://www.businessinsider.com/skydance-raise-bonus-march-plans-february-layoffs-paramount-wbd-ellison-2026-12",
-    "https://www.livemint.com/companies/news/newly-formed-skydance-planning-to-delay-salary-hikes-bonuses-till-march-may-begin-layoffs-in-february-report-11797647459256.html"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-19T03:07:14+00:00",
-   "url": "https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-18/nvidia-s-madison-huang-turns-on-charm-to-rebuild-father-s-status",
-    "https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-19T04:16:24+00:00",
    "url": "https://www.techmeme.com/261218/p48#a261218p48",
    "urls": [
@@ -240,6 +222,16 @@
      "data_url": "https://data.sec.gov/submissions/CIK0000320187.json"
     }
    ]
+  },
+  {
+   "at": "2026-12-21T03:41:26+00:00",
+   "url": "https://www.bangkokpost.com/business/general/3376180/don-quijote-operator-reports-data-leak-affecting-over-748000-customers",
+   "urls": [
+    "https://www.bangkokpost.com/business/general/3376180/don-quijote-operator-reports-data-leak-affecting-over-748000-customers",
+    "https://www.straitstimes.com/asia/east-asia/japans-don-quijote-operator-reports-data-leak-affecting-over-748000-customers"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }
