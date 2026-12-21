@@ -172,6 +172,13 @@
    "at": "2026-12-21T10:11:18+00:00",
    "video": true,
    "format": "video"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n56ik4eaxk2z",
+   "url": "https://bsky.app/profile/boardread.news/post/3n56ik4eaxk2z",
+   "at": "2026-12-21T12:02:02+00:00",
+   "format": "link",
+   "video_error": "bluesky video: fetch image: HTTP 403: Package size exceeded the configured limit of 50 MB. Try https://github.com/Keremozdemirra/news/tree/bfe09c00b28351548f06393508d82327c8cd7ccb/2026-12-21-0453-1/video.mp4 instead."
   }
  }
 }
