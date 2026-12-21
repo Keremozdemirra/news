@@ -1,23 +1,12 @@
 {
- "https://www.channelnewsasia.com/asia/pakistan-and-india-in-diplomatic-spat-over-border-killing-6727896": {
-  "at": "2026-12-20T13:23:59+00:00",
-  "first": "2026-12-20T12:43:56+00:00",
-  "headline": "India and Pakistan summon diplomats over border killing",
-  "why": "skip topic",
-  "newsrooms": 4,
-  "score": 9.39,
-  "dek": "Each side lodged protests after Pakistan said Indian forces killed an unarmed farmer, while India says the man was an armed intruder carrying narcotics.",
-  "person": "",
-  "company": ""
- },
  "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html": {
-  "at": "2026-12-21T12:28:40+00:00",
+  "at": "2026-12-21T13:38:51+00:00",
   "first": "2026-12-21T10:05:19+00:00",
-  "headline": "China confirms three MERS cases, its first since 2015",
+  "headline": "China confirms three MERS cases in Xinjiang, one death",
   "why": "skip topic",
   "newsrooms": 4,
-  "score": 9.23,
-  "dek": "A 79-year-old woman died; all three people were over 50 with underlying medical conditions, the WHO says.",
+  "score": 9.07,
+  "dek": "A 79-year-old woman died among three people infected in Urumqi, the first cases China has reported since 2015, the WHO says.",
   "person": "",
   "company": ""
  }

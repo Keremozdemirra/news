@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-21-1340-1",
+ "batch": "2026-12-21-1340",
+ "n": 1,
+ "created": "2026-12-21T13:41:16+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump says Taiwanese chips are made in China\n\nDonald Trump · Politics\n\nBeijing's state media praise US President Donald Trump's remarks, while Washington says its Taiwan policy is unchanged. Trump told reporters on Dec 18: \"They're made in Taiwan, to be exact.\n\nEarlier on BoardRead: BoardRead's 24th report on Donald Trump in seven days. On 16 Dec: G20 leaders work around Trump, with several talking to Xi Jinping.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-21-1340-1\n\nSend this on if you follow US policy on Taiwan.\n\n#donaldtrump #semiconductors #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/trump-taiwan-chips-made-in-china-remarks-6729961"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/trump-taiwan-chips-made-in-china-remarks-6729961",
+  "https://www.straitstimes.com/asia/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-us-policy"
+ ],
+ "headlines": [
+  "Trump says Taiwanese chips are made in China"
+ ],
+ "share_for": "if you follow US policy on Taiwan",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.611,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American businessman, President of the United States",
+ "image_query": "semiconductor wafer",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Beijing's state media praise US President Donald Trump's remarks, while Washington says its Taiwan policy is unchanged.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump told reporters on Dec 18: \"They're made in Taiwan, to be exact. They're made in China.\"",
+ "supported": "05faec2b98f9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-21T12:26:08+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-21T13:15:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-16-0106-2/",
+  "ref": "2026-12-16-0106-2",
+  "text": "BoardRead's 24th report on Donald Trump in seven days. On 16 Dec: G20 leaders work around Trump, with several talking to Xi Jinping."
+ },
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/trump-taiwan-chips-made-in-china-remarks-6729961",
+  "https://www.straitstimes.com/asia/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-us-policy"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T13:41:16+00:00",
+ "story": ""
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T20:43:31+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T21:52:34+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T21:52:48+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T13:38:12+00:00",
+   "checked": 6,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T13:42:48+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/second-google-engineer-resigns-publicly-amid-ai-concerns-11797645453062.html",
-   "headline": "A Google engineer resigns in public, the second to do so with AI concerns",
-   "claim": "H",
-   "text": "A Google engineer resigns in public, the second to do so with AI concerns",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T03:10:14+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
-   "headline": "Hackers steal $6.3 billion from Binance after fake job interview",
-   "claim": "W",
-   "text": "Engineers who download files during interviews with unfamiliar firms are a route attackers used to reach Binance.",
-   "why": "Generalizes one incident to all engineers; sources don't state that",
-   "verdict": "line dropped",
-   "at": "2026-12-19T03:43:52+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
-   "headline": "Hackers steal $6.3 billion from Binance after fake job interview",
-   "claim": "H",
-   "text": "A software engineer was tricked into installing malware during an interview with a made-up company, Binance has said.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T03:43:52+00:00"
-  },
   {
    "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
    "headline": "Bayern beat Bremen",
@@ -3758,6 +3732,33 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-21T13:05:25+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-btc-weakens-as-ai-stock-rebound-bypasses-digital-assets",
+   "headline": "Bitcoin falls on Monday",
+   "claim": "H",
+   "text": "Bitcoin slipped Monday while a rebound in risk assets, led by AI stocks, brought little renewed demand for the cryptocurrency.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T13:38:12+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
+   "headline": "Tottenham agree €10m sale of Richarlison to Trabzonspor",
+   "claim": "H",
+   "text": "The Brazil forward has been left out since the season began, and the January move carries another €2m in add-ons.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T13:42:48+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c5744lry7g0po?at_medium=RSS&at_campaign=rss",
+   "headline": "Legal challenge fails to stop All England Club's Wimbledon expansion",
+   "claim": "H",
+   "text": "The club plans 38 new courts and a stadium seating 8,000, and the plans remain on track after the court ruling.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T13:42:48+00:00"
   }
  ]
 }
