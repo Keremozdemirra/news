@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-21-0706-1",
+ "batch": "2026-12-21-0706",
+ "n": 1,
+ "created": "2026-12-21T07:06:33+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Panthers and Jaguars secure NFL division titles on Sunday\n\nNFL · Sport\n\nFour teams have now locked up a play-off place, and the race still has twists left after Sunday's games. Hot-seat coaches hit new lows in Week 15.\n\nReported by BBC Sport; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-21-0706-1\n\nSend this on if you follow the NFL playoff race.\n\n#nfl #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo?at_medium=RSS&at_campaign=rss",
+  "https://www.cbssports.com/nfl/news/nfl-week-15-winners-losers-panthers-jaguars-hot-seat-coaches-reach-new-lows/"
+ ],
+ "headlines": [
+  "Panthers and Jaguars secure NFL division titles on Sunday"
+ ],
+ "cover": "Panthers and Jaguars secure NFL division titles",
+ "share_for": "if you follow the NFL playoff race",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.614,
+ "figure": "",
+ "company": "NFL",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Four teams have now locked up a play-off place, and the race still has twists left after Sunday's games.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Panthers and Jaguars reaching the postseason hurt a couple of coaches who are fighting to keep their jobs. Hot-seat coaches hit new lows in Week 15.",
+ "supported": "4c1b3d21c4ca",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-21T01:01:54+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-21T06:41:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo?at_medium=RSS&at_campaign=rss",
+  "https://www.cbssports.com/nfl/news/nfl-week-15-winners-losers-panthers-jaguars-hot-seat-coaches-reach-new-lows/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T07:06:33+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T13:21:12+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T13:56:06+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T13:57:12+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,53 +1187,21 @@
    "checked": 2,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T07:04:21+00:00",
+   "checked": 5,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T07:05:20+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-   "headline": "Anthropic is set to join the Nasdaq-100 index",
-   "claim": "H",
-   "text": "Anthropic is set to join the Nasdaq-100 index",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T13:56:06+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
-   "headline": "Pochettino says Manchester United do not have to spend big",
-   "claim": "H",
-   "text": "United's head coach says he summoned Marcus Rashford to talk about rules and discipline, and he backs the forward.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T13:57:12+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-   "headline": "Uber Eats gets exclusive Olive Garden delivery in Darden deal",
-   "claim": "H",
-   "text": "Uber will carry Olive Garden delivery on its platform alone, and Darden's fiscal second quarter showed same-store sales up 3%.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T14:30:18+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-south-bow-to-buy-interest-in-grand-rapids-pipeline-from-petrochina/",
-   "headline": "South Bow agrees to buy PetroChina's 50% stake in Alberta pipeline",
-   "claim": "H",
-   "text": "The purchase of the remaining half of the pipeline settles the ownership disputes, litigation and pending arbitration between the two companies.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T14:30:18+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-   "headline": "Meta loses challenge to Ofcom's power to fine on global revenue",
-   "claim": "H",
-   "text": "Meta lost its case against the Online Safety Act fines, having called the regulator's global revenue basis for penalties disproportionate.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T14:30:18+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
    "headline": "New York Fed's Williams says rates likely must rise",
@@ -3784,6 +3740,46 @@
    "text": "Lions receiver Amon-Ra St. Brown ruled out against Vikings with rib injury",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T06:29:42+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+   "headline": "Thai police open trafficking probe after migrants found on islands",
+   "claim": "H",
+   "text": "Thai police open trafficking probe after migrants found on islands",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T07:04:21+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
+   "headline": "Oil rises as Middle East attacks leave supply uncertain",
+   "claim": "H",
+   "text": "Oil rises as Middle East attacks leave supply uncertain",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T07:04:21+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3378828/hong-kong-ipo-market-set-quiet-year-end-finish-still-ranks-no-2-globally-2026",
+   "headline": "Hong Kong IPOs set for 13 in December, down from 25",
+   "claim": "H",
+   "text": "Hong Kong IPOs set for 13 in December, down from 25",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T07:04:21+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/another-record-wave-of-borrowing-could-shake-global-markets-in-2027",
+   "headline": "Record borrowing wave could unsettle global markets in 2027",
+   "claim": "H",
+   "text": "Record borrowing wave could unsettle global markets in 2027",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T07:04:21+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
+   "headline": "UK influencers under pressure to win older fans before social media ban",
+   "claim": "H",
+   "text": "UK influencers under pressure to win older fans before social media ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T07:04:21+00:00"
   }
  ]
 }

@@ -4,16 +4,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.channelnewsasia.com/business/faa-officials-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741": {
-  "at": "2026-12-20T06:32:40+00:00",
-  "n": 1,
-  "why": "repeats recent headline R36"
- },
- "https://www.scmp.com/news/hong-kong/society/article/3378744/hong-kong-prosecute-5-contractors-over-construction-site-smoking-ban-breaches": {
-  "at": "2026-12-20T06:32:40+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-20T17:39:52+00:00",
   "n": 1,
@@ -160,9 +150,9 @@
   "why": "does not fit its slot"
  },
  "http://www.boj.or.jp/en/statistics/bis/repo/index.htm": {
-  "at": "2026-12-21T00:29:30+00:00",
+  "at": "2026-12-21T07:04:21+00:00",
   "n": 1,
-  "why": "not relevant to the audience"
+  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-vikings-lions-sunday-night-football/": {
   "at": "2026-12-21T00:30:42+00:00",
@@ -227,6 +217,21 @@
  "https://arxiv.org/abs/2612.26960": {
   "at": "2026-12-21T06:28:47+00:00",
   "n": 3,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding": {
+  "at": "2026-12-21T07:04:21+00:00",
+  "n": 2,
+  "why": "repeats recent headline R5"
+ },
+ "https://businessday.ng/news-2/article/efcc-heads-to-supreme-court-over-reversal-of-aisha-achimugus-124-account-freeze/": {
+  "at": "2026-12-21T07:04:21+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-21T07:05:30+00:00",
+  "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
 }
