@@ -133,7 +133,7 @@
   "risk class merger or acquisition needs two newsrooms"
  ],
  "photo_truth": {
-  "at": "2026-12-21T15:33:22+00:00",
+  "at": "2026-12-21T15:40:41+00:00",
   "files": {
    "Capital One Headquarters (53890423203).jpg": {
     "file": "Capital One Headquarters (53890423203).jpg",
@@ -143,10 +143,10 @@
     "licence": "CC BY 2.0",
     "credit": "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons",
     "sha1": "6441e04d4d2bafe743238f7c39c75d41ab79b1d6",
-    "checked_at": "2026-12-21T15:33:22+00:00"
+    "checked_at": "2026-12-21T15:40:41+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 1
+ "reaudits": 2
 }
