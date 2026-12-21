@@ -1,47 +1,5 @@
 {
  "cache": {
-  "9ace2cb65f2e3b69343e": {
-   "ok": false,
-   "why": "Bombay Natural History Society's Hornbill House building, unrelated to Tata Sons, RBI or Tata Trusts.",
-   "file": "Bombay Natural History Society, Hornbill House, Mumbai.jpg",
-   "at": "2026-12-10T17:07:35+00:00"
-  },
-  "b65702df0cfa30de84f0": {
-   "ok": false,
-   "why": "A house wren perched on a branch; unrelated to Tata Sons or RBI.",
-   "file": "House wren bombay hook nwr 6.3.20 DSC 6250.jpg",
-   "at": "2026-12-10T17:07:40+00:00"
-  },
-  "81378eb7c6d26c7e55f3": {
-   "ok": true,
-   "why": "Nvidia's own corporate sign with logo and address, the company in the story.",
-   "file": "Nvidia sign.jpg",
-   "at": "2026-12-10T17:22:57+00:00"
-  },
-  "612207af164c87ada3b5": {
-   "ok": true,
-   "why": "Portrait of a gray-haired man in glasses and leather jacket; file title names Jensen Huang, the story's subject.",
-   "file": "Jensen huang stanford 2026-04-30 010 (cropped 3).jpg",
-   "at": "2026-12-10T17:23:12+00:00"
-  },
-  "7eb2b665543040529be2": {
-   "ok": true,
-   "why": "Gray-haired man in glasses and black leather jacket; file title names Jensen Huang, the story's subject.",
-   "file": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg",
-   "at": "2026-12-10T17:23:17+00:00"
-  },
-  "9e2809ae7a69da5cc47c": {
-   "ok": true,
-   "why": "Close portrait of a gray-haired man in glasses and leather jacket; file title names Jensen Huang, the story's subject.",
-   "file": "Jensen huang stanford 2026-04-30 010 (cropped).jpg",
-   "at": "2026-12-10T17:23:23+00:00"
-  },
-  "641ddb0710c727394fe0": {
-   "ok": true,
-   "why": "Apple-branded MacStore storefront with Apple logo and sign, clearly visible in a mall.",
-   "file": "MacStore, Gran Plaza Mazatlán, 8 de julio de 2023.jpg",
-   "at": "2026-12-10T17:40:42+00:00"
-  },
   "0ab231e86a40677dee85": {
    "ok": true,
    "why": "The FBI's own J. Edgar Hoover headquarters building, the institution named in the story.",
@@ -8999,6 +8957,48 @@
    "why": "Plaza de Mayo in Buenos Aires, Argentina's government square, with an Argentine flag; correct country and place.",
    "file": "Argentina - Buenos Aires 039 - Casa Rosada & the Plaza de Mayo (6831882032).jpg",
    "at": "2026-12-21T22:19:51+00:00"
+  },
+  "25ca0c90fbdb0a0ba325": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers dominate; Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-21T22:50:54+00:00"
+  },
+  "3acdae9f766dc49a03cf": {
+   "ok": true,
+   "why": "West Front of the US Capitol, home of the House, at sunset",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-21T22:51:00+00:00"
+  },
+  "eced0cdebba97b34941a": {
+   "ok": true,
+   "why": "California State Capitol in Sacramento, the state government seat named in the story; clear view.",
+   "file": "California State Capitol 2021-06-22.jpg",
+   "at": "2026-12-21T22:51:21+00:00"
+  },
+  "e4d6b5ec572edc861cfa": {
+   "ok": false,
+   "why": "Cherry blossom trees and strollers dominate; Capitol dome is a tiny background detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-21T22:51:28+00:00"
+  },
+  "2433550c75ce50e0369c": {
+   "ok": true,
+   "why": "US Capitol dome and building at dusk, the Congress institution's own building.",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-21T22:51:32+00:00"
+  },
+  "5bd80c398f2684b8d2c4": {
+   "ok": false,
+   "why": "Puddle reflecting a faceted building; no signage or company identification visible, reader wouldn't connect it to the story.",
+   "file": "Puddle @ Headquarters of Japan Tobacco International @ Genève (50625367126).jpg",
+   "at": "2026-12-21T22:51:42+00:00"
+  },
+  "4e578a57da427fa54b8e": {
+   "ok": true,
+   "why": "Altria Group's headquarters building at 120 Park Avenue, New York, seen from street level",
+   "file": "Altria Building (8156028882).jpg",
+   "at": "2026-12-21T22:51:46+00:00"
   }
  },
  "days": {
@@ -9058,8 +9058,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 129,
-   "refused": 34,
+   "calls": 136,
+   "refused": 37,
    "error": 0
   }
  }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T07:19:22+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T07:38:49+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T07:39:30+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,52 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T22:50:44+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T22:52:16+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-19/-avengers-and-dune-eye-box-office-records-video",
-   "headline": "Avengers: Doomsday earns $75 million in previews, a record",
-   "claim": "S1",
-   "text": "Bloomberg's Chris Palmeri says disappointing reviews could affect the future of Disney's Marvel franchise.",
-   "why": "Describes a Bloomberg segment, not the previews record event",
-   "verdict": "line dropped",
-   "at": "2026-12-19T15:22:59+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-19/-avengers-and-dune-eye-box-office-records-video",
-   "headline": "Avengers: Doomsday earns $75 million in previews, a record",
-   "claim": "S2",
-   "text": "The discussion covered the competition for premium IMAX screens and Hollywood's reliance on big-budget blockbusters.",
-   "why": "Describes segment topics, not the previews record event",
-   "verdict": "line dropped",
-   "at": "2026-12-19T15:22:59+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
-   "headline": "Joe Terranova says the market this week shows stabilization",
-   "claim": "H",
-   "text": "Terranova described the market as abnormal yet resilient, and said the S&P 500 is about to do something it has never done before.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T15:22:59+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-   "headline": "SEC rescinds trade-through rule for national market system stocks",
-   "claim": "H",
-   "text": "SEC rescinds trade-through rule for national market system stocks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T15:22:59+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-   "headline": "SEC adopts amendments to drop two Regulation NMS trading rules",
-   "claim": "H",
-   "text": "SEC adopts amendments to drop two Regulation NMS trading rules",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T16:00:48+00:00"
-  },
   {
    "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
    "headline": "Mary Earps saves a penalty",
@@ -3753,6 +3710,49 @@
    "text": "Imperial Brands rejects £29bn takeover proposal from Altria and Japan Tobacco",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T22:19:41+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+   "headline": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
+   "claim": "W",
+   "text": "Imperial Brands shareholders see the board turn down the offer while it stays open to a higher one.",
+   "why": "Sources don't say shareholders see the rejection; prediction added",
+   "verdict": "line dropped",
+   "at": "2026-12-21T22:50:44+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/world/us-politics/article-us-house-passes-bill-for-stricter-ai-export-controls-nvidia-hearings/",
+   "headline": "US House passes bill tightening AI chip export controls",
+   "claim": "H",
+   "text": "The House vote follows the Nvidia controversy and cuts the White House's discretion over advanced chip sales, after the Senate backed tighter controls unanimously.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T22:50:44+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+   "headline": "Congress reauthorizes Section 702 surveillance",
+   "claim": "H",
+   "text": "The Senate voted 73-25 shortly after midnight Sunday to extend the program, which allows warrantless interception of foreigners' communications, and Trump is expected to sign.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T22:50:44+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
+   "headline": "SpaceX launches giant Starship rocket aiming to recover both stages",
+   "claim": "H",
+   "text": "SpaceX launches giant Starship rocket aiming to recover both stages",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T22:50:44+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+   "headline": "Epic Games bans AI training on its game code and content",
+   "claim": "H",
+   "text": "Epic Games bans AI training on its game code and content",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T22:50:44+00:00"
   }
  ]
 }
