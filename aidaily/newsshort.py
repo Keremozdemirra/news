@@ -753,6 +753,21 @@ CAP_BAND = 250  # tall enough for two 66 px lines
 LINE_CHARS, CHUNK_CHARS, CHUNK_WORDS = 21, 40, 7  # 66 px bold: about 21 letters fill the 840 px column
 
 
+def runs_of(words, hidden):
+    """The words outside the hidden spans, as one list per unbroken stretch: the word before a text card and the word after it were read as
+    one caption ("friends / Von der Leyen recalls", 17 Dec 2026)."""
+    out, open_ = [], False
+    for w in words:
+        if any(a - 0.05 <= w[1] < b for a, b in hidden):
+            open_ = False
+            continue
+        if not open_:
+            out.append([])
+            open_ = True
+        out[-1].append(w)
+    return out
+
+
 def chunks(words):
     """Caption chunks of at most two lines: a sentence end closes one, a comma closes one of three words or more, and a chunk never
     ends inside a protected phrase (the phrase moves to the next chunk whole)."""
@@ -772,8 +787,8 @@ def chunks(words):
                 out.append(cur[:keep])
                 cur = cur[keep:]
         cur.append(w)
-        end = w[0][-1:]
-        if end in ".!?" or (end in ",;:" and len(cur) >= 3 and (k + 1) not in inside):
+        end = w[0].rstrip("\"'\u201d\u2019)")[-1:]  # the full stop of a quoted sentence stands inside the quote marks
+        if (end and end in ".!?") or (end and end in ",;:" and len(cur) >= 3 and (k + 1) not in inside):
             out.append(cur)
             cur = []
     if cur:
@@ -792,10 +807,10 @@ def lines_of(chunk):
     return [ws[:best], ws[best:]]
 
 
-def caption_stream(tmp, words, total):
+def caption_stream(tmp, words, total, hidden=()):
     """The concat list that shows each word's caption for as long as it is the word being said (voicedbrief's method, this
     module's type)."""
-    chunks_ = chunks(words)
+    chunks_ = [c for run_ in runs_of(words, hidden) for c in chunks(run_)]
     d = Path(tmp) / "captions"
     d.mkdir(exist_ok=True)
     blank = BM.shoot("<!doctype html><html><body style='background:transparent'></body></html>", d / "blank.png", W, CAP_BAND)
@@ -1526,7 +1541,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         if pic.get("type_text"):
             timed.append((layers[f"type{k}"], 0.0, seconds + 0.3, 30))   # on to the cut: a fade-out inside the beat left it empty for 0.1 s
         if k == 0:
-            timed.append((layers["headline"], 0.0, min(seconds - 0.05, starts[0] + spoken[0][2] + 0.35), 0))
+            timed.append((layers["headline"], 0.0, min(seconds - 0.05, starts[0] + spoken[0][2] + 0.35, max(hook_end - 0.05, 0.5)), 0))  # gone when the captions start
             if "logo" in layers:
                 timed.append((layers["logo"], 0.0, min(seconds, 3.6), 0))
         if f"strap{k}" in layers:
@@ -1545,7 +1560,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
 
     cap_from = hook_end - 0.05  # captions take over where the headline leaves
     hidden = [(sh["t0"], sh["t1"]) for sh in plan if spec["pics"][sh["pic"]].get("type_text")]  # a text card IS the text: no captions over it
-    captions = caption_stream(tmp, [w for w in words if w[1] >= cap_from and not any(a - 0.05 <= w[1] < b for a, b in hidden)], total)
+    captions = caption_stream(tmp, [w for w in words if w[1] >= cap_from], total, hidden)
     assemble(tmp, beats, captions, wav, total, out_mp4, hidden)
     info = {"logo": spec.get("logo_chosen"), "seconds": round(total, 2), "beats": [(round(p["t0"], 2), round(p["t1"], 2), p["pic"]) for p in plan],
             "words": [(w, round(a, 2), round(b, 2)) for w, a, b in words], "starts": [round(x, 2) for x in starts]}
