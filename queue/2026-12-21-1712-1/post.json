@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-21-1712-1",
+ "batch": "2026-12-21-1712",
+ "n": 1,
+ "created": "2026-12-21T17:12:16+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 43% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Andrew Mountbatten-Windsor tells court a masked runner seemed a threat\n\nAndrew Mountbatten-Windsor · Politics\n\nMountbatten-Windsor was walking his dogs near his Norfolk home on 6 May when he spotted the man. He gave evidence by video link on Monday at Westminster Magistrates' Court in central London.\n\nReported by The Guardian; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-21-1712-1\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/uk-news/2026/dec/21/former-prince-andrew-tells-court-man-who-sprinted-at-land-rover-seemed-hostile-threat"
+ ],
+ "links": [
+  "https://www.scmp.com/news/world/europe/article/3378895/ex-prince-andrew-tells-court-balaclava-clad-man-seemed-hostile-threat",
+  "https://www.theguardian.com/uk-news/2026/dec/21/former-prince-andrew-tells-court-man-who-sprinted-at-land-rover-seemed-hostile-threat"
+ ],
+ "headlines": [
+  "Andrew Mountbatten-Windsor tells court a masked runner seemed a threat"
+ ],
+ "cover": "Andrew tells court masked runner seemed a threat",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.575,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Andrew Mountbatten-Windsor",
+ "person_role": "British former prince, Duke of York, brother of King Charles",
+ "image_query": "Land Rover Defender",
+ "orgs": [],
+ "venue": "Westminster Magistrates' Court",
+ "logo_names": [],
+ "dek": "Former Duke of York Andrew Mountbatten-Windsor said Alex Jenkinson wore a balaclava and sprinted toward his Land Rover in Norfolk.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mountbatten-Windsor said the man looked like a \"hostile threat\" when he saw him coming. Mountbatten-Windsor was walking his dogs near his Norfolk home on 6 May when he spotted the man. He gave evidence by video link on Monday at Westminster Magistrates' Court in central London. Few members of the royal family have appeared in court proceedings.",
+ "supported": "3ef0da4f25f9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-21T14:38:41+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-21T16:33:02+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/uk-news/2026/dec/21/former-prince-andrew-tells-court-man-who-sprinted-at-land-rover-seemed-hostile-threat",
+  "https://www.scmp.com/news/world/europe/article/3378895/ex-prince-andrew-tells-court-balaclava-clad-man-seemed-hostile-threat"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T17:12:16+00:00",
+ "story": ""
+}

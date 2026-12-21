@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-21-1713-1",
+ "batch": "2026-12-21-1713",
+ "n": 1,
+ "created": "2026-12-21T17:13:12+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Packers beat Dolphins 28-7 as Ty'Ron Hopper loses two front teeth\n\nGreen Bay Packers, Ty'Ron Hopper · Sport\n\nPackers linebacker Ty'Ron Hopper lost two front teeth in Green Bay's 28-7 win over the Miami Dolphins on Sunday. The Packers play the Chicago Bears on Friday.\n\nReported by ESPN; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-21-1713-1\n\nSend this on if you follow the Packers or the Dolphins.\n\n#greenbaypackers #tyronhopper #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins"
+ ],
+ "links": [
+  "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins",
+  "https://www.skysports.com/nfl/news/12040/13626462/green-bay-packers-linebacker-tyron-hopper-loses-two-front-teeth-in-win-over-miami-dolphins"
+ ],
+ "headlines": [
+  "Packers beat Dolphins 28-7 as Ty'Ron Hopper loses two front teeth"
+ ],
+ "share_for": "if you follow the Packers or the Dolphins",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.143,
+ "figure": "28-7",
+ "company": "Green Bay Packers",
+ "ticker": null,
+ "person": "Ty'Ron Hopper",
+ "person_role": "American linebacker, Green Bay Packers",
+ "image_query": "Lambeau Field",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Packers linebacker Ty'Ron Hopper lost two front teeth in Green Bay's 28-7 win over the Miami Dolphins on Sunday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Green Bay relied on running back Josh Jacobs in the win. Hopper suffered what Sky Sports called a freak injury. The Packers play the Chicago Bears on Friday.",
+ "supported": "243100df91ec",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-21T12:02:00+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-21T15:40:57+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 22,
+    "s": "28",
+    "quote": "… running back Josh Jacobs in a 28-7 win over the Miami Dolphins …",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 69,
+    "s": "28",
+    "quote": "… running back Josh Jacobs in a 28-7 win over the Miami Dolphins …",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins",
+  "https://www.skysports.com/nfl/news/12040/13626462/green-bay-packers-linebacker-tyron-hopper-loses-two-front-teeth-in-win-over-miami-dolphins"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T17:13:12+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

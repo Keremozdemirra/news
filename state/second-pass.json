@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T00:50:09+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T01:23:44+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T01:25:16+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T17:11:54+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T17:12:41+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-   "headline": "US clears way to deport thousands of Somali refugees without green cards",
-   "claim": "C",
-   "text": "US clears way to deport thousands of Somali refugees",
-   "why": "drops 'without green cards' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T10:44:15+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-   "headline": "SEC rescinds Regulation NMS Rules 611 and 610(e) on trade-throughs",
-   "claim": "H",
-   "text": "SEC rescinds Regulation NMS Rules 611 and 610(e) on trade-throughs",
-   "why": "610(e) covers locking and crossing, not trade-throughs",
-   "at": "2026-12-19T10:44:15+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
-   "headline": "ECB and Bank of Japan raise rates a week",
-   "claim": "C",
-   "text": "ECB, BOJ raise rates a week after the Fed",
-   "why": "adds 'after the Fed' not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T10:44:15+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-   "headline": "Supreme Court memo on Dobbs leak inquiry shows dispute with Justice Department",
-   "claim": "C",
-   "text": "Supreme Court memo shows Dobbs leak probe dispute",
-   "why": "drops 'with Justice Department' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T10:44:15+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-   "headline": "US clears way to deport thousands of Somali refugees without green cards",
-   "claim": "H",
-   "text": "US clears way to deport thousands of Somali refugees without green cards",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T10:44:15+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
-   "headline": "ECB and Bank of Japan raise rates a week",
-   "claim": "H",
-   "text": "ECB and Bank of Japan raise rates a week",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T10:44:15+00:00"
-  },
   {
    "url": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "headline": "Romania says drones hit three cargo ships in its Black Sea waters",
@@ -3756,6 +3705,57 @@
    "text": "PC Jeweller approves investment of up to ₹750 crore in new jewelry business",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T16:39:39+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+   "headline": "France's foreign minister briefly visits Gaza with seven aid trucks",
+   "claim": "C",
+   "text": "French minister visits Gaza with seven aid trucks",
+   "why": "Drops 'briefly' qualifier present in the headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T17:11:54+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+   "headline": "Imperial Brands rejects £29bn bid from Altria and Japan Tobacco",
+   "claim": "H",
+   "text": "Imperial Brands rejects £29bn bid from Altria and Japan Tobacco",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T17:11:54+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261221/p29#a261221p29",
+   "headline": "AT&T agrees to invest $75M in cybersecurity to settle FCC breach probe",
+   "claim": "H",
+   "text": "AT&T agrees to invest $75M in cybersecurity to settle FCC breach probe",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T17:11:54+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+   "headline": "France's foreign minister briefly visits Gaza with seven aid trucks",
+   "claim": "H",
+   "text": "Jean-Noël Barrot's crossing is the first by any foreign minister since the war began, made possible by Israel's new government.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T17:11:54+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2884",
+   "headline": "European Commission approves Toyota's joint control of cellcentric",
+   "claim": "H",
+   "text": "European Commission approves Toyota's joint control of cellcentric",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T17:11:54+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins",
+   "headline": "Packers beat Dolphins 28-7 as Ty'Ron Hopper loses two front teeth",
+   "claim": "C",
+   "text": "Packers beat Dolphins 28-7 as Hopper loses front teeth",
+   "why": "drops the qualifier 'two' from the headline's front teeth",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T17:12:41+00:00"
   }
  ]
 }

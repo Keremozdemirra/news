@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T17:06:56+00:00",
-   "url": "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sNDlRTmZLbFFsLWM5ZDN3bnBtSHBuNVcxNmpuU25NdDN2OE1uMEFPYXBFODJ0SU9wRHQ4cEJVbHB6dHJId3hidFFfM3hNU0t0VTZEUjlTbGpTOXotMnppUWdNUDRzUEViWS12TUt1THgtZkdxTHhxYXFBVFhPbDQ?oc=5",
-    "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-19T22:42:05+00:00",
    "url": "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
    "urls": [
@@ -423,6 +414,37 @@
      "evidence": "SEC EDGAR NetIncomeLoss CIK0001018724 10-Q filed 2026-10-30: 2025-10-01 to 2026-09-30 val 134779000000; year earlier 2024-10-01 to 2025-09-30 val 76482000000",
      "kind": "filing",
      "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-21T17:08:01+00:00",
+   "url": "https://www.techmeme.com/261221/p29#a261221p29",
+   "urls": [
+    "https://www.channelnewsasia.com/business/att-invest-75-million-in-cybersecurity-efforts-resolve-us-probe-6730356",
+    "https://www.techmeme.com/261221/p29#a261221p29"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "At&T reported revenue of $32.32 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $30.71 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000372/0000732717-26-000372-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0000732717 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 32322000000; year earlier 2025-07-01 to 2025-09-30 val 30709000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000732717/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "At&T reported net income of $891.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $9.31 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000372/0000732717-26-000372-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0000732717 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 891000000; year earlier 2025-07-01 to 2025-09-30 val 9314000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000732717/us-gaap/NetIncomeLoss.json",
      "src": "sec",
      "period": "2026-09-30"
     }
