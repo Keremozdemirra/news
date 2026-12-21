@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T17:52:39+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T17:54:14+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T18:29:32+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,110 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T10:45:22+00:00",
+   "checked": 7,
+   "held": 7,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T10:46:21+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
-   "headline": "Anthropic prepares to join the Nasdaq-100",
-   "claim": "H",
-   "text": "Anthropic prepares to join the Nasdaq-100",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T20:13:20+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/18/canada-s-supreme-court-strikes-down-random-traffic-stops-over-racial-profiling_6807650_4.html",
-   "headline": "Canada's Supreme Court voids Québec rule on random traffic stops",
-   "claim": "H",
-   "text": "Canada's Supreme Court voids Québec rule on random traffic stops",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T20:13:20+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211",
-   "headline": "Investor says Imperial Brands should seek £52 a share or walk away",
-   "claim": "H",
-   "text": "Investor says Imperial Brands should seek £52 a share or walk away",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T20:43:03+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/18/canada-s-supreme-court-strikes-down-random-traffic-stops-over-racial-profiling_6807650_4.html",
-   "headline": "Canada's Supreme Court voids Québec rule allowing random traffic stops",
-   "claim": "H",
-   "text": "The ruling came in a case from a Black Montreal man who was stopped repeatedly without ever receiving a ticket, and it addressed racial profiling.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T20:43:03+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211",
-   "headline": "Investor says Imperial Brands should demand £52 a share or walk away",
-   "claim": "H",
-   "text": "Investor says Imperial Brands should demand £52 a share or walk away",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T21:52:34+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
-   "headline": "Dow rises 1.23% to 49,574.63",
-   "claim": "C",
-   "text": "Dow rises 1.23% to 49,574.63 for a third day",
-   "why": "Adds 'for a third day', which the headline does not say.",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T22:27:48+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
-   "headline": "Trump says a meeting with Kim Jong-un will be scheduled next year",
-   "claim": "H",
-   "text": "Speaking as he met South Korea's president Lee Jae Myung, Trump said US troops could leave South Korea without a fair deal.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T22:27:48+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
-   "headline": "Dow rises 1.23% to 49,574.63 for a third straight session",
-   "claim": "C",
-   "text": "Dow rises 1.23% to 49,574.63 for third session",
-   "why": "drops 'straight'; headline means consecutive sessions",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T23:03:44+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-   "headline": "China reportedly cancels first Dune: Part Three screenings",
-   "claim": "H",
-   "text": "China reportedly cancels first Dune: Part Three screenings",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T23:03:44+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-   "headline": "Lazio score six goals against Frosinone",
-   "claim": "H",
-   "text": "Lazio score six goals against Frosinone",
-   "why": "Sources give no score; 'for six' is an idiom, not six goals",
-   "at": "2026-12-18T23:04:45+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-   "headline": "US sanctions Cuba's financial services, manufacturing and energy",
-   "claim": "H",
-   "text": "US sanctions Cuba's financial services, manufacturing and energy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T23:39:38+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "headline": "Gannon Ken Van Dyke is convicted of wire fraud in Polymarket case",
-   "claim": "H",
-   "text": "A jury cleared the soldier on four other counts; the special forces operative made over $400,000 betting on the Venezuela raid.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T23:39:38+00:00"
-  },
   {
    "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
    "headline": "Lazio score six against Frosinone",
@@ -3760,6 +3659,106 @@
    "text": "Jersey gain one-day international status",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T10:06:17+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261221/p14#a261221p14",
+   "headline": "Nscale data center in West Virginia partly collapses before construction pause",
+   "claim": "C",
+   "text": "Nscale West Virginia data center partly collapses",
+   "why": "drops 'before construction pause' timing from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T10:45:22+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/thailand-uncovers-migrant-ransom-camps-on-southern-islands",
+   "headline": "Thailand rescues 240 migrants from island camps in trafficking probe",
+   "claim": "C",
+   "text": "Thailand rescues 240 migrants from island camps",
+   "why": "drops 'in trafficking probe' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T10:45:22+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/thailand-uncovers-migrant-ransom-camps-on-southern-islands",
+   "headline": "Thailand rescues 240 migrants from island camps in trafficking probe",
+   "claim": "S1",
+   "text": "Warrants have been issued for three Thai nationals.",
+   "why": "source says 'had been issued'; copy says 'have been issued'",
+   "verdict": "line dropped",
+   "at": "2026-12-21T10:45:22+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261221/p14#a261221p14",
+   "headline": "Nscale data center in West Virginia partly collapses before construction pause",
+   "claim": "H",
+   "text": "Nscale data center in West Virginia partly collapses before construction pause",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T10:45:22+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+   "headline": "Ukraine says strikes on Crimean Bridge halt rail traffic",
+   "claim": "H",
+   "text": "Ukraine says strikes on Crimean Bridge halt rail traffic",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T10:45:22+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/thailand-uncovers-migrant-ransom-camps-on-southern-islands",
+   "headline": "Thailand rescues 240 migrants from island camps in trafficking probe",
+   "claim": "H",
+   "text": "Thailand rescues 240 migrants from island camps in trafficking probe",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T10:45:22+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/deutsche-telekom-to-bid-for-eu-support-for-bavarian-data-center",
+   "headline": "Deutsche Telekom and Bavaria will apply for EU funding for AI data center",
+   "claim": "H",
+   "text": "Deutsche Telekom and Bavaria will apply for EU funding for AI data center",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T10:45:22+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
+   "headline": "Japan's Supreme Court dismisses ex-inmate's appeal for voting rights",
+   "claim": "H",
+   "text": "Japan's Supreme Court dismisses ex-inmate's appeal for voting rights",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T10:45:22+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+   "headline": "Beirut port blast judge orders four former military officials detained",
+   "claim": "H",
+   "text": "Beirut port blast judge orders four former military officials detained",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T10:45:22+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/world/crime-legal/ai-powered-hacking-kits/",
+   "headline": "AI-powered hacking kits are boosting cybercriminals",
+   "claim": "H",
+   "text": "AI-powered hacking kits are boosting cybercriminals",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T10:45:22+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Jersey earn one-day international status",
+   "claim": "H",
+   "text": "Jersey earn one-day international status",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T10:46:21+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
+   "headline": "Manchester United lose at Arsenal, will be bottom at Christmas",
+   "claim": "H",
+   "text": "Sunday's defeat at Arsenal leaves the club last in the Premier League table on Christmas Day, and relegation fears are growing.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T10:46:21+00:00"
   }
  ]
 }

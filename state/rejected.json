@@ -9,16 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.lemonde.fr/en/international/article/2026/12/20/netanyahu-leads-street-protests-in-tel-aviv-against-eisenkot-government_6808738_4.html": {
-  "at": "2026-12-20T10:10:24+00:00",
-  "n": 2,
-  "why": "repeats recent headline R71"
- },
- "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html": {
-  "at": "2026-12-20T10:22:43+00:00",
-  "n": 2,
-  "why": "repeats recent headline R2"
- },
  "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live": {
   "at": "2026-12-20T12:07:55+00:00",
   "n": 2,
@@ -75,8 +65,8 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html": {
-  "at": "2026-12-20T23:53:30+00:00",
-  "n": 2,
+  "at": "2026-12-21T10:45:22+00:00",
+  "n": 1,
   "why": "not relevant to the audience"
  },
  "https://www.theguardian.com/sport/live/2026/dec/20/nfl-week-15-bengals-v-panthers-browns-v-giants-ravens-v-steelers-and-more-live": {
@@ -253,5 +243,25 @@
   "at": "2026-12-21T10:05:19+00:00",
   "n": 4,
   "why": "repeats recent headline R27"
+ },
+ "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-21T10:45:22+00:00",
+  "n": 2,
+  "why": "same event as story 4"
+ },
+ "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years": {
+  "at": "2026-12-21T10:45:22+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.theguardian.com/sport/2026/dec/21/pittsburgh-steelers-mike-mccarthy-nfl": {
+  "at": "2026-12-21T10:46:53+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.skysports.com/football/news/12040/13625649/raphinha-kylian-mbappe-and-jude-bellingham-in-the-goals-as-lazio-score-six-and-leverkusen-go-top-euro-debrief": {
+  "at": "2026-12-21T10:46:53+00:00",
+  "n": 1,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  }
 }

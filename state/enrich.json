@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T10:41:44+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-19T11:17:00+00:00",
    "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
    "urls": [

@@ -2832,17 +2832,17 @@
    "alarms": []
   },
   "2026-12-21": {
-   "attempted": 194,
-   "rejected": 141,
-   "voice_rejected": 26,
-   "copied_cut": 87,
+   "attempted": 211,
+   "rejected": 157,
+   "voice_rejected": 28,
+   "copied_cut": 96,
    "rejected_by": {
-    "voice_tells": 26,
-    "fact_mismatch": 9,
-    "other": 106
+    "voice_tells": 28,
+    "fact_mismatch": 10,
+    "other": 119
    },
    "models": {
-    "claude-sonnet-5-5": 194
+    "claude-sonnet-5-5": 211
    }
   }
  },
