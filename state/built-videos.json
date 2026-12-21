@@ -1170,5 +1170,73 @@
    "footage_seconds": 0,
    "footage": ""
   }
+ },
+ "2026-12-21-0746-3": {
+  "file": "2026-12-21-0905-trial-2026-12-21-0746-3/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-21T09:08:40+00:00",
+  "design": "d-6a746761f7",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 20.29,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 1.31,
+    "parts": {
+     "importance": 1.81,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Seoul Institute, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Seoul Institute, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     4.14,
+     0
+    ],
+    [
+     4.14,
+     8.4,
+     3
+    ],
+    [
+     8.4,
+     12.31,
+     0
+    ],
+    [
+     12.31,
+     16.26,
+     4
+    ],
+    [
+     16.26,
+     20.29,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:The National Assembly impeached Supreme Court Chief Justice Jo Hee-de, and the rally protests that",
+    "photo:pic0.jpg",
+    "card:Organizers say student councils from more than thirty universities are expected to join. The rally is",
+    "photo:pic0.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
+  }
  }
 }

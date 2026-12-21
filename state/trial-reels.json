@@ -2054,7 +2054,7 @@
    "permalink": "https://www.instagram.com/reel/Dg_77PhB4sV/",
    "published": "2026-12-16T06:14:50+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T21:21:29+00:00"
+   "metrics_at": "2026-12-21T09:08:49+00:00"
   },
   {
    "id": "2026-12-16-0853-trial-2026-12-16-0440-1",
@@ -2714,7 +2714,7 @@
    "permalink": "https://www.instagram.com/reel/DhDRRBmBpa9/",
    "published": "2026-12-17T13:19:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T21:21:29+00:00"
+   "metrics_at": "2026-12-21T09:08:49+00:00"
   },
   {
    "id": "2026-12-17-1554-trial-2026-12-17-0201-4",
@@ -3482,7 +3482,7 @@
    "permalink": "https://www.instagram.com/reel/DhGcqVph-cK/",
    "published": "2026-12-18T18:56:19+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T21:21:29+00:00"
+   "metrics_at": "2026-12-21T09:08:49+00:00"
   },
   {
    "id": "2026-12-18-2114-trial-2026-12-18-1830-2",
@@ -4282,7 +4282,79 @@
    "mode": "normal",
    "media_id": "18480937963188993",
    "permalink": "https://www.instagram.com/reel/DhM23RXM5ql/",
-   "published": "2026-12-21T06:40:45+00:00"
+   "published": "2026-12-21T06:40:45+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-21T09:08:49+00:00"
+  },
+  {
+   "id": "2026-12-21-0905-trial-2026-12-21-0746-3",
+   "post": "2026-12-21-0746-3",
+   "built": "2026-12-21T09:05:17+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 1.31,
+    "parts": {
+     "importance": 1.81,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "South Korean students plan 5,000-strong rally over chief justice impeachment\n\nOrganizers say student councils from more than 30 universities are expected to join the 5,000-strong rally on Wednesday. The rally protests the National Assembly's impeachment of Supreme Court Chief Justice Jo Hee-de.\n\nReported by The Straits Times.\nFull article and sources: boardread.news/s/2026-12-21-0746-3\nPhoto: Seoul Institute, CC BY 4.0, via Wikimedia Commons, edited. Archive photo from before this event. Voice: AI.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+   "seconds": 20.29,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 20.29,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.14,
+      0
+     ],
+     [
+      4.14,
+      8.4,
+      3
+     ],
+     [
+      8.4,
+      12.31,
+      0
+     ],
+     [
+      12.31,
+      16.26,
+      4
+     ],
+     [
+      16.26,
+      20.29,
+      0
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:The National Assembly impeached Supreme Court Chief Justice Jo Hee-de, and the rally protests that",
+     "photo:pic0.jpg",
+     "card:Organizers say student councils from more than thirty universities are expected to join. The rally is",
+     "photo:pic0.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-21T09:08:49+00:00",
+   "mode": "normal",
+   "media_id": "18041826911892858",
+   "permalink": "https://www.instagram.com/reel/DhNHzcjuPqF/",
+   "published": "2026-12-21T09:08:49+00:00"
   }
  ],
  "set_aside": {
