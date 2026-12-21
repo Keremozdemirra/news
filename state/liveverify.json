@@ -1,71 +1,5 @@
 {
  "checked": {
-  "2026-12-17-1700-1|threads|18032228315863880": {
-   "post": "2026-12-17-1700-1",
-   "platform": "threads",
-   "at": "2026-12-17T20:36:02+00:00",
-   "sent": "2026-12-17T20:13:00+00:00",
-   "findings": [
-    {
-     "code": "aspect",
-     "detail": "640x1136 is not 0.80:1",
-     "severity": "note",
-     "asset": "threads image 1"
-    },
-    {
-     "code": "edge_ink",
-     "detail": "ink within 72 px of the left edge: 140 px at x 65 to 69, y 854 to 1018",
-     "severity": "note",
-     "asset": "threads image 1"
-    }
-   ],
-   "assets": [
-    {
-     "label": "threads image 1",
-     "size": "640x1136",
-     "bytes": 36416,
-     "signals": {
-      "white": 0.028,
-      "bottom": 6.2,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-17-1848-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4vc4i6q5l26": {
-   "post": "2026-12-17-1848-1",
-   "platform": "bluesky",
-   "at": "2026-12-17T20:36:02+00:00",
-   "sent": "2026-12-17T20:13:05+00:00",
-   "findings": [
-    {
-     "code": "aspect",
-     "detail": "800x1000 is not 1.91:1",
-     "severity": "note",
-     "asset": "bluesky link card"
-    }
-   ],
-   "assets": [
-    {
-     "label": "bluesky link card",
-     "size": "800x1000",
-     "bytes": 45348,
-     "signals": {
-      "white": 0.024,
-      "bottom": 42.5,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
   "2026-12-17-1518-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4vf6gqh7d2e": {
    "post": "2026-12-17-1518-1",
    "platform": "bluesky",
@@ -3756,23 +3690,23 @@
   "2026-12-21-1640-1|og|2026-12-21-1640-1": {
    "post": "2026-12-21-1640-1",
    "platform": "og",
-   "at": "2026-12-21T20:05:41+00:00",
+   "at": "2026-12-21T20:36:16+00:00",
    "sent": "2026-12-21T19:02:30+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-21-1530-4|telegram|298": {
    "post": "2026-12-21-1530-4",
    "platform": "telegram",
-   "at": "2026-12-21T20:05:41+00:00",
+   "at": "2026-12-21T20:36:16+00:00",
    "sent": "2026-12-21T19:02:45+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "telegram video thumbnail: only 180 px wide: a thumbnail, not the media"
   },
   "2026-12-21-1746-4|youtube|None": {
@@ -3809,6 +3743,88 @@
    "status": "retry",
    "tries": 2,
    "detail": "the article page is not on the site yet"
+  },
+  "2026-12-21-top5|instagram|18130008062317769": {
+   "post": "2026-12-21-top5",
+   "platform": "instagram",
+   "at": "2026-12-21T20:36:16+00:00",
+   "sent": "2026-12-21T20:09:03+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1920",
+     "bytes": 463400,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.023,
+      "bottom": 14.9,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-21-top5|og|2026-12-21-top5": {
+   "post": "2026-12-21-top5",
+   "platform": "og",
+   "at": "2026-12-21T20:36:16+00:00",
+   "sent": "2026-12-21T20:09:03+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
+   "detail": "the article page is not on the site yet"
+  },
+  "2026-12-21-1530-2|threads|18104642120082819": {
+   "post": "2026-12-21-1530-2",
+   "platform": "threads",
+   "at": "2026-12-21T20:36:16+00:00",
+   "sent": "2026-12-21T20:11:15+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "threads image 1",
+     "size": "1080x1350",
+     "bytes": 209748,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.031,
+      "bottom": 107.1,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-21-1530-4|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n57dvieosq2z": {
+   "post": "2026-12-21-1530-4",
+   "platform": "bluesky",
+   "at": "2026-12-21T20:36:16+00:00",
+   "sent": "2026-12-21T20:11:35+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "bluesky video thumbnail",
+     "size": "1080x1920",
+     "bytes": 80728,
+     "signals": {
+      "white": 0.026,
+      "bottom": 8.8,
+      "plate": 0.003,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
   }
  },
  "open": {
@@ -3915,15 +3931,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-21T11:06:01+00:00",
-   "looked": 4,
-   "ok": 1,
-   "flaw": 0,
-   "unreadable": 3,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-21T11:35:42+00:00",
    "looked": 3,
@@ -4094,8 +4101,17 @@
    "unreadable": 4,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-21T20:36:16+00:00",
+   "looked": 6,
+   "ok": 3,
+   "flaw": 0,
+   "unreadable": 3,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-21T20:05:41+00:00"
+ "last_run": "2026-12-21T20:36:16+00:00"
 }

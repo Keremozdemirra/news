@@ -15,6 +15,7 @@
   "live-verify-unreadable",
   "missed-instagram-slot",
   "newsletter-missed",
+  "silent-instagram",
   "site",
   "trial-unavailable",
   "wf-ci"
@@ -28,6 +29,6 @@
   "missed-instagram-slot": "Instagram feed slot 12:00 UTC passed with no feed post.",
   "newsletter-missed": "The newsletter for Mon 21 Dec was not sent by 18:30 UTC.",
   "live-verify-flaw": "The live check found 6 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-17-2247-2 on instagram (old_design, manual): 2026-12-17-2247-2: the API cannot delete this post. Open https://www.instagram.com/p/DhEWl02GPIX/ in the Instagram app, ; 2026-12-17-2247-2 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-18-0607-3 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (5% of the height); no rendered file to compar; and 3 more. Trace: state/liveverify.json.",
-  "live-verify-unreadable": "76 platform copies could not be read back in 4 tries (e.g. 2026-12-17-1518-1|og|2026-12-17-1518-1); nothing was verified or deleted for them."
+  "live-verify-unreadable": "78 platform copies could not be read back in 4 tries (e.g. 2026-12-17-1518-1|og|2026-12-17-1518-1); nothing was verified or deleted for them."
  }
 }
