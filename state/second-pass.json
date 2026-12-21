@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T01:59:18+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T02:32:42+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T02:33:14+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T18:20:21+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T18:21:21+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-   "headline": "Bayern bounce back with a win over Bremen",
-   "claim": "H",
-   "text": "Bayern bounce back with a win over Bremen",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T10:47:23+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime",
-   "headline": "Malaysian banks cap some digital payments at RM10,000 ($2,400) per transaction",
-   "claim": "C",
-   "text": "Malaysian banks cap some digital payments at RM10,000",
-   "why": "drops 'per transaction' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T11:18:26+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-   "headline": "Nvidia's board tells Senator Cory Booker why Jensen Huang came back",
-   "claim": "H",
-   "text": "In a letter, the company laid out some of its dealings with Trump administration officials as it explained the quick return of its embattled chief.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T11:18:26+00:00"
-  },
   {
    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime",
    "headline": "Malaysian banks cap some digital payments at RM10,000 ($2,400) per transaction",
@@ -3756,6 +3730,31 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-21T17:44:38+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+   "headline": "Imperial Brands rejects £29bn takeover offer from Altria and Japan Tobacco",
+   "claim": "W",
+   "text": "Imperial Brands shareholders see the board turn down the offer while it stays open to a higher one.",
+   "why": "Sources don't say shareholders see anything; 'higher' is inferred.",
+   "verdict": "line dropped",
+   "at": "2026-12-21T18:20:21+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+   "headline": "Thai police open trafficking probe after migrants found on islands",
+   "claim": "H",
+   "text": "Thai police open trafficking probe after migrants found on islands",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T18:20:21+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/people/us-court-rejects-zoho-co-founder-sridhar-vembu-s-appeal-upholds-1-7-billion-bond-in-divorce-case-11797874835290.html",
+   "headline": "Zoho's Sridhar Vembu loses appeal against $1.7 billion bond order",
+   "claim": "H",
+   "text": "Zoho's Sridhar Vembu loses appeal against $1.7 billion bond order",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T18:20:21+00:00"
   }
  ]
 }

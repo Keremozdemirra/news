@@ -1,17 +1,5 @@
 {
  "cache": {
-  "9e58dc30a8edf3479a95": {
-   "ok": true,
-   "why": "Glass facade of the European Parliament's Espace Léopold complex in Brussels, an institution named in the story.",
-   "file": "Bruxelles - Espace Léopold (1).jpg",
-   "at": "2026-12-10T13:05:02+00:00"
-  },
-  "3aee8bdcd9eac8086694": {
-   "ok": true,
-   "why": "European Parliament's own Brussels complex, with Parlamentarium and Hemicycle visitor signs, matching a named institution in the story.",
-   "file": "Bruxelles - Espace Léopold (2).jpg",
-   "at": "2026-12-10T13:05:43+00:00"
-  },
   "dbcec1e707451eca40bd": {
    "ok": true,
    "why": "European Parliament building in Brussels with EU flag, an institution named in the story.",
@@ -8999,6 +8987,18 @@
    "why": "The White House north facade and lawn, the named institution's own building.",
    "file": "White House side view (2024).jpg",
    "at": "2026-12-21T17:45:58+00:00"
+  },
+  "659b2f086647bfcee889": {
+   "ok": true,
+   "why": "Altria's own building at 120 Park Avenue, Manhattan, shot from street level.",
+   "file": "Altria Building (8156028882).jpg",
+   "at": "2026-12-21T18:20:50+00:00"
+  },
+  "c5bd91b99c5fc9dec7c1": {
+   "ok": true,
+   "why": "Exterior of SoFi Stadium at night, the Rams' home ground named in the story",
+   "file": "SoFi Stadium June 26, 2020.jpg",
+   "at": "2026-12-21T18:21:26+00:00"
   }
  },
  "days": {
@@ -9058,7 +9058,7 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 98,
+   "calls": 100,
    "refused": 26,
    "error": 0
   }

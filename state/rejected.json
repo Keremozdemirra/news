@@ -9,16 +9,6 @@
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.theguardian.com/sport/live/2026/dec/20/nfl-week-15-bengals-v-panthers-browns-v-giants-ravens-v-steelers-and-more-live": {
-  "at": "2026-12-20T18:16:12+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
- "https://www.bbc.co.uk/sport/rugby-union/articles/cklye02l0w18o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-20T18:16:12+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.theguardian.com/sport/live/2026/dec/20/pdc-world-darts-second-round-beau-greaves-and-luke-littler-in-action-live": {
   "at": "2026-12-20T19:22:40+00:00",
   "n": 2,
@@ -348,5 +338,10 @@
   "at": "2026-12-21T17:48:36+00:00",
   "n": 2,
   "why": "headline: title case headline, not relevant to the audience"
+ },
+ "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": {
+  "at": "2026-12-21T18:20:54+00:00",
+  "n": 2,
+  "why": "repeats recent headline R15"
  }
 }

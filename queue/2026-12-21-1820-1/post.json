@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-21-1820-1",
+ "batch": "2026-12-21-1820",
+ "n": 1,
+ "created": "2026-12-21T18:20:59+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU and UK agree to postpone 10% tariff on electric cars again\n\nBrussels and London announced a deal that averts a post-Brexit 10% levy on electric vehicles that was due to take effect from January. The delay gives relief to the region's carmakers, which are under pressure.\n\nReported by Le Monde in English; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-21-1820-1\n\nSend this on if you build or sell electric vehicles in Europe.\n\n#tariffs #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/21/eu-and-uk-agree-to-delay-electric-car-tariffs_6809893_4.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
+  "https://www.lemonde.fr/en/international/article/2026/12/21/eu-and-uk-agree-to-delay-electric-car-tariffs_6809893_4.html"
+ ],
+ "headlines": [
+  "EU and UK agree to postpone 10% tariff on electric cars again"
+ ],
+ "cover": "EU and UK postpone 10% electric car tariff again",
+ "share_for": "if you build or sell electric vehicles in Europe",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.049,
+ "figure": "10%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "electric car charging",
+ "orgs": [
+  "European Union"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Brussels and London announced a deal that averts a post-Brexit 10% levy on electric vehicles that was due to take effect from January.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The delay gives relief to the region's carmakers, which are under pressure.",
+ "supported": "640010bf0967",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-21T15:37:08+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-21T17:32:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 63,
+    "s": "10%",
+    "quote": "… coming into force of a post-Brexit 10% levy that was due to …",
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/21/eu-and-uk-agree-to-delay-electric-car-tariffs_6809893_4.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/21/eu-and-uk-agree-to-delay-electric-car-tariffs_6809893_4.html",
+  "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T18:20:59+00:00",
+ "story": ""
+}
