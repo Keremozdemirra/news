@@ -57,7 +57,7 @@ def chrome(args, out=None, timeout=60, tries=2):
             Path(out).unlink(missing_ok=True)  # so a file found afterwards was written by this call
         with tempfile.TemporaryDirectory() as profile:
             try:
-                r = subprocess.run([CHROME, "--headless=new", "--disable-gpu", f"--user-data-dir={profile}", *args],
+                r = subprocess.run([CHROME, "--headless=new", "--use-mock-keychain", "--disable-gpu", f"--user-data-dir={profile}", *args],
                                    capture_output=True, text=True, errors="replace", timeout=timeout)
             except subprocess.TimeoutExpired:
                 if attempt == tries:
@@ -83,7 +83,7 @@ def shoot(html_text, png, w, h):
 def pdf(html_text, out_pdf):
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False) as f:
         f.write(html_text)
-    subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--virtual-time-budget=6000",
+    subprocess.run([CHROME, "--headless=new", "--use-mock-keychain", "--disable-gpu", "--no-pdf-header-footer", "--virtual-time-budget=6000",
                     f"--print-to-pdf={out_pdf}", f"file://{f.name}"], check=True, capture_output=True, timeout=90)
     Path(f.name).unlink()
 

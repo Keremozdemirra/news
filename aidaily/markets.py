@@ -44,7 +44,7 @@ def file():
 
 UA = {"User-Agent": "boardread.news build (+https://boardread.news/about/)"}
 ECB_HIST = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
-ECB_DFR = "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1&format=csvdata"
+ECB_DFR = "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?lastNObservations=6&format=csvdata"
 TREASURY = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml"
             "?data=daily_treasury_yield_curve&field_tdr_date_value_month={ym}")
 # the brackets are percent-encoded: an unencoded query stalled on the Actions runner while the API root answered at once
@@ -237,8 +237,11 @@ def parse_pink(xlsx_bytes):
     return out
 
 
-def parse_dfr(csv_text):
-    r = next(csv.DictReader(io.StringIO(csv_text)))
+def parse_dfr(csv_text, today=None):
+    """The rate in force. The ECB lists a decided rate under the day it takes effect: 2.75% from 23 Dec stood in the closes of 17, 18 and
+    21 Dec 2026 while 2.50% applied."""
+    today = today or datetime.now(timezone.utc).date().isoformat()
+    r = max((r for r in csv.DictReader(io.StringIO(csv_text)) if r["TIME_PERIOD"] <= today), key=lambda r: r["TIME_PERIOD"])
     return {"value": float(r["OBS_VALUE"]), "since": r["TIME_PERIOD"]}
 
 

@@ -227,7 +227,8 @@
    "bluesky": "newsfromgoogle.bsky.social",
    "checked": "2026-12-12",
    "page": "https://bsky.app/profile/newsfromgoogle.bsky.social",
-   "note": "Bluesky verification badge: valid; 'Official source for the latest news and updates from across Google'"
+   "note": "Bluesky verification badge: valid; 'Official source for the latest news and updates from across Google'",
+   "commercial": true
   },
   {
    "label": "Israel Defense Forces",
@@ -1224,7 +1225,8 @@
    "bluesky": "wnba.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/wnba.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "NBA",
@@ -1234,7 +1236,8 @@
    "bluesky": "nba.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/nba.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "National Women's Soccer League",
@@ -1244,7 +1247,8 @@
    "bluesky": "nwslsoccer.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/nwslsoccer.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "US women's national soccer team",
@@ -1254,7 +1258,8 @@
    "bluesky": "uswnt.ussoccer.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/uswnt.ussoccer.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "US men's national soccer team",
@@ -1264,7 +1269,8 @@
    "bluesky": "usmnt.ussoccer.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/usmnt.ussoccer.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "Professional Women's Hockey League",
@@ -1274,7 +1280,8 @@
    "bluesky": "thepwhl.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/thepwhl.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "New York Mets",
@@ -1284,7 +1291,8 @@
    "bluesky": "mets.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/mets.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "Boston Red Sox",
@@ -1294,7 +1302,8 @@
    "bluesky": "redsox.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/redsox.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "Seattle Sounders",
@@ -1304,7 +1313,8 @@
    "bluesky": "soundersfc.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/soundersfc.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "Manchester City",
@@ -1315,7 +1325,8 @@
    "bluesky": "mancity.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/mancity.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "Newcastle United",
@@ -1325,7 +1336,8 @@
    "bluesky": "newcastleunited.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/newcastleunited.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "FC St. Pauli",
@@ -1335,7 +1347,8 @@
    "bluesky": "fcstpauli.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/fcstpauli.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "PlayStation",
@@ -1345,7 +1358,8 @@
    "bluesky": "playstation.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/playstation.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "Valve",
@@ -1355,7 +1369,8 @@
    "bluesky": "valvesoftware.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/valvesoftware.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "Unity",
@@ -1365,7 +1380,8 @@
    "bluesky": "unity.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/unity.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "SAP",
@@ -1375,7 +1391,8 @@
    "bluesky": "sap.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/sap.com",
-   "note": "no badge; the handle is the institution's own domain, so the domain proves control"
+   "note": "no badge; the handle is the institution's own domain, so the domain proves control",
+   "commercial": true
   },
   {
    "label": "GSK",
@@ -1385,7 +1402,8 @@
    "bluesky": "gsk.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/gsk.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "Mozilla",
@@ -1395,7 +1413,8 @@
    "bluesky": "mozilla.org",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/mozilla.org",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "GitHub",
@@ -1405,7 +1424,8 @@
    "bluesky": "github.com",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/github.com",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "Cloudflare",
@@ -1415,7 +1435,8 @@
    "bluesky": "cloudflare.social",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/cloudflare.social",
-   "note": "Bluesky verification badge: valid"
+   "note": "Bluesky verification badge: valid",
+   "commercial": true
   },
   {
    "label": "Octopus Energy",
@@ -1425,7 +1446,8 @@
    "bluesky": "octopus.energy",
    "checked": "2026-12-13",
    "page": "https://bsky.app/profile/octopus.energy",
-   "note": "no badge; the handle is the institution's own domain, so the domain proves control"
+   "note": "no badge; the handle is the institution's own domain, so the domain proves control",
+   "commercial": true
   },
   {
    "label": "United24",

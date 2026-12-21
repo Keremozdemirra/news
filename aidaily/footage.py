@@ -381,17 +381,28 @@ def ecav_candidates(post, now):
             holders = [h.get("content") for h in (it.get("copyright") or {}).get("holders") or [] if h.get("language") == "EN"]
             title, summary = _strip(_lang(it.get("titles"))), _strip(_lang(it.get("summaries")))
             yield {"source": "ecav", "id": it["reference"], "title": f"{title}: {summary}"[:200], "desc": summary,
-                   "date": _dt(it.get("startDateTime")) or _dt(it.get("timestamp")), "creator": "European Union",
-                   "licence": "CC BY 4.0", "url": files.get("H264_1080") or files.get("H264_720") or "", "max_days": 2 * EVENT_DAYS,  # archive-quality matches on a long summary were junk
+                   "date": _dt(it.get("startDateTime")) or _dt(it.get("timestamp")), "creator": ecav_terms(holders)[1],
+                   "licence": ecav_terms(holders)[0], "url": files.get("H264_1080") or files.get("H264_720") or "", "max_days": 2 * EVENT_DAYS,  # archive-quality matches on a long summary were junk
                    "holders": holders, "scopes": (it.get("copyright") or {}).get("scopes") or [],
                    "embargo": (it.get("embargo") or "").strip(), "downloadable": bool(it.get("isDownloadable")),
                    "page": ECAV_PAGE + it["reference"]}
 
 
+# The Commission's library also carries the host's own pictures of a summit. The US State Department filmed the G20 in Miami (Dec 2026): a work
+# of the US government, in the public domain, and the library names the holder. "Host G7" and every other holder stay refused.
+ECAV_HOLDERS = {"European Union": "CC BY 4.0", "US Department of State": "public domain (US Department of State)"}
+
+
+def ecav_terms(holders):
+    """(licence, author) of a library item by its one named holder; the EU's own terms when the holder is another (ecav_check refuses it)."""
+    one = holders[0] if len(holders) == 1 and holders[0] in ECAV_HOLDERS else "European Union"
+    return ECAV_HOLDERS[one], one
+
+
 def ecav_check(c):
     out = []
-    if c["holders"] != ["European Union"] or c["scopes"]:
-        out.append(f"copyright is not the EU's alone ({c['holders']}, {c['scopes']})")
+    if len(c["holders"]) != 1 or c["holders"][0] not in ECAV_HOLDERS or c["scopes"]:
+        out.append(f"copyright is not one open holder's ({c['holders']}, {c['scopes']})")
     if not c["downloadable"] or not c["url"]:
         out.append("no downloadable MP4")
     if c["embargo"]:
@@ -487,17 +498,25 @@ TV_REPOSTERS = re.compile(r"\.(?:senate|house)\.gov$", re.I)
 
 
 def own_video_entries():
-    return [e for e in json.loads(OWN_FILE.read_text())["entries"] if not TV_REPOSTERS.search(e.get("bluesky") or "")]
+    # a company's or a club's trailer on its own account is its copyright, not a licence to re-publish it (the GTA VI Reel, Dec 2026): only
+    # offices and public bodies are read
+    return [e for e in json.loads(OWN_FILE.read_text())["entries"]
+            if not e.get("commercial") and not TV_REPOSTERS.search(e.get("bluesky") or "")]
+
+
+def commercial_accounts():
+    """Labels of the companies and clubs whose clips are no longer used; a clip recorded before that leaves the library too."""
+    return {e["label"] for e in json.loads(OWN_FILE.read_text())["entries"] if e.get("commercial")}
+
+
+def names_account(post, aliases):
+    text = " ".join([post["headlines"][0], post.get("company") or "", post.get("person") or ""])
+    return any(re.search(rf"(?<![A-Za-z]){re.escape(a)}(?![A-Za-z])", text, 0 if len(a) <= 4 else re.I) for a in aliases)
 
 
 def own_entries(post):
     """The registry entries whose alias the story names (headline, company or person). Aliases of 4 letters or fewer match case-sensitively."""
-    text = " ".join([post["headlines"][0], post.get("company") or "", post.get("person") or ""])
-    out = []
-    for e in own_video_entries():
-        if any(re.search(rf"(?<![A-Za-z]){re.escape(a)}(?![A-Za-z])", text, 0 if len(a) <= 4 else re.I) for a in e["aliases"]):
-            out.append(e)
-    return out
+    return [e for e in own_video_entries() if names_account(post, e["aliases"])]
 
 
 def own_relevance(post, c):

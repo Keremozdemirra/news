@@ -73,7 +73,8 @@ jobs:
             ~/apt-archives
             ~/ffmpeg-static
             ~/.npm
-          key: tools-${{ runner.os }}-ffmpeg-claude-v2
+            ~/whisper
+          key: tools-${{ runner.os }}-ffmpeg-claude-whisper-v3
       # restyle (inside Publish) draws a queued card again in the current cover system and converts the PNG with ffmpeg (render.jpeg; this
       # runner has no sips). Without it every redraw failed with FileNotFoundError 'ffmpeg' and the post went back to the site
       # (2026-12-08-1806-1, the 20:00 Instagram slot). The cache above makes this a few seconds after the first run.
@@ -143,7 +144,7 @@ jobs:
         run: |
           if python3 -m aidaily shorts due; then
             python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
-            scripts/ensure-tools.sh ffmpeg claude
+            scripts/ensure-tools.sh ffmpeg claude whisper
             # the script runs as a child: its PATH change is not ours, so the CLI directory is added here for this step
             export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
             [ -d media ] || scripts/media.sh pull
@@ -175,7 +176,7 @@ jobs:
         run: |
           if python3 -m aidaily trial due; then
             python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
-            scripts/ensure-tools.sh ffmpeg claude
+            scripts/ensure-tools.sh ffmpeg claude whisper
             export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
             [ -d media ] || scripts/media.sh pull
             if python3 -m aidaily trial build; then
