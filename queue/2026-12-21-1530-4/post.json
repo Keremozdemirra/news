@@ -122,6 +122,13 @@
    "reply": {
     "id": "17921003976513135"
    }
+  },
+  "telegram": {
+   "id": "298",
+   "url": "https://t.me/boardread/298",
+   "at": "2026-12-21T19:02:45+00:00",
+   "video": true,
+   "format": "video"
   }
  }
 }
