@@ -8795,6 +8795,12 @@
    "why": "Aerial view of a city street with a glass-faceted building in Bulgaria, not La Poste or France.",
    "file": "The European Commission in Bulgaria (37850509161).jpg",
    "at": "2026-12-21T11:24:27+00:00"
+  },
+  "68ab15603e4834163347": {
+   "ok": false,
+   "why": "A white colonial-style hotel on a street, apparently West African; not La Poste's French operations.",
+   "file": "Hotel de la Poste exterior.jpg",
+   "at": "2026-12-21T11:32:58+00:00"
   }
  },
  "days": {
@@ -8854,8 +8860,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 55,
-   "refused": 16,
+   "calls": 56,
+   "refused": 17,
    "error": 0
   }
  }

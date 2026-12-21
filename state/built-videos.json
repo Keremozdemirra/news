@@ -1,149 +1,4 @@
 {
- "2026-12-18-0607-3": {
-  "file": "2026-12-18-0921-short-2026-12-18-0607-3/short.mp4",
-  "lane": "short",
-  "at": "2026-12-18T09:21:05+00:00",
-  "design": "d-6a746761f7",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 18.29,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 4.44,
-    "parts": {
-     "importance": 2.94,
-     "people": 1.0,
-     "quotes": 1.0,
-     "audience": 2.0,
-     "pictures": -2.5
-    },
-    "threshold": 7.5,
-    "left": 11,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credit": "Photo: Office of the Vice President of the Philippines, Public domain, via Wikimedia Commons | Map: Natural Earth, public domain",
-   "beats": [
-    [
-     0.0,
-     2.95,
-     0
-    ],
-    [
-     2.95,
-     5.99,
-     4
-    ],
-    [
-     5.99,
-     10.07,
-     1
-    ],
-    [
-     10.07,
-     14.2,
-     0
-    ],
-    [
-     14.2,
-     18.29,
-     5
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:The Senate, sitting as an impeachment court, has barred Sara Duterte from politics for life",
-    "card:(12.0, 123.0, 'Philippines')",
-    "photo:pic0.jpg",
-    "card:She adds that she did not lobby for votes"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
- "2026-12-18-0713-1": {
-  "file": "2026-12-18-1025-trial-2026-12-18-0713-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-18T10:34:14+00:00",
-  "design": "d-6a746761f7",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 19.67,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 6.74,
-    "parts": {
-     "importance": 1.73,
-     "breaking": 1.5,
-     "quotes": 1.0,
-     "complexity": 0.51,
-     "audience": 2.0
-    },
-    "threshold": 9.5,
-    "left": 10,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Neoalpha, CC0, via Wikimedia Commons",
-    "Photo: iTurtle, CC BY 3.0, via Wikimedia Commons. Edited",
-    "Map: Natural Earth, public domain"
-   ],
-   "credit": "Photo: Neoalpha, CC0, via Wikimedia Commons | Photo: iTurtle, CC BY 3.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
-   "beats": [
-    [
-     0.0,
-     3.96,
-     0
-    ],
-    [
-     3.96,
-     7.16,
-     1
-    ],
-    [
-     7.16,
-     9.22,
-     2
-    ],
-    [
-     9.22,
-     11.38,
-     3
-    ],
-    [
-     11.38,
-     15.49,
-     2
-    ],
-    [
-     15.49,
-     19.67,
-     0
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
-    "photo:pic2.jpg",
-    "card:(36.487002, 127.282234, 'Sejong')",
-    "photo:pic2.jpg",
-    "photo:pic0.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
  "2026-12-17-2247-3": {
   "file": "2026-12-18-1241-trial-2026-12-17-2247-3/reel.mp4",
   "lane": "trial",
@@ -1237,6 +1092,82 @@
    "silent_build": false,
    "footage_seconds": 0,
    "footage": ""
+  }
+ },
+ "2026-12-21-1124-5": {
+  "file": "2026-12-21-1135-short-2026-12-21-1124-5/short.mp4",
+  "lane": "short",
+  "at": "2026-12-21T11:35:18+00:00",
+  "design": "d-6a746761f7",
+  "info": {
+   "structure": "figure",
+   "layout": "newsshort",
+   "seconds": 21.65,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.79,
+    "parts": {
+     "importance": 1.89,
+     "quotes": 1.0,
+     "complexity": 1.0,
+     "audience": 2.4,
+     "pictures": -2.5
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Video: European Union, CC BY 4.0, via the European Commission Audiovisual Service. Edited"
+   ],
+   "credit": "Video: European Union, CC BY 4.0, via the European Commission Audiovisual Service. Edited",
+   "beats": [
+    [
+     0.0,
+     3.79,
+     0
+    ],
+    [
+     3.79,
+     7.38,
+     4
+    ],
+    [
+     7.38,
+     10.89,
+     0
+    ],
+    [
+     10.89,
+     14.41,
+     5
+    ],
+    [
+     14.41,
+     17.76,
+     0
+    ],
+    [
+     17.76,
+     21.65,
+     6
+    ]
+   ],
+   "beat_keys": [
+    "photo:clip.jpg",
+    "card:The Commission cleared the plans under EU State aid rules for the period 2026 to 2030",
+    "photo:clip.jpg",
+    "card:The Commission says the €3 billion compensates La Poste",
+    "photo:clip.jpg",
+    "card:Territorial presence, and press transport and distribution"
+   ],
+   "silent_build": false,
+   "footage_seconds": 10.65,
+   "footage": "ecav-i-299601"
   }
  }
 }

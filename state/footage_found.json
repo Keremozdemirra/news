@@ -318,6 +318,29 @@
    "audio": false,
    "alt": "SpaceX Super Heavy Booster KSC Arrival",
    "checked": "2026-12-20"
+  },
+  {
+   "id": "ecav-i-299601",
+   "source": "ecav",
+   "url": "https://vod.prd.commavservices.eu/01/299601/01a2984d-5751-7eae-b757-4dff910bc96b/1080p-qaa.mp4?latest=0011701774",
+   "file": "I-299601",
+   "licence": "CC BY 4.0",
+   "author": "European Union",
+   "page": "https://audiovisual.ec.europa.eu/en/video/I-299601",
+   "date": "2026-12-21",
+   "start": 16.0,
+   "seconds": 40,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "European Commission approves \u20ac3 billion French aid for La Poste"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "EC Midday press briefing of 21/12/2026: STATE AID - Commission clears \u20ac3 billion French compensation for La Poste's three public service missions: Q&A",
+   "desk": true,
+   "checked": "2026-12-21"
   }
  ]
 }

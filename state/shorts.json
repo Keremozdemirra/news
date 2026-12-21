@@ -947,13 +947,48 @@
    "video_id": "gKBXipugWOc",
    "url": "https://youtube.com/shorts/gKBXipugWOc",
    "playlist": "PLNfVkKg_xFYE"
+  },
+  "2026-12-21-1124-5": {
+   "at": "2026-12-21T11:35:15+00:00",
+   "headline": "European Commission approves €3 billion French aid for La Poste",
+   "structure": "figure",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.79,
+    "parts": {
+     "importance": 1.89,
+     "quotes": 1.0,
+     "complexity": 1.0,
+     "audience": 2.4,
+     "pictures": -2.5
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage": "ecav-i-299601",
+   "footage_seconds": 10.65,
+   "claim": "",
+   "claim_words": 0,
+   "title": "EU approves €3 billion French aid for La Poste",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-21-1135-short-2026-12-21-1124-5",
+   "video_id": "y47gSeF5a8U",
+   "url": "https://youtube.com/shorts/y47gSeF5a8U",
+   "playlist": "PLNfVkKg_xFYE"
   }
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
  "build_error": "2026-12-21-0453-1: no picture of the story's subject under CC0, CC BY or public domain",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
- "last_structure": "story",
+ "last_structure": "figure",
  "brief_day": "2026-11-29",
  "failures": {
   "2026-12-19": {
