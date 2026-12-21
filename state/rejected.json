@@ -1,23 +1,8 @@
 {
- "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html": {
-  "at": "2026-12-20T19:22:22+00:00",
-  "n": 2,
-  "why": "repeats recent headline R15"
- },
  "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html": {
   "at": "2026-12-21T10:45:22+00:00",
   "n": 1,
   "why": "not relevant to the audience"
- },
- "https://www.theguardian.com/sport/live/2026/dec/20/pdc-world-darts-second-round-beau-greaves-and-luke-littler-in-action-live": {
-  "at": "2026-12-20T19:22:40+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bbc.co.uk/iplayer/episode/m00361vh?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-20T19:22:40+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964": {
   "at": "2026-12-20T20:26:54+00:00",
@@ -348,5 +333,20 @@
   "at": "2026-12-21T18:54:14+00:00",
   "n": 1,
   "why": "headline: title case headline, not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html": {
+  "at": "2026-12-21T19:29:07+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/": {
+  "at": "2026-12-21T19:29:07+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates": {
+  "at": "2026-12-21T19:29:15+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

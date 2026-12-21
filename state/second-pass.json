@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T03:11:07+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T03:43:52+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T03:44:37+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T19:28:06+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T19:29:15+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-   "headline": "Rubio clears deportation of thousands of Somali refugees without green cards",
-   "claim": "S1",
-   "text": "The State Department says Somali refugees present a \"persistent terrorist threat\" to the US.",
-   "why": "BBC source says 'claims', copy says 'says'",
-   "verdict": "line dropped",
-   "at": "2026-12-19T11:53:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
-   "headline": "ECB and Bank of Japan raise rates a week after the Fed",
-   "claim": "W",
-   "text": "Borrowers tied to ECB and Bank of Japan rates face higher costs.",
-   "why": "Sources state rate hikes, not borrowers or higher borrowing costs.",
-   "verdict": "line dropped",
-   "at": "2026-12-19T12:28:41+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
-   "headline": "Coons expects Senate hearing on origins of Iran war",
-   "claim": "H",
-   "text": "Coons expects Senate hearing on origins of Iran war",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T12:28:41+00:00"
-  },
   {
    "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
    "headline": "Thomas Massie leaves Congress in January",
@@ -3754,6 +3728,32 @@
    "text": "Imperial Brands rejects £29 billion bid from Altria and Japan Tobacco",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T18:53:52+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/",
+   "headline": "Togo opposition calls nationwide protests from January 13",
+   "claim": "S1",
+   "text": "Bolloré denies the charges.",
+   "why": "source does not say Bolloré denies the charges",
+   "verdict": "line dropped",
+   "at": "2026-12-21T19:28:06+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/",
+   "headline": "Togo opposition calls nationwide protests from January 13",
+   "claim": "S2",
+   "text": "Fabre has questioned Gnassingbé's role in the affair.",
+   "why": "source never names Fabre or says he questioned the role",
+   "verdict": "line dropped",
+   "at": "2026-12-21T19:28:06+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/",
+   "headline": "Togo opposition calls nationwide protests from January 13",
+   "claim": "H",
+   "text": "Togo opposition calls nationwide protests from January 13",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T19:28:06+00:00"
   }
  ]
 }

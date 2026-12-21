@@ -1,23 +1,5 @@
 {
  "cache": {
-  "57ec28bbae23f9ab851f": {
-   "ok": true,
-   "why": "Facade of the European Parliament's Espace Léopold building in Brussels, an institution named in the story.",
-   "file": "Bruxelles - Espace Léopold.jpg",
-   "at": "2026-12-10T13:07:00+00:00"
-  },
-  "117ccda0ccda5106d982": {
-   "ok": false,
-   "why": "Handshake in a lounge; the man beside the Commission president is unnamed and equally prominent.",
-   "file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-05).jpg",
-   "at": "2026-12-10T13:07:40+00:00"
-  },
-  "8f8a4c04c71c478258c4": {
-   "ok": true,
-   "why": "Berlaymont building, the European Commission's headquarters in Brussels, which the story names.",
-   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
-   "at": "2026-12-10T13:07:48+00:00"
-  },
   "d0c01ffc3fec4a548c69": {
    "ok": true,
    "why": "Berlaymont building, the European Commission's headquarters, with EU flags in front",
@@ -8999,6 +8981,24 @@
    "why": "Man at a Prime Minister's Office podium before Israeli flags; file title names Netanyahu, the story's subject.",
    "file": "Benjamin Netanyahu (25968752048).jpg",
    "at": "2026-12-21T19:08:34+00:00"
+  },
+  "d033380ba2e8f4718319": {
+   "ok": true,
+   "why": "Altria's headquarters building at 120 Park Avenue, Manhattan, one of the named companies",
+   "file": "Altria Building (8156028882).jpg",
+   "at": "2026-12-21T19:28:19+00:00"
+  },
+  "0c4bc1c0271cdc177886": {
+   "ok": false,
+   "why": "Historic Pownalborough Courthouse in Maine; unrelated to Vembu, Zoho, or the California case.",
+   "file": "Pownalborough Courthouse in 2023.jpg",
+   "at": "2026-12-21T19:29:00+00:00"
+  },
+  "d27805ba958693a32f27": {
+   "ok": false,
+   "why": "Lenawee County Courthouse in Michigan, not a California court or anyone in the story.",
+   "file": "Lenawee County Courthouse Adrian Michigan.JPG",
+   "at": "2026-12-21T19:29:06+00:00"
   }
  },
  "days": {
@@ -9058,8 +9058,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 101,
-   "refused": 26,
+   "calls": 104,
+   "refused": 28,
    "error": 0
   }
  }
