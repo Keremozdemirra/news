@@ -3382,5 +3382,11 @@
   "alarm": "stale-game-face-the-figure",
   "action": "rebuild the site",
   "result": "serves 2026-12-15, today is 2026-12-21: requested through the site fingerprint"
+ },
+ {
+  "time": "2026-12-21T20:17:21+00:00",
+  "alarm": "silent-instagram",
+  "action": "fill_feed_slot without the subject-photo rule",
+  "result": "no candidate passed the photo, licence and audit gates"
  }
 ]

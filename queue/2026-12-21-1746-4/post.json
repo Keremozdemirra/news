@@ -109,14 +109,14 @@
  "published": "2026-12-21T17:48:26+00:00",
  "story": "",
  "qa": {
-  "key": "d043c0602d8ed8a814ebccfa",
+  "key": "9965a8b76b55c21806d4fd8d",
   "verdict": "pass",
   "reasons": [],
-  "at": "2026-12-21T17:48:38+00:00",
+  "at": "2026-12-21T20:16:50+00:00",
   "source": "model",
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.0227,
-  "attempts": 1,
+  "cost_usd": 0.0218,
+  "attempts": 2,
   "dry": false
  },
  "publish_after": "2026-12-21T20:06:44+00:00",
