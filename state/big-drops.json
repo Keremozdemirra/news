@@ -9,5 +9,16 @@
   "dek": "Each side lodged protests after Pakistan said Indian forces killed an unarmed farmer, while India says the man was an armed intruder carrying narcotics.",
   "person": "",
   "company": ""
+ },
+ "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html": {
+  "at": "2026-12-21T10:05:19+00:00",
+  "first": "2026-12-21T10:05:19+00:00",
+  "headline": "China reports three MERS cases in Xinjiang, one fatal",
+  "why": "skip topic",
+  "newsrooms": 4,
+  "score": 9.6,
+  "dek": "A 79-year-old woman died, and the World Health Organization says the cases are the first China has reported since 2015.",
+  "person": "",
+  "company": ""
  }
 }

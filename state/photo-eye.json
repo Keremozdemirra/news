@@ -8735,6 +8735,18 @@
    "why": "Calm container ship with tug at Koper (Slovenia), not burning, not Yemen; generic stand-in.",
    "file": "Container ship in Koper 2013.jpg",
    "at": "2026-12-21T09:36:10+00:00"
+  },
+  "58c422e4dc5de4938974": {
+   "ok": true,
+   "why": "Nvidia's own sign on a brick wall; Nvidia is a named company in the story.",
+   "file": "NVIDIATorontoOffice.jpg",
+   "at": "2026-12-21T10:05:18+00:00"
+  },
+  "2f85f5068c1aa04ed3ee": {
+   "ok": true,
+   "why": "Nvidia's own corporate sign at 2800 & 2806 Scott Blvd, clearly legible; Nvidia is named in story.",
+   "file": "Nvidia sign.jpg",
+   "at": "2026-12-21T10:05:36+00:00"
   }
  },
  "days": {
@@ -8794,7 +8806,7 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 45,
+   "calls": 47,
    "refused": 10,
    "error": 0
   }

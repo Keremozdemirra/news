@@ -238,5 +238,20 @@
   "at": "2026-12-21T09:30:22+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1": {
+  "at": "2026-12-21T10:05:19+00:00",
+  "n": 2,
+  "why": "repeats recent headline R3"
+ },
+ "https://www.techmeme.com/261220/p29#a261220p29": {
+  "at": "2026-12-21T10:05:19+00:00",
+  "n": 3,
+  "why": "same event as story 1"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-21/daybreak-europe-12-21-2026-video": {
+  "at": "2026-12-21T10:05:19+00:00",
+  "n": 4,
+  "why": "repeats recent headline R27"
  }
 }

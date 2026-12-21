@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T17:13:30+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T17:14:10+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T17:52:39+00:00",
    "checked": 4,
    "held": 0,
@@ -1199,52 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T10:05:03+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T10:06:17+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/mexico-freezes-89-million-in-accounts-tied-to-corruption-probe",
-   "headline": "Mexico freezes $89 million in bank accounts tied to a corruption probe",
-   "claim": "C",
-   "text": "Mexico freezes $89 million in corruption probe accounts",
-   "why": "drops 'tied to' hedge; accounts not shown to belong to probe",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T19:38:42+00:00"
-  },
-  {
-   "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-   "headline": "Amazon SageMaker AI inference recommendations accept numeric targets",
-   "claim": "C",
-   "text": "SageMaker AI recommendations accept numeric targets",
-   "why": "drops 'inference', broadening scope to all SageMaker recommendations",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T19:38:42+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211",
-   "headline": "Investor says Imperial Brands should seek £52 a share or walk away",
-   "claim": "H",
-   "text": "Investor says Imperial Brands should seek £52 a share or walk away",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T19:38:42+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211",
-   "headline": "Investor says Imperial Brands should seek £52 a share or walk away",
-   "claim": "C",
-   "text": "Investor says Imperial should seek £52 or walk away",
-   "why": "drops 'a share' from the £52 figure",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T20:13:20+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211",
-   "headline": "Investor says Imperial Brands should seek £52 a share or walk away",
-   "claim": "H",
-   "text": "Investor says Imperial Brands should seek £52 a share or walk away",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T20:13:20+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
    "headline": "Anthropic prepares to join the Nasdaq-100",
@@ -3763,6 +3720,46 @@
    "text": "Jersey gain one-day international status",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T09:37:20+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
+   "headline": "Oil prices rise on Middle East attacks",
+   "claim": "H",
+   "text": "Oil prices rise on Middle East attacks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T10:05:03+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/hong-kong-banking-regulator-forms-group-tackle-quantum-computing-risks-6729281",
+   "headline": "Hong Kong Monetary Authority forms expert group on quantum risks",
+   "claim": "H",
+   "text": "Hong Kong Monetary Authority forms expert group on quantum risks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T10:05:03+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/deutsche-telekom-to-bid-for-eu-support-for-bavarian-data-center",
+   "headline": "Deutsche Telekom and Bavaria to apply for EU funds for AI data center",
+   "claim": "H",
+   "text": "Deutsche Telekom and Bavaria to apply for EU funds for AI data center",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T10:05:03+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
+   "headline": "Japan's Supreme Court rejects former inmate's appeal for voting rights",
+   "claim": "H",
+   "text": "Japan's Supreme Court rejects former inmate's appeal for voting rights",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T10:05:03+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Jersey gain one-day international status",
+   "claim": "H",
+   "text": "Jersey gain one-day international status",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T10:06:17+00:00"
   }
  ]
 }
