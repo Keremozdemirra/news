@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T08:31:08+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T09:05:33+00:00",
-   "checked": 6,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T09:06:08+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,52 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T02:32:59+00:00",
+   "checked": 5,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T02:34:33+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-   "headline": "Google bars AI agents from its ad platforms from January 2027",
-   "claim": "H",
-   "text": "Google bars AI agents from its ad platforms from January 2027",
-   "why": "source limits ban to access without permission",
-   "at": "2026-12-18T10:50:23+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/india-aviation-plan-local-smaller-jets-foreign-planes-6725326",
-   "headline": "India weighs $3.6 billion plan for airlines to buy Indian-made small jets",
-   "claim": "C",
-   "text": "India weighs $3.6 billion plan for Indian-made jets",
-   "why": "drops 'small' and airlines as the buyers",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T10:50:23+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/saudi-e-commerce-firm-eyes-ipo-despite-war-and-regulatory-shifts",
-   "headline": "Saudi e-commerce firm Salla plans Riyadh IPO as early",
-   "claim": "C",
-   "text": "Salla plans Riyadh IPO as early as next year",
-   "why": "adds 'next year' timing not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T10:50:23+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "headline": "UN envoys demand accountability after Israeli strike kills 4 peacekeepers",
-   "claim": "H",
-   "text": "The four Nepalese troops died in Syria, Israel's military voiced regret over what it called an unintended strike, and Israel has ordered a probe.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T10:50:23+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
-   "headline": "Japan approves broad revisions to its security policy",
-   "claim": "H",
-   "text": "Japan approves broad revisions to its security policy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T10:50:23+00:00"
-  },
   {
    "url": "https://www.scmp.com/week-asia/politics/article/3378634/who-tried-oust-malaysias-anwar-umno-denies-plot-and-demands-names",
    "headline": "Umno denies plotting to oust Malaysian Prime Minister Anwar Ibrahim",
@@ -3783,6 +3740,47 @@
    "text": "Araghchi says Iranians will not kneel despite US sanctions",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T02:18:46+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-6728571",
+   "headline": "OpenAI shuts down model",
+   "claim": "H",
+   "text": "OpenAI shuts down model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T02:32:59+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+   "headline": "Iran's gaming regulator bans Grand Theft Auto VI, citing violence",
+   "claim": "H",
+   "text": "Iran's gaming regulator bans Grand Theft Auto VI, citing violence",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T02:32:59+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
+   "headline": "WeDoctor weighs reviving Hong Kong IPO, sources say",
+   "claim": "H",
+   "text": "WeDoctor weighs reviving Hong Kong IPO, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T02:32:59+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "headline": "Iranian forces say two more tankers hit mines in Hormuz Strait",
+   "claim": "H",
+   "text": "Iranian forces say two more tankers hit mines in Hormuz Strait",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T02:32:59+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50841140/bears-expected-bring-back-cj-gardner-johnson",
+   "headline": "Bears expected to bring back defensive back C.J. Gardner-Johnson",
+   "claim": "H",
+   "text": "Injuries in the loss at Buffalo left Chicago short in the secondary, with the Packers visiting on Christmas after a quick turnaround.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T02:34:33+00:00"
   }
  ]
 }

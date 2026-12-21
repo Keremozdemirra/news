@@ -8507,6 +8507,12 @@
    "why": "US Capitol dome with American flag; the Senate's own building, relevant to a senator story.",
    "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
    "at": "2026-12-21T02:20:02+00:00"
+  },
+  "5f2c1e2ae3be206a57ca": {
+   "ok": true,
+   "why": "Aerial view of Lincoln Financial Field, the Eagles' home stadium named in the story.",
+   "file": "Lincoln Financial Field (Aerial view).jpg",
+   "at": "2026-12-21T02:34:45+00:00"
   }
  },
  "days": {
@@ -8566,7 +8572,7 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 7,
+   "calls": 8,
    "refused": 3,
    "error": 0
   }
