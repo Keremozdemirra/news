@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T00:16:06+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T00:49:06+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T00:50:09+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 2,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T16:39:39+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T16:41:37+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/asia/malaysia-banks-duitnow-limit-digital-payment-cyberthreats-6726951",
-   "headline": "Malaysian banks cap some digital payments at RM10,000 (US$2,400)",
-   "claim": "H",
-   "text": "The temporary limit took effect Dec 19 and covers DuitNow Transfer, DuitNow QR and Instant Transfer for retail and corporate customers.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T09:58:08+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
-   "headline": "Aurobindo Pharma's US arm buys 70% of Lightning Intermediate for $115.5 million",
-   "claim": "H",
-   "text": "Vespyr Brands, owned by Aurobindo Pharma USA, signed a definitive agreement on 18 December to buy the membership interest in the supplements firm.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T09:58:08+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-   "headline": "Lazio score six against Frosinone",
-   "claim": "H",
-   "text": "Lazio score six against Frosinone",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T09:58:38+00:00"
-  },
-  {
-   "url": "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
-   "headline": "US soldier convicted of wire fraud",
-   "claim": "C",
-   "text": "US soldier convicted of wire fraud over Maduro bets",
-   "why": "adds 'over Maduro bets' not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T10:44:15+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
    "headline": "US clears way to deport thousands of Somali refugees without green cards",
@@ -3759,6 +3724,38 @@
    "text": "Buurman signs new deal at Chelsea",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T16:06:51+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
+   "headline": "Serbian police arrest former prime minister Milos Vucevic and eight others",
+   "claim": "H",
+   "text": "Serbian police arrest former prime minister Milos Vucevic and eight others",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T16:39:39+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+   "headline": "Anthropic shares fall on pace for worst drop since IPO",
+   "claim": "H",
+   "text": "Anthropic shares fall on pace for worst drop since IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T16:39:39+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/london-police-arrested-three-more-in-probe-into-digital-unit",
+   "headline": "City of London Police arrest three more in Police Digital Service probe",
+   "claim": "H",
+   "text": "City of London Police arrest three more in Police Digital Service probe",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T16:39:39+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html",
+   "headline": "PC Jeweller approves investment of up to ₹750 crore in new jewelry business",
+   "claim": "H",
+   "text": "PC Jeweller approves investment of up to ₹750 crore in new jewelry business",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T16:39:39+00:00"
   }
  ]
 }

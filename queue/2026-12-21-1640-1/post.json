@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-21-1640-1",
+ "batch": "2026-12-21-1640",
+ "n": 1,
+ "created": "2026-12-21T16:40:42+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Capitol_Dome_%281%29.jpg",
+    "title": "Flickr - USCapitol - Capitol Dome (1)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US Senate unanimously bans sexual relationships between senators and staff\n\nAlabama Republican Katie Britt and California Democrat Adam Schiff led the rule, which the Senate approved unanimously. The House of Representatives already bans relationships between lawmakers and their employees.\n\nReported by The Guardian; The New York Times.\nFull article and sources: boardread.news/s/2026-12-21-1640-1\n\nSend this on if you work for a US senator.\n\n#ussenate #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/21/senate-sexual-relationship-ban"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
+  "https://www.theguardian.com/us-news/2026/dec/21/senate-sexual-relationship-ban"
+ ],
+ "headlines": [
+  "US Senate unanimously bans sexual relationships between senators and staff"
+ ],
+ "cover": "Senate unanimously bans sexual relationships with staff",
+ "share_for": "if you work for a US senator",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+ "score": 9.527,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "US Senate",
+  "House of Representatives"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "Alabama Republican Katie Britt and California Democrat Adam Schiff led the rule, which the Senate approved unanimously.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Before the vote, the Senate had no provision barring its members from relationships with staff. The House of Representatives already bans relationships between lawmakers and their employees.",
+ "supported": "026607a6c680",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-20T17:27:52+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-21T15:44:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/21/senate-sexual-relationship-ban",
+  "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Capitol_Dome_%281%29.jpg",
+  "title": "Flickr - USCapitol - Capitol Dome (1)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T16:40:42+00:00",
+ "story": "",
+ "qa": {
+  "key": "ac6776213fd14275643a4d7e",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-21T16:42:31+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0197,
+  "attempts": 1,
+  "dry": false
+ }
+}

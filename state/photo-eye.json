@@ -8945,6 +8945,30 @@
    "why": "Berlaymont building in Brussels, the European Commission's own headquarters, seen from below.",
    "file": "Berlaymont EU Building-Brussels.jpg",
    "at": "2026-12-21T16:06:11+00:00"
+  },
+  "f04e1255998bba9c5787": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers with a small distant Capitol dome; the blossoms dominate, not the Senate.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-21T16:39:52+00:00"
+  },
+  "f711b8b2881ce2a3cdcc": {
+   "ok": true,
+   "why": "US Capitol dome with American flag, the Senate's own building, correct institution",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-21T16:40:09+00:00"
+  },
+  "228797e1ca3cf165831e": {
+   "ok": true,
+   "why": "Berlaymont building in Brussels, the European Commission's headquarters, with EU flags in front.",
+   "file": "Berlaymont building in Brussels.jpg",
+   "at": "2026-12-21T16:40:25+00:00"
+  },
+  "c87ec9a22a9b5fdfc6a0": {
+   "ok": true,
+   "why": "Ford Field stadium exterior with its name sign, the Lions' home ground named in the story",
+   "file": "Ford Field Stadium - Downtown Detroit - Michigan.jpg",
+   "at": "2026-12-21T16:42:19+00:00"
   }
  },
  "days": {
@@ -9004,8 +9028,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 80,
-   "refused": 24,
+   "calls": 84,
+   "refused": 25,
    "error": 0
   }
  }

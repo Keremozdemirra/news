@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-21-1642-1",
+ "batch": "2026-12-21-1642",
+ "n": 1,
+ "created": "2026-12-21T16:42:31+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Ford Field Stadium - Downtown Detroit - Michigan.jpg",
+   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0",
+    "file": "Ford Field Stadium - Downtown Detroit - Michigan.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ford_Field_Stadium_-_Downtown_Detroit_-_Michigan.jpg",
+    "title": "Ford Field Stadium - Downtown Detroit - Michigan",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lions' Jack Campbell recovers at home after neck injury\n\nDetroit Lions, Jack Campbell · Sport\n\nCampbell was hurt in a Nov. 1 game against the Minnesota Vikings. NBC play-by-play announcer Mike Tirico gave the update during Sunday night's game between the Lions and the Vikings.\n\nReported by CBS Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-21-1642-1\n\nSend this on if you follow the Detroit Lions.\n\n#detroitlions #campbell #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nfl/news/lions-jack-campbell-update-neck-injury-recovery/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/lions-jack-campbell-update-neck-injury-recovery/",
+  "https://www.theguardian.com/sport/2026/dec/21/jack-campbell-lions-neck-injury-update"
+ ],
+ "headlines": [
+  "Lions' Jack Campbell recovers at home after neck injury"
+ ],
+ "share_for": "if you follow the Detroit Lions",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Ford Field Stadium - Downtown Detroit - Michigan.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Ford Field Stadium - Downtown Detroit - Michigan.jpg",
+ "score": 8.101,
+ "figure": "",
+ "company": "Detroit Lions",
+ "ticker": null,
+ "person": "Jack Campbell",
+ "person_role": "American football linebacker, Detroit Lions",
+ "image_query": "Ford Field",
+ "orgs": [],
+ "venue": "Ford Field",
+ "logo_names": [],
+ "dek": "Detroit Lions linebacker Jack Campbell, 26, has been out of the hospital for several weeks, nearly two months after the injury.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Campbell was hurt in a Nov. 1 game against the Minnesota Vikings. NBC play-by-play announcer Mike Tirico gave the update during Sunday night's game between the Lions and the Vikings. The broadcast described the outlook for his recovery as positive.",
+ "supported": "79d2b666b5ad",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-21T13:11:24+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-21T16:11:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 40,
+    "s": "26",
+    "quote": "… broadcast: Outlook for recovery remains positive 26-year-old was injured in 1 November …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/21/jack-campbell-lions-neck-injury-update",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cbssports.com/nfl/news/lions-jack-campbell-update-neck-injury-recovery/",
+  "https://www.theguardian.com/sport/2026/dec/21/jack-campbell-lions-neck-injury-update"
+ ],
+ "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Ford Field Stadium - Downtown Detroit - Michigan.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Tony Webster",
+  "licence": "CC BY 2.0",
+  "file": "Ford Field Stadium - Downtown Detroit - Michigan.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Ford_Field_Stadium_-_Downtown_Detroit_-_Michigan.jpg",
+  "title": "Ford Field Stadium - Downtown Detroit - Michigan",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T16:42:31+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
