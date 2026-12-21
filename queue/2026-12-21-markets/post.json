@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-21-markets",
+ "kind": "story",
+ "created": "2026-12-21T22:17:05+00:00",
+ "publish_after": "2026-12-21T22:17:05+00:00",
+ "status": "published",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Markets close: currencies"
+ ],
+ "qa": {
+  "key": "dd0aa2345b84b6088e131317",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-10T22:26:04+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0149,
+  "attempts": 1,
+  "dry": false
+ },
+ "attempted": "2026-12-21T22:21:19+00:00",
+ "published": "2026-12-21T22:21:19+00:00",
+ "media_id": "18007286769010126",
+ "fb_story": {
+  "id": "1901209127573542",
+  "url": "https://www.facebook.com/1901209127573542",
+  "at": "2026-12-21T22:22:08+00:00"
+ }
+}

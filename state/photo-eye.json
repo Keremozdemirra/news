@@ -1,17 +1,5 @@
 {
  "cache": {
-  "7bc2fbbbc21a7c721734": {
-   "ok": false,
-   "why": "Historic brick building in Ogden, Utah, not the Federal Reserve's Washington headquarters; only the name matches.",
-   "file": "Eccles Building Ogden Utah.jpeg",
-   "at": "2026-12-10T17:06:27+00:00"
-  },
-  "de54aa77d12e449a17d3": {
-   "ok": false,
-   "why": "Old black-and-white archive photo of a plague house street in Bombay; unrelated to Tata Sons listing news.",
-   "file": "Photograph; plague house in Bombay, anon, Wellcome L0013982.jpg",
-   "at": "2026-12-10T17:07:29+00:00"
-  },
   "9ace2cb65f2e3b69343e": {
    "ok": false,
    "why": "Bombay Natural History Society's Hornbill House building, unrelated to Tata Sons, RBI or Tata Trusts.",
@@ -8999,6 +8987,18 @@
    "why": "Interior of Etihad Stadium, Manchester City's ground, showing pitch and stands.",
    "file": "Etihad Stadium (31322336477).jpg",
    "at": "2026-12-21T21:45:23+00:00"
+  },
+  "0902cecb238d194d6d40": {
+   "ok": false,
+   "why": "Old archive newspaper page with Nazi-era headlines, unrelated to SpaceX, Musk or Trump Accounts.",
+   "file": "Ausgabe der Tageszeitung The Times, in Mauthausen.JPG",
+   "at": "2026-12-21T22:06:40+00:00"
+  },
+  "a7458dc0664a4dcbe616": {
+   "ok": true,
+   "why": "Plaza de Mayo in Buenos Aires, Argentina's government square, with an Argentine flag; correct country and place.",
+   "file": "Argentina - Buenos Aires 039 - Casa Rosada & the Plaza de Mayo (6831882032).jpg",
+   "at": "2026-12-21T22:19:51+00:00"
   }
  },
  "days": {
@@ -9058,8 +9058,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 127,
-   "refused": 33,
+   "calls": 129,
+   "refused": 34,
    "error": 0
   }
  }

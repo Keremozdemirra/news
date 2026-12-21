@@ -1121,7 +1121,7 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "2026-12-21-0453-1: no picture of the story's subject under CC0, CC BY or public domain",
+ "build_error": "2026-12-21-2035-1: no picture of the story's subject under CC0, CC BY or public domain",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
@@ -1136,7 +1136,8 @@
  },
  "refused": {
   "2026-12-21": {
-   "2026-12-21-0453-1": "no picture of the story's subject under CC0, CC BY or public domain"
+   "2026-12-21-0453-1": "no picture of the story's subject under CC0, CC BY or public domain",
+   "2026-12-21-2035-1": "no picture of the story's subject under CC0, CC BY or public domain"
   }
  }
 }
