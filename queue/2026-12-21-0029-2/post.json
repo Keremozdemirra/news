@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-21-0029-2",
+ "batch": "2026-12-21-0029",
+ "n": 2,
+ "created": "2026-12-21T00:30:03+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mass expulsion of Mahamid Arabs from Niger displaces thousands\n\nFamilies in northeastern Nigeria say they had to abandon homes and livelihoods, and thousands are displaced across Nigeria and Chad. Questions about the identity and belonging of the Mahamid Arabs have arisen, and security concerns persist, DW reports.\n\nReported by Al Jazeera; DW.\nFull article and sources: boardread.news/s/2026-12-21-0029-2\n\nSend this on if you track displacement in Nigeria or Chad.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+  "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf"
+ ],
+ "headlines": [
+  "Mass expulsion of Mahamid Arabs from Niger displaces thousands"
+ ],
+ "share_for": "if you track displacement in Nigeria or Chad",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.127,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "refugee camp",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Families in northeastern Nigeria say they had to abandon homes and livelihoods, and thousands are displaced across Nigeria and Chad.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Questions about the identity and belonging of the Mahamid Arabs have arisen, and security concerns persist, DW reports.",
+ "supported": "21a569b47def",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "DW"
+ ],
+ "coverage": [
+  [
+   "DW",
+   "2026-12-19T12:34:00+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-21T00:10:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+  "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T00:30:03+00:00",
+ "story": ""
+}

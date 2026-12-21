@@ -8465,6 +8465,24 @@
    "why": "Lake Ontario shoreline with waves and bare trees, the very lake the story is about",
    "file": "Lake Ontario Shoreline.jpg",
    "at": "2026-12-20T23:53:20+00:00"
+  },
+  "e73ae000d21b51e0e006": {
+   "ok": true,
+   "why": "Man in glasses and blazer speaking on stage; file title names Satya Nadella, the story's subject.",
+   "file": "Satya Nadella.jpg",
+   "at": "2026-12-21T00:29:12+00:00"
+  },
+  "89583b05f699c4df386d": {
+   "ok": false,
+   "why": "Pit latrine hole in a floor at a Chad refugee camp; wrong country, unclear relevance.",
+   "file": "Pit latrine at Farchana refugee camp - Latrine à fosse au camp des refugiés de Farchana (5390023366).jpg",
+   "at": "2026-12-21T00:29:26+00:00"
+  },
+  "6346fdb34c0361abb91d": {
+   "ok": false,
+   "why": "Empty road and hills; file title names Arbat camp in Iraq, not Nigeria/Chad.",
+   "file": "Arbat Refugee Camp.jpg",
+   "at": "2026-12-21T00:29:29+00:00"
   }
  },
  "days": {
@@ -8522,6 +8540,11 @@
    "calls": 78,
    "refused": 24,
    "error": 1
+  },
+  "2026-12-21": {
+   "calls": 3,
+   "refused": 2,
+   "error": 0
   }
  }
 }

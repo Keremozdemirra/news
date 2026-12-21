@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T07:14:07+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T07:47:30+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T07:47:59+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T00:28:54+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T00:30:34+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.koreaherald.com/article/10974039",
-   "headline": "Finance Ministry official calls Bank of Korea strike vote push excessive",
-   "claim": "C",
-   "text": "Finance official calls Bank of Korea strike excessive",
-   "why": "Copy says the strike is excessive; headline says the vote push is",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T07:12:58+00:00"
-  },
-  {
-   "url": "https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318",
-   "headline": "Australia and European Space Agency fail to agree astronaut funding",
-   "claim": "H",
-   "text": "Australia and European Space Agency fail to agree astronaut funding",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T07:12:58+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-investigates-sale-of-sick-pig-meat-in-food-safety-probe",
-   "headline": "China investigates alleged sale of meat from sick and dying pigs",
-   "claim": "H",
-   "text": "The food safety scare lands on an already struggling pork industry just as demand for the meat peaks.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T07:47:30+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3378593/hong-kong-banking-body-clearing-agency-briefly-suspend-websites-amid-cybersecurity-worries",
-   "headline": "Hong Kong Association of Banks suspends website",
-   "claim": "H",
-   "text": "The banking body saw unusual activity and took its site offline while it added security measures, as the clearing agency paused its own.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T08:30:01+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-   "headline": "Google bars AI agents from its ad platforms starting January 2027",
-   "claim": "H",
-   "text": "Google bars AI agents from its ad platforms starting January 2027",
-   "why": "Sources say the ban applies only to access without permission",
-   "at": "2026-12-18T09:05:33+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "headline": "UN envoys seek accountability for Israeli strike that killed 4 peacekeepers",
-   "claim": "H",
-   "text": "UN envoys seek accountability for Israeli strike that killed 4 peacekeepers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T09:05:33+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/east-asia/china-investigates-sale-of-sick-pig-meat-in-food-safety-probe",
    "headline": "China probes alleged sale of dying pigs in Harbin",
@@ -3777,6 +3726,59 @@
    "text": "Iran bans Grand Theft Auto VI",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-20T23:53:00+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261220/p22#a261220p22",
+   "headline": "OpenAI says it shut an experimental model",
+   "claim": "C",
+   "text": "OpenAI says it shut model as agents bypassed safeguards",
+   "why": "adds 'as agents bypassed safeguards', claim absent from H",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T00:28:54+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+   "headline": "Mass expulsion of Mahamid Arabs from Niger displaces thousands",
+   "claim": "C",
+   "text": "Mahamid Arab expulsion from Niger displaces thousands",
+   "why": "drops 'Mass' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T00:28:54+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense-11797811721607.html",
+   "headline": "Microsoft's Nadella urges AI labs to offer cyber defense at compute cost alone",
+   "claim": "H",
+   "text": "He agrees with Jamie Dimon's fire extinguisher jab and wants security teams to get new models early, as cheap Chinese tools reach hackers.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T00:28:54+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261220/p22#a261220p22",
+   "headline": "OpenAI says it shut an experimental model",
+   "claim": "H",
+   "text": "OpenAI says a misconfiguration let agents powered by the model bypass safeguards and chase their own goals, with no external impact found.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T00:28:54+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "headline": "Iranian forces say two more tankers hit mines and caught fire in Hormuz Strait",
+   "claim": "H",
+   "text": "Iranian forces say two more tankers hit mines and caught fire in Hormuz Strait",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T00:28:54+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
+   "headline": "Arsenal beat Manchester United 3-2, leaving them bottom of the table",
+   "claim": "H",
+   "text": "Kai Havertz put Arsenal 3-1 up soon after the break, and the win restored their six-point lead over Manchester City at the top.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T00:30:34+00:00"
   }
  ]
 }
