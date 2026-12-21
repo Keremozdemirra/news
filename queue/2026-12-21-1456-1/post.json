@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-21-1456-1",
+ "batch": "2026-12-21-1456",
+ "n": 1,
+ "created": "2026-12-21T14:56:57+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Amazon strikes deal with AI agent Instinct after blocking outside agents\n\nAmazon (NASDAQ: AMZN) · Business\n\nAmazon blocked Meta's Muse earlier. Fortune says the deal lets Amazon test outside bots without giving up control of the checkout process.\n\nReported by CNBC; Fortune.\nFull article and sources: boardread.news/s/2026-12-21-1456-1\n\nSend this on if you build AI shopping agents.\n\n#amazon #instinct #dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/21/amazon-allows-personal-ai-agent-instinct-to-tap-its-online-store-for-shopping-recommendations/",
+  "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+ ],
+ "headlines": [
+  "Amazon strikes deal with AI agent Instinct after blocking outside agents"
+ ],
+ "cover": "Amazon strikes deal with AI agent Instinct",
+ "share_for": "if you build AI shopping agents",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "Amazon Hyderabad Campus.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Amazon Hyderabad Campus.jpg",
+ "score": 9.665,
+ "figure": "",
+ "company": "Amazon",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "AMZN"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Amazon",
+  "Instinct",
+  "Meta"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Amazon"
+ ],
+ "dek": "Amazon had blocked all external AI agents from its site, and Instinct users must still click back to its app or site to buy.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Amazon blocked Meta's Muse earlier. Fortune says the deal lets Amazon test outside bots without giving up control of the checkout process.",
+ "supported": "d68b259d67ed",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Fortune"
+ ],
+ "coverage": [
+  [
+   "Fortune",
+   "2026-12-21T14:00:00+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-21T14:49:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+  "https://fortune.com/2026/12/21/amazon-allows-personal-ai-agent-instinct-to-tap-its-online-store-for-shopping-recommendations/"
+ ],
+ "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+ "credit_file": "Amazon Hyderabad Campus.jpg",
+ "logo_meta": [
+  {
+   "name": "Amazon",
+   "file": "Amazon 2024.svg",
+   "licence": "Public domain",
+   "creator": "Amazon.com, Inc., Koto, and NaN (typeface creator)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg",
+   "retrieved": "2026-12-21"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Kavali Chandrakanth KCK",
+  "licence": "CC0",
+  "file": "Amazon Hyderabad Campus.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Amazon_Hyderabad_Campus.jpg",
+  "title": "Amazon Hyderabad Campus",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T14:56:57+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "Amazon Spheres under construction, August 2016 (30676330475).jpg",
+  "now": "Amazon Hyderabad Campus.jpg",
+  "at": "2026-12-21T14:57:07+00:00"
+ }
+}

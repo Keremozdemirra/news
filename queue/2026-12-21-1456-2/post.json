@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-21-1456-2",
+ "batch": "2026-12-21-1456",
+ "n": 2,
+ "created": "2026-12-21T14:57:26+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI says it will give select firms access to internal AI models\n\nOpenAI · AI\n\nOpenAI said GPT-Ada will be the first model available under the program for select firms and researchers. Industry has urged OpenAI and Anthropic to make models available more widely.\n\nEarlier on BoardRead: BoardRead's 8th report on OpenAI in seven days. On 20 Dec: OpenAI says AI model proves weak form of Birch and Swinnerton-Dyer conjecture.\n\nReported by The Straits Times; CNA; The Globe and Mail.\nFull article and sources: boardread.news/s/2026-12-21-1456-2\n\nSend this on if you build with AI models or study AI risks.\n\n#openai #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-go-script-6730046",
+  "https://www.straitstimes.com/business/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script",
+  "https://www.theglobeandmail.com/world/article-openai-offers-some-firms-access-to-internal-ai-models/"
+ ],
+ "headlines": [
+  "OpenAI says it will give select firms access to internal AI models"
+ ],
+ "cover": "OpenAI says select firms get internal AI model access",
+ "share_for": "if you build with AI models or study AI risks",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.941,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "OpenAI",
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "OpenAI said GPT-Ada will be the first model available under the program for select firms and researchers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Industry has urged OpenAI and Anthropic to make models available more widely.",
+ "supported": "d10fc565645f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-21T13:54:51+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-21T14:16:02+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-21T14:30:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-20-1207-1/",
+  "ref": "2026-12-20-1207-1",
+  "text": "BoardRead's 8th report on OpenAI in seven days. On 20 Dec: OpenAI says AI model proves weak form of Birch and Swinnerton-Dyer conjecture."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/business/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script",
+  "https://www.channelnewsasia.com/business/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-go-script-6730046",
+  "https://www.theglobeandmail.com/world/article-openai-offers-some-firms-access-to-internal-ai-models/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T14:57:26+00:00",
+ "story": ""
+}

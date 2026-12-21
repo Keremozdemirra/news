@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-21-1459-1",
+ "batch": "2026-12-21-1459",
+ "n": 1,
+ "created": "2026-12-21T14:59:48+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Appeal court rejects Save Wimbledon Park challenge to club expansion\n\nAll England Lawn Tennis Club · Sport\n\nThe court of appeal dismissed the Save Wimbledon Park group's challenge to the Greater London Authority's planning permission on Monday. Save Wimbledon Park took legal action against the Greater London Authority during last year's 138th championship.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-21-1459-1\n\nSend this on if you follow Wimbledon or live near Wimbledon Park.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/uk-news/2026/dec/21/second-challenge-wimbledon-tennis-expansion-dismissed-court-of-appeal"
+ ],
+ "links": [
+  "https://www.theguardian.com/uk-news/2026/dec/21/second-challenge-wimbledon-tennis-expansion-dismissed-court-of-appeal"
+ ],
+ "headlines": [
+  "Appeal court rejects Save Wimbledon Park challenge to club expansion"
+ ],
+ "cover": "Appeal court rejects challenge to Wimbledon expansion",
+ "share_for": "if you follow Wimbledon or live near Wimbledon Park",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.444,
+ "figure": "",
+ "company": "All England Lawn Tennis Club",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "All England Lawn Tennis and Croquet Club",
+ "orgs": [],
+ "venue": "All England Lawn Tennis and Croquet Club",
+ "logo_names": [],
+ "dek": "The court of appeal dismissed the Save Wimbledon Park group's challenge to the Greater London Authority's planning permission on Monday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Save Wimbledon Park took legal action against the Greater London Authority during last year's 138th championship. The All England Lawn Tennis Club's plans to almost triple the Wimbledon complex are likely to continue.",
+ "supported": "6eb52f076a2c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-21T14:31:35+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/uk-news/2026/dec/21/second-challenge-wimbledon-tennis-expansion-dismissed-court-of-appeal"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T14:59:48+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

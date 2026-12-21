@@ -8861,6 +8861,54 @@
    "why": "Generic Hong Kong skyline of towers (IFC) and harbour, not the stock exchange building.",
    "file": "HK International Finance Centre 200809.jpg",
    "at": "2026-12-21T14:38:28+00:00"
+  },
+  "8bd2a915c660391461f8": {
+   "ok": true,
+   "why": "Amazon Spheres, Amazon's own Seattle headquarters landmark, shown under construction in 2016.",
+   "file": "Amazon Spheres under construction, August 2016 (30676330475).jpg",
+   "at": "2026-12-21T14:55:10+00:00"
+  },
+  "3d91fc91d9bc120c4708": {
+   "ok": true,
+   "why": "Aerial view of a Google data center in Council Bluffs, Iowa, the company's own facility.",
+   "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+   "at": "2026-12-21T14:55:33+00:00"
+  },
+  "91220166e8726f95d862": {
+   "ok": false,
+   "why": "Baseball field seen from stands; no Capital One or Cars.com branding, a generic stand-in.",
+   "file": "Capital One Center 05.jpg",
+   "at": "2026-12-21T14:55:42+00:00"
+  },
+  "83172f48f989fe50b551": {
+   "ok": true,
+   "why": "Capital One's own stone sign at its headquarters, clearly legible",
+   "file": "Capital One Financial Headquarters - Plano - Texas.jpg",
+   "at": "2026-12-21T14:55:45+00:00"
+  },
+  "506a94ecf1e48ba37f29": {
+   "ok": false,
+   "why": "Cherry blossoms, strollers and a sculpture with the Capitol dome small in the distance; no Senate or named person.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-21T14:56:06+00:00"
+  },
+  "d993dca7b4f811bba4b9": {
+   "ok": true,
+   "why": "US Capitol building, Senate side east front, the institution's own building named in the story",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-21T14:56:12+00:00"
+  },
+  "d78496c2fc2dc8ea7ae5": {
+   "ok": true,
+   "why": "Amazon-branded office building (Hyderabad campus) with visible Amazon sign, the company's own building.",
+   "file": "Amazon Hyderabad Campus.jpg",
+   "at": "2026-12-21T14:57:02+00:00"
+  },
+  "1c16b0bf3ea72d54cf57": {
+   "ok": true,
+   "why": "BayArena interior with pitch and stands, Leverkusen's home ground, visiting fans waving flags",
+   "file": "BayArena in Leverkusen (2023-09-21 18-38-04).jpg",
+   "at": "2026-12-21T14:59:19+00:00"
   }
  },
  "days": {
@@ -8920,8 +8968,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 66,
-   "refused": 20,
+   "calls": 74,
+   "refused": 22,
    "error": 0
   }
  }

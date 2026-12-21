@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-21-1456-3",
+ "batch": "2026-12-21-1456",
+ "n": 3,
+ "created": "2026-12-21T14:57:50+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+   "credit": "Photo: Chad Davis, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Chad Davis",
+    "licence": "CC BY 2.0",
+    "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Data_Center%2C_Council_Bluffs_Iowa_%2849062863796%29.jpg",
+    "title": "Google Data Center, Council Bluffs Iowa (49062863796)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google deletes blog post saying AI is breaking the web's 25-year contract\n\nGoogle · Tech\n\nTwo Google Cloud employees wrote that AI answers pull content straight from sites, so far fewer readers click through to the original source. The post said AI answer engines pull content straight from websites instead of linking to them.\n\nReported by Business Insider; The Decoder.\nFull article and sources: boardread.news/s/2026-12-21-1456-3\n\nSend this on if you publish online or rely on search traffic.\n\n#google #googlecloud #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/google-blog-post-ai-overviews-seo-web-crawlers-contract-2026-12"
+ ],
+ "links": [
+  "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+  "https://www.businessinsider.com/google-blog-post-ai-overviews-seo-web-crawlers-contract-2026-12"
+ ],
+ "headlines": [
+  "Google deletes blog post saying AI is breaking the web's 25-year contract"
+ ],
+ "cover": "Google deletes post saying AI breaks 25-year web deal",
+ "share_for": "if you publish online or rely on search traffic",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Tech",
+ "photo_file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+ "score": 8.082,
+ "figure": "25-year",
+ "company": "Google",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Google",
+  "Google Cloud"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Two Google Cloud employees wrote that AI answers pull content straight from sites, so far fewer readers click through to the original source.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The post said AI answer engines pull content straight from websites instead of linking to them. Google has long disputed claims that AI search cuts into publisher traffic.",
+ "supported": "a48212f63cbc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "The Decoder"
+ ],
+ "coverage": [
+  [
+   "The Decoder",
+   "2026-12-21T10:52:47+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-21T14:19:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 57,
+    "s": "25",
+    "quote": "Google said AI had broken a 25-year-old contract with the web.",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/google-blog-post-ai-overviews-seo-web-crawlers-contract-2026-12",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.businessinsider.com/google-blog-post-ai-overviews-seo-web-crawlers-contract-2026-12",
+  "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/"
+ ],
+ "credit": "Photo: Chad Davis, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Chad Davis",
+  "licence": "CC BY 2.0",
+  "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Google_Data_Center%2C_Council_Bluffs_Iowa_%2849062863796%29.jpg",
+  "title": "Google Data Center, Council Bluffs Iowa (49062863796)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T14:57:50+00:00",
+ "story": ""
+}

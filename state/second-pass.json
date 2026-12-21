@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T22:28:47+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T23:03:44+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T23:04:45+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,66 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T14:54:59+00:00",
+   "checked": 8,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T14:59:09+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-   "headline": "SEC drops trade-through restriction for national market system stocks",
-   "claim": "H",
-   "text": "SEC drops trade-through restriction for national market system stocks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T06:03:53+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
-   "headline": "Judge orders Trump administration to restore more than $7 billion in grants",
-   "claim": "H",
-   "text": "Judge orders Trump administration to restore more than $7 billion in grants",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T06:03:53+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-   "headline": "SEC adopts amendments that rescind two Regulation NMS rules",
-   "claim": "H",
-   "text": "SEC adopts amendments that rescind two Regulation NMS rules",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T06:42:34+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
-   "headline": "Judge orders Trump administration to restore more than $7 billion in grants",
-   "claim": "H",
-   "text": "Judge orders Trump administration to restore more than $7 billion in grants",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T06:42:34+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-   "headline": "SEC adopts amendments ending Regulation NMS Rules 611 and 610(e)",
-   "claim": "H",
-   "text": "SEC adopts amendments ending Regulation NMS Rules 611 and 610(e)",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T07:18:42+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
-   "headline": "Judge orders return of over $7 billion in grants cut by Trump administration",
-   "claim": "H",
-   "text": "Judge orders return of over $7 billion in grants cut by Trump administration",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T07:18:42+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
-   "headline": "Judge orders Trump administration to restore more than $7 billion in grants",
-   "claim": "C",
-   "text": "Judge orders restoring more than $7 billion in grants",
-   "why": "omits the Trump administration as the party ordered to restore",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T07:38:49+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261219/p5#a261219p5",
    "headline": "Anthropic staff discuss whether sentient AI might have rights",
@@ -3759,6 +3702,66 @@
    "text": "Bills and 49ers lead the No. 1 seed races with four divisions clinched",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T14:15:16+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
+   "headline": "Klobuchar appoints Rep. Kelly Morrison",
+   "claim": "C",
+   "text": "Klobuchar names Kelly Morrison as Senate successor",
+   "why": "adds 'Senate successor', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T14:54:59+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/google-blog-post-ai-overviews-seo-web-crawlers-contract-2026-12",
+   "headline": "Google deletes blog post saying AI is breaking the web's 25-year contract",
+   "claim": "H",
+   "text": "Two Google Cloud employees wrote that AI answers pull content straight from sites, so far fewer readers click through to the original source.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T14:54:59+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+   "headline": "Russia rejects links to deadly blasts at Serbian factory in Baric",
+   "claim": "H",
+   "text": "Russia rejects links to deadly blasts at Serbian factory in Baric",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T14:54:59+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
+   "headline": "Klobuchar appoints Rep. Kelly Morrison",
+   "claim": "H",
+   "text": "The physician and Minnesota congresswoman will take the Senate seat after Klobuchar won the governor's race this fall, which let her choose a successor.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T14:54:59+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html",
+   "headline": "PC Jeweller approves up to ₹750 crore for lab-grown diamond business",
+   "claim": "H",
+   "text": "PC Jeweller approves up to ₹750 crore for lab-grown diamond business",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T14:54:59+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+   "headline": "Bills and 49ers lead the NFL chase for the top playoff seed",
+   "claim": "H",
+   "text": "Four divisions are already clinched, and CBS Sports breaks down all seven seeds in each conference and the teams still on the outside.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T14:59:09+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Jersey earn one-day international status",
+   "claim": "H",
+   "text": "Jersey earn one-day international status",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T14:59:09+00:00"
   }
  ]
 }
