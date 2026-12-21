@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-21-0220-2",
+ "batch": "2026-12-21-0220",
+ "n": 2,
+ "created": "2026-12-21T02:20:31+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Democrats weigh primary challenges to Sen. John Fetterman\n\nJohn Fetterman · Politics\n\nSeveral Democrats are openly discussing challenges to the Pennsylvania senator, citing how far his actions have pulled him from his own party. Asked about that decision, Fetterman had an easy chance to promote his home state and extend goodwill to the DNC.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-21-0220-2\n\nSend this on if you follow Democratic primaries.\n\n#fetterman #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/21/world/politics/fetterman-democrats-primary-ouster/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-20/fetterman-s-drift-from-party-has-democrats-eyeing-primary-ouster",
+  "https://www.japantimes.co.jp/news/2026/12/21/world/politics/fetterman-democrats-primary-ouster/"
+ ],
+ "headlines": [
+  "Democrats weigh primary challenges to Sen. John Fetterman"
+ ],
+ "share_for": "if you follow Democratic primaries",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.006,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "John Fetterman",
+ "person_role": "American politician, Pennsylvania senator",
+ "image_query": "",
+ "orgs": [
+  "Democratic National Committee"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "Several Democrats are openly discussing challenges to the Pennsylvania senator, citing how far his actions have pulled him from his own party.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Asked about that decision, Fetterman had an easy chance to promote his home state and extend goodwill to the DNC.",
+ "supported": "286758b06728",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-20T15:30:00+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-21T01:16:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/21/world/politics/fetterman-democrats-primary-ouster/",
+  "https://www.bloomberg.com/news/articles/2026-12-20/fetterman-s-drift-from-party-has-democrats-eyeing-primary-ouster"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T02:20:31+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+  "kind": "place",
+  "why": [
+   "photo 'Flickr - USCapitol - Capitol Dome (1).jpg' shows nothing the headline or dek names"
+  ],
+  "at": "2026-12-21T02:20:35+00:00"
+ }
+}

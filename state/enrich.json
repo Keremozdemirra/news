@@ -221,6 +221,25 @@
      "period": "2026-11"
     }
    ]
+  },
+  {
+   "at": "2026-12-21T02:16:42+00:00",
+   "url": "https://www.japantimes.co.jp/business/2026/12/21/companies/nike-china-sportswear-market/",
+   "urls": [
+    "https://www.japantimes.co.jp/business/2026/12/21/companies/nike-china-sportswear-market/",
+    "https://www.livemint.com/companies/analysisnike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-11797807710363.html"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "NIKE filed an 8-K on Dec 17, 2026 under item 2.02: results of operations.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/0000320187-26-000222-index.htm",
+     "evidence": "SEC EDGAR submissions CIK0000320187: form 8-K filed 2026-12-17 items 2.02,9.01",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/submissions/CIK0000320187.json"
+    }
+   ]
   }
  ]
 }

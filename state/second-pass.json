@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T07:54:31+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T08:30:01+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T08:31:08+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,69 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T02:18:46+00:00",
+   "checked": 7,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T02:20:51+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
-   "headline": "Prosecutors ask life sentence for Luigi Mangione in Brian Thompson killing",
-   "claim": "H",
-   "text": "Mangione pleaded guilty, and his defense wants a term of no more than 25 years as he faces sentencing before Judge Margaret Garnett.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T10:15:10+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
-   "headline": "Japan approves overhaul of its security policy",
-   "claim": "H",
-   "text": "Japan approves overhaul of its security policy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T10:15:10+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/thailand-thais-russia-ukraine-war-recruits-6725356",
-   "headline": "Thailand says at least 35 Thais recruited in Russia's war with Ukraine",
-   "claim": "H",
-   "text": "Foreign Minister Sihasak Phuangketkeow says one Thai is confirmed dead and another is missing, and Bangkok has asked Moscow to help locate the rest.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T10:15:10+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/india-aviation-plan-local-smaller-jets-foreign-planes-6725326",
-   "headline": "India weighs $3.6 billion plan to push airlines to buy local small jets",
-   "claim": "H",
-   "text": "India weighs $3.6 billion plan to push airlines to buy local small jets",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T10:15:10+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/china-investigates-sale-of-sick-pig-meat-in-food-safety-probe",
-   "headline": "China investigates sale of sick-pig meat in Harbin food safety probe",
-   "claim": "H",
-   "text": "China investigates sale of sick-pig meat in Harbin food safety probe",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T10:15:10+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "headline": "UN envoys demand accountability after Israeli strike kills 4 peacekeepers",
-   "claim": "C",
-   "text": "UN envoys demand accountability over 4 peacekeepers",
-   "why": "drops Israeli attribution of the strike",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T10:50:23+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-   "headline": "Google bars AI agents from its ad platforms from January 2027",
-   "claim": "C",
-   "text": "Google bars AI agents from ad platforms in January",
-   "why": "drops year; says January, not January 2027",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T10:50:23+00:00"
-  },
   {
    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
    "headline": "Google bars AI agents from its ad platforms from January 2027",
@@ -3784,6 +3724,65 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-21T01:23:01+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-6728571",
+   "headline": "OpenAI shuts down experimental model",
+   "claim": "C",
+   "text": "OpenAI shuts down model after agents bypass safeguards",
+   "why": "adds 'after agents bypass safeguards', which H lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T02:18:46+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+   "headline": "Iran bans sale of Grand Theft Auto VI",
+   "claim": "C",
+   "text": "Iran bans Grand Theft Auto VI over violence",
+   "why": "adds 'over violence'; drops 'sale', broadening the ban",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T02:18:46+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-6728571",
+   "headline": "OpenAI shuts down experimental model",
+   "claim": "H",
+   "text": "OpenAI shuts down experimental model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T02:18:46+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
+   "headline": "Tencent-backed WeDoctor weighs reviving Hong Kong IPO, sources say",
+   "claim": "H",
+   "text": "Tencent-backed WeDoctor weighs reviving Hong Kong IPO, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T02:18:46+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/21/companies/nike-china-sportswear-market/",
+   "headline": "Nike's Greater China revenue falls 32% in three months to November",
+   "claim": "H",
+   "text": "Nike's Greater China revenue falls 32% in three months to November",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T02:18:46+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/world/politics/fetterman-democrats-primary-ouster/",
+   "headline": "Democrats weigh primary challenges to Sen. John Fetterman",
+   "claim": "H",
+   "text": "Several Democrats are openly discussing challenges to the Pennsylvania senator, citing how far his actions have pulled him from his own party.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T02:18:46+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "headline": "Araghchi says Iranians will not kneel despite US sanctions",
+   "claim": "H",
+   "text": "Araghchi says Iranians will not kneel despite US sanctions",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T02:18:46+00:00"
   }
  ]
 }

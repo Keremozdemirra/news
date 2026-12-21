@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-21-0220-1",
+ "batch": "2026-12-21-0220",
+ "n": 1,
+ "created": "2026-12-21T02:20:12+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia's Barisan Nasional pulls support for Anwar, ministers to resign\n\nBarisan Nasional · Politics\n\nBloc chairman Ahmad Zahid Hamidi says it lost confidence in Prime Minister Anwar Ibrahim and its ministers will resign. Zahid spoke on Monday, December 21, in Kuala Lumpur.\n\nReported by The Straits Times; Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-21-0220-1\n\nSend this on if you follow Malaysian politics.\n\n#barisannasional #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/malaysias-barisan-nasional-coalition-withdraws-support-for-pm-ministers-to-resign"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-barisan-nasional-pulls-support-for-anwar-government",
+  "https://www.channelnewsasia.com/asia/malaysia-barisan-nasional-umno-quits-pm-anwar-unity-government-6728701",
+  "https://www.straitstimes.com/asia/malaysias-barisan-nasional-coalition-withdraws-support-for-pm-ministers-to-resign",
+  "https://www.straitstimes.com/asia/se-asia/malaysias-bn-withdraws-support-for-pm-anwars-unity-government-cabinet-reps-quit"
+ ],
+ "headlines": [
+  "Malaysia's Barisan Nasional pulls support for Anwar, ministers to resign"
+ ],
+ "cover": "Malaysia's Barisan Nasional pulls support for Anwar",
+ "share_for": "if you follow Malaysian politics",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.956,
+ "figure": "",
+ "company": "Barisan Nasional",
+ "ticker": null,
+ "person": "",
+ "person_role": "Malaysian prime minister, Pakatan Harapan leader",
+ "image_query": "",
+ "orgs": [
+  "Barisan Nasional"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Bloc chairman Ahmad Zahid Hamidi says it lost confidence in Prime Minister Anwar Ibrahim and its ministers will resign.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Zahid spoke on Monday, December 21, in Kuala Lumpur. Zahid cited an alleged attempt to split the party. The withdrawal could lead to an early election.",
+ "supported": "82b8bc867c6d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-21T01:41:18+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-21T01:50:57+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-21T01:57:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/malaysias-barisan-nasional-coalition-withdraws-support-for-pm-ministers-to-resign",
+  "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-barisan-nasional-pulls-support-for-anwar-government",
+  "https://www.channelnewsasia.com/asia/malaysia-barisan-nasional-umno-quits-pm-anwar-unity-government-6728701",
+  "https://www.straitstimes.com/asia/se-asia/malaysias-bn-withdraws-support-for-pm-anwars-unity-government-cabinet-reps-quit"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T02:20:12+00:00",
+ "story": ""
+}
