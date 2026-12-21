@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-21-0820-1",
+ "batch": "2026-12-21-0820",
+ "n": 1,
+ "created": "2026-12-21T08:20:55+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Altria and Japan Tobacco raise Imperial Brands bid to £38.50 a share\n\nJapan Tobacco · Business\n\nThe bid for the British tobacco company now totals nearly £29 billion ($37 billion), according to a Monday statement. Altria Group and Japan Tobacco have sweetened their bid for Imperial Brands a fourth time.\n\nReported by Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-21-0820-1\n\nSend this on if you hold Imperial Brands shares.\n\n#japantobacco #altria #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-21/altria-japan-tobacco-submit-new-bid-for-imperial-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share",
+  "https://www.bloomberg.com/news/videos/2026-12-21/altria-japan-tobacco-submit-new-bid-for-imperial-video",
+  "https://www.channelnewsasia.com/business/altria-japan-tobacco-submit-sweetened-38-billion-bid-imperial-brands-6729216"
+ ],
+ "headlines": [
+  "Altria and Japan Tobacco raise Imperial Brands bid to £38.50 a share"
+ ],
+ "share_for": "if you hold Imperial Brands shares",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.092,
+ "figure": "£38.50",
+ "company": "Japan Tobacco",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "tobacco cigarettes",
+ "orgs": [
+  "Altria Group",
+  "Japan Tobacco",
+  "Imperial Brands"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The bid for the British tobacco company now totals nearly £29 billion ($37 billion), according to a Monday statement.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Altria Group and Japan Tobacco have sweetened their bid for Imperial Brands a fourth time.",
+ "supported": "d6b60364a5e6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-21T07:11:21+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-21T07:11:27+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Altria Group reported revenue of $6.13 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $6.07 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000114/0000764180-26-000114-index.htm",
+   "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000764180 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 6132000000; year earlier 2025-07-01 to 2025-09-30 val 6072000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "Altria Group reported net income of $2.52 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $2.38 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000114/0000764180-26-000114-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0000764180 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 2518000000; year earlier 2025-07-01 to 2025-09-30 val 2375000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 54,
+    "s": "£38.50",
+    "quote": "The companies offered to pay £38.50 a share for Imperial Brands …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-21/altria-japan-tobacco-submit-new-bid-for-imperial-video",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 58,
+    "s": "£29 billion",
+    "quote": "… raising their offer to nearly £29 billion …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-21/altria-japan-tobacco-submit-new-bid-for-imperial-video",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 71,
+    "s": "$37 billion",
+    "quote": "… $37 billion …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-21/altria-japan-tobacco-submit-new-bid-for-imperial-video",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-21/altria-japan-tobacco-submit-new-bid-for-imperial-video",
+  "https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share",
+  "https://www.channelnewsasia.com/business/altria-japan-tobacco-submit-sweetened-38-billion-bid-imperial-brands-6729216"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T08:20:55+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Ploom LOUNGE OSAKA.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'Ploom LOUNGE OSAKA.jpg' shows nothing the headline or dek names",
+   "photo 'Ploom LOUNGE OSAKA.jpg' does not name the company the story is about"
+  ],
+  "at": "2026-12-21T08:21:00+00:00"
+ }
+}

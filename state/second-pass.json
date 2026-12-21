@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T14:31:16+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T14:51:31+00:00",
-   "checked": 6,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T15:30:14+00:00",
    "checked": 6,
    "held": 0,
@@ -1199,80 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T08:20:22+00:00",
+   "checked": 8,
+   "held": 6,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T08:21:27+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate",
-   "headline": "Lords debates peers' conduct",
-   "claim": "C",
-   "text": "Lords debates peers' conduct after lobbying rule bans",
-   "why": "adds 'after lobbying rule bans' framing absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T15:30:14+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "headline": "Fed's Williams says rates likely have to rise",
-   "claim": "H",
-   "text": "Williams told CNBC that AI is boosting demand and pushing up prices, which he expects to call for higher interest rates.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T15:30:14+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate",
-   "headline": "Lords debates peers' conduct",
-   "claim": "H",
-   "text": "The Lords debate peers' conduct after recent lobbying bans, with outside income and conflicts of interest the worry.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T15:30:14+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
-   "headline": "England are 349-9 after 88 overs against South Africa",
-   "claim": "H",
-   "text": "England are 349-9 after 88 overs against South Africa",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T15:32:58+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "headline": "New York Fed's Williams says AI-driven demand likely needs higher rates",
-   "claim": "C",
-   "text": "Fed's Williams says AI demand likely needs higher rates",
-   "why": "drops 'New York', leaving ambiguous 'Fed's' Williams",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T16:05:25+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-   "headline": "Argentine opposition lawmaker tears up UK flag in Falklands debate",
-   "claim": "C",
-   "text": "Argentine lawmaker tears up UK flag in Falklands debate",
-   "why": "drops 'opposition', a qualifier of the lawmaker",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T16:05:25+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "headline": "New York Fed's Williams says AI-driven demand likely needs higher rates",
-   "claim": "H",
-   "text": "Williams told CNBC that AI is generating demand that pushes prices up, and Bloomberg says he sees rates climbing further to balance the economy.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T16:05:25+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
-   "headline": "SEC says IPO and follow-on offering proceeds rose",
-   "claim": "H",
-   "text": "The SEC's economic analysis division released updated capital markets data and charts showing a notable rise in money raised through IPOs and follow-ons.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T16:05:25+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/france/article/2026/12/18/french-police-to-deploy-massively-for-protests-on-saturday_6807419_7.html",
    "headline": "France plans 70,000 police for Saturday protests",
@@ -3781,6 +3710,72 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-21T07:45:22+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/boj-raise-rates-20-next-year-then-pause-ex-central-bank-policymaker-says-6729211",
+   "headline": "Former Bank of Japan policymaker says rates will reach 2.0% next year",
+   "claim": "C",
+   "text": "Ex-BOJ policymaker says rates hit 2.0% next year",
+   "why": "copy states as done what source forecasts",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T08:20:22+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
+   "headline": "Influencers court older fans before UK bans under-16s from social media",
+   "claim": "C",
+   "text": "Influencers court older fans before UK under-16 ban",
+   "why": "drops 'social media' scope from the ban",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T08:20:22+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
+   "headline": "Oil rises as Middle East attacks add supply uncertainty",
+   "claim": "H",
+   "text": "Oil rises as Middle East attacks add supply uncertainty",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T08:20:22+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/lawyers-for-south-koreas-top-judge-call-impeachment-unconstitutional",
+   "headline": "Lawyers for South Korea's Jo Hee-de say impeachment is unconstitutional",
+   "claim": "H",
+   "text": "Lawyers for South Korea's Jo Hee-de say impeachment is unconstitutional",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T08:20:22+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/colombia-approves-sweeping-fiscal-overhaul-to-rein-in-deficit",
+   "headline": "Colombia's Congress passes fiscal overhaul that raises taxes",
+   "claim": "H",
+   "text": "Colombia's Congress passes fiscal overhaul that raises taxes",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T08:20:22+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/boj-raise-rates-20-next-year-then-pause-ex-central-bank-policymaker-says-6729211",
+   "headline": "Former Bank of Japan policymaker says rates will reach 2.0% next year",
+   "claim": "H",
+   "text": "Former Bank of Japan policymaker says rates will reach 2.0% next year",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T08:20:22+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/nscale-s-data-center-for-anthropic-damaged-before-pause-ft-says",
+   "headline": "FT says parts of Nscale's West Virginia data center collapsed",
+   "claim": "H",
+   "text": "FT says parts of Nscale's West Virginia data center collapsed",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T08:20:22+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
+   "headline": "Influencers court older fans before UK bans under-16s from social media",
+   "claim": "H",
+   "text": "Influencers court older fans before UK bans under-16s from social media",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T08:20:22+00:00"
   }
  ]
 }
