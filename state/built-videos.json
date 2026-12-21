@@ -1094,9 +1094,9 @@
   }
  },
  "2026-12-21-1530-4": {
-  "file": "2026-12-21-1722-trial-2026-12-21-1530-4/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-21T17:35:13+00:00",
+  "file": "2026-12-21-1755-short-2026-12-21-1530-4/short.mp4",
+  "lane": "short",
+  "at": "2026-12-21T17:55:31+00:00",
   "design": "d-6a746761f7",
   "info": {
    "structure": "story",
@@ -1118,15 +1118,6 @@
     "rank": null,
     "why": "every Short is voiced while the credits last"
    },
-   "credits": [
-    "Photo: Minnesota Senate photographer's office, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
-    "Photo: USCapitol, Public domain, via Wikimedia Commons",
-    "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited"
-   ],
    "credit": "Photo: Minnesota Senate photographer's office, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited | Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons | Photo: USCapitol, Public domain, via Wikimedia Commons | Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited",
    "beats": [
     [

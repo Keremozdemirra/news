@@ -1017,6 +1017,38 @@
    "video_id": "QyjHlG-kL6s",
    "url": "https://youtube.com/shorts/QyjHlG-kL6s",
    "playlist": "PLF-ETdqthwto"
+  },
+  "2026-12-21-1530-4": {
+   "at": "2026-12-21T17:55:28+00:00",
+   "headline": "Klobuchar chooses Rep. Kelly Morrison for her Senate seat",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.7,
+    "parts": {
+     "importance": 2.7,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 15.5,
+    "left": 7,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "claim": "",
+   "claim_words": 0,
+   "title": "Klobuchar chooses Rep. Kelly Morrison for Senate seat",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-21-1755-short-2026-12-21-1530-4",
+   "video_id": "HUhky7YDISM",
+   "url": "https://youtube.com/shorts/HUhky7YDISM",
+   "playlist": "PLNfVkKg_xFYE"
   }
  },
  "build_date": "2026-11-28",
