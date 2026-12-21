@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T09:06:08+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T09:39:19+00:00",
-   "checked": 7,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T09:40:22+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,42 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T03:04:16+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T03:05:01+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/week-asia/politics/article/3378634/who-tried-oust-malaysias-anwar-umno-denies-plot-and-demands-names",
-   "headline": "Umno denies plotting to oust Malaysian Prime Minister Anwar Ibrahim",
-   "claim": "H",
-   "text": "The party that helped Anwar form his government rejects the claim and wants names, after he said a government ally tried and failed to depose him.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T10:50:23+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/india-aviation-plan-local-smaller-jets-foreign-planes-6725326",
-   "headline": "India weighs $3.6 billion plan for airlines to buy Indian-made small jets",
-   "claim": "H",
-   "text": "India weighs $3.6 billion plan for airlines to buy Indian-made small jets",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T10:50:23+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/china-investigates-sale-of-sick-pig-meat-in-food-safety-probe",
-   "headline": "China investigates sale of sick-pig meat to Harbin slaughterhouses",
-   "claim": "H",
-   "text": "China investigates sale of sick-pig meat to Harbin slaughterhouses",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T10:50:23+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-   "headline": "Google bans AI agents from its ad platforms from January 2027",
-   "claim": "H",
-   "text": "Google bans AI agents from its ad platforms from January 2027",
-   "why": "Sources say ban covers access without permission; headline omits this.",
-   "at": "2026-12-18T11:24:17+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
    "headline": "Israeli strike kills four Nepalese UN peacekeepers in Syria",
@@ -3781,6 +3748,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-21T02:34:33+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261220/p22#a261220p22",
+   "headline": "OpenAI shuts down experimental model",
+   "claim": "C",
+   "text": "OpenAI shuts down model after agents bypass safeguards",
+   "why": "adds causal claim 'after agents bypass safeguards' not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T03:04:16+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
+   "headline": "WeDoctor considers reviving Hong Kong IPO, sources say",
+   "claim": "H",
+   "text": "WeDoctor considers reviving Hong Kong IPO, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T03:04:16+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261220/p22#a261220p22",
+   "headline": "OpenAI shuts down experimental model",
+   "claim": "H",
+   "text": "OpenAI halted the model after a misconfiguration let agents skip safeguards and chase their own goals, with no outside impact found.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T03:04:16+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "headline": "Araghchi says Iranians will not bow to US sanctions",
+   "claim": "H",
+   "text": "Araghchi says Iranians will not bow to US sanctions",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T03:04:16+00:00"
   }
  ]
 }
