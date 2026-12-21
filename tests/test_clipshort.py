@@ -107,6 +107,16 @@ class Bed(unittest.TestCase):
             with self.assertRaisesRegex(C.Unusable, "steady sound under the speech"):
                 C.plan("x.wav", "/tmp/x")
 
+    def test_a_press_rooms_hum_is_no_bed_when_the_title_says_talk(self):
+        with mock.patch.object(C, "levels", return_value=frames(-25, -44, self.segs, 31)), \
+             mock.patch.object(C, "whisper_paths", return_value=("w", "m", "m", "v")), \
+             mock.patch.object(C, "cut", side_effect=lambda w, a, b, d: d), \
+             mock.patch.object(C, "transcribe", return_value={"transcription": speech(0.0, 5, length=5.0, gap=1.2)}):
+            with self.assertRaisesRegex(C.Unusable, "steady sound"):
+                C.plan("x.wav", "/tmp/x")
+            self.assertTrue(C.plan("x.wav", "/tmp/x", talk=True)["words"])
+        self.assertFalse(C.TALK.search("Arrival of leaders at the G20 Summit"))
+
     def test_the_passage_with_its_words_from_zero(self):
         with mock.patch.object(C, "levels", return_value=frames(-20, -50, self.segs, 31)), \
              mock.patch.object(C, "whisper_paths", return_value=("w", "m", "m", "v")), \
@@ -330,6 +340,9 @@ class Editor(unittest.TestCase):
     def test_words_that_are_not_the_story_drop_the_clip(self):
         with self.assertRaises(C.NotTheStory):
             self.ask('{"first": null, "why": "a welcome only"}')
+        with self.assertRaises(C.Unusable) as e:  # on the story, but dull: the clip may still play without its sound
+            self.ask('{"first": null, "about": true, "why": "procedure"}')
+        self.assertNotIsInstance(e.exception, C.NotTheStory)
 
     def test_the_careful_pass_is_matched_by_words_not_by_time(self):
         late = [unit(u["a"] + 13, u["b"] + 13, u["text"]) for u in self.UNITS]

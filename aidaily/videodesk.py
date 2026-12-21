@@ -132,6 +132,7 @@ def dvids_recent(now, since, log):
 
 
 ECAV_PAGES = 6
+EU_ALIASES = ["EU", "European Union", "European Commission", "Brussels"]
 ECAV_MAX_SECONDS = 2400  # a statement or a doorstep is a whole recording: the passage is chosen inside it (clipshort)
 
 
@@ -156,7 +157,8 @@ def ecav_recent(now, since, log):
         holders = [h.get("content") for h in (it.get("copyright") or {}).get("holders") or [] if h.get("language") == "EN"]
         title, summary = F._strip(F._lang(it.get("titles"))), F._strip(F._lang(it.get("summaries")))
         yield {"source": "ecav", "id": it["reference"], "title": f"{title}: {summary}"[:200], "desc": summary, "date": date,
-               "creator": F.ecav_terms(holders)[1], "licence": F.ecav_terms(holders)[0], "max_seconds": ECAV_MAX_SECONDS, "url": files.get("H264_1080") or files.get("H264_720") or "",
+               "creator": F.ecav_terms(holders)[1], "licence": F.ecav_terms(holders)[0], "max_seconds": ECAV_MAX_SECONDS,
+               "aliases": EU_ALIASES if holders == ["European Union"] else [], "url": files.get("H264_1080") or files.get("H264_720") or "",
                "holders": holders, "scopes": (it.get("copyright") or {}).get("scopes") or [], "embargo": (it.get("embargo") or "").strip(),
                "downloadable": bool(it.get("isDownloadable")), "page": F.ECAV_PAGE + it["reference"]}
 
@@ -260,7 +262,9 @@ def queue_match(c, rows):
         # three shared words (the account's own subject counts as one when a name of the headline is among the others: "Canada", in the
         # Prime Minister's post, beside "India" and "trade"); or two that are both names from the headline. The account's own name alone
         # proves nothing: every Trump post names Trump.
-        own = 1 if shared & alias else 0
+        # the Commission's library is the EU's own account: a story that names the EU has its subject there ("EU sends five officials to help
+        # Serbia probe factory blasts", 21 Dec 2026, beside the briefing on Serbia and the blast). The clip's own words are read before it plays
+        own = 1 if shared & alias or (c["source"] == "ecav" and alias and F.names_account(p, c["aliases"])) else 0
         if len(hits) >= 3 or (len(hits) + own >= 3 and set(hits) & named) or (len(hits) == 2 and set(hits) <= named):
             if best is None or len(hits) > len(best[0]):
                 best = (hits, p)
