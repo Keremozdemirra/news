@@ -4,11 +4,6 @@
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.theguardian.com/football/2026/dec/20/manchester-united-bruno-fernandes-mauricio-pochettino-arsenal-premier-league": {
-  "at": "2026-12-20T21:03:43+00:00",
-  "n": 2,
-  "why": "same event as story 0"
- },
  "https://www.scmp.com/news/world/united-states-canada/article/3378780/fuel-leak-halts-launch-countdown-spacexs-supersized-starship": {
   "at": "2026-12-20T22:12:23+00:00",
   "n": 1,
@@ -255,9 +250,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-as-agents-pursue-own-goals-video": {
-  "at": "2026-12-21T14:56:14+00:00",
+  "at": "2026-12-21T21:09:51+00:00",
   "n": 2,
-  "why": "repeats recent headline R25"
+  "why": "repeats recent headline R48"
  },
  "https://openai.com/index/voyager": {
   "at": "2026-12-21T15:30:16+00:00",
@@ -330,8 +325,8 @@
   "why": "headline: title case headline, not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html": {
-  "at": "2026-12-21T19:29:07+00:00",
-  "n": 2,
+  "at": "2026-12-21T21:09:51+00:00",
+  "n": 3,
   "why": "not relevant to the audience"
  },
  "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/": {

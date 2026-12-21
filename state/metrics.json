@@ -2832,18 +2832,18 @@
    "alarms": []
   },
   "2026-12-21": {
-   "attempted": 393,
-   "rejected": 260,
+   "attempted": 401,
+   "rejected": 264,
    "voice_rejected": 45,
-   "copied_cut": 162,
+   "copied_cut": 166,
    "rejected_by": {
     "voice_tells": 45,
-    "fact_mismatch": 18,
-    "other": 199,
+    "fact_mismatch": 19,
+    "other": 202,
     "headline_copy": 2
    },
    "models": {
-    "claude-sonnet-5-5": 393
+    "claude-sonnet-5-5": 401
    }
   }
  },

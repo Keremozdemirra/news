@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T05:28:02+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T05:28:28+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T06:03:53+00:00",
    "checked": 3,
    "held": 2,
@@ -1199,36 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T21:09:21+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T21:11:01+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
-   "headline": "Coons expects Senate hearing on how Trump took US to war in Iran",
-   "claim": "H",
-   "text": "Coons said a hearing on the war's origins is coming, and he named the conflict as an example of the administration failing to work with longtime partners.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T13:37:39+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
-   "headline": "China appears to arm carrier fighters with YJ-15 anti-ship missile",
-   "claim": "H",
-   "text": "CCTV footage from December 10 showed a J-15T jet carrying the missile, which could let Chinese carrier aircraft threaten warships from farther away.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T14:08:38+00:00"
-  },
-  {
-   "url": "https://www.polygon.com/halo-movie-warcraft-show/",
-   "headline": "Skydance, Xbox expand partnership to develop Halo movie, Warcraft series",
-   "claim": "C",
-   "text": "Skydance, Xbox to develop Halo movie, Warcraft series",
-   "why": "drops 'expand partnership'; reads as a new deal",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T14:50:19+00:00"
-  },
   {
    "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
    "headline": "Anthropic releases Rattle, a Rust-inspired language that verifies code",
@@ -3755,6 +3728,33 @@
    "why": "drops 'into 2027', narrowing the claim's time frame",
    "verdict": "cover dropped",
    "at": "2026-12-21T20:34:19+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+   "headline": "Imperial Brands rejects £29bn takeover bid from Altria and Japan Tobacco",
+   "claim": "W",
+   "text": "Imperial Brands shareholders do not receive the Altria and Japan Tobacco offer, which the board turned down.",
+   "why": "Board open to further offers; non-receipt is unstated prediction.",
+   "verdict": "line dropped",
+   "at": "2026-12-21T21:09:21+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/college-football/news/bryce-undserwood-transfer-portal-michigan-qb-landing-spots/",
+   "headline": "Michigan quarterback Bryce Underwood enters the NCAA transfer portal",
+   "claim": "C",
+   "text": "Michigan's Bryce Underwood enters the transfer portal",
+   "why": "drops 'NCAA' from 'transfer portal'",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T21:11:01+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+   "headline": "Ollie Watkins rules out January move to Manchester United",
+   "claim": "S1",
+   "text": "Manchester United, at the bottom of the Premier League, had targeted Watkins as a winter signing for head coach Mauricio Pochettino.",
+   "why": "source says 'potential' winter signing; copy drops it",
+   "verdict": "line dropped",
+   "at": "2026-12-21T21:11:01+00:00"
   }
  ]
 }

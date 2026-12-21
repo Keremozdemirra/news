@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-21-2112-1",
+ "batch": "2026-12-21-2112",
+ "n": 1,
+ "created": "2026-12-21T21:13:00+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Acrisure Stadium with Fort Pitt Bridge in foreground, Pittsburgh, 2024-05-27.jpg",
+   "credit": "Photo: Cbaile19, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Cbaile19",
+    "licence": "CC0",
+    "file": "Acrisure Stadium with Fort Pitt Bridge in foreground, Pittsburgh, 2024-05-27.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Acrisure_Stadium_with_Fort_Pitt_Bridge_in_foreground%2C_Pittsburgh%2C_2024-05-27.jpg",
+    "title": "Acrisure Stadium with Fort Pitt Bridge in foreground, Pittsburgh, 2024-05-27",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Steelers start Will Howard at quarterback against Panthers in Week 16\n\nWill Howard · Sport\n\nQuarterback Will Howard replaces Mason Rudolph, who is out with a hamstring injury, for his regular season debut on Sunday. He takes over as the Steelers' QB1 with Rudolph out.\n\nReported by CBS Sports; ESPN.\nFull article and sources: boardread.news/s/2026-12-21-2112-1\n\nSend this on if you follow the Steelers or Panthers.\n\n#willhoward #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nfl/news/will-howard-nfl-debut-start-steelers-week-16-mason-rudolph-hamstring-injury/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/will-howard-nfl-debut-start-steelers-week-16-mason-rudolph-hamstring-injury/",
+  "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured"
+ ],
+ "headlines": [
+  "Steelers start Will Howard at quarterback against Panthers in Week 16"
+ ],
+ "cover": "Steelers start Will Howard against Panthers in Week 16",
+ "share_for": "if you follow the Steelers or Panthers",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Acrisure Stadium with Fort Pitt Bridge in foreground, Pittsburgh, 2024-05-27.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Acrisure Stadium with Fort Pitt Bridge in foreground, Pittsburgh, 2024-05-27.jpg",
+ "score": 9.582,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Will Howard",
+ "person_role": "American NFL quarterback, Pittsburgh Steelers",
+ "image_query": "Acrisure Stadium",
+ "orgs": [],
+ "venue": "Acrisure Stadium",
+ "logo_names": [],
+ "dek": "Quarterback Will Howard replaces Mason Rudolph, who is out with a hamstring injury, for his regular season debut on Sunday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Steelers coach Mike McCarthy announced Monday that Howard will start against the Panthers. He takes over as the Steelers' QB1 with Rudolph out.",
+ "supported": "045e320e89c6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-21T20:29:53+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-21T20:35:14+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cbssports.com/nfl/news/will-howard-nfl-debut-start-steelers-week-16-mason-rudolph-hamstring-injury/",
+  "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured"
+ ],
+ "credit": "Photo: Cbaile19, CC0, via Wikimedia Commons",
+ "credit_file": "Acrisure Stadium with Fort Pitt Bridge in foreground, Pittsburgh, 2024-05-27.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Cbaile19",
+  "licence": "CC0",
+  "file": "Acrisure Stadium with Fort Pitt Bridge in foreground, Pittsburgh, 2024-05-27.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Acrisure_Stadium_with_Fort_Pitt_Bridge_in_foreground%2C_Pittsburgh%2C_2024-05-27.jpg",
+  "title": "Acrisure Stadium with Fort Pitt Bridge in foreground, Pittsburgh, 2024-05-27",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T21:13:00+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
