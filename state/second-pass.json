@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T15:30:14+00:00",
-   "checked": 6,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T15:32:58+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T16:05:25+00:00",
    "checked": 6,
    "held": 0,
@@ -1199,72 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T08:55:18+00:00",
+   "checked": 9,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T08:57:19+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/france/article/2026/12/18/french-police-to-deploy-massively-for-protests-on-saturday_6807419_7.html",
-   "headline": "France plans 70,000 police for Saturday protests",
-   "claim": "H",
-   "text": "The Interior Ministry plans to ban protests in city centers, while police unions warn that riot units are worn out since high school protests began in September.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T16:05:25+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-   "headline": "Congress votes for year-round E15 gasoline in farm bill",
-   "claim": "H",
-   "text": "The farm bill provision could trim gasoline costs slightly and gives the agricultural sector a lift.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T16:05:25+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
-   "headline": "Arteta backs Pochettino to keep Manchester United up",
-   "claim": "H",
-   "text": "United have won no road league game this season, yet Arteta warns Arsenal not to underrate them before Sunday's match at the Emirates.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T16:07:49+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885",
-   "headline": "EU and UK agree 2027 fishing opportunities worth more than €1.55 billion",
-   "claim": "H",
-   "text": "The deal gives the EU fleet about 337,248 tonnes of fish, valued at that sum using EU wholesale prices.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T16:40:28+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-injury-update-jaguars-qb-out-texans-concussion-quinn-ewers/",
-   "headline": "Quinn Ewers starts for Jaguars as Trevor Lawrence sits with concussion",
-   "claim": "H",
-   "text": "Lawrence is still in concussion protocol and misses the Houston game, where Jacksonville can clinch the AFC South.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T16:41:53+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html",
-   "headline": "Congress passes first long-term farm bill in nearly a decade",
-   "claim": "C",
-   "text": "Congress passes first farm bill in nearly a decade",
-   "why": "Drops 'long-term' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T17:13:30+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-wellington-altus-barrantagh-investment-management-acquisition/",
-   "headline": "Wellington-Altus to buy Barrantagh",
-   "claim": "H",
-   "text": "The acquisition lifts Wellington-Altus into the same tier of Canadian independent wealth managers as its biggest rival, Canaccord Genuity Wealth Management.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T17:13:30+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
    "headline": "European Commission revises steel tariff quota shares for trade partners",
@@ -3776,6 +3713,65 @@
    "text": "Influencers court older fans before UK bans under-16s from social media",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T08:20:22+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-2-in-2027-then-pause-ex-central-bank-policymaker-says",
+   "headline": "Former BOJ policymaker expects rate rise to 2% in 2027, then a pause",
+   "claim": "H",
+   "text": "He says inflation pressure from the Middle East war keeps the bank on course to lift its policy rate to at least 2%.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T08:55:18+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+   "headline": "Thai police probe trafficking after foreigners found on islands",
+   "claim": "H",
+   "text": "Thai police probe trafficking after foreigners found on islands",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T08:55:18+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
+   "headline": "Oil prices rise as Middle East attacks add to supply uncertainty",
+   "claim": "H",
+   "text": "Oil prices rise as Middle East attacks add to supply uncertainty",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T08:55:18+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
+   "headline": "Japan's Supreme Court rejects former inmate's appeal for voting rights",
+   "claim": "H",
+   "text": "Japan's Supreme Court rejects former inmate's appeal for voting rights",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T08:55:18+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/lawyers-for-south-koreas-top-judge-call-impeachment-unconstitutional",
+   "headline": "Lawyers for South Korea's top judge call impeachment unconstitutional",
+   "claim": "H",
+   "text": "Lawyers argue the impeachment breaks the constitution; if the court drops the case, Jo Hee-de, set to retire in June, returns to work.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T08:55:18+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+   "headline": "Ship burns at Yemeni port after reported Saudi-led strike",
+   "claim": "H",
+   "text": "Ship burns at Yemeni port after reported Saudi-led strike",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T08:55:18+00:00"
+  },
+  {
+   "url": "https://businessday.ng/companies/article/rising-costs-erode-earnings-of-nigerias-oil-palm-giants-despite-higher-global-prices/",
+   "headline": "Costs squeeze earnings at Nigeria's oil palm giants",
+   "claim": "H",
+   "text": "Higher production costs, bigger tax bills and import competition are cutting profits even though global prices have risen.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T08:55:18+00:00"
   }
  ]
 }
