@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-21-0628-1",
+ "batch": "2026-12-21-0628",
+ "n": 1,
+ "created": "2026-12-21T06:29:08+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "CATL-backed AutoFlight plans to dismantle its red-chip structure\n\nAutoFlight · Business\n\nBattery maker CATL said in an exchange filing last week that AutoFlight will conduct an equity restructuring to meet business development demand. Robin Zeng Yuqun, CEO of CATL, holds a stake in AutoFlight alongside the battery maker.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-21-0628-1\n\nSend this on if you invest in CATL or flying cars.\n\n#autoflight #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/business/climate-and-energy/article/3378817/catl-backed-flying-car-maker-autoflight-likely-eyeing-ipo-after-announcing-restructuring"
+ ],
+ "links": [
+  "https://www.scmp.com/business/climate-and-energy/article/3378817/catl-backed-flying-car-maker-autoflight-likely-eyeing-ipo-after-announcing-restructuring"
+ ],
+ "headlines": [
+  "CATL-backed AutoFlight plans to dismantle its red-chip structure"
+ ],
+ "share_for": "if you invest in CATL or flying cars",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.18,
+ "figure": "",
+ "company": "AutoFlight",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "AutoFlight",
+  "Contemporary Amperex Technology Limited"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Battery maker CATL said in an exchange filing last week that AutoFlight will conduct an equity restructuring to meet business development demand.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Robin Zeng Yuqun, CEO of CATL, holds a stake in AutoFlight alongside the battery maker.",
+ "supported": "d230fff2340f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-21T05:42:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/business/climate-and-energy/article/3378817/catl-backed-flying-car-maker-autoflight-likely-eyeing-ipo-after-announcing-restructuring"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T06:29:08+00:00",
+ "story": ""
+}

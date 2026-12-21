@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T12:36:03+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T13:19:39+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T13:21:12+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,77 +1187,21 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T06:28:20+00:00",
+   "checked": 6,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T06:29:42+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-   "headline": "Meta loses challenge to Ofcom fines under Britain's Online Safety Act",
-   "claim": "H",
-   "text": "Meta loses challenge to Ofcom fines under Britain's Online Safety Act",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T13:19:39+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
-   "headline": "Arsenal will face Paris St-Germain in Women's Champions League play-off",
-   "claim": "C",
-   "text": "Arsenal will face PSG in Women's Champions League",
-   "why": "drops 'play-off' qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T13:21:12+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
-   "headline": "Arsenal will face Paris St-Germain in Women's Champions League play-off",
-   "claim": "H",
-   "text": "Arsenal will face Paris St-Germain in Women's Champions League play-off",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T13:21:12+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "headline": "Israeli strike kills four Nepalese UN peacekeepers in Syria",
-   "claim": "C",
-   "text": "Israeli strike kills four Nepalese peacekeepers",
-   "why": "drops 'UN' and 'in Syria' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T13:56:06+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-   "headline": "Darden reports 3% same-store sales growth in fiscal second quarter",
-   "claim": "C",
-   "text": "Darden's same-store sales grow 3% in second quarter",
-   "why": "drops 'fiscal' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T13:56:06+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-   "headline": "Darden reports 3% same-store sales growth in fiscal second quarter",
-   "claim": "S1",
-   "text": "Uber Technologies will make Olive Garden available exclusively on Uber Eats, its food delivery platform, through the expanded partnership.",
-   "why": "Uber exclusivity deal is a different event than sales report",
-   "verdict": "line dropped",
-   "at": "2026-12-18T13:56:06+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "headline": "Israeli strike kills four Nepalese UN peacekeepers in Syria",
-   "claim": "H",
-   "text": "Israeli strike kills four Nepalese UN peacekeepers in Syria",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T13:56:06+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-   "headline": "Darden reports 3% same-store sales growth in fiscal second quarter",
-   "claim": "H",
-   "text": "Darden reports 3% same-store sales growth in fiscal second quarter",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T13:56:06+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
    "headline": "Anthropic is set to join the Nasdaq-100 index",
@@ -3785,6 +3717,73 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-21T05:31:54+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-sons-may-appoint-chandrasekaran-as-additional-director-amid-uncertainty-over-agm-as-december-31-deadline-looms-11797825778855.html",
+   "headline": "Tata Sons may name Chandrasekaran additional director before AGM deadline",
+   "claim": "C",
+   "text": "Tata Sons may name Chandrasekaran additional director",
+   "why": "drops 'before AGM deadline' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T06:28:20+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
+   "headline": "Oil prices rise as Middle East attacks raise supply uncertainty",
+   "claim": "H",
+   "text": "Oil prices rise as Middle East attacks raise supply uncertainty",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T06:28:20+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/another-record-wave-of-borrowing-could-shake-global-markets-in-2027",
+   "headline": "Record borrowing wave could strain global markets in 2027",
+   "claim": "H",
+   "text": "Record borrowing wave could strain global markets in 2027",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T06:28:20+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/india-coal-mine-ninth-day-death-toll-50-rescue-flooding-6728961",
+   "headline": "Flooding stalls search for miners missing",
+   "claim": "H",
+   "text": "Rescuers are sending remote-controlled vehicles with underwater cameras into flooded sections, and officials have warned families the workers may be dead.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T06:28:20+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
+   "headline": "UK influencers seek older fans before under-16 social media ban",
+   "claim": "H",
+   "text": "UK influencers seek older fans before under-16 social media ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T06:28:20+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-sons-may-appoint-chandrasekaran-as-additional-director-amid-uncertainty-over-agm-as-december-31-deadline-looms-11797825778855.html",
+   "headline": "Tata Sons may name Chandrasekaran additional director before AGM deadline",
+   "claim": "H",
+   "text": "The AGM was postponed for lack of quorum tied to curbs on the Sir Ratan Tata Trust, and his chairmanship could be affected without shareholder approval.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T06:28:20+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-winners-losers-panthers-jaguars-hot-seat-coaches-reach-new-lows/",
+   "headline": "Panthers and Jaguars clinch NFL division titles in Week 15",
+   "claim": "H",
+   "text": "Panthers and Jaguars clinch NFL division titles in Week 15",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T06:29:42+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
+   "headline": "Lions receiver Amon-Ra St. Brown ruled out against Vikings with rib injury",
+   "claim": "H",
+   "text": "Lions receiver Amon-Ra St. Brown ruled out against Vikings with rib injury",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T06:29:42+00:00"
   }
  ]
 }
