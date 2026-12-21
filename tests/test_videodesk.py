@@ -85,6 +85,12 @@ class OneName(unittest.TestCase):
         clip["title"] = "President von der Leyen in Belgrade: statement on elections in Serbia"
         self.assertEqual(V.queue_match(clip, rows)[1]["id"], "b")
 
+    def test_the_eu_library_is_the_eus_own_account(self):
+        clip = dict(vid(title="EC Midday press briefing: SERBIA - EUROJUST mission in Serbia following the blast in Baric: Q&A", aliases=V.EU_ALIASES), source="ecav")
+        rows = V.story_rows(NOW, [story("s", "EU sends five officials to help Serbia probe factory blasts")])
+        self.assertEqual(V.queue_match(clip, rows)[1]["id"], "s")
+        self.assertIsNone(V.queue_match(clip, V.story_rows(NOW, [story("t", "Serbia beat Spain in a factory of goals")])))
+
     def test_an_account_is_only_its_own_subjects_news(self):
         rows = V.story_rows(NOW, [story("r", "UK retail sales fall before Black Friday deals")])
         self.assertIsNone(V.queue_match(vid(title="Black Friday deals: sales on every game", creator="PlayStation", aliases=["PlayStation"]), rows))
