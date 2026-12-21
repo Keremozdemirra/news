@@ -1,127 +1,143 @@
 {
- "generated": "2026-12-14T06:03:02+00:00",
- "week_to": "2026-12-14",
+ "generated": "2026-12-21T06:21:32+00:00",
+ "week_to": "2026-12-21",
  "self_healed": [
   {
-   "at": "2026-12-08T20:07:15+00:00",
+   "at": "2026-12-15T03:45:57+00:00",
    "kind": "healed",
    "source": "token:threads",
-   "what": "renewed, ends 2027-02-06"
+   "what": "renewed, ends 2027-02-13"
   },
   {
-   "at": "2026-12-08T20:07:18+00:00",
-   "kind": "healed",
-   "source": "token:facebook",
-   "what": "stored the Page token in place of the user token; swapped the user token for the Page token, which does not expire"
-  },
-  {
-   "at": "2026-12-12T08:47:42+00:00",
+   "at": "2026-12-17T11:28:01+00:00",
    "kind": "healed",
    "source": "watchdog",
-   "what": "publish had not completed (25 min ago); started it"
+   "what": "publish had not completed (46 min ago); started it"
+  },
+  {
+   "at": "2026-12-17T21:23:42+00:00",
+   "kind": "healed",
+   "source": "watchdog",
+   "what": "publish had not completed (51 min ago); started it"
   }
  ],
  "failed": [
   {
-   "at": "2026-12-08T20:07:20+00:00",
+   "at": "2026-12-14T07:10:29+00:00",
    "kind": "failed",
    "source": "token:secrets_pat",
    "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
   },
   {
-   "at": "2026-12-09T07:10:28+00:00",
+   "at": "2026-12-14T15:28:14+00:00",
+   "kind": "failed",
+   "source": "watchdog",
+   "what": "publish has not completed for 60 min"
+  },
+  {
+   "at": "2026-12-15T03:46:02+00:00",
    "kind": "failed",
    "source": "token:secrets_pat",
    "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
   },
   {
-   "at": "2026-12-09T22:32:38+00:00",
+   "at": "2026-12-16T02:59:00+00:00",
    "kind": "failed",
    "source": "token:secrets_pat",
    "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
   },
   {
-   "at": "2026-12-10T07:10:20+00:00",
+   "at": "2026-12-16T18:03:59+00:00",
    "kind": "failed",
    "source": "token:secrets_pat",
    "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
   },
   {
-   "at": "2026-12-11T00:18:26+00:00",
+   "at": "2026-12-17T07:10:20+00:00",
    "kind": "failed",
    "source": "token:secrets_pat",
    "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
   },
   {
-   "at": "2026-12-12T00:36:07+00:00",
+   "at": "2026-12-17T14:26:44+00:00",
    "kind": "failed",
    "source": "token:secrets_pat",
    "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
   },
   {
-   "at": "2026-12-12T23:11:12+00:00",
+   "at": "2026-12-18T07:10:18+00:00",
    "kind": "failed",
    "source": "token:secrets_pat",
    "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
   },
   {
-   "at": "2026-12-13T07:10:19+00:00",
+   "at": "2026-12-18T13:58:47+00:00",
    "kind": "failed",
    "source": "token:secrets_pat",
    "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
   },
   {
-   "at": "2026-12-13T22:55:34+00:00",
+   "at": "2026-12-19T07:10:22+00:00",
    "kind": "failed",
    "source": "token:secrets_pat",
    "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
   },
   {
-   "at": "2026-12-08T10:50:22.964889+00:00",
+   "at": "2026-12-19T13:20:44+00:00",
    "kind": "failed",
-   "source": "step",
-   "what": "instagram account read: 147 run(s) in a row, clean again since"
+   "source": "token:secrets_pat",
+   "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
   },
   {
-   "at": "2026-12-12T18:41:18.077494+00:00",
+   "at": "2026-12-20T07:10:24+00:00",
    "kind": "failed",
-   "source": "step",
-   "what": "telegram quiz: 24 run(s) in a row, clean again since"
+   "source": "token:secrets_pat",
+   "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
+  },
+  {
+   "at": "2026-12-20T13:29:05+00:00",
+   "kind": "failed",
+   "source": "token:secrets_pat",
+   "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
   }
  ],
  "open_now": [
   {
    "key": "silent-instagram",
-   "message": "Instagram has sent nothing for 4 hours (last at 13 Dec 17:32 UTC)."
-  },
-  {
-   "key": "big-story-dropped",
-   "message": "Big story dropped and nothing on it is out: 39 dead in earthquake in north-west China - state media (4 newsrooms, dropped as: select: skip topic 'dead'); Earthquake in northwest China kills 39, trapping dozens (4 newsrooms, dropped as: select: skip topic 'kills 39'); Serbia tightens security as death toll from blasts rises to 14 (4 newsrooms, dropped as: select: skip topic 'death')."
+   "message": "Instagram has sent nothing for 25 hours (last at 19 Dec 10:51 UTC)."
   },
   {
    "key": "strong-story-held",
-   "message": "5 strong stories are held and nothing on the story is out: 2026-12-13-1628-1 (9.5) \"Man City's appeal over 114 Premier League breaches starts Monday\": no visual: the cover shows no picture; 2026-12-13-0611-1 (9.2) 'India says messaging apps must link new accounts to SIM cards from Jan': site page held back: empty body; 2026-12-12-1132-1 (8.9) 'Fans lay flowers at Japanese zoo': sources lead with a death the headline and dek never state; and 2 more."
+   "message": "4 strong stories are held and nothing on the story is out: 2026-12-19-1933-2 (9.9) 'Avengers: Doomsday sets $180 million opening-day record': site page held back: headline: headline figure 180 million contradicts the 75 million and 168 million the dek and report state; 2026-12-19-1601-1 (8.9) 'Mary Earps saves a penalty': site page held back: empty body; 2026-12-19-1153-1 (8.5) 'Rubio clears deportation of thousands of Somali refugees without green': site page held back: empty body; and 1 more."
+  },
+  {
+   "key": "live-verify-flaw",
+   "message": "The live check found 6 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-17-2247-2 on instagram (old_design, manual): 2026-12-17-2247-2: the API cannot delete this post. Open https://www.instagram.com/p/DhEWl02GPIX/ in the Instagram app, ; 2026-12-17-2247-2 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-18-0607-3 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (5% of the height); no rendered file to compar; and 3 more. Trace: state/liveverify.json."
   },
   {
    "key": "live-verify-unreadable",
-   "message": "8 platform copies could not be read back in 4 tries (e.g. 2026-12-13-chart|og|2026-12-13-chart); nothing was verified or deleted for them."
+   "message": "76 platform copies could not be read back in 4 tries (e.g. 2026-12-17-last12|og|2026-12-17-last12); nothing was verified or deleted for them."
+  },
+  {
+   "key": "qa-gate-kept",
+   "message": "The QA gate kept 1 post off social in the last 24 hours (web only): 2026-12-20-0632-1 'Hochul vetoes New York bill banning surveillance p': other: The cover is two photographs side by side (a podium shot and the Capitol) split by a vertical divider, not the approved single full-b."
   }
  ],
  "tokens": [
   {
    "token": "claude",
    "ends": "2027-11-26",
-   "days_left": 347,
+   "days_left": 340,
    "renewed": "no",
    "last_ok": null,
    "failed_in_a_row": 0
   },
   {
    "token": "facebook",
-   "ends": "2027-03-01",
-   "days_left": 77,
+   "ends": "2027-03-14",
+   "days_left": 83,
    "renewed": "never expires",
-   "last_ok": "2026-12-13T22:55:34+00:00",
+   "last_ok": "2026-12-20T13:29:04+00:00",
    "failed_in_a_row": 0
   },
   {
@@ -134,10 +150,10 @@
   },
   {
    "token": "threads",
-   "ends": "2027-02-06",
+   "ends": "2027-02-13",
    "days_left": 54,
    "renewed": "refresh",
-   "last_ok": "2026-12-08T20:07:15+00:00",
+   "last_ok": "2026-12-15T03:45:57+00:00",
    "failed_in_a_row": 0
   }
  ]

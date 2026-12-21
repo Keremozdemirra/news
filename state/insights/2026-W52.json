@@ -1,0 +1,401 @@
+{
+ "week": "2026-W52",
+ "window_days": 30,
+ "posts": 1310,
+ "measured": 166,
+ "account": {
+  "followers_count": 20
+ },
+ "followers": {
+  "Instagram": 20,
+  "Threads": 2,
+  "Bluesky": 14,
+  "Telegram": 3
+ },
+ "missing": {},
+ "errors": {
+  "instagram": {
+   "count": 1,
+   "first": "instagram insights refused on https://graph.facebook.com: the token needs instagram_manage_insights (Instagram API with Unified/Facebook Login, graph.facebook.com), and the Instagram account must be a",
+   "refused": true
+  },
+  "threads": {
+   "count": 1,
+   "first": "threads: HTTP 400 · code 100/33 · Unsupported get request. Object with ID '18134156981487219' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+  },
+  "facebook": {
+   "count": 1,
+   "first": "facebook followers: Meta answered {\"followers_count\": 0, \"fan_count\": 0} for the Page, which cannot be right for a Page that posts; the Page token may lack pages_read_engagement"
+  }
+ },
+ "notes": [
+  "facebook: comments: needs pages_read_user_content on the token",
+  "facebook: reactions: needs pages_read_user_content on the token",
+  "facebook: reach: Meta returned no insights (the token needs read_insights)"
+ ],
+ "signals": [
+  "format carousel: +21% vs a typical post (n=34)",
+  "hour_utc 15-18: +26% vs a typical post (n=36)",
+  "tier instagram: +20% vs a typical post (n=60)",
+  "visual text card: +25% vs a typical post (n=30)"
+ ],
+ "all": {
+  "topic": {
+   "AI": {
+    "n": 14,
+    "lift": 1.083
+   },
+   "Business": {
+    "n": 63,
+    "lift": 1.11
+   },
+   "Economy": {
+    "n": 26,
+    "lift": 1.083
+   },
+   "Markets": {
+    "n": 10,
+    "lift": 1.1
+   },
+   "Politics": {
+    "n": 33,
+    "lift": 1.14
+   },
+   "Tech": {
+    "n": 12,
+    "lift": 1.136
+   },
+   "World": {
+    "n": 8,
+    "lift": 1.056
+   }
+  },
+  "category": {
+   "business": {
+    "n": 27,
+    "lift": 1.081
+   },
+   "funding": {
+    "n": 15,
+    "lift": 1.12
+   },
+   "launch": {
+    "n": 12,
+    "lift": 1.136
+   },
+   "markets": {
+    "n": 11,
+    "lift": 1.095
+   },
+   "news": {
+    "n": 47,
+    "lift": 1.123
+   },
+   "policy": {
+    "n": 28,
+    "lift": 1.053
+   },
+   "research": {
+    "n": 1,
+    "lift": 1.0
+   },
+   "statement": {
+    "n": 25,
+    "lift": 1.143
+   }
+  },
+  "format": {
+   "carousel": {
+    "n": 34,
+    "lift": 1.205
+   },
+   "video carousel": {
+    "n": 17,
+    "lift": 1.111
+   },
+   "video reel": {
+    "n": 9,
+    "lift": 1.105
+   },
+   "web only": {
+    "n": 106,
+    "lift": 1.095
+   }
+  },
+  "visual": {
+   "photo": {
+    "n": 136,
+    "lift": 1.103
+   },
+   "text card": {
+    "n": 30,
+    "lift": 1.25
+   }
+  },
+  "series": {
+   "other": {
+    "n": 166,
+    "lift": 1.142
+   }
+  },
+  "tier": {
+   "instagram": {
+    "n": 60,
+    "lift": 1.2
+   },
+   "web": {
+    "n": 106,
+    "lift": 1.095
+   }
+  },
+  "hour_utc": {
+   "00-03": {
+    "n": 15,
+    "lift": 1.0
+   },
+   "03-06": {
+    "n": 8,
+    "lift": 1.0
+   },
+   "06-09": {
+    "n": 20,
+    "lift": 1.067
+   },
+   "09-12": {
+    "n": 16,
+    "lift": 1.077
+   },
+   "12-15": {
+    "n": 26,
+    "lift": 1.056
+   },
+   "15-18": {
+    "n": 36,
+    "lift": 1.261
+   },
+   "18-21": {
+    "n": 25,
+    "lift": 1.143
+   },
+   "21-24": {
+    "n": 20,
+    "lift": 1.067
+   }
+  }
+ },
+ "by_platform": {
+  "telegram": {
+   "topic": {
+    "AI": {
+     "n": 14,
+     "lift": 1.083
+    },
+    "Business": {
+     "n": 63,
+     "lift": 1.11
+    },
+    "Economy": {
+     "n": 26,
+     "lift": 1.083
+    },
+    "Markets": {
+     "n": 10,
+     "lift": 1.1
+    },
+    "Politics": {
+     "n": 33,
+     "lift": 1.14
+    },
+    "Tech": {
+     "n": 12,
+     "lift": 1.136
+    },
+    "World": {
+     "n": 8,
+     "lift": 1.056
+    }
+   },
+   "category": {
+    "business": {
+     "n": 27,
+     "lift": 1.081
+    },
+    "funding": {
+     "n": 15,
+     "lift": 1.12
+    },
+    "launch": {
+     "n": 12,
+     "lift": 1.136
+    },
+    "markets": {
+     "n": 11,
+     "lift": 1.095
+    },
+    "news": {
+     "n": 47,
+     "lift": 1.123
+    },
+    "policy": {
+     "n": 28,
+     "lift": 1.053
+    },
+    "research": {
+     "n": 1,
+     "lift": 1.0
+    },
+    "statement": {
+     "n": 25,
+     "lift": 1.143
+    }
+   },
+   "format": {
+    "carousel": {
+     "n": 34,
+     "lift": 1.205
+    },
+    "video carousel": {
+     "n": 17,
+     "lift": 1.111
+    },
+    "video reel": {
+     "n": 9,
+     "lift": 1.105
+    },
+    "web only": {
+     "n": 106,
+     "lift": 1.095
+    }
+   },
+   "visual": {
+    "photo": {
+     "n": 136,
+     "lift": 1.103
+    },
+    "text card": {
+     "n": 30,
+     "lift": 1.25
+    }
+   },
+   "series": {
+    "other": {
+     "n": 166,
+     "lift": 1.142
+    }
+   },
+   "tier": {
+    "instagram": {
+     "n": 60,
+     "lift": 1.2
+    },
+    "web": {
+     "n": 106,
+     "lift": 1.095
+    }
+   },
+   "hour_utc": {
+    "00-03": {
+     "n": 15,
+     "lift": 1.0
+    },
+    "03-06": {
+     "n": 8,
+     "lift": 1.0
+    },
+    "06-09": {
+     "n": 20,
+     "lift": 1.067
+    },
+    "09-12": {
+     "n": 16,
+     "lift": 1.077
+    },
+    "12-15": {
+     "n": 26,
+     "lift": 1.056
+    },
+    "15-18": {
+     "n": 36,
+     "lift": 1.261
+    },
+    "18-21": {
+     "n": 25,
+     "lift": 1.143
+    },
+    "21-24": {
+     "n": 20,
+     "lift": 1.067
+    }
+   }
+  }
+ },
+ "weights": {
+  "before": {},
+  "after": {
+   "news": 1.1
+  }
+ },
+ "learned": {
+  "before": {
+   "digest_hour": 19,
+   "quiet_hours": {},
+   "ramp_hold": false
+  },
+  "after": {
+   "digest_hour": 19,
+   "quiet_hours": {},
+   "ramp_hold": false,
+   "updated": "2026-12-21T06:21:06+00:00"
+  }
+ },
+ "guard_rails": {
+  "min_n": 30,
+  "shrink": 10,
+  "weight_range": [
+   0.8,
+   1.25
+  ],
+  "weight_step": 0.1,
+  "digest_window": [
+   17,
+   21
+  ],
+  "max_quiet": 6,
+  "hold_ratio": 0.8
+ },
+ "pace": {
+  "start": "2026-11-30",
+  "by_platform": {
+   "threads": {
+    "before": {
+     "n": 31,
+     "median": 2.0
+    },
+    "after": {
+     "n": 17,
+     "median": 3.0
+    }
+   },
+   "telegram": {
+    "before": {
+     "n": 32,
+     "median": 2.0
+    },
+    "after": {
+     "n": 91,
+     "median": 1.0
+    }
+   },
+   "bluesky": {
+    "before": {
+     "n": 60,
+     "median": 0.0
+    },
+    "after": {
+     "n": 84,
+     "median": 0.0
+    }
+   }
+  }
+ }
+}
