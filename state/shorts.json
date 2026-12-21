@@ -982,13 +982,48 @@
    "video_id": "y47gSeF5a8U",
    "url": "https://youtube.com/shorts/y47gSeF5a8U",
    "playlist": "PLNfVkKg_xFYE"
+  },
+  "2026-12-21-1155-1": {
+   "at": "2026-12-21T15:18:05+00:00",
+   "headline": "Ukraine says strikes on Crimean Bridge halted rail traffic",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.51,
+    "parts": {
+     "importance": 2.41,
+     "breaking": 1.5,
+     "quotes": 1.0,
+     "complexity": 0.5,
+     "audience": 1.6,
+     "pictures": -2.5
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "claim": "",
+   "claim_words": 0,
+   "title": "Ukraine says Crimean Bridge strikes halted rail traffic",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-21-1518-short-2026-12-21-1155-1",
+   "video_id": "QyjHlG-kL6s",
+   "url": "https://youtube.com/shorts/QyjHlG-kL6s",
+   "playlist": "PLF-ETdqthwto"
   }
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
  "build_error": "2026-12-21-0453-1: no picture of the story's subject under CC0, CC BY or public domain",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
- "last_structure": "figure",
+ "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
   "2026-12-19": {

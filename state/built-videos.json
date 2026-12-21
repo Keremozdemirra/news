@@ -1092,5 +1092,76 @@
    "footage_seconds": 0,
    "footage": ""
   }
+ },
+ "2026-12-21-1155-1": {
+  "file": "2026-12-21-1518-short-2026-12-21-1155-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-21T15:18:09+00:00",
+  "design": "d-6a746761f7",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 18.57,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.51,
+    "parts": {
+     "importance": 2.41,
+     "breaking": 1.5,
+     "quotes": 1.0,
+     "complexity": 0.5,
+     "audience": 1.6,
+     "pictures": -2.5
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Росавтодор, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Росавтодор, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     4.16,
+     0
+    ],
+    [
+     4.16,
+     7.8,
+     3
+    ],
+    [
+     7.8,
+     11.51,
+     0
+    ],
+    [
+     11.51,
+     14.92,
+     4
+    ],
+    [
+     14.92,
+     18.57,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:Ukrainian officials say the rail link is shut while inspectors check",
+    "photo:pic0.jpg",
+    "card:The New York Times says destroying the span has long been one of Ukraine's main objectives",
+    "photo:pic0.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
+  }
  }
 }
