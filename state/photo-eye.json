@@ -8483,6 +8483,24 @@
    "why": "Empty road and hills; file title names Arbat camp in Iraq, not Nigeria/Chad.",
    "file": "Arbat Refugee Camp.jpg",
    "at": "2026-12-21T00:29:29+00:00"
+  },
+  "72fcf815c87ff83e2d12": {
+   "ok": false,
+   "why": "Generic server racks in a data room, not specific to Libya's government servers.",
+   "file": "Centaur server room (2293424530).jpg",
+   "at": "2026-12-21T01:21:22+00:00"
+  },
+  "e63cf6ff3efdee1eb9d8": {
+   "ok": true,
+   "why": "Crimean (Kerch Strait) bridge with road span and a train at sunset, the very subject of the story.",
+   "file": "Crimean bridge - car and train.jpg",
+   "at": "2026-12-21T01:21:50+00:00"
+  },
+  "949c25eea7cff569d724": {
+   "ok": true,
+   "why": "Glass office building in Washington, D.C., which the file title identifies as the FEC's headquarters.",
+   "file": "Federal Election Commission (FEC) (55265814762).jpg",
+   "at": "2026-12-21T01:22:24+00:00"
   }
  },
  "days": {
@@ -8542,8 +8560,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 3,
-   "refused": 2,
+   "calls": 6,
+   "refused": 3,
    "error": 0
   }
  }

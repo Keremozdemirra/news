@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-21-0122-1",
+ "batch": "2026-12-21-0122",
+ "n": 1,
+ "created": "2026-12-21T01:22:31+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Libyan government services disrupted by cyberattack on websites\n\nA cyberattack on Libya's government servers disrupted services, and technical teams have yet to establish who was behind it.\n\nReported by Al Jazeera; CNA.\nFull article and sources: boardread.news/s/2026-12-21-0122-1\n\nSend this on if you follow Libya or cyber risk.\n\n#cybersecurity #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+  "https://www.channelnewsasia.com/business/cyberattack-disrupts-libyan-state-websites-6727971"
+ ],
+ "headlines": [
+  "Libyan government services disrupted by cyberattack on websites"
+ ],
+ "share_for": "if you follow Libya or cyber risk",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.065,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "server room",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "A cyberattack on Libya's government servers disrupted services, and technical teams have yet to establish who was behind it.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "5aba25e336cd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-20T12:18:34+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-21T00:37:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+  "https://www.channelnewsasia.com/business/cyberattack-disrupts-libyan-state-websites-6727971"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T01:22:31+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

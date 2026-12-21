@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T07:47:59+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T07:54:09+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T07:54:31+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,107 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T01:21:15+00:00",
+   "checked": 9,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T01:23:01+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/china-investigates-sale-of-sick-pig-meat-in-food-safety-probe",
-   "headline": "China probes alleged sale of dying pigs in Harbin",
-   "claim": "H",
-   "text": "China probes alleged sale of dying pigs in Harbin",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T09:05:33+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "Russian authorities say new Ukrainian strike hit the Crimean Bridge",
-   "claim": "H",
-   "text": "Russian authorities say new Ukrainian strike hit the Crimean Bridge",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T09:05:33+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
-   "headline": "Japan approves broad revisions to its security policy",
-   "claim": "H",
-   "text": "Japan approves broad revisions to its security policy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T09:05:33+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "headline": "Ukraine strikes Crimean Bridge again, Russian-installed official says",
-   "claim": "C",
-   "text": "Ukraine strikes Crimean Bridge again, official says",
-   "why": "drops 'Russian-installed' qualifier on official",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T09:39:19+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-   "headline": "Google to bar AI agents from its ad platforms in January 2027",
-   "claim": "H",
-   "text": "Google to bar AI agents from its ad platforms in January 2027",
-   "why": "Source bars agents only 'without permission'; headline omits that",
-   "at": "2026-12-18T09:39:19+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "headline": "UN envoys demand accountability for four peacekeepers killed in Syria",
-   "claim": "H",
-   "text": "UN envoys demand accountability for four peacekeepers killed in Syria",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T09:39:19+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "headline": "Ukraine strikes Crimean Bridge again, Russian-installed official says",
-   "claim": "H",
-   "text": "Ukraine strikes Crimean Bridge again, Russian-installed official says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T09:39:19+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
-   "headline": "Japan approves broad overhaul of its security policy",
-   "claim": "H",
-   "text": "Japan approves broad overhaul of its security policy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T09:39:19+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
-   "headline": "Israel arrests 11 in violent right-wing protests",
-   "claim": "H",
-   "text": "Israel arrests 11 in violent right-wing protests",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T09:39:19+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-   "headline": "Google bans AI agents from ad platforms in January 2027",
-   "claim": "H",
-   "text": "Google bans AI agents from ad platforms in January 2027",
-   "why": "Source bans AI access only without permission; headline omits this.",
-   "at": "2026-12-18T10:15:10+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "headline": "Israeli strike kills four Nepalese UN peacekeepers in Syria",
-   "claim": "H",
-   "text": "Israeli strike kills four Nepalese UN peacekeepers in Syria",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T10:15:10+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "headline": "Ukraine strikes Crimean Bridge, Russian-installed official says",
-   "claim": "H",
-   "text": "Traffic on the span is suspended and emergency crews are at the scene, a month after an earlier Ukrainian strike brought down a section.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T10:15:10+00:00"
-  },
   {
    "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
    "headline": "Prosecutors ask life sentence for Luigi Mangione in Brian Thompson killing",
@@ -3779,6 +3681,109 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-21T00:30:34+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/consumer-affairs/dozens-of-qantas-flights-cancelled-as-dispute-with-pilots-disrupts-christmas-travel-20261221-p61nwi.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Qantas cancels dozens of flights over pilots' work ban",
+   "claim": "W",
+   "text": "Passengers on the cancelled Qantas flights lose their planned trips.",
+   "why": "Sources say flights cancelled, not that passengers lose trips.",
+   "verdict": "line dropped",
+   "at": "2026-12-21T01:21:15+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "headline": "Iran's top diplomat says Iranians will not kneel despite US sanctions",
+   "claim": "C",
+   "text": "Iran's top diplomat says Iranians will not kneel",
+   "why": "Drops 'despite US sanctions' qualifier from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T01:21:15+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+   "headline": "Iran bans sales of Grand Theft Auto VI",
+   "claim": "H",
+   "text": "Iran bans sales of Grand Theft Auto VI",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T01:21:15+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+   "headline": "Libyan government services disrupted by cyberattack on websites",
+   "claim": "H",
+   "text": "A cyberattack on Libya's government servers disrupted services, and technical teams have yet to establish who was behind it.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T01:21:15+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
+   "headline": "Tencent-backed WeDoctor considers reviving its Hong Kong IPO",
+   "claim": "H",
+   "text": "Tencent-backed WeDoctor considers reviving its Hong Kong IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T01:21:15+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/south-asia/how-pride-and-politics-contributed-to-nepals-flood-catastrophe",
+   "headline": "NYT finds Nepal rejected help for days in flood that killed thousands",
+   "claim": "H",
+   "text": "NYT finds Nepal rejected help for days in flood that killed thousands",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T01:21:15+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/",
+   "headline": "Russia says Ukraine attacked Kerch bridge twice in days",
+   "claim": "H",
+   "text": "Moscow says Kyiv's forces hit the Kerch Strait bridge a second time, days ahead of a planned holiday truce.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T01:21:15+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/consumer-affairs/dozens-of-qantas-flights-cancelled-as-dispute-with-pilots-disrupts-christmas-travel-20261221-p61nwi.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Qantas cancels dozens of flights over pilots' work ban",
+   "claim": "H",
+   "text": "The action by pilots of the Airbus A220 fleet began Sunday and is set to run seven days, hitting Christmas travel.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T01:21:15+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
+   "headline": "Senate confirms two members, restoring Federal Election Commission quorum",
+   "claim": "H",
+   "text": "The agency went almost 20 months without a quorum, and it could still face gridlock.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T01:21:15+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "headline": "Iran's top diplomat says Iranians will not kneel despite US sanctions",
+   "claim": "H",
+   "text": "Iran's top diplomat says Iranians will not kneel despite US sanctions",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T01:21:15+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/shares-rise-in-asia-inflation-and-nvidia-remain-risk-6728621",
+   "headline": "Asian shares rise as inflation and Nvidia stay risks",
+   "claim": "H",
+   "text": "Asian shares rise as inflation and Nvidia stay risks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T01:21:15+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
+   "headline": "Arsenal beat Manchester United 3-2 to leave United bottom of the league",
+   "claim": "H",
+   "text": "Kai Havertz put Arsenal 3-1 up early in the second half, and the win restored their six-point lead over Manchester City at the top.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T01:23:01+00:00"
   }
  ]
 }
