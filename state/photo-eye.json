@@ -8939,6 +8939,12 @@
    "why": "Capital One headquarters towers with company logos visible, the acquirer named in the story.",
    "file": "Capital One Headquarters (53890423203).jpg",
    "at": "2026-12-21T15:30:07+00:00"
+  },
+  "3137415a8060f5067937": {
+   "ok": true,
+   "why": "Berlaymont building in Brussels, the European Commission's own headquarters, seen from below.",
+   "file": "Berlaymont EU Building-Brussels.jpg",
+   "at": "2026-12-21T16:06:11+00:00"
   }
  },
  "days": {
@@ -8998,7 +9004,7 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 79,
+   "calls": 80,
    "refused": 24,
    "error": 0
   }

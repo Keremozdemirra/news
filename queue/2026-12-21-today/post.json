@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-21-today",
+ "kind": "story",
+ "created": "2026-12-21T16:02:57+00:00",
+ "publish_after": "2026-12-21T16:02:57+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Today on BoardRead: Klobuchar chooses Rep. Kelly Morrison for her Senate seat; Ukraine says strikes on Crimean Bridge halted rail traffic; Marcos nominates Senator Vicente Sotto as Philippine vice president; Microsoft's Nadella urges AI labs to offer cyber defense at compute cost alone"
+ ],
+ "refs": [
+  "2026-12-21-1530-4",
+  "2026-12-21-1155-1",
+  "2026-12-21-0453-1",
+  "2026-12-21-0029-1"
+ ],
+ "qa": {
+  "key": "45459a3467c9ee370d8b04c0",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-21T16:06:53+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0123,
+  "attempts": 1,
+  "dry": false
+ }
+}

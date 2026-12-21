@@ -14,26 +14,6 @@
   "n": 2,
   "why": "repeats recent headline R15"
  },
- "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html": {
-  "at": "2026-12-20T15:50:31+00:00",
-  "n": 3,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress": {
-  "at": "2026-12-20T15:50:31+00:00",
-  "n": 1,
-  "why": "repeats recent headline R7"
- },
- "https://fortune.com/2026/12/20/roughead-death-bets-act-prediction-markets-war-death-ban/": {
-  "at": "2026-12-20T15:50:31+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/sport/2026/dec/20/olympics-hero-toby-roberts-interview-climbing": {
-  "at": "2026-12-20T15:51:06+00:00",
-  "n": 1,
-  "why": "report: states a cause the sources do not state as fact: no source sentence states that cause: 'A plain white door at th"
- },
  "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates": {
   "at": "2026-12-20T16:29:26+00:00",
   "n": 1,
@@ -275,9 +255,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theglobeandmail.com/business/international-business/us-business/article-us-senate-passes-export-control-legislation-amid-nvidia-concerns/": {
-  "at": "2026-12-21T13:03:44+00:00",
-  "n": 4,
-  "why": "repeats recent headline R36"
+  "at": "2026-12-21T16:06:13+00:00",
+  "n": 5,
+  "why": "repeats recent headline R47"
  },
  "https://www.theglobeandmail.com/business/international-business/european-business/article-imperial-brands-considers-sweetened-us38-billion-takeover-bid/": {
   "at": "2026-12-21T12:28:40+00:00",
@@ -351,6 +331,21 @@
  },
  "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-21T15:31:56+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates": {
+  "at": "2026-12-21T16:06:13+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.scmp.com/news/asia/east-asia/article/3378878/japan-jails-man-18-months-over-hamster-killing": {
+  "at": "2026-12-21T16:06:13+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-nfl-week-15-patriots-chiefs-monday-night-football/": {
+  "at": "2026-12-21T16:06:51+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

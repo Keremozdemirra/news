@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T23:41:33+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T00:14:10+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T00:16:06+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,51 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T16:05:44+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T16:06:51+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-   "headline": "Rubio clears the way to deport thousands of Somali refugees",
-   "claim": "H",
-   "text": "Rubio clears the way to deport thousands of Somali refugees",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T08:48:00+00:00"
-  },
-  {
-   "url": "https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected",
-   "headline": "France's prime minister secures final 2027 budget approval",
-   "claim": "H",
-   "text": "Far-left censure motions came a hundred votes short after other opposition parties declined to topple the government and force new elections.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T08:48:00+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-   "headline": "Rubio clears way to deport thousands of Somali refugees",
-   "claim": "C",
-   "text": "Rubio clears way to deport thousands of Somalis",
-   "why": "\"Somalis\" broadens the sources' Somali refugees to all Somalis",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T09:22:35+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-   "headline": "Rubio clears way to deport thousands of Somali refugees",
-   "claim": "H",
-   "text": "Rubio clears way to deport thousands of Somali refugees",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T09:22:35+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-   "headline": "Rubio clears way to deport thousands of Somali refugees",
-   "claim": "H",
-   "text": "Rubio clears way to deport thousands of Somali refugees",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T09:58:08+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/asia/malaysia-banks-duitnow-limit-digital-payment-cyberthreats-6726951",
    "headline": "Malaysian banks cap some digital payments at RM10,000 (US$2,400)",
@@ -3761,6 +3719,46 @@
    "text": "Jersey get one-day international status",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T15:31:56+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+   "headline": "Anthropic shares fall sharply Monday after a six-day rally",
+   "claim": "H",
+   "text": "Anthropic shares fall sharply Monday after a six-day rally",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T16:05:44+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/london-police-arrested-three-more-in-probe-into-digital-unit",
+   "headline": "City of London Police arrest three more in Police Digital Service probe",
+   "claim": "H",
+   "text": "City of London Police arrest three more in Police Digital Service probe",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T16:05:44+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html",
+   "headline": "PC Jeweller approves up to ₹750 crore for a new jewellery business",
+   "claim": "H",
+   "text": "PC Jeweller approves up to ₹750 crore for a new jewellery business",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T16:05:44+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Jersey gain one-day international status",
+   "claim": "H",
+   "text": "Jersey gain one-day international status",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T16:06:51+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/live-blog/12040/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
+   "headline": "Buurman signs new deal at Chelsea",
+   "claim": "H",
+   "text": "Buurman signs new deal at Chelsea",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T16:06:51+00:00"
   }
  ]
 }
