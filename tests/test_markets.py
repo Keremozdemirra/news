@@ -33,6 +33,13 @@ def data(with_eia=False):
     return {"series": series, "curve": rows[-2:], "dfr": {"value": 2.5, "since": "2026-09-16"}}
 
 
+class RateInForce(unittest.TestCase):
+    def test_a_decided_rate_waits_for_its_day(self):
+        rows = "KEY,TIME_PERIOD,OBS_VALUE\nk,2026-09-16,2.5\nk,2026-12-23,2.75\n"
+        self.assertEqual(markets.parse_dfr(rows, "2026-12-21"), {"value": 2.5, "since": "2026-09-16"})
+        self.assertEqual(markets.parse_dfr(rows, "2026-12-23"), {"value": 2.75, "since": "2026-12-23"})
+
+
 class FrozenNow(datetime):
     """The fixtures are prints of 24-26 Nov 2026: read on that week, not on whatever day the suite runs (a week later the
     freshness check called them stale and the kept-series test failed)."""
