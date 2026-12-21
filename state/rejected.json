@@ -4,26 +4,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theguardian.com/sport/2026/dec/19/aja-wilson-bam-adebayo-pregnancy-first-child-wnba-nba": {
-  "at": "2026-12-20T05:17:50+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/": {
-  "at": "2026-12-20T04:43:47+00:00",
-  "n": 4,
-  "why": "repeats recent headline R45"
- },
- "https://www.lemonde.fr/en/opinion/article/2026/12/20/how-big-tech-sidelining-democracy-is-imposing-its-vision-of-the-future-with-ai_6808573_23.html": {
-  "at": "2026-12-20T04:43:47+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://businessday.ng/life/article/debt-poor-tax-revenue-insecurity-experts-prescribe-good-governance-for-west-africa/": {
-  "at": "2026-12-20T05:17:06+00:00",
-  "n": 1,
-  "why": "x_post: points back 'They', not relevant to the audience"
- },
  "https://www.channelnewsasia.com/business/faa-officials-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741": {
   "at": "2026-12-20T06:32:40+00:00",
   "n": 1,
@@ -223,5 +203,25 @@
   "at": "2026-12-21T04:17:56+00:00",
   "n": 2,
   "why": "x_post: points back 'It', not relevant to the audience"
+ },
+ "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/": {
+  "at": "2026-12-21T05:30:26+00:00",
+  "n": 5,
+  "why": "repeats recent headline R3"
+ },
+ "https://www.techmeme.com/261221/p1#a261221p1": {
+  "at": "2026-12-21T05:30:26+00:00",
+  "n": 1,
+  "why": "repeats recent headline R9"
+ },
+ "https://www.ft.com/content/347c47dd-63f1-4bab-bee3-36730f9a55a6?syn-25a6b1a6=1": {
+  "at": "2026-12-21T05:30:26+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation": {
+  "at": "2026-12-21T05:32:06+00:00",
+  "n": 2,
+  "why": "same event as story 0"
  }
 }

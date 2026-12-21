@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T11:24:50+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T11:59:05+00:00",
-   "checked": 5,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T12:36:03+00:00",
    "checked": 6,
    "held": 2,
@@ -1199,87 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T05:29:56+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T05:31:54+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
-   "headline": "Lutnick says Nvidia CEO Jensen Huang should not face criminal charges",
-   "claim": "S2",
-   "text": "Nvidia is reportedly offering cloud providers a new model that shares revenue.",
-   "why": "source says 'pitching' a model to cloud providers; copy says 'offering'",
-   "verdict": "line dropped",
-   "at": "2026-12-18T12:36:03+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "headline": "Israeli strike kills four Nepalese peacekeepers in Syria",
-   "claim": "H",
-   "text": "Israeli strike kills four Nepalese peacekeepers in Syria",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T12:36:03+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/dutch-economy-growing-faster-on-ai-chip-boom-central-bank-says",
-   "headline": "Dutch central bank raises 2026 growth forecast",
-   "claim": "H",
-   "text": "A global AI investment boom is lifting demand for Dutch semiconductor products, which pushed the bank to lift its outlook for next year.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T12:36:03+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
-   "headline": "Japan approves revisions to its security policy",
-   "claim": "H",
-   "text": "Japan approves revisions to its security policy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T12:36:03+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "German states approve a step toward possibly banning far-right AfD",
-   "claim": "H",
-   "text": "Even some political opponents of the far-right party worry that a ban effort could backfire.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T12:36:03+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "headline": "UN envoys demand accountability after Israeli attack kills four peacekeepers",
-   "claim": "C",
-   "text": "UN envoys demand accountability for four deaths",
-   "why": "drops Israeli attack as cause; no attacker named",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T13:19:39+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378597/ai-talking-toys-land-us-retailers-naughty-list-sex-talk-dangerous-advice",
-   "headline": "Amazon, Walmart and Macy's stop selling some AI talking toys",
-   "claim": "C",
-   "text": "Amazon, Walmart and Macy's pull some AI toys",
-   "why": "drops 'talking', widening scope to all AI toys",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T13:19:39+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378597/ai-talking-toys-land-us-retailers-naughty-list-sex-talk-dangerous-advice",
-   "headline": "Amazon, Walmart and Macy's stop selling some AI talking toys",
-   "claim": "S2",
-   "text": "Critics say the conversations could harm children's development.",
-   "why": "source attributes harm to toys, not critics",
-   "verdict": "line dropped",
-   "at": "2026-12-18T13:19:39+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "headline": "UN envoys demand accountability after Israeli attack kills four peacekeepers",
-   "claim": "H",
-   "text": "UN envoys demand accountability after Israeli attack kills four peacekeepers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T13:19:39+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
    "headline": "Meta loses challenge to Ofcom fines under Britain's Online Safety Act",
@@ -3784,6 +3706,85 @@
    "text": "Amon-Ra St. Brown is out against Vikings with a rib injury",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T04:54:08+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612210080.html",
+   "headline": "Kenya's High Court refers IMF and World Bank petition to chief justice",
+   "claim": "C",
+   "text": "Kenya's High Court refers IMF petition to chief justice",
+   "why": "Drops World Bank, misstating the petition's scope",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T05:29:56+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-sons-may-appoint-chandrasekaran-as-additional-director-amid-uncertainty-over-agm-as-december-31-deadline-looms-11797825778855.html",
+   "headline": "Tata Sons may appoint Chandrasekaran",
+   "claim": "C",
+   "text": "Tata Sons may name Chandrasekaran additional director",
+   "why": "Adds 'additional director', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T05:29:56+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+   "headline": "Anglo American mine keeps spilling contaminated water into Chile river",
+   "claim": "H",
+   "text": "Chile's mining minister said the leak continued Sunday, a day after a 10-day suspension, and the company blames Andes snowmelt.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T05:29:56+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
+   "headline": "UK influencers seek older fans before under-16 social media ban",
+   "claim": "H",
+   "text": "UK influencers seek older fans before under-16 social media ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T05:29:56+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-sons-may-appoint-chandrasekaran-as-additional-director-amid-uncertainty-over-agm-as-december-31-deadline-looms-11797825778855.html",
+   "headline": "Tata Sons may appoint Chandrasekaran",
+   "claim": "H",
+   "text": "Tata Sons may appoint Chandrasekaran",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T05:29:56+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
+   "headline": "Arsenal beat Manchester United 3-2, leaving United bottom of Premier League",
+   "claim": "S1",
+   "text": "Manchester United were down 3-1 only four minutes into the second half, after Kai Havertz cut through their defense.",
+   "why": "Source says Havertz exposed frailties; 'cut through defense' is added.",
+   "verdict": "line dropped",
+   "at": "2026-12-21T05:31:54+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
+   "headline": "Fred VanVleet defends Gary Trent Jr. over NBA contract change",
+   "claim": "S1",
+   "text": "The league chose to amend Trent's contract, and VanVleet called that step a punishment.",
+   "why": "Source says VanVleet called the punishment a slippery slope, not the step.",
+   "verdict": "line dropped",
+   "at": "2026-12-21T05:31:54+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
+   "headline": "Arsenal beat Manchester United 3-2, leaving United bottom of Premier League",
+   "claim": "H",
+   "text": "United trailed 3-1 early in the second half, and the win put Arsenal six points clear of Manchester City at the top.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T05:31:54+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
+   "headline": "Fred VanVleet defends Gary Trent Jr. over NBA contract change",
+   "claim": "H",
+   "text": "The players' union president called the punishment a slippery slope after the league amended the contract of the guard.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T05:31:54+00:00"
   }
  ]
 }

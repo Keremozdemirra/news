@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-21-0532-1",
+ "batch": "2026-12-21-0532",
+ "n": 1,
+ "created": "2026-12-21T05:32:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 22% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "David Duval and son Brady win PNC Championship by three shots\n\nPNC Championship, David Duval · Sport\n\nDuval became the fourth player to win the event with a different son, finishing three shots clear on Sunday. The PNC Championship is a 36-hole team event.\n\nReported by ESPN; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-21-0532-1\n\n#pncchampionship #davidduval #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/golf/story/_/id/50842331/david-duval-son-brady-win-pnc-championship-3-shots"
+ ],
+ "links": [
+  "https://www.espn.com/golf/story/_/id/50842331/david-duval-son-brady-win-pnc-championship-3-shots",
+  "https://www.skysports.com/golf/news/12040/13626185/pnc-championship-david-duval-and-son-brady-power-to-three-shot-win-over-henrik-stensons-team-as-brooks-koepka-surges-on-day-two"
+ ],
+ "headlines": [
+  "David Duval and son Brady win PNC Championship by three shots"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.44,
+ "figure": "",
+ "company": "PNC Championship",
+ "ticker": null,
+ "person": "David Duval",
+ "person_role": "American professional golfer, former world number one",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Duval became the fourth player to win the event with a different son, finishing three shots clear on Sunday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The PNC Championship is a 36-hole team event. Duval and his son Brady played the scramble format.",
+ "supported": "cc6e8d81ef35",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-20T16:25:00+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-21T00:26:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 26,
+    "s": "36",
+    "quote": "… the fourth player to win the 36-hole team event with a different …",
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/golf/news/12040/13626185/pnc-championship-david-duval-and-son-brady-power-to-three-shot-win-over-henrik-stensons-team-as-brooks-koepka-surges-on-day-two",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.espn.com/golf/story/_/id/50842331/david-duval-son-brady-win-pnc-championship-3-shots",
+  "https://www.skysports.com/golf/news/12040/13626185/pnc-championship-david-duval-and-son-brady-power-to-three-shot-win-over-henrik-stensons-team-as-brooks-koepka-surges-on-day-two"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T05:32:23+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
