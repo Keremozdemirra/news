@@ -1586,7 +1586,7 @@
    "permalink": "https://www.instagram.com/reel/Dg8P93IsVA7/",
    "published": "2026-12-14T19:53:06+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-19T06:19:01+00:00"
+   "metrics_at": "2026-12-21T12:05:09+00:00"
   },
   {
    "id": "2026-12-15-0605-trial-2026-12-14-0138-1",
@@ -2133,7 +2133,7 @@
    "permalink": "https://www.instagram.com/reel/DhAPP-kIzP5/",
    "published": "2026-12-16T09:03:45+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-19T06:19:01+00:00"
+   "metrics_at": "2026-12-21T12:05:09+00:00"
   },
   {
    "id": "2026-12-16-1158-trial-2026-12-15-2246-2",
@@ -3573,7 +3573,7 @@
    "permalink": "https://www.instagram.com/reel/DhGtUs7RxLA/",
    "published": "2026-12-18T21:21:29+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-19T06:19:01+00:00"
+   "metrics_at": "2026-12-21T12:05:09+00:00"
   },
   {
    "id": "2026-12-19-0611-trial-2026-12-19-0015-1",
@@ -4354,7 +4354,87 @@
    "mode": "normal",
    "media_id": "18041826911892858",
    "permalink": "https://www.instagram.com/reel/DhNHzcjuPqF/",
-   "published": "2026-12-21T09:08:49+00:00"
+   "published": "2026-12-21T09:08:49+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-21T12:05:09+00:00"
+  },
+  {
+   "id": "2026-12-21-1202-trial-2026-12-21-1124-5",
+   "post": "2026-12-21-1124-5",
+   "built": "2026-12-21T12:02:26+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.79,
+    "parts": {
+     "importance": 1.89,
+     "quotes": 1.0,
+     "complexity": 1.0,
+     "audience": 2.4,
+     "pictures": -2.5
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "European Commission approves €3 billion French aid for La Poste\n\nLa Poste · Politics\n\nThe Commission cleared the plans under EU State aid rules for the period 2026 to 2030. The Commission says the €3 billion compensates La Poste for three missions: the universal postal service, territorial presence, and press transport and distribution.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-21-1124-5\nPhoto: Video: European Union, CC BY 4.0, via the European Commission Audiovisual Service, edited. Archive photo from before this event. Voice: AI.\n\nSend this on if you deal with La Poste.\n\n#laposte #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 21.65,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 21.65,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.79,
+      0
+     ],
+     [
+      3.79,
+      7.38,
+      4
+     ],
+     [
+      7.38,
+      10.89,
+      0
+     ],
+     [
+      10.89,
+      14.41,
+      5
+     ],
+     [
+      14.41,
+      17.76,
+      0
+     ],
+     [
+      17.76,
+      21.65,
+      6
+     ]
+    ],
+    "beat_keys": [
+     "photo:clip.jpg",
+     "card:The Commission cleared the plans under EU State aid rules for the period 2026 to 2030",
+     "photo:clip.jpg",
+     "card:The Commission says the €3 billion compensates La Poste",
+     "photo:clip.jpg",
+     "card:Territorial presence, and press transport and distribution"
+    ],
+    "silent_build": false
+   },
+   "footage": "ecav-i-299601",
+   "footage_seconds": 10.65,
+   "attempted": "2026-12-21T12:05:09+00:00",
+   "mode": "normal",
+   "media_id": "18186737002428404",
+   "permalink": "https://www.instagram.com/reel/DhNb-2rB5Ue/",
+   "published": "2026-12-21T12:05:09+00:00"
   }
  ],
  "set_aside": {
