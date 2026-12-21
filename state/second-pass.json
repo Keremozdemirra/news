@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T16:05:25+00:00",
-   "checked": 6,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T16:07:49+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T16:40:28+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,88 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T09:30:06+00:00",
+   "checked": 7,
+   "held": 6,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T09:31:06+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
-   "headline": "European Commission revises steel tariff quota shares for trade partners",
-   "claim": "H",
-   "text": "A new implementing act published in Brussels on Dec. 18 changes how quotas were split among partners under the June 2026 act.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T17:13:30+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
-   "headline": "OpenAI replaces Advanced Voice Mode with GPT-Live-1.2 voice model",
-   "claim": "W",
-   "text": "Developers building voice apps get live video input through OpenAI's API.",
-   "why": "adds 'building voice apps'; sources don't say so.",
-   "verdict": "line dropped",
-   "at": "2026-12-18T17:52:39+00:00"
-  },
-  {
-   "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
-   "headline": "US current-account deficit widens to $361.4 billion in third quarter",
-   "claim": "C",
-   "text": "US current-account deficit widens to $361.4 billion",
-   "why": "drops 'in third quarter' qualifier the headline has.",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T17:52:39+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
-   "headline": "OpenAI replaces Advanced Voice Mode with GPT-Live-1.2 voice model",
-   "claim": "H",
-   "text": "The new model reads live camera and screen video as it talks, adds 15 voices, and gives developers full-duplex video through the API.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T17:52:39+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/africa/article/3378678/mauritius-says-it-has-agreed-chagos-islands-road-map-uk",
-   "headline": "Mauritius says it has agreed a Chagos Islands road map with Britain",
-   "claim": "H",
-   "text": "Prime Minister Ramgoolam said the plan follows a pause in April, when Trump denounced the 2025 return deal covering the base on Diego Garcia.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-18T17:52:39+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss",
-   "headline": "Henry Coates beats Peter Wright 3-1 in World Darts Championship first round",
-   "claim": "H",
-   "text": "Henry Coates beats Peter Wright 3-1 in World Darts Championship first round",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T17:54:14+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/mexico-freezes-89-million-in-accounts-tied-to-corruption-probe",
-   "headline": "Mexico freezes more than 1.8 billion pesos in accounts in corruption probe",
-   "claim": "H",
-   "text": "Mexico freezes more than 1.8 billion pesos in accounts in corruption probe",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T18:29:32+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/",
-   "headline": "Schumer says AI guardrails will top Democrats' agenda in new Congress",
-   "claim": "C",
-   "text": "Schumer says AI guardrails top Democrats' agenda",
-   "why": "drops 'will' and 'in new Congress' timing qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T19:03:25+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/18/canada-s-supreme-court-strikes-down-random-traffic-stops-over-racial-profiling_6807650_4.html",
-   "headline": "Canada's Supreme Court strikes down Québec rule on random traffic stops",
-   "claim": "C",
-   "text": "Canada's Supreme Court voids Québec traffic stop rule",
-   "why": "drops 'random', broadening the rule voided",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T19:03:25+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/article-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/",
    "headline": "Schumer says AI guardrails will top Democrats' agenda in new Congress",
@@ -3772,6 +3693,80 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-21T08:55:18+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+   "headline": "Nvidia shares rise 1.9% in premarket trading after Senate passes chip bill",
+   "claim": "S1",
+   "text": "One market commentator says the restrictions put Nvidia and AMD back under regulatory scrutiny.",
+   "why": "source gives no speaker role; 'market commentator' is added",
+   "verdict": "line dropped",
+   "at": "2026-12-21T09:30:06+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
+   "headline": "Japan's Supreme Court dismisses former inmate's voting appeal",
+   "claim": "C",
+   "text": "Japan's Supreme Court dismisses former inmate's appeal",
+   "why": "drops 'voting' qualifier from the appeal",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T09:30:06+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261220/p29#a261220p29",
+   "headline": "Singapore finds legal basis for action against Megaspeed",
+   "claim": "H",
+   "text": "Singapore finds legal basis for action against Megaspeed",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T09:30:06+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+   "headline": "Nvidia shares rise 1.9% in premarket trading after Senate passes chip bill",
+   "claim": "H",
+   "text": "Nvidia shares rise 1.9% in premarket trading after Senate passes chip bill",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T09:30:06+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
+   "headline": "Oil prices rise as Middle East attacks add to supply uncertainty",
+   "claim": "H",
+   "text": "Oil prices rise as Middle East attacks add to supply uncertainty",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T09:30:06+00:00"
+  },
+  {
+   "url": "https://www.bangkokpost.com/business/general/3376281/china-to-replace-over-20-airports-in-next-decade-to-build-regional-hubs-unlock-urban-land",
+   "headline": "China to expand or replace at least 20 airports",
+   "claim": "H",
+   "text": "China to expand or replace at least 20 airports",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T09:30:06+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
+   "headline": "Japan's Supreme Court dismisses former inmate's voting appeal",
+   "claim": "H",
+   "text": "Japan's Supreme Court dismisses former inmate's voting appeal",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T09:30:06+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+   "headline": "Ship burns at Yemeni port after reported Saudi-led strike",
+   "claim": "H",
+   "text": "Ship burns at Yemeni port after reported Saudi-led strike",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T09:30:06+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Jersey secure one-day international cricket status",
+   "claim": "H",
+   "text": "Jersey secure one-day international cricket status",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T09:31:06+00:00"
   }
  ]
 }
