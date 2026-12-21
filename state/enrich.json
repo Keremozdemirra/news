@@ -486,6 +486,25 @@
      "kind": "release"
     }
    ]
+  },
+  {
+   "at": "2026-12-21T19:56:44+00:00",
+   "url": "https://www.businessinsider.com/skydance-legal-team-leadership-memo-makan-delrahim-paramount-wbd-deal-2026-12",
+   "urls": [
+    "https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/",
+    "https://www.businessinsider.com/skydance-legal-team-leadership-memo-makan-delrahim-paramount-wbd-deal-2026-12"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-21T19:56:44+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-21-2003-3",
+ "batch": "2026-12-21-2003",
+ "n": 3,
+ "created": "2026-12-21T20:04:30+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Skydance sets legal team under Makan Delrahim, with AI a top priority\n\nSkydance, Makan Delrahim · Business\n\nSkydance chief legal officer Makan Delrahim set out the structure in a Dec. 18 memo after the Paramount-Warner Bros. Skydance, led by David Ellison, selected which legal leaders stay on.\n\nEarlier on BoardRead: On 19 Dec: Skydance delays raises and bonuses until March, plans February layoffs.\n\nReported by Business Insider; Variety.\nFull article and sources: boardread.news/s/2026-12-21-2003-3\n\nSend this on if you work in media or in-house legal.\n\n#skydance #delrahim #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/skydance-legal-team-leadership-memo-makan-delrahim-paramount-wbd-deal-2026-12"
+ ],
+ "links": [
+  "https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/",
+  "https://www.businessinsider.com/skydance-legal-team-leadership-memo-makan-delrahim-paramount-wbd-deal-2026-12"
+ ],
+ "headlines": [
+  "Skydance sets legal team under Makan Delrahim, with AI a top priority"
+ ],
+ "cover": "Skydance sets Delrahim's legal team, AI top priority",
+ "share_for": "if you work in media or in-house legal",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.447,
+ "figure": "",
+ "company": "Skydance",
+ "ticker": null,
+ "person": "Makan Delrahim",
+ "person_role": "American lawyer, Skydance chief legal officer",
+ "image_query": "office building",
+ "orgs": [
+  "Skydance",
+  "Paramount",
+  "Warner Bros. Discovery"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Skydance chief legal officer Makan Delrahim set out the structure in a Dec. 18 memo after the Paramount-Warner Bros. Discovery deal closed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Delrahim said incorporating AI into the legal team's work is the top priority. AI will help teams work \"more efficiently and responsively,\" Delrahim said. Skydance, led by David Ellison, selected which legal leaders stay on.",
+ "supported": "3035db239ddf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Business Insider",
+   "2026-12-21T17:47:01+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-21T19:48:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-19-0310-1/",
+  "ref": "2026-12-19-0310-1",
+  "text": "On 19 Dec: Skydance delays raises and bonuses until March, plans February layoffs."
+ },
+ "source_urls": [
+  "https://www.businessinsider.com/skydance-legal-team-leadership-memo-makan-delrahim-paramount-wbd-deal-2026-12",
+  "https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T20:04:30+00:00",
+ "story": ""
+}

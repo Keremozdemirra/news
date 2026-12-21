@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-21-2003-4",
+ "batch": "2026-12-21-2003",
+ "n": 4,
+ "created": "2026-12-21T20:04:30+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Taika Waititi to direct Dungeon Crawler Carl film\n\nNBCUniversal, Taika Waititi · Culture\n\nThe film will come from Universal and sit alongside the planned Peacock series from Seth MacFarlane's Fuzzy Door, based on Matt Dinniman's books.\n\nReported by Polygon; Variety; IGN.\nFull article and sources: boardread.news/s/2026-12-21-2003-4\n\nSend this on if you follow Peacock or NBCUniversal.\n\n#nbcuniversal #waititi #entertainment\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.polygon.com/dungeon-crawler-carl-movie-taika-waititi/"
+ ],
+ "links": [
+  "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
+  "https://www.ign.com/articles/dungeon-crawler-carl-is-getting-a-feature-film-directed-by-taika-waititi",
+  "https://www.polygon.com/dungeon-crawler-carl-movie-taika-waititi/"
+ ],
+ "headlines": [
+  "Taika Waititi to direct Dungeon Crawler Carl film"
+ ],
+ "share_for": "if you follow Peacock or NBCUniversal",
+ "categories": [
+  "news"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.155,
+ "figure": "",
+ "company": "NBCUniversal",
+ "ticker": null,
+ "person": "Taika Waititi",
+ "person_role": "New Zealand film director",
+ "image_query": "movie camera",
+ "orgs": [
+  "NBCUniversal",
+  "Peacock",
+  "Fuzzy Door"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The film will come from Universal and sit alongside the planned Peacock series from Seth MacFarlane's Fuzzy Door, based on Matt Dinniman's books.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "c679856e391e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Polygon",
+  "Variety",
+  "IGN"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-21T18:00:00+00:00"
+  ],
+  [
+   "IGN",
+   "2026-12-21T18:28:39+00:00"
+  ],
+  [
+   "Polygon",
+   "2026-12-21T19:40:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.polygon.com/dungeon-crawler-carl-movie-taika-waititi/",
+  "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
+  "https://www.ign.com/articles/dungeon-crawler-carl-is-getting-a-feature-film-directed-by-taika-waititi"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

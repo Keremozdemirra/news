@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T03:44:37+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T04:17:36+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T04:18:12+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,51 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T20:01:00+00:00",
+   "checked": 8,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T20:05:09+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
-   "headline": "Thomas Massie leaves Congress in January",
-   "claim": "H",
-   "text": "Thomas Massie leaves Congress in January",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T12:28:41+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
-   "headline": "ECB and Bank of Japan raise rates a week after the Fed",
-   "claim": "H",
-   "text": "ECB and Bank of Japan raise rates a week after the Fed",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T12:28:41+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
-   "headline": "Congress overrides Trump's veto of Epstein Files Transparency Act",
-   "claim": "S1",
-   "text": "Nvidia stock climbed almost 12% on Thursday, its best single day since November, when Jensen Huang's return as CEO was announced.",
-   "why": "Sentence reports Nvidia stock, a different event than the veto headline",
-   "verdict": "line dropped",
-   "at": "2026-12-19T13:03:50+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
-   "headline": "Congress overrides Trump's veto of Epstein Files Transparency Act",
-   "claim": "H",
-   "text": "Lawmakers voted to overturn the veto after Trump accused them of having the \"Epstein yips,\" and the week brought a tough Nvidia hearing for Lutnick.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T13:03:50+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
-   "headline": "Coons expects Senate hearing on origins of the Iran war",
-   "claim": "H",
-   "text": "Coons expects Senate hearing on origins of the Iran war",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T13:03:50+00:00"
-  },
   {
    "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
    "headline": "Thomas Massie leaves Congress in January after 14 years",
@@ -3754,6 +3712,49 @@
    "text": "Togo opposition calls nationwide protests from January 13",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T19:28:06+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+   "headline": "OpenAI and Anthropic reportedly float nine-figure deals for unreleased AI",
+   "claim": "C",
+   "text": "OpenAI, Anthropic reportedly float nine-figure AI deals",
+   "why": "drops 'for unreleased AI' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T20:01:00+00:00"
+  },
+  {
+   "url": "https://www.polygon.com/dungeon-crawler-carl-movie-taika-waititi/",
+   "headline": "Taika Waititi to direct Dungeon Crawler Carl film",
+   "claim": "H",
+   "text": "The film will come from Universal and sit alongside the planned Peacock series from Seth MacFarlane's Fuzzy Door, based on Matt Dinniman's books.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T20:01:00+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/",
+   "headline": "Togo opposition leader calls protests from January 13 over Bolloré trial",
+   "claim": "H",
+   "text": "Jean-Pierre Fabre wants answers from Faure Gnassingbé after Bolloré went on trial in Paris over alleged bribes tied to port deals.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T20:01:00+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally",
+   "headline": "Morgan Stanley's Mike Wilson says recent slump clears path for S&P 500 rally",
+   "claim": "H",
+   "text": "Morgan Stanley's Mike Wilson says recent slump clears path for S&P 500 rally",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T20:01:00+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+   "headline": "Ollie Watkins rules out January move to Manchester United",
+   "claim": "H",
+   "text": "Ollie Watkins rules out January move to Manchester United",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T20:05:09+00:00"
   }
  ]
 }

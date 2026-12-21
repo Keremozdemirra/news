@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-21-2003-2",
+ "batch": "2026-12-21-2003",
+ "n": 2,
+ "created": "2026-12-21T20:04:20+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI and Anthropic reportedly float nine-figure deals for unreleased AI\n\nOpenAI · AI\n\nSome businesses see the proposals as coercive, sources told Axios. OpenAI is rolling out a program called Voyager, which includes a new model, GPT-Ada, that OpenAI has not released to the public or to subscribers.\n\nReported by The Decoder; Axios; CNA.\nFull article and sources: boardread.news/s/2026-12-21-2003-2\n\nSend this on if you buy or build on frontier AI models.\n\n#openai #anthropic #dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/"
+ ],
+ "links": [
+  "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+  "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+  "https://www.channelnewsasia.com/business/openai-anthropic-float-selling-access-unreleased-models-in-multi-million-dollar-deals-axios-reports-6730036"
+ ],
+ "headlines": [
+  "OpenAI and Anthropic reportedly float nine-figure deals for unreleased AI"
+ ],
+ "share_for": "if you buy or build on frontier AI models",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.924,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "OpenAI",
+  "Anthropic",
+  "Axios"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Some talks with potential partners involved nine-figure sums, sources say, and structures are bespoke and vary by partner and usage.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The proposals involve access to unreleased frontier models with powerful new capabilities. Some businesses see the proposals as coercive, sources told Axios. OpenAI is rolling out a program called Voyager, which includes a new model, GPT-Ada, that OpenAI has not released to the public or to subscribers.",
+ "supported": "7bf0ac13c471",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Decoder",
+  "Axios",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-21T13:45:22+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-21T13:51:07+00:00"
+  ],
+  [
+   "The Decoder",
+   "2026-12-21T19:28:37+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+  "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+  "https://www.channelnewsasia.com/business/openai-anthropic-float-selling-access-unreleased-models-in-multi-million-dollar-deals-axios-reports-6730036"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T20:04:20+00:00",
+ "story": ""
+}

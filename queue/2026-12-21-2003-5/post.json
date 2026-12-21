@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-21-2003-5",
+ "batch": "2026-12-21-2003",
+ "n": 5,
+ "created": "2026-12-21T20:04:40+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Togo opposition leader calls protests from January 13 over Bolloré trial\n\nJean-Pierre Fabre · Politics\n\nJean-Pierre Fabre wants answers from Faure Gnassingbé after Bolloré went on trial in Paris over alleged bribes tied to port deals. The Paris trial began this month, and Bolloré denies the charges against him.\n\nReported by Africanews; Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-21-2003-5\n\nSend this on if you follow Togo's politics or Bolloré.\n\n#fabre #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/",
+  "https://www.lemonde.fr/en/international/article/2026/12/21/togo-opposition-leader-calls-for-protests-over-french-billionaire-bollore-s-trial_6809827_4.html"
+ ],
+ "headlines": [
+  "Togo opposition leader calls protests from January 13 over Bolloré trial"
+ ],
+ "cover": "Togo opposition leader calls protests from January 13",
+ "share_for": "if you follow Togo's politics or Bolloré",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.009,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Jean-Pierre Fabre",
+ "person_role": "Togolese opposition politician, party leader",
+ "image_query": "container port",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Jean-Pierre Fabre wants answers from Faure Gnassingbé after Bolloré went on trial in Paris over alleged bribes tied to port deals.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Paris trial began this month, and Bolloré denies the charges against him.",
+ "supported": "4a99cbc47514",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews",
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "Le Monde in English",
+   "2026-12-21T16:35:37+00:00"
+  ],
+  [
+   "Africanews",
+   "2026-12-21T18:56:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/",
+  "https://www.lemonde.fr/en/international/article/2026/12/21/togo-opposition-leader-calls-for-protests-over-french-billionaire-bollore-s-trial_6809827_4.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T20:04:40+00:00",
+ "story": ""
+}

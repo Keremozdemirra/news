@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-21-2003-1",
+ "batch": "2026-12-21-2003",
+ "n": 1,
+ "created": "2026-12-21T20:04:09+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices\n\nAnthropic (NASDAQ: ANT) · AI\n\nAnthropic says both models are much more intelligent at coding, analysis and design, and keeps prices at their predecessors' level. the models include strong safeguards in high-risk areas. Both models have stronger 3D skills.\n\nEarlier on BoardRead: BoardRead's 8th report on Anthropic in seven days. On 19 Dec: Anthropic widens Claude safeguards on AI research.\n\nReported by Anthropic; TechCrunch; CNBC; ZDNet and 2 more.\nFull article and sources: boardread.news/s/2026-12-21-2003-1\n\nSend this on if you build products on Claude.\n\n#anthropic #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261221/p36#a261221p36"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+  "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+  "https://www.techmeme.com/261221/p36#a261221p36",
+  "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+  "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism",
+  "https://www.techmeme.com/261221/p24#a261221p24"
+ ],
+ "headlines": [
+  "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices"
+ ],
+ "cover": "Anthropic releases Opus 5.6 and Sonnet 5.6, same prices",
+ "share_for": "if you build products on Claude",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.919,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "Anthropic says both models are much more intelligent at coding, analysis and design, and keeps prices at their predecessors' level.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "the models include strong safeguards in high-risk areas. Both models have stronger 3D skills. Anthropic announced other safeguards last week and has drawn backlash over them. The launch came despite a six-week slowdown and that these are likely Anthropic's last model releases of the year.",
+ "supported": "a8e961652289",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Anthropic",
+  "TechCrunch",
+  "CNBC",
+  "ZDNet",
+  "the singularity is nearer",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-21T19:30:00+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-21T19:31:01+00:00"
+  ],
+  [
+   "ZDNet",
+   "2026-12-21T19:42:34+00:00"
+  ],
+  [
+   "Anthropic",
+   "2026-12-21T19:47:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-19-0453-1/",
+  "ref": "2026-12-19-0453-1",
+  "text": "BoardRead's 8th report on Anthropic in seven days. On 19 Dec: Anthropic widens Claude safeguards on AI research."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 31,
+    "s": "5.6",
+    "quote": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 …",
+    "outlet": "Anthropic",
+    "url": "https://www.techmeme.com/261221/p36#a261221p36",
+    "primary": null,
+    "n": 3
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 46,
+    "s": "5.6",
+    "quote": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 …",
+    "outlet": "Anthropic",
+    "url": "https://www.techmeme.com/261221/p36#a261221p36",
+    "primary": null,
+    "n": 3
+   }
+  ]
+ },
+ "source_urls": [
+  "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+  "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+  "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+  "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-21"
+  }
+ ],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline has a newsroom announce the news: 'Anthropic releases'",
+  "body has a newsroom announce the news: 'Anthropic announced'"
+ ]
+}

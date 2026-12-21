@@ -1,17 +1,5 @@
 {
  "cache": {
-  "d0c01ffc3fec4a548c69": {
-   "ok": true,
-   "why": "Berlaymont building, the European Commission's headquarters, with EU flags in front",
-   "file": "Berlaymont building 2022.jpg",
-   "at": "2026-12-10T13:08:29+00:00"
-  },
-  "9de5cb010cc34112182a": {
-   "ok": true,
-   "why": "Berlaymont building in Brussels, the European Commission's headquarters, lined with EU flags.",
-   "file": "Berlaymont building Brussels.jpg",
-   "at": "2026-12-10T13:09:08+00:00"
-  },
   "d11c9f30456eab6c5ca9": {
    "ok": true,
    "why": "Berlaymont building, the European Commission's headquarters, which the story names, under a cloudy sky.",
@@ -8999,6 +8987,18 @@
    "why": "Lenawee County Courthouse in Michigan, not a California court or anyone in the story.",
    "file": "Lenawee County Courthouse Adrian Michigan.JPG",
    "at": "2026-12-21T19:29:06+00:00"
+  },
+  "c68a17af72e344e47b93": {
+   "ok": false,
+   "why": "Wooden ballot box from a Finnish town hall; wrong country, generic stand-in for Burundi story.",
+   "file": "Säynätsalo Town Hall council chamber ballot box.jpg",
+   "at": "2026-12-21T20:02:07+00:00"
+  },
+  "c07d5bbcb7cf3700ed6a": {
+   "ok": false,
+   "why": "A ballot drop box in San Diego, not Burundi or Rwasa; wrong country.",
+   "file": "Logan Heights ballot box.jpg",
+   "at": "2026-12-21T20:02:12+00:00"
   }
  },
  "days": {
@@ -9058,8 +9058,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 104,
-   "refused": 28,
+   "calls": 106,
+   "refused": 30,
    "error": 0
   }
  }
