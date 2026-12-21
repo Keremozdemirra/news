@@ -5,8 +5,6 @@
   "site": "2026-12-16T00:41:41+00:00",
   "big-story-dropped": "2026-12-21T10:15:31+00:00",
   "strong-story-held": "2026-12-07T09:10:55+00:00",
-  "silent-ig-stories": "2026-12-21T11:35:56+00:00",
-  "silent-fb-stories": "2026-12-21T11:35:56+00:00",
   "live-verify-flaw": "2026-12-15T08:06:23+00:00",
   "live-verify-unreadable": "2026-12-13T19:05:56+00:00"
  },
@@ -15,8 +13,6 @@
   "big-story-dropped",
   "live-verify-flaw",
   "live-verify-unreadable",
-  "silent-fb-stories",
-  "silent-ig-stories",
   "site",
   "strong-story-held",
   "trial-unavailable",
@@ -29,8 +25,6 @@
   "site": "The site has not been rebuilt since 2026-12-15 21:36 UTC.",
   "big-story-dropped": "Big story dropped and nothing on it is out: China confirms three MERS cases, its first since 2015 (4 newsrooms, dropped as: skip topic).",
   "strong-story-held": "3 strong stories are held and nothing on the story is out: 2026-12-19-1933-2 (9.9) 'Avengers: Doomsday sets $180 million opening-day record': site page held back: headline: headline figure 180 million contradicts the 75 million and 168 million the dek and report state; 2026-12-19-1601-1 (8.9) 'Mary Earps saves a penalty': site page held back: empty body; 2026-12-19-1451-2 (8.2) 'Skydance, Xbox expand partnership to develop Halo movie, Warcraft seri': site page held back: empty body.",
-  "silent-ig-stories": "No story went out on Instagram for 2 hours (last 21 Dec 10:10 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 2 hours (last 21 Dec 10:11 UTC).",
   "live-verify-flaw": "The live check found 6 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-17-2247-2 on instagram (old_design, manual): 2026-12-17-2247-2: the API cannot delete this post. Open https://www.instagram.com/p/DhEWl02GPIX/ in the Instagram app, ; 2026-12-17-2247-2 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-18-0607-3 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (5% of the height); no rendered file to compar; and 3 more. Trace: state/liveverify.json.",
   "live-verify-unreadable": "74 platform copies could not be read back in 4 tries (e.g. 2026-12-17-1254-1|og|2026-12-17-1254-1); nothing was verified or deleted for them."
  }
