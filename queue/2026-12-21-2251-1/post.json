@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-21-2251-1",
+ "batch": "2026-12-21-2251",
+ "n": 1,
+ "created": "2026-12-21T22:52:02+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "California State Capitol 2021-06-22.jpg",
+   "credit": "Photo: Mackinacbridge, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Mackinacbridge",
+    "licence": "CC0",
+    "file": "California State Capitol 2021-06-22.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:California_State_Capitol_2021-06-22.jpg",
+    "title": "California State Capitol 2021-06-22",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "California sues DraftKings over daily fantasy sports contests\n\nDraftKings · Politics\n\nAttorney General Rob Bonta filed the suit Monday in a Sacramento state court, saying the games break state law and must be shut down. The complaint asks a judge to stop DraftKings from running the games in California and to order penalties and restitution.\n\nReported by The Guardian; CNBC.\nFull article and sources: boardread.news/s/2026-12-21-2251-1\n\nSend this on if you follow DraftKings or sports betting regulation.\n\n#draftkings #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/21/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform.html",
+  "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform"
+ ],
+ "headlines": [
+  "California sues DraftKings over daily fantasy sports contests"
+ ],
+ "cover": "California sues DraftKings over daily fantasy sports",
+ "share_for": "if you follow DraftKings or sports betting regulation",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "California State Capitol 2021-06-22.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "California State Capitol 2021-06-22.jpg",
+ "score": 8.635,
+ "figure": "",
+ "company": "DraftKings",
+ "ticker": null,
+ "person": "",
+ "person_role": "American politician, California attorney general",
+ "image_query": "California State Capitol",
+ "orgs": [
+  "DraftKings"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Attorney General Rob Bonta filed the suit Monday in a Sacramento state court, saying the games break state law and must be shut down.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The complaint asks a judge to stop DraftKings from running the games in California and to order penalties and restitution. Bonta had earlier issued an opinion that fantasy sports games amount to betting.",
+ "supported": "8fda3892c9cf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-21T20:34:34+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-21T22:34:24+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
+  "https://www.cnbc.com/2026/12/21/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform.html"
+ ],
+ "credit": "Photo: Mackinacbridge, CC0, via Wikimedia Commons",
+ "credit_file": "California State Capitol 2021-06-22.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Mackinacbridge",
+  "licence": "CC0",
+  "file": "California State Capitol 2021-06-22.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:California_State_Capitol_2021-06-22.jpg",
+  "title": "California State Capitol 2021-06-22",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T22:52:02+00:00",
+ "story": ""
+}
