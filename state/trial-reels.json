@@ -1736,7 +1736,7 @@
    "permalink": "https://www.instagram.com/reel/Dg9y9fhB7Ba/",
    "published": "2026-12-15T10:17:27+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-19T21:49:16+00:00"
+   "metrics_at": "2026-12-21T17:35:25+00:00"
   },
   {
    "id": "2026-12-15-1252-trial-2026-12-15-1000-2",
@@ -2881,7 +2881,7 @@
    "permalink": "https://www.instagram.com/reel/DhD0RTezsjd/",
    "published": "2026-12-17T18:24:04+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-19T21:49:16+00:00"
+   "metrics_at": "2026-12-21T17:35:25+00:00"
   },
   {
    "id": "2026-12-17-2113-trial-2026-12-17-1628-2",
@@ -3647,7 +3647,7 @@
    "permalink": "https://www.instagram.com/reel/DhHqxzUBmYp/",
    "published": "2026-12-19T06:19:01+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-19T10:28:59+00:00"
+   "metrics_at": "2026-12-21T17:35:25+00:00"
   },
   {
    "id": "2026-12-19-1028-trial-2026-12-18-0607-3",
@@ -4514,7 +4514,97 @@
    "mode": "normal",
    "media_id": "18024186506976025",
    "permalink": "https://www.instagram.com/reel/DhNuFTkh1S0/",
-   "published": "2026-12-21T14:42:37+00:00"
+   "published": "2026-12-21T14:42:37+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-21T17:35:25+00:00"
+  },
+  {
+   "id": "2026-12-21-1722-trial-2026-12-21-1530-4",
+   "post": "2026-12-21-1530-4",
+   "built": "2026-12-21T17:22:10+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.7,
+    "parts": {
+     "importance": 2.7,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 15.5,
+    "left": 7,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Klobuchar chooses Rep. Kelly Morrison for her Senate seat\n\nAmy Klobuchar · Politics\n\nMinnesota Sen. Amy Klobuchar named Rep. Kelly Morrison, a physician, as her successor after winning the governor's race this fall. Klobuchar announced the pick Monday in a video on social media.\n\nReported by The New York Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-21-1530-4\nPhotos: Minnesota Senate photographer's office, CC BY 4.0, via Wikimedia Commons, edited; Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; dbking, CC BY 2.0, via Wikimedia Commons, edited; CaptMikey9, CC BY 2.0, via Wikimedia Commons, edited; Jomar Thomas jmrthms, CC0, via Wikimedia Commons; USCapitol, Public domain, via Wikimedia Commons; Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you follow Minnesota politics.\n\n#klobuchar #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 20.53,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 20.53,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      1.75,
+      0
+     ],
+     [
+      1.75,
+      3.9,
+      1
+     ],
+     [
+      3.9,
+      7.24,
+      2
+     ],
+     [
+      7.24,
+      9.86,
+      4
+     ],
+     [
+      9.86,
+      12.63,
+      3
+     ],
+     [
+      12.63,
+      15.4,
+      6
+     ],
+     [
+      15.4,
+      18.24,
+      5
+     ],
+     [
+      18.24,
+      20.53,
+      9
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "photo:pic4.jpg",
+     "photo:pic3.jpg",
+     "photo:pic6.jpg",
+     "photo:pic5.jpg",
+     "photo:pic9.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-21T17:35:25+00:00",
+   "mode": "normal",
+   "media_id": "18134007091871946",
+   "permalink": "https://www.instagram.com/reel/DhOByEYNdet/",
+   "published": "2026-12-21T17:35:25+00:00"
   }
  ],
  "set_aside": {

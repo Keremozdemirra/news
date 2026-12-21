@@ -1,23 +1,5 @@
 {
  "cache": {
-  "09c879cea21d880451f6": {
-   "ok": true,
-   "why": "Commission President von der Leyen meeting Parliament President Metsola, heads of two institutions named in the story.",
-   "file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-01).jpg",
-   "at": "2026-12-10T12:06:59+00:00"
-  },
-  "ac4a4c0a193a5871e545": {
-   "ok": true,
-   "why": "East front of the United States Capitol, home of the House, the story's named place.",
-   "file": "United States Capitol, east front (2014).jpg",
-   "at": "2026-12-10T12:07:16+00:00"
-  },
-  "2a9fa693d3babbd47fba": {
-   "ok": true,
-   "why": "Portrait of a man in a suit; file title identifies him as Emmanuel Macron, the story's subject.",
-   "file": "Emmanuel Macron 2025 (cropped).jpg",
-   "at": "2026-12-10T12:08:11+00:00"
-  },
   "a946728551666cc4ca0e": {
    "ok": true,
    "why": "Supreme Court of Japan building exterior in Tokyo, the institution named in the story.",
@@ -8969,6 +8951,54 @@
    "why": "Ford Field stadium exterior with its name sign, the Lions' home ground named in the story",
    "file": "Ford Field Stadium - Downtown Detroit - Michigan.jpg",
    "at": "2026-12-21T16:42:19+00:00"
+  },
+  "0d48a3a971c0bb66c97f": {
+   "ok": true,
+   "why": "U.S. Capitol building, the Senate's home institution, clear daytime view of the east front.",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-21T17:28:06+00:00"
+  },
+  "04c9a2194dde0da5f644": {
+   "ok": true,
+   "why": "US Capitol dome in Washington, the Senate's institutional home, relevant to a Senate seat story.",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-21T17:28:46+00:00"
+  },
+  "d2b0f391a3e46453346f": {
+   "ok": true,
+   "why": "US Capitol east front, the Senate's home building, with the dome and fountain.",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-21T17:28:54+00:00"
+  },
+  "be69e14462bef25bbdf2": {
+   "ok": true,
+   "why": "U.S. Capitol dome, the Senate's home building, matching the story about a Senate seat.",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-21T17:29:13+00:00"
+  },
+  "99e519a1002f590ce3da": {
+   "ok": true,
+   "why": "U.S. Capitol dome with American flag; the Senate's institutional building, relevant to the Senate seat story.",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-21T17:29:33+00:00"
+  },
+  "eab2ac6252bc5ef952b1": {
+   "ok": true,
+   "why": "West front of the U.S. Capitol at sunset, home of the Senate",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-21T17:29:53+00:00"
+  },
+  "1209e3f53dd3cd784c5e": {
+   "ok": true,
+   "why": "US Capitol dome at dusk, the Senate's home building, fits a Senate seat story",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-21T17:30:13+00:00"
+  },
+  "864b5a5cac5f99cc6613": {
+   "ok": true,
+   "why": "U.S. Capitol dome, the Senate's institutional home, relevant to a Senate seat story",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-21T17:30:34+00:00"
   }
  },
  "days": {
@@ -9028,7 +9058,7 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 84,
+   "calls": 92,
    "refused": 25,
    "error": 0
   }
