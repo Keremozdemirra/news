@@ -3,6 +3,7 @@ what sends the clip to the reading design instead, and that a story with footage
 import shutil
 import subprocess
 import tempfile
+import json
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -155,11 +156,11 @@ class Label(unittest.TestCase):
     def test_who_where_when_and_no_credit(self):
         clip = {"author": "European Union", "alt": "Press conference in Brussels on the Digital Services Act", "date": "2026-12-12",
                 "licence": "CC BY 4.0"}
-        self.assertEqual(C.label_text({"person": ""}, clip), "European Union · Brussels · 12 Dec 2026")
+        self.assertEqual(C.label_text(clip), "European Union · Brussels · 12 Dec 2026")
         clip = {"author": "Mark Carney", "alt": "Statement", "date": "2026-12-13"}
-        self.assertEqual(C.label_text({"person": "Mark Carney"}, clip), "Mark Carney · 13 Dec 2026")
+        self.assertEqual(C.label_text(clip, "Mark Carney"), "Mark Carney · 13 Dec 2026")
         # the story's person is named only when the clip names them
-        self.assertEqual(C.who_of({"person": "Ursula von der Leyen"}, {"author": "European Union", "alt": "Meta found in breach"}), "European Union")
+        self.assertEqual(C.who_of({"author": "European Union", "alt": "Meta found in breach"}), "European Union")
 
 
 class Subtitles(unittest.TestCase):
@@ -316,6 +317,15 @@ class Editor(unittest.TestCase):
     def test_a_run_that_breaks_the_rules_or_no_answer_falls_back(self):
         for reply in ('{"first": 3, "last": 3}', '{"first": 1, "last": 9}', '{"first": "1", "last": 3}', "no json"):
             self.assertIsNone(self.ask(reply), reply)
+
+    def test_a_speaker_is_named_only_from_the_recordings_own_title(self):
+        for said, title, want in (("Ursula von der Leyen", "Statement by President von der Leyen (European Union)", "Ursula von der Leyen"),
+                                  ("Donald Trump", "Statement by President von der Leyen (European Union)", None), (None, "Leyen meets Zelenskyy", None)):
+            found = {}
+            C.pick_by_model(self.UNITS, "h", ask=lambda q: json.dumps({"first": 1, "last": 3, "speaker": said}), title=title, found=found)
+            self.assertEqual(found.get("speaker"), want)
+        self.assertNotIn("speaking", C.words_layer("H", "Video: European Union", "", False))
+        self.assertIn("speaking", C.words_layer("H", "Ursula von der Leyen", "", True))
 
     def test_words_that_are_not_the_story_drop_the_clip(self):
         with self.assertRaises(C.NotTheStory):
