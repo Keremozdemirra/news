@@ -175,9 +175,9 @@
   "why": "repeats recent headline R27"
  },
  "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-21T10:45:22+00:00",
+  "at": "2026-12-21T18:54:05+00:00",
   "n": 2,
-  "why": "same event as story 4"
+  "why": "repeats recent headline R28"
  },
  "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years": {
   "at": "2026-12-21T10:45:22+00:00",
@@ -343,5 +343,10 @@
   "at": "2026-12-21T18:20:54+00:00",
   "n": 2,
   "why": "repeats recent headline R15"
+ },
+ "https://www.skysports.com/darts/news/12040/13626556/gerwyn-price-withdraws-from-2027-premier-league-darts": {
+  "at": "2026-12-21T18:54:14+00:00",
+  "n": 1,
+  "why": "headline: title case headline, not relevant to the audience"
  }
 }

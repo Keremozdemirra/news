@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T02:33:14+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T03:10:14+00:00",
-   "checked": 4,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T03:11:07+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T18:53:52+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T18:54:14+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime",
-   "headline": "Malaysian banks cap some digital payments at RM10,000 ($2,400) per transaction",
-   "claim": "H",
-   "text": "The temporary limit took effect Saturday and covers DuitNow Transfer, DuitNow QR and Instant Transfer for all retail and corporate customers, as cyberthreats rise.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T11:18:26+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-   "headline": "Rubio clears deportation of thousands of Somali refugees without green cards",
-   "claim": "C",
-   "text": "Rubio clears deporting thousands of Somali refugees",
-   "why": "drops 'without green cards' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T11:53:22+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
    "headline": "Rubio clears deportation of thousands of Somali refugees without green cards",
@@ -3755,6 +3737,23 @@
    "text": "Zoho's Sridhar Vembu loses appeal against $1.7 billion bond order",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T18:20:21+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+   "headline": "Imperial Brands rejects £29 billion bid from Altria and Japan Tobacco",
+   "claim": "W",
+   "text": "Imperial Brands shareholders do not get the offer, with the board holding out for a price that reflects the group's value.",
+   "why": "Shareholder outcome and 'holding out' stance are not stated in sources",
+   "verdict": "line dropped",
+   "at": "2026-12-21T18:53:52+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+   "headline": "Imperial Brands rejects £29 billion bid from Altria and Japan Tobacco",
+   "claim": "H",
+   "text": "Imperial Brands rejects £29 billion bid from Altria and Japan Tobacco",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T18:53:52+00:00"
   }
  ]
 }
