@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T04:18:12+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T04:52:59+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T05:28:02+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T20:34:19+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T20:37:00+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
-   "headline": "Thomas Massie leaves Congress in January after 14 years",
-   "claim": "H",
-   "text": "The Kentucky Republican, nicknamed \"Mr No,\" departs after fights with Trump over Pete Hegseth and the Epstein files, and colleagues in both parties praised his push.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T13:03:50+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
    "headline": "Coons expects Senate hearing on how Trump took US to war in Iran",
@@ -3755,6 +3746,15 @@
    "text": "Ollie Watkins rules out January move to Manchester United",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T20:05:09+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally",
+   "headline": "Morgan Stanley's Mike Wilson is bullish on US stocks into 2027",
+   "claim": "C",
+   "text": "Morgan Stanley's Mike Wilson is bullish on US stocks",
+   "why": "drops 'into 2027', narrowing the claim's time frame",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T20:34:19+00:00"
   }
  ]
 }

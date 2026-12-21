@@ -1,35 +1,5 @@
 {
  "cache": {
-  "d11c9f30456eab6c5ca9": {
-   "ok": true,
-   "why": "Berlaymont building, the European Commission's headquarters, which the story names, under a cloudy sky.",
-   "file": "Berlaymont building in April of 2026.jpg",
-   "at": "2026-12-10T13:09:49+00:00"
-  },
-  "19cf0d194d518bea22e3": {
-   "ok": true,
-   "why": "Berlaymont building in Brussels, European Commission's headquarters, with EU flags, an institution the story names.",
-   "file": "Berlaymont building in Brussels.jpg",
-   "at": "2026-12-10T13:10:28+00:00"
-  },
-  "9025db2dc33bfd4840fd": {
-   "ok": false,
-   "why": "Building facade lit in French tricolour; reads as France or a tribute, not the digital euro.",
-   "file": "Berlaymont building lit in French colours after 2015 Paris attack (1).jpg",
-   "at": "2026-12-10T13:11:10+00:00"
-  },
-  "efaf882ec53d2a48f28c": {
-   "ok": false,
-   "why": "Berlaymont building lit as French tricolour for Paris attacks; reads as France, not digital euro",
-   "file": "Berlaymont building lit in French colours after 2015 Paris attack (2).jpg",
-   "at": "2026-12-10T13:11:18+00:00"
-  },
-  "91de51b7a2868e673d36": {
-   "ok": true,
-   "why": "Berlaymont, the European Commission's headquarters, lit in French colours at night; the Commission is named in the story.",
-   "file": "Berlaymont building lit in French colours after 2015 Paris attack (3).jpg",
-   "at": "2026-12-10T13:11:25+00:00"
-  },
   "bba4d0f510a75e56a4a4": {
    "ok": true,
    "why": "Close-up portrait of a gray-haired man in glasses and leather jacket, titled as Jensen Huang.",
@@ -8999,6 +8969,36 @@
    "why": "A ballot drop box in San Diego, not Burundi or Rwasa; wrong country.",
    "file": "Logan Heights ballot box.jpg",
    "at": "2026-12-21T20:02:12+00:00"
+  },
+  "2554d520d64e53a32b24": {
+   "ok": true,
+   "why": "SpaceX headquarters building with company sign, the company named in the story",
+   "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+   "at": "2026-12-21T20:34:28+00:00"
+  },
+  "a464769acb9f0366efdb": {
+   "ok": false,
+   "why": "Abstract puddle reflection on pavement; building barely recognisable, readers wouldn't see the link to the story.",
+   "file": "Puddle @ Headquarters of Japan Tobacco International @ Genève (50625367126).jpg",
+   "at": "2026-12-21T20:34:48+00:00"
+  },
+  "b64e7e31aabe95d6c53c": {
+   "ok": true,
+   "why": "Close-up portrait of a gray-haired man in glasses and black jacket, file titled as Jensen Huang.",
+   "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+   "at": "2026-12-21T20:35:04+00:00"
+  },
+  "47865361417dae25f31b": {
+   "ok": false,
+   "why": "Tilted upward view of Manhattan skyscrapers and a plane; generic skyline, no Morgan Stanley or Wilson visible.",
+   "file": "A great day in Manhattan, NYC. (2954323611).jpg",
+   "at": "2026-12-21T20:35:20+00:00"
+  },
+  "0eb671bf5f9c1ba56848": {
+   "ok": true,
+   "why": "Office tower with a visible Morgan Stanley sign, the company's own building.",
+   "file": "Morgan Stanley Tower St Petersburg Florida 2025.jpg",
+   "at": "2026-12-21T20:35:30+00:00"
   }
  },
  "days": {
@@ -9058,8 +9058,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 106,
-   "refused": 30,
+   "calls": 111,
+   "refused": 32,
    "error": 0
   }
  }

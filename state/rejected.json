@@ -4,11 +4,6 @@
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964": {
-  "at": "2026-12-20T20:26:54+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.theguardian.com/football/2026/dec/20/manchester-united-bruno-fernandes-mauricio-pochettino-arsenal-premier-league": {
   "at": "2026-12-20T21:03:43+00:00",
   "n": 2,
@@ -361,6 +356,21 @@
  },
  "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/": {
   "at": "2026-12-21T20:02:14+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-email-apology-nvidia-chip-exports/": {
+  "at": "2026-12-21T20:35:31+00:00",
+  "n": 1,
+  "why": "same event as story 4"
+ },
+ "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-chiefs-patriots-monday-night-football-nfl/": {
+  "at": "2026-12-21T20:37:00+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/college-football/news/bryce-underwood-transfer-portal-michigan-qb-landing-spots/": {
+  "at": "2026-12-21T20:37:00+00:00",
   "n": 1,
   "why": "not relevant to the audience"
  }

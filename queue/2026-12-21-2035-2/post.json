@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-21-2035-2",
+ "batch": "2026-12-21-2035",
+ "n": 2,
+ "created": "2026-12-21T20:36:31+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Anders Eidesvik",
+    "licence": "CC BY 4.0",
+    "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg",
+    "title": "Jensen huang stanford 2026-04-30 009 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia CEO Jensen Huang apologizes to staff in holiday memo\n\nNvidia (NASDAQ: NVDA), Jensen Huang · Business\n\nCNBC published the letter, in which he writes, \"I will work tirelessly to earn back your trust.\" The memo carries a Happy Holidays greeting and mixes an apology with thanks to employees.\n\nReported by Business Insider; CNBC; The National.\nFull article and sources: boardread.news/s/2026-12-21-2035-2\n\nSend this on if you work at Nvidia or invest in it.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12"
+ ],
+ "links": [
+  "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
+  "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+  "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-email-apology-nvidia-chip-exports/"
+ ],
+ "headlines": [
+  "Nvidia CEO Jensen Huang apologizes to staff in holiday memo"
+ ],
+ "cover": "Nvidia's Jensen Huang apologizes to staff in memo",
+ "share_for": "if you work at Nvidia or invest in it",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+ "score": 8.163,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "Jensen Huang",
+ "person_role": "American businessman, Nvidia CEO",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "CNBC published the letter, in which he writes, \"I will work tirelessly to earn back your trust.\"",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The memo carries a Happy Holidays greeting and mixes an apology with thanks to employees. He told staff he is all in. Business Insider says Huang still faces questions over his conduct after a whirlwind two months.",
+ "supported": "57a70789e683",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "CNBC",
+  "The National"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-21T20:09:14+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-21T20:29:03+00:00"
+  ]
+ ],
+ "consequence": "Nvidia employees get a written apology and a pledge of commitment from their CEO.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
+  "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+  "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-email-apology-nvidia-chip-exports/"
+ ],
+ "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-21"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Anders Eidesvik",
+  "licence": "CC BY 4.0",
+  "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg",
+  "title": "Jensen huang stanford 2026-04-30 009 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T20:36:31+00:00",
+ "story": ""
+}
