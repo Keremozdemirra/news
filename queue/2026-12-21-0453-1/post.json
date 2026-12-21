@@ -147,5 +147,17 @@
  },
  "attempted": "2026-12-21T07:21:16+00:00",
  "media_id": "18117681335123804",
- "permalink": "https://www.instagram.com/p/DhM7i9_lXjF/"
+ "permalink": "https://www.instagram.com/p/DhM7i9_lXjF/",
+ "platforms": {
+  "threads": {
+   "id": "18040304420667424",
+   "url": "https://www.threads.com/@boardread/post/DhNG3xLtouM",
+   "at": "2026-12-21T09:02:01+00:00",
+   "reply": {
+    "id": "18124607209974930"
+   },
+   "video": true,
+   "format": "video"
+  }
+ }
 }
