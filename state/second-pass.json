@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T06:43:22+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T07:18:42+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T07:19:22+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T22:19:41+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T22:20:17+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.polygon.com/halo-movie-warcraft-show/",
-   "headline": "Skydance, Xbox expand partnership to develop Halo movie, Warcraft series",
-   "claim": "H",
-   "text": "The Halo film and a Warcraft series drawing on both the strategy games and the MMO were announced late Friday, with Jonathan Nolan involved.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T14:50:19+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-   "headline": "SEC rescinds two Regulation NMS rules, including its trade-through limit",
-   "claim": "H",
-   "text": "SEC rescinds two Regulation NMS rules, including its trade-through limit",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T14:50:19+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-19/-avengers-and-dune-eye-box-office-records-video",
    "headline": "Avengers: Doomsday earns $75 million in previews, a record",
@@ -3754,6 +3737,22 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-21T21:43:47+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "headline": "House passes AI chip export control bills, sending them to Trump",
+   "claim": "H",
+   "text": "House passes AI chip export control bills, sending them to Trump",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T22:19:41+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+   "headline": "Imperial Brands rejects £29bn takeover proposal from Altria and Japan Tobacco",
+   "claim": "H",
+   "text": "Imperial Brands rejects £29bn takeover proposal from Altria and Japan Tobacco",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T22:19:41+00:00"
   }
  ]
 }

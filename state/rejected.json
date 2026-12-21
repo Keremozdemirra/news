@@ -4,11 +4,6 @@
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.scmp.com/news/world/united-states-canada/article/3378780/fuel-leak-halts-launch-countdown-spacexs-supersized-starship": {
-  "at": "2026-12-20T22:12:23+00:00",
-  "n": 1,
-  "why": "repeats recent headline R1"
- },
  "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1": {
   "at": "2026-12-20T22:52:57+00:00",
   "n": 3,
@@ -373,5 +368,25 @@
   "at": "2026-12-21T21:44:18+00:00",
   "n": 1,
   "why": "same event as story 0"
+ },
+ "https://www.npr.org/2026/12/21/nx-s1-6081609/a-college-multicultural-center-was-shut-after-a-dei-ban-students-keep-its-memory-alive": {
+  "at": "2026-12-21T22:20:12+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902": {
+  "at": "2026-12-21T22:20:12+00:00",
+  "n": 1,
+  "why": "same event as story 4"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/": {
+  "at": "2026-12-21T22:20:12+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-patriots-vs-chiefs-monday-night-football-nfl-week-15/": {
+  "at": "2026-12-21T22:20:17+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
