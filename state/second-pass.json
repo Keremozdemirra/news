@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T19:03:25+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T19:04:58+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T19:38:42+00:00",
    "checked": 5,
    "held": 1,
@@ -1199,60 +1187,21 @@
    "checked": 3,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T11:54:17+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T11:56:55+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
-   "headline": "Diagonal Therapeutics files to go public in the US",
-   "claim": "H",
-   "text": "The Sanofi-backed drug developer could be among the first companies to list in the new year, after submitting its IPO paperwork.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T00:49:06+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-   "headline": "SEC adopts amendments removing Regulation NMS Rules 611 and 610(e)",
-   "claim": "H",
-   "text": "SEC adopts amendments removing Regulation NMS Rules 611 and 610(e)",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T01:23:44+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/19/us-soldier-convicted-for-polymarket-bets-on-the-maduro-military-raid-which-he-helped-execute_6807847_4.html",
-   "headline": "Soldier Gannon Ken Van Dyke is convicted of wire fraud over Polymarket bets",
-   "claim": "S1",
-   "text": "A jury acquitted Van Dyke of four other charges tied to trades he was accused of placing.",
-   "why": "source does not say a jury acquitted him",
-   "verdict": "line dropped",
-   "at": "2026-12-19T01:58:56+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-   "headline": "SEC rescinds Regulation NMS trade-through rule and Rule 610(e)",
-   "claim": "H",
-   "text": "SEC rescinds Regulation NMS trade-through rule and Rule 610(e)",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T01:58:56+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/19/us-soldier-convicted-for-polymarket-bets-on-the-maduro-military-raid-which-he-helped-execute_6807847_4.html",
-   "headline": "Soldier Gannon Ken Van Dyke is convicted of wire fraud over Polymarket bets",
-   "claim": "H",
-   "text": "Soldier Gannon Ken Van Dyke is convicted of wire fraud over Polymarket bets",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T01:58:56+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/newly-formed-skydance-planning-to-delay-salary-hikes-bonuses-till-march-may-begin-layoffs-in-february-report-11797647459256.html",
-   "headline": "Skydance delays raises and bonuses until March, plans February layoffs",
-   "claim": "C",
-   "text": "Skydance delays raises, bonuses to March, plans layoffs",
-   "why": "drops 'February' timing from layoffs",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T03:10:14+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261218/p46#a261218p46",
    "headline": "Anthropic says it will block LLM pretraining research starting with next Opus",
@@ -3758,6 +3707,57 @@
    "text": "Jersey gain one-day international status, nearer the 2027 World Cup",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T11:26:03+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+   "headline": "Ukraine says strikes on Crimean Bridge halted rail traffic",
+   "claim": "S1",
+   "text": "Officials suspended services across the bridge to inspect it for damage.",
+   "why": "Source says services were suspended, not that officials suspended them",
+   "verdict": "line dropped",
+   "at": "2026-12-21T11:54:17+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/chip-smuggler-helps-doj-commerce-megaspeed-nvidia-china-investigations-2026-12",
+   "headline": "Fixer who faked a server warehouse helps DOJ in Nvidia chip probe",
+   "claim": "H",
+   "text": "Ting-Wei Sun admitted in a closed September hearing that he used a hair dryer and a crew to stage the fake setup for Commerce inspectors.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T11:54:17+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low",
+   "headline": "Russia's crude oil output falls to lowest level in 23 years",
+   "claim": "H",
+   "text": "Russia's crude oil output falls to lowest level in 23 years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T11:54:17+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
+   "headline": "Japan's Supreme Court rejects former inmate's voting rights appeal",
+   "claim": "H",
+   "text": "Japan's Supreme Court rejects former inmate's voting rights appeal",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T11:54:17+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
+   "headline": "Tottenham agree Richarlison sale to Trabzonspor for January",
+   "claim": "S1",
+   "text": "The talks with Trabzonspor have set the figure at which Tottenham will do business for the player.",
+   "why": "source says prepared to do business, copy says will",
+   "verdict": "line dropped",
+   "at": "2026-12-21T11:56:55+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
+   "headline": "Tottenham agree Richarlison sale to Trabzonspor for January",
+   "claim": "H",
+   "text": "Tottenham agree Richarlison sale to Trabzonspor for January",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T11:56:55+00:00"
   }
  ]
 }

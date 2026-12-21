@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T11:17:00+00:00",
-   "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-   "urls": [
-    "https://fortune.com/2026/12/19/nvidia-jensen-huang-board-seat-reinstated-ceo-independence/",
-    "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-19T13:01:31+00:00",
    "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
    "urls": [

@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-21-1155-2",
+ "batch": "2026-12-21-1155",
+ "n": 2,
+ "created": "2026-12-21T11:55:40+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Xi backs Hong Kong's John Lee after panel faults government on fire\n\nChinese President Xi Jinping endorsed Chief Executive John Lee's work after a panel faulted the government over the deadliest fire in decades. Xi made the comments in public for the first time since the independent panel reported on the fire.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-21-1155-2\n\nSend this on if you do business in Hong Kong.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/xi-fully-affirms-hong-kong-leader-s-work-after-fire-probe"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/xi-fully-affirms-hong-kong-leader-s-work-after-fire-probe"
+ ],
+ "headlines": [
+  "Xi backs Hong Kong's John Lee after panel faults government on fire"
+ ],
+ "share_for": "if you do business in Hong Kong",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.358,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Chinese president, Communist Party general secretary",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Chinese President Xi Jinping endorsed Chief Executive John Lee's work after a panel faulted the government over the deadliest fire in decades.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Xi made the comments in public for the first time since the independent panel reported on the fire.",
+ "supported": "282d4abdabf6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-21T10:59:24+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/xi-fully-affirms-hong-kong-leader-s-work-after-fire-probe"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T11:55:40+00:00",
+ "story": ""
+}

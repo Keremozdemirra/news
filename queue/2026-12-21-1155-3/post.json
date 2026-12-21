@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-21-1155-3",
+ "batch": "2026-12-21-1155",
+ "n": 3,
+ "created": "2026-12-21T11:55:48+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Egyptian singer Mohamed Mounir dies at 72\n\nMohamed Mounir · Culture\n\nSinger Mohamed Mounir, known as the King, blended Nubian melodies with pop, jazz and reggae, the Egyptian culture ministry said. Mounir died Monday.\n\nReported by The Guardian; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-21-1155-3\n\n#mounir #entertainment #culture\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
+  "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies"
+ ],
+ "headlines": [
+  "Egyptian singer Mohamed Mounir dies at 72"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.115,
+ "figure": "72",
+ "company": "",
+ "ticker": null,
+ "person": "Mohamed Mounir",
+ "person_role": "Egyptian singer, known as the King",
+ "image_query": "",
+ "orgs": [
+  "Egyptian culture ministry"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Singer Mohamed Mounir, known as the King, blended Nubian melodies with pop, jazz and reggae, the Egyptian culture ministry said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mounir died Monday. The culture ministry called him a unique artist whose songs resonated across generations. The ministry said his passing is a great loss to the arts.",
+ "supported": "ea0c368094b9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-21T10:09:12+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-21T11:31:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 39,
+    "s": "72",
+    "quote": "King of Egyptian pop Mohamed Mounir dies aged 72.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+  "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T11:55:48+00:00",
+ "story": ""
+}

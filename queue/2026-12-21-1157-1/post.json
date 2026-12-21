@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-21-1157-1",
+ "batch": "2026-12-21-1157",
+ "n": 1,
+ "created": "2026-12-21T11:57:58+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 51% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bears set to bring back defensive back C.J. Gardner-Johnson\n\nC.J. Gardner-Johnson · Sport\n\nCoach Ben Johnson said Sunday that veteran defensive back C.J. Gardner-Johnson is expected back with Chicago's defense hit by injuries. The Bears have a quick turnaround before they host the Packers on Christmas.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-21-1157-1\n\nSend this on if you follow the Bears or the Packers.\n\n#gardnerjohnson #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nfl/story/_/id/50841140/bears-expected-bring-back-cj-gardner-johnson"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/bears-to-sign-veteran-defensive-back-c-j-gardner-johnson/",
+  "https://www.espn.com/nfl/story/_/id/50841140/bears-expected-bring-back-cj-gardner-johnson"
+ ],
+ "headlines": [
+  "Bears set to bring back defensive back C.J. Gardner-Johnson"
+ ],
+ "cover": "Bears set to bring back C.J. Gardner-Johnson",
+ "share_for": "if you follow the Bears or the Packers",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.419,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "C.J. Gardner-Johnson",
+ "person_role": "American NFL defensive back, Chicago Bears",
+ "image_query": "Soldier Field",
+ "orgs": [],
+ "venue": "Soldier Field",
+ "logo_names": [],
+ "dek": "Coach Ben Johnson said Sunday that veteran defensive back C.J. Gardner-Johnson is expected back with Chicago's defense hit by injuries.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Bears have a quick turnaround before they host the Packers on Christmas.",
+ "supported": "70b5d6fa83bb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-20T21:49:21+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-21T06:40:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/nfl/story/_/id/50841140/bears-expected-bring-back-cj-gardner-johnson",
+  "https://www.cbssports.com/nfl/news/bears-to-sign-veteran-defensive-back-c-j-gardner-johnson/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-21T11:57:58+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

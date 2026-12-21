@@ -8801,6 +8801,30 @@
    "why": "A white colonial-style hotel on a street, apparently West African; not La Poste's French operations.",
    "file": "Hotel de la Poste exterior.jpg",
    "at": "2026-12-21T11:32:58+00:00"
+  },
+  "3572cf0d32efb0200f24": {
+   "ok": true,
+   "why": "Crimean Bridge with a train on the rail span and road lanes at sunset.",
+   "file": "Crimean bridge - car and train.jpg",
+   "at": "2026-12-21T11:54:31+00:00"
+  },
+  "90b69b81336343b25b71": {
+   "ok": true,
+   "why": "Nvidia's own sign with logo on a brick wall at its Toronto office",
+   "file": "NVIDIATorontoOffice.jpg",
+   "at": "2026-12-21T11:54:54+00:00"
+  },
+  "e86b09f766ae8938e8b8": {
+   "ok": true,
+   "why": "Old Trafford exterior with Manchester United sign, the club's own ground, matching the story.",
+   "file": "Outside Old Trafford (3) (7712950584).jpg",
+   "at": "2026-12-21T11:57:16+00:00"
+  },
+  "006a32eb56184b83a853": {
+   "ok": false,
+   "why": "Vintage cartoon postcard of Soldier Field, an old drawing/advert, on current football news.",
+   "file": "Soldier Field . . . And I Got the Best Seat - Famous Chicago Attractions Postcard (11447946755).jpg",
+   "at": "2026-12-21T11:57:46+00:00"
   }
  },
  "days": {
@@ -8860,8 +8884,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 56,
-   "refused": 17,
+   "calls": 60,
+   "refused": 18,
    "error": 0
   }
  }
