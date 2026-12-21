@@ -37,7 +37,7 @@ INSTITUTION = re.compile(r"\b(?:white house|pentagon|nato|european (?:commission
 ROUTINE = re.compile(r"live-fire|exercise|drills?|training|ceremony|parade|strike group|strike force|rehearsal|demonstration|"
                      r"change of command|burial|fly ?over|game", re.I)
 # words that join any two headlines
-WEAK = {"year", "week", "month", "day", "next", "last", "time", "first", "report", "dec", "november", "2026", "2025"}
+WEAK = {"president", "minister", "prime", "secretary", "leader", "year", "week", "month", "day", "next", "last", "time", "first", "report", "dec", "november", "2026", "2025"}
 QUEUE_HOURS = 48  # a queued or published story this young is "a story we already have"
 
 
@@ -131,13 +131,24 @@ def dvids_recent(now, since, log):
                "licence": "public domain (US Department of Defense)", "page": link}
 
 
+ECAV_PAGES = 6
+ECAV_MAX_SECONDS = 2400  # a statement or a doorstep is a whole recording: the passage is chosen inside it (clipshort)
+
+
 def ecav_recent(now, since, log):
-    try:
-        d = F._json(f"{F.ECAV_API}?mediaType=VIDEO")
-    except Exception as ex:  # noqa: BLE001
-        log.append(("ecav", f"search failed: {str(ex)[:60]}"))
-        return
-    for it in d.get("items") or []:
+    items = []
+    for offset in range(0, ECAV_PAGES * 20, 20):  # the library answers 20 at a time: one midday briefing filled the whole list (21 Dec 2026)
+        try:
+            d = F._json(f"{F.ECAV_API}?mediaType=VIDEO&offset={offset}")
+        except Exception as ex:  # noqa: BLE001
+            log.append(("ecav", f"search failed: {str(ex)[:60]}"))
+            break
+        page = d.get("items") or []
+        items += page
+        last = _ts(page[-1].get("startDateTime") or page[-1].get("timestamp")) if page else None
+        if len(page) < 20 or (last and last < since):
+            break
+    for it in items:
         date = _ts(it.get("startDateTime") or it.get("timestamp"))
         if not date or date < since:
             continue
@@ -145,7 +156,7 @@ def ecav_recent(now, since, log):
         holders = [h.get("content") for h in (it.get("copyright") or {}).get("holders") or [] if h.get("language") == "EN"]
         title, summary = F._strip(F._lang(it.get("titles"))), F._strip(F._lang(it.get("summaries")))
         yield {"source": "ecav", "id": it["reference"], "title": f"{title}: {summary}"[:200], "desc": summary, "date": date,
-               "creator": "European Union", "licence": "CC BY 4.0", "url": files.get("H264_1080") or files.get("H264_720") or "",
+               "creator": F.ecav_terms(holders)[1], "licence": F.ecav_terms(holders)[0], "max_seconds": ECAV_MAX_SECONDS, "url": files.get("H264_1080") or files.get("H264_720") or "",
                "holders": holders, "scopes": (it.get("copyright") or {}).get("scopes") or [], "embargo": (it.get("embargo") or "").strip(),
                "downloadable": bool(it.get("isDownloadable")), "page": F.ECAV_PAGE + it["reference"]}
 
@@ -221,6 +232,11 @@ def _listed_people():
 _PHRASES = F.words(" ".join(g for g in F.GENERIC if " " in g))
 
 
+OWN_POSTS = ("bluesky", "telegram")
+# a name with small words inside it, which footage.subjects() splits: "Von der Leyen", "Mohammed bin Salman"
+_PARTICLED = re.compile(r"\b[A-Z][\w\-]+(?: (?:von|van|der|den|de|del|della|da|di|do|dos|bin|ibn|al|el|la|le))+ [A-Z][\w\-]+")
+
+
 def queue_match(c, rows):
     """The story already in the queue this video confirms: the best (hits, post) whose headline shares at least two words with the video's
     text, once the account's own name and the generic place words are struck from both."""
@@ -232,7 +248,12 @@ def queue_match(c, rows):
         if re.search(r"-(?:data|last\d+|brief)$", p.get("id") or ""):
             continue  # a roundup names no single event
         head = (p.get("headlines") or [""])[0]
+        if c["source"] in OWN_POSTS and not F.names_account(p, c.get("aliases") or []):
+            continue  # an account's post is its own subject's news only: PlayStation's trophy post played under UK retail sales (18 Dec 2026)
         shared = (F.words(head) - skip) & mine
+        for name in F.subjects(p) + _PARTICLED.findall(head):  # one name is one hit: "Von der Leyen" alone put a Zelenskyy welcome under a Belgrade story (17 Dec 2026)
+            parts = sorted(F.words(name) & shared)
+            shared -= set(parts[1:])
         hits = sorted(shared - alias)
         # capitalised names anywhere in the headline, the first word too ("Canada and India agree ...")
         named = F.words(" ".join(re.findall(r"\b[A-Z][A-Za-z0-9\-]+", head) + F.subjects(p)))
@@ -645,7 +666,7 @@ def to_clip(c, post, start, length):
     who = re.sub(r"\s+", " ", c["creator"]).strip() if c["source"] != "nasa" else (c["creator"] if c["creator"].startswith("NASA") else "NASA")
     return {"id": f"{c['source']}-{re.sub(r'[^a-z0-9]+', '-', c['id'].lower()).strip('-')[:60]}", "source": c["source"], "url": c["file"],
             "file": c["id"], "licence": c["licence"], "author": who, "page": c["page"], "date": c["date"].date().isoformat(),
-            "start": start, "seconds": int(start + length), "people": c["source"] in F.OFFICIAL, "match": ".", "dynamic": True,
+            "start": start, "seconds": int(start + length), "full": c.get("seconds"), "people": c["source"] in F.OFFICIAL, "match": ".", "dynamic": True,
             "for": [post["headlines"][0]], "age": "event", "audio": False, "alt": c["title"], "desk": True,
             # broll.record keeps it in the clip library, where every clip carries the day it was checked (test_broll.Library)
             "checked": datetime.now(timezone.utc).date().isoformat()}

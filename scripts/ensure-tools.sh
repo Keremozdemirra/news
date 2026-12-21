@@ -8,6 +8,9 @@
 #                 both ffmpeg variants fall back to a pinned static build when apt fails (see static_ffmpeg)
 #   sandbox       bubblewrap and socat (the fixer agent's CLI sandbox)
 #   claude        the claude CLI, pinned
+#   whisper       whisper.cpp's whisper-cli, two speech models (small scans, large-v3-turbo writes) and the voice detector, all pinned (clipshort.py: the captions of a clip
+#                 that plays its own sound). Built from the release's source once and cached; a failure is a warning, never an error:
+#                 without it the lane plays the clip silent in the reading design
 set -u
 ARCHIVES="${APT_ARCHIVES:-$HOME/apt-archives}"   # the .debs; the workflow caches this directory
 STATIC="${FFMPEG_STATIC_DIR:-$HOME/ffmpeg-static}"   # the extracted binaries; the workflow caches this directory too
@@ -19,16 +22,28 @@ FF_TAG=autobuild-2026-11-30-12-45
 FF_FILE=ffmpeg-n8.1.3-1018-g945159fc5b-linux64-gpl-8.1.tar.xz
 FF_SHA256=3bd3f0fbc19de29dc1ab395ca8539cd4f202d6a95be6a7ff7a8e2ddb966f92da
 FF_URL="https://github.com/BtbN/FFmpeg-Builds/releases/download/$FF_TAG/$FF_FILE"
+# whisper.cpp v1.9.5, the tag's source archive (codeload), sha256 measured 2026-12-15. The models are huggingface files whose sha256 is the
+# LFS object id the hub reports for them (x-linked-etag), read 2026-12-15 and checked again here after every download.
+WH="${WHISPER_HOME:-$HOME/whisper}"
+WH_SRC=https://codeload.github.com/ggml-org/whisper.cpp/tar.gz/refs/tags/v1.9.5
+WH_SRC_SHA256=ff1a9053feb509ff9d7729703355541ae9690073a6b1c40eb692c962e0dc1720
+WH_MODEL=https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-turbo-q5_0.bin
+WH_MODEL_SHA256=394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2
+WH_SCAN=https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.bin
+WH_SCAN_SHA256=1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b
+WH_VAD=https://huggingface.co/ggml-org/whisper-vad/resolve/main/ggml-silero-v5.1.2.bin
+WH_VAD_SHA256=29940d98d42b91fbd05ce489f3ecf7c72f0a42f027e4875919a28fb4c04ea2cf
 NET=(-o Acquire::Retries=1 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20)
 want=("$@"); [ ${#want[@]} -gt 0 ] || want=(ffmpeg claude)
 
-pkgs=(); flags=(); npm_wanted=0; rc=0; ffmpeg_wanted=0
+pkgs=(); flags=(); npm_wanted=0; rc=0; ffmpeg_wanted=0; whisper_wanted=0
 for t in "${want[@]}"; do
   case "$t" in
     ffmpeg) command -v ffmpeg >/dev/null || { pkgs+=(ffmpeg); ffmpeg_wanted=1; } ;;
     ffmpeg-lean) command -v ffmpeg >/dev/null || { pkgs+=(ffmpeg); ffmpeg_wanted=1; flags=(--no-install-recommends); } ;;
     sandbox) command -v bwrap >/dev/null && command -v socat >/dev/null || pkgs+=(bubblewrap socat); flags=(--no-install-recommends) ;;
     claude) command -v claude >/dev/null || npm_wanted=1 ;;
+    whisper) whisper_wanted=1 ;;
     *) echo "unknown tool: $t" >&2; rc=2 ;;
   esac
 done
@@ -106,6 +121,41 @@ static_ffmpeg() {
   command -v ffmpeg >/dev/null
 }
 
+# one pinned download into $WH/$2, checked against $3 before it is kept
+wh_get() {
+  local n
+  for n in 1 2; do
+    curl -fsSL --connect-timeout 20 --max-time 120 -o "$WH/$2.part" "$1" && break
+    echo "::warning::whisper download $2 attempt $n failed"
+    [ "$n" = 2 ] && { rm -f "$WH/$2.part"; return 1; }
+  done
+  [ "$(sha256sum "$WH/$2.part" | cut -d' ' -f1)" = "$3" ] || { echo "::warning::whisper $2 sha256 mismatch (expected $3)"; rm -f "$WH/$2.part"; return 1; }
+  mv "$WH/$2.part" "$WH/$2"
+}
+
+# whisper-cli built from the pinned source (static, no CPU-specific code: the cached binary runs on any runner), the model and the
+# voice detector; a cached set is reused when its pins match
+whisper_install() {
+  local pins="$WH_SRC_SHA256 $WH_MODEL_SHA256 $WH_SCAN_SHA256 $WH_VAD_SHA256" tmp
+  if [ "$(cat "$WH/.pins" 2>/dev/null)" != "$pins" ] || [ ! -x "$WH/whisper-cli" ]; then
+    command -v cmake >/dev/null || { echo "::warning::whisper: no cmake on this runner"; return 1; }
+    rm -rf "$WH"; mkdir -p "$WH"
+    tmp=$(mktemp -d) || return 1
+    curl -fsSL --connect-timeout 20 --max-time 60 -o "$tmp/w.tgz" "$WH_SRC" || { rm -rf "$tmp"; return 1; }
+    [ "$(sha256sum "$tmp/w.tgz" | cut -d' ' -f1)" = "$WH_SRC_SHA256" ] || { echo "::warning::whisper source sha256 mismatch"; rm -rf "$tmp"; return 1; }
+    tar -xzf "$tmp/w.tgz" -C "$tmp" --strip-components=1 || { rm -rf "$tmp"; return 1; }
+    timeout 300 cmake -S "$tmp" -B "$tmp/build" -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DGGML_NATIVE=OFF \
+      -DWHISPER_BUILD_TESTS=OFF -DWHISPER_BUILD_EXAMPLES=ON > /dev/null &&
+      timeout 300 cmake --build "$tmp/build" -j --target whisper-cli > /dev/null &&
+      cp "$tmp/build/bin/whisper-cli" "$WH/whisper-cli" || { echo "::warning::whisper build failed"; rm -rf "$tmp"; return 1; }
+    rm -rf "$tmp"
+    wh_get "$WH_MODEL" model.bin "$WH_MODEL_SHA256" && wh_get "$WH_SCAN" scan.bin "$WH_SCAN_SHA256" && wh_get "$WH_VAD" vad.bin "$WH_VAD_SHA256" || return 1
+    "$WH/whisper-cli" -h > /dev/null 2>&1 || { echo "::warning::whisper-cli does not run"; return 1; }
+    echo "$pins" > "$WH/.pins"   # written last: a half-made directory is never trusted by the cache
+  fi
+  echo "whisper ready: $WH"
+}
+
 if [ ${#pkgs[@]} -gt 0 ]; then
   if ! apt_install; then
     if [ "$ffmpeg_wanted" = 1 ]; then
@@ -119,5 +169,7 @@ if [ ${#pkgs[@]} -gt 0 ]; then
   fi
 fi
 release_archives
+# no rc change: a runner without whisper still makes the video (the clip silent, the reading design)
+if [ "$whisper_wanted" = 1 ]; then whisper_install || echo "::warning::whisper not installed: a clip plays silent in the reading design"; fi
 if [ "$npm_wanted" = 1 ]; then npm_install || { echo "::error::claude CLI did not install"; rc=1; }; fi
 exit $rc

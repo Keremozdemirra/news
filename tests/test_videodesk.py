@@ -75,6 +75,21 @@ class Scan(unittest.TestCase):
         self.assertIn("source failed", log[0][1])
 
 
+class OneName(unittest.TestCase):
+    def test_a_name_of_several_words_is_one_hit(self):
+        """17 Dec 2026: a Zelenskyy welcome ran under a Belgrade headline because "Von", "der" and "Leyen" counted as three."""
+        rows = V.story_rows(NOW, [story("b", "Von der Leyen tells Serbia in Belgrade to hold free elections")])
+        clip = vid(title="President von der Leyen welcomes President Zelenskyy in Brussels", creator="European Union", aliases=[])
+        clip["source"] = "ecav"
+        self.assertIsNone(V.queue_match(clip, rows))
+        clip["title"] = "President von der Leyen in Belgrade: statement on elections in Serbia"
+        self.assertEqual(V.queue_match(clip, rows)[1]["id"], "b")
+
+    def test_an_account_is_only_its_own_subjects_news(self):
+        rows = V.story_rows(NOW, [story("r", "UK retail sales fall before Black Friday deals")])
+        self.assertIsNone(V.queue_match(vid(title="Black Friday deals: sales on every game", creator="PlayStation", aliases=["PlayStation"]), rows))
+
+
 class Rank(unittest.TestCase):
     def test_a_video_that_confirms_a_queued_story_ranks_first_and_names_it(self):
         queued = story("2026-12-13-0900-1", "Carney signs trade deal with India worth billions")

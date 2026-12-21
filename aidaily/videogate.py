@@ -4,9 +4,10 @@ On 2026-12-09 an Instagram Reel went out that was one photo for 20 seconds, sile
 reused by the Reel lane. The design stamp (autoshort.VIDEO_DESIGN) now stops an old file from being reused; this gate checks the file itself,
 whatever built it:
 
-  stills      no single picture holds longer than MAX_HOLD seconds (the build's own beat plan, info["beats"]; with no plan, cuts found in the frames)
+  stills      no single picture holds longer than MAX_HOLD seconds (the build's own beat plan, info["beats"]; with no plan, cuts found in the frames).
+              A beat of moving footage (beat_keys "clip:...") is not a still: it may run long, but it may not freeze for MAX_HOLD
   repeats     no two neighbouring beats show the same picture (info["beat_keys"], and the frames at the middle of each)
-  sound       decode the final mix through EOF and check timing and peaks. Narration also needs speech level and no long dropouts.
+  sound       decode the final mix through EOF and check timing and peaks. Narration and a clip's own sound also need speech level and no long dropouts.
               Silent news videos must come from the silent
               design (info["silent_build"]), so a voiced build that lost its voice cannot go out as a silent one by accident
   empty       no frame is near-uniform for more than EMPTY_SECONDS, but the last frame, which is deliberate
@@ -42,7 +43,10 @@ CUT = 14.0  # mean luma difference between frames 0.1 s apart that counts as a c
 OVERLAY_LUMA, OVERLAY_PIXELS = 235, 25  # a pixel this white (text; a pale sky is darker) in 80% of the frames, at least this many of them, in a strip: an overlay
 SW, SH = 135, 240  # the analysis size of a frame, 1/8 of 1080x1920
 FPS = 10
-INFO_KEYS = ("layout", "seconds", "narrated", "beats", "beat_keys", "silent_build")  # what check() reads from a build's info
+INFO_KEYS = ("layout", "seconds", "narrated", "beats", "beat_keys", "silent_build", "clip_audio")  # what check() reads from a build's info
+# mean luma difference between frames 0.1 s apart under which footage has stopped: a still measures 0, the Commission's podium shot 0.31
+# at the median and 0.12 at the 10th percentile (15 Dec 2026)
+FROZEN = 0.05
 KEEP_EVENTS = 40
 HEALTH_HOURS = 24
 
@@ -70,10 +74,10 @@ def probe(path):
     return float(data["format"]["duration"]), video, tracks
 
 
-def audio_faults(path, video, tracks, narrated):
+def audio_faults(path, video, tracks, narrated, clip_audio=False):
     """Check the encoded track that will actually ship, including files reused from another lane."""
     if not tracks:
-        return ["narrated, but the audio is missing"] if narrated else []
+        return ["narrated, but the audio is missing"] if narrated else ["the clip plays its own sound, but the audio is missing"] if clip_audio else []
     if len(tracks) != 1:
         return ["ambiguous audio: expected one final mix"]
     audio = tracks[0]
@@ -105,10 +109,10 @@ def audio_faults(path, video, tracks, narrated):
     peak = metric("Peak:")
     if peak >= 0:
         why.append(f"audio true peak {peak:.1f} dBTP reaches full scale")
-    if narrated:
+    if narrated or clip_audio:
         db, loudness = metric("RMS level dB:"), metric("I:")
         if db <= SPEECH_DB:
-            why.append(f"narrated, but the audio is {db:.0f} dB (speech is above {SPEECH_DB:.0f})")
+            why.append(f"{'narrated' if narrated else 'the clip plays its own sound'}, but the audio is {db:.0f} dB (speech is above {SPEECH_DB:.0f})")
         elif not MIN_LUFS <= loudness <= MAX_LUFS:
             why.append(f"narration mix outside range at {loudness:.1f} LUFS")
         for t in re.findall(r"silence_start:\s*(-?[0-9.]+)", log):
@@ -144,6 +148,15 @@ def _diff(a, b):
 def _empty(fr):
     s = sorted(fr)
     return s[int(len(s) * .98) - 1] - s[int(len(s) * .02)] <= EMPTY_SPREAD
+
+
+def frozen(fr, a, b):
+    """The longest stretch, in seconds, inside a..b in which the frames do not move (FROZEN): a clip that stopped is a still."""
+    run = best = 0
+    for i in range(max(1, int(a * FPS)), min(len(fr), int(b * FPS))):
+        run = run + 1 if _diff(fr[i - 1], fr[i]) < FROZEN else 0
+        best = max(best, run)
+    return best / FPS
 
 
 def _layout_constants():
@@ -198,6 +211,11 @@ def _check(path, info):
     # stills: how long one picture stays
     if plan:
         for k, (a, b) in enumerate(plan):
+            if keys is not None and str(keys[k]).startswith("clip:"):
+                still = frozen(fr, a, b)
+                if still > MAX_HOLD:
+                    why.append(f"the footage stands still for {still:.1f} s (beat {k + 1}), more than {MAX_HOLD:g} s")
+                continue
             if b - a > MAX_HOLD:
                 why.append(f"one picture holds {b - a:.1f} s (beat {k + 1}, {a:.1f} to {b:.1f} s), more than {MAX_HOLD:g} s")
     else:
@@ -215,7 +233,7 @@ def _check(path, info):
                 why.append(f"beats {k} and {k + 1} show the same picture")
     # sound
     narrated = info.get("narrated")
-    why.extend(audio_faults(path, video, tracks, narrated))
+    why.extend(audio_faults(path, video, tracks, narrated, bool(info.get("clip_audio"))))
     if narrated is False and info.get("layout") == "newsshort" and not info.get("silent_build"):
         why.append("silent, but not built by the silent design (build_silent)")
     # empty frames
@@ -229,7 +247,7 @@ def _check(path, info):
             why.append(f"an empty frame for {run / FPS:.1f} s (at {(i - run) / FPS:.1f} s)")
         run = 0
     # overlays
-    if info.get("layout") == "newsshort":
+    if info.get("layout") in ("newsshort", "clipshort"):
         why += _layout_constants()
     top, bottom = strips(path)
     for name, rows in (("top", top), ("bottom", bottom)):

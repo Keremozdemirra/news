@@ -30,6 +30,23 @@ def bsky_item(text, rkey="3abc", created="2026-12-11T09:00:00.000Z", repost=Fals
     return it
 
 
+OPEN = {"scopes": [], "downloadable": True, "url": "https://vod.example/1080.mp4", "embargo": ""}
+
+
+class Holders(unittest.TestCase):
+    def test_the_state_departments_own_pictures_are_open_and_named(self):
+        self.assertEqual(F.ecav_terms(["US Department of State"])[1], "US Department of State")
+        self.assertFalse(F.ecav_check({**OPEN, "holders": ["US Department of State"]}))
+        for h in (["Host G7"], ["European Union", "US Department of State"], []):
+            self.assertTrue(F.ecav_check({**OPEN, "holders": h}), h)
+
+    def test_a_companys_account_is_not_read(self):
+        labels = {e["label"] for e in F.own_video_entries()}
+        self.assertIn("The White House", labels)
+        self.assertFalse(labels & F.commercial_accounts())
+        self.assertIn("PlayStation", F.commercial_accounts())
+
+
 class EcAv(unittest.TestCase):
     def run_match(self, items, p):
         with mock.patch.object(F, "_json", return_value={"items": items}):

@@ -41,9 +41,11 @@ def _found_path():
 def found():
     """Clips discover() found and checked for a story, kept so the audit and the later renders read the same clip again."""
     try:
-        return json.loads(_found_path().read_text()).get("clips", [])
+        clips = json.loads(_found_path().read_text()).get("clips", [])
     except (OSError, ValueError):
         return []
+    from . import footage
+    return [c for c in clips if c.get("author") not in footage.commercial_accounts()]
 
 
 def record(clip):

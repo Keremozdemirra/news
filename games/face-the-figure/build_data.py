@@ -544,6 +544,8 @@ def gap(a, b):
     if a["kind"] == "founded":
         return abs(a["value"] - b["value"]) / 40.0, MIN_YEAR_GAP <= abs(a["value"] - b["value"]) <= MAX_YEAR_GAP
     hi, lo = max(a["value"], b["value"]), min(a["value"], b["value"])
+    if lo <= 0:  # the Swiss policy rate is 0 percent (Dec 2026): no ratio, so no pair
+        return 0.0, False
     return math.log(hi / lo), (hi - lo) / hi >= MIN_GAP
 
 
@@ -703,6 +705,12 @@ def keys_of(data):
     return [pair_key(r["a"], r["b"], r["kind"]) for r in data["rounds"]]
 
 
+def reported(pairs):
+    """Pairs of company-reported figures only. With enough stories in the queue the chain began on story figures (17 Dec 2026), where the
+    closing "story" round is the one place for them."""
+    return [p for p in pairs if not p["news"]]
+
+
 def build(date, queue, avoid=None, lookups=None, shown=None):
     avoid = avoid or {}
     report = []
@@ -723,15 +731,15 @@ def build(date, queue, avoid=None, lookups=None, shown=None):
     report.append(f"valid pairs {len(every)} (news in {sum(1 for p in every if p['news'])}), {len(every) - len(pairs)} used in the window")
     rng = random.Random(int(hashlib.sha256(f"face-the-figure|{date.isoformat()}".encode()).hexdigest(), 16))
     rounds, cap = [], MAX_RATIO
-    links = chain(news + wd, pairs, rng)
+    links = chain(wd, reported(pairs), rng)
     if not links:      # a thin day: one wider deal before the chain is given up
-        cap, links = RELAXED_RATIO, chain(news + wd, pairs, rng, max_ratio=RELAXED_RATIO)
+        cap, links = RELAXED_RATIO, chain(wd, reported(pairs), rng, max_ratio=RELAXED_RATIO)
     if not links and len(pairs) < len(every):
         report.append("no chain without a used pair: dealing from every pair")
         pairs, cap = every, MAX_RATIO
-        links = chain(news + wd, pairs, rng)
+        links = chain(wd, reported(pairs), rng)
         if not links:
-            cap, links = RELAXED_RATIO, chain(news + wd, pairs, rng, max_ratio=RELAXED_RATIO)
+            cap, links = RELAXED_RATIO, chain(wd, reported(pairs), rng, max_ratio=RELAXED_RATIO)
     report.append(f"figures at most {cap}x apart")
     # The day's last round comes from the day's news when two stories measure the same thing: story figures share no
     # company with the reported ones, so the chain cannot reach them; one pair closes the run instead, as a new start.
