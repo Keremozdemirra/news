@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-21-0746-3",
+ "batch": "2026-12-21-0746",
+ "n": 3,
+ "created": "2026-12-21T07:47:14+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Supreme Court of Korea (2020).jpg",
+   "credit": "Photo: Seoul Institute, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Seoul Institute",
+    "licence": "CC BY 4.0",
+    "file": "Supreme Court of Korea (2020).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_%282020%29.jpg",
+    "title": "Supreme Court of Korea (2020)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korean students plan 5,000-strong rally over chief justice impeachment\n\nOrganizers say student councils from more than 30 universities are expected to join the 5,000-strong rally on Wednesday. The rally protests the National Assembly's impeachment of Supreme Court Chief Justice Jo Hee-de.\n\nReported by The Straits Times.\nFull article and sources: boardread.news/s/2026-12-21-0746-3\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/south-korean-university-students-plan-march-against-impeachment-of-top-judge"
+ ],
+ "links": [
+  "https://www.straitstimes.com/asia/south-korean-university-students-plan-march-against-impeachment-of-top-judge"
+ ],
+ "headlines": [
+  "South Korean students plan 5,000-strong rally over chief justice impeachment"
+ ],
+ "cover": "South Korean students plan 5,000-strong rally",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Supreme Court of Korea (2020).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Supreme Court of Korea (2020).jpg",
+ "score": 8.412,
+ "figure": "5,000",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Supreme Court"
+ ],
+ "venue": "Supreme Court of Korea",
+ "logo_names": [],
+ "dek": "Organizers say student councils from more than 30 universities are expected to join the 5,000-strong rally on Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The rally protests the National Assembly's impeachment of Supreme Court Chief Justice Jo Hee-de.",
+ "supported": "61e1e0b3e224",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-21T07:09:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 27,
+    "s": "5,000",
+    "quote": "… universities are expected to join a 5,000-strong rally on Wednesday, to protest …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/south-korean-university-students-plan-march-against-impeachment-of-top-judge",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 47,
+    "s": "30",
+    "quote": "… - Student councils from more than 30 South Korean universities are expected …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/south-korean-university-students-plan-march-against-impeachment-of-top-judge",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 88,
+    "s": "5,000",
+    "quote": "… universities are expected to join a 5,000-strong rally on Wednesday, to protest …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/south-korean-university-students-plan-march-against-impeachment-of-top-judge",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/south-korean-university-students-plan-march-against-impeachment-of-top-judge"
+ ],
+ "credit": "Photo: Seoul Institute, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Supreme Court of Korea (2020).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Seoul Institute",
+  "licence": "CC BY 4.0",
+  "file": "Supreme Court of Korea (2020).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_%282020%29.jpg",
+  "title": "Supreme Court of Korea (2020)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T07:47:14+00:00",
+ "story": ""
+}

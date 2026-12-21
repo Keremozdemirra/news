@@ -8645,6 +8645,24 @@
    "why": "Buckingham Palace facade and gates with visitors, the institution named in the story",
    "file": "Buckingham Palace in 2025.04.jpg",
    "at": "2026-12-21T06:36:24+00:00"
+  },
+  "496c08c1da0f24f3a556": {
+   "ok": true,
+   "why": "Older-style portrait of an older man singing into a microphone; file title identifies him as Frankie Valli, the story's subject.",
+   "file": "Frankie Valli 2012-10-27 2 (cropped).jpg",
+   "at": "2026-12-21T07:45:29+00:00"
+  },
+  "2414bce903a253c380b9": {
+   "ok": true,
+   "why": "Exchange Square twin towers in Hong Kong, home of the Hong Kong Stock Exchange",
+   "file": "Exchange Square, Hong Kong - panoramio.jpg",
+   "at": "2026-12-21T07:46:02+00:00"
+  },
+  "84180b56266854bffd68": {
+   "ok": true,
+   "why": "Aerial view of the Supreme Court of Korea building, the institution named in the story.",
+   "file": "Supreme Court of Korea (2020).jpg",
+   "at": "2026-12-21T07:46:09+00:00"
   }
  },
  "days": {
@@ -8704,7 +8722,7 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 30,
+   "calls": 33,
    "refused": 4,
    "error": 0
   }

@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-21-0746-2",
+ "batch": "2026-12-21-0746",
+ "n": 2,
+ "created": "2026-12-21T07:47:00+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Exchange Square, Hong Kong - panoramio.jpg",
+   "credit": "Photo: Andrew Martin, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Andrew Martin",
+    "licence": "CC BY 3.0",
+    "file": "Exchange Square, Hong Kong - panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Exchange_Square%2C_Hong_Kong_-_panoramio.jpg",
+    "title": "Exchange Square, Hong Kong - panoramio",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hong Kong December IPOs set to fall to 13 from 25 a year ago\n\nHong Kong still ranks second globally for IPOs in 2026. Companies tend to list in December to finish debuts before their financial statements expire, which would require new audits.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-21-0746-2\n\n#ipo #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/business/banking-finance/article/3378828/hong-kong-ipo-market-set-quiet-year-end-finish-still-ranks-no-2-globally-2026"
+ ],
+ "links": [
+  "https://www.scmp.com/business/banking-finance/article/3378828/hong-kong-ipo-market-set-quiet-year-end-finish-still-ranks-no-2-globally-2026"
+ ],
+ "headlines": [
+  "Hong Kong December IPOs set to fall to 13 from 25 a year ago"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "Exchange Square, Hong Kong - panoramio.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Exchange Square, Hong Kong - panoramio.jpg",
+ "score": 8.121,
+ "figure": "13",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Exchange Square Hong Kong",
+ "orgs": [],
+ "venue": "Hong Kong Stock Exchange",
+ "logo_names": [],
+ "dek": "Six companies plan to list before year-end, which would bring December to 13 listings against 25 in the same month last year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Hong Kong still ranks second globally for IPOs in 2026. Companies tend to list in December to finish debuts before their financial statements expire, which would require new audits.",
+ "supported": "165b516dcce0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-21T06:34:57+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 74,
+    "s": "13",
+    "quote": "That would bring the total for the month of December to 13 …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/banking-finance/article/3378828/hong-kong-ipo-market-set-quiet-year-end-finish-still-ranks-no-2-globally-2026",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 94,
+    "s": "25",
+    "quote": "… down sharply from 25 in the same month last year.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/banking-finance/article/3378828/hong-kong-ipo-market-set-quiet-year-end-finish-still-ranks-no-2-globally-2026",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/business/banking-finance/article/3378828/hong-kong-ipo-market-set-quiet-year-end-finish-still-ranks-no-2-globally-2026"
+ ],
+ "credit": "Photo: Andrew Martin, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Exchange Square, Hong Kong - panoramio.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Andrew Martin",
+  "licence": "CC BY 3.0",
+  "file": "Exchange Square, Hong Kong - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Exchange_Square%2C_Hong_Kong_-_panoramio.jpg",
+  "title": "Exchange Square, Hong Kong - panoramio",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T07:47:00+00:00",
+ "story": ""
+}

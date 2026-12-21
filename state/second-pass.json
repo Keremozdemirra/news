@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T13:57:12+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T14:30:18+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T14:31:16+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,76 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T07:45:22+00:00",
+   "checked": 8,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T07:47:38+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "headline": "New York Fed's Williams says rates likely must rise",
-   "claim": "C",
-   "text": "Williams says AI demand likely forces higher rates",
-   "why": "Adds AI-demand cause, which the headline does not state.",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T14:51:31+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate",
-   "headline": "Britain's Lords debate peers' outside income",
-   "claim": "C",
-   "text": "Lords debate peers' outside income after lobbying bans",
-   "why": "Adds 'after lobbying bans', which the headline does not state.",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T14:51:31+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "headline": "New York Fed's Williams says rates likely must rise",
-   "claim": "H",
-   "text": "New York Fed's Williams says rates likely must rise",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T14:51:31+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate",
-   "headline": "Britain's Lords debate peers' outside income",
-   "claim": "H",
-   "text": "Britain's Lords debate peers' outside income",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T14:51:31+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-   "headline": "Anthropic is set to enter the Nasdaq-100 index",
-   "claim": "H",
-   "text": "Anthropic is set to enter the Nasdaq-100 index",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T14:51:31+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-   "headline": "US stocks fluctuate after Micron's outlook dampens AI enthusiasm",
-   "claim": "H",
-   "text": "US stocks fluctuate after Micron's outlook dampens AI enthusiasm",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T14:51:31+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/people/who-is-sanjay-khanna-aviation-veteran-with-30-years-of-experience-appointed-noida-international-airport-ceo-11797591075740.html",
-   "headline": "Noida International Airport appoints Sanjay Khanna",
-   "claim": "H",
-   "text": "Noida International Airport appoints Sanjay Khanna",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T14:51:31+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "headline": "Fed's Williams says rates likely have to rise",
-   "claim": "C",
-   "text": "Fed's Williams says rates likely rise on AI demand",
-   "why": "adds 'on AI demand', a cause the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-18T15:30:14+00:00"
-  },
   {
    "url": "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate",
    "headline": "Lords debates peers' conduct",
@@ -3780,6 +3713,74 @@
    "text": "UK influencers under pressure to win older fans before social media ban",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T07:04:21+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/thailand-rescue-bangladesh-rohingya-migrants-human-trafficking-ring-6729131",
+   "headline": "Thailand rescues 240 migrants from island camps in trafficking probe",
+   "claim": "S1",
+   "text": "Arrest warrants have been issued for three Thai nationals.",
+   "why": "source says warrants, not arrest warrants",
+   "verdict": "line dropped",
+   "at": "2026-12-21T07:45:22+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/consumer-affairs/dozens-of-qantas-flights-cancelled-as-dispute-with-pilots-disrupts-christmas-travel-20261221-p61nwi.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Qantas cancels dozens of flights",
+   "claim": "W",
+   "text": "Passengers on cancelled Qantas flights lose planned Christmas travel.",
+   "why": "source says disruption; passengers losing travel not stated",
+   "verdict": "line dropped",
+   "at": "2026-12-21T07:45:22+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/consumer-affairs/dozens-of-qantas-flights-cancelled-as-dispute-with-pilots-disrupts-christmas-travel-20261221-p61nwi.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Qantas cancels dozens of flights",
+   "claim": "C",
+   "text": "Qantas cancels dozens of flights over pilots' work ban",
+   "why": "adds cause, pilots' work ban, absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-21T07:45:22+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
+   "headline": "Oil prices rise as Middle East attacks raise supply uncertainty",
+   "claim": "H",
+   "text": "Oil prices rise as Middle East attacks raise supply uncertainty",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T07:45:22+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/thailand-rescue-bangladesh-rohingya-migrants-human-trafficking-ring-6729131",
+   "headline": "Thailand rescues 240 migrants from island camps in trafficking probe",
+   "claim": "H",
+   "text": "Thailand rescues 240 migrants from island camps in trafficking probe",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T07:45:22+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/boj-raise-rates-20-next-year-then-pause-ex-central-bank-policymaker-says-6729211",
+   "headline": "Former Bank of Japan policymaker says rates will hit 2.0% next year",
+   "claim": "H",
+   "text": "Former Bank of Japan policymaker says rates will hit 2.0% next year",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T07:45:22+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
+   "headline": "UK influencers pressed to attract older fans before social media ban",
+   "claim": "H",
+   "text": "UK influencers pressed to attract older fans before social media ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T07:45:22+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/consumer-affairs/dozens-of-qantas-flights-cancelled-as-dispute-with-pilots-disrupts-christmas-travel-20261221-p61nwi.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Qantas cancels dozens of flights",
+   "claim": "H",
+   "text": "Pilots who fly the airline's Airbus A220 jets began a seven-day work ban on Sunday, which is disrupting Christmas travel.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T07:45:22+00:00"
   }
  ]
 }
