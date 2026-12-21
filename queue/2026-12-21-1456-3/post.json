@@ -120,5 +120,20 @@
  },
  "status": "web",
  "published": "2026-12-21T14:57:50+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n56t4ogshu2r",
+   "url": "https://bsky.app/profile/boardread.news/post/3n56t4ogshu2r",
+   "at": "2026-12-21T15:11:22+00:00",
+   "format": "image",
+   "alt": "Google deletes blog post saying AI is breaking the web's 25-year contract"
+  },
+  "telegram": {
+   "id": "296",
+   "url": "https://t.me/boardread/296",
+   "at": "2026-12-21T15:11:28+00:00",
+   "format": "photo"
+  }
+ }
 }
