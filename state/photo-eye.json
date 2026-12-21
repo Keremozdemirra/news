@@ -8591,6 +8591,60 @@
    "why": "US Capitol building's west front at sunset, the institution's own building, Congress.",
    "file": "West Front of Capitol Sunset (8365553030).jpg",
    "at": "2026-12-21T06:11:05+00:00"
+  },
+  "80bacf4a94a179de04b7": {
+   "ok": true,
+   "why": "Formal portrait of a man in glasses, suit and burgundy tie; file title names Andy Burnham, the story's subject.",
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4) 2.jpg",
+   "at": "2026-12-21T06:35:20+00:00"
+  },
+  "72f7b92db6f4e006e9ea": {
+   "ok": true,
+   "why": "Palace of Westminster, the Houses of Parliament building housing the House of Lords, the institution in the story.",
+   "file": "Eckflügels des Palace of Westminster Houses of Parliament Mohammad Nemat Zadeh.jpg",
+   "at": "2026-12-21T06:35:30+00:00"
+  },
+  "6941d896dc9530f05eb0": {
+   "ok": true,
+   "why": "Formal portrait of a man in glasses and suit, identified by file title as Andy Burnham, the story's named subject.",
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4).jpg",
+   "at": "2026-12-21T06:35:36+00:00"
+  },
+  "d7147977215e29ccbe55": {
+   "ok": true,
+   "why": "Head-and-shoulders official portrait of Andy Burnham, the named subject, per the file title.",
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped1).jpg",
+   "at": "2026-12-21T06:35:42+00:00"
+  },
+  "fdacb56c85189de424ba": {
+   "ok": true,
+   "why": "Palace of Westminster, home of the House of Lords, which the story concerns",
+   "file": "Houses of Parliament in 2022 (cropped).jpg",
+   "at": "2026-12-21T06:35:48+00:00"
+  },
+  "a46a3aecccdfd42e04dd": {
+   "ok": true,
+   "why": "Formal portrait of a man in glasses and suit, file titled as Andy Burnham's official portrait",
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped).jpg",
+   "at": "2026-12-21T06:35:53+00:00"
+  },
+  "a6813ef436350dce4302": {
+   "ok": false,
+   "why": "Empty pavement, barriers and flag-lined lamp posts near the Mall; the palace itself isn't visible.",
+   "file": "Buckingham Palace in 2025.02.jpg",
+   "at": "2026-12-21T06:36:09+00:00"
+  },
+  "e111d68f279b84f03094": {
+   "ok": true,
+   "why": "Victoria Memorial outside Buckingham Palace, the named place, with tourists in front",
+   "file": "Buckingham Palace in 2025.03.jpg",
+   "at": "2026-12-21T06:36:15+00:00"
+  },
+  "79117c176bf38ced57ea": {
+   "ok": true,
+   "why": "Buckingham Palace facade and gates with visitors, the institution named in the story",
+   "file": "Buckingham Palace in 2025.04.jpg",
+   "at": "2026-12-21T06:36:24+00:00"
   }
  },
  "days": {
@@ -8650,8 +8704,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 21,
-   "refused": 3,
+   "calls": 30,
+   "refused": 4,
    "error": 0
   }
  }

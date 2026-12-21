@@ -1967,7 +1967,7 @@
    "permalink": "https://www.instagram.com/reel/Dg-06lSB2X2/",
    "published": "2026-12-15T19:54:26+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T18:56:19+00:00"
+   "metrics_at": "2026-12-21T06:40:45+00:00"
   },
   {
    "id": "2026-12-16-0602-trial-2026-12-16-0106-1",
@@ -2648,7 +2648,7 @@
    "permalink": "https://www.instagram.com/reel/DhDEGgsg9VR/",
    "published": "2026-12-17T11:24:00+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T18:56:19+00:00"
+   "metrics_at": "2026-12-21T06:40:45+00:00"
   },
   {
    "id": "2026-12-17-1318-trial-2026-12-16-2001-1",
@@ -3395,7 +3395,7 @@
    "permalink": "https://www.instagram.com/reel/DhGO7QZhSSs/",
    "published": "2026-12-18T16:55:51+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-18T18:56:19+00:00"
+   "metrics_at": "2026-12-21T06:40:45+00:00"
   },
   {
    "id": "2026-12-18-1856-trial-2026-12-17-1700-1",
@@ -4196,7 +4196,93 @@
    "mode": "normal",
    "media_id": "18139553392590413",
    "permalink": "https://www.instagram.com/reel/DhLrzo_tfIg/",
-   "published": "2026-12-20T19:44:53+00:00"
+   "published": "2026-12-20T19:44:53+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-21T06:40:45+00:00"
+  },
+  {
+   "id": "2026-12-21-0631-trial-2026-12-20-1848-2",
+   "post": "2026-12-20-1848-2",
+   "built": "2026-12-21T06:31:47+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.58,
+    "parts": {
+     "importance": 1.58,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Burnham says briefings against King Charles must stop\n\nAndy Burnham · Politics\n\nThe prime minister's office issued the demand after Buckingham Palace voiced concern over his plan to scrap the Lords, and he rejected calls for a leak inquiry. Burnham announced the plan on Thursday to replace Parliament's centuries-old, unelected upper chamber with a \"senate of the nations and regions\".\n\nEarlier on BoardRead: BoardRead's 8th report on Andy Burnham in seven days. On 17 Dec: Prime Minister Andy Burnham pledges to replace House of Lords by 2030.\n\nReported by South China Morning Post; The Guardian.\nFull article and sources: boardread.news/s/2026-12-20-1848-2\nPhotos: CAPTAIN RAJU, CC0, via Wikimedia Commons; © House of Commons, CC BY 3.0, via Wikimedia Commons, edited; House of Commons, CC BY 3.0, via Wikimedia Commons, edited; M-nemat, CC0, via Wikimedia Commons; TerryDOtt, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\n#andyburnham #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 25.36,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 25.36,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.37,
+      7
+     ],
+     [
+      4.37,
+      7.65,
+      4
+     ],
+     [
+      7.65,
+      10.92,
+      6
+     ],
+     [
+      10.92,
+      15.27,
+      8
+     ],
+     [
+      15.27,
+      18.18,
+      9
+     ],
+     [
+      18.18,
+      21.24,
+      1
+     ],
+     [
+      21.24,
+      25.36,
+      3
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic9.jpg",
+     "photo:pic2.jpg",
+     "photo:pic4.jpg",
+     "photo:pic5.jpg",
+     "photo:pic7.jpg",
+     "photo:pic3.jpg",
+     "photo:pic6.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-21T06:40:45+00:00",
+   "mode": "normal",
+   "media_id": "18480937963188993",
+   "permalink": "https://www.instagram.com/reel/DhM23RXM5ql/",
+   "published": "2026-12-21T06:40:45+00:00"
   }
  ],
  "set_aside": {
