@@ -9,11 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live": {
-  "at": "2026-12-20T12:07:55+00:00",
-  "n": 2,
-  "why": "does not fit its slot"
- },
  "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html": {
   "at": "2026-12-20T19:22:22+00:00",
   "n": 2,
@@ -283,5 +278,35 @@
   "at": "2026-12-21T11:57:32+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theglobeandmail.com/business/international-business/us-business/article-us-senate-passes-export-control-legislation-amid-nvidia-concerns/": {
+  "at": "2026-12-21T12:28:40+00:00",
+  "n": 3,
+  "why": "repeats recent headline R36"
+ },
+ "https://www.theglobeandmail.com/business/international-business/european-business/article-imperial-brands-considers-sweetened-us38-billion-takeover-bid/": {
+  "at": "2026-12-21T12:28:40+00:00",
+  "n": 2,
+  "why": "repeats recent headline R12"
+ },
+ "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent": {
+  "at": "2026-12-21T12:28:40+00:00",
+  "n": 2,
+  "why": "repeats recent headline R62"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-21/the-pulse-12-21-2026-video": {
+  "at": "2026-12-21T12:28:40+00:00",
+  "n": 2,
+  "why": "repeats recent headline R36"
+ },
+ "https://www.straitstimes.com/asia/se-asia/myanmar-sentences-18-thais-to-27-years-in-prison-over-scams": {
+  "at": "2026-12-21T12:28:40+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html": {
+  "at": "2026-12-21T12:28:40+00:00",
+  "n": 3,
+  "why": "repeats recent headline R27"
  }
 }

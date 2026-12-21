@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T19:38:42+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T19:40:48+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T20:13:20+00:00",
    "checked": 3,
    "held": 3,
@@ -1199,27 +1187,21 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T12:28:34+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T12:29:12+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261218/p46#a261218p46",
-   "headline": "Anthropic says it will block LLM pretraining research starting with next Opus",
-   "claim": "C",
-   "text": "Anthropic says it will block LLM pretraining research",
-   "why": "drops 'starting with next Opus model' timing qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T03:10:14+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/",
-   "headline": "Nvidia's Madison Huang has become a power player since joining six years ago",
-   "claim": "C",
-   "text": "Nvidia's Madison Huang becomes a power player",
-   "why": "drops 'since joining six years ago' qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T03:10:14+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261218/p46#a261218p46",
    "headline": "Anthropic says it will block LLM pretraining research starting with next Opus",
@@ -3758,6 +3740,22 @@
    "text": "Tottenham agree Richarlison sale to Trabzonspor for January",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T11:56:55+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+   "headline": "Tottenham agree Richarlison sale to Trabzonspor for about £10m",
+   "claim": "H",
+   "text": "Tottenham agree Richarlison sale to Trabzonspor for about £10m",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T12:29:12+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Jersey get one-day international status",
+   "claim": "H",
+   "text": "Jersey get one-day international status",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T12:29:12+00:00"
   }
  ]
 }
