@@ -3,7 +3,6 @@
   "trial-unavailable": "2026-12-08T22:26:45+00:00",
   "wf-ci": "2026-12-16T14:27:37+00:00",
   "site": "2026-12-16T00:41:41+00:00",
-  "silent-instagram": "2026-12-21T20:16:28+00:00",
   "missed-instagram-slot": "2026-12-21T13:22:02+00:00",
   "newsletter-missed": "2026-12-21T18:31:16+00:00",
   "live-verify-flaw": "2026-12-15T08:06:23+00:00",
@@ -15,7 +14,6 @@
   "live-verify-unreadable",
   "missed-instagram-slot",
   "newsletter-missed",
-  "silent-instagram",
   "site",
   "trial-unavailable",
   "wf-ci"
@@ -25,7 +23,6 @@
   "trial-unavailable": "Trial unavailable, posting normal Reels: Meta refused trial_params since 2026-12-08T20:14 UTC (POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission fo). Trial Reels need roughly 200 followers. The lane tries trial again on 2026-12-23T06:14 UTC and returns to it when accepted.",
   "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/50049493883)). The desk keeps running that code.",
   "site": "The site has not been rebuilt since 2026-12-15 21:36 UTC.",
-  "silent-instagram": "Instagram has sent nothing for 3 hours (last at 21 Dec 17:14 UTC).",
   "missed-instagram-slot": "Instagram feed slot 12:00 UTC passed with no feed post.",
   "newsletter-missed": "The newsletter for Mon 21 Dec was not sent by 18:30 UTC.",
   "live-verify-flaw": "The live check found 6 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-17-2247-2 on instagram (old_design, manual): 2026-12-17-2247-2: the API cannot delete this post. Open https://www.instagram.com/p/DhEWl02GPIX/ in the Instagram app, ; 2026-12-17-2247-2 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-18-0607-3 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (5% of the height); no rendered file to compar; and 3 more. Trace: state/liveverify.json.",
