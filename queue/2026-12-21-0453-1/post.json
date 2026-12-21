@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Marcos nominates Senator Vicente Sotto as Philippine vice president\n\nVicente Sotto · Politics\n\nPhilippine President Ferdinand Marcos Jr. announced the nomination in a video on Monday. Senator-judges found Duterte guilty in the impeachment trial last week, and she was removed from the post.\n\nReported by South China Morning Post; CNA.\nFull article and sources: boardread.news/s/2026-12-21-0453-1\n\nSend this on if you follow Philippine politics.\n\n#sotto #politics #government\n\nWritten by AI from named newsrooms.",
+ "caption": "Marcos nominates Senator Vicente Sotto as Philippine vice president\n\nVicente Sotto · Politics\n\nPhilippine President Ferdinand Marcos Jr. announced the nomination in a video on Monday. Senator-judges found Duterte guilty in the impeachment trial last week, and she was removed from the post.\n\nReported by South China Morning Post; CNA.\nFull article and sources: boardread.news/s/2026-12-21-0453-1\nPhoto: Avito C. Dalan for the Philippine News Agency, edited by LOR, Public domain, via Wikimedia Commons. Archive photo from before this event.\n\nSend this on if you follow Philippine politics.\n\n#sotto #politics #government\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting"
@@ -99,18 +99,18 @@
   "title": "Sen. Pres Vicente Sotto (cropped)",
   "source": "wikimedia-commons"
  },
- "status": "queued",
- "published": "2026-12-21T04:53:38+00:00",
+ "status": "published",
+ "published": "2026-12-21T07:22:29+00:00",
  "story": "",
  "qa": {
-  "key": "66730ba5138544109a9c40e3",
+  "key": "e5ee81398dfc9f4ee471080c",
   "verdict": "pass",
   "reasons": [],
-  "at": "2026-12-21T04:54:09+00:00",
+  "at": "2026-12-21T07:20:36+00:00",
   "source": "model",
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.0213,
-  "attempts": 1,
+  "cost_usd": 0.0223,
+  "attempts": 2,
   "dry": false
  },
  "publish_after": "2026-12-21T07:11:16+00:00",
@@ -128,5 +128,24 @@
    0.25
   ],
   "seconds": 8.0
- }
+ },
+ "photo_truth": {
+  "at": "2026-12-21T07:21:15+00:00",
+  "files": {
+   "Sen. Pres Vicente Sotto (cropped).jpg": {
+    "file": "Sen. Pres Vicente Sotto (cropped).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Avito C. Dalan for the Philippine News Agency, edited by LOR",
+    "licence": "Public domain",
+    "credit": "Photo: Avito C. Dalan for the Philippine News Agency, edited by LOR, Public domain, via Wikimedia Commons",
+    "sha1": "f3c49157de7c14318b6b705eb5d069cad46bd33e",
+    "checked_at": "2026-12-21T07:21:15+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-21T07:21:16+00:00",
+ "media_id": "18117681335123804",
+ "permalink": "https://www.instagram.com/p/DhM7i9_lXjF/"
 }
