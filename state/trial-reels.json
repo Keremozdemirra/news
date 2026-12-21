@@ -1664,7 +1664,7 @@
    "permalink": "https://www.instagram.com/reel/Dg9WIYqzKaF/",
    "published": "2026-12-15T06:06:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-19T10:28:59+00:00"
+   "metrics_at": "2026-12-21T14:42:37+00:00"
   },
   {
    "id": "2026-12-15-1014-trial-2026-12-14-1255-1",
@@ -2219,7 +2219,7 @@
    "permalink": "https://www.instagram.com/reel/DhAjlmsxIob/",
    "published": "2026-12-16T12:01:18+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-19T10:28:59+00:00"
+   "metrics_at": "2026-12-21T14:42:37+00:00"
   },
   {
    "id": "2026-12-16-1436-trial-2026-12-15-2246-3",
@@ -2794,7 +2794,7 @@
    "permalink": "https://www.instagram.com/reel/DhDkHyDyfgt/",
    "published": "2026-12-17T16:03:48+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-19T10:28:59+00:00"
+   "metrics_at": "2026-12-21T14:42:37+00:00"
   },
   {
    "id": "2026-12-17-1818-trial-2026-12-17-1700-1",
@@ -4434,7 +4434,87 @@
    "mode": "normal",
    "media_id": "18186737002428404",
    "permalink": "https://www.instagram.com/reel/DhNb-2rB5Ue/",
-   "published": "2026-12-21T12:05:09+00:00"
+   "published": "2026-12-21T12:05:09+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-21T14:42:37+00:00"
+  },
+  {
+   "id": "2026-12-21-1431-trial-2026-12-21-1340-3",
+   "post": "2026-12-21-1340-3",
+   "built": "2026-12-21T14:31:46+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.36,
+    "parts": {
+     "importance": 1.56,
+     "breaking": 1.5,
+     "people": 1.0,
+     "audience": 0.3,
+     "pictures": -1.0
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Actor Lance Henriksen dies at 86\n\nLance Henriksen · Culture\n\nUS actor Lance Henriksen, who died aged 86, starred in Aliens, The Terminator and Close Encounters of the Third Kind. Henriksen appeared in Steven Spielberg's 1977 film Close Encounters of the Third Kind.\n\nReported by BBC; IGN.\nFull article and sources: boardread.news/s/2026-12-21-1340-3\nPhotos: ian.mcrob from Barnsley, u.k., CC BY 2.0, via Wikimedia Commons, edited; Romain DUBOIS, CC BY 3.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\n#henriksen #entertainment #culture\n\nWritten by AI from named newsrooms.",
+   "seconds": 20.79,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 20.79,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.58,
+      0
+     ],
+     [
+      4.58,
+      7.97,
+      5
+     ],
+     [
+      7.97,
+      11.4,
+      1
+     ],
+     [
+      11.4,
+      14.93,
+      6
+     ],
+     [
+      14.93,
+      17.48,
+      1
+     ],
+     [
+      17.48,
+      20.79,
+      4
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:He starred in the films Aliens and The Terminator",
+     "photo:pic1.jpg",
+     "card:That one was Steven Spielberg's 1977 film, and it sits on his résumé beside the other two",
+     "photo:pic1.jpg",
+     "card:BBC and IGN reported the story"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-21T14:42:37+00:00",
+   "mode": "normal",
+   "media_id": "18024186506976025",
+   "permalink": "https://www.instagram.com/reel/DhNuFTkh1S0/",
+   "published": "2026-12-21T14:42:37+00:00"
   }
  ],
  "set_aside": {
@@ -4466,7 +4546,9 @@
   "2026-12-20-0852-1": "2026-12-20T16:12:17+00:00",
   "2026-12-21-0453-1": "2026-12-21T06:02:02+00:00",
   "2026-12-21-0029-1": "2026-12-21T06:02:02+00:00",
-  "2026-12-20-1848-1": "2026-12-21T06:02:02+00:00"
+  "2026-12-20-1848-1": "2026-12-21T06:02:02+00:00",
+  "2026-12-21-1155-1": "2026-12-21T14:31:46+00:00",
+  "2026-12-21-0746-2": "2026-12-21T14:31:46+00:00"
  },
  "pending": null,
  "refused": {

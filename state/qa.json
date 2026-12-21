@@ -144,14 +144,14 @@
    "dry": 0
   },
   "2026-12-21": {
-   "calls": 10,
-   "pass": 8,
-   "fail": 2,
+   "calls": 12,
+   "pass": 9,
+   "fail": 3,
    "error": 0,
    "cached": 3,
    "deterministic": 0,
-   "cost_usd": 0.2452,
-   "seconds": 60.8,
+   "cost_usd": 0.3002,
+   "seconds": 72.9,
    "dry": 0
   }
  },
@@ -3031,6 +3031,34 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.019,
    "seconds": 6.9
+  },
+  "d43276175d1c781c1ebc9399": {
+   "key": "d43276175d1c781c1ebc9399",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "video frame4",
+     "detail": "The on-screen caption reads 'joining Russia span has long been one', which splices the end of the dek with the start of the next sentence and is garbled and nonsensical."
+    }
+   ],
+   "at": "2026-12-21T14:38:12+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.028,
+   "seconds": 6.1
+  },
+  "4091f43937397f35fd297628": {
+   "key": "4091f43937397f35fd297628",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-21T14:42:17+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.027,
+   "seconds": 6.0
   }
  }
 }

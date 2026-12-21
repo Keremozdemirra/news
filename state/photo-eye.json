@@ -8849,6 +8849,18 @@
    "why": "Tottenham Hotspur Stadium home dressing room with shirts hung at lockers, the club's own venue",
    "file": "Home dressing room at Tottenham Hotspur Stadium.jpg",
    "at": "2026-12-21T13:42:58+00:00"
+  },
+  "29726db1dbb7ca76da34": {
+   "ok": true,
+   "why": "Aerial view of the Crimean Bridge's arch span and rail/road spans over the sea",
+   "file": "Крымский мост 13 сентября 2019 года (1).jpg",
+   "at": "2026-12-21T14:35:39+00:00"
+  },
+  "af7b87da502209cfe8a1": {
+   "ok": false,
+   "why": "Generic Hong Kong skyline of towers (IFC) and harbour, not the stock exchange building.",
+   "file": "HK International Finance Centre 200809.jpg",
+   "at": "2026-12-21T14:38:28+00:00"
   }
  },
  "days": {
@@ -8908,8 +8920,8 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 64,
-   "refused": 19,
+   "calls": 66,
+   "refused": 20,
    "error": 0
   }
  }
