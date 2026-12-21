@@ -1084,6 +1084,39 @@
    "video_id": "vqEHtPDJ2Q0",
    "url": "https://youtube.com/shorts/vqEHtPDJ2Q0",
    "playlist": "PLF-ETdqthwto"
+  },
+  "2026-12-21-1640-1": {
+   "at": "2026-12-21T20:55:14+00:00",
+   "headline": "US Senate unanimously bans sexual relationships between senators and staff",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.77,
+    "parts": {
+     "importance": 2.65,
+     "breaking": 1.5,
+     "complexity": 0.62,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 4,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "claim": "",
+   "claim_words": 0,
+   "title": "Senate unanimously bans sexual relationships with staff",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-21-2055-short-2026-12-21-1640-1",
+   "video_id": "r_RXDAn29b0",
+   "url": "https://youtube.com/shorts/r_RXDAn29b0",
+   "playlist": "PLNfVkKg_xFYE"
   }
  },
  "build_date": "2026-11-28",

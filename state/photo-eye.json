@@ -1,59 +1,5 @@
 {
  "cache": {
-  "bba4d0f510a75e56a4a4": {
-   "ok": true,
-   "why": "Close-up portrait of a gray-haired man in glasses and leather jacket, titled as Jensen Huang.",
-   "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
-   "at": "2026-12-10T13:26:10+00:00"
-  },
-  "b4a041f560ae920dab5e": {
-   "ok": false,
-   "why": "Supermarket parsley and green onions with a 99¢ price tag; generic stand-in, not tied to the BEA story.",
-   "file": "Parsley for 99 cents, and other vegetables, in supermarket in Clearwater, Florida, US on 25 September 2020.jpg",
-   "at": "2026-12-10T14:07:08+00:00"
-  },
-  "de4ed1bcf281a5db9a9e": {
-   "ok": false,
-   "why": "Generic skyline of glass office towers at dusk (Istanbul Financial Center), not the central bank's building.",
-   "file": "IFM Görsel (cropped).jpg",
-   "at": "2026-12-10T14:07:12+00:00"
-  },
-  "607250d59f2becffd983": {
-   "ok": true,
-   "why": "International Criminal Court's own sign and building, the institution the story is about",
-   "file": "ICC - The International Criminal Court - The Hague.jpg",
-   "at": "2026-12-10T14:41:33+00:00"
-  },
-  "2250467829fc33b4b05c": {
-   "ok": false,
-   "why": "Musashi-branded dispensing robot at a trade show, a different company's equipment, not Mimic or Black Forest Labs.",
-   "file": "Industrial automation setup shows robotic arm and equipment for laboratory tasks.jpg",
-   "at": "2026-12-10T14:42:06+00:00"
-  },
-  "b9202f739ef4bf71aee2": {
-   "ok": true,
-   "why": "Official portrait of Nigel Farage, the named subject of the story, per file title.",
-   "file": "Official portrait of Nigel Farage MP crop 2.jpg",
-   "at": "2026-12-10T14:42:23+00:00"
-  },
-  "c3c8ce55fa02c4aade20": {
-   "ok": true,
-   "why": "Smiling man in suit and blue tie, file title names Donald Trump, who is named in the story.",
-   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
-   "at": "2026-12-10T14:42:44+00:00"
-  },
-  "196f9b1d2ce077292fe0": {
-   "ok": false,
-   "why": "Generic Doha skyline of towers and park; stand-in for a budget deficit story.",
-   "file": "Doha Skyline 09.jpg",
-   "at": "2026-12-10T14:43:09+00:00"
-  },
-  "ee0667187e63b6a5bfec": {
-   "ok": false,
-   "why": "Generic Doha skyline of towers and palms; a stand-in for a budget deficit story.",
-   "file": "Doha Skyline 10.jpg",
-   "at": "2026-12-10T14:43:13+00:00"
-  },
   "e4f0acf2cae691a4f2e3": {
    "ok": false,
    "why": "Generic Doha skyline of towers and palm trees; a stand-in, not about budget deficit.",
@@ -8999,6 +8945,60 @@
    "why": "Office tower with a visible Morgan Stanley sign, the company's own building.",
    "file": "Morgan Stanley Tower St Petersburg Florida 2025.jpg",
    "at": "2026-12-21T20:35:30+00:00"
+  },
+  "e36fc88c12c2db882b3d": {
+   "ok": true,
+   "why": "US Capitol east front, home of the Senate, the institution the story names.",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-21T20:48:29+00:00"
+  },
+  "5464e7295536c2ee787d": {
+   "ok": true,
+   "why": "US Capitol dome and Senate wing exterior, the institution's own building",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-21T20:48:34+00:00"
+  },
+  "e9fc46349d49c18e9047": {
+   "ok": true,
+   "why": "US Capitol dome in Washington, the Senate's own building, with American flag",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-21T20:48:39+00:00"
+  },
+  "7289fe8bc7d348fb96fc": {
+   "ok": true,
+   "why": "US Capitol east front, the Senate's own building, with fountain and small tourists",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-21T20:48:44+00:00"
+  },
+  "a49c28c281d91adc8c4f": {
+   "ok": true,
+   "why": "The U.S. Capitol dome, the Senate's own building, clearly shown against blue sky.",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-21T20:48:49+00:00"
+  },
+  "9018b9180a3ca567d7e8": {
+   "ok": true,
+   "why": "West Front of the US Capitol, the Senate's own building, at sunset.",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-21T20:48:57+00:00"
+  },
+  "92073a6045538686db81": {
+   "ok": true,
+   "why": "The US Capitol dome at dusk, the Senate's own building, matching the story.",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-21T20:49:02+00:00"
+  },
+  "4aa59d4ef7d77a224b1e": {
+   "ok": true,
+   "why": "US Capitol dome, the institution's own building, shown clearly against blue sky",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-21T20:49:07+00:00"
+  },
+  "3ee18b0b2d5384f99707": {
+   "ok": true,
+   "why": "US Capitol building, the Senate's home institution, shown in clear daylight.",
+   "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
+   "at": "2026-12-21T20:49:13+00:00"
   }
  },
  "days": {
@@ -9058,7 +9058,7 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 111,
+   "calls": 120,
    "refused": 32,
    "error": 0
   }
