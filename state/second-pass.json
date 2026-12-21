@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T06:03:53+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T06:42:34+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T06:43:22+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T21:43:47+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T21:45:15+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-   "headline": "Anthropic releases Rattle, a Rust-inspired language that verifies code",
-   "claim": "H",
-   "text": "The research project aims at a future where AI writes most code and its safety must be provable, and Anthropic says Rattle is unfit for production use.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T14:50:19+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-   "headline": "OpenAI launches Skydive, live video computer control in ChatGPT",
-   "claim": "H",
-   "text": "The ChatGPT macOS and Windows apps now process a live video feed of the screen, and Pro users in Europe are shut out at launch.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T14:50:19+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
-   "headline": "S&P 500 is about to pull off a feat it has never done before",
-   "claim": "H",
-   "text": "S&P 500 is about to pull off a feat it has never done before",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T14:50:19+00:00"
-  },
   {
    "url": "https://www.polygon.com/halo-movie-warcraft-show/",
    "headline": "Skydance, Xbox expand partnership to develop Halo movie, Warcraft series",
@@ -3755,6 +3729,31 @@
    "why": "source says 'potential' winter signing; copy drops it",
    "verdict": "line dropped",
    "at": "2026-12-21T21:11:01+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "headline": "House passes AI chip export bills, sends them to Trump",
+   "claim": "H",
+   "text": "House passes AI chip export bills, sends them to Trump",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T21:43:47+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/economy/argentinas-economy-flatlines-ahead-of-mileis-re-election-bid.phtml",
+   "headline": "Argentina's economy stagnates in October",
+   "claim": "H",
+   "text": "Argentina's economy stagnates in October",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T21:43:47+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261221/p40#a261221p40",
+   "headline": "Anthropic says it delayed Opus 5.6 to strengthen biology safeguards",
+   "claim": "H",
+   "text": "Some biology, cyber, cryptography and LLM pretraining requests will go to older models, and the company says its six-week training pause did not cover these releases.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-21T21:43:47+00:00"
   }
  ]
 }

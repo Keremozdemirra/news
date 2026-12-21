@@ -558,6 +558,17 @@
      "period": "2026-11-01"
     }
    ]
+  },
+  {
+   "at": "2026-12-21T21:41:50+00:00",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUdKSDZTZUhNdTBzblNSbkdlYkxySklnWDNGX1lqNldWUEFfNFZwcFczWFJONWF2dFNPQlVPem1HX0FBVWNiN3NIMmdfRkQ5eG9IU1kyTE5wRHcxQlAyNGl4b2s2WFlKNl9RWExseU5qUTRIcldYZTFTRDg4LVRaT2tFT1hhSlFCaWN4ZExjeXNHR0RZU3pfYVRsb3pyY19S?oc=5",
+    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

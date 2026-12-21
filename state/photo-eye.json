@@ -1,17 +1,5 @@
 {
  "cache": {
-  "ef3f7699728bfb73ad37": {
-   "ok": true,
-   "why": "Kingdom Centre tower in Riyadh, the named building the story is about, shown at dusk.",
-   "file": "Kingdom Centre, Feb2009.jpg",
-   "at": "2026-12-10T15:15:38+00:00"
-  },
-  "8023e23a615b6bfa94e6": {
-   "ok": true,
-   "why": "Wall Street with the NYSE building and a large US flag, matching the headline's named place",
-   "file": "Wall Street (55314253740).jpg",
-   "at": "2026-12-10T15:49:43+00:00"
-  },
   "7bc2fbbbc21a7c721734": {
    "ok": false,
    "why": "Historic brick building in Ogden, Utah, not the Federal Reserve's Washington headquarters; only the name matches.",
@@ -8999,6 +8987,18 @@
    "why": "Manchester United sign on Old Trafford stadium facade, the team's ground named in the story",
    "file": "Outside Old Trafford (3) (7712950584).jpg",
    "at": "2026-12-21T21:12:17+00:00"
+  },
+  "ee0cb920381f50abb05b": {
+   "ok": true,
+   "why": "Group photo with Lebanese flag, filed as Michel Aoun in 2019; he is the named subject.",
+   "file": "Michel Aoun 56.jpg",
+   "at": "2026-12-21T21:44:03+00:00"
+  },
+  "71973a5a5514521eb5fb": {
+   "ok": true,
+   "why": "Interior of Etihad Stadium, Manchester City's ground, showing pitch and stands.",
+   "file": "Etihad Stadium (31322336477).jpg",
+   "at": "2026-12-21T21:45:23+00:00"
   }
  },
  "days": {
@@ -9058,7 +9058,7 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 125,
+   "calls": 127,
    "refused": 33,
    "error": 0
   }

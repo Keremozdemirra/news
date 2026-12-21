@@ -255,9 +255,9 @@
   "why": "repeats recent headline R48"
  },
  "https://openai.com/index/voyager": {
-  "at": "2026-12-21T15:30:16+00:00",
+  "at": "2026-12-21T21:44:18+00:00",
   "n": 1,
-  "why": "repeats recent headline R3"
+  "why": "repeats recent headline R24"
  },
  "https://www.cnbc.com/2026/12/21/cinemark-netflix-stock-john-huber.html": {
   "at": "2026-12-21T15:30:16+00:00",
@@ -368,5 +368,10 @@
   "at": "2026-12-21T20:37:00+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal": {
+  "at": "2026-12-21T21:44:18+00:00",
+  "n": 1,
+  "why": "same event as story 0"
  }
 }

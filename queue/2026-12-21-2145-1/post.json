@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-21-2145-1",
+ "batch": "2026-12-21-2145",
+ "n": 1,
+ "created": "2026-12-21T21:45:46+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Etihad Stadium (31322336477).jpg",
+   "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel from Glasgow, United Kingdom",
+    "licence": "CC BY 2.0",
+    "file": "Etihad Stadium (31322336477).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium_%2831322336477%29.jpg",
+    "title": "Etihad Stadium (31322336477)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Man City finish appeal hearing over Premier League rules breach\n\nManchester City · Sport\n\nA decision on the club's challenge to the commission's ruling is due by the end of January. Sky Sports puts the number of Premier League financial rules at issue in the ruling at 114.\n\nEarlier on BoardRead: BoardRead's 6th report on Manchester City in seven days. On 19 Dec: Rayan Cherki starts for Man City against Hull in Premier League.\n\nReported by BBC Sport; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-21-2145-1\n\nSend this on if you follow Manchester City or the Premier League.\n\n#manchestercity #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
+  "https://www.skysports.com/football/news/12040/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches"
+ ],
+ "headlines": [
+  "Man City finish appeal hearing over Premier League rules breach"
+ ],
+ "cover": "Man City finish appeal hearing over rules breach",
+ "share_for": "if you follow Manchester City or the Premier League",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Etihad Stadium (31322336477).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Etihad Stadium (31322336477).jpg",
+ "score": 8.082,
+ "figure": "",
+ "company": "Manchester City",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Etihad Stadium",
+ "orgs": [],
+ "venue": "Etihad Stadium",
+ "logo_names": [],
+ "dek": "A decision on the club's challenge to the commission's ruling is due by the end of January.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Sky Sports puts the number of Premier League financial rules at issue in the ruling at 114.",
+ "supported": "981cc12eb79d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-21T19:57:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-21T21:09:37+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-19-1524-1/",
+  "ref": "2026-12-19-1524-1",
+  "text": "BoardRead's 6th report on Manchester City in seven days. On 19 Dec: Rayan Cherki starts for Man City against Hull in Premier League."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 87,
+    "s": "114",
+    "quote": "… against a ruling that they breached 114 Premier League financial rules has …",
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/12040/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
+  "https://www.skysports.com/football/news/12040/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches"
+ ],
+ "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Etihad Stadium (31322336477).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel from Glasgow, United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "Etihad Stadium (31322336477).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium_%2831322336477%29.jpg",
+  "title": "Etihad Stadium (31322336477)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-21T21:45:46+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
