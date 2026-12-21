@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-18T10:17:45+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-18T10:50:23+00:00",
-   "checked": 10,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-18T10:52:16+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,25 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T04:17:52+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-21T04:19:07+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-   "headline": "Google bans AI agents from its ad platforms starting January 2027",
-   "claim": "H",
-   "text": "Google bans AI agents from its ad platforms starting January 2027",
-   "why": "source bans AI agents only without permission; headline drops that",
-   "at": "2026-12-18T11:59:05+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/dutch-economy-growing-faster-on-ai-chip-boom-central-bank-says",
-   "headline": "Dutch central bank raises 2026 growth forecast on AI chip demand",
-   "claim": "H",
-   "text": "Dutch central bank raises 2026 growth forecast on AI chip demand",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-18T11:59:05+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
    "headline": "UN envoys demand accountability for Israeli strike that killed 4 peacekeepers",
@@ -3783,6 +3767,22 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-21T03:43:26+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261220/p28#a261220p28",
+   "headline": "WeDoctor considers reviving Hong Kong IPO, sources say",
+   "claim": "H",
+   "text": "WeDoctor considers reviving Hong Kong IPO, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T04:17:52+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
+   "headline": "Arsenal beat Manchester United 3-2 to go six points clear of City",
+   "claim": "H",
+   "text": "Arsenal beat Manchester United 3-2 to go six points clear of City",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-21T04:19:07+00:00"
   }
  ]
 }
