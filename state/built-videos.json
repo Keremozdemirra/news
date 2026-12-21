@@ -1175,5 +1175,92 @@
    "footage_seconds": 0,
    "footage": ""
   }
+ },
+ "2026-12-21-1746-4": {
+  "file": "2026-12-21-1912-short-2026-12-21-1746-4/short.mp4",
+  "lane": "short",
+  "at": "2026-12-21T19:12:39+00:00",
+  "design": "d-6a746761f7",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 22.62,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 8.09,
+    "parts": {
+     "importance": 2.37,
+     "breaking": 1.5,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.62,
+     "audience": 1.6
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain"
+   ],
+   "credit": "Photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons. Edited | Photo: U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited | Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
+   "beats": [
+    [
+     0.0,
+     2.33,
+     0
+    ],
+    [
+     2.33,
+     4.82,
+     1
+    ],
+    [
+     4.82,
+     7.86,
+     2
+    ],
+    [
+     7.86,
+     11.14,
+     4
+    ],
+    [
+     11.14,
+     14.62,
+     5
+    ],
+    [
+     14.62,
+     19.26,
+     2
+    ],
+    [
+     19.26,
+     22.62,
+     6
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "photo:pic2.jpg",
+    "photo:pic4.jpg",
+    "card:(32.0, 53.0, 'Iran')",
+    "photo:pic2.jpg",
+    "card:He gave that order before Eisenkot took office"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": ""
+  }
  }
 }

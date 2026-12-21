@@ -1,11 +1,5 @@
 {
  "cache": {
-  "dbcec1e707451eca40bd": {
-   "ok": true,
-   "why": "European Parliament building in Brussels with EU flag, an institution named in the story.",
-   "file": "Bruxelles - Espace Léopold (23190915719).jpg",
-   "at": "2026-12-10T13:06:20+00:00"
-  },
   "57ec28bbae23f9ab851f": {
    "ok": true,
    "why": "Facade of the European Parliament's Espace Léopold building in Brussels, an institution named in the story.",
@@ -8999,6 +8993,12 @@
    "why": "Exterior of SoFi Stadium at night, the Rams' home ground named in the story",
    "file": "SoFi Stadium June 26, 2020.jpg",
    "at": "2026-12-21T18:21:26+00:00"
+  },
+  "dc93623ccb802d12b7d7": {
+   "ok": true,
+   "why": "Man at a Prime Minister's Office podium before Israeli flags; file title names Netanyahu, the story's subject.",
+   "file": "Benjamin Netanyahu (25968752048).jpg",
+   "at": "2026-12-21T19:08:34+00:00"
   }
  },
  "days": {
@@ -9058,7 +9058,7 @@
    "error": 1
   },
   "2026-12-21": {
-   "calls": 100,
+   "calls": 101,
    "refused": 26,
    "error": 0
   }
