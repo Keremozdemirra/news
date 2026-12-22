@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-22-0955-1",
+ "batch": "2026-12-22-0955",
+ "n": 1,
+ "created": "2026-12-22T09:55:49+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Commerzbank Tower von Main Tower - panoramio.jpg",
+   "credit": "Photo: Bohao Zhao, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Bohao Zhao",
+    "licence": "CC BY 3.0",
+    "file": "Commerzbank Tower von Main Tower - panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Commerzbank_Tower_von_Main_Tower_-_panoramio.jpg",
+    "title": "Commerzbank Tower von Main Tower - panoramio",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Commerzbank CEO and three board members set to step down\n\nCommerzbank (Xetra: CBK) · Business\n\nBettina Orlopp leaves as Italy's UniCredit takes over Germany's second-largest private bank.\n\nReported by Euronews; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-22-0955-1\n\nSend this on if you hold Commerzbank or UniCredit shares.\n\n#commerzbank #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-22/commerzbank-ceo-offers-to-step-down-video",
+  "https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit"
+ ],
+ "headlines": [
+  "Commerzbank CEO and three board members set to step down"
+ ],
+ "cover": "Commerzbank CEO and three others set to step down",
+ "share_for": "if you hold Commerzbank or UniCredit shares",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Commerzbank Tower von Main Tower - panoramio.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Commerzbank Tower von Main Tower - panoramio.jpg",
+ "score": 9.148,
+ "figure": "",
+ "company": "Commerzbank",
+ "ticker": {
+  "exchange": "Xetra",
+  "symbol": "CBK"
+ },
+ "person": "",
+ "person_role": "German banker, Commerzbank chief executive",
+ "image_query": "Commerzbank Tower",
+ "orgs": [
+  "Commerzbank",
+  "UniCredit",
+  "Bloomberg"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Commerzbank"
+ ],
+ "dek": "Bettina Orlopp leaves as Italy's UniCredit takes over Germany's second-largest private bank.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "9b93aad0a585",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Euronews",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-22T08:01:59+00:00"
+  ],
+  [
+   "Euronews",
+   "2026-12-22T09:44:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit",
+  "https://www.bloomberg.com/news/videos/2026-12-22/commerzbank-ceo-offers-to-step-down-video"
+ ],
+ "credit": "Photo: Bohao Zhao, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Commerzbank Tower von Main Tower - panoramio.jpg",
+ "logo_meta": [
+  {
+   "name": "Commerzbank",
+   "file": "Commerzbank (2009).svg",
+   "licence": "Public domain",
+   "creator": "Lucas de Groot; MetaDesign, Berlin / Commerzbank AG",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Commerzbank_%282009%29.svg",
+   "retrieved": "2026-12-22"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Bohao Zhao",
+  "licence": "CC BY 3.0",
+  "file": "Commerzbank Tower von Main Tower - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Commerzbank_Tower_von_Main_Tower_-_panoramio.jpg",
+  "title": "Commerzbank Tower von Main Tower - panoramio",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-22T09:55:49+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

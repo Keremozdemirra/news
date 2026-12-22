@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T18:22:27+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T18:57:48+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T18:58:27+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,36 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T09:54:48+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T09:56:14+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
-   "headline": "Arsenal beat Manchester United 3-2 to leave United bottom of the table",
-   "claim": "H",
-   "text": "Kai Havertz put Arsenal 3-1 up four minutes into the second half, and the win restored their six-point lead over Manchester City at the top.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T21:38:54+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
-   "headline": "Sunderland earn a point against Crystal Palace after trailing 2-0",
-   "claim": "H",
-   "text": "Kevin Danso headed in a late equaliser at the Stadium of Light, ending a relegation-rivals match in which Palace let another two-goal lead go.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T22:13:22+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
-   "headline": "Joe Root says England are still miles off after 218-run win",
-   "claim": "H",
-   "text": "The England captain wants his side to build on the first Test win in Johannesburg and aims to win the series and top the world rankings.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T22:13:22+00:00"
-  },
   {
    "url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
    "headline": "Lenders impose stricter terms on OpenAI, sources tell the Financial Times",
@@ -3742,6 +3715,33 @@
    "text": "FT's Monetary Policy Radar team says ECB likely to raise rates again",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T08:43:59+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+   "headline": "India orders foreigners to stay out of anti-government protests",
+   "claim": "C",
+   "text": "India orders foreigners out of anti-government protests",
+   "why": "'out of' implies expelling protesters; source says banned from joining",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T09:54:48+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+   "headline": "India orders foreigners to stay out of anti-government protests",
+   "claim": "H",
+   "text": "The order follows the expulsion of Bollywood actor Imran Khan, who was told to leave India weeks ago after joining a protest.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T09:54:48+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/ckjwwd26806xo?at_medium=RSS&at_campaign=rss",
+   "headline": "Jack Draper enters Australian Open qualifying",
+   "claim": "H",
+   "text": "The British player missed a main-draw spot after injury problems and will use the qualifying event to make his comeback.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T09:56:14+00:00"
   }
  ]
 }

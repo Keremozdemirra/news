@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-22-0956-1",
+ "batch": "2026-12-22-0956",
+ "n": 1,
+ "created": "2026-12-22T09:56:39+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Jack Draper enters Australian Open qualifying\n\nAustralian Open, Jack Draper · Sport\n\nThe British player missed a main-draw spot after injury problems and will use the qualifying event to make his comeback.\n\nEarlier on BoardRead: BoardRead's 4th report on Australian Open in seven days. On 14 Dec: Cruz Hewitt gets Australian Open main draw wildcard for 2027 debut.\n\nReported by BBC Sport; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-22-0956-1\n\nSend this on if you follow Draper or the Australian Open.\n\n#australianopen #jackdraper #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/tennis/articles/ckjwwd26806xo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/tennis/articles/ckjwwd26806xo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/tennis/news/12040/13626692/jack-draper-enters-australian-open-qualifying-as-former-british-no-1-eyes-return-from-long-injury-layoff-in-2027s-first-grand-slam"
+ ],
+ "headlines": [
+  "Jack Draper enters Australian Open qualifying"
+ ],
+ "share_for": "if you follow Draper or the Australian Open",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.594,
+ "figure": "",
+ "company": "Australian Open",
+ "ticker": null,
+ "person": "Jack Draper",
+ "person_role": "British tennis player",
+ "image_query": "Melbourne Park",
+ "orgs": [],
+ "venue": "Melbourne Park",
+ "logo_names": [],
+ "dek": "The British player missed a main-draw spot after injury problems and will use the qualifying event to make his comeback.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "841d6d95b293",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-22T08:06:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-22T09:24:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-14-2304-1/",
+  "ref": "2026-12-14-2304-1",
+  "text": "BoardRead's 4th report on Australian Open in seven days. On 14 Dec: Cruz Hewitt gets Australian Open main draw wildcard for 2027 debut."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/tennis/articles/ckjwwd26806xo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/tennis/news/12040/13626692/jack-draper-enters-australian-open-qualifying-as-former-british-no-1-eyes-return-from-long-injury-layoff-in-2027s-first-grand-slam"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T09:56:39+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

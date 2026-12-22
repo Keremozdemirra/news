@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-22-0955-2",
+ "batch": "2026-12-22-0955",
+ "n": 2,
+ "created": "2026-12-22T09:55:49+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "India puts WhatsApp under antitrust scrutiny\n\nWhatsApp · Politics\n\nThe scrutiny centers on WhatsApp's move to block rival AI agents.\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-22-0955-2\n\nSend this on if you work with Meta or AI agents.\n\n#whatsapp #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/south-asia/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/exclusive-whatsapp-hit-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-6731711",
+  "https://www.straitstimes.com/asia/south-asia/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents"
+ ],
+ "headlines": [
+  "India puts WhatsApp under antitrust scrutiny"
+ ],
+ "cover": "WhatsApp draws India antitrust scrutiny over AI agents",
+ "share_for": "if you work with Meta or AI agents",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.636,
+ "figure": "",
+ "company": "WhatsApp",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "smartphone messaging app",
+ "orgs": [
+  "WhatsApp",
+  "Meta"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The scrutiny centers on WhatsApp's move to block rival AI agents.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "b448520a0285",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-22T08:40:03+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-22T09:40:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/south-asia/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents",
+  "https://www.channelnewsasia.com/business/exclusive-whatsapp-hit-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-6731711"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
