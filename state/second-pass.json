@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T06:32:17+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T07:07:55+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T08:16:56+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,75 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T22:19:42+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T22:20:40+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
-   "headline": "Beirut port blast judge orders four former military officials detained",
-   "claim": "H",
-   "text": "Beirut port blast judge orders four former military officials detained",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T10:45:22+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/21/world/crime-legal/ai-powered-hacking-kits/",
-   "headline": "AI-powered hacking kits are boosting cybercriminals",
-   "claim": "H",
-   "text": "AI-powered hacking kits are boosting cybercriminals",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T10:45:22+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
-   "headline": "Jersey earn one-day international status",
-   "claim": "H",
-   "text": "Jersey earn one-day international status",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T10:46:21+00:00"
-  },
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
-   "headline": "Manchester United lose at Arsenal, will be bottom at Christmas",
-   "claim": "H",
-   "text": "Sunday's defeat at Arsenal leaves the club last in the Premier League table on Christmas Day, and relegation fears are growing.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T10:46:21+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-   "headline": "Ukraine says new strikes on Crimean Bridge stopped rail traffic",
-   "claim": "H",
-   "text": "Ukraine says new strikes on Crimean Bridge stopped rail traffic",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T11:22:41+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/chip-smuggler-helps-doj-commerce-megaspeed-nvidia-china-investigations-2026-12",
-   "headline": "Fixer who admitted faking a warehouse helps DOJ in Nvidia chip probe",
-   "claim": "H",
-   "text": "Fixer who admitted faking a warehouse helps DOJ in Nvidia chip probe",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T11:22:41+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/jetsynthesys-listing-24-months-expects-revenue-to-double-in-fy27-11797584816252.html",
-   "headline": "JetSynthesys looks to go public within 24 months",
-   "claim": "H",
-   "text": "The Tendulkar-backed gaming, esports and music firm expects its revenue to double in FY27 and eyes a listing in 18 to 24 months.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T11:22:41+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
-   "headline": "Japan's Supreme Court rejects former inmate's voting rights appeal",
-   "claim": "H",
-   "text": "Japan's Supreme Court rejects former inmate's voting rights appeal",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T11:22:41+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
    "headline": "Trabzonspor agree to buy Richarlison from Tottenham for about £10m",
@@ -3749,6 +3683,74 @@
    "text": "Chiefs' Chris Jones says Super Bowl is far-fetched after another loss",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T21:49:45+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10977710",
+   "headline": "Bitcoin heads for its worst quarter since 2022, down 45.5%",
+   "claim": "W",
+   "text": "Investors who held bitcoin through the quarter have seen its price fall around 45.5%.",
+   "why": "Quarter not over; 'held through the quarter' outruns sources.",
+   "verdict": "line dropped",
+   "at": "2026-12-22T22:19:42+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10977710",
+   "headline": "Bitcoin heads for its worst quarter since 2022, down 45.5%",
+   "claim": "C",
+   "text": "Bitcoin down 45.5% in worst quarter since 2022",
+   "why": "Drops 'heads for' hedge; states unfinished quarter as settled.",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T22:19:42+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "headline": "Bridge attacks by Russia and Ukraine rise before first Christmas ceasefire",
+   "claim": "C",
+   "text": "Bridge attacks by Russia, Ukraine rise before ceasefire",
+   "why": "Drops 'first Christmas' qualifier of the ceasefire.",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T22:19:42+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10977710",
+   "headline": "Bitcoin heads for its worst quarter since 2022, down 45.5%",
+   "claim": "H",
+   "text": "Bitcoin heads for its worst quarter since 2022, down 45.5%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T22:19:42+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "headline": "Bridge attacks by Russia and Ukraine rise before first Christmas ceasefire",
+   "claim": "H",
+   "text": "Bridge attacks by Russia and Ukraine rise before first Christmas ceasefire",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T22:19:42+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50858801/nfl-puts-ravens-rashod-bateman-commissioner-exempt-list",
+   "headline": "NFL places Ravens receiver Rashod Bateman on commissioner exempt list",
+   "claim": "S1",
+   "text": "Bateman is kept away from Ravens games and all team activities.",
+   "why": "source says 'team activities', copy adds 'all'",
+   "verdict": "line dropped",
+   "at": "2026-12-22T22:20:40+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50858801/nfl-puts-ravens-rashod-bateman-commissioner-exempt-list",
+   "headline": "NFL places Ravens receiver Rashod Bateman on commissioner exempt list",
+   "claim": "H",
+   "text": "NFL places Ravens receiver Rashod Bateman on commissioner exempt list",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T22:20:40+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-draft-roster-fees/",
+   "headline": "NBA approves Las Vegas as its 31st team",
+   "claim": "H",
+   "text": "NBA approves Las Vegas as its 31st team",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T22:20:40+00:00"
   }
  ]
 }

@@ -9,26 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.npr.org/2026/12/21/nx-s1-6081609/a-college-multicultural-center-was-shut-after-a-dei-ban-students-keep-its-memory-alive": {
-  "at": "2026-12-21T22:20:12+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902": {
-  "at": "2026-12-21T22:20:12+00:00",
-  "n": 1,
-  "why": "same event as story 4"
- },
- "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/": {
-  "at": "2026-12-21T22:20:12+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-patriots-vs-chiefs-monday-night-football-nfl-week-15/": {
-  "at": "2026-12-21T22:20:17+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-22T11:12:15+00:00",
   "n": 5,
@@ -233,5 +213,10 @@
   "at": "2026-12-22T21:48:55+00:00",
   "n": 3,
   "why": "repeats recent headline R14"
+ },
+ "https://www.espn.com/soccer/story/_/id/50851703/premier-league-refs-var-biased-win-arsenal-man-city": {
+  "at": "2026-12-22T22:20:40+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
