@@ -19,21 +19,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss": {
-  "at": "2026-12-21T11:55:03+00:00",
-  "n": 3,
-  "why": "repeats recent headline R2"
- },
- "https://www.techradar.com/ai-platforms-assistants/ai-discovers-work-life-balance-as-openai-model-writes-poetry-creates-a-daughter-and-organizes-a-wedding-instead-of-working": {
-  "at": "2026-12-21T11:55:03+00:00",
-  "n": 3,
-  "why": "repeats recent headline R17"
- },
- "https://www.bbc.co.uk/sport/american-football/videos/crx22x1pkp9jo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-21T11:57:32+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.theglobeandmail.com/business/international-business/us-business/article-us-senate-passes-export-control-legislation-amid-nvidia-concerns/": {
   "at": "2026-12-21T16:06:13+00:00",
   "n": 5,
@@ -363,5 +348,10 @@
   "at": "2026-12-22T11:48:12+00:00",
   "n": 1,
   "why": "repeats recent headline R33"
+ },
+ "https://www.channelnewsasia.com/east-asia/stranded-mount-fuji-climbers-face-hefty-helicopter-rescue-fees-6732041": {
+  "at": "2026-12-22T12:23:02+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

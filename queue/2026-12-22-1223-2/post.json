@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-22-1223-2",
+ "batch": "2026-12-22-1223",
+ "n": 2,
+ "created": "2026-12-22T12:23:37+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Slate Auto begins building its electric pickup from $24,950\n\nSlate Auto · Business\n\nSlate says production has started on the unpainted gray truck, which skips many of the tech features common in modern vehicles. Slate Auto is taking a different path from many automakers by keeping the vehicle simple and analog.\n\nReported by Engadget; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-22-1223-2\n\nSend this on if you shop for an electric truck.\n\n#slateauto #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+  "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/"
+ ],
+ "headlines": [
+  "Slate Auto begins building its electric pickup from $24,950"
+ ],
+ "cover": "Slate Auto begins building electric pickup from $24,950",
+ "share_for": "if you shop for an electric truck",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.153,
+ "figure": "$24,950",
+ "company": "Slate Auto",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "electric pickup truck",
+ "orgs": [
+  "Slate Auto"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Slate Auto"
+ ],
+ "dek": "Slate says production has started on the unpainted gray truck, which skips many of the tech features common in modern vehicles.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Slate Auto is taking a different path from many automakers by keeping the vehicle simple and analog.",
+ "supported": "97e4cc2c8a61",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-21T21:31:09+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-22T12:11:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 52,
+    "s": "$24,950",
+    "quote": "… has begun production of its no-frills electric truck, which starts at $24,950.",
+    "outlet": "Engadget",
+    "url": "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/",
+  "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Slate Auto",
+   "file": "Slate Auto logo.svg",
+   "licence": "Public domain",
+   "creator": "Slate Auto",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Slate_Auto_logo.svg",
+   "retrieved": "2026-12-22"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-22T12:23:37+00:00",
+ "story": ""
+}

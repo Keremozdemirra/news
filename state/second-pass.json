@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T20:07:23+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T20:41:51+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T21:01:01+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,34 +1187,21 @@
    "checked": 6,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T12:22:43+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T12:23:48+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
-   "headline": "Iran bans sales of Grand Theft Auto VI",
-   "claim": "H",
-   "text": "Iran bans sales of Grand Theft Auto VI",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T01:21:15+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
-   "headline": "Libyan government services disrupted by cyberattack on websites",
-   "claim": "H",
-   "text": "A cyberattack on Libya's government servers disrupted services, and technical teams have yet to establish who was behind it.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T01:21:15+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
-   "headline": "Tencent-backed WeDoctor considers reviving its Hong Kong IPO",
-   "claim": "H",
-   "text": "Tencent-backed WeDoctor considers reviving its Hong Kong IPO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T01:21:15+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/south-asia/how-pride-and-politics-contributed-to-nepals-flood-catastrophe",
    "headline": "NYT finds Nepal rejected help for days in flood that killed thousands",
@@ -3739,6 +3714,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-22T11:47:09+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261222/p11#a261222p11",
+   "headline": "SAP enters exclusive talks to buy Paris-based Pigment",
+   "claim": "H",
+   "text": "The deal for the AI planning software startup would close in the first half of 2027, and a source puts the price at $3B.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T12:22:43+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/",
+   "headline": "Slate Auto begins building its electric pickup from $24,950",
+   "claim": "H",
+   "text": "Slate says production has started on the unpainted gray truck, which skips many of the tech features common in modern vehicles.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T12:22:43+00:00"
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+   "headline": "Bank of England issues statement on Persia International Bank",
+   "claim": "H",
+   "text": "Bank of England issues statement on Persia International Bank",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T12:22:43+00:00"
   }
  ]
 }

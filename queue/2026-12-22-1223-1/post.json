@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-22-1223-1",
+ "batch": "2026-12-22-1223",
+ "n": 1,
+ "created": "2026-12-22T12:23:28+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SAP enters exclusive talks to buy Paris-based Pigment\n\nSAP · Business\n\nThe deal for the AI planning software startup would close in the first half of 2027, and a source puts the price at $3B. SAP has spent tens of billions of dollars building its cloud portfolio.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-22-1223-1\n\nSend this on if you work in business planning software.\n\n#sap #pigment #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261222/p11#a261222p11"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+  "https://www.techmeme.com/261222/p11#a261222p11"
+ ],
+ "headlines": [
+  "SAP enters exclusive talks to buy Paris-based Pigment"
+ ],
+ "share_for": "if you work in business planning software",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.254,
+ "figure": "$3B",
+ "company": "SAP",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "SAP headquarters Walldorf",
+ "orgs": [
+  "SAP",
+  "Pigment"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The deal for the AI planning software startup would close in the first half of 2027, and a source puts the price at $3B.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "SAP has spent tens of billions of dollars building its cloud portfolio.",
+ "supported": "02fc5308c4d2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-22T08:03:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "risk class merger or acquisition needs two newsrooms"
+ ]
+}
