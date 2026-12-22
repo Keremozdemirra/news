@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T20:26:12+00:00",
-   "url": "https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeXVaLTZXMTEwcllteXJSNWNLTzRaazNlWnNZZGdsX1V1SzlQVDI1TVVWTE9EUEVQOEcyLTdHT3V3N2kxSkwxbUxnX1h5V3VqZ2JEMU9jOGszTEhST1NVbkEzREtZQXJPaE9tWVlvSzFpYVY5aU1oSkNDQndONG9RdkxlZXZ3bXktZ1djajFMS3phUjNWV0w5NFAtT21faFNJcGx5VzdCY3A3UkZHYm9B?oc=5",
-    "https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964"
-   ],
-   "facts": 1
-  },
-  {
    "at": "2026-12-21T00:26:11+00:00",
    "url": "https://www.livemint.com/companies/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense-11797811721607.html",
    "urls": [
@@ -196,8 +187,7 @@
     "https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/",
     "https://www.businessinsider.com/skydance-legal-team-leadership-memo-makan-delrahim-paramount-wbd-deal-2026-12"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-21T19:56:44+00:00",
@@ -205,8 +195,7 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-21T20:31:52+00:00",

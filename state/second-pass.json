@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T03:53:16+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T04:09:22+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T04:10:19+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,49 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T20:29:06+00:00",
+   "checked": 4,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T20:29:20+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-   "headline": "Nvidia shares rise 1.9% in premarket trading after Senate passes chip bill",
-   "claim": "H",
-   "text": "Nvidia shares rise 1.9% in premarket trading after Senate passes chip bill",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T09:30:06+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
-   "headline": "Oil prices rise as Middle East attacks add to supply uncertainty",
-   "claim": "H",
-   "text": "Oil prices rise as Middle East attacks add to supply uncertainty",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T09:30:06+00:00"
-  },
-  {
-   "url": "https://www.bangkokpost.com/business/general/3376281/china-to-replace-over-20-airports-in-next-decade-to-build-regional-hubs-unlock-urban-land",
-   "headline": "China to expand or replace at least 20 airports",
-   "claim": "H",
-   "text": "China to expand or replace at least 20 airports",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T09:30:06+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
-   "headline": "Japan's Supreme Court dismisses former inmate's voting appeal",
-   "claim": "H",
-   "text": "Japan's Supreme Court dismisses former inmate's voting appeal",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T09:30:06+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
-   "headline": "Ship burns at Yemeni port after reported Saudi-led strike",
-   "claim": "H",
-   "text": "Ship burns at Yemeni port after reported Saudi-led strike",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T09:30:06+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
    "headline": "Jersey secure one-day international cricket status",
@@ -3741,6 +3701,47 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-22T19:54:11+00:00"
+  },
+  {
+   "url": "https://mexiconewsdaily.com/business/volaris-viva-merger/",
+   "headline": "Mexico's antitrust authority lets Volaris and Viva merge under conditions",
+   "claim": "C",
+   "text": "Mexico lets Volaris and Viva merge under conditions",
+   "why": "Names Mexico as actor, not the antitrust authority",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T20:29:06+00:00"
+  },
+  {
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "headline": "OpenAI uses safety cases to decide when to start or pause a training run",
+   "claim": "H",
+   "text": "OpenAI uses safety cases to decide when to start or pause a training run",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T20:29:06+00:00"
+  },
+  {
+   "url": "https://mexiconewsdaily.com/business/volaris-viva-merger/",
+   "headline": "Mexico's antitrust authority lets Volaris and Viva merge under conditions",
+   "claim": "H",
+   "text": "Mexico's antitrust authority lets Volaris and Viva merge under conditions",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T20:29:06+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+   "headline": "FCC appeals a court ruling",
+   "claim": "H",
+   "text": "FCC appeals a court ruling",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T20:29:06+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+   "headline": "ICC official says states must act now on US sanctions",
+   "claim": "H",
+   "text": "ICC official says states must act now on US sanctions",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T20:29:06+00:00"
   }
  ]
 }

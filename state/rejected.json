@@ -1,9 +1,4 @@
 {
- "https://www.theguardian.com/sport/2026/dec/21/pittsburgh-steelers-mike-mccarthy-nfl": {
-  "at": "2026-12-21T20:05:09+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-as-agents-pursue-own-goals-video": {
   "at": "2026-12-21T21:09:51+00:00",
   "n": 2,
@@ -19,30 +14,10 @@
   "n": 3,
   "why": "not relevant to the audience"
  },
- "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/": {
-  "at": "2026-12-21T19:29:07+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates": {
-  "at": "2026-12-21T19:29:15+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/": {
   "at": "2026-12-22T02:19:04+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism": {
-  "at": "2026-12-21T20:02:14+00:00",
-  "n": 1,
-  "why": "same event as story 0"
- },
- "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/": {
-  "at": "2026-12-21T20:02:14+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
  },
  "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-email-apology-nvidia-chip-exports/": {
   "at": "2026-12-21T20:35:31+00:00",
@@ -268,5 +243,10 @@
   "at": "2026-12-22T19:21:58+00:00",
   "n": 1,
   "why": "dek: numbers not in source ['19'], headline: drops the source's hedge ('Miles better? The running data that could help P"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/": {
+  "at": "2026-12-22T20:29:06+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
