@@ -228,5 +228,20 @@
   "at": "2026-12-22T22:54:32+00:00",
   "n": 1,
   "why": "repeats recent headline R23"
+ },
+ "https://arxiv.org/abs/2612.32595": {
+  "at": "2026-12-22T23:34:13+00:00",
+  "n": 1,
+  "why": "linkedin_post: points back 'They', not relevant to the audience"
+ },
+ "https://www.theglobeandmail.com/business/article-sp-lowers-nvidias-credit-rating-over-management-oversight-failures/": {
+  "at": "2026-12-22T23:34:13+00:00",
+  "n": 2,
+  "why": "same event as story 0"
+ },
+ "https://www.cbssports.com/nba/news/nba-hater-report-full-grinch/": {
+  "at": "2026-12-22T23:35:01+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

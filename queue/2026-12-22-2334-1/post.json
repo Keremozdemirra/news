@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-22-2334-1",
+ "batch": "2026-12-22-2334",
+ "n": 1,
+ "created": "2026-12-22T23:34:33+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bitcoin rises after Anthropic publishes research on quantum threat\n\nAnthropic (NASDAQ: ANT) · Markets\n\nThe findings, posted on GitHub, look at how digital wallets could hold up against quantum computing and eased investor fears of hacking. Anthropic, the company behind Claude, published the work on GitHub, a collaboration platform for software developers.\n\nEarlier on BoardRead: BoardRead's 11th report on Anthropic in seven days. On 22 Dec: Anthropic adds safeguards against unauthorized AI actions.\n\nReported by CNBC; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-22-2334-1\n\nSend this on if you hold Bitcoin or follow Anthropic.\n\n#anthropic #bitcoin #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github",
+  "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
+ ],
+ "headlines": [
+  "Bitcoin rises after Anthropic publishes research on quantum threat"
+ ],
+ "cover": "Bitcoin rises after Anthropic quantum threat research",
+ "share_for": "if you hold Bitcoin or follow Anthropic",
+ "categories": [
+  "news"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.139,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Bitcoin coin",
+ "orgs": [
+  "Anthropic",
+  "GitHub"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "The findings, posted on GitHub, look at how digital wallets could hold up against quantum computing and eased investor fears of hacking.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Anthropic, the company behind Claude, published the work on GitHub, a collaboration platform for software developers.",
+ "supported": "59046e10a071",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-22T20:56:21+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-22T23:20:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-22-0447-1/",
+  "ref": "2026-12-22-0447-1",
+  "text": "BoardRead's 11th report on Anthropic in seven days. On 22 Dec: Anthropic adds safeguards against unauthorized AI actions."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+  "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-22"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-22T23:34:33+00:00",
+ "story": ""
+}

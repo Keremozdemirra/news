@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T08:52:33+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T08:53:45+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T09:34:07+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,42 +1187,21 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T23:33:55+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T23:35:01+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low",
-   "headline": "Russia's crude oil output falls to lowest level in 23 years",
-   "claim": "H",
-   "text": "Russia's crude oil output falls to lowest level in 23 years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T11:54:17+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
-   "headline": "Japan's Supreme Court rejects former inmate's voting rights appeal",
-   "claim": "H",
-   "text": "Japan's Supreme Court rejects former inmate's voting rights appeal",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T11:54:17+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
-   "headline": "Tottenham agree Richarlison sale to Trabzonspor for January",
-   "claim": "S1",
-   "text": "The talks with Trabzonspor have set the figure at which Tottenham will do business for the player.",
-   "why": "source says prepared to do business, copy says will",
-   "verdict": "line dropped",
-   "at": "2026-12-21T11:56:55+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
-   "headline": "Tottenham agree Richarlison sale to Trabzonspor for January",
-   "claim": "H",
-   "text": "Tottenham agree Richarlison sale to Trabzonspor for January",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T11:56:55+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
    "headline": "Tottenham agree Richarlison sale to Trabzonspor for about £10m",
@@ -3750,6 +3717,39 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-22T22:55:33+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
+   "headline": "S&P cuts Nvidia's credit rating one notch to AA-",
+   "claim": "H",
+   "text": "S&P cuts Nvidia's credit rating one notch to AA-",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T23:33:55+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "headline": "Superhuman settles authors' suit over Grammarly AI feature for $3M to $3.5M",
+   "claim": "H",
+   "text": "Superhuman settles authors' suit over Grammarly AI feature for $3M to $3.5M",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T23:33:55+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+   "headline": "Bitcoin rises after Anthropic publishes research on quantum threat",
+   "claim": "H",
+   "text": "The findings, posted on GitHub, look at how digital wallets could hold up against quantum computing and eased investor fears of hacking.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T23:33:55+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/23/jake-fraser-mcgurk-bbl-record-century-32-balls-melbourne-renegades-sydney-sixers",
+   "headline": "Fraser-McGurk hits fastest BBL century, 32 balls",
+   "claim": "H",
+   "text": "Fraser-McGurk hits fastest BBL century, 32 balls",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T23:35:01+00:00"
   }
  ]
 }

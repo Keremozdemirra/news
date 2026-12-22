@@ -1,11 +1,5 @@
 {
  "cache": {
-  "5554c0d96733256a11b9": {
-   "ok": false,
-   "why": "Glass AI-themed art installation in a hall; generic, no clear OECD identification, person small.",
-   "file": "TICTeC 2019 - Château de la Muette 007.jpg",
-   "at": "2026-12-11T12:41:07+00:00"
-  },
   "6c6ca3a2aae958336fcc": {
    "ok": true,
    "why": "OECD's own Château de la Muette interior with OECD-branded banners at the doorway",
@@ -8999,6 +8993,12 @@
    "why": "Arrowhead Stadium exterior with sign visible, the Chiefs' home ground named in the story",
    "file": "Arrowhead Stadium 2010.JPG",
    "at": "2026-12-22T22:55:56+00:00"
+  },
+  "09e346b7aa05d0464661": {
+   "ok": false,
+   "why": "Dark hall of rack-mounted mining machines with green lights; generic stand-in, not Anthropic or GitHub.",
+   "file": "Bitcoin mining farm.jpg",
+   "at": "2026-12-22T23:34:08+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 141,
-   "refused": 42,
+   "calls": 142,
+   "refused": 43,
    "error": 2
   }
  }

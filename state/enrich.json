@@ -269,8 +269,7 @@
     "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
     "https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-21T23:57:00+00:00",
@@ -626,6 +625,16 @@
    "url": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/",
    "urls": [
     "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-22T23:32:22+00:00",
+   "url": "https://www.theglobeandmail.com/business/article-brookfield-sells-stake-in-google-linked-hydropower-plants/",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion",
+    "https://www.theglobeandmail.com/business/article-brookfield-sells-stake-in-google-linked-hydropower-plants/"
    ],
    "facts": 0,
    "kept": []
