@@ -158,6 +158,18 @@
    "at": "2026-12-22T08:01:03+00:00",
    "format": "image",
    "alt": "SpaceX catches Super Heavy booster on Starship's 16th flight"
+  },
+  "threads": {
+   "id": "18141856657733151",
+   "url": "https://www.threads.com/@boardread/post/DhQH7eeIpK4",
+   "at": "2026-12-22T13:09:32+00:00",
+   "reply_error": "threads POST threads_publish: HTTP 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":4279047,\"is_transient\":false,\"error_user_msg\":\"The post you're trying to publish has an invalid link attachment.\",\"error_user_title\":\"Invalid Link Attachment\",\"fbtrace_id\":\"AbX024f0T",
+   "reply": {
+    "id": "18129017959931709"
+   },
+   "reply_plain": true,
+   "video": true,
+   "format": "video"
   }
  }
 }
