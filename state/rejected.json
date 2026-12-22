@@ -1,9 +1,4 @@
 {
- "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-21T18:54:05+00:00",
-  "n": 2,
-  "why": "repeats recent headline R28"
- },
  "https://www.theguardian.com/sport/2026/dec/21/pittsburgh-steelers-mike-mccarthy-nfl": {
   "at": "2026-12-21T20:05:09+00:00",
   "n": 1,
@@ -18,11 +13,6 @@
   "at": "2026-12-22T04:09:34+00:00",
   "n": 1,
   "why": "repeats recent headline R40"
- },
- "https://www.skysports.com/darts/news/12040/13626556/gerwyn-price-withdraws-from-2027-premier-league-darts": {
-  "at": "2026-12-21T18:54:14+00:00",
-  "n": 1,
-  "why": "headline: title case headline, not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html": {
   "at": "2026-12-21T21:09:51+00:00",
@@ -273,5 +263,10 @@
   "at": "2026-12-22T18:43:33+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance": {
+  "at": "2026-12-22T19:21:58+00:00",
+  "n": 1,
+  "why": "dek: numbers not in source ['19'], headline: drops the source's hedge ('Miles better? The running data that could help P"
  }
 }

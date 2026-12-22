@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-22-1921-2",
+ "batch": "2026-12-22-1921",
+ "n": 2,
+ "created": "2026-12-22T19:21:41+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Judge pauses NYC law on warning delivery workers before deactivation\n\nUber Technologies · Politics\n\nThe judge found that Uber, Amazon and other companies are likely to win their challenge to the city law. Instacart is a third named company, and the workers involved are contract delivery workers.\n\nReported by Bloomberg; Mint.\nFull article and sources: boardread.news/s/2026-12-22-1921-2\n\nSend this on if you deliver for Uber or Amazon.\n\n#uber #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261222/p35#a261222p35"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/nycs-delivery-driver-deactivation-law-put-on-hold-by-judge-11797965866854.html",
+  "https://www.techmeme.com/261222/p35#a261222p35"
+ ],
+ "headlines": [
+  "Judge pauses NYC law on warning delivery workers before deactivation"
+ ],
+ "cover": "Judge pauses NYC delivery worker deactivation law",
+ "share_for": "if you deliver for Uber or Amazon",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.124,
+ "figure": "",
+ "company": "Uber Technologies",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "delivery bicycle",
+ "orgs": [
+  "Uber Technologies",
+  "Amazon.com",
+  "Instacart"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The judge found that Uber, Amazon and other companies are likely to win their challenge to the city law.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Instacart is a third named company, and the workers involved are contract delivery workers.",
+ "supported": "93a84204a9d2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-22T18:57:46+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-22T19:00:40+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/nycs-delivery-driver-deactivation-law-put-on-hold-by-judge-11797965866854.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T19:21:41+00:00",
+ "story": ""
+}
