@@ -87,19 +87,25 @@ ALIGN = "large.v3.turbo"  # the careful model's own alignment heads: where each 
 STYLE = "Good morning. This is the statement, with its sentences written out in full. Thank you."
 
 
-def transcribe(wav, out_base, model=None, threads=None, detector=True):
+def transcribe(wav, out_base, model=None, threads=None, detector=True, limit=200):
     """whisper.cpp's full JSON for a 16 kHz mono WAV, language detected. With `detector`, silence is cut by the voice detector before
     decoding (a silent stretch decoded without it came back as an invented sentence), but the times come back shifted: whisper.cpp
     1.9.5 put Carney's "Over the course" at 11.1 s, the sound and the run without it have it at 14.9 (15 Dec 2026). So the scan uses
     the detector to find speech and the careful pass, whose times cut the clip and time the captions, runs without it. Raises Unusable
-    when whisper is missing or fails."""
+    when whisper is missing, fails or needs more than `limit` seconds, and prints how long it took."""
     exe, careful, _, vad = whisper_paths()
     model = model or careful
     if not (shutil.which(exe) or Path(exe).exists()) or not model or not vad:
         raise Unusable(f"whisper is not installed here ({exe}, model {model or 'missing'}, voice detector {vad or 'missing'})")
     threads = threads or max(2, min(8, os.cpu_count() or 4))
-    p = subprocess.run([exe, "-m", model, "-l", "auto", "-f", str(wav), "-np", "-ojf", "-of", str(out_base), "-t", str(threads)]
-                       + (["--vad", "-vm", vad] if detector else ["--prompt", STYLE, "-nfa", "-dtw", ALIGN]), capture_output=True, text=True, timeout=200)
+    began, step = time.monotonic(), "scan" if detector else "careful pass"
+    try:
+        p = subprocess.run([exe, "-m", model, "-l", "auto", "-f", str(wav), "-np", "-ojf", "-of", str(out_base), "-t", str(threads)]
+                           + (["--vad", "-vm", vad] if detector else ["--prompt", STYLE, "-nfa", "-dtw", ALIGN]), capture_output=True, text=True, timeout=limit)
+    except subprocess.TimeoutExpired:
+        raise Unusable(f"the {step} was not done after {limit} s") from None
+    size = Path(wav).stat().st_size if Path(wav).exists() else 0
+    print(f"whisper: {step}, {size / 32000:.0f} s of sound in {time.monotonic() - began:.0f} s")  # 16 kHz, 16 bit, one channel
     out = Path(f"{out_base}.json")
     if p.returncode != 0 or not out.exists():
         raise Unusable(f"whisper failed: {(p.stderr or '')[-160:]}")
@@ -417,7 +423,7 @@ def scan_all(wav, json_base, model, seconds):
     return out
 
 
-def plan(wav, json_base, headline="", end_of_clip=None, title="", found=None, talk=False, pick=None, margin=None):
+def plan(wav, json_base, headline="", end_of_clip=None, title="", found=None, talk=False, pick=None, margin=None, limit=200):
     """The checked passage of a clip's sound: {start, end, words [(w, a, b)] relative to start, text, p, speech_db, bed_db}, or raises
     Unusable with the reason. Two passes: the scan model hears the whole stretch with the voice detector on and finds the passage; the
     careful model hears only that passage, WIDEN seconds wider, without the detector, and its words and times are the captions and the
@@ -437,7 +443,7 @@ def plan(wav, json_base, headline="", end_of_clip=None, title="", found=None, ta
     a0, b0 = max(units[i]["a"] - WIDEN, 0.0), min(units[j]["b"] + WIDEN + min(units[j]["b"] * 0.25, 45.0), end_of_clip)
     piece = cut(wav, a0, b0, Path(f"{json_base}-piece.wav"))
     floor = sorted(db)[len(db) // 10]
-    doc = transcribe(piece, f"{json_base}-careful", careful, detector=False)
+    doc = transcribe(piece, f"{json_base}-careful", careful, detector=False, limit=limit)
     heard = shifted(segments(doc), a0)
     if aligned(doc):
         heard = [dict(s, a=s["words"][0][1], b=s["words"][-1][2]) if s["words"] else s for s in heard]

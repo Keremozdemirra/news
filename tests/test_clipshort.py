@@ -91,6 +91,21 @@ def frames(level_words, level_pause, segs, seconds, frame=0.05):
     return [level_words if any(x <= k * frame + frame / 2 <= y for x, y in words) else level_pause for k in range(int(seconds / frame))]
 
 
+class Limit(unittest.TestCase):
+    def test_a_pass_over_its_limit_is_named_and_not_a_crash(self):
+        """22 Dec 2026: a passage already judged to be news was lost to a bare TimeoutExpired after 200 s."""
+        seen = {}
+
+        def slow(cmd, **k):
+            seen.update(k)
+            raise C.subprocess.TimeoutExpired(cmd, k["timeout"])
+        with mock.patch.object(C, "whisper_paths", return_value=("/bin/sh", "careful.bin", "scan.bin", "vad.bin")), \
+             mock.patch.object(C.subprocess, "run", side_effect=slow):
+            with self.assertRaisesRegex(C.Unusable, "careful pass was not done after 480 s"):
+                C.transcribe("x.wav", "/tmp/x", detector=False, limit=480)
+        self.assertEqual(seen["timeout"], 480)
+
+
 class Bed(unittest.TestCase):
     def setUp(self):
         # five sentences with a real pause between them: words fill each segment, the pause is 1.2 s
@@ -153,7 +168,7 @@ class Bed(unittest.TestCase):
         scan = {"transcription": speech(0.0, 5, length=5.0, gap=1.2)}
         careful = {"transcription": [seg(french, 0.0, 5.0)] + speech(6.2, 2, length=5.0, gap=1.2)}
 
-        def hear(wav, base, model=None, detector=True):
+        def hear(wav, base, model=None, detector=True, limit=200):
             return scan if model == "small" else careful
         with mock.patch.object(C, "levels", return_value=frames(-20, -50, self.segs, 31)), \
              mock.patch.object(C, "whisper_paths", return_value=("w", "turbo", "small", "v")), \
