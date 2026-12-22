@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-22-0603-3",
+ "batch": "2026-12-22-0603",
+ "n": 3,
+ "created": "2026-12-22T06:03:35+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "UN Security Council Nov 16 2023.jpg",
+   "credit": "Photo: Wikiweeki, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Wikiweeki",
+    "licence": "CC BY 4.0",
+    "file": "UN Security Council Nov 16 2023.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg",
+    "title": "UN Security Council Nov 16 2023",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UN recommends caretaker chief\n\nCatherine Pollard would serve as caretaker secretary-general from January 1. The Security Council made the recommendation Monday after major powers could not agree on a successor despite months of talks.\n\nReported by Al Jazeera; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-22-0603-3\n\nSend this on if you work with the UN or follow diplomacy.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+  "https://www.scmp.com/news/world/article/3378936/un-security-council-picks-caretaker-leader-guterres-successor-search-stalls"
+ ],
+ "headlines": [
+  "UN recommends caretaker chief"
+ ],
+ "share_for": "if you work with the UN or follow diplomacy",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "UN Security Council Nov 16 2023.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "UN Security Council Nov 16 2023.jpg",
+ "score": 9.048,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "British UN official, Under-Secretary-General",
+ "image_query": "United Nations headquarters",
+ "orgs": [
+  "UN Security Council"
+ ],
+ "venue": "United Nations Security Council",
+ "logo_names": [],
+ "dek": "Catherine Pollard would serve as caretaker secretary-general from January 1.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Security Council made the recommendation Monday after major powers could not agree on a successor despite months of talks.",
+ "supported": "e8155cf73e37",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-22T03:52:38+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-22T05:11:45+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+  "https://www.scmp.com/news/world/article/3378936/un-security-council-picks-caretaker-leader-guterres-successor-search-stalls"
+ ],
+ "credit": "Photo: Wikiweeki, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "UN Security Council Nov 16 2023.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Wikiweeki",
+  "licence": "CC BY 4.0",
+  "file": "UN Security Council Nov 16 2023.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg",
+  "title": "UN Security Council Nov 16 2023",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-22T06:03:35+00:00",
+ "story": "",
+ "qa": {
+  "key": "06d4fcc6839f0e977eff997f",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-22T06:04:24+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0201,
+  "attempts": 1,
+  "dry": false
+ }
+}

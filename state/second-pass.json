@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T14:51:40+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T15:22:59+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T15:24:08+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,94 +1187,21 @@
    "checked": 8,
    "held": 6,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T06:00:40+00:00",
+   "checked": 12,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T06:04:22+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-   "headline": "Iran's gaming regulator bans GTA 6 sales",
-   "claim": "H",
-   "text": "The regulator cited violence, nudity and what it called unconventional relationships as unsuitable for children in barring the game's sale.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T10:53:16+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
-   "headline": "Army divers join search for about eight missing miners at India coal mine",
-   "claim": "H",
-   "text": "Army divers join search for about eight missing miners at India coal mine",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T10:53:16+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/politics/article/2026/12/20/authorities-ban-and-block-demonstrations-across-france-protesters-form-small-spontaneous-gatherings_6808771_5.html",
-   "headline": "Paris protesters form small mobile groups",
-   "claim": "H",
-   "text": "Authorities banned and blocked marches across France, and the day passed largely without major incidents despite warnings of a repeat of October 17.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T10:53:16+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
-   "headline": "Army divers join search at India coal mine where explosion killed 50",
-   "claim": "H",
-   "text": "Army divers join search at India coal mine where explosion killed 50",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T11:27:20+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/pakistan-and-india-in-diplomatic-spat-over-border-killing-6727896",
-   "headline": "India summons Pakistani diplomat over border killing",
-   "claim": "H",
-   "text": "India summons Pakistani diplomat over border killing",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T12:07:21+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
-   "headline": "Gulf pipeline expansions will reduce reliance on Strait of Hormuz in 2027",
-   "claim": "H",
-   "text": "Gulf pipeline expansions will reduce reliance on Strait of Hormuz in 2027",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T12:42:54+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-   "headline": "Berkshire Hathaway lifts Delta Air Lines stake above 10%",
-   "claim": "H",
-   "text": "A Friday filing showed Berkshire added over 5 million Delta shares after the third quarter ended on September 30.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T12:42:54+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research",
-   "headline": "Researchers warn DEA ban on five psychedelics could hamper new treatments",
-   "claim": "C",
-   "text": "Researchers warn DEA ban could hamper new treatments",
-   "why": "drops 'five psychedelics', a count the headline states",
-   "verdict": "cover dropped",
-   "at": "2026-12-20T13:23:40+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/pakistan-and-india-in-diplomatic-spat-over-border-killing-6727896",
-   "headline": "India and Pakistan summon diplomats over border killing",
-   "claim": "H",
-   "text": "Each side lodged protests after Pakistan said Indian forces killed an unarmed farmer, while India says the man was an armed intruder carrying narcotics.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T13:23:40+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
-   "headline": "Gulf pipeline expansions to cut Strait of Hormuz reliance in 2027",
-   "claim": "H",
-   "text": "Gulf pipeline expansions to cut Strait of Hormuz reliance in 2027",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T13:23:40+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says",
    "headline": "Chinese prosecutors approve 15 arrests in Harbin sick-pig meat probe",
@@ -3747,6 +3662,90 @@
    "text": "Akasa Air plans IPO between 2028 and 2030, CEO says",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T05:21:02+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/1f036a60-fe7d-4dc8-ac7d-47b6ec0fe20e?syn-25a6b1a6=1",
+   "headline": "Italian agribusiness group explores London IPO of overseas unit",
+   "claim": "C",
+   "text": "Italian agribusiness group explores London IPO",
+   "why": "Drops 'of overseas unit', implying the whole group is listing.",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T06:00:40+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/akasa-air-considering-adding-widebody-aircraft-to-its-fleet-ceo-says-india-s-youngest-airline-could-ipo-before-2030-11797913819479.html",
+   "headline": "Akasa Air considers a new Boeing 737 MAX order within two years",
+   "claim": "H",
+   "text": "Akasa Air considers a new Boeing 737 MAX order within two years",
+   "why": "Source says order 'potentially' includes 737 MAX; headline states it firmly.",
+   "at": "2026-12-22T06:00:40+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "House votes 331-0 to tighten AI chip export limits",
+   "claim": "H",
+   "text": "The chamber's unanimous vote responds to worries that Chinese firms dodge U.S. controls to get chips for training AI, and would require companies to track certain chips.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T06:00:40+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-says-6731186",
+   "headline": "China securities regulator plans AI risk push, state media says",
+   "claim": "H",
+   "text": "The regulator says AI use has raised the danger of data breaches, according to state media.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T06:00:40+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+   "headline": "Iraq orders probe after drone strike on civilian vehicle kills Iranians",
+   "claim": "H",
+   "text": "Iraq orders probe after drone strike on civilian vehicle kills Iranians",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T06:00:40+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/seoul-denies-us-demanded-fair-trade-chiefs-dismissal-over-coupang-6731346",
+   "headline": "South Korea denies US demanded fair trade chief's dismissal over Coupang",
+   "claim": "H",
+   "text": "South Korea denies US demanded fair trade chief's dismissal over Coupang",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T06:00:40+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/d24976d7-72d3-4777-b229-c8b8c14df0c5?syn-25a6b1a6=1",
+   "headline": "Critics accuse Nigeria's APC of using courts on rivals",
+   "claim": "H",
+   "text": "Hundreds of court cases have thrown next month's vote into disarray, and critics say President Tinubu's party aims to weaken opponents.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T06:00:40+00:00"
+  },
+  {
+   "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+   "headline": "Bank of Japan releases indicators for core CPI",
+   "claim": "H",
+   "text": "Bank of Japan releases indicators for core CPI",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T06:00:40+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/1f036a60-fe7d-4dc8-ac7d-47b6ec0fe20e?syn-25a6b1a6=1",
+   "headline": "Italian agribusiness group explores London IPO of overseas unit",
+   "claim": "H",
+   "text": "Italian agribusiness group explores London IPO of overseas unit",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T06:00:40+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+   "headline": "Patriots move back into AFC's No. 7 playoff spot",
+   "claim": "H",
+   "text": "Patriots move back into AFC's No. 7 playoff spot",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T06:04:22+00:00"
   }
  ]
 }

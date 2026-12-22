@@ -9,26 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/": {
-  "at": "2026-12-21T05:30:26+00:00",
-  "n": 5,
-  "why": "repeats recent headline R3"
- },
- "https://www.techmeme.com/261221/p1#a261221p1": {
-  "at": "2026-12-21T05:30:26+00:00",
-  "n": 1,
-  "why": "repeats recent headline R9"
- },
- "https://www.ft.com/content/347c47dd-63f1-4bab-bee3-36730f9a55a6?syn-25a6b1a6=1": {
-  "at": "2026-12-21T05:30:26+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation": {
-  "at": "2026-12-21T05:32:06+00:00",
-  "n": 2,
-  "why": "same event as story 0"
- },
  "https://arxiv.org/abs/2612.26960": {
   "at": "2026-12-21T06:28:47+00:00",
   "n": 3,
@@ -378,5 +358,10 @@
   "at": "2026-12-22T05:22:12+00:00",
   "n": 3,
   "why": "same event as story 0"
+ },
+ "https://www.channelnewsasia.com/business/anthropic-launches-claude-56-models-tighter-safeguards-6730536": {
+  "at": "2026-12-22T06:02:46+00:00",
+  "n": 1,
+  "why": "repeats recent headline R3"
  }
 }

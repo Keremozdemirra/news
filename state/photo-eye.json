@@ -1,53 +1,5 @@
 {
  "cache": {
-  "bc2463bcc8bb9a4c556e": {
-   "ok": true,
-   "why": "Official portrait of the story's named subject, smiling woman in cream blazer, EU flag behind",
-   "file": "Official Portrait of Ursula von der Leyen (3x4 cropped).jpg",
-   "at": "2026-12-10T23:04:14+00:00"
-  },
-  "40355677dae74ff76151": {
-   "ok": true,
-   "why": "Toronto City Hall's twin curved towers and council chamber dome, the institution's own building.",
-   "file": "City Hall Toronto CA 2040 (4026204160).jpg",
-   "at": "2026-12-10T23:04:27+00:00"
-  },
-  "772f0c983423468c923c": {
-   "ok": true,
-   "why": "Anfield stadium interior with red stands and pitch, the story's named ground.",
-   "file": "Anfield stadium in May 2024.jpg",
-   "at": "2026-12-10T23:39:12+00:00"
-  },
-  "2511069e6d18c7c50649": {
-   "ok": true,
-   "why": "Soccer player in pink Orlando Pride bib on pitch; file title identifies Alanna Kennedy, the story's subject.",
-   "file": "Alanna Kennedy (28202540957).jpg",
-   "at": "2026-12-10T23:39:20+00:00"
-  },
-  "bf362577bab41b950158": {
-   "ok": true,
-   "why": "Night view of the Reserve Bank of New Zealand building in Wellington, the institution's own premises.",
-   "file": "Reserve Bank of New Zealand building, Wellington.jpg",
-   "at": "2026-12-11T00:14:45+00:00"
-  },
-  "11f3619e526543882223": {
-   "ok": false,
-   "why": "Snowy car lot with semi-truck and trailer; stadium barely visible, no clear subject.",
-   "file": "Michigan Stadium and Chrysler Arena, Ann Arbor, MI, January 6, 2014.JPG",
-   "at": "2026-12-11T00:16:11+00:00"
-  },
-  "884da5fd7557923b5cb8": {
-   "ok": true,
-   "why": "Distant view of Michigan Stadium with block M and Crisler Center in Ann Arbor, the story's place",
-   "file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
-   "at": "2026-12-11T00:16:18+00:00"
-  },
-  "8188c32ff6f863c52775": {
-   "ok": false,
-   "why": "Protest advert truck with Palantir-out poster before Victoria Tower; a poster, not the contract or company.",
-   "file": "Palantir Out of the NHS, Victoria Tower 2026-11-12.jpg",
-   "at": "2026-12-11T00:49:54+00:00"
-  },
   "21639e68f0062ef113ea": {
    "ok": true,
    "why": "Government Offices Great George Street, HM Treasury's Westminster home, shown as a street view of the building.",
@@ -8999,6 +8951,54 @@
    "why": "U.S. Capitol building, the House's own institution building, clear daytime exterior view",
    "file": "U.S. Capitol east front in 2020.jpg",
    "at": "2026-12-22T05:21:31+00:00"
+  },
+  "abfd7d8573ee3e99a34b": {
+   "ok": false,
+   "why": "Cherry blossom trees and strollers dominate; the Capitol dome is a tiny background detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-22T06:00:55+00:00"
+  },
+  "64919c530882e7175c64": {
+   "ok": true,
+   "why": "U.S. Capitol east front, the House's own building, in clear daylight",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-22T06:01:04+00:00"
+  },
+  "657d6c77b7bf54289273": {
+   "ok": true,
+   "why": "The UN Security Council chamber, the institution's own meeting room, with its mural and horseshoe table.",
+   "file": "UN Security Council Nov 16 2023.jpg",
+   "at": "2026-12-22T06:01:23+00:00"
+  },
+  "cbde6b7067084b89ee8e": {
+   "ok": false,
+   "why": "Generic EV charging cable plugged into a car; no EU, Korean automaker or parts link.",
+   "file": "EV Type2 Charging Cable.jpg",
+   "at": "2026-12-22T06:02:20+00:00"
+  },
+  "c82e7a450f76ae709fc1": {
+   "ok": false,
+   "why": "People dancing in a large hall in Copenhagen; no Pernod, Carlsberg branding or India link.",
+   "file": "African dance in Carlsberg City District - panoramio.jpg",
+   "at": "2026-12-22T06:02:36+00:00"
+  },
+  "e7c8780839f16699e432": {
+   "ok": true,
+   "why": "Copper brewhouse kettles at Carlsberg's own brewery in Copenhagen, a company the story names.",
+   "file": "Carlsberg - Jacobsen - panoramio (1).jpg",
+   "at": "2026-12-22T06:02:44+00:00"
+  },
+  "1ca910b935d4193fc611": {
+   "ok": true,
+   "why": "The Europa building in Brussels, seat of the Council of the EU, shown from below.",
+   "file": "Bruxelles - Europa building (23191466719).jpg",
+   "at": "2026-12-22T06:03:10+00:00"
+  },
+  "89353860d5842143b313": {
+   "ok": true,
+   "why": "Europa building in Brussels, the Council of the EU's own seat",
+   "file": "Bruxelles - Europa building (23476970611).jpg",
+   "at": "2026-12-22T06:03:54+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 34,
-   "refused": 13,
+   "calls": 42,
+   "refused": 16,
    "error": 0
   }
  }

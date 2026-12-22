@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-22-0603-1",
+ "batch": "2026-12-22-0603",
+ "n": 1,
+ "created": "2026-12-22T06:03:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 18% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hong Kong brokers see unauthorized client trades, SFC says\n\nA Monday SFC circular says the unauthorized trades turned up in December and urges firms to tighten their cybersecurity controls. The Straits Times counts 13 brokers, and says both the regulator and the exchange are investigating.\n\nReported by The Straits Times; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-22-0603-1\n\nSend this on if you use Hong Kong brokers or run one.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/hk-regulator-exchange-probe-unauthorised-trades-at-13-brokers-report"
+ ],
+ "links": [
+  "https://www.scmp.com/business/banking-finance/article/3378889/string-hong-kong-brokers-suffer-unauthorised-trades-amid-cyberattacks-sfc",
+  "https://www.straitstimes.com/business/hk-regulator-exchange-probe-unauthorised-trades-at-13-brokers-report"
+ ],
+ "headlines": [
+  "Hong Kong brokers see unauthorized client trades, SFC says"
+ ],
+ "share_for": "if you use Hong Kong brokers or run one",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.589,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Securities and Futures Commission"
+ ],
+ "venue": "Securities and Futures Commission",
+ "logo_names": [],
+ "dek": "A Monday SFC circular says the unauthorized trades turned up in December and urges firms to tighten their cybersecurity controls.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Straits Times counts 13 brokers, and says both the regulator and the exchange are investigating. The SFC named neither the brokerages nor the sums involved.",
+ "supported": "290ed79c0917",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-21T13:41:01+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-22T05:27:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 25,
+    "s": "13",
+    "quote": "HK regulator, exchange probe unauthorised trades at 13 brokers: Report.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/hk-regulator-exchange-probe-unauthorised-trades-at-13-brokers-report",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.straitstimes.com/business/hk-regulator-exchange-probe-unauthorised-trades-at-13-brokers-report",
+  "https://www.scmp.com/business/banking-finance/article/3378889/string-hong-kong-brokers-suffer-unauthorised-trades-amid-cyberattacks-sfc"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T06:03:23+00:00",
+ "story": ""
+}

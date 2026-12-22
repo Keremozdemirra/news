@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-22-0603-2",
+ "batch": "2026-12-22-0603",
+ "n": 2,
+ "created": "2026-12-22T06:03:29+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China securities regulator plans AI risk push, state media says\n\nThe regulator says AI use has raised the danger of data breaches, according to state media.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-22-0603-2\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-says-6731186"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYThtRzVFWEl0UFNIOTRkdHFONmIxQWlYaG9YTk1wUTRYMWN3NHA3bWhWSGU2UjdkSmhpQm1acXgtQ1M2aWczbUVocGJSTGlKSVpIRTNnUkl3OE5tNlhLSlNGSFVIQkdSZ1FTQXVTWVF2LXVXTy03VktlclhfNlFxaUFmdkhKN19kbHZrREgzem9qa0VIX3VXSWhScFdtYmZteEhyc29TX3dIZFA0aElmV2dNdjhGWE9xMjFQM2JBaVBuaVpmZ3VnSEdR?oc=5",
+  "https://www.channelnewsasia.com/east-asia/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-says-6731186",
+  "https://www.straitstimes.com/asia/east-asia/chinas-securities-regulator-vows-to-step-up-efforts-against-ai-risks-state-media-says"
+ ],
+ "headlines": [
+  "China securities regulator plans AI risk push, state media says"
+ ],
+ "cover": "China regulator plans AI risk push, state media says",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.32,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "China Securities Regulatory Commission",
+ "logo_names": [],
+ "dek": "The regulator says AI use has raised the danger of data breaches, according to state media.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "ae5b04468b43",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "Reuters",
+   "2026-12-22T03:48:55+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-22T04:42:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-22T04:50:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-says-6731186",
+  "https://www.straitstimes.com/asia/east-asia/chinas-securities-regulator-vows-to-step-up-efforts-against-ai-risks-state-media-says"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T06:03:29+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
