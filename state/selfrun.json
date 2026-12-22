@@ -179,6 +179,12 @@
    "kind": "failed",
    "source": "token:secrets_pat",
    "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
+  },
+  {
+   "at": "2026-12-22T04:54:15+00:00",
+   "kind": "healed",
+   "source": "watchdog",
+   "what": "publish had not completed (21 min ago); started it"
   }
  ]
 }
