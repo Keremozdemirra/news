@@ -158,5 +158,21 @@
   "seconds": 8.0
  },
  "web_at": "2026-12-22T20:20:31+00:00",
- "web_reason": "qa gate: other: The photo is CC BY 4.0 and the look rules say the caption carries the credit, but the caption has no 'Photo: Dan McCue, CC BY 4.0, via Wikimedia Commons' line, and the picture shows no credit e"
+ "web_reason": "qa gate: other: The photo is CC BY 4.0 and the look rules say the caption carries the credit, but the caption has no 'Photo: Dan McCue, CC BY 4.0, via Wikimedia Commons' line, and the picture shows no credit e",
+ "metrics": {
+  "threads": {
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-22T23:02:27+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-22T23:02:31+00:00"
+  }
+ }
 }

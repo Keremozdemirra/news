@@ -117,5 +117,18 @@
    "format": "image",
    "alt": "China's He Lifeng tells Japanese business group trade needs trust"
   }
+ },
+ "metrics": {
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-22T23:02:30+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-22T23:02:31+00:00"
+  }
  }
 }
