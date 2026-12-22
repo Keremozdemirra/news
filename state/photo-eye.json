@@ -1,65 +1,5 @@
 {
  "cache": {
-  "3d4f8c2924de9de27d12": {
-   "ok": false,
-   "why": "Generic Shanghai skyline from the Bund; no OpenAI link, only a stand-in cityscape.",
-   "file": "Shanghai skyline from the bund.jpg",
-   "at": "2026-12-11T11:33:23+00:00"
-  },
-  "263a610b70bfb9d42f62": {
-   "ok": false,
-   "why": "Generic Shanghai skyline with Oriental Pearl Tower; no OpenAI link, only a stand-in.",
-   "file": "Shanghai skyline waterfront pudong 5166168 69 70.jpg",
-   "at": "2026-12-11T11:33:32+00:00"
-  },
-  "04f6b10f68cc9ec97385": {
-   "ok": false,
-   "why": "Generic Shanghai skyline of apartment towers and rooftops; no OpenAI link or relevant subject.",
-   "file": "Shanghai Skyline 2012.jpg",
-   "at": "2026-12-11T11:33:37+00:00"
-  },
-  "722943b8caa7c0ec66c0": {
-   "ok": false,
-   "why": "Generic Shanghai skyline at dusk; no OpenAI building, product, or signage shown.",
-   "file": "Shanghai skyline unsplash.jpg",
-   "at": "2026-12-11T11:33:41+00:00"
-  },
-  "2bd357496efed174a7c6": {
-   "ok": true,
-   "why": "Bank of England building at night, lit and recognisable, the institution's own premises.",
-   "file": "Bank of England building at night 2009-01-29.jpg",
-   "at": "2026-12-11T11:34:02+00:00"
-  },
-  "80d955db7a36b4ad6315": {
-   "ok": false,
-   "why": "Fugro Orca, a Fugro-branded survey drone in a Dutch port, not UFORCE or Ukraine.",
-   "file": "Fugro Orca MMSI 232034242 Unmanned Surface Vehicle (USV) (53234226391).jpg",
-   "at": "2026-12-11T11:34:25+00:00"
-  },
-  "3cd1b2a97d52ee9f280e": {
-   "ok": false,
-   "why": "Red uncrewed vessel clearly branded Fugro, a different company from UFORCE; not a Ukrainian combat drone.",
-   "file": "Fugro Orca MMSI 232034242 Unmanned Surface Vehicle (USV) (53233357917).jpg",
-   "at": "2026-12-11T11:34:32+00:00"
-  },
-  "6c3208b40ef0ef550891": {
-   "ok": false,
-   "why": "Unnamed IMF deputy director at an Afghanistan conference podium; not the story's named person or IMF head, and unrelated to Nepal.",
-   "file": "International Monetary Fund Deputy Director, Adnam Mazarei (15942569221).jpg",
-   "at": "2026-12-11T11:34:44+00:00"
-  },
-  "2399f6224d59c9bb2758": {
-   "ok": true,
-   "why": "IMF headquarters building in Washington, the institution's own building, matching the story's subject.",
-   "file": "IMF building HR.jpg",
-   "at": "2026-12-11T11:34:48+00:00"
-  },
-  "28074f0f1aa73fab65f2": {
-   "ok": false,
-   "why": "Generic Bangkok skyline along the Chao Phraya river; no AWR property or company link visible.",
-   "file": "Chao Phraya River and Bangkok skyline (267).jpg",
-   "at": "2026-12-11T11:35:03+00:00"
-  },
   "4d1f3d8eb3bfda660c44": {
    "ok": false,
    "why": "Generic Bangkok skyline at sunset with a floodlight tower; not AWR's properties.",
@@ -8999,6 +8939,66 @@
    "why": "United Trinity statue outside Old Trafford, Manchester United's ground, which the story names",
    "file": "Outside Old Trafford (51398555412).jpg",
    "at": "2026-12-22T19:55:16+00:00"
+  },
+  "1eda9aba3bf32b27e4dd": {
+   "ok": true,
+   "why": "U.S. Capitol building, home of the Senate, the institution the story concerns.",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-22T20:48:41+00:00"
+  },
+  "383de24e1c26f6326973": {
+   "ok": true,
+   "why": "US Capitol building, East Front Senate side, the institution's own building",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-22T20:48:48+00:00"
+  },
+  "405da47d1dcee90f5957": {
+   "ok": true,
+   "why": "US Capitol dome, the Senate's home building, matching the Senate Armed Services Committee story.",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-22T20:48:55+00:00"
+  },
+  "d0e275bd0056419b9392": {
+   "ok": true,
+   "why": "U.S. Capitol east front, the building where the Senate sits; plain but correct.",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-22T20:49:03+00:00"
+  },
+  "43e9551d9a7e5919a831": {
+   "ok": true,
+   "why": "U.S. Capitol dome, the Senate's own building, matching the story's institution.",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-22T20:49:10+00:00"
+  },
+  "c843d734bed17cf39ada": {
+   "ok": true,
+   "why": "US Capitol dome with American flag; the Senate's home institution building",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-22T20:49:16+00:00"
+  },
+  "4aa9fd2d0c7e44143634": {
+   "ok": true,
+   "why": "West Front of the US Capitol, home of the Senate, at sunset.",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-22T20:49:23+00:00"
+  },
+  "1d385e63bdbf4c78111a": {
+   "ok": true,
+   "why": "US Capitol dome at dusk, the Senate's home institution building, clearly visible.",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-22T20:49:30+00:00"
+  },
+  "ffc65e399f3482c6ac7e": {
+   "ok": true,
+   "why": "US Capitol dome, the building where the Senate sits, on a clear day.",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-22T20:49:37+00:00"
+  },
+  "7260956a90ccd31afb28": {
+   "ok": true,
+   "why": "The US Capitol dome and east front, the building where the Senate sits.",
+   "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
+   "at": "2026-12-22T20:49:47+00:00"
   }
  },
  "days": {
@@ -9063,9 +9063,9 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 120,
+   "calls": 131,
    "refused": 39,
-   "error": 1
+   "error": 2
   }
  }
 }

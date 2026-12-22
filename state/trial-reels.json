@@ -2648,7 +2648,7 @@
    "permalink": "https://www.instagram.com/reel/DhDEGgsg9VR/",
    "published": "2026-12-17T11:24:00+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-21T06:40:45+00:00"
+   "metrics_at": "2026-12-22T20:53:43+00:00"
   },
   {
    "id": "2026-12-17-1318-trial-2026-12-16-2001-1",
@@ -3395,7 +3395,7 @@
    "permalink": "https://www.instagram.com/reel/DhGO7QZhSSs/",
    "published": "2026-12-18T16:55:51+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-21T06:40:45+00:00"
+   "metrics_at": "2026-12-22T20:53:43+00:00"
   },
   {
    "id": "2026-12-18-1856-trial-2026-12-17-1700-1",
@@ -4198,7 +4198,7 @@
    "permalink": "https://www.instagram.com/reel/DhLrzo_tfIg/",
    "published": "2026-12-20T19:44:53+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-21T06:40:45+00:00"
+   "metrics_at": "2026-12-22T20:53:43+00:00"
   },
   {
    "id": "2026-12-21-0631-trial-2026-12-20-1848-2",
@@ -5148,7 +5148,81 @@
    "mode": "normal",
    "media_id": "18178011175510876",
    "permalink": "https://www.instagram.com/reel/DhQtsb5zQp7/",
-   "published": "2026-12-22T18:36:50+00:00"
+   "published": "2026-12-22T18:36:50+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-22T20:53:43+00:00"
+  },
+  {
+   "id": "2026-12-22-2042-trial-2026-12-22-1646-2",
+   "post": "2026-12-22-1646-2",
+   "built": "2026-12-22T20:42:53+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 7.06,
+    "parts": {
+     "importance": 1.96,
+     "breaking": 1.5,
+     "people": 1.0,
+     "complexity": 0.6,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 5,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Sen. Jack Reed calls Pete Hegseth to testify on Iran war in January\n\nJack Reed · Politics\n\nDemocrat Jack Reed will chair the Senate Armed Services Committee and has called Defense Secretary Pete Hegseth to testify in January. Thousands have been killed since the Trump administration and Israel launched the war in February.\n\nReported by CNBC; The Guardian.\nFull article and sources: boardread.news/s/2026-12-22-1646-2\nPhotos: Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; Jomar Thomas jmrthms, CC0, via Wikimedia Commons; dbking, CC BY 2.0, via Wikimedia Commons, edited; Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons, edited; USCapitol, Public domain, via Wikimedia Commons. Archive photos from before this event. Voice: AI.\n\nSend this on if you follow US defense policy or the Iran war.\n\n#jackreed #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 18.58,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 18.58,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.01,
+      0
+     ],
+     [
+      4.01,
+      7.21,
+      2
+     ],
+     [
+      7.21,
+      10.4,
+      1
+     ],
+     [
+      10.4,
+      14.75,
+      4
+     ],
+     [
+      14.75,
+      18.58,
+      6
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic2.jpg",
+     "photo:pic1.jpg",
+     "photo:pic4.jpg",
+     "photo:pic6.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-22T20:53:43+00:00",
+   "mode": "normal",
+   "media_id": "18040747931893780",
+   "permalink": "https://www.instagram.com/reel/DhQ9R4Yqg9t/",
+   "published": "2026-12-22T20:53:43+00:00"
   }
  ],
  "set_aside": {
