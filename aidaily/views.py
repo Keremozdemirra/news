@@ -458,7 +458,7 @@ def edition_pages(rows, m, day):
         if im and cls == "x" and S.fit(p, True, ratio)[2] != ratio:
             # a face does not fit a wide strip, and the page has no room for a tall one under the headline: the portrait stands beside it
             im, side = S.photo_img(p, True, "3/4", fixed=True, sizes=paper), " side"
-        return (f'<div class="a{side}"><div class="m">{E(S.topic(p))} &middot; {S.hhmm(p["published"])}</div>{im}<h3 class="{cls}"><a href="{S.href(p)}">{E(p["headlines"][0])}</a></h3>'
+        return (f'<div class="a{side}"><div class="m">{E(S.topic(p))} &middot; {S.hhmm(p["published"])}</div>{im}<h3 class="{cls}" aria-level="2"><a href="{S.href(p)}">{E(p["headlines"][0])}</a></h3>'
                 + (f'<p>{E(p.get("dek", ""))}</p>' if dek else "") + "</div>")
 
     def page(n, sect, inner):

@@ -35,7 +35,7 @@ from email.utils import format_datetime
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import desk, diff, explainers, focus, history, markets, outlets, provenance, seo, trust
+from . import desk, diff, explainers, focus, history, markets, outlets, piccache, provenance, seo, trust
 
 E = lambda s: html.escape(s or "", quote=True)  # noqa: E731
 # DESK_SITE_URL builds the same pages for another address (a local preview, a staging host) without touching desk.json
@@ -1047,12 +1047,14 @@ def crop_image(photo, dest, w, h, at=None, size=None):
     and on the desk's Mac. False when the cut fails: the article still builds."""
     px, py = focus.position(at or focus.PRIOR_SCENE, size or focus.jpeg_size(photo) or (w, h), w / h)
     vf = f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}:(iw-{w})*{px:.4f}:(ih-{h})*{py:.4f}"
-    try:
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(photo), "-vf", vf, "-q:v", "3", str(dest)],
-                       check=True, capture_output=True, timeout=60)
-    except (OSError, subprocess.SubprocessError):
-        return False
-    return True
+    def draw():
+        try:
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(photo), "-vf", vf, "-q:v", "3", str(dest)],
+                           check=True, capture_output=True, timeout=60)
+        except (OSError, subprocess.SubprocessError):
+            return False
+        return True
+    return piccache.make(dest, ("crop", Path(photo), vf), draw)
 
 
 def og_image(photo, dest, at=None, size=None):
@@ -1121,14 +1123,18 @@ def share_card(p, photo, dest):
     from . import render
     dest = Path(dest)
     png = dest.with_suffix(".png")
-    try:
-        render.shoot(card_html(p, photo.resolve() if photo else None), png, OG_W, OG_H)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(png), "-q:v", "3", str(dest)], check=True, capture_output=True, timeout=60)
-    except (OSError, subprocess.SubprocessError):
-        return False
-    finally:
-        png.unlink(missing_ok=True)
-    return dest.exists()
+    page_ = card_html(p, photo.resolve() if photo else None)
+
+    def draw():
+        try:
+            render.shoot(page_, png, OG_W, OG_H)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(png), "-q:v", "3", str(dest)], check=True, capture_output=True, timeout=60)
+        except (OSError, subprocess.SubprocessError):
+            return False
+        finally:
+            png.unlink(missing_ok=True)
+        return dest.exists()
+    return piccache.make(dest, ("card", page_, *([Path(photo)] if photo else [])), draw)
 
 
 def photo_alt(p):
@@ -1175,8 +1181,13 @@ def webp_set(photo, folder, pid, quality=70):
             done = []
             for w in WEBP_WIDTHS:
                 x = min(w, im.width)  # the first width past the photo's own holds the photo at full size, then stop
-                small = im.resize((x, round(im.height * x / im.width)), Image.LANCZOS) if x < im.width else im
-                small.save(folder / f"{pid}-{w}.webp", "WEBP", quality=quality, method=4)
+                dest = folder / f"{pid}-{w}.webp"
+
+                def draw():
+                    small = im.resize((x, round(im.height * x / im.width)), Image.LANCZOS) if x < im.width else im
+                    small.save(dest, "WEBP", quality=quality, method=4)
+                    return True
+                piccache.make(dest, ("webp", Path(photo), x, quality), draw)
                 done.append(w)
                 if w >= im.width:
                     break
@@ -1187,10 +1198,14 @@ def webp_set(photo, folder, pid, quality=70):
 
 def resized(photo, dest, width):
     """The photo at a page-sized width (a 1400 px original is 400-600 KB). Falls back to the original."""
-    try:
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(photo), "-vf", f"scale='min({width},iw)':-2", "-q:v", "4", str(dest)],
-                       check=True, capture_output=True, timeout=60)
-    except (OSError, subprocess.SubprocessError):
+    def draw():
+        try:
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(photo), "-vf", f"scale='min({width},iw)':-2", "-q:v", "4", str(dest)],
+                           check=True, capture_output=True, timeout=60)
+        except (OSError, subprocess.SubprocessError):
+            return False
+        return True
+    if not piccache.make(dest, ("page", Path(photo), width), draw):
         shutil.copy(photo, dest)
 
 
@@ -2051,6 +2066,9 @@ def build(out=desk.HERE / "_site", page_cards=False):
     for p in shown:
         if not p.get("_og") and card(p):
             p["_og"] = True
+    if piccache.folder():
+        got = piccache.sweep()
+        print(f"site: pictures {got['kept']} kept from the last build, {got['made']} drawn")
     global MARKETS
     # DESK_SITE_OFFLINE=1 builds from the last good copy of the rates without touching the network (tests, a plane)
     MARKETS = markets.load(live=os.environ.get("DESK_SITE_OFFLINE") != "1")

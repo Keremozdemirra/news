@@ -32,7 +32,8 @@ jobs:
     permissions:
       contents: read
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    # 12 was too short once the archive grew: the last green run was on 2026-12-14, later ones were cut off during the build
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -54,10 +55,17 @@ jobs:
       - name: Media branch (photos on the pages)
         continue-on-error: true
         run: scripts/media.sh pull
+      # the pictures the site build stored (site.yml); read only, so a check never writes what the live build uses
+      - name: Pictures of the last build
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/site-pictures
+          key: site-pictures-v1-read
+          restore-keys: site-pictures-v1-
       - name: Build the site, offline (the last good rates, no network for data)
         env:
           DESK_SITE_OFFLINE: "1"
-        run: python3 -m aidaily site
+        run: DESK_PIC_CACHE="$HOME/site-pictures" python3 -m aidaily site
       - name: Links and assets
         run: python3 scripts/linkcheck.py _site
       - name: Key pages, both sizes, both themes
