@@ -1,9 +1,4 @@
 {
- "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding": {
-  "at": "2026-12-21T13:38:51+00:00",
-  "n": 1,
-  "why": "repeats recent headline R22"
- },
  "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-21T15:31:56+00:00",
   "n": 1,
@@ -23,21 +18,6 @@
   "at": "2026-12-21T16:06:13+00:00",
   "n": 5,
   "why": "repeats recent headline R47"
- },
- "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-21T13:03:44+00:00",
-  "n": 3,
-  "why": "repeats recent headline R36"
- },
- "https://businessday.ng/news-2/article/fg-targets-may-2027-completion-of-enugu-onitsha-expressway-rehabilitation/": {
-  "at": "2026-12-21T13:03:44+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.cnbc.com/2026/12/21/scotts-miracle-gro-underperformed-in-2026-jpmorgan-says-its-a-buy.html": {
-  "at": "2026-12-21T13:03:44+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
  },
  "https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-video": {
   "at": "2026-12-21T14:14:13+00:00",
@@ -338,5 +318,10 @@
   "at": "2026-12-22T12:58:33+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-22T14:05:26+00:00",
+  "n": 1,
+  "why": "same event as story 1"
  }
 }

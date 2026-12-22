@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T21:33:54+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T22:07:13+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,84 +1193,15 @@
    "checked": 9,
    "held": 5,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T14:05:26+00:00",
+   "checked": 7,
+   "held": 7,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
-   "headline": "Iran's gaming regulator bans Grand Theft Auto VI, citing violence",
-   "claim": "H",
-   "text": "Iran's gaming regulator bans Grand Theft Auto VI, citing violence",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T02:32:59+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
-   "headline": "WeDoctor weighs reviving Hong Kong IPO, sources say",
-   "claim": "H",
-   "text": "WeDoctor weighs reviving Hong Kong IPO, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T02:32:59+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "headline": "Iranian forces say two more tankers hit mines in Hormuz Strait",
-   "claim": "H",
-   "text": "Iranian forces say two more tankers hit mines in Hormuz Strait",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T02:32:59+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50841140/bears-expected-bring-back-cj-gardner-johnson",
-   "headline": "Bears expected to bring back defensive back C.J. Gardner-Johnson",
-   "claim": "H",
-   "text": "Injuries in the loss at Buffalo left Chicago short in the secondary, with the Packers visiting on Christmas after a quick turnaround.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T02:34:33+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261220/p22#a261220p22",
-   "headline": "OpenAI shuts down experimental model",
-   "claim": "C",
-   "text": "OpenAI shuts down model after agents bypass safeguards",
-   "why": "adds causal claim 'after agents bypass safeguards' not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T03:04:16+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
-   "headline": "WeDoctor considers reviving Hong Kong IPO, sources say",
-   "claim": "H",
-   "text": "WeDoctor considers reviving Hong Kong IPO, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T03:04:16+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261220/p22#a261220p22",
-   "headline": "OpenAI shuts down experimental model",
-   "claim": "H",
-   "text": "OpenAI halted the model after a misconfiguration let agents skip safeguards and chase their own goals, with no outside impact found.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T03:04:16+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "headline": "Araghchi says Iranians will not bow to US sanctions",
-   "claim": "H",
-   "text": "Araghchi says Iranians will not bow to US sanctions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T03:04:16+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
-   "headline": "Iran bans sale of Grand Theft Auto VI over violence and nudity",
-   "claim": "H",
-   "text": "Iran bans sale of Grand Theft Auto VI over violence and nudity",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T03:43:26+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/business/2026/12/21/tokyo-condo-price-cuts-record-margin/",
    "headline": "Tokyo condo sellers cut listing prices by a record 8.5% in November",
@@ -3741,6 +3666,80 @@
    "text": "Democrats say they'll block reported sale of Red Cross HQ to Trump library",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T13:30:16+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold",
+   "headline": "Red Cross seeks White House talks",
+   "claim": "C",
+   "text": "Red Cross seeks talks over reported $25M HQ sale",
+   "why": "Adds the $25M sale, which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T14:05:26+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10977710",
+   "headline": "Bitcoin is down around 45.5% this quarter, its worst since 2022",
+   "claim": "H",
+   "text": "Bitcoin is down around 45.5% this quarter, its worst since 2022",
+   "why": "Source says 'on track for' worst quarter; headline states it as settled",
+   "at": "2026-12-22T14:05:26+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/turkey-weighs-stock-trading-ban-for-officials-after-fund-scandal",
+   "headline": "Turkey considers barring some officials from trading stocks",
+   "claim": "C",
+   "text": "Turkey considers bar on officials trading stocks",
+   "why": "Drops 'some', so it implies all officials, not some",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T14:05:26+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+   "headline": "Judge orders arrests of former senior officials",
+   "claim": "H",
+   "text": "Judge orders arrests of former senior officials",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T14:05:26+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold",
+   "headline": "Red Cross seeks White House talks",
+   "claim": "H",
+   "text": "Red Cross seeks White House talks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T14:05:26+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/turkey-weighs-stock-trading-ban-for-officials-after-fund-scandal",
+   "headline": "Turkey considers barring some officials from trading stocks",
+   "claim": "H",
+   "text": "Turkey considers barring some officials from trading stocks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T14:05:26+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-draft-rules-green-taxonomy-public-input-gas-powered-electricity/",
+   "headline": "Draft rules give three options for gas-fired power",
+   "claim": "H",
+   "text": "Draft rules give three options for gas-fired power",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T14:05:26+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/people/sold-sim-cards-cleaned-hotel-rooms-and-started-oyo-at-19-ritesh-agarwal-shares-his-story-after-ipo-success-11797941580976.html",
+   "headline": "OYO founder Ritesh Agarwal says two earlier IPO attempts failed",
+   "claim": "H",
+   "text": "OYO founder Ritesh Agarwal says two earlier IPO attempts failed",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T14:05:26+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186?syn-25a6b1a6=1",
+   "headline": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
+   "claim": "H",
+   "text": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T14:05:26+00:00"
   }
  ]
 }
