@@ -156,5 +156,16 @@
  "video_shape_tried": "card",
  "published": "2026-12-22T14:46:52+00:00",
  "media_id": "17868673725692098",
- "permalink": "https://www.instagram.com/p/DhQTMO_mi5X/"
+ "permalink": "https://www.instagram.com/p/DhQTMO_mi5X/",
+ "platforms": {
+  "threads": {
+   "id": "17907699537673597",
+   "url": "https://www.threads.com/@boardread/post/DhQdxx_mrey",
+   "at": "2026-12-22T16:19:57+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18082705253753732"
+   }
+  }
+ }
 }
