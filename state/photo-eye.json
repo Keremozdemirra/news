@@ -1,23 +1,5 @@
 {
  "cache": {
-  "02c245265daab0c8c957": {
-   "ok": false,
-   "why": "Small USAF helicopter over a Tokyo cemetery and heliport; generic stand-in, not Platform One.",
-   "file": "US Air Force helicopter taking off from Roppongi.jpg",
-   "at": "2026-12-10T19:27:24+00:00"
-  },
-  "6ddb8220fd4a4732938d": {
-   "ok": false,
-   "why": "Generic USAF Dornier 328 aircraft at Larnaca; story is about Platform One software, not this plane.",
-   "file": "01 United States Air Force, Dornier Do-328-110, Larnaca, Cyprus.jpg",
-   "at": "2026-12-10T19:27:38+00:00"
-  },
-  "36fa2ceac04fbf1423a6": {
-   "ok": false,
-   "why": "Civil Air Patrol-USAF emblem: a different organisation, an auxiliary, not the Air Force itself or Platform One.",
-   "file": "Civil Air Patrol-United States Air Force Emblem.jpg",
-   "at": "2026-12-10T19:27:46+00:00"
-  },
   "909ee4ee044f38b2abcc": {
    "ok": true,
    "why": "New York City subway platform with train, matching the story's subway killing setting; plain but relevant.",
@@ -8999,6 +8981,24 @@
    "why": "Cherry blossoms and strollers dominate; the Capitol dome is a tiny background detail.",
    "file": "Capitol and Blossoms (3378311493).jpg",
    "at": "2026-12-22T01:10:01+00:00"
+  },
+  "6de49f860e4a87c87993": {
+   "ok": true,
+   "why": "U.S. Capitol dome, the House of Representatives' home building, against blue sky",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-22T01:48:56+00:00"
+  },
+  "e273b3ce6f9d86379fdf": {
+   "ok": false,
+   "why": "Snowy lot with semi-trucks and a trailer beside Crisler Center; no stadium, player or story subject.",
+   "file": "Michigan Stadium and Chrysler Arena, Ann Arbor, MI, January 6, 2014.JPG",
+   "at": "2026-12-22T01:49:58+00:00"
+  },
+  "6f05661c7d9d1e433b52": {
+   "ok": true,
+   "why": "Distant view of Michigan Stadium and Crisler Arena with the Michigan M sign, Ann Arbor",
+   "file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
+   "at": "2026-12-22T01:50:14+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 9,
-   "refused": 3,
+   "calls": 12,
+   "refused": 4,
    "error": 0
   }
  }

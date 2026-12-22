@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-22-0149-1",
+ "batch": "2026-12-22-0149",
+ "n": 1,
+ "created": "2026-12-22T01:49:21+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia warns a second wave of cyberattacks could come\n\nBurke gave the warning on Tuesday, after scores of companies were hit alongside his department. More than 90 Australian organisations have suffered cyber incidents in December.\n\nReported by South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-22-0149-1\n\nSend this on if you run a business or bank in Australia.\n\n#cybersecurity #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/australasia/article/3378915/australia-warns-hacked-data-could-power-next-wave-cyberattacks"
+ ],
+ "links": [
+  "https://www.scmp.com/news/asia/australasia/article/3378915/australia-warns-hacked-data-could-power-next-wave-cyberattacks",
+  "https://www.straitstimes.com/asia/australianz/australia-warns-second-wave-of-cyberattacks-could-be-coming"
+ ],
+ "headlines": [
+  "Australia warns a second wave of cyberattacks could come"
+ ],
+ "cover": "Australia warns second wave of cyberattacks could come",
+ "share_for": "if you run a business or bank in Australia",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.008,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Australian Minister for Home Affairs, Labor politician",
+ "image_query": "server room",
+ "orgs": [
+  "Woolworths"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Burke gave the warning on Tuesday, after scores of companies were hit alongside his department.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "More than 90 Australian organisations have suffered cyber incidents in December. Cybercriminals have launched waves of attacks in recent weeks. The attacks brought down banking services, stole confidential records and breached government agencies.",
+ "supported": "e33495e966a8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-21T22:55:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-22T00:46:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 10,
+    "s": "90",
+    "quote": "More than 90 Australian organisations have been hit by cyber incidents in …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/australianz/australia-warns-second-wave-of-cyberattacks-could-be-coming",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/asia/australasia/article/3378915/australia-warns-hacked-data-could-power-next-wave-cyberattacks",
+  "https://www.straitstimes.com/asia/australianz/australia-warns-second-wave-of-cyberattacks-could-be-coming"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T01:49:21+00:00",
+ "story": ""
+}

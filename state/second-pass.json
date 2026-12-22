@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T11:53:22+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T11:54:27+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T12:28:41+00:00",
    "checked": 3,
    "held": 3,
@@ -1199,45 +1187,21 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T01:48:26+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T01:49:46+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o?at_medium=RSS&at_campaign=rss",
-   "headline": "Cacace beats Ball on points to keep WBA super-featherweight title",
-   "claim": "C",
-   "text": "Cacace beats Ball to keep WBA super-featherweight title",
-   "why": "drops 'on points' qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T23:48:12+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-   "headline": "Prince William names Sydney host of 2027 Earthshot Prize",
-   "claim": "S1",
-   "text": "Organizers describe the event as a celebration of Australia, New Zealand and the Pacific Islands.",
-   "why": "Source says event is hailed; doesn't attribute it to organizers",
-   "verdict": "line dropped",
-   "at": "2026-12-20T00:22:17+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-   "headline": "Prince William names Sydney host of 2027 Earthshot Prize",
-   "claim": "H",
-   "text": "The awards will celebrate Australia, New Zealand and the Pacific Islands, a region William says faces many of the planet's biggest environmental challenges.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T00:22:17+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
-   "headline": "Canada's Supreme Court says random traffic stops are racial discrimination",
-   "claim": "C",
-   "text": "Canada's Supreme Court says random stops discriminate",
-   "why": "drops 'racial' qualifier; discrimination basis now unspecified",
-   "verdict": "cover dropped",
-   "at": "2026-12-20T00:58:44+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
    "headline": "Canada's Supreme Court says random traffic stops are racial discrimination",
@@ -3752,6 +3716,42 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-22T01:42:34+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "House votes 331-0 to tighten AI chip export rules",
+   "claim": "W",
+   "text": "Companies that export AI chips would have to track certain chips and face greater congressional oversight.",
+   "why": "Adds 'companies that export'; sources say Congress, not companies, face oversight.",
+   "verdict": "line dropped",
+   "at": "2026-12-22T01:48:26+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "House votes 331-0 to tighten AI chip export rules",
+   "claim": "H",
+   "text": "Lawmakers cite Chinese firms dodging U.S. controls to get AI training chips, and the bill would make companies track certain chips.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T01:48:26+00:00"
+  },
+  {
+   "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+   "headline": "Micro1 agrees to buy OpenHands for over $100 million",
+   "claim": "H",
+   "text": "OpenHands, an AI agent startup that raised about $23.4 million, is being bought by the AI training data provider a few months after its funding round.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T01:48:26+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/locksley-moves-to-seal-high-grade-nsw-copper-gold-acquisition-20261222-p61o8i.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Locksley Resources moves to own Iron Duke copper-gold project outright",
+   "claim": "H",
+   "text": "The company is widening its exploration footprint in New South Wales as it moves to secure full ownership of the high-grade project.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T01:48:26+00:00"
   }
  ]
 }

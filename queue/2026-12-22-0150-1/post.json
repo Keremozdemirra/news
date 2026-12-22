@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-22-0150-1",
+ "batch": "2026-12-22-0150",
+ "n": 1,
+ "created": "2026-12-22T01:50:29+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
+   "credit": "Photo: Dwight Burdette, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Dwight Burdette",
+    "licence": "CC BY 3.0",
+    "file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Michigan_Stadium_and_Crisler_Arena%2C_Ann_Arbor%2C_Michigan.JPG",
+    "title": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Michigan quarterback Bryce Underwood enters the transfer portal\n\nMichigan, Bryce Underwood · Sport\n\nMichigan quarterback Bryce Underwood, the No. 1 overall recruit of the 2025 class, is entering the NCAA transfer portal, his agent says. Agent Brandon Grier of Equity Sports gave the news.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-22-0150-1\n\nSend this on if you follow Michigan or the transfer portal.\n\n#michigan #underwood #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/college-football/story/_/id/50850740/michigan-qb-bryce-underwood-entering-transfer-portal"
+ ],
+ "links": [
+  "https://www.cbssports.com/college-football/news/bryce-underwood-michigan-timeline-no-1-recruit-transfer-portal/",
+  "https://www.cbssports.com/college-football/news/bryce-undserwood-transfer-portal-michigan-qb-landing-spots/",
+  "https://www.espn.com/college-football/story/_/id/50850740/michigan-qb-bryce-underwood-entering-transfer-portal",
+  "https://www.espn.com/college-football/story/_/id/50851932/bryce-underwood-michigan-wolverines-six-fits"
+ ],
+ "headlines": [
+  "Michigan quarterback Bryce Underwood enters the transfer portal"
+ ],
+ "cover": "Michigan QB Bryce Underwood enters the transfer portal",
+ "share_for": "if you follow Michigan or the transfer portal",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
+ "score": 8.643,
+ "figure": "",
+ "company": "Michigan",
+ "ticker": null,
+ "person": "Bryce Underwood",
+ "person_role": "American college football quarterback, Michigan",
+ "image_query": "Michigan Stadium",
+ "orgs": [],
+ "venue": "Michigan Stadium",
+ "logo_names": [],
+ "dek": "Michigan quarterback Bryce Underwood, the No. 1 overall recruit of the 2025 class, is entering the NCAA transfer portal, his agent says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Agent Brandon Grier of Equity Sports gave the news. Underwood's early promise at Michigan faded after coaching changes and a midseason benching.",
+ "supported": "c2a83bdf1f2b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-21T22:42:23+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-22T00:51:36+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/college-football/story/_/id/50850740/michigan-qb-bryce-underwood-entering-transfer-portal",
+  "https://www.cbssports.com/college-football/news/bryce-underwood-michigan-timeline-no-1-recruit-transfer-portal/",
+  "https://www.cbssports.com/college-football/news/bryce-undserwood-transfer-portal-michigan-qb-landing-spots/",
+  "https://www.espn.com/college-football/story/_/id/50851932/bryce-underwood-michigan-wolverines-six-fits"
+ ],
+ "credit": "Photo: Dwight Burdette, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Dwight Burdette",
+  "licence": "CC BY 3.0",
+  "file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Michigan_Stadium_and_Crisler_Arena%2C_Ann_Arbor%2C_Michigan.JPG",
+  "title": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-22T01:50:29+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
