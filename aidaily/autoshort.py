@@ -1010,6 +1010,7 @@ def clip_with_sound(post, out_mp4, info=None, build_fn=None):
     except clipshort.NotTheStory as e:
         from . import broll, videodesk
         videodesk._PICKS.pop(post.get("id"), None)
+        videodesk.miss(post.get("id"), clip["id"])
         _FOUND[(post.get("id") or id(post), broll.discover)] = None
         print(f"autoshort: {post.get('id', '')}: {clip['id']} is dropped: {str(e)[:160]}")
         return None, None
