@@ -627,6 +627,16 @@
      "period": "2026-12-23"
     }
    ]
+  },
+  {
+   "at": "2026-12-22T08:42:34+00:00",
+   "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+    "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

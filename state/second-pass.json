@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T17:43:26+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T17:49:42+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T17:50:44+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T08:43:59+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T08:44:27+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "headline": "SpaceX aborts Starship test flight after ground system leak",
-   "claim": "C",
-   "text": "SpaceX aborts Starship test flight after leak",
-   "why": "drops 'ground system' qualifier from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-20T21:37:01+00:00"
-  },
   {
    "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
    "headline": "Arsenal beat Manchester United 3-2 to leave United bottom of the table",
@@ -3743,6 +3734,14 @@
    "text": "Alysson scores twice as Aston Villa beat Chelsea 2-0",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T08:19:53+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
+   "headline": "FT's Monetary Policy Radar team says ECB likely to raise rates again",
+   "claim": "H",
+   "text": "FT's Monetary Policy Radar team says ECB likely to raise rates again",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T08:43:59+00:00"
   }
  ]
 }

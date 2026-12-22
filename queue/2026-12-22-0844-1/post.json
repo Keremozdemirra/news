@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-22-0844-1",
+ "batch": "2026-12-22-0844",
+ "n": 1,
+ "created": "2026-12-22T08:44:17+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK borrows £8.7bn in November, below forecasts\n\nBorrowing came in under the £10.2bn City economists forecast, keeping Chancellor John Healey on course for his budget. Global interest rates fell, and debt payments on the state-backed student loans scheme were lower.\n\nReported by BBC; The Guardian.\nFull article and sources: boardread.news/s/2026-12-22-0844-1\n\nSend this on if you follow UK public finances.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons"
+ ],
+ "headlines": [
+  "UK borrows £8.7bn in November, below forecasts"
+ ],
+ "share_for": "if you follow UK public finances",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "Government Offices Great George Street - Westminster.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Government Offices Great George Street - Westminster.jpg",
+ "score": 9.089,
+ "figure": "£8.7bn",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "British Chancellor of the Exchequer",
+ "image_query": "HM Treasury building",
+ "orgs": [
+  "Office for National Statistics"
+ ],
+ "venue": "HM Treasury",
+ "logo_names": [],
+ "dek": "Borrowing came in under the £10.2bn City economists forecast, keeping Chancellor John Healey on course for his budget.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Global interest rates fell, and debt payments on the state-backed student loans scheme were lower. Official data show economic growth has been revised down.",
+ "supported": "0d7b7014d4d5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-22T08:05:14+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-22T08:12:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 11,
+    "s": "£8.7bn",
+    "quote": "ONS reports figure of £8.7bn for last month …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 28,
+    "s": "£10.2bn",
+    "quote": "… for last month, much lower than £10.2bn forecast by City economists Business …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "UK borrows £8.7bn in November, below forecasts",
+  "figure": "£8.7bn",
+  "rows": [
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+    "span": "Official data show the government borrowed £8.7bn last month",
+    "figure": "£8.7bn",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+    "span": "ONS reports figure of £8.7bn for last month",
+    "figure": "£8.7bn",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons"
+ ],
+ "credit": "Photo: APK, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Government Offices Great George Street - Westminster.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "APK",
+  "licence": "CC BY 4.0",
+  "file": "Government Offices Great George Street - Westminster.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Government_Offices_Great_George_Street_-_Westminster.jpg",
+  "title": "Government Offices Great George Street - Westminster",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: headline: headline figure 8.7 billion contradicts the 10.2 billion the dek and report state"
+ ]
+}

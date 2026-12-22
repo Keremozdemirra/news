@@ -1,11 +1,5 @@
 {
  "cache": {
-  "f8ae684d577e93335e10": {
-   "ok": false,
-   "why": "Generic studio microphone on a stand; no Google or Gemini link, blurred background.",
-   "file": "Close up view of a microphone set up in a recording studio.jpg",
-   "at": "2026-12-11T01:20:18+00:00"
-  },
   "f97e08e8e7f1de478fc5": {
    "ok": false,
    "why": "Generic podcast studio microphone at a local community network, unrelated to Google or Gemini.",
@@ -8999,6 +8993,12 @@
    "why": "Interior of the Australian Securities Exchange with ASX boards and signage, the institution's own building.",
    "file": "Australian Securities Exchange entrance (cropped).jpg",
    "at": "2026-12-22T07:46:47+00:00"
+  },
+  "626233c47fc60842cc6f": {
+   "ok": true,
+   "why": "Government Offices Great George Street, Westminster, the building housing HM Treasury, shown from the street.",
+   "file": "Government Offices Great George Street - Westminster.jpg",
+   "at": "2026-12-22T08:44:16+00:00"
   }
  },
  "days": {
@@ -9063,7 +9063,7 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 45,
+   "calls": 46,
    "refused": 16,
    "error": 0
   }
