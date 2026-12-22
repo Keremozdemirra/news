@@ -1,35 +1,5 @@
 {
  "cache": {
-  "627423bc4774f38203dc": {
-   "ok": false,
-   "why": "Empty Silverstone F2 grid with Rolex signage; no Aston Martin, Wheatley, or team shown.",
-   "file": "2018 FIA Formula 2 Championship, Silverstone Circuit (43741909431).jpg",
-   "at": "2026-12-10T17:42:45+00:00"
-  },
-  "4b1982e193755c102b90": {
-   "ok": true,
-   "why": "Portrait of a man at a Policy Exchange event, file titled Mark Carney, the story's subject.",
-   "file": "Mark Carney.jpg",
-   "at": "2026-12-10T18:49:33+00:00"
-  },
-  "39b9e3b3e869ed52671b": {
-   "ok": true,
-   "why": "East front of the U.S. Capitol, the institution's own building, clearly visible under blue sky.",
-   "file": "United States Capitol, east front (2014).jpg",
-   "at": "2026-12-10T18:49:52+00:00"
-  },
-  "b30acc3cb02f05005508": {
-   "ok": true,
-   "why": "US Capitol dome with American flag; the Capitol is named in the story as the venue.",
-   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
-   "at": "2026-12-10T19:26:49+00:00"
-  },
-  "871108d4d37a0cb2bb24": {
-   "ok": false,
-   "why": "Distant helicopter on a Tokyo heliport; story is about software platform, not this place.",
-   "file": "US Air Force helicopter taking off from Roppongi 2.jpg",
-   "at": "2026-12-10T19:27:17+00:00"
-  },
   "45d8afa43e243e12d091": {
    "ok": false,
    "why": "Aerial view of a Tokyo heliport with a small helicopter; generic, unrelated to Platform One software story.",
@@ -8999,6 +8969,36 @@
    "why": "Altria Group's headquarters building at 120 Park Avenue, Manhattan, seen from street level.",
    "file": "Altria Building (8156028882).jpg",
    "at": "2026-12-22T00:01:32+00:00"
+  },
+  "5de0162e4e2534b599ad": {
+   "ok": true,
+   "why": "Close-up portrait of Donald Trump, named in the story, per file title; dark suit, blue tie.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-22T00:35:19+00:00"
+  },
+  "bb00e08713ea793a3046": {
+   "ok": false,
+   "why": "Rain puddle reflecting a glass building on pavement; no company sign or name visible, so the reader cannot see the link.",
+   "file": "Puddle @ Headquarters of Japan Tobacco International @ Genève (50625367126).jpg",
+   "at": "2026-12-22T00:35:33+00:00"
+  },
+  "e6a30b932ec1dea38a41": {
+   "ok": true,
+   "why": "Altria Building at 120 Park Avenue, the company's own headquarters, shown from street level.",
+   "file": "Altria Building (8156028882).jpg",
+   "at": "2026-12-22T00:35:38+00:00"
+  },
+  "9f9489e027ee4c7c01a3": {
+   "ok": true,
+   "why": "Aerial view of Meta's (Facebook's) Menlo Park campus buildings, the company's own headquarters.",
+   "file": "Facebook Campus, Menlo Park, CA.jpg",
+   "at": "2026-12-22T00:35:55+00:00"
+  },
+  "d608ecf888c9419f656c": {
+   "ok": true,
+   "why": "Aerial view of Facebook/Meta's Menlo Park headquarters campus, the company's own building.",
+   "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
+   "at": "2026-12-22T00:36:26+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 3,
-   "refused": 1,
+   "calls": 8,
+   "refused": 2,
    "error": 0
   }
  }

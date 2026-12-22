@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T09:58:08+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T09:58:38+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T10:44:15+00:00",
    "checked": 6,
    "held": 3,
@@ -1199,45 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T00:34:54+00:00",
+   "checked": 8,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T00:36:40+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
-   "headline": "Leeds beat 10-man Fulham 3-0 to move up to fifth",
-   "claim": "H",
-   "text": "Dominic Calvert-Lewin scored twice and missed a penalty, and Leeds extended their top-flight best unbeaten home run to 12 games.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T20:41:51+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/19/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments_6808474_4.html",
-   "headline": "Cuba's Diaz-Canel says a US attack would bring hell on Earth",
-   "claim": "H",
-   "text": "Diaz-Canel said an attack would unleash hell, a day after Trump predicted dramatic change in Cuba within two years.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T21:32:53+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-   "headline": "NYC passes a surveillance pricing ban on December 12",
-   "claim": "H",
-   "text": "The city passed its ban on December 12 as a separate measure, and Kathy Hochul's veto looks like good news for it.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T21:32:53+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
-   "headline": "Rotherham replace sacked Alex Bruce with Steve McClaren on interim basis",
-   "claim": "S3",
-   "text": "Assistant Steve Agnew was dismissed along with Bruce, who lasted less than five months in the job, BBC Sport said.",
-   "why": "Agnew dismissal is in Guardian only; BBC Sport source omits it.",
-   "verdict": "line dropped",
-   "at": "2026-12-19T22:07:13+00:00"
-  },
   {
    "url": "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
    "headline": "US housing starts fall nearly 10% year on year in November",
@@ -3753,6 +3717,39 @@
    "text": "House votes 331-0 to tighten AI chip export controls",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T00:00:21+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/21/saddam-haftar-named-eastern-libyas-army-chief-replacing-his-father/",
+   "headline": "Saddam Haftar to replace father as eastern Libya army chief, source says",
+   "claim": "C",
+   "text": "Source says Saddam Haftar replaces father as army chief",
+   "why": "Drops 'is to' future; copy says replacement already happened.",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T00:34:54+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+   "headline": "House unanimously passes Export Controls Modernization Act aimed at China",
+   "claim": "H",
+   "text": "House unanimously passes Export Controls Modernization Act aimed at China",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T00:34:54+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/21/saddam-haftar-named-eastern-libyas-army-chief-replacing-his-father/",
+   "headline": "Saddam Haftar to replace father as eastern Libya army chief, source says",
+   "claim": "H",
+   "text": "Saddam Haftar to replace father as eastern Libya army chief, source says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T00:34:54+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+   "headline": "Oil steadies with Middle East ship attacks and Trump meeting in focus",
+   "claim": "H",
+   "text": "Oil steadies with Middle East ship attacks and Trump meeting in focus",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T00:34:54+00:00"
   }
  ]
 }

@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-22-0035-1",
+ "batch": "2026-12-22-0035",
+ "n": 1,
+ "created": "2026-12-22T00:36:22+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Meta launches Muse Network so users' AI agents coordinate with friends\n\nMeta · AI\n\nMuse agents can compare calendars and coordinate plans with the agents of family, friends and colleagues. Meta describes personal superintelligence as AI that helps people do more of what matters to them.\n\nEarlier on BoardRead: BoardRead's 6th report on Meta in seven days. On 17 Dec: Meta opens Muse Realtime Voice speech model to developers via API.\n\nReported by Engadget; Meta Newsroom.\nFull article and sources: boardread.news/s/2026-12-22-0035-1\n\nSend this on if you use Meta apps or build AI assistants.\n\n#meta #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
+ ],
+ "links": [
+  "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+  "https://www.techmeme.com/261221/p39#a261221p39"
+ ],
+ "headlines": [
+  "Meta launches Muse Network so users' AI agents coordinate with friends"
+ ],
+ "cover": "Meta launches Muse Network linking users' AI agents",
+ "share_for": "if you use Meta apps or build AI assistants",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.359,
+ "figure": "",
+ "company": "Meta",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Meta"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Meta"
+ ],
+ "dek": "Muse agents can compare calendars and coordinate plans with the agents of family, friends and colleagues.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Meta describes personal superintelligence as AI that helps people do more of what matters to them.",
+ "supported": "13e08323e15d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "Meta Newsroom"
+ ],
+ "coverage": [
+  [
+   "Meta Newsroom",
+   "2026-12-21T21:01:36+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-21T23:50:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-17-2144-2/",
+  "ref": "2026-12-17-2144-2",
+  "text": "BoardRead's 6th report on Meta in seven days. On 17 Dec: Meta opens Muse Realtime Voice speech model to developers via API."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Meta",
+   "file": "Meta Platforms Inc. logo.svg",
+   "licence": "Public domain",
+   "creator": "Meta Platforms",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg",
+   "retrieved": "2026-12-22"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-22T00:36:23+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Facebook Campus, Menlo Park, CA.jpg",
+  "kind": "company",
+  "why": [
+   "photo file names Facebook Campus, which the story does not name",
+   "photo file names Facebook, which the story does not name"
+  ],
+  "at": "2026-12-22T00:36:30+00:00"
+ }
+}
