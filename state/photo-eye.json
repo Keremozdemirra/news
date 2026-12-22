@@ -1,17 +1,5 @@
 {
  "cache": {
-  "9c1a857b61d2a52f8bcc": {
-   "ok": true,
-   "why": "Bank of Japan's own Oita branch building, clearly shown in daylight",
-   "file": "Bank of Japan Oita Branch.jpg",
-   "at": "2026-12-10T22:25:27+00:00"
-  },
-  "b97d7d8db47304178585": {
-   "ok": true,
-   "why": "Knesset building, Israel's parliament, which the story names; the institution's own building.",
-   "file": "Knesset Israeli Parliament Building (41404889170).jpg",
-   "at": "2026-12-10T23:03:50+00:00"
-  },
   "bc2463bcc8bb9a4c556e": {
    "ok": true,
    "why": "Official portrait of the story's named subject, smiling woman in cream blazer, EU flag behind",
@@ -8999,6 +8987,18 @@
    "why": "Formal desk portrait of a man in a suit, filed as Anthony Albanese, the story's subject.",
    "file": "Anthony Albanese portrait (re-crop).jpg",
    "at": "2026-12-22T04:47:12+00:00"
+  },
+  "e00dbf83bb9c996724bc": {
+   "ok": false,
+   "why": "Cherry blossoms, a sculpture and strollers; the Capitol dome is a tiny background detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-22T05:21:20+00:00"
+  },
+  "b8812a7438dcf86854ff": {
+   "ok": true,
+   "why": "U.S. Capitol building, the House's own institution building, clear daytime exterior view",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-22T05:21:31+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 32,
-   "refused": 12,
+   "calls": 34,
+   "refused": 13,
    "error": 0
   }
  }

@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-22-0522-1",
+ "batch": "2026-12-22-0522",
+ "n": 1,
+ "created": "2026-12-22T05:22:32+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic expects AI to upgrade itself without humans within six months\n\nAnthropic · AI\n\nThe company believes its systems will be able to build themselves, the FT says. Anthropic sees self-improving AI arriving by next summer, a timeline CNA took from the FT.\n\nReported by CNA; Financial Times.\nFull article and sources: boardread.news/s/2026-12-22-0522-1\n\nSend this on if you build or buy AI systems.\n\n#anthropic #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/anthropic-expects-self-improving-ai-arrive-next-summer-ft-reports-6731336"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/anthropic-expects-self-improving-ai-arrive-next-summer-ft-reports-6731336",
+  "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Anthropic expects AI to upgrade itself without humans within six months"
+ ],
+ "share_for": "if you build or buy AI systems",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.157,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Anthropic",
+  "FT"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The company believes its systems will be able to build themselves, the FT says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Anthropic sees self-improving AI arriving by next summer, a timeline CNA took from the FT.",
+ "supported": "a24679a6a115",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-22T05:00:13+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-22T05:12:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/anthropic-expects-self-improving-ai-arrive-next-summer-ft-reports-6731336",
+  "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T05:22:32+00:00",
+ "story": ""
+}
