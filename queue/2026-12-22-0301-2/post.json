@@ -151,6 +151,13 @@
    "url": "https://t.me/boardread/303",
    "at": "2026-12-22T07:01:48+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5alk4o4hc2h",
+   "url": "https://bsky.app/profile/boardread.news/post/3n5alk4o4hc2h",
+   "at": "2026-12-22T08:01:03+00:00",
+   "format": "image",
+   "alt": "SpaceX catches Super Heavy booster on Starship's 16th flight"
   }
  }
 }
