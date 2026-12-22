@@ -27,7 +27,7 @@
  "clear_since": null,
  "active": {
   "trial-unavailable": "Trial unavailable, posting normal Reels: Meta refused trial_params since 2026-12-08T20:14 UTC (POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission fo). Trial Reels need roughly 200 followers. The lane tries trial again on 2026-12-23T06:14 UTC and returns to it when accepted.",
-  "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/51047398740)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
+  "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/51063561069)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
   "site": "The site has not been rebuilt since 2026-12-15 21:36 UTC.",
   "silent-instagram": "Instagram has sent nothing for 5 hours (last at 22 Dec 07:01 UTC).",
   "missed-instagram-slot": "Instagram feed slot 10:00 UTC passed with no feed post.",
