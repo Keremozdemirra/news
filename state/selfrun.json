@@ -215,6 +215,12 @@
    "kind": "healed",
    "source": "watchdog",
    "what": "publish had not completed (42 min ago); started it"
+  },
+  {
+   "at": "2026-12-22T21:54:41+00:00",
+   "kind": "healed",
+   "source": "watchdog",
+   "what": "publish had not completed (20 min ago); started it"
   }
  ]
 }
