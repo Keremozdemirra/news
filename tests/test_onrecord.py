@@ -27,7 +27,7 @@ def unit(a, b, text="These bans will speed China up."):
 def answer(**kw):
     d = dict({"first": 0, "last": 1, "speaker": "Henna Virkkunen", "office": "Executive Vice-President", "headline": "Henna Virkkunen says bans will speed China up",
               "where": "EP Plenary Session", "worth": 8}, **kw)
-    return lambda q: json.dumps(d)
+    return lambda q: json.dumps({"certain": kw.get("certain", True), "why": "a journalist asks"} if ">> " in q else d)
 
 
 class Candidates(unittest.TestCase):
@@ -36,6 +36,18 @@ class Candidates(unittest.TestCase):
                 rec("I-5"), rec("I-6", "Visit to a factory")]
         got = R.candidates(NOW, {"I-5": "x"}, recent=lambda n, s, log: rows)
         self.assertEqual([c["id"] for c in got], ["I-1"])
+
+    def test_the_white_house_list_keeps_speech_in_the_public_domain_once(self):
+        def page(n, title, day="2026-12-15", filed="2026-12-15T17:00:00Z", artist="The White House", licence="Public domain", w=1920, h=1080, sec=600):
+            meta = {"DateTimeOriginal": day, "Artist": artist, "LicenseShortName": licence, "Credit": "YouTube"}
+            return {"pageid": n, "title": f"File:{title}.webm", "imageinfo": [{"timestamp": filed, "mediatype": "VIDEO", "url": f"https://u/{n}.webm", "width": w,
+                    "height": h, "duration": sec, "extmetadata": {k: {"value": v} for k, v in meta.items()}}]}
+        rows = [page(1, "President Trump Makes an Announcement on Trump Accounts"), page(2, "President Trump Makes an Announcement, Dec. 15, 2026"),
+                page(3, "Press Conference", day="2026-12-02", sec=5), page(4, "Remarks, cut", w=1080, h=1920, sec=6), page(5, "Andrea Bocelli Performs Ode to Joy", sec=7),
+                page(6, "Remarks", artist="Fox News", sec=8), page(7, "Remarks in Phoenix", licence="CC BY-SA 4.0", sec=9), page(8, "President Trump Gaggles with Press", sec=10)]
+        with mock.patch("aidaily.footage._json", return_value={"query": {"pages": {str(r["pageid"]): r for r in rows}}}):
+            got = R.candidates(NOW, recent=V.whitehouse_recent)
+        self.assertEqual({c["url"] for c in got}, {"https://u/1.webm", "https://u/8.webm"})
 
     def test_the_editors_numbers_are_checked(self):
         cands = [rec("I-1"), rec("I-2")]
@@ -58,7 +70,7 @@ class Judge(unittest.TestCase):
     def test_refusals(self):
         for kw, why in (({"first": None, "why": "routine"}, "no news"), ({"worth": 5}, "worth"), ({"speaker": "Ursula von der Leyen"}, "not certain"),
                         ({"speaker": None}, "not certain"), ({"headline": "Export bans will speed China up"}, "not certain"), ({"last": 9}, "not in the recording"),
-                        ({"last": 0}, "clip's rules")):
+                        ({"last": 0}, "clip's rules"), ({"certain": False}, "not certainly Henna Virkkunen's own words")):
             with self.assertRaisesRegex(C.Unusable, why):
                 self.judge(**kw)
 
@@ -103,6 +115,19 @@ class Reach(unittest.TestCase):
         p = {"id": "2026-12-15-1800-1", "headlines": ["Chip bans will backfire"], "urls": ["https://audiovisual.ec.europa.eu/en/video/I-1"]}
         self.assertEqual(V.queue_match(dict(rec("I-1"), aliases=[]), [p])[1], p)
         self.assertIsNone(V.queue_match(dict(rec("I-11"), aliases=[]), [p]))
+        self.assertEqual(V.told_from(rec("I-1"), ["https://a/1", p["urls"][0] + "#t=812"]), (True, 812))
+        self.assertEqual(V.told_from(rec("I-1"), ["https://a/1"]), (False, 0))
+
+    def test_the_banner_is_cut_off_the_white_houses_picture_only(self):
+        from aidaily import broll
+        self.assertIn("crop=iw", " ".join(broll.trim({"source": "whitehouse"})))
+        self.assertEqual(broll.trim({"source": "ecav"}), [])
+
+    def test_a_long_recording_is_heard_in_stretches_on_the_recordings_clock(self):
+        seg = lambda *a, **k: [{"a": 10.0, "b": 12.0, "words": [], "text": "x"}]  # noqa: E731
+        with mock.patch.object(C, "transcribe"), mock.patch.object(C, "segments", seg), mock.patch.object(C, "cut"):
+            self.assertEqual([x["a"] for x in C.scan_all("w", "/tmp/x", "m", 700)], [10.0, 10.0 + C.SCAN_SECONDS, 10.0 + 2 * C.SCAN_SECONDS])
+            self.assertEqual(len(C.scan_all("w", "/tmp/x", "m", 200)), 1)
 
 
 if __name__ == "__main__":

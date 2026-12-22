@@ -163,6 +163,53 @@ def ecav_recent(now, since, log):
                "downloadable": bool(it.get("isDownloadable")), "page": F.ECAV_PAGE + it["reference"]}
 
 
+# The White House's own recordings (a federal work, public domain), from Wikimedia Commons, where volunteers file them with their licence, most
+# within hours of the event. Nothing is fetched from YouTube. Commons keeps some twice: one of each. The vertical ones are cut promotional clips
+# with music, and a title that names no speech is a ceremony or a performer whose rights are their own (Andrea Bocelli's song at the G20)
+WHITE_HOUSE = 'filetype:video insource:"youtube.com/@WhiteHouse"'
+WH_TALK = re.compile(r"announcement|remarks|press (?:conference|briefing)|gaggle|address|speech|(?:bilateral|cabinet|working) (?:meeting|visit)|plenary|"
+                     r"signs|signing|roundtable|interview|statement|testif", re.I)
+
+
+def whitehouse_recent(now, since, log):
+    q = urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 50, "gsrsearch": WHITE_HOUSE,
+                                "gsrsort": "create_timestamp_desc", "prop": "imageinfo", "iiprop": "url|size|timestamp|mediatype|extmetadata",
+                                "iiextmetadatafilter": F.COMMONS_META})
+    try:
+        pages = (F._json(f"{F.COMMONS_API}?{q}").get("query") or {}).get("pages") or {}
+    except Exception as ex:  # noqa: BLE001
+        log.append(("whitehouse", f"search failed: {str(ex)[:60]}"))
+        return
+    seen = set()
+    for p in sorted(pages.values(), key=lambda p: p.get("pageid", 0)):
+        ii = (p.get("imageinfo") or [{}])[0]
+        m = {k: F._strip(v.get("value", "")) for k, v in (ii.get("extmetadata") or {}).items()}
+        filed, day = _ts(ii.get("timestamp")), re.match(r"\d{4}-\d{2}-\d{2}", m.get("DateTimeOriginal", ""))
+        if ii.get("mediatype") != "VIDEO" or not filed or not day or m.get("Artist") != "The White House":
+            continue
+        # the page gives the event's day, the file its hour: an old recording filed today keeps its own day
+        date = min(filed, datetime.fromisoformat(day.group(0) + "T23:59:00+00:00"))
+        title = p["title"].removeprefix("File:").rsplit(".", 1)[0]
+        same = (day.group(0), round(ii.get("duration") or 0))
+        if date < since or same in seen or not WH_TALK.search(title) or (ii.get("height") or 0) > (ii.get("width") or 0):
+            continue
+        seen.add(same)
+        yield {"source": "whitehouse", "id": str(p["pageid"]), "title": title, "desc": "", "date": date, "creator": "The White House",
+               "credit": m.get("Credit", ""), "licence": "public domain" if m.get("LicenseShortName") == "Public domain" else m.get("LicenseShortName", ""),
+               "restrictions": m.get("Restrictions", ""), "url": (ii.get("url") or "").split("?")[0], "known": (float(ii.get("duration") or 0), int(ii.get("height") or 0)), "aliases": ["White House", "Trump", "Donald Trump"],
+               "max_seconds": WH_MAX_SECONDS, "page": "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(p["title"].replace(" ", "_"))}
+
+
+WH_MAX_SECONDS = 4 * 3600  # a plenary runs three hours; the passage is chosen inside it
+
+
+def whitehouse_check(c):
+    out = [] if c["licence"] == "public domain" else [f"licence {c['licence']!r} is not public domain"]
+    if c["restrictions"]:
+        out.append(f"Commons marks a restriction: {c['restrictions']}")
+    return out if c["url"] else out + ["no video file"]
+
+
 def nasa_recent(now, since, log):
     """NASA's API has no newest-first order and gives only a day for a date: the year's first 100 hits, kept when the day is in the window."""
     try:
@@ -189,8 +236,8 @@ def kremlin_recent(now, since, log):
                "licence": "CC BY 4.0", "page": v["page"], "max_seconds": F.KREMLIN_MAX_SECONDS}
 
 
-SOURCES = {"bluesky": bluesky_recent, "telegram": telegram_recent, "dvids": dvids_recent, "ecav": ecav_recent, "kremlin": kremlin_recent, "nasa": nasa_recent}
-CHECKS = {"nasa": F.nasa_check, "dvids": F.dvids_check, "ecav": F.ecav_check, "kremlin": F.kremlin_check, "bluesky": F.own_check, "telegram": F.own_check}
+SOURCES = {"bluesky": bluesky_recent, "telegram": telegram_recent, "dvids": dvids_recent, "ecav": ecav_recent, "whitehouse": whitehouse_recent, "kremlin": kremlin_recent, "nasa": nasa_recent}
+CHECKS = {"nasa": F.nasa_check, "dvids": F.dvids_check, "ecav": F.ecav_check, "whitehouse": whitehouse_check, "kremlin": F.kremlin_check, "bluesky": F.own_check, "telegram": F.own_check}
 
 
 # ---- the file check: the same one footage.match and clip_ok apply ---------------------------------------------------
@@ -213,7 +260,7 @@ def file_problems(c):
     if not url:
         return ["no usable video file (or the page does not mark it public domain)"], 0.0, 0
     c["file"] = url
-    dur, height = F.probe(url)
+    dur, height = c.get("known") or F.probe(url)
     out = []
     top = c.get("max_seconds", F.MAX_SECONDS)
     if not F.MIN_SECONDS + 2 <= dur <= top:
@@ -239,6 +286,15 @@ OWN_POSTS = ("bluesky", "telegram")
 _PARTICLED = re.compile(r"\b[A-Z][\w\-]+(?: (?:von|van|der|den|de|del|della|da|di|do|dos|bin|ibn|al|el|la|le))+ [A-Z][\w\-]+")
 
 
+def told_from(c, urls):
+    """Was the story written from this recording (onrecord.py)? Then its link is the recording's page: (True, the second its passage starts at)."""
+    for u in urls or []:
+        page, _, at = str(u).partition("#t=")
+        if page.rstrip("/") == str(c.get("page") or "-").rstrip("/"):
+            return True, int(at) if at.isdigit() else 0
+    return False, 0
+
+
 def queue_match(c, rows):
     """The story already in the queue this video confirms: the best (hits, post) whose headline shares at least two words with the video's
     text, once the account's own name and the generic place words are struck from both."""
@@ -250,8 +306,8 @@ def queue_match(c, rows):
         if re.search(r"-(?:data|last\d+|brief)$", p.get("id") or ""):
             continue  # a roundup names no single event
         head = (p.get("headlines") or [""])[0]
-        if c["source"] == "ecav" and any(str(u).rstrip("/").endswith("/" + c["id"]) for u in p.get("urls") or []):
-            return ["the story's own recording"] * 3, p  # the story was written from this recording (onrecord.py)
+        if told_from(c, p.get("urls"))[0]:
+            return ["the story's own recording"] * 3, p
         if c["source"] in OWN_POSTS and not F.names_account(p, c.get("aliases") or []):
             continue  # an account's post is its own subject's news only: PlayStation's trophy post played under UK retail sales (18 Dec 2026)
         shared = (F.words(head) - skip) & mine
@@ -391,7 +447,7 @@ def news_value(c, rows):
 # PHOTO_EYE is on, the model that judges photos (photoeye's switch, qa.ask_vision, the same pinned model and scrubbed CLI) is asked
 # about logos, bugs, chyrons and tickers that text reading cannot see. A look that cannot run is a refusal for the accounts of
 # Bluesky and Telegram; governments' own libraries (DVIDS, NASA, the EC) are not TV re-posts and skip it.
-SELF_PRODUCED = ("dvids", "nasa", "ecav")
+SELF_PRODUCED = ("dvids", "nasa", "ecav", "whitehouse")  # the White House's cut is looked at all the same, on the runner's own copy (clipshort.build)
 OVERLAY_STILLS = 5
 BROADCASTERS = re.compile(
     r"c-?\s?span|fox\s?(?:news|business)|nbc\s?news|abc\s?news|cbs\s?news|newshour|sky\s?news|al[\s-]?jazeera|france\s?24|euronews|"
