@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Nintendo releases first trailer for live-action Legend of Zelda movie\n\nNintendo · Culture\n\nThe live-action film opens in theaters April 30, and the trailer shows the Triforce and Gorons. Nintendo and Sony Pictures released the trailer ahead of the film's 2027 release.\n\nReported by Engadget; Polygon; The Verge.\nFull article and sources: boardread.news/s/2026-12-22-1442-1\n\nSend this on if you follow Nintendo or Sony Pictures.\n\n#nintendo #entertainment #culture\n\nWritten by AI from named newsrooms.",
+ "caption": "Nintendo releases first trailer for live-action Legend of Zelda movie\n\nNintendo · Culture\n\nThe live-action film opens in theaters April 30, and the trailer shows the Triforce and Gorons. Nintendo and Sony Pictures released the trailer ahead of the film's 2027 release.\n\nReported by Engadget; Polygon; The Verge.\nFull article and sources: boardread.news/s/2026-12-22-1442-1\nPhoto: Sauce please, CC0, via Wikimedia Commons. Archive photo from before this event.\n\nSend this on if you follow Nintendo or Sony Pictures.\n\n#nintendo #entertainment #culture\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/"
@@ -120,21 +120,7 @@
   "title": "Nintendo of Europe headquarters in Frankfurt, Germany, after 2020",
   "source": "wikimedia-commons"
  },
- "video": {
-  "shape": "card",
-  "file": "video.mp4",
-  "cover": "cover.jpg",
-  "spec": [],
-  "headline": "Nintendo releases first trailer for live-action Legend of Zelda movie",
-  "photo_file": "Nintendo of Europe headquarters in Frankfurt, Germany, after 2020.jpg",
-  "credit": "Photo: Sauce please, CC0, via Wikimedia Commons",
-  "focus": [
-   0.5,
-   0.5
-  ],
-  "seconds": 8.0
- },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-22T14:41:21+00:00",
  "story": "",
  "qa": {
@@ -148,5 +134,27 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 129
+ "issue": 129,
+ "photo_truth": {
+  "at": "2026-12-22T14:45:02+00:00",
+  "files": {
+   "Nintendo of Europe headquarters in Frankfurt, Germany, after 2020.jpg": {
+    "file": "Nintendo of Europe headquarters in Frankfurt, Germany, after 2020.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Sauce please",
+    "licence": "CC0",
+    "credit": "Photo: Sauce please, CC0, via Wikimedia Commons",
+    "sha1": "97b54ed98c3970b6bbdb53bf70820d18e2021a37",
+    "checked_at": "2026-12-22T14:45:02+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-22T14:45:03+00:00",
+ "video_error": "container 17879817846692173: ERROR",
+ "video_shape_tried": "card",
+ "published": "2026-12-22T14:46:52+00:00",
+ "media_id": "17868673725692098",
+ "permalink": "https://www.instagram.com/p/DhQTMO_mi5X/"
 }
