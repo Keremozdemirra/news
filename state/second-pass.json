@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T00:22:17+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T00:22:30+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T00:58:44+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,25 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T17:26:58+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T17:28:39+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/asia/thailand-rescue-bangladesh-rohingya-migrants-human-trafficking-ring-6729131",
-   "headline": "Thailand rescues 240 migrants from island camps in trafficking probe",
-   "claim": "H",
-   "text": "Thailand rescues 240 migrants from island camps in trafficking probe",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T07:45:22+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/boj-raise-rates-20-next-year-then-pause-ex-central-bank-policymaker-says-6729211",
-   "headline": "Former Bank of Japan policymaker says rates will hit 2.0% next year",
-   "claim": "H",
-   "text": "Former Bank of Japan policymaker says rates will hit 2.0% next year",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T07:45:22+00:00"
-  },
   {
    "url": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
    "headline": "UK influencers pressed to attract older fans before social media ban",
@@ -3736,6 +3720,23 @@
    "text": "Spain's Supreme Court upholds Rubiales conviction for World Cup kiss",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T16:45:15+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
+   "headline": "Baird picks chip and data center stocks for 2027 that could more than double",
+   "claim": "H",
+   "text": "Baird picks chip and data center stocks for 2027 that could more than double",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T17:26:58+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231",
+   "headline": "White House AI task force memo documents existing consumer protections",
+   "claim": "H",
+   "text": "The Tuesday memo says AI developers bear responsibility for harms their products cause, and that US law already covers consumers.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T17:26:58+00:00"
   }
  ]
 }

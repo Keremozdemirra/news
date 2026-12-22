@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-22-1727-2",
+ "batch": "2026-12-22-1727",
+ "n": 2,
+ "created": "2026-12-22T17:27:57+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Edward Jones strategist sees no US recession ahead\n\nEdward Jones · Economy\n\nEdward Jones head of investment strategy Mona Mahajan says inflation is not improving fast enough and sees no US recession coming.\n\nOfficial figure: The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. Source: U.S. Bureau of Labor Statistics.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-22-1727-2\n\nSend this on if you plan around US growth or inflation.\n\n#edwardjones #recession #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-22/mahajan-sees-no-recession-on-the-horizon-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-22/mahajan-sees-no-recession-on-the-horizon-video"
+ ],
+ "headlines": [
+  "Edward Jones strategist sees no US recession ahead"
+ ],
+ "share_for": "if you plan around US growth or inflation",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Edward Jones branch ypsilanti.JPG",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Edward Jones branch ypsilanti.JPG",
+ "score": 8.323,
+ "figure": "",
+ "company": "Edward Jones",
+ "ticker": null,
+ "person": "",
+ "person_role": "American investment strategist, Edward Jones head of investment strategy",
+ "image_query": "Edward Jones office",
+ "orgs": [
+  "Edward Jones"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Edward Jones head of investment strategy Mona Mahajan says inflation is not improving fast enough and sees no US recession coming.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "422086b607e1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-22T16:15:54+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  },
+  {
+   "text": "Consumer prices in November 2026 were 3.7% above their level a year earlier, at 336.040 against 324.122.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://data.bls.gov/timeseries/CUUR0000SA0"
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-22/mahajan-sees-no-recession-on-the-horizon-video"
+ ],
+ "credit": "Photo: Dwight Burdette, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Edward Jones branch ypsilanti.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Dwight Burdette",
+  "licence": "CC BY 3.0",
+  "file": "Edward Jones branch ypsilanti.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Edward_Jones_branch_ypsilanti.JPG",
+  "title": "Edward Jones branch ypsilanti",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

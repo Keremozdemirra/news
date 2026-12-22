@@ -1,23 +1,5 @@
 {
  "cache": {
-  "f7532f6b307fe12117e3": {
-   "ok": true,
-   "why": "West front of the U.S. Capitol at sunset, the institution where Congress sits.",
-   "file": "West Front of Capitol Sunset (8365553030).jpg",
-   "at": "2026-12-11T06:22:59+00:00"
-  },
-  "3e8453be5214dcfc4d85": {
-   "ok": true,
-   "why": "The U.S. Capitol dome at dusk, the institution's own building, matching the story.",
-   "file": "The dome of the United States Capitol building.jpg",
-   "at": "2026-12-11T06:23:05+00:00"
-  },
-  "01edd991004c82ca98d7": {
-   "ok": true,
-   "why": "Exterior of the US Capitol dome, the institution's own building, clear daytime shot.",
-   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
-   "at": "2026-12-11T06:23:11+00:00"
-  },
   "66f638b8889f9b28fcfb": {
    "ok": false,
    "why": "Bank of Japan Shimonoseki branch, a regional branch building, not the head office the story concerns.",
@@ -8999,6 +8981,24 @@
    "why": "Old Senate Chamber interior with desks and red drapes; the U.S. Senate's own building.",
    "file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
    "at": "2026-12-22T16:45:57+00:00"
+  },
+  "b6d00fe5bbde23d1cd80": {
+   "ok": false,
+   "why": "An architectural rendering of a neoclassical building, not a photograph, and it is not tied to the AI memo story.",
+   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+   "at": "2026-12-22T17:27:20+00:00"
+  },
+  "6d742e09c1565328c3fb": {
+   "ok": true,
+   "why": "The White House north facade with lawn and trees, the institution's own building.",
+   "file": "White House side view (2024).jpg",
+   "at": "2026-12-22T17:27:25+00:00"
+  },
+  "646aa30a4407109c5efd": {
+   "ok": true,
+   "why": "Edward Jones branch storefront with the company's name sign above the entrance.",
+   "file": "Edward Jones branch ypsilanti.JPG",
+   "at": "2026-12-22T17:27:47+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 93,
-   "refused": 34,
+   "calls": 96,
+   "refused": 35,
    "error": 0
   }
  }

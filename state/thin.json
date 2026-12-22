@@ -3,10 +3,6 @@
   "at": "2026-12-21T22:52:22+00:00",
   "n": 2
  },
- "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss": {
-  "at": "2026-12-21T17:12:01+00:00",
-  "n": 2
- },
  "https://fortune.com/2026/12/21/trump-si-workforce-hub-ai-jobs-findings/": {
   "at": "2026-12-21T17:46:06+00:00",
   "n": 1
@@ -184,7 +180,19 @@
   "n": 2
  },
  "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-22T16:46:59+00:00",
+  "at": "2026-12-22T17:28:51+00:00",
+  "n": 1
+ },
+ "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html": {
+  "at": "2026-12-22T17:27:29+00:00",
+  "n": 2
+ },
+ "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231": {
+  "at": "2026-12-22T17:27:29+00:00",
+  "n": 1
+ },
+ "http://www.africanews.com/2026/12/22/allies-of-guineas-doumbouya-win-majority-in-first-ever-senate-vote/": {
+  "at": "2026-12-22T17:27:29+00:00",
   "n": 1
  }
 }

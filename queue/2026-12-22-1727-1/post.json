@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-22-1727-1",
+ "batch": "2026-12-22-1727",
+ "n": 1,
+ "created": "2026-12-22T17:27:57+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Claude Code creator says AI writes nearly all of Anthropic's code\n\nAnthropic (NASDAQ: ANT), Boris Cherny · AI\n\nClaude Code creator Boris Cherny puts AI's share of Anthropic's code at nearly 100% and says one engineer now does the work of 10 to 100. Cherny says software development is entering what he calls the software singularity.\n\nEarlier on BoardRead: BoardRead's 10th report on Anthropic in seven days. On 19 Dec: Anthropic releases Rattle, a Rust-inspired language that verifies code.\n\nReported by Business Insider; The Decoder.\nFull article and sources: boardread.news/s/2026-12-22-1727-1\n\nSend this on if you manage engineers or plan software roadmaps.\n\n#anthropic #borischerny #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/software-singularity-boris-cherny-anthropic-2026-12"
+ ],
+ "links": [
+  "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+  "https://www.businessinsider.com/software-singularity-boris-cherny-anthropic-2026-12"
+ ],
+ "headlines": [
+  "Claude Code creator says AI writes nearly all of Anthropic's code"
+ ],
+ "share_for": "if you manage engineers or plan software roadmaps",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.074,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "Boris Cherny",
+ "person_role": "American software engineer, creator of Claude Code at Anthropic",
+ "image_query": "computer monitor code",
+ "orgs": [
+  "Anthropic",
+  "Claude Code"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "Claude Code creator Boris Cherny puts AI's share of Anthropic's code at nearly 100% and says one engineer now does the work of 10 to 100.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Cherny says software development is entering what he calls the software singularity. Cherny describes it as a point where AI tools build software faster than people can come up with new ideas. AI has advanced so quickly that the road ahead is hard to predict, he says, so his team stopped long-term roadmapping.",
+ "supported": "292f1096acb9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "The Decoder"
+ ],
+ "coverage": [
+  [
+   "The Decoder",
+   "2026-12-22T09:40:04+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-22T16:46:31+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-19-1451-1/",
+  "ref": "2026-12-19-1451-1",
+  "text": "BoardRead's 10th report on Anthropic in seven days. On 19 Dec: Anthropic releases Rattle, a Rust-inspired language that verifies code."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 79,
+    "s": "100%",
+    "quote": "AI now writes nearly 100% of the code at Anthropic …",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 133,
+    "s": "100",
+    "quote": "AI now writes nearly 100% of the code at Anthropic …",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.businessinsider.com/software-singularity-boris-cherny-anthropic-2026-12",
+  "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-22"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-22T17:27:57+00:00",
+ "story": ""
+}

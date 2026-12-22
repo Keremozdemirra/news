@@ -188,29 +188,7 @@
     "https://www.channelnewsasia.com/business/att-invest-75-million-in-cybersecurity-efforts-resolve-us-probe-6730356",
     "https://www.techmeme.com/261221/p29#a261221p29"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "At&T reported revenue of $32.32 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $30.71 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000372/0000732717-26-000372-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0000732717 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 32322000000; year earlier 2025-07-01 to 2025-09-30 val 30709000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000732717/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "At&T reported net income of $891.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $9.31 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000372/0000732717-26-000372-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0000732717 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 891000000; year earlier 2025-07-01 to 2025-09-30 val 9314000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000732717/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-21T18:17:16+00:00",
@@ -655,6 +633,15 @@
      "period": "2026-11"
     }
    ]
+  },
+  {
+   "at": "2026-12-22T17:22:24+00:00",
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

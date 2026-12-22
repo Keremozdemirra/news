@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-22-1729-1",
+ "batch": "2026-12-22-1729",
+ "n": 1,
+ "created": "2026-12-22T17:29:11+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 49% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Chelsea re-sign Sam Kerr from Gotham FC on a three-and-a-half-year deal\n\nChelsea, Sam Kerr · Sport\n\nShe spent six and a half years there, from 2020 to the summer of 2026. Sky Sports reported that she rejoins Chelsea Women in January, after Gotham FC of the NWSL completed the deal.\n\nEarlier on BoardRead: On 22 Dec: Chelsea explore January return for Sam Kerr.\n\nReported by The Guardian; Sky Sports; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-22-1729-1\n\nSend this on if you follow Chelsea or the NWSL.\n\n#chelsea #samkerr #dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
+  "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal"
+ ],
+ "headlines": [
+  "Chelsea re-sign Sam Kerr from Gotham FC on a three-and-a-half-year deal"
+ ],
+ "cover": "Chelsea re-sign Sam Kerr on three-and-a-half-year deal",
+ "share_for": "if you follow Chelsea or the NWSL",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.364,
+ "figure": "",
+ "company": "Chelsea",
+ "ticker": null,
+ "person": "Sam Kerr",
+ "person_role": "Australian footballer, striker, Chelsea and Australia",
+ "image_query": "Stamford Bridge",
+ "orgs": [],
+ "venue": "Stamford Bridge",
+ "logo_names": [],
+ "dek": "Australia striker Sam Kerr, 33, returns from Gotham FC on a contract of three and a half years, six months after leaving.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Kerr scored 116 goals in all competitions for Chelsea, equalling the club record. She spent six and a half years there, from 2020 to the summer of 2026. Sky Sports reported that she rejoins Chelsea Women in January, after Gotham FC of the NWSL completed the deal. Kerr says: \"I made the best memories of my career here.\"",
+ "supported": "745da6cf9d19",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-22T16:30:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-22T16:30:02+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-22T16:32:04+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-22-0337-1/",
+  "ref": "2026-12-22-0337-1",
+  "text": "On 22 Dec: Chelsea explore January return for Sam Kerr."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 28,
+    "s": "33",
+    "quote": "… of my career here’, says striker 33-year-old signs three-and-a-half-year contract Chelsea have …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 12,
+    "s": "116",
+    "quote": "… whom she scored a club-record equalling 116 goals in all competitions during …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+  "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T17:29:11+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
