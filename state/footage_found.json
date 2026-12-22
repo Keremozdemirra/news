@@ -46,29 +46,6 @@
    "checked": "2026-12-13"
   },
   {
-   "id": "bluesky-mancity-com-3n4gaiz3ds22n",
-   "source": "bluesky",
-   "url": "https://video.bsky.app/watch/did%3Aplc%3Azi55hvfbtohpdx7y35viqqma/bafkreie33v6uie5eozy376cdpgsjtparf6mcyjyqrcaf4xsrajpmzfahji/playlist.m3u8",
-   "file": "mancity.com/3n4gaiz3ds22n",
-   "licence": "the account's own post",
-   "author": "Manchester City",
-   "page": "https://bsky.app/profile/mancity.com/post/3n4gaiz3ds22n",
-   "date": "2026-12-11",
-   "start": 0.0,
-   "seconds": 30,
-   "people": true,
-   "match": ".",
-   "dynamic": true,
-   "for": [
-    "Man City's appeal over 114 Premier League breaches starts Monday",
-    "Manchester City begin appeal against Premier League financial rules verdict"
-   ],
-   "age": "event",
-   "audio": false,
-   "alt": "Our last Premier League meeting with Chelsea was a good one \ud83d\ude2e\u200d\ud83d\udca8",
-   "checked": "2026-12-14"
-  },
-  {
    "id": "bluesky-mark-carney-bsky-social-3n4lzug36ak2f",
    "source": "bluesky",
    "url": "https://video.bsky.app/watch/did%3Aplc%3Akx375dszrbvqtu7o4xxxmojn/bafkreicvkyieixmyeuo3be62mypqyrz6l7nlkyh4zc5ahnlf27nm7tnn6a/playlist.m3u8",
@@ -228,30 +205,6 @@
    "checked": "2026-12-17"
   },
   {
-   "id": "bluesky-newsfromgoogle-bsky-social-3n4sfqzn5522b",
-   "source": "bluesky",
-   "url": "https://video.bsky.app/watch/did%3Aplc%3Av46lelmg2arh4cihy5ff76ki/bafkreigxxtuf3g75cqho2elwg4iqwho2i6qdj3parahq5krwmvjcmtmysu/playlist.m3u8",
-   "file": "newsfromgoogle.bsky.social/3n4sfqzn5522b",
-   "licence": "the account's own post",
-   "author": "Google",
-   "page": "https://bsky.app/profile/newsfromgoogle.bsky.social/post/3n4sfqzn5522b",
-   "date": "2026-12-16",
-   "start": 0.0,
-   "seconds": 7,
-   "people": true,
-   "match": ".",
-   "dynamic": true,
-   "for": [
-    "Google DeepMind details Gemini Titanium for cyber defense",
-    "Google launches Gemini Live Duplex 1, its first full-duplex model"
-   ],
-   "age": "event",
-   "audio": false,
-   "alt": "Introducing Gemini Titanium, a cybersecurity model built to help vetted defenders find and fix software flaws before attackers can exploit them.",
-   "desk": true,
-   "checked": "2026-12-17"
-  },
-  {
    "id": "ecav-i-299703",
    "source": "ecav",
    "url": "https://vod.prd.commavservices.eu/03/299703/01a28351-4dcf-752e-b5c1-0eb096a01c99/1080p-qaa.mp4?latest=0011697193",
@@ -273,29 +226,6 @@
    "alt": "European Council President Ant\u00f3nio COSTA, President of the European Council and European Commission President Ursula von der LEYEN receives the President of Ukraine Volodymyr ZELENSKYY: Roundtable Ant",
    "desk": true,
    "checked": "2026-12-17"
-  },
-  {
-   "id": "bluesky-playstation-com-3n4x2m2ndrs2k",
-   "source": "bluesky",
-   "url": "https://video.bsky.app/watch/did%3Aplc%3A3nfshkzomgboapasu6amkhui/bafkreig2rj7iw6opbuby645brhw7r5ckrq4gkyflpidqxrz7hc6f4up5pm/playlist.m3u8",
-   "file": "playstation.com/3n4x2m2ndrs2k",
-   "licence": "the account's own post",
-   "author": "PlayStation",
-   "page": "https://bsky.app/profile/playstation.com/post/3n4x2m2ndrs2k",
-   "date": "2026-12-18",
-   "start": 3.0,
-   "seconds": 20,
-   "people": true,
-   "match": ".",
-   "dynamic": true,
-   "for": [
-    "Grand Theft Auto VI lifts Great Britain retail volumes 0.3% in November"
-   ],
-   "age": "event",
-   "audio": false,
-   "alt": "Congratulations to Grand Theft Auto VI, which won 9 Platinum trophies at the PlayStation Blog GOTY awards, including:\n\n\ud83c\udfc6 Best New Character\n\ud83c\udfc6 Best Graphical Showcase\n\ud83c\udfc6 Best Use of DualSense\n\ud83c\udfc6 Best Soundtrack\n\n...and more. All the winners play.st/4leA4ky",
-   "desk": true,
-   "checked": "2026-12-18"
   },
   {
    "id": "nasa-ksc-20261212-mh-rtd01-0001-spacex-super-heavy-booster-ksc-ar",
@@ -341,6 +271,30 @@
    "alt": "EC Midday press briefing of 21/12/2026: STATE AID - Commission clears \u20ac3 billion French compensation for La Poste's three public service missions: Q&A",
    "desk": true,
    "checked": "2026-12-21"
+  },
+  {
+   "id": "dvids-1034166",
+   "source": "dvids",
+   "url": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112235495/DOD_112235495.mp4",
+   "file": "1034166",
+   "licence": "public domain (US Department of Defense)",
+   "author": "Maj. Bertrice Smith-Tillman",
+   "page": "https://www.dvidshub.net/video/1034166/georgia-national-guard-argentina-state-partnership-argentine-army-coronel-mayor-sergio-esteban-di-clemente",
+   "date": "2026-12-22",
+   "start": 53.0,
+   "seconds": 77,
+   "full": 220.9,
+   "people": true,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "India builds trade ties with Western nations to counter China"
+   ],
+   "age": "event",
+   "audio": false,
+   "alt": "Georgia National Guard / Argentina - State Partnership - Argentine Army Coronel Mayor Sergio Esteban Di Clemente",
+   "desk": true,
+   "checked": "2026-12-22"
   }
  ]
 }

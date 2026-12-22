@@ -1218,14 +1218,13 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "2026-12-21-2035-1: no picture of the story's subject under CC0, CC BY or public domain",
+ "build_error": "story: wrong_subject: The cover photo shows a soldier in camouflage with an 'EJERCITO ARGENTINO' (Argentine Army) patch, which does not match a story about India's trade ties with Western nations.; other: The frame opens 'To get there, his government...' with no antecedent for 'his' or 'there', and frames ",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
-  "2026-12-19": {
-   "figure": 2,
-   "story": 2
+  "2026-12-22": {
+   "story": 1
   }
  },
  "gate_skipped": {

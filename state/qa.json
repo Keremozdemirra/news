@@ -155,14 +155,14 @@
    "dry": 0
   },
   "2026-12-22": {
-   "calls": 19,
+   "calls": 20,
    "pass": 17,
-   "fail": 2,
+   "fail": 3,
    "error": 0,
    "cached": 4,
    "deterministic": 0,
-   "cost_usd": 0.4633,
-   "seconds": 101.3,
+   "cost_usd": 0.4892,
+   "seconds": 107.2,
    "dry": 0
   }
  },
@@ -3412,6 +3412,28 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0256,
    "seconds": 4.3
+  },
+  "d1372dd1ea9fabc462368025": {
+   "key": "d1372dd1ea9fabc462368025",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "short frame1",
+     "detail": "The cover photo shows a soldier in camouflage with an 'EJERCITO ARGENTINO' (Argentine Army) patch, which does not match a story about India's trade ties with Western nations."
+    },
+    {
+     "code": "other",
+     "frame": "short frame2",
+     "detail": "The frame opens 'To get there, his government...' with no antecedent for 'his' or 'there', and frames 4 and 5 are identical duplicates."
+    }
+   ],
+   "at": "2026-12-22T21:33:08+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0259,
+   "seconds": 5.9
   }
  }
 }
