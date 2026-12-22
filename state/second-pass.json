@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T01:31:51+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T01:32:12+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T02:08:21+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,42 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T18:43:30+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T18:43:55+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/boj-raise-rates-20-next-year-then-pause-ex-central-bank-policymaker-says-6729211",
-   "headline": "Former Bank of Japan policymaker says rates will reach 2.0% next year",
-   "claim": "H",
-   "text": "Former Bank of Japan policymaker says rates will reach 2.0% next year",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T08:20:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/nscale-s-data-center-for-anthropic-damaged-before-pause-ft-says",
-   "headline": "FT says parts of Nscale's West Virginia data center collapsed",
-   "claim": "H",
-   "text": "FT says parts of Nscale's West Virginia data center collapsed",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T08:20:22+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
-   "headline": "Influencers court older fans before UK bans under-16s from social media",
-   "claim": "H",
-   "text": "Influencers court older fans before UK bans under-16s from social media",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T08:20:22+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-2-in-2027-then-pause-ex-central-bank-policymaker-says",
-   "headline": "Former BOJ policymaker expects rate rise to 2% in 2027, then a pause",
-   "claim": "H",
-   "text": "He says inflation pressure from the Middle East war keeps the bank on course to lift its policy rate to at least 2%.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T08:55:18+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
    "headline": "Thai police probe trafficking after foreigners found on islands",
@@ -3740,6 +3707,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-22T18:02:28+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/argentina/supreme-court-blocks-insfrans-bid-for-ninth-term-in-formosa.phtml",
+   "headline": "Argentina's Supreme Court blocks Insfrán's bid for a ninth term in Formosa",
+   "claim": "C",
+   "text": "Argentina's top court blocks Insfrán's ninth term bid",
+   "why": "drops 'in Formosa', the qualifier naming which term is blocked",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T18:43:30+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/argentina/supreme-court-blocks-insfrans-bid-for-ninth-term-in-formosa.phtml",
+   "headline": "Argentina's Supreme Court blocks Insfrán's bid for a ninth term in Formosa",
+   "claim": "H",
+   "text": "Argentina's Supreme Court blocks Insfrán's bid for a ninth term in Formosa",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T18:43:30+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/economy/blow-for-milei-as-senate-session-on-us-trade-deal-fails-to-get-going.phtml",
+   "headline": "Argentina's Senate fails to open US trade deal session",
+   "claim": "H",
+   "text": "Argentina's Senate fails to open US trade deal session",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T18:43:30+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
+   "headline": "Kell Brook ends retirement for Chris Eubank Jr fight on March 6",
+   "claim": "H",
+   "text": "The former world champion returns to face his fellow Briton in a super-middleweight bout at the AO Arena in Manchester.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T18:43:55+00:00"
   }
  ]
 }

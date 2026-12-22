@@ -187,37 +187,7 @@
    "urls": [
     "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
    ],
-   "facts": 4,
-   "kept": [
-    {
-     "text": "The SEC filed its complaint in the U.S. District Court for New Jersey, alleging the scheme ran from 2020 to 2026 and involved three ETFs.",
-     "label": "U.S. Securities and Exchange Commission",
-     "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-     "evidence": "21, 2026 \u2014 The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its co-founders Michael Blaszczyk and Scott Freeze for orchestrating a scheme to defraud three exchange-traded funds (ETFs) and their investors of more than $68 million in undisclosed brokerage costs between 2020 and 2026.",
-     "kind": "release"
-    },
-    {
-     "text": "The three affected funds are named as BLCN, LEAD and DFND, whose management rights SRN Advisors allegedly bought as part of the plan.",
-     "label": "U.S. Securities and Exchange Commission",
-     "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-     "evidence": "According to the SEC\u2019s complaint, Freeze, Blaszczyk, Adderly, and Farber allegedly conspired for SRN to purchase the management rights to three ETFs: Siren NexGen Economy ETF (BLCN), Siren DIVCON Leaders Dividend ETF (LEAD), and Siren DIVCON Dividend Defender ETF (DFND).",
-     "kind": "release"
-    },
-    {
-     "text": "The SEC says kickbacks to SRN and its co-founders were disguised through casino chips, cryptocurrency, sports memorabilia, game tickets and pass-through companies.",
-     "label": "U.S. Securities and Exchange Commission",
-     "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-     "evidence": "These kickbacks were camouflaged using casino chips, cryptocurrency, sports memorabilia, sports tickets, and pass-through companies. In addition, SRN, Freeze and Blaszczyk allegedly concealed the economic conflicts of interest and kickbacks from the board overseeing the ETFs, the ETFs\u2019 third-party gatekeepers, and the investing public.",
-     "kind": "release"
-    },
-    {
-     "text": "The SEC seeks injunctions, civil penalties, and disgorgement with prejudgment interest from the defendants.",
-     "label": "U.S. Securities and Exchange Commission",
-     "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-     "evidence": "The SEC seeks injunctive relief, civil monetary penalties, and disgorgement of ill-gotten gains with prejudgment interest against the defendants. ### Last Reviewed or Updated: Dec.",
-     "kind": "release"
-    }
-   ]
+   "facts": 4
   },
   {
    "at": "2026-12-21T19:56:44+00:00",
