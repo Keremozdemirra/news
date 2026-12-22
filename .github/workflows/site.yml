@@ -80,6 +80,17 @@ jobs:
             ~/apt-archives
             ~/ffmpeg-static
           key: tools-${{ runner.os }}-ffmpeg-v2
+      # the pictures of the last build (aidaily/piccache.py). Stored once a day: a copy per run would push the other caches out
+      - id: day
+        if: steps.changed.outputs.build == 'yes'
+        run: echo "day=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+      - name: Pictures of the last build
+        if: steps.changed.outputs.build == 'yes'
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/site-pictures
+          key: site-pictures-v1-${{ steps.day.outputs.day }}
+          restore-keys: site-pictures-v1-
       - name: Build
         if: steps.changed.outputs.build == 'yes'
         env:
@@ -94,7 +105,7 @@ jobs:
           # the games' share images get the day's date drawn on (aidaily/play.py); pinned by hash, and a failed install fails the build:
           # the old "|| echo ::warning::" shipped undated share images from a green run (2 Dec 2026 audit)
           python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
-          python3 -m aidaily site
+          DESK_PIC_CACHE="$HOME/site-pictures" python3 -m aidaily site
           python3 -m aidaily bsky-feed _site
           echo "${{ steps.changed.outputs.want }}" > _site/built-from.txt
       # report-only for now: a finding is shown in the run, it never holds the deploy
