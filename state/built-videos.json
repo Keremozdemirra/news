@@ -1544,14 +1544,14 @@
   }
  },
  "2026-12-22-0035-1": {
-  "file": "2026-12-22-1556-trial-2026-12-22-0035-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-22T16:07:13+00:00",
+  "file": "2026-12-22-1715-short-2026-12-22-0035-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-22T17:15:10+00:00",
   "design": "d-f05e1cb5ee",
   "info": {
    "structure": "story",
    "layout": "newsshort",
-   "seconds": 19.37,
+   "seconds": 18.16,
    "narrated": true,
    "voice": "CpGtoGY8SdJ5zkY4HAjX",
    "voice_plan": {
@@ -1560,8 +1560,8 @@
      "importance": 1.77,
      "audience": 1.7000000000000002
     },
-    "threshold": 15.5,
-    "left": 7,
+    "threshold": 17.5,
+    "left": 6,
     "late": false,
     "voiced": true,
     "rank": null,
@@ -1576,40 +1576,40 @@
    "beats": [
     [
      0.0,
-     2.22,
+     3.8,
      0
     ],
     [
-     2.22,
-     4.71,
+     3.8,
+     6.35,
+     6
+    ],
+    [
+     6.35,
+     8.97,
      1
     ],
     [
-     4.71,
-     9.22,
-     5
+     8.97,
+     11.4,
+     7
     ],
     [
-     9.22,
-     12.5,
-     1
-    ],
-    [
-     12.5,
-     16.14,
+     11.4,
+     14.9,
      2
     ],
     [
-     16.14,
-     19.37,
-     6
+     14.9,
+     18.16,
+     8
     ]
    ],
    "beat_keys": [
     "photo:pic0.jpg",
+    "card:Meta built Muse Network to link them",
     "photo:pic1.jpg",
-    "card:A Muse agent can compare calendars with the agents of your family or colleagues",
-    "photo:pic1.jpg",
+    "card:The same network also lets agents coordinate plans with the agents of family and friends",
     "photo:pic2.jpg",
     "card:Meta describes personal superintelligence as AI that helps people do more of what matters to them"
    ],
@@ -1624,12 +1624,6 @@
      "group": false
     },
     {
-     "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
      "file": "",
      "kind": "card",
      "solo": true,
@@ -1639,6 +1633,12 @@
      "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
      "kind": "place",
      "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
      "group": false
     },
     {

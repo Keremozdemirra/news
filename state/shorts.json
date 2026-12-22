@@ -1182,6 +1182,38 @@
    "video_id": "tZB9K5ceplo",
    "url": "https://youtube.com/shorts/tZB9K5ceplo",
    "playlist": "PLF-ETdqthwto"
+  },
+  "2026-12-22-0035-1": {
+   "at": "2026-12-22T17:15:07+00:00",
+   "headline": "Meta launches Muse Network so users' AI agents coordinate with friends",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.47,
+    "parts": {
+     "importance": 1.77,
+     "audience": 1.7000000000000002
+    },
+    "threshold": 17.5,
+    "left": 6,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "lane": "Tech & security",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Meta launches Muse Network linking users' AI agents",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-22-1715-short-2026-12-22-0035-1",
+   "video_id": "hdIXtDSVTRY",
+   "url": "https://youtube.com/shorts/hdIXtDSVTRY",
+   "playlist": "PLfPVkPhyHNVY"
   }
  },
  "build_date": "2026-11-28",
