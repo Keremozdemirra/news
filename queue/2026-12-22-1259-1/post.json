@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-22-1259-1",
+ "batch": "2026-12-22-1259",
+ "n": 1,
+ "created": "2026-12-22T12:59:40+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Xbox outage stops players from reaching most games\n\nXbox · Tech\n\nXbox said its account and profile service is down, which blocks social features, and it is working to restore access. Some gamers cannot log in.\n\nReported by BBC; Engadget.\nFull article and sources: boardread.news/s/2026-12-22-1259-1\n\nSend this on if you play on Xbox.\n\n#xbox #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+  "https://www.engadget.com/2353777/xbox-outage-december-2026/"
+ ],
+ "headlines": [
+  "Xbox outage stops players from reaching most games"
+ ],
+ "share_for": "if you play on Xbox",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.148,
+ "figure": "",
+ "company": "Xbox",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Xbox console",
+ "orgs": [
+  "Microsoft",
+  "Xbox"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Xbox said its account and profile service is down, which blocks social features, and it is working to restore access.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Xbox said it is working to restore normal service as soon as possible. Some gamers cannot log in.",
+ "supported": "2a425e620c90",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Engadget"
+ ],
+ "coverage": [
+  [
+   "Engadget",
+   "2026-12-22T12:21:29+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-22T12:44:31+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+  "https://www.engadget.com/2353777/xbox-outage-december-2026/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T12:59:40+00:00",
+ "story": ""
+}

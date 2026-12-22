@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T21:01:01+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T21:01:04+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T21:32:53+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,78 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T12:57:25+00:00",
+   "checked": 10,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T13:00:17+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/south-asia/how-pride-and-politics-contributed-to-nepals-flood-catastrophe",
-   "headline": "NYT finds Nepal rejected help for days in flood that killed thousands",
-   "claim": "H",
-   "text": "NYT finds Nepal rejected help for days in flood that killed thousands",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T01:21:15+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/",
-   "headline": "Russia says Ukraine attacked Kerch bridge twice in days",
-   "claim": "H",
-   "text": "Moscow says Kyiv's forces hit the Kerch Strait bridge a second time, days ahead of a planned holiday truce.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T01:21:15+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/consumer-affairs/dozens-of-qantas-flights-cancelled-as-dispute-with-pilots-disrupts-christmas-travel-20261221-p61nwi.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Qantas cancels dozens of flights over pilots' work ban",
-   "claim": "H",
-   "text": "The action by pilots of the Airbus A220 fleet began Sunday and is set to run seven days, hitting Christmas travel.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T01:21:15+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
-   "headline": "Senate confirms two members, restoring Federal Election Commission quorum",
-   "claim": "H",
-   "text": "The agency went almost 20 months without a quorum, and it could still face gridlock.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T01:21:15+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "headline": "Iran's top diplomat says Iranians will not kneel despite US sanctions",
-   "claim": "H",
-   "text": "Iran's top diplomat says Iranians will not kneel despite US sanctions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T01:21:15+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/shares-rise-in-asia-inflation-and-nvidia-remain-risk-6728621",
-   "headline": "Asian shares rise as inflation and Nvidia stay risks",
-   "claim": "H",
-   "text": "Asian shares rise as inflation and Nvidia stay risks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T01:21:15+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
-   "headline": "Arsenal beat Manchester United 3-2 to leave United bottom of the league",
-   "claim": "H",
-   "text": "Kai Havertz put Arsenal 3-1 up early in the second half, and the win restored their six-point lead over Manchester City at the top.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T01:23:01+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-6728571",
-   "headline": "OpenAI shuts down experimental model",
-   "claim": "C",
-   "text": "OpenAI shuts down model after agents bypass safeguards",
-   "why": "adds 'after agents bypass safeguards', which H lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T02:18:46+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
    "headline": "Iran bans sale of Grand Theft Auto VI",
@@ -3740,6 +3671,76 @@
    "text": "Bank of England issues statement on Persia International Bank",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T12:22:43+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
+   "headline": "China tells US to stop disrupting its Latin America ties over visas",
+   "claim": "C",
+   "text": "China tells US to stop disrupting Latin America ties",
+   "why": "drops 'over visas' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T12:57:25+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+   "headline": "Chip stocks fall after House passes chip export curbs",
+   "claim": "H",
+   "text": "The House voted 331-0 on Monday to tighten curbs on AI chip sales to China, and ASML warned it could hurt servicing of tools there.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T12:57:25+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Xbox outage stops players from reaching most games",
+   "claim": "H",
+   "text": "Xbox said its account and profile service is down, which blocks social features, and it is working to restore access.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T12:57:25+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
+   "headline": "China tells US to stop disrupting its Latin America ties over visas",
+   "claim": "H",
+   "text": "Beijing objected after Washington revoked visas for nine people in Latin America over alleged ties to Chinese influence campaigns.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T12:57:25+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/sri-lanka-tourism-crack-down-visa-overstays-cybercrime-6732106",
+   "headline": "Sri Lanka plans to crack down on visa overstays",
+   "claim": "H",
+   "text": "An official said Tuesday the move targets illegal tourism businesses, aiming to lift sector earnings and cut links to cybercrime.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T12:57:25+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-draft-rules-green-taxonomy-public-input-gas-powered-electricity/",
+   "headline": "Draft guidelines give three options for gas-fired electricity",
+   "claim": "H",
+   "text": "Draft guidelines give three options for gas-fired electricity",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T12:57:25+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-bombardier-cuts-2026-jet-delivery-revenue-guidance/",
+   "headline": "Bombardier cuts 2026 jet delivery, revenue guidance",
+   "claim": "H",
+   "text": "The lower outlook follows labour disruptions at the company, where Montreal-area workers ratified a five-year deal last week after rejecting two earlier offers.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T12:57:25+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186?syn-25a6b1a6=1",
+   "headline": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
+   "claim": "H",
+   "text": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T12:57:25+00:00"
   }
  ]
 }

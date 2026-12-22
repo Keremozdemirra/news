@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-22-1259-2",
+ "batch": "2026-12-22-1259",
+ "n": 2,
+ "created": "2026-12-22T12:59:44+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nigerian airlines threaten ban on violent passengers\n\nOffenders would be blacklisted across all member airlines of the Airline Operators of Nigeria. The association blames external factors for 90 percent of delays.\n\nReported by AllAfrica.\nFull article and sources: boardread.news/s/2026-12-22-1259-2\n\nSend this on if you fly in Nigeria.\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://allafrica.com/stories/202612220301.html"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612220301.html"
+ ],
+ "headlines": [
+  "Nigerian airlines threaten ban on violent passengers"
+ ],
+ "share_for": "if you fly in Nigeria",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.394,
+ "figure": "90%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "airport terminal",
+ "orgs": [
+  "Airline Operators of Nigeria"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Offenders would be blacklisted across all member airlines of the Airline Operators of Nigeria.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Violators would face prosecution under aviation laws. The association blames external factors for 90 percent of delays.",
+ "supported": "2e64fcaaa324",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-22T12:13:19+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 98,
+    "s": "90 percent",
+    "quote": "… Nationwide Ban On Violent Passengers, Blame 90 Percent of Delays On External …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612220301.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://allafrica.com/stories/202612220301.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T12:59:44+00:00",
+ "story": ""
+}

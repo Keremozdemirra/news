@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-22-1300-1",
+ "batch": "2026-12-22-1300",
+ "n": 1,
+ "created": "2026-12-22T13:00:37+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 40% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Neymar extends Santos contract to December 2027\n\nSantos, Neymar · Sport\n\nThe 34-year-old star Neymar stays at his boyhood club on a new deal that runs until December 2027. Speculation about Neymar's future ends with the signing of the new contract.\n\nReported by ESPN; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-22-1300-1\n\nSend this on if you follow Santos or Brazilian football.\n\n#santos #neymar #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50854876/neymar-stays-home-extends-santos-deal-2027"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/soccer/story/_/id/50854876/neymar-stays-home-extends-santos-deal-2027"
+ ],
+ "headlines": [
+  "Neymar extends Santos contract to December 2027"
+ ],
+ "share_for": "if you follow Santos or Brazilian football",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.592,
+ "figure": "",
+ "company": "Santos",
+ "ticker": null,
+ "person": "Neymar",
+ "person_role": "Brazilian footballer, Santos forward",
+ "image_query": "Vila Belmiro",
+ "orgs": [],
+ "venue": "Vila Belmiro",
+ "logo_names": [],
+ "dek": "The 34-year-old star Neymar stays at his boyhood club on a new deal that runs until December 2027.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Speculation about Neymar's future ends with the signing of the new contract.",
+ "supported": "45245d377ac4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-22T08:34:53+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-22T12:24:18+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "34",
+    "quote": "… keeping the 34-year-old star at his boyhood club.",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50854876/neymar-stays-home-extends-santos-deal-2027",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50854876/neymar-stays-home-extends-santos-deal-2027",
+  "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T13:00:37+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

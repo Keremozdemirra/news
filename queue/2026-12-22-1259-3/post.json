@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-22-1259-3",
+ "batch": "2026-12-22-1259",
+ "n": 3,
+ "created": "2026-12-22T12:59:47+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "India bars foreign nationals and overseas citizens from protests\n\nThe order covers strikes as well as protests and applies to holders of Overseas Citizen of India cards. Bollywood actor Imran Khan was told to leave the country a few weeks before the order, after he took part in a protest.\n\nReported by Al Jazeera; BBC.\nFull article and sources: boardread.news/s/2026-12-22-1259-3\n\nSend this on if you hold an Overseas Citizen of India card.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "India bars foreign nationals and overseas citizens from protests"
+ ],
+ "share_for": "if you hold an Overseas Citizen of India card",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.507,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The order covers strikes as well as protests and applies to holders of Overseas Citizen of India cards.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bollywood actor Imran Khan was told to leave the country a few weeks before the order, after he took part in a protest.",
+ "supported": "d8920004e8d9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-22T07:46:08+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-22T11:52:13+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T12:59:47+00:00",
+ "story": ""
+}

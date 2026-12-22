@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-22-1259-5",
+ "batch": "2026-12-22-1259",
+ "n": 5,
+ "created": "2026-12-22T13:00:02+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China tells US to stop disrupting its Latin America ties over visas\n\nForeign ministry spokesperson Guo Jiakun told a regular briefing on Tuesday that China rejects accusations without basis. Washington linked the nine people to the Communist Party.\n\nReported by Al Jazeera; The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-22-1259-5\n\nSend this on if you do business in Latin America or China.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
+  "https://www.channelnewsasia.com/east-asia/china-warns-us-stop-disrupting-its-ties-latin-america-after-visa-revocations-6731796",
+  "https://www.straitstimes.com/asia/china-warns-us-to-stop-disrupting-its-ties-with-latin-america-after-visa-revocations"
+ ],
+ "headlines": [
+  "China tells US to stop disrupting its Latin America ties over visas"
+ ],
+ "share_for": "if you do business in Latin America or China",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.821,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "Ministry of Foreign Affairs of the People's Republic of China",
+ "logo_names": [],
+ "dek": "Beijing objected after Washington revoked visas for nine people in Latin America over alleged ties to Chinese influence campaigns.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Foreign ministry spokesperson Guo Jiakun told a regular briefing on Tuesday that China rejects accusations without basis. Washington linked the nine people to the Communist Party.",
+ "supported": "e5a491735669",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-22T08:23:09+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-22T09:53:32+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-22T11:45:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
+  "https://www.channelnewsasia.com/east-asia/china-warns-us-stop-disrupting-its-ties-latin-america-after-visa-revocations-6731796",
+  "https://www.straitstimes.com/asia/china-warns-us-to-stop-disrupting-its-ties-with-latin-america-after-visa-revocations"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T13:00:02+00:00",
+ "story": ""
+}

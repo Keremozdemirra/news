@@ -1,35 +1,5 @@
 {
  "cache": {
-  "638ff2a1534c8180a89f": {
-   "ok": false,
-   "why": "Man at a London Conference on Afghanistan podium; the story is about IMF and Nepal.",
-   "file": "International Monetary Fund Deputy Director, Adnam Mazarei (15942569221).jpg",
-   "at": "2026-12-11T04:15:43+00:00"
-  },
-  "516b6276b32ca5f555d9": {
-   "ok": true,
-   "why": "The IMF's own headquarters building in Washington, per the Commons file title and categories.",
-   "file": "IMF building HR.jpg",
-   "at": "2026-12-11T04:15:45+00:00"
-  },
-  "0af40bb13d4e98d8e1b3": {
-   "ok": true,
-   "why": "Tokyo Stock Exchange main building with JPX sign, the institution named in the story",
-   "file": "Tokyo Stock Exchange.JPG",
-   "at": "2026-12-11T04:16:00+00:00"
-  },
-  "8693ca5a341ce78c9ebb": {
-   "ok": false,
-   "why": "Generic hand holding a Samsung phone showing app icons; not tied to Paragon, Apple, or Thailand.",
-   "file": "Smartphone Use.jpg",
-   "at": "2026-12-11T04:16:08+00:00"
-  },
-  "a3a2ba6d697d57d03a2a": {
-   "ok": false,
-   "why": "Generic stock photo of three unnamed people using smartphones at a railway station.",
-   "file": "Smartphone use at railway station.jpg",
-   "at": "2026-12-11T04:16:11+00:00"
-  },
   "5f3d9824a7ea736d39e6": {
    "ok": false,
    "why": "Generic electronics store interior with phones on display, a German MediaMarkt; unrelated to Paragon, Apple or Thailand.",
@@ -8999,6 +8969,36 @@
    "why": "Doughnut shop display case in a Seoul department store; unrelated to Hyundai Card hack story.",
    "file": "비비드크로넛 (BeeBeede), 현대백화점 무역센터점 2.jpg",
    "at": "2026-12-22T11:47:55+00:00"
+  },
+  "5918c0b67208321cc622": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers with a small Capitol dome in the distance; the blossoms dominate.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-22T12:57:35+00:00"
+  },
+  "95bd58edfea637f7e0e9": {
+   "ok": true,
+   "why": "The US Capitol dome, home of the House that passed the vote.",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-22T12:57:40+00:00"
+  },
+  "8ed6a42898cd83d48712": {
+   "ok": false,
+   "why": "Man in grey suit posing in a hotel; not named in story, unrelated to visa overstays.",
+   "file": "Navodha Thamel in Colombo.jpg",
+   "at": "2026-12-22T12:58:19+00:00"
+  },
+  "ba3cfa3145df37c89225": {
+   "ok": false,
+   "why": "Generic night skyline of Colombo; doesn't relate to visa overstays or tourism crackdown.",
+   "file": "Night Skyline Reflection in Colombo, Sri Lanka.jpg",
+   "at": "2026-12-22T12:58:22+00:00"
+  },
+  "7e1bd65ac9d94b24b299": {
+   "ok": false,
+   "why": "Generic Colombo skyline across water; doesn't illustrate visa overstays or tourism crackdown.",
+   "file": "Colombo skyline 2024.jpg",
+   "at": "2026-12-22T12:58:25+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 70,
-   "refused": 26,
+   "calls": 75,
+   "refused": 30,
    "error": 0
   }
  }
