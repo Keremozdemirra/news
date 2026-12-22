@@ -1,29 +1,5 @@
 {
  "cache": {
-  "f34f86869667175507f3": {
-   "ok": true,
-   "why": "Smiling man in dark suit and tie before blue backdrop; file title names Mark Carney, the story's subject.",
-   "file": "Mark Carney - 2020 (cropped).jpg",
-   "at": "2026-12-10T21:03:27+00:00"
-  },
-  "44075a3d8eeb4bd43452": {
-   "ok": true,
-   "why": "Formal portrait of a man in suit and tie, file title names Mark Carney, the story's subject.",
-   "file": "Mark Carney in 2020 - Climate Finance (cropped).jpg",
-   "at": "2026-12-10T21:03:34+00:00"
-  },
-  "03a35fb0a34cd5f364a7": {
-   "ok": true,
-   "why": "Man in suit and blue tie speaking; file title names Mark Carney, the story's subject.",
-   "file": "Mark Carney in Calgary after Canada–Alberta energy agreement, May 15 2026 (cropped).jpg",
-   "at": "2026-12-10T21:03:42+00:00"
-  },
-  "f4ff4c75e99f4f9b65bf": {
-   "ok": false,
-   "why": "Wall Street street scene with NYSE building and crowds; generic stand-in, not OpenAI.",
-   "file": "Wall Street (55314253740).jpg",
-   "at": "2026-12-10T21:15:01+00:00"
-  },
   "b57e54aae0a2e81b6a5a": {
    "ok": true,
    "why": "Close-up portrait of a gray-haired, goateed man at an event; file title names James Cameron, the story's subject.",
@@ -8999,6 +8975,30 @@
    "why": "SpaceX headquarters building with the company's name sign on the facade.",
    "file": "Entrance to SpaceX headquarters.jpg",
    "at": "2026-12-22T03:01:06+00:00"
+  },
+  "a51d209f2f43335ca912": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers dominate; Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-22T03:35:51+00:00"
+  },
+  "1183e95f76617e0bd2c5": {
+   "ok": true,
+   "why": "US Capitol dome at dusk, the House's own building, illuminated and clearly visible",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-22T03:35:56+00:00"
+  },
+  "ffb267abe3a39a731f80": {
+   "ok": true,
+   "why": "Portrait of He Lifeng, the named subject, per file title, before a Chinese flag.",
+   "file": "P-070565 00-19 01-ORIGINAL-168544 He Lifeng (cropped).jpg",
+   "at": "2026-12-22T03:36:17+00:00"
+  },
+  "5fc2e9ca52ea4420ca35": {
+   "ok": true,
+   "why": "JSW Steel Dolvi Works plant exterior with conveyor and storage shed, the company's own facility",
+   "file": "JSW Steel Dolvi Works.jpg",
+   "at": "2026-12-22T03:36:22+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 21,
-   "refused": 8,
+   "calls": 25,
+   "refused": 9,
    "error": 0
   }
  }

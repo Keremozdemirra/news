@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-22-0336-1",
+ "batch": "2026-12-22-0336",
+ "n": 1,
+ "created": "2026-12-22T03:36:42+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 18% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "University of Melbourne researcher says AI makes cyberattacks cheaper\n\nUniversity of Melbourne, Cory Alpert · AI\n\nUniversity of Melbourne researcher Cory Alpert says AI-driven attacks expose vulnerabilities across Australia and cost less. AI potentially makes it possible for one person to target many organizations at once, Alpert says.\n\nReported by Bloomberg; The Globe and Mail.\nFull article and sources: boardread.news/s/2026-12-22-0336-1\n\n#coryalpert #cybersecurity #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-22/ai-is-making-cyberattacks-cheaper-and-harder-to-contain-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-22/ai-is-making-cyberattacks-cheaper-and-harder-to-contain-video",
+  "https://www.theglobeandmail.com/business/international-business/us-business/article-microsoft-nadella-warns-ai-making-cyberattacks-easier/"
+ ],
+ "headlines": [
+  "University of Melbourne researcher says AI makes cyberattacks cheaper"
+ ],
+ "cover": "Researcher says AI makes cyberattacks cheaper",
+ "categories": [
+  "research"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.119,
+ "figure": "",
+ "company": "University of Melbourne",
+ "ticker": null,
+ "person": "Cory Alpert",
+ "person_role": "Australian researcher, University of Melbourne",
+ "image_query": "server room",
+ "orgs": [
+  "University of Melbourne",
+  "Microsoft"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "University of Melbourne researcher Cory Alpert says AI-driven attacks expose vulnerabilities across Australia and cost less.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "AI potentially makes it possible for one person to target many organizations at once, Alpert says.",
+ "supported": "1b705877c026",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "The Globe and Mail",
+   "2026-12-21T12:13:16+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-22T03:14:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-22/ai-is-making-cyberattacks-cheaper-and-harder-to-contain-video",
+  "https://www.theglobeandmail.com/business/international-business/us-business/article-microsoft-nadella-warns-ai-making-cyberattacks-easier/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T03:36:42+00:00",
+ "story": ""
+}

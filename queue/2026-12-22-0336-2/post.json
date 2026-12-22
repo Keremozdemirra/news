@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-22-0336-2",
+ "batch": "2026-12-22-0336",
+ "n": 2,
+ "created": "2026-12-22T03:36:52+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "P-070565 00-19 01-ORIGINAL-168544 He Lifeng (cropped).jpg",
+   "credit": "Photo: European Commission (Andrea Verdelli), CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "European Commission (Andrea Verdelli)",
+    "licence": "CC BY 4.0",
+    "file": "P-070565 00-19 01-ORIGINAL-168544 He Lifeng (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:P-070565_00-19_01-ORIGINAL-168544_He_Lifeng_%28cropped%29.jpg",
+    "title": "P-070565 00-19 01-ORIGINAL-168544 He Lifeng (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China's He Lifeng tells Japanese business group trade needs trust\n\nHe Lifeng · Economy\n\nThe vice premier said trust was necessary for healthy economic ties. China and Japan are Asia's two largest economies, and Bloomberg reported obstacles to repairing relations between them.\n\nReported by Bloomberg; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-22-0336-2\n\nSend this on if you do business between China and Japan.\n\n#helifeng #trade #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-22/china-tells-japan-trade-ties-require-better-political-foundation"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-22/china-tells-japan-trade-ties-require-better-political-foundation",
+  "https://www.straitstimes.com/asia/chinas-vice-premier-says-business-ties-with-japan-need-sound-political-foundation"
+ ],
+ "headlines": [
+  "China's He Lifeng tells Japanese business group trade needs trust"
+ ],
+ "cover": "He Lifeng tells Japanese group trade needs trust",
+ "share_for": "if you do business between China and Japan",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "P-070565 00-19 01-ORIGINAL-168544 He Lifeng (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "P-070565 00-19 01-ORIGINAL-168544 He Lifeng (cropped).jpg",
+ "score": 8.095,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "He Lifeng",
+ "person_role": "Chinese Vice Premier",
+ "image_query": "Great Hall of the People",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The vice premier said trust was necessary for healthy economic ties.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "China and Japan are Asia's two largest economies, and Bloomberg reported obstacles to repairing relations between them.",
+ "supported": "1eb7eab1e7d6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-21T12:56:49+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-22T03:05:19+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-22/china-tells-japan-trade-ties-require-better-political-foundation",
+  "https://www.straitstimes.com/asia/chinas-vice-premier-says-business-ties-with-japan-need-sound-political-foundation"
+ ],
+ "credit": "Photo: European Commission (Andrea Verdelli), CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "P-070565 00-19 01-ORIGINAL-168544 He Lifeng (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "European Commission (Andrea Verdelli)",
+  "licence": "CC BY 4.0",
+  "file": "P-070565 00-19 01-ORIGINAL-168544 He Lifeng (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:P-070565_00-19_01-ORIGINAL-168544_He_Lifeng_%28cropped%29.jpg",
+  "title": "P-070565 00-19 01-ORIGINAL-168544 He Lifeng (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-22T03:36:52+00:00",
+ "story": ""
+}
