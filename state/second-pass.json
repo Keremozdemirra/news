@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T21:32:53+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T21:33:54+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,67 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T13:30:16+00:00",
+   "checked": 9,
+   "held": 5,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
-   "headline": "Iran bans sale of Grand Theft Auto VI",
-   "claim": "C",
-   "text": "Iran bans Grand Theft Auto VI over violence",
-   "why": "adds 'over violence'; drops 'sale', broadening the ban",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T02:18:46+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-6728571",
-   "headline": "OpenAI shuts down experimental model",
-   "claim": "H",
-   "text": "OpenAI shuts down experimental model",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T02:18:46+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
-   "headline": "Tencent-backed WeDoctor weighs reviving Hong Kong IPO, sources say",
-   "claim": "H",
-   "text": "Tencent-backed WeDoctor weighs reviving Hong Kong IPO, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T02:18:46+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/21/companies/nike-china-sportswear-market/",
-   "headline": "Nike's Greater China revenue falls 32% in three months to November",
-   "claim": "H",
-   "text": "Nike's Greater China revenue falls 32% in three months to November",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T02:18:46+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/21/world/politics/fetterman-democrats-primary-ouster/",
-   "headline": "Democrats weigh primary challenges to Sen. John Fetterman",
-   "claim": "H",
-   "text": "Several Democrats are openly discussing challenges to the Pennsylvania senator, citing how far his actions have pulled him from his own party.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T02:18:46+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "headline": "Araghchi says Iranians will not kneel despite US sanctions",
-   "claim": "H",
-   "text": "Araghchi says Iranians will not kneel despite US sanctions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T02:18:46+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-6728571",
-   "headline": "OpenAI shuts down model",
-   "claim": "H",
-   "text": "OpenAI shuts down model",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T02:32:59+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
    "headline": "Iran's gaming regulator bans Grand Theft Auto VI, citing violence",
@@ -3741,6 +3683,64 @@
    "text": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T12:57:25+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+   "headline": "Chip stocks fall after House votes 331-0 to tighten export curbs",
+   "claim": "W",
+   "text": "Chipmakers that sell advanced AI chips to Chinese customers face tighter US export limits.",
+   "why": "Sources say House passed bill only; no effect or enactment stated.",
+   "verdict": "line dropped",
+   "at": "2026-12-22T13:30:16+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10977710",
+   "headline": "Bitcoin nears worst quarter since 2022 with 45.5% drop",
+   "claim": "W",
+   "text": "Crypto investors who bought at the start of the quarter are sitting on steep losses.",
+   "why": "Sources cover only bitcoin, not all crypto investors.",
+   "verdict": "line dropped",
+   "at": "2026-12-22T13:30:16+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10977710",
+   "headline": "Bitcoin nears worst quarter since 2022 with 45.5% drop",
+   "claim": "H",
+   "text": "Bitcoin nears worst quarter since 2022 with 45.5% drop",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T13:30:16+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/people/sold-sim-cards-cleaned-hotel-rooms-and-started-oyo-at-19-ritesh-agarwal-shares-his-story-after-ipo-success-11797941580976.html",
+   "headline": "OYO founder Ritesh Agarwal says two earlier IPO attempts failed",
+   "claim": "H",
+   "text": "OYO founder Ritesh Agarwal says two earlier IPO attempts failed",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T13:30:16+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-draft-rules-green-taxonomy-public-input-gas-powered-electricity/",
+   "headline": "Draft guidelines offer three options for gas-fired electricity",
+   "claim": "H",
+   "text": "Draft guidelines offer three options for gas-fired electricity",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T13:30:16+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186?syn-25a6b1a6=1",
+   "headline": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
+   "claim": "H",
+   "text": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T13:30:16+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "headline": "Democrats say they'll block reported sale of Red Cross HQ to Trump library",
+   "claim": "H",
+   "text": "Democrats say they'll block reported sale of Red Cross HQ to Trump library",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T13:30:16+00:00"
   }
  ]
 }

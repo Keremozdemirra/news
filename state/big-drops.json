@@ -9,5 +9,16 @@
   "dek": "A 79-year-old woman died among three people infected in Urumqi, the first cases China has reported since 2015, the WHO says.",
   "person": "",
   "company": ""
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-22/iran-vows-revenge-after-blaming-us-for-deadly-attack-in-iraq": {
+  "at": "2026-12-22T13:27:08+00:00",
+  "first": "2026-12-22T13:27:08+00:00",
+  "headline": "Iran Vows Revenge After Blaming US for Deadly Attack in Iraq",
+  "why": "select: skip topic 'Deadly'",
+  "newsrooms": 5,
+  "score": 11.06,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }

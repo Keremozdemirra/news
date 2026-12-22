@@ -1,41 +1,5 @@
 {
  "cache": {
-  "6655796816b777e27047": {
-   "ok": true,
-   "why": "Bank of Japan Oita Branch building, the institution's own premises, seen from across the street",
-   "file": "Bank of Japan Oita Branch.jpg",
-   "at": "2026-12-11T04:55:13+00:00"
-  },
-  "eca6badf00db048bda71": {
-   "ok": true,
-   "why": "A Bank of Japan branch building (Shimonoseki), the institution's own premises, clearly visible.",
-   "file": "Bank of Japan Shimonoseki branch 230730.jpg",
-   "at": "2026-12-11T05:30:58+00:00"
-  },
-  "9ec818d2f185b11bcd1c": {
-   "ok": true,
-   "why": "S-Oil's headquarters tower in Seoul, with company sign visible at top of building",
-   "file": "S-oil Company.jpg",
-   "at": "2026-12-11T05:31:04+00:00"
-  },
-  "7ccec1a8235b5450133a": {
-   "ok": true,
-   "why": "Close-up portrait of the woman named in the story, per the file title (Marine Le Pen, 2017).",
-   "file": "Marine Le Pen (2017-03-24) 01 cropped.jpg",
-   "at": "2026-12-11T05:31:10+00:00"
-  },
-  "7c533d1ceb1f5cf837a9": {
-   "ok": true,
-   "why": "A Bank of Japan branch building (Shimonoseki), the institution's own premises, though a regional branch.",
-   "file": "Bank of Japan Shimonoseki branch 230730.jpg",
-   "at": "2026-12-11T06:05:17+00:00"
-  },
-  "8fd54faa1291e73982e2": {
-   "ok": true,
-   "why": "Federal Reserve building facade in Washington with eagle sculpture and inscription, the institution's own building",
-   "file": "The Federal Reserve - Washington DC.jpg",
-   "at": "2026-12-11T06:05:39+00:00"
-  },
   "c51a5ae2f8be6939c70f": {
    "ok": true,
    "why": "Costco Wholesale store exterior with sign at dusk, the company's own store",
@@ -8999,6 +8963,42 @@
    "why": "Tall Sydney office tower, identified by file title as the ASX building at 39 Martin Place.",
    "file": "Asx-39-martin-place-office-sydney.jpg",
    "at": "2026-12-22T13:18:31+00:00"
+  },
+  "bff28974d81111b4ec5b": {
+   "ok": false,
+   "why": "Cherry blossoms with a small distant Capitol dome; blossoms dominate, tourists in frame, not a clear House shot.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-22T13:30:32+00:00"
+  },
+  "0b82a137253ad1098a5e": {
+   "ok": true,
+   "why": "US Capitol dome, the House's own building, matching the story's House vote.",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-22T13:30:42+00:00"
+  },
+  "14e3e928938d33fd9d19": {
+   "ok": false,
+   "why": "Street view of Beirut with a distant harbour; blast site not shown, generic city scene.",
+   "file": "View towards eastern side of the Port of Beirut, Beirut, Lebanon.jpg",
+   "at": "2026-12-22T13:30:52+00:00"
+  },
+  "dd51247fd1c352f836b4": {
+   "ok": true,
+   "why": "Aerial ISS view of Beirut and its port, days after the 2020 blast.",
+   "file": "Port of Beirut from the ISS.jpg",
+   "at": "2026-12-22T13:30:56+00:00"
+  },
+  "9062cfa2a75c7d294e7d": {
+   "ok": true,
+   "why": "US Capitol dome in Washington, the institution's own building, matching the Congress story.",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-22T13:31:34+00:00"
+  },
+  "a78e985160ae3c06e3d6": {
+   "ok": true,
+   "why": "US Capitol east front, the institution's own building, clear daytime view",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-22T13:32:02+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 77,
-   "refused": 31,
+   "calls": 83,
+   "refused": 33,
    "error": 0
   }
  }

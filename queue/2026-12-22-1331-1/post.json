@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-22-1331-1",
+ "batch": "2026-12-22-1331",
+ "n": 1,
+ "created": "2026-12-22T13:31:47+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "credit": "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jomar Thomas jmrthms",
+    "licence": "CC0",
+    "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Hill%2C_Washington%2C_United_States_%28Unsplash%29.jpg",
+    "title": "Capitol Hill, Washington, United States (Unsplash)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Chip stocks fall after House votes 331-0 to tighten export curbs\n\nNvidia · Markets\n\nThe House passed the tighter AI chip export bill 331-0 on Monday, and shares of Nvidia, AMD, Broadcom and TSMC fell. Nvidia stock is down more than 40% from its October peak.\n\nEarlier on BoardRead: BoardRead's 12th report on Nvidia in seven days. On 21 Dec: Nvidia shares rise 1.9% pre-market despite Senate chip export bill.\n\nReported by Financial Times; CNBC; ABC News Australia; The New York Times.\nFull article and sources: boardread.news/s/2026-12-22-1331-1\n\nSend this on if you hold chip stocks or sell to China.\n\n#nvidia #semiconductors #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340",
+  "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+  "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+  "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+  "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+  "https://www.techmeme.com/261222/p23#a261222p23"
+ ],
+ "headlines": [
+  "Chip stocks fall after House votes 331-0 to tighten export curbs"
+ ],
+ "cover": "Chip stocks fall after House votes 331-0 on curbs",
+ "share_for": "if you hold chip stocks or sell to China",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+ "score": 11.327,
+ "figure": "331-0",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "semiconductor wafer",
+ "orgs": [
+  "Nvidia",
+  "ASML",
+  "AMD"
+ ],
+ "venue": "United States House of Representatives",
+ "logo_names": [],
+ "dek": "The House passed the tighter AI chip export bill 331-0 on Monday, and shares of Nvidia, AMD, Broadcom and TSMC fell.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nvidia stock is down more than 40% from its October peak. The bill is meant to stop foreign adversaries from getting America's advanced chips, and it follows the Nvidia hearings. Congress has grown concerned that Chinese firms have evaded US controls to get the chips they need for training AI models. ASML warned the bill could hamper servicing of its chipmaking tools in China, deepen chip shortages and encourage Chinese alternatives. The Financial Times said the bill risks renewing trade tensions between Washington and Beijing.",
+ "supported": "5da8dbaa3755",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "CNBC",
+  "ABC News Australia",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-21T12:28:47+00:00"
+  ],
+  [
+   "ABC News Australia",
+   "2026-12-21T18:01:45+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-22T05:42:29+00:00"
+  ],
+  [
+   "Financial Times",
+   "2026-12-22T12:25:00+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-22T12:34:06+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-21-0936-1/",
+  "ref": "2026-12-21-0936-1",
+  "text": "BoardRead's 12th report on Nvidia in seven days. On 21 Dec: Nvidia shares rise 1.9% pre-market despite Senate chip export bill."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 31,
+    "s": "40%",
+    "quote": "… NVDA is down 40%+ from its October peak …",
+    "outlet": "Financial Times",
+    "url": "https://www.techmeme.com/261222/p23#a261222p23",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+  "https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340",
+  "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+  "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+  "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
+ ],
+ "credit": "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
+ "credit_file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jomar Thomas jmrthms",
+  "licence": "CC0",
+  "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Hill%2C_Washington%2C_United_States_%28Unsplash%29.jpg",
+  "title": "Capitol Hill, Washington, United States (Unsplash)",
+  "source": "wikimedia-commons"
+ },
+ "event_capped": true,
+ "status": "web",
+ "published": "2026-12-22T13:31:47+00:00",
+ "story": ""
+}
