@@ -23,7 +23,7 @@
  "gate_version": 4,
  "audit_version": 11,
  "render_version": 7,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
@@ -104,7 +104,7 @@
   "title": "Marine One on the South Lawn of the White House",
   "source": "wikimedia-commons"
  },
- "status": "web",
+ "status": "queued",
  "published": "2026-12-22T18:01:49+00:00",
  "story": "",
  "qa": {
@@ -134,5 +134,21 @@
    "at": "2026-12-22T19:02:53+00:00",
    "format": "photo"
   }
+ },
+ "publish_after": "2026-12-22T20:00:46+00:00",
+ "slot_fill": true,
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "White House AI task force says US laws already protect Americans",
+  "photo_file": "Marine One on the South Lawn of the White House.jpg",
+  "credit": "Photo: Dan McCue, CC BY 4.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 8.0
  }
 }
