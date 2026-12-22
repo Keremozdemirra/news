@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-22-0110-1",
+ "batch": "2026-12-22-0110",
+ "n": 1,
+ "created": "2026-12-22T01:11:02+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Saddam Haftar to replace his father Khalifa as eastern Libya army chief\n\nSaddam Haftar · World\n\nKhalifa Haftar, Libya's Moscow-backed eastern military strongman, will be succeeded by his son Saddam Haftar at the Libyan National Army. A parliamentary source told AFP on Monday that the son is to replace his father as army chief of the east.\n\nReported by Bloomberg; Africanews; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-22-0110-1\n\nSend this on if you track Libya or work there.\n\n#haftar #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/eastern-libya-military-leader-haftar-hands-over-reigns-to-son"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/21/saddam-haftar-named-eastern-libyas-army-chief-replacing-his-father/",
+  "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-21/eastern-libya-military-leader-haftar-hands-over-reigns-to-son"
+ ],
+ "headlines": [
+  "Saddam Haftar to replace his father Khalifa as eastern Libya army chief"
+ ],
+ "cover": "Saddam Haftar to replace father as eastern army chief",
+ "share_for": "if you track Libya or work there",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.775,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Saddam Haftar",
+ "person_role": "Libyan military commander, son of Khalifa Haftar",
+ "image_query": "",
+ "orgs": [
+  "Libyan National Army"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Khalifa Haftar, Libya's Moscow-backed eastern military strongman, will be succeeded by his son Saddam Haftar at the Libyan National Army.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A parliamentary source told AFP on Monday that the son is to replace his father as army chief of the east. Libya is divided, and the father leads its east.",
+ "supported": "bcb3d5965ed7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Africanews",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Africanews",
+   "2026-12-21T15:35:59+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-21T17:30:47+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-21T23:42:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-21/eastern-libya-military-leader-haftar-hands-over-reigns-to-son",
+  "http://www.africanews.com/2026/12/21/saddam-haftar-named-eastern-libyas-army-chief-replacing-his-father/",
+  "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T01:11:02+00:00",
+ "story": ""
+}

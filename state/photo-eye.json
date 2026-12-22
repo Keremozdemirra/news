@@ -1,11 +1,5 @@
 {
  "cache": {
-  "45d8afa43e243e12d091": {
-   "ok": false,
-   "why": "Aerial view of a Tokyo heliport with a small helicopter; generic, unrelated to Platform One software story.",
-   "file": "US Air Force helicopter taking off from Roppongi 3.jpg",
-   "at": "2026-12-10T19:27:21+00:00"
-  },
   "02c245265daab0c8c957": {
    "ok": false,
    "why": "Small USAF helicopter over a Tokyo cemetery and heliport; generic stand-in, not Platform One.",
@@ -8999,6 +8993,12 @@
    "why": "Aerial view of Facebook/Meta's Menlo Park headquarters campus, the company's own building.",
    "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
    "at": "2026-12-22T00:36:26+00:00"
+  },
+  "5e1c9456e80182165caf": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers dominate; the Capitol dome is a tiny background detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-22T01:10:01+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 8,
-   "refused": 2,
+   "calls": 9,
+   "refused": 3,
    "error": 0
   }
  }

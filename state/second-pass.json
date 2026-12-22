@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T10:44:15+00:00",
-   "checked": 6,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T10:47:23+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T11:18:26+00:00",
    "checked": 4,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T01:09:51+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T01:11:38+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
-   "headline": "US housing starts fall nearly 10% year on year in November",
-   "claim": "C",
-   "text": "US housing starts fall nearly 10% in November",
-   "why": "drops the 'year on year' qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-19T22:42:34+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
-   "headline": "US housing starts fall nearly 10% year on year in November",
-   "claim": "H",
-   "text": "Single-family construction sank to its weakest level since the 2020 pandemic freeze, and homebuilder Lennar's quarterly profit fell 97% to $14 million.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T22:42:34+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
-   "headline": "India's Nitin Kumar upsets Mike De Dekker at darts World Championship",
-   "claim": "H",
-   "text": "India's Nitin Kumar upsets Mike De Dekker at darts World Championship",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T22:43:38+00:00"
-  },
   {
    "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
    "headline": "Southern Command says Pacific boat strike leaves three survivors",
@@ -3750,6 +3724,33 @@
    "text": "Oil steadies with Middle East ship attacks and Trump meeting in focus",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T00:34:54+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16?syn-25a6b1a6=1",
+   "headline": "IPPR says AI could open a £110bn hole in UK public finances",
+   "claim": "C",
+   "text": "IPPR says AI could open £110bn hole in UK finances",
+   "why": "drops 'public' from finances, broadening the claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T01:09:51+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "US House votes 331-0 to tighten AI chip export rules",
+   "claim": "H",
+   "text": "The bill gives Congress more oversight of chip sales to China and requires companies to track certain chips, as lawmakers worry about Chinese workarounds.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T01:09:51+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16?syn-25a6b1a6=1",
+   "headline": "IPPR says AI could open a £110bn hole in UK public finances",
+   "claim": "H",
+   "text": "The think-tank says the government should overhaul the tax system, especially if AI changes how income is generated.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T01:09:51+00:00"
   }
  ]
 }

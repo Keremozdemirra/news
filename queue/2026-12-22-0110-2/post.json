@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-22-0110-2",
+ "batch": "2026-12-22-0110",
+ "n": 2,
+ "created": "2026-12-22T01:11:17+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sun Yafu says Taiwan independence parties should be banned after reunification\n\nSun Yafu · World\n\nSun Yafu, a former Taiwan Affairs Office deputy director, said in a personal capacity that the ban should follow reunification. He is now vice president of the Association for Relations Across the Taiwan Straits, a semi-official body authorized by Beijing.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-22-0110-2\n\nSend this on if you follow cross-strait ties or do business in Taiwan.\n\n#sunyafu #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/china/politics/article/3378867/pro-independence-parties-should-face-ban-after-taiwan-reunification-ex-official"
+ ],
+ "links": [
+  "https://www.scmp.com/news/china/politics/article/3378867/pro-independence-parties-should-face-ban-after-taiwan-reunification-ex-official"
+ ],
+ "headlines": [
+  "Sun Yafu says Taiwan independence parties should be banned after reunification"
+ ],
+ "share_for": "if you follow cross-strait ties or do business in Taiwan",
+ "categories": [
+  "policy"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.482,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sun Yafu",
+ "person_role": "Chinese official, former Taiwan Affairs Office deputy director",
+ "image_query": "",
+ "orgs": [
+  "Taiwan Affairs Office",
+  "Association for Relations Across the Taiwan Straits",
+  "South China Morning Post"
+ ],
+ "venue": "Taiwan Affairs Office",
+ "logo_names": [],
+ "dek": "Sun Yafu, a former Taiwan Affairs Office deputy director, said in a personal capacity that the ban should follow reunification.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Sun is a veteran mainland cross-strait policy figure. He is now vice president of the Association for Relations Across the Taiwan Straits, a semi-official body authorized by Beijing.",
+ "supported": "4d73cad71c3c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-22T01:00:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/china/politics/article/3378867/pro-independence-parties-should-face-ban-after-taiwan-reunification-ex-official"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T01:11:17+00:00",
+ "story": ""
+}
