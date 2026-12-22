@@ -1,5 +1,5 @@
 # One long BoardRead video per push to a long-upload/* branch: the video, metadata and thumbnail come from a draft
-# release named after the branch. Uses the Shorts credential (youtube.upload only); no other secret.
+# release named after the branch (22 Dec 2026: the G20 film, private until its publishAt). Uses the Shorts credential (youtube.upload only); no other secret.
 name: long-upload
 on:
   push:
