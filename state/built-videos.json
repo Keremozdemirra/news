@@ -1,82 +1,4 @@
 {
- "2026-12-19-2133-1": {
-  "file": "2026-12-19-2145-trial-2026-12-19-2133-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-19T21:49:06+00:00",
-  "design": "d-6a746761f7",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 21.29,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 4.21,
-    "parts": {
-     "importance": 1.61,
-     "breaking": 1.5,
-     "people": 1.0,
-     "quotes": 1.0,
-     "audience": 1.6,
-     "pictures": -2.5
-    },
-    "threshold": 3.5,
-    "left": 9,
-    "late": true,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: flickr.com, CC0, via Wikimedia Commons",
-    "Map: Natural Earth, public domain"
-   ],
-   "credit": "Photo: flickr.com, CC0, via Wikimedia Commons | Map: Natural Earth, public domain",
-   "beats": [
-    [
-     0.0,
-     3.85,
-     0
-    ],
-    [
-     3.85,
-     6.18,
-     1
-    ],
-    [
-     6.18,
-     9.37,
-     0
-    ],
-    [
-     9.37,
-     13.52,
-     4
-    ],
-    [
-     13.52,
-     16.95,
-     0
-    ],
-    [
-     16.95,
-     21.29,
-     3
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:(22.0, -79.5, 'Cuba')",
-    "photo:pic0.jpg",
-    "card:Cuba has stepped up its preparations for a possible attack of that kind",
-    "photo:pic0.jpg",
-    "card:Le Monde in English and Al Jazeera reported the story"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
  "2026-12-20-0352-1": {
   "file": "2026-12-20-0602-trial-2026-12-20-0352-1/reel.mp4",
   "lane": "trial",
@@ -1887,6 +1809,93 @@
      "file": "West Front of Capitol Sunset (8365553030).jpg",
      "kind": "place",
      "solo": false,
+     "group": false
+    }
+   ]
+  }
+ },
+ "2026-12-22-0409-1": {
+  "file": "2026-12-22-2207-short-2026-12-22-0409-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-22T22:07:51+00:00",
+  "design": "d-11df8b9918",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 15.1,
+   "narrated": false,
+   "voice_plan": {},
+   "credits": [
+    "Video: Maj. Bertrice Smith-Tillman, public domain, via DVIDS"
+   ],
+   "credit": "Video: Maj. Bertrice Smith-Tillman, public domain, via DVIDS",
+   "beats": [
+    [
+     0.0,
+     3.0,
+     0
+    ],
+    [
+     3.0,
+     5.5,
+     1
+    ],
+    [
+     5.5,
+     9.5,
+     1
+    ],
+    [
+     9.5,
+     12.5,
+     1
+    ],
+    [
+     12.5,
+     15.1,
+     2
+    ]
+   ],
+   "beat_keys": [
+    "photo:clip.jpg",
+    "card:The ties are meant to counter China.",
+    "card:The goal is to draw Western investment and technology and turn India into a manufacturing hub.",
+    "card:China's growing economic dominance and tariff wars are remaking the world order.",
+    "card:end"
+   ],
+   "silent_build": true,
+   "footage_seconds": 3.0,
+   "footage": "dvids-1034166",
+   "sound": "no segment of clear English speech (scan): not English",
+   "files": [
+    {
+     "file": "dvids-1034166",
+     "kind": "footage",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
      "group": false
     }
    ]
