@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-22-1616-1",
+ "batch": "2026-12-22-1616",
+ "n": 1,
+ "created": "2026-12-22T16:16:33+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "ink within 72 px of the left edge: 125 px at x 65 to 69, y 579 to 605"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Beirut judge issues new arrest warrants\n\nThe warrants target former senior officials and come despite political pressure that has threatened to slow the inquiry. The explosion in 2020 killed more than 200 people.\n\nReported by The New York Times; BBC.\nFull article and sources: boardread.news/s/2026-12-22-1616-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html"
+ ],
+ "headlines": [
+  "Beirut judge issues new arrest warrants"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.744,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Port of Beirut",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The warrants target former senior officials and come despite political pressure that has threatened to slow the inquiry.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A former prime minister is among the people already summoned to appear before a judge. The explosion in 2020 killed more than 200 people.",
+ "supported": "c844e95be1d6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-21T17:38:19+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-22T13:26:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 126,
+    "s": "200",
+    "quote": "… years after an explosion that killed over 200 people …",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+  "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T16:16:33+00:00",
+ "story": ""
+}

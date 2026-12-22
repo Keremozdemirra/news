@@ -1,11 +1,5 @@
 {
  "cache": {
-  "afc5a108235473242217": {
-   "ok": true,
-   "why": "The U.S. Capitol dome, the institution's own building, clearly visible against sky.",
-   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
-   "at": "2026-12-11T06:22:38+00:00"
-  },
   "857b3325e12452b242bd": {
    "ok": true,
    "why": "The U.S. Capitol dome, home of Congress, where the resolution was proposed; the story's named institution.",
@@ -8999,6 +8993,12 @@
    "why": "Meta's (Facebook's) Menlo Park campus buildings beside a marsh, per file title; company's own offices.",
    "file": "Facebook Offices Menlo Park California (34183281176).jpg",
    "at": "2026-12-22T16:02:50+00:00"
+  },
+  "0b3983b1152ab70c6de1": {
+   "ok": true,
+   "why": "Aerial view of Meta's (Facebook's) Menlo Park campus buildings, the company's own headquarters.",
+   "file": "Facebook Campus, Menlo Park, CA.jpg",
+   "at": "2026-12-22T16:16:23+00:00"
   }
  },
  "days": {
@@ -9063,7 +9063,7 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 90,
+   "calls": 91,
    "refused": 34,
    "error": 0
   }

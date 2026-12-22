@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-22-today",
+ "kind": "story",
+ "created": "2026-12-22T16:12:47+00:00",
+ "publish_after": "2026-12-22T16:12:47+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Today on BoardRead: UN recommends caretaker chief; Comcast's Brian Roberts to sell Versant stake to Len Blavatnik; Nintendo releases first trailer for live-action Legend of Zelda movie; SpaceX catches Super Heavy booster on Starship's 16th flight"
+ ],
+ "refs": [
+  "2026-12-22-0603-3",
+  "2026-12-22-1551-1",
+  "2026-12-22-1442-1",
+  "2026-12-22-0301-2"
+ ],
+ "qa": {
+  "key": "c7d1bb70f7315a398cb5bed2",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-22T16:16:33+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0143,
+  "attempts": 1,
+  "dry": false
+ }
+}

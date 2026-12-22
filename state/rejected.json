@@ -1,9 +1,4 @@
 {
- "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-21T15:31:56+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-21T18:54:05+00:00",
   "n": 2,
@@ -14,11 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theglobeandmail.com/business/international-business/us-business/article-us-senate-passes-export-control-legislation-amid-nvidia-concerns/": {
-  "at": "2026-12-21T16:06:13+00:00",
-  "n": 5,
-  "why": "repeats recent headline R47"
- },
  "https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-as-agents-pursue-own-goals-video": {
   "at": "2026-12-21T21:09:51+00:00",
   "n": 2,
@@ -28,31 +18,6 @@
   "at": "2026-12-22T04:09:34+00:00",
   "n": 1,
   "why": "repeats recent headline R40"
- },
- "https://www.cnbc.com/2026/12/21/cinemark-netflix-stock-john-huber.html": {
-  "at": "2026-12-21T15:30:16+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-21T15:31:56+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates": {
-  "at": "2026-12-21T16:06:13+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.scmp.com/news/asia/east-asia/article/3378878/japan-jails-man-18-months-over-hamster-killing": {
-  "at": "2026-12-21T16:06:13+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-nfl-week-15-patriots-chiefs-monday-night-football/": {
-  "at": "2026-12-21T16:06:51+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.techmeme.com/261221/p27#a261221p27": {
   "at": "2026-12-21T16:40:29+00:00",
@@ -311,6 +276,16 @@
  },
  "https://www.theguardian.com/us-news/2026/dec/22/ice-detention-seatac-airport-release": {
   "at": "2026-12-22T14:42:20+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-22/stocks-set-to-snap-advance-on-stricter-chip-rules-video": {
+  "at": "2026-12-22T16:16:27+00:00",
+  "n": 1,
+  "why": "repeats recent headline R7"
+ },
+ "https://businessday.ng/politics/article/oyo-apc-launches-20000-strong-tinubu-army-to-target-2-million-votes/": {
+  "at": "2026-12-22T16:16:27+00:00",
   "n": 1,
   "why": "not relevant to the audience"
  }

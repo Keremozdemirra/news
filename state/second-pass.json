@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T23:17:35+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T23:47:41+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,75 +1193,15 @@
    "checked": 8,
    "held": 3,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T16:15:58+00:00",
+   "checked": 7,
+   "held": 5,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/asia/india-coal-mine-ninth-day-death-toll-50-rescue-flooding-6728961",
-   "headline": "Flooding stalls search for miners missing",
-   "claim": "H",
-   "text": "Rescuers are sending remote-controlled vehicles with underwater cameras into flooded sections, and officials have warned families the workers may be dead.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T06:28:20+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
-   "headline": "UK influencers seek older fans before under-16 social media ban",
-   "claim": "H",
-   "text": "UK influencers seek older fans before under-16 social media ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T06:28:20+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-may-appoint-chandrasekaran-as-additional-director-amid-uncertainty-over-agm-as-december-31-deadline-looms-11797825778855.html",
-   "headline": "Tata Sons may name Chandrasekaran additional director before AGM deadline",
-   "claim": "H",
-   "text": "The AGM was postponed for lack of quorum tied to curbs on the Sir Ratan Tata Trust, and his chairmanship could be affected without shareholder approval.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T06:28:20+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-winners-losers-panthers-jaguars-hot-seat-coaches-reach-new-lows/",
-   "headline": "Panthers and Jaguars clinch NFL division titles in Week 15",
-   "claim": "H",
-   "text": "Panthers and Jaguars clinch NFL division titles in Week 15",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T06:29:42+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
-   "headline": "Lions receiver Amon-Ra St. Brown ruled out against Vikings with rib injury",
-   "claim": "H",
-   "text": "Lions receiver Amon-Ra St. Brown ruled out against Vikings with rib injury",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T06:29:42+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-   "headline": "Thai police open trafficking probe after migrants found on islands",
-   "claim": "H",
-   "text": "Thai police open trafficking probe after migrants found on islands",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T07:04:21+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
-   "headline": "Oil rises as Middle East attacks leave supply uncertain",
-   "claim": "H",
-   "text": "Oil rises as Middle East attacks leave supply uncertain",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T07:04:21+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3378828/hong-kong-ipo-market-set-quiet-year-end-finish-still-ranks-no-2-globally-2026",
-   "headline": "Hong Kong IPOs set for 13 in December, down from 25",
-   "claim": "H",
-   "text": "Hong Kong IPOs set for 13 in December, down from 25",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T07:04:21+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/another-record-wave-of-borrowing-could-shake-global-markets-in-2027",
    "headline": "Record borrowing wave could unsettle global markets in 2027",
@@ -3736,6 +3670,73 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-22T15:50:31+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+   "headline": "Beirut judge issues new arrest warrants",
+   "claim": "C",
+   "text": "Beirut judge issues new arrest warrants over port blast",
+   "why": "adds 'over port blast', not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T16:15:58+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "headline": "Indian nonprofit asks regulator to block Meta's Muse on WhatsApp",
+   "claim": "C",
+   "text": "Nonprofit asks India regulator to block WhatsApp Muse",
+   "why": "adds 'India' to regulator; headline lacks it",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T16:15:58+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
+   "headline": "Spain's Supreme Court upholds Rubiales conviction",
+   "claim": "C",
+   "text": "Spain's top court upholds Rubiales kiss conviction",
+   "why": "adds 'kiss', not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T16:15:58+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+   "headline": "Red Cross seeks White House meeting",
+   "claim": "H",
+   "text": "Red Cross seeks White House meeting",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T16:15:58+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
+   "headline": "KBW downgrades Coinbase over AI-linked cyberattack risks to bitcoin",
+   "claim": "H",
+   "text": "KBW downgrades Coinbase over AI-linked cyberattack risks to bitcoin",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T16:15:58+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231",
+   "headline": "White House AI task force says US laws already protect Americans",
+   "claim": "H",
+   "text": "White House AI task force says US laws already protect Americans",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T16:15:58+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/22/allies-of-guineas-doumbouya-win-majority-in-first-ever-senate-vote/",
+   "headline": "Doumbouya allies win over two-thirds of seats in Guinea's first Senate vote",
+   "claim": "H",
+   "text": "Doumbouya allies win over two-thirds of seats in Guinea's first Senate vote",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T16:15:58+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
+   "headline": "Spain's Supreme Court upholds Rubiales conviction",
+   "claim": "H",
+   "text": "Spain's Supreme Court upholds Rubiales conviction",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T16:15:58+00:00"
   }
  ]
 }

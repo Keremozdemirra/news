@@ -1,8 +1,4 @@
 {
- "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890": {
-  "at": "2026-12-21T16:06:13+00:00",
-  "n": 1
- },
  "https://www.skysports.com/cricket/news/12040/13626547/ben-stokes-named-captain-of-kolkata-knight-riders-for-2027-season-following-bidding-war-at-ipl-auction": {
   "at": "2026-12-21T22:52:22+00:00",
   "n": 2
@@ -182,5 +178,9 @@
  "https://www.bloomberg.com/news/articles/2026-12-22/turkey-weighs-stock-trading-ban-for-officials-after-fund-scandal": {
   "at": "2026-12-22T15:51:02+00:00",
   "n": 1
+ },
+ "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/": {
+  "at": "2026-12-22T16:16:27+00:00",
+  "n": 2
  }
 }
