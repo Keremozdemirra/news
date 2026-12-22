@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T11:18:26+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T11:53:22+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,35 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T01:42:34+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
-   "headline": "Southern Command says Pacific boat strike leaves three survivors",
-   "claim": "H",
-   "text": "Southern Command says Pacific boat strike leaves three survivors",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T23:17:09+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
-   "headline": "Nitin Kumar upsets Mike De Dekker at darts World Championship",
-   "claim": "H",
-   "text": "His win extends a record run for Asian players at the event, while Chisnall beat Lisa Ashton, leaving Beau Greaves as the last woman.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T23:17:35+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
-   "headline": "Judge orders Energy Department to restore more than $1 billion in grants",
-   "claim": "H",
-   "text": "The money is a slice of over $7 billion in grants the department cut, which it tied to states that did not back Trump in the vote.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T23:47:41+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o?at_medium=RSS&at_campaign=rss",
    "headline": "Cacace beats Ball on points to keep WBA super-featherweight title",
@@ -3751,6 +3725,33 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-22T01:09:51+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030",
+   "headline": "Akasa Air targets an India IPO by 2030",
+   "claim": "S1",
+   "text": "As India's youngest carrier, the airline is challenging domestic leaders IndiGo and Air India.",
+   "why": "source says seeks to challenge, copy states it is challenging",
+   "verdict": "line dropped",
+   "at": "2026-12-22T01:42:34+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "US House votes 331-0 to tighten AI chip export rules",
+   "claim": "H",
+   "text": "Lawmakers cited worry that Chinese firms dodge U.S. controls to get chips for training AI, and the bill would make companies track certain chips.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T01:42:34+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030",
+   "headline": "Akasa Air targets an India IPO by 2030",
+   "claim": "H",
+   "text": "India's youngest airline plans to order more aircraft within two years as it tries to take on IndiGo and Air India.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T01:42:34+00:00"
   }
  ]
 }
