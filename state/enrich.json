@@ -77,29 +77,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share",
     "https://www.channelnewsasia.com/business/altria-japan-tobacco-submit-sweetened-38-billion-bid-uks-imperial-brands-6729216"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Altria Group reported revenue of $6.13 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $6.07 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000114/0000764180-26-000114-index.htm",
-     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000764180 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 6132000000; year earlier 2025-07-01 to 2025-09-30 val 6072000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000764180/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Altria Group reported net income of $2.52 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $2.38 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000114/0000764180-26-000114-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0000764180 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 2518000000; year earlier 2025-07-01 to 2025-09-30 val 2375000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000764180/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-21T07:41:45+00:00",
@@ -107,8 +85,7 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-21/nscale-s-data-center-for-anthropic-damaged-before-pause-ft-says"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-21T09:26:44+00:00",

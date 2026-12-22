@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T17:08:16+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T17:42:12+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T17:43:26+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,61 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T08:18:35+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T08:19:53+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
-   "headline": "Gulf states expand oil pipelines to reduce Strait of Hormuz reliance",
-   "claim": "S1",
-   "text": "Gulf states are making major investments in alternatives to the east-west passageway.",
-   "why": "source says investments reduce dependence; copy says alternatives",
-   "verdict": "line dropped",
-   "at": "2026-12-20T18:48:05+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/20/over-120-migrants-from-myanmar-and-bangladesh-found-on-thai-island_6808936_4.html",
-   "headline": "Thai police find more than 120 migrants from Myanmar and Bangladesh",
-   "claim": "H",
-   "text": "Thai police find more than 120 migrants from Myanmar and Bangladesh",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T18:48:05+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/europe/article/3378777/uk-pm-burnham-says-briefings-against-king-charles-over-house-lords-abolition-must-stop",
-   "headline": "Burnham says briefings against King Charles must stop",
-   "claim": "H",
-   "text": "The prime minister's office issued the demand after Buckingham Palace voiced concern over his plan to scrap the Lords, and he rejected calls for a leak inquiry.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T18:48:05+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/20/over-120-migrants-from-myanmar-and-bangladesh-found-on-thai-island_6808936_4.html",
-   "headline": "Thai police find more than 120 migrants on island off Krabi",
-   "claim": "H",
-   "text": "Thai police find more than 120 migrants on island off Krabi",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T20:26:54+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-   "headline": "Ipswich sack head coach Gary O'Neil after six months",
-   "claim": "S3",
-   "text": "O'Neil's tenure began well, with Ipswich settling quickly in the Premier League after last season's return.",
-   "why": "source says Ipswich 'appearing to' adapt quickly; copy states it as fact",
-   "verdict": "line dropped",
-   "at": "2026-12-20T20:27:33+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
-   "headline": "Arsenal beat Manchester United 3-2 to leave them bottom of the league",
-   "claim": "H",
-   "text": "Kai Havertz helped put Arsenal 3-1 up early in the second half, and the win restored a six-point lead over Manchester City at the top.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T21:03:09+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
    "headline": "SpaceX aborts Starship test flight after ground system leak",
@@ -3744,6 +3692,57 @@
    "text": "Alysson scores twice as Aston Villa beat Chelsea 2-0",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T07:47:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/week-asia/politics/article/3378938/malaysian-deputy-pm-khaled-nordin-skips-swearing-anwar-umno-rift-widens",
+   "headline": "Malaysia's Anwar rules out early election",
+   "claim": "C",
+   "text": "Anwar rules out early election after partner quits",
+   "why": "Adds 'after partner quits', which H does not say.",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T08:18:35+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "headline": "UK borrows £8.7bn in November, below forecast",
+   "claim": "H",
+   "text": "UK borrows £8.7bn in November, below forecast",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T08:18:35+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/week-asia/politics/article/3378938/malaysian-deputy-pm-khaled-nordin-skips-swearing-anwar-umno-rift-widens",
+   "headline": "Malaysia's Anwar rules out early election",
+   "claim": "H",
+   "text": "The prime minister says he still has 126 of 218 MPs behind him after Barisan Nasional pulled out, as some of its leaders told the king they want to stay.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T08:18:35+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/dronemaker-quantum-systems-extends-round-to-hit-11-billion-value-on-path-to-ipo",
+   "headline": "Quantum Systems extends funding round to reach $11 billion valuation",
+   "claim": "H",
+   "text": "The drone startup's new valuation is more than triple what it was worth after a round late last year, as it heads toward an IPO.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T08:18:35+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/britain-public-finances-risk-huge-hit-ai-rollout-think-tank-warns-6731586",
+   "headline": "Think tank warns AI rollout risks a hit to UK public finances",
+   "claim": "H",
+   "text": "Think tank warns AI rollout risks a hit to UK public finances",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T08:18:35+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+   "headline": "Alysson scores twice as Aston Villa beat Chelsea 2-0",
+   "claim": "H",
+   "text": "Alysson scores twice as Aston Villa beat Chelsea 2-0",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T08:19:53+00:00"
   }
  ]
 }
