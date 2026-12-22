@@ -610,5 +610,38 @@ class DeskCache(unittest.TestCase):
             VD._PICKS.clear()
             VD._LOADED[0] = False
 
+    def test_a_clip_heard_and_found_not_to_be_the_story_is_not_offered_again(self):
+        """22 Dec 2026: the EU's Ukraine recording was heard for the Meta story in the Reel's run and again in the Short's."""
+        from aidaily import autoshort as AS
+        from aidaily import clipshort as C
+        from aidaily import videodesk as VD
+
+        def wrong(*a, **k):
+            raise C.NotTheStory("the recording covers something else")
+        with tempfile.TemporaryDirectory() as tmp:
+            cache = Path(tmp) / "picks.json"
+            found = {"id": "I-1", "queue": "p1", "file": "f", "seconds": 30, "source": "ecav", "creator": "EC", "licence": "l", "page": "pg",
+                     "title": "t", "desc": "", "date": desk.now()}
+
+            def picks(job_cache):
+                VD._PICKS.clear()
+                VD._LOADED[0] = False
+                with mock.patch.dict("os.environ", {"SHORTS_FOOTAGE_FIRST": "1", "VIDEODESK_CACHE": job_cache}), \
+                        mock.patch.object(VD, "scan", return_value=[found]), mock.patch.object(VD, "choose_segment", return_value=(3.0, 24.0)), \
+                        mock.patch.object(VD, "broadcast_overlay", return_value=(False, "clean")), mock.patch.object(VD, "log_orphans"), \
+                        mock.patch.object(desk, "posts", return_value=[({"id": p, "status": "web", "headlines": ["h"]}, None) for p in ("p1", "p2")]):
+                    return dict(VD.load_picks())
+            with mock.patch.object(desk, "STATE", Path(tmp)):
+                clip = picks(str(cache))["p1"]
+                with mock.patch.object(AS, "footage_of", return_value=clip):
+                    self.assertEqual(AS.clip_with_sound({"id": "p1"}, "o.mp4", build_fn=wrong), (None, None))
+                self.assertEqual(picks(str(cache)), {})   # the next step of the same job
+                self.assertEqual(picks(""), {})           # the next job
+                found["queue"] = "p2"
+                self.assertIn("p2", picks(""))            # another story may still have it
+        VD._PICKS.clear()
+        VD._LOADED[0] = False
+
+
 if __name__ == "__main__":
     unittest.main()

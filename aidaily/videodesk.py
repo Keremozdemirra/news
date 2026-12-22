@@ -663,6 +663,7 @@ ENGLISH = set("the of and to in a is for on that with as by at from this will ha
               "who his her their agree agrees signs meets talks trade president minister prime".split())
 _PICKS, _LOADED = {}, [False]
 CACHE_MINUTES = 30  # a job runs about 15 minutes: one scan serves its Short and its Reel
+MISS_DAYS = 7   # a story is too old for a video long before this
 
 
 def _english(c):
@@ -723,10 +724,33 @@ def choose_segment(url, dur, source, runner=subprocess.run, pick_start=None, mot
     return best, float(SEGMENT_SECONDS)
 
 
+def clip_id(c):
+    return f"{c['source']}-{re.sub(r'[^a-z0-9]+', '-', c['id'].lower()).strip('-')[:60]}"
+
+
+def _misses():
+    """{"story id clip id": when} of the clips that were heard and are not the story. A recording's title can name six topics and match a story
+    its sound never reaches: on 22 Dec 2026 one was heard again for the Reel and for the Short, over two minutes each, and both runs hit the job's limit."""
+    from . import desk
+    return desk._load(desk.STATE / "clip-misses.json", {})
+
+
+def miss(post_id, clip):
+    """Remember that this clip is not this story, so that no later run downloads and hears it again. Never raises."""
+    from . import desk
+    now = datetime.now(timezone.utc)
+    try:
+        rows = {k: v for k, v in _misses().items() if now - datetime.fromisoformat(v) <= timedelta(days=MISS_DAYS)}
+        rows[f"{post_id} {clip}"] = now.isoformat(timespec="seconds")
+        (desk.STATE / "clip-misses.json").write_text(json.dumps(rows, indent=1, sort_keys=True) + "\n")
+    except (OSError, ValueError, TypeError) as e:
+        print(f"videodesk: {clip} not remembered as a miss: {e}")
+
+
 def to_clip(c, post, start, length):
     """The desk video in broll's clip shape, so broll.fetch and broll.credit take it as they take a discovered clip."""
     who = re.sub(r"\s+", " ", c["creator"]).strip() if c["source"] != "nasa" else (c["creator"] if c["creator"].startswith("NASA") else "NASA")
-    return {"id": f"{c['source']}-{re.sub(r'[^a-z0-9]+', '-', c['id'].lower()).strip('-')[:60]}", "source": c["source"], "url": c["file"],
+    return {"id": clip_id(c), "source": c["source"], "url": c["file"],
             "file": c["id"], "licence": c["licence"], "author": who, "page": c["page"], "date": c["date"].date().isoformat(),
             "start": start, "seconds": int(start + length), "full": c.get("seconds"), "people": c["source"] in F.OFFICIAL, "match": ".", "dynamic": True,
             "for": [post["headlines"][0]], "age": "event", "audio": False, "alt": c["title"], "desk": True,
@@ -770,7 +794,8 @@ def load_picks(now=None, posts=None, scan_fn=None, segment_fn=None, overlay_fn=N
         try:
             rec = json.loads(Path(cache).read_text())
             if now - datetime.fromisoformat(rec["at"]) <= timedelta(minutes=CACHE_MINUTES):
-                _PICKS.update(rec["picks"])
+                misses = _misses()
+                _PICKS.update({k: v for k, v in rec["picks"].items() if f"{k} {v['id']}" not in misses})
                 print(f"videodesk: {len(_PICKS)} clip(s) confirm a published story (this job's scan of {rec['at'][11:16]}Z): "
                       + (", ".join(f"{k} {v['id']}" for k, v in _PICKS.items()) or "none"))
                 return _PICKS
@@ -784,13 +809,13 @@ def load_picks(now=None, posts=None, scan_fn=None, segment_fn=None, overlay_fn=N
         posts = [p for p in posts if p.get("status") in ("published", "web")]  # the facts come from a story published on our site
         found = (scan_fn or scan)(now, WINDOW_HOURS, log, posts=posts)
         by_id = {p["id"]: p for p in posts}
-        orphans = []
+        orphans, misses = [], _misses()
         for c in collapse_twins(found):
             sid, post = c.get("queue"), by_id.get(c.get("queue"))
             if not post:
                 orphans.append(c)
                 continue
-            if sid in _PICKS:
+            if sid in _PICKS or f"{sid} {clip_id(c)}" in misses:
                 continue
             start, length = (segment_fn or choose_segment)(c["file"], c["seconds"], c["source"])
             tv, why = (overlay_fn or broadcast_overlay)(c["file"], start, length, c["source"])
