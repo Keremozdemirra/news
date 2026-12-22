@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-22-2105-1",
+ "batch": "2026-12-22-2105",
+ "n": 1,
+ "created": "2026-12-22T21:05:24+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "New Year's Eve from President of Ukraine Volodymyr Zelensky (31-12-2025) (cropped).jpg",
+   "credit": "Photo: Press Service of the President of Ukraine, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Press Service of the President of Ukraine",
+    "licence": "CC BY 4.0",
+    "file": "New Year's Eve from President of Ukraine Volodymyr Zelensky (31-12-2025) (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_from_President_of_Ukraine_Volodymyr_Zelensky_%2831-12-2025%29_%28cropped%29.jpg",
+    "title": "New Year's Eve from President of Ukraine Volodymyr Zelensky (31-12-2025) (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Zelensky says a Ukrainian-made ballistic missile hit a Russian target\n\nVolodymyr Zelensky · World\n\nUkrainian President Zelensky says it is the first successful hit on a Russian target by a ballistic missile developed in Ukraine. Europe's Freyja missile shield program relies on the Ukrainian-made interceptor, Politico Europe reported.\n\nReported by BBC; Politico Europe.\nFull article and sources: boardread.news/s/2026-12-22-2105-1\n\n#zelensky #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+  "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "Zelensky says a Ukrainian-made ballistic missile hit a Russian target"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "New Year's Eve from President of Ukraine Volodymyr Zelensky (31-12-2025) (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "New Year's Eve from President of Ukraine Volodymyr Zelensky (31-12-2025) (cropped).jpg",
+ "score": 8.013,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Volodymyr Zelensky",
+ "person_role": "Ukrainian president",
+ "image_query": "ballistic missile",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Ukrainian President Zelensky says it is the first successful hit on a Russian target by a ballistic missile developed in Ukraine.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The missile is the FP-7. Europe's Freyja missile shield program relies on the Ukrainian-made interceptor, Politico Europe reported.",
+ "supported": "40a0d77c1653",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Politico Europe"
+ ],
+ "coverage": [
+  [
+   "Politico Europe",
+   "2026-12-22T12:52:38+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-22T20:04:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+  "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "Photo: Press Service of the President of Ukraine, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "New Year's Eve from President of Ukraine Volodymyr Zelensky (31-12-2025) (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Press Service of the President of Ukraine",
+  "licence": "CC BY 4.0",
+  "file": "New Year's Eve from President of Ukraine Volodymyr Zelensky (31-12-2025) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_from_President_of_Ukraine_Volodymyr_Zelensky_%2831-12-2025%29_%28cropped%29.jpg",
+  "title": "New Year's Eve from President of Ukraine Volodymyr Zelensky (31-12-2025) (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-22T21:05:24+00:00",
+ "story": ""
+}

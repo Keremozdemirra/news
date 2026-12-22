@@ -19,21 +19,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-email-apology-nvidia-chip-exports/": {
-  "at": "2026-12-21T20:35:31+00:00",
-  "n": 1,
-  "why": "same event as story 4"
- },
- "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-chiefs-patriots-monday-night-football-nfl/": {
-  "at": "2026-12-21T20:37:00+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/college-football/news/bryce-underwood-transfer-portal-michigan-qb-landing-spots/": {
-  "at": "2026-12-21T20:37:00+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal": {
   "at": "2026-12-21T21:44:18+00:00",
   "n": 1,
@@ -248,5 +233,10 @@
   "at": "2026-12-22T20:29:06+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html": {
+  "at": "2026-12-22T21:05:06+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

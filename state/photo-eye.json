@@ -1,11 +1,5 @@
 {
  "cache": {
-  "4d1f3d8eb3bfda660c44": {
-   "ok": false,
-   "why": "Generic Bangkok skyline at sunset with a floodlight tower; not AWR's properties.",
-   "file": "Bangkok skyline at sunset, Bangkok, Thailand.jpg",
-   "at": "2026-12-11T11:35:08+00:00"
-  },
   "afffff4c781b4130ef08": {
    "ok": false,
    "why": "Generic Bangkok skyline along the Chao Phraya River; no AWR property or company link visible.",
@@ -8999,6 +8993,12 @@
    "why": "The US Capitol dome and east front, the building where the Senate sits.",
    "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
    "at": "2026-12-22T20:49:47+00:00"
+  },
+  "dc5895d2a10065af9bca": {
+   "ok": true,
+   "why": "Portrait of Zelensky, named in story per file title, in dark embroidered shirt, clear and sharp.",
+   "file": "New Year's Eve from President of Ukraine Volodymyr Zelensky (31-12-2025) (cropped).jpg",
+   "at": "2026-12-22T21:04:55+00:00"
   }
  },
  "days": {
@@ -9063,7 +9063,7 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 131,
+   "calls": 132,
    "refused": 39,
    "error": 2
   }
