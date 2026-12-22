@@ -153,7 +153,7 @@
   "visual gate: detail slide: ink within 72 px of the left edge: 6 px at x 69 to 69, y 722 to 727"
  ],
  "photo_truth": {
-  "at": "2026-12-22T06:40:43+00:00",
+  "at": "2026-12-22T07:00:43+00:00",
   "files": {
    "Boeing Everett Plant.jpg": {
     "file": "Boeing Everett Plant.jpg",
@@ -163,10 +163,10 @@
     "licence": "CC BY 2.0",
     "credit": "Photo: Maurice King, CC BY 2.0, via Wikimedia Commons",
     "sha1": "ebfce11b780cf281606dfaab95ff7a7b137950b2",
-    "checked_at": "2026-12-22T06:40:43+00:00"
+    "checked_at": "2026-12-22T07:00:43+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 1
+ "reaudits": 2
 }

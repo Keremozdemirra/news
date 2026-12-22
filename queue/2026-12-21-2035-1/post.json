@@ -23,13 +23,13 @@
  "gate_version": 4,
  "audit_version": 11,
  "render_version": 7,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "SpaceX puts two shares into 9.2 million Trump Accounts\n\nSpaceX, Elon Musk · Business\n\nSpaceX CEO Elon Musk's company says it funded 9.2 million accounts, totaling $2.8 billion, on Monday. The New York Times puts Musk's donation at $20 billion and calls it his largest charitable gift.\n\nReported by Business Insider; Bloomberg; The New York Times.\nFull article and sources: boardread.news/s/2026-12-21-2035-1\n\nSend this on if you follow SpaceX or Trump Accounts.\n\n#spacex #elonmusk #business\n\nWritten by AI from named newsrooms.",
+ "caption": "SpaceX puts two shares into 9.2 million Trump Accounts\n\nSpaceX, Elon Musk · Business\n\nSpaceX CEO Elon Musk's company says it funded 9.2 million accounts, totaling $2.8 billion, on Monday. The New York Times puts Musk's donation at $20 billion and calls it his largest charitable gift.\n\nReported by Business Insider; Bloomberg; The New York Times.\nFull article and sources: boardread.news/s/2026-12-21-2035-1\nPhoto: SpaceX, CC0, via Wikimedia Commons. Archive photo from before this event.\n\nSend this on if you follow SpaceX or Trump Accounts.\n\n#spacex #elonmusk #business\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.businessinsider.com/elon-musk-spacex-stock-giveaway-trump-account-2026-12"
@@ -168,8 +168,8 @@
   "title": "SpaceX Headquarters, Hawthorne, CA",
   "source": "wikimedia-commons"
  },
- "status": "web",
- "published": "2026-12-21T20:36:04+00:00",
+ "status": "published",
+ "published": "2026-12-22T07:01:40+00:00",
  "story": "",
  "qa": {
   "key": "f906da4659f991de78b6f0f0",
@@ -209,5 +209,26 @@
    "views": 1,
    "at": "2026-12-21T23:01:17+00:00"
   }
- }
+ },
+ "publish_after": "2026-12-22T07:00:44+00:00",
+ "slot_fill": true,
+ "photo_truth": {
+  "at": "2026-12-22T07:00:49+00:00",
+  "files": {
+   "SpaceX Headquarters, Hawthorne, CA.jpg": {
+    "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "SpaceX",
+    "licence": "CC0",
+    "credit": "Photo: SpaceX, CC0, via Wikimedia Commons",
+    "sha1": "05245250dc2afd757fec1969e938b58b9deb2a0e",
+    "checked_at": "2026-12-22T07:00:49+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-22T07:00:50+00:00",
+ "media_id": "18003833540826765",
+ "permalink": "https://www.instagram.com/p/DhPd8rcjcl1/"
 }
