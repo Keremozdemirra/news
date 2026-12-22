@@ -9,11 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://arxiv.org/abs/2612.26960": {
-  "at": "2026-12-21T06:28:47+00:00",
-  "n": 3,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding": {
   "at": "2026-12-21T13:38:51+00:00",
   "n": 1,
@@ -305,9 +300,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-22T00:01:35+00:00",
-  "n": 5,
-  "why": "repeats recent headline R68"
+  "at": "2026-12-22T06:36:27+00:00",
+  "n": 4,
+  "why": "repeats recent headline R63"
  },
  "https://www.bloomberg.com/news/articles/2026-12-21/eu-expresses-dismay-over-us-chip-curb-vote-vows-to-seeks-relief": {
   "at": "2026-12-22T00:01:35+00:00",
@@ -363,5 +358,20 @@
   "at": "2026-12-22T06:02:46+00:00",
   "n": 1,
   "why": "repeats recent headline R3"
+ },
+ "https://www.straitstimes.com/business/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027": {
+  "at": "2026-12-22T06:36:27+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.koreaherald.com/article/10977327": {
+  "at": "2026-12-22T06:36:27+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "http://www.boj.or.jp/en/research/research_data/cpi/index.htm": {
+  "at": "2026-12-22T06:36:27+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

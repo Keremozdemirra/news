@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-22-0636-1",
+ "batch": "2026-12-22-0636",
+ "n": 1,
+ "created": "2026-12-22T06:36:44+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Boeing Everett Plant.jpg",
+   "credit": "Photo: Maurice King, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Maurice King",
+    "licence": "CC BY 2.0",
+    "file": "Boeing Everett Plant.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Boeing_Everett_Plant.jpg",
+    "title": "Boeing Everett Plant",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [
+  "detail slide: ink within 72 px of the left edge: 6 px at x 69 to 69, y 722 to 727"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Akasa Air considers order that may top 200 737 MAX jets\n\nAkasa Air · Business\n\nThe order Akasa Air is considering within two years could include more than 200 Boeing 737 MAX jets. Akasa Air plans deliveries beyond 2032 and is weighing widebody aircraft for its fleet.\n\nReported by Mint.\nFull article and sources: boardread.news/s/2026-12-22-0636-1\n\n#akasaair #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/akasa-air-considering-adding-widebody-aircraft-to-its-fleet-ceo-says-india-s-youngest-airline-could-ipo-before-2030-11797913819479.html"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/news/akasa-air-considering-adding-widebody-aircraft-to-its-fleet-ceo-says-india-s-youngest-airline-could-ipo-before-2030-11797913819479.html"
+ ],
+ "headlines": [
+  "Akasa Air considers order that may top 200 737 MAX jets"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Boeing Everett Plant.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Boeing Everett Plant.jpg",
+ "score": 8.006,
+ "figure": "",
+ "company": "Akasa Air",
+ "ticker": null,
+ "person": "",
+ "person_role": "Indian airline executive, Akasa Air CEO",
+ "image_query": "Boeing 737 MAX",
+ "orgs": [
+  "Akasa Air",
+  "Boeing"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Akasa Air"
+ ],
+ "dek": "The order Akasa Air is considering within two years could include more than 200 Boeing 737 MAX jets.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Akasa Air plans deliveries beyond 2032 and is weighing widebody aircraft for its fleet.",
+ "supported": "71ffded2bf53",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-22T04:40:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 39,
+    "s": "200",
+    "quote": "… potentially including more than 200 Boeing 737 MAX jets …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/akasa-air-considering-adding-widebody-aircraft-to-its-fleet-ceo-says-india-s-youngest-airline-could-ipo-before-2030-11797913819479.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 43,
+    "s": "737",
+    "quote": "… potentially including more than 200 Boeing 737 MAX jets …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/akasa-air-considering-adding-widebody-aircraft-to-its-fleet-ceo-says-india-s-youngest-airline-could-ipo-before-2030-11797913819479.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 76,
+    "s": "200",
+    "quote": "… potentially including more than 200 Boeing 737 MAX jets …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/akasa-air-considering-adding-widebody-aircraft-to-its-fleet-ceo-says-india-s-youngest-airline-could-ipo-before-2030-11797913819479.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/news/akasa-air-considering-adding-widebody-aircraft-to-its-fleet-ceo-says-india-s-youngest-airline-could-ipo-before-2030-11797913819479.html"
+ ],
+ "credit": "Photo: Maurice King, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Boeing Everett Plant.jpg",
+ "logo_meta": [
+  {
+   "name": "Akasa Air",
+   "file": "Akasa Air logo.svg",
+   "licence": "Public domain",
+   "creator": "Akasa Air",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Akasa_Air_logo.svg",
+   "retrieved": "2026-12-22"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Maurice King",
+  "licence": "CC BY 2.0",
+  "file": "Boeing Everett Plant.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Boeing_Everett_Plant.jpg",
+  "title": "Boeing Everett Plant",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again",
+ "held": [
+  "visual gate: detail slide: ink within 72 px of the left edge: 6 px at x 69 to 69, y 722 to 727"
+ ]
+}

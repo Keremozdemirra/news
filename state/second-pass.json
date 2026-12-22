@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T15:24:08+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T16:00:48+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T16:01:13+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,45 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T06:36:00+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T06:37:08+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says",
-   "headline": "Chinese prosecutors approve 15 arrests in Harbin sick-pig meat probe",
-   "claim": "H",
-   "text": "The arrests widen a probe into claims that sick and dying pigs were slaughtered for meat in the northeastern city, a local news report says.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T13:23:40+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
-   "headline": "Gulf pipeline expansions will cut Strait of Hormuz dependence in 2027",
-   "claim": "C",
-   "text": "Gulf pipelines will cut Hormuz dependence in 2027",
-   "why": "drops 'expansions', broadens to all Gulf pipelines",
-   "verdict": "cover dropped",
-   "at": "2026-12-20T13:58:10+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
-   "headline": "US Senate passes export controls on advanced AI chips, sends bill to House",
-   "claim": "C",
-   "text": "US Senate passes AI chip export controls",
-   "why": "drops 'advanced', broadening scope to all AI chips",
-   "verdict": "cover dropped",
-   "at": "2026-12-20T13:58:10+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-   "headline": "Saudi-led coalition says Houthi drone hit Jeddah gas company Khazeen",
-   "claim": "H",
-   "text": "The drone strike came hours after the Houthis warned they would target Saudi ports along the Red Sea.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T13:58:10+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
    "headline": "Gulf pipeline expansions will cut Strait of Hormuz dependence in 2027",
@@ -3746,6 +3710,41 @@
    "text": "Patriots move back into AFC's No. 7 playoff spot",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T06:04:22+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/johan-mahmood-merican-sworn-in-as-malaysias-finance-minister",
+   "headline": "Johan Mahmood Merican takes oath",
+   "claim": "C",
+   "text": "Johan Mahmood Merican takes oath as finance minister",
+   "why": "adds 'as finance minister', which H omits",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T06:36:00+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/1f036a60-fe7d-4dc8-ac7d-47b6ec0fe20e?syn-25a6b1a6=1",
+   "headline": "Parent of Bonifiche Ferraresi explores London listing of overseas unit",
+   "claim": "C",
+   "text": "Bonifiche Ferraresi parent explores London IPO",
+   "why": "drops that only the overseas unit is listed",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T06:36:00+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "House votes 331-0 to tighten AI chip export rules",
+   "claim": "H",
+   "text": "House votes 331-0 to tighten AI chip export rules",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T06:36:00+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/johan-mahmood-merican-sworn-in-as-malaysias-finance-minister",
+   "headline": "Johan Mahmood Merican takes oath",
+   "claim": "H",
+   "text": "Johan, the Treasury's top civil servant until now, was sworn in as Malaysia's finance minister shortly after 10am on Dec 22.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T06:36:00+00:00"
   }
  ]
 }
