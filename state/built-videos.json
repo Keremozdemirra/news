@@ -1,76 +1,4 @@
 {
- "2026-12-19-0015-1": {
-  "file": "2026-12-19-0611-trial-2026-12-19-0015-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-19T06:18:51+00:00",
-  "design": "d-6a746761f7",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 17.06,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 4.8,
-    "parts": {
-     "importance": 1.8,
-     "people": 1.0,
-     "quotes": 1.0,
-     "audience": 2.0,
-     "pictures": -1.0
-    },
-    "threshold": 5.5,
-    "left": 12,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
-    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
-    "Map: Natural Earth, public domain"
-   ],
-   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
-   "beats": [
-    [
-     0.0,
-     4.34,
-     0
-    ],
-    [
-     4.34,
-     7.47,
-     4
-    ],
-    [
-     7.47,
-     10.46,
-     1
-    ],
-    [
-     10.46,
-     13.81,
-     2
-    ],
-    [
-     13.81,
-     17.06,
-     0
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:An appeals court said it could do nothing at this stage",
-    "photo:pic1.jpg",
-    "card:(42.360277777777775, -71.05777777777777, 'Boston')",
-    "photo:pic0.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
  "2026-12-18-2339-1": {
   "file": "2026-12-19-1028-short-2026-12-18-2339-1/short.mp4",
   "lane": "short",
@@ -1308,6 +1236,94 @@
      "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
      "kind": "place",
      "solo": false,
+     "group": false
+    }
+   ]
+  }
+ },
+ "2026-12-22-0603-3": {
+  "file": "2026-12-22-0833-trial-2026-12-22-0603-3/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-22T08:38:22+00:00",
+  "design": "d-a1a0f7a4d4",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 16.44,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 1.39,
+    "parts": {
+     "importance": 2.29,
+     "audience": 1.6,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Wikiweeki, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Wikiweeki, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     4.66,
+     0
+    ],
+    [
+     4.66,
+     7.99,
+     3
+    ],
+    [
+     7.99,
+     11.92,
+     0
+    ],
+    [
+     11.92,
+     16.44,
+     4
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:The Security Council made that recommendation on Monday",
+    "photo:pic0.jpg",
+    "card:Successor to take the job. She would serve in the role from January first"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "UN Security Council Nov 16 2023.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "UN Security Council Nov 16 2023.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
      "group": false
     }
    ]
