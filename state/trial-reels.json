@@ -1887,7 +1887,7 @@
    "permalink": "https://www.instagram.com/reel/Dg-d6NfQlwp/",
    "published": "2026-12-15T16:33:19+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-20T12:56:41+00:00"
+   "metrics_at": "2026-12-22T11:03:20+00:00"
   },
   {
    "id": "2026-12-15-1942-trial-2026-12-15-1553-1",
@@ -3025,7 +3025,7 @@
    "permalink": "https://www.instagram.com/reel/DhFGW0aBzBe/",
    "published": "2026-12-18T06:22:14+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-20T09:30:42+00:00"
+   "metrics_at": "2026-12-22T11:03:20+00:00"
   },
   {
    "id": "2026-12-18-0811-trial-2026-12-18-0607-3",
@@ -3882,7 +3882,7 @@
    "permalink": "https://www.instagram.com/reel/DhKONvtNbuq/",
    "published": "2026-12-20T06:07:06+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-20T09:30:42+00:00"
+   "metrics_at": "2026-12-22T11:03:20+00:00"
   },
   {
    "id": "2026-12-20-0924-trial-2026-12-20-0708-1",
@@ -4839,7 +4839,88 @@
    "mode": "normal",
    "media_id": "18065882828550623",
    "permalink": "https://www.instagram.com/reel/DhPpNo7hdNW/",
-   "published": "2026-12-22T08:38:33+00:00"
+   "published": "2026-12-22T08:38:33+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-22T11:03:20+00:00"
+  },
+  {
+   "id": "2026-12-22-1053-trial-2026-12-22-0001-1",
+   "post": "2026-12-22-0001-1",
+   "built": "2026-12-22T10:53:03+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 7.97,
+    "parts": {
+     "importance": 1.83,
+     "breaking": 1.5,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.64,
+     "audience": 2.0
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Colorado Rep. Lauren Boebert resigns from Congress early\n\nLauren Boebert · Politics\n\nOutgoing Colorado Republican Rep. Lauren Boebert resigned Monday and said in a final address she plans to remain politically active. Boebert left 13 days before the new Congress is sworn in, which may give her a head start on paid speaking engagements.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-22-0001-1\nPhotos: Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; Jomar Thomas jmrthms, CC0, via Wikimedia Commons; dbking, CC BY 2.0, via Wikimedia Commons, edited; Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons, edited; CaptMikey9, CC BY 2.0, via Wikimedia Commons, edited; peakfocus.agency, CC BY 4.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\n#boebert #congress #politics\n\nWritten by AI from named newsrooms.",
+   "seconds": 20.28,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 20.28,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.69,
+      0
+     ],
+     [
+      4.69,
+      7.82,
+      2
+     ],
+     [
+      7.82,
+      10.79,
+      1
+     ],
+     [
+      10.79,
+      14.06,
+      4
+     ],
+     [
+      14.06,
+      17.57,
+      3
+     ],
+     [
+      17.57,
+      20.28,
+      7
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic2.jpg",
+     "photo:pic1.jpg",
+     "photo:pic4.jpg",
+     "photo:pic3.jpg",
+     "photo:pic7.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-22T11:03:20+00:00",
+   "mode": "normal",
+   "media_id": "18110028650103872",
+   "permalink": "https://www.instagram.com/reel/DhP5tQEB0LH/",
+   "published": "2026-12-22T11:03:20+00:00"
   }
  ],
  "set_aside": {
@@ -4873,7 +4954,9 @@
   "2026-12-21-0029-1": "2026-12-21T06:02:02+00:00",
   "2026-12-20-1848-1": "2026-12-21T06:02:02+00:00",
   "2026-12-21-1155-1": "2026-12-21T14:31:46+00:00",
-  "2026-12-21-0746-2": "2026-12-21T14:31:46+00:00"
+  "2026-12-21-0746-2": "2026-12-21T14:31:46+00:00",
+  "2026-12-22-0301-2": "2026-12-22T10:53:03+00:00",
+  "2026-12-21-2251-1": "2026-12-22T10:53:03+00:00"
  },
  "pending": null,
  "refused": {

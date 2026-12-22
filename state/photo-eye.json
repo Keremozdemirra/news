@@ -1,59 +1,5 @@
 {
  "cache": {
-  "2df30f3889b65e7567f7": {
-   "ok": false,
-   "why": "Generic stand-in: technician crouching at server racks in a data center, unrelated to the story's subjects.",
-   "file": "Technician with laptop working on server rack at NERSC.jpg",
-   "at": "2026-12-11T01:53:04+00:00"
-  },
-  "68ed4860f20c3673ec27": {
-   "ok": false,
-   "why": "Generic Legrand server rack with reflected photographer; not Megaspeed, Nvidia servers, or the named person.",
-   "file": "Legrand S.A. server rack.jpg",
-   "at": "2026-12-11T01:53:08+00:00"
-  },
-  "783084d06d91dce36a6d": {
-   "ok": false,
-   "why": "Generic empty server racks in a corridor; not tied to Megaspeed, Shao or Nvidia.",
-   "file": "Empty server rack - IMG 3677.jpg",
-   "at": "2026-12-11T01:53:10+00:00"
-  },
-  "4feb956d5be1fc735768": {
-   "ok": false,
-   "why": "Generic server racks with an unnamed technician at NERSC, unrelated to Megaspeed or Shao.",
-   "file": "Technician with laptop working on server rack at NERSC.jpg",
-   "at": "2026-12-11T02:29:56+00:00"
-  },
-  "fd3c3f9d498d10888b00": {
-   "ok": false,
-   "why": "Generic Legrand server rack with reflected photographer; not Megaspeed, Shao or Nvidia-specific.",
-   "file": "Legrand S.A. server rack.jpg",
-   "at": "2026-12-11T02:30:01+00:00"
-  },
-  "c502677e8fc333a3f175": {
-   "ok": false,
-   "why": "Generic empty server racks in a corridor with a bystander; no link to Megaspeed or Shao.",
-   "file": "Empty server rack - IMG 3677.jpg",
-   "at": "2026-12-11T02:30:05+00:00"
-  },
-  "b4fb98048091e3fbc734": {
-   "ok": false,
-   "why": "A labelled technical diagram of a submarine reactor, not a photograph; drawings are barred on current news.",
-   "file": "SUBMARINE CLOSED-LOOP NUCLEAR REACTOR.jpg",
-   "at": "2026-12-11T02:30:14+00:00"
-  },
-  "99c6c039094babc55c32": {
-   "ok": true,
-   "why": "Gothic government building on Parliament Hill, Ottawa, with Canadian flag; Canada's seat of government.",
-   "file": "Parliament Hill (Ottawa, ON, 12-17-24).jpg",
-   "at": "2026-12-11T02:30:36+00:00"
-  },
-  "88b5834940fb3a290155": {
-   "ok": true,
-   "why": "Exterior of the Bank of Japan's Oita branch building, an institution's own building.",
-   "file": "Bank of Japan Oita Branch.jpg",
-   "at": "2026-12-11T03:04:52+00:00"
-  },
   "49cb12d245c7ade7ccd0": {
    "ok": false,
    "why": "Amazon Robotics warehouse drive unit; story is about Fallout TV show, so the image is an unrelated stand-in.",
@@ -8999,6 +8945,60 @@
    "why": "US Capitol dome in Washington, the institution named in the story",
    "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
    "at": "2026-12-22T10:29:49+00:00"
+  },
+  "7888d2d622a3f3efa79e": {
+   "ok": true,
+   "why": "U.S. Capitol east front, the institution's own building, Congress the story is about",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-22T10:57:08+00:00"
+  },
+  "516fca4fbecdfb3c928b": {
+   "ok": true,
+   "why": "US Capitol building with dome, the institution's own building where Congress sits.",
+   "file": "US Capitol Building, East Front-Senate Side.jpg",
+   "at": "2026-12-22T10:57:15+00:00"
+  },
+  "dc1c9a8d64892e754a29": {
+   "ok": true,
+   "why": "US Capitol dome, the Congress institution's own building, which the story is about.",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-22T10:57:21+00:00"
+  },
+  "5d573d15f58202358532": {
+   "ok": true,
+   "why": "US Capitol east front, the institution's own building, Congress where Boebert served.",
+   "file": "United States Capitol, east front (2014).jpg",
+   "at": "2026-12-22T10:57:40+00:00"
+  },
+  "13d675f740309d932456": {
+   "ok": true,
+   "why": "U.S. Capitol dome, the Congress building the story's institution sits in; clear, current-looking exterior.",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2026-12-22T10:57:47+00:00"
+  },
+  "59411ff026b6b3198793": {
+   "ok": true,
+   "why": "US Capitol dome with American flag, the House of Representatives' institutional building",
+   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
+   "at": "2026-12-22T10:58:10+00:00"
+  },
+  "54ed74c69413cdf21cc0": {
+   "ok": true,
+   "why": "US Capitol dome at dusk, the institution of Congress the story concerns",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-22T10:58:21+00:00"
+  },
+  "dcc9be40853e0d3eb9b8": {
+   "ok": true,
+   "why": "U.S. Capitol dome, the institution's own building, matching the Congress story.",
+   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
+   "at": "2026-12-22T10:58:28+00:00"
+  },
+  "cb86dcae779796db6c7a": {
+   "ok": true,
+   "why": "US Capitol building, east front with dome, the House of Representatives' institution building.",
+   "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
+   "at": "2026-12-22T10:58:36+00:00"
   }
  },
  "days": {
@@ -9063,7 +9063,7 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 54,
+   "calls": 63,
    "refused": 20,
    "error": 0
   }
