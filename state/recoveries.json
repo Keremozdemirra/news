@@ -3568,5 +3568,23 @@
   "alarm": "stale-game-face-the-figure",
   "action": "rebuild the site",
   "result": "serves 2026-12-15, today is 2026-12-22: requested through the site fingerprint"
+ },
+ {
+  "time": "2026-12-22T09:01:59+00:00",
+  "alarm": "stale-game-topfloor",
+  "action": "rebuild the site",
+  "result": "serves 2026-12-15, today is 2026-12-22: requested through the site fingerprint"
+ },
+ {
+  "time": "2026-12-22T09:01:59+00:00",
+  "alarm": "stale-game-tickerflip",
+  "action": "rebuild the site",
+  "result": "serves 2026-12-15, today is 2026-12-22: requested through the site fingerprint"
+ },
+ {
+  "time": "2026-12-22T09:01:59+00:00",
+  "alarm": "stale-game-face-the-figure",
+  "action": "rebuild the site",
+  "result": "serves 2026-12-15, today is 2026-12-22: requested through the site fingerprint"
  }
 ]
