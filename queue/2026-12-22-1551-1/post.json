@@ -1,0 +1,179 @@
+{
+ "id": "2026-12-22-1551-1",
+ "batch": "2026-12-22-1551",
+ "n": 1,
+ "created": "2026-12-22T15:51:19+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Comcast Philly.JPG",
+   "credit": "Photo: Smallbones, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Smallbones",
+    "licence": "Public domain",
+    "file": "Comcast Philly.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Comcast_Philly.JPG",
+    "title": "Comcast Philly",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Comcast's Brian Roberts to sell Versant stake to Len Blavatnik\n\nVersant (NASDAQ: VSNT), Brian Roberts · Business\n\nRoberts is selling his shares in it, ahead of Comcast's spin-off of NBCUniversal, according to Variety. AI Media Investments is an affiliate of Access Industries, which Blavatnik controls.\n\nFrom the filing: Comcast reported revenue of $29.30 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $31.20 billion a year earlier. Source: U.S. Securities and Exchange Commission (EDGAR).\n\nReported by CNBC; Variety; The New York Times.\nFull article and sources: boardread.news/s/2026-12-22-1551-1\n\nSend this on if you follow Comcast or media deals.\n\n#versant #roberts #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html"
+ ],
+ "links": [
+  "https://variety.com/2026/tv/news/brian-roberts-sells-versant-stake-len-blavatnik-access-industries-1236982613/",
+  "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+  "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html"
+ ],
+ "headlines": [
+  "Comcast's Brian Roberts to sell Versant stake to Len Blavatnik"
+ ],
+ "cover": "Comcast's Roberts to sell Versant stake to Blavatnik",
+ "share_for": "if you follow Comcast or media deals",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Comcast Philly.JPG",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Comcast Philly.JPG",
+ "score": 8.998,
+ "figure": "",
+ "company": "Versant",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "VSNT"
+ },
+ "person": "Brian Roberts",
+ "person_role": "American businessman, Comcast chairman and CEO",
+ "image_query": "Comcast Center Philadelphia",
+ "orgs": [
+  "Versant",
+  "Comcast",
+  "Access Industries"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Versant",
+  "Comcast"
+ ],
+ "dek": "Versant, the cable-TV company that owns CNBC and MS NOW, spun out of NBCUniversal this year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Roberts is selling his shares in it, ahead of Comcast's spin-off of NBCUniversal, according to Variety. AI Media Investments is an affiliate of Access Industries, which Blavatnik controls. The billionaire investor is a rising force in sports media.",
+ "supported": "924a802272d1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Variety",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-22T14:12:31+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-22T15:42:26+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-22T15:46:19+00:00"
+  ]
+ ],
+ "consequence": "The owner of CNBC and MS NOW gains a large outside shareholder in Blavatnik.",
+ "so_what_pass": "yes",
+ "context": [
+  {
+   "text": "Comcast reported revenue of $29.30 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $31.20 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026066863/0001628280-26-066863-index.htm",
+   "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001166691 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 29298000000; year earlier 2025-07-01 to 2025-09-30 val 31198000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "Comcast reported net income of $3.45 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $3.33 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026066863/0001628280-26-066863-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001166691 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 3448000000; year earlier 2025-07-01 to 2025-09-30 val 3332000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the filing",
+  "text": "Comcast reported revenue of $29.30 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $31.20 billion a year earlier.",
+  "source": "U.S. Securities and Exchange Commission (EDGAR)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026066863/0001628280-26-066863-index.htm"
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+  "https://variety.com/2026/tv/news/brian-roberts-sells-versant-stake-len-blavatnik-access-industries-1236982613/",
+  "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html"
+ ],
+ "credit": "Photo: Smallbones, Public domain, via Wikimedia Commons",
+ "credit_file": "Comcast Philly.JPG",
+ "logo_meta": [
+  {
+   "name": "Versant",
+   "file": "Versant logo.svg",
+   "licence": "Public domain",
+   "creator": "Versant (Comcast Corporation) - Catchword",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Versant_logo.svg",
+   "retrieved": "2026-12-22"
+  },
+  {
+   "name": "Comcast",
+   "file": "Comcast.svg",
+   "licence": "Public domain",
+   "creator": "Comcast Corporation",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Comcast.svg",
+   "retrieved": "2026-12-22"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Smallbones",
+  "licence": "Public domain",
+  "file": "Comcast Philly.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Comcast_Philly.JPG",
+  "title": "Comcast Philly",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-22T15:51:19+00:00",
+ "story": "",
+ "qa": {
+  "key": "8514e52156b5083b6037f7b1",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-22T15:51:30+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0228,
+  "attempts": 1,
+  "dry": false
+ }
+}

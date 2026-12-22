@@ -1,23 +1,5 @@
 {
  "cache": {
-  "5d9b26c76dc59fa7f04a": {
-   "ok": true,
-   "why": "Knesset building in Jerusalem, the institution named in the story, with Israeli flags.",
-   "file": "Knesset Building Jerusalem Avney Moreshet 4abb3565.jpg",
-   "at": "2026-12-11T06:13:18+00:00"
-  },
-  "a2a0ea8ee9fc8fee0d3b": {
-   "ok": true,
-   "why": "The US Capitol at night, lit and clearly visible, matching the story's Congress setting.",
-   "file": "United States Capitol Building 2.jpg",
-   "at": "2026-12-11T06:22:14+00:00"
-  },
-  "58fa3eddbe4ed74f1c44": {
-   "ok": true,
-   "why": "U.S. Capitol east front, the institution's own building, matching a story about Congress.",
-   "file": "U.S. Capitol east front in 2020.jpg",
-   "at": "2026-12-11T06:22:25+00:00"
-  },
   "22bd5c542fa63fe2b781": {
    "ok": true,
    "why": "US Capitol dome and Senate wing, the institution's own building, matching the story's Congress setting",
@@ -8999,6 +8981,24 @@
    "why": "Crowded concourse inside Tottenham Hotspur Stadium, the club's ground named in the story",
    "file": "Concourse inside the Tottenham Hotspur Stadium.jpg",
    "at": "2026-12-22T15:16:43+00:00"
+  },
+  "aa72ce1c692fb1689be5": {
+   "ok": true,
+   "why": "Comcast Center, Comcast's own headquarters tower in Philadelphia, seen from street level.",
+   "file": "Comcast Philly.JPG",
+   "at": "2026-12-22T15:50:43+00:00"
+  },
+  "127cb0569bf0c5b19f61": {
+   "ok": true,
+   "why": "Roblox headquarters building with the company's sign clearly visible, matching the story's company.",
+   "file": "Roblox building in San Mateo CA January 2026.jpg",
+   "at": "2026-12-22T15:50:52+00:00"
+  },
+  "004be6a298a4833bd8bf": {
+   "ok": false,
+   "why": "Dark hall of server racks with green lights; generic stand-in, hard to make out.",
+   "file": "Bitcoin mining farm.jpg",
+   "at": "2026-12-22T15:50:56+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 86,
-   "refused": 33,
+   "calls": 89,
+   "refused": 34,
    "error": 0
   }
  }

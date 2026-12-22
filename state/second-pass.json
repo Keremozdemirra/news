@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T23:17:09+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T23:17:35+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,43 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T15:50:31+00:00",
+   "checked": 8,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
-   "headline": "Fred VanVleet defends Gary Trent Jr. over NBA contract change",
-   "claim": "H",
-   "text": "The players' union president called the punishment a slippery slope after the league amended the contract of the guard.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T05:31:54+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-may-appoint-chandrasekaran-as-additional-director-amid-uncertainty-over-agm-as-december-31-deadline-looms-11797825778855.html",
-   "headline": "Tata Sons may name Chandrasekaran additional director before AGM deadline",
-   "claim": "C",
-   "text": "Tata Sons may name Chandrasekaran additional director",
-   "why": "drops 'before AGM deadline' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T06:28:20+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
-   "headline": "Oil prices rise as Middle East attacks raise supply uncertainty",
-   "claim": "H",
-   "text": "Oil prices rise as Middle East attacks raise supply uncertainty",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T06:28:20+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/another-record-wave-of-borrowing-could-shake-global-markets-in-2027",
-   "headline": "Record borrowing wave could strain global markets in 2027",
-   "claim": "H",
-   "text": "Record borrowing wave could strain global markets in 2027",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T06:28:20+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/asia/india-coal-mine-ninth-day-death-toll-50-rescue-flooding-6728961",
    "headline": "Flooding stalls search for miners missing",
@@ -3737,6 +3703,39 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-22T15:15:14+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
+   "headline": "KBW cuts Coinbase rating, citing AI cyberattack risk to bitcoin",
+   "claim": "H",
+   "text": "KBW cuts Coinbase rating, citing AI cyberattack risk to bitcoin",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T15:50:31+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "headline": "Indian nonprofit asks to block Meta's Muse on WhatsApp unless rivals join",
+   "claim": "H",
+   "text": "Indian nonprofit asks to block Meta's Muse on WhatsApp unless rivals join",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T15:50:31+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/22/allies-of-guineas-doumbouya-win-majority-in-first-ever-senate-vote/",
+   "headline": "Doumbouya's allies win over two-thirds of seats in Guinea's first Senate vote",
+   "claim": "H",
+   "text": "Doumbouya's allies win over two-thirds of seats in Guinea's first Senate vote",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T15:50:31+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/turkey-weighs-stock-trading-ban-for-officials-after-fund-scandal",
+   "headline": "Turkey considers stock trading ban for some officials",
+   "claim": "H",
+   "text": "The idea follows a fund crisis that pulled in key bureaucrats, among them a former deputy leader of Erdogan's ruling party.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T15:50:31+00:00"
   }
  ]
 }

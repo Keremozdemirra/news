@@ -162,8 +162,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/21/cinemark-netflix-stock-john-huber.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-21T16:37:01+00:00",
@@ -599,6 +598,69 @@
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891",
      "evidence": "For the plant's lifetime, at least 70% of its annual electricity output will be sold on the open power exchange for day-ahead, intraday and futures markets. The remaining output may be sold through auctions held on objective, transparent and non-discriminatory terms.",
      "kind": "release"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-22T15:47:30+00:00",
+   "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+   "urls": [
+    "https://variety.com/2026/tv/news/brian-roberts-sells-versant-stake-len-blavatnik-access-industries-1236982613/",
+    "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+    "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Comcast reported revenue of $29.30 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $31.20 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026066863/0001628280-26-066863-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001166691 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 29298000000; year earlier 2025-07-01 to 2025-09-30 val 31198000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001166691/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Comcast reported net income of $3.45 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $3.33 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026066863/0001628280-26-066863-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001166691 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 3448000000; year earlier 2025-07-01 to 2025-09-30 val 3332000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001166691/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-22T15:47:30+00:00",
+   "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+   "urls": [
+    "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+    "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Roblox reported revenue of $1.57 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $1.36 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1315098/000162828026068253/0001628280-26-068253-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001315098 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 1572000000; year earlier 2025-07-01 to 2025-09-30 val 1360000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001315098/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Roblox reported net loss of $227.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against a net loss of $256.0 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1315098/000162828026068253/0001628280-26-068253-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001315098 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val -227000000; year earlier 2025-07-01 to 2025-09-30 val -256000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001315098/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
     }
    ]
   }

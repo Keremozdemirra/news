@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-22-1551-2",
+ "batch": "2026-12-22-1551",
+ "n": 2,
+ "created": "2026-12-22T15:51:30+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Roblox building in San Mateo CA January 2026.jpg",
+   "credit": "Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "4300streetcar",
+    "licence": "CC BY 4.0",
+    "file": "Roblox building in San Mateo CA January 2026.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Roblox_building_in_San_Mateo_CA_January_2026.jpg",
+    "title": "Roblox building in San Mateo CA January 2026",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "FTC accuses Roblox of deceiving parents about child safety\n\nRoblox · Business\n\nThe FTC, Pennsylvania and Utah sued Roblox and CEO David Baszucki on Monday, alleging deceptive trade practices. The FTC calls Roblox's safety measures \"empty promises.\"\n\nReported by The Verge; Engadget.\nFull article and sources: boardread.news/s/2026-12-22-1551-2\n\nSend this on if you run a kids' platform or invest in Roblox.\n\n#roblox #ftc #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+ ],
+ "links": [
+  "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+  "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+ ],
+ "headlines": [
+  "FTC accuses Roblox of deceiving parents about child safety"
+ ],
+ "share_for": "if you run a kids' platform or invest in Roblox",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "Roblox building in San Mateo CA January 2026.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Roblox building in San Mateo CA January 2026.jpg",
+ "score": 8.595,
+ "figure": "",
+ "company": "Roblox",
+ "ticker": null,
+ "person": "",
+ "person_role": "American businessman, Roblox co-founder and CEO",
+ "image_query": "Roblox headquarters",
+ "orgs": [
+  "FTC",
+  "Roblox",
+  "Pennsylvania"
+ ],
+ "venue": "Federal Trade Commission",
+ "logo_names": [
+  "Roblox"
+ ],
+ "dek": "The FTC, Pennsylvania and Utah sued Roblox and CEO David Baszucki on Monday, alleging deceptive trade practices.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The complaint says Roblox failed to protect the personal information of kids and teens. The lawsuit challenges Roblox's advertised protections, including chat filters and COPPA compliance. The FTC calls Roblox's safety measures \"empty promises.\"",
+ "supported": "8815203a3407",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "Engadget"
+ ],
+ "coverage": [
+  [
+   "Engadget",
+   "2026-12-22T03:11:41+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-22T15:19:40+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+  "https://www.engadget.com/2353611/ftc-roblox-lawsuit/"
+ ],
+ "credit": "Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Roblox building in San Mateo CA January 2026.jpg",
+ "logo_meta": [
+  {
+   "name": "Roblox",
+   "file": "Roblox Logo 2022.svg",
+   "licence": "Public domain",
+   "creator": "Roblox Corporation",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Roblox_Logo_2022.svg",
+   "retrieved": "2026-12-22"
+  }
+ ],
+ "photo_meta": {
+  "creator": "4300streetcar",
+  "licence": "CC BY 4.0",
+  "file": "Roblox building in San Mateo CA January 2026.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Roblox_building_in_San_Mateo_CA_January_2026.jpg",
+  "title": "Roblox building in San Mateo CA January 2026",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-22T15:51:30+00:00",
+ "story": ""
+}
