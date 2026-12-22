@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T22:42:34+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T22:43:38+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T23:17:09+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,36 +1187,21 @@
    "checked": 12,
    "held": 9,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T15:15:14+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T15:16:31+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
-   "headline": "Arsenal beat Manchester United 3-2, leaving United bottom of Premier League",
-   "claim": "S1",
-   "text": "Manchester United were down 3-1 only four minutes into the second half, after Kai Havertz cut through their defense.",
-   "why": "Source says Havertz exposed frailties; 'cut through defense' is added.",
-   "verdict": "line dropped",
-   "at": "2026-12-21T05:31:54+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
-   "headline": "Fred VanVleet defends Gary Trent Jr. over NBA contract change",
-   "claim": "S1",
-   "text": "The league chose to amend Trent's contract, and VanVleet called that step a punishment.",
-   "why": "Source says VanVleet called the punishment a slippery slope, not the step.",
-   "verdict": "line dropped",
-   "at": "2026-12-21T05:31:54+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
-   "headline": "Arsenal beat Manchester United 3-2, leaving United bottom of Premier League",
-   "claim": "H",
-   "text": "United trailed 3-1 early in the second half, and the win put Arsenal six points clear of Manchester City at the top.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T05:31:54+00:00"
-  },
   {
    "url": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
    "headline": "Fred VanVleet defends Gary Trent Jr. over NBA contract change",
@@ -3738,6 +3711,32 @@
    "text": "OYO's Ritesh Agarwal says company failed twice at going public before debut",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T14:41:56+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
+   "headline": "KBW downgrades Coinbase, citing AI cyberattack risk to bitcoin",
+   "claim": "C",
+   "text": "KBW downgrades Coinbase, citing AI cyberattack risk",
+   "why": "drops 'to bitcoin', the target of the cited risk",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T15:15:14+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
+   "headline": "KBW downgrades Coinbase, citing AI cyberattack risk to bitcoin",
+   "claim": "H",
+   "text": "KBW downgrades Coinbase, citing AI cyberattack risk to bitcoin",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T15:15:14+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold",
+   "headline": "Red Cross seeks White House meeting",
+   "claim": "H",
+   "text": "The group's chief executive said it was not consulted before a report said the building would go to Trump's library foundation for $25 million.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T15:15:14+00:00"
   }
  ]
 }

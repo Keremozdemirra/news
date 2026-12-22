@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-22-1515-1",
+ "batch": "2026-12-22-1515",
+ "n": 1,
+ "created": "2026-12-22T15:16:07+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Jailed Hong Kong media tycoon Jimmy Lai is taken to hospital, reports say\n\nApple Daily, Jimmy Lai · World\n\nJimmy Lai, a UK citizen who turned 79 in prison two weeks ago, is serving a 20-year sentence. Lai founded the pro-democracy Apple Daily newspaper and was sentenced in February under China's national security law.\n\nReported by The Guardian; Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-22-1515-1\n\n#appledaily #jimmylai #worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital"
+ ],
+ "links": [
+  "https://www.lemonde.fr/en/international/article/2026/12/22/jailed-hong-kong-media-tycoon-jimmy-lai-hospitalized_6810652_4.html",
+  "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital"
+ ],
+ "headlines": [
+  "Jailed Hong Kong media tycoon Jimmy Lai is taken to hospital, reports say"
+ ],
+ "cover": "Jailed tycoon Jimmy Lai taken to hospital, reports say",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.007,
+ "figure": "",
+ "company": "Apple Daily",
+ "ticker": null,
+ "person": "Jimmy Lai",
+ "person_role": "Hong Kong media tycoon, founder of Apple Daily",
+ "image_query": "",
+ "orgs": [
+  "Apple Daily"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Jimmy Lai, a UK citizen who turned 79 in prison two weeks ago, is serving a 20-year sentence.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lai founded the pro-democracy Apple Daily newspaper and was sentenced in February under China's national security law.",
+ "supported": "f7bb384cecfc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "Le Monde in English",
+   "2026-12-22T13:01:45+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-22T14:11:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 35,
+    "s": "79",
+    "quote": "… turned 79 in prison two weeks ago.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 76,
+    "s": "20",
+    "quote": "… Jimmy Lai, who is serving a 20-year sentence Campaigners and Conservative politicians …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+  "https://www.lemonde.fr/en/international/article/2026/12/22/jailed-hong-kong-media-tycoon-jimmy-lai-hospitalized_6810652_4.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T15:16:07+00:00",
+ "story": ""
+}

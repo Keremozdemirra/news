@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-22-1516-1",
+ "batch": "2026-12-22-1516",
+ "n": 1,
+ "created": "2026-12-22T15:16:58+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Concourse inside the Tottenham Hotspur Stadium.jpg",
+   "credit": "Photo: Daniel (photos · photo sets), CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel (photos · photo sets)",
+    "licence": "CC BY 2.0",
+    "file": "Concourse inside the Tottenham Hotspur Stadium.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Concourse_inside_the_Tottenham_Hotspur_Stadium.jpg",
+    "title": "Concourse inside the Tottenham Hotspur Stadium",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tottenham agree to sell Richarlison to Trabzonspor\n\nTottenham, Richarlison · Sport\n\nBrazil forward Richarlison would leave in January in a deal of €10 million plus €2 million in add-ons, around €12 million in all. He has agreed personal terms with the Turkish club.\n\nReported by ESPN; The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-22-1516-1\n\nSend this on if you follow Tottenham or Trabzonspor.\n\n#tottenham #richarlison #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50857086/richarlison-trabzonspor-tottenhaam"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/soccer/story/_/id/50857086/richarlison-trabzonspor-tottenhaam",
+  "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor"
+ ],
+ "headlines": [
+  "Tottenham agree to sell Richarlison to Trabzonspor"
+ ],
+ "share_for": "if you follow Tottenham or Trabzonspor",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Concourse inside the Tottenham Hotspur Stadium.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Concourse inside the Tottenham Hotspur Stadium.jpg",
+ "score": 8.893,
+ "figure": "",
+ "company": "Tottenham",
+ "ticker": null,
+ "person": "Richarlison",
+ "person_role": "Brazilian forward, Tottenham Hotspur",
+ "image_query": "Tottenham Hotspur Stadium",
+ "orgs": [],
+ "venue": "Tottenham Hotspur Stadium",
+ "logo_names": [],
+ "dek": "Brazil forward Richarlison would leave in January in a deal of €10 million plus €2 million in add-ons, around €12 million in all.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Richarlison has verbally agreed to join Trabzonspor, sources told ESPN. He has agreed personal terms with the Turkish club. Richarlison has been out in the cold at Tottenham since the start of the season. Tottenham are keen for him to accept the move.",
+ "supported": "1dd5c8029c36",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-21T11:23:21+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-22T13:27:14+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-22T14:33:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 110,
+    "s": "€12 million",
+    "quote": "… as Tottenham finalise a deal worth around €12million, sources have told ESPN.",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50857086/richarlison-trabzonspor-tottenhaam",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50857086/richarlison-trabzonspor-tottenhaam",
+  "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor"
+ ],
+ "credit": "Photo: Daniel (photos · photo sets), CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Concourse inside the Tottenham Hotspur Stadium.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel (photos · photo sets)",
+  "licence": "CC BY 2.0",
+  "file": "Concourse inside the Tottenham Hotspur Stadium.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Concourse_inside_the_Tottenham_Hotspur_Stadium.jpg",
+  "title": "Concourse inside the Tottenham Hotspur Stadium",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-22T15:16:58+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
