@@ -33,6 +33,7 @@ MIN_WORTH = 7
 WH_SECONDS = 1200  # a White House recording opens on introductions, and the news comes later: twenty minutes are heard
 LAST_START = 600   # no recording is started later than this into the run: twenty minutes of sound took the runner nine and a half (22 Dec 2026), and the
                    # job is stopped at 30, with everything it heard
+CAREFUL_LIMIT = 480  # the careful pass of up to a hundred seconds of speech: 200 s cut off a passage already judged to be news (22 Dec 2026)
 WH_SOURCE = {"id": "wh-video", "name": "The White House", "publisher": "The White House", "category": "world", "primary": True, "own_voice": True}
 SOURCE = {"id": "eu-av", "name": "EU Audiovisual Service", "publisher": "EU Audiovisual Service", "category": "world", "primary": True, "own_voice": True}
 # recordings in which nobody makes a statement, or a crowd of people each make half a one
@@ -188,7 +189,7 @@ def hear(c, tmp, ask=None):
     clip, source = {"url": c["file"], "source": c["source"], "file": c["id"], "from": 0}, WH_SOURCE if us else SOURCE
     span, found = min(seconds, WH_SECONDS if us else C.SCAN_SECONDS), {}
     wav = C.fetch(clip, 0, span, Path(tmp) / "sound.wav", audio_only=True)
-    p = C.plan(wav, Path(tmp) / "heard", end_of_clip=span, title=c["title"], talk=True, margin=C.PRESS_MARGIN if us else None,
+    p = C.plan(wav, Path(tmp) / "heard", end_of_clip=span, title=c["title"], talk=True, margin=C.PRESS_MARGIN if us else None, limit=CAREFUL_LIMIT,
                pick=lambda units: judge(units, c, found, ask))
     who = found["speaker"] + (" spokesperson" if found["speaker"] == BRIEFER else f", {found['office']}" if found["office"] else "")
     said = f"{who}, said on {c['date']:%d %B %Y}" + (f" ({found['where']})" if found["where"] else "") + f": \"{p['text']}\""
