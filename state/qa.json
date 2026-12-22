@@ -159,7 +159,7 @@
    "pass": 16,
    "fail": 1,
    "error": 0,
-   "cached": 3,
+   "cached": 4,
    "deterministic": 0,
    "cost_usd": 0.4158,
    "seconds": 90.6,
