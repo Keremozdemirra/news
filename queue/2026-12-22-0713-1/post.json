@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-22-0713-1",
+ "batch": "2026-12-22-0713",
+ "n": 1,
+ "created": "2026-12-22T07:13:24+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Iraq orders probe after drone strike kills Iranians\n\nPrime minister al-Zaidi called the strike on a civilian vehicle a flagrant violation of international law, and no one has been named as responsible. The strike killed an Iraqi fighter and three Iranians, according to Al Jazeera.\n\nReported by The New York Times; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-22-0713-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
+ ],
+ "headlines": [
+  "Iraq orders probe after drone strike kills Iranians"
+ ],
+ "share_for": "if you follow Iraq or Iran",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.626,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "military drone",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Prime minister al-Zaidi called the strike on a civilian vehicle a flagrant violation of international law, and no one has been named as responsible.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The strike killed an Iraqi fighter and three Iranians, according to Al Jazeera.",
+ "supported": "a5978219b099",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-21T23:35:31+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-22T03:32:58+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+  "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T07:13:24+00:00",
+ "story": ""
+}

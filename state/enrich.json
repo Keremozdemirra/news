@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T07:07:07+00:00",
-   "url": "https://www.techmeme.com/261220/p9#a261220p9",
-   "urls": [
-    "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf?syn-25a6b1a6=1",
-    "https://www.techmeme.com/261220/p9#a261220p9"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-20T13:22:09+00:00",
    "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
    "urls": [
@@ -629,6 +620,36 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-22T07:09:02+00:00",
+   "url": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
+   "urls": [
+    "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The European Central Bank's main refinancing rate has stood at 2.9% since Dec 23, 2026, up from 2.65% on Sep 16, 2026.",
+     "label": "European Central Bank",
+     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV",
+     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-09-16 2.65; 2026-12-23 2.9; prepared 2026-12-21T11:16:55.581+00:00",
+     "kind": "stat",
+     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=2&format=jsondata",
+     "src": "ecb",
+     "period": "2026-12-23"
+    },
+    {
+     "text": "The European Central Bank's deposit facility rate has stood at 2.75% since Dec 23, 2026, up from 2.5% on Sep 16, 2026.",
+     "label": "European Central Bank",
+     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
+     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-09-16 2.5; 2026-12-23 2.75; prepared 2026-12-17T20:40:32.015+00:00",
+     "kind": "stat",
+     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?lastNObservations=2&format=jsondata",
+     "src": "ecb",
+     "period": "2026-12-23"
+    }
+   ]
   }
  ]
 }

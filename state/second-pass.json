@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T16:01:13+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T16:32:43+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T16:33:11+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T07:12:47+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T07:13:57+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
-   "headline": "Gulf pipeline expansions will cut Strait of Hormuz dependence in 2027",
-   "claim": "H",
-   "text": "Gulf states are investing heavily in east-west routes after the Iran war badly shook trust in the Hormuz passage.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T13:58:10+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
-   "headline": "US Senate passes export controls on advanced AI chips, sends bill to House",
-   "claim": "H",
-   "text": "US Senate passes export controls on advanced AI chips, sends bill to House",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T13:58:10+00:00"
-  },
-  {
-   "url": "https://businessday.ng/companies/article/boi-financing-spv-lists-n274-19bn-bond-on-ngx/",
-   "headline": "BOI Financing SPV lists N274.19bn five-year bond on Nigerian Exchange",
-   "claim": "H",
-   "text": "BOI Financing SPV lists N274.19bn five-year bond on Nigerian Exchange",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T13:58:10+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
-   "headline": "US Senate passes export controls on advanced AI chips",
-   "claim": "H",
-   "text": "US Senate passes export controls on advanced AI chips",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T14:32:27+00:00"
-  },
-  {
-   "url": "https://businessday.ng/companies/article/boi-financing-spv-lists-n274-19bn-bond-on-ngx/",
-   "headline": "BOI Financing SPV lists N274.19 billion bond on Nigerian Exchange",
-   "claim": "H",
-   "text": "The five-year Series 1 bond carries a fixed rate of 17.60 percent.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T14:32:27+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-20/senate-blocks-trump-ftc-nominee-in-push-for-bipartisan-agency",
-   "headline": "Senate rejects Trump's nominee for Federal Trade Commission",
-   "claim": "H",
-   "text": "The vote leaves Democrats a chance next year to restore a bipartisan commission at the antitrust and consumer protection agency.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T15:50:03+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
    "headline": "US Senate passes export controls on advanced AI chips",
@@ -3745,6 +3694,56 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-22T06:36:00+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+   "headline": "Iraq orders probe after drone strike kills Iranians",
+   "claim": "H",
+   "text": "Prime minister al-Zaidi called the strike on a civilian vehicle a flagrant violation of international law, and no one has been named as responsible.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T07:12:47+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261222/p4#a261222p4",
+   "headline": "China summons CXMT and YMTC over DUV stocks, sources say",
+   "claim": "H",
+   "text": "China summons CXMT and YMTC over DUV stocks, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T07:12:47+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
+   "headline": "ECB is likely to raise rates again in December, FT says",
+   "claim": "H",
+   "text": "ECB is likely to raise rates again in December, FT says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T07:12:47+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/acko-general-insurance-irdai-expense-limit-breach-ipo-11797915722226.html",
+   "headline": "Acko General breaches expense limits for third year, seeks Irdai exemption",
+   "claim": "H",
+   "text": "The repeated breaches add to regulatory risk for parent Acko Technology ahead of its planned IPO and could squeeze the insurer's business.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T07:12:47+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/markets/asx-set-to-edge-up-wall-street-on-track-to-extend-winning-streak-20261222-p61o3f.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "ASX edges up as energy and consumer stocks advance",
+   "claim": "H",
+   "text": "ASX edges up as energy and consumer stocks advance",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T07:12:47+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261221/p50#a261221p50",
+   "headline": "FTC sues Roblox and its CEO, alleging deception of parents",
+   "claim": "H",
+   "text": "FTC sues Roblox and its CEO, alleging deception of parents",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T07:12:47+00:00"
   }
  ]
 }

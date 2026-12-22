@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-22-0714-1",
+ "batch": "2026-12-22-0714",
+ "n": 1,
+ "created": "2026-12-22T07:14:34+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Patriots beat Chiefs 23-20 on DeVito's touchdown pass with eight seconds left\n\nNew England Patriots, Tommy DeVito · Sport\n\nTommy DeVito threw to Hunter Henry in a comeback that lifts the Patriots to 8-6 and drops the Chiefs to 9-5. The Patriots won 23-20 on Monday night, with the winning pass to Henry coming with eight seconds remaining.\n\nReported by Sky Sports; The Guardian; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-22-0714-1\n\nSend this on if you follow the Patriots or the Chiefs.\n\n#tommydevito #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/nfl/news/12040/13626668/new-england-patriots-stun-kansas-city-chiefs-as-tommy-devitos-late-touchdown-seals-dramatic-victory-over-patrick-mahomes"
+ ],
+ "links": [
+  "https://www.skysports.com/nfl/news/12040/13626668/new-england-patriots-stun-kansas-city-chiefs-as-tommy-devitos-late-touchdown-seals-dramatic-victory-over-patrick-mahomes",
+  "https://www.theguardian.com/sport/2026/dec/22/chiefs-patriots-monday-night-football-tommy-devito-patrick-mahomes",
+  "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/"
+ ],
+ "headlines": [
+  "Patriots beat Chiefs 23-20 on DeVito's touchdown pass with eight seconds left"
+ ],
+ "cover": "Patriots beat Chiefs 23-20 on DeVito touchdown pass",
+ "share_for": "if you follow the Patriots or the Chiefs",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.984,
+ "figure": "23-20",
+ "company": "New England Patriots",
+ "ticker": null,
+ "person": "Tommy DeVito",
+ "person_role": "American NFL quarterback, New England Patriots",
+ "image_query": "Gillette Stadium",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Tommy DeVito threw to Hunter Henry in a comeback that lifts the Patriots to 8-6 and drops the Chiefs to 9-5.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Patriots won 23-20 on Monday night, with the winning pass to Henry coming with eight seconds remaining. Patriots coach Mike Vrabel chose to kick a field goal there. The Chiefs quarterback had 109 yards.",
+ "supported": "efb97d5907ae",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "The Guardian",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-22T05:14:04+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-22T06:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 21,
+    "s": "23",
+    "quote": "… to beat the Kansas City Chiefs 23-20 on Monday night and give …",
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/nfl/news/12040/13626668/new-england-patriots-stun-kansas-city-chiefs-as-tommy-devitos-late-touchdown-seals-dramatic-victory-over-patrick-mahomes",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 17,
+    "s": "23",
+    "quote": "… to beat the Kansas City Chiefs 23-20 on Monday night and give …",
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/nfl/news/12040/13626668/new-england-patriots-stun-kansas-city-chiefs-as-tommy-devitos-late-touchdown-seals-dramatic-victory-over-patrick-mahomes",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 196,
+    "s": "109",
+    "quote": "… City Chiefs Chiefs quarterback has meager 109 yards Patriots bolster playoff hopes …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/22/chiefs-patriots-monday-night-football-tommy-devito-patrick-mahomes",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.skysports.com/nfl/news/12040/13626668/new-england-patriots-stun-kansas-city-chiefs-as-tommy-devitos-late-touchdown-seals-dramatic-victory-over-patrick-mahomes",
+  "https://www.theguardian.com/sport/2026/dec/22/chiefs-patriots-monday-night-football-tommy-devito-patrick-mahomes",
+  "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T07:14:34+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
