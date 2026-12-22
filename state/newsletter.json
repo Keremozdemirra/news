@@ -1,15 +1,16 @@
 {
- "date": "2026-12-15",
- "attempted": "2026-12-15T17:30:26+00:00",
- "subject": "Tue 15 Dec: Two planes clip tails on the ground at New York's JFK airport",
+ "date": "2026-12-22",
+ "attempted": "2026-12-22T17:30:19+00:00",
+ "subject": "Tue 22 Dec: Sen. Jack Reed calls Pete Hegseth to testify on Iran war in January",
  "posts": [
-  "2026-12-15-1448-4",
-  "2026-12-15-1523-4",
-  "2026-12-15-1410-1",
-  "2026-12-15-1523-3",
-  "2026-12-15-1448-5",
-  "2026-12-15-0730-2",
-  "2026-12-15-1448-2"
+  "2026-12-22-1646-2",
+  "2026-12-22-1331-1",
+  "2026-12-22-1646-1",
+  "2026-12-22-1259-4",
+  "2026-12-22-1259-5",
+  "2026-12-22-1616-1",
+  "2026-12-22-1331-2",
+  "2026-12-22-0713-1"
  ],
  "trigger": {
   "event": "workflow_dispatch",
@@ -131,6 +132,18 @@
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]"
    }
+  },
+  {
+   "date": "2026-12-15",
+   "id": "em_7eggtsrgnc8ng9yx441g5z0z67",
+   "status": "sent",
+   "confirmed": "2026-12-15T17:30:46+00:00",
+   "at": "2026-12-15T17:30:26+00:00",
+   "attempted": "2026-12-15T17:30:26+00:00",
+   "trigger": {
+    "event": "workflow_dispatch",
+    "actor": "github-actions[bot]"
+   }
   }
  ],
  "subscribers": {
@@ -197,10 +210,14 @@
   "2026-12-21": {
    "subscribers": 1,
    "pending": 0
+  },
+  "2026-12-22": {
+   "subscribers": 1,
+   "pending": 0
   }
  },
- "id": "em_7eggtsrgnc8ng9yx441g5z0z67",
+ "id": "em_186pv70n6p8d7van3jq0qt0kps",
  "status": "sent",
- "at": "2026-12-15T17:30:26+00:00",
- "confirmed": "2026-12-15T17:30:46+00:00"
+ "at": "2026-12-22T17:30:19+00:00",
+ "confirmed": "2026-12-22T17:30:59+00:00"
 }
