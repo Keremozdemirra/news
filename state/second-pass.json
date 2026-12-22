@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T22:07:13+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T22:42:34+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,110 +1193,15 @@
    "checked": 7,
    "held": 7,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T14:41:56+00:00",
+   "checked": 12,
+   "held": 9,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/21/tokyo-condo-price-cuts-record-margin/",
-   "headline": "Tokyo condo sellers cut listing prices by a record 8.5% in November",
-   "claim": "H",
-   "text": "Tokyo condo sellers cut listing prices by a record 8.5% in November",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T03:43:26+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
-   "headline": "WeDoctor considers reviving Hong Kong IPO of up to $1 billion, sources say",
-   "claim": "H",
-   "text": "The Hangzhou-based, Tencent-backed digital healthcare platform has lined up new advisers and could list in the second half of next year.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T03:43:26+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261220/p28#a261220p28",
-   "headline": "WeDoctor considers reviving Hong Kong IPO, sources say",
-   "claim": "H",
-   "text": "WeDoctor considers reviving Hong Kong IPO, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T04:17:52+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
-   "headline": "Arsenal beat Manchester United 3-2 to go six points clear of City",
-   "claim": "H",
-   "text": "Arsenal beat Manchester United 3-2 to go six points clear of City",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T04:19:07+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-may-appoint-chandrasekaran-as-additional-director-amid-uncertainty-over-agm-as-december-31-deadline-looms-11797825778855.html",
-   "headline": "Tata Sons may appoint chairman Chandrasekaran",
-   "claim": "C",
-   "text": "Tata Sons may name Chandrasekaran additional director",
-   "why": "Says additional director, which the headline does not.",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T04:53:04+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-may-appoint-chandrasekaran-as-additional-director-amid-uncertainty-over-agm-as-december-31-deadline-looms-11797825778855.html",
-   "headline": "Tata Sons may appoint chairman Chandrasekaran",
-   "claim": "H",
-   "text": "Tata Sons may appoint chairman Chandrasekaran",
-   "why": "Source says appointment as Additional Director, not chairman.",
-   "at": "2026-12-21T04:53:04+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
-   "headline": "Amon-Ra St. Brown is out against Vikings with a rib injury",
-   "claim": "H",
-   "text": "Amon-Ra St. Brown is out against Vikings with a rib injury",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T04:54:08+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612210080.html",
-   "headline": "Kenya's High Court refers IMF and World Bank petition to chief justice",
-   "claim": "C",
-   "text": "Kenya's High Court refers IMF petition to chief justice",
-   "why": "Drops World Bank, misstating the petition's scope",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T05:29:56+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-may-appoint-chandrasekaran-as-additional-director-amid-uncertainty-over-agm-as-december-31-deadline-looms-11797825778855.html",
-   "headline": "Tata Sons may appoint Chandrasekaran",
-   "claim": "C",
-   "text": "Tata Sons may name Chandrasekaran additional director",
-   "why": "Adds 'additional director', which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T05:29:56+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-   "headline": "Anglo American mine keeps spilling contaminated water into Chile river",
-   "claim": "H",
-   "text": "Chile's mining minister said the leak continued Sunday, a day after a 10-day suspension, and the company blames Andes snowmelt.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T05:29:56+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
-   "headline": "UK influencers seek older fans before under-16 social media ban",
-   "claim": "H",
-   "text": "UK influencers seek older fans before under-16 social media ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T05:29:56+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-may-appoint-chandrasekaran-as-additional-director-amid-uncertainty-over-agm-as-december-31-deadline-looms-11797825778855.html",
-   "headline": "Tata Sons may appoint Chandrasekaran",
-   "claim": "H",
-   "text": "Tata Sons may appoint Chandrasekaran",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T05:29:56+00:00"
-  },
   {
    "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
    "headline": "Arsenal beat Manchester United 3-2, leaving United bottom of Premier League",
@@ -3740,6 +3639,105 @@
    "text": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T14:05:26+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+   "headline": "A judge issues new arrest warrants",
+   "claim": "C",
+   "text": "Judge issues new arrest warrants over Beirut port blast",
+   "why": "adds 'over Beirut port blast', which H does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T14:41:56+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10977710",
+   "headline": "Bitcoin heads for worst quarter since 2022, down about 45.5%",
+   "claim": "C",
+   "text": "Bitcoin down about 45.5%, on track for worst quarter",
+   "why": "drops 'since 2022' scope from the worst-quarter claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T14:41:56+00:00"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716",
+   "headline": "More Australian home sellers walk away without a profit in September quarter",
+   "claim": "C",
+   "text": "More Australian sellers walk away without a profit",
+   "why": "drops 'in the September quarter' time scope",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T14:41:56+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
+   "headline": "KBW downgrades Coinbase, says cyberattack fears keep pressure on bitcoin",
+   "claim": "H",
+   "text": "KBW downgrades Coinbase, says cyberattack fears keep pressure on bitcoin",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T14:41:56+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold",
+   "headline": "Red Cross wants White House meeting",
+   "claim": "H",
+   "text": "Red Cross wants White House meeting",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T14:41:56+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "headline": "Indian nonprofit wants Muse blocked on WhatsApp unless rival AI is allowed",
+   "claim": "H",
+   "text": "Indian nonprofit wants Muse blocked on WhatsApp unless rival AI is allowed",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T14:41:56+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10977710",
+   "headline": "Bitcoin heads for worst quarter since 2022, down about 45.5%",
+   "claim": "H",
+   "text": "Bitcoin heads for worst quarter since 2022, down about 45.5%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T14:41:56+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+   "headline": "China confirms three MERS cases in Urumqi, including one death",
+   "claim": "H",
+   "text": "China confirms three MERS cases in Urumqi, including one death",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T14:41:56+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/22/nigeria-partially-shuts-border-with-niger-as-expelled-nomads-stream-in/",
+   "headline": "Nigeria partially closes Niger border after thousands of nomads are expelled",
+   "claim": "H",
+   "text": "Nigeria partially closes Niger border after thousands of nomads are expelled",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T14:41:56+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/turkey-weighs-stock-trading-ban-for-officials-after-fund-scandal",
+   "headline": "Turkey considers barring some officials from trading stocks",
+   "claim": "H",
+   "text": "Turkey considers barring some officials from trading stocks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T14:41:56+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-draft-rules-green-taxonomy-public-input-gas-powered-electricity/",
+   "headline": "Draft rules put three options for gas-fired electricity up for public input",
+   "claim": "H",
+   "text": "Draft rules put three options for gas-fired electricity up for public input",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T14:41:56+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/people/sold-sim-cards-cleaned-hotel-rooms-and-started-oyo-at-19-ritesh-agarwal-shares-his-story-after-ipo-success-11797941580976.html",
+   "headline": "OYO's Ritesh Agarwal says company failed twice at going public before debut",
+   "claim": "H",
+   "text": "OYO's Ritesh Agarwal says company failed twice at going public before debut",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T14:41:56+00:00"
   }
  ]
 }

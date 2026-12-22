@@ -1,11 +1,5 @@
 {
  "cache": {
-  "c51a5ae2f8be6939c70f": {
-   "ok": true,
-   "why": "Costco Wholesale store exterior with sign at dusk, the company's own store",
-   "file": "Costco Exterior.jpg",
-   "at": "2026-12-11T06:05:50+00:00"
-  },
   "df135489a0aab542ec19": {
    "ok": true,
    "why": "Exterior of the Knesset building, the Israeli parliament named in the story.",
@@ -8999,6 +8993,12 @@
    "why": "US Capitol east front, the institution's own building, clear daytime view",
    "file": "U.S. Capitol east front in 2020.jpg",
    "at": "2026-12-22T13:32:02+00:00"
+  },
+  "3a3f88c81ad47d5e3a2a": {
+   "ok": true,
+   "why": "Nintendo of Europe's own headquarters building in Frankfurt, per the file title.",
+   "file": "Nintendo of Europe headquarters in Frankfurt, Germany, after 2020.jpg",
+   "at": "2026-12-22T14:42:15+00:00"
   }
  },
  "days": {
@@ -9063,7 +9063,7 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 83,
+   "calls": 84,
    "refused": 33,
    "error": 0
   }

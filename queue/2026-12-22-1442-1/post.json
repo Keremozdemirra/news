@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-22-1442-1",
+ "batch": "2026-12-22-1442",
+ "n": 1,
+ "created": "2026-12-22T14:43:11+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Nintendo of Europe headquarters in Frankfurt, Germany, after 2020.jpg",
+   "credit": "Photo: Sauce please, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Sauce please",
+    "licence": "CC0",
+    "file": "Nintendo of Europe headquarters in Frankfurt, Germany, after 2020.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nintendo_of_Europe_headquarters_in_Frankfurt%2C_Germany%2C_after_2020.jpg",
+    "title": "Nintendo of Europe headquarters in Frankfurt, Germany, after 2020",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nintendo releases first trailer for live-action Legend of Zelda movie\n\nNintendo · Culture\n\nThe live-action film opens in theaters April 30, and the trailer shows the Triforce and Gorons. Nintendo and Sony Pictures released the trailer ahead of the film's 2027 release.\n\nReported by Engadget; Polygon; The Verge.\nFull article and sources: boardread.news/s/2026-12-22-1442-1\n\nSend this on if you follow Nintendo or Sony Pictures.\n\n#nintendo #entertainment #culture\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/"
+ ],
+ "links": [
+  "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/",
+  "https://www.polygon.com/legend-of-zelda-movie-first-trailer-nintendo/",
+  "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
+ ],
+ "headlines": [
+  "Nintendo releases first trailer for live-action Legend of Zelda movie"
+ ],
+ "share_for": "if you follow Nintendo or Sony Pictures",
+ "categories": [
+  "news"
+ ],
+ "topic": "Culture",
+ "photo_file": "Nintendo of Europe headquarters in Frankfurt, Germany, after 2020.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Nintendo of Europe headquarters in Frankfurt, Germany, after 2020.jpg",
+ "score": 8.975,
+ "figure": "",
+ "company": "Nintendo",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Nintendo Switch",
+ "orgs": [
+  "Nintendo",
+  "Sony Pictures"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Nintendo"
+ ],
+ "dek": "The live-action film opens in theaters April 30, and the trailer shows the Triforce and Gorons.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nintendo and Sony Pictures released the trailer ahead of the film's 2027 release. Nintendo is capping off the 40th anniversary of The Legend of Zelda with the first look.",
+ "supported": "617b4799d339",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "Polygon",
+  "The Verge"
+ ],
+ "coverage": [
+  [
+   "Polygon",
+   "2026-12-22T14:03:52+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-22T14:17:49+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-22T14:28:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/",
+  "https://www.polygon.com/legend-of-zelda-movie-first-trailer-nintendo/",
+  "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
+ ],
+ "credit": "Photo: Sauce please, CC0, via Wikimedia Commons",
+ "credit_file": "Nintendo of Europe headquarters in Frankfurt, Germany, after 2020.jpg",
+ "logo_meta": [
+  {
+   "name": "Nintendo",
+   "file": "Nintendo.svg",
+   "licence": "Public domain",
+   "creator": "Nintendo",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nintendo.svg",
+   "retrieved": "2026-12-22"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Sauce please",
+  "licence": "CC0",
+  "file": "Nintendo of Europe headquarters in Frankfurt, Germany, after 2020.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Nintendo_of_Europe_headquarters_in_Frankfurt%2C_Germany%2C_after_2020.jpg",
+  "title": "Nintendo of Europe headquarters in Frankfurt, Germany, after 2020",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Nintendo releases first trailer for live-action Legend of Zelda movie",
+  "photo_file": "Nintendo of Europe headquarters in Frankfurt, Germany, after 2020.jpg",
+  "credit": "Photo: Sauce please, CC0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-12-22T14:41:21+00:00",
+ "story": "",
+ "qa": {
+  "key": "de1874dbcdc300c602d92e15",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-22T14:43:12+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0283,
+  "attempts": 1,
+  "dry": false
+ }
+}

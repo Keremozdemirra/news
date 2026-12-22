@@ -19,21 +19,6 @@
   "n": 5,
   "why": "repeats recent headline R47"
  },
- "https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-video": {
-  "at": "2026-12-21T14:14:13+00:00",
-  "n": 1,
-  "why": "repeats recent headline R25"
- },
- "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates": {
-  "at": "2026-12-21T14:14:13+00:00",
-  "n": 3,
-  "why": "repeats recent headline R37"
- },
- "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-bulls-hornets-nets-thunder-raptors-nuggets-dec-21/": {
-  "at": "2026-12-21T14:15:16+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-as-agents-pursue-own-goals-video": {
   "at": "2026-12-21T21:09:51+00:00",
   "n": 2,
@@ -323,5 +308,10 @@
   "at": "2026-12-22T14:05:26+00:00",
   "n": 1,
   "why": "same event as story 1"
+ },
+ "https://www.theguardian.com/us-news/2026/dec/22/ice-detention-seatac-airport-release": {
+  "at": "2026-12-22T14:42:20+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
