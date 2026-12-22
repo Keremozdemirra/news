@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-22-0918-1",
+ "batch": "2026-12-22-0918",
+ "n": 1,
+ "created": "2026-12-22T09:18:31+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Iran's IRGC says it struck a US Patriot site in Kuwait\n\nKuwait condemned the attacks and said on Tuesday that a missile and drone attack had targeted the country. Kuwait's army posted on X early Tuesday that its air defenses were responding to hostile missile and drone threats.\n\nReported by Al Jazeera; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-22-0918-1\n\nSend this on if you have staff or assets in the Gulf.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+  "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system"
+ ],
+ "headlines": [
+  "Iran's IRGC says it struck a US Patriot site in Kuwait"
+ ],
+ "share_for": "if you have staff or assets in the Gulf",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.001,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Patriot missile launcher",
+ "orgs": [
+  "Islamic Revolutionary Guard Corps"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Kuwait condemned the attacks and said on Tuesday that a missile and drone attack had targeted the country.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The IRGC said in a statement that it targeted a Patriot missile defense system at the Ali Al-Salem Airbase in Kuwait. Kuwait's army posted on X early Tuesday that its air defenses were responding to hostile missile and drone threats.",
+ "supported": "9c921f556c24",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-22T03:13:26+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-22T08:14:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+  "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T09:18:31+00:00",
+ "story": ""
+}

@@ -637,6 +637,37 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-22T09:16:56+00:00",
+   "url": "https://www.techmeme.com/261222/p8#a261222p8",
+   "urls": [
+    "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+    "https://www.techmeme.com/261222/p8#a261222p8"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Intel reported revenue of $16.51 billion for the quarter ended Sep 26, 2026, in its 10-Q filed Oct 30, 2026, against $13.65 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/0000050863-26-000191-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000050863 10-Q filed 2026-10-30: 2026-06-28 to 2026-09-26 val 16513000000; year earlier 2025-06-29 to 2025-09-27 val 13653000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000050863/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-26"
+    },
+    {
+     "text": "Intel reported net income of $3.32 billion for the quarter ended Sep 26, 2026, in its 10-Q filed Oct 30, 2026, against $4.06 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/0000050863-26-000191-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0000050863 10-Q filed 2026-10-30: 2026-06-28 to 2026-09-26 val 3320000000; year earlier 2025-06-29 to 2025-09-27 val 4063000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000050863/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-26"
+    }
+   ]
   }
  ]
 }
