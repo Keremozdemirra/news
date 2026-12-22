@@ -30,4 +30,5 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          THUMB_ONLY: E9QAS9b0yIc  # the film is up: only its thumbnail is replaced
         run: python3 scripts/long_upload.py in/video.mp4 in/yt_meta.json in/thumbnail.jpg
