@@ -1,11 +1,5 @@
 {
  "cache": {
-  "22bd5c542fa63fe2b781": {
-   "ok": true,
-   "why": "US Capitol dome and Senate wing, the institution's own building, matching the story's Congress setting",
-   "file": "US Capitol Building, East Front-Senate Side.jpg",
-   "at": "2026-12-11T06:22:32+00:00"
-  },
   "afc5a108235473242217": {
    "ok": true,
    "why": "The U.S. Capitol dome, the institution's own building, clearly visible against sky.",
@@ -8999,6 +8993,12 @@
    "why": "Dark hall of server racks with green lights; generic stand-in, hard to make out.",
    "file": "Bitcoin mining farm.jpg",
    "at": "2026-12-22T15:50:56+00:00"
+  },
+  "9b5f416352447165953b": {
+   "ok": true,
+   "why": "Meta's (Facebook's) Menlo Park campus buildings beside a marsh, per file title; company's own offices.",
+   "file": "Facebook Offices Menlo Park California (34183281176).jpg",
+   "at": "2026-12-22T16:02:50+00:00"
   }
  },
  "days": {
@@ -9063,7 +9063,7 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 89,
+   "calls": 90,
    "refused": 34,
    "error": 0
   }

@@ -1542,5 +1542,118 @@
     }
    ]
   }
+ },
+ "2026-12-22-0035-1": {
+  "file": "2026-12-22-1556-trial-2026-12-22-0035-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-22T16:07:13+00:00",
+  "design": "d-f05e1cb5ee",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 19.37,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.47,
+    "parts": {
+     "importance": 1.77,
+     "audience": 1.7000000000000002
+    },
+    "threshold": 15.5,
+    "left": 7,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Austin McKinley, CC BY 3.0, via Wikimedia Commons. Edited",
+    "Photo: Jitze Couperus from Los Altos Hills, California, USA, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Anthony Quintano from Honolulu, HI, United States, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Austin McKinley, CC BY 3.0, via Wikimedia Commons. Edited | Photo: Jitze Couperus from Los Altos Hills, California, USA, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Anthony Quintano from Honolulu, HI, United States, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.22,
+     0
+    ],
+    [
+     2.22,
+     4.71,
+     1
+    ],
+    [
+     4.71,
+     9.22,
+     5
+    ],
+    [
+     9.22,
+     12.5,
+     1
+    ],
+    [
+     12.5,
+     16.14,
+     2
+    ],
+    [
+     16.14,
+     19.37,
+     6
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "card:A Muse agent can compare calendars with the agents of your family or colleagues",
+    "photo:pic1.jpg",
+    "photo:pic2.jpg",
+    "card:Meta describes personal superintelligence as AI that helps people do more of what matters to them"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "Facebook Campus, Menlo Park, CA.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "Facebook Offices Menlo Park California (34183281176).jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    }
+   ]
+  }
  }
 }

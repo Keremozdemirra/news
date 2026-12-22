@@ -2563,7 +2563,7 @@
    "permalink": "https://www.instagram.com/reel/DhC1htJhbeb/",
    "published": "2026-12-17T09:16:36+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-20T19:44:53+00:00"
+   "metrics_at": "2026-12-22T16:07:27+00:00"
   },
   {
    "id": "2026-12-17-1112-trial-2026-12-17-0201-3",
@@ -3179,7 +3179,7 @@
    "permalink": "https://www.instagram.com/reel/DhFjNrNIhEK/",
    "published": "2026-12-18T10:34:25+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-20T19:44:53+00:00"
+   "metrics_at": "2026-12-22T16:07:27+00:00"
   },
   {
    "id": "2026-12-18-1241-trial-2026-12-17-2247-3",
@@ -4037,7 +4037,7 @@
    "permalink": "https://www.instagram.com/reel/DhK9FpUhql9/",
    "published": "2026-12-20T12:56:41+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-20T16:20:11+00:00"
+   "metrics_at": "2026-12-22T16:07:27+00:00"
   },
   {
    "id": "2026-12-20-1612-trial-2026-12-20-0208-2",
@@ -4986,7 +4986,84 @@
    "mode": "normal",
    "media_id": "17988719994067661",
    "permalink": "https://www.instagram.com/reel/DhQJjfriSPo/",
-   "published": "2026-12-22T13:21:50+00:00"
+   "published": "2026-12-22T13:21:50+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-22T16:07:27+00:00"
+  },
+  {
+   "id": "2026-12-22-1556-trial-2026-12-22-0035-1",
+   "post": "2026-12-22-0035-1",
+   "built": "2026-12-22T15:56:20+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.47,
+    "parts": {
+     "importance": 1.77,
+     "audience": 1.7000000000000002
+    },
+    "threshold": 15.5,
+    "left": 7,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Meta launches Muse Network so users' AI agents coordinate with friends\n\nMeta · AI\n\nMuse agents can compare calendars and coordinate plans with the agents of family, friends and colleagues. Meta describes personal superintelligence as AI that helps people do more of what matters to them.\n\nEarlier on BoardRead: BoardRead's 6th report on Meta in seven days. On 17 Dec: Meta opens Muse Realtime Voice speech model to developers via API.\n\nReported by Engadget; Meta Newsroom.\nFull article and sources: boardread.news/s/2026-12-22-0035-1\nPhotos: Austin McKinley, CC BY 3.0, via Wikimedia Commons, edited; Jitze Couperus from Los Altos Hills, California, USA, CC BY 2.0, via Wikimedia Commons, edited; Anthony Quintano from Honolulu, HI, United States, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you use Meta apps or build AI assistants.\n\n#meta #ai #generativeai\n\nWritten by AI from named newsrooms.",
+   "seconds": 19.37,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 19.37,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.22,
+      0
+     ],
+     [
+      2.22,
+      4.71,
+      1
+     ],
+     [
+      4.71,
+      9.22,
+      5
+     ],
+     [
+      9.22,
+      12.5,
+      1
+     ],
+     [
+      12.5,
+      16.14,
+      2
+     ],
+     [
+      16.14,
+      19.37,
+      6
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "card:A Muse agent can compare calendars with the agents of your family or colleagues",
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "card:Meta describes personal superintelligence as AI that helps people do more of what matters to them"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-22T16:07:27+00:00",
+   "mode": "normal",
+   "media_id": "17922591504264692",
+   "permalink": "https://www.instagram.com/reel/DhQcm2ahf4j/",
+   "published": "2026-12-22T16:07:27+00:00"
   }
  ],
  "set_aside": {
