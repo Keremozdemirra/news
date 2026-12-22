@@ -23,7 +23,7 @@
  "gate_version": 4,
  "audit_version": 11,
  "render_version": 7,
- "tier": "instagram",
+ "tier": "web",
  "visual": "photo",
  "cards": [
   "card.jpg",
@@ -104,19 +104,26 @@
   "title": "Marine One on the South Lawn of the White House",
   "source": "wikimedia-commons"
  },
- "status": "queued",
+ "status": "web",
  "published": "2026-12-22T18:01:49+00:00",
  "story": "",
  "qa": {
-  "key": "b19544601164397f2fce13c4",
-  "verdict": "pass",
-  "reasons": [],
-  "at": "2026-12-22T18:03:05+00:00",
+  "key": "511a6f66a213abe5779d4aec",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "other",
+    "frame": "card",
+    "detail": "The photo is CC BY 4.0 and the look rules say the caption carries the credit, but the caption has no 'Photo: Dan McCue, CC BY 4.0, via Wikimedia Commons' line, and the picture shows no credit either, so the required attribution is missing."
+   }
+  ],
+  "at": "2026-12-22T20:20:24+00:00",
   "source": "model",
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.0203,
-  "attempts": 1,
-  "dry": false
+  "cost_usd": 0.0219,
+  "attempts": 2,
+  "dry": false,
+  "final": true
  },
  "platforms": {
   "threads": {
@@ -135,7 +142,6 @@
    "format": "photo"
   }
  },
- "publish_after": "2026-12-22T20:00:46+00:00",
  "slot_fill": true,
  "video": {
   "shape": "card",
@@ -150,5 +156,7 @@
    0.5
   ],
   "seconds": 8.0
- }
+ },
+ "web_at": "2026-12-22T20:20:31+00:00",
+ "web_reason": "qa gate: other: The photo is CC BY 4.0 and the look rules say the caption carries the credit, but the caption has no 'Photo: Dan McCue, CC BY 4.0, via Wikimedia Commons' line, and the picture shows no credit e"
 }

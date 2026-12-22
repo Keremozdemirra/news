@@ -155,14 +155,14 @@
    "dry": 0
   },
   "2026-12-22": {
-   "calls": 17,
+   "calls": 18,
    "pass": 16,
-   "fail": 1,
+   "fail": 2,
    "error": 0,
    "cached": 4,
    "deterministic": 0,
-   "cost_usd": 0.4158,
-   "seconds": 90.6,
+   "cost_usd": 0.4377,
+   "seconds": 97.0,
    "dry": 0
   }
  },
@@ -3384,6 +3384,23 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0281,
    "seconds": 6.7
+  },
+  "511a6f66a213abe5779d4aec": {
+   "key": "511a6f66a213abe5779d4aec",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "card",
+     "detail": "The photo is CC BY 4.0 and the look rules say the caption carries the credit, but the caption has no 'Photo: Dan McCue, CC BY 4.0, via Wikimedia Commons' line, and the picture shows no credit either, so the required attribution is missing."
+    }
+   ],
+   "at": "2026-12-22T20:20:24+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0219,
+   "seconds": 6.4
   }
  }
 }
