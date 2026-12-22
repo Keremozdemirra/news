@@ -1,41 +1,5 @@
 {
  "cache": {
-  "3b09a4f11bf2b5321b4f": {
-   "ok": false,
-   "why": "Two unnamed cosplayers in Fallout costumes at a 2016 convention; not Prime Video's show or event.",
-   "file": "Fallout 4 (24686747151).jpg",
-   "at": "2026-12-11T03:06:12+00:00"
-  },
-  "889842f637a367814910": {
-   "ok": false,
-   "why": "Unnamed cosplayer at a 2016 Anime LA convention, not the show, Amazon or Prime Video.",
-   "file": "Fallout 4 (24662397382).jpg",
-   "at": "2026-12-11T03:06:29+00:00"
-  },
-  "e49fbc49695cfdbbb217": {
-   "ok": true,
-   "why": "Amazon's own building with visible Amazon sign, Hyderabad campus; company named in story",
-   "file": "Amazon Hyderabad Campus.jpg",
-   "at": "2026-12-11T03:06:44+00:00"
-  },
-  "c7873511f6b805ac5cd1": {
-   "ok": true,
-   "why": "Aerial view of Mercedes-Benz Stadium in Atlanta, named in the story, with logo visible.",
-   "file": "Mercedes Benz Stadium time lapse capture 2017-08-13.jpg",
-   "at": "2026-12-11T03:07:51+00:00"
-  },
-  "f04afde82ae6c1b9f3b2": {
-   "ok": true,
-   "why": "Mercedes-Benz Stadium exterior at night, the named place in the story, with fans outside",
-   "file": "Mercedes-Benz Stadium exterior 2026.jpg",
-   "at": "2026-12-11T03:08:07+00:00"
-  },
-  "a9079070b04044d47ded": {
-   "ok": true,
-   "why": "Bank of Japan's Oita branch building, the institution's own premises, seen from the street.",
-   "file": "Bank of Japan Oita Branch.jpg",
-   "at": "2026-12-11T03:40:42+00:00"
-  },
   "638ff2a1534c8180a89f": {
    "ok": false,
    "why": "Man at a London Conference on Afghanistan podium; the story is about IMF and Nepal.",
@@ -8999,6 +8963,42 @@
    "why": "Russian online magazine 'Private correspondent' press card, not the French Press Card Commission.",
    "file": "Private correspondent Press Card Aleksandr Krasotkin 2015-2020 02.jpg",
    "at": "2026-12-22T11:12:04+00:00"
+  },
+  "8c30bd1d73dcbf5f32ab": {
+   "ok": false,
+   "why": "Generic server racks in a data room, unrelated to Ardian or its CRM system.",
+   "file": "Centaur server room (2293424530).jpg",
+   "at": "2026-12-22T11:47:15+00:00"
+  },
+  "c1746431cbbaa3f436cc": {
+   "ok": true,
+   "why": "The Berlaymont building, European Commission's headquarters in Brussels, with an Energy Union banner.",
+   "file": "Berlaymont building 2015.jpg",
+   "at": "2026-12-22T11:47:38+00:00"
+  },
+  "6e6cea8ce3bf065ce78e": {
+   "ok": false,
+   "why": "Mokdong Stadium football pitch in Seoul; unrelated to Hyundai Card or its hack story.",
+   "file": "Mokdong Stadium3.JPG",
+   "at": "2026-12-22T11:47:46+00:00"
+  },
+  "0710103b5080a1c88ef8": {
+   "ok": false,
+   "why": "Generic tilted view of a department store facade in Apgujeong; no Hyundai Card link visible.",
+   "file": "Apgujeong 20170825 173841.jpg",
+   "at": "2026-12-22T11:47:49+00:00"
+  },
+  "cd3e08b33255e922b25d": {
+   "ok": false,
+   "why": "Doughnut display case in a Seoul department store shop; unrelated to Hyundai Card or the hack.",
+   "file": "비비드크로넛 (BeeBeede), 현대백화점 무역센터점 1.jpg",
+   "at": "2026-12-22T11:47:52+00:00"
+  },
+  "3701181ec6ced25aa7e1": {
+   "ok": false,
+   "why": "Doughnut shop display case in a Seoul department store; unrelated to Hyundai Card hack story.",
+   "file": "비비드크로넛 (BeeBeede), 현대백화점 무역센터점 2.jpg",
+   "at": "2026-12-22T11:47:55+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 64,
-   "refused": 21,
+   "calls": 70,
+   "refused": 26,
    "error": 0
   }
  }

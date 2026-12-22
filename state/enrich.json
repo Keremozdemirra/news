@@ -110,23 +110,7 @@
    "urls": [
     "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The Regulation entered into force in June 2023, and the Commission says it has worked since then to cut paperwork for companies.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893",
-     "evidence": "The Commission is in contact with Member States, partner countries and stakeholders to ensure the timely and correct implementation of the EUDR and has worked since the entry into force of the Regulation in June 2023 to reduce administrative burden for companies.",
-     "kind": "release"
-    },
-    {
-     "text": "Environment Commissioner Jessika Roswall urged companies to get ready and sign up in the Information System before the rules apply.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893",
-     "evidence": "I call on companies to prepare for the Regulation's entry into application and register in the Information System \u2013 together, we can protect our forests and honour our international commitments.\u201d You can find more information on the entry into application of the EU Deforestation Regulation online.",
-     "kind": "release"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-21T11:16:27+00:00",
@@ -134,16 +118,7 @@
    "urls": [
     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881"
    ],
-   "facts": 1,
-   "kept": [
-    {
-     "text": "The universal service scope covers six-day-a-week delivery to every home of mail up to two kilograms and parcels up to 20 kilograms, plus registered letters.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881",
-     "evidence": "In particular: The scope of the universal service obligation is in line with the definition set out in the Postal Services Directive and it includes the delivery, at every citizen's domicile, six days a week, of postal items up to two kilograms, postal packages up to 20 kilograms, and recommended letters.",
-     "kind": "release"
-    }
-   ]
+   "facts": 1
   },
   {
    "at": "2026-12-21T11:16:27+00:00",
@@ -151,8 +126,7 @@
    "urls": [
     "https://www.businessinsider.com/chip-smuggler-helps-doj-commerce-megaspeed-nvidia-china-investigations-2026-12"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-21T11:16:27+00:00",
@@ -160,8 +134,7 @@
    "urls": [
     "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-21T12:26:43+00:00",
@@ -664,6 +637,30 @@
      "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000050863/us-gaap/NetIncomeLoss.json",
      "src": "sec",
      "period": "2026-09-26"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-22T11:42:58+00:00",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891",
+   "urls": [
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The contract for difference runs 40 years, and the Czech state and the operator settle the gap between market price and strike price in both directions.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891",
+     "evidence": "The support package consists of three elements: A two-way contract for difference (CfD) that will ensure stable revenues to the nuclear plant for a period of 40 years. When market prices fall below a strike price, the Czech State will pay EDU II the difference.",
+     "kind": "release"
+    },
+    {
+     "text": "Czechia committed that at least 70% of the plant's yearly output will be sold on open power exchanges for its whole lifetime.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891",
+     "evidence": "For the plant's lifetime, at least 70% of its annual electricity output will be sold on the open power exchange for day-ahead, intraday and futures markets. The remaining output may be sold through auctions held on objective, transparent and non-discriminatory terms.",
+     "kind": "release"
     }
    ]
   }

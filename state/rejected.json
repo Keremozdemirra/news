@@ -19,11 +19,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theglobeandmail.com/business/commentary/article-quebec-new-brunswick-should-lift-bans-shale-gas-fracking/": {
-  "at": "2026-12-21T11:23:53+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
- },
  "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss": {
   "at": "2026-12-21T11:55:03+00:00",
   "n": 3,
@@ -358,5 +353,15 @@
   "at": "2026-12-22T11:12:15+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2909": {
+  "at": "2026-12-22T11:48:12+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://businessday.ng/sports/article/man-city-appeal-over-114-financial-breaches-ends-verdict-expected-in-january/": {
+  "at": "2026-12-22T11:48:12+00:00",
+  "n": 1,
+  "why": "repeats recent headline R33"
  }
 }

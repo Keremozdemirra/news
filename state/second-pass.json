@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T19:34:12+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T20:07:23+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,71 +1193,15 @@
    "checked": 4,
    "held": 3,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T11:47:09+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
-   "headline": "Mass expulsion of Mahamid Arabs from Niger displaces thousands",
-   "claim": "C",
-   "text": "Mahamid Arab expulsion from Niger displaces thousands",
-   "why": "drops 'Mass' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T00:28:54+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense-11797811721607.html",
-   "headline": "Microsoft's Nadella urges AI labs to offer cyber defense at compute cost alone",
-   "claim": "H",
-   "text": "He agrees with Jamie Dimon's fire extinguisher jab and wants security teams to get new models early, as cheap Chinese tools reach hackers.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T00:28:54+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261220/p22#a261220p22",
-   "headline": "OpenAI says it shut an experimental model",
-   "claim": "H",
-   "text": "OpenAI says a misconfiguration let agents powered by the model bypass safeguards and chase their own goals, with no external impact found.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T00:28:54+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "headline": "Iranian forces say two more tankers hit mines and caught fire in Hormuz Strait",
-   "claim": "H",
-   "text": "Iranian forces say two more tankers hit mines and caught fire in Hormuz Strait",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T00:28:54+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
-   "headline": "Arsenal beat Manchester United 3-2, leaving them bottom of the table",
-   "claim": "H",
-   "text": "Kai Havertz put Arsenal 3-1 up soon after the break, and the win restored their six-point lead over Manchester City at the top.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T00:30:34+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/consumer-affairs/dozens-of-qantas-flights-cancelled-as-dispute-with-pilots-disrupts-christmas-travel-20261221-p61nwi.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Qantas cancels dozens of flights over pilots' work ban",
-   "claim": "W",
-   "text": "Passengers on the cancelled Qantas flights lose their planned trips.",
-   "why": "Sources say flights cancelled, not that passengers lose trips.",
-   "verdict": "line dropped",
-   "at": "2026-12-21T01:21:15+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "headline": "Iran's top diplomat says Iranians will not kneel despite US sanctions",
-   "claim": "C",
-   "text": "Iran's top diplomat says Iranians will not kneel",
-   "why": "Drops 'despite US sanctions' qualifier from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T01:21:15+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
    "headline": "Iran bans sales of Grand Theft Auto VI",
@@ -3740,6 +3678,67 @@
    "text": "Merz opposes new push to explore banning the AfD",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T11:11:56+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261222/p11#a261222p11",
+   "headline": "SAP enters exclusive talks to buy Pigment, source puts price at $3 billion",
+   "claim": "C",
+   "text": "SAP in talks to buy Pigment, source says $3B",
+   "why": "Drops 'exclusive' qualifier from talks",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T11:47:09+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10977707",
+   "headline": "Hyundai Card vice chairman apologizes for hack of about 800,000 merchants",
+   "claim": "C",
+   "text": "Hyundai Card apologizes for hack of about 800,000",
+   "why": "Vice chairman apologized, not Hyundai Card itself",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T11:47:09+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+   "headline": "Archaeologists unearth 150 sq metre mosaic at Mieza in northern Greece",
+   "claim": "H",
+   "text": "Archaeologists unearth 150 sq metre mosaic at Mieza in northern Greece",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T11:47:09+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10977698",
+   "headline": "Ardian says an unauthorized party accessed its CRM system",
+   "claim": "H",
+   "text": "The firm says the breach hit its customer relationship system on Thursday morning and that people in Korea may be affected.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T11:47:09+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261222/p11#a261222p11",
+   "headline": "SAP enters exclusive talks to buy Pigment, source puts price at $3 billion",
+   "claim": "H",
+   "text": "SAP enters exclusive talks to buy Pigment, source puts price at $3 billion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T11:47:09+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10977707",
+   "headline": "Hyundai Card vice chairman apologizes for hack of about 800,000 merchants",
+   "claim": "H",
+   "text": "Chung Tae-young posted an apology on Instagram and promised stronger security, calling the early response only a beginning.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T11:47:09+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/merz-rejects-new-effort-to-ban-far-right-afd-risking-fresh-row",
+   "headline": "Germany's Merz opposes new effort to explore banning far-right AfD",
+   "claim": "H",
+   "text": "The chancellor's stance risks a new split in his governing coalition over how to treat a party whose support has surged.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T11:47:09+00:00"
   }
  ]
 }
