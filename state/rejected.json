@@ -9,36 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm": {
-  "at": "2026-12-21T02:19:39+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm": {
-  "at": "2026-12-21T02:19:39+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model": {
-  "at": "2026-12-21T02:33:26+00:00",
-  "n": 4,
-  "why": "same event as story 0"
- },
- "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged": {
-  "at": "2026-12-21T02:35:02+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": {
-  "at": "2026-12-21T03:04:25+00:00",
-  "n": 3,
-  "why": "repeats recent headline R66"
- },
- "https://www.abc.net.au/news/2026-12-21/ndis-owners-banned-after-investigation/107513748": {
-  "at": "2026-12-21T03:43:51+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.japantimes.co.jp/news/2026/12/21/japan/tokyo-first-snow/": {
   "at": "2026-12-21T04:17:56+00:00",
   "n": 2,
@@ -220,9 +190,9 @@
   "why": "repeats recent headline R48"
  },
  "https://openai.com/index/voyager": {
-  "at": "2026-12-21T21:44:18+00:00",
+  "at": "2026-12-22T04:09:34+00:00",
   "n": 1,
-  "why": "repeats recent headline R24"
+  "why": "repeats recent headline R40"
  },
  "https://www.cnbc.com/2026/12/21/cinemark-netflix-stock-john-huber.html": {
   "at": "2026-12-21T15:30:16+00:00",

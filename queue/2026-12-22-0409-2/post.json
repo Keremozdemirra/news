@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-22-0409-2",
+ "batch": "2026-12-22-0409",
+ "n": 2,
+ "created": "2026-12-22T04:10:05+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "The dome of the United States Capitol building.jpg",
+   "credit": "Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "peakfocus.agency",
+    "licence": "CC BY 4.0",
+    "file": "The dome of the United States Capitol building.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_dome_of_the_United_States_Capitol_building.jpg",
+    "title": "The dome of the United States Capitol building",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US Senate stalls annual defense bill as Democrats seek Iran limits\n\nTrump accused Democrats of giving Iran a hope certificate after the vote. The Senate came up four votes short of advancing the bill.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-22-0409-2\n\nSend this on if you follow the defense bill or Iran policy.\n\n#senate #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
+ ],
+ "headlines": [
+  "US Senate stalls annual defense bill as Democrats seek Iran limits"
+ ],
+ "share_for": "if you follow the defense bill or Iran policy",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "The dome of the United States Capitol building.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "The dome of the United States Capitol building.jpg",
+ "score": 8.493,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Senate"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "Trump accused Democrats of giving Iran a hope certificate after the vote.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Senate came up four votes short of advancing the bill. Democrats wanted limits on the president's authority to launch more strikes on Iran.",
+ "supported": "8a28f3daad3b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-22T04:04:18+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
+ ],
+ "credit": "Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "The dome of the United States Capitol building.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "peakfocus.agency",
+  "licence": "CC BY 4.0",
+  "file": "The dome of the United States Capitol building.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_dome_of_the_United_States_Capitol_building.jpg",
+  "title": "The dome of the United States Capitol building",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "risk class named allegation needs two newsrooms"
+ ]
+}

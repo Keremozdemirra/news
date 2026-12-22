@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T13:37:39+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T14:08:38+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,63 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T04:09:04+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-   "headline": "Australia's Home Affairs department says it suffered a cyberattack",
-   "claim": "S1",
-   "text": "The attack affected its online services.",
-   "why": "source says only limited, non-core online services affected",
-   "verdict": "line dropped",
-   "at": "2026-12-20T05:16:54+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-   "headline": "Australia's Home Affairs department says cyberattack hit online services",
-   "claim": "C",
-   "text": "Australia's Home Affairs says cyberattack hit services",
-   "why": "drops 'online' from 'online services', broadening the claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-20T05:53:02+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261220/p1#a261220p1",
-   "headline": "New York Governor Kathy Hochul vetoes surveillance pricing ban",
-   "claim": "S1",
-   "text": "New York City passed a separate ban on December 12, and TechCrunch reads the veto as good news for that city law.",
-   "why": "source hedges 'looks like' good news; copy drops the hedge",
-   "verdict": "line dropped",
-   "at": "2026-12-20T05:53:02+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/coles-eyes-20-percent-revenue-bump-as-rivals-hacks-attract-flood-of-shoppers-20261220-p61ns7.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Coles looks at 20% more revenue",
-   "claim": "C",
-   "text": "Coles looks at 20% more revenue as rival hacks",
-   "why": "adds 'as rival hacks', which the H headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-20T05:53:02+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261220/p1#a261220p1",
-   "headline": "New York Governor Kathy Hochul vetoes surveillance pricing ban",
-   "claim": "H",
-   "text": "Hochul rejected the bill the Legislature passed in June after tech companies lobbied to kill or weaken it; New York City passed its own ban on December 12.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T05:53:02+00:00"
-  },
-  {
-   "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
-   "headline": "Timothée Chalamet calls for AI guardrails in SNL closing speech",
-   "claim": "H",
-   "text": "Chalamet spoke to the cast, Charli XCX, and his Dune: Part Three co-stars Anya Taylor-Joy and Jason Momoa as the show ended.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T06:32:17+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261220/p9#a261220p9",
    "headline": "S&P Global says 60% to 80% of India data centers could face water stress",
@@ -3754,6 +3700,59 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-22T03:35:43+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+   "headline": "Drone strike on a civilian vehicle in Iraq kills four people",
+   "claim": "S1",
+   "text": "The dead were Iranians.",
+   "why": "source says several Iranians died; not that all dead were Iranians",
+   "verdict": "line dropped",
+   "at": "2026-12-22T04:09:04+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "US House votes 331-0 to tighten AI chip export rules for China",
+   "claim": "C",
+   "text": "US House votes 331-0 to tighten AI chip exports",
+   "why": "drops 'for China' scope qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T04:09:04+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+   "headline": "Drone strike on a civilian vehicle in Iraq kills four people",
+   "claim": "H",
+   "text": "Iraq's prime minister called the attack a violation of sovereignty and international law, ordered an investigation, and named no culprit; the dead were Iranians.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T04:09:04+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "US House votes 331-0 to tighten AI chip export rules for China",
+   "claim": "H",
+   "text": "Lawmakers cited Chinese firms dodging U.S. controls to get chips for training AI, and the bill would make companies track certain chips.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T04:09:04+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/politics/india-trade-west-china/",
+   "headline": "India builds trade ties with Western nations to counter China",
+   "claim": "H",
+   "text": "The diplomacy fits Modi's plan to draw Western investment and technology and turn India into a manufacturing hub.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T04:09:04+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/anthropic-unveils-new-safeguards-curb-ai-autonomy-self-improvement-6730481",
+   "headline": "Anthropic adds safeguards to limit AI autonomy and self-improvement",
+   "claim": "H",
+   "text": "Anthropic adds safeguards to limit AI autonomy and self-improvement",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T04:09:04+00:00"
   }
  ]
 }

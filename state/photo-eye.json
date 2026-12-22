@@ -1,17 +1,5 @@
 {
  "cache": {
-  "b57e54aae0a2e81b6a5a": {
-   "ok": true,
-   "why": "Close-up portrait of a gray-haired, goateed man at an event; file title names James Cameron, the story's subject.",
-   "file": "James Cameron 13 Dec 2025 (cropped 1).jpg",
-   "at": "2026-12-10T21:50:48+00:00"
-  },
-  "c10469f790b1322db306": {
-   "ok": false,
-   "why": "Night shot where the distant Knesset is a small glowing strip behind dark foreground buildings.",
-   "file": "Knesset Building Jerusalem Avney Moreshet 421dc30c.jpg",
-   "at": "2026-12-10T21:51:02+00:00"
-  },
   "ae10abdf2be22b1dd67f": {
    "ok": true,
    "why": "Close-up portrait of a woman speaking at a microphone; file title identifies her as Marine Le Pen, the story's subject.",
@@ -8999,6 +8987,18 @@
    "why": "JSW Steel Dolvi Works plant exterior with conveyor and storage shed, the company's own facility",
    "file": "JSW Steel Dolvi Works.jpg",
    "at": "2026-12-22T03:36:22+00:00"
+  },
+  "00645ae756d6cef4cc51": {
+   "ok": false,
+   "why": "Cherry blossom trees and pedestrians dominate; Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-22T04:09:29+00:00"
+  },
+  "22d14cbe74dabd0ae804": {
+   "ok": true,
+   "why": "US Capitol dome and building at dusk, the Senate's own institution building, clearly lit and visible.",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-22T04:09:33+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 25,
-   "refused": 9,
+   "calls": 27,
+   "refused": 10,
    "error": 0
   }
  }
