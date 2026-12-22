@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-22-0301-1",
+ "batch": "2026-12-22-0301",
+ "n": 1,
+ "created": "2026-12-22T03:01:36+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sony drops its takeover proposal for lens-maker Tamron\n\nSony · Business\n\nSony Group withdrew its proposal to buy Tamron, an about-face Bloomberg says reflects volatility in the consumer electronics segment. Sony may need to strengthen its in-house lens development or expand partnerships with more lens-makers.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-22-0301-1\n\nSend this on if you follow Sony or the camera lens market.\n\n#sony #tamron #mergers\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/22/companies/sony-tamron-takeover-abandon/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-22/sony-scuttles-takeover-of-lens-maker-tamron-in-volatile-market",
+  "https://www.japantimes.co.jp/business/2026/12/22/companies/sony-tamron-takeover-abandon/"
+ ],
+ "headlines": [
+  "Sony drops its takeover proposal for lens-maker Tamron"
+ ],
+ "share_for": "if you follow Sony or the camera lens market",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.083,
+ "figure": "",
+ "company": "Sony",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Tamron camera lens",
+ "orgs": [
+  "Sony",
+  "Tamron"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Sony Group withdrew its proposal to buy Tamron, an about-face Bloomberg says reflects volatility in the consumer electronics segment.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Sony may need to strengthen its in-house lens development or expand partnerships with more lens-makers.",
+ "supported": "ceee648cdb38",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-22T00:28:30+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-22T02:25:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/22/companies/sony-tamron-takeover-abandon/",
+  "https://www.bloomberg.com/news/articles/2026-12-22/sony-scuttles-takeover-of-lens-maker-tamron-in-volatile-market"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T03:01:36+00:00",
+ "story": ""
+}

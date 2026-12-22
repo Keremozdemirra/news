@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-22-0301-4",
+ "batch": "2026-12-22-0301",
+ "n": 4,
+ "created": "2026-12-22T03:02:07+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kim Jong Un says North Korea will strengthen its nuclear forces\n\nKim Jong Un · World\n\nNorth Korean leader Kim Jong Un told a year-end party meeting the country has taken \"additional decisive measures\" on its nuclear posture. Kim repeated the country's position that its nuclear arsenal is not up for negotiation.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-22-0301-4\n\n#kimjongun #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-nuclear-forces-party-meeting-6730921"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-nuclear-forces-party-meeting-6730921",
+  "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-jong-un-vows-to-bolster-nuclear-forces"
+ ],
+ "headlines": [
+  "Kim Jong Un says North Korea will strengthen its nuclear forces"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.075,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Kim Jong Un",
+ "person_role": "North Korean leader",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "North Korean leader Kim Jong Un told a year-end party meeting the country has taken \"additional decisive measures\" on its nuclear posture.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Kim repeated the country's position that its nuclear arsenal is not up for negotiation.",
+ "supported": "2153649eaa20",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-21T22:40:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-22T02:22:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-nuclear-forces-party-meeting-6730921",
+  "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-jong-un-vows-to-bolster-nuclear-forces"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T03:02:07+00:00",
+ "story": ""
+}

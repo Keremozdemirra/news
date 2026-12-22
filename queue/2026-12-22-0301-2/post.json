@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-22-0301-2",
+ "batch": "2026-12-22-0301",
+ "n": 2,
+ "created": "2026-12-22T03:01:48+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Entrance to SpaceX headquarters.jpg",
+   "credit": "Photo: Bruno Sanchez-Andrade Nuño from Washington, DC, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Bruno Sanchez-Andrade Nuño from Washington, DC, USA",
+    "licence": "CC BY 2.0",
+    "file": "Entrance to SpaceX headquarters.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Entrance_to_SpaceX_headquarters.jpg",
+    "title": "Entrance to SpaceX headquarters",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SpaceX catches Super Heavy booster on Starship's 16th flight\n\nSpaceX · Tech\n\nThe booster was captured on the launchpad a few minutes after liftoff. SpaceX plans to catch the Starship upper stage Tuesday afternoon, a first for a single mission.\n\nEarlier on BoardRead: BoardRead's 4th report on SpaceX in seven days. On 20 Dec: SpaceX aborts Starship test flight after ground system leak.\n\nReported by Al Jazeera; Bloomberg; Engadget.\nFull article and sources: boardread.news/s/2026-12-22-0301-2\n\nSend this on if you follow SpaceX or Starlink.\n\n#spacex #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch",
+  "https://www.bloomberg.com/news/videos/2026-12-21/first-half-of-spacex-double-catch-is-complete-video",
+  "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
+ ],
+ "headlines": [
+  "SpaceX catches Super Heavy booster on Starship's 16th flight"
+ ],
+ "cover": "SpaceX catches Super Heavy booster on 16th flight",
+ "share_for": "if you follow SpaceX or Starlink",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "Entrance to SpaceX headquarters.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Entrance to SpaceX headquarters.jpg",
+ "score": 8.935,
+ "figure": "",
+ "company": "SpaceX",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Starship Super Heavy",
+ "orgs": [
+  "SpaceX",
+  "Starlink"
+ ],
+ "venue": "",
+ "logo_names": [
+  "SpaceX"
+ ],
+ "dek": "The booster was captured on the launchpad a few minutes after liftoff.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "SpaceX plans to catch the Starship upper stage Tuesday afternoon, a first for a single mission.",
+ "supported": "c033f7202aca",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "Bloomberg",
+  "Engadget"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-21T21:16:08+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-22T02:11:05+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-22T02:33:04+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-20-2137-1/",
+  "ref": "2026-12-20-2137-1",
+  "text": "BoardRead's 4th report on SpaceX in seven days. On 20 Dec: SpaceX aborts Starship test flight after ground system leak."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch",
+  "https://www.bloomberg.com/news/videos/2026-12-21/first-half-of-spacex-double-catch-is-complete-video",
+  "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
+ ],
+ "credit": "Photo: Bruno Sanchez-Andrade Nuño from Washington, DC, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Entrance to SpaceX headquarters.jpg",
+ "logo_meta": [
+  {
+   "name": "SpaceX",
+   "file": "SpaceX logo black.svg",
+   "licence": "Public domain",
+   "creator": "SpaceX",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+   "retrieved": "2026-12-22"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Bruno Sanchez-Andrade Nuño from Washington, DC, USA",
+  "licence": "CC BY 2.0",
+  "file": "Entrance to SpaceX headquarters.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Entrance_to_SpaceX_headquarters.jpg",
+  "title": "Entrance to SpaceX headquarters",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-22T03:01:48+00:00",
+ "story": "",
+ "qa": {
+  "key": "db53ea85ad0e063275ac6097",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-22T03:02:07+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0203,
+  "attempts": 1,
+  "dry": false
+ }
+}

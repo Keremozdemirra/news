@@ -1,29 +1,5 @@
 {
  "cache": {
-  "987eaed58b58f3c69ae8": {
-   "ok": true,
-   "why": "Close-up portrait of an older man in suit and tie, file titled as Prime Minister Mark Carney, the story's subject.",
-   "file": "Prime Minister Mark Carney - 2025 (54591686189) (cropped).jpg",
-   "at": "2026-12-10T21:02:55+00:00"
-  },
-  "28e2e615875a8640cede": {
-   "ok": true,
-   "why": "Close-up portrait of a suited man; file title identifies him as Prime Minister Mark Carney, the story's subject.",
-   "file": "Prime Minister Mark Carney - 2025 (54591686189) (cropped2).jpg",
-   "at": "2026-12-10T21:03:04+00:00"
-  },
-  "0c37d2aa1c52e07e2bd8": {
-   "ok": true,
-   "why": "Close-up of a man speaking at a podium; file title identifies him as Mark Carney, the story's subject.",
-   "file": "Mark Carney (cropped).jpg",
-   "at": "2026-12-10T21:03:12+00:00"
-  },
-  "cbce31357cd776dc7c97": {
-   "ok": true,
-   "why": "Close-up of a man speaking at a podium; file title identifies him as Mark Carney, the story's subject.",
-   "file": "Mark Carney (cropped1).jpg",
-   "at": "2026-12-10T21:03:19+00:00"
-  },
   "f34f86869667175507f3": {
    "ok": true,
    "why": "Smiling man in dark suit and tie before blue backdrop; file title names Mark Carney, the story's subject.",
@@ -8999,6 +8975,30 @@
    "why": "Sumitomo Mitsui Trust Bank branch in Saga, a different group from the story's Sumitomo Mitsui.",
    "file": "Sumitomo Mitsui Trust Bank Saga Branch.jpg",
    "at": "2026-12-22T02:19:00+00:00"
+  },
+  "21a3160ce24045969537": {
+   "ok": true,
+   "why": "US Capitol dome at dusk, the House's own building, lit and clearly visible.",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-22T02:59:22+00:00"
+  },
+  "9829591a1e53e21057d7": {
+   "ok": false,
+   "why": "Archival 2021 Capitol riot crowd with Trump flags; wrong event for a current Senate defense bill story.",
+   "file": "2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched).jpg",
+   "at": "2026-12-22T03:00:25+00:00"
+  },
+  "e29babd83c6c0d8ceb89": {
+   "ok": true,
+   "why": "US Capitol dome, the Senate's institutional building, seen behind fencing across a street.",
+   "file": "United States Capitol 11.jpg",
+   "at": "2026-12-22T03:00:30+00:00"
+  },
+  "8e51406c857414901927": {
+   "ok": true,
+   "why": "SpaceX headquarters building with the company's name sign on the facade.",
+   "file": "Entrance to SpaceX headquarters.jpg",
+   "at": "2026-12-22T03:01:06+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 17,
-   "refused": 7,
+   "calls": 21,
+   "refused": 8,
    "error": 0
   }
  }

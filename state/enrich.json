@@ -579,6 +579,16 @@
      "period": "2026-09-30"
     }
    ]
+  },
+  {
+   "at": "2026-12-22T02:56:51+00:00",
+   "url": "https://www.japantimes.co.jp/business/2026/12/22/companies/sony-tamron-takeover-abandon/",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-22/sony-scuttles-takeover-of-lens-maker-tamron-in-volatile-market",
+    "https://www.japantimes.co.jp/business/2026/12/22/companies/sony-tamron-takeover-abandon/"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

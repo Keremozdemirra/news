@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T12:28:59+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T13:03:50+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,25 +1193,15 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T02:58:55+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/us-senate-probe-trump-iran-war/",
-   "headline": "Coons expects Senate hearing on how US went to war in Iran",
-   "claim": "H",
-   "text": "Coons expects Senate hearing on how US went to war in Iran",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T02:08:21+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/japan-ukraine-budget-aid/",
-   "headline": "Zelenskyy says Japan will send Ukraine $3.5 billion more for its budget",
-   "claim": "H",
-   "text": "Zelenskyy says Japan will send Ukraine $3.5 billion more for its budget",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T02:08:21+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
    "headline": "Hong Kong's IPO boom slows with 600 deals waiting",
@@ -3752,6 +3736,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-22T02:18:05+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/crime-legal/myanmar-18-thai-prison-scams/",
+   "headline": "Myanmar jails 18 Thais for 27 years over scams",
+   "claim": "H",
+   "text": "Myanmar jails 18 Thais for 27 years over scams",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T02:58:55+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "US House votes 331-0 to tighten AI chip export rules",
+   "claim": "H",
+   "text": "The unanimous bill would give Congress more oversight of AI chip sales to China and make companies track certain chips.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T02:58:55+00:00"
   }
  ]
 }
