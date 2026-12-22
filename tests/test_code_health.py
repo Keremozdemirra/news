@@ -141,7 +141,7 @@ class Installs(unittest.TestCase):
 class Topology(unittest.TestCase):
     def test_the_local_run_is_the_ci_topology(self):
         met, why = K.check_11a(ctx())
-        self.assertIn("same 3 shards", why)
+        self.assertIn("same 4 shards", why)
         self.assertNotIn("check.sh runs", why)  # no gap in the setup; the verdict itself needs the run history
 
     def history(self, conclusions):
@@ -169,10 +169,10 @@ class Topology(unittest.TestCase):
             (r / "scripts").mkdir()
             for rel in ("scripts/ci_tests.py", ".github/workflows/ci.yml"):
                 (r / rel).write_text((ROOT / rel).read_text())
-            (r / "check.sh").write_text((ROOT / "check.sh").read_text().replace('"$i" 3 --local', '"$i" 4 --local'))
+            (r / "check.sh").write_text((ROOT / "check.sh").read_text().replace('"$i" 4 --local', '"$i" 3 --local'))
             met, why = K.check_11a(ctx(r))
             self.assertFalse(met)
-            self.assertIn("check.sh runs 4 shards, CI 3", why)
+            self.assertIn("check.sh runs 3 shards, CI 4", why)
 
 
 class ShardGuards(unittest.TestCase):

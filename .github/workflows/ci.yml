@@ -18,11 +18,12 @@ jobs:
       contents: read
     runs-on: ubuntu-24.04
     timeout-minutes: 10
-    # The render and video tests take most of the time; three shards keep each job near three minutes.
+    # The render and video tests take most of the time; four shards keep each job well inside its ten
+    # minutes (with three, one was cut off at the limit twice on 22 Dec 2026, its 1,614 tests passed).
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2]
+        shard: [0, 1, 2, 3]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -44,7 +45,7 @@ jobs:
           python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt -r requirements-test.txt
           google-chrome --version && node --version && ffmpeg -version | head -1
       - name: Tests
-        run: python3 scripts/coverage.py run ${{ matrix.shard }} 3 coverage-${{ matrix.shard }}.json
+        run: python3 scripts/coverage.py run ${{ matrix.shard }} 4 coverage-${{ matrix.shard }}.json
       - name: Keep this shard's coverage
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
