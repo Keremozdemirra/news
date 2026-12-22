@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T05:17:48+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T05:53:02+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T06:32:17+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,41 +1187,21 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T21:48:28+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T21:49:45+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-   "headline": "Ukraine says strikes on Crimean Bridge halt rail traffic",
-   "claim": "H",
-   "text": "Ukraine says strikes on Crimean Bridge halt rail traffic",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T10:45:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/thailand-uncovers-migrant-ransom-camps-on-southern-islands",
-   "headline": "Thailand rescues 240 migrants from island camps in trafficking probe",
-   "claim": "H",
-   "text": "Thailand rescues 240 migrants from island camps in trafficking probe",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T10:45:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/deutsche-telekom-to-bid-for-eu-support-for-bavarian-data-center",
-   "headline": "Deutsche Telekom and Bavaria will apply for EU funding for AI data center",
-   "claim": "H",
-   "text": "Deutsche Telekom and Bavaria will apply for EU funding for AI data center",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T10:45:22+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
-   "headline": "Japan's Supreme Court dismisses ex-inmate's appeal for voting rights",
-   "claim": "H",
-   "text": "Japan's Supreme Court dismisses ex-inmate's appeal for voting rights",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T10:45:22+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
    "headline": "Beirut port blast judge orders four former military officials detained",
@@ -3746,6 +3714,41 @@
    "text": "Rangers' St Johnstone ticket allocation cut by 1,250 after pyrotechnics",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T21:43:43+00:00"
+  },
+  {
+   "url": "https://mexiconewsdaily.com/business/volaris-viva-merger/",
+   "headline": "Mexico's antitrust authority approves Volaris-Viva merger with conditions",
+   "claim": "C",
+   "text": "Mexico approves Volaris-Viva merger with conditions",
+   "why": "Names Mexico rather than its antitrust authority as approver",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T21:48:28+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/22/us-cdc-sets-out-plan-to-regain-measles-elimination-status.html",
+   "headline": "CDC sets out five-point plan to regain US measles elimination status",
+   "claim": "H",
+   "text": "The CDC framework aims to build public trust and vaccine access but sets no budget or deadlines, and it stops short of urging vaccination.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T21:48:28+00:00"
+  },
+  {
+   "url": "https://mexiconewsdaily.com/business/volaris-viva-merger/",
+   "headline": "Mexico's antitrust authority approves Volaris-Viva merger with conditions",
+   "claim": "H",
+   "text": "The two low-cost carriers together fly about three-quarters of Mexico's domestic passengers, 39.1 million of 52.6 million in the first 10 months of 2026.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T21:48:28+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50858296/super-bowl-farfetched-chiefs-vet-says-loss-pats",
+   "headline": "Chiefs' Chris Jones says Super Bowl is far-fetched after another loss",
+   "claim": "H",
+   "text": "Chiefs' Chris Jones says Super Bowl is far-fetched after another loss",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T21:49:45+00:00"
   }
  ]
 }

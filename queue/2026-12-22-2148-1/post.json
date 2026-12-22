@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-22-2148-1",
+ "batch": "2026-12-22-2148",
+ "n": 1,
+ "created": "2026-12-22T21:48:59+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "CDC sets out five-point plan to regain US measles elimination status\n\nThe CDC framework aims to build public trust and vaccine access but sets no budget or deadlines, and it stops short of urging vaccination. More than 9,000 confirmed cases this year make it the worst count since 1991.\n\nReported by CNBC; Axios.\nFull article and sources: boardread.news/s/2026-12-22-2148-1\n\nSend this on if you work in health policy or public health.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/22/us-cdc-sets-out-plan-to-regain-measles-elimination-status.html"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/22/cdc-measles-plan-elimination-status",
+  "https://www.cnbc.com/2026/12/22/us-cdc-sets-out-plan-to-regain-measles-elimination-status.html"
+ ],
+ "headlines": [
+  "CDC sets out five-point plan to regain US measles elimination status"
+ ],
+ "cover": "CDC sets five-point plan to regain measles elimination",
+ "share_for": "if you work in health policy or public health",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.45,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "measles vaccine",
+ "orgs": [
+  "Centers for Disease Control and Prevention"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The CDC framework aims to build public trust and vaccine access but sets no budget or deadlines, and it stops short of urging vaccination.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "More than 9,000 confirmed cases this year make it the worst count since 1991.",
+ "supported": "73e32cff40d3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-22T19:53:59+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-22T21:39:10+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 10,
+    "s": "9,000",
+    "quote": "This year alone, more than 9,000 confirmed cases have been reported in …",
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/22/cdc-measles-plan-elimination-status",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/22/us-cdc-sets-out-plan-to-regain-measles-elimination-status.html",
+  "https://www.axios.com/2026/12/22/cdc-measles-plan-elimination-status"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T21:48:59+00:00",
+ "story": ""
+}

@@ -1,11 +1,5 @@
 {
  "cache": {
-  "181330d84b09829524a9": {
-   "ok": false,
-   "why": "Aerial view of Sofia streets with the EC delegation building; a local office, not the institutions.",
-   "file": "The European Commission in Bulgaria (37850509161).jpg",
-   "at": "2026-12-11T12:40:28+00:00"
-  },
   "ee70406637e0cfe32bfb": {
    "ok": true,
    "why": "Berlaymont building, the European Commission's headquarters in Brussels, with EU banner; the institution's own building.",
@@ -8999,6 +8993,12 @@
    "why": "United Trinity statue outside Old Trafford, Manchester United's ground, matching the club in the story",
    "file": "Outside Old Trafford (51398555412).jpg",
    "at": "2026-12-22T21:44:08+00:00"
+  },
+  "7e2f387ee790bbe12cf8": {
+   "ok": true,
+   "why": "Volaris Airbus A320 on taxiway, airline's name visible on fuselage; the company in the story.",
+   "file": "Volaris Airbus A320-233 XA-VON (27139358792).jpg",
+   "at": "2026-12-22T21:48:52+00:00"
   }
  },
  "days": {
@@ -9063,7 +9063,7 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 139,
+   "calls": 140,
    "refused": 42,
    "error": 2
   }
