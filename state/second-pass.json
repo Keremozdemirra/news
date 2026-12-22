@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T08:48:00+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T09:22:35+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T09:58:08+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,43 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T00:00:21+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T00:02:05+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
-   "headline": "Newcastle rate as the Premier League's best away team",
-   "claim": "H",
-   "text": "Newcastle rate as the Premier League's best away team",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T17:43:26+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/football/burnley-vs-stoke-city/report/560752",
-   "headline": "Burnley twice come from behind to draw 3-3 with Stoke",
-   "claim": "H",
-   "text": "Burnley fought back twice at Turf Moor on Saturday to take a point in a Championship game against Stoke that ended 3-3.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T17:50:44+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/anglo-ordered-to-shut-chile-mine-for-10-days-after-new-spill-11797705486048.html",
-   "headline": "Anglo American's Los Bronces mine is ordered shut for 10 days after spills",
-   "claim": "H",
-   "text": "Anglo American's Los Bronces mine is ordered shut for 10 days after spills",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-19T18:57:48+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-   "headline": "Chile orders Anglo American's Los Bronces copper mine shut for 10 days",
-   "claim": "H",
-   "text": "The order follows a string of spills into drinking water sources for Santiago, and the environmental watchdog issued it after the latest one.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-19T19:32:38+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
    "headline": "Leeds beat 10-man Fulham 3-0 to move up to fifth",
@@ -3752,6 +3718,41 @@
    "text": "Aston Villa beat Chelsea with 10 men",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-21T23:26:16+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "House votes 331-0 to tighten AI chip export controls",
+   "claim": "W",
+   "text": "Companies that sell AI chips face tracking requirements and closer congressional oversight of their exports.",
+   "why": "source says measures 'would' require tracking; copy states it as settled",
+   "verdict": "line dropped",
+   "at": "2026-12-22T00:00:21+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "House votes 331-0 to tighten AI chip export controls",
+   "claim": "S2",
+   "text": "The vote follows a scandal involving Nvidia.",
+   "why": "source says vote came amid scandal, not after",
+   "verdict": "line dropped",
+   "at": "2026-12-22T00:00:21+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+   "headline": "Imperial Brands rejects fourth takeover bid from Altria and Japan Tobacco",
+   "claim": "W",
+   "text": "Imperial Brands shareholders see the board turn down a fourth offer while it stays open to a higher one.",
+   "why": "'higher' offer and shareholder view not in sources",
+   "verdict": "line dropped",
+   "at": "2026-12-22T00:00:21+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "House votes 331-0 to tighten AI chip export controls",
+   "claim": "H",
+   "text": "House votes 331-0 to tighten AI chip export controls",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T00:00:21+00:00"
   }
  ]
 }

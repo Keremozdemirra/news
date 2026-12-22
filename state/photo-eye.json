@@ -1,23 +1,5 @@
 {
  "cache": {
-  "40e35884d01a33884298": {
-   "ok": true,
-   "why": "IBM Quantum System One cryostat, IBM's own quantum computing product, clearly visible",
-   "file": "IBM Quantum System One.jpg",
-   "at": "2026-12-10T17:41:17+00:00"
-  },
-  "0fd76b1ea88d1165ea88": {
-   "ok": true,
-   "why": "Smartphone with crypto wallet QR code, Bitcoin whitepaper and coins; directly illustrates cryptoassets.",
-   "file": "Bitcoin Cash wallet and whitepaper 2.jpg",
-   "at": "2026-12-10T17:41:27+00:00"
-  },
-  "883c60a06e9df8a53287": {
-   "ok": false,
-   "why": "Wooden-roofed walkway beside glass at a campus; no iPhone, logo or product, generic architecture.",
-   "file": "Apple Park Wellness Center.jpg",
-   "at": "2026-12-10T17:41:45+00:00"
-  },
   "627423bc4774f38203dc": {
    "ok": false,
    "why": "Empty Silverstone F2 grid with Rolex signage; no Aston Martin, Wheatley, or team shown.",
@@ -8999,6 +8981,24 @@
    "why": "U.S. Capitol west front at sunset, the House's own building",
    "file": "West Front of Capitol Sunset (8365553030).jpg",
    "at": "2026-12-21T23:25:16+00:00"
+  },
+  "cc3c95e6d2b6a6ac373c": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers with the Capitol dome tiny in the distance; blossoms dominate.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-22T00:00:57+00:00"
+  },
+  "46e6c56c31f5baaf0925": {
+   "ok": true,
+   "why": "West Front of the U.S. Capitol at sunset, the institution's own building",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-22T00:01:22+00:00"
+  },
+  "880fa054827d2643e600": {
+   "ok": true,
+   "why": "Altria Group's headquarters building at 120 Park Avenue, Manhattan, seen from street level.",
+   "file": "Altria Building (8156028882).jpg",
+   "at": "2026-12-22T00:01:32+00:00"
   }
  },
  "days": {
@@ -9061,6 +9061,11 @@
    "calls": 139,
    "refused": 38,
    "error": 1
+  },
+  "2026-12-22": {
+   "calls": 3,
+   "refused": 1,
+   "error": 0
   }
  }
 }

@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-22-0001-1",
+ "batch": "2026-12-22-0001",
+ "n": 1,
+ "created": "2026-12-22T00:02:03+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "West Front of Capitol Sunset (8365553030).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:West_Front_of_Capitol_Sunset_%288365553030%29.jpg",
+    "title": "West Front of Capitol Sunset (8365553030)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Colorado Rep. Lauren Boebert resigns from Congress early\n\nLauren Boebert · Politics\n\nOutgoing Colorado Republican Rep. Lauren Boebert resigned Monday and said in a final address she plans to remain politically active. Boebert left 13 days before the new Congress is sworn in, which may give her a head start on paid speaking engagements.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-22-0001-1\n\n#boebert #congress #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns"
+ ],
+ "links": [
+  "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns"
+ ],
+ "headlines": [
+  "Colorado Rep. Lauren Boebert resigns from Congress early"
+ ],
+ "cover": "Rep. Lauren Boebert resigns from Congress early",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "West Front of Capitol Sunset (8365553030).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "West Front of Capitol Sunset (8365553030).jpg",
+ "score": 8.436,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Lauren Boebert",
+ "person_role": "American politician, Colorado Republican congresswoman",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "Congress"
+ ],
+ "venue": "United States House of Representatives",
+ "logo_names": [],
+ "dek": "Outgoing Colorado Republican Rep. Lauren Boebert resigned Monday and said in a final address she plans to remain politically active.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Boebert left 13 days before the new Congress is sworn in, which may give her a head start on paid speaking engagements. She said, “I’m not done fighting,” and cited scripture in Isaiah.",
+ "supported": "a0e4fc200a1e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-21T23:33:40+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 13,
+    "s": "13",
+    "quote": "… 13 days ahead of the new Congress being sworn in January …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "West Front of Capitol Sunset (8365553030).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "West Front of Capitol Sunset (8365553030).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:West_Front_of_Capitol_Sunset_%288365553030%29.jpg",
+  "title": "West Front of Capitol Sunset (8365553030)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-22T00:02:03+00:00",
+ "story": ""
+}

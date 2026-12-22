@@ -2925,6 +2925,21 @@
    "models": {
     "claude-sonnet-5-5": 438
    }
+  },
+  "2026-12-22": {
+   "attempted": 10,
+   "rejected": 7,
+   "voice_rejected": 1,
+   "copied_cut": 6,
+   "rejected_by": {
+    "other": 3,
+    "fact_mismatch": 2,
+    "headline_copy": 1,
+    "voice_tells": 1
+   },
+   "models": {
+    "claude-sonnet-5-5": 10
+   }
   }
  },
  "shorts": {

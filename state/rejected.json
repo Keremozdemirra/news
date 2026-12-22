@@ -4,21 +4,6 @@
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.boj.or.jp/en/statistics/bis/repo/index.htm": {
-  "at": "2026-12-20T23:53:30+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-lions-vikings-sunday-night-football/": {
-  "at": "2026-12-20T23:54:52+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/nfl-week-15-winners-losers-panthers-jaguars-hot-seat-coaches-reach-new-lows/": {
-  "at": "2026-12-20T23:54:52+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
  "http://www.boj.or.jp/en/statistics/bis/repo/index.htm": {
   "at": "2026-12-21T07:04:21+00:00",
   "n": 1,
@@ -380,8 +365,18 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-21T23:25:47+00:00",
-  "n": 3,
-  "why": "same event as story 0"
+  "at": "2026-12-22T00:01:35+00:00",
+  "n": 5,
+  "why": "repeats recent headline R68"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-21/eu-expresses-dismay-over-us-chip-curb-vote-vows-to-seeks-relief": {
+  "at": "2026-12-22T00:01:35+00:00",
+  "n": 1,
+  "why": "same event as story 2"
+ },
+ "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-patriots-vs-chiefs-nfl-week-15-monday-night-football/": {
+  "at": "2026-12-22T00:02:05+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
