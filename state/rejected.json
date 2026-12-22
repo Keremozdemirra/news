@@ -1,9 +1,4 @@
 {
- "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html": {
-  "at": "2026-12-21T10:45:22+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding": {
   "at": "2026-12-21T13:38:51+00:00",
   "n": 1,
@@ -14,40 +9,15 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1": {
-  "at": "2026-12-21T10:05:19+00:00",
-  "n": 2,
-  "why": "repeats recent headline R3"
- },
- "https://www.techmeme.com/261220/p29#a261220p29": {
-  "at": "2026-12-21T10:05:19+00:00",
-  "n": 3,
-  "why": "same event as story 1"
- },
- "https://www.bloomberg.com/news/videos/2026-12-21/daybreak-europe-12-21-2026-video": {
-  "at": "2026-12-21T10:05:19+00:00",
-  "n": 4,
-  "why": "repeats recent headline R27"
- },
  "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-21T18:54:05+00:00",
   "n": 2,
   "why": "repeats recent headline R28"
  },
- "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years": {
-  "at": "2026-12-21T10:45:22+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.theguardian.com/sport/2026/dec/21/pittsburgh-steelers-mike-mccarthy-nfl": {
   "at": "2026-12-21T20:05:09+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.skysports.com/football/news/12040/13625649/raphinha-kylian-mbappe-and-jude-bellingham-in-the-goals-as-lazio-score-six-and-leverkusen-go-top-euro-debrief": {
-  "at": "2026-12-21T10:46:53+00:00",
-  "n": 1,
-  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  },
  "https://www.theglobeandmail.com/business/commentary/article-quebec-new-brunswick-should-lift-bans-shale-gas-fracking/": {
   "at": "2026-12-21T11:23:53+00:00",
@@ -275,9 +245,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-22T06:36:27+00:00",
-  "n": 4,
-  "why": "repeats recent headline R63"
+  "at": "2026-12-22T11:12:15+00:00",
+  "n": 5,
+  "why": "same event as story 0"
  },
  "https://www.bloomberg.com/news/articles/2026-12-21/eu-expresses-dismay-over-us-chip-curb-vote-vows-to-seeks-relief": {
   "at": "2026-12-22T00:01:35+00:00",
@@ -371,6 +341,21 @@
  },
  "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-22T09:55:29+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": {
+  "at": "2026-12-22T11:12:15+00:00",
+  "n": 4,
+  "why": "repeats recent headline R29"
+ },
+ "https://www.techmeme.com/261222/p15#a261222p15": {
+  "at": "2026-12-22T11:12:15+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/business/alexander-greats-ancient-paradise-garden-mosaic-unearthed-6731861": {
+  "at": "2026-12-22T11:12:15+00:00",
   "n": 2,
   "why": "not relevant to the audience"
  }
