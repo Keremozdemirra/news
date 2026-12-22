@@ -1,11 +1,5 @@
 {
  "cache": {
-  "b6f4f4011d6700ee9bac": {
-   "ok": true,
-   "why": "US Capitol dome with American flag; the House's own building, matching the story's institution.",
-   "file": "United States Capitol (5946373214).jpg",
-   "at": "2026-12-11T04:54:53+00:00"
-  },
   "6655796816b777e27047": {
    "ok": true,
    "why": "Bank of Japan Oita Branch building, the institution's own premises, seen from across the street",
@@ -8999,6 +8993,12 @@
    "why": "Aerial view of Midtown Manhattan; UN building is a tiny, indistinct part, effectively a generic skyline.",
    "file": "ISS043-E-241995 - View of New York City - Midtown Manhattan - United Nations Headquarters - Roosevelt Island - Central Park (The MET, Jacqueline Kennedy Onassis Reservoir) - Harlem - Morningside Park (cropped).jpg",
    "at": "2026-12-22T13:14:20+00:00"
+  },
+  "57442867326c61219d3d": {
+   "ok": true,
+   "why": "Tall Sydney office tower, identified by file title as the ASX building at 39 Martin Place.",
+   "file": "Asx-39-martin-place-office-sydney.jpg",
+   "at": "2026-12-22T13:18:31+00:00"
   }
  },
  "days": {
@@ -9063,7 +9063,7 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 76,
+   "calls": 77,
    "refused": 31,
    "error": 0
   }

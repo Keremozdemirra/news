@@ -1453,5 +1453,94 @@
     }
    ]
   }
+ },
+ "2026-12-22-0746-2": {
+  "file": "2026-12-22-1317-trial-2026-12-22-0746-2/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-22T13:21:39+00:00",
+  "design": "d-f05e1cb5ee",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 16.65,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 2.6,
+    "parts": {
+     "importance": 1.6,
+     "audience": 2.0,
+     "pictures": -1.0
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Jason7825, Public domain, via Wikimedia Commons",
+    "Photo: Klauskazamias, CC0, via Wikimedia Commons"
+   ],
+   "credit": "Photo: Jason7825, Public domain, via Wikimedia Commons | Photo: Klauskazamias, CC0, via Wikimedia Commons",
+   "beats": [
+    [
+     0.0,
+     4.06,
+     0
+    ],
+    [
+     4.06,
+     7.71,
+     4
+    ],
+    [
+     7.71,
+     12.19,
+     1
+    ],
+    [
+     12.19,
+     16.65,
+     5
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:The Australian sharemarket still managed to edge up on Tuesday",
+    "photo:pic1.jpg",
+    "card:Ground in the afternoon, and the market pared the early gains it had made"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "Australian Securities Exchange entrance (cropped).jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Asx-39-martin-place-office-sydney.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    }
+   ]
+  }
  }
 }
