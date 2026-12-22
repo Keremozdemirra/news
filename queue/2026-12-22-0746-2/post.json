@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-22-0746-2",
+ "batch": "2026-12-22-0746",
+ "n": 2,
+ "created": "2026-12-22T07:47:09+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Australian Securities Exchange entrance (cropped).jpg",
+   "credit": "Photo: Jason7825, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jason7825",
+    "licence": "Public domain",
+    "file": "Australian Securities Exchange entrance (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Australian_Securities_Exchange_entrance_%28cropped%29.jpg",
+    "title": "Australian Securities Exchange entrance (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "ASX edges up on Tuesday\n\nASX · Markets\n\nEnergy and consumer stocks rose, but mining and tech shares slipped, and Woolworths faces a $1b hit from a hack. The Australian sharemarket pared its early gains in the afternoon after mining and tech stocks lost ground.\n\nReported by The Sydney Morning Herald.\nFull article and sources: boardread.news/s/2026-12-22-0746-2\n\nSend this on if you hold Australian shares or Woolworths.\n\n#asx #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.smh.com.au/business/markets/asx-set-to-edge-up-wall-street-on-track-to-extend-winning-streak-20261222-p61o3f.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "links": [
+  "https://www.smh.com.au/business/markets/asx-set-to-edge-up-wall-street-on-track-to-extend-winning-streak-20261222-p61o3f.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "headlines": [
+  "ASX edges up on Tuesday"
+ ],
+ "share_for": "if you hold Australian shares or Woolworths",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "Australian Securities Exchange entrance (cropped).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Australian Securities Exchange entrance (cropped).jpg",
+ "score": 8.135,
+ "figure": "",
+ "company": "ASX",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Woolworths supermarket",
+ "orgs": [
+  "ASX",
+  "Woolworths"
+ ],
+ "venue": "Australian Securities Exchange",
+ "logo_names": [],
+ "dek": "Energy and consumer stocks rose, but mining and tech shares slipped, and Woolworths faces a $1b hit from a hack.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Australian sharemarket pared its early gains in the afternoon after mining and tech stocks lost ground.",
+ "supported": "3ad06c943563",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Sydney Morning Herald"
+ ],
+ "coverage": [
+  [
+   "The Sydney Morning Herald",
+   "2026-12-22T06:40:30+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.smh.com.au/business/markets/asx-set-to-edge-up-wall-street-on-track-to-extend-winning-streak-20261222-p61o3f.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "credit": "Photo: Jason7825, Public domain, via Wikimedia Commons",
+ "credit_file": "Australian Securities Exchange entrance (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jason7825",
+  "licence": "Public domain",
+  "file": "Australian Securities Exchange entrance (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Australian_Securities_Exchange_entrance_%28cropped%29.jpg",
+  "title": "Australian Securities Exchange entrance (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-22T07:47:09+00:00",
+ "story": ""
+}

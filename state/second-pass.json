@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T16:33:11+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T17:08:05+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T17:08:16+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,94 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T07:46:22+00:00",
+   "checked": 9,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T07:47:39+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
-   "headline": "US Senate passes export controls on advanced AI chips",
-   "claim": "H",
-   "text": "The bill, aimed at limiting China's access to the technology after the Nvidia CEO controversy, now goes to the House for votes.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T15:50:03+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
-   "headline": "European Commission calls Jordan's executions regrettable",
-   "claim": "C",
-   "text": "Commission calls Jordan's executions deeply regrettable",
-   "why": "Adds 'deeply', which the headline lacks.",
-   "verdict": "cover dropped",
-   "at": "2026-12-20T16:28:18+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "headline": "Tens of thousands of Hezbollah supporters protest in central Beirut",
-   "claim": "H",
-   "text": "Tens of thousands of Hezbollah supporters protest in central Beirut",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T16:28:18+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
-   "headline": "European Commission calls Jordan's executions regrettable",
-   "claim": "H",
-   "text": "A joint statement from Kallas, Suica and Lahbib says the 19 December hangings followed terrorism convictions the EU found abhorrent.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T16:28:18+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-20/senate-passes-bill-to-tighten-ai-chip-export-controls-video",
-   "headline": "Senate passes bill to tighten export controls on AI chips",
-   "claim": "H",
-   "text": "Senate passes bill to tighten export controls on AI chips",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T17:02:43+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "headline": "Tens of thousands of Hezbollah supporters protest in central Beirut",
-   "claim": "H",
-   "text": "Tens of thousands of Hezbollah supporters protest in central Beirut",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T17:02:43+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261220/p14#a261220p14",
-   "headline": "Senate passes three AI chip export bills, with a House vote expected Monday",
-   "claim": "S2",
-   "text": "Bloomberg points to tensions between Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent, and to possible further hearings on the Nvidia controversy.",
-   "why": "Lutnick-Bessent tensions and Nvidia hearings are a different event",
-   "verdict": "line dropped",
-   "at": "2026-12-20T17:38:10+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/20/brighton-ipswich-premier-league-match-report",
-   "headline": "Brighton beat Ipswich 4-0 with two goals from Gómez",
-   "claim": "H",
-   "text": "Brighton beat Ipswich 4-0 with two goals from Gómez",
-   "why": "sources name only one Gómez goal, not two",
-   "at": "2026-12-20T17:39:52+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-20/trump-s-epstein-veto-override-tests-gop-unity-video",
-   "headline": "Congress overrides Trump veto of Epstein Files Transparency Act",
-   "claim": "H",
-   "text": "Congress overrides Trump veto of Epstein Files Transparency Act",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T18:14:19+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-20/trump-s-epstein-veto-override-tests-gop-unity-video",
-   "headline": "Congress overrides Trump's veto of Epstein Files Transparency Act",
-   "claim": "C",
-   "text": "Congress overrides Trump's Epstein Files Act veto",
-   "why": "Renames act as 'Epstein Files Act'; headline says Transparency Act.",
-   "verdict": "cover dropped",
-   "at": "2026-12-20T18:48:05+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
    "headline": "Gulf states expand oil pipelines to reduce Strait of Hormuz reliance",
@@ -3744,6 +3659,91 @@
    "text": "FTC sues Roblox and its CEO, alleging deception of parents",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T07:12:47+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/oil-prices-little-changed-rising-supply-in-middle-east-offsets-shipping-risks-6730986",
+   "headline": "Oil prices are little changed",
+   "claim": "C",
+   "text": "Oil prices little changed as Middle East supply rises",
+   "why": "Adds cause the headline lacks: rising Middle East supply.",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T07:46:22+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china",
+   "headline": "Reckitt trims revenue outlook for the second time in two months",
+   "claim": "C",
+   "text": "Reckitt trims revenue outlook a second time",
+   "why": "Drops 'in two months' timing qualifier the headline has.",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T07:46:22+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "headline": "UK government borrows £8.7bn in November, below forecast",
+   "claim": "H",
+   "text": "UK government borrows £8.7bn in November, below forecast",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T07:46:22+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261222/p4#a261222p4",
+   "headline": "China's planner summons CXMT and YMTC over DUV tool stocks, sources say",
+   "claim": "H",
+   "text": "China's planner summons CXMT and YMTC over DUV tool stocks, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T07:46:22+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612220137.html",
+   "headline": "Atiku challenges Tinubu to prove he sold Nigeria's assets for peanuts",
+   "claim": "H",
+   "text": "The African Democratic Congress presidential candidate and former vice-president accused the president of hypocrisy and economic mismanagement.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T07:46:22+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612220136.html",
+   "headline": "NNPC and Oando sign 430MW power purchase deals",
+   "claim": "H",
+   "text": "The agreements cover power from the Okpai Independent Power Plant and are projected to bring in $2.1bn in revenue over 10 years.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T07:46:22+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/live-blog/2026-12-22/ftse-100-live-uk-gdp-trade-data-pound-bonds-ai-stocks-oil-price-what-s-moving-uk-markets-right-now-markets-today",
+   "headline": "UK third-quarter GDP is revised lower as housebuilding drags",
+   "claim": "H",
+   "text": "UK third-quarter GDP is revised lower as housebuilding drags",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T07:46:22+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/britain-public-finances-risk-huge-hit-ai-rollout-think-tank-warns-6731586",
+   "headline": "Think tank warns AI rollout puts Britain's public finances at risk",
+   "claim": "H",
+   "text": "Think tank warns AI rollout puts Britain's public finances at risk",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T07:46:22+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/markets/asx-set-to-edge-up-wall-street-on-track-to-extend-winning-streak-20261222-p61o3f.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "ASX edges up on Tuesday",
+   "claim": "H",
+   "text": "Energy and consumer stocks rose, but mining and tech shares slipped, and Woolworths faces a $1b hit from a hack.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T07:46:22+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+   "headline": "Alysson scores twice as Aston Villa beat Chelsea 2-0",
+   "claim": "H",
+   "text": "Alysson scores twice as Aston Villa beat Chelsea 2-0",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T07:47:39+00:00"
   }
  ]
 }

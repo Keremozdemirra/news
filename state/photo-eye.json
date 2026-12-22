@@ -1,11 +1,5 @@
 {
  "cache": {
-  "e51e0bee9ff8567aafaf": {
-   "ok": false,
-   "why": "Distant Google campus is a small strip amid dry grass, hills and sky.",
-   "file": "Google-headquarters.jpg",
-   "at": "2026-12-11T01:20:11+00:00"
-  },
   "f8ae684d577e93335e10": {
    "ok": false,
    "why": "Generic studio microphone on a stand; no Google or Gemini link, blurred background.",
@@ -8999,6 +8993,12 @@
    "why": "Smiling basketball player in 2022 All-Star vest, file title identifies Fred VanVleet, the story's named subject.",
    "file": "Fred VanVleet (51915270294) (cropped).jpg",
    "at": "2026-12-22T06:37:23+00:00"
+  },
+  "29cbf68fc65b428caad8": {
+   "ok": true,
+   "why": "Interior of the Australian Securities Exchange with ASX boards and signage, the institution's own building.",
+   "file": "Australian Securities Exchange entrance (cropped).jpg",
+   "at": "2026-12-22T07:46:47+00:00"
   }
  },
  "days": {
@@ -9063,7 +9063,7 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 44,
+   "calls": 45,
    "refused": 16,
    "error": 0
   }

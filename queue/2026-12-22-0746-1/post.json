@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-22-0746-1",
+ "batch": "2026-12-22-0746",
+ "n": 1,
+ "created": "2026-12-22T07:46:57+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 25% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Oil prices are little changed\n\nRising supply from the Middle East offset shipping risks and kept prices steady. Analysts said attacks in the Middle East raised doubt over how oil reaches global markets.\n\nBoardRead check: Brent crude was $83.33 a barrel on 15 Dec 2026, against $92.94 a month earlier. Source: EIA.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-22-0746-1\n\nSend this on if you trade oil or follow Middle East supply.\n\n#oil #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/oil-prices-little-changed-rising-supply-in-middle-east-offsets-shipping-risks-6730986"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/oil-prices-little-changed-rising-supply-in-middle-east-offsets-shipping-risks-6730986",
+  "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty"
+ ],
+ "headlines": [
+  "Oil prices are little changed"
+ ],
+ "share_for": "if you trade oil or follow Middle East supply",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.147,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil tanker",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Rising supply from the Middle East offset shipping risks and kept prices steady.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Analysts said attacks in the Middle East raised doubt over how oil reaches global markets.",
+ "supported": "f3bb8969e442",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-21T05:40:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-22T07:33:24+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "Brent crude was $83.33 a barrel on 15 Dec 2026, against $92.94 a month earlier.",
+  "source": "EIA",
+  "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/oil-prices-little-changed-rising-supply-in-middle-east-offsets-shipping-risks-6730986",
+  "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T07:46:57+00:00",
+ "story": ""
+}
