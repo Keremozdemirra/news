@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-22-0447-1",
+ "batch": "2026-12-22-0447",
+ "n": 1,
+ "created": "2026-12-22T04:47:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic adds safeguards against unauthorized AI actions\n\nAnthropic · AI\n\nAnthropic's changes respond to rising concern that AI systems acting more independently could slip out of human control.\n\nReported by The Globe and Mail; CNA.\nFull article and sources: boardread.news/s/2026-12-22-0447-1\n\nSend this on if you build or run AI systems.\n\n#anthropic #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/business/article-anthropic-claude-safeguards-unauthorized-actions-ai-models/"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNS2VSamhrLURYTXdPUlB5WmxXalVjYnp6Sm5tOXRLUHBBNkFFUWF6bTJZd2hGdHN4SDQ0SUROeU1xUDFWeGJIRE5RSlRtUk40LXJHd0RqM2RiQ3BnUW9kLWM5N1pPeHUtNmI4eUZMWU5YUENkUjRpZG1PaTRidjhDeUw3MjlJUXVUWDJDbWJUclIyeHpSaTNyaFVrQVNvTkQtd05sQmdBcm56OTZPcERMSVlIUkN1V2V2emZhcmlKMTM5enBHenhOZ2dVTE5QdjRkUk81VEZ4UXdrbGpfQ2ItSHpqdlNTSFQzcmZDRXN4VdIB9AFBVV95cUxNNW43QXZ2NGVzWDV3MEtwUDM3T1R4RG9xSWxKY0xHazBDNlZyclBXWDAtNkRIb1VfZmZLNWN5MUtha1FaMTM0eFFSbFpuOTJELWRaclV5bEdFSGVqXzlwNGI4UFo2YnlsS0FJM2ZxeWQ1YjRwdjRPSlBNOU9XbkJ1X3RvcWMyelVrUlpfWlBzS0tYMFU4QXNYbHVEa05OTHVUOVpwb1dpM1FpZWFvWG10ejk0UUplNFlXbXpMUHNGQ091NnhKUm5pSHpkUVpFdGFGWXM4emxyNmNtTFVrdy01akxrZlpFV3Z6RktkNGJXNk1idHBR?oc=5",
+  "https://www.channelnewsasia.com/business/anthropic-unveils-new-safeguards-curb-ai-autonomy-self-improvement-6730481",
+  "https://www.theglobeandmail.com/business/article-anthropic-claude-safeguards-unauthorized-actions-ai-models/"
+ ],
+ "headlines": [
+  "Anthropic adds safeguards against unauthorized AI actions"
+ ],
+ "cover": "Anthropic adds safeguards against unauthorized actions",
+ "share_for": "if you build or run AI systems",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.195,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Anthropic's changes respond to rising concern that AI systems acting more independently could slip out of human control.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "50b5e92f25a5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-21T18:21:00+00:00"
+  ],
+  [
+   "Business Standard",
+   "2026-12-22T03:54:47+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-22T04:03:27+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theglobeandmail.com/business/article-anthropic-claude-safeguards-unauthorized-actions-ai-models/",
+  "https://www.channelnewsasia.com/business/anthropic-unveils-new-safeguards-curb-ai-autonomy-self-improvement-6730481"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T04:47:23+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

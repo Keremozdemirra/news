@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T14:08:38+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T14:50:19+00:00",
    "checked": 6,
    "held": 2,
@@ -1199,45 +1193,15 @@
    "checked": 5,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T04:45:50+00:00",
+   "checked": 8,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261220/p9#a261220p9",
-   "headline": "S&P Global says 60% to 80% of India data centers could face water stress",
-   "claim": "H",
-   "text": "India is Asia's second-largest data center market, and the water shortages behind the estimate are feeding public backlash over AI build-out.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T07:07:55+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811",
-   "headline": "Malaysia's communications minister says no bank savings stolen in cyberattacks",
-   "claim": "C",
-   "text": "Malaysia says no bank savings stolen in cyberattacks",
-   "why": "drops 'communications minister' attribution from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-20T08:16:56+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
-   "headline": "JAC recalls 25,321 Maextro luxury EVs",
-   "claim": "C",
-   "text": "JAC recalls 25,321 Maextro EVs over brake pedal flaw",
-   "why": "Adds 'over brake pedal flaw', which the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-20T08:52:33+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
-   "headline": "JAC recalls 25,321 Maextro luxury EVs",
-   "claim": "H",
-   "text": "Regulators confirmed a brake pedal design flaw in the JAC vehicles, which include 21,161 S800 saloons built from April last year to September.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T08:52:33+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/can-bikanervala-stop-rivals-from-using-bikaner-and-vala-what-delhi-courts-ruling-means-11797758052102.html",
    "headline": "Delhi court rules Bikanervala has no exclusive right to Bikaner or Vala",
@@ -3753,6 +3717,40 @@
    "text": "Anthropic adds safeguards to limit AI autonomy and self-improvement",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T04:09:04+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+   "headline": "Drone strike in Iraq kills 3 Iranians and an Iraqi fighter",
+   "claim": "C",
+   "text": "Iraq drone strike kills 3 Iranians, one Iraqi fighter",
+   "why": "'Iraq drone strike' implies Iraq responsible; sources say culprit unknown.",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T04:45:50+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "US House votes 331-0 to tighten AI chip export limits",
+   "claim": "H",
+   "text": "Lawmakers cited Chinese firms dodging U.S. controls to get training chips, and the bill would make companies track certain chips and give Congress more oversight.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T04:45:50+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/crime-legal/myanmar-18-thai-prison-scams/",
+   "headline": "Myanmar jails 18 Thais for 27 years over scams",
+   "claim": "H",
+   "text": "Myanmar jails 18 Thais for 27 years over scams",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T04:45:50+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+   "headline": "Drone strike in Iraq kills 3 Iranians and an Iraqi fighter",
+   "claim": "H",
+   "text": "Drone strike in Iraq kills 3 Iranians and an Iraqi fighter",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T04:45:50+00:00"
   }
  ]
 }

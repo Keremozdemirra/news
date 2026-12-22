@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-22-0447-2",
+ "batch": "2026-12-22-0447",
+ "n": 2,
+ "created": "2026-12-22T04:47:33+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australian spy agency traces cyberattacks to opportunistic criminals\n\nAnthony Albanese · Politics\n\nRecent cyberattacks hit banking services and government agencies in Australia, and the spy agency calls the attackers opportunistic. Prime Minister Anthony Albanese says the government will protect consumers and businesses and keep supply chains running.\n\nEarlier on BoardRead: On 14 Dec: Albanese asks AI companies to help protect Australia from AI threats.\n\nReported by Al Jazeera; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-22-0447-2\n\nSend this on if you bank or run a business in Australia.\n\n#albanese #cybersecurity #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+  "https://www.straitstimes.com/asia/australianz/australia-says-hacks-carried-out-by-opportunistic-criminals"
+ ],
+ "headlines": [
+  "Australian spy agency traces cyberattacks to opportunistic criminals"
+ ],
+ "cover": "Australian spy agency blames opportunistic criminals",
+ "share_for": "if you bank or run a business in Australia",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.098,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Anthony Albanese",
+ "person_role": "Australian prime minister, Labor leader",
+ "image_query": "server room",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Recent cyberattacks hit banking services and government agencies in Australia, and the spy agency calls the attackers opportunistic.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Prime Minister Anthony Albanese says the government will protect consumers and businesses and keep supply chains running.",
+ "supported": "f552e22b0a64",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-22T01:37:00+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-22T04:15:33+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-14-0028-2/",
+  "ref": "2026-12-14-0028-2",
+  "text": "On 14 Dec: Albanese asks AI companies to help protect Australia from AI threats."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+  "https://www.straitstimes.com/asia/australianz/australia-says-hacks-carried-out-by-opportunistic-criminals"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T04:47:33+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Anthony Albanese portrait (re-crop).jpg",
+  "kind": "person",
+  "why": [
+   "photo of Anthony Albanese, whom the cover headline does not name"
+  ],
+  "at": "2026-12-22T04:47:38+00:00"
+ }
+}
