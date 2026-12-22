@@ -24,7 +24,8 @@ jobs:
       id-token: write
       actions: read   # the status page lists the last runs
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    # 10 was too short once the archive grew: every build from 2026-12-15 21:55 UTC was cut off and the live site stood still
+    timeout-minutes: 30
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
