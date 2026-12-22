@@ -67,6 +67,12 @@ def run(args):
         if err:
             errors.append(f"{src['id']}\t{err}")
         items += got
+    from . import onrecord
+    said = onrecord.items()  # what leaders said on the record, heard by onrecord.yml
+    if said:
+        sources = {**sources, onrecord.SOURCE["id"]: onrecord.SOURCE}
+        items += said
+        print(f"onrecord: {len(said)} statement(s) offered: " + "; ".join(i["title"][:80] for i in said))
     items = tdm.drop(items)  # a publisher's TDM reservation: none of its text is read (legal pass D2)
     # sport is ranked on its own: it never competes with business for a slot, and its cap is separate
     is_sport = lambda i: sources.get(i["source_id"], {}).get("category") == "sport"  # noqa: E731

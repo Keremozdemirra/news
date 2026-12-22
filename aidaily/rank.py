@@ -218,6 +218,7 @@ def ig_priority(score, topic):
     return (score or 0) * IG_TOPIC_WEIGHT.get(topic or "", 1.0)
 
 
+OWN_VOICE_BONUS = 0.5  # the news can be shown in the speaker's own voice (onrecord.py; Kerem, 21 Dec 2026: news that has a video goes out as that video)
 PRIMARY_BONUS = 1.5  # a story the institution itself published outranks one only newsrooms report
 
 
@@ -254,6 +255,8 @@ def score_story(story, sources, now=None):
     bonus = {"launch": 0.3, "funding": 0.5, "policy": 0.5, "markets": 0.3}.get(cat, 0.0)
     if any(is_primary(i, sources) and not SOFT.search(i["title"]) for i in items):
         bonus += PRIMARY_BONUS
+    if any(sources.get(i["source_id"], {}).get("own_voice") for i in items):
+        bonus += OWN_VOICE_BONUS
     return round(base + breadth + recency + engage + hard + bonus - soft, 3), cat, newest
 
 
