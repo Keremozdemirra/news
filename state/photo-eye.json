@@ -1,71 +1,5 @@
 {
  "cache": {
-  "29a56dc77599418b752e": {
-   "ok": true,
-   "why": "Entrance waterfall wall with Tamil signage at Arignar Anna Zoological Park, the named place.",
-   "file": "Arignar Anna Zoological Park -1- Vandalur-chennai-India.jpg",
-   "at": "2026-12-11T09:05:25+00:00"
-  },
-  "69e7f16f8ca0ae5a52fa": {
-   "ok": true,
-   "why": "Federal Reserve Annex building in Washington, the institution's own building, clearly visible at dusk.",
-   "file": "The Federal Reserve Building - Washington D.C..jpg",
-   "at": "2026-12-11T09:40:03+00:00"
-  },
-  "5355b78bf2e2765be9cf": {
-   "ok": true,
-   "why": "Formal portrait of a man in suit at desk; file title identifies him as Anthony Albanese, the story's subject.",
-   "file": "Anthony Albanese portrait (re-crop).jpg",
-   "at": "2026-12-11T09:40:08+00:00"
-  },
-  "3a42e19507d6c758d704": {
-   "ok": true,
-   "why": "US Capitol dome, the Congress building where the Senate sits, against blue sky",
-   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
-   "at": "2026-12-11T10:14:59+00:00"
-  },
-  "138bde820b8cfa7f195b": {
-   "ok": false,
-   "why": "Generic blank vinyl LP with yellow label; no link to Temasek, Universal or Strait Music",
-   "file": "12in-Vinyl-LP-Record-Angle.jpg",
-   "at": "2026-12-11T10:15:23+00:00"
-  },
-  "9c378bd53a90f2a354ac": {
-   "ok": false,
-   "why": "A warped vinyl record in Nevada desert gravel; generic stand-in, not tied to Temasek, UMG or Strait Music.",
-   "file": "Pahrump, Nevada - Vinyl record left to melt in the sun.jpg",
-   "at": "2026-12-11T10:15:28+00:00"
-  },
-  "49b553c41faed383cd88": {
-   "ok": true,
-   "why": "Bank of England's own building facade in London, clearly shown in daylight.",
-   "file": "Bank of England Facade.jpg",
-   "at": "2026-12-11T10:15:50+00:00"
-  },
-  "b20ab15ca5c2da70d662": {
-   "ok": false,
-   "why": "Generic Yeouido skyline across the Han River; no named company's building or sign shown.",
-   "file": "November 2019 Yeouido 02.jpg",
-   "at": "2026-12-11T10:16:08+00:00"
-  },
-  "e1241a12c59695504d22": {
-   "ok": false,
-   "why": "Generic Seoul skyline across the Han River; no company, bank or insurer shown.",
-   "file": "Yeouido September 2021.jpg",
-   "at": "2026-12-11T10:16:13+00:00"
-  },
-  "2046ebc45ee8e7655dd0": {
-   "ok": false,
-   "why": "Generic Seoul skyline with river and trees; no company, building, or subject from the story.",
-   "file": "Skyline of Yeouido, a prominent finance district in Seoul.jpg",
-   "at": "2026-12-11T10:16:17+00:00"
-  },
-  "f5131eb5d7b18660aeba": {
-   "ok": false,
-   "why": "Passports of Spain, France, Israel and the US; story is about the UK.",
-   "file": "Four Different Passports.jpg",
-   "at": "2026-12-11T10:56:20+00:00"
-  },
   "7037379aacc7afa9edac": {
    "ok": false,
    "why": "Social media photo of a dubious 'Diplomatic Intelligence Service' passport booklet; unrelated to UK government or the hacking story.",
@@ -8999,6 +8933,72 @@
    "why": "Close portrait of a bearded man in white tee; file title identifies Kevin Durant, the story's subject.",
    "file": "Kevin Durant Day (36573174561) (cropped).jpg",
    "at": "2026-12-22T18:02:40+00:00"
+  },
+  "4381d575a901b09cbcaf": {
+   "ok": true,
+   "why": "30 Rockefeller Plaza, NBCUniversal's Comcast-owned headquarters tower, clearly framed between two buildings.",
+   "file": "30 Rockefeller Plaza viewed from 5th Avenue, August 29, 2024 (cropped).jpg",
+   "at": "2026-12-22T18:26:42+00:00"
+  },
+  "c6e9d53db3a9e3a63a3d": {
+   "ok": true,
+   "why": "Philadelphia street scene dominated by Comcast's glass tower, the headquarters of Comcast named in the story.",
+   "file": "Center City - Comcast Center (53587020610).jpg",
+   "at": "2026-12-22T18:26:56+00:00"
+  },
+  "6e07174941b4eea6a118": {
+   "ok": true,
+   "why": "Comcast Center skyscraper, Comcast's own headquarters building, shot from street level",
+   "file": "Comcast Center a.jpg",
+   "at": "2026-12-22T18:27:00+00:00"
+  },
+  "0114eb94fd08d3264967": {
+   "ok": true,
+   "why": "Comcast Center skyscraper, Comcast's own headquarters building, seen from below against sky.",
+   "file": "Comcast Center d.jpg",
+   "at": "2026-12-22T18:27:05+00:00"
+  },
+  "efd244a6fe4c8a2df746": {
+   "ok": true,
+   "why": "Comcast Center skyscraper, Comcast's own headquarters building, shot from below with reflected clouds",
+   "file": "Comcast Center b.jpg",
+   "at": "2026-12-22T18:27:10+00:00"
+  },
+  "11805c9f255d8d87f8e0": {
+   "ok": true,
+   "why": "Comcast Center skyscraper, Comcast's own headquarters building, seen from below with reflections.",
+   "file": "Comcast Center c.jpg",
+   "at": "2026-12-22T18:27:14+00:00"
+  },
+  "ca8bc681b5b5573841c7": {
+   "ok": true,
+   "why": "US Capitol west front at sunset; Congress is named in the story.",
+   "file": "West Front of Capitol Sunset (8365553030).jpg",
+   "at": "2026-12-22T18:31:42+00:00"
+  },
+  "d3ce23e92dd4761fd7a5": {
+   "ok": true,
+   "why": "American Red Cross national headquarters building in D.C., with red cross emblem on facade.",
+   "file": "American Red Cross National Headquarters.JPG",
+   "at": "2026-12-22T18:31:51+00:00"
+  },
+  "880724bbd93e5b05bb85": {
+   "ok": true,
+   "why": "American Red Cross national headquarters building in D.C., red cross visible on the pediment.",
+   "file": "American Red Cross National Headquarters (53844803298).jpg",
+   "at": "2026-12-22T18:31:54+00:00"
+  },
+  "8514e71d0a683067324c": {
+   "ok": true,
+   "why": "Official portrait of Trump (per file title), who is named in the story; close-up, clear.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-22T18:32:00+00:00"
+  },
+  "9fb0aa25a5e933c2bbe7": {
+   "ok": true,
+   "why": "Close portrait of Donald Trump per file title, named in the story via the Trump library.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-22T18:32:06+00:00"
   }
  },
  "days": {
@@ -9063,7 +9063,7 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 103,
+   "calls": 114,
    "refused": 37,
    "error": 1
   }

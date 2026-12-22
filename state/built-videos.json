@@ -1655,5 +1655,135 @@
     }
    ]
   }
+ },
+ "2026-12-22-1646-1": {
+  "file": "2026-12-22-1823-trial-2026-12-22-1646-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-22T18:36:35+00:00",
+  "design": "d-f05e1cb5ee",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 19.71,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.55,
+    "parts": {
+     "importance": 2.14,
+     "quotes": 1.0,
+     "complexity": 1.01,
+     "audience": 2.4
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+    "Photo: USCapitol, Public domain, via Wikimedia Commons",
+    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
+    "Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Benoît Prieur, CC0, via Wikimedia Commons",
+    "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons | Photo: USCapitol, Public domain, via Wikimedia Commons | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited | Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Benoît Prieur, CC0, via Wikimedia Commons | Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     3.06,
+     0
+    ],
+    [
+     3.06,
+     5.47,
+     1
+    ],
+    [
+     5.47,
+     8.75,
+     2
+    ],
+    [
+     8.75,
+     11.63,
+     7
+    ],
+    [
+     11.63,
+     14.67,
+     3
+    ],
+    [
+     14.67,
+     16.7,
+     4
+    ],
+    [
+     16.7,
+     19.71,
+     5
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic4.jpg",
+    "photo:pic0.jpg",
+    "photo:pic5.jpg",
+    "card:The Red Cross also says it has no mechanism to sell its D.C",
+    "photo:pic1.jpg",
+    "photo:pic2.jpg",
+    "photo:pic3.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "West Front of Capitol Sunset (8365553030).jpg",
+     "kind": "company",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "American Red Cross National Headquarters - 2026 (55266857493).jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "American Red Cross National Headquarters.JPG",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "American Red Cross National Headquarters (53844803298).jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    }
+   ]
+  }
  }
 }

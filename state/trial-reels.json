@@ -1967,7 +1967,7 @@
    "permalink": "https://www.instagram.com/reel/Dg-06lSB2X2/",
    "published": "2026-12-15T19:54:26+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-21T06:40:45+00:00"
+   "metrics_at": "2026-12-22T18:36:50+00:00"
   },
   {
    "id": "2026-12-16-0602-trial-2026-12-16-0106-1",
@@ -3260,7 +3260,7 @@
    "permalink": "https://www.instagram.com/reel/DhFyuGvh93B/",
    "published": "2026-12-18T12:49:56+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-20T19:44:53+00:00"
+   "metrics_at": "2026-12-22T18:36:50+00:00"
   },
   {
    "id": "2026-12-18-1433-trial-2026-12-16-2001-1",
@@ -4115,7 +4115,7 @@
    "permalink": "https://www.instagram.com/reel/DhLUYjIth1z/",
    "published": "2026-12-20T16:20:11+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-20T19:44:53+00:00"
+   "metrics_at": "2026-12-22T18:36:50+00:00"
   },
   {
    "id": "2026-12-20-1942-trial-2026-12-20-1739-2",
@@ -5063,7 +5063,92 @@
    "mode": "normal",
    "media_id": "17922591504264692",
    "permalink": "https://www.instagram.com/reel/DhQcm2ahf4j/",
-   "published": "2026-12-22T16:07:27+00:00"
+   "published": "2026-12-22T16:07:27+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-22T18:36:50+00:00"
+  },
+  {
+   "id": "2026-12-22-1823-trial-2026-12-22-1646-1",
+   "post": "2026-12-22-1646-1",
+   "built": "2026-12-22T18:23:03+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.55,
+    "parts": {
+     "importance": 2.14,
+     "quotes": 1.0,
+     "complexity": 1.01,
+     "audience": 2.4
+    },
+    "threshold": 3.5,
+    "left": 6,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Red Cross says it has no mechanism to sell its D.C. HQ to Trump library\n\nAmerican Red Cross · Politics\n\nThe group's chief executive says it was never consulted on the $25 million deal, and incoming congressional Democrats call the transaction illegal. Democrats, who are days from taking control of Congress, call the transaction illegal and vow to block it.\n\nReported by NPR; The New York Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-22-1646-1\nPhotos: Daniel Torok, Public domain, via Wikimedia Commons; USCapitol, Public domain, via Wikimedia Commons; Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons, edited; ajay_suresh, CC BY 4.0, via Wikimedia Commons, edited; Benoît Prieur, CC0, via Wikimedia Commons; ajay_suresh, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you work with the Red Cross or follow Congress.\n\n#americanredcross #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 19.71,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 19.71,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.06,
+      0
+     ],
+     [
+      3.06,
+      5.47,
+      1
+     ],
+     [
+      5.47,
+      8.75,
+      2
+     ],
+     [
+      8.75,
+      11.63,
+      7
+     ],
+     [
+      11.63,
+      14.67,
+      3
+     ],
+     [
+      14.67,
+      16.7,
+      4
+     ],
+     [
+      16.7,
+      19.71,
+      5
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic4.jpg",
+     "photo:pic0.jpg",
+     "photo:pic5.jpg",
+     "card:The Red Cross also says it has no mechanism to sell its D.C",
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "photo:pic3.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-22T18:36:50+00:00",
+   "mode": "normal",
+   "media_id": "18178011175510876",
+   "permalink": "https://www.instagram.com/reel/DhQtsb5zQp7/",
+   "published": "2026-12-22T18:36:50+00:00"
   }
  ],
  "set_aside": {
@@ -5100,7 +5185,8 @@
   "2026-12-21-0746-2": "2026-12-21T14:31:46+00:00",
   "2026-12-22-0301-2": "2026-12-22T10:53:03+00:00",
   "2026-12-21-2251-1": "2026-12-22T10:53:03+00:00",
-  "2026-12-21-2035-2": "2026-12-22T13:17:59+00:00"
+  "2026-12-21-2035-2": "2026-12-22T13:17:59+00:00",
+  "2026-12-22-1551-1": "2026-12-22T18:23:03+00:00"
  },
  "pending": null,
  "refused": {

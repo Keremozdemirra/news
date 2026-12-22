@@ -155,14 +155,14 @@
    "dry": 0
   },
   "2026-12-22": {
-   "calls": 15,
-   "pass": 15,
-   "fail": 0,
+   "calls": 17,
+   "pass": 16,
+   "fail": 1,
    "error": 0,
    "cached": 3,
    "deterministic": 0,
-   "cost_usd": 0.3564,
-   "seconds": 75.5,
+   "cost_usd": 0.4158,
+   "seconds": 90.6,
    "dry": 0
   }
  },
@@ -3356,6 +3356,34 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0203,
    "seconds": 4.4
+  },
+  "d2cb304ca572f1e5d6d3f86f": {
+   "key": "d2cb304ca572f1e5d6d3f86f",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "unsupported_claim",
+     "frame": "video frame1",
+     "detail": "The caption's 'From the filing' line gives Comcast revenue of $29.30 billion against $31.20 billion, dated Sep 30, 2026 and Oct 22, 2026. The headline, dek and report opening do not state these figures, and they have nothing to do with Robe"
+    }
+   ],
+   "at": "2026-12-22T18:31:18+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0313,
+   "seconds": 8.4
+  },
+  "d6390663f674d262fecb9739": {
+   "key": "d6390663f674d262fecb9739",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-22T18:36:27+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0281,
+   "seconds": 6.7
   }
  }
 }
