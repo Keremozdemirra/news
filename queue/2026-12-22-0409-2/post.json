@@ -99,7 +99,7 @@
   "risk class named allegation needs two newsrooms"
  ],
  "photo_truth": {
-  "at": "2026-12-22T04:20:47+00:00",
+  "at": "2026-12-22T04:31:12+00:00",
   "files": {
    "The dome of the United States Capitol building.jpg": {
     "file": "The dome of the United States Capitol building.jpg",
@@ -109,10 +109,10 @@
     "licence": "CC BY 4.0",
     "credit": "Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons",
     "sha1": "7fbcd378e66a974e7446afd6ccaba050215420b5",
-    "checked_at": "2026-12-22T04:20:47+00:00"
+    "checked_at": "2026-12-22T04:31:12+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 2
+ "reaudits": 3
 }
