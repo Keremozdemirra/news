@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T04:44:14+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T05:16:54+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T05:17:48+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,68 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T21:41:02+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T21:43:43+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/deutsche-telekom-to-bid-for-eu-support-for-bavarian-data-center",
-   "headline": "Deutsche Telekom and Bavaria to apply for EU funds for AI data center",
-   "claim": "H",
-   "text": "Deutsche Telekom and Bavaria to apply for EU funds for AI data center",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T10:05:03+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
-   "headline": "Japan's Supreme Court rejects former inmate's appeal for voting rights",
-   "claim": "H",
-   "text": "Japan's Supreme Court rejects former inmate's appeal for voting rights",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T10:05:03+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
-   "headline": "Jersey gain one-day international status",
-   "claim": "H",
-   "text": "Jersey gain one-day international status",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T10:06:17+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261221/p14#a261221p14",
-   "headline": "Nscale data center in West Virginia partly collapses before construction pause",
-   "claim": "C",
-   "text": "Nscale West Virginia data center partly collapses",
-   "why": "drops 'before construction pause' timing from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T10:45:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/thailand-uncovers-migrant-ransom-camps-on-southern-islands",
-   "headline": "Thailand rescues 240 migrants from island camps in trafficking probe",
-   "claim": "C",
-   "text": "Thailand rescues 240 migrants from island camps",
-   "why": "drops 'in trafficking probe' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T10:45:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/thailand-uncovers-migrant-ransom-camps-on-southern-islands",
-   "headline": "Thailand rescues 240 migrants from island camps in trafficking probe",
-   "claim": "S1",
-   "text": "Warrants have been issued for three Thai nationals.",
-   "why": "source says 'had been issued'; copy says 'have been issued'",
-   "verdict": "line dropped",
-   "at": "2026-12-21T10:45:22+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261221/p14#a261221p14",
-   "headline": "Nscale data center in West Virginia partly collapses before construction pause",
-   "claim": "H",
-   "text": "Nscale data center in West Virginia partly collapses before construction pause",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T10:45:22+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
    "headline": "Ukraine says strikes on Crimean Bridge halt rail traffic",
@@ -3744,6 +3685,67 @@
    "text": "Sovereign Trust Insurance records N5bn off-market block trade",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T21:04:49+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/22/trump-names-jarrod-agen-as-new-communications-director_6810764_4.html",
+   "headline": "Trump makes Jarrod Agen White House communications director",
+   "claim": "W",
+   "text": "The White House communications staff answers to a new director with an energy policy background.",
+   "why": "Reporting line and energy-policy background are not stated in sources.",
+   "verdict": "line dropped",
+   "at": "2026-12-22T21:41:02+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/22/trump-names-jarrod-agen-as-new-communications-director_6810764_4.html",
+   "headline": "Trump makes Jarrod Agen White House communications director",
+   "claim": "C",
+   "text": "Trump makes Jarrod Agen communications director",
+   "why": "Drops 'White House' from the title.",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T21:41:02+00:00"
+  },
+  {
+   "url": "https://mexiconewsdaily.com/business/volaris-viva-merger/",
+   "headline": "Mexico's antitrust regulator clears Volaris-Viva airline merger",
+   "claim": "H",
+   "text": "Mexico's antitrust regulator clears Volaris-Viva airline merger",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T21:41:02+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+   "headline": "FCC appeals court ruling in dispute",
+   "claim": "H",
+   "text": "The appeal concerns Disney's licence renewal and adds to a wider fight over press freedom in the US.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T21:41:02+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss",
+   "headline": "Rangers' St Johnstone ticket allocation cut by 1,250 after pyrotechnics",
+   "claim": "C",
+   "text": "Rangers' St Johnstone allocation cut by 1,250 tickets",
+   "why": "drops 'after pyrotechnics' cause from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T21:43:43+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+   "headline": "Manchester United consider January move for England striker Ivan Toney",
+   "claim": "H",
+   "text": "United are weighing Toney as one of several forwards they are studying while they decide how to strengthen the squad this winter.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T21:43:43+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss",
+   "headline": "Rangers' St Johnstone ticket allocation cut by 1,250 after pyrotechnics",
+   "claim": "H",
+   "text": "Rangers' St Johnstone ticket allocation cut by 1,250 after pyrotechnics",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T21:43:43+00:00"
   }
  ]
 }

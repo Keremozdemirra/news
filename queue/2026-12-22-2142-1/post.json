@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-22-2142-1",
+ "batch": "2026-12-22-2142",
+ "n": 1,
+ "created": "2026-12-22T21:42:50+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 31% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump makes Jarrod Agen White House communications director\n\nJarrod Agen · Politics\n\nJarrod Agen, executive director of the National Energy Dominance Council, replaces Steven Cheung, who quit earlier this month. Agen is 49 and a top adviser to Interior Secretary Doug Burgum.\n\nReported by Le Monde in English; Axios; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-22-2142-1\n\n#jarrodagen #whitehouse #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/22/trump-names-jarrod-agen-as-new-communications-director_6810764_4.html"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
+  "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director",
+  "https://www.lemonde.fr/en/international/article/2026/12/22/trump-names-jarrod-agen-as-new-communications-director_6810764_4.html"
+ ],
+ "headlines": [
+  "Trump makes Jarrod Agen White House communications director"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.433,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Jarrod Agen",
+ "person_role": "American White House official, National Energy Dominance Council executive director",
+ "image_query": "White House",
+ "orgs": [
+  "White House",
+  "National Energy Dominance Council"
+ ],
+ "venue": "White House",
+ "logo_names": [],
+ "dek": "Jarrod Agen, executive director of the National Energy Dominance Council, replaces Steven Cheung, who quit earlier this month.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Agen is 49 and a top adviser to Interior Secretary Doug Burgum. Burgum chairs the council, which Axios describes as a core interest of the president. The communications director job focuses on long-term strategy. Cheung is known as a pugnacious loyalist. He is the latest of several White House staff members to leave since Republicans lost the midterm elections.",
+ "supported": "920c2b17691e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "Axios",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-22T18:32:43+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-22T20:57:10+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-22T21:12:02+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 8,
+    "s": "49",
+    "quote": "… 49 …",
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/22/trump-names-jarrod-agen-as-new-communications-director_6810764_4.html",
+  "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
+  "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T21:42:50+00:00",
+ "story": ""
+}

@@ -1,47 +1,5 @@
 {
  "cache": {
-  "afffff4c781b4130ef08": {
-   "ok": false,
-   "why": "Generic Bangkok skyline along the Chao Phraya River; no AWR property or company link visible.",
-   "file": "Chao Phraya River and Bangkok skyline (252).jpg",
-   "at": "2026-12-11T11:35:12+00:00"
-  },
-  "bebf5f67997f63e2034c": {
-   "ok": true,
-   "why": "National Bank of Ukraine's own building in Kyiv, with a street crowd in front.",
-   "file": "National Bank of Ukraine Building (Kiev) , 8-12-2013.JPG",
-   "at": "2026-12-11T12:06:16+00:00"
-  },
-  "4d7e92f43bddf4a46998": {
-   "ok": true,
-   "why": "S-Oil's own headquarters tower in Seoul, with the company's Korean sign near the top.",
-   "file": "S-oil Company.jpg",
-   "at": "2026-12-11T12:06:24+00:00"
-  },
-  "df35be5c483275e9a3af": {
-   "ok": false,
-   "why": "Glass of beer in a brewery hall; no clear link to hemp THC drinks ban.",
-   "file": "Hemp-beer 2022 amandine-andre.jpg",
-   "at": "2026-12-11T12:06:33+00:00"
-  },
-  "a7ae659cbb0bd9e67619": {
-   "ok": false,
-   "why": "Close-up of frayed plant fibres among grass; unclear subject, doesn't show THC products or drinks.",
-   "file": "Hemp fiber.jpg",
-   "at": "2026-12-11T12:06:37+00:00"
-  },
-  "ee8c7a084a8fdc6a6c9b": {
-   "ok": false,
-   "why": "Old black-and-white archival botanical drawing of a cannabis plant, on current news.",
-   "file": "Cannabis Indica, Indian hemp. Wellcome L0007336.jpg",
-   "at": "2026-12-11T12:06:42+00:00"
-  },
-  "fe7b529a7241f06b38db": {
-   "ok": true,
-   "why": "Airbnb's headquarters atrium in San Francisco, the company's own building, per file title.",
-   "file": "Airbnb HQ (39902444911).jpg",
-   "at": "2026-12-11T12:40:21+00:00"
-  },
   "181330d84b09829524a9": {
    "ok": false,
    "why": "Aerial view of Sofia streets with the EC delegation building; a local office, not the institutions.",
@@ -8999,6 +8957,48 @@
    "why": "Portrait of Zelensky, named in story per file title, in dark embroidered shirt, clear and sharp.",
    "file": "New Year's Eve from President of Ukraine Volodymyr Zelensky (31-12-2025) (cropped).jpg",
    "at": "2026-12-22T21:04:55+00:00"
+  },
+  "cdf6cef10029925554f0": {
+   "ok": false,
+   "why": "Architectural rendering of a planned ballroom building, not a person; a rendering on current news.",
+   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+   "at": "2026-12-22T21:41:07+00:00"
+  },
+  "8939ffb6eecdeca6aced": {
+   "ok": true,
+   "why": "Official 2025 presidential portrait of Donald Trump, the named subject of the story, in suit and red tie.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-22T21:41:27+00:00"
+  },
+  "6e021c460222396c3810": {
+   "ok": false,
+   "why": "Bronze Disney Legends plaques with handprints of individuals not named in the story; a plaque detail.",
+   "file": "Disney Legends Plaza - Walt Disney Studios (Burbank).jpg",
+   "at": "2026-12-22T21:41:41+00:00"
+  },
+  "c80d971ac42848f1a928": {
+   "ok": true,
+   "why": "The FCC's own headquarters building in Washington, D.C., clearly shown from street level.",
+   "file": "FCC HQ.jpg",
+   "at": "2026-12-22T21:41:44+00:00"
+  },
+  "399b5484b4b6183aede6": {
+   "ok": true,
+   "why": "Sign reading International Criminal Court with its logo, outside the ICC's own premises.",
+   "file": "ICC - The International Criminal Court - The Hague.jpg",
+   "at": "2026-12-22T21:42:41+00:00"
+  },
+  "511d2d262b9c0f220a48": {
+   "ok": false,
+   "why": "Statue of ex-player Kevin Beattie, who is not in the story; no clear view of the ground.",
+   "file": "Kevin Beattie; Portman Road Stadium; Ipswich - 54744514583.jpg",
+   "at": "2026-12-22T21:43:51+00:00"
+  },
+  "5761f1648dc7e1b013f2": {
+   "ok": true,
+   "why": "United Trinity statue outside Old Trafford, Manchester United's ground, matching the club in the story",
+   "file": "Outside Old Trafford (51398555412).jpg",
+   "at": "2026-12-22T21:44:08+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 132,
-   "refused": 39,
+   "calls": 139,
+   "refused": 42,
    "error": 2
   }
  }

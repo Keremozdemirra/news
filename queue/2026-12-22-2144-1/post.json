@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-22-2144-1",
+ "batch": "2026-12-22-2144",
+ "n": 1,
+ "created": "2026-12-22T21:44:27+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ipswich in talks with England assistant Anthony Barry as manager\n\nIpswich Town, Anthony Barry · Sport\n\nAnthony Barry, Thomas Tuchel's assistant with England, would replace Gary O'Neil, sacked Sunday after a 4-0 loss at Brighton. Barry is 40, and the job would be his first senior managerial role.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-22-2144-1\n\nSend this on if you follow Ipswich or the England set-up.\n\n#ipswichtown #barry #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager"
+ ],
+ "headlines": [
+  "Ipswich in talks with England assistant Anthony Barry as manager"
+ ],
+ "cover": "Ipswich in talks with Anthony Barry to be manager",
+ "share_for": "if you follow Ipswich or the England set-up",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.064,
+ "figure": "",
+ "company": "Ipswich Town",
+ "ticker": null,
+ "person": "Anthony Barry",
+ "person_role": "English football coach, England men's team assistant manager",
+ "image_query": "Portman Road",
+ "orgs": [],
+ "venue": "Portman Road",
+ "logo_names": [],
+ "dek": "Anthony Barry, Thomas Tuchel's assistant with England, would replace Gary O'Neil, sacked Sunday after a 4-0 loss at Brighton.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Talks between Ipswich, Barry and the Football Association are understood to be ongoing. Barry is 40, and the job would be his first senior managerial role. Ipswich want to salvage a faltering Premier League season.",
+ "supported": "3db4e27acf3c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-22T20:19:51+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-22T20:58:10+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 97,
+    "s": "40",
+    "quote": "… and the Football Association to rubber-stamp the 40-year-old’s first senior managerial role.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+  "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T21:44:27+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
