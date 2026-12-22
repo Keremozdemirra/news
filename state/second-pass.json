@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T00:58:44+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T00:59:52+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T01:31:51+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,68 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T17:59:57+00:00",
+   "checked": 8,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T18:02:28+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
-   "headline": "UK influencers pressed to attract older fans before social media ban",
-   "claim": "H",
-   "text": "UK influencers pressed to attract older fans before social media ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T07:45:22+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/consumer-affairs/dozens-of-qantas-flights-cancelled-as-dispute-with-pilots-disrupts-christmas-travel-20261221-p61nwi.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Qantas cancels dozens of flights",
-   "claim": "H",
-   "text": "Pilots who fly the airline's Airbus A220 jets began a seven-day work ban on Sunday, which is disrupting Christmas travel.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T07:45:22+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/boj-raise-rates-20-next-year-then-pause-ex-central-bank-policymaker-says-6729211",
-   "headline": "Former Bank of Japan policymaker says rates will reach 2.0% next year",
-   "claim": "C",
-   "text": "Ex-BOJ policymaker says rates hit 2.0% next year",
-   "why": "copy states as done what source forecasts",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T08:20:22+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
-   "headline": "Influencers court older fans before UK bans under-16s from social media",
-   "claim": "C",
-   "text": "Influencers court older fans before UK under-16 ban",
-   "why": "drops 'social media' scope from the ban",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T08:20:22+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
-   "headline": "Oil rises as Middle East attacks add supply uncertainty",
-   "claim": "H",
-   "text": "Oil rises as Middle East attacks add supply uncertainty",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T08:20:22+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/lawyers-for-south-koreas-top-judge-call-impeachment-unconstitutional",
-   "headline": "Lawyers for South Korea's Jo Hee-de say impeachment is unconstitutional",
-   "claim": "H",
-   "text": "Lawyers for South Korea's Jo Hee-de say impeachment is unconstitutional",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T08:20:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/colombia-approves-sweeping-fiscal-overhaul-to-rein-in-deficit",
-   "headline": "Colombia's Congress passes fiscal overhaul that raises taxes",
-   "claim": "H",
-   "text": "Colombia's Congress passes fiscal overhaul that raises taxes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T08:20:22+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/boj-raise-rates-20-next-year-then-pause-ex-central-bank-policymaker-says-6729211",
    "headline": "Former Bank of Japan policymaker says rates will reach 2.0% next year",
@@ -3737,6 +3678,68 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-22T17:26:58+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
+   "headline": "Albanian PM Edi Rama accuses Farage of lazy scapegoating over visas",
+   "claim": "S1",
+   "text": "The sources criticized the king and Sir Clive Alderton over a palace statement that implicitly challenged Burnham's plan for Lords reform.",
+   "why": "Different event from headline: palace briefing, not Albania-Farage visas",
+   "verdict": "line dropped",
+   "at": "2026-12-22T17:59:57+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/jensen-huang-nvidia-emergency-succession-plan-hit-by-bus-2026-12",
+   "headline": "Jensen Huang says Nvidia has an emergency succession plan",
+   "claim": "W",
+   "text": "Nvidia's shareholders and employees now have a plan for running the company if its CEO is suddenly absent.",
+   "why": "Plan is the company's; shareholders and employees not mentioned",
+   "verdict": "line dropped",
+   "at": "2026-12-22T17:59:57+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/economy/blow-for-milei-as-senate-session-on-us-trade-deal-fails-to-get-going.phtml",
+   "headline": "Argentina's Senate session on US trade deal fails to start",
+   "claim": "C",
+   "text": "Argentina's Senate trade deal session fails to start",
+   "why": "Drops 'US', leaving the trade deal's partner unidentified",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T17:59:57+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/22/senegal-president-welcomes-2-billion-imf-bailout-loan/",
+   "headline": "Senegal President Bassirou Diomaye Faye welcomes $2 billion IMF loan",
+   "claim": "H",
+   "text": "Faye praised the fund's approval of the loan on Tuesday while political opponents sharply criticize the programme behind it.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T17:59:57+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+   "headline": "Nigeria closes some Niger border crossings after expulsions of Arabs",
+   "claim": "H",
+   "text": "Nigeria is in talks with Chad about relocating nearly 13,000 Arab migrants, after Niger's military government expelled nomads across the frontier.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T17:59:57+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/economy/blow-for-milei-as-senate-session-on-us-trade-deal-fails-to-get-going.phtml",
+   "headline": "Argentina's Senate session on US trade deal fails to start",
+   "claim": "H",
+   "text": "Argentina's Senate session on US trade deal fails to start",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T17:59:57+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
+   "headline": "Durant says Nike ended his lifetime deal over youth league stake",
+   "claim": "H",
+   "text": "The Rockets star said the shoe company cut ties Monday, three years into the deal, over his backing of a youth league that competes with Nike's.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T18:02:28+00:00"
   }
  ]
 }

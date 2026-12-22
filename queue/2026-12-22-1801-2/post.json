@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-22-1801-2",
+ "batch": "2026-12-22-1801",
+ "n": 2,
+ "created": "2026-12-22T18:01:49+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Marine One on the South Lawn of the White House.jpg",
+   "credit": "Photo: Dan McCue, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Dan McCue",
+    "licence": "CC BY 4.0",
+    "file": "Marine One on the South Lawn of the White House.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Marine_One_on_the_South_Lawn_of_the_White_House.jpg",
+    "title": "Marine One on the South Lawn of the White House",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "White House AI task force says US laws already protect Americans\n\nA Tuesday memo from the task force says AI developers are responsible for harms their products cause. The legal memorandum was written to document protections that already cover consumers.\n\nReported by CNA.\nFull article and sources: boardread.news/s/2026-12-22-1801-2\n\nSend this on if you build AI products or regulate them.\n\n#whitehouse #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOT0lVRkJjaUh1RmZxZlFqNlBQZnVZZkpreFVDWWhZSzJqV3FxZHBOZzgxSV90azZvZU1BcDNZMTFPaGlZS0ZaWndEUVZpUUhHOUVTTks5ZDV5MU9oaU5FMGRhQTU3Y1AzMV9vTFVzbm9xc2FONU51QzVoMEZUdWRjU0RKRmxWdThLWXhPdTB0WjJlSmkwUEFXUi1FZWRTdmVUZVNtaXI2Mi1ZVVFhRmJTb1hsVjhQYkxxVVNGT0pCdlU0bzc0eks0Qzl5azE4cjR4d0NreEFaY3I0a19SQmZ5WDdHdUNmNVls?oc=5",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5",
+  "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231"
+ ],
+ "headlines": [
+  "White House AI task force says US laws already protect Americans"
+ ],
+ "share_for": "if you build AI products or regulate them",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Marine One on the South Lawn of the White House.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Marine One on the South Lawn of the White House.jpg",
+ "score": 9.155,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "White House"
+ ],
+ "venue": "White House",
+ "logo_names": [],
+ "dek": "A Tuesday memo from the task force says AI developers are responsible for harms their products cause.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The legal memorandum was written to document protections that already cover consumers.",
+ "supported": "ecb4aa794069",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "U.S. News & World Report",
+   "2026-12-22T12:17:52+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-22T13:58:00+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-22T15:45:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231"
+ ],
+ "credit": "Photo: Dan McCue, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Marine One on the South Lawn of the White House.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Dan McCue",
+  "licence": "CC BY 4.0",
+  "file": "Marine One on the South Lawn of the White House.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Marine_One_on_the_South_Lawn_of_the_White_House.jpg",
+  "title": "Marine One on the South Lawn of the White House",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-22T18:01:49+00:00",
+ "story": "",
+ "qa": {
+  "key": "b19544601164397f2fce13c4",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-22T18:03:05+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0203,
+  "attempts": 1,
+  "dry": false
+ }
+}

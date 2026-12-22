@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-22-1802-1",
+ "batch": "2026-12-22-1802",
+ "n": 1,
+ "created": "2026-12-22T18:03:05+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Durant says Nike ended his lifetime deal over youth league stake\n\nNike, Kevin Durant · Sport\n\nThe Rockets star said the shoe company cut ties Monday, three years into the deal, over his backing of a youth league that competes with Nike's. LeBron James is an investor in the league, and his representative says nothing has changed between James and Nike.\n\nReported by CBS Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-22-1802-1\n\nSend this on if you follow Kevin Durant or youth basketball.\n\n#nike #kevindurant #dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
+  "https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league"
+ ],
+ "headlines": [
+  "Durant says Nike ended his lifetime deal over youth league stake"
+ ],
+ "cover": "Durant says Nike ended lifetime deal over league stake",
+ "share_for": "if you follow Kevin Durant or youth basketball",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Kevin Durant Day (36573174561) (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Kevin Durant Day (36573174561) (cropped).jpg",
+ "score": 8.138,
+ "figure": "",
+ "company": "Nike",
+ "ticker": null,
+ "person": "Kevin Durant",
+ "person_role": "American basketball player, Houston Rockets forward",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Rockets star said the shoe company cut ties Monday, three years into the deal, over his backing of a youth league that competes with Nike's.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Durant was one of three players Nike signed for life. Nike had worked with the NBA's fifth all-time scorer for nearly two decades. LeBron James is an investor in the league, and his representative says nothing has changed between James and Nike.",
+ "supported": "ed578e2354f6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-22T12:45:06+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-22T17:45:41+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
+  "https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league"
+ ],
+ "credit": "Photo: Maryland GovPics, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Kevin Durant Day (36573174561) (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Maryland GovPics",
+  "licence": "CC BY 2.0",
+  "file": "Kevin Durant Day (36573174561) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kevin_Durant_Day_%2836573174561%29_%28cropped%29.jpg",
+  "title": "Kevin Durant Day (36573174561) (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-22T18:03:05+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

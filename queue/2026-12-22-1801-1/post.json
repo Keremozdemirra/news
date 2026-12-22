@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-22-1801-1",
+ "batch": "2026-12-22-1801",
+ "n": 1,
+ "created": "2026-12-22T18:01:28+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Moonshot AI launches Kimi K3.2 Flash, its first small model\n\nMoonshot AI · AI\n\nBeijing Moonshot AI Technology designed the model for speed and cost on tasks like summarization and document processing. Moonshot plans to charge $0.30 per million input tokens.\n\nReported by SiliconANGLE; The Decoder.\nFull article and sources: boardread.news/s/2026-12-22-1801-1\n\nSend this on if you buy AI models or build on them.\n\n#moonshotai #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/"
+ ],
+ "links": [
+  "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+  "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/"
+ ],
+ "headlines": [
+  "Moonshot AI launches Kimi K3.2 Flash, its first small model"
+ ],
+ "cover": "Moonshot launches Kimi K3.2 Flash, first small model",
+ "share_for": "if you buy AI models or build on them",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.279,
+ "figure": "",
+ "company": "Moonshot AI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Moonshot AI"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Beijing Moonshot AI Technology designed the model for speed and cost on tasks like summarization and document processing.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Moonshot plans to charge $0.30 per million input tokens. Flash models across the industry suit high-volume work such as information extraction and classification.",
+ "supported": "e3e62e40180d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "SiliconANGLE",
+  "The Decoder"
+ ],
+ "coverage": [
+  [
+   "The Decoder",
+   "2026-12-22T14:12:59+00:00"
+  ],
+  [
+   "SiliconANGLE",
+   "2026-12-22T16:45:34+00:00"
+  ]
+ ],
+ "consequence": "Customers using Flash for tasks pay for many output tokens, which cuts into its low input price.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 25,
+    "s": "$0.30",
+    "quote": "Moonshot plans to charge just $0.30 per million input tokens …",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+  "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T18:01:28+00:00",
+ "story": ""
+}

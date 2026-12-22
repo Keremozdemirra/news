@@ -19,16 +19,6 @@
   "n": 1,
   "why": "repeats recent headline R40"
  },
- "https://www.channelnewsasia.com/business/ai-poses-harder-predict-risks-insurers-in-2027-6729706": {
-  "at": "2026-12-21T17:46:06+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bbc.co.uk/sport/darts/articles/ckgjjvq7pq44o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-21T17:48:36+00:00",
-  "n": 2,
-  "why": "headline: title case headline, not relevant to the audience"
- },
  "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": {
   "at": "2026-12-21T18:20:54+00:00",
   "n": 2,
@@ -278,5 +268,10 @@
   "at": "2026-12-22T17:27:28+00:00",
   "n": 1,
   "why": "repeats recent headline R10"
+ },
+ "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": {
+  "at": "2026-12-22T18:01:00+00:00",
+  "n": 3,
+  "why": "repeats recent headline R79"
  }
 }

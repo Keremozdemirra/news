@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-22-1801-3",
+ "batch": "2026-12-22-1801",
+ "n": 3,
+ "created": "2026-12-22T18:01:56+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "France reopens its consulate in Benghazi after 42 years\n\nKhalifa Haftar · World\n\nFrance reopened its consulate general on Sunday in Benghazi, seat of the eastern administration backed by commander Khalifa Haftar. The relationship broke down after the Libyan National Army launched a surprise offensive on Tripoli.\n\nReported by Le Monde in English; Africanews.\nFull article and sources: boardread.news/s/2026-12-22-1801-3\n\n#haftar #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/22/france-reopens-its-consulate-in-benghazi-seeking-to-regain-influence-in-eastern-libya_6810758_124.html"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/21/france-reopens-its-consulate-in-libyas-benghazi-after-42-years/",
+  "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/22/france-reopens-its-consulate-in-benghazi-seeking-to-regain-influence-in-eastern-libya_6810758_124.html"
+ ],
+ "headlines": [
+  "France reopens its consulate in Benghazi after 42 years"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.083,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Khalifa Haftar",
+ "person_role": "Libyan military commander, Libyan National Army",
+ "image_query": "Benghazi",
+ "orgs": [
+  "Libyan National Army"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "France reopened its consulate general on Sunday in Benghazi, seat of the eastern administration backed by commander Khalifa Haftar.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Paris is renewing its rapprochement with Haftar's camp. The relationship broke down after the Libyan National Army launched a surprise offensive on Tripoli.",
+ "supported": "1476eb77bd25",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "Africanews"
+ ],
+ "coverage": [
+  [
+   "Africanews",
+   "2026-12-21T07:36:24+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-22T17:25:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 47,
+    "s": "42",
+    "quote": "France reopens its consulate in Libya's Benghazi after 42 years.",
+    "outlet": "Africanews",
+    "url": "http://www.africanews.com/2026/12/21/france-reopens-its-consulate-in-libyas-benghazi-after-42-years/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/22/france-reopens-its-consulate-in-benghazi-seeking-to-regain-influence-in-eastern-libya_6810758_124.html",
+  "http://www.africanews.com/2026/12/21/france-reopens-its-consulate-in-libyas-benghazi-after-42-years/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T18:01:56+00:00",
+ "story": ""
+}
