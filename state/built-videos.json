@@ -1159,14 +1159,14 @@
   }
  },
  "2026-12-22-0603-3": {
-  "file": "2026-12-22-0833-trial-2026-12-22-0603-3/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-22T08:38:22+00:00",
-  "design": "d-a1a0f7a4d4",
+  "file": "2026-12-22-1317-short-2026-12-22-0603-3/short.mp4",
+  "lane": "short",
+  "at": "2026-12-22T13:17:43+00:00",
+  "design": "d-f05e1cb5ee",
   "info": {
    "structure": "story",
    "layout": "newsshort",
-   "seconds": 16.44,
+   "seconds": 16.47,
    "narrated": true,
    "voice": "CpGtoGY8SdJ5zkY4HAjX",
    "voice_plan": {
@@ -1176,8 +1176,8 @@
      "audience": 1.6,
      "pictures": -2.5
     },
-    "threshold": 7.5,
-    "left": 11,
+    "threshold": 13.5,
+    "left": 8,
     "late": false,
     "voiced": true,
     "rank": null,
@@ -1190,22 +1190,22 @@
    "beats": [
     [
      0.0,
-     4.66,
+     4.56,
      0
     ],
     [
-     4.66,
-     7.99,
+     4.56,
+     7.94,
      3
     ],
     [
-     7.99,
-     11.92,
+     7.94,
+     12.3,
      0
     ],
     [
-     11.92,
-     16.44,
+     12.3,
+     16.47,
      4
     ]
    ],
@@ -1213,7 +1213,7 @@
     "photo:pic0.jpg",
     "card:The Security Council made that recommendation on Monday",
     "photo:pic0.jpg",
-    "card:Successor to take the job. She would serve in the role from January first"
+    "card:She would serve in the role from January first"
    ],
    "silent_build": false,
    "footage_seconds": 0,

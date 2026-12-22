@@ -1,11 +1,5 @@
 {
  "cache": {
-  "5f3d9824a7ea736d39e6": {
-   "ok": false,
-   "why": "Generic electronics store interior with phones on display, a German MediaMarkt; unrelated to Paragon, Apple or Thailand.",
-   "file": "Smartphones - MediaMarkt - HUMA Einkaufspark 2025 - 01.jpg",
-   "at": "2026-12-11T04:16:14+00:00"
-  },
   "b6f4f4011d6700ee9bac": {
    "ok": true,
    "why": "US Capitol dome with American flag; the House's own building, matching the story's institution.",
@@ -8999,6 +8993,12 @@
    "why": "Generic Colombo skyline across water; doesn't illustrate visa overstays or tourism crackdown.",
    "file": "Colombo skyline 2024.jpg",
    "at": "2026-12-22T12:58:25+00:00"
+  },
+  "1d99adc60cbbf76201e1": {
+   "ok": false,
+   "why": "Aerial view of Midtown Manhattan; UN building is a tiny, indistinct part, effectively a generic skyline.",
+   "file": "ISS043-E-241995 - View of New York City - Midtown Manhattan - United Nations Headquarters - Roosevelt Island - Central Park (The MET, Jacqueline Kennedy Onassis Reservoir) - Harlem - Morningside Park (cropped).jpg",
+   "at": "2026-12-22T13:14:20+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 75,
-   "refused": 30,
+   "calls": 76,
+   "refused": 31,
    "error": 0
   }
  }
