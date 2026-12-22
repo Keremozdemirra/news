@@ -218,5 +218,15 @@
   "at": "2026-12-22T22:20:40+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html": {
+  "at": "2026-12-22T22:54:32+00:00",
+  "n": 2,
+  "why": "repeats recent headline R26"
+ },
+ "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/": {
+  "at": "2026-12-22T22:54:32+00:00",
+  "n": 1,
+  "why": "repeats recent headline R23"
  }
 }

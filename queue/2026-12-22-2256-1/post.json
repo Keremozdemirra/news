@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-22-2256-1",
+ "batch": "2026-12-22-2256",
+ "n": 1,
+ "created": "2026-12-22T22:56:11+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NBA board votes unanimously to give Las Vegas a team\n\nNBA · Sport\n\nThe NBA awards its 31st team to Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie. The NBA board of governors approved the award in a unanimous vote.\n\nEarlier on BoardRead: BoardRead's 4th report on NBA in seven days. On 12 Dec: Adam Silver says NBA governors meet next week on expansion.\n\nReported by CBS Sports; ESPN.\nFull article and sources: boardread.news/s/2026-12-22-2256-1\n\nSend this on if you follow the NBA in Las Vegas or Seattle.\n\n#nba #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-draft-roster-fees/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-draft-roster-fees/",
+  "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-winners-losers/",
+  "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team"
+ ],
+ "headlines": [
+  "NBA board votes unanimously to give Las Vegas a team"
+ ],
+ "share_for": "if you follow the NBA in Las Vegas or Seattle",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.635,
+ "figure": "",
+ "company": "NBA",
+ "ticker": null,
+ "person": "",
+ "person_role": "American Walmart heiress, NBA expansion team co-owner",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The NBA awards its 31st team to Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The NBA board of governors approved the award in a unanimous vote.",
+ "supported": "25ab062e3d86",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-22T22:31:53+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-22T22:38:35+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-12-0343-2/",
+  "ref": "2026-12-12-0343-2",
+  "text": "BoardRead's 4th report on NBA in seven days. On 12 Dec: Adam Silver says NBA governors meet next week on expansion."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-draft-roster-fees/",
+  "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-winners-losers/",
+  "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-22T22:56:11+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T08:16:56+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T08:17:22+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T08:52:33+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,43 +1187,21 @@
    "checked": 2,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T22:54:32+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T22:55:33+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-   "headline": "Trabzonspor agree to buy Richarlison from Tottenham for about £10m",
-   "claim": "H",
-   "text": "Trabzonspor agree to buy Richarlison from Tottenham for about £10m",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T11:26:03+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
-   "headline": "Jersey gain one-day international status, nearer the 2027 World Cup",
-   "claim": "H",
-   "text": "Jersey gain one-day international status, nearer the 2027 World Cup",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T11:26:03+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-   "headline": "Ukraine says strikes on Crimean Bridge halted rail traffic",
-   "claim": "S1",
-   "text": "Officials suspended services across the bridge to inspect it for damage.",
-   "why": "Source says services were suspended, not that officials suspended them",
-   "verdict": "line dropped",
-   "at": "2026-12-21T11:54:17+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/chip-smuggler-helps-doj-commerce-megaspeed-nvidia-china-investigations-2026-12",
-   "headline": "Fixer who faked a server warehouse helps DOJ in Nvidia chip probe",
-   "claim": "H",
-   "text": "Ting-Wei Sun admitted in a closed September hearing that he used a hair dryer and a crew to stage the fake setup for Commerce inspectors.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T11:54:17+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low",
    "headline": "Russia's crude oil output falls to lowest level in 23 years",
@@ -3751,6 +3717,39 @@
    "text": "NBA approves Las Vegas as its 31st team",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T22:20:40+00:00"
+  },
+  {
+   "url": "https://businessday.ng/politics/article/inec-completes-11-of-14-statutory-tasks-as-eu-deploys-2027-election-experts/",
+   "headline": "Nigeria's INEC says it has finished 11 of 14 tasks for 2027 vote",
+   "claim": "H",
+   "text": "Nigeria's INEC says it has finished 11 of 14 tasks for 2027 vote",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T22:54:32+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "headline": "Strikes on bridges rise in Russia and Ukraine before Christmas ceasefire",
+   "claim": "H",
+   "text": "Strikes on bridges rise in Russia and Ukraine before Christmas ceasefire",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T22:54:32+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50858801/nfl-puts-ravens-rashod-bateman-commissioner-exempt-list",
+   "headline": "NFL places Ravens receiver Rashod Bateman on commissioner exempt list",
+   "claim": "H",
+   "text": "NFL places Ravens receiver Rashod Bateman on commissioner exempt list",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T22:55:33+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50858296/super-bowl-farfetched-chiefs-vet-says-loss-pats",
+   "headline": "Chris Jones says Chiefs' Super Bowl hopes are far-fetched now",
+   "claim": "H",
+   "text": "The Chiefs defensive tackle spoke after another close late loss, their third defeat in four games.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T22:55:33+00:00"
   }
  ]
 }
