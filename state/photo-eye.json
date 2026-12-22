@@ -1,17 +1,5 @@
 {
  "cache": {
-  "857b3325e12452b242bd": {
-   "ok": true,
-   "why": "The U.S. Capitol dome, home of Congress, where the resolution was proposed; the story's named institution.",
-   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
-   "at": "2026-12-11T06:22:47+00:00"
-  },
-  "934870d1d5ce687f7676": {
-   "ok": true,
-   "why": "US Capitol dome with American flag; the institution's own building, matching Congress story.",
-   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
-   "at": "2026-12-11T06:22:53+00:00"
-  },
   "f7532f6b307fe12117e3": {
    "ok": true,
    "why": "West front of the U.S. Capitol at sunset, the institution where Congress sits.",
@@ -8999,6 +8987,18 @@
    "why": "Aerial view of Meta's (Facebook's) Menlo Park campus buildings, the company's own headquarters.",
    "file": "Facebook Campus, Menlo Park, CA.jpg",
    "at": "2026-12-22T16:16:23+00:00"
+  },
+  "ef3d89b71af473e6cc3f": {
+   "ok": true,
+   "why": "American Red Cross National Headquarters building in Washington, D.C., with red cross on pediment",
+   "file": "American Red Cross National Headquarters - 2026 (55266857493).jpg",
+   "at": "2026-12-22T16:45:22+00:00"
+  },
+  "d51e52283a39c46f35c5": {
+   "ok": true,
+   "why": "Old Senate Chamber interior with desks and red drapes; the U.S. Senate's own building.",
+   "file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
+   "at": "2026-12-22T16:45:57+00:00"
   }
  },
  "days": {
@@ -9063,7 +9063,7 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 91,
+   "calls": 93,
    "refused": 34,
    "error": 0
   }

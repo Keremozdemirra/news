@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-22-1646-1",
+ "batch": "2026-12-22-1646",
+ "n": 1,
+ "created": "2026-12-22T16:46:18+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "American Red Cross National Headquarters - 2026 (55266857493).jpg",
+   "credit": "Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "ajay_suresh",
+    "licence": "CC BY 4.0",
+    "file": "American Red Cross National Headquarters - 2026 (55266857493).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_National_Headquarters_-_2026_%2855266857493%29.jpg",
+    "title": "American Red Cross National Headquarters - 2026 (55266857493)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Red Cross says it has no mechanism to sell its D.C. HQ to Trump library\n\nAmerican Red Cross · Politics\n\nThe group's chief executive says it was never consulted on the $25 million deal, and incoming congressional Democrats call the transaction illegal. Democrats, who are days from taking control of Congress, call the transaction illegal and vow to block it.\n\nReported by NPR; The New York Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-22-1646-1\n\nSend this on if you work with the Red Cross or follow Congress.\n\n#americanredcross #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold",
+  "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+  "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html"
+ ],
+ "headlines": [
+  "Red Cross says it has no mechanism to sell its D.C. HQ to Trump library"
+ ],
+ "cover": "Red Cross says no mechanism for Trump HQ sale",
+ "share_for": "if you work with the Red Cross or follow Congress",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "American Red Cross National Headquarters - 2026 (55266857493).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "American Red Cross National Headquarters - 2026 (55266857493).jpg",
+ "score": 8.855,
+ "figure": "$25M",
+ "company": "American Red Cross",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "American Red Cross National Headquarters",
+ "orgs": [
+  "American Red Cross",
+  "White House",
+  "Trump library foundation"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The group's chief executive says it was never consulted on the $25 million deal, and incoming congressional Democrats call the transaction illegal.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Democrats, who are days from taking control of Congress, call the transaction illegal and vow to block it.",
+ "supported": "76e2a8cf43af",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "NPR",
+  "The New York Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-22T08:50:54+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-22T13:36:40+00:00"
+  ],
+  [
+   "NPR",
+   "2026-12-22T15:48:40+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 63,
+    "s": "$25 million",
+    "quote": "… building would be sold to the Trump library foundation for $25 million.",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+  "https://www.bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold",
+  "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html"
+ ],
+ "credit": "Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "American Red Cross National Headquarters - 2026 (55266857493).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "ajay_suresh",
+  "licence": "CC BY 4.0",
+  "file": "American Red Cross National Headquarters - 2026 (55266857493).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_National_Headquarters_-_2026_%2855266857493%29.jpg",
+  "title": "American Red Cross National Headquarters - 2026 (55266857493)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-22T16:46:18+00:00",
+ "story": "",
+ "qa": {
+  "key": "ef8a57c43e7ea318c5f61b3e",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-22T16:47:01+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.02,
+  "attempts": 1,
+  "dry": false
+ }
+}

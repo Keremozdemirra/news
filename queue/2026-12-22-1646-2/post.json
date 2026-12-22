@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-22-1646-2",
+ "batch": "2026-12-22-1646",
+ "n": 2,
+ "created": "2026-12-22T16:46:31+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Old_Senate_Chamber_%281%29.jpg",
+    "title": "Flickr - USCapitol - Old Senate Chamber (1)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sen. Jack Reed calls Pete Hegseth to testify on Iran war in January\n\nJack Reed · Politics\n\nDemocrat Jack Reed will chair the Senate Armed Services Committee and has called Defense Secretary Pete Hegseth to testify in January. Thousands have been killed since the Trump administration and Israel launched the war in February.\n\nReported by CNBC; The Guardian.\nFull article and sources: boardread.news/s/2026-12-22-1646-2\n\nSend this on if you follow US defense policy or the Iran war.\n\n#jackreed #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+  "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate"
+ ],
+ "headlines": [
+  "Sen. Jack Reed calls Pete Hegseth to testify on Iran war in January"
+ ],
+ "share_for": "if you follow US defense policy or the Iran war",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
+ "score": 8.617,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Jack Reed",
+ "person_role": "American senator, Rhode Island Democrat",
+ "image_query": "Senate chamber",
+ "orgs": [
+  "Senate Armed Services Committee"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "Democrat Jack Reed will chair the Senate Armed Services Committee and has called Defense Secretary Pete Hegseth to testify in January.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Democrats want answers on Hegseth's handling of the war on Iran. Thousands have been killed since the Trump administration and Israel launched the war in February.",
+ "supported": "ba1fda607bd6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-22T14:51:31+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-22T16:23:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+  "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Old_Senate_Chamber_%281%29.jpg",
+  "title": "Flickr - USCapitol - Old Senate Chamber (1)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-22T16:46:31+00:00",
+ "story": ""
+}

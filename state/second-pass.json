@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T23:47:41+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-19T23:48:12+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T00:22:17+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 7,
    "held": 5,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T16:45:15+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T16:46:56+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/another-record-wave-of-borrowing-could-shake-global-markets-in-2027",
-   "headline": "Record borrowing wave could unsettle global markets in 2027",
-   "claim": "H",
-   "text": "Record borrowing wave could unsettle global markets in 2027",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T07:04:21+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
-   "headline": "UK influencers under pressure to win older fans before social media ban",
-   "claim": "H",
-   "text": "UK influencers under pressure to win older fans before social media ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T07:04:21+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/thailand-rescue-bangladesh-rohingya-migrants-human-trafficking-ring-6729131",
-   "headline": "Thailand rescues 240 migrants from island camps in trafficking probe",
-   "claim": "S1",
-   "text": "Arrest warrants have been issued for three Thai nationals.",
-   "why": "source says warrants, not arrest warrants",
-   "verdict": "line dropped",
-   "at": "2026-12-21T07:45:22+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/consumer-affairs/dozens-of-qantas-flights-cancelled-as-dispute-with-pilots-disrupts-christmas-travel-20261221-p61nwi.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Qantas cancels dozens of flights",
-   "claim": "W",
-   "text": "Passengers on cancelled Qantas flights lose planned Christmas travel.",
-   "why": "source says disruption; passengers losing travel not stated",
-   "verdict": "line dropped",
-   "at": "2026-12-21T07:45:22+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/consumer-affairs/dozens-of-qantas-flights-cancelled-as-dispute-with-pilots-disrupts-christmas-travel-20261221-p61nwi.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Qantas cancels dozens of flights",
-   "claim": "C",
-   "text": "Qantas cancels dozens of flights over pilots' work ban",
-   "why": "adds cause, pilots' work ban, absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T07:45:22+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
-   "headline": "Oil prices rise as Middle East attacks raise supply uncertainty",
-   "claim": "H",
-   "text": "Oil prices rise as Middle East attacks raise supply uncertainty",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T07:45:22+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/asia/thailand-rescue-bangladesh-rohingya-migrants-human-trafficking-ring-6729131",
    "headline": "Thailand rescues 240 migrants from island camps in trafficking probe",
@@ -3737,6 +3686,56 @@
    "text": "Spain's Supreme Court upholds Rubiales conviction",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T16:15:58+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/22/allies-of-guineas-doumbouya-win-majority-in-first-ever-senate-vote/",
+   "headline": "Doumbouya allies win over two-thirds of seats in Guinea's first Senate election",
+   "claim": "C",
+   "text": "Doumbouya allies win over two-thirds of Senate seats",
+   "why": "Drops 'seats up for grab' limit; implies all Senate seats",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T16:45:15+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+   "headline": "Red Cross says it has no mechanism to sell its D.C. HQ to Trump library",
+   "claim": "H",
+   "text": "The group's chief executive says it was never consulted on the $25 million deal, and incoming congressional Democrats call the transaction illegal.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T16:45:15+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
+   "headline": "KBW downgrades Coinbase, citing AI cyberattack risk to bitcoin",
+   "claim": "H",
+   "text": "KBW downgrades Coinbase, citing AI cyberattack risk to bitcoin",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T16:45:15+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-22/mahajan-sees-no-recession-on-the-horizon-video",
+   "headline": "Edward Jones' Mona Mahajan sees no US recession",
+   "claim": "H",
+   "text": "Edward Jones' Mona Mahajan sees no US recession",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T16:45:15+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/22/allies-of-guineas-doumbouya-win-majority-in-first-ever-senate-vote/",
+   "headline": "Doumbouya allies win over two-thirds of seats in Guinea's first Senate election",
+   "claim": "H",
+   "text": "Doumbouya allies win over two-thirds of seats in Guinea's first Senate election",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T16:45:15+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
+   "headline": "Spain's Supreme Court upholds Rubiales conviction for World Cup kiss",
+   "claim": "H",
+   "text": "Spain's Supreme Court upholds Rubiales conviction for World Cup kiss",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T16:45:15+00:00"
   }
  ]
 }
