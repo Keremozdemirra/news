@@ -15,6 +15,7 @@ jobs:
     permissions:
       contents: write
       issues: write
+      actions: read   # the statements onrecord.yml heard
     if: vars.DESK_PAUSED != '1'
     runs-on: ubuntu-24.04
     # Held 28.2 minutes on 1 Dec 2026 (a stuck apt install) and blocked publish, engage and corrections behind it; the run itself
@@ -46,6 +47,16 @@ jobs:
           scripts/ensure-tools.sh
       - name: Media branch
         run: scripts/media.sh pull
+      # aidaily/onrecord.py: what leaders said in official recordings, heard outside this group; a run without the file goes on without them
+      - name: Statements from the latest onrecord run
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(gh run list --workflow onrecord.yml --status success --limit 1 --json databaseId --jq '.[0].databaseId')
+          [ -z "$id" ] && exit 0
+          gh run download "$id" -n onrecord -D assets/cache/onrecord 2>/dev/null || echo "no statements on run $id"
       - name: Run the day
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

@@ -133,7 +133,7 @@ def dvids_recent(now, since, log):
 
 ECAV_PAGES = 6
 EU_ALIASES = ["EU", "European Union", "European Commission", "Brussels"]
-ECAV_MAX_SECONDS = 2400  # a statement or a doorstep is a whole recording: the passage is chosen inside it (clipshort)
+ECAV_MAX_SECONDS = 4500  # Lagarde's press conference runs 50 minutes; a statement or a doorstep is a whole recording: the passage is chosen inside it (clipshort)
 
 
 def ecav_recent(now, since, log):
@@ -250,6 +250,8 @@ def queue_match(c, rows):
         if re.search(r"-(?:data|last\d+|brief)$", p.get("id") or ""):
             continue  # a roundup names no single event
         head = (p.get("headlines") or [""])[0]
+        if c["source"] == "ecav" and any(str(u).rstrip("/").endswith("/" + c["id"]) for u in p.get("urls") or []):
+            return ["the story's own recording"] * 3, p  # the story was written from this recording (onrecord.py)
         if c["source"] in OWN_POSTS and not F.names_account(p, c.get("aliases") or []):
             continue  # an account's post is its own subject's news only: PlayStation's trophy post played under UK retail sales (18 Dec 2026)
         shared = (F.words(head) - skip) & mine

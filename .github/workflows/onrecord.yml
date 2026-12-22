@@ -1,0 +1,57 @@
+name: onrecord
+# News that starts from an official recording (aidaily/onrecord.py): reads the list of the EU library's new recordings, lets the editor model
+# choose up to four, hears them with whisper.cpp and keeps the ones that hold news. The artifact carries every statement still fresh (48 hours);
+# daily.yml fetches the latest successful run's. Outside the `desk` group: hearing takes minutes and nothing waits for it. It holds the model's
+# credential, no platform token, and writes nothing to the repository. The tick starts it twice an hour.
+on:
+  workflow_dispatch:
+permissions: {}  # none by default; each job states what it needs
+concurrency:
+  group: onrecord
+  cancel-in-progress: false
+jobs:
+  hear:
+    permissions:
+      contents: read
+      actions: read   # the last run's artifact
+    if: vars.DESK_PAUSED != '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - name: The statements so far
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p assets/cache/onrecord
+          id=$(gh run list --workflow onrecord.yml --status success --limit 1 --json databaseId --jq '.[0].databaseId')
+          [ -z "$id" ] && exit 0
+          gh run download "$id" -n onrecord -D assets/cache/onrecord || echo "no statements on run $id"
+      - name: Tool cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/apt-archives
+            ~/ffmpeg-static
+            ~/.npm
+            ~/whisper
+          key: tools-${{ runner.os }}-ffmpeg-claude-whisper-v3
+      - name: Hear them
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DESK_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          scripts/ensure-tools.sh ffmpeg claude whisper
+          export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
+          python3 -m aidaily.onrecord assets/cache/onrecord
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: onrecord
+          path: assets/cache/onrecord
+          if-no-files-found: ignore
+          retention-days: 3

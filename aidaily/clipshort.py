@@ -399,7 +399,7 @@ def cut(wav, a, b, dest):
     return dest
 
 
-def plan(wav, json_base, headline="", end_of_clip=None, title="", found=None, talk=False):
+def plan(wav, json_base, headline="", end_of_clip=None, title="", found=None, talk=False, pick=None):
     """The checked passage of a clip's sound: {start, end, words [(w, a, b)] relative to start, text, p, speech_db, bed_db}, or raises
     Unusable with the reason. Two passes: the scan model hears the whole stretch with the voice detector on and finds the passage; the
     careful model hears only that passage, WIDEN seconds wider, without the detector, and its words and times are the captions and the
@@ -412,7 +412,7 @@ def plan(wav, json_base, headline="", end_of_clip=None, title="", found=None, ta
         raise Unusable(f"no sound to share: the clip's loud frames sit at {loud:.0f} dBFS")
     _, careful, scan, _ = whisper_paths()
     units, i, j = passage(segments(transcribe(wav, f"{json_base}-scan", scan)), headline, "scan",
-                          pick=lambda us: pick_by_model(us, headline, title=title, found=found))
+                          pick=pick or (lambda us: pick_by_model(us, headline, title=title, found=found)))
     wanted = units[i:j + 1]
     # the careful pass always runs, even with one model on the machine: its times, not the scan's, cut the clip (transcribe())
     a0, b0 = max(units[i]["a"] - WIDEN, 0.0), min(units[j]["b"] + WIDEN + min(units[j]["b"] * 0.25, 45.0), end_of_clip)
