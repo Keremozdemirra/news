@@ -305,9 +305,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/": {
-  "at": "2026-12-21T20:02:14+00:00",
+  "at": "2026-12-22T02:19:04+00:00",
   "n": 1,
-  "why": "not relevant to the audience"
+  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism": {
   "at": "2026-12-21T20:02:14+00:00",

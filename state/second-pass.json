@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T12:28:41+00:00",
-   "checked": 3,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T12:28:59+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,27 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T02:18:05+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
-   "headline": "Canada's Supreme Court says random traffic stops are racial discrimination",
-   "claim": "H",
-   "text": "The ruling overturns a precedent that stood for nearly four decades and could have broad effects on policing across the country.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-20T00:58:44+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/japan-ukraine-budget-aid/",
-   "headline": "Zelenskyy says Japan will send Ukraine $3.5 billion more for its budget",
-   "claim": "C",
-   "text": "Zelenskyy says Japan will send Ukraine $3.5 billion",
-   "why": "drops 'more' qualifier; headline says additional aid",
-   "verdict": "cover dropped",
-   "at": "2026-12-20T02:08:21+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/us-senate-probe-trump-iran-war/",
    "headline": "Coons expects Senate hearing on how US went to war in Iran",
@@ -3752,6 +3734,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-22T01:48:26+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "US House votes 331-0 to tighten AI chip exports to China",
+   "claim": "C",
+   "text": "US House votes 331-0 to tighten AI chip exports",
+   "why": "drops 'to China', broadening the scope of the restrictions",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T02:18:05+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "headline": "US House votes 331-0 to tighten AI chip exports to China",
+   "claim": "H",
+   "text": "The bill gives Congress more oversight of exports and makes companies track certain chips, as lawmakers worry Chinese firms dodge U.S. controls.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-22T02:18:05+00:00"
   }
  ]
 }

@@ -1,35 +1,5 @@
 {
  "cache": {
-  "909ee4ee044f38b2abcc": {
-   "ok": true,
-   "why": "New York City subway platform with train, matching the story's subway killing setting; plain but relevant.",
-   "file": "Train stopping at a New York subway station (Unsplash).jpg",
-   "at": "2026-12-10T20:05:47+00:00"
-  },
-  "fd2895d02bebc7e00bf3": {
-   "ok": false,
-   "why": "Pedestrian passing a boarded black hoarding at a building corner; Royal Courts not identifiable, subject unclear.",
-   "file": "Banksy censorship round the back of the Royal Courts of Justice 2025-12-09.jpg",
-   "at": "2026-12-10T20:06:19+00:00"
-  },
-  "df39debd5f5180665a4e": {
-   "ok": true,
-   "why": "Royal Courts of Justice main entrance, the court building named in the story",
-   "file": "Royal Courts of Justice 2019.jpg",
-   "at": "2026-12-10T20:06:25+00:00"
-  },
-  "295ec1b9793f11fdab3c": {
-   "ok": false,
-   "why": "Fisheye view of generic server racks with a technician, at an observatory, not Nscale",
-   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
-   "at": "2026-12-10T20:39:47+00:00"
-  },
-  "8e59e5559a90c249cea0": {
-   "ok": true,
-   "why": "Man in navy jacket and white polo outdoors; file title identifies him as PM Mark Carney.",
-   "file": "PM Mark Carney Canada Day Message (cropped).jpg",
-   "at": "2026-12-10T21:02:46+00:00"
-  },
   "987eaed58b58f3c69ae8": {
    "ok": true,
    "why": "Close-up portrait of an older man in suit and tie, file titled as Prime Minister Mark Carney, the story's subject.",
@@ -8999,6 +8969,36 @@
    "why": "Distant view of Michigan Stadium and Crisler Arena with the Michigan M sign, Ann Arbor",
    "file": "Michigan Stadium and Crisler Arena, Ann Arbor, Michigan.JPG",
    "at": "2026-12-22T01:50:14+00:00"
+  },
+  "a536f71cd0c9477b5b71": {
+   "ok": false,
+   "why": "Cherry blossoms and strollers dominate; the Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-22T02:18:16+00:00"
+  },
+  "6d9e2b50ecfccf50008d": {
+   "ok": true,
+   "why": "US Capitol dome at dusk, the institution's own building, matching the House vote story",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-22T02:18:22+00:00"
+  },
+  "d5d81036baad89f873a2": {
+   "ok": false,
+   "why": "Commemorative CIA 65th anniversary medallion in NYSE Euronext box; a keepsake, not market news.",
+   "file": "Medallion commemorating observance of CIA's 65 anniversary at the New York Stock Exchange - Flickr - The Central Intelligence Agency.jpg",
+   "at": "2026-12-22T02:18:40+00:00"
+  },
+  "4a43804aaf6effbe0f0f": {
+   "ok": true,
+   "why": "New York Stock Exchange building facade with columns and flags, the institution's own building",
+   "file": "New York Stock Exchange (10197531115).jpg",
+   "at": "2026-12-22T02:18:45+00:00"
+  },
+  "0b48f9e7d6fe747eeea5": {
+   "ok": false,
+   "why": "Sumitomo Mitsui Trust Bank branch in Saga, a different group from the story's Sumitomo Mitsui.",
+   "file": "Sumitomo Mitsui Trust Bank Saga Branch.jpg",
+   "at": "2026-12-22T02:19:00+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 12,
-   "refused": 4,
+   "calls": 17,
+   "refused": 7,
    "error": 0
   }
  }
