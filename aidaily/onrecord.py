@@ -31,7 +31,8 @@ LISTEN = 4        # recordings heard in one run
 SHORTLIST = 60
 MIN_WORTH = 7
 WH_SECONDS = 1200  # a White House recording opens on introductions, and the news comes later: twenty minutes are heard
-LAST_START = 900   # no recording is started later than this into the run: twenty minutes of sound take the runner about seven, and the job has 30
+LAST_START = 600   # no recording is started later than this into the run: twenty minutes of sound took the runner nine and a half (22 Dec 2026), and the
+                   # job is stopped at 30, with everything it heard
 WH_SOURCE = {"id": "wh-video", "name": "The White House", "publisher": "The White House", "category": "world", "primary": True, "own_voice": True}
 SOURCE = {"id": "eu-av", "name": "EU Audiovisual Service", "publisher": "EU Audiovisual Service", "category": "world", "primary": True, "own_voice": True}
 # recordings in which nobody makes a statement, or a crowd of people each make half a one

@@ -47,7 +47,7 @@ First decide: correct the article (the fact was wrong, the story stands) or with
 A red `ci` run on main opens the health issue ("The tests fail on main") until a run on main is green. The desk keeps running the code that failed.
 
 1. Open the run from the issue and read the failing shard.
-2. Reproduce locally with `python3 -m unittest discover -s tests`, or one shard with `python3 scripts/ci_tests.py 0 3`.
+2. Reproduce locally with `python3 -m unittest discover -s tests`, or one shard with `python3 scripts/ci_tests.py 0 4`.
 3. A test that skips because a tool is missing fails CI on purpose. Look at the "Tools the tests need" step first: that install broke.
 4. Coverage under the floor (83%) fails the `coverage` job. Add the missing tests; keep the floor where it is.
 5. Fix forward on main. Leave the desk's own queue and state commits alone.
