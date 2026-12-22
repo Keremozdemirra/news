@@ -1,11 +1,5 @@
 {
  "cache": {
-  "f97e08e8e7f1de478fc5": {
-   "ok": false,
-   "why": "Generic podcast studio microphone at a local community network, unrelated to Google or Gemini.",
-   "file": "Microphone in SPNN Podcast studio.jpg",
-   "at": "2026-12-11T01:20:26+00:00"
-  },
   "1ce37e748b7ab9763b6e": {
    "ok": false,
    "why": "Generic aerial of a data center roof with cooling units; no Texas or ERCOT link.",
@@ -8999,6 +8993,12 @@
    "why": "Government Offices Great George Street, Westminster, the building housing HM Treasury, shown from the street.",
    "file": "Government Offices Great George Street - Westminster.jpg",
    "at": "2026-12-22T08:44:16+00:00"
+  },
+  "85a73a209d5d9d4dc53c": {
+   "ok": true,
+   "why": "SpaceX's own headquarters building with company sign, matching the story's company.",
+   "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+   "at": "2026-12-22T09:10:55+00:00"
   }
  },
  "days": {
@@ -9063,7 +9063,7 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 46,
+   "calls": 47,
    "refused": 16,
    "error": 0
   }

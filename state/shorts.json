@@ -1117,6 +1117,39 @@
    "video_id": "r_RXDAn29b0",
    "url": "https://youtube.com/shorts/r_RXDAn29b0",
    "playlist": "PLNfVkKg_xFYE"
+  },
+  "2026-12-22-0301-2": {
+   "at": "2026-12-22T09:14:14+00:00",
+   "headline": "SpaceX catches Super Heavy booster on Starship's 16th flight",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 1.4,
+    "parts": {
+     "importance": 2.2,
+     "audience": 1.7000000000000002,
+     "pictures": -2.5
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "lane": "Tech & security",
+   "claim": "",
+   "claim_words": 0,
+   "title": "SpaceX catches Super Heavy booster on 16th flight",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-22-0914-short-2026-12-22-0301-2",
+   "video_id": "z4kfEdPqlVI",
+   "url": "https://youtube.com/shorts/z4kfEdPqlVI",
+   "playlist": "PLfPVkPhyHNVY"
   }
  },
  "build_date": "2026-11-28",

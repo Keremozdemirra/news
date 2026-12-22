@@ -1328,5 +1328,93 @@
     }
    ]
   }
+ },
+ "2026-12-22-0301-2": {
+  "file": "2026-12-22-0914-short-2026-12-22-0301-2/short.mp4",
+  "lane": "short",
+  "at": "2026-12-22T09:14:17+00:00",
+  "design": "d-a1a0f7a4d4",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 16.12,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 1.4,
+    "parts": {
+     "importance": 2.2,
+     "audience": 1.7000000000000002,
+     "pictures": -2.5
+    },
+    "threshold": 9.5,
+    "left": 10,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: SpaceX, CC0, via Wikimedia Commons"
+   ],
+   "credit": "Photo: SpaceX, CC0, via Wikimedia Commons",
+   "beats": [
+    [
+     0.0,
+     4.02,
+     0
+    ],
+    [
+     4.02,
+     7.5,
+     3
+    ],
+    [
+     7.5,
+     11.58,
+     0
+    ],
+    [
+     11.58,
+     16.12,
+     4
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:The booster's return came on Starship's sixteenth flight",
+    "photo:pic0.jpg",
+    "card:SpaceX plans to try it Tuesday afternoon"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+     "kind": "company",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+     "kind": "company",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    }
+   ]
+  }
  }
 }
