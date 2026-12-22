@@ -4688,6 +4688,92 @@
    "media_id": "17918100762487948",
    "permalink": "https://www.instagram.com/reel/DhOUE-atav_/",
    "published": "2026-12-21T20:15:16+00:00"
+  },
+  {
+   "id": "2026-12-22-0608-trial-2026-12-21-1640-1",
+   "post": "2026-12-21-1640-1",
+   "built": "2026-12-22T06:08:11+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.77,
+    "parts": {
+     "importance": 2.65,
+     "breaking": 1.5,
+     "complexity": 0.62,
+     "audience": 2.0
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "US Senate unanimously bans sexual relationships between senators and staff\n\nAlabama Republican Katie Britt and California Democrat Adam Schiff led the rule, which the Senate approved unanimously. The House of Representatives already bans relationships between lawmakers and their employees.\n\nReported by The Guardian; The New York Times.\nFull article and sources: boardread.news/s/2026-12-21-1640-1\nPhotos: Senate Democrats, CC BY 2.0, via Wikimedia Commons, edited; Jomar Thomas jmrthms, CC0, via Wikimedia Commons; dbking, CC BY 2.0, via Wikimedia Commons, edited; Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons, edited; CaptMikey9, CC BY 2.0, via Wikimedia Commons, edited; peakfocus.agency, CC BY 4.0, via Wikimedia Commons, edited; USCapitol, Public domain, via Wikimedia Commons. Archive photos from before this event. Voice: AI.\n\nSend this on if you work for a US senator.\n\n#ussenate #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 25.59,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 25.59,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.61,
+      0
+     ],
+     [
+      4.61,
+      6.79,
+      11
+     ],
+     [
+      6.79,
+      9.27,
+      2
+     ],
+     [
+      9.27,
+      12.95,
+      1
+     ],
+     [
+      12.95,
+      17.27,
+      4
+     ],
+     [
+      17.27,
+      19.52,
+      3
+     ],
+     [
+      19.52,
+      21.98,
+      7
+     ],
+     [
+      21.98,
+      25.59,
+      5
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:It bans sexual relationships between senators and the staff who work for them",
+     "photo:pic2.jpg",
+     "photo:pic1.jpg",
+     "photo:pic4.jpg",
+     "photo:pic3.jpg",
+     "photo:pic7.jpg",
+     "photo:pic5.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-22T06:17:59+00:00",
+   "error": "container 17879749323692173: ERROR"
   }
  ],
  "set_aside": {
@@ -4736,10 +4822,11 @@
    "2026-12-08",
    "2026-12-10",
    "2026-12-13",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-22"
   ],
-  "reset_at": "2026-12-18T14:40:43+00:00",
-  "reset_why": "container 17878965981692173: ERROR"
+  "reset_at": "2026-12-22T06:17:59+00:00",
+  "reset_why": "container 17879749323692173: ERROR"
  },
  "failed_ticks": {
   "day": "2026-12-21",
