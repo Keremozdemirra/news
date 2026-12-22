@@ -6,8 +6,6 @@
   "missed-instagram-slot": "2026-12-22T11:16:00+00:00",
   "big-story-dropped": "2026-12-22T13:35:57+00:00",
   "strong-story-held": "2026-12-21T21:15:52+00:00",
-  "silent-ig-stories": "2026-12-22T11:55:26+00:00",
-  "silent-fb-stories": "2026-12-22T10:36:23+00:00",
   "live-verify-flaw": "2026-12-15T08:06:23+00:00",
   "live-verify-unreadable": "2026-12-13T19:05:56+00:00"
  },
@@ -17,8 +15,6 @@
   "live-verify-flaw",
   "live-verify-unreadable",
   "missed-instagram-slot",
-  "silent-fb-stories",
-  "silent-ig-stories",
   "silent-instagram",
   "strong-story-held",
   "trial-unavailable",
@@ -32,8 +28,6 @@
   "missed-instagram-slot": "Instagram feed slots 10:00, 12:00 UTC passed with no feed post.",
   "big-story-dropped": "Big story dropped and nothing on it is out: Iran Vows Revenge After Blaming US for Deadly Attack in Iraq (5 newsrooms, dropped as: select: skip topic 'Deadly').",
   "strong-story-held": "3 strong stories are held and nothing on the story is out: 2026-12-21-2003-1 (9.9) 'Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices': headline has a newsroom announce the news: 'Anthropic releases'; body has a newsroom announce the news: 'Anthropic announced'; 2026-12-22-0955-2 (9.6) 'India puts WhatsApp under antitrust scrutiny': site page held back: empty body; 2026-12-21-2003-4 (8.2) 'Taika Waititi to direct Dungeon Crawler Carl film': site page held back: empty body.",
-  "silent-ig-stories": "No story went out on Instagram for 5 hours (last 22 Dec 09:02 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 5 hours (last 22 Dec 09:04 UTC).",
   "live-verify-flaw": "The live check found 3 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-18-1830-1 on bluesky (old_design, breaker): bluesky image 1: the old design is live: a boxed plate holds the headline (14% of the height); the rendered file has it ; 2026-12-18-1830-1 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (13% of the height); the rendered file has it t; 2026-12-18-1830-1 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (14% of the height); the rendered file has it . Trace: state/liveverify.json.",
   "live-verify-unreadable": "74 platform copies could not be read back in 4 tries (e.g. 2026-12-18-format-ranking|og|2026-12-18-format-ranking); nothing was verified or deleted for them."
  }
