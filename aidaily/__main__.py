@@ -70,7 +70,7 @@ def run(args):
     from . import onrecord
     said = onrecord.items()  # what leaders said on the record, heard by onrecord.yml
     if said:
-        sources = {**sources, onrecord.SOURCE["id"]: onrecord.SOURCE}
+        sources = {**sources, **{s["id"]: s for s in (onrecord.SOURCE, onrecord.WH_SOURCE)}}
         items += said
         print(f"onrecord: {len(said)} statement(s) offered: " + "; ".join(i["title"][:80] for i in said))
     items = tdm.drop(items)  # a publisher's TDM reservation: none of its text is read (legal pass D2)

@@ -221,6 +221,12 @@ def still_ok(clip, info_fn=None):
     return (not bad), "; ".join(bad)
 
 
+def trim(clip):
+    """ffmpeg's arguments that cut a source's own banner off the picture. The White House lays "Text POTUS to 45470" and a QR code over the lowest
+    18 % of every live recording: an advert, and not ours (18 Dec 2026, measured on a 1080p frame: it begins at 882)."""
+    return ["-vf", "crop=iw:trunc(ih*0.405)*2:0:0"] if clip["source"] == "whitehouse" else []
+
+
 def fetch(clip, dest, seconds):
     """The clip's working segment as a local file (one request, the needed seconds only)."""
     dest = Path(dest)
@@ -228,7 +234,7 @@ def fetch(clip, dest, seconds):
         # the clip's own sound comes along only when a person checked it (no music, no speech): audio.py
         sound = ["-c:a", "aac", "-b:a", "192k", "-ac", "2"] if clip.get("audio") else ["-an"]
         p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-user_agent", UA, "-ss", str(clip.get("start", 0)),
-                            "-t", f"{seconds + 0.5:.2f}", "-i", source_url(clip, size), *sound, "-c:v", "libx264",
+                            "-t", f"{seconds + 0.5:.2f}", "-i", source_url(clip, size), *sound, *trim(clip), "-c:v", "libx264",
                             "-preset", "veryfast", "-crf", "14", str(dest)], capture_output=True, text=True, timeout=300)
         if p.returncode == 0 and dest.exists() and dest.stat().st_size:
             return dest
