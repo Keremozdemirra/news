@@ -114,5 +114,17 @@
   "cost_usd": 0.0201,
   "attempts": 1,
   "dry": false
+ },
+ "platforms": {
+  "threads": {
+   "id": "18293660494291561",
+   "url": "https://www.threads.com/@boardread/post/DhP69Jexxuo",
+   "at": "2026-12-22T11:15:39+00:00",
+   "reply": {
+    "id": "18113429357319160"
+   },
+   "video": true,
+   "format": "video"
+  }
  }
 }
