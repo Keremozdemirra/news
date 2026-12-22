@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-19T18:58:27+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-19T19:32:38+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,34 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-22T10:29:18+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
-   "headline": "Lenders impose stricter terms on OpenAI, sources tell the Financial Times",
-   "claim": "H",
-   "text": "Lenders impose stricter terms on OpenAI, sources tell the Financial Times",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T22:52:57+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts/",
-   "headline": "Titans rule out Carnell Tate",
-   "claim": "C",
-   "text": "Titans rule out Carnell Tate after first-quarter injury",
-   "why": "adds first-quarter injury, not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-20T22:54:00+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
-   "headline": "Arsenal beat Manchester United 3-2, sending them bottom of the Premier League",
-   "claim": "H",
-   "text": "Arsenal beat Manchester United 3-2, sending them bottom of the Premier League",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-20T22:54:00+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts/",
    "headline": "Titans rule out Carnell Tate",
@@ -3742,6 +3717,31 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-22T09:56:14+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/south-korea-us-resume-nuclear-submarine-talks-after-summit-seoul-official-says-6731806",
+   "headline": "South Korea and US to resume nuclear submarine talks after summit",
+   "claim": "C",
+   "text": "South Korea, US to resume nuclear submarine talks",
+   "why": "drops 'after summit' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-22T10:29:18+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/merz-rejects-new-effort-to-ban-far-right-afd-risking-fresh-row",
+   "headline": "Merz rejects new effort to ban far-right AfD",
+   "claim": "H",
+   "text": "Merz rejects new effort to ban far-right AfD",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T10:29:18+00:00"
+  },
+  {
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+   "headline": "Bank of Japan lists its holdings of Japanese government bonds",
+   "claim": "H",
+   "text": "Bank of Japan lists its holdings of Japanese government bonds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-22T10:29:18+00:00"
   }
  ]
 }

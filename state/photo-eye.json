@@ -1,17 +1,5 @@
 {
  "cache": {
-  "43c06156f437d9f9de40": {
-   "ok": false,
-   "why": "Retirement village sign 'The Grange' with fountain; not Ingenia or Avid, so generic stand-in.",
-   "file": "Catholic Retirement Village Waitara 001.jpg",
-   "at": "2026-12-11T01:21:36+00:00"
-  },
-  "18c1ae0c4a8366e930a0": {
-   "ok": true,
-   "why": "Google's own office building with the Google logo clearly visible, partly framed by trees.",
-   "file": "Google Head Office Kondapur Hyderabad.jpg",
-   "at": "2026-12-11T01:21:49+00:00"
-  },
   "2df30f3889b65e7567f7": {
    "ok": false,
    "why": "Generic stand-in: technician crouching at server racks in a data center, unrelated to the story's subjects.",
@@ -8999,6 +8987,18 @@
    "why": "A carved wooden tree-trunk sculpture on grass; not tennis, the player, or the event.",
    "file": "AUS Melbourne, Central Business District, Melbourne Park 016.jpg",
    "at": "2026-12-22T09:56:19+00:00"
+  },
+  "8a40c7292b7f8dffd8ec": {
+   "ok": false,
+   "why": "Cherry blossom trees and strollers; the Capitol dome is a tiny distant detail.",
+   "file": "Capitol and Blossoms (3378311493).jpg",
+   "at": "2026-12-22T10:29:38+00:00"
+  },
+  "440bac61a3cda37213d4": {
+   "ok": true,
+   "why": "US Capitol dome in Washington, the institution named in the story",
+   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
+   "at": "2026-12-22T10:29:49+00:00"
   }
  },
  "days": {
@@ -9063,8 +9063,8 @@
    "error": 1
   },
   "2026-12-22": {
-   "calls": 52,
-   "refused": 19,
+   "calls": 54,
+   "refused": 20,
    "error": 0
   }
  }
