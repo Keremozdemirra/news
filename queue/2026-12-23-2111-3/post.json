@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Aide says ex-PM Sheikh Hasina will return to Bangladesh by land Saturday\n\nSheikh Hasina · World\n\nFormer Prime Minister Sheikh Hasina, sentenced to death in absentia, would cross from India at Benapole-Petrapole, an aide says. The death sentence relates to a deadly crackdown on protesters in 2024.\n\nReported by Le Monde in English; The Straits Times; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-23-2111-3\n\n#hasina #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "caption": "Aide says ex-PM Sheikh Hasina will return to Bangladesh by land Saturday\n\nSheikh Hasina · World\n\nFormer Prime Minister Sheikh Hasina, sentenced to death in absentia, would cross from India at Benapole-Petrapole, an aide says. The death sentence relates to a deadly crackdown on protesters in 2024.\n\nReported by Le Monde in English; The Straits Times; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-23-2111-3\nPhoto: Press Information Department, Public domain, via Wikimedia Commons. Archive photo from before this event.\n\n#hasina #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.lemonde.fr/en/international/article/2026/12/23/bangladesh-ex-pm-hasina-to-return-home-by-land-on-saturday_6811411_4.html"
@@ -106,18 +106,18 @@
   "title": "Sheikh Hasina Pays Respects To Bangabandhu Portrait 2015-03-07 (PID-0060372)",
   "source": "wikimedia-commons"
  },
- "status": "queued",
- "published": "2026-12-23T21:12:15+00:00",
+ "status": "published",
+ "published": "2026-12-23T21:23:22+00:00",
  "story": "",
  "qa": {
-  "key": "3d957d8331306c77deb57087",
+  "key": "fd629cedf91bcd0be8166365",
   "verdict": "pass",
   "reasons": [],
-  "at": "2026-12-23T21:12:34+00:00",
+  "at": "2026-12-23T21:20:35+00:00",
   "source": "model",
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.0212,
-  "attempts": 1,
+  "cost_usd": 0.0234,
+  "attempts": 2,
   "dry": false
  },
  "publish_after": "2026-12-23T21:13:39+00:00",
@@ -135,5 +135,24 @@
    0.25
   ],
   "seconds": 8.0
- }
+ },
+ "photo_truth": {
+  "at": "2026-12-23T21:21:31+00:00",
+  "files": {
+   "Sheikh Hasina Pays Respects To Bangabandhu Portrait 2015-03-07 (PID-0060372).jpg": {
+    "file": "Sheikh Hasina Pays Respects To Bangabandhu Portrait 2015-03-07 (PID-0060372).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Press Information Department",
+    "licence": "Public domain",
+    "credit": "Photo: Press Information Department, Public domain, via Wikimedia Commons",
+    "sha1": "2850f53ad0702249354eaa64f903e584ec938cb4",
+    "checked_at": "2026-12-23T21:21:31+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-23T21:21:31+00:00",
+ "media_id": "18663746179004529",
+ "permalink": "https://www.instagram.com/p/DhTlXJyATvw/"
 }
