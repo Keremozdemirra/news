@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-23-1420-1",
+ "batch": "2026-12-23-1420",
+ "n": 1,
+ "created": "2026-12-23T14:20:53+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Meta's smart glasses could be banned in the Netherlands over privacy\n\nMeta · Tech\n\nA Dutch ban is possible after the privacy backlash, and Meta says its glasses already hide faces and bystander audio automatically. Meta spokesperson Thomas Richards emailed The Verge last month about a privacy feature on the company's smart glasses.\n\nEarlier on BoardRead: BoardRead's 5th report on Meta in seven days. On 16 Dec: Meta starts US beta rollout of Muse on its AI smart glasses.\n\nReported by CNA; The Verge.\nFull article and sources: boardread.news/s/2026-12-23-1420-1\n\n#meta #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-6734376"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-6734376",
+  "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
+ ],
+ "headlines": [
+  "Meta's smart glasses could be banned in the Netherlands over privacy"
+ ],
+ "cover": "Meta smart glasses could be banned in Netherlands",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.577,
+ "figure": "",
+ "company": "Meta",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "smart glasses",
+ "orgs": [
+  "Meta"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Meta"
+ ],
+ "dek": "A Dutch ban is possible after the privacy backlash, and Meta says its glasses already hide faces and bystander audio automatically.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Meta spokesperson Thomas Richards emailed The Verge last month about a privacy feature on the company's smart glasses. Richards said the feature should have eased fears among privacy advocates and concerned consumers.",
+ "supported": "c93f0e3cdefc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Verge"
+ ],
+ "coverage": [
+  [
+   "The Verge",
+   "2026-12-22T22:06:34+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-23T13:42:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-16-2118-1/",
+  "ref": "2026-12-16-2118-1",
+  "text": "BoardRead's 5th report on Meta in seven days. On 16 Dec: Meta starts US beta rollout of Muse on its AI smart glasses."
+ },
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-6734376",
+  "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Meta",
+   "file": "Meta Platforms Inc. logo.svg",
+   "licence": "Public domain",
+   "creator": "Meta Platforms",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg",
+   "retrieved": "2026-12-23"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-23T14:20:53+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Facebook Campus, Menlo Park, CA.jpg",
+  "kind": "company",
+  "why": [
+   "photo file names Facebook Campus, which the story does not name",
+   "photo file names Facebook, which the story does not name"
+  ],
+  "at": "2026-12-23T14:21:01+00:00"
+ }
+}

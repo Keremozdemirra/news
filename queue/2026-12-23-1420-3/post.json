@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-23-1420-3",
+ "batch": "2026-12-23-1420",
+ "n": 3,
+ "created": "2026-12-23T14:21:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Canada advises Canadians to hold cash in case digital banking fails\n\nOttawa's advice follows a rise in cyber incidents, and Prime Minister Mark Carney warns that attacks could disrupt daily life. The federal government temporarily took several public-facing website pages offline in late November.\n\nReported by South China Morning Post; CNA.\nFull article and sources: boardread.news/s/2026-12-23-1420-3\n\nSend this on if you bank in Canada.\n\n#banking #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3379165/cyberattacks-rise-canada-government-tells-bank-consumers-hold-cash"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/canadas-banks-bolster-cyberattack-defenses-government-tells-consumers-keep-cash-hand-6734116",
+  "https://www.scmp.com/news/world/united-states-canada/article/3379165/cyberattacks-rise-canada-government-tells-bank-consumers-hold-cash"
+ ],
+ "headlines": [
+  "Canada advises Canadians to hold cash in case digital banking fails"
+ ],
+ "share_for": "if you bank in Canada",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.016,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Canadian prime minister, Liberal Party leader",
+ "image_query": "Parliament Hill Ottawa",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Ottawa's advice follows a rise in cyber incidents, and Prime Minister Mark Carney warns that attacks could disrupt daily life.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Cyber incidents have risen in Canada over the past year, as in other countries. The federal government temporarily took several public-facing website pages offline in late November.",
+ "supported": "b5b7974d36da",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-23T11:01:35+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-23T13:19:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3379165/cyberattacks-rise-canada-government-tells-bank-consumers-hold-cash",
+  "https://www.channelnewsasia.com/business/canadas-banks-bolster-cyberattack-defenses-government-tells-consumers-keep-cash-hand-6734116"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T14:21:23+00:00",
+ "story": ""
+}

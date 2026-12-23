@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T22:52:57+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T22:54:00+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T23:17:33+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,68 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T14:19:29+00:00",
+   "checked": 7,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T14:21:26+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
-   "headline": "Drone strike in Iraq kills 3 Iranians and an Iraqi fighter",
-   "claim": "H",
-   "text": "Drone strike in Iraq kills 3 Iranians and an Iraqi fighter",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T04:45:50+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "headline": "House votes 331-0 for stricter limits on AI chip exports to China",
-   "claim": "S2",
-   "text": "Al Jazeera ties the vote to an Nvidia scandal.",
-   "why": "source says 'amid' Nvidia scandal, not 'ties to'",
-   "verdict": "line dropped",
-   "at": "2026-12-22T05:21:02+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-says-6731186",
-   "headline": "China's securities regulator to step up action on AI risks, state media says",
-   "claim": "C",
-   "text": "China regulator plans AI risk push, state media says",
-   "why": "'plans' replaces 'vows to step up' efforts",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T05:21:02+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/d24976d7-72d3-4777-b229-c8b8c14df0c5?syn-25a6b1a6=1",
-   "headline": "Hundreds of court cases disrupt Nigeria's election run-up",
-   "claim": "C",
-   "text": "Hundreds of court cases disrupt Nigeria's election",
-   "why": "drops 'run-up', broadening the disruption to the whole election",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T05:21:02+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-says-6731186",
-   "headline": "China's securities regulator to step up action on AI risks, state media says",
-   "claim": "H",
-   "text": "China's securities regulator to step up action on AI risks, state media says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T05:21:02+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
-   "headline": "Iraq drone strike kills an Iraqi fighter and three Iranians",
-   "claim": "H",
-   "text": "Iraq drone strike kills an Iraqi fighter and three Iranians",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T05:21:02+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/d24976d7-72d3-4777-b229-c8b8c14df0c5?syn-25a6b1a6=1",
-   "headline": "Hundreds of court cases disrupt Nigeria's election run-up",
-   "claim": "H",
-   "text": "Hundreds of court cases disrupt Nigeria's election run-up",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T05:21:02+00:00"
-  },
   {
    "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
    "headline": "Bank of Japan issues its indicators for core CPI",
@@ -3746,6 +3687,67 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-23T13:43:31+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-police-probe-plans-for-violence-around-lula-inauguration",
+   "headline": "Brazil police disrupt network suspected of planning Lula inauguration violence",
+   "claim": "C",
+   "text": "Brazil police disrupt suspected Lula violence network",
+   "why": "Drops 'planning'; implies the violence already happened against Lula.",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T14:19:29+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-6734376",
+   "headline": "Meta's smart glasses could be banned in the Netherlands over privacy",
+   "claim": "H",
+   "text": "A Dutch ban is possible after the privacy backlash, and Meta says its glasses already hide faces and bystander audio automatically.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T14:19:29+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379165/cyberattacks-rise-canada-government-tells-bank-consumers-hold-cash",
+   "headline": "Canada advises Canadians to hold cash in case digital banking fails",
+   "claim": "H",
+   "text": "Ottawa's advice follows a rise in cyber incidents, and Prime Minister Mark Carney warns that attacks could disrupt daily life.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T14:19:29+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "headline": "Friend sets AI pendant price at $999 a month",
+   "claim": "H",
+   "text": "Friend now charges $999 a month for its AI pendant, which gains web browsing and shopping under a premium subscription redesign.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T14:19:29+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
+   "headline": "WHO calls for truces in eastern DR Congo to contain Ebola",
+   "claim": "H",
+   "text": "WHO calls for truces in eastern DR Congo to contain Ebola",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T14:19:29+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-police-probe-plans-for-violence-around-lula-inauguration",
+   "headline": "Brazil police disrupt network suspected of planning Lula inauguration violence",
+   "claim": "H",
+   "text": "Brazil police disrupt network suspected of planning Lula inauguration violence",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T14:19:29+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+   "headline": "European Commission pays out more than €38 billion to six countries",
+   "claim": "H",
+   "text": "The NextGenerationEU funds back reforms and investments in national recovery plans, and Greece and Poland are among the recipients.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T14:19:29+00:00"
   }
  ]
 }

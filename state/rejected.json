@@ -4,11 +4,6 @@
   "n": 4,
   "why": "repeats recent headline R50"
  },
- "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-22T14:05:26+00:00",
-  "n": 1,
-  "why": "same event as story 1"
- },
  "https://www.theguardian.com/us-news/2026/dec/22/ice-detention-seatac-airport-release": {
   "at": "2026-12-22T14:42:20+00:00",
   "n": 1,
@@ -268,5 +263,15 @@
   "at": "2026-12-23T13:43:59+00:00",
   "n": 1,
   "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026": {
+  "at": "2026-12-23T14:20:19+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cbssports.com/nfl/news/naughty-or-nice-projected-playoff-teams-super-bowl-chances/": {
+  "at": "2026-12-23T14:21:26+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

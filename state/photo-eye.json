@@ -1,23 +1,5 @@
 {
  "cache": {
-  "f7f8489a24e97953db32": {
-   "ok": true,
-   "why": "The National Bank of Ukraine's own building in Kyiv, with a crowd in the street.",
-   "file": "National Bank of Ukraine Building (Kiev) , 8-12-2013.JPG",
-   "at": "2026-12-11T18:09:57+00:00"
-  },
-  "639201d8dd109a4c3260": {
-   "ok": false,
-   "why": "Generic Shanghai skyline under cloudy sky; a stand-in, not OpenAI or Aolian.",
-   "file": "Shanghai Skyline 2010 01.jpg",
-   "at": "2026-12-11T18:10:09+00:00"
-  },
-  "ec36c901661a1547df14": {
-   "ok": false,
-   "why": "Generic Shanghai night skyline with a cruise boat; no OpenAI or Aolian connection.",
-   "file": "Shanghai Skyline ^ \"ICBC\" Cruise - panoramio.jpg",
-   "at": "2026-12-11T18:10:13+00:00"
-  },
   "d3217e4067885d683237": {
    "ok": false,
    "why": "Generic Shanghai skyline from the Bund; not OpenAI or Aolian's own building or product.",
@@ -8999,6 +8981,24 @@
    "why": "Aerial view of the European Commission's Sofia representation building, centred; Bulgaria is a named recipient.",
    "file": "The European Commission in Bulgaria (37850509161).jpg",
    "at": "2026-12-23T13:43:49+00:00"
+  },
+  "f47685b83a7cad0dec7c": {
+   "ok": true,
+   "why": "Aerial view of Facebook/Meta's Menlo Park campus, the company's own headquarters buildings.",
+   "file": "Facebook Campus, Menlo Park, CA.jpg",
+   "at": "2026-12-23T14:19:41+00:00"
+  },
+  "417352083ea47e2f37ba": {
+   "ok": true,
+   "why": "The Berlaymont building, the European Commission's own headquarters in Brussels, shown clearly in daylight.",
+   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+   "at": "2026-12-23T14:20:17+00:00"
+  },
+  "87051c878116524f7799": {
+   "ok": true,
+   "why": "Aerial view of Meta's (Facebook's) Menlo Park headquarters campus, the company's own site.",
+   "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
+   "at": "2026-12-23T14:20:57+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 54,
+   "calls": 57,
    "refused": 13,
    "error": 0
   }
