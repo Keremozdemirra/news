@@ -1,23 +1,5 @@
 {
  "cache": {
-  "0f8a4ac3571357fe6d30": {
-   "ok": true,
-   "why": "Aerial view of the European Commission's representation building in Sofia, the institution's own building.",
-   "file": "The European Commission in Bulgaria (37850509161).jpg",
-   "at": "2026-12-11T18:44:26+00:00"
-  },
-  "2a00181db76afdec55c0": {
-   "ok": true,
-   "why": "US Capitol dome with American flag; the Congress building where the Senate and House meet.",
-   "file": "United States Capitol (5946373214).jpg",
-   "at": "2026-12-11T19:19:52+00:00"
-  },
-  "c3e963ac4b607ae05013": {
-   "ok": true,
-   "why": "Portrait of Gadi Eizenkot in uniform with Israeli flag, per file title; the named person.",
-   "file": "Gadi Eizenkot (2016).jpg",
-   "at": "2026-12-11T19:20:22+00:00"
-  },
   "26937e532896d2bec171": {
    "ok": false,
    "why": "Dangote Sugar Refinery plant behind fields, a different company than the petroleum refinery; subject is a small strip.",
@@ -8999,6 +8981,24 @@
    "why": "Generic conference with unnamed audience in foreground; nothing visible ties it to the ICC or sanctions.",
    "file": "10th Anniversary of the International Criminal Court (7413310314).jpg",
    "at": "2026-12-23T14:41:36+00:00"
+  },
+  "597a0b6dedf1e3c2ce1b": {
+   "ok": false,
+   "why": "Palace of Westminster and Big Ben; story is about company Radiant World, not Parliament.",
+   "file": "Palace of Westminster London 2023 01.jpg",
+   "at": "2026-12-23T15:35:10+00:00"
+  },
+  "3db60b30e9314fb418f6": {
+   "ok": false,
+   "why": "Generic microfilm reader, no Xerox or Kodak branding visible; reader wouldn't see the connection.",
+   "file": "2012 microfilm reader 6919567137.jpg",
+   "at": "2026-12-23T15:35:23+00:00"
+  },
+  "16a9db807fc3d576a405": {
+   "ok": true,
+   "why": "A Kodak sign reading 'Products by Kodak' hanging before a stone castle; the company's own sign.",
+   "file": "Kodak castle - sign by Rock of Cashel.jpg",
+   "at": "2026-12-23T15:35:38+00:00"
   }
  },
  "days": {
@@ -9068,8 +9068,8 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 63,
-   "refused": 18,
+   "calls": 66,
+   "refused": 20,
    "error": 0
   }
  }

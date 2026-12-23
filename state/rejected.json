@@ -278,5 +278,25 @@
   "at": "2026-12-23T14:59:32+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers": {
+  "at": "2026-12-23T15:35:25+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france": {
+  "at": "2026-12-23T15:35:25+00:00",
+  "n": 2,
+  "why": "an allegation with no response from the accused in any source: held, report: drops the source's hedge ('Florent Montacla"
+ },
+ "https://www.cbssports.com/nfl/news/nfl-playoff-picturepredicting-full-14-team-nfl-playoff-field-week-16/": {
+  "at": "2026-12-23T15:36:03+00:00",
+  "n": 1,
+  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/college-football/news/jaron-keawe-sagapolutele-transfer-portal-cal-qb/": {
+  "at": "2026-12-23T15:36:03+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
