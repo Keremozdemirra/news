@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-23-1200-2",
+ "batch": "2026-12-23-1200",
+ "n": 2,
+ "created": "2026-12-23T12:00:39+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Global stocks rise before US inflation data as oil slips\n\nGlobal stocks rose and oil slipped, while the AI trade stayed volatile on worries over industry spending and stock valuations.\n\nOfficial figure: The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. Source: U.S. Bureau of Labor Statistics.\n\nReported by The Straits Times.\nFull article and sources: boardread.news/s/2026-12-23-1200-2\n\nSend this on if you invest in AI stocks or oil.\n\n#inflation #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/global-stocks-rise-ahead-of-us-inflation-data-as-ai-doubts-linger-but-oil-prices-slip"
+ ],
+ "links": [
+  "https://www.straitstimes.com/business/global-stocks-rise-ahead-of-us-inflation-data-as-ai-doubts-linger-but-oil-prices-slip"
+ ],
+ "headlines": [
+  "Global stocks rise before US inflation data as oil slips"
+ ],
+ "share_for": "if you invest in AI stocks or oil",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.178,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "stock exchange trading floor",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Global stocks rose and oil slipped, while the AI trade stayed volatile on worries over industry spending and stock valuations.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "00294d66be21",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-23T11:12:00+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  },
+  {
+   "text": "Consumer prices in November 2026 were 3.7% above a year earlier, at 336.040 against 324.122.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M10 337.511; 2026 M11 336.040; change 336.040 / 337.511 = -0.4% The U.S. consumer price index was 3.7% above its level a year earlier in November 2026, at 336.040 against 324.122. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M11 324.122; 2026 M11 336.040; change 336.040 / 324.122 = 3.7%",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-11"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The U.S. consumer price index stood at 336.040 in November 2026, 0.4% below the October 2026 level of 337.511.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://data.bls.gov/timeseries/CUUR0000SA0"
+ },
+ "source_urls": [
+  "https://www.straitstimes.com/business/global-stocks-rise-ahead-of-us-inflation-data-as-ai-doubts-linger-but-oil-prices-slip"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

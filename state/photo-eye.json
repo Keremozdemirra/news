@@ -1,47 +1,5 @@
 {
  "cache": {
-  "d0522572513ba1c8cf5d": {
-   "ok": true,
-   "why": "Glass facade of the SEC headquarters, per file title, with ornate lamp posts in front.",
-   "file": "Facade of the U.S. Securities and Exchange Commission headquarters, Washington, D.C.jpg",
-   "at": "2026-12-11T16:56:30+00:00"
-  },
-  "025130300a6a887c461c": {
-   "ok": true,
-   "why": "Portrait of a man in glasses and suit, file title identifies Dario Amodei, the story's subject",
-   "file": "Dario Amodei in 2023 (cropped).jpg",
-   "at": "2026-12-11T16:56:44+00:00"
-  },
-  "a4058241068f2a171eb6": {
-   "ok": false,
-   "why": "Man at a London Conference on Afghanistan podium; an IMF deputy director, not named in the Senegal story.",
-   "file": "International Monetary Fund Deputy Director, Adnam Mazarei (15942569221).jpg",
-   "at": "2026-12-11T17:03:54+00:00"
-  },
-  "e6883b4f15040e433259": {
-   "ok": true,
-   "why": "The IMF headquarters building in Washington, the institution's own building, clearly shown.",
-   "file": "IMF building HR.jpg",
-   "at": "2026-12-11T17:03:58+00:00"
-  },
-  "60a579a501818b5c5ae3": {
-   "ok": true,
-   "why": "The Berlaymont building, European Commission headquarters, with EU banner, matching the story's institution.",
-   "file": "Berlaymont building in April of 2026.jpg",
-   "at": "2026-12-11T17:04:12+00:00"
-  },
-  "5ad7cc0726ba519ea564": {
-   "ok": true,
-   "why": "US Capitol dome with American flag, the institution's own building, Congress named in story",
-   "file": "United States Capitol (5946373214).jpg",
-   "at": "2026-12-11T17:04:18+00:00"
-  },
-  "dd5889c1e3ee92eef8cd": {
-   "ok": true,
-   "why": "Official portrait of Donald Trump, the person named in the story, in a suit with a flag pin",
-   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
-   "at": "2026-12-11T17:04:32+00:00"
-  },
   "3190e213b69c5ca60751": {
    "ok": true,
    "why": "Building exterior with red TESLA sign, the company's own premises.",
@@ -8999,6 +8957,48 @@
    "why": "Yellow penguin-crossing street sign bearing the Oracle name, at Oracle's own campus.",
    "file": "Drive carefully, penguins ahead (4113269859).jpg",
    "at": "2026-12-23T10:51:47+00:00"
+  },
+  "2fa0dbd6292f11646143": {
+   "ok": true,
+   "why": "Cathay Pacific Airbus A350 in airline livery on airport apron, the company's own aircraft.",
+   "file": "Cathay Pacific Airbus A350 (34524559674).jpg",
+   "at": "2026-12-23T12:00:00+00:00"
+  },
+  "171786b6892bda3c6c9b": {
+   "ok": true,
+   "why": "Golden-domed Saint Sophia Cathedral and rooftops in Kyiv, the city named in the story.",
+   "file": "Kyiv (234807751).jpeg",
+   "at": "2026-12-23T12:00:19+00:00"
+  },
+  "9741435bc57441aaa9f7": {
+   "ok": true,
+   "why": "Berlaymont building, the European Commission's headquarters in Brussels, with a NextGenerationEU banner.",
+   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+   "at": "2026-12-23T12:00:36+00:00"
+  },
+  "7b8f5aead3d67afdb7d5": {
+   "ok": true,
+   "why": "The European Central Bank's own tower in Frankfurt, seen from below against sky.",
+   "file": "European Central Bank building, Frankfurt.jpg",
+   "at": "2026-12-23T12:00:49+00:00"
+  },
+  "67b32bdae58bf4ac39e2": {
+   "ok": true,
+   "why": "ECB's new headquarters tower in Frankfurt, seen across the Main river",
+   "file": "Frankfurt - New headquarters for the European Central Bank (ECB) (16334894341).jpg",
+   "at": "2026-12-23T12:00:53+00:00"
+  },
+  "76ee1286ca01e92ba769": {
+   "ok": true,
+   "why": "ECB's euro sculpture with gold star in front of Frankfurt towers, the institution's own landmark.",
+   "file": "European Central Bank, Frankfurt, Germany (6620592883).jpg",
+   "at": "2026-12-23T12:00:57+00:00"
+  },
+  "a8766e322209c74c5fdb": {
+   "ok": true,
+   "why": "Etihad Stadium interior, Manchester City's ground, seen at night with fans in the stands",
+   "file": "Etihad Stadium (16459970108).jpg",
+   "at": "2026-12-23T12:01:49+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 39,
+   "calls": 46,
    "refused": 12,
    "error": 0
   }

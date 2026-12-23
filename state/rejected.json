@@ -14,16 +14,6 @@
   "n": 4,
   "why": "repeats recent headline R50"
  },
- "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2909": {
-  "at": "2026-12-22T11:48:12+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://businessday.ng/sports/article/man-city-appeal-over-114-financial-breaches-ends-verdict-expected-in-january/": {
-  "at": "2026-12-22T11:48:12+00:00",
-  "n": 1,
-  "why": "repeats recent headline R33"
- },
  "https://www.channelnewsasia.com/east-asia/stranded-mount-fuji-climbers-face-hefty-helicopter-rescue-fees-6732041": {
   "at": "2026-12-22T12:23:02+00:00",
   "n": 2,
@@ -271,6 +261,16 @@
  },
  "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918": {
   "at": "2026-12-23T11:24:58+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://businessday.ng/news-2/article/2027-polls-inec-equips-kwara-journalists-with-election-reporting-skills/": {
+  "at": "2026-12-23T12:00:37+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.theglobeandmail.com/business/article-business-brief-the-year-in-artificial-intelligence/": {
+  "at": "2026-12-23T12:00:37+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

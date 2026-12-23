@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T20:27:33+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T21:02:30+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T21:03:09+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,69 +1187,21 @@
    "checked": 7,
    "held": 5,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T11:59:50+00:00",
+   "checked": 7,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T12:01:35+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "headline": "US House votes 331-0 for tighter limits on AI chip exports",
-   "claim": "S2",
-   "text": "Al Jazeera linked the vote to a scandal involving Nvidia.",
-   "why": "source says 'amid' scandal, not that Al Jazeera linked them",
-   "verdict": "line dropped",
-   "at": "2026-12-22T03:35:43+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-22/ai-is-making-cyberattacks-cheaper-and-harder-to-contain-video",
-   "headline": "University of Melbourne researcher says AI makes cyberattacks cheaper",
-   "claim": "S2",
-   "text": "Microsoft's Nadella warns that AI is making cyberattacks easier and urges earlier and cheaper defenses.",
-   "why": "Nadella warning is a different event from the headline",
-   "verdict": "line dropped",
-   "at": "2026-12-22T03:35:43+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/crime-legal/myanmar-18-thai-prison-scams/",
-   "headline": "Myanmar jails 18 Thais for 27 years",
-   "claim": "H",
-   "text": "Myanmar jails 18 Thais for 27 years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T03:35:43+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-   "headline": "US Senate falls four votes short of advancing defense bill",
-   "claim": "H",
-   "text": "US Senate falls four votes short of advancing defense bill",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T03:35:43+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
-   "headline": "Council recommends Pollard to lead UN for two months",
-   "claim": "H",
-   "text": "Council recommends Pollard to lead UN for two months",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T03:35:43+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/jsw-steel-shareholders-approve-esop-plan-amendments-to-increase-options-from-80-00-000-to-1-50-00-000-equity-shares-11797908146761.html",
-   "headline": "JSW Steel shareholders approve raising option pool to 1.5 crore shares",
-   "claim": "H",
-   "text": "The amended plan runs to August 2034, adds performance-based vesting and extends options to staff at Indian subsidiaries.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T03:35:43+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
-   "headline": "Drone strike on a civilian vehicle in Iraq kills four people",
-   "claim": "S1",
-   "text": "The dead were Iranians.",
-   "why": "source says several Iranians died; not that all dead were Iranians",
-   "verdict": "line dropped",
-   "at": "2026-12-22T04:09:04+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
    "headline": "US House votes 331-0 to tighten AI chip export rules for China",
@@ -3747,6 +3687,66 @@
    "text": "European Commission pays more than €38 billion to six EU states",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-23T11:24:44+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "headline": "Russia attacks Kyiv and other cities a day before Christmas truce",
+   "claim": "C",
+   "text": "Russia attacks Kyiv a day before Christmas truce",
+   "why": "drops 'and other cities' from headline scope",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T11:59:50+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+   "headline": "Senate Democrats ask GAO to review integrity of US statistics",
+   "claim": "C",
+   "text": "Senate Democrats ask GAO to review US statistics",
+   "why": "drops 'integrity' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T11:59:50+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+   "headline": "Senate Democrats ask GAO to review integrity of US statistics",
+   "claim": "H",
+   "text": "Senate Democrats ask GAO to review integrity of US statistics",
+   "why": "Sources say only 'some' Senate Democrats asked; headline drops this",
+   "at": "2026-12-23T11:59:50+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261223/p12#a261223p12",
+   "headline": "ODNI declassifies court ruling showing FBI violated Section 702 rules",
+   "claim": "H",
+   "text": "ODNI declassifies court ruling showing FBI violated Section 702 rules",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T11:59:50+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/economy/china-economy/article/3379121/beijing-court-rules-ai-lay-unlawful-warns-firms-not-shift-tech-risks-staff",
+   "headline": "Beijing court rules a company's AI layoff unlawful",
+   "claim": "H",
+   "text": "Beijing court rules a company's AI layoff unlawful",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T11:59:50+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "headline": "Russia attacks Kyiv and other cities a day before Christmas truce",
+   "claim": "H",
+   "text": "The drone and missile strike killed people and cut power in the capital, ahead of a holiday truce brokered by President Trump.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T11:59:50+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/news/12040/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
+   "headline": "Nico O'Reilly agrees new contract with Manchester City",
+   "claim": "H",
+   "text": "O'Reilly is the first City player to sign an extension since the club was found guilty of breaching over 100 league financial rules.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T12:01:35+00:00"
   }
  ]
 }

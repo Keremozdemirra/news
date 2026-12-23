@@ -1,0 +1,187 @@
+{
+ "id": "2026-12-23-1200-1",
+ "batch": "2026-12-23-1200",
+ "n": 1,
+ "created": "2026-12-23T12:00:39+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cathay Pacific cuts fuel surcharges about 18% from January 1\n\nCathay Pacific (HKEX: 0293) · Business\n\nThe long-haul charge per sector drops to HK$975 from HK$1,191, the airline said on Wednesday.\n\nReported by CNA; South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-23-1200-1\n\nSend this on if you fly Cathay Pacific long-haul.\n\n#cathaypacific #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/cathay-pacific-cuts-fuel-surcharges-second-time-in-dec-jet-fuel-prices-ease-6734156"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/cathay-pacific-cuts-fuel-surcharges-second-time-in-dec-jet-fuel-prices-ease-6734156",
+  "https://www.scmp.com/news/hong-kong/transport/article/3379137/hong-kongs-cathay-pacific-further-cut-fuel-surcharges-18-january-1",
+  "https://www.straitstimes.com/asia/east-asia/cathay-pacific-cuts-fuel-surcharges-for-second-time-in-dec-as-jet-fuel-prices-ease"
+ ],
+ "headlines": [
+  "Cathay Pacific cuts fuel surcharges about 18% from January 1"
+ ],
+ "share_for": "if you fly Cathay Pacific long-haul",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Cathay Pacific Airbus A350 (34524559674).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Cathay Pacific Airbus A350 (34524559674).jpg",
+ "score": 8.972,
+ "figure": "",
+ "company": "Cathay Pacific",
+ "ticker": {
+  "exchange": "HKEX",
+  "symbol": "0293"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Cathay Pacific Airbus A350",
+ "orgs": [
+  "Cathay Pacific"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Cathay Pacific"
+ ],
+ "dek": "The long-haul charge per sector drops to HK$975 from HK$1,191, the airline said on Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "f31b343a4bd2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-23T10:01:53+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-23T11:15:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-23T11:46:35+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 42,
+    "s": "18%",
+    "quote": "… Cathay Pacific to further cut fuel surcharges by 18% from January 1.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/hong-kong/transport/article/3379137/hong-kongs-cathay-pacific-further-cut-fuel-surcharges-18-january-1",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 44,
+    "s": "975",
+    "quote": "… the Middle East and Africa will fall to HK$975 …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/cathay-pacific-cuts-fuel-surcharges-second-time-in-dec-jet-fuel-prices-ease-6734156",
+    "primary": null,
+    "n": 3
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 56,
+    "s": "1,191",
+    "quote": "… to HK$975 (US$124) per sector from HK$1,191, the carrier said on Wednesday …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/cathay-pacific-cuts-fuel-surcharges-second-time-in-dec-jet-fuel-prices-ease-6734156",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Cathay Pacific cuts fuel surcharges about 18% from January 1",
+  "figure": "18%",
+  "rows": [
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/cathay-pacific-cuts-fuel-surcharges-second-time-in-dec-jet-fuel-prices-ease-6734156",
+    "span": "",
+    "figure": "",
+    "verdict": "silent"
+   },
+   {
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/hong-kong/transport/article/3379137/hong-kongs-cathay-pacific-further-cut-fuel-surcharges-18-january-1",
+    "span": "Hong Kong’s flagship carrier Cathay Pacific Airways will cut its fuel surcharges",
+    "figure": "18%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/east-asia/cathay-pacific-cuts-fuel-surcharges-for-second-time-in-dec-as-jet-fuel-prices-ease",
+    "span": "Surge on long-haul flights will fall about 18% to HK$975 (S$162) per",
+    "figure": "18%",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/cathay-pacific-cuts-fuel-surcharges-second-time-in-dec-jet-fuel-prices-ease-6734156",
+  "https://www.scmp.com/news/hong-kong/transport/article/3379137/hong-kongs-cathay-pacific-further-cut-fuel-surcharges-18-january-1",
+  "https://www.straitstimes.com/asia/east-asia/cathay-pacific-cuts-fuel-surcharges-for-second-time-in-dec-as-jet-fuel-prices-ease"
+ ],
+ "credit": "Photo: Transport Pixels from England, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Cathay Pacific Airbus A350 (34524559674).jpg",
+ "logo_meta": [
+  {
+   "name": "Cathay Pacific",
+   "file": "Cathay Pacific Ltd. logo.svg",
+   "licence": "Public domain",
+   "creator": "Cathay Pacific",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cathay_Pacific_Ltd._logo.svg",
+   "retrieved": "2026-12-23"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Transport Pixels from England",
+  "licence": "CC BY 2.0",
+  "file": "Cathay Pacific Airbus A350 (34524559674).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Cathay_Pacific_Airbus_A350_%2834524559674%29.jpg",
+  "title": "Cathay Pacific Airbus A350 (34524559674)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
