@@ -4,11 +4,6 @@
   "n": 1,
   "why": "dek: numbers not in source ['19'], headline: drops the source's hedge ('Miles better? The running data that could help P"
  },
- "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/": {
-  "at": "2026-12-22T20:29:06+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html": {
   "at": "2026-12-22T21:05:06+00:00",
   "n": 2,
@@ -225,7 +220,7 @@
   "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
  },
  "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026": {
-  "at": "2026-12-23T14:20:19+00:00",
+  "at": "2026-12-23T20:38:10+00:00",
   "n": 2,
   "why": "not relevant to the audience"
  },

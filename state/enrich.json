@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T20:31:52+00:00",
-   "url": "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-email-apology-nvidia-chip-exports/",
-   "urls": [
-    "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-email-apology-nvidia-chip-exports/"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-21T20:31:52+00:00",
-   "url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
-   "urls": [
-    "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
-    "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-21T21:07:30+00:00",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
    "urls": [

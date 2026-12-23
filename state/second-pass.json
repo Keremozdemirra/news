@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T05:29:56+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T05:31:54+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T06:28:20+00:00",
    "checked": 6,
    "held": 3,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T20:37:49+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T20:38:29+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
-   "headline": "Bank of England issues statement on Persia International Bank",
-   "claim": "H",
-   "text": "Bank of England issues statement on Persia International Bank",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T12:22:43+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
    "headline": "China tells US to stop disrupting its Latin America ties over visas",
@@ -3744,6 +3736,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-23T20:05:55+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "headline": "Russian strikes kill at least 16 in Ukraine, local authorities say",
+   "claim": "C",
+   "text": "Russian strikes kill at least 16, authorities say",
+   "why": "drops 'local' from authorities; copy broadens the attribution",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T20:37:49+00:00"
   }
  ]
 }
