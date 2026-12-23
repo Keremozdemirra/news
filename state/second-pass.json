@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T10:08:51+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T10:12:07+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T10:22:43+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T00:44:53+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T00:45:31+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
-   "headline": "Jersey get one-day international status",
-   "claim": "H",
-   "text": "Jersey get one-day international status",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T12:29:12+00:00"
-  },
   {
    "url": "https://www.scmp.com/news/china/military/article/3378881/fourth-catapult-chinas-type-004-signals-bid-match-us-supercarriers",
    "headline": "Satellite image shows fourth catapult on China's Type 004 carrier",
@@ -3751,6 +3743,14 @@
    "why": "Bloomberg: stake sold for about $3B; $3.4B is plants' value",
    "verdict": "line dropped",
    "at": "2026-12-23T00:08:43+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video",
+   "headline": "9.9% of recent Australian home buyers sell at a loss",
+   "claim": "H",
+   "text": "9.9% of recent Australian home buyers sell at a loss",
+   "why": "9.9% is share of quarter sellers, not all recent buyers",
+   "at": "2026-12-23T00:44:53+00:00"
   }
  ]
 }

@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-23-0045-1",
+ "batch": "2026-12-23-0045",
+ "n": 1,
+ "created": "2026-12-23T00:45:17+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "North Korea says Japan's weapon sites are targets\n\nA foreign ministry spokesperson called Tokyo's new security strategy a reckless build-up, state news agency KCNA reported on Wednesday. The statement came days after Japan announced an overhaul of its national security strategy.\n\nReported by South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-23-0045-1\n\nSend this on if you have operations in Japan.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/east-asia/article/3379048/japans-reckless-military-build-draws-attack-warning-north-korea"
+ ],
+ "links": [
+  "https://www.scmp.com/news/asia/east-asia/article/3379048/japans-reckless-military-build-draws-attack-warning-north-korea",
+  "https://www.straitstimes.com/asia/east-asia/north-korea-threatens-to-target-japan-over-military-build-up-kcna"
+ ],
+ "headlines": [
+  "North Korea says Japan's weapon sites are targets"
+ ],
+ "share_for": "if you have operations in Japan",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.166,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Japan Self-Defense Forces",
+ "orgs": [
+  "KCNA"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "A foreign ministry spokesperson called Tokyo's new security strategy a reckless build-up, state news agency KCNA reported on Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The statement came days after Japan announced an overhaul of its national security strategy. Pyongyang said it had already warned that areas hosting long-range attack weapons would become important targets for its strategic weapon systems.",
+ "supported": "f8ffa8b2ce41",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-22T23:15:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-23T00:40:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/asia/east-asia/article/3379048/japans-reckless-military-build-draws-attack-warning-north-korea",
+  "https://www.straitstimes.com/asia/east-asia/north-korea-threatens-to-target-japan-over-military-build-up-kcna"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T00:45:17+00:00",
+ "story": ""
+}
