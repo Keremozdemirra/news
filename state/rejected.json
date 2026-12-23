@@ -248,5 +248,15 @@
   "at": "2026-12-23T02:35:58+00:00",
   "n": 1,
   "why": "same event as story 4"
+ },
+ "https://fortune.com/2026/12/22/kevin-durant-loss-lifetime-nike-contract-turnaround-stock-down/": {
+  "at": "2026-12-23T03:09:45+00:00",
+  "n": 3,
+  "why": "repeats recent headline R18"
+ },
+ "https://www.scmp.com/news/world/united-states-canada/article/3379053/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dead-96": {
+  "at": "2026-12-23T03:09:45+00:00",
+  "n": 2,
+  "why": "same event as story 3"
  }
 }

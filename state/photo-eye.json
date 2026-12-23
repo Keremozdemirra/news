@@ -1,23 +1,5 @@
 {
  "cache": {
-  "babbad9763526e0b92b0": {
-   "ok": true,
-   "why": "Aerial view of the European Commission's own representation building in Sofia, centered in frame",
-   "file": "The European Commission in Bulgaria (37850509161).jpg",
-   "at": "2026-12-11T13:17:19+00:00"
-  },
-  "a02711fb0933a94fa43a": {
-   "ok": false,
-   "why": "A white house with garage in Universal, Indiana; unrelated to the film studios.",
-   "file": "Universal-trustee-office-in.jpg",
-   "at": "2026-12-11T13:17:28+00:00"
-  },
-  "211a9609e593ec760386": {
-   "ok": false,
-   "why": "Water tower labeled 'Universal' in Indiana town, unrelated to the Universal film studio.",
-   "file": "Universal-water-tower-in.jpg",
-   "at": "2026-12-11T13:17:32+00:00"
-  },
   "fd29579f52e3da0b5c4d": {
    "ok": true,
    "why": "Warner Bros. Television headquarters building with visible sign; Warner is one of the named companies.",
@@ -8999,6 +8981,24 @@
    "why": "M&T Bank Stadium exterior at night with sign visible, the Ravens' home ground named in the story.",
    "file": "M&T Bank Stadium Exterior at Night.jpg",
    "at": "2026-12-23T02:37:42+00:00"
+  },
+  "133827ffea7b59560bf8": {
+   "ok": true,
+   "why": "Smiling older man at a film festival event; file title identifies him as Clint Eastwood, the story's subject.",
+   "file": "Clint Eastwood at 2010 New York Film Festival.jpg",
+   "at": "2026-12-23T03:09:37+00:00"
+  },
+  "17e1185968da803ff028": {
+   "ok": true,
+   "why": "Bank of Korea building facade with Korean and English signage, the institution's own building.",
+   "file": "Bank of Korea Changwon.jpg",
+   "at": "2026-12-23T03:09:44+00:00"
+  },
+  "5a60ad837012ef1005ec": {
+   "ok": true,
+   "why": "M&T Bank Stadium exterior at night, with Ravens fans, the team's home ground named in the story.",
+   "file": "M&T Bank Stadium Exterior at Night.jpg",
+   "at": "2026-12-23T03:10:36+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 12,
+   "calls": 15,
    "refused": 5,
    "error": 0
   }

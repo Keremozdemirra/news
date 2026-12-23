@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T12:42:54+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T12:44:05+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T13:23:40+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,51 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T03:09:15+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T03:10:30+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
-   "headline": "Jersey earn one-day international status",
-   "claim": "H",
-   "text": "Jersey earn one-day international status",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T14:59:09+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html",
-   "headline": "PC Jeweller approves up to ₹750 crore for new jewelry subsidiary",
-   "claim": "H",
-   "text": "PC Jeweller approves up to ₹750 crore for new jewelry subsidiary",
-   "why": "Subsidiary is existing; the new business is the jewellery line",
-   "at": "2026-12-21T15:29:10+00:00"
-  },
-  {
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "headline": "Two physics preprints credit GPT-Ada with help on decades-old problems",
-   "claim": "H",
-   "text": "The papers describe the AI tool helping researchers model an accelerating universe and edge toward simulating the Standard Model in real time.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T15:29:10+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-   "headline": "Russia denies role in deadly Serbian factory blasts",
-   "claim": "H",
-   "text": "Moscow rejected the link as EU investigators opened a probe, while US intelligence has suggested Russia was behind the explosions at the Baric plant.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T15:29:10+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/london-police-arrested-three-more-in-probe-into-digital-unit",
-   "headline": "City of London Police arrest three more in Police Digital Service probe",
-   "claim": "H",
-   "text": "City of London Police arrest three more in Police Digital Service probe",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T15:29:10+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
    "headline": "Jersey get one-day international status",
@@ -3751,6 +3709,50 @@
    "why": "drops 'Top' from Top League; 'league' now generic",
    "verdict": "cover dropped",
    "at": "2026-12-23T02:37:28+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/south-korea-announces-plans-to-move-central-bank-outside-seoul",
+   "headline": "South Korea announces plan to move Bank of Korea out of Seoul",
+   "claim": "C",
+   "text": "South Korea plans to move central bank from Seoul",
+   "why": "drops 'announces'; the announcement itself is lost",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T03:09:15+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/23/canada-trade-tariff-manufacturers/",
+   "headline": "Canada widens trade in tariff-free sectors",
+   "claim": "H",
+   "text": "Canada widens trade in tariff-free sectors",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T03:09:15+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/south-korea-announces-plans-to-move-central-bank-outside-seoul",
+   "headline": "South Korea announces plan to move Bank of Korea out of Seoul",
+   "claim": "H",
+   "text": "The Bank of Korea had opposed the relocation in the run-up to the government's announcement.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T03:09:15+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/bucks-fire-gm-jon-horst-gary-trent-jr-salary-cap-circumvention/",
+   "headline": "Bucks fire general manager Jon Horst",
+   "claim": "C",
+   "text": "Bucks fire GM Jon Horst after NBA suspension",
+   "why": "adds 'after NBA suspension', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T03:10:30+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50858801/nfl-puts-ravens-rashod-bateman-commissioner-exempt-list",
+   "headline": "NFL places Ravens receiver Rashod Bateman on commissioner exempt list",
+   "claim": "H",
+   "text": "A Georgia grand jury indicted the Ravens wideout in a domestic violence case, and he is barred from team games and activities.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T03:10:30+00:00"
   }
  ]
 }

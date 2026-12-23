@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-23-0310-1",
+ "batch": "2026-12-23-0310",
+ "n": 1,
+ "created": "2026-12-23T03:10:57+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "M&T Bank Stadium Exterior at Night.jpg",
+   "credit": "Photo: BullDawg2021, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "BullDawg2021",
+    "licence": "CC BY 4.0",
+    "file": "M&T Bank Stadium Exterior at Night.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:M%26T_Bank_Stadium_Exterior_at_Night.jpg",
+    "title": "M&T Bank Stadium Exterior at Night",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NFL places Ravens receiver Rashod Bateman on commissioner exempt list\n\nRashod Bateman · Sport\n\nA Georgia grand jury indicted the Ravens wideout in a domestic violence case, and he is barred from team games and activities. The charges relate to an alleged incident with the mother of his child.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-23-0310-1\n\nSend this on if you follow the Ravens.\n\n#bateman #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nfl/story/_/id/50858801/nfl-puts-ravens-rashod-bateman-commissioner-exempt-list"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/",
+  "https://www.espn.com/nfl/story/_/id/50858801/nfl-puts-ravens-rashod-bateman-commissioner-exempt-list"
+ ],
+ "headlines": [
+  "NFL places Ravens receiver Rashod Bateman on commissioner exempt list"
+ ],
+ "cover": "NFL puts Bateman on commissioner exempt list",
+ "share_for": "if you follow the Ravens",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "M&T Bank Stadium Exterior at Night.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "M&T Bank Stadium Exterior at Night.jpg",
+ "score": 9.193,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Rashod Bateman",
+ "person_role": "American NFL wide receiver, Baltimore Ravens",
+ "image_query": "M&T Bank Stadium",
+ "orgs": [],
+ "venue": "M&T Bank Stadium",
+ "logo_names": [],
+ "dek": "A Georgia grand jury indicted the Ravens wideout in a domestic violence case, and he is barred from team games and activities.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The charges relate to an alleged incident with the mother of his child.",
+ "supported": "4c1e7fd90e60",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-22T19:58:47+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-23T00:00:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/nfl/story/_/id/50858801/nfl-puts-ravens-rashod-bateman-commissioner-exempt-list",
+  "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/"
+ ],
+ "credit": "Photo: BullDawg2021, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "M&T Bank Stadium Exterior at Night.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "BullDawg2021",
+  "licence": "CC BY 4.0",
+  "file": "M&T Bank Stadium Exterior at Night.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:M%26T_Bank_Stadium_Exterior_at_Night.jpg",
+  "title": "M&T Bank Stadium Exterior at Night",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-23T03:10:57+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
