@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T03:41:26+00:00",
-   "url": "https://www.bangkokpost.com/business/general/3376180/don-quijote-operator-reports-data-leak-affecting-over-748000-customers",
-   "urls": [
-    "https://www.bangkokpost.com/business/general/3376180/don-quijote-operator-reports-data-leak-affecting-over-748000-customers",
-    "https://www.straitstimes.com/asia/east-asia/japans-don-quijote-operator-reports-data-leak-affecting-over-748000-customers"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-21T07:41:45+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share",
    "urls": [
@@ -261,29 +252,7 @@
     "https://www.channelnewsasia.com/business/ftc-sues-roblox-ceo-over-child-safety-and-privacy-6730661",
     "https://www.techmeme.com/261221/p50#a261221p50"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Roblox reported revenue of $1.57 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $1.36 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1315098/000162828026068253/0001628280-26-068253-index.htm",
-     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001315098 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 1572000000; year earlier 2025-07-01 to 2025-09-30 val 1360000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001315098/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Roblox reported net loss of $227.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against a net loss of $256.0 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1315098/000162828026068253/0001628280-26-068253-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001315098 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val -227000000; year earlier 2025-07-01 to 2025-09-30 val -256000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001315098/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-22T05:56:42+00:00",
