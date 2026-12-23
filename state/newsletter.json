@@ -1,16 +1,16 @@
 {
- "date": "2026-12-22",
- "attempted": "2026-12-22T17:30:19+00:00",
- "subject": "Tue 22 Dec: Sen. Jack Reed calls Pete Hegseth to testify on Iran war in January",
+ "date": "2026-12-23",
+ "attempted": "2026-12-23T17:30:22+00:00",
+ "subject": "Wed 23 Dec: Court finds FBI broke Section 702 surveillance rules; Trump says no immediate Iran plan after Eisenkot talks",
  "posts": [
-  "2026-12-22-1646-2",
-  "2026-12-22-1331-1",
-  "2026-12-22-1646-1",
-  "2026-12-22-1259-4",
-  "2026-12-22-1259-5",
-  "2026-12-22-1616-1",
-  "2026-12-22-1331-2",
-  "2026-12-22-0713-1"
+  "2026-12-23-1233-2",
+  "2026-12-23-0155-1",
+  "2026-12-23-1600-2",
+  "2026-12-23-1051-2",
+  "2026-12-23-1420-3",
+  "2026-12-23-1016-3",
+  "2026-12-23-0943-1",
+  "2026-12-23-0418-1"
  ],
  "trigger": {
   "event": "workflow_dispatch",
@@ -144,6 +144,18 @@
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]"
    }
+  },
+  {
+   "date": "2026-12-22",
+   "id": "em_186pv70n6p8d7van3jq0qt0kps",
+   "status": "sent",
+   "confirmed": "2026-12-22T17:30:59+00:00",
+   "at": "2026-12-22T17:30:19+00:00",
+   "attempted": "2026-12-22T17:30:19+00:00",
+   "trigger": {
+    "event": "workflow_dispatch",
+    "actor": "github-actions[bot]"
+   }
   }
  ],
  "subscribers": {
@@ -214,10 +226,14 @@
   "2026-12-22": {
    "subscribers": 1,
    "pending": 0
+  },
+  "2026-12-23": {
+   "subscribers": 1,
+   "pending": 0
   }
  },
- "id": "em_186pv70n6p8d7van3jq0qt0kps",
+ "id": "em_0fdyds79hd9bn936t5j866qczr",
  "status": "sent",
- "at": "2026-12-22T17:30:19+00:00",
- "confirmed": "2026-12-22T17:30:59+00:00"
+ "at": "2026-12-23T17:30:22+00:00",
+ "confirmed": "2026-12-23T17:30:43+00:00"
 }
