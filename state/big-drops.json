@@ -31,5 +31,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire": {
+  "at": "2026-12-23T17:07:41+00:00",
+  "first": "2026-12-23T17:07:41+00:00",
+  "headline": "Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire",
+  "why": "select: skip topic 'kill at least 19'",
+  "newsrooms": 3,
+  "score": 10.21,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }

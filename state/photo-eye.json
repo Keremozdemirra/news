@@ -1,17 +1,5 @@
 {
  "cache": {
-  "26937e532896d2bec171": {
-   "ok": false,
-   "why": "Dangote Sugar Refinery plant behind fields, a different company than the petroleum refinery; subject is a small strip.",
-   "file": "Dangote Sugar Refinery Company.jpg",
-   "at": "2026-12-11T19:20:37+00:00"
-  },
-  "4fc50b5602f789bd0418": {
-   "ok": true,
-   "why": "Smiling man in blue gingham shirt and dark jacket; file title says Andy Burnham, the story's subject.",
-   "file": "Andy Burnham.jpg",
-   "at": "2026-12-11T19:22:13+00:00"
-  },
   "28319c2c7f6f5629b28b": {
    "ok": false,
    "why": "Artist painting a mural on a lift inside Barclays Center; unnamed person is the main subject.",
@@ -8999,6 +8987,18 @@
    "why": "A Kodak sign reading 'Products by Kodak' hanging before a stone castle; the company's own sign.",
    "file": "Kodak castle - sign by Rock of Cashel.jpg",
    "at": "2026-12-23T15:35:38+00:00"
+  },
+  "65db938ec7cd3b93d5fd": {
+   "ok": true,
+   "why": "Saint Sophia Cathedral and rooftops in Kyiv, the capital named in the story",
+   "file": "Kyiv (234807751).jpeg",
+   "at": "2026-12-23T17:09:37+00:00"
+  },
+  "a18ccecb29391938db59": {
+   "ok": false,
+   "why": "Generic glass office block above a car park with rickshaw and cars; no Tata signage visible.",
+   "file": "JJP90.jpg",
+   "at": "2026-12-23T17:09:45+00:00"
   }
  },
  "days": {
@@ -9068,8 +9068,8 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 66,
-   "refused": 20,
+   "calls": 68,
+   "refused": 21,
    "error": 0
   }
  }
