@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T11:27:20+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T11:27:38+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T12:07:21+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,52 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T02:01:40+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T02:02:17+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html",
-   "headline": "PC Jeweller approves up to ₹750 crore for new jewelry business",
-   "claim": "H",
-   "text": "PC Jeweller approves up to ₹750 crore for new jewelry business",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T14:14:07+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/big-pharma-deals-to-keep-biotech-ipo-activity-soaring-in-2027",
-   "headline": "Big Pharma M&A spree is poised to lift US biotech IPOs in 2027",
-   "claim": "H",
-   "text": "Large drug developers' buying spree should extend a run in which newly listed biotech companies posted double-digit returns over the past year.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T14:14:07+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
-   "headline": "Bills and 49ers lead the No. 1 seed races with four divisions clinched",
-   "claim": "H",
-   "text": "Bills and 49ers lead the No. 1 seed races with four divisions clinched",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T14:15:16+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
-   "headline": "Klobuchar appoints Rep. Kelly Morrison",
-   "claim": "C",
-   "text": "Klobuchar names Kelly Morrison as Senate successor",
-   "why": "adds 'Senate successor', which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T14:54:59+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/google-blog-post-ai-overviews-seo-web-crawlers-contract-2026-12",
-   "headline": "Google deletes blog post saying AI is breaking the web's 25-year contract",
-   "claim": "H",
-   "text": "Two Google Cloud employees wrote that AI answers pull content straight from sites, so far fewer readers click through to the original source.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T14:54:59+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
    "headline": "Russia rejects links to deadly blasts at Serbian factory in Baric",
@@ -3749,6 +3706,49 @@
    "text": "Australia's securities regulator suspends online services until January 4",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-23T01:54:32+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/australias-securities-regulator-suspend-online-services-until-january-4-6733041",
+   "headline": "Australian securities regulator suspends online services until January 4",
+   "claim": "C",
+   "text": "Australian regulator suspends online services to Jan. 4",
+   "why": "drops 'securities' from regulator description",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T02:01:40+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "headline": "Russian strikes kill one in Kyiv, six in Zaporizhzhia",
+   "claim": "H",
+   "text": "The Kyiv death came in a ballistic missile attack, while Russia and Ukraine stepped up strikes on bridges before a Christmas ceasefire.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T02:01:40+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/australias-securities-regulator-suspend-online-services-until-january-4-6733041",
+   "headline": "Australian securities regulator suspends online services until January 4",
+   "claim": "H",
+   "text": "Australian securities regulator suspends online services until January 4",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T02:01:40+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/",
+   "headline": "Ravens place Rashod Bateman on NFL exempt list after indictment",
+   "claim": "C",
+   "text": "Ravens place Rashod Bateman on NFL exempt list",
+   "why": "drops 'after indictment' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T02:02:17+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/",
+   "headline": "Ravens place Rashod Bateman on NFL exempt list after indictment",
+   "claim": "H",
+   "text": "Ravens place Rashod Bateman on NFL exempt list after indictment",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T02:02:17+00:00"
   }
  ]
 }
