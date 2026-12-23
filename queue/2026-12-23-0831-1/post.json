@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-23-0831-1",
+ "batch": "2026-12-23-0831",
+ "n": 1,
+ "created": "2026-12-23T08:31:19+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bursa Malaysia.JPG",
+   "credit": "Photo: Travelpleb, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Travelpleb",
+    "licence": "CC0",
+    "file": "Bursa Malaysia.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bursa_Malaysia.JPG",
+    "title": "Bursa Malaysia",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia's KLCI index has fallen about 13% since the end of August\n\nThe FTSE Bursa Malaysia KLCI benchmark cruised until the end of August and has slid about 13% since then. Political strains and US chip curbs threaten Malaysia's status as a safe bet for investors.\n\nReported by The Japan Times; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-23-0831-1\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/23/tech/malaysia-status-politics-us-chip-curbs/"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/business/2026/12/23/tech/malaysia-status-politics-us-chip-curbs/",
+  "https://www.straitstimes.com/asia/se-asia/malaysias-safe-bet-status-under-threat-from-political-strains-us-chip-curbs"
+ ],
+ "headlines": [
+  "Malaysia's KLCI index has fallen about 13% since the end of August"
+ ],
+ "categories": [
+  "research"
+ ],
+ "topic": "Markets",
+ "photo_file": "Bursa Malaysia.JPG",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bursa Malaysia.JPG",
+ "score": 8.124,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "FTSE Bursa Malaysia KLCI"
+ ],
+ "venue": "Bursa Malaysia",
+ "logo_names": [],
+ "dek": "The FTSE Bursa Malaysia KLCI benchmark cruised until the end of August and has slid about 13% since then.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Political strains and US chip curbs threaten Malaysia's status as a safe bet for investors.",
+ "supported": "640f68942f4b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-22T07:46:16+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-23T08:10:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 39,
+    "s": "13%",
+    "quote": "… benchmark FTSE Bursa Malaysia KLCI index has slid about 13% since then.",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/malaysia-status-politics-us-chip-curbs/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 90,
+    "s": "13%",
+    "quote": "… benchmark FTSE Bursa Malaysia KLCI index has slid about 13% since then.",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/malaysia-status-politics-us-chip-curbs/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/23/tech/malaysia-status-politics-us-chip-curbs/",
+  "https://www.straitstimes.com/asia/se-asia/malaysias-safe-bet-status-under-threat-from-political-strains-us-chip-curbs"
+ ],
+ "credit": "Photo: Travelpleb, CC0, via Wikimedia Commons",
+ "credit_file": "Bursa Malaysia.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Travelpleb",
+  "licence": "CC0",
+  "file": "Bursa Malaysia.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bursa_Malaysia.JPG",
+  "title": "Bursa Malaysia",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-23T08:31:19+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

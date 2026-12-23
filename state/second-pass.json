@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T18:16:12+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T18:48:05+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,36 +1193,15 @@
    "checked": 11,
    "held": 3,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T08:30:05+00:00",
+   "checked": 6,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
-   "headline": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
-   "claim": "W",
-   "text": "Imperial Brands shareholders see the board turn down the offer while it stays open to a higher one.",
-   "why": "Sources don't say shareholders see the rejection; prediction added",
-   "verdict": "line dropped",
-   "at": "2026-12-21T22:50:44+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/world/us-politics/article-us-house-passes-bill-for-stricter-ai-export-controls-nvidia-hearings/",
-   "headline": "US House passes bill tightening AI chip export controls",
-   "claim": "H",
-   "text": "The House vote follows the Nvidia controversy and cuts the White House's discretion over advanced chip sales, after the Senate backed tighter controls unanimously.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T22:50:44+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-   "headline": "Congress reauthorizes Section 702 surveillance",
-   "claim": "H",
-   "text": "The Senate voted 73-25 shortly after midnight Sunday to extend the program, which allows warrantless interception of foreigners' communications, and Trump is expected to sign.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T22:50:44+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
    "headline": "SpaceX launches giant Starship rocket aiming to recover both stages",
@@ -3755,6 +3728,30 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-23T07:55:29+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914",
+   "headline": "European Commission read-out covers delegation trip to Israel",
+   "claim": "H",
+   "text": "European Commission read-out covers delegation trip to Israel",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T08:30:05+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
+   "headline": "Lab equipment makers add $270bn in market value in 2026",
+   "claim": "H",
+   "text": "Lab equipment makers add $270bn in market value in 2026",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T08:30:05+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
+   "headline": "FT's central scenario has BoE raising rates in February, then pausing",
+   "claim": "H",
+   "text": "FT's central scenario has BoE raising rates in February, then pausing",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T08:30:05+00:00"
   }
  ]
 }

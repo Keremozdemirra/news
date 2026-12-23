@@ -1,17 +1,5 @@
 {
  "cache": {
-  "e6a05ba6eb1ab53ac188": {
-   "ok": false,
-   "why": "Wide shot of a penalty kick; players tiny, a Champions League match, subject not discernible.",
-   "file": "Florian Wirtz 2024.jpg",
-   "at": "2026-12-11T14:31:41+00:00"
-  },
-  "6a673ed4232426c70386": {
-   "ok": true,
-   "why": "Facade of the Bank of England building, the institution the story concerns.",
-   "file": "Bank of England Facade.jpg",
-   "at": "2026-12-11T14:35:01+00:00"
-  },
   "b56d34ced2b4f943f720": {
    "ok": true,
    "why": "Amazon Robotics drive unit robot, branded Amazon, the company's own product.",
@@ -8999,6 +8987,18 @@
    "why": "Portrait of a smiling woman in navy jacket and pearls; file title names Takaichi, the story's subject.",
    "file": "Sanae Takaichi October 2025 (3x4 cropped).jpg",
    "at": "2026-12-23T07:57:45+00:00"
+  },
+  "7cbcef4e0b0b4036865d": {
+   "ok": true,
+   "why": "Bursa Malaysia's own building in Kuala Lumpur, the exchange named in the story.",
+   "file": "Bursa Malaysia.JPG",
+   "at": "2026-12-23T08:30:34+00:00"
+  },
+  "24f0e42327a182a6cf04": {
+   "ok": false,
+   "why": "Night apron scene with KLM and Ryanair/Buzz 737s; neither is Akasa Air, and the image is dark and cluttered.",
+   "file": "SP-RKW, Boeing 737-800 of Ryanair Sun.jpg",
+   "at": "2026-12-23T08:31:02+00:00"
   }
  },
  "days": {
@@ -9068,8 +9068,8 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 30,
-   "refused": 11,
+   "calls": 32,
+   "refused": 12,
    "error": 0
   }
  }
