@@ -1881,5 +1881,120 @@
     }
    ]
   }
+ },
+ "2026-12-23-2111-3": {
+  "file": "2026-12-23-2129-short-2026-12-23-2111-3/short.mp4",
+  "lane": "short",
+  "at": "2026-12-23T21:29:15+00:00",
+  "design": "d-f2f49d9ebc",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 21.82,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.86,
+    "parts": {
+     "importance": 2.21,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.55,
+     "audience": 1.6,
+     "pictures": -2.5
+    },
+    "threshold": 3.5,
+    "left": 9,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Map: Natural Earth, public domain"
+   ],
+   "credit": "Map: Natural Earth, public domain",
+   "beats": [
+    [
+     0.0,
+     4.37,
+     1
+    ],
+    [
+     4.37,
+     8.14,
+     7
+    ],
+    [
+     8.14,
+     12.14,
+     8
+    ],
+    [
+     12.14,
+     14.73,
+     9
+    ],
+    [
+     14.73,
+     18.23,
+     10
+    ],
+    [
+     18.23,
+     21.82,
+     11
+    ]
+   ],
+   "beat_keys": [
+    "card:(24.016666666666666, 89.86666666666666, 'Bangladesh')",
+    "card:Even though she's been sentenced to death. An aide says the former prime",
+    "card:Minister would cross from India at the Benapole-Petrapole border point",
+    "card:The sentence is over a deadly crackdown",
+    "card:Tensions have been climbing",
+    "card:In Bangladesh since Hasina vowed to return from India"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    }
+   ]
+  }
  }
 }

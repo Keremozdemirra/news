@@ -1284,6 +1284,41 @@
    "video_id": "UGXTXpEiv-U",
    "url": "https://youtube.com/shorts/UGXTXpEiv-U",
    "playlist": "PLfPVkPhyHNVY"
+  },
+  "2026-12-23-2111-3": {
+   "at": "2026-12-23T21:29:13+00:00",
+   "headline": "Aide says ex-PM Sheikh Hasina will return to Bangladesh by land Saturday",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.86,
+    "parts": {
+     "importance": 2.21,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.55,
+     "audience": 1.6,
+     "pictures": -2.5
+    },
+    "threshold": 3.5,
+    "left": 9,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "claim": "",
+   "claim_words": 0,
+   "title": "Aide says Hasina will return to Bangladesh Saturday",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-23-2129-short-2026-12-23-2111-3",
+   "video_id": "vmJ_UD2Vu2U",
+   "url": "https://youtube.com/shorts/vmJ_UD2Vu2U",
+   "playlist": "PLF-ETdqthwto"
   }
  },
  "build_date": "2026-11-28",
