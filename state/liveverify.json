@@ -1,40 +1,5 @@
 {
  "checked": {
-  "2026-12-19-2133-1|threads|18189338572430320": {
-   "post": "2026-12-19-2133-1",
-   "platform": "threads",
-   "at": "2026-12-19T22:05:56+00:00",
-   "sent": "2026-12-19T21:43:05+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "threads image 1",
-     "size": "1080x1350",
-     "bytes": 161785,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.022,
-      "bottom": 36.8,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-19-2133-1|og|2026-12-19-2133-1": {
-   "post": "2026-12-19-2133-1",
-   "platform": "og",
-   "at": "2026-12-19T23:29:23+00:00",
-   "sent": "2026-12-19T21:43:05+00:00",
-   "findings": [],
-   "assets": [],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "the article page is not on the site yet"
-  },
   "2026-12-20-0352-1|telegram|286": {
    "post": "2026-12-20-0352-1",
    "platform": "telegram",
@@ -4389,17 +4354,17 @@
   "2026-12-23-2111-3|youtube|None": {
    "post": "2026-12-23-2111-3",
    "platform": "youtube",
-   "at": "2026-12-23T21:36:17+00:00",
+   "at": "2026-12-23T22:06:01+00:00",
    "sent": "2026-12-23T21:29:13+00:00",
    "findings": [],
    "assets": [
     {
      "label": "youtube thumbnail",
      "size": "405x720",
-     "bytes": 43429,
+     "bytes": 44078,
      "signals": {
       "white": 0.046,
-      "bottom": 17.4,
+      "bottom": 17.3,
       "plate": 0.0,
       "chip": false
      },
@@ -4407,22 +4372,55 @@
     }
    ],
    "status": "retry",
-   "tries": 1,
+   "tries": 2,
    "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
+  },
+  "2026-12-23-2111-3|threads|17965322889257940": {
+   "post": "2026-12-23-2111-3",
+   "platform": "threads",
+   "at": "2026-12-23T22:06:01+00:00",
+   "sent": "2026-12-23T21:51:54+00:00",
+   "findings": [
+    {
+     "code": "aspect",
+     "detail": "640x1136 is not 0.80:1",
+     "severity": "note",
+     "asset": "threads image 1"
+    },
+    {
+     "code": "edge_ink",
+     "detail": "ink within 72 px of the left edge: 1139 px at x 0 to 69, y 379 to 569",
+     "severity": "note",
+     "asset": "threads image 1"
+    },
+    {
+     "code": "edge_ink",
+     "detail": "ink within 72 px of the right edge: 4329 px at x 1010 to 1079, y 379 to 1179",
+     "severity": "note",
+     "asset": "threads image 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "threads image 1",
+     "size": "640x1136",
+     "bytes": 25476,
+     "signals": {
+      "white": 0.007,
+      "bottom": 36.6,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
   }
  },
  "open": {},
  "actions": [],
  "runs": [
-  {
-   "at": "2026-12-23T12:35:46+00:00",
-   "looked": 3,
-   "ok": 2,
-   "flaw": 0,
-   "unreadable": 1,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-23T13:06:12+00:00",
    "looked": 2,
@@ -4593,8 +4591,17 @@
    "unreadable": 2,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-23T22:06:01+00:00",
+   "looked": 2,
+   "ok": 1,
+   "flaw": 0,
+   "unreadable": 1,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-23T21:36:17+00:00"
+ "last_run": "2026-12-23T22:06:01+00:00"
 }
