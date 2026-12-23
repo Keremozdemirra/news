@@ -1,8 +1,4 @@
 {
- "https://www.batimes.com.ar/news/economy/argentinas-economy-flatlines-ahead-of-mileis-re-election-bid.phtml": {
-  "at": "2026-12-22T04:46:53+00:00",
-  "n": 2
- },
  "https://www.ft.com/content/d24976d7-72d3-4777-b229-c8b8c14df0c5?syn-25a6b1a6=1": {
   "at": "2026-12-22T06:02:47+00:00",
   "n": 1
@@ -214,5 +210,9 @@
  "https://www.japantimes.co.jp/business/2026/12/23/canada-trade-tariff-manufacturers/": {
   "at": "2026-12-23T03:44:14+00:00",
   "n": 1
+ },
+ "https://www.japantimes.co.jp/news/2026/12/23/japan/fukushima-nuclear-plant-decommissioning/": {
+  "at": "2026-12-23T04:59:50+00:00",
+  "n": 2
  }
 }

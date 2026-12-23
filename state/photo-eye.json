@@ -1,23 +1,5 @@
 {
  "cache": {
-  "5abd8014d892fbba4ea6": {
-   "ok": false,
-   "why": "A tree trunk with leaves in Malé; a plant that shows no cyclone or flooding.",
-   "file": "Flora of Male islands, Maldives 03.jpg",
-   "at": "2026-12-11T13:56:25+00:00"
-  },
-  "6a0bb26ccd8bbd2a23be": {
-   "ok": false,
-   "why": "Scenic view of Saint Sophia Cathedral domes and Kyiv rooftops; no bombing, generic city stand-in.",
-   "file": "Kyiv (234807751).jpeg",
-   "at": "2026-12-11T13:56:40+00:00"
-  },
-  "857c4b18595a93cb0685": {
-   "ok": false,
-   "why": "Painted tram in Kyiv from 2012; unrelated archive scene, not showing a car bomb or attack.",
-   "file": "Kyiv, Ukraine 2012 - Trolleybus.jpg",
-   "at": "2026-12-11T13:56:53+00:00"
-  },
   "6573f2f96b5b089e8bd1": {
    "ok": true,
    "why": "Kyiv Passage, an archway and street scene in Kyiv, the city the story names.",
@@ -8999,6 +8981,24 @@
    "why": "Abandoned former data center building in Lelystad; generic stand-in unrelated to Anthropic or METR.",
    "file": "Former data center in Lelystad, 2026-12-21, 4.jpeg",
    "at": "2026-12-23T03:44:09+00:00"
+  },
+  "db323e7d951ac1df7188": {
+   "ok": true,
+   "why": "SpaceX headquarters building with company sign and a Falcon 9 booster, the company's own site",
+   "file": "The SpaceX Factory.jpg",
+   "at": "2026-12-23T04:59:16+00:00"
+  },
+  "2803e35bbd887503c128": {
+   "ok": true,
+   "why": "Older portrait of an older man in a dark jacket at a film event; file title names Clint Eastwood, the story's subject.",
+   "file": "Clint Eastwood at 2010 New York Film Festival.jpg",
+   "at": "2026-12-23T04:59:34+00:00"
+  },
+  "fa3055bf694f5b7fb02c": {
+   "ok": false,
+   "why": "Architectural rendering of the White House ballroom, not a photograph; a rendering on current news.",
+   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+   "at": "2026-12-23T04:59:46+00:00"
   }
  },
  "days": {
@@ -9068,8 +9068,8 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 19,
-   "refused": 8,
+   "calls": 22,
+   "refused": 9,
    "error": 0
   }
  }

@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-23-0500-1",
+ "batch": "2026-12-23-0500",
+ "n": 1,
+ "created": "2026-12-23T05:00:53+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "The SpaceX Factory.jpg",
+   "credit": "Photo: Steve Jurvetson, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Steve Jurvetson",
+    "licence": "CC BY 2.0",
+    "file": "The SpaceX Factory.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_SpaceX_Factory.jpg",
+    "title": "The SpaceX Factory",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SpaceX recovers an entire Starship launch system for the first time\n\nSpaceX · Tech\n\nThe Starship upper stage came back to Earth on Tuesday after reaching orbit. Kate Tice, SpaceX's senior manager for quality systems engineering, said the company has \"fully recovered an orbital landing system.\"\n\nEarlier on BoardRead: BoardRead's 5th report on SpaceX in seven days. On 22 Dec: SpaceX catches Super Heavy booster on Starship's 16th flight.\n\nReported by Engadget; Bloomberg; TechCrunch; CNBC.\nFull article and sources: boardread.news/s/2026-12-23-0500-1\n\n#spacex #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+  "https://www.bloomberg.com/news/videos/2026-12-22/spacex-recovers-entire-starship-rocket-after-launch-video",
+  "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+  "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/"
+ ],
+ "headlines": [
+  "SpaceX recovers an entire Starship launch system for the first time"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "Tech",
+ "photo_file": "The SpaceX Factory.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "The SpaceX Factory.jpg",
+ "score": 9.448,
+ "figure": "",
+ "company": "SpaceX",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Starship rocket",
+ "orgs": [
+  "SpaceX"
+ ],
+ "venue": "",
+ "logo_names": [
+  "SpaceX"
+ ],
+ "dek": "SpaceX caught the booster shortly after launch on Monday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Starship upper stage came back to Earth on Tuesday after reaching orbit. Kate Tice, SpaceX's senior manager for quality systems engineering, said the company has \"fully recovered an orbital landing system.\"",
+ "supported": "bf7277ac0d30",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "Bloomberg",
+  "TechCrunch",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-22T20:17:52+00:00"
+  ],
+  [
+   "TechCrunch",
+   "2026-12-22T20:30:12+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-22T21:20:44+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-23T01:40:59+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-22-0301-2/",
+  "ref": "2026-12-22-0301-2",
+  "text": "BoardRead's 5th report on SpaceX in seven days. On 22 Dec: SpaceX catches Super Heavy booster on Starship's 16th flight."
+ },
+ "source_urls": [
+  "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+  "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+  "https://www.bloomberg.com/news/videos/2026-12-22/spacex-recovers-entire-starship-rocket-after-launch-video",
+  "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+ ],
+ "credit": "Photo: Steve Jurvetson, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "The SpaceX Factory.jpg",
+ "logo_meta": [
+  {
+   "name": "SpaceX",
+   "file": "SpaceX logo black.svg",
+   "licence": "Public domain",
+   "creator": "SpaceX",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+   "retrieved": "2026-12-23"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Steve Jurvetson",
+  "licence": "CC BY 2.0",
+  "file": "The SpaceX Factory.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_SpaceX_Factory.jpg",
+  "title": "The SpaceX Factory",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "SpaceX recovers an entire Starship launch system for the first time",
+  "photo_file": "The SpaceX Factory.jpg",
+  "credit": "Photo: Steve Jurvetson, CC BY 2.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 8.0,
+  "footage": {
+   "id": "nasa-ksc-20261212-mh-rtd01-0001-spacex-super-heavy-booster-ksc-ar",
+   "credit": "Archive footage from before this event. Video: NASA/Ryan Darden, public domain, via NASA",
+   "page": "https://images.nasa.gov/details/KSC-20261212-MH-RTD01-0001-SpaceX_Super_Heavy_Booster_KSC_Arrival_Turn_Basin-M28878",
+   "licence": "NASA media, not subject to copyright in the US"
+  }
+ },
+ "status": "web",
+ "published": "2026-12-23T05:00:53+00:00",
+ "story": "",
+ "qa": {
+  "key": "1cb76b145f4cecdc58dbd962",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-23T05:01:08+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0307,
+  "attempts": 1,
+  "dry": false
+ }
+}

@@ -228,28 +228,6 @@
    "checked": "2026-12-17"
   },
   {
-   "id": "nasa-ksc-20261212-mh-rtd01-0001-spacex-super-heavy-booster-ksc-ar",
-   "source": "nasa",
-   "url": "https://images-assets.nasa.gov/video/KSC-20261212-MH-RTD01-0001-SpaceX_Super_Heavy_Booster_KSC_Arrival_Turn_Basin-M28878/KSC-20261212-MH-RTD01-0001-SpaceX_Super_Heavy_Booster_KSC_Arrival_Turn_Basin-M28878~large.mp4",
-   "file": "KSC-20261212-MH-RTD01-0001-SpaceX_Super_Heavy_Booster_KSC_Arrival_Turn_Basin-M28878",
-   "licence": "NASA media, not subject to copyright in the US",
-   "author": "NASA/Ryan Darden",
-   "page": "https://images.nasa.gov/details/KSC-20261212-MH-RTD01-0001-SpaceX_Super_Heavy_Booster_KSC_Arrival_Turn_Basin-M28878",
-   "date": "2026-12-12",
-   "start": 5.4,
-   "seconds": 95,
-   "people": false,
-   "match": ".",
-   "dynamic": true,
-   "for": [
-    "SpaceX aborts Starship test flight after ground system leak"
-   ],
-   "age": "archive",
-   "audio": false,
-   "alt": "SpaceX Super Heavy Booster KSC Arrival",
-   "checked": "2026-12-20"
-  },
-  {
    "id": "ecav-i-299601",
    "source": "ecav",
    "url": "https://vod.prd.commavservices.eu/01/299601/01a2984d-5751-7eae-b757-4dff910bc96b/1080p-qaa.mp4?latest=0011701774",
@@ -295,6 +273,29 @@
    "alt": "Georgia National Guard / Argentina - State Partnership - Argentine Army Coronel Mayor Sergio Esteban Di Clemente",
    "desk": true,
    "checked": "2026-12-22"
+  },
+  {
+   "id": "nasa-ksc-20261212-mh-rtd01-0001-spacex-super-heavy-booster-ksc-ar",
+   "source": "nasa",
+   "url": "https://images-assets.nasa.gov/video/KSC-20261212-MH-RTD01-0001-SpaceX_Super_Heavy_Booster_KSC_Arrival_Turn_Basin-M28878/KSC-20261212-MH-RTD01-0001-SpaceX_Super_Heavy_Booster_KSC_Arrival_Turn_Basin-M28878~large.mp4",
+   "file": "KSC-20261212-MH-RTD01-0001-SpaceX_Super_Heavy_Booster_KSC_Arrival_Turn_Basin-M28878",
+   "licence": "NASA media, not subject to copyright in the US",
+   "author": "NASA/Ryan Darden",
+   "page": "https://images.nasa.gov/details/KSC-20261212-MH-RTD01-0001-SpaceX_Super_Heavy_Booster_KSC_Arrival_Turn_Basin-M28878",
+   "date": "2026-12-12",
+   "start": 5.4,
+   "seconds": 95,
+   "people": false,
+   "match": ".",
+   "dynamic": true,
+   "for": [
+    "SpaceX aborts Starship test flight after ground system leak",
+    "SpaceX recovers an entire Starship launch system for the first time"
+   ],
+   "age": "archive",
+   "audio": false,
+   "alt": "SpaceX Super Heavy Booster KSC Arrival",
+   "checked": "2026-12-23"
   }
  ]
 }

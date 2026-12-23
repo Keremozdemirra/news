@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-23-0500-2",
+ "batch": "2026-12-23-0500",
+ "n": 2,
+ "created": "2026-12-23T05:01:07+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump says Israel no longer expects or needs money from the US\n\nDonald Trump · Politics\n\nPresident Donald Trump said on Dec. 22, at a working visit with Israel's prime minister, that Israel does not expect that money. He called Israel \"a very successful country.\"\n\nEarlier on BoardRead: BoardRead's 22nd report on Donald Trump in seven days. On 23 Dec: Trump says he has no immediate plan on Iran after Eisenkot talks.\n\nReported by The White House.\nFull article and sources: boardread.news/s/2026-12-23-0500-2\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://commons.wikimedia.org/wiki/File%3APresident_Trump_Participates_in_a_Working_Visit_with_the_Prime_Minister_of_the_State_of_Israel.webm#t=445"
+ ],
+ "links": [
+  "https://commons.wikimedia.org/wiki/File%3APresident_Trump_Participates_in_a_Working_Visit_with_the_Prime_Minister_of_the_State_of_Israel.webm#t=445"
+ ],
+ "headlines": [
+  "Trump says Israel no longer expects or needs money from the US"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.278,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American president, 47th President of the United States",
+ "image_query": "White House",
+ "orgs": [],
+ "venue": "White House",
+ "logo_names": [],
+ "dek": "President Donald Trump said on Dec. 22, at a working visit with Israel's prime minister, that Israel does not expect that money.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump said he discussed the subject with Bibi and with the prime minister. He called Israel \"a very successful country.\"",
+ "supported": "496bc378c805",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The White House"
+ ],
+ "coverage": [
+  [
+   "The White House",
+   "2026-12-22T23:59:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-23-0155-1/",
+  "ref": "2026-12-23-0155-1",
+  "text": "BoardRead's 22nd report on Donald Trump in seven days. On 23 Dec: Trump says he has no immediate plan on Iran after Eisenkot talks."
+ },
+ "source_urls": [
+  "https://commons.wikimedia.org/wiki/File%3APresident_Trump_Participates_in_a_Working_Visit_with_the_Prime_Minister_of_the_State_of_Israel.webm#t=445"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T05:01:07+00:00",
+ "story": ""
+}
