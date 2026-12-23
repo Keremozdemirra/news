@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-23-1233-2",
+ "batch": "2026-12-23-1233",
+ "n": 2,
+ "created": "2026-12-23T12:33:59+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "The J. Edgar Hoover Federal Bureau of Investigation (FBI) Building in Washington D.C..jpg",
+   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0",
+    "file": "The J. Edgar Hoover Federal Bureau of Investigation (FBI) Building in Washington D.C..jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_J._Edgar_Hoover_Federal_Bureau_of_Investigation_%28FBI%29_Building_in_Washington_D.C..jpg",
+    "title": "The J. Edgar Hoover Federal Bureau of Investigation (FBI) Building in Washington D.C.",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Declassified court ruling finds FBI broke Section 702 surveillance rules\n\nFBI · Politics\n\nIntelligence officials made the ruling public one day after senators voted to extend the program.\n\nReported by Reuters; CNBC.\nFull article and sources: boardread.news/s/2026-12-23-1233-2\n\nSend this on if you follow US surveillance law.\n\n#fbi #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261223/p12#a261223p12"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html",
+  "https://www.techmeme.com/261223/p12#a261223p12"
+ ],
+ "headlines": [
+  "Declassified court ruling finds FBI broke Section 702 surveillance rules"
+ ],
+ "cover": "Court finds FBI broke Section 702 surveillance rules",
+ "share_for": "if you follow US surveillance law",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "The J. Edgar Hoover Federal Bureau of Investigation (FBI) Building in Washington D.C..jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "The J. Edgar Hoover Federal Bureau of Investigation (FBI) Building in Washington D.C..jpg",
+ "score": 9.468,
+ "figure": "",
+ "company": "FBI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "FBI",
+  "ODNI"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Intelligence officials made the ruling public one day after senators voted to extend the program.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "5da460974b7a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-23T06:16:45+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-23T11:15:58+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html"
+ ],
+ "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "The J. Edgar Hoover Federal Bureau of Investigation (FBI) Building in Washington D.C..jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Tony Webster",
+  "licence": "CC BY 2.0",
+  "file": "The J. Edgar Hoover Federal Bureau of Investigation (FBI) Building in Washington D.C..jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_J._Edgar_Hoover_Federal_Bureau_of_Investigation_%28FBI%29_Building_in_Washington_D.C..jpg",
+  "title": "The J. Edgar Hoover Federal Bureau of Investigation (FBI) Building in Washington D.C.",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-23T12:33:59+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

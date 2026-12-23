@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T12:26:43+00:00",
-   "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOXI3SzNoanBqdXBSem5vR0Rtb0ZJaHdyOWtIcmZxNmFCV21mWVNEUTFnaFItejBQX1hjOHhVTnFlbWlfODNKWW9Zd29DcUJGd0xWWTZGZS01VkN1N0hCalhUWi1memRsZVlQYVdiUFpCZThENmdweDFBYWZMSjkxTWNGZ0xFenNzd3Z30gGQAUFVX3lxTE9ZNFpqc0d0UVI1YmtpZ3c0V0k0TFQxVGpYNE4yQy1MRDE2YVI2OGF6YWFHeWtKeXp1U3hRaVdZM19LMDEzcE5QdWVLS2RQLWRQRnU1a056Z2xxYkN2Q1U0bmZ4SG9UX2lSX28zMzRaYlFzNjZteUdRNjJxY09KdUNDb0FLY01aZFdNVllBejd0eg?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0lRemlNd3Z2RTNEQVV6aG5tNjJKNThiVkhEMEJrR2xacGI0SllZVTJJZVlNbHc2RnVtZG5DQUoyXzlkbWstVnpCcFN4SXZOZmdPU0k5RUdyQ2FFSzVwZ3pfZTF1S2IxMy05c1hmdFdJVnduUDVGNmVRNndBYXBPMnhJeHJiQ1NJUXdyY1RzRHA4Z2VmX25NT3FsbGhaeGVqUFE5VEg0eEJyTDRlOGc?oc=5",
-    "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-21T14:51:47+00:00",
    "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
    "urls": [

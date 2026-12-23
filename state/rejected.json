@@ -14,11 +14,6 @@
   "n": 4,
   "why": "repeats recent headline R50"
  },
- "https://www.channelnewsasia.com/east-asia/stranded-mount-fuji-climbers-face-hefty-helicopter-rescue-fees-6732041": {
-  "at": "2026-12-22T12:23:02+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece": {
   "at": "2026-12-22T12:58:33+00:00",
   "n": 3,
@@ -273,5 +268,10 @@
   "at": "2026-12-23T12:00:37+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss": {
+  "at": "2026-12-23T12:33:37+00:00",
+  "n": 2,
+  "why": "repeats recent headline R51"
  }
 }

@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T21:03:09+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T21:37:01+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,36 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T12:33:15+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "headline": "US House votes 331-0 to tighten AI chip export rules for China",
-   "claim": "C",
-   "text": "US House votes 331-0 to tighten AI chip exports",
-   "why": "drops 'for China' scope qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T04:09:04+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
-   "headline": "Drone strike on a civilian vehicle in Iraq kills four people",
-   "claim": "H",
-   "text": "Iraq's prime minister called the attack a violation of sovereignty and international law, ordered an investigation, and named no culprit; the dead were Iranians.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T04:09:04+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "headline": "US House votes 331-0 to tighten AI chip export rules for China",
-   "claim": "H",
-   "text": "Lawmakers cited Chinese firms dodging U.S. controls to get chips for training AI, and the bill would make companies track certain chips.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T04:09:04+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/politics/india-trade-west-china/",
    "headline": "India builds trade ties with Western nations to counter China",
@@ -3747,6 +3720,31 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-23T12:01:35+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/23/silicon-valley-girl-youtube-marina-mogilko-slow-ventures-creator-earnings-deal/",
+   "headline": "Marina Mogilko would repeat her $1.7 million earnings deal",
+   "claim": "H",
+   "text": "Marina Mogilko would repeat her $1.7 million earnings deal",
+   "why": "source says she'd do it again on new terms",
+   "at": "2026-12-23T12:33:15+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+   "headline": "Senate Democrats ask GAO to review US statistics",
+   "claim": "H",
+   "text": "Senate Democrats ask GAO to review US statistics",
+   "why": "source says some Senate Democrats, not all",
+   "at": "2026-12-23T12:33:15+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379156/2027-see-key-ai-copyright-battles-us-courts-over-fair-use",
+   "headline": "US courts could rule on AI training and copyright in 2027",
+   "claim": "H",
+   "text": "The Trump administration is backing AI companies as authors and news outlets press dozens of suits that put billions of dollars at stake.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T12:33:15+00:00"
   }
  ]
 }
