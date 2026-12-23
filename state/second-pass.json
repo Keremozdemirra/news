@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T07:04:21+00:00",
-   "checked": 5,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T07:05:20+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T07:45:22+00:00",
    "checked": 8,
    "held": 4,
@@ -1199,18 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T21:43:11+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T21:45:08+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
-   "headline": "China tells US to stop disrupting its Latin America ties over visas",
-   "claim": "C",
-   "text": "China tells US to stop disrupting Latin America ties",
-   "why": "drops 'over visas' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T12:57:25+00:00"
-  },
   {
    "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
    "headline": "Chip stocks fall after House passes chip export curbs",
@@ -3745,6 +3736,15 @@
    "why": "drops 'local' from authorities; copy broadens the attribution",
    "verdict": "cover dropped",
    "at": "2026-12-23T20:37:49+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-us-china-extend-busan-trade-deal-december-23/",
+   "headline": "US and China extend Busan trade truce by six months",
+   "claim": "W",
+   "text": "Companies trading between the US and China keep the Busan terms in place until July.",
+   "why": "Sources never mention companies or trading; subject is added.",
+   "verdict": "line dropped",
+   "at": "2026-12-23T21:43:11+00:00"
   }
  ]
 }

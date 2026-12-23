@@ -1,41 +1,5 @@
 {
  "cache": {
-  "a556fd5b55f8c1d259d8": {
-   "ok": true,
-   "why": "The U.S. Capitol building at sunset, home of the Congress and Senate named in the story",
-   "file": "West Front of Capitol Sunset (8365553030).jpg",
-   "at": "2026-12-11T21:23:05+00:00"
-  },
-  "24152494ad7d06b95638": {
-   "ok": true,
-   "why": "US Capitol dome at dusk, the Congress building where the Senate and House vote",
-   "file": "The dome of the United States Capitol building.jpg",
-   "at": "2026-12-11T21:23:16+00:00"
-  },
-  "e591322f6cf6aa975cd1": {
-   "ok": true,
-   "why": "US Capitol dome in clear daylight, the Congress building where the Senate votes.",
-   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
-   "at": "2026-12-11T21:23:27+00:00"
-  },
-  "5e2f2e70a9361dc91055": {
-   "ok": true,
-   "why": "The US Capitol building, home of Congress, clearly matching a House and Senate spending story.",
-   "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
-   "at": "2026-12-11T21:23:38+00:00"
-  },
-  "93b0a9ea62d482c23a9e": {
-   "ok": true,
-   "why": "The SEC's own headquarters building in Washington, D.C., with its seal and signage visible.",
-   "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
-   "at": "2026-12-11T21:41:01+00:00"
-  },
-  "18199070d5115e6abf19": {
-   "ok": false,
-   "why": "Old Senate Chamber interior in the Capitol, not the Supreme Court; wrong institution.",
-   "file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
-   "at": "2026-12-11T22:15:14+00:00"
-  },
   "7cc553ec482336fa0219": {
    "ok": false,
    "why": "Old Senate Chamber interior in the Capitol, not the Supreme Court; a reader would not see the link.",
@@ -8999,6 +8963,42 @@
    "why": "Sheikh Hasina (per file title) laying flowers at a memorial in 2015; older portrait of the named person",
    "file": "Sheikh Hasina Pays Respects To Bangabandhu Portrait 2015-03-07 (PID-0060372).jpg",
    "at": "2026-12-23T21:11:16+00:00"
+  },
+  "7cd2a75f6a1d0434625d": {
+   "ok": false,
+   "why": "Former Irish courthouse in Abbeyleix; unrelated to KKR, DOJ, or a US federal court.",
+   "file": "Former courthouse in Abbeyleix.jpg",
+   "at": "2026-12-23T21:43:29+00:00"
+  },
+  "fb2813f425715c6fe663": {
+   "ok": false,
+   "why": "Colonial white clapboard courthouse in Maine; unrelated to KKR, DOJ or the antitrust case; generic stand-in.",
+   "file": "Pownalborough Courthouse in 2023.jpg",
+   "at": "2026-12-23T21:43:34+00:00"
+  },
+  "991358cc3eca74bd15c3": {
+   "ok": false,
+   "why": "A Michigan county courthouse, unrelated to KKR, the DOJ or the federal court in the story.",
+   "file": "Lenawee County Courthouse Adrian Michigan.JPG",
+   "at": "2026-12-23T21:43:38+00:00"
+  },
+  "44332d6b415ee0d8e57b": {
+   "ok": false,
+   "why": "Uniformed Israeli officer in beret; file title and visible context don't name him as Eisenkot.",
+   "file": "160804-D-PB383-018 (28695500081) (cropped).jpg",
+   "at": "2026-12-23T21:43:54+00:00"
+  },
+  "61a9ccc4e797d6da312a": {
+   "ok": true,
+   "why": "Per file title, Gadi Eizenkot, the named subject, in uniform before an Israeli flag.",
+   "file": "Gadi Eizenkot (2016).jpg",
+   "at": "2026-12-23T21:43:58+00:00"
+  },
+  "720c4531c36966579629": {
+   "ok": true,
+   "why": "Smiling man in navy suit wearing a medal; file title names Tiger Woods, the story's subject.",
+   "file": "2025 Tiger Woods (cropped).jpg",
+   "at": "2026-12-23T21:45:27+00:00"
   }
  },
  "days": {
@@ -9068,8 +9068,8 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 85,
-   "refused": 26,
+   "calls": 91,
+   "refused": 30,
    "error": 0
   }
  }

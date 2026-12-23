@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T21:41:50+00:00",
-   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUdKSDZTZUhNdTBzblNSbkdlYkxySklnWDNGX1lqNldWUEFfNFZwcFczWFJONWF2dFNPQlVPem1HX0FBVWNiN3NIMmdfRkQ5eG9IU1kyTE5wRHcxQlAyNGl4b2s2WFlKNl9RWExseU5qUTRIcldYZTFTRDg4LVRaT2tFT1hhSlFCaWN4ZExjeXNHR0RZU3pfYVRsb3pyY19S?oc=5",
-    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-    "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-21T22:17:07+00:00",
    "url": "https://www.channelnewsasia.com/business/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-6730741",
    "urls": [
@@ -177,29 +167,7 @@
    "urls": [
     "https://www.straitstimes.com/business/companies-markets/sp-500-nasdaq-end-lower-on-chip-export-curbs-nvidia-downgrade"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Nasdaq reported revenue of $2.39 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.98 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019326000020/0001120193-26-000020-index.htm",
-     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001120193 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 2393000000; year earlier 2025-07-01 to 2025-09-30 val 1979000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001120193/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Nasdaq reported net income of $540.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $423.0 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019326000020/0001120193-26-000020-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001120193 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 540000000; year earlier 2025-07-01 to 2025-09-30 val 423000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001120193/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-22T22:52:54+00:00",
