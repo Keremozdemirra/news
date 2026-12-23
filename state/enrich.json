@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T01:16:22+00:00",
-   "url": "https://www.channelnewsasia.com/business/shares-rise-in-asia-inflation-and-nvidia-remain-risk-6728621",
-   "urls": [
-    "https://www.channelnewsasia.com/business/shares-rise-in-asia-inflation-and-nvidia-remain-risk-6728621"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-21T01:16:22+00:00",
-   "url": "https://fortune.com/2026/12/20/inflation-outlook-2027-fed-rates-corporate-america-price-hikes-trump-tariffs-oil-iran-war/",
-   "urls": [
-    "https://fortune.com/2026/12/20/inflation-outlook-2027-fed-rates-corporate-america-price-hikes-trump-tariffs-oil-iran-war/"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-21T02:16:42+00:00",
    "url": "https://www.japantimes.co.jp/business/2026/12/21/companies/nike-china-sportswear-market/",
    "urls": [

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T10:22:43+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T10:23:05+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T10:53:16+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,54 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T01:18:32+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T01:20:25+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/news/china/military/article/3378881/fourth-catapult-chinas-type-004-signals-bid-match-us-supercarriers",
-   "headline": "Satellite image shows fourth catapult on China's Type 004 carrier",
-   "claim": "H",
-   "text": "An image dated December 17 shows a second catapult on the angled deck of the Dalian-built ship, one more than the Fujian has.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T13:03:30+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/nfl/news/12040/13626462/green-bay-packers-linebacker-tyron-hopper-loses-two-front-teeth-in-win-over-miami-dolphins",
-   "headline": "Packers linebacker Ty'Ron Hopper loses two front teeth against Dolphins",
-   "claim": "H",
-   "text": "Hopper lost two front teeth in a freak injury on Sunday, in a game Green Bay went on to win over Miami.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T13:05:25+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-btc-weakens-as-ai-stock-rebound-bypasses-digital-assets",
-   "headline": "Bitcoin falls on Monday",
-   "claim": "H",
-   "text": "Bitcoin slipped Monday while a rebound in risk assets, led by AI stocks, brought little renewed demand for the cryptocurrency.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T13:38:12+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
-   "headline": "Tottenham agree €10m sale of Richarlison to Trabzonspor",
-   "claim": "H",
-   "text": "The Brazil forward has been left out since the season began, and the January move carries another €2m in add-ons.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T13:42:48+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c5744lry7g0po?at_medium=RSS&at_campaign=rss",
-   "headline": "Legal challenge fails to stop All England Club's Wimbledon expansion",
-   "claim": "H",
-   "text": "The club plans 38 new courts and a stadium seating 8,000, and the plans remain on track after the court ruling.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T13:42:48+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/openai-anthropic-float-selling-access-unreleased-models-in-multi-million-dollar-deals-axios-reports-6730036",
    "headline": "OpenAI, Anthropic float deals for unreleased AI models",
@@ -3751,6 +3706,50 @@
    "text": "9.9% of recent Australian home buyers sell at a loss",
    "why": "9.9% is share of quarter sellers, not all recent buyers",
    "at": "2026-12-23T00:44:53+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "headline": "Russian strikes kill seven in Kyiv and Zaporizhzhia, officials say",
+   "claim": "S1",
+   "text": "Russia and Ukraine have both intensified attacks on bridges before the first Christmas ceasefire.",
+   "why": "Bridge attacks are a different event than the headline's strikes",
+   "verdict": "line dropped",
+   "at": "2026-12-23T01:18:32+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "headline": "Russian strikes kill seven in Kyiv and Zaporizhzhia, officials say",
+   "claim": "S2",
+   "text": "Ukraine says it has launched a new ballistic missile built at home.",
+   "why": "Missile launch is a different event than the headline's strikes",
+   "verdict": "line dropped",
+   "at": "2026-12-23T01:18:32+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/23/brazilian-police-raid-home-and-office-of-flavio-bolsonaro-in-money-laundering-probe_6810787_4.html",
+   "headline": "Brazil's Federal Police search Flavio Bolsonaro's home and office",
+   "claim": "C",
+   "text": "Brazil police search Flavio Bolsonaro's home, office",
+   "why": "Drops 'Federal' qualifier from the police force named in H",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T01:18:32+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/23/brazilian-police-raid-home-and-office-of-flavio-bolsonaro-in-money-laundering-probe_6810787_4.html",
+   "headline": "Brazil's Federal Police search Flavio Bolsonaro's home and office",
+   "claim": "H",
+   "text": "Officers searched the properties as part of a money-laundering probe into funds of possibly illicit origin moved through shell firms, third-party accounts and betting sites.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T01:18:32+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50858801/nfl-puts-ravens-rashod-bateman-commissioner-exempt-list",
+   "headline": "Ravens receiver Rashod Bateman goes on NFL exempt list after indictment",
+   "claim": "H",
+   "text": "Ravens receiver Rashod Bateman goes on NFL exempt list after indictment",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T01:20:25+00:00"
   }
  ]
 }

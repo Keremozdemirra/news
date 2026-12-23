@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-23-0119-1",
+ "batch": "2026-12-23-0119",
+ "n": 1,
+ "created": "2026-12-23T01:20:02+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "More Australians sell homes at a loss as prices fall, Cotality says\n\nCotality · Economy\n\nAcross all home sales in the three months through September, more than 5% went for less than the purchase price. The more-than-5% figure covers all sales in the period, while 9.9% covers only properties bought in the past two years.\n\nReported by Bloomberg; The Guardian.\nFull article and sources: boardread.news/s/2026-12-23-0119-1\n\nSend this on if you own or sell Australian homes.\n\n#cotality #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video",
+  "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners"
+ ],
+ "headlines": [
+  "More Australians sell homes at a loss as prices fall, Cotality says"
+ ],
+ "share_for": "if you own or sell Australian homes",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.06,
+ "figure": "9.9%",
+ "company": "Cotality",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Melbourne houses",
+ "orgs": [
+  "Cotality"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Cotality says 9.9% of homes bought within two years and sold in the September quarter lost money, nearly double the prior quarter.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Across all home sales in the three months through September, more than 5% went for less than the purchase price. Sellers in Melbourne, the ACT and Sydney were most likely to lose money. Experts say recent buyers have had little time to build up gains. The more-than-5% figure covers all sales in the period, while 9.9% covers only properties bought in the past two years. Falling prices have cut the value of houses and apartments.",
+ "supported": "5e6836c06890",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-22T13:01:03+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-23T00:36:24+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 14,
+    "s": "9.9%",
+    "quote": "… 9.9% ended up in the red …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 71,
+    "s": "5%",
+    "quote": "More than 5% of sales in the three months through September were …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 314,
+    "s": "9.9%",
+    "quote": "… 9.9% ended up in the red …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video",
+  "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T01:20:02+00:00",
+ "story": ""
+}

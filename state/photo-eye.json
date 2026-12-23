@@ -1,41 +1,5 @@
 {
  "cache": {
-  "8b56cf4459fde67b61ed": {
-   "ok": false,
-   "why": "Man posing by Los Angeles County Museum of Art sign; unnamed person, not about Fallout or Prime Video.",
-   "file": "XVALA at the Los Angeles County Museum of Art (LACMA).jpg",
-   "at": "2026-12-11T13:03:48+00:00"
-  },
-  "42eac48220fd75475a3f": {
-   "ok": true,
-   "why": "Amazon's own office building with its sign visible, a plain but correct company picture.",
-   "file": "Amazon Hyderabad Campus Telangana India.jpg",
-   "at": "2026-12-11T13:03:56+00:00"
-  },
-  "b14a1dbb9c2fecf4828f": {
-   "ok": true,
-   "why": "Amazon's own branded sign at its Swindon fulfilment centre, clearly legible, matching the company named in the story.",
-   "file": "BRS2 Amazon fulfilment centre in Swindon 2025 01.jpg",
-   "at": "2026-12-11T13:04:07+00:00"
-  },
-  "1b36045a4b1e6988511b": {
-   "ok": false,
-   "why": "Generic warehouse interior with Flex check-in signs; story is about Fallout TV show, not logistics.",
-   "file": "Amazon Logistics Interior.jpg",
-   "at": "2026-12-11T13:04:15+00:00"
-  },
-  "115f85b9d288e92e9427": {
-   "ok": false,
-   "why": "Amazon warehouse interior in Swindon; irrelevant to a Fallout TV announcement, reads as generic stand-in.",
-   "file": "BRS2 Amazon fulfilment centre in Swindon 2025 04.jpg",
-   "at": "2026-12-11T13:04:22+00:00"
-  },
-  "f8486b715063cdf5a125": {
-   "ok": false,
-   "why": "Aerial oil slick near a California platform; suggests a spill, not Brent prices or Societe Generale.",
-   "file": "Platform Holly & oil in water.jpg",
-   "at": "2026-12-11T13:16:08+00:00"
-  },
   "7116e50020f5fd2acccf": {
    "ok": true,
    "why": "North Sea offshore oil production platform, directly relevant to a Brent crude price story.",
@@ -8999,6 +8963,42 @@
    "why": "Tennis player in action at the US Open; file title identifies him as Akira Santillan.",
    "file": "2017 US Open Tennis - Qualifying Rounds - Akira Santillan (AUS) def. Uladzimir Ignatik (BLR) (36213145704).jpg",
    "at": "2026-12-23T00:09:54+00:00"
+  },
+  "f3dd246784ad6b7cd354": {
+   "ok": false,
+   "why": "Peaceful Kyiv footbridge with a lone jogger; generic scenery unrelated to missile strikes or casualties.",
+   "file": "Kyiv Bridge.jpg",
+   "at": "2026-12-23T01:18:38+00:00"
+  },
+  "11ad9fcd9039d9d77613": {
+   "ok": false,
+   "why": "Tourists photographing a Kyiv riverside view on a sunny day; generic scenic stand-in, not strikes.",
+   "file": "Observation point overlooking Dnieper River and metro bridge in Kyiv Ukraine.jpg",
+   "at": "2026-12-23T01:18:49+00:00"
+  },
+  "a5ff84870981df3061c3": {
+   "ok": true,
+   "why": "Kyiv Metro Bridge over the Dnipro, a recognisable landmark in Kyiv, a place named in the story.",
+   "file": "Kyiv Metro Bridge.JPG",
+   "at": "2026-12-23T01:18:55+00:00"
+  },
+  "39373b38a870d095fd6c": {
+   "ok": false,
+   "why": "Unmarked Civil Police cars of the Federal District in a car park; not Federal Police or Bolsonaro.",
+   "file": "New unmarked police vehicles for Federal District (Brazil) Civil Police (1).jpg",
+   "at": "2026-12-23T01:19:33+00:00"
+  },
+  "176c14a839357541245b": {
+   "ok": false,
+   "why": "Senate Police pickups in Brasília, not Federal Police; different organisation from the story's.",
+   "file": "Brazil Federal Senate Police new Chevy pickup.jpg",
+   "at": "2026-12-23T01:19:38+00:00"
+  },
+  "b62bde33b1a4ff416cf3": {
+   "ok": false,
+   "why": "Brazilian Senate Police SUV at Congress; story concerns Federal Police, a different organisation.",
+   "file": "Brazil Federal Senate Police new Hyundai SUV.jpg",
+   "at": "2026-12-23T01:19:43+00:00"
   }
  },
  "days": {
@@ -9068,8 +9068,8 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 3,
-   "refused": 0,
+   "calls": 9,
+   "refused": 5,
    "error": 0
   }
  }
