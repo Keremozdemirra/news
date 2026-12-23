@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T20:26:54+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T20:27:33+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,89 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T11:24:44+00:00",
+   "checked": 7,
+   "held": 5,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030",
-   "headline": "Akasa Air targets an India IPO by 2030",
-   "claim": "H",
-   "text": "India's youngest airline plans to order more aircraft within two years as it tries to take on IndiGo and Air India.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T01:42:34+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "headline": "House votes 331-0 to tighten AI chip export rules",
-   "claim": "W",
-   "text": "Companies that export AI chips would have to track certain chips and face greater congressional oversight.",
-   "why": "Adds 'companies that export'; sources say Congress, not companies, face oversight.",
-   "verdict": "line dropped",
-   "at": "2026-12-22T01:48:26+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "headline": "House votes 331-0 to tighten AI chip export rules",
-   "claim": "H",
-   "text": "Lawmakers cite Chinese firms dodging U.S. controls to get AI training chips, and the bill would make companies track certain chips.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T01:48:26+00:00"
-  },
-  {
-   "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
-   "headline": "Micro1 agrees to buy OpenHands for over $100 million",
-   "claim": "H",
-   "text": "OpenHands, an AI agent startup that raised about $23.4 million, is being bought by the AI training data provider a few months after its funding round.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T01:48:26+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/locksley-moves-to-seal-high-grade-nsw-copper-gold-acquisition-20261222-p61o8i.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Locksley Resources moves to own Iron Duke copper-gold project outright",
-   "claim": "H",
-   "text": "The company is widening its exploration footprint in New South Wales as it moves to secure full ownership of the high-grade project.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T01:48:26+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "headline": "US House votes 331-0 to tighten AI chip exports to China",
-   "claim": "C",
-   "text": "US House votes 331-0 to tighten AI chip exports",
-   "why": "drops 'to China', broadening the scope of the restrictions",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T02:18:05+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "headline": "US House votes 331-0 to tighten AI chip exports to China",
-   "claim": "H",
-   "text": "The bill gives Congress more oversight of exports and makes companies track certain chips, as lawmakers worry Chinese firms dodge U.S. controls.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T02:18:05+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/crime-legal/myanmar-18-thai-prison-scams/",
-   "headline": "Myanmar jails 18 Thais for 27 years over scams",
-   "claim": "H",
-   "text": "Myanmar jails 18 Thais for 27 years over scams",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T02:58:55+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "headline": "US House votes 331-0 to tighten AI chip export rules",
-   "claim": "H",
-   "text": "The unanimous bill would give Congress more oversight of AI chip sales to China and make companies track certain chips.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T02:58:55+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
    "headline": "US House votes 331-0 for tighter limits on AI chip exports",
@@ -3751,6 +3671,82 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-23T10:50:57+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261223/p12#a261223p12",
+   "headline": "ODNI releases ruling that FBI broke Section 702 surveillance rules",
+   "claim": "C",
+   "text": "ODNI releases ruling that FBI broke surveillance rules",
+   "why": "Drops 'Section 702' qualifier from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T11:24:44+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/cathay-pacific-cuts-fuel-surcharges-for-second-time-in-dec-as-jet-fuel-prices-ease",
+   "headline": "Cathay Pacific cuts fuel surcharges about 18% from January 1",
+   "claim": "C",
+   "text": "Cathay Pacific cuts fuel surcharges about 18%",
+   "why": "Drops 'from January 1' qualifier from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T11:24:44+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "headline": "Russia strikes Kyiv and other cities a day before holiday truce",
+   "claim": "C",
+   "text": "Russia strikes Kyiv, other cities before holiday truce",
+   "why": "Drops 'a day' timing qualifier from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T11:24:44+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+   "headline": "Senate Democrats ask GAO to probe integrity of US statistics under Trump",
+   "claim": "C",
+   "text": "Senate Democrats ask GAO to probe US statistics",
+   "why": "Drops 'integrity' and 'under Trump' qualifiers.",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T11:24:44+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+   "headline": "Senate Democrats ask GAO to probe integrity of US statistics under Trump",
+   "claim": "H",
+   "text": "Senate Democrats ask GAO to probe integrity of US statistics under Trump",
+   "why": "Headline drops 'some'; sources say only some Democrats asked.",
+   "at": "2026-12-23T11:24:44+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261223/p12#a261223p12",
+   "headline": "ODNI releases ruling that FBI broke Section 702 surveillance rules",
+   "claim": "H",
+   "text": "ODNI releases ruling that FBI broke Section 702 surveillance rules",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T11:24:44+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/cathay-pacific-cuts-fuel-surcharges-for-second-time-in-dec-as-jet-fuel-prices-ease",
+   "headline": "Cathay Pacific cuts fuel surcharges about 18% from January 1",
+   "claim": "H",
+   "text": "Cathay Pacific cuts fuel surcharges about 18% from January 1",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T11:24:44+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "headline": "Russia strikes Kyiv and other cities a day before holiday truce",
+   "claim": "H",
+   "text": "Russia strikes Kyiv and other cities a day before holiday truce",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T11:24:44+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+   "headline": "European Commission pays more than €38 billion to six EU states",
+   "claim": "H",
+   "text": "European Commission pays more than €38 billion to six EU states",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T11:24:44+00:00"
   }
  ]
 }

@@ -31,5 +31,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit": {
+  "at": "2026-12-23T11:21:31+00:00",
+  "first": "2026-12-23T11:21:31+00:00",
+  "headline": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+  "why": "select: skip topic 'kill at least 10'",
+  "newsrooms": 3,
+  "score": 10.21,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }

@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-23-1125-1",
+ "batch": "2026-12-23-1125",
+ "n": 1,
+ "created": "2026-12-23T11:25:16+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "FT says McKinsey moves to curb consultants' AI spending after 30x jump\n\nMcKinsey · Business\n\nUsage rose 30x from January to September, and the plan includes a token optimizer, sources say. McKinsey is encouraging employees to embrace the technology while it grapples with rapidly rising bills.\n\nReported by Financial Times.\nFull article and sources: boardread.news/s/2026-12-23-1125-1\n\nSend this on if you work in consulting or buy AI tools.\n\n#mckinsey #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261223/p11#a261223p11"
+ ],
+ "links": [
+  "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
+  "https://www.techmeme.com/261223/p11#a261223p11"
+ ],
+ "headlines": [
+  "FT says McKinsey moves to curb consultants' AI spending after 30x jump"
+ ],
+ "share_for": "if you work in consulting or buy AI tools",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.115,
+ "figure": "30x",
+ "company": "McKinsey",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "office skyscraper",
+ "orgs": [
+  "McKinsey",
+  "Financial Times"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Usage rose 30x from January to September, and the plan includes a token optimizer, sources say.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "McKinsey is encouraging employees to embrace the technology while it grapples with rapidly rising bills.",
+ "supported": "c05e894a4875",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-23T05:00:03+00:00"
+  ],
+  [
+   "Financial Times",
+   "2026-12-23T11:01:22+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T11:25:16+00:00",
+ "story": ""
+}
