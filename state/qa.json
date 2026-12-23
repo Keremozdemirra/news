@@ -166,14 +166,14 @@
    "dry": 0
   },
   "2026-12-23": {
-   "calls": 5,
-   "pass": 5,
-   "fail": 0,
+   "calls": 7,
+   "pass": 6,
+   "fail": 1,
    "error": 0,
    "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.1248,
-   "seconds": 29.2,
+   "cost_usd": 0.178,
+   "seconds": 40.4,
    "dry": 0
   }
  },
@@ -3511,6 +3511,34 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0166,
    "seconds": 5.0
+  },
+  "c87392d5d895c901d8f07de8": {
+   "key": "c87392d5d895c901d8f07de8",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "video frame1",
+     "detail": "The Commons title 'Bank of Korea Changwon' places the photo at the Changwon branch, not the Seoul headquarters the story is about, and the caption does not label it as an archive photo."
+    }
+   ],
+   "at": "2026-12-23T14:41:08+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0272,
+   "seconds": 5.5
+  },
+  "2b2330bf600982c213494e77": {
+   "key": "2b2330bf600982c213494e77",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-23T14:43:58+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.026,
+   "seconds": 5.7
   }
  }
 }

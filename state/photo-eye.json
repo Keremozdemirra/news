@@ -1,41 +1,5 @@
 {
  "cache": {
-  "d3217e4067885d683237": {
-   "ok": false,
-   "why": "Generic Shanghai skyline from the Bund; not OpenAI or Aolian's own building or product.",
-   "file": "Shanghai skyline from the bund.jpg",
-   "at": "2026-12-11T18:10:16+00:00"
-  },
-  "cca9c09c40e37b17e827": {
-   "ok": false,
-   "why": "Generic Shanghai Pudong skyline with Oriental Pearl Tower; no OpenAI or Aolian connection visible.",
-   "file": "Shanghai skyline waterfront pudong 5166168 69 70.jpg",
-   "at": "2026-12-11T18:10:23+00:00"
-  },
-  "59856b1f7b0db2f9b0e6": {
-   "ok": false,
-   "why": "Generic Shanghai skyline of apartment towers and rooftops; no OpenAI or Aolian link.",
-   "file": "Shanghai Skyline 2012.jpg",
-   "at": "2026-12-11T18:10:26+00:00"
-  },
-  "b2df2672fd44d9c20b56": {
-   "ok": false,
-   "why": "Generic Shanghai skyline at dusk; no OpenAI or Aolian connection visible",
-   "file": "Shanghai skyline unsplash.jpg",
-   "at": "2026-12-11T18:10:30+00:00"
-  },
-  "0a15176d6fc274132a4e": {
-   "ok": true,
-   "why": "The SEC's own headquarters building in Washington, D.C., with agency seal visible on facade.",
-   "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
-   "at": "2026-12-11T18:10:37+00:00"
-  },
-  "ba325f14547f00fbbf7c": {
-   "ok": true,
-   "why": "Lumen Field stadium exterior in Seattle, with CenturyLink sign and parking lot in front",
-   "file": "Lumen Field @ Seattle (6258750489).jpg",
-   "at": "2026-12-11T18:12:04+00:00"
-  },
   "0f8a4ac3571357fe6d30": {
    "ok": true,
    "why": "Aerial view of the European Commission's representation building in Sofia, the institution's own building.",
@@ -8999,6 +8963,42 @@
    "why": "Aerial view of Meta's (Facebook's) Menlo Park headquarters campus, the company's own site.",
    "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
    "at": "2026-12-23T14:20:57+00:00"
+  },
+  "9c92c53e56d946a1e660": {
+   "ok": false,
+   "why": "Bank of Korea Chungbuk branch building, not the Seoul headquarters where the protest took place.",
+   "file": "The Bank of Korea Chungbuk Branch.jpg",
+   "at": "2026-12-23T14:37:31+00:00"
+  },
+  "3bc3e4c986df89c37700": {
+   "ok": false,
+   "why": "Bank of Korea building, but the file title says Gwangju-Jeonnam regional office, not Seoul headquarters.",
+   "file": "Bank of Korea Gwangju Jeonnam Headquarter.jpg",
+   "at": "2026-12-23T14:37:37+00:00"
+  },
+  "8325cc8781ed743ba1af": {
+   "ok": false,
+   "why": "Seoul National University Hospital building, not the Bank of Korea headquarters; a different organisation.",
+   "file": "Seoulunivhospital.jpg",
+   "at": "2026-12-23T14:37:50+00:00"
+  },
+  "bb3cf2544212ef79cafb": {
+   "ok": false,
+   "why": "Seoul National University Bundang Hospital, a different institution and place than Bank of Korea headquarters.",
+   "file": "(picture) Seoul National University Bundang Hospital.jpg",
+   "at": "2026-12-23T14:37:54+00:00"
+  },
+  "5993adc4ab01adb01484": {
+   "ok": true,
+   "why": "ICC's own building and sign at The Hague, the institution the story names.",
+   "file": "International Criminal Court at The Hague (ICC) (54032051190).jpg",
+   "at": "2026-12-23T14:41:29+00:00"
+  },
+  "d38fa3f5165744f011d9": {
+   "ok": false,
+   "why": "Generic conference with unnamed audience in foreground; nothing visible ties it to the ICC or sanctions.",
+   "file": "10th Anniversary of the International Criminal Court (7413310314).jpg",
+   "at": "2026-12-23T14:41:36+00:00"
   }
  },
  "days": {
@@ -9068,8 +9068,8 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 57,
-   "refused": 13,
+   "calls": 63,
+   "refused": 18,
    "error": 0
   }
  }

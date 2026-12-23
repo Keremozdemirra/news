@@ -1827,5 +1827,105 @@
     }
    ]
   }
+ },
+ "2026-12-22-2142-2": {
+  "file": "2026-12-23-1435-trial-2026-12-22-2142-2/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-23T14:44:04+00:00",
+  "design": "d-f2f49d9ebc",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 17.8,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 2.6,
+    "parts": {
+     "importance": 1.6,
+     "audience": 2.0,
+     "pictures": -1.0
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.51,
+     0
+    ],
+    [
+     2.51,
+     5.08,
+     1
+    ],
+    [
+     5.08,
+     9.69,
+     4
+    ],
+    [
+     9.69,
+     13.26,
+     1
+    ],
+    [
+     13.26,
+     17.8,
+     5
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "card:An ICC official says states must act now on the US sanctions",
+    "photo:pic1.jpg",
+    "card:And that's the case it's making to states. The appeal is urgent"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "ICC - The International Criminal Court - The Hague.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "International Criminal Court at The Hague (ICC) (54032051190).jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "International Criminal Court at The Hague (ICC) (54032051190).jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    }
+   ]
+  }
  }
 }
