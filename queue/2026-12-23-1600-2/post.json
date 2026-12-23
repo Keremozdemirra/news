@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-23-1600-2",
+ "batch": "2026-12-23-1600",
+ "n": 2,
+ "created": "2026-12-23T16:01:02+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "France moves its 2027 presidential election to April 11 and 25\n\nThe government brings the two-round vote forward by one week, moving the runoff from May 2 to April 25. A majority of political parties opposed holding the runoff on May 2.\n\nReported by Le Monde in English; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-23-1600-2\n\nSend this on if you follow French politics.\n\n#elections #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/politics/article/2026/12/23/france-s-presidential-election-brought-forward-to-april-11-and-25_6811081_5.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-23/france-brings-forward-presidential-election-to-april-11-and-25",
+  "https://www.lemonde.fr/en/politics/article/2026/12/23/france-s-presidential-election-brought-forward-to-april-11-and-25_6811081_5.html"
+ ],
+ "headlines": [
+  "France moves its 2027 presidential election to April 11 and 25"
+ ],
+ "cover": "France moves presidential election to April 11 and 25",
+ "share_for": "if you follow French politics",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.076,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "ballot box",
+ "orgs": [
+  "French government"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The government brings the two-round vote forward by one week, moving the runoff from May 2 to April 25.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A majority of political parties opposed holding the runoff on May 2.",
+ "supported": "0a70e94fe04a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-23T15:19:32+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-23T15:23:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 60,
+    "s": "25",
+    "quote": "… presidential election brought forward by a week to April 11 and 25.",
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/politics/article/2026/12/23/france-s-presidential-election-brought-forward-to-april-11-and-25_6811081_5.html",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.lemonde.fr/en/politics/article/2026/12/23/france-s-presidential-election-brought-forward-to-april-11-and-25_6811081_5.html",
+  "https://www.bloomberg.com/news/articles/2026-12-23/france-brings-forward-presidential-election-to-april-11-and-25"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T16:01:02+00:00",
+ "story": ""
+}

@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-23-1600-1",
+ "batch": "2026-12-23-1600",
+ "n": 1,
+ "created": "2026-12-23T16:00:53+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic's new Claude models cost the same per token as predecessors\n\nAnthropic (NASDAQ: ANT) · AI\n\nOpus 5.6 and Sonnet 5.6 keep the prior price per token, and analysts are watching whether better models will raise paid usage. Wall Street analysts are impressed by the new models, even as AI adoption and revenue growth are slowing.\n\nEarlier on BoardRead: BoardRead's 12th report on Anthropic in seven days. On 19 Dec: Anthropic widens Claude safeguards on AI research.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-23-1600-1\n\nSend this on if you buy Claude access or invest in AI.\n\n#anthropic #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html"
+ ],
+ "headlines": [
+  "Anthropic's new Claude models cost the same per token as predecessors"
+ ],
+ "share_for": "if you buy Claude access or invest in AI",
+ "categories": [
+  "markets"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.409,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "Opus 5.6 and Sonnet 5.6 keep the prior price per token, and analysts are watching whether better models will raise paid usage.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Wall Street analysts are impressed by the new models, even as AI adoption and revenue growth are slowing.",
+ "supported": "6ade63810deb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-23T15:35:38+00:00"
+  ],
+  [
+   "CNBC Investing",
+   "2026-12-23T15:35:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-19-0453-1/",
+  "ref": "2026-12-19-0453-1",
+  "text": "BoardRead's 12th report on Anthropic in seven days. On 19 Dec: Anthropic widens Claude safeguards on AI research."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 5,
+    "s": "5.6",
+    "quote": "Claude Opus 5.6 and Sonnet 5.6 cost the same per token as …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 20,
+    "s": "5.6",
+    "quote": "Claude Opus 5.6 and Sonnet 5.6 cost the same per token as …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-23"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-23T16:00:53+00:00",
+ "story": ""
+}

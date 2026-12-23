@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T00:28:54+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T00:30:34+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T01:21:15+00:00",
    "checked": 9,
    "held": 5,
@@ -1199,51 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T15:59:53+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T16:01:21+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/d24976d7-72d3-4777-b229-c8b8c14df0c5?syn-25a6b1a6=1",
-   "headline": "Critics accuse Nigeria's APC of using courts on rivals",
-   "claim": "H",
-   "text": "Hundreds of court cases have thrown next month's vote into disarray, and critics say President Tinubu's party aims to weaken opponents.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T06:00:40+00:00"
-  },
-  {
-   "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
-   "headline": "Bank of Japan releases indicators for core CPI",
-   "claim": "H",
-   "text": "Bank of Japan releases indicators for core CPI",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T06:00:40+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/1f036a60-fe7d-4dc8-ac7d-47b6ec0fe20e?syn-25a6b1a6=1",
-   "headline": "Italian agribusiness group explores London IPO of overseas unit",
-   "claim": "H",
-   "text": "Italian agribusiness group explores London IPO of overseas unit",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T06:00:40+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
-   "headline": "Patriots move back into AFC's No. 7 playoff spot",
-   "claim": "H",
-   "text": "Patriots move back into AFC's No. 7 playoff spot",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T06:04:22+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/johan-mahmood-merican-sworn-in-as-malaysias-finance-minister",
-   "headline": "Johan Mahmood Merican takes oath",
-   "claim": "C",
-   "text": "Johan Mahmood Merican takes oath as finance minister",
-   "why": "adds 'as finance minister', which H omits",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T06:36:00+00:00"
-  },
   {
    "url": "https://www.ft.com/content/1f036a60-fe7d-4dc8-ac7d-47b6ec0fe20e?syn-25a6b1a6=1",
    "headline": "Parent of Bonifiche Ferraresi explores London listing of overseas unit",
@@ -3748,6 +3706,48 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-23T15:34:53+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
+   "headline": "Anthropic's new Claude models cost the same per token as predecessors",
+   "claim": "C",
+   "text": "Anthropic's new Claude models cost same per token",
+   "why": "drops 'as predecessors' comparison the headline states",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T15:59:53+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
+   "headline": "Anthropic's new Claude models cost the same per token as predecessors",
+   "claim": "H",
+   "text": "Opus 5.6 and Sonnet 5.6 keep the prior price per token, and analysts are watching whether better models will raise paid usage.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T15:59:53+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-us-reports-unrevised-gdp-growth-of-43-in-third-quarter/",
+   "headline": "US third-quarter GDP growth holds at 4.3%, the fastest pace in three years",
+   "claim": "H",
+   "text": "US third-quarter GDP growth holds at 4.3%, the fastest pace in three years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T15:59:53+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+   "headline": "China investigates three MERS cases in the northwest, one fatal",
+   "claim": "H",
+   "text": "China investigates three MERS cases in the northwest, one fatal",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T15:59:53+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqd00z9jk720o?at_medium=RSS&at_campaign=rss",
+   "headline": "Swansea's Marko Stamenic is out for up to eight weeks with ankle injury",
+   "claim": "H",
+   "text": "Swansea's Marko Stamenic is out for up to eight weeks with ankle injury",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T16:01:21+00:00"
   }
  ]
 }
