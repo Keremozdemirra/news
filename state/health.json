@@ -2,6 +2,7 @@
  "since": {
   "trial-unavailable": "2026-12-08T22:26:45+00:00",
   "wf-audit": "2026-12-22T09:14:47+00:00",
+  "silent-instagram": "2026-12-23T17:03:19+00:00",
   "strong-story-held": "2026-12-21T21:15:52+00:00",
   "silent-ig-stories": "2026-12-23T16:41:30+00:00",
   "silent-fb-stories": "2026-12-23T12:05:13+00:00",
@@ -13,6 +14,7 @@
   "live-verify-unreadable",
   "qa-gate-kept",
   "silent-fb-stories",
+  "silent-ig-stories",
   "strong-story-held",
   "trial-unavailable",
   "wf-audit"
@@ -21,8 +23,9 @@
  "active": {
   "trial-unavailable": "Trial unavailable, posting normal Reels: Meta refused trial_params since 2026-12-08T20:14 UTC (POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission fo). Trial Reels need roughly 200 followers. The lane tries trial again on 2026-12-30T10:30 UTC and returns to it when accepted.",
   "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/51302299538)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
+  "silent-instagram": "Instagram has sent nothing for 3 hours (last at 23 Dec 14:02 UTC).",
   "strong-story-held": "5 strong stories are held and nothing on the story is out: 2026-12-21-2003-1 (9.9) 'Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices': headline has a newsroom announce the news: 'Anthropic releases'; body has a newsroom announce the news: 'Anthropic announced'; 2026-12-23-1343-1 (9.8) 'US personal income rises $94.3 billion in November': site page held back: headline: headline figure 94.3 billion contradicts the 85.6 billion and 89.2 billion and 96 billion and 1.04 trillion t; 2026-12-22-0955-2 (9.6) 'India puts WhatsApp under antitrust scrutiny': site page held back: empty body; and 2 more.",
-  "silent-ig-stories": "No story went out on Instagram for 2 hours (last 23 Dec 14:31 UTC).",
+  "silent-ig-stories": "No story went out on Instagram for 3 hours (last 23 Dec 14:31 UTC).",
   "silent-fb-stories": "No story went out on the Page for 6 hours (last 23 Dec 10:41 UTC).",
   "live-verify-unreadable": "72 platform copies could not be read back in 4 tries (e.g. 2026-12-19-follow|og|2026-12-19-follow); nothing was verified or deleted for them.",
   "qa-gate-kept": "The QA gate kept 1 post off social in the last 24 hours (web only): 2026-12-22-1801-2 'White House AI task force says US laws already pro': other: The photo is CC BY 4.0 and the look rules say the caption carries the credit, but the caption has no 'Photo: Dan McCue, CC BY 4.0, vi."
