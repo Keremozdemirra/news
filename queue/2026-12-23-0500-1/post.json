@@ -23,13 +23,13 @@
  "gate_version": 4,
  "audit_version": 11,
  "render_version": 7,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "SpaceX recovers an entire Starship launch system for the first time\n\nSpaceX · Tech\n\nThe Starship upper stage came back to Earth on Tuesday after reaching orbit. Kate Tice, SpaceX's senior manager for quality systems engineering, said the company has \"fully recovered an orbital landing system.\"\n\nEarlier on BoardRead: BoardRead's 5th report on SpaceX in seven days. On 22 Dec: SpaceX catches Super Heavy booster on Starship's 16th flight.\n\nReported by Engadget; Bloomberg; TechCrunch; CNBC.\nFull article and sources: boardread.news/s/2026-12-23-0500-1\n\n#spacex #tech #technology\n\nWritten by AI from named newsrooms.",
+ "caption": "SpaceX recovers an entire Starship launch system for the first time\n\nSpaceX · Tech\n\nThe Starship upper stage came back to Earth on Tuesday after reaching orbit. Kate Tice, SpaceX's senior manager for quality systems engineering, said the company has \"fully recovered an orbital landing system.\"\n\nEarlier on BoardRead: BoardRead's 5th report on SpaceX in seven days. On 22 Dec: SpaceX catches Super Heavy booster on Starship's 16th flight.\n\nReported by Engadget; Bloomberg; TechCrunch; CNBC.\nFull article and sources: boardread.news/s/2026-12-23-0500-1\nPhotos: Steve Jurvetson, CC BY 2.0, via Wikimedia Commons, edited; Archive footage from before this event. Video: NASA/Ryan Darden, public domain, via NASA.\n\n#spacex #tech #technology\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/"
@@ -152,8 +152,8 @@
    "licence": "NASA media, not subject to copyright in the US"
   }
  },
- "status": "web",
- "published": "2026-12-23T05:00:53+00:00",
+ "status": "published",
+ "published": "2026-12-23T14:02:41+00:00",
  "story": "",
  "qa": {
   "key": "1cb76b145f4cecdc58dbd962",
@@ -196,5 +196,26 @@
    "at": "2026-12-23T10:01:51+00:00",
    "format": "link"
   }
- }
+ },
+ "publish_after": "2026-12-23T14:00:45+00:00",
+ "slot_fill": true,
+ "photo_truth": {
+  "at": "2026-12-23T14:00:51+00:00",
+  "files": {
+   "The SpaceX Factory.jpg": {
+    "file": "The SpaceX Factory.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Steve Jurvetson",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: Steve Jurvetson, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "7784bdf61b96d376eabc72aee0b8d1b4867b740b",
+    "checked_at": "2026-12-23T14:00:51+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-23T14:00:52+00:00",
+ "media_id": "18116686997577529",
+ "permalink": "https://www.instagram.com/p/DhSy7-AgPhe/"
 }
