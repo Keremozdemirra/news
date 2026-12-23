@@ -1,75 +1,5 @@
 {
  "checked": {
-  "2026-12-19-person|instagram|18097459460202094": {
-   "post": "2026-12-19-person",
-   "platform": "instagram",
-   "at": "2026-12-19T14:05:49+00:00",
-   "sent": "2026-12-19T13:51:47+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "instagram slide 1",
-     "size": "1080x1920",
-     "bytes": 192400,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.015,
-      "bottom": 9.5,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-19-person|og|2026-12-19-person": {
-   "post": "2026-12-19-person",
-   "platform": "og",
-   "at": "2026-12-19T15:35:37+00:00",
-   "sent": "2026-12-19T13:51:47+00:00",
-   "findings": [],
-   "assets": [],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "the article page is not on the site yet"
-  },
-  "2026-12-19-1153-2|threads|18137303350702539": {
-   "post": "2026-12-19-1153-2",
-   "platform": "threads",
-   "at": "2026-12-19T14:35:55+00:00",
-   "sent": "2026-12-19T14:03:39+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "threads image 1",
-     "size": "1080x1350",
-     "bytes": 432345,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.021,
-      "bottom": 87.2,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-19-1153-2|og|2026-12-19-1153-2": {
-   "post": "2026-12-19-1153-2",
-   "platform": "og",
-   "at": "2026-12-19T16:05:50+00:00",
-   "sent": "2026-12-19T14:03:39+00:00",
-   "findings": [],
-   "assets": [],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "the article page is not on the site yet"
-  },
   "2026-12-19-1045-2|facebook|1508957942295455_122114015031564316": {
    "post": "2026-12-19-1045-2",
    "platform": "facebook",
@@ -3880,12 +3810,12 @@
   "2026-12-23-format-explainer|og|2026-12-23-format-explainer": {
    "post": "2026-12-23-format-explainer",
    "platform": "og",
-   "at": "2026-12-23T13:35:51+00:00",
+   "at": "2026-12-23T14:05:43+00:00",
    "sent": "2026-12-23T12:04:02+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-23-0943-2|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5djltkrao23": {
@@ -3938,7 +3868,7 @@
   "2026-12-23-0500-1|youtube|None": {
    "post": "2026-12-23-0500-1",
    "platform": "youtube",
-   "at": "2026-12-23T13:35:51+00:00",
+   "at": "2026-12-23T14:05:43+00:00",
    "sent": "2026-12-23T13:11:01+00:00",
    "findings": [],
    "assets": [
@@ -3956,22 +3886,56 @@
     }
    ],
    "status": "retry",
-   "tries": 1,
+   "tries": 2,
    "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
+  },
+  "2026-12-23-0500-1|instagram|18116686997577529": {
+   "post": "2026-12-23-0500-1",
+   "platform": "instagram",
+   "at": "2026-12-23T14:05:43+00:00",
+   "sent": "2026-12-23T14:02:41+00:00",
+   "findings": [
+    {
+     "code": "dead_space",
+     "detail": "an empty band 63% of the height",
+     "severity": "note",
+     "asset": "instagram slide 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "640x800",
+     "bytes": 20768,
+     "signals": {
+      "white": 0.025,
+      "bottom": 44.2,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    },
+    {
+     "label": "instagram slide 2",
+     "size": "1080x1350",
+     "bytes": 368805,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.018,
+      "bottom": 16.3,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
   }
  },
  "open": {},
  "actions": [],
  "runs": [
-  {
-   "at": "2026-12-23T04:35:40+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-23T05:06:09+00:00",
    "looked": 0,
@@ -4142,8 +4106,17 @@
    "unreadable": 2,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-23T14:05:43+00:00",
+   "looked": 3,
+   "ok": 1,
+   "flaw": 0,
+   "unreadable": 2,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-23T13:35:51+00:00"
+ "last_run": "2026-12-23T14:05:43+00:00"
 }
