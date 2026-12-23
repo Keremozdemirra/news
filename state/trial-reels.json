@@ -2054,7 +2054,7 @@
    "permalink": "https://www.instagram.com/reel/Dg_77PhB4sV/",
    "published": "2026-12-16T06:14:50+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-21T09:08:49+00:00"
+   "metrics_at": "2026-12-23T06:08:48+00:00"
   },
   {
    "id": "2026-12-16-0853-trial-2026-12-16-0440-1",
@@ -2714,7 +2714,7 @@
    "permalink": "https://www.instagram.com/reel/DhDRRBmBpa9/",
    "published": "2026-12-17T13:19:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-21T09:08:49+00:00"
+   "metrics_at": "2026-12-23T06:08:48+00:00"
   },
   {
    "id": "2026-12-17-1554-trial-2026-12-17-0201-4",
@@ -3482,7 +3482,7 @@
    "permalink": "https://www.instagram.com/reel/DhGcqVph-cK/",
    "published": "2026-12-18T18:56:19+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-21T09:08:49+00:00"
+   "metrics_at": "2026-12-23T06:08:48+00:00"
   },
   {
    "id": "2026-12-18-2114-trial-2026-12-18-1830-2",
@@ -5222,7 +5222,66 @@
    "mode": "normal",
    "media_id": "18040747931893780",
    "permalink": "https://www.instagram.com/reel/DhQ9R4Yqg9t/",
-   "published": "2026-12-22T20:53:43+00:00"
+   "published": "2026-12-22T20:53:43+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-23T06:08:48+00:00"
+  },
+  {
+   "id": "2026-12-23-0603-trial-2026-12-22-0409-1",
+   "post": "2026-12-22-0409-1",
+   "built": "2026-12-23T06:03:16+00:00",
+   "narrated": false,
+   "voice": "",
+   "voice_plan": {},
+   "caption": "India builds trade ties with Western nations to counter China\n\nThe diplomacy fits Modi's plan to draw Western investment and technology and turn India into a manufacturing hub. China's growing economic dominance and tariff wars are reshaping the world order.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-22-0409-1\nPhoto: Video: Maj. Bertrice Smith-Tillman, public domain, via DVIDS. Archive photo from before this event.\n\nSend this on if you sell to India or invest there.\n\n#trade #economy #macro\n\nWritten by AI from named newsrooms.",
+   "seconds": 15.1,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 15.1,
+    "narrated": false,
+    "beats": [
+     [
+      0.0,
+      3.0,
+      0
+     ],
+     [
+      3.0,
+      5.5,
+      1
+     ],
+     [
+      5.5,
+      9.5,
+      1
+     ],
+     [
+      9.5,
+      12.5,
+      1
+     ],
+     [
+      12.5,
+      15.1,
+      2
+     ]
+    ],
+    "beat_keys": [
+     "photo:clip.jpg",
+     "card:The ties are meant to counter China.",
+     "card:The goal is to draw Western investment and technology and turn India into a manufacturing hub.",
+     "card:China's growing economic dominance and tariff wars are remaking the world order.",
+     "card:end"
+    ],
+    "silent_build": true
+   },
+   "footage": "dvids-1034166",
+   "footage_seconds": 3.0,
+   "attempted": "2026-12-23T06:08:48+00:00",
+   "mode": "normal",
+   "media_id": "18057741617816586",
+   "permalink": "https://www.instagram.com/reel/DhR8yS5TsKF/",
+   "published": "2026-12-23T06:08:48+00:00"
   }
  ],
  "set_aside": {
