@@ -9,6 +9,7 @@
  "issue": 65,
  "reported": [
   "live-verify-unreadable",
+  "silent-instagram",
   "strong-story-held",
   "trial-unavailable",
   "wf-audit"
