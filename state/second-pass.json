@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T15:51:06+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T16:28:18+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,59 +1193,15 @@
    "checked": 5,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T05:34:00+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/london-police-arrested-three-more-in-probe-into-digital-unit",
-   "headline": "City of London Police arrest three more in Police Digital Service probe",
-   "claim": "H",
-   "text": "City of London Police arrest three more in Police Digital Service probe",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T16:39:39+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html",
-   "headline": "PC Jeweller approves investment of up to ₹750 crore in new jewelry business",
-   "claim": "H",
-   "text": "PC Jeweller approves investment of up to ₹750 crore in new jewelry business",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T16:39:39+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
-   "headline": "France's foreign minister briefly visits Gaza with seven aid trucks",
-   "claim": "C",
-   "text": "French minister visits Gaza with seven aid trucks",
-   "why": "Drops 'briefly' qualifier present in the headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T17:11:54+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
-   "headline": "Imperial Brands rejects £29bn bid from Altria and Japan Tobacco",
-   "claim": "H",
-   "text": "Imperial Brands rejects £29bn bid from Altria and Japan Tobacco",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T17:11:54+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261221/p29#a261221p29",
-   "headline": "AT&T agrees to invest $75M in cybersecurity to settle FCC breach probe",
-   "claim": "H",
-   "text": "AT&T agrees to invest $75M in cybersecurity to settle FCC breach probe",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T17:11:54+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
-   "headline": "France's foreign minister briefly visits Gaza with seven aid trucks",
-   "claim": "H",
-   "text": "Jean-Noël Barrot's crossing is the first by any foreign minister since the war began, made possible by Israel's new government.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T17:11:54+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2884",
    "headline": "European Commission approves Toyota's joint control of cellcentric",
@@ -3758,6 +3708,56 @@
    "text": "Thailand's first venture-backed startup goes public in a listings slump",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-23T04:59:10+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+   "headline": "US orders Somali refugees to leave by February 15 or face deportation",
+   "claim": "C",
+   "text": "US orders Somali refugees to leave or face deportation",
+   "why": "drops the February 15 deadline the headline states",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T05:34:00+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter",
+   "headline": "India's company bond sales head for a record December quarter",
+   "claim": "C",
+   "text": "India's bond sales head for record December quarter",
+   "why": "drops 'company', widening corporate bonds to all bond sales",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T05:34:00+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/economy/singapores-core-inflation-rose-to-1-9-in-november",
+   "headline": "Singapore's core inflation rises to 1.9% in November",
+   "claim": "H",
+   "text": "Singapore's core inflation rises to 1.9% in November",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T05:34:00+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+   "headline": "Clint Eastwood dies at 96",
+   "claim": "H",
+   "text": "Clint Eastwood dies at 96",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T05:34:00+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43?syn-25a6b1a6=1",
+   "headline": "Judge tells employment tribunal litigants to tell AI to keep it brief",
+   "claim": "H",
+   "text": "Judge tells employment tribunal litigants to tell AI to keep it brief",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T05:34:00+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter",
+   "headline": "India's company bond sales head for a record December quarter",
+   "claim": "H",
+   "text": "India's company bond sales head for a record December quarter",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T05:34:00+00:00"
   }
  ]
 }

@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-23-0534-1",
+ "batch": "2026-12-23-0534",
+ "n": 1,
+ "created": "2026-12-23T05:34:36+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 37% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thailand's first venture-backed startup plans to go public\n\nNew listings in Thailand have fallen to their lowest level in at least 24 years. Thai equities have posted a double-digit rally despite the slump in listings.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-23-0534-1\n\nSend this on if you invest in Thai stocks or back startups.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years"
+ ],
+ "headlines": [
+  "Thailand's first venture-backed startup plans to go public"
+ ],
+ "cover": "Thailand's first venture-backed startup plans IPO",
+ "share_for": "if you invest in Thai stocks or back startups",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.039,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Stock Exchange of Thailand",
+ "orgs": [],
+ "venue": "Stock Exchange of Thailand",
+ "logo_names": [],
+ "dek": "New listings in Thailand have fallen to their lowest level in at least 24 years.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Thai equities have posted a double-digit rally despite the slump in listings. Bloomberg calls the startup's offering a rare bright spot for the market.",
+ "supported": "dc632a850e5d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-23T03:53:06+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 71,
+    "s": "24",
+    "quote": "… the lowest level in at least 24 years despite a double-digit rally …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T05:34:36+00:00",
+ "story": ""
+}

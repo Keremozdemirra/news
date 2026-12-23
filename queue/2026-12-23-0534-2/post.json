@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-23-0534-2",
+ "batch": "2026-12-23-0534",
+ "n": 2,
+ "created": "2026-12-23T05:34:45+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US orders Somali refugees to leave by February 15 or face deportation\n\nMarkwayne Mullin · Politics\n\nHomeland Security Secretary Markwayne Mullin says Somali refugees who self-deport by February 15 get $3,000 and a free flight home. The department's order covers over 4,000 legally admitted Somali refugees, Al Jazeera reported.\n\nReported by Al Jazeera; The Guardian.\nFull article and sources: boardread.news/s/2026-12-23-0534-2\n\nSend this on if you employ or support Somali refugees.\n\n#mullin #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+  "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
+ ],
+ "headlines": [
+  "US orders Somali refugees to leave by February 15 or face deportation"
+ ],
+ "share_for": "if you employ or support Somali refugees",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.069,
+ "figure": "$3,000",
+ "company": "",
+ "ticker": null,
+ "person": "Markwayne Mullin",
+ "person_role": "American Homeland Security Secretary, former US senator",
+ "image_query": "Homeland Security building",
+ "orgs": [
+  "Department of Homeland Security"
+ ],
+ "venue": "United States Department of Homeland Security",
+ "logo_names": [],
+ "dek": "Homeland Security Secretary Markwayne Mullin says Somali refugees who self-deport by February 15 get $3,000 and a free flight home.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mullin posted the order on social media on Tuesday. He said refugees who stay face \"immediate deportation and removal\". The department's order covers over 4,000 legally admitted Somali refugees, Al Jazeera reported.",
+ "supported": "2adf9a4ae50d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-23T00:55:17+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-23T04:54:18+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 101,
+    "s": "$3,000",
+    "quote": "… until February 15th to self-deport, collect $3,000 and a free flight home, …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 155,
+    "s": "4,000",
+    "quote": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or …",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+  "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T05:34:45+00:00",
+ "story": ""
+}
