@@ -1,17 +1,5 @@
 {
  "cache": {
-  "6573f2f96b5b089e8bd1": {
-   "ok": true,
-   "why": "Kyiv Passage, an archway and street scene in Kyiv, the city the story names.",
-   "file": "Kyiv Passage, Kyiv Ukraine, August 2012.jpg",
-   "at": "2026-12-11T13:57:01+00:00"
-  },
-  "e417bace4e7acaad5268": {
-   "ok": false,
-   "why": "Low-angle view of a beige office tower behind trees; generic building, no exchange signage visible.",
-   "file": "New York Mercantile Exchange 034.jpg",
-   "at": "2026-12-11T14:30:11+00:00"
-  },
   "c77dedd12ce3a9b6775c": {
    "ok": true,
    "why": "Front entrance of the James Forrestal Building, the named building, with its name legible.",
@@ -8999,6 +8987,18 @@
    "why": "Architectural rendering of the White House ballroom, not a photograph; a rendering on current news.",
    "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
    "at": "2026-12-23T04:59:46+00:00"
+  },
+  "1e89eb305835a5ec096a": {
+   "ok": true,
+   "why": "Older portrait of an elderly man at film festival; file title identifies Clint Eastwood, the story's subject.",
+   "file": "Clint Eastwood at 2010 New York Film Festival.jpg",
+   "at": "2026-12-23T06:15:51+00:00"
+  },
+  "6f671de2951ffb86dcbd": {
+   "ok": true,
+   "why": "Former Industrial Bank of Japan headquarters in Tokyo, a Mizuho predecessor's building, seen from below.",
+   "file": "Building @ Tokyo (9116568310).jpg",
+   "at": "2026-12-23T06:16:16+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 22,
+   "calls": 24,
    "refused": 9,
    "error": 0
   }

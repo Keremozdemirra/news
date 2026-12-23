@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T16:28:18+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T16:29:26+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T17:02:43+00:00",
    "checked": 2,
    "held": 2,
@@ -1199,69 +1187,21 @@
    "checked": 6,
    "held": 4,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T06:15:43+00:00",
+   "checked": 7,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T06:17:02+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2884",
-   "headline": "European Commission approves Toyota's joint control of cellcentric",
-   "claim": "H",
-   "text": "European Commission approves Toyota's joint control of cellcentric",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T17:11:54+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins",
-   "headline": "Packers beat Dolphins 28-7 as Ty'Ron Hopper loses two front teeth",
-   "claim": "C",
-   "text": "Packers beat Dolphins 28-7 as Hopper loses front teeth",
-   "why": "drops the qualifier 'two' from the headline's front teeth",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T17:12:41+00:00"
-  },
-  {
-   "url": "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot",
-   "headline": "Netanyahu says he ordered Iran strike before Eisenkot took office",
-   "claim": "C",
-   "text": "Netanyahu says he ordered Iran strike",
-   "why": "drops 'before Eisenkot took office' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T17:44:38+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/21/trump-si-workforce-hub-ai-jobs-findings/",
-   "headline": "White House AI jobs hub sees no mass layoffs, flags early-career workers",
-   "claim": "H",
-   "text": "Stanford data backs the tracker's early-career warning, putting workers who are just starting out 19% behind.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T17:44:38+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
-   "headline": "Imperial Brands rejects £29bn takeover offer from Altria and Japan Tobacco",
-   "claim": "W",
-   "text": "Imperial Brands shareholders see the board turn down the offer while it stays open to a higher one.",
-   "why": "Sources don't say shareholders see anything; 'higher' is inferred.",
-   "verdict": "line dropped",
-   "at": "2026-12-21T18:20:21+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-   "headline": "Thai police open trafficking probe after migrants found on islands",
-   "claim": "H",
-   "text": "Thai police open trafficking probe after migrants found on islands",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T18:20:21+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/people/us-court-rejects-zoho-co-founder-sridhar-vembu-s-appeal-upholds-1-7-billion-bond-in-divorce-case-11797874835290.html",
-   "headline": "Zoho's Sridhar Vembu loses appeal against $1.7 billion bond order",
-   "claim": "H",
-   "text": "Zoho's Sridhar Vembu loses appeal against $1.7 billion bond order",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T18:20:21+00:00"
-  },
   {
    "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
    "headline": "Imperial Brands rejects £29 billion bid from Altria and Japan Tobacco",
@@ -3758,6 +3698,66 @@
    "text": "India's company bond sales head for a record December quarter",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-23T05:34:00+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43?syn-25a6b1a6=1",
+   "headline": "Judge tells litigants suing bosses to have AI keep it brief",
+   "claim": "C",
+   "text": "Judge tells litigants to have AI keep it brief",
+   "why": "drops 'suing bosses' qualifier, broadening to all litigants",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T06:15:43+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter",
+   "headline": "India's local-currency corporate bond sales head for a December-quarter record",
+   "claim": "C",
+   "text": "India corporate bonds head for record December quarter",
+   "why": "drops 'local-currency' qualifier, broadening scope",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T06:15:43+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge",
+   "headline": "Japan's new debt next fiscal year totals $318 billion",
+   "claim": "H",
+   "text": "Japan's new debt next fiscal year totals $318 billion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T06:15:43+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261223/p2#a261223p2",
+   "headline": "JFrog finds more than 8,000 malicious AI coding skills",
+   "claim": "H",
+   "text": "Some of the skills, which install a Windows infostealer, were pushed to the top of the skills.sh \"Hot\" list.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T06:15:43+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/mizuho-buyout-loan-fund/",
+   "headline": "Mizuho plans Japan buyout loan fund with outside money",
+   "claim": "H",
+   "text": "The fund is among the largest moves by Japanese banks to draw outside capital as demand for acquisition financing keeps growing.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T06:15:43+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43?syn-25a6b1a6=1",
+   "headline": "Judge tells litigants suing bosses to have AI keep it brief",
+   "claim": "H",
+   "text": "Judge tells litigants suing bosses to have AI keep it brief",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T06:15:43+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter",
+   "headline": "India's local-currency corporate bond sales head for a December-quarter record",
+   "claim": "H",
+   "text": "India's local-currency corporate bond sales head for a December-quarter record",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T06:15:43+00:00"
   }
  ]
 }

@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-23-0616-1",
+ "batch": "2026-12-23-0616",
+ "n": 1,
+ "created": "2026-12-23T06:16:38+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 37% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "JFrog finds more than 8,000 malicious AI coding skills\n\nJFrog · AI\n\nSome of the skills, which install a Windows infostealer, were pushed to the top of the skills.sh \"Hot\" list. An agent reads a skill's Markdown and runs whatever it says.\n\nReported by JFrog Security Research; arXiv cs.LG RSS.\nFull article and sources: boardread.news/s/2026-12-23-0616-1\n\nSend this on if you run AI coding agents.\n\n#jfrog #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261223/p2#a261223p2"
+ ],
+ "links": [
+  "https://arxiv.org/abs/2612.32876",
+  "https://www.techmeme.com/261223/p2#a261223p2"
+ ],
+ "headlines": [
+  "JFrog finds more than 8,000 malicious AI coding skills"
+ ],
+ "share_for": "if you run AI coding agents",
+ "categories": [
+  "research"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.083,
+ "figure": "",
+ "company": "JFrog",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "laptop computer",
+ "orgs": [
+  "JFrog Security Research",
+  "skills.sh",
+  "arXiv"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Some of the skills, which install a Windows infostealer, were pushed to the top of the skills.sh \"Hot\" list.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "An agent reads a skill's Markdown and runs whatever it says. A paper on arXiv describes agent skills as packages of natural-language instructions for large language model agents. The paper says skills run with the agent's full privileges and are distributed through open marketplaces. Its authors say the security response borrows from software supply-chain practice, including signing, content hashing, provenance attestation and scanning before publication.",
+ "supported": "3da637667867",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "JFrog Security Research",
+  "arXiv cs.LG RSS"
+ ],
+ "coverage": [
+  [
+   "arXiv cs.LG RSS",
+   "2026-12-23T05:00:00+00:00"
+  ],
+  [
+   "JFrog Security Research",
+   "2026-12-23T05:40:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 22,
+    "s": "8,000",
+    "quote": "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver …",
+    "outlet": "JFrog Security Research",
+    "url": "https://www.techmeme.com/261223/p2#a261223p2",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://arxiv.org/abs/2612.32876"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T06:16:38+00:00",
+ "story": ""
+}

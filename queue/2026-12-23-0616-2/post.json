@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-23-0616-2",
+ "batch": "2026-12-23-0616",
+ "n": 2,
+ "created": "2026-12-23T06:16:52+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Clint Eastwood dies at 96\n\nClint Eastwood · Culture\n\nUnforgiven in 1993 and Million Dollar Baby in 2005 both won Oscars for Best Picture and Best Director. In 2024, Eastwood directed Juror No. 2, a courtroom drama.\n\nReported by Le Monde in English; South China Morning Post; Variety.\nFull article and sources: boardread.news/s/2026-12-23-0616-2\n\n#eastwood #entertainment #culture\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/obituaries/article/2026/12/23/hollywood-icon-clint-eastwood-dies-at-96_6810789_15.html"
+ ],
+ "links": [
+  "https://variety.com/2026/film/columns/clint-eastwood-dead-tribute-director-hollywood-demigods-1236983446/",
+  "https://www.lemonde.fr/en/obituaries/article/2026/12/23/hollywood-icon-clint-eastwood-dies-at-96_6810789_15.html",
+  "https://www.scmp.com/news/world/united-states-canada/article/3379053/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dead-96"
+ ],
+ "headlines": [
+  "Clint Eastwood dies at 96"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.949,
+ "figure": "96",
+ "company": "",
+ "ticker": null,
+ "person": "Clint Eastwood",
+ "person_role": "American actor and film director",
+ "image_query": "Carmel-by-the-Sea California",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Actor and director Clint Eastwood died peacefully of natural causes on Tuesday, family spokesperson Susie Arons said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Eastwood died at a ranch in Carmel, California. More than 100 films carry Eastwood's credit. Unforgiven in 1993 and Million Dollar Baby in 2005 both won Oscars for Best Picture and Best Director. In 2024, Eastwood directed Juror No. 2, a courtroom drama.",
+ "supported": "e07c63e25110",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "South China Morning Post",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-23T02:11:31+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-23T02:13:30+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-23T05:53:27+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 23,
+    "s": "96",
+    "quote": "Hollywood icon Clint Eastwood dies at 96.",
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/obituaries/article/2026/12/23/hollywood-icon-clint-eastwood-dies-at-96_6810789_15.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 58,
+    "s": "100",
+    "quote": "… had more than 100 films to his credit …",
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/obituaries/article/2026/12/23/hollywood-icon-clint-eastwood-dies-at-96_6810789_15.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.lemonde.fr/en/obituaries/article/2026/12/23/hollywood-icon-clint-eastwood-dies-at-96_6810789_15.html",
+  "https://variety.com/2026/film/columns/clint-eastwood-dead-tribute-director-hollywood-demigods-1236983446/",
+  "https://www.scmp.com/news/world/united-states-canada/article/3379053/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dead-96"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T06:16:52+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Clint Eastwood at 2010 New York Film Festival.jpg",
+  "kind": "person",
+  "why": [
+   "photo 'Clint Eastwood at 2010 New York Film Festival.jpg' is not a news photo of the subject"
+  ],
+  "at": "2026-12-23T06:16:59+00:00"
+ }
+}
