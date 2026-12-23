@@ -4,16 +4,6 @@
   "n": 4,
   "why": "repeats recent headline R50"
  },
- "https://www.bloomberg.com/news/videos/2026-12-22/stocks-set-to-snap-advance-on-stricter-chip-rules-video": {
-  "at": "2026-12-22T16:16:27+00:00",
-  "n": 1,
-  "why": "repeats recent headline R7"
- },
- "https://businessday.ng/politics/article/oyo-apc-launches-20000-strong-tinubu-army-to-target-2-million-votes/": {
-  "at": "2026-12-22T16:16:27+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/": {
   "at": "2026-12-22T17:27:28+00:00",
   "n": 3,
@@ -306,6 +296,11 @@
  },
  "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss": {
   "at": "2026-12-23T16:00:16+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/": {
+  "at": "2026-12-23T16:34:37+00:00",
   "n": 1,
   "why": "not relevant to the audience"
  }
