@@ -1249,6 +1249,41 @@
    "video_id": "y3E9ZHzD-1A",
    "url": "https://youtube.com/shorts/y3E9ZHzD-1A",
    "playlist": "PLNfVkKg_xFYE"
+  },
+  "2026-12-23-0500-1": {
+   "at": "2026-12-23T13:11:01+00:00",
+   "headline": "SpaceX recovers an entire Starship launch system for the first time",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.33,
+    "parts": {
+     "importance": 2.59,
+     "quotes": 1.0,
+     "complexity": 0.54,
+     "audience": 1.7000000000000002,
+     "pictures": -2.5
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "lane": "Tech & security",
+   "claim": "",
+   "claim_words": 0,
+   "title": "SpaceX recovers an entire Starship launch system for the first time",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-23-1311-short-2026-12-23-0500-1",
+   "video_id": "UGXTXpEiv-U",
+   "url": "https://youtube.com/shorts/UGXTXpEiv-U",
+   "playlist": "PLfPVkPhyHNVY"
   }
  },
  "build_date": "2026-11-28",

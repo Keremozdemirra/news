@@ -1,11 +1,5 @@
 {
  "cache": {
-  "d74cab98c0568dc1f10f": {
-   "ok": false,
-   "why": "Colonial courthouse in Maine, not a Washington court or Coinbase; generic stand-in.",
-   "file": "Pownalborough Courthouse in 2023.jpg",
-   "at": "2026-12-11T17:37:48+00:00"
-  },
   "841a65c8d6ed2c410804": {
    "ok": false,
    "why": "Michigan county courthouse (Lenawee County), unrelated to Coinbase or the Washington state court.",
@@ -8999,6 +8993,12 @@
    "why": "Berlaymont building in Brussels, the European Commission's headquarters, with EU flags in front.",
    "file": "Berlaymont building in Brussels.jpg",
    "at": "2026-12-23T12:33:36+00:00"
+  },
+  "60ea9421b8ee4052f1b2": {
+   "ok": true,
+   "why": "SpaceX's own headquarters building with its sign visible, matching the story's company.",
+   "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+   "at": "2026-12-23T13:06:55+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 48,
+   "calls": 49,
    "refused": 12,
    "error": 0
   }

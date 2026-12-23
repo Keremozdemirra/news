@@ -1,80 +1,4 @@
 {
- "2026-12-20-1011-1": {
-  "file": "2026-12-20-1251-trial-2026-12-20-1011-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-20T12:56:31+00:00",
-  "design": "d-6a746761f7",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 18.32,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 4.81,
-    "parts": {
-     "importance": 1.86,
-     "complexity": 0.55,
-     "audience": 2.4
-    },
-    "threshold": 9.5,
-    "left": 10,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
-    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
-    "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited | Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     3.06,
-     0
-    ],
-    [
-     3.06,
-     6.36,
-     1
-    ],
-    [
-     6.36,
-     9.12,
-     4
-    ],
-    [
-     9.12,
-     12.1,
-     1
-    ],
-    [
-     12.1,
-     15.53,
-     2
-    ],
-    [
-     15.53,
-     18.32,
-     0
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
-    "card:That's a rough spot for the institute to be in",
-    "photo:pic1.jpg",
-    "photo:pic2.jpg",
-    "photo:pic0.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
  "2026-12-20-0208-2": {
   "file": "2026-12-20-1612-trial-2026-12-20-0208-2/reel.mp4",
   "lane": "trial",
@@ -1785,6 +1709,120 @@
      "file": "whitehouse-205272835",
      "kind": "footage",
      "solo": false,
+     "group": false
+    }
+   ]
+  }
+ },
+ "2026-12-23-0500-1": {
+  "file": "2026-12-23-1311-short-2026-12-23-0500-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-23T13:11:03+00:00",
+  "design": "d-f2f49d9ebc",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 21.46,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.33,
+    "parts": {
+     "importance": 2.59,
+     "quotes": 1.0,
+     "complexity": 0.54,
+     "audience": 1.7000000000000002,
+     "pictures": -2.5
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: SpaceX, CC0, via Wikimedia Commons"
+   ],
+   "credit": "Photo: SpaceX, CC0, via Wikimedia Commons",
+   "beats": [
+    [
+     0.0,
+     2.91,
+     0
+    ],
+    [
+     2.91,
+     6.14,
+     4
+    ],
+    [
+     6.14,
+     9.85,
+     0
+    ],
+    [
+     9.85,
+     13.77,
+     1
+    ],
+    [
+     13.77,
+     17.29,
+     0
+    ],
+    [
+     17.29,
+     21.46,
+     5
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:The upper stage reached orbit",
+    "photo:pic0.jpg",
+    "card:“fully recovered an orbital landing system.”",
+    "photo:pic0.jpg",
+    "card:Says the company has \"fully recovered an orbital landing system.\""
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+     "kind": "company",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+     "kind": "company",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+     "kind": "company",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
      "group": false
     }
    ]
