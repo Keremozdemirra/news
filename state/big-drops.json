@@ -1,15 +1,4 @@
 {
- "https://www.bloomberg.com/news/articles/2026-12-22/iran-vows-revenge-after-blaming-us-for-deadly-attack-in-iraq": {
-  "at": "2026-12-22T14:02:47+00:00",
-  "first": "2026-12-22T13:27:08+00:00",
-  "headline": "Iran Vows Revenge After Blaming US for Deadly Attack in Iraq",
-  "why": "select: skip topic 'Deadly'",
-  "newsrooms": 5,
-  "score": 10.97,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1": {
   "at": "2026-12-23T02:31:59+00:00",
   "first": "2026-12-22T14:37:53+00:00",
@@ -33,12 +22,12 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit": {
-  "at": "2026-12-23T11:57:02+00:00",
+  "at": "2026-12-23T14:56:41+00:00",
   "first": "2026-12-23T11:21:31+00:00",
-  "headline": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-  "why": "select: skip topic 'kill at least 10'",
+  "headline": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+  "why": "select: skip topic 'kill at least 19'",
   "newsrooms": 3,
-  "score": 10.12,
+  "score": 10.17,
   "dek": "",
   "person": "",
   "company": ""

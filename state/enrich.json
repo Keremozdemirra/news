@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T14:51:47+00:00",
-   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "urls": [
-    "https://fortune.com/2026/12/21/amazon-allows-personal-ai-agent-instinct-to-tap-its-online-store-for-shopping-recommendations/",
-    "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-21T14:51:47+00:00",
-   "url": "https://www.techmeme.com/261221/p23#a261221p23",
-   "urls": [
-    "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-    "https://www.techmeme.com/261221/p23#a261221p23"
-   ],
-   "facts": 1
-  },
-  {
    "at": "2026-12-21T15:26:49+00:00",
    "url": "https://www.cnbc.com/2026/12/21/cinemark-netflix-stock-john-huber.html",
    "urls": [
@@ -550,6 +532,75 @@
    "urls": [
     "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
     "https://www.techmeme.com/261223/p19#a261223p19"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-23T14:56:41+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final",
+    "https://www.channelnewsasia.com/business/altria-japan-tobacco-lift-imperial-brands-bid-40-billion-deadline-looms-6734361"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Altria Group reported revenue of $6.13 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $6.07 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000114/0000764180-26-000114-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000764180 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 6132000000; year earlier 2025-07-01 to 2025-09-30 val 6072000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000764180/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Altria Group reported net income of $2.52 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $2.38 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000114/0000764180-26-000114-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0000764180 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 2518000000; year earlier 2025-07-01 to 2025-09-30 val 2375000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000764180/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-23T14:56:41+00:00",
+   "url": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-23T14:56:41+00:00",
+   "url": "https://www.theglobeandmail.com/business/article-us-reports-unrevised-gdp-growth-of-43-in-third-quarter/",
+   "urls": [
+    "https://www.theglobeandmail.com/business/article-us-reports-unrevised-gdp-growth-of-43-in-third-quarter/"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "U.S. real GDP growth at an annual rate was 4.3% for the quarter that began Jul 1, 2026, against 2.2% for the quarter that began Apr 1, 2026.",
+     "label": "U.S. Bureau of Economic Analysis via FRED",
+     "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA",
+     "evidence": "FRED A191RL1Q225SBEA: 2026-04-01 2.2; 2026-07-01 4.3",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA",
+     "src": "fred:A191RL1Q225SBEA",
+     "period": "2026-07-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-23T14:56:41+00:00",
+   "url": "https://www.theglobeandmail.com/investing/article-retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog/",
+   "urls": [
+    "https://www.theglobeandmail.com/investing/article-retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog/"
    ],
    "facts": 0,
    "kept": []

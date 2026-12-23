@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T23:17:33+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T23:18:08+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T23:53:00+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,42 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T14:59:15+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T14:59:32+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
-   "headline": "Bank of Japan issues its indicators for core CPI",
-   "claim": "H",
-   "text": "Bank of Japan issues its indicators for core CPI",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T05:21:02+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/pernod-carlsberg-take-india-ipo-route-as-alcohol-market-surges",
-   "headline": "Pernod, Carlsberg turn to India's stock market to fund expansion",
-   "claim": "H",
-   "text": "Pernod, Carlsberg turn to India's stock market to fund expansion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T05:21:02+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/akasa-air-considering-adding-widebody-aircraft-to-its-fleet-ceo-says-india-s-youngest-airline-could-ipo-before-2030-11797913819479.html",
-   "headline": "Akasa Air plans IPO between 2028 and 2030, CEO says",
-   "claim": "H",
-   "text": "Akasa Air plans IPO between 2028 and 2030, CEO says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T05:21:02+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/1f036a60-fe7d-4dc8-ac7d-47b6ec0fe20e?syn-25a6b1a6=1",
-   "headline": "Italian agribusiness group explores London IPO of overseas unit",
-   "claim": "C",
-   "text": "Italian agribusiness group explores London IPO",
-   "why": "Drops 'of overseas unit', implying the whole group is listing.",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T06:00:40+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/akasa-air-considering-adding-widebody-aircraft-to-its-fleet-ceo-says-india-s-youngest-airline-could-ipo-before-2030-11797913819479.html",
    "headline": "Akasa Air considers a new Boeing 737 MAX order within two years",
@@ -3748,6 +3715,39 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-23T14:19:29+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10978576",
+   "headline": "Posco International agrees to buy Indonesian gas stakes for $120 million",
+   "claim": "S1",
+   "text": "Posco International takes full ownership of the companies that hold the participating interests in the blocks.",
+   "why": "source says agreed to acquire, pending conditions; copy says already owns",
+   "verdict": "line dropped",
+   "at": "2026-12-23T14:59:15+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-us-reports-unrevised-gdp-growth-of-43-in-third-quarter/",
+   "headline": "US third-quarter GDP growth is unrevised at 4.3%",
+   "claim": "H",
+   "text": "US third-quarter GDP growth is unrevised at 4.3%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T14:59:15+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/london-court-judge-upholds-asset-freezing-order-against-radiant-world-6734411",
+   "headline": "London judge upholds asset freezing order against Radiant World",
+   "claim": "H",
+   "text": "London judge upholds asset freezing order against Radiant World",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T14:59:15+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/investing/article-retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog/",
+   "headline": "Xerox shares more than double in four sessions as retail traders buy",
+   "claim": "H",
+   "text": "Xerox shares more than double in four sessions as retail traders buy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T14:59:15+00:00"
   }
  ]
 }
