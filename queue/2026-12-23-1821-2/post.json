@@ -133,5 +133,22 @@
  },
  "status": "web",
  "published": "2026-12-23T18:22:20+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "18047331323838117",
+   "url": "https://www.threads.com/@boardread/post/DhTVMjSmWXU",
+   "at": "2026-12-23T19:02:46+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18648379984031149"
+   }
+  },
+  "telegram": {
+   "id": "324",
+   "url": "https://t.me/boardread/324",
+   "at": "2026-12-23T19:02:52+00:00",
+   "format": "photo"
+  }
+ }
 }
