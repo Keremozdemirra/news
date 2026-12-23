@@ -61,6 +61,7 @@ MAX_UPSCALE = 1.15  # a photo is never drawn more than this many times its own p
 # a portrait at the frame's width on a list or the person of the day: a little soft reads better than a small framed picture
 # (the owner, three times on 9 Dec 2026: "the photo is small"; Kevin Warsh's portrait is 747 px wide)
 ROOMY_UPSCALE = 1.5
+BAND_UPSCALE = 1.25  # a building or a machine across the top of a story: its lines show softness sooner than a face does
 FRAME_W, FRAME_H = 1080, 1920
 # the ground under a photo that does not reach every edge. It is the photo's own colour at 10% brightness, so it reads as black
 # and no soft enlargement shows (the owner called the old one, at 55%, "very blurry", 8 Dec 2026).
@@ -158,17 +159,23 @@ def _portrait_cover(uri, dims, top, scale, kind, roomy=False):
     return GROUND.format(uri=uri, pos="50% 30%") + img + f';-webkit-mask-image:{mask}">'
 
 
-def band_layer(photo_uri, until, kind="person"):
-    """A portrait across the frame's width from the top edge, melting into black before `until`, where type starts: for a story
-    whose rows fill the lower half (the company file). Set at 0.56 width it read as a small framed picture (the owner, 9 Dec
-    2026). None when the photo has too few pixels for the frame's width."""
+def band_layer(photo_uri, until, kind="person", top=0):
+    """A photo across the frame's width from the top edge, melting into black before `until`, where type starts: for a story
+    whose rows fill the lower half (the company file). Set at 0.56 width a portrait read as a small framed picture (the owner, 9 Dec
+    2026). A wide photo is cropped evenly at its sides to fill the height, so what the photographer put in the middle stays in the
+    frame. top: where the photo starts; below the frame's edge it rises out of black, which keeps a sign high on a building clear of
+    the wordmark. None when the photo has too few pixels for it."""
     dims = _dims(photo_uri)
-    if not dims or FRAME_W / dims[0] > ROOMY_UPSCALE:
+    if not dims:
         return None
-    h = dims[1] * FRAME_W / dims[0]
-    end = min(h, until)
-    mask = f"linear-gradient(to bottom,#000 0,#000 {max(0, end - 360):.0f}px,transparent {end:.0f}px)"
-    return (f'<img data-bleed data-photo data-kind="{kind}" src="{photo_uri}" style="position:absolute;left:0;top:0;width:{FRAME_W}px;'
+    k = max(FRAME_W / dims[0], 0 if kind == "person" else (until - top) / dims[1])
+    if k > (ROOMY_UPSCALE if kind == "person" else BAND_UPSCALE):
+        return None
+    w, h = dims[0] * k, dims[1] * k
+    end = min(h, until - top)
+    rise = "transparent 0,#000 260px" if top else "#000 0"
+    mask = f"linear-gradient(to bottom,{rise},#000 {max(0, end - 360):.0f}px,transparent {end:.0f}px)"
+    return (f'<img data-bleed data-photo data-kind="{kind}" src="{photo_uri}" style="position:absolute;left:{(FRAME_W - w) / 2:.0f}px;top:{top}px;width:{w:.0f}px;'
             f'height:{h:.1f}px;-webkit-mask-image:{mask}">')
 
 

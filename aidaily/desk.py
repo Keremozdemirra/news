@@ -2840,21 +2840,40 @@ def _logo_credit(name):
     return f"Logo: {meta['name']}, {meta['licence']}" if meta else ""
 
 
+def _one_per_event(items, name):
+    """A company's posts, newest first, without a second one on an event already there: two headlines that share two
+    names besides the company's own ("2030 and 2034 men's World Cups", reported on 11 Dec and confirmed on 18 Dec 2026), or one name
+    within three days (Starship: "recovers an entire Starship launch system" and "catches Super Heavy booster on
+    Starship's 16th flight" filled two of SpaceX's three rows on 23 Dec 2026). Trump, Congress or a country ties nothing together."""
+    own = set(re.findall(r"[a-z]{3,}", _ascii(name)))
+    out = []
+    for p in sorted(items, key=lambda q: q["published"], reverse=True):
+        names = event_entities({"headline": _head(p)}, {}) - own - MEGA_ENTITIES - COUNTRIES
+        at = datetime.fromisoformat(p["published"])
+        if not any(len(names & n) >= 2 or names & n and t - at < timedelta(days=3) for t, n, _ in out):
+            out.append((at, names, p))
+    return [p for _, _, p in out]
+
+
 def _s_company(day, label):
-    """Company file: the company's last three headlines with their dates, under its logo."""
+    """Company file: the company's last three events with their dates, under its logo."""
     by = {}
     for p in _unseen("company", _published(24 * 14)):
         if p.get("company") and _logo(p):
             by.setdefault(p["company"], []).append(p)
     shown = {q.get("company") for q in _story_posts("company", 14)[:2]}
-    rows = [(max(q["published"] for q in v), len(v), n, v) for n, v in by.items() if len(v) >= 3 and n not in shown]
+    by = {n: _one_per_event(v, n) for n, v in by.items() if len(v) >= 3 and n not in shown}
+    rows = [(v[0]["published"], len(v), n, v) for n, v in by.items() if len(v) >= 3]
     if not rows:
         return []
     _, _, name, items = max(rows)
-    last = sorted(items, key=lambda q: q["published"], reverse=True)[:3]
-    shot = next((q for q in last if _photo(q, fresh=True)[0]), None)
-    return [_queue_story(f"{day}-company", R.T.story_company(_logo(last[0]), name, [(_date(q), _head(q)) for q in last], label, *_photo(shot),
-                                                  logo_credit=_logo_credit(name), photo_kind=(shot or {}).get("photo_kind") or ""),
+    last = items[:3]
+    # the photo stands over the newest headline: it is that story's own, or one of the company itself. An older row's portrait set
+    # Johnny Depp over Netflix's World Cup rights
+    shot = next((q for q in last if (q is last[0] or q.get("photo_kind") == "company") and _photo(q, fresh=True)[0]), None)
+    page = lambda q: R.T.story_company(_logo(last[0]), name, [(_date(x), _head(x)) for x in last], label, *_photo(q),  # noqa: E731
+                                       logo_credit=_logo_credit(name), photo_kind=(q or {}).get("photo_kind") or "")
+    return [_queue_story(f"{day}-company", _with_plain(page(shot), lambda: page(None), {"lead_photo": shot}),
                          f"Company file: {name}", refs=[q["id"] for q in last], company=name, **({"photo_of": shot["id"]} if shot else {}))]
 
 
