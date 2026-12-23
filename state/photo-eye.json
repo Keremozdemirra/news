@@ -1,17 +1,5 @@
 {
  "cache": {
-  "f3557280b0136c5125f5": {
-   "ok": true,
-   "why": "TikTok's own headquarters building, with visible TikTok signage, matching the company in the story.",
-   "file": "TikTok Headquarters.jpg",
-   "at": "2026-12-11T19:55:10+00:00"
-  },
-  "fe82f9342f77bef94e1f": {
-   "ok": false,
-   "why": "Close-up of a dirty rear seat in an older Nissan sedan; no Nissan cue, detail only.",
-   "file": "Nissan Sunny N16 2011 Interior - Back Seats.jpg",
-   "at": "2026-12-11T19:55:20+00:00"
-  },
   "33cf716f850660e19593": {
    "ok": true,
    "why": "Ryanair Boeing 737 MAX in livery landing, the company's own aircraft, clearly visible.",
@@ -8999,6 +8987,18 @@
    "why": "Long-exposure night sky with Starlink satellite trails over a landscape, directly illustrating Starlink.",
    "file": "Starlink Satellites Overhead.jpg",
    "at": "2026-12-23T17:45:53+00:00"
+  },
+  "c3ba4c93e59c33420ec3": {
+   "ok": true,
+   "why": "Tesla showroom with lit Tesla sign and a Cybertruck; the company's own store and product.",
+   "file": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01.jpg",
+   "at": "2026-12-23T18:21:31+00:00"
+  },
+  "8a644ef976bf08da3259": {
+   "ok": true,
+   "why": "Empty blue seats in Manchester City's Etihad Stadium, with club name visible on the stand.",
+   "file": "Etihad Stadium (16459969588).jpg",
+   "at": "2026-12-23T18:23:35+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 70,
+   "calls": 72,
    "refused": 21,
    "error": 0
   }

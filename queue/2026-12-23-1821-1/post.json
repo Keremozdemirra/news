@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-23-1821-1",
+ "batch": "2026-12-23-1821",
+ "n": 1,
+ "created": "2026-12-23T18:22:00+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SpaceX says Ukraine used drones on Starlink without approval\n\nSpaceX · Business\n\nSpaceX said on Wednesday it found extensive unauthorized use after it throttled Starlink speed limits for the service. SpaceX said much of the drone use ran through retail units.\n\nReported by CNBC; CNA; Reuters.\nFull article and sources: boardread.news/s/2026-12-23-1821-1\n\nSend this on if you follow Starlink in Ukraine.\n\n#spacex #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/spacex-says-starlink-was-extensively-used-unauthorized-drones-in-ukraine-6734581",
+  "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+  "https://www.techmeme.com/261223/p27#a261223p27"
+ ],
+ "headlines": [
+  "SpaceX says Ukraine used drones on Starlink without approval"
+ ],
+ "cover": "SpaceX says Ukraine used Starlink for unapproved drones",
+ "share_for": "if you follow Starlink in Ukraine",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.994,
+ "figure": "",
+ "company": "SpaceX",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Starlink satellite",
+ "orgs": [
+  "SpaceX"
+ ],
+ "venue": "",
+ "logo_names": [
+  "SpaceX"
+ ],
+ "dek": "SpaceX said on Wednesday it found extensive unauthorized use after it throttled Starlink speed limits for the service.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "SpaceX said much of the drone use ran through retail units. SpaceX's contract allows military terminals.",
+ "supported": "a11cd9cd8bdc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "CNA",
+  "Reuters"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-23T16:05:52+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-23T17:25:01+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-23T18:14:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+  "https://www.channelnewsasia.com/business/spacex-says-starlink-was-extensively-used-unauthorized-drones-in-ukraine-6734581"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "SpaceX",
+   "file": "SpaceX logo black.svg",
+   "licence": "Public domain",
+   "creator": "SpaceX",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+   "retrieved": "2026-12-23"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-23T18:22:00+00:00",
+ "story": ""
+}

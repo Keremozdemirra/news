@@ -211,8 +211,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies",
     "https://www.businessinsider.com/jensen-huang-nvidia-emergency-succession-plan-hit-by-bus-2026-12"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-22T19:17:44+00:00",
@@ -503,6 +502,67 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-23T18:16:43+00:00",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "urls": [
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Palo Alto Networks reported revenue of $3.44 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 19, 2026, against $2.47 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/0001327567-26-000033-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001327567 10-Q filed 2026-11-19: 2026-08-01 to 2026-10-31 val 3445000000; year earlier 2025-08-01 to 2025-10-31 val 2474000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001327567/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-10-31"
+    },
+    {
+     "text": "Palo Alto Networks reported net income of $482.0 million for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 19, 2026, against $334.0 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/0001327567-26-000033-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001327567 10-Q filed 2026-11-19: 2026-08-01 to 2026-10-31 val 482000000; year earlier 2025-08-01 to 2025-10-31 val 334000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001327567/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-10-31"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-23T18:16:43+00:00",
+   "url": "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741",
+   "urls": [
+    "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12",
+    "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $28.09 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 28046000000; year earlier 2025-07-01 to 2025-09-30 val 28095000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Tesla reported net income of $787.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.37 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 787000000; year earlier 2025-07-01 to 2025-09-30 val 1373000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }

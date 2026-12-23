@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T03:04:16+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T03:05:01+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T03:43:26+00:00",
    "checked": 3,
    "held": 2,
@@ -1199,103 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T18:21:17+00:00",
+   "checked": 8,
+   "held": 6,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T18:23:30+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
-   "headline": "Alysson scores twice as Aston Villa beat Chelsea 2-0",
-   "claim": "H",
-   "text": "Alysson scores twice as Aston Villa beat Chelsea 2-0",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T07:47:39+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/week-asia/politics/article/3378938/malaysian-deputy-pm-khaled-nordin-skips-swearing-anwar-umno-rift-widens",
-   "headline": "Malaysia's Anwar rules out early election",
-   "claim": "C",
-   "text": "Anwar rules out early election after partner quits",
-   "why": "Adds 'after partner quits', which H does not say.",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T08:18:35+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-   "headline": "UK borrows £8.7bn in November, below forecast",
-   "claim": "H",
-   "text": "UK borrows £8.7bn in November, below forecast",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T08:18:35+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/week-asia/politics/article/3378938/malaysian-deputy-pm-khaled-nordin-skips-swearing-anwar-umno-rift-widens",
-   "headline": "Malaysia's Anwar rules out early election",
-   "claim": "H",
-   "text": "The prime minister says he still has 126 of 218 MPs behind him after Barisan Nasional pulled out, as some of its leaders told the king they want to stay.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T08:18:35+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/dronemaker-quantum-systems-extends-round-to-hit-11-billion-value-on-path-to-ipo",
-   "headline": "Quantum Systems extends funding round to reach $11 billion valuation",
-   "claim": "H",
-   "text": "The drone startup's new valuation is more than triple what it was worth after a round late last year, as it heads toward an IPO.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T08:18:35+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/britain-public-finances-risk-huge-hit-ai-rollout-think-tank-warns-6731586",
-   "headline": "Think tank warns AI rollout risks a hit to UK public finances",
-   "claim": "H",
-   "text": "Think tank warns AI rollout risks a hit to UK public finances",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T08:18:35+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
-   "headline": "Alysson scores twice as Aston Villa beat Chelsea 2-0",
-   "claim": "H",
-   "text": "Alysson scores twice as Aston Villa beat Chelsea 2-0",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T08:19:53+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
-   "headline": "FT's Monetary Policy Radar team says ECB likely to raise rates again",
-   "claim": "H",
-   "text": "FT's Monetary Policy Radar team says ECB likely to raise rates again",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T08:43:59+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-   "headline": "India orders foreigners to stay out of anti-government protests",
-   "claim": "C",
-   "text": "India orders foreigners out of anti-government protests",
-   "why": "'out of' implies expelling protesters; source says banned from joining",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T09:54:48+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-   "headline": "India orders foreigners to stay out of anti-government protests",
-   "claim": "H",
-   "text": "The order follows the expulsion of Bollywood actor Imran Khan, who was told to leave India weeks ago after joining a protest.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T09:54:48+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/ckjwwd26806xo?at_medium=RSS&at_campaign=rss",
-   "headline": "Jack Draper enters Australian Open qualifying",
-   "claim": "H",
-   "text": "The British player missed a main-draw spot after injury problems and will use the qualifying event to make his comeback.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T09:56:14+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/east-asia/south-korea-us-resume-nuclear-submarine-talks-after-summit-seoul-official-says-6731806",
    "headline": "South Korea and US to resume nuclear submarine talks after summit",
@@ -3748,6 +3654,97 @@
    "text": "Arteta wants to minimise every risk",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-23T17:47:10+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "headline": "Russian strikes kill at least 16 in Ukraine, local authorities say",
+   "claim": "C",
+   "text": "Russian strikes kill at least 16, authorities say",
+   "why": "drops 'local' from 'local authorities'; attribution broadens",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T18:21:17+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
+   "headline": "Report finds private equity fertility clinics give some unnecessary tests",
+   "claim": "C",
+   "text": "Report: private equity clinics give some unneeded tests",
+   "why": "drops 'fertility', broadening scope to all private equity clinics",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T18:21:17+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "headline": "Russian strikes kill at least 16 in Ukraine, local authorities say",
+   "claim": "H",
+   "text": "Russian strikes kill at least 16 in Ukraine, local authorities say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T18:21:17+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
+   "headline": "Report finds private equity fertility clinics give some unnecessary tests",
+   "claim": "H",
+   "text": "Report finds private equity fertility clinics give some unnecessary tests",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T18:21:17+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover",
+   "headline": "UAE ends large investment in Trump-linked crypto stake",
+   "claim": "H",
+   "text": "UAE ends large investment in Trump-linked crypto stake",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T18:21:17+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+   "headline": "Argentina approves tax breaks for AI data center investment",
+   "claim": "H",
+   "text": "Argentina approves tax breaks for AI data center investment",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T18:21:17+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video",
+   "headline": "Private placements reach a record $220 billion in 2026",
+   "claim": "H",
+   "text": "Private placements reach a record $220 billion in 2026",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T18:21:17+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/encompass-design-india-pat-jumps-83-to-rs-9-3-crore-in-h1-fy27-as-consumer-brands-drive-earnings-11798040279818.html",
+   "headline": "Encompass Design India profit rises 83% to ₹9.3 crore in H1 FY27",
+   "claim": "H",
+   "text": "Encompass Design India profit rises 83% to ₹9.3 crore in H1 FY27",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T18:21:17+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
+   "headline": "Cedric Doumbe charges at Jake Paul at heated weigh-in",
+   "claim": "H",
+   "text": "Cedric Doumbe charges at Jake Paul at heated weigh-in",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T18:23:30+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+   "headline": "Arteta wants to minimise every risk with Saka's return",
+   "claim": "H",
+   "text": "Arteta wants to minimise every risk with Saka's return",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T18:23:30+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/news/12040/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
+   "headline": "Nico O'Reilly agrees Man City contract extension",
+   "claim": "H",
+   "text": "He is the first City player to sign a new deal since the club were found to have broken over 100 league financial rules.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T18:23:30+00:00"
   }
  ]
 }

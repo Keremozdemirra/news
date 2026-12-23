@@ -1,9 +1,4 @@
 {
- "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": {
-  "at": "2026-12-22T18:01:00+00:00",
-  "n": 3,
-  "why": "repeats recent headline R79"
- },
  "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html": {
   "at": "2026-12-22T18:43:33+00:00",
   "n": 2,
@@ -298,5 +293,10 @@
   "at": "2026-12-23T17:47:10+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-23T18:21:33+00:00",
+  "n": 4,
+  "why": "repeats recent headline R34"
  }
 }

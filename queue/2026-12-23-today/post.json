@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-23-today",
+ "kind": "story",
+ "created": "2026-12-23T18:16:43+00:00",
+ "publish_after": "2026-12-23T18:16:43+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Today on BoardRead: Coles adds A$360 million in revenue; Bank of Korea staff protest government plan to move HQ to Sejong; Retail traders buy Xerox and Kodak shares; Spain withdraws from Eurovision"
+ ],
+ "refs": [
+  "2026-12-23-0236-2",
+  "2026-12-23-0943-2",
+  "2026-12-23-1535-1",
+  "2026-12-23-1746-2"
+ ],
+ "qa": {
+  "key": "6937b39090fc86071164dd73",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-23T18:23:38+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0123,
+  "attempts": 1,
+  "dry": false
+ }
+}

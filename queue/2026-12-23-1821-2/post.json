@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-23-1821-2",
+ "batch": "2026-12-23-1821",
+ "n": 2,
+ "created": "2026-12-23T18:22:20+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01.jpg",
+   "credit": "Photo: Littootze 622 Miammoel, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Littootze 622 Miammoel",
+    "licence": "CC0",
+    "file": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:HK_SKD_%E8%A5%BF%E8%B2%A2%E5%8C%97_Sai_Kung_North_%E6%B5%B7%E6%98%A0%E8%B7%AF_Hoi_Ying_Road_%E8%A5%BF%E6%B2%99_Go_Park_Sai_Sha_shop_TESLA_Showroom_June_2025_R12S_01.jpg",
+    "title": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tesla delivers first consumer Cybercab in Austin\n\nTesla (NASDAQ: TSLA) · Business\n\nAustin real estate agent Matt Holm received the two-seat autonomous vehicle, the first confirmed delivery to a consumer. Tesla offers the Cybercab on a $299-a-month subscription to people on an invite list in three US cities.\n\nReported by CNA; Business Insider.\nFull article and sources: boardread.news/s/2026-12-23-1821-2\n\nSend this on if you follow Tesla or autonomous vehicles.\n\n#tesla #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741"
+ ],
+ "links": [
+  "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12",
+  "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741"
+ ],
+ "headlines": [
+  "Tesla delivers first consumer Cybercab in Austin"
+ ],
+ "share_for": "if you follow Tesla or autonomous vehicles",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01.jpg",
+ "score": 8.146,
+ "figure": "",
+ "company": "Tesla",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "TSLA"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Tesla Cybercab",
+ "orgs": [
+  "Tesla"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Tesla"
+ ],
+ "dek": "Austin real estate agent Matt Holm received the two-seat autonomous vehicle, the first confirmed delivery to a consumer.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Tesla offers the Cybercab on a $299-a-month subscription to people on an invite list in three US cities. Holm posted several videos as he received the vehicle.",
+ "supported": "286a3343eb48",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Business Insider"
+ ],
+ "coverage": [
+  [
+   "Business Insider",
+   "2026-12-23T17:07:28+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-23T18:07:45+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 31,
+    "s": "$299",
+    "quote": "… are OK with a $299-a-month subscription …",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741",
+  "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12"
+ ],
+ "credit": "Photo: Littootze 622 Miammoel, CC0, via Wikimedia Commons",
+ "credit_file": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01.jpg",
+ "logo_meta": [
+  {
+   "name": "Tesla",
+   "file": "Tesla Motors.svg",
+   "licence": "Public domain",
+   "creator": "Tesla",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tesla_Motors.svg",
+   "retrieved": "2026-12-23"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Littootze 622 Miammoel",
+  "licence": "CC0",
+  "file": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:HK_SKD_%E8%A5%BF%E8%B2%A2%E5%8C%97_Sai_Kung_North_%E6%B5%B7%E6%98%A0%E8%B7%AF_Hoi_Ying_Road_%E8%A5%BF%E6%B2%99_Go_Park_Sai_Sha_shop_TESLA_Showroom_June_2025_R12S_01.jpg",
+  "title": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-23T18:22:20+00:00",
+ "story": ""
+}
