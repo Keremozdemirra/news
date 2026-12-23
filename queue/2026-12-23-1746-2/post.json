@@ -117,5 +117,30 @@
  },
  "status": "web",
  "published": "2026-12-23T17:46:30+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "18254316622311575",
+   "url": "https://www.threads.com/@boardread/post/DhTOR0ynGm6",
+   "at": "2026-12-23T18:02:48+00:00",
+   "format": "photo",
+   "reply_error": "threads POST threads_publish: HTTP 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":4279047,\"is_transient\":false,\"error_user_msg\":\"The post you're trying to publish has an invalid link attachment.\",\"error_user_title\":\"Invalid Link Attachment\",\"fbtrace_id\":\"AlGCtPqoI",
+   "reply": {
+    "id": "18158665705541423"
+   },
+   "reply_plain": true
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5e5n66uet2o",
+   "url": "https://bsky.app/profile/boardread.news/post/3n5e5n66uet2o",
+   "at": "2026-12-23T18:02:52+00:00",
+   "format": "link"
+  },
+  "telegram": {
+   "id": "323",
+   "url": "https://t.me/boardread/323",
+   "at": "2026-12-23T18:02:56+00:00",
+   "format": "photo"
+  }
+ }
 }
