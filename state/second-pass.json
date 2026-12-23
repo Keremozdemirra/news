@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T12:07:21+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T12:07:55+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T12:42:54+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,43 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T02:34:51+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T02:37:28+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-   "headline": "Russia rejects links to deadly blasts at Serbian factory in Baric",
-   "claim": "H",
-   "text": "Russia rejects links to deadly blasts at Serbian factory in Baric",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T14:54:59+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
-   "headline": "Klobuchar appoints Rep. Kelly Morrison",
-   "claim": "H",
-   "text": "The physician and Minnesota congresswoman will take the Senate seat after Klobuchar won the governor's race this fall, which let her choose a successor.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T14:54:59+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html",
-   "headline": "PC Jeweller approves up to ₹750 crore for lab-grown diamond business",
-   "claim": "H",
-   "text": "PC Jeweller approves up to ₹750 crore for lab-grown diamond business",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T14:54:59+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
-   "headline": "Bills and 49ers lead the NFL chase for the top playoff seed",
-   "claim": "H",
-   "text": "Four divisions are already clinched, and CBS Sports breaks down all seven seeds in each conference and the teams still on the outside.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T14:59:09+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
    "headline": "Jersey earn one-day international status",
@@ -3749,6 +3715,42 @@
    "text": "Ravens place Rashod Bateman on NFL exempt list after indictment",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-23T02:02:17+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/australian-securities-investments-commission-halts-online-services-corporate-cyber-risk",
+   "headline": "Australia suspends several government web services to cut cyber risk",
+   "claim": "C",
+   "text": "Australia suspends web services to cut cyber risk",
+   "why": "drops 'several' and 'government'; implies broader suspension",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T02:34:51+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australia-cyberattack-a-boon-for-woolworths-supermarket-rival-coles",
+   "headline": "Coles adds A$360 million in revenue",
+   "claim": "C",
+   "text": "Coles adds A$360 million after Woolworths shutdown",
+   "why": "adds Woolworths shutdown clause the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T02:34:51+00:00"
+  },
+  {
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "headline": "OpenAI uses safety cases to decide when to start or pause training",
+   "claim": "H",
+   "text": "Teams weigh alignment, containment and monitoring, and the company now requires a safety case for every frontier research project.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T02:34:51+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno?at_medium=RSS&at_campaign=rss",
+   "headline": "Japan bid says 2035 Rugby World Cup would boost Top League",
+   "claim": "C",
+   "text": "Japan bid says 2035 World Cup would boost league",
+   "why": "drops 'Top' from Top League; 'league' now generic",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T02:37:28+00:00"
   }
  ]
 }

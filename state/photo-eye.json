@@ -1,17 +1,5 @@
 {
  "cache": {
-  "e583c4d89ed2b02dc82c": {
-   "ok": true,
-   "why": "White Tesla Model 3 with logo visible, shown clearly from above on a street.",
-   "file": "Tesla Model 3 Highland Washington DC Metro Area, USA (5).jpg",
-   "at": "2026-12-11T13:16:37+00:00"
-  },
-  "8dc616dec193830605c2": {
-   "ok": true,
-   "why": "Wide view of Khreshchatyk Street, central Kyiv, with traffic; matches the story's named place.",
-   "file": "Khreshchatyk Street (8601858916).jpg",
-   "at": "2026-12-11T13:16:47+00:00"
-  },
   "babbad9763526e0b92b0": {
    "ok": true,
    "why": "Aerial view of the European Commission's own representation building in Sofia, centered in frame",
@@ -8999,6 +8987,18 @@
    "why": "Interior of Manchester Arena (AO Arena) during an ice show, the story's named venue.",
    "file": "Manchester Arena skating.jpg",
    "at": "2026-12-23T01:55:52+00:00"
+  },
+  "8f6a3be58736a934da72": {
+   "ok": true,
+   "why": "Coles supermarket storefront with its red sign and flower displays, the company in the story",
+   "file": "Coles supermarket in Manuka August 2026.jpg",
+   "at": "2026-12-23T02:35:55+00:00"
+  },
+  "1ec091bffd7a9ba8e4fb": {
+   "ok": true,
+   "why": "M&T Bank Stadium exterior at night with sign visible, the Ravens' home ground named in the story.",
+   "file": "M&T Bank Stadium Exterior at Night.jpg",
+   "at": "2026-12-23T02:37:42+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 10,
+   "calls": 12,
    "refused": 5,
    "error": 0
   }

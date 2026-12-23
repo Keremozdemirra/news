@@ -4,11 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R40"
  },
- "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/": {
-  "at": "2026-12-22T02:19:04+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-22T11:12:15+00:00",
   "n": 5,
@@ -248,5 +243,10 @@
   "at": "2026-12-23T02:02:17+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/business/australias-securities-regulator-suspend-online-services-until-january-4-6733041": {
+  "at": "2026-12-23T02:35:58+00:00",
+  "n": 1,
+  "why": "same event as story 4"
  }
 }

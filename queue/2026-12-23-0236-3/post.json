@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-23-0236-3",
+ "batch": "2026-12-23-0236",
+ "n": 3,
+ "created": "2026-12-23T02:36:55+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thai SME confidence falls again in the fourth quarter\n\nLingering concerns about the economic outlook kept weighing on small and medium-sized firms through the quarter. The weaker reading comes from SME D Bank, Thailand's development bank for small and medium-sized enterprises.\n\nReported by Bangkok Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-23-0236-3\n\nSend this on if you run or lend to Thai small businesses.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bangkokpost.com/business/general/3377584/sme-confidence-dips-further-in-q4"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3377584/sme-confidence-dips-further-in-q4",
+  "https://www.bloomberg.com/news/videos/2026-12-22/us-consumer-confidence-dips-in-december-video"
+ ],
+ "headlines": [
+  "Thai SME confidence falls again in the fourth quarter"
+ ],
+ "share_for": "if you run or lend to Thai small businesses",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.092,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bangkok",
+ "orgs": [
+  "Small and Medium Enterprise Development Bank of Thailand"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Lingering concerns about the economic outlook kept weighing on small and medium-sized firms through the quarter.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The weaker reading comes from SME D Bank, Thailand's development bank for small and medium-sized enterprises.",
+ "supported": "a08b990f86cf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bangkok Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-22T18:21:34+00:00"
+  ],
+  [
+   "Bangkok Post",
+   "2026-12-23T00:06:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bangkokpost.com/business/general/3377584/sme-confidence-dips-further-in-q4",
+  "https://www.bloomberg.com/news/videos/2026-12-22/us-consumer-confidence-dips-in-december-video"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T02:36:55+00:00",
+ "story": ""
+}

@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-23-0236-1",
+ "batch": "2026-12-23-0236",
+ "n": 1,
+ "created": "2026-12-23T02:36:29+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI uses safety cases to decide when to start or pause training\n\nOpenAI · AI\n\nTeams weigh alignment, containment and monitoring, and the company now requires a safety case for every frontier research project. A containment wall is the barrier meant to stop a frontier model from going off the rails.\n\nEarlier on BoardRead: BoardRead's 9th report on OpenAI in seven days. On 16 Dec: OpenAI says GPT-6 Cyber got code execution in every trial on NGINX flaw.\n\nReported by OpenAI Blog; CNA; SiliconANGLE.\nFull article and sources: boardread.news/s/2026-12-23-0236-1\n\nSend this on if you build or buy frontier AI models.\n\n#openai #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://openai.com/index/openai-safety-cases-update"
+ ],
+ "links": [
+  "https://openai.com/index/openai-safety-cases-update",
+  "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
+  "https://www.channelnewsasia.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-6732771"
+ ],
+ "headlines": [
+  "OpenAI uses safety cases to decide when to start or pause training"
+ ],
+ "cover": "OpenAI uses safety cases to start or pause training",
+ "share_for": "if you build or buy frontier AI models",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.928,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "OpenAI",
+  "SiliconANGLE"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Teams weigh alignment, containment and monitoring, and the company now requires a safety case for every frontier research project.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A containment wall is the barrier meant to stop a frontier model from going off the rails.",
+ "supported": "57187067d97a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "OpenAI Blog",
+  "CNA",
+  "SiliconANGLE"
+ ],
+ "coverage": [
+  [
+   "OpenAI Blog",
+   "2026-12-22T12:00:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-22T20:07:37+00:00"
+  ],
+  [
+   "SiliconANGLE",
+   "2026-12-23T02:05:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-16-0324-1/",
+  "ref": "2026-12-16-0324-1",
+  "text": "BoardRead's 9th report on OpenAI in seven days. On 16 Dec: OpenAI says GPT-6 Cyber got code execution in every trial on NGINX flaw."
+ },
+ "short": true,
+ "source_urls": [
+  "https://openai.com/index/openai-safety-cases-update",
+  "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
+  "https://www.channelnewsasia.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-6732771"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T02:36:29+00:00",
+ "story": ""
+}

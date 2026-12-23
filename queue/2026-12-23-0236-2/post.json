@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-23-0236-2",
+ "batch": "2026-12-23-0236",
+ "n": 2,
+ "created": "2026-12-23T02:36:45+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Coles supermarket in Manuka August 2026.jpg",
+   "credit": "Photo: Nick-D, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Nick-D",
+    "licence": "CC0",
+    "file": "Coles supermarket in Manuka August 2026.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Coles_supermarket_in_Manuka_August_2026.jpg",
+    "title": "Coles supermarket in Manuka August 2026",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Coles adds A$360 million in revenue\n\nColes · Business\n\nThe gain came in the two weeks after Woolworths shut down its online shopping. The A$360 million, about S$304.61 million, lifted Coles supermarket sales, and the Straits Times ties the shutdown to a cyberattack in Australia.\n\nReported by The Straits Times.\nFull article and sources: boardread.news/s/2026-12-23-0236-2\n\n#coles #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/australianz/australia-cyberattack-a-boon-for-woolworths-supermarket-rival-coles"
+ ],
+ "links": [
+  "https://www.straitstimes.com/asia/australianz/australia-cyberattack-a-boon-for-woolworths-supermarket-rival-coles"
+ ],
+ "headlines": [
+  "Coles adds A$360 million in revenue"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "Coles supermarket in Manuka August 2026.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Coles supermarket in Manuka August 2026.jpg",
+ "score": 8.244,
+ "figure": "A$360 million",
+ "company": "Coles",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Coles supermarket",
+ "orgs": [
+  "Coles",
+  "Woolworths"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Coles"
+ ],
+ "dek": "The gain came in the two weeks after Woolworths shut down its online shopping.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The A$360 million, about S$304.61 million, lifted Coles supermarket sales, and the Straits Times ties the shutdown to a cyberattack in Australia.",
+ "supported": "5ee3cadc4375",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-23T02:11:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 13,
+    "s": "360 million",
+    "quote": "Coles reported a A$360 million …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/australianz/australia-cyberattack-a-boon-for-woolworths-supermarket-rival-coles",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 6,
+    "s": "360 million",
+    "quote": "Coles reported a A$360 million …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/australianz/australia-cyberattack-a-boon-for-woolworths-supermarket-rival-coles",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 27,
+    "s": "304.61 million",
+    "quote": "… S$304.61 million …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/australianz/australia-cyberattack-a-boon-for-woolworths-supermarket-rival-coles",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/australianz/australia-cyberattack-a-boon-for-woolworths-supermarket-rival-coles"
+ ],
+ "credit": "Photo: Nick-D, CC0, via Wikimedia Commons",
+ "credit_file": "Coles supermarket in Manuka August 2026.jpg",
+ "logo_meta": [
+  {
+   "name": "Coles",
+   "file": "Coles logo.svg",
+   "licence": "Public domain",
+   "creator": "The original uploader was Tkgd2007 at English Wikipedia.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Coles_logo.svg",
+   "retrieved": "2026-12-23"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Nick-D",
+  "licence": "CC0",
+  "file": "Coles supermarket in Manuka August 2026.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Coles_supermarket_in_Manuka_August_2026.jpg",
+  "title": "Coles supermarket in Manuka August 2026",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-23T02:36:45+00:00",
+ "story": ""
+}
