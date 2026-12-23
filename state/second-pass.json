@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T21:37:01+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T21:38:54+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T22:12:23+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 5,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T13:15:08+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T13:16:59+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/politics/india-trade-west-china/",
-   "headline": "India builds trade ties with Western nations to counter China",
-   "claim": "H",
-   "text": "The diplomacy fits Modi's plan to draw Western investment and technology and turn India into a manufacturing hub.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T04:09:04+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/anthropic-unveils-new-safeguards-curb-ai-autonomy-self-improvement-6730481",
-   "headline": "Anthropic adds safeguards to limit AI autonomy and self-improvement",
-   "claim": "H",
-   "text": "Anthropic adds safeguards to limit AI autonomy and self-improvement",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T04:09:04+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
-   "headline": "Drone strike in Iraq kills 3 Iranians and an Iraqi fighter",
-   "claim": "C",
-   "text": "Iraq drone strike kills 3 Iranians, one Iraqi fighter",
-   "why": "'Iraq drone strike' implies Iraq responsible; sources say culprit unknown.",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T04:45:50+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
    "headline": "US House votes 331-0 to tighten AI chip export limits",
@@ -3745,6 +3719,33 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-23T12:33:15+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/23/silicon-valley-girl-youtube-marina-mogilko-slow-ventures-creator-earnings-deal/",
+   "headline": "Marina Mogilko says she would sell 5% of her earnings again, on new terms",
+   "claim": "C",
+   "text": "Marina Mogilko says she would sell 5% again",
+   "why": "drops 'on new terms' qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T13:15:08+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/4ce136a0-2c9f-4519-9ffa-b7156afd94d0?syn-25a6b1a6=1",
+   "headline": "Hezbollah supporters block many Beirut roads in escalating protests",
+   "claim": "H",
+   "text": "Coordinated roadblocks shut bridges and highways and nearly froze traffic in the capital, while the group denied involvement in burning a Christmas tree.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T13:15:08+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+   "headline": "Maresca has no regrets selling Trafford to Leeds for £45m",
+   "claim": "H",
+   "text": "The City manager backed goalkeeper Donnarumma after his latest costly error against Hull, a 2-1 home loss on Saturday.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T13:16:59+00:00"
   }
  ]
 }

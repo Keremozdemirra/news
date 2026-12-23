@@ -1,29 +1,5 @@
 {
  "cache": {
-  "841a65c8d6ed2c410804": {
-   "ok": false,
-   "why": "Michigan county courthouse (Lenawee County), unrelated to Coinbase or the Washington state court.",
-   "file": "Lenawee County Courthouse Adrian Michigan.JPG",
-   "at": "2026-12-11T17:37:54+00:00"
-  },
-  "f881ef7fa09282299c88": {
-   "ok": true,
-   "why": "Portrait of a smiling bearded man in dark suit; file title identifies Mamdani, the story's subject.",
-   "file": "Zohran Mamdani 05.25.25 (cropped 3x4).jpg",
-   "at": "2026-12-11T17:38:06+00:00"
-  },
-  "f55de6a2acf624c1e593": {
-   "ok": false,
-   "why": "Protest poster 'Guck Nix von der FIFA' on a Cologne street; cluttered, not Netflix story.",
-   "file": "Dies-Irae-Plakat-Koeln-Koernerstrasse-Guck-nix-von-der-FIFA-2022.jpg",
-   "at": "2026-12-11T17:38:20+00:00"
-  },
-  "9c6a197739f5f6531850": {
-   "ok": true,
-   "why": "Exterior of Hinkle Fieldhouse, the story's venue, with its sign visible above a parking lot.",
-   "file": "Hinkle Fieldhouse Exterior.jpg",
-   "at": "2026-12-11T17:39:22+00:00"
-  },
   "e11d5b8df50752314080": {
    "ok": true,
    "why": "A single red gummy in an open palm, the very product the THC ban covers.",
@@ -8999,6 +8975,30 @@
    "why": "SpaceX's own headquarters building with its sign visible, matching the story's company.",
    "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
    "at": "2026-12-23T13:06:55+00:00"
+  },
+  "9f362b779965799d558d": {
+   "ok": true,
+   "why": "Berlaymont building, the European Commission's headquarters in Brussels, shown clearly in daylight.",
+   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+   "at": "2026-12-23T13:15:34+00:00"
+  },
+  "5468ec3581eba9a1323d": {
+   "ok": true,
+   "why": "Exterior of the Government Accountability Office building, the institution the story is about.",
+   "file": "Government Accountability Office Building (53840039241).jpg",
+   "at": "2026-12-23T13:15:47+00:00"
+  },
+  "68d5dcb968216d3a7e28": {
+   "ok": false,
+   "why": "Mogilko stands beside another man, John Martinis, who is unnamed in the story and as large in frame.",
+   "file": "Marina Mogilko with John Martinis at World Economic Forum in Davos, 2026.jpg",
+   "at": "2026-12-23T13:16:03+00:00"
+  },
+  "118a4184d338d43a50d1": {
+   "ok": true,
+   "why": "Etihad Stadium interior at night with stands and roof, Manchester City's ground",
+   "file": "Etihad Stadium (16459970108).jpg",
+   "at": "2026-12-23T13:17:06+00:00"
   }
  },
  "days": {
@@ -9068,8 +9068,8 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 49,
-   "refused": 12,
+   "calls": 53,
+   "refused": 13,
    "error": 0
   }
  }

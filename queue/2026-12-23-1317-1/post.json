@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-23-1317-1",
+ "batch": "2026-12-23-1317",
+ "n": 1,
+ "created": "2026-12-23T13:17:21+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Etihad Stadium (16459970108).jpg",
+   "credit": "Photo: Jonathan Palombo, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jonathan Palombo",
+    "licence": "CC BY 2.0",
+    "file": "Etihad Stadium (16459970108).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium_%2816459970108%29.jpg",
+    "title": "Etihad Stadium (16459970108)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Maresca has no regrets selling Trafford to Leeds for £45m\n\nManchester City, Enzo Maresca · Sport\n\nThe City manager backed goalkeeper Donnarumma after his latest costly error against Hull, a 2-1 home loss on Saturday. Donnarumma passed straight to Ilyas Ansah when building from the back, and Ansah scored Hull's 86th-minute consolation at the Etihad Stadium.\n\nEarlier on BoardRead: BoardRead's 5th report on Manchester City in seven days. On 19 Dec: Rayan Cherki starts for Man City against Hull in Premier League.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-23-1317-1\n\nSend this on if you follow Manchester City or Leeds.\n\n#manchestercity #enzomaresca #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma"
+ ],
+ "headlines": [
+  "Maresca has no regrets selling Trafford to Leeds for £45m"
+ ],
+ "cover": "Maresca has no regrets selling Trafford for £45m",
+ "share_for": "if you follow Manchester City or Leeds",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Etihad Stadium (16459970108).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Etihad Stadium (16459970108).jpg",
+ "score": 8.162,
+ "figure": "£45m",
+ "company": "Manchester City",
+ "ticker": null,
+ "person": "Enzo Maresca",
+ "person_role": "Italian football manager, Manchester City head coach",
+ "image_query": "Etihad Stadium",
+ "orgs": [],
+ "venue": "Etihad Stadium",
+ "logo_names": [],
+ "dek": "The City manager backed goalkeeper Donnarumma after his latest costly error against Hull, a 2-1 home loss on Saturday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "England goalkeeper James Trafford has excelled at Leeds since his £45m move in the summer. Donnarumma passed straight to Ilyas Ansah when building from the back, and Ansah scored Hull's 86th-minute consolation at the Etihad Stadium. Maresca says he has no doubt Donnarumma will improve. He describes back-up goalkeeper Geronimo Rulli as \"good enough\" to play.",
+ "supported": "6ac4d76eb056",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-23T13:06:21+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-23T13:10:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-19-1524-1/",
+  "ref": "2026-12-19-1524-1",
+  "text": "BoardRead's 5th report on Manchester City in seven days. On 19 Dec: Rayan Cherki starts for Man City against Hull in Premier League."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 53,
+    "s": "£45m",
+    "quote": "… keeper has excelled at Leeds after £45m move Manchester City coach has …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 66,
+    "s": "£45m",
+    "quote": "… keeper has excelled at Leeds after £45m move Manchester City coach has …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+  "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Jonathan Palombo, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Etihad Stadium (16459970108).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jonathan Palombo",
+  "licence": "CC BY 2.0",
+  "file": "Etihad Stadium (16459970108).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium_%2816459970108%29.jpg",
+  "title": "Etihad Stadium (16459970108)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-23T13:17:21+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

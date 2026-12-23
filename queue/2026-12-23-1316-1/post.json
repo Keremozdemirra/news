@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-23-1316-1",
+ "batch": "2026-12-23-1316",
+ "n": 1,
+ "created": "2026-12-23T13:16:15+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [
+  "detail slide: empty band 21% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Marina Mogilko says she would sell 5% of her earnings again, on new terms\n\nSlow Ventures, Marina Mogilko · Business\n\nMogilko hosts Silicon Valley Girl. The 2021 deal gave up 5% of 30 years of her earnings in exchange for $1.7 million.\n\nReported by Fortune.\nFull article and sources: boardread.news/s/2026-12-23-1316-1\n\nSend this on if you follow creator funding or back media startups.\n\n#slowventures #mogilko #earnings\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://fortune.com/2026/12/23/silicon-valley-girl-youtube-marina-mogilko-slow-ventures-creator-earnings-deal/"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/23/silicon-valley-girl-youtube-marina-mogilko-slow-ventures-creator-earnings-deal/"
+ ],
+ "headlines": [
+  "Marina Mogilko says she would sell 5% of her earnings again, on new terms"
+ ],
+ "share_for": "if you follow creator funding or back media startups",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.032,
+ "figure": "5%",
+ "company": "Slow Ventures",
+ "ticker": null,
+ "person": "Marina Mogilko",
+ "person_role": "Russian-American YouTuber, Silicon Valley Girl host",
+ "image_query": "YouTube headquarters",
+ "orgs": [
+  "Slow Ventures",
+  "Silicon Valley Girl"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Mogilko hosts Silicon Valley Girl.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The 2021 deal gave up 5% of 30 years of her earnings in exchange for $1.7 million.",
+ "supported": "9675625942fa",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Fortune"
+ ],
+ "coverage": [
+  [
+   "Fortune",
+   "2026-12-23T11:32:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 35,
+    "s": "5%",
+    "quote": "YouTuber Marina Mogilko sold 5% of 30 years of earnings for $1.7 …",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/23/silicon-valley-girl-youtube-marina-mogilko-slow-ventures-creator-earnings-deal/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 22,
+    "s": "5%",
+    "quote": "YouTuber Marina Mogilko sold 5% of 30 years of earnings for $1.7 …",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/23/silicon-valley-girl-youtube-marina-mogilko-slow-ventures-creator-earnings-deal/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 28,
+    "s": "30",
+    "quote": "YouTuber Marina Mogilko sold 5% of 30 years of earnings for $1.7 …",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/23/silicon-valley-girl-youtube-marina-mogilko-slow-ventures-creator-earnings-deal/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 69,
+    "s": "$1.7 million",
+    "quote": "… Marina Mogilko sold 5% of 30 years of earnings for $1.7 million.",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/23/silicon-valley-girl-youtube-marina-mogilko-slow-ventures-creator-earnings-deal/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://fortune.com/2026/12/23/silicon-valley-girl-youtube-marina-mogilko-slow-ventures-creator-earnings-deal/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T13:16:15+00:00",
+ "story": ""
+}
