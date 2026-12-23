@@ -10,6 +10,7 @@
  },
  "issue": 65,
  "reported": [
+  "big-story-dropped",
   "live-verify-unreadable",
   "qa-gate-kept",
   "silent-instagram",
