@@ -1893,11 +1893,37 @@ class Formats(Tmp):
         self.pub("x", "Other news", w, 3, company="Altria")
         out = self.run_at(w, "company", "board")
         self.assertEqual(list(out), ["company"])
-        self.assertIn("Company file", out["company"])
         for h in range(3):
             self.assertIn(f"Nvidia headline {h}", out["company"])
         self.assertIn("22 Nov", out["company"])  # 30 hours before Monday 13:40
         self.assertEqual(self.run_at(_at(1, 13), "company"), {})  # Tuesday has the topic board, not the company file
+
+    def test_company_file_gives_each_event_one_row(self):
+        w = _at(0, 13)
+        for n, h, ago in (("a", "SpaceX recovers an entire Starship launch system", 5), ("b", "SpaceX catches booster on Starship's 16th flight", 30),
+                          ("c", "SpaceX puts two shares into savings accounts", 50), ("d", "Senators question SpaceX over broadband", 90)):
+            self.pub(n, h, w, ago, company="SpaceX", logo=True)
+        page = self.run_at(w, "company")["company"]
+        self.assertNotIn("catches booster", page)
+        self.assertLess(page.index("recovers an entire"), page.index("puts two shares"))
+        self.assertIn("over broadband", page)
+
+    def test_company_rows_that_share_two_names_are_one_event_a_week_apart(self):
+        at = lambda d: f"2026-12-{d}T10:00:00+00:00"  # noqa: E731
+        rows = [{"id": "a", "published": at(18), "headlines": ["Netflix gets US rights to the 2030 and 2034 World Cups"]},
+                {"id": "b", "published": at(15), "headlines": ["Netflix to air Johnny Depp docuseries"]},
+                {"id": "c", "published": at(11), "headlines": ["Netflix wins 2030 and 2034 men's World Cups, report says"]}]
+        self.assertEqual([p["id"] for p in desk._one_per_event(rows, "Netflix")], ["a", "b"])
+
+    def test_company_file_photo_is_the_lead_storys_or_the_companys(self):
+        w = _at(0, 13)
+        for n, h, ago, kind in (("a", "Netflix buys football rights", 5, ""), ("b", "Netflix to air a docuseries", 100, "person"),
+                                ("c", "Netflix raises prices", 200, "company")):
+            self.pub(n, h, w, ago, company="Netflix", logo=True, photo=bool(kind), photo_kind=kind, credit="Photo: A, CC BY 4.0")
+        with mock.patch.object(desk, "_photo", lambda p, fresh=False: (desk._media(p, "photo.jpg"), "Photo: A, CC BY 4.0") if p else ("", "")), \
+                mock.patch.object(desk.R.T, "story_company", return_value="<p>x</p>") as drawn:
+            self.run_at(w, "company")
+        self.assertIn("2026-11-2x-c/photo.jpg", drawn.call_args.args[4])
 
     def test_company_file_needs_a_logo_and_three_headlines(self):
         w = _at(0, 13)

@@ -130,6 +130,15 @@ def story_list(title, headlines, label, foot=T.CTA_ARTICLES, lead_photo="", lead
                 f'<span style="font-size:{62 if small else 76}px;font-weight:800;letter-spacing:-0.03em;line-height:1">1</span>'
                 f'{_head(t(lead), lead_px, lh=1.04, track=-0.025)}</div>'
                 f'<div style="margin-top:{22 if small else 34}px">{_rows(rest, size, 36 if small else 40, 12 if small else 17)}</div>')
+        if n == 3 and lead_kind == "company" and not storycover._tall(lead_photo):
+            # a building with its sign on it: cropped to a 9:16 sliver, SpaceX's headquarters was a wall of windows ("Last 12
+            # hours", 22 Dec 2026). It runs across the top as in the company file, whole enough to be recognised. With
+            # more rows the type starts too high for that, and the full-bleed crop shows more of the building
+            band = storycover.band_layer(lead_photo, 1080, "company", top=130)
+            if band:
+                shade = ('<div style="position:absolute;left:0;right:0;top:0;height:560px;background:linear-gradient(to bottom,rgba(0,0,0,.72),'
+                         'rgba(0,0,0,.62) 58%,rgba(0,0,0,0))"></div>')
+                return stage(body, label=label, foot=foot, credit=lead_credit, extra=band + shade)
         return stage(body, label=label, foot=foot, photo=lead_photo, credit=lead_credit, top=330 if small else 120,
                      scale=0.66 if small else 1.0, kind="person" if person else None, roomy=True)
     size = 66 if n <= 3 else 54 if n == 4 else 46
@@ -174,32 +183,30 @@ def story_numbers(rows, label):
 
 
 def story_company(logo_uri, name, rows, label, photo="", credit="", logo_credit="", photo_kind=""):
-    """Company file: the company's last headlines with their dates. On a photo the kicker and the white logo stand together high in the
-    frame (so neither lies on a sign or a face lower down) and the rows lie on the fade; the logo's credit has its own line."""
-    small = bool(photo) and photo_kind == "person" and storycover._tall(photo)  # a portrait: set smaller, rows below the chin, type a step down
-    steps = ((55, 44), (80, 40), (999, 38)) if small else ((55, 58), (80, 52), (999, 46))
-    items = "".join(f'<div style="{"flex:1;" if not photo else ""}margin-top:{30 if photo and i else 0}px;padding-top:22px;border-top:1px solid {HAIR};'
-                    f'display:flex;flex-direction:column;justify-content:center">'
-                    f'<div class="num" style="font-size:{28 if small else 32}px;font-weight:700;color:{DIM}">{e(d)}</div>'
-                    f'<div style="margin-top:8px;font-size:{_fit(h, steps)}px;font-weight:700;line-height:1.1;letter-spacing:-0.02em">{t(h)}</div></div>'
-                    for i, (d, h) in enumerate(rows))
-    logo = _logo_white(logo_uri, 130)
-    mark = logo or _head(t(name), 120, lh=1.0)
-    credits = [c for c in (credit, logo_credit if logo else "") if c]
-    band = storycover.band_layer(photo, 820) if small else None
+    """Company file: the company's logo, its newest headline large and the two before it smaller, each with its date. The photo runs
+    across the top at the frame's width and melts into black above the type. Covering all 1920 px it was cropped to a sliver of
+    itself, and the crop with the most detail kept the windows of SpaceX's headquarters and lost the sign (the owner: "very bad",
+    23 Dec 2026). A photo with too few pixels for the width leaves the frame to the type."""
+    person = photo_kind == "person" and bool(photo) and storycover._tall(photo)
+    band = (storycover.band_layer(photo, 820) if person else storycover.band_layer(photo, 980, photo_kind or "scene", top=130)) if photo else None
+    lead_steps, row_steps = ((((55, 60), (80, 54), (999, 48)), ((60, 40), (999, 36))) if person else
+                             (((45, 84), (65, 74), (90, 64), (999, 56)), ((60, 46), (85, 42), (999, 38))) if band else
+                             (((45, 116), (65, 100), (90, 86), (999, 74)), ((60, 56), (85, 50), (999, 44))))
+    (first_day, first), rest = rows[0], rows[1:]
+    row_px = min((_fit(h, row_steps) for _, h in rest), default=0)  # one size for the older rows: two sizes read as a slip
+    day = lambda d: f'<div class="num" style="font-size:28px;font-weight:600;color:{DIM}">{e(d)}</div>'  # noqa: E731
+    lead = day(first_day) + _head(t(first), _fit(first, lead_steps), top=10, lh=1.04)
+    older = "".join(f'<div style="margin-top:{26 if band else 40}px;padding-top:{22 if band else 36}px;border-top:1px solid {HAIR}">{day(d)}'
+                    f'<div style="margin-top:6px;font-size:{row_px}px;font-weight:700;line-height:1.12;letter-spacing:-0.02em;text-wrap:balance">{t(h)}</div></div>'
+                    for d, h in rest)
+    logo = _logo_white(logo_uri, 96 if band else 130)
+    mark = logo or _head(e(name), _fit(name, ((14, 96), (24, 76), (999, 60))), lh=1.0)
+    credits = [c for c in (credit if band else "", logo_credit if logo else "") if c]
     if band:
-        # a portrait across the top half, the kicker, logo and rows below it: full bleed the rows lay on the face, and set at 0.56
-        # width high above them it read as a small framed picture (the owner: "the photo is small", 9 Dec 2026)
-        body = _kicker("Company file") + f'<div style="margin-bottom:12px">{mark}</div>{items}'
-        band += ('<div style="position:absolute;left:0;right:0;top:0;height:560px;background:linear-gradient(to bottom,rgba(0,0,0,.7),'
-                 'rgba(0,0,0,0))"></div>')  # the wordmark and date read on any portrait
-        return stage(body, label=label, foot=T.CTA_ARTICLES, credit=credits, extra=band)
-    if photo:
-        extra = f'<div style="position:absolute;left:{SIDE}px;top:{TOP}px">{_kicker("Company file")}{mark}</div>'
-        return stage(items, label=label, foot=T.CTA_ARTICLES, photo=photo, credit=credits, extra=extra, top=120,
-                     kind="person" if photo_kind == "person" else None)
-    body = (_kicker("Company file", False) + f'<div style="margin-bottom:34px">{mark}</div><div style="flex:1;display:flex;flex-direction:column">{items}</div>')
-    return stage(body, label=label, foot=T.CTA_ARTICLES, credit=credits, align="flex-start")
+        shade = ('<div style="position:absolute;left:0;right:0;top:0;height:560px;background:linear-gradient(to bottom,rgba(0,0,0,.72),rgba(0,0,0,.62) 58%,'
+                 'rgba(0,0,0,0))"></div>')  # the wordmark and date read on any photo
+        return stage(f'<div style="margin-bottom:44px">{mark}</div>{lead}{older}', label=label, foot=T.CTA_ARTICLES, credit=credits, extra=band + shade)
+    return stage(f'{mark}<div style="flex:1"></div>{lead}{older}', label=label, foot=T.CTA_ARTICLES, credit=credits, align="flex-start")
 
 
 def story_person(photo_uri, name, headline, credit, label):

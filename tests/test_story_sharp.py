@@ -96,6 +96,25 @@ class SharpPhoto(unittest.TestCase):
             Image.new("RGB", (600, 800), (120, 90, 60)).save(f)  # 1.8x to the frame's width: too soft
             self.assertIsNone(storycover.band_layer(f.as_uri(), 820))
 
+    def test_a_wide_photo_across_the_top_keeps_its_middle_and_starts_below_the_edge(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "p.jpg"
+            Image.new("RGB", (1500, 1000), (120, 90, 60)).save(f)
+            html = storycover.band_layer(f.as_uri(), 980, "company", top=130)
+            self.assertIn("left:-98px;top:130px;width:1275px", html)  # as much cut off on the left as on the right
+            Image.new("RGB", (800, 533), (120, 90, 60)).save(f)
+            self.assertIsNone(storycover.band_layer(f.as_uri(), 980, "company", top=130))  # 1.6x: too soft
+
+    def test_a_three_row_list_shows_a_company_photo_across_the_top(self):
+        from aidaily import storyfamily
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "p.jpg"
+            Image.new("RGB", (1500, 1000), (120, 90, 60)).save(f)
+            page = lambda n, kind: storyfamily.story_list("x", ["A headline"] * n, "1 Dec", lead_photo=f.as_uri(), lead_kind=kind)  # noqa: E731
+            self.assertIn("top:130px;width:1425px", page(3, "company"))
+            self.assertNotIn("top:130px", page(5, "company"))
+            self.assertNotIn("top:130px", page(3, "place"))
+
     def test_a_cached_copy_narrower_than_the_offered_one_is_fetched_again(self):
         from aidaily import entities
         with tempfile.TemporaryDirectory() as d:
