@@ -1999,6 +1999,86 @@
    "notes": {
     "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
    }
+  },
+  "2026-12-23": {
+   "at": "2026-12-23T23:02:10+00:00",
+   "platforms": {
+    "instagram": {
+     "posts": 4,
+     "followers": 21,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "threads": {
+     "posts": 8,
+     "followers": 2,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 25,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "facebook": {
+     "posts": 2,
+     "followers": null,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": 0
+    },
+    "bluesky": {
+     "posts": 6,
+     "followers": 14,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0
+    },
+    "telegram": {
+     "posts": 6,
+     "followers": 3,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 6,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "youtube": {
+     "posts": 3,
+     "narrated": 2,
+     "views": 2080,
+     "likes": 26,
+     "comments": 1,
+     "shares": null,
+     "followers": 28,
+     "source": "api"
+    }
+   },
+   "photo_repeat_share": 0.0,
+   "errors": {
+    "instagram": {
+     "count": 1,
+     "first": "instagram insights refused on https://graph.facebook.com: the token needs instagram_manage_insights (Instagram API with Unified/Facebook Login, graph.facebook.com), and the Instagram account must be a",
+     "refused": true
+    },
+    "facebook": {
+     "count": 1,
+     "first": "facebook followers: Meta answered {\"followers_count\": 0, \"fan_count\": 0} for the Page, which cannot be right for a Page that posts; the Page token may lack pages_read_engagement"
+    }
+   },
+   "notes": {
+    "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
+   }
   }
  },
  "writer": {
@@ -3842,10 +3922,15 @@
     "views_72h": {
      "hours": 87,
      "source": "api"
+    },
+    "views_7d": {
+     "hours": 183,
+     "source": "api"
     }
    },
    "views_48h": 800,
-   "views_72h": 802
+   "views_72h": 802,
+   "views_7d": 803
   },
   "ShWtiosAdi8": {
    "at": "2026-12-17T10:09:05+00:00",
@@ -4021,9 +4106,14 @@
     "views_48h": {
      "hours": 53,
      "source": "api"
+    },
+    "views_72h": {
+     "hours": 77,
+     "source": "api"
     }
    },
-   "views_48h": 19
+   "views_48h": 19,
+   "views_72h": 27
   },
   "y47gSeF5a8U": {
    "at": "2026-12-21T11:35:15+00:00",
@@ -4038,8 +4128,13 @@
     "views_24h": {
      "hours": 35,
      "source": "api"
+    },
+    "views_48h": {
+     "hours": 59,
+     "source": "api"
     }
-   }
+   },
+   "views_48h": 187
   },
   "QyjHlG-kL6s": {
    "at": "2026-12-21T15:18:05+00:00",
@@ -4054,8 +4149,13 @@
     "views_24h": {
      "hours": 31,
      "source": "api"
+    },
+    "views_48h": {
+     "hours": 55,
+     "source": "api"
     }
-   }
+   },
+   "views_48h": 1844
   },
   "HUhky7YDISM": {
    "at": "2026-12-21T17:55:28+00:00",
@@ -4070,8 +4170,13 @@
     "views_24h": {
      "hours": 29,
      "source": "api"
+    },
+    "views_48h": {
+     "hours": 53,
+     "source": "api"
     }
-   }
+   },
+   "views_48h": 2490
   },
   "vqEHtPDJ2Q0": {
    "at": "2026-12-21T19:12:37+00:00",
@@ -4086,8 +4191,13 @@
     "views_24h": {
      "hours": 27,
      "source": "api"
+    },
+    "views_48h": {
+     "hours": 51,
+     "source": "api"
     }
-   }
+   },
+   "views_48h": 3615
   },
   "r_RXDAn29b0": {
    "at": "2026-12-21T20:55:14+00:00",
@@ -4101,6 +4211,78 @@
    "read": {
     "views_24h": {
      "hours": 26,
+     "source": "api"
+    },
+    "views_48h": {
+     "hours": 50,
+     "source": "api"
+    }
+   },
+   "views_48h": 1127
+  },
+  "z4kfEdPqlVI": {
+   "at": "2026-12-22T09:14:14+00:00",
+   "per_day": 4,
+   "structure": "story",
+   "lane": "Tech & security",
+   "recognised": 2,
+   "claim_words": 0,
+   "consequence": false,
+   "title_chars": 49,
+   "views_24h": 221,
+   "read": {
+    "views_24h": {
+     "hours": 37,
+     "source": "api"
+    }
+   }
+  },
+  "tZB9K5ceplo": {
+   "at": "2026-12-22T13:17:40+00:00",
+   "per_day": 4,
+   "structure": "story",
+   "recognised": 0,
+   "claim_words": 0,
+   "consequence": false,
+   "title_chars": 29,
+   "views_24h": 164,
+   "read": {
+    "views_24h": {
+     "hours": 33,
+     "source": "api"
+    }
+   }
+  },
+  "hdIXtDSVTRY": {
+   "at": "2026-12-22T17:15:07+00:00",
+   "per_day": 4,
+   "structure": "story",
+   "lane": "Tech & security",
+   "recognised": 2,
+   "claim_words": 0,
+   "consequence": false,
+   "title_chars": 51,
+   "views_24h": 124,
+   "read": {
+    "views_24h": {
+     "hours": 29,
+     "source": "api"
+    }
+   }
+  },
+  "HoKqtlq-HWI": {
+   "at": "2026-12-22T22:07:49+00:00",
+   "per_day": 4,
+   "structure": "story",
+   "lane": "Markets",
+   "recognised": 0,
+   "claim_words": 0,
+   "consequence": false,
+   "title_chars": 61,
+   "views_24h": 363,
+   "read": {
+    "views_24h": {
+     "hours": 24,
      "source": "api"
     }
    }

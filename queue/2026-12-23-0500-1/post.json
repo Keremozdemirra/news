@@ -217,5 +217,32 @@
  },
  "attempted": "2026-12-23T14:00:52+00:00",
  "media_id": "18116686997577529",
- "permalink": "https://www.instagram.com/p/DhSy7-AgPhe/"
+ "permalink": "https://www.instagram.com/p/DhSy7-AgPhe/",
+ "metrics": {
+  "threads": {
+   "views": 3,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-23T23:02:00+00:00"
+  },
+  "facebook": {
+   "shares": 0,
+   "at": "2026-12-23T23:02:05+00:00"
+  },
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-23T23:02:06+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-23T23:02:08+00:00"
+  }
+ }
 }

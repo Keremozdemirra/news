@@ -142,5 +142,28 @@
    "at": "2026-12-23T18:02:56+00:00",
    "format": "photo"
   }
+ },
+ "metrics": {
+  "threads": {
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-23T23:02:01+00:00"
+  },
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-23T23:02:06+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-23T23:02:08+00:00"
+  }
  }
 }
