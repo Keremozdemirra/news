@@ -4444,8 +4444,90 @@
   "2026-12-23-markets|og|2026-12-23-markets": {
    "post": "2026-12-23-markets",
    "platform": "og",
-   "at": "2026-12-23T22:36:02+00:00",
+   "at": "2026-12-23T23:05:38+00:00",
    "sent": "2026-12-23T22:30:51+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 2,
+   "detail": "the article page is not on the site yet"
+  },
+  "2026-12-23-2144-1|threads|18151584139585664": {
+   "post": "2026-12-23-2144-1",
+   "platform": "threads",
+   "at": "2026-12-23T23:05:38+00:00",
+   "sent": "2026-12-23T22:42:23+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "threads image 1",
+     "size": "1080x1350",
+     "bytes": 204822,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.021,
+      "bottom": 35.0,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-23-2144-1|og|2026-12-23-2144-1": {
+   "post": "2026-12-23-2144-1",
+   "platform": "og",
+   "at": "2026-12-23T23:05:38+00:00",
+   "sent": "2026-12-23T22:42:23+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 106843,
+     "signals": {
+      "white": 0.032,
+      "bottom": 32.2,
+      "plate": 0.044,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-23-markets-b|instagram|17917305777578125": {
+   "post": "2026-12-23-markets-b",
+   "platform": "instagram",
+   "at": "2026-12-23T23:05:38+00:00",
+   "sent": "2026-12-23T23:01:14+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1920",
+     "bytes": 178396,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.03,
+      "bottom": 13.5,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-23-markets-b|og|2026-12-23-markets-b": {
+   "post": "2026-12-23-markets-b",
+   "platform": "og",
+   "at": "2026-12-23T23:05:38+00:00",
+   "sent": "2026-12-23T23:01:14+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
@@ -4456,15 +4538,6 @@
  "open": {},
  "actions": [],
  "runs": [
-  {
-   "at": "2026-12-23T14:05:43+00:00",
-   "looked": 3,
-   "ok": 1,
-   "flaw": 0,
-   "unreadable": 2,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-23T14:35:46+00:00",
    "looked": 3,
@@ -4635,8 +4708,17 @@
    "unreadable": 2,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-23T23:05:38+00:00",
+   "looked": 5,
+   "ok": 3,
+   "flaw": 0,
+   "unreadable": 2,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-23T22:36:02+00:00"
+ "last_run": "2026-12-23T23:05:38+00:00"
 }
