@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-23-1016-3",
+ "batch": "2026-12-23-1016",
+ "n": 3,
+ "created": "2026-12-23T10:16:36+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thailand's foreign minister says some Thais volunteered to fight for Russia\n\nThe minister said on Wednesday that others were deceived into joining the Russian military. Some reports estimate that up to 700,000 Russian soldiers have been killed since Russia invaded Ukraine in 2022.\n\nReported by South China Morning Post; The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-23-1016-3\n\nSend this on if you track Russia's war recruitment.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3379131/some-thais-deceived-fighting-russia-others-volunteered-foreign-minister"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/some-thais-went-voluntarily-fight-russia-foreign-minister-6733881",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3379131/some-thais-deceived-fighting-russia-others-volunteered-foreign-minister",
+  "https://www.straitstimes.com/asia/se-asia/some-thais-went-voluntarily-to-fight-for-russia-foreign-minister"
+ ],
+ "headlines": [
+  "Thailand's foreign minister says some Thais volunteered to fight for Russia"
+ ],
+ "cover": "Thai minister says some Thais volunteered for Russia",
+ "share_for": "if you track Russia's war recruitment",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.935,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Russian military"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The minister said on Wednesday that others were deceived into joining the Russian military.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Russia is increasingly turning to recruits from Africa, Asia and Latin America for its war effort. Some reports estimate that up to 700,000 Russian soldiers have been killed since Russia invaded Ukraine in 2022.",
+ "supported": "b5a3d83cb0ac",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-23T08:04:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-23T08:45:55+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-23T09:47:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 132,
+    "s": "700,000",
+    "quote": "… with some reports estimating up to 700,000 Russian soldiers killed since the …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379131/some-thais-deceived-fighting-russia-others-volunteered-foreign-minister",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3379131/some-thais-deceived-fighting-russia-others-volunteered-foreign-minister",
+  "https://www.channelnewsasia.com/asia/some-thais-went-voluntarily-fight-russia-foreign-minister-6733881",
+  "https://www.straitstimes.com/asia/se-asia/some-thais-went-voluntarily-to-fight-for-russia-foreign-minister"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T10:16:36+00:00",
+ "story": ""
+}

@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-23-1016-1",
+ "batch": "2026-12-23-1016",
+ "n": 1,
+ "created": "2026-12-23T10:16:20+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US approves Telecom Italia's sale of subsea cable unit Sparkle\n\nTelecom Italia · Business\n\nA group led by the Italian government is the buyer, and the approval clears a key hurdle to closing the deal. The sale of the submarine cable unit had been delayed for a long time before the US decision.\n\nReported by Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-23-1016-1\n\nSend this on if you follow Italian telecoms or subsea cables.\n\n#telecomitalia #sparkle #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-23/us-clears-sale-of-telecom-italia-s-subsea-cable-unit-sparkle"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-23/us-clears-sale-of-telecom-italia-s-subsea-cable-unit-sparkle",
+  "https://www.channelnewsasia.com/business/us-fcc-clears-sale-telecom-italias-subsea-unit-6733841"
+ ],
+ "headlines": [
+  "US approves Telecom Italia's sale of subsea cable unit Sparkle"
+ ],
+ "share_for": "if you follow Italian telecoms or subsea cables",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.485,
+ "figure": "",
+ "company": "Telecom Italia",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "submarine cable",
+ "orgs": [
+  "Telecom Italia",
+  "Sparkle"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "A group led by the Italian government is the buyer, and the approval clears a key hurdle to closing the deal.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The sale of the submarine cable unit had been delayed for a long time before the US decision.",
+ "supported": "3a330f7869e9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-23T08:19:35+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-23T09:02:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-23/us-clears-sale-of-telecom-italia-s-subsea-cable-unit-sparkle",
+  "https://www.channelnewsasia.com/business/us-fcc-clears-sale-telecom-italias-subsea-unit-6733841"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T10:16:20+00:00",
+ "story": ""
+}

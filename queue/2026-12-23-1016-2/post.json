@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-23-1016-2",
+ "batch": "2026-12-23-1016",
+ "n": 2,
+ "created": "2026-12-23T10:16:28+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia's defense minister Khaled Nordin to quit on Thursday\n\nKhaled Nordin · Politics\n\nDefense Minister Khaled Nordin says Prime Minister Anwar Ibrahim called three times to offer him the deputy prime minister post. Khaled advised Anwar to discuss the offer with UMNO president Ahmad Zahid Hamidi.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-23-1016-2\n\nSend this on if you follow Malaysian politics or UMNO.\n\n#nordin #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/malaysia-khaled-nordin-resigns-deputy-minister-6733856"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/malaysia-khaled-nordin-resigns-deputy-minister-6733856",
+  "https://www.straitstimes.com/asia/se-asia/malaysian-defence-minister-khaled-says-he-will-resign-on-dec-24"
+ ],
+ "headlines": [
+  "Malaysia's defense minister Khaled Nordin to quit on Thursday"
+ ],
+ "cover": "Malaysia's defense minister Khaled to quit Thursday",
+ "share_for": "if you follow Malaysian politics or UMNO",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.963,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Khaled Nordin",
+ "person_role": "Malaysian defence minister, UMNO politician",
+ "image_query": "Malaysian Parliament building",
+ "orgs": [
+  "UMNO"
+ ],
+ "venue": "Parliament of Malaysia",
+ "logo_names": [],
+ "dek": "Defense Minister Khaled Nordin says Prime Minister Anwar Ibrahim called three times to offer him the deputy prime minister post.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Khaled advised Anwar to discuss the offer with UMNO president Ahmad Zahid Hamidi.",
+ "supported": "c2304630f189",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-23T07:48:57+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-23T08:54:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/malaysia-khaled-nordin-resigns-deputy-minister-6733856",
+  "https://www.straitstimes.com/asia/se-asia/malaysian-defence-minister-khaled-says-he-will-resign-on-dec-24"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T10:16:28+00:00",
+ "story": ""
+}

@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T19:22:40+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T19:54:00+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,26 +1193,15 @@
    "checked": 8,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T10:14:56+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
-   "headline": "Oil steadies with Middle East ship attacks and Trump meeting in focus",
-   "claim": "H",
-   "text": "Oil steadies with Middle East ship attacks and Trump meeting in focus",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T00:34:54+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16?syn-25a6b1a6=1",
-   "headline": "IPPR says AI could open a £110bn hole in UK public finances",
-   "claim": "C",
-   "text": "IPPR says AI could open £110bn hole in UK finances",
-   "why": "drops 'public' from finances, broadening the claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T01:09:51+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
    "headline": "US House votes 331-0 to tighten AI chip export rules",
@@ -3752,6 +3735,23 @@
    "text": "Lab equipment makers add $270bn in market value in 2026",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-23T09:41:40+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "headline": "Kenya declares its Ebola outbreak over after 42 days",
+   "claim": "W",
+   "text": "Travelers and businesses in Kenya no longer face an active Ebola outbreak.",
+   "why": "Sources say Kenya is Ebola-free; nothing on travelers or businesses.",
+   "verdict": "line dropped",
+   "at": "2026-12-23T10:14:56+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
+   "headline": "Lab equipment stocks add $270bn on AI drug bet",
+   "claim": "H",
+   "text": "Lab equipment stocks add $270bn on AI drug bet",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T10:14:56+00:00"
   }
  ]
 }

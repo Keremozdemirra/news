@@ -14,16 +14,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss": {
-  "at": "2026-12-22T09:55:29+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-22T09:55:29+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": {
   "at": "2026-12-22T17:27:28+00:00",
   "n": 4,
@@ -268,5 +258,10 @@
   "at": "2026-12-23T09:42:52+00:00",
   "n": 5,
   "why": "repeats recent headline R47"
+ },
+ "https://businessday.ng/news-2/article/okrika-community-bans-indecent-dressing-announces-n50000-fine-for-offenders/": {
+  "at": "2026-12-23T10:15:30+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

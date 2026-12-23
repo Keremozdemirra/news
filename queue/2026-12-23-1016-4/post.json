@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-23-1016-4",
+ "batch": "2026-12-23-1016",
+ "n": 4,
+ "created": "2026-12-23T10:16:47+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China fines two Japanese companies over gallium exports\n\nThe Ministry of Commerce says the firms shipped large quantities of the mineral overseas without required permits. The ministry said the companies evaded export controls on gallium, a critical mineral for military technology.\n\nReported by CNA.\nFull article and sources: boardread.news/s/2026-12-23-1016-4\n\nSend this on if you buy or ship gallium from China.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/china-fines-japan-companies-gallium-exports-6733886"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/china-fines-japan-companies-gallium-exports-6733886"
+ ],
+ "headlines": [
+  "China fines two Japanese companies over gallium exports"
+ ],
+ "share_for": "if you buy or ship gallium from China",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.422,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "gallium",
+ "orgs": [
+  "Ministry of Commerce"
+ ],
+ "venue": "Ministry of Commerce of the People's Republic of China",
+ "logo_names": [],
+ "dek": "The Ministry of Commerce says the firms shipped large quantities of the mineral overseas without required permits.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The ministry said the companies evaded export controls on gallium, a critical mineral for military technology.",
+ "supported": "4da8667d67e1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-23T09:42:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/china-fines-japan-companies-gallium-exports-6733886"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T10:16:47+00:00",
+ "story": ""
+}
