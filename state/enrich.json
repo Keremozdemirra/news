@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T21:07:30+00:00",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-   "urls": [
-    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
-   ],
-   "facts": 4
-  },
-  {
    "at": "2026-12-21T21:41:50+00:00",
    "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
    "urls": [

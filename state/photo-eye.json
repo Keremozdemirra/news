@@ -1,17 +1,5 @@
 {
  "cache": {
-  "34f85b2afd3f51d52d7a": {
-   "ok": true,
-   "why": "The U.S. Capitol dome, home of the House and Senate, the institutions in the story.",
-   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
-   "at": "2026-12-11T21:22:44+00:00"
-  },
-  "9a2d33dde9aac0a915c9": {
-   "ok": true,
-   "why": "US Capitol dome with American flag, the Congress building where the House and Senate vote.",
-   "file": "Flickr - USCapitol - Capitol Dome (1).jpg",
-   "at": "2026-12-11T21:22:55+00:00"
-  },
   "a556fd5b55f8c1d259d8": {
    "ok": true,
    "why": "The U.S. Capitol building at sunset, home of the Congress and Senate named in the story",
@@ -8999,6 +8987,18 @@
    "why": "Main Interior Department headquarters building in Washington, the institution's own building",
    "file": "United States Department of the Interior - Main Interior Building (55267117420).jpg",
    "at": "2026-12-23T20:07:20+00:00"
+  },
+  "458a0bcebba6a3d68002": {
+   "ok": true,
+   "why": "Saint Sophia Cathedral's golden domes with Kyiv cityscape, showing the named city, peaceful scene.",
+   "file": "Kyiv (234807751).jpeg",
+   "at": "2026-12-23T21:11:07+00:00"
+  },
+  "e78150500c887162976b": {
+   "ok": true,
+   "why": "Sheikh Hasina (per file title) laying flowers at a memorial in 2015; older portrait of the named person",
+   "file": "Sheikh Hasina Pays Respects To Bangabandhu Portrait 2015-03-07 (PID-0060372).jpg",
+   "at": "2026-12-23T21:11:16+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 83,
+   "calls": 85,
    "refused": 26,
    "error": 0
   }

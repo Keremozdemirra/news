@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-23-2111-3",
+ "batch": "2026-12-23-2111",
+ "n": 3,
+ "created": "2026-12-23T21:12:15+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Sheikh Hasina Pays Respects To Bangabandhu Portrait 2015-03-07 (PID-0060372).jpg",
+   "credit": "Photo: Press Information Department, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Press Information Department",
+    "licence": "Public domain",
+    "file": "Sheikh Hasina Pays Respects To Bangabandhu Portrait 2015-03-07 (PID-0060372).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_Pays_Respects_To_Bangabandhu_Portrait_2015-03-07_%28PID-0060372%29.jpg",
+    "title": "Sheikh Hasina Pays Respects To Bangabandhu Portrait 2015-03-07 (PID-0060372)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Aide says ex-PM Sheikh Hasina will return to Bangladesh by land Saturday\n\nSheikh Hasina · World\n\nFormer Prime Minister Sheikh Hasina, sentenced to death in absentia, would cross from India at Benapole-Petrapole, an aide says. The death sentence relates to a deadly crackdown on protesters in 2024.\n\nReported by Le Monde in English; The Straits Times; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-23-2111-3\n\n#hasina #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/23/bangladesh-ex-pm-hasina-to-return-home-by-land-on-saturday_6811411_4.html"
+ ],
+ "links": [
+  "https://www.lemonde.fr/en/international/article/2026/12/23/bangladesh-ex-pm-hasina-to-return-home-by-land-on-saturday_6811411_4.html",
+  "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
+  "https://www.straitstimes.com/asia/south-asia/bangladesh-ex-pm-sheikh-hasina-to-return-home-dec-26-via-land-says-aide"
+ ],
+ "headlines": [
+  "Aide says ex-PM Sheikh Hasina will return to Bangladesh by land Saturday"
+ ],
+ "cover": "Aide says Hasina will return to Bangladesh Saturday",
+ "share_for": "if you follow Bangladesh politics",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Sheikh Hasina Pays Respects To Bangabandhu Portrait 2015-03-07 (PID-0060372).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Sheikh Hasina Pays Respects To Bangabandhu Portrait 2015-03-07 (PID-0060372).jpg",
+ "score": 8.949,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sheikh Hasina",
+ "person_role": "Bangladeshi former prime minister, Awami League leader",
+ "image_query": "Benapole border crossing",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Former Prime Minister Sheikh Hasina, sentenced to death in absentia, would cross from India at Benapole-Petrapole, an aide says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The death sentence relates to a deadly crackdown on protesters in 2024. Tensions have mounted in Bangladesh since Hasina vowed to return from India.",
+ "supported": "514b018f0b0d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "The Straits Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-23T17:46:45+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-23T19:34:49+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-23T20:50:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/23/bangladesh-ex-pm-hasina-to-return-home-by-land-on-saturday_6811411_4.html",
+  "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
+  "https://www.straitstimes.com/asia/south-asia/bangladesh-ex-pm-sheikh-hasina-to-return-home-dec-26-via-land-says-aide"
+ ],
+ "credit": "Photo: Press Information Department, Public domain, via Wikimedia Commons",
+ "credit_file": "Sheikh Hasina Pays Respects To Bangabandhu Portrait 2015-03-07 (PID-0060372).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Press Information Department",
+  "licence": "Public domain",
+  "file": "Sheikh Hasina Pays Respects To Bangabandhu Portrait 2015-03-07 (PID-0060372).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_Pays_Respects_To_Bangabandhu_Portrait_2015-03-07_%28PID-0060372%29.jpg",
+  "title": "Sheikh Hasina Pays Respects To Bangabandhu Portrait 2015-03-07 (PID-0060372)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-23T21:12:15+00:00",
+ "story": "",
+ "qa": {
+  "key": "3d957d8331306c77deb57087",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-23T21:12:34+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0212,
+  "attempts": 1,
+  "dry": false
+ }
+}

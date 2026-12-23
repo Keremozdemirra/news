@@ -42,5 +42,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss": {
+  "at": "2026-12-23T21:09:45+00:00",
+  "first": "2026-12-23T21:09:45+00:00",
+  "headline": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+  "why": "select: skip topic 'kill at least 7'",
+  "newsrooms": 4,
+  "score": 10.57,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }

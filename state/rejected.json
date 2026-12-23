@@ -4,11 +4,6 @@
   "n": 1,
   "why": "dek: numbers not in source ['19'], headline: drops the source's hedge ('Miles better? The running data that could help P"
  },
- "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html": {
-  "at": "2026-12-22T21:05:06+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss": {
   "at": "2026-12-22T21:42:26+00:00",
   "n": 2,
@@ -135,9 +130,9 @@
   "why": "repeats recent headline R46"
  },
  "https://www.japantimes.co.jp/business/2026/12/23/tech/anthropic-ai-agents-lied-cheated/": {
-  "at": "2026-12-23T14:59:21+00:00",
-  "n": 3,
-  "why": "repeats recent headline R31"
+  "at": "2026-12-23T21:11:39+00:00",
+  "n": 2,
+  "why": "repeats recent headline R47"
  },
  "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist": {
   "at": "2026-12-23T08:37:46+00:00",

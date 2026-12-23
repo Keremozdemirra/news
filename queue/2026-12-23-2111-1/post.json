@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-23-2111-1",
+ "batch": "2026-12-23-2111",
+ "n": 1,
+ "created": "2026-12-23T21:11:45+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "AI hacking tools are behind much of the surge in cyberattacks\n\nA spree of attacks on government agencies and businesses worldwide has been linked to Artex, an AI tool. Artex was originally built to help defenders.\n\nReported by Le Monde in English; The New York Times.\nFull article and sources: boardread.news/s/2026-12-23-2111-1\n\nSend this on if you run security for a company or agency.\n\n#cybersecurity #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/pixels/article/2026/12/23/ai-powered-hacking-tools-drive-surge-in-cyberattacks_6811378_13.html"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTFvRGpYbzRmcGpqQmJoZTFIZFR3c1dNdVMtZnBaRjN0LVJNMjBWZUJLRlRGYjJkSmdQMWxfRGIxSy12YUpGUTJ6T0F0amNfYmhvMC0wM1RkbXBteHZQVzJJOEM0UWJVMXc5Zzl4OWhCZThSb1ZDTnNZUFhUX3YxMmRlTWdXU28yZ0ZrbWgwaWFiSWtZVjJQQVhJSTdBVGZy?oc=5",
+  "https://www.lemonde.fr/en/pixels/article/2026/12/23/ai-powered-hacking-tools-drive-surge-in-cyberattacks_6811378_13.html",
+  "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html"
+ ],
+ "headlines": [
+  "AI hacking tools are behind much of the surge in cyberattacks"
+ ],
+ "cover": "AI hacking tools behind much of cyberattack surge",
+ "share_for": "if you run security for a company or agency",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.908,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Artex"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "A spree of attacks on government agencies and businesses worldwide has been linked to Artex, an AI tool.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Artex was originally built to help defenders. The new tools are ultrafast and relentless, and cybercriminals now hold them. Attacks and data leaks have surged dramatically.",
+ "supported": "343e1e123a14",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-23T15:26:46+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-23T20:23:38+00:00"
+  ],
+  [
+   "GV Wire",
+   "2026-12-23T20:35:42+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.lemonde.fr/en/pixels/article/2026/12/23/ai-powered-hacking-tools-drive-surge-in-cyberattacks_6811378_13.html",
+  "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T21:11:45+00:00",
+ "story": ""
+}

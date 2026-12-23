@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-23-2111-2",
+ "batch": "2026-12-23-2111",
+ "n": 2,
+ "created": "2026-12-23T21:11:59+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Kyiv (234807751).jpeg",
+   "credit": "Photo: Francisco Anzola, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Francisco Anzola",
+    "licence": "CC BY 3.0",
+    "file": "Kyiv (234807751).jpeg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kyiv_%28234807751%29.jpeg",
+    "title": "Kyiv (234807751)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Russia strikes Kyiv and other Ukrainian cities before Christmas ceasefire\n\nThe 48-hour Christmas ceasefire was due to begin soon after Russia fired a series of ballistic missiles at Ukraine.\n\nReported by Al Jazeera; The New York Times.\nFull article and sources: boardread.news/s/2026-12-23-2111-2\n\nSend this on if you follow the war in Ukraine.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+ ],
+ "headlines": [
+  "Russia strikes Kyiv and other Ukrainian cities before Christmas ceasefire"
+ ],
+ "cover": "Russia strikes Kyiv and other cities before ceasefire",
+ "share_for": "if you follow the war in Ukraine",
+ "categories": [
+  "launch"
+ ],
+ "topic": "World",
+ "photo_file": "Kyiv (234807751).jpeg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Kyiv (234807751).jpeg",
+ "score": 9.403,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Kyiv",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The 48-hour Christmas ceasefire was due to begin soon after Russia fired a series of ballistic missiles at Ukraine.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "1ce407960f39",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-23T18:59:06+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-23T20:45:07+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "48",
+    "quote": "… series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+ ],
+ "credit": "Photo: Francisco Anzola, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Kyiv (234807751).jpeg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Francisco Anzola",
+  "licence": "CC BY 3.0",
+  "file": "Kyiv (234807751).jpeg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kyiv_%28234807751%29.jpeg",
+  "title": "Kyiv (234807751)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-23T21:11:59+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
