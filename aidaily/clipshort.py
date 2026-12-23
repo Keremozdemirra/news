@@ -500,6 +500,7 @@ PIC_TOP = 520       # where the picture begins; the words above it stand on blac
 STRAP_TOP = 1232    # the speaker's name, clear of the chin at every framing
 FACE_AT = 0.235     # how far down the picture the face's centre sits, in every framing: a cut closer does not move the eyes
 ZOOMS = (1.0, 1.09, 1.19)
+SHEET = 24          # captions drawn on one page: 6,000 px tall, far inside what a browser can draw
 HOLD_CAPTION = 1.4  # a pause shorter than this keeps the caption that was just said
 
 
@@ -524,7 +525,7 @@ def words_layer(headline, name, place, speaks=True):
             f'<div class=a style="left:0;bottom:0;width:{W}px;height:900px;background:linear-gradient(to top,{BOTTOM_FADE})"></div>'
             f'<div class=a style="left:{N.LEFT}px;width:920px;bottom:{H - PIC_TOP - 22}px">'
             f'<div style="font-size:40px;font-weight:800;letter-spacing:-0.035em;line-height:1.2;margin-bottom:16px">boardread.</div>'
-            f'<div id=h data-max=66 data-min=46 data-lines=3 style="font-size:66px;font-weight:800;letter-spacing:-0.032em;line-height:1.05">'
+            f'<div id=h data-max=66 data-min=46 data-lines=3 style="text-wrap:balance;font-size:66px;font-weight:800;letter-spacing:-0.032em;line-height:1.05">'
             f'{T.e(N.curly(whole_names(headline)))}</div></div>'
             f'<div class=a style="left:{N.LEFT}px;top:{STRAP_TOP}px;width:{N.TEXT_W}px">'
             f'<div style="font-size:36px;font-weight:800;letter-spacing:-0.01em;line-height:1.2">{T.e(N.curly(name))}{" <span style=font-weight:500>speaking</span>" if speaks else ""}</div>'
@@ -532,8 +533,7 @@ def words_layer(headline, name, place, speaks=True):
     return N.page(body).replace("</body>", N.FIT_JS + "</body>")
 
 
-def caption_html(chunk, active):
-    """Captions on the left edge, held from the top: a caption of one line stands where the first of two stands."""
+def _caption(chunk, active):
     rows, k = [], 0
     for line in N.lines_of(chunk):
         spans = []
@@ -541,10 +541,26 @@ def caption_html(chunk, active):
             spans.append(f'<span class="{"o" if k <= active else "n"}">{T.e(N.curly(w))}</span>')
             k += 1
         rows.append(f'<div class=l>{" ".join(spans)}</div>')
-    css = (f".cap{{position:absolute;left:{N.LEFT}px;top:92px;width:{N.TEXT_W + 60}px;text-align:left}}"
+    return f"<div class=cap>{''.join(rows)}</div>"
+
+
+def caption_sheet(states):
+    """Captions on the left edge, held from the top: a caption of one line stands where the first of two stands. Every state in `states`
+    ((chunk, active word)) has its own band of the page, one under the other."""
+    css = (f"html,body{{height:auto;overflow:visible}}.band{{position:relative;height:{N.CAP_BAND}px;overflow:hidden}}.cap{{position:absolute;left:{N.LEFT}px;top:92px;width:{N.TEXT_W + 60}px;text-align:left}}"
            ".l{font-size:70px;font-weight:800;letter-spacing:-0.028em;line-height:1.14;white-space:nowrap}"
            "span{text-shadow:0 2px 22px rgba(0,0,0,.6)}.o{color:#fff}.n{color:rgba(255,255,255,.5)}")
-    return N.V.head_css() + f"<style>{css}</style><div class=cap>{''.join(rows)}</div></body></html>"
+    return N.V.head_css() + f"<style>{css}</style>{''.join(f'<div class=band>{_caption(c, w)}</div>' for c, w in states)}</body></html>"
+
+
+def caption_pictures(d, said):
+    """One picture per spoken word, cut out of a few tall pages: a browser started for every word was a large part of the eleven minutes the
+    first live Short took of the job's fifteen (23 Dec 2026)."""
+    def sheet(k):
+        part, png = said[k:k + SHEET], d / f"sheet{k}.png"
+        N.CV.shoot_layer(caption_sheet([(chunk, wi) for _, chunk, wi in part]), png, W, N.CAP_BAND * len(part))
+        N.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(png), "-vf", f"untile=1x{len(part)}", "-start_number", str(k), str(d / "w%04d.png")])
+    N.BM.pmap(sheet, range(0, len(said), SHEET))
 
 
 def caption_stream(tmp, words, total):
@@ -552,8 +568,9 @@ def caption_stream(tmp, words, total):
     d = Path(tmp) / "captions"
     d.mkdir(exist_ok=True)
     blank = N.BM.shoot("<!doctype html><html><body style='background:transparent'></body></html>", d / "blank.png", W, N.CAP_BAND)
-    said = [(d / f"c{ci}w{wi}.png", chunk, wi) for ci, chunk in enumerate(N.chunks(words)) for wi in range(len(chunk))]
-    N.BM.pmap(lambda x: N.CV.shoot_layer(caption_html(x[1], x[2]), x[0], W, N.CAP_BAND), said)
+    states = [(chunk, wi) for chunk in N.chunks(words) for wi in range(len(chunk))]
+    said = [(d / f"w{k:04d}.png", chunk, wi) for k, (chunk, wi) in enumerate(states)]
+    caption_pictures(d, said)
     lines, t = [], 0.0
     for k, (png, chunk, wi) in enumerate(said):
         _, a, b = chunk[wi]

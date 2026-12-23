@@ -734,7 +734,7 @@ def caption_html(chunk, active):
 
 # Phrases a caption never breaks across two chunks or two lines.
 PROTECTED = ("ABC's This Week", "The New York Times", "New York State Assembly", "National Park Service", "Justice Department",
-             "Central Command", "Strait of Hormuz", "Revolutionary Guard", "White House", "Democratic leader", "Reagan National Defense Forum")
+             "Central Command", "Prime Minister", "United States", "Strait of Hormuz", "Revolutionary Guard", "White House", "Democratic leader", "Reagan National Defense Forum")
 
 
 def _phrase_spans(tokens):
@@ -749,6 +749,7 @@ def _phrase_spans(tokens):
     return spans
 
 
+LEANING = set("a an the of to in on at for from by with and or but that this my our your his her its their".split())
 CAP_BAND = 250  # tall enough for two 66 px lines
 LINE_CHARS, CHUNK_CHARS, CHUNK_WORDS = 21, 40, 7  # 66 px bold: about 21 letters fill the 840 px column
 
@@ -778,8 +779,11 @@ def chunks(words):
     for k, w in enumerate(merged):
         over = cur and (len(cur) >= CHUNK_WORDS or len(" ".join(x[0] for x in cur + [w])) > CHUNK_CHARS)
         if over and k not in inside:
-            out.append(cur)
-            cur = []
+            keep = len(cur)  # "for many years a / lot of money" (23 Dec 2026): a word that leans on the next one goes over with it
+            while keep > 3 and len(cur) - keep < 2 and cur[keep - 1][0].lower() in LEANING and k - len(cur) + keep - 1 not in inside:
+                keep -= 1
+            out.append(cur[:keep])
+            cur = cur[keep:]
         elif over:  # the limit falls inside a phrase: hand the phrase's start over to the next chunk
             start = max(a for a, b in spans if a < k < b)
             keep = len(cur) - (k - start)

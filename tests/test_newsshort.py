@@ -32,6 +32,11 @@ class Captions(unittest.TestCase):
         out = N.chunks(words("One two. Three four."))
         self.assertEqual([[x[0] for x in c] for c in out], [["One", "two."], ["Three", "four."]])
 
+    def test_a_caption_does_not_end_on_a_word_that_leans_on_the_next(self):
+        w = words("We pay Israel for many years a lot of money, so they won't need money from the United States anymore.")
+        self.assertEqual([" ".join(x[0] for x in c) for c in N.chunks(w)],
+                         ["We pay Israel for many years", "a lot of money,", "so they won't need money", "from the United States anymore."])
+
     def test_the_spoken_domain_is_written_as_the_address(self):
         out = N.chunks(words("see boardread dot news now"))
         self.assertIn("boardread.news", [x[0] for c in out for x in c])
