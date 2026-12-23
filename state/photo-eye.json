@@ -1,17 +1,5 @@
 {
  "cache": {
-  "28319c2c7f6f5629b28b": {
-   "ok": false,
-   "why": "Artist painting a mural on a lift inside Barclays Center; unnamed person is the main subject.",
-   "file": "2013 Parla working at Barclays Center.jpg",
-   "at": "2026-12-11T19:22:36+00:00"
-  },
-  "752632ff5abf952be85b": {
-   "ok": true,
-   "why": "Barclays Center arena exterior with its sign at dusk, the Nets' home ground named in the story.",
-   "file": "BarclayCenter-2 (48034233762).jpg",
-   "at": "2026-12-11T19:23:11+00:00"
-  },
   "f3557280b0136c5125f5": {
    "ok": true,
    "why": "TikTok's own headquarters building, with visible TikTok signage, matching the company in the story.",
@@ -8999,6 +8987,18 @@
    "why": "Generic glass office block above a car park with rickshaw and cars; no Tata signage visible.",
    "file": "JJP90.jpg",
    "at": "2026-12-23T17:09:45+00:00"
+  },
+  "2b5e2817948f4fc008ba": {
+   "ok": true,
+   "why": "Eurovision Song Contest stage and crowd in a packed arena, the event the story concerns",
+   "file": "Eurovision Song Contest Jury Final, 2016.jpg",
+   "at": "2026-12-23T17:45:23+00:00"
+  },
+  "cdb0eee99e614526363a": {
+   "ok": true,
+   "why": "Long-exposure night sky with Starlink satellite trails over a landscape, directly illustrating Starlink.",
+   "file": "Starlink Satellites Overhead.jpg",
+   "at": "2026-12-23T17:45:53+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 68,
+   "calls": 70,
    "refused": 21,
    "error": 0
   }

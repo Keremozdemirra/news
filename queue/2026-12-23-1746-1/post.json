@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-23-1746-1",
+ "batch": "2026-12-23-1746",
+ "n": 1,
+ "created": "2026-12-23T17:46:16+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Russo brothers say no director's cut of Avengers: Doomsday exists\n\nMarvel · Business\n\nDirectors Joe and Anthony Russo say the rumored cut does not exist, and the film in theaters runs two hours and 30 minutes. On Tom Holland's role in Secret Wars, the directors said, \"It looks like his suit.\"\n\nEarlier on BoardRead: On 15 Dec: Avengers: Doomsday gets mixed first reactions after premiere.\n\nReported by Polygon; IGN; Variety.\nFull article and sources: boardread.news/s/2026-12-23-1746-1\n\nSend this on if you follow Marvel or the film business.\n\n#marvel #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.polygon.com/avengers-doomdsay-directors-cut-russo-brothers-marvel/"
+ ],
+ "links": [
+  "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/",
+  "https://www.ign.com/articles/tom-hollands-spider-man-will-reportedly-return-in-avengers-secret-wars",
+  "https://www.polygon.com/avengers-doomdsay-directors-cut-russo-brothers-marvel/"
+ ],
+ "headlines": [
+  "Russo brothers say no director's cut of Avengers: Doomsday exists"
+ ],
+ "share_for": "if you follow Marvel or the film business",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.067,
+ "figure": "",
+ "company": "Marvel",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "movie theater",
+ "orgs": [
+  "Marvel"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Directors Joe and Anthony Russo say the rumored cut does not exist, and the film in theaters runs two hours and 30 minutes.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Avengers: Doomsday is a record-breaking MCU release now playing in theaters. The Russos explained the film's Tony Stark variant and answered spoiler questions. On Tom Holland's role in Secret Wars, the directors said, \"It looks like his suit.\" Holland's Spider-Man will reportedly return in Secret Wars, IGN says.",
+ "supported": "5e723e58ccaf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Polygon",
+  "IGN",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "IGN",
+   "2026-12-23T16:12:01+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-23T16:29:55+00:00"
+  ],
+  [
+   "Polygon",
+   "2026-12-23T16:52:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-15-1034-2/",
+  "ref": "2026-12-15-1034-2",
+  "text": "On 15 Dec: Avengers: Doomsday gets mixed first reactions after premiere."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 112,
+    "s": "30",
+    "quote": "With “Doomsday” clocking in at two hours and 30 minutes …",
+    "outlet": "Variety",
+    "url": "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.polygon.com/avengers-doomdsay-directors-cut-russo-brothers-marvel/",
+  "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/",
+  "https://www.ign.com/articles/tom-hollands-spider-man-will-reportedly-return-in-avengers-secret-wars"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T17:46:16+00:00",
+ "story": ""
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T02:32:59+00:00",
-   "checked": 5,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T02:34:33+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T03:04:16+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,94 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T17:44:58+00:00",
+   "checked": 7,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T17:47:10+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261221/p50#a261221p50",
-   "headline": "FTC sues Roblox and its CEO, alleging deception of parents",
-   "claim": "H",
-   "text": "FTC sues Roblox and its CEO, alleging deception of parents",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T07:12:47+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/oil-prices-little-changed-rising-supply-in-middle-east-offsets-shipping-risks-6730986",
-   "headline": "Oil prices are little changed",
-   "claim": "C",
-   "text": "Oil prices little changed as Middle East supply rises",
-   "why": "Adds cause the headline lacks: rising Middle East supply.",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T07:46:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china",
-   "headline": "Reckitt trims revenue outlook for the second time in two months",
-   "claim": "C",
-   "text": "Reckitt trims revenue outlook a second time",
-   "why": "Drops 'in two months' timing qualifier the headline has.",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T07:46:22+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-   "headline": "UK government borrows £8.7bn in November, below forecast",
-   "claim": "H",
-   "text": "UK government borrows £8.7bn in November, below forecast",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T07:46:22+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261222/p4#a261222p4",
-   "headline": "China's planner summons CXMT and YMTC over DUV tool stocks, sources say",
-   "claim": "H",
-   "text": "China's planner summons CXMT and YMTC over DUV tool stocks, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T07:46:22+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612220137.html",
-   "headline": "Atiku challenges Tinubu to prove he sold Nigeria's assets for peanuts",
-   "claim": "H",
-   "text": "The African Democratic Congress presidential candidate and former vice-president accused the president of hypocrisy and economic mismanagement.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T07:46:22+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612220136.html",
-   "headline": "NNPC and Oando sign 430MW power purchase deals",
-   "claim": "H",
-   "text": "The agreements cover power from the Okpai Independent Power Plant and are projected to bring in $2.1bn in revenue over 10 years.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T07:46:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/live-blog/2026-12-22/ftse-100-live-uk-gdp-trade-data-pound-bonds-ai-stocks-oil-price-what-s-moving-uk-markets-right-now-markets-today",
-   "headline": "UK third-quarter GDP is revised lower as housebuilding drags",
-   "claim": "H",
-   "text": "UK third-quarter GDP is revised lower as housebuilding drags",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T07:46:22+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/britain-public-finances-risk-huge-hit-ai-rollout-think-tank-warns-6731586",
-   "headline": "Think tank warns AI rollout puts Britain's public finances at risk",
-   "claim": "H",
-   "text": "Think tank warns AI rollout puts Britain's public finances at risk",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T07:46:22+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/markets/asx-set-to-edge-up-wall-street-on-track-to-extend-winning-streak-20261222-p61o3f.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "ASX edges up on Tuesday",
-   "claim": "H",
-   "text": "Energy and consumer stocks rose, but mining and tech shares slipped, and Woolworths faces a $1b hit from a hack.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T07:46:22+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
    "headline": "Alysson scores twice as Aston Villa beat Chelsea 2-0",
@@ -3748,6 +3663,91 @@
    "text": "Private placements hit a record $220 billion so far in 2026",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-23T17:09:32+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
+   "headline": "Private equity backs seven of the 10 top US fertility networks, report finds",
+   "claim": "C",
+   "text": "Private equity backs seven of top 10 fertility networks",
+   "why": "drops 'report finds' attribution the headline keeps",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T17:44:58+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
+   "headline": "Private equity backs seven of the 10 top US fertility networks, report finds",
+   "claim": "S1",
+   "text": "In one rural southern town, a physician with decades of local relationships saw the sale as a way to retire without closing the clinic.",
+   "why": "source gives no physician view; 'would eventually' hedge dropped",
+   "verdict": "line dropped",
+   "at": "2026-12-23T17:44:58+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/culture/article/2026/12/23/spain-to-boycott-eurovision-for-second-straight-year_6811214_30.html",
+   "headline": "Spain withdraws from Eurovision",
+   "claim": "C",
+   "text": "Spain quits Eurovision for second year over Gaza",
+   "why": "adds 'over Gaza' and 'second year' the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T17:44:58+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/encompass-design-india-pat-jumps-83-to-rs-9-3-crore-in-h1-fy27-as-consumer-brands-drive-earnings-11798040279818.html",
+   "headline": "Encompass Design India H1 FY27 profit",
+   "claim": "C",
+   "text": "Encompass Design H1 profit rises 83% to ₹9.3 crore",
+   "why": "adds 83% rise and ₹9.3 crore the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T17:44:58+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "headline": "Russian strikes kill at least 16 in Ukraine, authorities say",
+   "claim": "H",
+   "text": "Russian strikes kill at least 16 in Ukraine, authorities say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T17:44:58+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
+   "headline": "Private equity backs seven of the 10 top US fertility networks, report finds",
+   "claim": "H",
+   "text": "Private equity backs seven of the 10 top US fertility networks, report finds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T17:44:58+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video",
+   "headline": "Global private placement issuance hits a record $220 billion in 2026",
+   "claim": "H",
+   "text": "Global private placement issuance hits a record $220 billion in 2026",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T17:44:58+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261223/p27#a261223p27",
+   "headline": "SpaceX says it found extensive unauthorized drone use on Starlink in Ukraine",
+   "claim": "H",
+   "text": "Much of the drone traffic ran through retail terminals, while the contract allows only military ones.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T17:44:58+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/encompass-design-india-pat-jumps-83-to-rs-9-3-crore-in-h1-fy27-as-consumer-brands-drive-earnings-11798040279818.html",
+   "headline": "Encompass Design India H1 FY27 profit",
+   "claim": "H",
+   "text": "Encompass Design India H1 FY27 profit",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T17:44:58+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+   "headline": "Arteta wants to minimise every risk",
+   "claim": "H",
+   "text": "Arteta wants to minimise every risk",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T17:47:10+00:00"
   }
  ]
 }
