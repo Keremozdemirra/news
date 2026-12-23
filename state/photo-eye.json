@@ -1,11 +1,5 @@
 {
  "cache": {
-  "c72286d708e0e6a774df": {
-   "ok": true,
-   "why": "U.S. Capitol building, home of the House and Senate, clear daytime view",
-   "file": "U.S. Capitol east front in 2020.jpg",
-   "at": "2026-12-11T21:12:16+00:00"
-  },
   "980968c7741b1cd74817": {
    "ok": false,
    "why": "Brazilian home interior with wooden cupboard and religious pictures; unrelated to the US Senate or Congress.",
@@ -8999,6 +8993,12 @@
    "why": "Portrait of a bearded man in a pinstripe jersey, file title identifies Jake Paul, the story's subject.",
    "file": "Jake Paul (53116882732).jpg",
    "at": "2026-12-23T18:56:48+00:00"
+  },
+  "e87a9751728429572b6d": {
+   "ok": true,
+   "why": "Building with a red TESLA sign on its facade, the company's own premises.",
+   "file": "Tesla Visit 3 (9267529364).jpg",
+   "at": "2026-12-23T19:06:45+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 78,
+   "calls": 79,
    "refused": 25,
    "error": 0
   }

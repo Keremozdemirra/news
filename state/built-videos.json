@@ -1,164 +1,4 @@
 {
- "2026-12-20-0208-2": {
-  "file": "2026-12-20-1612-trial-2026-12-20-0208-2/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-20T16:20:01+00:00",
-  "design": "d-6a746761f7",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 23.09,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 4.6,
-    "parts": {
-     "importance": 1.6,
-     "quotes": 1.0,
-     "audience": 2.0
-    },
-    "threshold": 11.5,
-    "left": 9,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: PeaceSeekers, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Map: Natural Earth, public domain",
-    "Photo: Phalinn Ooi, CC BY 2.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: PeaceSeekers, CC BY 4.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain | Photo: Phalinn Ooi, CC BY 2.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     4.69,
-     1
-    ],
-    [
-     4.69,
-     8.43,
-     3
-    ],
-    [
-     8.43,
-     11.33,
-     2
-    ],
-    [
-     11.33,
-     14.96,
-     5
-    ],
-    [
-     14.96,
-     18.6,
-     0
-    ],
-    [
-     18.6,
-     23.09,
-     6
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic1.jpg",
-    "photo:pic3.jpg",
-    "photo:pic2.jpg",
-    "card:(3.1477777777778, 101.69527777778, 'Kuala Lumpur')",
-    "photo:pic0.jpg",
-    "card:They filled Bukit Jalil National Stadium two nights running"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
- "2026-12-20-1739-2": {
-  "file": "2026-12-20-1753-short-2026-12-20-1739-2/short.mp4",
-  "lane": "short",
-  "at": "2026-12-20T17:53:59+00:00",
-  "design": "d-6a746761f7",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 23.91,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 4.73,
-    "parts": {
-     "importance": 2.73,
-     "audience": 2.0
-    },
-    "threshold": 13.5,
-    "left": 8,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
-    "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: USCapitol, Public domain, via Wikimedia Commons"
-   ],
-   "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons | Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited | Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited | Photo: USCapitol, Public domain, via Wikimedia Commons",
-   "beats": [
-    [
-     0.0,
-     4.3,
-     0
-    ],
-    [
-     4.3,
-     7.86,
-     2
-    ],
-    [
-     7.86,
-     11.29,
-     1
-    ],
-    [
-     11.29,
-     13.88,
-     4
-    ],
-    [
-     13.88,
-     17.95,
-     3
-    ],
-    [
-     17.95,
-     20.86,
-     6
-    ],
-    [
-     20.86,
-     23.91,
-     5
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic2.jpg",
-    "photo:pic1.jpg",
-    "photo:pic4.jpg",
-    "photo:pic3.jpg",
-    "photo:pic6.jpg",
-    "photo:pic5.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
  "2026-12-20-1848-2": {
   "file": "2026-12-21-0631-trial-2026-12-20-1848-2/reel.mp4",
   "lane": "trial",
@@ -1923,6 +1763,120 @@
      "file": "",
      "kind": "card",
      "solo": true,
+     "group": false
+    }
+   ]
+  }
+ },
+ "2026-12-23-1821-2": {
+  "file": "2026-12-23-1906-trial-2026-12-23-1821-2/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-23T19:10:05+00:00",
+  "design": "d-f2f49d9ebc",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 20.43,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 1.67,
+    "parts": {
+     "importance": 1.61,
+     "complexity": 0.56,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 3.5,
+    "left": 10,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Windell Oskay from Sunnyvale, CA, USA, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain"
+   ],
+   "credit": "Photo: Windell Oskay from Sunnyvale, CA, USA, CC BY 2.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
+   "beats": [
+    [
+     0.0,
+     2.84,
+     0
+    ],
+    [
+     2.84,
+     4.71,
+     4
+    ],
+    [
+     4.71,
+     9.35,
+     1
+    ],
+    [
+     9.35,
+     11.98,
+     0
+    ],
+    [
+     11.98,
+     16.12,
+     5
+    ],
+    [
+     16.12,
+     20.43,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:Matt Holm, an Austin real estate agent, just got a Tesla Cybercab",
+    "card:(30.3, -97.733333333333, 'Austin')",
+    "photo:pic0.jpg",
+    "card:Tesla offers it on a subscription for two hundred ninety-nine dollars a month",
+    "photo:pic0.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "Tesla Visit 3 (9267529364).jpg",
+     "kind": "company",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Tesla Visit 3 (9267529364).jpg",
+     "kind": "company",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Tesla Visit 3 (9267529364).jpg",
+     "kind": "company",
+     "solo": false,
      "group": false
     }
    ]

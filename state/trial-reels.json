@@ -2954,7 +2954,7 @@
    "permalink": "https://www.instagram.com/reel/DhEIUCMpMzu/",
    "published": "2026-12-17T21:20:08+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-21T20:15:16+00:00"
+   "metrics_at": "2026-12-23T19:10:15+00:00"
   },
   {
    "id": "2026-12-18-0611-trial-2026-12-17-2322-1",
@@ -3647,7 +3647,7 @@
    "permalink": "https://www.instagram.com/reel/DhHqxzUBmYp/",
    "published": "2026-12-19T06:19:01+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-21T17:35:25+00:00"
+   "metrics_at": "2026-12-23T19:10:15+00:00"
   },
   {
    "id": "2026-12-19-1028-trial-2026-12-18-0607-3",
@@ -4516,7 +4516,7 @@
    "permalink": "https://www.instagram.com/reel/DhNuFTkh1S0/",
    "published": "2026-12-21T14:42:37+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-21T17:35:25+00:00"
+   "metrics_at": "2026-12-23T19:10:15+00:00"
   },
   {
    "id": "2026-12-21-1722-trial-2026-12-21-1530-4",
@@ -5390,7 +5390,86 @@
    "mode": "normal",
    "media_id": "17973653745215277",
    "permalink": "https://www.instagram.com/reel/DhS3x2LA8_-/",
-   "published": "2026-12-23T14:44:16+00:00"
+   "published": "2026-12-23T14:44:16+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-23T19:10:15+00:00"
+  },
+  {
+   "id": "2026-12-23-1906-trial-2026-12-23-1821-2",
+   "post": "2026-12-23-1821-2",
+   "built": "2026-12-23T19:06:11+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 1.67,
+    "parts": {
+     "importance": 1.61,
+     "complexity": 0.56,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 3.5,
+    "left": 10,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Tesla delivers first consumer Cybercab in Austin\n\nTesla (NASDAQ: TSLA) · Business\n\nAustin real estate agent Matt Holm received the two-seat autonomous vehicle, the first confirmed delivery to a consumer. Tesla offers the Cybercab on a $299-a-month subscription to people on an invite list in three US cities.\n\nReported by CNA; Business Insider.\nFull article and sources: boardread.news/s/2026-12-23-1821-2\nPhotos: Windell Oskay from Sunnyvale, CA, USA, CC BY 2.0, via Wikimedia Commons, edited; Map: Natural Earth, public domain. Archive photos from before this event. Voice: AI.\n\nSend this on if you follow Tesla or autonomous vehicles.\n\n#tesla #business #companies\n\nWritten by AI from named newsrooms.",
+   "seconds": 20.43,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 20.43,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.84,
+      0
+     ],
+     [
+      2.84,
+      4.71,
+      4
+     ],
+     [
+      4.71,
+      9.35,
+      1
+     ],
+     [
+      9.35,
+      11.98,
+      0
+     ],
+     [
+      11.98,
+      16.12,
+      5
+     ],
+     [
+      16.12,
+      20.43,
+      0
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:Matt Holm, an Austin real estate agent, just got a Tesla Cybercab",
+     "card:(30.3, -97.733333333333, 'Austin')",
+     "photo:pic0.jpg",
+     "card:Tesla offers it on a subscription for two hundred ninety-nine dollars a month",
+     "photo:pic0.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-23T19:10:15+00:00",
+   "mode": "normal",
+   "media_id": "18120229067030811",
+   "permalink": "https://www.instagram.com/reel/DhTWOHdBkmD/",
+   "published": "2026-12-23T19:10:15+00:00"
   }
  ],
  "set_aside": {
