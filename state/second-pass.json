@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T17:38:10+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T17:39:52+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T18:14:19+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,78 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T07:20:17+00:00",
+   "checked": 9,
+   "held": 6,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T07:21:09+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/",
-   "headline": "Togo opposition calls nationwide protests from January 13",
-   "claim": "H",
-   "text": "Togo opposition calls nationwide protests from January 13",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T19:28:06+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-   "headline": "OpenAI and Anthropic reportedly float nine-figure deals for unreleased AI",
-   "claim": "C",
-   "text": "OpenAI, Anthropic reportedly float nine-figure AI deals",
-   "why": "drops 'for unreleased AI' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T20:01:00+00:00"
-  },
-  {
-   "url": "https://www.polygon.com/dungeon-crawler-carl-movie-taika-waititi/",
-   "headline": "Taika Waititi to direct Dungeon Crawler Carl film",
-   "claim": "H",
-   "text": "The film will come from Universal and sit alongside the planned Peacock series from Seth MacFarlane's Fuzzy Door, based on Matt Dinniman's books.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T20:01:00+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/",
-   "headline": "Togo opposition leader calls protests from January 13 over Bolloré trial",
-   "claim": "H",
-   "text": "Jean-Pierre Fabre wants answers from Faure Gnassingbé after Bolloré went on trial in Paris over alleged bribes tied to port deals.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T20:01:00+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally",
-   "headline": "Morgan Stanley's Mike Wilson says recent slump clears path for S&P 500 rally",
-   "claim": "H",
-   "text": "Morgan Stanley's Mike Wilson says recent slump clears path for S&P 500 rally",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T20:01:00+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
-   "headline": "Ollie Watkins rules out January move to Manchester United",
-   "claim": "H",
-   "text": "Ollie Watkins rules out January move to Manchester United",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T20:05:09+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally",
-   "headline": "Morgan Stanley's Mike Wilson is bullish on US stocks into 2027",
-   "claim": "C",
-   "text": "Morgan Stanley's Mike Wilson is bullish on US stocks",
-   "why": "drops 'into 2027', narrowing the claim's time frame",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T20:34:19+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
-   "headline": "Imperial Brands rejects £29bn takeover bid from Altria and Japan Tobacco",
-   "claim": "W",
-   "text": "Imperial Brands shareholders do not receive the Altria and Japan Tobacco offer, which the board turned down.",
-   "why": "Board open to further offers; non-receipt is unstated prediction.",
-   "verdict": "line dropped",
-   "at": "2026-12-21T21:09:21+00:00"
-  },
   {
    "url": "https://www.cbssports.com/college-football/news/bryce-undserwood-transfer-portal-michigan-qb-landing-spots/",
    "headline": "Michigan quarterback Bryce Underwood enters the NCAA transfer portal",
@@ -3757,6 +3688,72 @@
    "text": "Judge tells employment tribunal litigants to have AI keep it brief",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-23T06:44:05+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
+   "headline": "Lab equipment makers add $270bn in market value in 2026 on AI bet",
+   "claim": "C",
+   "text": "Lab equipment makers add $270bn in 2026 value",
+   "why": "Drops 'on AI bet' from the headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T07:20:17+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/seychelles-central-bank-holds-key-interest-rate-at-1-75-for-1q",
+   "headline": "Central Bank of Seychelles holds key rate at record low 1.75%",
+   "claim": "C",
+   "text": "Seychelles central bank holds key rate at 1.75%",
+   "why": "Drops 'record low' from the headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T07:20:17+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html",
+   "headline": "U.S. court finds FBI violated rules on domestic surveillance program",
+   "claim": "H",
+   "text": "U.S. court finds FBI violated rules on domestic surveillance program",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T07:20:17+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/haidilao-china-gold-rewards-long-term-staff-6733606",
+   "headline": "Haidilao spends nearly 100 million yuan on gold awards for staff",
+   "claim": "H",
+   "text": "Haidilao spends nearly 100 million yuan on gold awards for staff",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T07:20:17+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914",
+   "headline": "European Commission delegation makes trip to Israel",
+   "claim": "H",
+   "text": "European Commission delegation makes trip to Israel",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T07:20:17+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
+   "headline": "Lab equipment makers add $270bn in market value in 2026 on AI bet",
+   "claim": "H",
+   "text": "Lab equipment makers add $270bn in market value in 2026 on AI bet",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T07:20:17+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/thailand-blocks-researchgate-site-over-illegal-content",
+   "headline": "Thailand blocks ResearchGate over illegal content",
+   "claim": "H",
+   "text": "Thailand blocks ResearchGate over illegal content",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T07:20:17+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
+   "headline": "FT sees Bank of England raising rates in February, then pausing",
+   "claim": "H",
+   "text": "FT sees Bank of England raising rates in February, then pausing",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T07:20:17+00:00"
   }
  ]
 }
