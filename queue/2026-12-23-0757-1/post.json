@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-23-0757-1",
+ "batch": "2026-12-23-0757",
+ "n": 1,
+ "created": "2026-12-23T07:57:28+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Andreessen Horowitz backs nudify apps and sex chatbot companies\n\nAndreessen Horowitz · Business\n\nThe venture firm's portfolio includes companies selling explicit images, among them AI-generated bikini or lingerie pictures.\n\nReported by Financial Times.\nFull article and sources: boardread.news/s/2026-12-23-0757-1\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+  "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Andreessen Horowitz backs nudify apps and sex chatbot companies"
+ ],
+ "cover": "Andreessen Horowitz backs nudify and sex chatbot firms",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.907,
+ "figure": "",
+ "company": "Andreessen Horowitz",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Andreessen Horowitz"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Andreessen Horowitz"
+ ],
+ "dek": "The venture firm's portfolio includes companies selling explicit images, among them AI-generated bikini or lingerie pictures.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "62280c4b1730",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-23T05:00:22+00:00"
+  ],
+  [
+   "HN Front Page",
+   "2026-12-23T05:33:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
+  "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Andreessen Horowitz",
+   "file": "Andreessen Horowitz new logo.svg",
+   "licence": "Public domain",
+   "creator": "Unknown designer",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Andreessen_Horowitz_new_logo.svg",
+   "retrieved": "2026-12-23"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-23T07:57:28+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

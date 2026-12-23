@@ -1,41 +1,5 @@
 {
  "cache": {
-  "c77dedd12ce3a9b6775c": {
-   "ok": true,
-   "why": "Front entrance of the James Forrestal Building, the named building, with its name legible.",
-   "file": "James Forrestal Building (53839146837).jpg",
-   "at": "2026-12-11T14:30:22+00:00"
-  },
-  "08fa4b60650e4fb7a714": {
-   "ok": false,
-   "why": "Museum exhibit door labeled Radiation Laboratory; irrelevant to a markets story on 30-day moves.",
-   "file": "Rad Lab door - James V. Forrestal Building - IMG 2062.JPG",
-   "at": "2026-12-11T14:30:34+00:00"
-  },
-  "43519b47e1084e63b246": {
-   "ok": false,
-   "why": "Night view of a building's colonnade; story is market moves, so it's not clearly relevant.",
-   "file": "James V. Forrestal Building - IMG 2043.JPG",
-   "at": "2026-12-11T14:30:38+00:00"
-  },
-  "e042dc5e86d2a0b1fd6c": {
-   "ok": false,
-   "why": "Dark night view of a concrete building underside and crosswalk; unrelated to market moves story.",
-   "file": "James V. Forrestal Building - IMG 2046.JPG",
-   "at": "2026-12-11T14:30:42+00:00"
-  },
-  "6c2c3fd0d2e38968abf3": {
-   "ok": false,
-   "why": "Wooden 'Danger Active' radiation sign; unrelated to a market moves story, a generic stand-in.",
-   "file": "Radiation symbol - James V. Forrestal Building - IMG 2066.JPG",
-   "at": "2026-12-11T14:30:45+00:00"
-  },
-  "7cbd3900baa117f4c65b": {
-   "ok": true,
-   "why": "The European Central Bank's own tower in Frankfurt, seen from outside the fence.",
-   "file": "European Central Bank building, Frankfurt.jpg",
-   "at": "2026-12-11T14:31:07+00:00"
-  },
   "e6a05ba6eb1ab53ac188": {
    "ok": false,
    "why": "Wide shot of a penalty kick; players tiny, a Champions League match, subject not discernible.",
@@ -8999,6 +8963,42 @@
    "why": "Former Industrial Bank of Japan headquarters in Tokyo, a Mizuho predecessor's building, seen from below.",
    "file": "Building @ Tokyo (9116568310).jpg",
    "at": "2026-12-23T06:16:16+00:00"
+  },
+  "9ac3dc33fcc03f040865": {
+   "ok": true,
+   "why": "The J. Edgar Hoover FBI Building entrance with FBI seal and name signage, Washington.",
+   "file": "The J. Edgar Hoover Federal Bureau of Investigation (FBI) Building in Washington D.C..jpg",
+   "at": "2026-12-23T07:56:12+00:00"
+  },
+  "19aec6d0379a8365285c": {
+   "ok": false,
+   "why": "Ryanair-branded Boeing 737 MAX at dusk; story concerns Akasa Air, a different airline.",
+   "file": "DAV 2777-Ryanair Boeing 737 MAX 8-200 SP-RZM.jpg",
+   "at": "2026-12-23T07:56:24+00:00"
+  },
+  "b49008c2504277998f39": {
+   "ok": false,
+   "why": "Ryanair Boeing 737-800 on a taxiway; story concerns Akasa Air, a different airline.",
+   "file": "DAV 2810-Boeing 737-800.jpg",
+   "at": "2026-12-23T07:56:36+00:00"
+  },
+  "76a5bbbf9430bc207b7e": {
+   "ok": true,
+   "why": "Boeing 737 Max jet in flight, the aircraft the story is about",
+   "file": "EGLF - Boeing 737 Max - N720IS (41646299740).jpg",
+   "at": "2026-12-23T07:56:51+00:00"
+  },
+  "6baf4c55e9f0244c04ca": {
+   "ok": true,
+   "why": "Official portrait of the named prime minister, smiling in blue jacket before a Japanese flag.",
+   "file": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+   "at": "2026-12-23T07:57:18+00:00"
+  },
+  "31c2cb598b90e9447372": {
+   "ok": true,
+   "why": "Portrait of a smiling woman in navy jacket and pearls; file title names Takaichi, the story's subject.",
+   "file": "Sanae Takaichi October 2025 (3x4 cropped).jpg",
+   "at": "2026-12-23T07:57:45+00:00"
   }
  },
  "days": {
@@ -9068,8 +9068,8 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 24,
-   "refused": 9,
+   "calls": 30,
+   "refused": 11,
    "error": 0
   }
  }

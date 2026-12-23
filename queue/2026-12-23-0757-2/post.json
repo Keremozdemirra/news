@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-23-0757-2",
+ "batch": "2026-12-23-0757",
+ "n": 2,
+ "created": "2026-12-23T07:57:39+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Japan plans record budget of more than ¥150 trillion\n\nSanae Takaichi · Economy\n\nPrime Minister Sanae Takaichi says new bond issuance stays roughly in line with this year. The spending plan is meant to deliver her ambitious policy agenda.\n\nReported by The Japan Times; Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-23-0757-2\n\n#takaichi #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/23/economy/record-budget-unveil/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-23/japan-sanae-takaichi-record-budget-for-next-year-2027-debt-spending-plan",
+  "https://www.channelnewsasia.com/business/japan-eyes-record-938-billion-budget-limits-borrowing-strong-tax-revenue-6733496",
+  "https://www.japantimes.co.jp/business/2026/12/23/economy/record-budget-unveil/"
+ ],
+ "headlines": [
+  "Japan plans record budget of more than ¥150 trillion"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.289,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sanae Takaichi",
+ "person_role": "Japanese politician, Prime Minister of Japan",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Prime Minister Sanae Takaichi says new bond issuance stays roughly in line with this year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Takaichi said the initial budget for the next fiscal year goes beyond ¥150 trillion. The spending plan is meant to deliver her ambitious policy agenda.",
+ "supported": "112615d35364",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-23T04:14:50+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-23T05:07:14+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-23T07:48:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 39,
+    "s": "¥150 trillion",
+    "quote": "Takaichi unveils record budget, over ¥150 trillion, but keeps borrowing in check.",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/23/economy/record-budget-unveil/",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 70,
+    "s": "¥150 trillion",
+    "quote": "Takaichi unveils record budget, over ¥150 trillion, but keeps borrowing in check.",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/23/economy/record-budget-unveil/",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Japan plans record budget of more than ¥150 trillion",
+  "figure": "¥150 trillion",
+  "rows": [
+   {
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/23/economy/record-budget-unveil/",
+    "span": "over ¥150 trillion, but keeps borrowing in check.",
+    "figure": "¥150 trillion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/japan-sanae-takaichi-record-budget-for-next-year-2027-debt-spending-plan",
+    "span": "next fiscal year will go beyond ¥150 trillion",
+    "figure": "¥150 trillion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/23/economy/record-budget-unveil/",
+  "https://www.bloomberg.com/news/articles/2026-12-23/japan-sanae-takaichi-record-budget-for-next-year-2027-debt-spending-plan",
+  "https://www.channelnewsasia.com/business/japan-eyes-record-938-billion-budget-limits-borrowing-strong-tax-revenue-6733496"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T07:57:39+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+  "kind": "person",
+  "why": [
+   "photo of Sanae Takaichi, whom the cover headline does not name"
+  ],
+  "at": "2026-12-23T07:57:49+00:00"
+ }
+}

@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T07:41:45+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share",
-    "https://www.channelnewsasia.com/business/altria-japan-tobacco-submit-sweetened-38-billion-bid-uks-imperial-brands-6729216"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-21T07:41:45+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/nscale-s-data-center-for-anthropic-damaged-before-pause-ft-says",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-21/nscale-s-data-center-for-anthropic-damaged-before-pause-ft-says"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-21T09:26:44+00:00",
    "url": "https://www.channelnewsasia.com/world/us-senate-passes-ai-chip-export-control-legislation-6728331",
    "urls": [
