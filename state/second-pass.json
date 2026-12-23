@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T19:54:00+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T19:54:25+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T20:26:54+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,45 +1187,21 @@
    "checked": 7,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T10:50:57+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T10:52:16+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "headline": "US House votes 331-0 to tighten AI chip export rules",
-   "claim": "H",
-   "text": "The bill gives Congress more oversight of chip sales to China and requires companies to track certain chips, as lawmakers worry about Chinese workarounds.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T01:09:51+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16?syn-25a6b1a6=1",
-   "headline": "IPPR says AI could open a £110bn hole in UK public finances",
-   "claim": "H",
-   "text": "The think-tank says the government should overhaul the tax system, especially if AI changes how income is generated.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T01:09:51+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030",
-   "headline": "Akasa Air targets an India IPO by 2030",
-   "claim": "S1",
-   "text": "As India's youngest carrier, the airline is challenging domestic leaders IndiGo and Air India.",
-   "why": "source says seeks to challenge, copy states it is challenging",
-   "verdict": "line dropped",
-   "at": "2026-12-22T01:42:34+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "headline": "US House votes 331-0 to tighten AI chip export rules",
-   "claim": "H",
-   "text": "Lawmakers cited worry that Chinese firms dodge U.S. controls to get chips for training AI, and the bill would make companies track certain chips.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T01:42:34+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-22/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030",
    "headline": "Akasa Air targets an India IPO by 2030",
@@ -3752,6 +3716,41 @@
    "text": "Lab equipment stocks add $270bn on AI drug bet",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-23T10:14:56+00:00"
+  },
+  {
+   "url": "https://businessday.ng/africa/article/nigeria-niger-chad-hold-talks-over-influx-of-mahamid-arabs/",
+   "headline": "Nigeria holds talks with Niger and Chad over expelled Arab nomads",
+   "claim": "S3",
+   "text": "Authorities say Nigeria is in talks with Chad over relocating nearly 13,000 Arab migrants.",
+   "why": "source says 'possible relocation', copy drops 'possible'",
+   "verdict": "line dropped",
+   "at": "2026-12-23T10:50:57+00:00"
+  },
+  {
+   "url": "https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house",
+   "headline": "Democrats plan to fight Trump's Red Cross headquarters library plan",
+   "claim": "S1",
+   "text": "Democrats say they will use their congressional majority to stop the sale.",
+   "why": "source says 'plan to use', copy says 'will use'",
+   "verdict": "line dropped",
+   "at": "2026-12-23T10:50:57+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+   "headline": "Some Senate Democrats ask GAO to review jobs, census and other US data",
+   "claim": "H",
+   "text": "Some Senate Democrats ask GAO to review jobs, census and other US data",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T10:50:57+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth-11798022210504.html",
+   "headline": "Oracle's $300 billion OpenAI deal draws investor concern after 23% rally",
+   "claim": "H",
+   "text": "Shares climbed after earnings beat forecasts, yet the OpenAI partnership is drawing worry as the ChatGPT maker burns cash and growth lags.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T10:50:57+00:00"
   }
  ]
 }

@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-23-1051-1",
+ "batch": "2026-12-23-1051",
+ "n": 1,
+ "created": "2026-12-23T10:52:00+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Oracle's $300 billion OpenAI deal draws investor concern after 23% rally\n\nOracle (NYSE: ORCL) · Business\n\nShares climbed after earnings beat forecasts, yet the OpenAI partnership is drawing worry as the ChatGPT maker burns cash and growth lags.\n\nFrom the filing: Oracle reported net income of $4.96 billion for the quarter ended Nov 30, 2026, in its 10-Q filed Dec 15, 2026, against $6.13 billion a year earlier. Source: U.S. Securities and Exchange Commission (EDGAR).\n\nReported by Mint.\nFull article and sources: boardread.news/s/2026-12-23-1051-1\n\nSend this on if you hold Oracle shares or follow OpenAI.\n\n#oracle #openai #dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth-11798022210504.html"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/news/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth-11798022210504.html"
+ ],
+ "headlines": [
+  "Oracle's $300 billion OpenAI deal draws investor concern after 23% rally"
+ ],
+ "cover": "Oracle's $300 billion OpenAI deal worries investors",
+ "share_for": "if you hold Oracle shares or follow OpenAI",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "Drive carefully, penguins ahead (4113269859).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Drive carefully, penguins ahead (4113269859).jpg",
+ "score": 8.284,
+ "figure": "$300 billion",
+ "company": "Oracle",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "ORCL"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Oracle",
+  "OpenAI"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Oracle"
+ ],
+ "dek": "Shares climbed after earnings beat forecasts, yet the OpenAI partnership is drawing worry as the ChatGPT maker burns cash and growth lags.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "9138961f7984",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-23T10:41:02+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Oracle reported revenue of $67.36 billion for the year ended May 31, 2026, in its 10-K filed Jun 22, 2026, against $57.40 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm",
+   "evidence": "SEC EDGAR Revenues CIK0001341439 10-K filed 2026-06-22: 2025-06-01 to 2026-05-31 val 67357000000; year earlier 2024-06-01 to 2025-05-31 val 57399000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-05-31"
+  },
+  {
+   "text": "Oracle reported net income of $4.96 billion for the quarter ended Nov 30, 2026, in its 10-Q filed Dec 15, 2026, against $6.13 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001341439 10-Q filed 2026-12-15: 2026-09-01 to 2026-11-30 val 4958000000; year earlier 2025-09-01 to 2025-11-30 val 6135000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-11-30"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the filing",
+  "text": "Oracle reported net income of $4.96 billion for the quarter ended Nov 30, 2026, in its 10-Q filed Dec 15, 2026, against $6.13 billion a year earlier.",
+  "source": "U.S. Securities and Exchange Commission (EDGAR)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 9,
+    "s": "$300 billion",
+    "quote": "Oracle's $300 billion OpenAI deal faces fresh scrutiny as ChatGPT maker struggles …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth-11798022210504.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 63,
+    "s": "23%",
+    "quote": "Oracle shares have surged 23% since December 14 following better-than-expected earnings …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth-11798022210504.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.livemint.com/companies/news/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth-11798022210504.html"
+ ],
+ "credit": "Photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Drive carefully, penguins ahead (4113269859).jpg",
+ "logo_meta": [
+  {
+   "name": "Oracle",
+   "file": "Oracle logo.svg",
+   "licence": "Public domain",
+   "creator": "Oracle Corporation",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Oracle_logo.svg",
+   "retrieved": "2026-12-23"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Håkan Dahlström from Malmö, Sweden",
+  "licence": "CC BY 2.0",
+  "file": "Drive carefully, penguins ahead (4113269859).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Drive_carefully%2C_penguins_ahead_%284113269859%29.jpg",
+  "title": "Drive carefully, penguins ahead (4113269859)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

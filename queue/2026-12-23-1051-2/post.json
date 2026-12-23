@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-23-1051-2",
+ "batch": "2026-12-23-1051",
+ "n": 2,
+ "created": "2026-12-23T10:52:09+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nigeria holds talks with Niger and Chad over expelled Arab nomads\n\nNigeria's Federal Government engaged the Economic Community of West African States on the influx of Mahamid Arabs. Nigerian authorities have partially closed their country's border with Niger.\n\nReported by BusinessDay Nigeria; Africanews; BBC.\nFull article and sources: boardread.news/s/2026-12-23-1051-2\n\nSend this on if you follow Nigeria's border with Niger.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://businessday.ng/africa/article/nigeria-niger-chad-hold-talks-over-influx-of-mahamid-arabs/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/22/nigeria-partially-shuts-border-with-niger-as-expelled-nomads-stream-in/",
+  "https://businessday.ng/africa/article/nigeria-niger-chad-hold-talks-over-influx-of-mahamid-arabs/",
+  "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "Nigeria holds talks with Niger and Chad over expelled Arab nomads"
+ ],
+ "cover": "Nigeria holds talks with Niger and Chad over nomads",
+ "share_for": "if you follow Nigeria's border with Niger",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.784,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "border crossing",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Nigeria's Federal Government engaged the Economic Community of West African States on the influx of Mahamid Arabs.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Niger's military government expelled thousands of Arab nomads across the frontier. Nigerian authorities have partially closed their country's border with Niger.",
+ "supported": "13f47bd3bf7b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BusinessDay Nigeria",
+  "Africanews",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "Africanews",
+   "2026-12-22T14:16:07+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-22T17:38:10+00:00"
+  ],
+  [
+   "BusinessDay Nigeria",
+   "2026-12-23T09:26:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://businessday.ng/africa/article/nigeria-niger-chad-hold-talks-over-influx-of-mahamid-arabs/",
+  "http://www.africanews.com/2026/12/22/nigeria-partially-shuts-border-with-niger-as-expelled-nomads-stream-in/",
+  "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T10:52:09+00:00",
+ "story": ""
+}

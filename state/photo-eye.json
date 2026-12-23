@@ -1,17 +1,5 @@
 {
  "cache": {
-  "cbaf95096063bca95e8c": {
-   "ok": false,
-   "why": "Georgian border checkpoint at Sarpi with road and vehicles; not the EU, generic stand-in.",
-   "file": "Georgian border checkpoint Sarpi (Ge-Tk).jpg",
-   "at": "2026-12-11T16:18:30+00:00"
-  },
-  "f07de945d9394b109ea0": {
-   "ok": true,
-   "why": "Man in suit speaking at a table; file title identifies him as Austan Goolsbee, the named subject.",
-   "file": "Austan Goolsbee 2.jpg",
-   "at": "2026-12-11T16:56:19+00:00"
-  },
   "d0522572513ba1c8cf5d": {
    "ok": true,
    "why": "Glass facade of the SEC headquarters, per file title, with ornate lamp posts in front.",
@@ -8999,6 +8987,18 @@
    "why": "Bank of Korea building with its name sign clearly visible, the institution's own premises.",
    "file": "Bank of Korea Changwon.jpg",
    "at": "2026-12-23T09:42:12+00:00"
+  },
+  "5f4e061a741c059d336a": {
+   "ok": true,
+   "why": "The American Red Cross National Headquarters building, with red cross emblem on its facade, seen from the street.",
+   "file": "American Red Cross National Headquarters.JPG",
+   "at": "2026-12-23T10:51:27+00:00"
+  },
+  "e97ef92dda3449711811": {
+   "ok": true,
+   "why": "Yellow penguin-crossing street sign bearing the Oracle name, at Oracle's own campus.",
+   "file": "Drive carefully, penguins ahead (4113269859).jpg",
+   "at": "2026-12-23T10:51:47+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 37,
+   "calls": 39,
    "refused": 12,
    "error": 0
   }
