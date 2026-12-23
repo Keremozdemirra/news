@@ -153,6 +153,13 @@
    "url": "https://t.me/boardread/320",
    "at": "2026-12-23T09:13:13+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5dcpyterr2h",
+   "url": "https://bsky.app/profile/boardread.news/post/3n5dcpyterr2h",
+   "at": "2026-12-23T10:01:16+00:00",
+   "format": "image",
+   "alt": "Coles adds A$360 million in revenue"
   }
  }
 }
