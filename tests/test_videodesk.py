@@ -44,6 +44,13 @@ class Scan(unittest.TestCase):
             self.assertEqual(found, [])
             self.assertIn(word, log[0][1])
 
+    def test_a_video_below_the_news_floor_is_refused_before_its_file_is_opened(self):
+        log = []
+        with mock.patch.dict(V.SOURCES, {"bluesky": lambda n, s, l: iter([vid(title="A quiet walk by the lake")])}, clear=True), \
+                mock.patch.object(V, "file_problems", side_effect=AssertionError("the file was opened")):
+            self.assertEqual(V.scan(NOW, 24, log, posts=[], overlay=False), [])
+        self.assertIn("below the news floor", log[0][1])
+
     def test_a_post_older_than_the_window_is_refused(self):
         found, log = run_scan([vid(hours_ago=30)])
         self.assertEqual(found, [])
