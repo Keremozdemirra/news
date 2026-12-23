@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-23-1343-1",
+ "batch": "2026-12-23-1343",
+ "n": 1,
+ "created": "2026-12-23T13:43:52+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US personal income rises $94.3 billion in November\n\nIncome rose 0.3% on the month, and spending rose $89.2 billion, or 0.4% on the month, the US Bureau of Economic Analysis said. Personal outlays rose $96.0 billion in November, and personal saving was $1.04 trillion.\n\nReported by US Bureau of Economic Analysis.\nFull article and sources: boardread.news/s/2026-12-23-1343-1\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+ ],
+ "links": [
+  "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+  "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+ ],
+ "headlines": [
+  "US personal income rises $94.3 billion in November"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.768,
+ "figure": "0.3%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Income rose 0.3% on the month, and spending rose $89.2 billion, or 0.4% on the month, the US Bureau of Economic Analysis said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Disposable personal income, which is personal income less personal current taxes, rose $85.6 billion, or 0.3% on the month, the bureau said. Personal outlays rose $96.0 billion in November, and personal saving was $1.04 trillion.",
+ "supported": "f42fc1e9ed97",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "US Bureau of Economic Analysis"
+ ],
+ "coverage": [
+  [
+   "US Bureau of Economic Analysis",
+   "2026-12-23T13:30:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 25,
+    "s": "$94.3 billion",
+    "quote": "Personal income increased $94.3 billion …",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 12,
+    "s": "0.3%",
+    "quote": "… 0.3 percent at a monthly rate …",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 49,
+    "s": "$89.2 billion",
+    "quote": "… increased $89.2 billion …",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 67,
+    "s": "0.4%",
+    "quote": "… 0.4 percent …",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 87,
+    "s": "$85.6 billion",
+    "quote": "… -personal income less personal current taxes-increased $85.6 billion …",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 105,
+    "s": "0.3%",
+    "quote": "… 0.3 percent at a monthly rate …",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 163,
+    "s": "$96.0 billion",
+    "quote": "… and personal current transfer payments-increased $96.0 billion in November.",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 214,
+    "s": "$1.04 trillion",
+    "quote": "Personal saving was $1.04 trillion …",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+  "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: headline: headline figure 94.3 billion contradicts the 85.6 billion and 89.2 billion and 96 billion and 1.04 trillion the dek and report state"
+ ]
+}

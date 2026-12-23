@@ -1,11 +1,5 @@
 {
  "cache": {
-  "e11d5b8df50752314080": {
-   "ok": true,
-   "why": "A single red gummy in an open palm, the very product the THC ban covers.",
-   "file": "Cannabis-infused gummies with CBD.jpg",
-   "at": "2026-12-11T18:09:33+00:00"
-  },
   "f7f8489a24e97953db32": {
    "ok": true,
    "why": "The National Bank of Ukraine's own building in Kyiv, with a crowd in the street.",
@@ -8999,6 +8993,12 @@
    "why": "Etihad Stadium interior at night with stands and roof, Manchester City's ground",
    "file": "Etihad Stadium (16459970108).jpg",
    "at": "2026-12-23T13:17:06+00:00"
+  },
+  "862b79f42f60dedbf692": {
+   "ok": true,
+   "why": "Aerial view of the European Commission's Sofia representation building, centred; Bulgaria is a named recipient.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-23T13:43:49+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 53,
+   "calls": 54,
    "refused": 13,
    "error": 0
   }
