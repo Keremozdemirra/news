@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T18:49:33+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T19:22:22+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,61 +1193,15 @@
    "checked": 5,
    "held": 3,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T09:03:44+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
-   "headline": "Aston Villa beat Chelsea with 10 men",
-   "claim": "C",
-   "text": "Alysson scores twice as 10-man Villa beat Chelsea",
-   "why": "Adds Alysson's two goals, which the headline doesn't say.",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T23:26:16+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
-   "headline": "Aston Villa beat Chelsea with 10 men",
-   "claim": "H",
-   "text": "Aston Villa beat Chelsea with 10 men",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T23:26:16+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "headline": "House votes 331-0 to tighten AI chip export controls",
-   "claim": "W",
-   "text": "Companies that sell AI chips face tracking requirements and closer congressional oversight of their exports.",
-   "why": "source says measures 'would' require tracking; copy states it as settled",
-   "verdict": "line dropped",
-   "at": "2026-12-22T00:00:21+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "headline": "House votes 331-0 to tighten AI chip export controls",
-   "claim": "S2",
-   "text": "The vote follows a scandal involving Nvidia.",
-   "why": "source says vote came amid scandal, not after",
-   "verdict": "line dropped",
-   "at": "2026-12-22T00:00:21+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
-   "headline": "Imperial Brands rejects fourth takeover bid from Altria and Japan Tobacco",
-   "claim": "W",
-   "text": "Imperial Brands shareholders see the board turn down a fourth offer while it stays open to a higher one.",
-   "why": "'higher' offer and shareholder view not in sources",
-   "verdict": "line dropped",
-   "at": "2026-12-22T00:00:21+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "headline": "House votes 331-0 to tighten AI chip export controls",
-   "claim": "H",
-   "text": "House votes 331-0 to tighten AI chip export controls",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T00:00:21+00:00"
-  },
   {
    "url": "http://www.africanews.com/2026/12/21/saddam-haftar-named-eastern-libyas-army-chief-replacing-his-father/",
    "headline": "Saddam Haftar to replace father as eastern Libya army chief, source says",
@@ -3753,6 +3701,57 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-23T08:36:41+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/malaysia-khaled-nordin-resigns-deputy-minister-6733856",
+   "headline": "Malaysia's defense minister Khaled Nordin says he will resign on Dec 24",
+   "claim": "S2",
+   "text": "The directive applies to UMNO ministers and deputy ministers in the unity government.",
+   "why": "Sources say 'his party'; UMNO never named as directive issuer",
+   "verdict": "line dropped",
+   "at": "2026-12-23T09:03:44+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
+   "headline": "Lab equipment makers add $270bn in value in 2026, FT analysis says",
+   "claim": "C",
+   "text": "Lab equipment makers add $270bn in 2026, FT says",
+   "why": "Drops 'analysis'; the $270bn is FT's own estimate",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T09:03:44+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/some-thais-went-voluntarily-fight-russia-foreign-minister-6733881",
+   "headline": "Thailand's foreign minister says some Thais went voluntarily to fight for Russia",
+   "claim": "H",
+   "text": "Thailand's foreign minister says some Thais went voluntarily to fight for Russia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T09:03:44+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil",
+   "headline": "European stocks rise for a fifth session as oil falls",
+   "claim": "H",
+   "text": "Travel and leisure shares led the gains as a drop in crude prices extended the rally.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T09:03:44+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
+   "headline": "Lab equipment makers add $270bn in value in 2026, FT analysis says",
+   "claim": "H",
+   "text": "Lab equipment makers add $270bn in value in 2026, FT analysis says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T09:03:44+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/akasa-air-ipo-news-jhunjhunwala-family-backed-airline-eyes-fleet-expansion-before-dalal-street-listing-check-timeline-11798011114945.html",
+   "headline": "Akasa Air in talks to buy more than 200 Boeing jets",
+   "claim": "H",
+   "text": "Akasa Air in talks to buy more than 200 Boeing jets",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T09:03:44+00:00"
   }
  ]
 }

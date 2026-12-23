@@ -3092,18 +3092,18 @@
    "alarms": []
   },
   "2026-12-23": {
-   "attempted": 136,
-   "rejected": 76,
-   "voice_rejected": 19,
-   "copied_cut": 59,
+   "attempted": 145,
+   "rejected": 83,
+   "voice_rejected": 21,
+   "copied_cut": 63,
    "rejected_by": {
-    "voice_tells": 19,
-    "other": 55,
+    "voice_tells": 21,
+    "other": 60,
     "fact_mismatch": 1,
     "headline_copy": 2
    },
    "models": {
-    "claude-sonnet-5-5": 136
+    "claude-sonnet-5-5": 145
    }
   }
  },
