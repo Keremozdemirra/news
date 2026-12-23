@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-23-0418-1",
+ "batch": "2026-12-23-0418",
+ "n": 1,
+ "created": "2026-12-23T04:19:01+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia's securities regulator suspends online services until Jan 4\n\nThe suspension runs until Jan 4 and is a precautionary measure to reduce the regulator's vulnerability to cyberattacks.\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-23-0418-1\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/australianz/australias-securities-regulator-to-suspend-online-services-until-jan-4"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/australias-securities-regulator-suspend-online-services-until-january-4-6733041",
+  "https://www.straitstimes.com/asia/australianz/australias-securities-regulator-to-suspend-online-services-until-jan-4"
+ ],
+ "headlines": [
+  "Australia's securities regulator suspends online services until Jan 4"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.544,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The suspension runs until Jan 4 and is a precautionary measure to reduce the regulator's vulnerability to cyberattacks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "eecdf783f496",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-23T01:23:36+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-23T03:30:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/australianz/australias-securities-regulator-to-suspend-online-services-until-jan-4",
+  "https://www.channelnewsasia.com/business/australias-securities-regulator-suspend-online-services-until-january-4-6733041"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T04:19:01+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

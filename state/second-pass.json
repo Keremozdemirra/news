@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T13:58:10+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T14:32:27+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T15:50:03+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,49 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T04:18:29+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T04:19:18+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
-   "headline": "Jersey get one-day international status",
-   "claim": "H",
-   "text": "Jersey get one-day international status",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T15:31:56+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
-   "headline": "Anthropic shares fall sharply Monday after a six-day rally",
-   "claim": "H",
-   "text": "Anthropic shares fall sharply Monday after a six-day rally",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T16:05:44+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/london-police-arrested-three-more-in-probe-into-digital-unit",
-   "headline": "City of London Police arrest three more in Police Digital Service probe",
-   "claim": "H",
-   "text": "City of London Police arrest three more in Police Digital Service probe",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T16:05:44+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html",
-   "headline": "PC Jeweller approves up to ₹750 crore for a new jewellery business",
-   "claim": "H",
-   "text": "PC Jeweller approves up to ₹750 crore for a new jewellery business",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T16:05:44+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
-   "headline": "Jersey gain one-day international status",
-   "claim": "H",
-   "text": "Jersey gain one-day international status",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T16:06:51+00:00"
-  },
   {
    "url": "https://www.skysports.com/football/live-blog/12040/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
    "headline": "Buurman signs new deal at Chelsea",
@@ -3753,6 +3713,49 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-23T03:10:30+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australias-securities-regulator-to-suspend-online-services-until-jan-4",
+   "headline": "Australia's securities regulator suspends online services until Jan 4",
+   "claim": "C",
+   "text": "Australia's securities regulator halts online services",
+   "why": "drops 'until Jan 4' end date",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T04:18:29+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/fukushima-nuclear-plant-decommissioning/",
+   "headline": "Japan aims to finalize revised Fukushima road map around next summer",
+   "claim": "C",
+   "text": "Japan aims to finalize Fukushima map around next summer",
+   "why": "drops 'revised', implying a new map",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T04:18:29+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/fukushima-nuclear-plant-decommissioning/",
+   "headline": "Japan aims to finalize revised Fukushima road map around next summer",
+   "claim": "H",
+   "text": "Japan aims to finalize revised Fukushima road map around next summer",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T04:18:29+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
+   "headline": "Thailand's first VC-backed startup goes public",
+   "claim": "H",
+   "text": "Thailand's first VC-backed startup goes public",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T04:18:29+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+   "headline": "Manchester United consider January move for Ivan Toney",
+   "claim": "H",
+   "text": "United are weighing the England forward among several strikers as they decide how to add firepower to their squad this winter.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T04:19:18+00:00"
   }
  ]
 }
