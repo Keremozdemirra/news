@@ -136,6 +136,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           PHOTO_EYE: "1"
+          PYTHONUNBUFFERED: "1"  # each line of the log carries its own time
           SHORTS_FOOTAGE_FIRST: "1"  # shorts.event_clip searches for the story's own footage (network) only here
           VIDEODESK_CACHE: ${{ runner.temp }}/videodesk-picks.json  # one desk scan per job, shared by the Short and Reel steps
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -168,6 +169,7 @@ jobs:
           PHOTO_EYE: "1"
           # the video desk's clip of the story plays in the Reel too (14 Dec 2026: the 06:14 Reel of the Von der Leyen-Xi meeting went out
           # on photos while the desk held that meeting's own EU footage, because the switch was set on the Short step alone)
+          PYTHONUNBUFFERED: "1"  # each line of the log carries its own time
           SHORTS_FOOTAGE_FIRST: "1"
           VIDEODESK_CACHE: ${{ runner.temp }}/videodesk-picks.json
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

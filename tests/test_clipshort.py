@@ -252,6 +252,19 @@ def ff(*args):
     subprocess.run(["ffmpeg", "-v", "error", "-y", *args], check=True, capture_output=True, timeout=120)
 
 
+class CaptionPages(unittest.TestCase):
+    def test_every_word_gets_its_own_picture_from_a_few_pages(self):
+        said = [(None, [(f"w{k}", k, k + 1)], 0) for k in range(C.SHEET + 5)]
+        shots, cuts = [], []
+        with mock.patch.object(C.N.CV, "shoot_layer", lambda html, png, w, h: shots.append((html, h))), \
+                mock.patch.object(C.N, "run", lambda cmd, **k: cuts.append(cmd)):
+            C.caption_pictures(Path("/d"), said)
+        self.assertEqual(sorted(h for _, h in shots), [5 * C.N.CAP_BAND, C.SHEET * C.N.CAP_BAND])
+        self.assertEqual(sorted(c[c.index("-start_number") + 1] for c in cuts), ["0", str(C.SHEET)])
+        # the shared page style is one screen tall and hides the rest: the captions below it were cut out empty
+        self.assertTrue(all("html,body{height:auto;overflow:visible}" in html for html, _ in shots))
+
+
 @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "needs ffmpeg")
 class Gate(unittest.TestCase):
     """A clip beat may run past MAX_HOLD while it moves; it may not stand still, and its sound must be there."""
