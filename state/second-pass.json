@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T17:02:43+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T17:03:07+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T17:38:10+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T06:44:05+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T06:44:30+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
-   "headline": "Imperial Brands rejects £29 billion bid from Altria and Japan Tobacco",
-   "claim": "W",
-   "text": "Imperial Brands shareholders do not get the offer, with the board holding out for a price that reflects the group's value.",
-   "why": "Shareholder outcome and 'holding out' stance are not stated in sources",
-   "verdict": "line dropped",
-   "at": "2026-12-21T18:53:52+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
-   "headline": "Imperial Brands rejects £29 billion bid from Altria and Japan Tobacco",
-   "claim": "H",
-   "text": "Imperial Brands rejects £29 billion bid from Altria and Japan Tobacco",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T18:53:52+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/",
-   "headline": "Togo opposition calls nationwide protests from January 13",
-   "claim": "S1",
-   "text": "Bolloré denies the charges.",
-   "why": "source does not say Bolloré denies the charges",
-   "verdict": "line dropped",
-   "at": "2026-12-21T19:28:06+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/",
-   "headline": "Togo opposition calls nationwide protests from January 13",
-   "claim": "S2",
-   "text": "Fabre has questioned Gnassingbé's role in the affair.",
-   "why": "source never names Fabre or says he questioned the role",
-   "verdict": "line dropped",
-   "at": "2026-12-21T19:28:06+00:00"
-  },
   {
    "url": "http://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/",
    "headline": "Togo opposition calls nationwide protests from January 13",
@@ -3758,6 +3723,40 @@
    "text": "India's local-currency corporate bond sales head for a December-quarter record",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-23T06:15:43+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/china-ai-toys-safety-concerns-6733521",
+   "headline": "China's AI toy market totals nearly 25 billion yuan ($3.7 billion) for 2024",
+   "claim": "C",
+   "text": "China's AI toy market totals nearly 25 billion yuan",
+   "why": "drops 'for 2024' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T06:44:05+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html",
+   "headline": "U.S. court finds FBI violated rules on domestic surveillance program",
+   "claim": "H",
+   "text": "U.S. court finds FBI violated rules on domestic surveillance program",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T06:44:05+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/china-ai-toys-safety-concerns-6733521",
+   "headline": "China's AI toy market totals nearly 25 billion yuan ($3.7 billion) for 2024",
+   "claim": "H",
+   "text": "The Straits Times says online sales of AI toys in the first half of 2026 jumped 184% over the same stretch a year before.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T06:44:05+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43?syn-25a6b1a6=1",
+   "headline": "Judge tells employment tribunal litigants to have AI keep it brief",
+   "claim": "H",
+   "text": "Judge tells employment tribunal litigants to have AI keep it brief",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T06:44:05+00:00"
   }
  ]
 }

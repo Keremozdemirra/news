@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-23-0644-2",
+ "batch": "2026-12-23-0644",
+ "n": 2,
+ "created": "2026-12-23T06:44:27+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mexico seeks Taiwan's help on declaring AI server shipments, sources say\n\nMexico wants the value of AI chip and server shipments excluded from its trade surplus with the U.S., people familiar say. Soaring demand for servers that power AI data centers has worsened the trade imbalance between Mexico and the U.S. Mexico took the proposal to Taiwanese officials and manufacturers, Bloomberg reported, citing people familiar with the matter.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-23-0644-2\n\nSend this on if you make or ship servers.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/23/world/politics/mexico-taiwan-servers-us-trade/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-22/mexico-aims-to-keep-taiwan-servers-from-inflating-its-us-trade-surplus",
+  "https://www.japantimes.co.jp/news/2026/12/23/world/politics/mexico-taiwan-servers-us-trade/"
+ ],
+ "headlines": [
+  "Mexico seeks Taiwan's help on declaring AI server shipments, sources say"
+ ],
+ "cover": "Mexico seeks Taiwan's help on AI servers, sources say",
+ "share_for": "if you make or ship servers",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.092,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "server data center",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Mexico wants the value of AI chip and server shipments excluded from its trade surplus with the U.S., people familiar say.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Soaring demand for servers that power AI data centers has worsened the trade imbalance between Mexico and the U.S. Mexico took the proposal to Taiwanese officials and manufacturers, Bloomberg reported, citing people familiar with the matter.",
+ "supported": "9168c40a025e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-22T18:18:09+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-23T06:13:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/23/world/politics/mexico-taiwan-servers-us-trade/",
+  "https://www.bloomberg.com/news/articles/2026-12-22/mexico-aims-to-keep-taiwan-servers-from-inflating-its-us-trade-surplus"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T06:44:27+00:00",
+ "story": ""
+}
