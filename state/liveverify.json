@@ -3692,12 +3692,12 @@
   "2026-12-23-0500-1|telegram|319": {
    "post": "2026-12-23-0500-1",
    "platform": "telegram",
-   "at": "2026-12-23T08:05:45+00:00",
+   "at": "2026-12-23T08:36:06+00:00",
    "sent": "2026-12-23T07:01:24+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "telegram video thumbnail: only 256 px wide: a thumbnail, not the media"
   },
   "2026-12-23-0500-1|og|2026-12-23-0500-1": {
@@ -3750,15 +3750,6 @@
  "open": {},
  "actions": [],
  "runs": [
-  {
-   "at": "2026-12-22T23:35:45+00:00",
-   "looked": 3,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 3,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-22T23:38:29+00:00",
    "looked": 3,
@@ -3929,8 +3920,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-23T08:36:06+00:00",
+   "looked": 1,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 1,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-23T08:05:45+00:00"
+ "last_run": "2026-12-23T08:36:06+00:00"
 }
