@@ -1,17 +1,5 @@
 {
  "cache": {
-  "b56d34ced2b4f943f720": {
-   "ok": true,
-   "why": "Amazon Robotics drive unit robot, branded Amazon, the company's own product.",
-   "file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
-   "at": "2026-12-11T15:05:02+00:00"
-  },
-  "0ff80d24ab6bc96e247a": {
-   "ok": true,
-   "why": "Aerial view of the Pentagon building, the institution named in the story.",
-   "file": "Aerial photograph of the Pentagon.jpg",
-   "at": "2026-12-11T16:17:44+00:00"
-  },
   "60f7ae2f0fbc8f54b95b": {
    "ok": false,
    "why": "New York Stock Exchange street scene, a US market, on a story about Europe and Asia; pedestrian prominent.",
@@ -8999,6 +8987,18 @@
    "why": "Night apron scene with KLM and Ryanair/Buzz 737s; neither is Akasa Air, and the image is dark and cluttered.",
    "file": "SP-RKW, Boeing 737-800 of Ryanair Sun.jpg",
    "at": "2026-12-23T08:31:02+00:00"
+  },
+  "305d30f5a339327fcbf3": {
+   "ok": true,
+   "why": "Berlaymont building in Brussels, the European Commission's own headquarters, with an EU banner.",
+   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+   "at": "2026-12-23T08:37:17+00:00"
+  },
+  "b3817ae253a4ed22ff8e": {
+   "ok": true,
+   "why": "Bank of England's own building facade in London, dusk, clearly visible",
+   "file": "Bank of England (24350138772).jpg",
+   "at": "2026-12-23T08:37:45+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 32,
+   "calls": 34,
    "refused": 12,
    "error": 0
   }
