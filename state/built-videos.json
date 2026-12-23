@@ -1,80 +1,4 @@
 {
- "2026-12-20-0352-1": {
-  "file": "2026-12-20-0602-trial-2026-12-20-0352-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-20T06:06:54+00:00",
-  "design": "d-6a746761f7",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 21.39,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 4.63,
-    "parts": {
-     "importance": 1.97,
-     "people": 1.0,
-     "complexity": 0.66,
-     "audience": 2.0,
-     "pictures": -1.0
-    },
-    "threshold": 5.5,
-    "left": 12,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     2.26,
-     0
-    ],
-    [
-     2.26,
-     4.74,
-     1
-    ],
-    [
-     4.74,
-     9.09,
-     4
-    ],
-    [
-     9.09,
-     13.68,
-     1
-    ],
-    [
-     13.68,
-     18.03,
-     5
-    ],
-    [
-     18.03,
-     21.39,
-     0
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
-    "card:It says national security concerns drove the decision to bring him back",
-    "photo:pic1.jpg",
-    "card:Questions about Trump's own role in it are still unanswered",
-    "photo:pic0.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
  "2026-12-20-0708-1": {
   "file": "2026-12-20-0924-trial-2026-12-20-0708-1/reel.mp4",
   "lane": "trial",
@@ -1896,6 +1820,50 @@
      "file": "",
      "kind": "card",
      "solo": true,
+     "group": false
+    }
+   ]
+  }
+ },
+ "2026-12-23-0500-2": {
+  "file": "2026-12-23-0924-short-2026-12-23-0500-2/short.mp4",
+  "lane": "short",
+  "at": "2026-12-23T09:24:19+00:00",
+  "design": "d-11df8b9918",
+  "info": {
+   "structure": "story",
+   "layout": "clipshort",
+   "seconds": 22.6,
+   "narrated": false,
+   "credits": [
+    "Video: The White House, public domain, via Wikimedia Commons"
+   ],
+   "credit": "Video: The White House, public domain, via Wikimedia Commons",
+   "beats": [
+    [
+     0.0,
+     22.6,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "clip:whitehouse-205272835"
+   ],
+   "silent_build": false,
+   "footage_seconds": 22.6,
+   "footage": "whitehouse-205272835",
+   "clip_audio": true,
+   "window": [
+    440.1,
+    462.7
+   ],
+   "transcript": "We pay Israel for many years a lot of money, and I discussed it with Bibi, and we discussed it with the Prime Minister. And they don't expect to get that money anymore. And they don't need it anymore. It's a very successful country, so they won't need money from the United States anymore. And they don't expect it.",
+   "label": "Donald Trump · 22 Dec 2026",
+   "files": [
+    {
+     "file": "whitehouse-205272835",
+     "kind": "footage",
+     "solo": false,
      "group": false
     }
    ]

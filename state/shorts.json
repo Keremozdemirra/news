@@ -1232,6 +1232,23 @@
    "video_id": "HoKqtlq-HWI",
    "url": "https://youtube.com/shorts/HoKqtlq-HWI",
    "playlist": "PLCO6tzgGjbOw"
+  },
+  "2026-12-23-0500-2": {
+   "at": "2026-12-23T09:24:16+00:00",
+   "headline": "Trump says Israel no longer expects or needs money from the US",
+   "structure": "story",
+   "layout": "clipshort",
+   "footage": "whitehouse-205272835",
+   "footage_seconds": 22.6,
+   "claim": "",
+   "claim_words": 0,
+   "title": "Trump says Israel no longer expects or needs money from the US",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-23-0924-short-2026-12-23-0500-2",
+   "video_id": "y3E9ZHzD-1A",
+   "url": "https://youtube.com/shorts/y3E9ZHzD-1A",
+   "playlist": "PLNfVkKg_xFYE"
   }
  },
  "build_date": "2026-11-28",
