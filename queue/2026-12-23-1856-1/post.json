@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-23-1856-1",
+ "batch": "2026-12-23-1856",
+ "n": 1,
+ "created": "2026-12-23T18:57:18+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Jake Paul (53116882732).jpg",
+   "credit": "Photo: Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "file": "Jake Paul (53116882732).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jake_Paul_%2853116882732%29.jpg",
+    "title": "Jake Paul (53116882732)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Security separates Jake Paul and Cedric Doumbe at Dubai weigh-in\n\nJake Paul · Sport\n\nDoumbe rushed at Paul and the two shoved each other before their Christmas Eve cruiserweight fight in Dubai. The scuffle happened at the ceremonial weigh-ins ahead of a Christmas Eve fight.\n\nReported by BBC Sport; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-23-1856-1\n\nSend this on if you follow boxing.\n\n#jakepaul #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/boxing/news/12040/13627104/jake-paul-shoves-cedric-doumbe-as-security-separate-them-in-weigh-in-scuffle-dont-be-scared-kid"
+ ],
+ "headlines": [
+  "Security separates Jake Paul and Cedric Doumbe at Dubai weigh-in"
+ ],
+ "cover": "Security separates Paul and Doumbe at Dubai weigh-in",
+ "share_for": "if you follow boxing",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Jake Paul (53116882732).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Jake Paul (53116882732).jpg",
+ "score": 8.013,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Jake Paul",
+ "person_role": "American boxer and YouTuber",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Doumbe rushed at Paul and the two shoved each other before their Christmas Eve cruiserweight fight in Dubai.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The scuffle happened at the ceremonial weigh-ins ahead of a Christmas Eve fight.",
+ "supported": "8ae1a0511f0c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-23T15:16:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-23T17:53:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/boxing/news/12040/13627104/jake-paul-shoves-cedric-doumbe-as-security-separate-them-in-weigh-in-scuffle-dont-be-scared-kid"
+ ],
+ "credit": "Photo: Erik Drost, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Jake Paul (53116882732).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Erik Drost",
+  "licence": "CC BY 2.0",
+  "file": "Jake Paul (53116882732).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jake_Paul_%2853116882732%29.jpg",
+  "title": "Jake Paul (53116882732)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-23T18:57:18+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

@@ -1,41 +1,5 @@
 {
  "cache": {
-  "33cf716f850660e19593": {
-   "ok": true,
-   "why": "Ryanair Boeing 737 MAX in livery landing, the company's own aircraft, clearly visible.",
-   "file": "RYANAIR BOEING 737-8 MAX EI-HGV (52944430527).jpg",
-   "at": "2026-12-11T19:55:36+00:00"
-  },
-  "a0c652f9a83aa07f7eb0": {
-   "ok": true,
-   "why": "Maryland State House dome lit at night, the state government's own building, clearly visible.",
-   "file": "Maryland State House (53257932725).jpg",
-   "at": "2026-12-11T20:29:57+00:00"
-  },
-  "ff44ec5215bc01b03649": {
-   "ok": true,
-   "why": "Office building with a large Deloitte sign on top, the company's own premises.",
-   "file": "Deloitte Building, Budapest.jpg",
-   "at": "2026-12-11T20:30:20+00:00"
-  },
-  "59a6b1efb998a33cb272": {
-   "ok": true,
-   "why": "Portrait of a smiling uniformed man, file titled as Gadi Eizenkot, the named subject.",
-   "file": "Gadi Eizenkot (2016).jpg",
-   "at": "2026-12-11T20:30:32+00:00"
-  },
-  "f07c48b87a64098a19c0": {
-   "ok": true,
-   "why": "Manchester City's home ground, the Etihad Stadium, packed with fans during a match",
-   "file": "Etihad Stadium.jpg",
-   "at": "2026-12-11T20:31:03+00:00"
-  },
-  "be994c791f2728d405c3": {
-   "ok": true,
-   "why": "United Nations Secretariat Building in New York, the institution's own headquarters, with flags in front.",
-   "file": "United Nations headquarters 3.jpg",
-   "at": "2026-12-11T21:04:20+00:00"
-  },
   "c72286d708e0e6a774df": {
    "ok": true,
    "why": "U.S. Capitol building, home of the House and Senate, clear daytime view",
@@ -8999,6 +8963,42 @@
    "why": "Empty blue seats in Manchester City's Etihad Stadium, with club name visible on the stand.",
    "file": "Etihad Stadium (16459969588).jpg",
    "at": "2026-12-23T18:23:35+00:00"
+  },
+  "359e648a99a759901bc8": {
+   "ok": false,
+   "why": "Scenic view of Saint Sophia Cathedral in Kyiv; generic stand-in, not showing attack or strikes.",
+   "file": "Kyiv (234807751).jpeg",
+   "at": "2026-12-23T18:54:16+00:00"
+  },
+  "4dec3bebfe5ca694b0a4": {
+   "ok": false,
+   "why": "Abandoned former data center building in Lelystad; generic stand-in unrelated to Palo Alto Networks or Terra Security.",
+   "file": "Former data center in Lelystad, 2026-12-21, 3.jpeg",
+   "at": "2026-12-23T18:54:40+00:00"
+  },
+  "7bd74fae4292ed385e68": {
+   "ok": false,
+   "why": "Abandoned former data center building in Lelystad; generic stand-in unrelated to Palo Alto Networks or Terra Security.",
+   "file": "Former data center in Lelystad, 2026-12-21, 2.jpeg",
+   "at": "2026-12-23T18:54:46+00:00"
+  },
+  "ad243b86f941b19d9a99": {
+   "ok": false,
+   "why": "Abandoned former data center building in Lelystad; generic stand-in unrelated to Palo Alto Networks or Terra Security.",
+   "file": "Former data center in Lelystad, 2026-12-21, 4.jpeg",
+   "at": "2026-12-23T18:54:52+00:00"
+  },
+  "7ef9100f94ac06dea04b": {
+   "ok": true,
+   "why": "Official portrait of President Trump, named in the story, a clear, well-lit headshot.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-23T18:55:08+00:00"
+  },
+  "89b859f77f64fbf386bf": {
+   "ok": true,
+   "why": "Portrait of a bearded man in a pinstripe jersey, file title identifies Jake Paul, the story's subject.",
+   "file": "Jake Paul (53116882732).jpg",
+   "at": "2026-12-23T18:56:48+00:00"
   }
  },
  "days": {
@@ -9068,8 +9068,8 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 72,
-   "refused": 21,
+   "calls": 78,
+   "refused": 25,
    "error": 0
   }
  }
