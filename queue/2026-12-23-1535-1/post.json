@@ -113,5 +113,29 @@
  },
  "status": "web",
  "published": "2026-12-23T15:35:48+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "18166789180441974",
+   "url": "https://www.threads.com/@boardread/post/DhS-QF2FQYO",
+   "at": "2026-12-23T15:42:15+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18142007308647549"
+   }
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5dvrvaeqo2h",
+   "url": "https://bsky.app/profile/boardread.news/post/3n5dvrvaeqo2h",
+   "at": "2026-12-23T15:42:20+00:00",
+   "format": "image",
+   "alt": "Retail traders buy Xerox and Kodak shares"
+  },
+  "telegram": {
+   "id": "322",
+   "url": "https://t.me/boardread/322",
+   "at": "2026-12-23T15:42:26+00:00",
+   "format": "photo"
+  }
+ }
 }
