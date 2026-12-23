@@ -1,17 +1,5 @@
 {
  "cache": {
-  "8c44aa2c45f4d3eabc94": {
-   "ok": true,
-   "why": "Smiling man in olive blazer at SXSW 2022; file title identifies him as Magic Johnson, the story's subject.",
-   "file": "Magic Johnson at SXSW 2022 (51958828669) (cropped).jpg",
-   "at": "2026-12-11T22:17:00+00:00"
-  },
-  "1202ebf86d2256a8354f": {
-   "ok": true,
-   "why": "Exterior of T-Mobile Arena in Las Vegas, the named venue in the story",
-   "file": "T-Mobile Arena, Las Vegas (34836465501).jpg",
-   "at": "2026-12-11T22:17:08+00:00"
-  },
   "3a02cb20f1744647b04c": {
    "ok": false,
    "why": "Architectural rendering of a neoclassical building, not a photo; shows no clear White House link.",
@@ -8999,6 +8987,18 @@
    "why": "Aerial view of Lincoln Financial Field, the Eagles' home stadium named in the story.",
    "file": "Lincoln Financial Field (Aerial view).jpg",
    "at": "2026-12-23T22:25:52+00:00"
+  },
+  "728ad237f9a91b2bd7ab": {
+   "ok": false,
+   "why": "Wide aerial view of Manhattan dominated by Central Park; UN HQ is barely visible.",
+   "file": "ISS043-E-241995 - View of New York City - Midtown Manhattan - United Nations Headquarters - Roosevelt Island - Central Park (The MET, Jacqueline Kennedy Onassis Reservoir) - Harlem - Morningside Park (cropped).jpg",
+   "at": "2026-12-23T22:57:00+00:00"
+  },
+  "6e35bccf7767afda5179": {
+   "ok": true,
+   "why": "United Nations Headquarters in New York seen from the East River, the institution's own building.",
+   "file": "Boat passing United Nations Headquarters and surrounds, seen from the East River.jpg",
+   "at": "2026-12-23T22:57:05+00:00"
   }
  },
  "days": {
@@ -9068,8 +9068,8 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 93,
-   "refused": 30,
+   "calls": 95,
+   "refused": 31,
    "error": 0
   }
  }

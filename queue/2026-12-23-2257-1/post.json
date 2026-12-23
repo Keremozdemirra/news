@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-23-2257-1",
+ "batch": "2026-12-23-2257",
+ "n": 1,
+ "created": "2026-12-23T22:57:22+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Boat passing United Nations Headquarters and surrounds, seen from the East River.jpg",
+   "credit": "Photo: Jdforrester, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jdforrester",
+    "licence": "CC BY 4.0",
+    "file": "Boat passing United Nations Headquarters and surrounds, seen from the East River.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Boat_passing_United_Nations_Headquarters_and_surrounds%2C_seen_from_the_East_River.jpg",
+    "title": "Boat passing United Nations Headquarters and surrounds, seen from the East River",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UN names Guyanese diplomat Catherine Pollard caretaker secretary-general\n\nCatherine Pollard · Politics\n\nPollard takes over the post on January 1 after final approval from the United Nations on Wednesday. The Security Council remains split and is still working to agree on who will become the next UN chief.\n\nReported by Le Monde in English; Buenos Aires Times.\nFull article and sources: boardread.news/s/2026-12-23-2257-1\n\nSend this on if you work with the UN.\n\n#pollard #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/23/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader_6811510_4.html"
+ ],
+ "links": [
+  "https://www.batimes.com.ar/news/world/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader-after-deadlock.phtml",
+  "https://www.lemonde.fr/en/international/article/2026/12/23/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader_6811510_4.html"
+ ],
+ "headlines": [
+  "UN names Guyanese diplomat Catherine Pollard caretaker secretary-general"
+ ],
+ "cover": "UN names Catherine Pollard caretaker secretary-general",
+ "share_for": "if you work with the UN",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Boat passing United Nations Headquarters and surrounds, seen from the East River.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Boat passing United Nations Headquarters and surrounds, seen from the East River.jpg",
+ "score": 8.095,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Catherine Pollard",
+ "person_role": "Guyanese diplomat, senior United Nations official",
+ "image_query": "United Nations headquarters",
+ "orgs": [
+  "United Nations",
+  "Security Council"
+ ],
+ "venue": "United Nations Headquarters",
+ "logo_names": [],
+ "dek": "Pollard takes over the post on January 1 after final approval from the United Nations on Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Security Council remains split and is still working to agree on who will become the next UN chief.",
+ "supported": "c9e081581f06",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "Buenos Aires Times"
+ ],
+ "coverage": [
+  [
+   "Buenos Aires Times",
+   "2026-12-23T22:10:46+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-23T22:28:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/23/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader_6811510_4.html",
+  "https://www.batimes.com.ar/news/world/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader-after-deadlock.phtml"
+ ],
+ "credit": "Photo: Jdforrester, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Boat passing United Nations Headquarters and surrounds, seen from the East River.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jdforrester",
+  "licence": "CC BY 4.0",
+  "file": "Boat passing United Nations Headquarters and surrounds, seen from the East River.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Boat_passing_United_Nations_Headquarters_and_surrounds%2C_seen_from_the_East_River.jpg",
+  "title": "Boat passing United Nations Headquarters and surrounds, seen from the East River",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-23T22:57:22+00:00",
+ "story": ""
+}

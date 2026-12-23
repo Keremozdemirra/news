@@ -1,27 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T22:47:17+00:00",
-   "url": "https://www.theglobeandmail.com/world/us-politics/article-us-house-passes-bill-for-stricter-ai-export-controls-nvidia-hearings/",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOTdJV1hXMXZSYWd6TFJ6SURHc2tXbldiakg5c2V0bGV0RExhdTNydklTMjd2ZlBVRjhsZ0hNaGlwSlEwcXZTRGpOQ3VqZm85bDJuQlZtNXVleTBDTXRqSVV4bC1GRVU2YlF1eFVDSVo0NkNOTzdvT29BS19EUTNDTzNmTU5DOWdaNTJKaUVZbm9nZS1kRkZ6RXB2c2FqSkxmTTEwS2lkUWxHdG9LUnJiRDdjbS1xZW85V1I4MUFLZl9MN1JCUjJ5ekZ3RQ?oc=5",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVVRVeFBsSUtvTXl0Z21lVmo0QzluOUM3N0lOQXhub2JKU2VpSlhoZldmbmlrTFhHWUM5TGJrc2R2NDNQZGJEdGZ0RFI2NldmRDdwcXc0SlhheVhDSTB4UllFb083ay1zaDZlR2ZZaldQakZCTzdzU0VzODVoRmpkSnJmR01yNjVWOXpzdEtPTVQyQkMxc1U5dC16VXNTTFZVRmx3T0Nzc3V0OXRLUExiNmpVZ1ZLSHFnYVlVblJjNFgyZnh0bktlSWhUSGg?oc=5",
-    "https://www.bloomberg.com/news/videos/2026-12-21/house-expects-to-pass-chip-export-control-bill-video",
-    "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
-    "https://www.theglobeandmail.com/world/us-politics/article-us-house-passes-bill-for-stricter-ai-export-controls-nvidia-hearings/"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-21T22:47:17+00:00",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
-   "urls": [
-    "https://www.cnbc.com/2026/12/21/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform.html",
-    "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-21T23:22:20+00:00",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "urls": [
@@ -169,8 +148,7 @@
     "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
     "https://www.thenationalnews.com/future/technology/2026/12/22/nvidia-stock-sp-rating-aa-/"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-22T22:52:54+00:00",
@@ -179,8 +157,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
     "https://www.theglobeandmail.com/business/article-sp-lowers-nvidias-credit-rating-over-management-oversight-failures/"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-22T22:52:54+00:00",
@@ -188,8 +165,7 @@
    "urls": [
     "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-22T23:32:22+00:00",
