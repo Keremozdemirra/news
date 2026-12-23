@@ -1,17 +1,5 @@
 {
  "cache": {
-  "227e2360ecf2b38a7306": {
-   "ok": false,
-   "why": "New York Stock Exchange facade with US flags; story is about Europe and Asia markets.",
-   "file": "New York Stock Exchange Facade 2015.jpg",
-   "at": "2026-12-11T16:18:07+00:00"
-  },
-  "d3e69ecdd0febadb9522": {
-   "ok": true,
-   "why": "Aerial view of data center rooftop cooling units, the subject of the cooling story.",
-   "file": "Data center roof.jpg",
-   "at": "2026-12-11T16:18:19+00:00"
-  },
   "cbaf95096063bca95e8c": {
    "ok": false,
    "why": "Georgian border checkpoint at Sarpi with road and vehicles; not the EU, generic stand-in.",
@@ -8999,6 +8987,18 @@
    "why": "Close-up of a man in glasses and suit speaking; file title identifies him as Mohamed Khaled Nordin, the story's subject.",
    "file": "Lawatan Rasmi Dato' Seri Mohamed Khaled Bin Nordin, Menteri Pendidikan Tinggi ke UNIMAS (cropped).jpg",
    "at": "2026-12-23T09:03:48+00:00"
+  },
+  "d3fa555b13a3fb577f2b": {
+   "ok": true,
+   "why": "The European Central Bank's own tower in Frankfurt, shown clearly from below.",
+   "file": "European Central Bank building, Frankfurt.jpg",
+   "at": "2026-12-23T09:41:59+00:00"
+  },
+  "e5f28ec55b85d44ad976": {
+   "ok": true,
+   "why": "Bank of Korea building with its name sign clearly visible, the institution's own premises.",
+   "file": "Bank of Korea Changwon.jpg",
+   "at": "2026-12-23T09:42:12+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 35,
+   "calls": 37,
    "refused": 12,
    "error": 0
   }

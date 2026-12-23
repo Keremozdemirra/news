@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-23-0943-2",
+ "batch": "2026-12-23-0943",
+ "n": 2,
+ "created": "2026-12-23T09:43:15+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bank of Korea Changwon.jpg",
+   "credit": "Photo: iTurtle, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "iTurtle",
+    "licence": "CC BY 3.0",
+    "file": "Bank of Korea Changwon.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Korea_Changwon.jpg",
+    "title": "Bank of Korea Changwon",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bank of Korea staff protest government plan to move HQ to Sejong\n\nBank of Korea · Economy\n\nHundreds of employees gathered outside the headquarters in central Seoul on Wednesday and cheered as Kang shouted, \"Is this what you call a report?\" The government is pushing for regional development.\n\nReported by The Korea Herald; Financial Times.\nFull article and sources: boardread.news/s/2026-12-23-0943-2\n\nSend this on if you deal with the Bank of Korea.\n\n#bankofkorea #centralbanks #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10978694"
+ ],
+ "links": [
+  "https://www.ft.com/content/14b9284d-d695-4181-9170-3ea171a21ad4?syn-25a6b1a6=1",
+  "https://www.koreaherald.com/article/10978694"
+ ],
+ "headlines": [
+  "Bank of Korea staff protest government plan to move HQ to Sejong"
+ ],
+ "share_for": "if you deal with the Bank of Korea",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "Bank of Korea Changwon.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bank of Korea Changwon.jpg",
+ "score": 8.17,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "South Korean labor union chief, Bank of Korea union",
+ "image_query": "Bank of Korea headquarters",
+ "orgs": [
+  "Bank of Korea"
+ ],
+ "venue": "Bank of Korea",
+ "logo_names": [
+  "Bank of Korea"
+ ],
+ "dek": "Hundreds of employees gathered outside the headquarters in central Seoul on Wednesday and cheered as Kang shouted, \"Is this what you call a report?\"",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Staff vowed an all-out fight after the government confirmed the plan. The government is pushing for regional development.",
+ "supported": "2ebf42583447",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-23T03:42:30+00:00"
+  ],
+  [
+   "The Korea Herald",
+   "2026-12-23T15:33:42+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.koreaherald.com/article/10978694",
+  "https://www.ft.com/content/14b9284d-d695-4181-9170-3ea171a21ad4?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: iTurtle, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Bank of Korea Changwon.jpg",
+ "logo_meta": [
+  {
+   "name": "Bank of Korea",
+   "file": "Bank of Korea Logo.svg",
+   "licence": "Public domain",
+   "creator": "Bank of Korea",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bank_of_Korea_Logo.svg",
+   "retrieved": "2026-12-23"
+  }
+ ],
+ "photo_meta": {
+  "creator": "iTurtle",
+  "licence": "CC BY 3.0",
+  "file": "Bank of Korea Changwon.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Korea_Changwon.jpg",
+  "title": "Bank of Korea Changwon",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-23T09:43:15+00:00",
+ "story": ""
+}

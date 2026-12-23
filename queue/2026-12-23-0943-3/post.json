@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-23-0943-3",
+ "batch": "2026-12-23-0943",
+ "n": 3,
+ "created": "2026-12-23T09:43:24+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thailand's Gen Z protests go quiet\n\nThe establishment wore down the movement with years of prosecutions that sidelined leaders and pushed some abroad. Social media was able to rally a generation, yet turning that energy into lasting political change has proved much harder.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-23-0943-3\n\nSend this on if you follow Thai politics.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/politics/thailand-gen-z-protest/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/features/2026-12-23/thailand-s-gen-z-led-a-protest-wave-then-the-streets-went-quiet",
+  "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/politics/thailand-gen-z-protest/"
+ ],
+ "headlines": [
+  "Thailand's Gen Z protests go quiet"
+ ],
+ "share_for": "if you follow Thai politics",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.086,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Democracy Monument Bangkok",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The establishment wore down the movement with years of prosecutions that sidelined leaders and pushed some abroad.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Social media was able to rally a generation, yet turning that energy into lasting political change has proved much harder.",
+ "supported": "6771022257e1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-23T00:00:29+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-23T09:06:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/politics/thailand-gen-z-protest/",
+  "https://www.bloomberg.com/news/features/2026-12-23/thailand-s-gen-z-led-a-protest-wave-then-the-streets-went-quiet"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T09:43:24+00:00",
+ "story": ""
+}

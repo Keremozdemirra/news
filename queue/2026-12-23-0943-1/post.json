@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-23-0943-1",
+ "batch": "2026-12-23-0943",
+ "n": 1,
+ "created": "2026-12-23T09:43:04+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Analysts say drought may force Indonesia to import rice\n\nIndonesia, the world's fourth-largest rice consumer, may need imports in 2027 as output falls and El Nino strengthens. A strengthening El Nino threatens cereal harvests across Asia.\n\nReported by CNA; The Straits Times; Bangkok Post.\nFull article and sources: boardread.news/s/2026-12-23-0943-1\n\nSend this on if you trade rice or track food inflation.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/indonesia-may-need-rice-imports-in-2027-drought-hits-production-6733906"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3377803/indonesia-may-need-rice-imports-in-2027-as-drought-hits-production",
+  "https://www.channelnewsasia.com/asia/indonesia-may-need-rice-imports-in-2027-drought-hits-production-6733906",
+  "https://www.straitstimes.com/asia/se-asia/indonesia-may-need-rice-imports-in-2027-as-drought-hits-production"
+ ],
+ "headlines": [
+  "Analysts say drought may force Indonesia to import rice"
+ ],
+ "share_for": "if you trade rice or track food inflation",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.903,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "rice paddy",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Indonesia, the world's fourth-largest rice consumer, may need imports in 2027 as output falls and El Nino strengthens.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A strengthening El Nino threatens cereal harvests across Asia. Tight supplies could keep rice prices elevated, fueling food inflation and straining household budgets.",
+ "supported": "86e30e8a3fd9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times",
+  "Bangkok Post"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-23T08:34:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-23T09:01:00+00:00"
+  ],
+  [
+   "Bangkok Post",
+   "2026-12-23T09:01:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/indonesia-may-need-rice-imports-in-2027-drought-hits-production-6733906",
+  "https://www.bangkokpost.com/business/general/3377803/indonesia-may-need-rice-imports-in-2027-as-drought-hits-production",
+  "https://www.straitstimes.com/asia/se-asia/indonesia-may-need-rice-imports-in-2027-as-drought-hits-production"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T09:43:04+00:00",
+ "story": ""
+}
