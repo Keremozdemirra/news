@@ -3573,7 +3573,7 @@
    "permalink": "https://www.instagram.com/reel/DhGtUs7RxLA/",
    "published": "2026-12-18T21:21:29+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-21T12:05:09+00:00"
+   "metrics_at": "2026-12-23T10:30:33+00:00"
   },
   {
    "id": "2026-12-19-0611-trial-2026-12-19-0015-1",
@@ -4284,7 +4284,7 @@
    "permalink": "https://www.instagram.com/reel/DhM23RXM5ql/",
    "published": "2026-12-21T06:40:45+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-21T09:08:49+00:00"
+   "metrics_at": "2026-12-23T10:30:33+00:00"
   },
   {
    "id": "2026-12-21-0905-trial-2026-12-21-0746-3",
@@ -4356,7 +4356,7 @@
    "permalink": "https://www.instagram.com/reel/DhNHzcjuPqF/",
    "published": "2026-12-21T09:08:49+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-21T12:05:09+00:00"
+   "metrics_at": "2026-12-23T10:30:33+00:00"
   },
   {
    "id": "2026-12-21-1202-trial-2026-12-21-1124-5",
@@ -5281,7 +5281,44 @@
    "mode": "normal",
    "media_id": "18057741617816586",
    "permalink": "https://www.instagram.com/reel/DhR8yS5TsKF/",
-   "published": "2026-12-23T06:08:48+00:00"
+   "published": "2026-12-23T06:08:48+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-23T10:30:33+00:00"
+  },
+  {
+   "id": "2026-12-23-1023-trial-2026-12-23-0500-2",
+   "post": "2026-12-23-0500-2",
+   "built": "2026-12-23T10:23:23+00:00",
+   "narrated": false,
+   "voice": "",
+   "voice_plan": null,
+   "caption": "Trump says Israel no longer expects or needs money from the US\n\nDonald Trump · Politics\n\nPresident Donald Trump said on Dec. 22, at a working visit with Israel's prime minister, that Israel does not expect that money. He called Israel \"a very successful country.\"\n\nEarlier on BoardRead: BoardRead's 22nd report on Donald Trump in seven days. On 23 Dec: Trump says he has no immediate plan on Iran after Eisenkot talks.\n\nReported by The White House.\nFull article and sources: boardread.news/s/2026-12-23-0500-2\nPhoto: Video: The White House, public domain, via Wikimedia Commons. Archive photo from before this event.\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 22.6,
+   "gate_info": {
+    "layout": "clipshort",
+    "seconds": 22.6,
+    "narrated": false,
+    "beats": [
+     [
+      0.0,
+      22.6,
+      0
+     ]
+    ],
+    "beat_keys": [
+     "clip:whitehouse-205272835"
+    ],
+    "silent_build": false,
+    "clip_audio": true
+   },
+   "footage": "whitehouse-205272835",
+   "footage_seconds": 22.6,
+   "attempted": "2026-12-23T10:30:33+00:00",
+   "trial_refused": "POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error",
+   "mode": "normal",
+   "media_id": "17922831882544296",
+   "permalink": "https://www.instagram.com/reel/DhSavtQBG7F/",
+   "published": "2026-12-23T10:30:33+00:00"
   }
  ],
  "set_aside": {
@@ -5324,7 +5361,7 @@
  "pending": null,
  "refused": {
   "at": "2026-12-08T20:14:02+00:00",
-  "last": "2026-12-16T06:14:50+00:00",
+  "last": "2026-12-23T10:30:33+00:00",
   "why": "POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"The Instagram account does not meet the trial reel follower requirement to create trial "
  },
  "ramp": {
@@ -5346,7 +5383,7 @@
  },
  "mode": "normal",
  "trial_probe": {
-  "last": "2026-12-16T06:14:50+00:00",
-  "next_at": "2026-12-23T06:14:50+00:00"
+  "last": "2026-12-23T10:30:33+00:00",
+  "next_at": "2026-12-30T10:30:33+00:00"
  }
 }
