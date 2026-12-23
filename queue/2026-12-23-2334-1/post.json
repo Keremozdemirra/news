@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-23-2334-1",
+ "batch": "2026-12-23-2334",
+ "n": 1,
+ "created": "2026-12-23T23:34:55+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Eagles place Saquon Barkley on IR, ending his season\n\nSaquon Barkley · Sport\n\nEagles running back Saquon Barkley is out for the rest of the year after an injury-plagued season. Multiple stingers derailed Barkley's season, which became one of the least productive of his career.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-23-2334-1\n\nSend this on if you follow the Eagles.\n\n#barkley #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/eagles-saquon-barkley-out-for-season-injury-2026/",
+  "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+ ],
+ "headlines": [
+  "Eagles place Saquon Barkley on IR, ending his season"
+ ],
+ "share_for": "if you follow the Eagles",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.048,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Saquon Barkley",
+ "person_role": "American NFL running back, Philadelphia Eagles",
+ "image_query": "Lincoln Financial Field",
+ "orgs": [],
+ "venue": "Lincoln Financial Field",
+ "logo_names": [],
+ "dek": "Eagles running back Saquon Barkley is out for the rest of the year after an injury-plagued season.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Multiple stingers derailed Barkley's season, which became one of the least productive of his career.",
+ "supported": "7f441a25a7fa",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-23T21:28:40+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-23T22:46:33+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
+  "https://www.cbssports.com/nfl/news/eagles-saquon-barkley-out-for-season-injury-2026/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T23:34:55+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Lincoln Financial Field (Aerial view).jpg",
+  "kind": "place",
+  "why": [
+   "photo 'Lincoln Financial Field (Aerial view).jpg' is not a news photo of the subject"
+  ],
+  "at": "2026-12-23T23:35:01+00:00"
+ },
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

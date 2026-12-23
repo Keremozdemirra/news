@@ -1,11 +1,5 @@
 {
  "cache": {
-  "3a02cb20f1744647b04c": {
-   "ok": false,
-   "why": "Architectural rendering of a neoclassical building, not a photo; shows no clear White House link.",
-   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
-   "at": "2026-12-11T22:49:39+00:00"
-  },
   "7667538d8b874e186ea0": {
    "ok": true,
    "why": "Marine One on the White House South Lawn, the named place in the story",
@@ -8999,6 +8993,12 @@
    "why": "United Nations Headquarters in New York seen from the East River, the institution's own building.",
    "file": "Boat passing United Nations Headquarters and surrounds, seen from the East River.jpg",
    "at": "2026-12-23T22:57:05+00:00"
+  },
+  "cc85e8c4d45b884c7fac": {
+   "ok": true,
+   "why": "Aerial view of Lincoln Financial Field, the Eagles' home stadium named in the story",
+   "file": "Lincoln Financial Field (Aerial view).jpg",
+   "at": "2026-12-23T23:34:42+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 95,
+   "calls": 96,
    "refused": 31,
    "error": 0
   }

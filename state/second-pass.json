@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T08:55:18+00:00",
-   "checked": 9,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T08:57:19+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T09:30:06+00:00",
    "checked": 7,
    "held": 6,
@@ -1199,35 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T23:33:16+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T23:34:32+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/asia/sri-lanka-tourism-crack-down-visa-overstays-cybercrime-6732106",
-   "headline": "Sri Lanka plans to crack down on visa overstays",
-   "claim": "H",
-   "text": "An official said Tuesday the move targets illegal tourism businesses, aiming to lift sector earnings and cut links to cybercrime.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T12:57:25+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-draft-rules-green-taxonomy-public-input-gas-powered-electricity/",
-   "headline": "Draft guidelines give three options for gas-fired electricity",
-   "claim": "H",
-   "text": "Draft guidelines give three options for gas-fired electricity",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T12:57:25+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-bombardier-cuts-2026-jet-delivery-revenue-guidance/",
-   "headline": "Bombardier cuts 2026 jet delivery, revenue guidance",
-   "claim": "H",
-   "text": "The lower outlook follows labour disruptions at the company, where Montreal-area workers ratified a five-year deal last week after rejecting two earlier offers.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T12:57:25+00:00"
-  },
   {
    "url": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186?syn-25a6b1a6=1",
    "headline": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
@@ -3744,6 +3718,32 @@
    "text": "Trump signs first farm bill since 2018, delaying SNAP cuts",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-23T22:25:13+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/fe807a48-1524-4a34-ac26-5714e8651567?syn-25a6b1a6=1",
+   "headline": "Nigerian appeal court upholds ruling voiding Atiku Abubakar's presidential bid",
+   "claim": "C",
+   "text": "Nigerian court upholds ruling voiding Atiku's bid",
+   "why": "drops 'appeal' and 'presidential' qualifiers from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T23:33:16+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/fe807a48-1524-4a34-ac26-5714e8651567?syn-25a6b1a6=1",
+   "headline": "Nigerian appeal court upholds ruling voiding Atiku Abubakar's presidential bid",
+   "claim": "H",
+   "text": "The court agreed Abubakar's party was improperly constituted, which leaves his campaign for the election in deeper disarray.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T23:33:16+00:00"
+  },
+  {
+   "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons",
+   "headline": "Manfred says MLB has lost money seven straight years",
+   "claim": "H",
+   "text": "Manfred says MLB has lost money seven straight years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T23:34:32+00:00"
   }
  ]
 }

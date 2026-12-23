@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-23-2333-1",
+ "batch": "2026-12-23-2333",
+ "n": 1,
+ "created": "2026-12-23T23:33:51+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SK Hynix plans $10 billion investment fund for AI and chips\n\nSK Hynix · Business\n\nThe fund of 13.4 trillion won is meant to let the South Korean chipmaker profit from long-term growth in the industry.\n\nReported by Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-23-2333-1\n\nSend this on if you follow chipmakers or AI investment.\n\n#skhynix #semiconductors #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdWxHMjgwNnhMWnQtSE9zdm5zS3BTalpoazRlVmxzX2hOYlVmcGttNThtY1NlT000b1RGV1RXcGFyMHNsTTBSbG5uTl9HQ252d2Q2dmRRd1F0N2JLMHl3LTRielRFLTIzb2ZVNHZIdC1MQVA1TW8wNUViRlBNdkQ3RjBqeWFLMktPVWVkNEZoYUE?oc=5",
+  "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+  "https://www.channelnewsasia.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-6735011"
+ ],
+ "headlines": [
+  "SK Hynix plans $10 billion investment fund for AI and chips"
+ ],
+ "cover": "SK Hynix plans $10 billion AI and chip fund",
+ "share_for": "if you follow chipmakers or AI investment",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.406,
+ "figure": "$10 billion",
+ "company": "SK Hynix",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "semiconductor wafer",
+ "orgs": [
+  "SK Hynix"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The fund of 13.4 trillion won is meant to let the South Korean chipmaker profit from long-term growth in the industry.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "1182d49c8101",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-23T22:48:48+00:00"
+  ],
+  [
+   "Yahoo Finance",
+   "2026-12-23T22:49:54+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-23T22:57:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 15,
+    "s": "$10 billion",
+    "quote": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 12,
+    "s": "13.4 trillion",
+    "quote": "SK Hynix Inc. plans to invest 13.4 trillion won …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+  "https://www.channelnewsasia.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-6735011"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T23:33:51+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
