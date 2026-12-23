@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T07:45:22+00:00",
-   "checked": 8,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T07:47:38+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T08:20:22+00:00",
    "checked": 8,
    "held": 6,
@@ -1199,36 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T22:25:13+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T22:25:41+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-   "headline": "Chip stocks fall after House passes chip export curbs",
-   "claim": "H",
-   "text": "The House voted 331-0 on Monday to tighten curbs on AI chip sales to China, and ASML warned it could hurt servicing of tools there.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T12:57:25+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-   "headline": "Xbox outage stops players from reaching most games",
-   "claim": "H",
-   "text": "Xbox said its account and profile service is down, which blocks social features, and it is working to restore access.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T12:57:25+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
-   "headline": "China tells US to stop disrupting its Latin America ties over visas",
-   "claim": "H",
-   "text": "Beijing objected after Washington revoked visas for nine people in Latin America over alleged ties to Chinese influence campaigns.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T12:57:25+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/asia/sri-lanka-tourism-crack-down-visa-overstays-cybercrime-6732106",
    "headline": "Sri Lanka plans to crack down on visa overstays",
@@ -3745,6 +3718,32 @@
    "why": "Sources never mention companies or trading; subject is added.",
    "verdict": "line dropped",
    "at": "2026-12-23T21:43:11+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "headline": "Trump signs first farm bill since 2018, delaying SNAP cuts",
+   "claim": "C",
+   "text": "Trump signs farm bill, delaying SNAP cuts",
+   "why": "drops 'first farm bill since 2018' qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T22:25:13+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261223/p30#a261223p30",
+   "headline": "Cloudflare says calls to its attack response team are up 3,000%",
+   "claim": "H",
+   "text": "Hackers are turning to autonomous AI tools for attacks, and Chinese open-weight models power many of them, letting novice criminals run several raids.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T22:25:13+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "headline": "Trump signs first farm bill since 2018, delaying SNAP cuts",
+   "claim": "H",
+   "text": "Trump signs first farm bill since 2018, delaying SNAP cuts",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T22:25:13+00:00"
   }
  ]
 }

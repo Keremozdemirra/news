@@ -1,17 +1,5 @@
 {
  "cache": {
-  "7cc553ec482336fa0219": {
-   "ok": false,
-   "why": "Old Senate Chamber interior in the Capitol, not the Supreme Court; a reader would not see the link.",
-   "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
-   "at": "2026-12-11T22:15:27+00:00"
-  },
-  "8be1565c0a71af447c89": {
-   "ok": true,
-   "why": "Supreme Court Building exterior under scaffolding with a crowd of demonstrators in front",
-   "file": "Flickr - USCapitol - Supreme Court Building.jpg",
-   "at": "2026-12-11T22:15:31+00:00"
-  },
   "8c44aa2c45f4d3eabc94": {
    "ok": true,
    "why": "Smiling man in olive blazer at SXSW 2022; file title identifies him as Magic Johnson, the story's subject.",
@@ -8999,6 +8987,18 @@
    "why": "Smiling man in navy suit wearing a medal; file title names Tiger Woods, the story's subject.",
    "file": "2025 Tiger Woods (cropped).jpg",
    "at": "2026-12-23T21:45:27+00:00"
+  },
+  "e10a97ba96d6c65e3051": {
+   "ok": true,
+   "why": "Office building with visible Cloudflare sign, the company's own Lisbon offices, shown clearly.",
+   "file": "Cloudflare and EY Office Complex – Modern Architecture in Alcântara, Lisbon (54708346011).jpg",
+   "at": "2026-12-23T22:25:20+00:00"
+  },
+  "ad9f3a7a45b133da59bb": {
+   "ok": true,
+   "why": "Aerial view of Lincoln Financial Field, the Eagles' home stadium named in the story.",
+   "file": "Lincoln Financial Field (Aerial view).jpg",
+   "at": "2026-12-23T22:25:52+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 91,
+   "calls": 93,
    "refused": 30,
    "error": 0
   }

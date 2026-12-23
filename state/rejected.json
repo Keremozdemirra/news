@@ -4,16 +4,6 @@
   "n": 1,
   "why": "dek: numbers not in source ['19'], headline: drops the source's hedge ('Miles better? The running data that could help P"
  },
- "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates": {
-  "at": "2026-12-22T21:48:55+00:00",
-  "n": 3,
-  "why": "repeats recent headline R14"
- },
- "https://www.espn.com/soccer/story/_/id/50851703/premier-league-refs-var-biased-win-arsenal-man-city": {
-  "at": "2026-12-22T22:20:40+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html": {
   "at": "2026-12-22T22:54:32+00:00",
   "n": 2,
@@ -303,5 +293,25 @@
   "at": "2026-12-23T21:43:39+00:00",
   "n": 2,
   "why": "repeats recent headline R14"
+ },
+ "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-23T22:25:23+00:00",
+  "n": 2,
+  "why": "repeats recent headline R80"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-23/should-trump-invade-cuba-s-limited-military-could-still-resist": {
+  "at": "2026-12-23T22:25:23+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.npr.org/2026/12/23/nx-s1-6085763/what-know-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop": {
+  "at": "2026-12-23T22:25:23+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/": {
+  "at": "2026-12-23T22:25:23+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
