@@ -121,6 +121,13 @@
    "url": "https://t.me/boardread/321",
    "at": "2026-12-23T10:01:19+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5djltkrao23",
+   "url": "https://bsky.app/profile/boardread.news/post/3n5djltkrao23",
+   "at": "2026-12-23T12:04:12+00:00",
+   "format": "image",
+   "alt": "Bank of Korea staff protest government plan to move HQ to Sejong"
   }
  }
 }
