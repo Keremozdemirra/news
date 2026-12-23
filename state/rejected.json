@@ -1,9 +1,4 @@
 {
- "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html": {
-  "at": "2026-12-22T18:43:33+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance": {
   "at": "2026-12-23T01:55:53+00:00",
   "n": 1,
@@ -298,5 +293,15 @@
   "at": "2026-12-23T18:21:33+00:00",
   "n": 4,
   "why": "repeats recent headline R34"
+ },
+ "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss": {
+  "at": "2026-12-23T19:31:04+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/": {
+  "at": "2026-12-23T19:32:58+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

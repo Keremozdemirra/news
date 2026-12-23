@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-23-1931-3",
+ "batch": "2026-12-23-1931",
+ "n": 3,
+ "created": "2026-12-23T19:31:44+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US new home sales fall to four-year low in November\n\nSales dropped in the Northeast, West and South, while the Midwest saw a rise. Higher mortgage rates dampened demand for new single-family homes.\n\nReported by Al Jazeera; Financial Times; CNBC.\nFull article and sources: boardread.news/s/2026-12-23-1931-3\n\nSend this on if you build or buy homes.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
+  "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html",
+  "https://www.ft.com/content/7524803d-93dc-415a-bceb-fb212f647abd?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "US new home sales fall to four-year low in November"
+ ],
+ "share_for": "if you build or buy homes",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.907,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "new home construction",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Sales dropped in the Northeast, West and South, while the Midwest saw a rise.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Higher mortgage rates dampened demand for new single-family homes. The drop is the latest sign that borrowing costs are weighing on the housing market.",
+ "supported": "7dd5a9f67774",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "Financial Times",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-23T17:53:36+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-23T18:42:14+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-23T18:53:07+00:00"
+  ]
+ ],
+ "consequence": "Builders selling new single-family homes see weaker buyer demand because of higher mortgage rates.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
+  "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html",
+  "https://www.ft.com/content/7524803d-93dc-415a-bceb-fb212f647abd?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T19:31:44+00:00",
+ "story": ""
+}

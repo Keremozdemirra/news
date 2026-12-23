@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-23-1931-1",
+ "batch": "2026-12-23-1931",
+ "n": 1,
+ "created": "2026-12-23T19:31:33+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "DAZN explores sale, merger or IPO, sources say\n\nDAZN · Business\n\nThe money-losing sports streamer, controlled by Len Blavatnik, is in commercial partnership talks with Disney, one source says.\n\nReported by Reuters; CNA; Mint.\nFull article and sources: boardread.news/s/2026-12-23-1931-1\n\nSend this on if you work in sports media or streaming.\n\n#dazn #ipo #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261223/p28#a261223p28"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/exclusive-sports-streamer-dazn-explores-sale-other-options-sources-say-6734756",
+  "https://www.livemint.com/companies/exclusivesports-streamer-dazn-explores-sale-other-options-sources-say-11798051334966.html",
+  "https://www.techmeme.com/261223/p28#a261223p28"
+ ],
+ "headlines": [
+  "DAZN explores sale, merger or IPO, sources say"
+ ],
+ "share_for": "if you work in sports media or streaming",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.412,
+ "figure": "£16B",
+ "company": "DAZN",
+ "ticker": null,
+ "person": "",
+ "person_role": "British-American billionaire, owner of DAZN",
+ "image_query": "",
+ "orgs": [
+  "DAZN",
+  "Disney"
+ ],
+ "venue": "",
+ "logo_names": [
+  "DAZN"
+ ],
+ "dek": "The money-losing sports streamer, controlled by Len Blavatnik, is in commercial partnership talks with Disney, one source says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "34e78feceb21",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "CNA",
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-23T18:28:15+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-23T18:42:14+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-23T18:55:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/exclusive-sports-streamer-dazn-explores-sale-other-options-sources-say-6734756",
+  "https://www.livemint.com/companies/exclusivesports-streamer-dazn-explores-sale-other-options-sources-say-11798051334966.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "DAZN",
+   "file": "DAZN Logo Master.svg",
+   "licence": "Public domain",
+   "creator": "DAZN Group",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DAZN_Logo_Master.svg",
+   "retrieved": "2026-12-23"
+  }
+ ],
+ "status": "held",
+ "story": "",
+ "web_reason": "copy check: no report under the dek",
+ "held": [
+  "figure states numbers the article does not: ['16']"
+ ]
+}

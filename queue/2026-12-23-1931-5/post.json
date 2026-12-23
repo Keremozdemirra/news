@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-23-1931-5",
+ "batch": "2026-12-23-1931",
+ "n": 5,
+ "created": "2026-12-23T19:32:03+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Egypt's poverty rate rises to 36.6% in 2023/2024, state statistics agency says\n\nThe rate was 33.5% in 2021/22, and the survey attributes the rise to high inflation. Egypt's state statistics agency released the figures on Monday, as reported by Reuters.\n\nReported by Africanews.\nFull article and sources: boardread.news/s/2026-12-23-1931-5\n\nSend this on if you do business in Egypt.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/23/egypts-poverty-rate-rises-to-366-driven-by-high-inflation-survey/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/23/egypts-poverty-rate-rises-to-366-driven-by-high-inflation-survey/"
+ ],
+ "headlines": [
+  "Egypt's poverty rate rises to 36.6% in 2023/2024, state statistics agency says"
+ ],
+ "share_for": "if you do business in Egypt",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.092,
+ "figure": "36.6%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The rate was 33.5% in 2021/22, and the survey attributes the rise to high inflation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Egypt's state statistics agency released the figures on Monday, as reported by Reuters.",
+ "supported": "1c3b214299ff",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews"
+ ],
+ "coverage": [
+  [
+   "Africanews",
+   "2026-12-23T18:09:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 30,
+    "s": "36.6%",
+    "quote": "Egypt's poverty rate rises to 36.6%, driven by high inflation: survey.",
+    "outlet": "Africanews",
+    "url": "http://www.africanews.com/2026/12/23/egypts-poverty-rate-rises-to-366-driven-by-high-inflation-survey/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/23/egypts-poverty-rate-rises-to-366-driven-by-high-inflation-survey/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T19:32:03+00:00",
+ "story": ""
+}

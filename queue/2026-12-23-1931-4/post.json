@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-23-1931-4",
+ "batch": "2026-12-23-1931",
+ "n": 4,
+ "created": "2026-12-23T19:31:55+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU and Israel agree roadmap to reset ties\n\nGadi Eisenkot · World\n\nThe European Commission welcomed concrete steps by Israeli Prime Minister Gadi Eisenkot on regional peace and settler violence. Le Monde reports that it ends years of tension under Eisenkot's predecessor, Benjamin Netanyahu.\n\nEarlier on BoardRead: BoardRead's 4th report on Gadi Eisenkot in seven days. On 22 Dec: Israel's Eisenkot to meet Trump in Florida for first time.\n\nReported by Le Monde in English; Financial Times.\nFull article and sources: boardread.news/s/2026-12-23-1931-4\n\nSend this on if you follow EU foreign policy or Israel's government.\n\n#eisenkot #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/23/eu-and-israel-set-roadmap-to-reset-ties-under-new-israeli-government_6811345_4.html"
+ ],
+ "links": [
+  "https://www.ft.com/content/564fb416-f3cd-4a58-bb9c-b5724c8bea23?syn-25a6b1a6=1",
+  "https://www.lemonde.fr/en/international/article/2026/12/23/eu-and-israel-set-roadmap-to-reset-ties-under-new-israeli-government_6811345_4.html"
+ ],
+ "headlines": [
+  "EU and Israel agree roadmap to reset ties"
+ ],
+ "share_for": "if you follow EU foreign policy or Israel's government",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.157,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Gadi Eisenkot",
+ "person_role": "Israeli prime minister, former military chief of staff",
+ "image_query": "",
+ "orgs": [
+  "European Commission",
+  "EU"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The European Commission welcomed concrete steps by Israeli Prime Minister Gadi Eisenkot on regional peace and settler violence.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The commission says the roadmap is meant to restore frayed ties after the change of government in Israel. Le Monde reports that it ends years of tension under Eisenkot's predecessor, Benjamin Netanyahu.",
+ "supported": "af9aceedf6b3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-23T13:18:56+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-23T19:22:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-22-1259-4/",
+  "ref": "2026-12-22-1259-4",
+  "text": "BoardRead's 4th report on Gadi Eisenkot in seven days. On 22 Dec: Israel's Eisenkot to meet Trump in Florida for first time."
+ },
+ "source_urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/23/eu-and-israel-set-roadmap-to-reset-ties-under-new-israeli-government_6811345_4.html",
+  "https://www.ft.com/content/564fb416-f3cd-4a58-bb9c-b5724c8bea23?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T19:31:55+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "The European Commission in Bulgaria (37850509161).jpg",
+  "kind": "place",
+  "why": [
+   "photo file names Bulgaria, which the story does not name"
+  ],
+  "at": "2026-12-23T19:31:59+00:00"
+ }
+}

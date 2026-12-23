@@ -1,11 +1,5 @@
 {
  "cache": {
-  "980968c7741b1cd74817": {
-   "ok": false,
-   "why": "Brazilian home interior with wooden cupboard and religious pictures; unrelated to the US Senate or Congress.",
-   "file": "Brazil Nordest House interior.jpg",
-   "at": "2026-12-11T21:21:56+00:00"
-  },
   "76bf2dff70c91fd2d834": {
    "ok": true,
    "why": "US Capitol building, east front with Senate wing and dome, the institution's own building",
@@ -8999,6 +8993,12 @@
    "why": "Building with a red TESLA sign on its facade, the company's own premises.",
    "file": "Tesla Visit 3 (9267529364).jpg",
    "at": "2026-12-23T19:06:45+00:00"
+  },
+  "2886ab13b256824bde94": {
+   "ok": true,
+   "why": "Aerial view of the European Commission's own representation building in Sofia, centred in frame.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-23T19:31:02+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 79,
+   "calls": 80,
    "refused": 25,
    "error": 0
   }

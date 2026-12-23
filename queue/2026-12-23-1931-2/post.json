@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-23-1931-2",
+ "batch": "2026-12-23-1931",
+ "n": 2,
+ "created": "2026-12-23T19:31:40+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Judge temporarily bars deportation of at least 4,400 Somali refugees\n\nJudge Myong J. Joun's order holds until the court can consider a legal challenge to the removals.\n\nReported by The Guardian; The New York Times.\nFull article and sources: boardread.news/s/2026-12-23-1931-2\n\nSend this on if you work with refugees or on immigration policy.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
+  "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest"
+ ],
+ "headlines": [
+  "Judge temporarily bars deportation of at least 4,400 Somali refugees"
+ ],
+ "share_for": "if you work with refugees or on immigration policy",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.631,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "American federal judge, District of Massachusetts",
+ "image_query": "federal courthouse",
+ "orgs": [
+  "State Department"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Judge Myong J. Joun's order holds until the court can consider a legal challenge to the removals.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "a65c4713ec89",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-23T18:50:52+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-23T19:13:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 47,
+    "s": "4,400",
+    "quote": "… Trump administration from removing at least 4,400 people until the court could …",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+  "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T19:31:40+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
