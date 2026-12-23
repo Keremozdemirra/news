@@ -1,23 +1,5 @@
 {
  "cache": {
-  "6c6ca3a2aae958336fcc": {
-   "ok": true,
-   "why": "OECD's own Château de la Muette interior with OECD-branded banners at the doorway",
-   "file": "TICTeC 2019 - Château de la Muette 004.jpg",
-   "at": "2026-12-11T12:41:11+00:00"
-  },
-  "16db0f24ed6fd7e81865": {
-   "ok": true,
-   "why": "Amazon's own office building with the Amazon sign visible, matching the company named in the story.",
-   "file": "Amazon Hyderabad Campus Telangana.jpg",
-   "at": "2026-12-11T13:03:35+00:00"
-  },
-  "e35203e912f1f038d4dc": {
-   "ok": false,
-   "why": "LACMA museum building in Los Angeles, unrelated to Amazon, Prime Video or The Game Awards; generic stand-in.",
-   "file": "Highsmithmaycompanywilshire.jpg",
-   "at": "2026-12-11T13:03:45+00:00"
-  },
   "8b56cf4459fde67b61ed": {
    "ok": false,
    "why": "Man posing by Los Angeles County Museum of Art sign; unnamed person, not about Fallout or Prime Video.",
@@ -8999,6 +8981,24 @@
    "why": "Dark hall of rack-mounted mining machines with green lights; generic stand-in, not Anthropic or GitHub.",
    "file": "Bitcoin mining farm.jpg",
    "at": "2026-12-22T23:34:08+00:00"
+  },
+  "74b0d35431a3d7d35357": {
+   "ok": true,
+   "why": "Google headquarters campus buildings across a dry field, matching the story's company, Google.",
+   "file": "Google-headquarters.jpg",
+   "at": "2026-12-23T00:08:55+00:00"
+  },
+  "fd35c409da6b3e07d425": {
+   "ok": true,
+   "why": "LNG storage tanks and a carrier ship at a Japanese terminal, matching the cargo's Japan destination.",
+   "file": "Negishi LNG Terminal 01.jpg",
+   "at": "2026-12-23T00:09:04+00:00"
+  },
+  "bf94bce9b549bed476dc": {
+   "ok": true,
+   "why": "Tennis player in action at the US Open; file title identifies him as Akira Santillan.",
+   "file": "2017 US Open Tennis - Qualifying Rounds - Akira Santillan (AUS) def. Uladzimir Ignatik (BLR) (36213145704).jpg",
+   "at": "2026-12-23T00:09:54+00:00"
   }
  },
  "days": {
@@ -9066,6 +9066,11 @@
    "calls": 142,
    "refused": 43,
    "error": 2
+  },
+  "2026-12-23": {
+   "calls": 3,
+   "refused": 0,
+   "error": 0
   }
  }
 }

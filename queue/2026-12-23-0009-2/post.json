@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-23-0009-2",
+ "batch": "2026-12-23-0009",
+ "n": 2,
+ "created": "2026-12-23T00:10:12+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "2017 US Open Tennis - Qualifying Rounds - Akira Santillan (AUS) def. Uladzimir Ignatik (BLR) (36213145704).jpg",
+   "credit": "Photo: Steven Pisano from Brooklyn, NY, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Steven Pisano from Brooklyn, NY, USA",
+    "licence": "CC BY 2.0",
+    "file": "2017 US Open Tennis - Qualifying Rounds - Akira Santillan (AUS) def. Uladzimir Ignatik (BLR) (36213145704).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2017_US_Open_Tennis_-_Qualifying_Rounds_-_Akira_Santillan_%28AUS%29_def._Uladzimir_Ignatik_%28BLR%29_%2836213145704%29.jpg",
+    "title": "2017 US Open Tennis - Qualifying Rounds - Akira Santillan (AUS) def. Uladzimir Ignatik (BLR) (36213145704)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Akira Santillan gets record seven-year doping ban in tennis\n\nITIA, Akira Santillan · Sport\n\nJapan's world No 372 Akira Santillan gets a seven-year ban, the largest sanction the ITIA has issued for anti-doping breaches. Santillan admitted using the banned substance clenbuterol and having illegal intravenous infusions in 2019.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-23-0009-2\n\nSend this on if you follow professional tennis.\n\n#itia #santillan #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/23/former-australia-tennis-prodigy-akira-santillan-seven-year-doping-ban"
+ ],
+ "links": [
+  "https://www.theguardian.com/sport/2026/dec/23/former-australia-tennis-prodigy-akira-santillan-seven-year-doping-ban"
+ ],
+ "headlines": [
+  "Akira Santillan gets record seven-year doping ban in tennis"
+ ],
+ "cover": "Akira Santillan gets record seven-year doping ban",
+ "share_for": "if you follow professional tennis",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "2017 US Open Tennis - Qualifying Rounds - Akira Santillan (AUS) def. Uladzimir Ignatik (BLR) (36213145704).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "2017 US Open Tennis - Qualifying Rounds - Akira Santillan (AUS) def. Uladzimir Ignatik (BLR) (36213145704).jpg",
+ "score": 7.44,
+ "figure": "",
+ "company": "ITIA",
+ "ticker": null,
+ "person": "Akira Santillan",
+ "person_role": "Japanese tennis player, world No 372",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Japan's world No 372 Akira Santillan gets a seven-year ban, the largest sanction the ITIA has issued for anti-doping breaches.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Santillan admitted using the banned substance clenbuterol and having illegal intravenous infusions in 2019.",
+ "supported": "4508465f7c84",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-22T23:45:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 17,
+    "s": "372",
+    "quote": "Japan’s world No 372 admitted using banned substance clenbuterol ITIA said it …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/23/former-australia-tennis-prodigy-akira-santillan-seven-year-doping-ban",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/23/former-australia-tennis-prodigy-akira-santillan-seven-year-doping-ban"
+ ],
+ "credit": "Photo: Steven Pisano from Brooklyn, NY, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "2017 US Open Tennis - Qualifying Rounds - Akira Santillan (AUS) def. Uladzimir Ignatik (BLR) (36213145704).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Steven Pisano from Brooklyn, NY, USA",
+  "licence": "CC BY 2.0",
+  "file": "2017 US Open Tennis - Qualifying Rounds - Akira Santillan (AUS) def. Uladzimir Ignatik (BLR) (36213145704).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:2017_US_Open_Tennis_-_Qualifying_Rounds_-_Akira_Santillan_%28AUS%29_def._Uladzimir_Ignatik_%28BLR%29_%2836213145704%29.jpg",
+  "title": "2017 US Open Tennis - Qualifying Rounds - Akira Santillan (AUS) def. Uladzimir Ignatik (BLR) (36213145704)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-23T00:10:12+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

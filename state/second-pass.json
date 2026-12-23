@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T09:34:07+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T09:34:45+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T10:08:51+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T00:08:43+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T00:09:41+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-   "headline": "Tottenham agree Richarlison sale to Trabzonspor for about £10m",
-   "claim": "H",
-   "text": "Tottenham agree Richarlison sale to Trabzonspor for about £10m",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T12:29:12+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
    "headline": "Jersey get one-day international status",
@@ -3750,6 +3742,15 @@
    "text": "Fraser-McGurk hits fastest BBL century, 32 balls",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-22T23:35:01+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-brookfield-sells-stake-in-google-linked-hydropower-plants/",
+   "headline": "Brookfield sells stake in Google-linked Pennsylvania hydropower plants",
+   "claim": "S1",
+   "text": "Brookfield Asset Management is selling the bulk of its holding in a deal valued at US$3.4-billion.",
+   "why": "Bloomberg: stake sold for about $3B; $3.4B is plants' value",
+   "verdict": "line dropped",
+   "at": "2026-12-23T00:08:43+00:00"
   }
  ]
 }
