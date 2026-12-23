@@ -579,7 +579,7 @@ def scan(now, hours=24, log=None, posts=None, sources=None, news=True, overlay=T
     """Every usable official video posted in the last `hours`, best first. Each carries source, account, title, desc, page, file, date,
     licence, seconds, height, score, why, queue (the confirmed queue story's id or None). `log` collects (what, reason) for every
     refusal and every source that failed; a failing source is a note, never an exception. Reads only: nothing is written or posted.
-    The news floor (`news`) and the broadcaster-overlay check (`overlay`) run last, on what passed every cheaper check."""
+    The news floor (`news`) reads words only and runs before a file is opened; the broadcaster-overlay check (`overlay`) runs last."""
     log = log if log is not None else []
     since = now - timedelta(hours=hours)
     rows = story_rows(now, posts)
@@ -607,6 +607,12 @@ def scan(now, hours=24, log=None, posts=None, sources=None, news=True, overlay=T
             if bad:
                 log.append((label, "; ".join(bad)))
                 continue
+            c["account"] = c["creator"]
+            if news:  # the words cost nothing; opening the files of 87 clips took two minutes and seven passed (23 Dec 2026)
+                ok, why = news_value(c, rows)
+                if not ok:
+                    log.append((label, "below the news floor: " + why))
+                    continue
             try:
                 bad, dur, height = file_problems(c)
             except Exception as e:  # noqa: BLE001
@@ -615,12 +621,7 @@ def scan(now, hours=24, log=None, posts=None, sources=None, news=True, overlay=T
             if bad:
                 log.append((label, "; ".join(bad)))
                 continue
-            c.update(account=c["creator"], seconds=round(dur, 1), height=height)
-            if news:
-                ok, why = news_value(c, rows)
-                if not ok:
-                    log.append((label, "below the news floor: " + why))
-                    continue
+            c.update(seconds=round(dur, 1), height=height)
             if overlay:
                 hit, why = broadcast_overlay(c["file"], 0.0, min(dur, 30.0), name)
                 if hit:
