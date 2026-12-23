@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-20T10:53:16+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-20T10:54:34+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-20T11:27:20+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,53 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T01:54:32+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T01:55:47+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/openai-anthropic-float-selling-access-unreleased-models-in-multi-million-dollar-deals-axios-reports-6730036",
-   "headline": "OpenAI, Anthropic float deals for unreleased AI models",
-   "claim": "S2",
-   "text": "Deal structures are bespoke and vary with the partner and usage.",
-   "why": "source attributes this to the sources; copy drops attribution",
-   "verdict": "line dropped",
-   "at": "2026-12-21T14:14:07+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/21/dollar-store-upgraded-as-consumers-trade-down-with-budgets-tightening.html",
-   "headline": "Stifel upgrades Dollar General",
-   "claim": "C",
-   "text": "Stifel upgrades Dollar General as affluent shoppers",
-   "why": "adds 'as affluent shoppers' clause, absent from H",
-   "verdict": "cover dropped",
-   "at": "2026-12-21T14:14:07+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/21/dollar-store-upgraded-as-consumers-trade-down-with-budgets-tightening.html",
-   "headline": "Stifel upgrades Dollar General",
-   "claim": "S1",
-   "text": "Dollar General is likely to get a sales boost from the arrival of more affluent customers in its stores.",
-   "why": "source says 'boost'; copy adds 'sales'",
-   "verdict": "line dropped",
-   "at": "2026-12-21T14:14:07+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/openai-anthropic-float-selling-access-unreleased-models-in-multi-million-dollar-deals-axios-reports-6730036",
-   "headline": "OpenAI, Anthropic float deals for unreleased AI models",
-   "claim": "H",
-   "text": "Some businesses see the proposals as coercive, and a few talks involved nine-figure sums, with OpenAI rolling out a program called Voyager.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-21T14:14:07+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/21/dollar-store-upgraded-as-consumers-trade-down-with-budgets-tightening.html",
-   "headline": "Stifel upgrades Dollar General",
-   "claim": "H",
-   "text": "Stifel upgrades Dollar General",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-21T14:14:07+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html",
    "headline": "PC Jeweller approves up to ₹750 crore for new jewelry business",
@@ -3750,6 +3706,49 @@
    "text": "Ravens receiver Rashod Bateman goes on NFL exempt list after indictment",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-23T01:20:25+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot",
+   "headline": "Trump says he has no immediate plan on Iran after Eisenkot talks",
+   "claim": "W",
+   "text": "Israel's government hears no US commitment to the new Iran strikes Netanyahu sought.",
+   "why": "Sources don't say Israel's government heard this; copy adds it.",
+   "verdict": "line dropped",
+   "at": "2026-12-23T01:54:32+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "headline": "Russian strikes kill one in Kyiv, six in Zaporizhzhia, officials say",
+   "claim": "S1",
+   "text": "The coming Christmas ceasefire would be the first of the war.",
+   "why": "Source says 'first Christmas ceasefire', not first of the war.",
+   "verdict": "line dropped",
+   "at": "2026-12-23T01:54:32+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/australias-securities-regulator-suspend-online-services-until-january-4-6733041",
+   "headline": "Australia's securities regulator suspends online services until January 4",
+   "claim": "C",
+   "text": "Australian securities regulator halts online services",
+   "why": "Drops 'until January 4' qualifier from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T01:54:32+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "headline": "Russian strikes kill one in Kyiv, six in Zaporizhzhia, officials say",
+   "claim": "H",
+   "text": "Russian strikes kill one in Kyiv, six in Zaporizhzhia, officials say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T01:54:32+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/australias-securities-regulator-suspend-online-services-until-january-4-6733041",
+   "headline": "Australia's securities regulator suspends online services until January 4",
+   "claim": "H",
+   "text": "Australia's securities regulator suspends online services until January 4",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T01:54:32+00:00"
   }
  ]
 }

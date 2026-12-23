@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-23-0155-2",
+ "batch": "2026-12-23-0155",
+ "n": 2,
+ "created": "2026-12-23T01:55:26+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "S&P cuts Nvidia's rating to AA-\n\nNvidia · Markets\n\nS&P lowered its rating on Nvidia to AA-.\n\nReported by CNA.\nFull article and sources: boardread.news/s/2026-12-23-0155-2\n\nSend this on if you hold Nvidia or follow credit ratings.\n\n#nvidia #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/sp-downgrades-nvidia-rating-aa-6732576"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNjFYSWdNV2JKZTZRVmp4eVVMVVd2UDNYbDdYNXZjRjhiRXQ5WG5EYU45Q3ltYVZnQVFxdUNlUkQ4d1YyME10N1Voc3otVjlXdlZfdVo4U3YwUEhrNnBDdE82UnUxU0dWc1l0X0xqR3lLQVQ0S2oyelptUG52ODRUWVlTV1ZZV0JROVVYWmJBM3RQSjZoTFFsRlhHMXdRMEJiQnp0enpjVFZrdEREUUJ1dQ?oc=5",
+  "https://www.channelnewsasia.com/business/sp-downgrades-nvidia-rating-aa-6732576"
+ ],
+ "headlines": [
+  "S&P cuts Nvidia's rating to AA-"
+ ],
+ "share_for": "if you hold Nvidia or follow credit ratings",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.344,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "S&P",
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "S&P lowered its rating on Nvidia to AA-.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "9861d438b324",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-22T17:12:31+00:00"
+  ],
+  [
+   "Gizmodo",
+   "2026-12-23T01:05:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/sp-downgrades-nvidia-rating-aa-6732576"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

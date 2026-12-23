@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-23-0155-1",
+ "batch": "2026-12-23-0155",
+ "n": 1,
+ "created": "2026-12-23T01:55:26+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump says he has no immediate plan on Iran after Eisenkot talks\n\nDonald Trump · Politics\n\nPresident Donald Trump said he seeks nothing immediate on Iran after two hours with Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago. Trump called Eisenkot \"plenty tough\" and suggested he does not back the new strikes Netanyahu had sought.\n\nEarlier on BoardRead: BoardRead's 21st report on Donald Trump in seven days. On 19 Dec: Trump warns South Korea he will pull US troops over trade deficit.\n\nReported by South China Morning Post; Al Jazeera; Bloomberg; Financial Times and 4 more.\nFull article and sources: boardread.news/s/2026-12-23-0155-1\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+  "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+  "https://www.bloomberg.com/news/articles/2026-12-22/trump-says-he-ll-discuss-military-aid-with-israel-s-eisenkot",
+  "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
+  "https://www.lemonde.fr/en/international/article/2026/12/23/new-israel-pm-eisenkot-hails-trump-as-israel-s-best-friend_6810786_4.html",
+  "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+  "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot",
+  "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+  "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+ ],
+ "headlines": [
+  "Trump says he has no immediate plan on Iran after Eisenkot talks"
+ ],
+ "cover": "Trump says no immediate Iran plan after Eisenkot talks",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 12.262,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American politician, president of the United States",
+ "image_query": "Mar-a-Lago resort",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "President Donald Trump said he seeks nothing immediate on Iran after two hours with Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Eisenkot sought to earn Trump's respect and reverse waning US support for Israel during the Iran and Gaza wars. Trump called Eisenkot \"plenty tough\" and suggested he does not back the new strikes Netanyahu had sought. Trump said Iran is doing very poorly and has another week of oil left. Trump has previously said he will decide on next steps in Iran in January.",
+ "supported": "b4f89b83997a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Al Jazeera",
+  "Bloomberg",
+  "Financial Times",
+  "Le Monde in English",
+  "Axios",
+  "The Guardian",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-22T20:01:27+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-22T22:34:22+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-23T00:45:15+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-23T00:51:00+00:00"
+  ],
+  [
+   "Axios",
+   "2026-12-23T00:52:28+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-23T00:57:38+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-23T01:17:08+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-23T01:23:00+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-19-0124-1/",
+  "ref": "2026-12-19-0124-1",
+  "text": "BoardRead's 21st report on Donald Trump in seven days. On 19 Dec: Trump warns South Korea he will pull US troops over trade deficit."
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot",
+  "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+  "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+  "https://www.bloomberg.com/news/articles/2026-12-22/trump-says-he-ll-discuss-military-aid-with-israel-s-eisenkot",
+  "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-23T01:55:26+00:00",
+ "story": ""
+}

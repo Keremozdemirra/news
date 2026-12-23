@@ -1,11 +1,5 @@
 {
  "cache": {
-  "7116e50020f5fd2acccf": {
-   "ok": true,
-   "why": "North Sea offshore oil production platform, directly relevant to a Brent crude price story.",
-   "file": "Unocol Oil Production Platform P9 Horizon North Sea.jpg",
-   "at": "2026-12-11T13:16:13+00:00"
-  },
   "e583c4d89ed2b02dc82c": {
    "ok": true,
    "why": "White Tesla Model 3 with logo visible, shown clearly from above on a street.",
@@ -8999,6 +8993,12 @@
    "why": "Brazilian Senate Police SUV at Congress; story concerns Federal Police, a different organisation.",
    "file": "Brazil Federal Senate Police new Hyundai SUV.jpg",
    "at": "2026-12-23T01:19:43+00:00"
+  },
+  "591d6e20ee4e5009f90d": {
+   "ok": true,
+   "why": "Interior of Manchester Arena (AO Arena) during an ice show, the story's named venue.",
+   "file": "Manchester Arena skating.jpg",
+   "at": "2026-12-23T01:55:52+00:00"
   }
  },
  "days": {
@@ -9068,7 +9068,7 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 9,
+   "calls": 10,
    "refused": 5,
    "error": 0
   }
