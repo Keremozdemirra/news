@@ -1,23 +1,5 @@
 {
  "cache": {
-  "76bf2dff70c91fd2d834": {
-   "ok": true,
-   "why": "US Capitol building, east front with Senate wing and dome, the institution's own building",
-   "file": "US Capitol Building, East Front-Senate Side.jpg",
-   "at": "2026-12-11T21:22:14+00:00"
-  },
-  "0664ab248f895f55a0e7": {
-   "ok": true,
-   "why": "US Capitol dome in Washington, the Congress building where the Senate and House sit.",
-   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
-   "at": "2026-12-11T21:22:25+00:00"
-  },
-  "dfc55d27a15203894015": {
-   "ok": true,
-   "why": "US Capitol building east front, the institution's own building where the Senate and House sit.",
-   "file": "United States Capitol, east front (2014).jpg",
-   "at": "2026-12-11T21:22:34+00:00"
-  },
   "34f85b2afd3f51d52d7a": {
    "ok": true,
    "why": "The U.S. Capitol dome, home of the House and Senate, the institutions in the story.",
@@ -8999,6 +8981,24 @@
    "why": "Aerial view of the European Commission's own representation building in Sofia, centred in frame.",
    "file": "The European Commission in Bulgaria (37850509161).jpg",
    "at": "2026-12-23T19:31:02+00:00"
+  },
+  "7897c671252b3461d415": {
+   "ok": true,
+   "why": "Saint Sophia Cathedral and rooftops in Kyiv, a named place in the story",
+   "file": "Kyiv (234807751).jpeg",
+   "at": "2026-12-23T20:06:02+00:00"
+  },
+  "0bd3662ff75804c9bd1e": {
+   "ok": false,
+   "why": "Old archival envelope addressed to O. M. Brown, Hoopa Valley; dated archive item on current news.",
+   "file": "Envelope from United States Department of the Interior Indian Field Service to O. M. Brown, Hoopa - NARA - 7829636.jpg",
+   "at": "2026-12-23T20:07:00+00:00"
+  },
+  "7f965e4a96ebe464c2a4": {
+   "ok": true,
+   "why": "Main Interior Department headquarters building in Washington, the institution's own building",
+   "file": "United States Department of the Interior - Main Interior Building (55267117420).jpg",
+   "at": "2026-12-23T20:07:20+00:00"
   }
  },
  "days": {
@@ -9068,8 +9068,8 @@
    "error": 2
   },
   "2026-12-23": {
-   "calls": 80,
-   "refused": 25,
+   "calls": 83,
+   "refused": 26,
    "error": 0
   }
  }

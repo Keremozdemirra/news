@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T04:53:04+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T04:54:08+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T05:29:56+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,53 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T20:05:55+00:00",
+   "checked": 8,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-23T20:08:33+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261222/p11#a261222p11",
-   "headline": "SAP enters exclusive talks to buy Pigment, source puts price at $3 billion",
-   "claim": "H",
-   "text": "SAP enters exclusive talks to buy Pigment, source puts price at $3 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T11:47:09+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10977707",
-   "headline": "Hyundai Card vice chairman apologizes for hack of about 800,000 merchants",
-   "claim": "H",
-   "text": "Chung Tae-young posted an apology on Instagram and promised stronger security, calling the early response only a beginning.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T11:47:09+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/merz-rejects-new-effort-to-ban-far-right-afd-risking-fresh-row",
-   "headline": "Germany's Merz opposes new effort to explore banning far-right AfD",
-   "claim": "H",
-   "text": "The chancellor's stance risks a new split in his governing coalition over how to treat a party whose support has surged.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T11:47:09+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261222/p11#a261222p11",
-   "headline": "SAP enters exclusive talks to buy Paris-based Pigment",
-   "claim": "H",
-   "text": "The deal for the AI planning software startup would close in the first half of 2027, and a source puts the price at $3B.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T12:22:43+00:00"
-  },
-  {
-   "url": "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/",
-   "headline": "Slate Auto begins building its electric pickup from $24,950",
-   "claim": "H",
-   "text": "Slate says production has started on the unpainted gray truck, which skips many of the tech features common in modern vehicles.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T12:22:43+00:00"
-  },
   {
    "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
    "headline": "Bank of England issues statement on Persia International Bank",
@@ -3744,6 +3700,50 @@
    "text": "Argentina approves tax breaks to attract AI data center investment",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-23T19:30:37+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261223/p29#a261223p29",
+   "headline": "Palo Alto Networks agrees to buy Terra Security for about $550M, sources say",
+   "claim": "C",
+   "text": "Palo Alto buys Terra for about $550M, sources say",
+   "why": "drops 'agrees to', implying the purchase is complete.",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T20:05:55+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261223/p29#a261223p29",
+   "headline": "Palo Alto Networks agrees to buy Terra Security for about $550M, sources say",
+   "claim": "S1",
+   "text": "Palo Alto Networks said the purchase lets organizations fix vulnerabilities before attackers using AI can exploit them.",
+   "why": "source says 'will help', copy states it as settled fact.",
+   "verdict": "line dropped",
+   "at": "2026-12-23T20:05:55+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/kkr-s-250-million-doj-antitrust-settlement-draws-judge-scrutiny",
+   "headline": "Judge scrutinizes KKR's $250 million settlement over merger filings",
+   "claim": "C",
+   "text": "Judge scrutinizes KKR's $250 million merger settlement",
+   "why": "'merger settlement' misstates subject; source says settlement over merger filings.",
+   "verdict": "cover dropped",
+   "at": "2026-12-23T20:05:55+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/kkr-s-250-million-doj-antitrust-settlement-draws-judge-scrutiny",
+   "headline": "Judge scrutinizes KKR's $250 million settlement over merger filings",
+   "claim": "H",
+   "text": "Judge scrutinizes KKR's $250 million settlement over merger filings",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-23T20:05:55+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+   "headline": "Argentina offers tax breaks to draw AI data center investment",
+   "claim": "H",
+   "text": "President Milei wants to lift the economy before next year's elections, while critics warn the data centers could strain water and energy supplies.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-23T20:05:55+00:00"
   }
  ]
 }

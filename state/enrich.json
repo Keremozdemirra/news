@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T19:56:44+00:00",
-   "url": "https://www.businessinsider.com/skydance-legal-team-leadership-memo-makan-delrahim-paramount-wbd-deal-2026-12",
-   "urls": [
-    "https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/",
-    "https://www.businessinsider.com/skydance-legal-team-leadership-memo-makan-delrahim-paramount-wbd-deal-2026-12"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-21T19:56:44+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-21T20:31:52+00:00",
    "url": "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-email-apology-nvidia-chip-exports/",
    "urls": [
@@ -552,6 +535,36 @@
      "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/NetIncomeLoss.json",
      "src": "sec",
      "period": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-23T20:02:50+00:00",
+   "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
+   "urls": [
+    "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "AI Era reported revenue of $9.0 million for the year ended Aug 31, 2026, in its 10-K filed Dec 15, 2026, against $6.4 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1605331/000166357726000414/0001663577-26-000414-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001605331 10-K filed 2026-12-15: 2025-09-01 to 2026-08-31 val 8970017; year earlier 2024-09-01 to 2025-08-31 val 6368563",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001605331/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-08-31"
+    },
+    {
+     "text": "AI Era reported net loss of $1.9 million for the year ended Aug 31, 2026, in its 10-K filed Dec 15, 2026, against $1.5 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1605331/000166357726000414/0001663577-26-000414-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001605331 10-K filed 2026-12-15: 2025-09-01 to 2026-08-31 val -1909341; year earlier 2024-09-01 to 2025-08-31 val 1455448",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001605331/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-08-31"
     }
    ]
   }

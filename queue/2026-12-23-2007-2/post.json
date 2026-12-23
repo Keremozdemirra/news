@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-23-2007-2",
+ "batch": "2026-12-23-2007",
+ "n": 2,
+ "created": "2026-12-23T20:08:00+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Chile orders Anglo American copper mine to stay shut until safety fixes\n\nAnglo American (LSE: AAL) · Business\n\nAn environmental crisis has contaminated waterways that supply Santiago. Anglo American Plc must implement corrective measures needed for safe operations before the mine reopens.\n\nBoardRead check: Copper averaged $13,109 a tonne in November 2026, against $14,508 in October. Source: World Bank.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-23-2007-2\n\nSend this on if you hold Anglo American or depend on Santiago's water.\n\n#angloamerican #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings"
+ ],
+ "headlines": [
+  "Chile orders Anglo American copper mine to stay shut until safety fixes"
+ ],
+ "cover": "Chile keeps Anglo copper mine shut until safety fixes",
+ "share_for": "if you hold Anglo American or depend on Santiago's water",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.313,
+ "figure": "",
+ "company": "Anglo American",
+ "ticker": {
+  "exchange": "LSE",
+  "symbol": "AAL"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "copper mine",
+ "orgs": [
+  "Anglo American Plc"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anglo American"
+ ],
+ "dek": "Chile's mining regulator keeps the mine closed until corrective measures are in place, escalating the government's response.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "An environmental crisis has contaminated waterways that supply Santiago. Anglo American Plc must implement corrective measures needed for safe operations before the mine reopens.",
+ "supported": "934dd58dda57",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-23T18:53:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "Copper averaged $13,109 a tonne in November 2026, against $14,508 in October.",
+  "source": "World Bank",
+  "url": "https://www.worldbank.org/en/research/commodity-markets"
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anglo American",
+   "file": "Anglo American logo.JPG",
+   "licence": "Public domain",
+   "creator": "Anglo American plc",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anglo_American_logo.JPG",
+   "retrieved": "2026-12-23"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-23T20:08:00+00:00",
+ "story": ""
+}

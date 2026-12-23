@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-23-2007-1",
+ "batch": "2026-12-23-2007",
+ "n": 1,
+ "created": "2026-12-23T20:07:52+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Palo Alto Networks agrees to buy Terra Security for about $550M, sources say\n\nPalo Alto Networks (NASDAQ: PANW) · Business\n\nPalo Alto Networks confirmed its agreement to acquire the two-year-old Israeli company, which has raised $38M.\n\nFrom the filing: Palo Alto Networks reported revenue of $3.44 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 19, 2026, against $2.47 billion a year earlier. Source: U.S. Securities and Exchange Commission (EDGAR).\n\nReported by CTech; TechCrunch; CNBC.\nFull article and sources: boardread.news/s/2026-12-23-2007-1\n\nSend this on if you work in cybersecurity or follow Palo Alto Networks.\n\n#paloaltonetworks #terrasecurity #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261223/p29#a261223p29"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+  "https://www.techmeme.com/261223/p29#a261223p29",
+  "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
+ ],
+ "headlines": [
+  "Palo Alto Networks agrees to buy Terra Security for about $550M, sources say"
+ ],
+ "share_for": "if you work in cybersecurity or follow Palo Alto Networks",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.567,
+ "figure": "",
+ "company": "Palo Alto Networks",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "PANW"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Palo Alto Networks",
+  "Terra Security"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Palo Alto Networks"
+ ],
+ "dek": "Palo Alto Networks confirmed its agreement to acquire the two-year-old Israeli company, which has raised $38M.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "65b785f2aef6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CTech",
+  "TechCrunch",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-23T18:12:10+00:00"
+  ],
+  [
+   "CTech",
+   "2026-12-23T19:25:01+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Palo Alto Networks reported revenue of $3.44 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 19, 2026, against $2.47 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/0001327567-26-000033-index.htm",
+   "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001327567 10-Q filed 2026-11-19: 2026-08-01 to 2026-10-31 val 3445000000; year earlier 2025-08-01 to 2025-10-31 val 2474000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-10-31"
+  },
+  {
+   "text": "Palo Alto Networks reported net income of $482.0 million for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 19, 2026, against $334.0 million a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/0001327567-26-000033-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001327567 10-Q filed 2026-11-19: 2026-08-01 to 2026-10-31 val 482000000; year earlier 2025-08-01 to 2025-10-31 val 334000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-10-31"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the filing",
+  "text": "Palo Alto Networks reported revenue of $3.44 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 19, 2026, against $2.47 billion a year earlier.",
+  "source": "U.S. Securities and Exchange Commission (EDGAR)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/0001327567-26-000033-index.htm"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 58,
+    "s": "$550M",
+    "quote": "… sources say for ~$550M …",
+    "outlet": "CTech",
+    "url": "https://www.techmeme.com/261223/p29#a261223p29",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 105,
+    "s": "$38M",
+    "quote": "… Terra has raised $38M …",
+    "outlet": "CTech",
+    "url": "https://www.techmeme.com/261223/p29#a261223p29",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+  "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Palo Alto Networks",
+   "file": "PaloAltoNetworks 2020 Logo.svg",
+   "licence": "Public domain",
+   "creator": "™/®Palo Alto Networks, Inc.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:PaloAltoNetworks_2020_Logo.svg",
+   "retrieved": "2026-12-23"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-23T20:07:52+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
