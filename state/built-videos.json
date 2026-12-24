@@ -1,158 +1,4 @@
 {
- "2026-12-20-1848-2": {
-  "file": "2026-12-21-0631-trial-2026-12-20-1848-2/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-21T06:40:33+00:00",
-  "design": "d-6a746761f7",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 25.36,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 6.58,
-    "parts": {
-     "importance": 1.58,
-     "people": 1.0,
-     "quotes": 1.0,
-     "complexity": 1.0,
-     "audience": 2.0
-    },
-    "threshold": 5.5,
-    "left": 12,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: CAPTAIN RAJU, CC0, via Wikimedia Commons",
-    "Photo: © House of Commons, CC BY 3.0, via Wikimedia Commons. Edited",
-    "Photo: House of Commons, CC BY 3.0, via Wikimedia Commons. Edited",
-    "Photo: M-nemat, CC0, via Wikimedia Commons",
-    "Photo: TerryDOtt, CC BY 2.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: CAPTAIN RAJU, CC0, via Wikimedia Commons | Photo: © House of Commons, CC BY 3.0, via Wikimedia Commons. Edited | Photo: House of Commons, CC BY 3.0, via Wikimedia Commons. Edited | Photo: M-nemat, CC0, via Wikimedia Commons | Photo: TerryDOtt, CC BY 2.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     4.37,
-     7
-    ],
-    [
-     4.37,
-     7.65,
-     4
-    ],
-    [
-     7.65,
-     10.92,
-     6
-    ],
-    [
-     10.92,
-     15.27,
-     8
-    ],
-    [
-     15.27,
-     18.18,
-     9
-    ],
-    [
-     18.18,
-     21.24,
-     1
-    ],
-    [
-     21.24,
-     25.36,
-     3
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic9.jpg",
-    "photo:pic2.jpg",
-    "photo:pic4.jpg",
-    "photo:pic5.jpg",
-    "photo:pic7.jpg",
-    "photo:pic3.jpg",
-    "photo:pic6.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
- "2026-12-21-0746-3": {
-  "file": "2026-12-21-0905-trial-2026-12-21-0746-3/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-21T09:08:40+00:00",
-  "design": "d-6a746761f7",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 20.29,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 1.31,
-    "parts": {
-     "importance": 1.81,
-     "audience": 2.0,
-     "pictures": -2.5
-    },
-    "threshold": 7.5,
-    "left": 11,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Seoul Institute, CC BY 4.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Seoul Institute, CC BY 4.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     4.14,
-     0
-    ],
-    [
-     4.14,
-     8.4,
-     3
-    ],
-    [
-     8.4,
-     12.31,
-     0
-    ],
-    [
-     12.31,
-     16.26,
-     4
-    ],
-    [
-     16.26,
-     20.29,
-     0
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:The National Assembly impeached Supreme Court Chief Justice Jo Hee-de, and the rally protests that",
-    "photo:pic0.jpg",
-    "card:Organizers say student councils from more than thirty universities are expected to join. The rally is",
-    "photo:pic0.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
  "2026-12-21-1124-5": {
   "file": "2026-12-21-1135-short-2026-12-21-1124-5/short.mp4",
   "lane": "short",
@@ -2119,6 +1965,132 @@
      "file": "",
      "kind": "card",
      "solo": true,
+     "group": false
+    }
+   ]
+  }
+ },
+ "2026-12-24-0558-1": {
+  "file": "2026-12-24-0933-trial-2026-12-24-0558-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-24T09:38:16+00:00",
+  "design": "d-f2f49d9ebc",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 20.46,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.89,
+    "parts": {
+     "importance": 1.88,
+     "complexity": 0.61,
+     "audience": 2.4
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: iTurtle, CC BY 3.0, via Wikimedia Commons. Edited",
+    "Photo: Neoalpha, CC0, via Wikimedia Commons",
+    "Map: Natural Earth, public domain"
+   ],
+   "credit": "Photo: iTurtle, CC BY 3.0, via Wikimedia Commons. Edited | Photo: Neoalpha, CC0, via Wikimedia Commons | Map: Natural Earth, public domain",
+   "beats": [
+    [
+     0.0,
+     2.15,
+     0
+    ],
+    [
+     2.15,
+     4.74,
+     1
+    ],
+    [
+     4.74,
+     7.51,
+     3
+    ],
+    [
+     7.51,
+     10.34,
+     1
+    ],
+    [
+     10.34,
+     13.66,
+     2
+    ],
+    [
+     13.66,
+     16.93,
+     5
+    ],
+    [
+     16.93,
+     20.46,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "card:(37.56, 126.99, 'Seoul')",
+    "photo:pic1.jpg",
+    "photo:pic2.jpg",
+    "card:Now it wants South Korea's National Assembly to investigate the bank's planned move to Sejong. Lawmakers have filed",
+    "photo:pic0.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "Bank of Korea Changwon.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "The Bank of Korea Chungbuk Branch.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "The Bank of Korea Chungbuk Branch.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "Bank of Korea Gwangju Jeonnam Headquarter.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Bank of Korea Changwon.jpg",
+     "kind": "place",
+     "solo": false,
      "group": false
     }
    ]
