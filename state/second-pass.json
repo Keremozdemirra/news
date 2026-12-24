@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T05:21:02+00:00",
-   "checked": 8,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-22T06:00:40+00:00",
-   "checked": 12,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T06:04:22+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,36 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T21:08:26+00:00",
+   "checked": 4,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T21:09:07+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://mexiconewsdaily.com/business/volaris-viva-merger/",
-   "headline": "Mexico's antitrust authority approves Volaris-Viva merger with conditions",
-   "claim": "C",
-   "text": "Mexico approves Volaris-Viva merger with conditions",
-   "why": "Names Mexico rather than its antitrust authority as approver",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T21:48:28+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/22/us-cdc-sets-out-plan-to-regain-measles-elimination-status.html",
-   "headline": "CDC sets out five-point plan to regain US measles elimination status",
-   "claim": "H",
-   "text": "The CDC framework aims to build public trust and vaccine access but sets no budget or deadlines, and it stops short of urging vaccination.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T21:48:28+00:00"
-  },
-  {
-   "url": "https://mexiconewsdaily.com/business/volaris-viva-merger/",
-   "headline": "Mexico's antitrust authority approves Volaris-Viva merger with conditions",
-   "claim": "H",
-   "text": "The two low-cost carriers together fly about three-quarters of Mexico's domestic passengers, 39.1 million of 52.6 million in the first 10 months of 2026.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T21:48:28+00:00"
-  },
   {
    "url": "https://www.espn.com/nfl/story/_/id/50858296/super-bowl-farfetched-chiefs-vet-says-loss-pats",
    "headline": "Chiefs' Chris Jones says Super Bowl is far-fetched after another loss",
@@ -3753,6 +3726,30 @@
    "text": "Broncos LB Alex Singleton out until playoffs after ankle surgery, per report",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T20:34:08+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/ukraine-ceasefire-offers-no-sign-of-peace-matviichuk-video",
+   "headline": "Matviichuk says two-day Christmas ceasefire offers no sign of lasting peace",
+   "claim": "H",
+   "text": "Matviichuk says two-day Christmas ceasefire offers no sign of lasting peace",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T21:08:26+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
+   "headline": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
+   "claim": "H",
+   "text": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T21:08:26+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+   "headline": "KPMG's global leaders approve bailout of Australian business",
+   "claim": "H",
+   "text": "KPMG's global leaders approve bailout of Australian business",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T21:08:26+00:00"
   }
  ]
 }

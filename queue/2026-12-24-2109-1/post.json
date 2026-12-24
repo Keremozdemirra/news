@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-24-2109-1",
+ "batch": "2026-12-24-2109",
+ "n": 1,
+ "created": "2026-12-24T21:09:35+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Empower Field at Mile High, 2025.jpg",
+   "credit": "Photo: MhcL947, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "MhcL947",
+    "licence": "CC BY 4.0",
+    "file": "Empower Field at Mile High, 2025.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Empower_Field_at_Mile_High%2C_2025.jpg",
+    "title": "Empower Field at Mile High, 2025",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Broncos LB Alex Singleton reportedly out until playoffs after ankle surgery\n\nAlex Singleton · Sport\n\nSingleton is one of the Broncos' defensive leaders. Denver will be without him for the foreseeable future.\n\nReported by CBS Sports.\nFull article and sources: boardread.news/s/2026-12-24-2109-1\n\nSend this on if you follow the Denver Broncos.\n\n#singleton #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/"
+ ],
+ "headlines": [
+  "Broncos LB Alex Singleton reportedly out until playoffs after ankle surgery"
+ ],
+ "cover": "Broncos' Alex Singleton reportedly out until playoffs",
+ "share_for": "if you follow the Denver Broncos",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Empower Field at Mile High, 2025.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Empower Field at Mile High, 2025.jpg",
+ "score": 8.209,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Alex Singleton",
+ "person_role": "American football linebacker, Denver Broncos",
+ "image_query": "Empower Field at Mile High",
+ "orgs": [],
+ "venue": "Empower Field at Mile High",
+ "logo_names": [],
+ "dek": "Denver linebacker Alex Singleton, the NFL's leading tackler, had ankle surgery and is out until the playoffs, according to a report.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Singleton is one of the Broncos' defensive leaders. Denver will be without him for the foreseeable future.",
+ "supported": "0772424ed695",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-24T19:16:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/"
+ ],
+ "credit": "Photo: MhcL947, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Empower Field at Mile High, 2025.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "MhcL947",
+  "licence": "CC BY 4.0",
+  "file": "Empower Field at Mile High, 2025.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Empower_Field_at_Mile_High%2C_2025.jpg",
+  "title": "Empower Field at Mile High, 2025",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-24T21:09:35+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
