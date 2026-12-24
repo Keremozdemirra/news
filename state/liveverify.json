@@ -1,40 +1,5 @@
 {
  "checked": {
-  "2026-12-20-week|instagram|18133233499965171": {
-   "post": "2026-12-20-week",
-   "platform": "instagram",
-   "at": "2026-12-20T16:36:03+00:00",
-   "sent": "2026-12-20T16:03:55+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "instagram slide 1",
-     "size": "1080x1920",
-     "bytes": 362624,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.018,
-      "bottom": 9.0,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-20-week|og|2026-12-20-week": {
-   "post": "2026-12-20-week",
-   "platform": "og",
-   "at": "2026-12-20T18:05:45+00:00",
-   "sent": "2026-12-20T16:03:55+00:00",
-   "findings": [],
-   "assets": [],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "the article page is not on the site yet"
-  },
   "2026-12-20-chart|instagram|17993295294132349": {
    "post": "2026-12-20-chart",
    "platform": "instagram",
@@ -4386,27 +4351,18 @@
   "2026-12-24-0558-1|facebook|3621236988723804": {
    "post": "2026-12-24-0558-1",
    "platform": "facebook",
-   "at": "2026-12-24T15:36:01+00:00",
+   "at": "2026-12-24T16:05:40+00:00",
    "sent": "2026-12-24T15:04:05+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 1,
-   "detail": "facebook GET post: HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (full_picture)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AmKp"
+   "tries": 2,
+   "detail": "facebook GET post: HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (full_picture)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Awob"
   }
  },
  "open": {},
  "actions": [],
  "runs": [
-  {
-   "at": "2026-12-24T06:35:40+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-24T07:05:35+00:00",
    "looked": 0,
@@ -4577,8 +4533,17 @@
    "unreadable": 2,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-24T16:05:40+00:00",
+   "looked": 1,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 1,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-24T15:36:01+00:00"
+ "last_run": "2026-12-24T16:05:40+00:00"
 }
