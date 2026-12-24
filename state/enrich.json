@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T21:37:00+00:00",
-   "url": "https://www.straitstimes.com/business/companies-markets/sp-500-nasdaq-end-lower-on-chip-export-curbs-nvidia-downgrade",
-   "urls": [
-    "https://www.straitstimes.com/business/companies-markets/sp-500-nasdaq-end-lower-on-chip-export-curbs-nvidia-downgrade"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-22T22:52:54+00:00",
    "url": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
    "urls": [

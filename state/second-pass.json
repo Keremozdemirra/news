@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T06:36:00+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-22T06:37:08+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T07:12:47+00:00",
    "checked": 6,
    "held": 4,
@@ -1199,43 +1187,21 @@
    "checked": 3,
    "held": 3,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T21:43:23+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T21:43:52+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "headline": "Bridge attacks by Russia and Ukraine rise before first Christmas ceasefire",
-   "claim": "C",
-   "text": "Bridge attacks by Russia, Ukraine rise before ceasefire",
-   "why": "Drops 'first Christmas' qualifier of the ceasefire.",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T22:19:42+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10977710",
-   "headline": "Bitcoin heads for its worst quarter since 2022, down 45.5%",
-   "claim": "H",
-   "text": "Bitcoin heads for its worst quarter since 2022, down 45.5%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T22:19:42+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "headline": "Bridge attacks by Russia and Ukraine rise before first Christmas ceasefire",
-   "claim": "H",
-   "text": "Bridge attacks by Russia and Ukraine rise before first Christmas ceasefire",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T22:19:42+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50858801/nfl-puts-ravens-rashod-bateman-commissioner-exempt-list",
-   "headline": "NFL places Ravens receiver Rashod Bateman on commissioner exempt list",
-   "claim": "S1",
-   "text": "Bateman is kept away from Ravens games and all team activities.",
-   "why": "source says 'team activities', copy adds 'all'",
-   "verdict": "line dropped",
-   "at": "2026-12-22T22:20:40+00:00"
-  },
   {
    "url": "https://www.espn.com/nfl/story/_/id/50858801/nfl-puts-ravens-rashod-bateman-commissioner-exempt-list",
    "headline": "NFL places Ravens receiver Rashod Bateman on commissioner exempt list",
@@ -3748,6 +3714,41 @@
    "text": "KPMG's global leadership approves a bailout of its Australian business",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T21:13:09+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/ukraine-ceasefire-offers-no-sign-of-peace-matviichuk-video",
+   "headline": "Matviichuk says Christmas ceasefire shows no sign of lasting peace",
+   "claim": "S1",
+   "text": "Putin rejected proposals that linked ceasefires together.",
+   "why": "source says rejected unconditional ceasefire proposals; copy narrows to linking proposals",
+   "verdict": "line dropped",
+   "at": "2026-12-24T21:43:23+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/ukraine-ceasefire-offers-no-sign-of-peace-matviichuk-video",
+   "headline": "Matviichuk says Christmas ceasefire shows no sign of lasting peace",
+   "claim": "H",
+   "text": "The head of the Center for Civil Liberties points to Putin's repeated rejection of Ukraine's calls for an unconditional truce.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T21:43:23+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
+   "headline": "Storms delay more than 4,200 US flights on Christmas Eve",
+   "claim": "H",
+   "text": "Ground stops hit New York-area airports, and a Delta plane slid off a taxiway in Minneapolis as millions headed out for Christmas.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T21:43:23+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
+   "headline": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
+   "claim": "H",
+   "text": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T21:43:23+00:00"
   }
  ]
 }
