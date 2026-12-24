@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T16:42:56+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-22/mahajan-sees-no-recession-on-the-horizon-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-22/mahajan-sees-no-recession-on-the-horizon-video"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-22T17:22:24+00:00",
    "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
    "urls": [

@@ -1,11 +1,5 @@
 {
  "cache": {
-  "fd930725b959e920178d": {
-   "ok": true,
-   "why": "Exterior of the Royal Palace of Brussels with Belgian flag, the named place in the story.",
-   "file": "Royal Palace of Brussels right (2026).jpg",
-   "at": "2026-12-12T18:53:22+00:00"
-  },
   "0b0c09a38829ee7c91e5": {
    "ok": false,
    "why": "Fisheye view of a technician among server racks; generic data center stand-in, cluttered, unrelated to the Fed.",
@@ -8999,6 +8993,12 @@
    "why": "Oil palm fruit bunches, the very product of palm oil production the story is about.",
    "file": "Fruit oil palm.JPG",
    "at": "2026-12-24T15:57:55+00:00"
+  },
+  "af888dbc335d1bc4b803": {
+   "ok": false,
+   "why": "Abandoned gold mine adit in British Columbia, Canada, not the flooded Bolivian mine in Sorata.",
+   "file": "Abandoned gold mine in Goldstream park.jpg",
+   "at": "2026-12-24T17:03:30+00:00"
   }
  },
  "days": {
@@ -9073,8 +9073,8 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 45,
-   "refused": 21,
+   "calls": 46,
+   "refused": 22,
    "error": 0
   }
  }

@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-24-format-numbers",
+ "kind": "data",
+ "format": "numbers",
+ "batch": "2026-12-24-format-numbers",
+ "n": 1,
+ "created": "2026-12-24T17:03:33+00:00",
+ "tier": "instagram",
+ "status": "queued",
+ "publish_after": "2026-12-24T17:22:07+00:00",
+ "cards": [
+  "cover.jpg",
+  "figures.jpg"
+ ],
+ "caption": "South Korea's top court orders SK chairman Chey to pay ex-wife\n\nBy the numbers:\nS$917 million: SK Group chairman Chey Tae-won has to pay his former wife S$917 million.\n17.9%: The case had drawn investor attention because of Chey’s 17.9% stake in SK Inc, the main source of his wealth.\n32%: SK Inc holds a stake of about 32% in the top shareholder of chipmaker SK Hynix\n\nSource: The Straits Times, 24 Dec 2026, https://www.straitstimes.com/asia/east-asia/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement\nFigures and lines are printed in the source article.\n\nPhoto: Seoul Institute, CC BY 4.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nWritten by AI from named sources.",
+ "urls": [],
+ "headlines": [
+  "By the numbers: South Korea's top court orders SK chairman Chey to pay ex-wife"
+ ],
+ "topic": "By the numbers",
+ "story": "",
+ "alts": [
+  "By the numbers: S$917 million, 17.9%, 32%.",
+  "S$917 million: SK Group chairman Chey Tae-won has to pay his former wife S$917 million.; 17.9%: The case had drawn investor attention because of Chey’s 17.9% stake in SK Inc, the main source of his wealth.; 32%: SK Inc holds a stake of about 32% in the top shareholder of chipmaker SK Hynix"
+ ],
+ "format_sources": [
+  {
+   "publisher": "The Straits Times",
+   "url": "https://www.straitstimes.com/asia/east-asia/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement",
+   "date": "2026-12-24"
+  }
+ ],
+ "refs": [
+  "2026-12-24-0333-1"
+ ]
+}
