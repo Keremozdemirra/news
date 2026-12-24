@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-24-1129-1",
+ "batch": "2026-12-24-1129",
+ "n": 1,
+ "created": "2026-12-24T11:29:59+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Norwich poised to appoint Jon Dahl Tomasson as interim head coach\n\nNorwich City, Jon Dahl Tomasson · Sport\n\nHead coach Philippe Clement, 52, is on extended medical leave for chemotherapy ahead of planned surgery after a cancer diagnosis. Jon Dahl Tomasson coached Blackburn in the Championship and has not worked since Sweden sacked him.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-24-1129-1\n\nSend this on if you follow Norwich or the Championship.\n\n#norwichcity #tomasson #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer"
+ ],
+ "headlines": [
+  "Norwich poised to appoint Jon Dahl Tomasson as interim head coach"
+ ],
+ "share_for": "if you follow Norwich or the Championship",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.105,
+ "figure": "",
+ "company": "Norwich City",
+ "ticker": null,
+ "person": "Jon Dahl Tomasson",
+ "person_role": "Danish football coach, former Sweden and Blackburn manager",
+ "image_query": "Carrow Road",
+ "orgs": [],
+ "venue": "Carrow Road",
+ "logo_names": [],
+ "dek": "Head coach Philippe Clement, 52, is on extended medical leave for chemotherapy ahead of planned surgery after a cancer diagnosis.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Jon Dahl Tomasson coached Blackburn in the Championship and has not worked since Sweden sacked him. Norwich have moved to bring him in for the rest of the season in an interim capacity.",
+ "supported": "6d08181dc7e7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-24T10:36:58+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-24T11:03:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 29,
+    "s": "52",
+    "quote": "… 52 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+  "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-24T11:29:59+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

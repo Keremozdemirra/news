@@ -4,26 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R47"
  },
- "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated": {
-  "at": "2026-12-23T11:24:58+00:00",
-  "n": 5,
-  "why": "repeats recent headline R23"
- },
- "https://www.channelnewsasia.com/east-asia/china-says-foreign-forces-exploiting-hospitalised-jimmy-lai-6733941": {
-  "at": "2026-12-23T11:24:58+00:00",
-  "n": 4,
-  "why": "repeats recent headline R55"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919": {
-  "at": "2026-12-23T11:24:58+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918": {
-  "at": "2026-12-23T11:24:58+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://businessday.ng/news-2/article/2027-polls-inec-equips-kwara-journalists-with-election-reporting-skills/": {
   "at": "2026-12-23T12:00:37+00:00",
   "n": 1,
@@ -140,7 +120,7 @@
   "why": "same event as story 1"
  },
  "https://www.espn.com/college-football/story/_/id/50867190/jaron-keawe-sagapolutele-cal-bears-five-fits": {
-  "at": "2026-12-24T05:24:40+00:00",
+  "at": "2026-12-24T11:29:38+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -210,7 +190,7 @@
   "why": "repeats recent headline R6"
  },
  "https://www.espn.com/nfl/story/_/id/50858076/week-16-buzz-predictions-coaching-graziano-fowler-2026": {
-  "at": "2026-12-24T05:24:40+00:00",
+  "at": "2026-12-24T11:29:38+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },

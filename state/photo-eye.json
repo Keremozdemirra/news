@@ -1,11 +1,5 @@
 {
  "cache": {
-  "fd8ef63cddea437220ae": {
-   "ok": false,
-   "why": "North Sea oil platform, a different region than Nigeria's upstream story.",
-   "file": "Unocol Oil Production Platform P9 Horizon North Sea.jpg",
-   "at": "2026-12-12T13:19:12+00:00"
-  },
   "5d6f0d8de29bafbf8632": {
    "ok": true,
    "why": "Anfield Road beside Liverpool's stadium stand, with hoardings; the named ground and place",
@@ -8999,6 +8993,12 @@
    "why": "Bank of Korea building with its name signage, a regional branch, but the institution's own premises.",
    "file": "Bank of Korea Gwangju Jeonnam Headquarter.jpg",
    "at": "2026-12-24T09:34:48+00:00"
+  },
+  "ae720719b3eba1cb3064": {
+   "ok": true,
+   "why": "The Court of Final Appeal Building in Central, Hong Kong, the institution's own building.",
+   "file": "HK 中環 Central 遮打道 Chater Road 和平紀念碑 The Cenotaph nearby buildings The Court of Final Appeal Building December 2025 N13P 01.jpg",
+   "at": "2026-12-24T11:28:33+00:00"
   }
  },
  "days": {
@@ -9073,7 +9073,7 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 36,
+   "calls": 37,
    "refused": 17,
    "error": 0
   }

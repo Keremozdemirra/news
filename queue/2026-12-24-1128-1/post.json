@@ -1,0 +1,180 @@
+{
+ "id": "2026-12-24-1128-1",
+ "batch": "2026-12-24-1128",
+ "n": 1,
+ "created": "2026-12-24T11:28:53+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "HK 中環 Central 遮打道 Chater Road 和平紀念碑 The Cenotaph nearby buildings The Court of Final Appeal Building December 2025 N13P 01.jpg",
+   "credit": "Photo: BASIOO OOMW10 H00CA, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "BASIOO OOMW10 H00CA",
+    "licence": "CC0",
+    "file": "HK 中環 Central 遮打道 Chater Road 和平紀念碑 The Cenotaph nearby buildings The Court of Final Appeal Building December 2025 N13P 01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:HK_%E4%B8%AD%E7%92%B0_Central_%E9%81%AE%E6%89%93%E9%81%93_Chater_Road_%E5%92%8C%E5%B9%B3%E7%B4%80%E5%BF%B5%E7%A2%91_The_Cenotaph_nearby_buildings_The_Court_of_Final_Appeal_Building_December_2025_N13P_01.jpg",
+    "title": "HK 中環 Central 遮打道 Chater Road 和平紀念碑 The Cenotaph nearby buildings The Court of Final Appeal Building December 2025 N13P 01",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hong Kong top court clears 11 democracy activists to appeal convictions\n\nHong Kong's top court approved appeals by 11 of the 45 opposition figures jailed in 2024 over an unofficial primary. Authorities labeled the primary election the 11 were jailed for organizing a subversive plot.\n\nReported by The Straits Times; The Japan Times; CNA.\nFull article and sources: boardread.news/s/2026-12-24-1128-1\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/11-hong-kong-democracy-activists-cleared-to-appeal-convictions"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/hong-kong-democracy-activists-cleared-appeal-convictions-6735381",
+  "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/hong-kong-democracy-activists-appeal/",
+  "https://www.straitstimes.com/asia/east-asia/11-hong-kong-democracy-activists-cleared-to-appeal-convictions"
+ ],
+ "headlines": [
+  "Hong Kong top court clears 11 democracy activists to appeal convictions"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "HK 中環 Central 遮打道 Chater Road 和平紀念碑 The Cenotaph nearby buildings The Court of Final Appeal Building December 2025 N13P 01.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "HK 中環 Central 遮打道 Chater Road 和平紀念碑 The Cenotaph nearby buildings The Court of Final Appeal Building December 2025 N13P 01.jpg",
+ "score": 8.996,
+ "figure": "11",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "Court of Final Appeal",
+ "logo_names": [],
+ "dek": "Hong Kong's top court approved appeals by 11 of the 45 opposition figures jailed in 2024 over an unofficial primary.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Authorities labeled the primary election the 11 were jailed for organizing a subversive plot.",
+ "supported": "d14bdb192b78",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "The Japan Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-24T02:56:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-24T03:35:48+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-24T04:07:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 27,
+    "s": "11",
+    "quote": "11 Hong Kong democracy activists cleared to appeal against convictions.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/east-asia/11-hong-kong-democracy-activists-cleared-to-appeal-convictions",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 42,
+    "s": "11",
+    "quote": "11 Hong Kong democracy activists cleared to appeal against convictions.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/east-asia/11-hong-kong-democracy-activists-cleared-to-appeal-convictions",
+    "primary": null,
+    "n": 3
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 52,
+    "s": "45",
+    "quote": "The 11 were among 45 opposition figures jailed in 2024 for organising …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/hong-kong-democracy-activists-cleared-appeal-convictions-6735381",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 45,
+    "s": "11",
+    "quote": "The 11 were among 45 opposition figures jailed in 2024 for organising …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/hong-kong-democracy-activists-cleared-appeal-convictions-6735381",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/11-hong-kong-democracy-activists-cleared-to-appeal-convictions",
+  "https://www.channelnewsasia.com/east-asia/hong-kong-democracy-activists-cleared-appeal-convictions-6735381",
+  "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/hong-kong-democracy-activists-appeal/"
+ ],
+ "credit": "Photo: BASIOO OOMW10 H00CA, CC0, via Wikimedia Commons",
+ "credit_file": "HK 中環 Central 遮打道 Chater Road 和平紀念碑 The Cenotaph nearby buildings The Court of Final Appeal Building December 2025 N13P 01.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "BASIOO OOMW10 H00CA",
+  "licence": "CC0",
+  "file": "HK 中環 Central 遮打道 Chater Road 和平紀念碑 The Cenotaph nearby buildings The Court of Final Appeal Building December 2025 N13P 01.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:HK_%E4%B8%AD%E7%92%B0_Central_%E9%81%AE%E6%89%93%E9%81%93_Chater_Road_%E5%92%8C%E5%B9%B3%E7%B4%80%E5%BF%B5%E7%A2%91_The_Cenotaph_nearby_buildings_The_Court_of_Final_Appeal_Building_December_2025_N13P_01.jpg",
+  "title": "HK 中環 Central 遮打道 Chater Road 和平紀念碑 The Cenotaph nearby buildings The Court of Final Appeal Building December 2025 N13P 01",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-24T11:28:53+00:00",
+ "story": "",
+ "qa": {
+  "key": "100d3abc6d7ebf8b266ed74b",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "cut_text",
+    "frame": "card",
+    "detail": "Bottom edge shows a clipped 'PRO' at the left and a cut-off '2' at the right edge, so text is cut by the frame; the small 'boardread.news' at bottom right is also missing from the cover."
+   }
+  ],
+  "at": "2026-12-24T11:30:10+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0216,
+  "attempts": 2,
+  "dry": false,
+  "redrawn": "drawn again in the current look",
+  "final": true
+ },
+ "restyled": "2026-12-24T11:30:10+00:00"
+}

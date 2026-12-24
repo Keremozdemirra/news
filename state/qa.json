@@ -177,14 +177,14 @@
    "dry": 0
   },
   "2026-12-24": {
-   "calls": 3,
+   "calls": 5,
    "pass": 2,
-   "fail": 1,
+   "fail": 3,
    "error": 0,
    "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.0778,
-   "seconds": 14.4,
+   "cost_usd": 0.1209,
+   "seconds": 25.5,
    "dry": 0
   }
  },
@@ -3644,6 +3644,40 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0259,
    "seconds": 4.7
+  },
+  "6191e7cd8c89d4aeead805c2": {
+   "key": "6191e7cd8c89d4aeead805c2",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "cut_text",
+     "frame": "card",
+     "detail": "Clipped text sits in the bottom corners: \"PRO\" is cut off at the left edge and a lone \"2\" at the right edge, where the small \"boardread.news\" should be."
+    }
+   ],
+   "at": "2026-12-24T11:30:00+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0215,
+   "seconds": 5.5
+  },
+  "100d3abc6d7ebf8b266ed74b": {
+   "key": "100d3abc6d7ebf8b266ed74b",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "cut_text",
+     "frame": "card",
+     "detail": "Bottom edge shows a clipped 'PRO' at the left and a cut-off '2' at the right edge, so text is cut by the frame; the small 'boardread.news' at bottom right is also missing from the cover."
+    }
+   ],
+   "at": "2026-12-24T11:30:10+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0216,
+   "seconds": 5.6
   }
  }
 }
