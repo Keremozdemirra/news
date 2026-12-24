@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T22:19:41+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T22:20:17+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T22:50:44+00:00",
    "checked": 6,
    "held": 2,
@@ -1199,35 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T14:53:01+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T14:53:44+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.batimes.com.ar/news/economy/blow-for-milei-as-senate-session-on-us-trade-deal-fails-to-get-going.phtml",
-   "headline": "Argentina's Senate session on US trade deal fails to start",
-   "claim": "H",
-   "text": "Argentina's Senate session on US trade deal fails to start",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T17:59:57+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
-   "headline": "Durant says Nike ended his lifetime deal over youth league stake",
-   "claim": "H",
-   "text": "The Rockets star said the shoe company cut ties Monday, three years into the deal, over his backing of a youth league that competes with Nike's.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T18:02:28+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/argentina/supreme-court-blocks-insfrans-bid-for-ninth-term-in-formosa.phtml",
-   "headline": "Argentina's Supreme Court blocks Insfrán's bid for a ninth term in Formosa",
-   "claim": "C",
-   "text": "Argentina's top court blocks Insfrán's ninth term bid",
-   "why": "drops 'in Formosa', the qualifier naming which term is blocked",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T18:43:30+00:00"
-  },
   {
    "url": "https://www.batimes.com.ar/news/argentina/supreme-court-blocks-insfrans-bid-for-ninth-term-in-formosa.phtml",
    "headline": "Argentina's Supreme Court blocks Insfrán's bid for a ninth term in Formosa",
@@ -3748,6 +3722,33 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-24T14:17:49+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+   "headline": "Oil holds above $90",
+   "claim": "C",
+   "text": "Oil tops $90 after Trump rules out immediate action",
+   "why": "'Tops' implies a rise; sources say oil held above $90",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T14:53:01+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+   "headline": "Oil holds above $90",
+   "claim": "H",
+   "text": "Prices stayed steady Thursday after President Trump said he would not order immediate military action against Iran.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T14:53:01+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+   "headline": "Africa CDC says DR Congo fighting makes Ebola hard to contain",
+   "claim": "H",
+   "text": "Fighting in eastern DR Congo is driving families from their homes and blocking aid access, and the WHO is urging truces for health workers.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T14:53:01+00:00"
   }
  ]
 }

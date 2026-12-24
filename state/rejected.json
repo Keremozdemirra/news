@@ -9,11 +9,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.cbssports.com/nfl/news/naughty-or-nice-projected-playoff-teams-super-bowl-chances/": {
-  "at": "2026-12-23T14:21:26+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://businessday.ng/news-2/article/frsc-acquires-165-vehicles-motorcycles-for-nationwide-festive-season-patrol/": {
   "at": "2026-12-23T14:59:21+00:00",
   "n": 1,
@@ -180,7 +175,7 @@
   "why": "same event as story 6"
  },
  "https://www.skysports.com/nfl/news/12040/13626730/the-san-francisco-49ers-are-ready-to-fulfil-george-kittles-promise-against-super-bowl-nemesis-nfl-gameday-guide": {
-  "at": "2026-12-24T08:24:45+00:00",
+  "at": "2026-12-24T14:53:44+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -283,5 +278,15 @@
   "at": "2026-12-24T14:18:58+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.lemonde.fr/en/france/article/2026/12/24/suspect-in-french-press-card-data-breach-to-face-trial-in-february_6812005_7.html": {
+  "at": "2026-12-24T14:53:33+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cbssports.com/nfl/news/nfl-week-16-wouldnt-shock-me-if-patriots-move-up-carson-beck-stands-tall/": {
+  "at": "2026-12-24T14:53:44+00:00",
+  "n": 1,
+  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
  }
 }

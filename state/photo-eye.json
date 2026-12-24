@@ -1,29 +1,5 @@
 {
  "cache": {
-  "49813803f7b20d1be7bc": {
-   "ok": true,
-   "why": "Exterior of Hinkle Fieldhouse, the game venue named in the story, sign visible, with parked cars.",
-   "file": "Hinkle Fieldhouse Exterior.jpg",
-   "at": "2026-12-12T13:53:46+00:00"
-  },
-  "6a85e897024964eeb33e": {
-   "ok": false,
-   "why": "Brick Central Park Arsenal building in New York, unrelated to Arsenal football club.",
-   "file": "Central Park Arsenal jeh.JPG",
-   "at": "2026-12-12T13:54:08+00:00"
-  },
-  "900db957ebbfddd4d62b": {
-   "ok": true,
-   "why": "The UN Security Council chamber, the institution's own meeting room, empty with horseshoe table and mural.",
-   "file": "UN Security Council Nov 16 2023.jpg",
-   "at": "2026-12-12T15:42:57+00:00"
-  },
-  "31edb5ef767b8a6e8c47": {
-   "ok": true,
-   "why": "Royal Palace of Brussels facade, the king's institutional seat, where he accepts the resignation.",
-   "file": "Royal Palace of Brussels (facade).jpg",
-   "at": "2026-12-12T16:17:33+00:00"
-  },
   "85eb27b0a35d28669e0c": {
    "ok": true,
    "why": "Official presidential portrait of Trump, the person named in the story, in a blue suit with a red tie.",
@@ -8999,6 +8975,30 @@
    "why": "Tottenham Hotspur Stadium home dressing room with player shirts hung, the club's own ground",
    "file": "Home dressing room at Tottenham Hotspur Stadium.jpg",
    "at": "2026-12-24T14:18:57+00:00"
+  },
+  "1ee2e2cbd32c9803f6e4": {
+   "ok": false,
+   "why": "Microscope image of Ebola virus particle; generic stand-in, not the conflict, Africa CDC or WHO.",
+   "file": "Ebola virus (2).jpg",
+   "at": "2026-12-24T14:53:16+00:00"
+  },
+  "2690c013b389803e3c5f": {
+   "ok": false,
+   "why": "Black-and-white electron microscope image of an Ebola virus particle; archive-style lab image, not about conflict, aid or the named agencies.",
+   "file": "Reston Ebola virus bw.jpg",
+   "at": "2026-12-24T14:53:21+00:00"
+  },
+  "fccd4c12de74b5ea008e": {
+   "ok": false,
+   "why": "Colorized electron microscope image of Ebola virus filaments; generic stand-in, not showing the conflict, aid or place.",
+   "file": "Ebola Virus (52467893430).jpg",
+   "at": "2026-12-24T14:53:25+00:00"
+  },
+  "19360dda9743cf52172b": {
+   "ok": true,
+   "why": "Colorized electron micrograph of Ebola virus particles on cells, the disease the story covers.",
+   "file": "Ebola Virus From Mali Blood Sample (16441599229).jpg",
+   "at": "2026-12-24T14:53:32+00:00"
   }
  },
  "days": {
@@ -9073,8 +9073,8 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 40,
-   "refused": 18,
+   "calls": 44,
+   "refused": 21,
    "error": 0
   }
  }
