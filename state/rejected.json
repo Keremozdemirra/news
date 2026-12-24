@@ -4,16 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R47"
  },
- "https://businessday.ng/news-2/article/2027-polls-inec-equips-kwara-journalists-with-election-reporting-skills/": {
-  "at": "2026-12-23T12:00:37+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.theglobeandmail.com/business/article-business-brief-the-year-in-artificial-intelligence/": {
-  "at": "2026-12-23T12:00:37+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss": {
   "at": "2026-12-23T12:33:37+00:00",
   "n": 2,
@@ -263,5 +253,20 @@
   "at": "2026-12-24T10:54:49+00:00",
   "n": 1,
   "why": "does not fit its slot"
+ },
+ "https://www.lemonde.fr/en/economy/article/2026/12/24/from-real-estate-to-crypto-trump-blurs-line-between-public-office-and-private-profit_6811906_19.html": {
+  "at": "2026-12-24T12:04:42+00:00",
+  "n": 1,
+  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
+ },
+ "https://businessday.ng/world/article/how-green-card-applicants-could-face-10-year-ban-after-one-trip-abroad/": {
+  "at": "2026-12-24T12:04:42+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.skysports.com/watch/video/13627230/premier-league-firsts-on-their-phone-arguing-with-the-ref-in-the-gym": {
+  "at": "2026-12-24T12:05:02+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -1,17 +1,5 @@
 {
  "cache": {
-  "5d6f0d8de29bafbf8632": {
-   "ok": true,
-   "why": "Anfield Road beside Liverpool's stadium stand, with hoardings; the named ground and place",
-   "file": "Anfield Road, Liverpool (12969738395).jpg",
-   "at": "2026-12-12T13:52:43+00:00"
-  },
-  "14b33b947f2e38e36f81": {
-   "ok": true,
-   "why": "Basketball player in white Celtics #0 jersey dribbling; file title names Jayson Tatum, the story's subject.",
-   "file": "Jayson Tatum (cropped).jpg",
-   "at": "2026-12-12T13:53:17+00:00"
-  },
   "3483d4b4808e27347423": {
    "ok": true,
    "why": "Portrait of Alessia Russo per file title, smiling in a Manchester United training jacket.",
@@ -8999,6 +8987,18 @@
    "why": "The Court of Final Appeal Building in Central, Hong Kong, the institution's own building.",
    "file": "HK 中環 Central 遮打道 Chater Road 和平紀念碑 The Cenotaph nearby buildings The Court of Final Appeal Building December 2025 N13P 01.jpg",
    "at": "2026-12-24T11:28:33+00:00"
+  },
+  "316b962101c67b1ffdce": {
+   "ok": false,
+   "why": "Generic New Jersey waterfront promenade with Manhattan skyline in distance; not Tmap or Goldman's own building.",
+   "file": "11.22.10BoulevardEastByLuigiNovi.jpg",
+   "at": "2026-12-24T12:04:18+00:00"
+  },
+  "00d2c81ea96646423335": {
+   "ok": true,
+   "why": "Goldman Sachs Tower in Jersey City, a Goldman Sachs-named company building, shown clearly.",
+   "file": "30 Hudson Street 001.jpg",
+   "at": "2026-12-24T12:04:22+00:00"
   }
  },
  "days": {
@@ -9073,8 +9073,8 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 37,
-   "refused": 17,
+   "calls": 39,
+   "refused": 18,
    "error": 0
   }
  }

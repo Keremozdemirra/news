@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T19:28:06+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T19:29:15+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T20:01:00+00:00",
    "checked": 8,
    "held": 1,
@@ -1199,34 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T12:04:09+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T12:04:56+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.africanews.com/2026/12/22/allies-of-guineas-doumbouya-win-majority-in-first-ever-senate-vote/",
-   "headline": "Doumbouya allies win over two-thirds of seats in Guinea's first Senate vote",
-   "claim": "H",
-   "text": "Doumbouya allies win over two-thirds of seats in Guinea's first Senate vote",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T16:15:58+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
-   "headline": "Spain's Supreme Court upholds Rubiales conviction",
-   "claim": "H",
-   "text": "Spain's Supreme Court upholds Rubiales conviction",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T16:15:58+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/22/allies-of-guineas-doumbouya-win-majority-in-first-ever-senate-vote/",
-   "headline": "Doumbouya allies win over two-thirds of seats in Guinea's first Senate election",
-   "claim": "C",
-   "text": "Doumbouya allies win over two-thirds of Senate seats",
-   "why": "Drops 'seats up for grab' limit; implies all Senate seats",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T16:45:15+00:00"
-  },
   {
    "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
    "headline": "Red Cross says it has no mechanism to sell its D.C. HQ to Trump library",
@@ -3751,6 +3726,30 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-24T10:54:07+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+   "headline": "Singapore to file criminal charges against Megaspeed on December 28",
+   "claim": "H",
+   "text": "Singapore to file criminal charges against Megaspeed on December 28",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T12:04:09+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business",
+   "headline": "US sanctions a privately owned Cuban company for the first time",
+   "claim": "H",
+   "text": "US sanctions a privately owned Cuban company for the first time",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T12:04:09+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease",
+   "headline": "Bitcoin climbs above $48,000",
+   "claim": "H",
+   "text": "Bitcoin climbs above $48,000",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T12:04:09+00:00"
   }
  ]
 }
