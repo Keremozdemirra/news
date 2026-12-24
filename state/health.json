@@ -8,6 +8,7 @@
  },
  "issue": 65,
  "reported": [
+  "ig-failed",
   "live-verify-unreadable",
   "strong-story-held",
   "trial-unavailable",
