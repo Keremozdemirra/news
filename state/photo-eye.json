@@ -1,17 +1,5 @@
 {
  "cache": {
-  "0b0c09a38829ee7c91e5": {
-   "ok": false,
-   "why": "Fisheye view of a technician among server racks; generic data center stand-in, cluttered, unrelated to the Fed.",
-   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
-   "at": "2026-12-12T18:53:52+00:00"
-  },
-  "aec0143e6118daecac6b": {
-   "ok": false,
-   "why": "Architectural rendering of the White House ballroom, not a photograph; wrong for current news",
-   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
-   "at": "2026-12-12T18:54:15+00:00"
-  },
   "99b8609b092262c0d758": {
    "ok": true,
    "why": "Official portrait of Trump, the named person in the story, in a suit with flag pin.",
@@ -8999,6 +8987,18 @@
    "why": "Abandoned gold mine adit in British Columbia, Canada, not the flooded Bolivian mine in Sorata.",
    "file": "Abandoned gold mine in Goldstream park.jpg",
    "at": "2026-12-24T17:03:30+00:00"
+  },
+  "65bb1dbfb674a583a785": {
+   "ok": false,
+   "why": "Abandoned mine entrance in British Columbia's Goldstream park, not the flooded Bolivian mine in Sorata.",
+   "file": "Abandoned gold mine in Goldstream park.jpg",
+   "at": "2026-12-24T17:39:16+00:00"
+  },
+  "5452ee4a03f02682e601": {
+   "ok": true,
+   "why": "SoFi Stadium exterior with signage, the Rams' home ground named in the story",
+   "file": "SoFi Stadium (51133794105).jpg",
+   "at": "2026-12-24T17:40:00+00:00"
   }
  },
  "days": {
@@ -9073,8 +9073,8 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 46,
-   "refused": 22,
+   "calls": 48,
+   "refused": 23,
    "error": 0
   }
  }

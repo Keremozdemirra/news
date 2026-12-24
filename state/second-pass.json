@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T00:36:40+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-22T01:09:51+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T01:11:38+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T17:38:48+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T17:39:51+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
-   "headline": "ICC official says states must act now on US sanctions",
-   "claim": "H",
-   "text": "ICC official says states must act now on US sanctions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T20:29:06+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
    "headline": "Zelensky says a Ukrainian-made ballistic missile hit a Russian target",
@@ -3752,6 +3744,15 @@
    "text": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T17:03:16+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
+   "headline": "Rams keep Davante Adams on injured reserve for Seahawks game",
+   "claim": "H",
+   "text": "Adams will miss the Friday Christmas Day game, and Seattle is trying to hold the NFC's last playoff spot.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T17:39:51+00:00"
   }
  ]
 }

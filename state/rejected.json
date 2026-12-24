@@ -268,5 +268,10 @@
   "at": "2026-12-24T17:03:31+00:00",
   "n": 2,
   "why": "headline: two stories in one (two actions joined by \"and\": 'Spin Master stocks are bound for a boost'), does not fit its"
+ },
+ "https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html": {
+  "at": "2026-12-24T17:39:17+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -10,17 +10,6 @@
   "person": "",
   "company": ""
  },
- "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire": {
-  "at": "2026-12-23T17:07:41+00:00",
-  "first": "2026-12-23T17:07:41+00:00",
-  "headline": "Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire",
-  "why": "select: skip topic 'kill at least 19'",
-  "newsrooms": 3,
-  "score": 10.21,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss": {
   "at": "2026-12-24T04:46:44+00:00",
   "first": "2026-12-23T21:09:45+00:00",
@@ -44,12 +33,12 @@
   "company": ""
  },
  "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-24T17:02:08+00:00",
+  "at": "2026-12-24T17:37:41+00:00",
   "first": "2026-12-24T15:55:44+00:00",
   "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
   "why": "select: skip topic 'killed'",
   "newsrooms": 4,
-  "score": 9.4,
+  "score": 9.31,
   "dek": "",
   "person": "",
   "company": ""
