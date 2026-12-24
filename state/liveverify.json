@@ -4351,27 +4351,18 @@
   "2026-12-24-0558-1|facebook|3621236988723804": {
    "post": "2026-12-24-0558-1",
    "platform": "facebook",
-   "at": "2026-12-24T16:05:40+00:00",
+   "at": "2026-12-24T16:35:44+00:00",
    "sent": "2026-12-24T15:04:05+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 2,
-   "detail": "facebook GET post: HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (full_picture)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Awob"
+   "tries": 3,
+   "detail": "facebook GET post: HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (full_picture)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AfuD"
   }
  },
  "open": {},
  "actions": [],
  "runs": [
-  {
-   "at": "2026-12-24T07:05:35+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-24T07:35:36+00:00",
    "looked": 0,
@@ -4542,8 +4533,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-24T16:35:44+00:00",
+   "looked": 1,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 1,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-24T16:05:40+00:00"
+ "last_run": "2026-12-24T16:35:44+00:00"
 }
