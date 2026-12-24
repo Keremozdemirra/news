@@ -128,29 +128,7 @@
    "urls": [
     "https://www.livemint.com/companies/news/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth-11798022210504.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Oracle reported revenue of $67.36 billion for the year ended May 31, 2026, in its 10-K filed Jun 22, 2026, against $57.40 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001341439 10-K filed 2026-06-22: 2025-06-01 to 2026-05-31 val 67357000000; year earlier 2024-06-01 to 2025-05-31 val 57399000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-05-31"
-    },
-    {
-     "text": "Oracle reported net income of $4.96 billion for the quarter ended Nov 30, 2026, in its 10-Q filed Dec 15, 2026, against $6.13 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001341439 10-Q filed 2026-12-15: 2026-09-01 to 2026-11-30 val 4958000000; year earlier 2025-09-01 to 2025-11-30 val 6135000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-11-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-23T11:21:31+00:00",

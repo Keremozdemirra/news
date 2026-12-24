@@ -4,16 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R47"
  },
- "https://businessday.ng/news-2/article/okrika-community-bans-indecent-dressing-announces-n50000-fine-for-offenders/": {
-  "at": "2026-12-23T10:15:30+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor": {
-  "at": "2026-12-23T10:52:16+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
- },
  "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated": {
   "at": "2026-12-23T11:24:58+00:00",
   "n": 5,
@@ -278,5 +268,20 @@
   "at": "2026-12-24T10:13:24+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander": {
+  "at": "2026-12-24T10:54:49+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
+ },
+ "https://www.bbc.co.uk/sport/cricket/articles/cmy00gq0rgx4o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-24T10:54:49+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours": {
+  "at": "2026-12-24T10:54:49+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
  }
 }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T18:20:21+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T18:21:21+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T18:53:52+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T10:54:07+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T10:54:49+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231",
-   "headline": "White House AI task force says US laws already protect Americans",
-   "claim": "H",
-   "text": "White House AI task force says US laws already protect Americans",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T16:15:58+00:00"
-  },
   {
    "url": "http://www.africanews.com/2026/12/22/allies-of-guineas-doumbouya-win-majority-in-first-ever-senate-vote/",
    "headline": "Doumbouya allies win over two-thirds of seats in Guinea's first Senate vote",
@@ -3750,6 +3742,15 @@
    "text": "Shanxi chemical plant blast kills at least two, five missing",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T10:12:57+00:00"
+  },
+  {
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "headline": "Claude organizes AI conference of more than 1,600 for a Johns Hopkins professor",
+   "claim": "H",
+   "text": "Louis Hyman was at a Maryland beach with his son last August while Anthropic's Claude handled the planning of the event.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T10:54:07+00:00"
   }
  ]
 }
