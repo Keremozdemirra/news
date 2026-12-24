@@ -23,7 +23,7 @@
   "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/51302299538)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
   "strong-story-held": "4 strong stories are held and nothing on the story is out: 2026-12-23-1931-1 (10.4) 'DAZN explores sale, merger or IPO, sources say': figure states numbers the article does not: ['16']; 2026-12-23-1343-1 (9.8) 'US personal income rises $94.3 billion in November': site page held back: headline: headline figure 94.3 billion contradicts the 85.6 billion and 89.2 billion and 96 billion and 1.04 trillion t; 2026-12-22-0955-2 (9.6) 'India puts WhatsApp under antitrust scrutiny': site page held back: empty body; and 1 more.",
   "silent-ig-stories": "No story went out on Instagram for 10 hours (last 23 Dec 23:01 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 10 hours (last 23 Dec 22:41 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 11 hours (last 23 Dec 22:41 UTC).",
   "live-verify-unreadable": "74 platform copies could not be read back in 4 tries (e.g. 2026-12-20-0852-1|og|2026-12-20-0852-1); nothing was verified or deleted for them."
  }
 }
