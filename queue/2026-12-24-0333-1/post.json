@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-24-0333-1",
+ "batch": "2026-12-24-0333",
+ "n": 1,
+ "created": "2026-12-24T03:33:14+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Supreme Court of Korea (2020).jpg",
+   "credit": "Photo: Seoul Institute, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Seoul Institute",
+    "licence": "CC BY 4.0",
+    "file": "Supreme Court of Korea (2020).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_%282020%29.jpg",
+    "title": "Supreme Court of Korea (2020)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea's top court orders SK chairman Chey to pay ex-wife\n\nSK · Politics\n\nThe court upheld the divorce settlement, which The Straits Times puts at $917.29 million and CNA at US$706 million. The case is dubbed South Korea's \"divorce of the century.\"\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-24-0333-1\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/south-korea-top-court-orders-sk-chairman-pay-ex-wife-706-million-divorce-settlement-6735231",
+  "https://www.straitstimes.com/asia/east-asia/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement"
+ ],
+ "headlines": [
+  "South Korea's top court orders SK chairman Chey to pay ex-wife"
+ ],
+ "cover": "South Korea's top court orders SK's Chey to pay ex-wife",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Supreme Court of Korea (2020).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Supreme Court of Korea (2020).jpg",
+ "score": 8.565,
+ "figure": "",
+ "company": "SK",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "SK Tower Seoul",
+ "orgs": [
+  "SK"
+ ],
+ "venue": "Supreme Court of Korea",
+ "logo_names": [],
+ "dek": "The court upheld the divorce settlement, which The Straits Times puts at $917.29 million and CNA at US$706 million.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The case is dubbed South Korea's \"divorce of the century.\" Investors have watched it for its potential effect on SK, the country's second-largest conglomerate.",
+ "supported": "1749aaaaf6bc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-24T02:31:33+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-24T02:53:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 103,
+    "s": "706 million",
+    "quote": "… court orders SK chairman to pay ex-wife US$706 million in divorce settlement.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/south-korea-top-court-orders-sk-chairman-pay-ex-wife-706-million-divorce-settlement-6735231",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement",
+  "https://www.channelnewsasia.com/east-asia/south-korea-top-court-orders-sk-chairman-pay-ex-wife-706-million-divorce-settlement-6735231"
+ ],
+ "credit": "Photo: Seoul Institute, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Supreme Court of Korea (2020).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Seoul Institute",
+  "licence": "CC BY 4.0",
+  "file": "Supreme Court of Korea (2020).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_%282020%29.jpg",
+  "title": "Supreme Court of Korea (2020)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-24T03:33:14+00:00",
+ "story": ""
+}

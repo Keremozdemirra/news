@@ -9,16 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://fortune.com/2026/12/22/kevin-durant-loss-lifetime-nike-contract-turnaround-stock-down/": {
-  "at": "2026-12-23T03:09:45+00:00",
-  "n": 3,
-  "why": "repeats recent headline R18"
- },
- "https://www.scmp.com/news/world/united-states-canada/article/3379053/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dead-96": {
-  "at": "2026-12-23T03:09:45+00:00",
-  "n": 2,
-  "why": "same event as story 3"
- },
  "https://www.straitstimes.com/asia/east-asia/us-calls-for-humanitarian-parole-for-hospitalised-jimmy-lai": {
   "at": "2026-12-23T04:59:50+00:00",
   "n": 4,
@@ -273,5 +263,10 @@
   "at": "2026-12-24T02:53:12+00:00",
   "n": 2,
   "why": "repeats recent headline R46"
+ },
+ "https://www.skysports.com/darts/news/12040/13627120/world-darts-championship-michael-van-gerwen-battles-past-keane-barry-as-more-seeds-make-shock-exits-at-alexandra-palace": {
+  "at": "2026-12-24T03:33:42+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

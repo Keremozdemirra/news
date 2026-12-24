@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T11:22:41+00:00",
-   "checked": 13,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T11:26:03+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T11:54:17+00:00",
    "checked": 6,
    "held": 2,
@@ -1199,17 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T03:32:44+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T03:33:38+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
-   "headline": "Judge orders arrests of former senior officials",
-   "claim": "H",
-   "text": "Judge orders arrests of former senior officials",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T14:05:26+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold",
    "headline": "Red Cross seeks White House talks",
@@ -3743,6 +3735,14 @@
    "text": "Bank of Japan reports its services producer price index for November",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T02:53:08+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/naveen-jindal-bids-for-romanian-mill-in-third-hunt-for-european-steel-bargain-11798029770466.html",
+   "headline": "Naveen Jindal bids at least €200 million for Romanian steel mill",
+   "claim": "H",
+   "text": "Naveen Jindal bids at least €200 million for Romanian steel mill",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T03:32:44+00:00"
   }
  ]
 }
