@@ -1,33 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T22:52:54+00:00",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
-   "urls": [
-    "https://www.channelnewsasia.com/business/sp-downgrades-nvidia-rating-aa-6732576",
-    "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
-    "https://www.thenationalnews.com/future/technology/2026/12/22/nvidia-stock-sp-rating-aa-/"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-22T22:52:54+00:00",
-   "url": "https://www.theglobeandmail.com/business/article-sp-lowers-nvidias-credit-rating-over-management-oversight-failures/",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
-    "https://www.theglobeandmail.com/business/article-sp-lowers-nvidias-credit-rating-over-management-oversight-failures/"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-22T22:52:54+00:00",
-   "url": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/",
-   "urls": [
-    "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-22T23:32:22+00:00",
    "url": "https://www.theglobeandmail.com/business/article-brookfield-sells-stake-in-google-linked-hydropower-plants/",
    "urls": [
@@ -154,8 +127,7 @@
     "https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8?syn-25a6b1a6=1",
     "https://www.techmeme.com/261223/p30#a261223p30"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-23T22:23:17+00:00",
@@ -164,8 +136,7 @@
     "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
     "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-23T23:32:20+00:00",

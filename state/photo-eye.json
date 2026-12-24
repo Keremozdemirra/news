@@ -1,11 +1,5 @@
 {
  "cache": {
-  "4f430c43d4862f96335c": {
-   "ok": true,
-   "why": "Woolworths headquarters building with 'more savings every day' logo, the company's own building.",
-   "file": "Woolworths HQ - panoramio.jpg",
-   "at": "2026-12-13T03:16:42+00:00"
-  },
   "1d34c623ff57961f0838": {
    "ok": true,
    "why": "Smiling uniformed man with Israeli flag; file title identifies Gadi Eizenkot, the story's named subject.",
@@ -8999,6 +8993,12 @@
    "why": "Wall Street street sign in front of the NYSE building with American flags, matching the story.",
    "file": "Wall Street Sign Close-up with American Flags (50849584006).jpg",
    "at": "2026-12-24T22:35:14+00:00"
+  },
+  "ada52633f5d09324b8a7": {
+   "ok": true,
+   "why": "Football player in Michigan uniform carrying the ball; file title identifies him as Zach Charbonnet.",
+   "file": "Zach Charbonnet 2019.09.07 (48870334696) (cropped).jpg",
+   "at": "2026-12-24T22:58:56+00:00"
   }
  },
  "days": {
@@ -9073,7 +9073,7 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 72,
+   "calls": 73,
    "refused": 26,
    "error": 0
   }
