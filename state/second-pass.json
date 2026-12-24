@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T03:35:43+00:00",
-   "checked": 8,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-22T03:37:13+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T04:09:04+00:00",
    "checked": 5,
    "held": 1,
@@ -1199,26 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T19:58:59+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T20:00:19+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/22/trump-names-jarrod-agen-as-new-communications-director_6810764_4.html",
-   "headline": "Trump makes Jarrod Agen White House communications director",
-   "claim": "C",
-   "text": "Trump makes Jarrod Agen communications director",
-   "why": "Drops 'White House' from the title.",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T21:41:02+00:00"
-  },
-  {
-   "url": "https://mexiconewsdaily.com/business/volaris-viva-merger/",
-   "headline": "Mexico's antitrust regulator clears Volaris-Viva airline merger",
-   "claim": "H",
-   "text": "Mexico's antitrust regulator clears Volaris-Viva airline merger",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T21:41:02+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
    "headline": "FCC appeals court ruling in dispute",
@@ -3755,6 +3738,23 @@
    "text": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T19:23:25+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+   "headline": "US retail diesel falls below $5 a gallon for first time since July",
+   "claim": "H",
+   "text": "US retail diesel falls below $5 a gallon for first time since July",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T19:58:59+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
+   "headline": "Donte DiVincenzo set to return eight months after torn Achilles",
+   "claim": "H",
+   "text": "The Wolves guard collapsed on the court with the injury, and his recovery is among the fastest from an Achilles tear in NBA history.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T20:00:19+00:00"
   }
  ]
 }

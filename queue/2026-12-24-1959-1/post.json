@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-24-1959-1",
+ "batch": "2026-12-24-1959",
+ "n": 1,
+ "created": "2026-12-24T19:59:20+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Aerial photograph of the Pentagon.jpg",
+   "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "David",
+    "licence": "CC BY 2.0",
+    "file": "Aerial photograph of the Pentagon.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Pentagon.jpg",
+    "title": "Aerial photograph of the Pentagon",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pentagon releases cyber strategy to embed contractors in attack operations\n\nPentagon · Politics\n\nThe plan calls for using digital weapons more aggressively in war and building closer ties with firms that do cyber work. Bloomberg says the strategy aims to draw on fast advances in artificial intelligence.\n\nReported by The New York Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-24-1959-1\n\nSend this on if you work at a defense or cyber contractor.\n\n#pentagon #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261224/p22#a261224p22"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-24/new-pentagon-cyber-strategy-calls-for-closer-private-sector-ties",
+  "https://www.techmeme.com/261224/p22#a261224p22"
+ ],
+ "headlines": [
+  "Pentagon releases cyber strategy to embed contractors in attack operations"
+ ],
+ "cover": "Pentagon releases cyber strategy to embed contractors",
+ "share_for": "if you work at a defense or cyber contractor",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "Aerial photograph of the Pentagon.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Aerial photograph of the Pentagon.jpg",
+ "score": 9.382,
+ "figure": "",
+ "company": "Pentagon",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Pentagon building aerial",
+ "orgs": [
+  "Pentagon"
+ ],
+ "venue": "The Pentagon",
+ "logo_names": [],
+ "dek": "The plan calls for using digital weapons more aggressively in war and building closer ties with firms that do cyber work.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bloomberg says the strategy aims to draw on fast advances in artificial intelligence. Under it, private companies would help the military carry out cyber operations.",
+ "supported": "30842e493c17",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-24T17:24:48+00:00"
+  ],
+  [
+   "New York Times",
+   "2026-12-24T19:25:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-24/new-pentagon-cyber-strategy-calls-for-closer-private-sector-ties"
+ ],
+ "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Aerial photograph of the Pentagon.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "David",
+  "licence": "CC BY 2.0",
+  "file": "Aerial photograph of the Pentagon.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Pentagon.jpg",
+  "title": "Aerial photograph of the Pentagon",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-24T19:59:20+00:00",
+ "story": "",
+ "qa": {
+  "key": "b7bf9e1bac79c32a5293aef9",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-24T20:00:40+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0227,
+  "attempts": 1,
+  "dry": false
+ }
+}
