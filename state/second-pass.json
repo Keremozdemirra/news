@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T21:43:47+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T21:45:15+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T22:19:41+00:00",
    "checked": 5,
    "held": 2,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T14:17:49+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T14:18:43+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.africanews.com/2026/12/22/senegal-president-welcomes-2-billion-imf-bailout-loan/",
-   "headline": "Senegal President Bassirou Diomaye Faye welcomes $2 billion IMF loan",
-   "claim": "H",
-   "text": "Faye praised the fund's approval of the loan on Tuesday while political opponents sharply criticize the programme behind it.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T17:59:57+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-   "headline": "Nigeria closes some Niger border crossings after expulsions of Arabs",
-   "claim": "H",
-   "text": "Nigeria is in talks with Chad about relocating nearly 13,000 Arab migrants, after Niger's military government expelled nomads across the frontier.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T17:59:57+00:00"
-  },
   {
    "url": "https://www.batimes.com.ar/news/economy/blow-for-milei-as-senate-session-on-us-trade-deal-fails-to-get-going.phtml",
    "headline": "Argentina's Senate session on US trade deal fails to start",
@@ -3748,6 +3730,24 @@
    "text": "Richarlison to join Trabzonspor from Tottenham in deal worth up to £10m",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T13:46:13+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/csb-bank-flags-cyberattack-after-suspicious-transactions-in-customer-accounts-are-your-deposits-safe-what-to-know-11798118669818.html",
+   "headline": "CSB Bank detects unauthorized transactions",
+   "claim": "C",
+   "text": "CSB Bank finds unauthorized transactions, suspects hack",
+   "why": "adds 'hack'; sources say only 'suspected cyber incident'",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T14:17:49+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+   "headline": "FCC bans imports and sales of products it says are rebranded DJI gear",
+   "claim": "H",
+   "text": "The FCC barred sales of Xtra cameras and gear from eight drone makers that it says are DJI products under other names.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T14:17:49+00:00"
   }
  ]
 }

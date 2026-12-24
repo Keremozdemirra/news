@@ -1,11 +1,5 @@
 {
  "cache": {
-  "3483d4b4808e27347423": {
-   "ok": true,
-   "why": "Portrait of Alessia Russo per file title, smiling in a Manchester United training jacket.",
-   "file": "Alessia Russo 2023.jpg",
-   "at": "2026-12-12T13:53:28+00:00"
-  },
   "49813803f7b20d1be7bc": {
    "ok": true,
    "why": "Exterior of Hinkle Fieldhouse, the game venue named in the story, sign visible, with parked cars.",
@@ -8999,6 +8993,12 @@
    "why": "Goldman Sachs Tower in Jersey City, a Goldman Sachs-named company building, shown clearly.",
    "file": "30 Hudson Street 001.jpg",
    "at": "2026-12-24T12:04:22+00:00"
+  },
+  "523f8ffe5c2da1f65617": {
+   "ok": true,
+   "why": "Tottenham Hotspur Stadium home dressing room with player shirts hung, the club's own ground",
+   "file": "Home dressing room at Tottenham Hotspur Stadium.jpg",
+   "at": "2026-12-24T14:18:57+00:00"
   }
  },
  "days": {
@@ -9073,7 +9073,7 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 39,
+   "calls": 40,
    "refused": 18,
    "error": 0
   }

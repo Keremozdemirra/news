@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-24-1419-1",
+ "batch": "2026-12-24-1419",
+ "n": 1,
+ "created": "2026-12-24T14:19:18+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "England's Asa Tribe goes into isolation before second Test\n\nEngland, Asa Tribe · Sport\n\nEngland's Asa Tribe is isolating after missing Christmas Eve training and is a doubt for the second Test against South Africa. Jordon Cox trained with the gloves ahead of the match.\n\nEarlier on BoardRead: On 17 Dec: Asa Tribe makes England Test debut after Jamie Smith is ruled out ill.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-24-1419-1\n\nSend this on if you follow England cricket or the Test series.\n\n#england #asatribe #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-isolation-miss-training-illness-fears-england-south-africa-second-test-cricket"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-isolation-miss-training-illness-fears-england-south-africa-second-test-cricket"
+ ],
+ "headlines": [
+  "England's Asa Tribe goes into isolation before second Test"
+ ],
+ "cover": "Asa Tribe goes into isolation before second Test",
+ "share_for": "if you follow England cricket or the Test series",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.092,
+ "figure": "",
+ "company": "England",
+ "ticker": null,
+ "person": "Asa Tribe",
+ "person_role": "English cricketer, England Test squad batter",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "England's Asa Tribe is isolating after missing Christmas Eve training and is a doubt for the second Test against South Africa.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ben McKinney, the squad's nominated back-up batter, left the tour with a broken finger. Joe Root said England will wait until the toss to see where they land. Jordon Cox trained with the gloves ahead of the match. Illness ravaged England before their Test at Centurion seven years ago.",
+ "supported": "8961b943cc3c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-24T13:26:21+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-24T13:48:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-17-1849-1/",
+  "ref": "2026-12-17-1849-1",
+  "text": "On 17 Dec: Asa Tribe makes England Test debut after Jamie Smith is ruled out ill."
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-isolation-miss-training-illness-fears-england-south-africa-second-test-cricket",
+  "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-24T14:19:19+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
