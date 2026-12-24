@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-24-0147-1",
+ "batch": "2026-12-24-0147",
+ "n": 1,
+ "created": "2026-12-24T01:47:40+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel Torok",
+    "licence": "Public domain",
+    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg",
+    "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump signs farm bill with Republican-led SNAP cuts delayed\n\nDonald Trump · Politics\n\nLawmakers agreed to hold off on the food stamp reductions so the spending measure could pass, and the president signed a fraud order. CNBC calls it the first farm bill since 2018.\n\nEarlier on BoardRead: BoardRead's 20th report on Donald Trump in seven days. On 19 Dec: Trump warns South Korea he will pull US troops over trade deficit.\n\nReported by The New York Times; CNBC.\nFull article and sources: boardread.news/s/2026-12-24-0147-1\n\nSend this on if you work in agriculture or rely on SNAP.\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+  "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+ ],
+ "headlines": [
+  "Trump signs farm bill with Republican-led SNAP cuts delayed"
+ ],
+ "share_for": "if you work in agriculture or rely on SNAP",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "score": 8.419,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American politician, President of the United States",
+ "image_query": "corn farm field",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Lawmakers agreed to hold off on the food stamp reductions so the spending measure could pass, and the president signed a fraud order.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "CNBC calls it the first farm bill since 2018. Ethanol, U.S. beef producers and people who receive SNAP food assistance are among those who come out ahead.",
+ "supported": "7004355c7092",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-23T22:19:53+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-24T00:10:13+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-19-0124-1/",
+  "ref": "2026-12-19-0124-1",
+  "text": "BoardRead's 20th report on Donald Trump in seven days. On 19 Dec: Trump warns South Korea he will pull US troops over trade deficit."
+ },
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+  "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
+ ],
+ "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+ "credit_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel Torok",
+  "licence": "Public domain",
+  "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg",
+  "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-24T01:47:40+00:00",
+ "story": ""
+}

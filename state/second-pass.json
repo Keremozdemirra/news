@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T10:06:17+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T10:45:22+00:00",
    "checked": 7,
    "held": 7,
@@ -1199,25 +1193,15 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T01:46:11+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186?syn-25a6b1a6=1",
-   "headline": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
-   "claim": "H",
-   "text": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T13:30:16+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "headline": "Democrats say they'll block reported sale of Red Cross HQ to Trump library",
-   "claim": "H",
-   "text": "Democrats say they'll block reported sale of Red Cross HQ to Trump library",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T13:30:16+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold",
    "headline": "Red Cross seeks White House talks",
@@ -3743,6 +3727,23 @@
    "text": "Bank of Japan releases November services producer price index",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T01:17:28+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
+   "headline": "Victoria's Wilson government cancels ban on gas appliances in homes",
+   "claim": "H",
+   "text": "The Coalition will require every new home to be able to connect to gas, while experts say that leaves the shortage unsolved and bills higher.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T01:46:11+00:00"
+  },
+  {
+   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+   "headline": "Bank of Japan reports November services producer price index",
+   "claim": "H",
+   "text": "Bank of Japan reports November services producer price index",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T01:46:11+00:00"
   }
  ]
 }

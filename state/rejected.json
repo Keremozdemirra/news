@@ -14,11 +14,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html": {
-  "at": "2026-12-23T00:45:12+00:00",
-  "n": 3,
-  "why": "repeats recent headline R27"
- },
  "https://www.cbssports.com/nfl/news/when-tanking-goes-wrong-chargers-dolphins-2027-nfl-draft/": {
   "at": "2026-12-23T02:02:17+00:00",
   "n": 1,
@@ -278,5 +273,10 @@
   "at": "2026-12-24T00:44:21+00:00",
   "n": 4,
   "why": "repeats recent headline R56"
+ },
+ "https://www.japantimes.co.jp/business/2026/12/24/takaichi-fiscal-health-investors/": {
+  "at": "2026-12-24T01:47:04+00:00",
+  "n": 2,
+  "why": "repeats recent headline R47"
  }
 }

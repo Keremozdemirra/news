@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-24-0147-2",
+ "batch": "2026-12-24-0147",
+ "n": 2,
+ "created": "2026-12-24T01:47:51+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Victoria's Wilson government cancels ban on gas appliances in homes\n\nThe Coalition will require every new home to be able to connect to gas, while experts say that leaves the shortage unsolved and bills higher. The Wilson government calls the plan \"backing gas and delivering energy choice,\" while experts say it will not address the shortage.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-24-0147-2\n\nSend this on if you build homes or pay energy bills in Victoria.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis"
+ ],
+ "links": [
+  "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis"
+ ],
+ "headlines": [
+  "Victoria's Wilson government cancels ban on gas appliances in homes"
+ ],
+ "share_for": "if you build homes or pay energy bills in Victoria",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.397,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "gas stove",
+ "orgs": [
+  "Victorian government"
+ ],
+ "venue": "Parliament of Victoria",
+ "logo_names": [],
+ "dek": "The Coalition will require every new home to be able to connect to gas, while experts say that leaves the shortage unsolved and bills higher.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Wilson government calls the plan \"backing gas and delivering energy choice,\" while experts say it will not address the shortage.",
+ "supported": "ce4ac704de3b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-24T01:07:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-24T01:47:51+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "AUS Melbourne, Melbourne, Parliament House 002.jpg",
+  "kind": "place",
+  "why": [
+   "photo 'AUS Melbourne, Melbourne, Parliament House 002.jpg' shows nothing the headline or dek names"
+  ],
+  "at": "2026-12-24T01:48:00+00:00"
+ }
+}
