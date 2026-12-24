@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T12:28:34+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T12:29:12+00:00",
    "checked": 2,
    "held": 2,
@@ -1199,17 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T04:48:30+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186?syn-25a6b1a6=1",
-   "headline": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
-   "claim": "H",
-   "text": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T14:05:26+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
    "headline": "A judge issues new arrest warrants",
@@ -3745,6 +3737,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-24T04:09:54+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/china-says-us-violated-wto-obligations-in-annual-compliance-report",
+   "headline": "China says the US violated its WTO obligations in yearly report",
+   "claim": "H",
+   "text": "China says the US violated its WTO obligations in yearly report",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T04:48:30+00:00"
   }
  ]
 }

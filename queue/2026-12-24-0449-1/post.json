@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-24-0449-1",
+ "batch": "2026-12-24-0449",
+ "n": 1,
+ "created": "2026-12-24T04:49:26+00:00",
+ "layout": "photo",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bank of Japan's Ueda says AI boom is key to rate hikes\n\nKazuo Ueda, Bank of Japan · Economy\n\nUeda said the global AI boom affects Japan's economy and inflation, and that it shapes when and how fast the bank raises rates further.\n\nReported by Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-24-0449-1\n\n#kazuoueda #bankofjapan #interestrates\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEhZRTR3VTRLSTdDWHlFcUdNVms5NWxuRWhOWnNsMnF5Z2FfaUkzUUpHbGZjMGRKWDRsbnJXeXdzbjlOZWFrc2FKTXZjMlBBTjRxUkhCYmpwLVBfRlZWemt2bFQxNUpwUW9oQVFWd1ZlN3I5Yzc2NTk3c0tRRXdjckVzMXYxbmhmb2NzLS1HajI1SWJDdzQzUXVpZlA0RUlwNUw5djBsZlBOYXVVTmVVQ0RCZ1c2UQ?oc=5",
+  "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
+  "https://www.channelnewsasia.com/business/boj-chief-highlights-ai-key-factor-affecting-rate-hike-pace-timing-6735471"
+ ],
+ "headlines": [
+  "Bank of Japan's Ueda says AI boom is key to rate hikes"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+ "score": 9.95,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Kazuo Ueda",
+ "person_role": "Japanese economist, Bank of Japan governor",
+ "image_query": "Bank of Japan building",
+ "orgs": [
+  "Bank of Japan"
+ ],
+ "venue": "Bank of Japan",
+ "logo_names": [
+  "Bank of Japan"
+ ],
+ "dek": "Ueda said the global AI boom affects Japan's economy and inflation, and that it shapes when and how fast the bank raises rates further.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "6ad6770c2da5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-24T04:06:08+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-24T04:17:28+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-24T04:28:27+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
+  "https://www.channelnewsasia.com/business/boj-chief-highlights-ai-key-factor-affecting-rate-hike-pace-timing-6735471"
+ ],
+ "credit": "Photo: CT-May, CC0, via Wikimedia Commons",
+ "credit_file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+ "logo_meta": [
+  {
+   "name": "Bank of Japan",
+   "file": "日本銀行ロゴ.svg",
+   "licence": "Public domain",
+   "creator": "日本銀行",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%E3%83%AD%E3%82%B4.svg",
+   "retrieved": "2026-12-24"
+  }
+ ],
+ "photo_meta": {
+  "creator": "CT-May",
+  "licence": "CC0",
+  "file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Matsuyama_Branch_20260517.jpg",
+  "title": "Bank of Japan Matsuyama Branch 20260517",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-24T04:49:26+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "Bank of Japan(Matsumoto branch).jpg",
+  "now": "Bank of Japan Matsuyama Branch 20260517.jpg",
+  "at": "2026-12-24T04:49:40+00:00"
+ },
+ "web_reason": "copy check: no report under the dek"
+}

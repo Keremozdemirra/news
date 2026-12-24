@@ -1,41 +1,5 @@
 {
  "cache": {
-  "9d033556a83414764336": {
-   "ok": true,
-   "why": "Nasdaq MarketSite studio at Times Square with Nasdaq signage; the institution's own location.",
-   "file": "NASDAQ Market Site 201506.jpg",
-   "at": "2026-12-12T04:53:30+00:00"
-  },
-  "54e108e33e994c1ace11": {
-   "ok": true,
-   "why": "Japanese naval crew at a plotting table in a destroyer combat center, matching the defense spending story.",
-   "file": "JMSDF Destroyer Combat Information Center.jpg",
-   "at": "2026-12-12T04:53:46+00:00"
-  },
-  "f0dc601ee4327d1dd674": {
-   "ok": true,
-   "why": "Exterior of Alexandra Palace, the named venue of the darts championship.",
-   "file": "Alexandra Palace (2025).jpg",
-   "at": "2026-12-12T04:54:55+00:00"
-  },
-  "8554f89b0bc7e6f1a111": {
-   "ok": false,
-   "why": "Fisheye shot of a technician at generic server racks at an observatory; unrelated to OpenAI.",
-   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
-   "at": "2026-12-12T05:33:20+00:00"
-  },
-  "c631ebe81caf88134548": {
-   "ok": true,
-   "why": "Federal Reserve's own Eccles Building facade with US flag and eagle, institution named in story",
-   "file": "The Federal Reserve - Washington DC.jpg",
-   "at": "2026-12-12T06:12:44+00:00"
-  },
-  "849f457b282e26fdb916": {
-   "ok": false,
-   "why": "Generic fisheye shot of data center server racks with a technician; unrelated to SkyVault.",
-   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
-   "at": "2026-12-12T06:42:39+00:00"
-  },
   "928ef4d0f1ea589d7e6f": {
    "ok": true,
    "why": "Exterior of T-Mobile Arena in Las Vegas, the place named in the story",
@@ -8999,6 +8963,42 @@
    "why": "Street beside Anfield stadium in Liverpool, the story's named ground, with hoardings.",
    "file": "Anfield Road, Liverpool (12969738395).jpg",
    "at": "2026-12-24T04:10:01+00:00"
+  },
+  "dad15f908c582c9c0912": {
+   "ok": true,
+   "why": "Exterior of a Bank of Japan branch building, the institution's own premises.",
+   "file": "Bank of Japan(Matsumoto branch).jpg",
+   "at": "2026-12-24T04:48:38+00:00"
+  },
+  "fe217b149e650a7fee6c": {
+   "ok": false,
+   "why": "Generic Hong Kong skyline shrouded in cloud; a stand-in that doesn't illustrate the activists' appeal.",
+   "file": "Hong Kong skyline behind low-flying clouds, after leaving West Kowloon Station, July 2026.jpg",
+   "at": "2026-12-24T04:48:53+00:00"
+  },
+  "b6750bf85a72add8cd69": {
+   "ok": false,
+   "why": "Generic Hong Kong night skyline; doesn't show activists, court or the story's subject.",
+   "file": "Hong Kong skyscrapers in a night of typhoon.jpg",
+   "at": "2026-12-24T04:48:56+00:00"
+  },
+  "e05d8fe4f82050d4b95f": {
+   "ok": false,
+   "why": "Generic Hong Kong skyline from Victoria Peak; doesn't show activists, court, or anything specific to the story.",
+   "file": "Hong Kong from Victoria Peak1.jpg",
+   "at": "2026-12-24T04:48:58+00:00"
+  },
+  "29fe7dde95e9ff4c9cd0": {
+   "ok": false,
+   "why": "A regional Kobe branch building, not the head office; reads as a generic office block.",
+   "file": "Bank of Japan Kobe Branch.jpg",
+   "at": "2026-12-24T04:49:29+00:00"
+  },
+  "cceb67193bc2fd57fad8": {
+   "ok": true,
+   "why": "Bank of Japan's Matsuyama Branch building entrance, per file title; the institution's own building.",
+   "file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+   "at": "2026-12-24T04:49:34+00:00"
   }
  },
  "days": {
@@ -9073,8 +9073,8 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 15,
-   "refused": 7,
+   "calls": 21,
+   "refused": 11,
    "error": 0
   }
  }
